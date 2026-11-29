@@ -1,40 +1,40 @@
-// Module ID: 17976
-// Function ID: 17977
+// Module ID: 17984
+// Function ID: 17985
 // Name: GuildTooltipActionSheets
-// Dependencies: [32, 19, 4889, 21, 17977, 2120, 17979, 17982, 17984, 17985, 4876, 17986, 6921, 17987, 11076, 11077, 1707, 2]
+// Dependencies: [32, 19, 4889, 21, 17985, 2120, 17987, 17990, 17992, 17993, 4876, 17994, 6921, 17995, 11077, 11078, 1707, 2]
 // Exports: default
 
-// Module 17976 (GuildTooltipActionSheets)
+// Module 17984 (GuildTooltipActionSheets)
 import Fragment from "Fragment" /* 21 */;
 import _mod1707 from "module_1707" /* 1707 */;
 import asyncRequire from "asyncRequire" /* 2120 */;
 import dismissible_content from "dismissible_content" /* 4876 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11076 */;
-import DismissibleActionSheet from "DismissibleActionSheet" /* 11077 */;
-import useIsGuildEligibleForRoleSubscriptionsUpsellDefault from "useIsGuildEligibleForRoleSubscriptionsUpsell" /* 17986 */;
-import useIsEligibleForTierTemplateUpsellDefault from "useIsEligibleForTierTemplateUpsell" /* 17987 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11077 */;
+import DismissibleActionSheet from "DismissibleActionSheet" /* 11078 */;
+import useIsGuildEligibleForRoleSubscriptionsUpsellDefault from "useIsGuildEligibleForRoleSubscriptionsUpsell" /* 17994 */;
+import useIsEligibleForTierTemplateUpsellDefault from "useIsEligibleForTierTemplateUpsell" /* 17995 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 function GuildRoleSubscriptionsUpsellActionSheetImporter() {
-  return asyncRequire(17977, dependencyMap.paths);
+  return asyncRequire(17985, dependencyMap.paths);
 }
 function GuildRoleSubscriptionsIAPUpsellActionSheetImporter() {
-  return asyncRequire(17979, dependencyMap.paths);
+  return asyncRequire(17987, dependencyMap.paths);
 }
 function CreatorMonetizationOnboardingV2UpsellActionSheetImporter() {
-  return asyncRequire(17982, dependencyMap.paths);
+  return asyncRequire(17990, dependencyMap.paths);
 }
 function TierTemplatesUpsellActionSheetImporter() {
-  return asyncRequire(17984, dependencyMap.paths);
+  return asyncRequire(17992, dependencyMap.paths);
 }
 class GuildTooltipActionSheets {
   constructor(guild) {
     const id = guild.guild.id;
     const items = [];
-    const obj = id(17985);
+    const obj = id(17993);
     if (obj.useCanSeeCreatorMonetizationOnboardingV2Upsell(id)) {
       items.push(id(4876).DismissibleContent.CREATOR_MONETIZATION_ONBOARDING_V2_UPSELL);
     }

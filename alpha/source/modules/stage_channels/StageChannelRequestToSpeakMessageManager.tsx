@@ -1,9 +1,9 @@
-// Module ID: 19887
-// Function ID: 19888
+// Module ID: 19896
+// Function ID: 19897
 // Name: StageChannelRequestToSpeakMessageManager
-// Dependencies: [502, 4892, 6391, 4975, 4946, 1387, 1071, 7475, 4900, 19888, 1087, 8245, 2]
+// Dependencies: [502, 4892, 6391, 4975, 4946, 1387, 1071, 7475, 4900, 19897, 1087, 8245, 2]
 
-// Module 19887 (StageChannelRequestToSpeakMessageManager)
+// Module 19896 (StageChannelRequestToSpeakMessageManager)
 import Constants from "Constants" /* 1071 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

@@ -465,14 +465,14 @@ export function useRecyclerViewController(recyclerViewManager, arg1, arg2, arg3)
             current.scrollToEnd(obj);
           }
         }, 0);
-        yield "HermesInternal";
+        yield "JSON";
         index = tmp4;
         let obj4 = engagedIndices;
         if (engagedIndices === undefined) {
           obj4 = {};
         }
         animated = obj4.animated;
-        return "Path";
+        return "formatToPlainString";
       })();
       iter.next();
       return iter;

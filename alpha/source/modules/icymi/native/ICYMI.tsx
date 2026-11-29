@@ -1,10 +1,10 @@
-// Module ID: 18308
-// Function ID: 18309
+// Module ID: 18316
+// Function ID: 18317
 // Name: ICYMI
-// Dependencies: [32, 19, 17, 5044, 502, 4914, 8917, 8914, 18309, 4889, 21, 5043, 575, 18310, 7944, 16526, 8924, 5257, 18312, 2120, 5747, 18323, 5634, 1112, 7309, 7480, 10592, 5213, 6152, 18259, 16076, 7247, 18341, 1495, 1629, 1502, 8250, 504, 18192, 18020, 18343, 18346, 9563, 4876, 18333, 1501, 8918, 11721, 11722, 16681, 1092, 18347, 18353, 18358, 18369, 18370, 18371, 18372, 18373, 18374, 18375, 18376, 18377, 9014, 18378, 7482, 8923, 1379, 12579, 5215, 18379, 18311, 5104, 2]
+// Dependencies: [32, 19, 17, 5044, 502, 4914, 8917, 8914, 18317, 4889, 21, 5043, 575, 18318, 7944, 16526, 8924, 5257, 18320, 2120, 5747, 18331, 5634, 1112, 7309, 7480, 10593, 5213, 6152, 18267, 16077, 7247, 18349, 1495, 1629, 1502, 8250, 504, 18200, 18028, 18351, 18354, 9563, 4876, 18341, 1501, 8918, 11723, 11724, 16689, 1092, 18355, 18361, 18366, 18377, 18378, 18379, 18380, 18381, 18382, 18383, 18384, 18385, 9014, 18386, 7482, 8923, 1379, 12580, 5215, 18387, 18319, 5104, 2]
 // Exports: ICYMITab
 
-// Module 18308 (ICYMI)
+// Module 18316 (ICYMI)
 import nativeDefault from "native" /* 575 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import intl3 from "intl" /* 1112 */;
@@ -20,25 +20,25 @@ import common_SafeAreaView from "common/SafeAreaView" /* 7480 */;
 import IconButton2 from "IconButton" /* 7944 */;
 import ICYMITypes from "ICYMITypes" /* 8918 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8924 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10592 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10593 */;
 import FiltersHorizontalIcon from "FiltersHorizontalIcon" /* 16526 */;
-import Notifications from "Notifications" /* 18259 */;
-import ICYMIConstants from "ICYMIConstants" /* 18309 */;
-import NativeICYMIUtils from "NativeICYMIUtils" /* 18323 */;
-import ICYMIStoreUtils from "ICYMIStoreUtils" /* 18341 */;
-import AnnouncementMessageRowDefault from "AnnouncementMessageRow" /* 18347 */;
-import ICYMIMessageRowDefault from "ICYMIMessageRow" /* 18353 */;
-import ContentInventoryEntryRowDefault from "ContentInventoryEntryRow" /* 18358 */;
-import ICYMILoading from "ICYMILoading" /* 18369 */;
-import ICYMIBottomLoading from "ICYMIBottomLoading" /* 18370 */;
-import CaughtUpRowDefault from "CaughtUpRow" /* 18371 */;
-import ICYMIGuildEventRowDefault from "ICYMIGuildEventRow" /* 18372 */;
-import ICYMIServerRecommendationRow from "ICYMIServerRecommendationRow" /* 18373 */;
-import ICYMIWaterwheelsRowDefault from "ICYMIWaterwheelsRow" /* 18374 */;
-import ICYMIHeaderDefault from "ICYMIHeader" /* 18375 */;
-import ICYMIForumThreadRow2 from "ICYMIForumThreadRow" /* 18376 */;
-import CardHeightMeasurer from "CardHeightMeasurer" /* 18377 */;
-import AppFreezerDefault from "AppFreezer" /* 18379 */;
+import Notifications from "Notifications" /* 18267 */;
+import ICYMIConstants from "ICYMIConstants" /* 18317 */;
+import NativeICYMIUtils from "NativeICYMIUtils" /* 18331 */;
+import ICYMIStoreUtils from "ICYMIStoreUtils" /* 18349 */;
+import AnnouncementMessageRowDefault from "AnnouncementMessageRow" /* 18355 */;
+import ICYMIMessageRowDefault from "ICYMIMessageRow" /* 18361 */;
+import ContentInventoryEntryRowDefault from "ContentInventoryEntryRow" /* 18366 */;
+import ICYMILoading from "ICYMILoading" /* 18377 */;
+import ICYMIBottomLoading from "ICYMIBottomLoading" /* 18378 */;
+import CaughtUpRowDefault from "CaughtUpRow" /* 18379 */;
+import ICYMIGuildEventRowDefault from "ICYMIGuildEventRow" /* 18380 */;
+import ICYMIServerRecommendationRow from "ICYMIServerRecommendationRow" /* 18381 */;
+import ICYMIWaterwheelsRowDefault from "ICYMIWaterwheelsRow" /* 18382 */;
+import ICYMIHeaderDefault from "ICYMIHeader" /* 18383 */;
+import ICYMIForumThreadRow2 from "ICYMIForumThreadRow" /* 18384 */;
+import CardHeightMeasurer from "CardHeightMeasurer" /* 18385 */;
+import AppFreezerDefault from "AppFreezer" /* 18387 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -49,7 +49,7 @@ import ICYMIFiltersStore from "ICYMIFiltersStore" /* 8917 */;
 import ICYMIStore from "ICYMIStore" /* 8914 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5043 */;
-import createICYMIStyles from "createICYMIStyles" /* 18310 */;
+import createICYMIStyles from "createICYMIStyles" /* 18318 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -205,7 +205,7 @@ function ICYMI(inNestedNavigator) {
     const hasOpenedEnoughTimesResult = endVisible && ICYMIStore.hasOpenedEnoughTimes();
     if (hasOpenedEnoughTimesResult) {
       const obj = ActionSheetActionCreatorsDefault;
-      obj.openLazy(asyncRequire(18333, dependencyMap.paths), "ICYMIFeedbackSheet", {});
+      obj.openLazy(asyncRequire(18341, dependencyMap.paths), "ICYMIFeedbackSheet", {});
     }
   }, items6);
   const ref = handleOnRefresh.useRef(null);
@@ -439,7 +439,7 @@ let closure_22 = react.memo(function Header(inNestedNavigator) {
     const PressableOpacity = tmp5(6152).PressableOpacity;
     intl = tmp5(1112).intl;
     if (inNestedNavigator) {
-      tmp6Result = tmp6(tmp5(16076).LeftBackIconWithBadge, { includeNotificationsCount: true });
+      tmp6Result = tmp6(tmp5(16077).LeftBackIconWithBadge, { includeNotificationsCount: true });
     } else {
       tmp6Result = tmp6(tmp5(7247).XSmallIcon, { color: "interactive-text-default" });
     }
@@ -496,7 +496,7 @@ export function ICYMITab(route) {
   }, items1);
   const tmp11 = tmp6 ? closure_5 : react.Fragment;
   const tmpResult = AppFreezerDefault;
-  const ICYMIContextProvider = tmp4(18311).ICYMIContextProvider;
+  const ICYMIContextProvider = tmp4(18319).ICYMIContextProvider;
   const tmp14 = closure_16;
   if (tmp6) {
     obj3 = { style: memo };

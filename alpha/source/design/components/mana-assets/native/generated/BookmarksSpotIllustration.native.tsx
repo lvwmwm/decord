@@ -1,26 +1,26 @@
-// Module ID: 11752
-// Function ID: 11753
+// Module ID: 11754
+// Function ID: 11755
 // Name: BookmarksSpotIllustration
-// Dependencies: [19, 21, 11753, 11754, 11755, 7261, 5730, 2]
+// Dependencies: [19, 21, 11755, 11756, 11757, 7261, 5730, 2]
 // Exports: BookmarksSpotIllustration
 
-// Module 11752 (BookmarksSpotIllustration)
+// Module 11754 (BookmarksSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7261 */;
-import _modDef11753 from "module_11753" /* 11753 */;
-import _modDef11754 from "module_11754" /* 11754 */;
 import _modDef11755 from "module_11755" /* 11755 */;
+import _modDef11756 from "module_11756" /* 11756 */;
+import _modDef11757 from "module_11757" /* 11757 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef11753 };
+let obj2 = { uri: _modDef11755 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef11754 };
+let obj3 = { uri: _modDef11756 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef11755 };
-({ uri: _modDef11755 });
+obj[3] = { uri: _modDef11757 };
+({ uri: _modDef11757 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BookmarksSpotIllustration.native.tsx");
 

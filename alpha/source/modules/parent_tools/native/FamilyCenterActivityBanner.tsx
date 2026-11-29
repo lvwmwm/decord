@@ -1,10 +1,10 @@
-// Module ID: 16389
-// Function ID: 16390
+// Module ID: 16390
+// Function ID: 16391
 // Name: FamilyCenterActivityBanner
-// Dependencies: [19, 17, 21, 5043, 8212, 8217, 16390, 575, 12602, 1112, 2847, 5730, 16397, 16398, 5634, 2]
+// Dependencies: [19, 17, 21, 5043, 8212, 8217, 16391, 575, 12603, 1112, 2847, 5730, 16398, 16399, 5634, 2]
 // Exports: default
 
-// Module 16389 (FamilyCenterActivityBanner)
+// Module 16390 (FamilyCenterActivityBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5634 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import useUserLinks from "useUserLinks" /* 8212 */;
 import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8217 */;
-import useAgeSpecificText3 from "useAgeSpecificText" /* 12602 */;
+import useAgeSpecificText3 from "useAgeSpecificText" /* 12603 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
@@ -25,7 +25,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const FamilyCenterBannerButton = tmp2(16390);
+const FamilyCenterBannerButton = tmp2(16391);
 function FamilyCenterActivityBannerButton() {
   let tmp2Result;
   const tmp = closure_6();
@@ -77,7 +77,7 @@ export default function FamilyCenterActivityBanner() {
   const intl4 = intl5.intl;
   const obj2 = { style: tmp4.container, children: items };
   const ageSpecificText2 = useAgeSpecificText2(formatResult, intl4.format(_modDef2847.EMCf6j, { articleLink: "https://support.discord.com/hc/articles/14155043715735" }));
-  const obj3 = { source: importDefault(tmp3 ? 16397 : 16398), style: tmp4.art };
+  const obj3 = { source: importDefault(tmp3 ? 16398 : 16399), style: tmp4.art };
   const tmp16 = FastImageDefault;
   items = [React3(tmp16, obj3), , , ];
   const obj4 = { style: tmp4.header, variant: "heading-lg/semibold", children: ageSpecificText };

@@ -1,10 +1,10 @@
-// Module ID: 18326
-// Function ID: 18327
+// Module ID: 18334
+// Function ID: 18335
 // Name: ICYMIInfoScreen
-// Dependencies: [32, 5, 19, 17, 1082, 21, 5043, 575, 5597, 1629, 5252, 1501, 15842, 18327, 6130, 9005, 9013, 1112, 5730, 18329, 18330, 18331, 18332, 5634, 11446, 14914, 7525, 5257, 18333, 2120, 5641, 2]
+// Dependencies: [32, 5, 19, 17, 1082, 21, 5043, 575, 5597, 1629, 5252, 1501, 15843, 18335, 6130, 9005, 9013, 1112, 5730, 18337, 18338, 18339, 18340, 5634, 11447, 14915, 7525, 5257, 18341, 2120, 5641, 2]
 // Exports: default
 
-// Module 18326 (ICYMIInfoScreen)
+// Module 18334 (ICYMIInfoScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import NavigatorConstants from "NavigatorConstants" /* 5597 */;
@@ -104,7 +104,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -148,7 +148,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
           }, 100);
         }
         c2 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp17) {
         c2 = 3;
         throw tmp17;
@@ -181,7 +181,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   let obj4 = { style: items4, children: items5 };
   items4 = [tmp.container, { marginBottom: bottom }];
   let obj5 = { source: obj6, style: tmp.bgImage };
-  obj6 = { uri: navigation(18329) };
+  obj6 = { uri: navigation(18337) };
   const tmp17 = navigation(5730);
   items5 = [closure_9(tmp17, obj5), ];
   const obj7 = { style: items6, children: items8 };
@@ -192,14 +192,14 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   const tmp16 = closure_7;
   const tmp18 = navigation(5730);
   if (tmp5 === ThemeTypes.LIGHT) {
-    tmp2Result = tmp2(18330);
+    tmp2Result = tmp2(18338);
   } else {
-    tmp2Result = tmp2(18331);
+    tmp2Result = tmp2(18339);
   }
   items7 = [, , , ];
   const obj10 = { source: { uri: tmp2Result }, style: tmp.headerImg };
   items7[0] = closure_9(tmp18, obj10);
-  const obj11 = { source: navigation(18332), style: tmp.flashIcon };
+  const obj11 = { source: navigation(18340), style: tmp.flashIcon };
   const tmp2Result2 = navigation(5730);
   items7[1] = closure_9(tmp2Result2, obj11);
   const obj12 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl2.string(extendedOnboarding(1112).t["jnXV/V"]) };
@@ -215,7 +215,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   items9 = [, ];
   const obj14 = { children: items13 };
   const obj15 = { style: tmp.body, children: items10 };
-  const obj17 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(11446).ServerIcon, { size: "sm", color: "interactive-text-active" }) };
+  const obj17 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(11447).ServerIcon, { size: "sm", color: "interactive-text-active" }) };
   items9[0] = closure_9(closure_6, obj17);
   const obj18 = { variant: "body-md/medium", color: "mobile-text-heading-primary", style: tmp.infoText, children: intl4.string(extendedOnboarding(1112).t.knxfqR) };
   const Text3 = tmp6(5634).Text;
@@ -226,7 +226,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   items10[1] = closure_9(closure_6, obj19);
   const obj20 = { style: tmp.infoRow, children: items11 };
   items11 = [, ];
-  const obj21 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(14914).NewUserIcon, { size: "sm", color: "interactive-text-active" }) };
+  const obj21 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(14915).NewUserIcon, { size: "sm", color: "interactive-text-active" }) };
   items11[0] = closure_9(closure_6, obj21);
   const obj22 = { variant: "body-md/medium", color: "mobile-text-heading-primary", style: tmp.infoText, children: intl5.string(extendedOnboarding(1112).t.BnUXZi) };
   const Text4 = tmp6(5634).Text;

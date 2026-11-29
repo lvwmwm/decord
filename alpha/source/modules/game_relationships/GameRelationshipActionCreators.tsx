@@ -1,9 +1,9 @@
-// Module ID: 11360
-// Function ID: 11361
+// Module ID: 11361
+// Function ID: 11362
 // Name: GameRelationshipActionCreators
 // Dependencies: [5, 1071, 5792, 6046, 1112, 1285, 5050, 2]
 
-// Module 11360 (GameRelationshipActionCreators)
+// Module 11361 (GameRelationshipActionCreators)
 import intl3 from "intl" /* 1112 */;
 import shared from "shared" /* 5050 */;
 import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5792 */;
@@ -58,10 +58,10 @@ let obj = function _deleteGameRelationship() {
       tmp();
       c4 = 0;
     }
-    await "HermesInternal";
+    await "JSON";
     let closure_2 = tmp;
     ({ userId: c0, applicationId: c1, onSuccess: c2 } = closure_0);
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };
@@ -85,9 +85,9 @@ obj = function _removeGameFriend() {
         }
       };
       await closure_130_7(obj5);
-      await "HermesInternal";
+      await "JSON";
       ({ userId: c0, applicationId: c1 } = closure_0);
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -114,9 +114,9 @@ obj = function _cancelGameFriendRequest() {
         }
       };
       await closure_130_7(obj5);
-      await "HermesInternal";
+      await "JSON";
       ({ userId: c0, applicationId: c1 } = closure_0);
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;

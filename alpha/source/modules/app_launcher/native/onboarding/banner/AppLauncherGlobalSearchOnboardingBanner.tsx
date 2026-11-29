@@ -1,10 +1,10 @@
-// Module ID: 13085
-// Function ID: 13086
+// Module ID: 13086
+// Function ID: 13087
 // Name: AppLauncherGlobalSearchOnboardingBanner
 // Dependencies: [19, 17, 1500, 4889, 21, 5043, 575, 7172, 9578, 1112, 2]
 // Exports: default
 
-// Module 13085 (AppLauncherGlobalSearchOnboardingBanner)
+// Module 13086 (AppLauncherGlobalSearchOnboardingBanner)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

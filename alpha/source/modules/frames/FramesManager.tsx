@@ -1,14 +1,14 @@
-// Module ID: 15988
-// Function ID: 15989
+// Module ID: 15989
+// Function ID: 15990
 // Name: FramesManager
-// Dependencies: [4896, 6936, 1071, 7475, 15889, 7691, 5687, 15989, 1256, 2]
+// Dependencies: [4896, 6936, 1071, 7475, 15890, 7691, 5687, 15990, 1256, 2]
 
-// Module 15988 (FramesManager)
+// Module 15989 (FramesManager)
 import ChannelRecord from "ChannelRecord" /* 4896 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
 import leaveFrame from "leaveFrame" /* 7691 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 15889 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 15989 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 15890 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 15990 */;
 import FramesStore from "FramesStore" /* 6936 */;
 import Constants from "Constants" /* 1071 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;

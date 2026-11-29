@@ -1,10 +1,10 @@
-// Module ID: 12302
-// Function ID: 12303
+// Module ID: 12303
+// Function ID: 12304
 // Name: Constants
 // Dependencies: [1071, 1255, 2]
 // Exports: detectableGamesPayloadCdnUrl, detectableNonGamesPayloadCdnUrl
 
-// Module 12302 (Constants)
+// Module 12303 (Constants)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1255 */;
 import size from "module_2" /* 2 */;

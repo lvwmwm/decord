@@ -1,10 +1,10 @@
-// Module ID: 13240
-// Function ID: 13241
+// Module ID: 13241
+// Function ID: 13242
 // Name: GuildOnboardingHomeActionCreators
 // Dependencies: [5, 4948, 4892, 7581, 8174, 1071, 572, 1285, 7582, 1256, 6126, 11, 2]
 // Exports: clearNewMemberActions, completeNewMemberAction, fetchGuildHomeSettings, fetchNewMemberActions, selectHomeResourceChannel, selectNewMemberActionChannel
 
-// Module 13240 (GuildOnboardingHomeActionCreators)
+// Module 13241 (GuildOnboardingHomeActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
@@ -40,7 +40,7 @@ let obj = function _fetchGuildHomeSettings() {
       const obj10 = { type: "GUILD_HOME_SETTINGS_FETCH_FAIL", guildId };
       const obj3 = closure_130_1(closure_130_2[6]);
       obj3.dispatch(obj10);
-      body = await "HermesInternal";
+      body = await "JSON";
       const obj8 = closure_130_0(closure_130_2[8]);
       const tmp = obj8.settingsFromServer(body.body);
       const obj13 = { type: "GUILD_HOME_SETTINGS_FETCH_SUCCESS", guildId, homeSettings: tmp };
@@ -68,7 +68,7 @@ obj = function _fetchNewMemberActions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -122,7 +122,7 @@ obj = function _fetchNewMemberActions() {
             return { value: tmp, done: true };
           }
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp18) {
           closure_3 = tmp18;
           if (0 === c4) {
@@ -152,7 +152,7 @@ obj = function _clearNewMemberActions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -199,7 +199,7 @@ obj = function _clearNewMemberActions() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp18) {
           closure_3 = tmp18;

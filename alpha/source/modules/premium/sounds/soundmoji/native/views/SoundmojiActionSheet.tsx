@@ -1,10 +1,10 @@
-// Module ID: 12620
-// Function ID: 12621
+// Module ID: 12621
+// Function ID: 12622
 // Name: SoundmojiActionSheet
-// Dependencies: [19, 17, 21, 5043, 575, 1379, 7085, 5271, 7488, 12621, 5634, 1112, 2]
+// Dependencies: [19, 17, 21, 5043, 575, 1379, 7085, 5271, 7488, 12622, 5634, 1112, 2]
 // Exports: default
 
-// Module 12620 (SoundmojiActionSheet)
+// Module 12621 (SoundmojiActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import getSoundmojiASTFromString from "getSoundmojiASTFromString" /* 7085 */;

@@ -1,10 +1,10 @@
-// Module ID: 17984
-// Function ID: 17985
+// Module ID: 17992
+// Function ID: 17993
 // Name: GuildRoleSubscriptionTierTemplateUpsellActionSheet
-// Dependencies: [32, 19, 17, 5044, 1071, 4889, 21, 5043, 575, 10043, 563, 5271, 1112, 8881, 5634, 6115, 5641, 8574, 5257, 2]
+// Dependencies: [32, 19, 17, 5044, 1071, 4889, 21, 5043, 575, 10044, 563, 5271, 1112, 8881, 5634, 6115, 5641, 8574, 5257, 2]
 // Exports: default
 
-// Module 17984 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
+// Module 17992 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,7 +15,7 @@ import Text_Text from "Text/Text" /* 5634 */;
 import components_Button_Button from "components/Button/Button" /* 5641 */;
 import Stack_Stack from "Stack/Stack" /* 6115 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8574 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 10043 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 10044 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;

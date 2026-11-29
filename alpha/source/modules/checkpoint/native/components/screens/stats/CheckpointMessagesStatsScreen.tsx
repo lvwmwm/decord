@@ -1,26 +1,26 @@
-// Module ID: 12892
-// Function ID: 12893
+// Module ID: 12893
+// Function ID: 12894
 // Name: CheckpointMessagesStatsScreen
-// Dependencies: [17, 12628, 6396, 21, 5043, 575, 12868, 504, 6768, 1112, 3495, 3463, 12858, 12862, 12893, 12894, 7137, 12860, 12888, 12890, 12889, 12891, 2]
+// Dependencies: [17, 12629, 6396, 21, 5043, 575, 12869, 504, 6768, 1112, 3495, 3463, 12859, 12863, 12894, 12895, 7137, 12861, 12889, 12891, 12890, 12892, 2]
 // Exports: default
 
-// Module 12892 (CheckpointMessagesStatsScreen)
+// Module 12893 (CheckpointMessagesStatsScreen)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import CheckpointConstants from "CheckpointConstants" /* 6396 */;
 import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6768 */;
 import ChatIcon from "ChatIcon" /* 7137 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 12858 */;
-import CheckpointTextDefault from "CheckpointText" /* 12860 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12862 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 12868 */;
-import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 12889 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12890 */;
-import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 12891 */;
-import _modDef12893 from "module_12893" /* 12893 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 12859 */;
+import CheckpointTextDefault from "CheckpointText" /* 12861 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12863 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 12869 */;
+import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 12890 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12891 */;
+import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 12892 */;
 import _modDef12894 from "module_12894" /* 12894 */;
-import CheckpointStore from "CheckpointStore" /* 12628 */;
+import _modDef12895 from "module_12895" /* 12895 */;
+import CheckpointStore from "CheckpointStore" /* 12629 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
 import size from "module_2" /* 2 */;
@@ -126,7 +126,7 @@ export default function CheckpointMessagesStatsScreen() {
   const obj4 = { centered: tmp4, children: metroImportDefault(View, obj5) };
   obj5 = { style: tmp4 ? tmp.wideContainer : tmp.container, children: items3 };
   const obj6 = { style: tmp4 ? tmp.wideImageContainer : tmp.imageContainer, children: metroRequire(tmp2Result4, obj7) };
-  obj7 = { animatedUri: _modDef12893, staticUri: _modDef12894, style: items2 };
+  obj7 = { animatedUri: _modDef12894, staticUri: _modDef12895, style: items2 };
   const tmp2Result = CheckpointScreenDefault;
   items2 = [tmp.image, tmp4 && tmp.wideImage];
   tmp2Result4 = CheckpointApngPlayerDefault;
@@ -142,7 +142,7 @@ export default function CheckpointMessagesStatsScreen() {
   items5 = [metroImportDefault(View, obj9), , ];
   if (roundResult <= 0 && null != stateFromStores1) {
     const obj12 = { value: stateFromStores1 };
-    tmp14Result = tmp14(tmp2(12888), obj12);
+    tmp14Result = tmp14(tmp2(12889), obj12);
   } else {
     const obj13 = { accessible: true, accessibilityLabel: tmp5Result5.formatCheckpointStatAccessibilityLabel("messages", roundResult), style: tmp.number, children: metroRequire(CheckpointCountUpStatNumberDefault, obj14) };
     obj14 = { end: roundResult };

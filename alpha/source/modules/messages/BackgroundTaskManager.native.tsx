@@ -1,13 +1,13 @@
-// Module ID: 10779
-// Function ID: 10780
+// Module ID: 10780
+// Function ID: 10781
 // Name: BackgroundTaskManager
-// Dependencies: [5, 17, 1379, 10356, 10780, 2]
+// Dependencies: [5, 17, 1379, 10357, 10781, 2]
 // Exports: backgroundify, endBackgroundTask
 
-// Module 10779 (BackgroundTaskManager)
+// Module 10780 (BackgroundTaskManager)
 import react_native from "react-native" /* 17 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10356 */;
-import ForegroundServiceManagerTypes from "ForegroundServiceManagerTypes" /* 10780 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10357 */;
+import ForegroundServiceManagerTypes from "ForegroundServiceManagerTypes" /* 10781 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
 import size from "module_2" /* 2 */;
@@ -67,7 +67,7 @@ function backgroundify(arg0, arg1) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;

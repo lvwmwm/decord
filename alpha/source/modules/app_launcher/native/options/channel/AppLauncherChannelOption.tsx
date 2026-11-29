@@ -1,14 +1,14 @@
-// Module ID: 13164
-// Function ID: 13165
+// Module ID: 13165
+// Function ID: 13166
 // Name: AppLauncherChannelOption
-// Dependencies: [32, 19, 4892, 21, 504, 5659, 13150, 13165, 5257, 13165, 2120, 2]
+// Dependencies: [32, 19, 4892, 21, 504, 5659, 13151, 13166, 5257, 13166, 2120, 2]
 // Exports: default
 
-// Module 13164 (AppLauncherChannelOption)
+// Module 13165 (AppLauncherChannelOption)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2120 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import AppLauncherChannelListActionSheet from "AppLauncherChannelListActionSheet" /* 13165 */;
+import AppLauncherChannelListActionSheet from "AppLauncherChannelListActionSheet" /* 13166 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -85,7 +85,7 @@ export default function AppLauncherChannelOption(option) {
         },
         onActionSheetDismiss: _slicedToArray
       };
-      const tmp4 = asyncRequire(13165, dependencyMap.paths);
+      const tmp4 = asyncRequire(13166, dependencyMap.paths);
       openLazy(tmp4, AppLauncherChannelListActionSheet.APP_LAUNCHER_CHANNEL_LIST_ACTION_SHEET_KEY, obj);
     },
     autoFocus

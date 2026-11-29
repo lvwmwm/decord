@@ -1,10 +1,10 @@
-// Module ID: 13601
-// Function ID: 13602
+// Module ID: 13602
+// Function ID: 13603
 // Name: isSocialLayerApplication
 // Dependencies: [1071, 6973, 5780, 2]
 // Exports: default, isSocialLayerSDKAuthorization
 
-// Module 13601 (isSocialLayerApplication)
+// Module 13602 (isSocialLayerApplication)
 import Constants from "Constants" /* 1071 */;
 import scopes2 from "scopes" /* 5780 */;
 import ApplicationFlagUtils from "ApplicationFlagUtils" /* 6973 */;

@@ -1,10 +1,10 @@
-// Module ID: 14462
-// Function ID: 14463
+// Module ID: 14463
+// Function ID: 14464
 // Name: avatar_decorations/AvatarDecorationUtils
-// Dependencies: [1414, 1186, 5257, 14463, 2120, 2]
+// Dependencies: [1414, 1186, 5257, 14464, 2120, 2]
 // Exports: getDecorationCutoutForAvatarCutout, getDecorationSizeForAvatarSize, openAvatarDecorationActionSheet
 
-// Module 14462 (avatar_decorations/AvatarDecorationUtils)
+// Module 14463 (avatar_decorations/AvatarDecorationUtils)
 import native from "native" /* 1186 */;
 import AvatarDecorationConstants from "AvatarDecorationConstants" /* 1414 */;
 import asyncRequire from "asyncRequire" /* 2120 */;
@@ -57,5 +57,5 @@ export function openAvatarDecorationActionSheet(arg0) {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet();
   const obj2 = ActionSheetActionCreatorsDefault;
-  obj2.openLazy(asyncRequire(14463, dependencyMap.paths), "Edit Avatar Decoration", { user, guildId, currentAvatarDecoration, isTryItOut, analyticsLocations });
+  obj2.openLazy(asyncRequire(14464, dependencyMap.paths), "Edit Avatar Decoration", { user, guildId, currentAvatarDecoration, isTryItOut, analyticsLocations });
 }

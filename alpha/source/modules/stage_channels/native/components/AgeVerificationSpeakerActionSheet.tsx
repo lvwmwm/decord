@@ -1,10 +1,10 @@
-// Module ID: 10339
-// Function ID: 10340
+// Module ID: 10340
+// Function ID: 10341
 // Name: AgeVerificationSpeakerActionSheet
 // Dependencies: [19, 17, 21, 5043, 575, 1629, 5257, 7546, 7257, 5634, 1112, 5641, 7870, 6828, 2]
 // Exports: default
 
-// Module 10339 (AgeVerificationSpeakerActionSheet)
+// Module 10340 (AgeVerificationSpeakerActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;

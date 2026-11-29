@@ -1,19 +1,19 @@
-// Module ID: 17168
-// Function ID: 17169
+// Module ID: 17176
+// Function ID: 17177
 // Name: UploadDebugLogsSetting
-// Dependencies: [5, 17, 1071, 21, 560, 1263, 1379, 10694, 5725, 1112, 5747, 11970, 2]
+// Dependencies: [5, 17, 1071, 21, 560, 1263, 1379, 10695, 5725, 1112, 5747, 11972, 2]
 
-// Module 17168 (UploadDebugLogsSetting)
+// Module 17176 (UploadDebugLogsSetting)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5747 */;
-import DebugUploadManager from "DebugUploadManager" /* 10694 */;
+import DebugUploadManager from "DebugUploadManager" /* 10695 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_560 from "module_560" /* 560 */;
-import SettingBuilders from "SettingBuilders" /* 11970 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2;
@@ -47,7 +47,7 @@ let obj = function _handleUploadDebugLogSettingPress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -111,7 +111,7 @@ let obj = function _handleUploadDebugLogSettingPress() {
           c3 = 0;
           onUploadDebugLogsRequestFinish();
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp26) {
         closure_2 = tmp26;

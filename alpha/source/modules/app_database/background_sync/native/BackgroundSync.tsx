@@ -1,10 +1,10 @@
-// Module ID: 19683
-// Function ID: 19684
+// Module ID: 19692
+// Function ID: 19693
 // Name: background_sync/BackgroundSync
-// Dependencies: [32, 5, 4896, 4892, 6932, 2119, 8254, 1071, 6927, 6883, 4914, 3, 1088, 510, 10779, 1379, 572, 1242, 1256, 4921, 1285, 4922, 11, 12, 8317, 8320, 8318, 17204, 8252, 1255, 8262, 2]
+// Dependencies: [32, 5, 4896, 4892, 6932, 2119, 8254, 1071, 6927, 6883, 4914, 3, 1088, 510, 10780, 1379, 572, 1242, 1256, 4921, 1285, 4922, 11, 12, 8317, 8320, 8318, 17212, 8252, 1255, 8262, 2]
 // Exports: backgroundSync
 
-// Module 19683 (background_sync/BackgroundSync)
+// Module 19692 (background_sync/BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import Storage4 from "Storage" /* 510 */;
@@ -193,9 +193,9 @@ let obj = function _backgroundSync() {
         const obj15 = closure_131_1(closure_131_2[14]);
         obj15.endBackgroundTask(closure_7);
       }
-      await "HermesInternal";
+      await "JSON";
       closure_3 = tmp;
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -224,7 +224,7 @@ obj = function _backgroundSyncPrivateChannels() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -329,7 +329,7 @@ obj = function _backgroundSyncPrivateChannels() {
           closure_1.time_save_private_channel_messages = Date.now() - closure_2;
         }
         c6 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp44) {
         c6 = 3;
         throw tmp44;
@@ -357,7 +357,7 @@ obj = function _backgroundSyncGuildData() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -558,7 +558,7 @@ obj = function _backgroundSyncGuildData() {
             closure_0.time_save_guild_data = Date.now() - closure_1;
           }
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp39) {
         c6 = 3;
@@ -589,7 +589,7 @@ obj = function _backgroundSyncGuildChannels() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       while (true) {
@@ -888,7 +888,7 @@ obj = function _backgroundSyncGuildChannels() {
           }
         }
         c22 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     }
   });
@@ -914,7 +914,7 @@ obj = function _processChannelChanges() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       while (true) {
@@ -977,7 +977,7 @@ obj = function _processChannelChanges() {
               }
             }
             c12 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let closure_5;

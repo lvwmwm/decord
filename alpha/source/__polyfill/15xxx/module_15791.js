@@ -1,18 +1,18 @@
 // Module ID: 15791
 // Function ID: 15792
-// Dependencies: [15764]
+// Dependencies: [15789]
 
 // Module 15791
-import _mod15764 from "module_15764" /* 15764 */;
+import _mod15789 from "module_15789" /* 15789 */;
 
 
-export default function(arg0) {
-  if (_mod15764(arg0)) {
-    return arg0;
+export default (arg0, arg1) => {
+  let tmp3;
+  const tmp = _mod15789(arg0);
+  if (tmp < 0) {
+    tmp3 = max(tmp + arg1, 0);
   } else {
-    const self = this;
-    const self2 = this;
-    const tmp3 = new TypeError(String(arg0) + " is not an object");
-    throw tmp3;
+    tmp3 = min(tmp, arg1);
   }
+  return tmp3;
 };

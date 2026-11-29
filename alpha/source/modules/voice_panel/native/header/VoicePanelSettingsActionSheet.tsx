@@ -1,9 +1,9 @@
-// Module ID: 18218
-// Function ID: 18219
+// Module ID: 18226
+// Function ID: 18227
 // Name: VoicePanelSettingsActionSheet
-// Dependencies: [19, 21, 5043, 5271, 5275, 7480, 18219, 2]
+// Dependencies: [19, 21, 5043, 5271, 5275, 7480, 18227, 2]
 
-// Module 18218 (VoicePanelSettingsActionSheet)
+// Module 18226 (VoicePanelSettingsActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5271 */;
 import BottomSheetModal from "BottomSheetModal" /* 5275 */;

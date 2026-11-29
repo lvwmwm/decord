@@ -1,10 +1,10 @@
-// Module ID: 19121
-// Function ID: 19122
+// Module ID: 19132
+// Function ID: 19133
 // Name: IgnoredUserRequestsScreen
-// Dependencies: [19, 4985, 1387, 8945, 1071, 21, 6379, 6380, 504, 19119, 6133, 11355, 2]
+// Dependencies: [19, 4985, 1387, 8945, 1071, 21, 6379, 6380, 504, 19130, 6133, 11356, 2]
 // Exports: default
 
-// Module 19121 (IgnoredUserRequestsScreen)
+// Module 19132 (IgnoredUserRequestsScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6133 */;

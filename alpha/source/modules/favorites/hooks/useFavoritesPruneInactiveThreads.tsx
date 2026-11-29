@@ -1,10 +1,10 @@
-// Module ID: 18069
-// Function ID: 18070
+// Module ID: 18077
+// Function ID: 18078
 // Name: useFavoritesPruneInactiveThreads
-// Dependencies: [5, 19, 5849, 4895, 504, 10742, 2]
+// Dependencies: [5, 19, 5849, 4895, 504, 10743, 2]
 // Exports: default
 
-// Module 18069 (useFavoritesPruneInactiveThreads)
+// Module 18077 (useFavoritesPruneInactiveThreads)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
@@ -44,7 +44,7 @@ export default function useFavoritesPruneInactiveThreads() {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c2;
@@ -69,7 +69,7 @@ export default function useFavoritesPruneInactiveThreads() {
             } else if (1 === tmp3) {
               c2 = 0;
               c0 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             } else if (arg0 === 1) {
               c0 = 3;
               throw value;
@@ -81,7 +81,7 @@ export default function useFavoritesPruneInactiveThreads() {
             } else {
               c2 = 0;
               c0 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp6) {
             if (0 === c2) {

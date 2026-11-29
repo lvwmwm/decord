@@ -1,7 +1,7 @@
 // Module ID: 9087
 // Function ID: 9088
 // Name: ChatPreview
-// Dependencies: [19, 17, 5044, 5258, 4892, 1387, 8225, 21, 5043, 575, 5104, 9088, 8224, 9090, 12016, 12955, 4865, 1112, 12022, 12, 9041, 6126, 12166, 12074, 12033, 6405, 2019, 12211, 9553, 9093, 9092, 12032, 12034, 12073, 12076, 11785, 11787, 12571, 1379, 7480, 6152, 5634, 4868, 504, 1495, 6849, 6833, 2]
+// Dependencies: [19, 17, 5044, 5258, 4892, 1387, 8225, 21, 5043, 575, 5104, 9088, 8224, 9090, 12018, 12956, 4865, 1112, 12024, 12, 9041, 6126, 12167, 12076, 12035, 6405, 2019, 12212, 9553, 9093, 9092, 12034, 12036, 12075, 12078, 11787, 11789, 12572, 1379, 7480, 6152, 5634, 4868, 504, 1495, 6849, 6833, 2]
 // Exports: ChatPreview
 
 // Module 9087 (ChatPreview)
@@ -19,18 +19,18 @@ import ChatManagerDefault from "ChatManager" /* 9088 */;
 import messages_MessagesUtils from "messages/MessagesUtils" /* 9090 */;
 import reactions_ReactionUtils from "reactions/ReactionUtils" /* 9093 */;
 import canAddNewReactionsDefault from "canAddNewReactions" /* 9553 */;
-import GuildNSFWDefault from "GuildNSFW" /* 11785 */;
-import ChannelSpoilerDefault from "ChannelSpoiler" /* 11787 */;
-import NativeChatUtils from "NativeChatUtils" /* 12016 */;
-import computeScrollDataDefault from "computeScrollData" /* 12022 */;
-import handleMessagesTapImage from "handleMessagesTapImage" /* 12032 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12033 */;
-import handleMessagesTapChannel from "handleMessagesTapChannel" /* 12034 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12074 */;
-import contentHandlers2 from "contentHandlers" /* 12076 */;
-import handleMessagesTapLink2 from "handleMessagesTapLink" /* 12166 */;
-import showLongPressMessageActionSheet2 from "showLongPressMessageActionSheet" /* 12211 */;
-import ChatDefault from "Chat" /* 12571 */;
+import GuildNSFWDefault from "GuildNSFW" /* 11787 */;
+import ChannelSpoilerDefault from "ChannelSpoiler" /* 11789 */;
+import NativeChatUtils from "NativeChatUtils" /* 12018 */;
+import computeScrollDataDefault from "computeScrollData" /* 12024 */;
+import handleMessagesTapImage from "handleMessagesTapImage" /* 12034 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12035 */;
+import handleMessagesTapChannel from "handleMessagesTapChannel" /* 12036 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12076 */;
+import contentHandlers2 from "contentHandlers" /* 12078 */;
+import handleMessagesTapLink2 from "handleMessagesTapLink" /* 12167 */;
+import showLongPressMessageActionSheet2 from "showLongPressMessageActionSheet" /* 12212 */;
+import ChatDefault from "Chat" /* 12572 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
@@ -56,7 +56,7 @@ let obj3;
 let obj4;
 let tmp;
 let unpackModuleId;
-const handleMessagesLongPressChannel = tmp(12073);
+const handleMessagesLongPressChannel = tmp(12075);
 ({ View: hasOwnProperty, StyleSheet } = react_native);
 ({ Changeset: c10, RowType: unpackModuleId, SeparatorType: closure_12 } = RowGeneratorConstants);
 ({ jsx: map1, jsxs: closure_14 } = Fragment);
@@ -156,7 +156,7 @@ class ChatPreviewBase extends PureComponent {
         let item1 = items.forEach((arr, index) => {
           let c1;
           let obj8;
-          const f142199 = (message) => {
+          const f142286 = (message) => {
             const content = obj3.content;
             const obj = { rowType: constants2.MESSAGE, changeType: constants.NOOP, roleStyle, message, isFirst: message === closure_0 };
             content.unshift(obj);
@@ -194,7 +194,7 @@ class ChatPreviewBase extends PureComponent {
               tmp8 = obj3;
             }
             obj3 = tmp8;
-            const item = arr.forEach(f142199);
+            const item = arr.forEach(f142286);
             tmp8.revealed = arr[arr.length - 1].id === messages.revealedMessageId;
             tmp8.context = arr[arr.length - 1].id;
             const intl2 = _undefined(changeType[17]).intl;
@@ -210,7 +210,7 @@ class ChatPreviewBase extends PureComponent {
               tmp14 = obj5;
             }
             obj5 = tmp14;
-            const item1 = arr.forEach(f142199);
+            const item1 = arr.forEach(f142286);
             tmp14.revealed = arr[arr.length - 1].id === messages.revealedMessageId;
             tmp14.context = arr[arr.length - 1].id;
             const intl = _undefined(changeType[17]).intl;
@@ -256,7 +256,7 @@ class ChatPreviewBase extends PureComponent {
         const chatManager4 = require.chatManager;
         const jumpTargetId = tmp3.jumpTargetId;
         const previousRows = chatManager4.getPreviousRows();
-        let obj3 = { rows: previousRows, scrollToMessageId: jumpTargetId, jumpTargetId, jumpType: "Promise", shouldInitialScroll: "Array", animated: "open-zero-stats", scrollPosition: null, focusTargetId: null };
+        let obj3 = { rows: previousRows, scrollToMessageId: jumpTargetId, jumpTargetId, jumpType: "String", shouldInitialScroll: "t", animated: "getSoundmojiASTFromString", scrollPosition: "soundboard", focusTargetId: null };
         require.scrollData = computeScrollDataDefault(obj3);
         if (!tmp7) {
           if (obj.didPositionInitialScroll) {
@@ -319,7 +319,7 @@ class ChatPreviewBase extends PureComponent {
       }
       let obj = {
         allowWithinModal: true,
-        chatInputRef: "a",
+        chatInputRef: "Array",
         handleTransitionToThread(arg0, arg1, source) {
           const jumpToChatProps = props.props.jumpToChatProps;
           const onBeforeJumpToMessage = jumpToChatProps.onBeforeJumpToMessage;
@@ -335,7 +335,7 @@ class ChatPreviewBase extends PureComponent {
         },
         message: require.getMessage(data.messageId),
         messageChannel: channel,
-        selectedChannelId: null,
+        selectedChannelId: "",
         tapLinkData: nativeEvent
       };
       const handleMessagesTapLink = handleMessagesTapLink2.handleMessagesTapLink;
@@ -436,7 +436,7 @@ class ChatPreviewBase extends PureComponent {
       if (null != message) {
         channel = ChannelStore.getChannel(message.getChannelId());
         if (null != channel) {
-          const obj = { tapImageData: nativeEvent, allowWithinModal: true, message, messageChannel: channel, selectedChannelId: "HermesInternal", showContextName: null };
+          const obj = { tapImageData: nativeEvent, allowWithinModal: true, message, messageChannel: channel, selectedChannelId: "JSON", showContextName: null };
           const obj2 = handleMessagesTapImage;
           const result = obj2.handleMessagesTapImage(obj);
         }

@@ -1,14 +1,14 @@
-// Module ID: 18470
-// Function ID: 18471
+// Module ID: 18478
+// Function ID: 18479
 // Name: useConjureStartPublish
-// Dependencies: [5, 19, 6934, 7706, 11469, 18471, 18472, 18474, 2]
+// Dependencies: [5, 19, 6934, 7706, 11471, 18479, 18480, 18482, 2]
 // Exports: default
 
-// Module 18470 (useConjureStartPublish)
-import useConjurePublishAction from "useConjurePublishAction" /* 11469 */;
-import conjurePublishReview from "conjurePublishReview" /* 18471 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 18472 */;
-import openConjurePublishReview from "openConjurePublishReview" /* 18474 */;
+// Module 18478 (useConjureStartPublish)
+import useConjurePublishAction from "useConjurePublishAction" /* 11471 */;
+import conjurePublishReview from "conjurePublishReview" /* 18479 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 18480 */;
+import openConjurePublishReview from "openConjurePublishReview" /* 18482 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
@@ -34,7 +34,7 @@ let obj = function _publishNow() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c6;
@@ -71,7 +71,7 @@ let obj = function _publishNow() {
             c6 = 0;
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp10) {
         let closure_5 = tmp10;

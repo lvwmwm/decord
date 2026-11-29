@@ -1,10 +1,10 @@
-// Module ID: 20126
-// Function ID: 20127
+// Module ID: 20135
+// Function ID: 20136
 // Name: EnhancedRoleColorsSelectStyleModal
-// Dependencies: [17, 20106, 20108, 20105, 1082, 21, 5043, 575, 5252, 7077, 20127, 1112, 8224, 5271, 7507, 5257, 9081, 4952, 9080, 11756, 5634, 2879, 2]
+// Dependencies: [17, 20115, 20117, 20114, 1082, 21, 5043, 575, 5252, 7077, 20136, 1112, 8224, 5271, 7507, 5257, 9081, 4952, 9080, 11758, 5634, 2879, 2]
 // Exports: default
 
-// Module 20126 (EnhancedRoleColorsSelectStyleModal)
+// Module 20135 (EnhancedRoleColorsSelectStyleModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl6 from "intl" /* 1112 */;
@@ -16,11 +16,11 @@ import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 7077 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7507 */;
 import RowGeneratorDefault from "RowGenerator" /* 8224 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 9080 */;
-import _modDef11756 from "module_11756" /* 11756 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20105 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20106 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20108 */;
-import useGuildSettingsRoleExampleMessage2 from "useGuildSettingsRoleExampleMessage" /* 20127 */;
+import _modDef11758 from "module_11758" /* 11758 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20114 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20115 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20117 */;
+import useGuildSettingsRoleExampleMessage2 from "useGuildSettingsRoleExampleMessage" /* 20136 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5043 */;
@@ -147,7 +147,7 @@ export default function EnhancedRoleColorsSelectStyleModal(arg0) {
           const obj2 = enhanced_role_colors_EnhancedRoleColorUtils;
           message.roleColors = obj2.processColorStrings(result);
           message.message.shouldShowRoleOnName = true;
-          message.message.avatarURL = _modDef11756;
+          message.message.avatarURL = _modDef11758;
         }
       };
       items1 = [closure_1_9(require("ChatItem"), obj2), ];

@@ -1,18 +1,18 @@
-// Module ID: 20287
-// Function ID: 20288
+// Module ID: 20296
+// Function ID: 20297
 // Name: GuildRoleSubscriptionTierCreationModal
-// Dependencies: [5, 32, 19, 20277, 16823, 21, 16843, 5724, 1112, 20288, 20273, 20289, 2]
+// Dependencies: [5, 32, 19, 20286, 16831, 21, 16851, 5724, 1112, 20297, 20282, 20298, 2]
 // Exports: default
 
-// Module 20287 (GuildRoleSubscriptionTierCreationModal)
+// Module 20296 (GuildRoleSubscriptionTierCreationModal)
 import Fragment from "Fragment" /* 21 */;
 import ToastUtils from "ToastUtils" /* 5724 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 16843 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 16851 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20277 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 16823 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 20286 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 16831 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -50,7 +50,7 @@ export default function GuildRoleSubscriptionTierCreationModal(guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -92,7 +92,7 @@ export default function GuildRoleSubscriptionTierCreationModal(guildId) {
               closure_128_3();
             }
             c2 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp15) {
           c2 = 3;
@@ -125,9 +125,9 @@ export default function GuildRoleSubscriptionTierCreationModal(guildId) {
     ({ DETAILS: arr[0], CHANNEL_BENEFITS: arr[1], INTANGIBLE_BENEFITS: arr[2], DESIGN: arr[3], CONFIRMATION: arr[4] } = obj);
     return items;
   }, []);
-  const EditStateContextProvider = guildId(20288).EditStateContextProvider;
+  const EditStateContextProvider = guildId(20297).EditStateContextProvider;
   let obj3 = { guildId, children: null };
-  const RoleSubscriptionSettingsDisabledContextProvider = guildId(20273).RoleSubscriptionSettingsDisabledContextProvider;
+  const RoleSubscriptionSettingsDisabledContextProvider = guildId(20282).RoleSubscriptionSettingsDisabledContextProvider;
   let obj4 = {
     guildId,
     modalKey,

@@ -1,17 +1,17 @@
-// Module ID: 10862
-// Function ID: 10863
+// Module ID: 10863
+// Function ID: 10864
 // Name: useStickerPickerListData
-// Dependencies: [19, 10835, 10801, 1227, 9728, 10834, 12, 1112, 6780, 9586, 2]
+// Dependencies: [19, 10836, 10802, 1227, 9728, 10835, 12, 1112, 6780, 9586, 2]
 // Exports: default
 
-// Module 10862 (useStickerPickerListData)
+// Module 10863 (useStickerPickerListData)
 import _modDef12 from "module_12" /* 12 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1227 */;
 import StickersTypes from "StickersTypes" /* 6780 */;
 import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 9728 */;
-import StickerPickerStore from "StickerPickerStore" /* 10835 */;
+import StickerPickerStore from "StickerPickerStore" /* 10836 */;
 import react from "react" /* 19 */;
-import StickerPickerConstants from "StickerPickerConstants" /* 10801 */;
+import StickerPickerConstants from "StickerPickerConstants" /* 10802 */;
 import size from "module_2" /* 2 */;
 
 let c5, packToScrollToIndex;

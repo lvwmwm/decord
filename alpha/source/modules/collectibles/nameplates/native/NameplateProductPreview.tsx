@@ -1,10 +1,10 @@
-// Module ID: 11290
-// Function ID: 11291
+// Module ID: 11291
+// Function ID: 11292
 // Name: NameplateProductPreview
-// Dependencies: [19, 17, 5044, 21, 5043, 575, 9432, 2110, 1112, 5634, 5598, 9416, 9523, 6375, 504, 5099, 6771, 9809, 9810, 1186, 11291, 6144, 2]
+// Dependencies: [19, 17, 5044, 21, 5043, 575, 9432, 2110, 1112, 5634, 5598, 9416, 9523, 6375, 504, 5099, 6771, 9810, 9811, 1186, 11292, 6144, 2]
 // Exports: default
 
-// Module 11290 (NameplateProductPreview)
+// Module 11291 (NameplateProductPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
@@ -62,7 +62,7 @@ function NameplateUser(arg0) {
   }
   const items1 = [currentUser, tmp5Result, stateFromStores];
   const icon = react.useMemo(() => {
-    const obj = { user: currentUser, guildId: "a", size: native.AvatarSizes.NORMAL, avatarDecoration, animate: !stateFromStores, autoStatusCutout: null, "aria-hidden": true };
+    const obj = { user: currentUser, guildId: "Array", size: native.AvatarSizes.NORMAL, avatarDecoration, animate: !stateFromStores, autoStatusCutout: "subtle", "aria-hidden": null };
     const Avatar = native.Avatar;
     return metroRequire(Avatar, obj);
   }, items1);

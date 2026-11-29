@@ -1,16 +1,16 @@
-// Module ID: 16601
-// Function ID: 16602
+// Module ID: 16603
+// Function ID: 16604
 // Name: useBadBundleFilter
-// Dependencies: [19, 1387, 6329, 563, 2174, 11232, 6323, 6322, 2]
+// Dependencies: [19, 1387, 6329, 563, 2174, 11233, 6323, 6322, 2]
 // Exports: useBadBundleFilter
 
-// Module 16601 (useBadBundleFilter)
+// Module 16603 (useBadBundleFilter)
 import react from "react" /* 19 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6322 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 6323 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 11232 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 11233 */;
 import UserStore from "UserStore" /* 1387 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6329 */;
 import size from "module_2" /* 2 */;

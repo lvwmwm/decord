@@ -1,10 +1,10 @@
-// Module ID: 16919
-// Function ID: 16920
+// Module ID: 16927
+// Function ID: 16928
 // Name: SettingsAppearancePickerUtils
 // Dependencies: [19, 1082, 5249, 1241, 5041, 5040, 575, 1230, 5607, 1112, 2]
 // Exports: convertThemesToAnimatedThemes, useLaunchWelcomeSystemTheme
 
-// Module 16919 (SettingsAppearancePickerUtils)
+// Module 16927 (SettingsAppearancePickerUtils)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl2 from "intl" /* 1112 */;

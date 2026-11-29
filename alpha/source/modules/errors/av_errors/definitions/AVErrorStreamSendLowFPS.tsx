@@ -1,16 +1,16 @@
-// Module ID: 20384
-// Function ID: 20385
+// Module ID: 20393
+// Function ID: 20394
 // Name: AVErrorStreamSendLowFPS
-// Dependencies: [6933, 6813, 8404, 1071, 1088, 6816, 20381, 6028, 6035, 20378, 2]
+// Dependencies: [6933, 6813, 8404, 1071, 1088, 6816, 20390, 6028, 6035, 20387, 2]
 
-// Module 20384 (AVErrorStreamSendLowFPS)
+// Module 20393 (AVErrorStreamSendLowFPS)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import StreamQualityUtils from "StreamQualityUtils" /* 6028 */;
 import AVError from "AVError" /* 6035 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
-import AVErrorContext from "AVErrorContext" /* 20378 */;
-import AVErrorUtils from "AVErrorUtils" /* 20381 */;
+import AVErrorContext from "AVErrorContext" /* 20387 */;
+import AVErrorUtils from "AVErrorUtils" /* 20390 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
 import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8404 */;

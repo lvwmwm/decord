@@ -1,10 +1,10 @@
-// Module ID: 13837
-// Function ID: 13838
+// Module ID: 13838
+// Function ID: 13839
 // Name: convertRouteToNavigation
-// Dependencies: [1071, 4899, 9022, 5222, 5219, 5220, 5081, 5094, 6969, 11462, 2]
+// Dependencies: [1071, 4899, 9022, 5222, 5219, 5220, 5081, 5094, 6969, 11464, 2]
 // Exports: convertRouteToNavigation
 
-// Module 13837 (convertRouteToNavigation)
+// Module 13838 (convertRouteToNavigation)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 4899 */;
 import matchPathCompat from "matchPathCompat" /* 5081 */;
@@ -13,7 +13,7 @@ import RootNavigationRef from "RootNavigationRef" /* 5220 */;
 import useChatLayout from "useChatLayout" /* 5222 */;
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 6969 */;
 import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9022 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11462 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11464 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;
@@ -127,7 +127,7 @@ export function convertRouteToNavigation(pathname) {
                 }
                 const tmp20 = null != channelId && true !== navigationReplace;
                 if (tmp20) {
-                  const obj10 = { channelId, guildId, messageId, subRouteId: tmp17, replaceChannelAndFixRoot: "find" };
+                  const obj10 = { channelId, guildId, messageId, subRouteId: tmp17, replaceChannelAndFixRoot: "getGuild" };
                   const tmpResult27 = NavigationRouteUtils;
                   tmpResult27.navigateToChannel(obj10);
                 }

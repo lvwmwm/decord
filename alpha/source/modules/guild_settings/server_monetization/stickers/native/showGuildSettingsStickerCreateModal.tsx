@@ -1,10 +1,10 @@
-// Module ID: 20025
-// Function ID: 20026
+// Module ID: 20034
+// Function ID: 20035
 // Name: showGuildSettingsStickerCreateModal
-// Dependencies: [5257, 6130, 20026, 2120, 2]
+// Dependencies: [5257, 6130, 20035, 2120, 2]
 // Exports: default
 
-// Module 20025 (showGuildSettingsStickerCreateModal)
+// Module 20034 (showGuildSettingsStickerCreateModal)
 import asyncRequire from "asyncRequire" /* 2120 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
@@ -16,5 +16,5 @@ export default function showGuildSettingsStickerCreateModal(merged) {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet();
   const obj2 = ModalActionCreatorsDefault;
-  obj2.pushLazy(asyncRequire(20026, dependencyMap.paths), merged, "guild-settings-sticker-create", { presentation: "modal" });
+  obj2.pushLazy(asyncRequire(20035, dependencyMap.paths), merged, "guild-settings-sticker-create", { presentation: "modal" });
 };

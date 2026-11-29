@@ -1,9 +1,9 @@
-// Module ID: 20438
-// Function ID: 20439
+// Module ID: 20447
+// Function ID: 20448
 // Name: QuestProgressManager
-// Dependencies: [5, 32, 4891, 6936, 2140, 6813, 2159, 5854, 8375, 19431, 6871, 6937, 1088, 8382, 8381, 9993, 6872, 9895, 6874, 8393, 8412, 8411, 7475, 6879, 8390, 6816, 1255, 8410, 8388, 2]
+// Dependencies: [5, 32, 4891, 6936, 2140, 6813, 2159, 5854, 8375, 19442, 6871, 6937, 1088, 8382, 8381, 9994, 6872, 9896, 6874, 8393, 8412, 8411, 7475, 6879, 8390, 6816, 1255, 8410, 8388, 2]
 
-// Module 20438 (QuestProgressManager)
+// Module 20447 (QuestProgressManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import GlobalUtils from "GlobalUtils" /* 1255 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
@@ -16,8 +16,8 @@ import QuestTaskUtils from "QuestTaskUtils" /* 8390 */;
 import GameAnalyticsUtils from "GameAnalyticsUtils" /* 8410 */;
 import RobloxSubgameUtils from "RobloxSubgameUtils" /* 8411 */;
 import RobloxSubgameTypes from "RobloxSubgameTypes" /* 8412 */;
-import QuestActionCreators from "QuestActionCreators" /* 9895 */;
-import QuestMatchingUtils from "QuestMatchingUtils" /* 9993 */;
+import QuestActionCreators from "QuestActionCreators" /* 9896 */;
+import QuestMatchingUtils from "QuestMatchingUtils" /* 9994 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
@@ -27,7 +27,7 @@ import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
 import DetectableGameStore from "DetectableGameStore" /* 2159 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5854 */;
 import QuestStore from "QuestStore" /* 8375 */;
-import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 19431 */;
+import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 19442 */;
 import QuestConstants from "QuestConstants" /* 6871 */;
 import getQuestLogger from "getQuestLogger" /* 8382 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
@@ -62,7 +62,7 @@ function handleEmbeddedActivityLaunchSuccess(applicationId) {
       let features = tmp2.config.features;
       let tmp5 = require;
       if (features.includes(QuestVariants.QuestVariants.MOBILE_ACTIVITY_QUEST)) {
-        let tmp5Result = tmp5(9895);
+        let tmp5Result = tmp5(9896);
         let obj3 = { questContent: tmp5(6874).QuestContent.RUNNING_ACTIVITY, questContentCTA: tmp5(8393).QuestContentCTA.START_QUEST, sourceQuestContent: tmp5(6874).QuestContent.RUNNING_ACTIVITY };
         let enrollInQuest = tmp5Result.enrollInQuest;
         let id = item10020.id;
@@ -391,10 +391,10 @@ class QuestProgressManager extends AutomaticLifecycleManager {
         }
         return !hasItem;
       });
-      await "HermesInternal";
+      await "JSON";
       closure_2 = tmp4;
       applicationId = closure_0.applicationId;
-      return "Path";
+      return "formatToPlainString";
     });
     applyArgumentsResult.actions = obj2;
     return applyArgumentsResult;

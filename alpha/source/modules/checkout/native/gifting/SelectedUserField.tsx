@@ -1,10 +1,10 @@
-// Module ID: 11347
-// Function ID: 11348
+// Module ID: 11348
+// Function ID: 11349
 // Name: SelectedUserField
 // Dependencies: [19, 17, 21, 5043, 575, 7294, 1112, 5099, 7407, 1186, 5634, 7284, 2]
 // Exports: default
 
-// Module 11347 (SelectedUserField)
+// Module 11348 (SelectedUserField)
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1112 */;
 import native from "native" /* 1186 */;
@@ -87,7 +87,7 @@ export default function SelectedUserField(onPress) {
   items1[0] = hasOwnProperty(MagnifyingGlassIcon.MagnifyingGlassIcon, obj5);
   if (null != selectedUser) {
     const obj6 = { style: tmp.userPill, children: items2 };
-    const obj7 = { user: selectedUser, guildId: "Array", size: native.AvatarSizes.XSMALL_20 };
+    const obj7 = { user: selectedUser, guildId: "t", size: native.AvatarSizes.XSMALL_20 };
     const Avatar = tmp4(1186).Avatar;
     items2 = [hasOwnProperty(Avatar, obj7), ];
     const obj8 = { variant: "body-md/medium", style: tmp.userPillText, children: obj10.getName(selectedUser) };

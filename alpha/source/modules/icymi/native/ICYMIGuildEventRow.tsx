@@ -1,10 +1,10 @@
-// Module ID: 18372
-// Function ID: 18373
+// Module ID: 18380
+// Function ID: 18381
 // Name: ICYMIGuildEventRow
-// Dependencies: [19, 17, 5775, 4892, 4914, 21, 18310, 575, 8470, 1112, 8467, 5659, 8481, 8587, 8924, 8614, 8601, 8604, 18351, 11, 5634, 8592, 7155, 1186, 504, 2]
+// Dependencies: [19, 17, 5775, 4892, 4914, 21, 18318, 575, 8470, 1112, 8467, 5659, 8481, 8587, 8924, 8614, 8601, 8604, 18359, 11, 5634, 8592, 7155, 1186, 504, 2]
 // Exports: default
 
-// Module 18372 (ICYMIGuildEventRow)
+// Module 18380 (ICYMIGuildEventRow)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import ScheduleUtils from "ScheduleUtils" /* 8467 */;
@@ -17,7 +17,7 @@ import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5775 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 18310 */;
+import createICYMIStyles from "createICYMIStyles" /* 18318 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -117,7 +117,7 @@ function ICYMIGuildEventRow(event) {
   }
   let obj5 = { actionLabel: intl.string(event(1112).t["6pFsLQ"]), id: event.id, interactionType: "guild_event", channelId: id1, guildId: guild.id, timestamp: tmp2Result4.extractTimestamp(event.id), onHeaderPress: callback1, onHeaderLongPress: callback1, children: closure_12(tmp23, obj6) };
   const tmp2ResultResult = tmp2Result(guild_id, id, nextRecurrenceIdInEvent);
-  const tmp2Result3 = guild(18351);
+  const tmp2Result3 = guild(18359);
   intl = tmp8(1112).intl;
   id1 = undefined;
   if (channel != null) {

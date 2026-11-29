@@ -1,10 +1,10 @@
-// Module ID: 12252
-// Function ID: 12253
+// Module ID: 12253
+// Function ID: 12254
 // Name: useCanRemoveAllReactions
 // Dependencies: [4975, 1071, 7628, 504, 2]
 // Exports: default
 
-// Module 12252 (useCanRemoveAllReactions)
+// Module 12253 (useCanRemoveAllReactions)
 import Constants from "Constants" /* 1071 */;
 import PermissionStore from "PermissionStore" /* 4975 */;
 import size from "module_2" /* 2 */;

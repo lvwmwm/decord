@@ -1,26 +1,26 @@
-// Module ID: 11237
-// Function ID: 11238
+// Module ID: 11238
+// Function ID: 11239
 // Name: NitroCoinSpotIllustration
-// Dependencies: [19, 21, 11238, 11239, 11240, 7261, 5730, 2]
+// Dependencies: [19, 21, 11239, 11240, 11241, 7261, 5730, 2]
 // Exports: NitroCoinSpotIllustration
 
-// Module 11237 (NitroCoinSpotIllustration)
+// Module 11238 (NitroCoinSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7261 */;
-import _modDef11238 from "module_11238" /* 11238 */;
 import _modDef11239 from "module_11239" /* 11239 */;
 import _modDef11240 from "module_11240" /* 11240 */;
+import _modDef11241 from "module_11241" /* 11241 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef11238 };
+let obj2 = { uri: _modDef11239 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef11239 };
+let obj3 = { uri: _modDef11240 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef11240 };
-({ uri: _modDef11240 });
+obj[3] = { uri: _modDef11241 };
+({ uri: _modDef11241 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/NitroCoinSpotIllustration.native.tsx");
 

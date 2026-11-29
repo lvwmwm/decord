@@ -1,10 +1,10 @@
-// Module ID: 20476
-// Function ID: 20477
+// Module ID: 20485
+// Function ID: 20486
 // Name: AppShare
-// Dependencies: [32, 19, 17, 6794, 15838, 502, 1071, 13394, 21, 504, 6839, 1379, 7879, 15844, 13396, 8250, 1256, 5604, 6047, 16007, 15313, 1626, 8692, 7395, 19271, 19344, 6052, 2]
+// Dependencies: [32, 19, 17, 6794, 15839, 502, 1071, 13395, 21, 504, 6839, 1379, 7879, 15845, 13397, 8250, 1256, 5604, 6047, 16008, 15314, 1626, 8692, 7395, 19282, 19355, 6052, 2]
 // Exports: default
 
-// Module 20476 (AppShare)
+// Module 20485 (AppShare)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
@@ -12,15 +12,15 @@ import useMountEffectDefault from "useMountEffect" /* 5604 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6839 */;
 import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 8250 */;
-import Constants2 from "Constants" /* 13394 */;
-import ShareScreenDefault from "ShareScreen" /* 15313 */;
-import AccessibilityManagerDefault from "AccessibilityManager" /* 15844 */;
-import AppContainerDefault from "AppContainer" /* 16007 */;
-import AppToastContainerDefault from "AppToastContainer" /* 19344 */;
+import Constants2 from "Constants" /* 13395 */;
+import ShareScreenDefault from "ShareScreen" /* 15314 */;
+import AccessibilityManagerDefault from "AccessibilityManager" /* 15845 */;
+import AppContainerDefault from "AppContainer" /* 16008 */;
+import AppToastContainerDefault from "AppToastContainer" /* 19355 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6794 */;
-import ShareStore from "ShareStore" /* 15838 */;
+import ShareStore from "ShareStore" /* 15839 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

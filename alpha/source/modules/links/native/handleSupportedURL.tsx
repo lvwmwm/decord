@@ -1,7 +1,7 @@
 // Module ID: 5846
 // Function ID: 5847
 // Name: handleSupportedURL
-// Dependencies: [109, 5, 5847, 5775, 9116, 9369, 502, 5076, 1071, 4899, 6814, 7872, 10113, 8214, 5760, 15262, 9556, 13677, 6130, 5220, 15263, 6133, 8109, 9867, 9868, 14199, 12311, 2019, 11936, 1256, 11938, 7605, 12075, 11653, 9409, 15269, 6360, 6380, 12596, 15270, 13710, 7730, 2120, 10114, 10112, 15272, 15274, 1626, 7873, 15283, 5722, 15285, 4914, 8601, 8479, 8614, 11639, 8449, 10512, 5219, 5782, 1098, 572, 7532, 1380, 8574, 15288, 15303, 1379, 6047, 15312, 10429, 12591, 15320, 5806, 15321, 6310, 8685, 15408, 8383, 6876, 9890, 13841, 6877, 11114, 15409, 6864, 9998, 15410, 8755, 8750, 11462, 12381, 15488, 5754, 2]
+// Dependencies: [109, 5, 5847, 5775, 9116, 9369, 502, 5076, 1071, 4899, 6814, 7872, 10114, 8214, 5760, 15263, 9556, 13678, 6130, 5220, 15264, 6133, 8109, 9868, 9869, 14200, 12312, 2019, 11938, 1256, 11940, 7605, 12077, 11655, 9409, 15270, 6360, 6380, 12597, 15271, 13711, 7730, 2120, 10115, 10113, 15273, 15275, 1626, 7873, 15284, 5722, 15286, 4914, 8601, 8479, 8614, 11641, 8449, 10513, 5219, 5782, 1098, 572, 7532, 1380, 8574, 15289, 15304, 1379, 6047, 15313, 10430, 12592, 15321, 5806, 15322, 6310, 8685, 15409, 8383, 6876, 9891, 13842, 6877, 11115, 15410, 6864, 9999, 15411, 8755, 8750, 11464, 12382, 15489, 5754, 2]
 // Exports: default
 
 // Module 5846 (handleSupportedURL)
@@ -29,18 +29,18 @@ import GameProfileActionCreators from "GameProfileActionCreators" /* 8750 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 9116 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import QuestUtils from "QuestUtils" /* 9890 */;
-import closeVoicePanelsDefault from "closeVoicePanels" /* 9998 */;
-import ApplicationUtils from "ApplicationUtils" /* 10112 */;
-import Constants3 from "Constants" /* 10113 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10429 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12311 */;
-import BountyActionCreators from "BountyActionCreators" /* 13841 */;
-import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 14199 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15262 */;
-import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15270 */;
-import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15303 */;
-import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15408 */;
+import QuestUtils from "QuestUtils" /* 9891 */;
+import closeVoicePanelsDefault from "closeVoicePanels" /* 9999 */;
+import ApplicationUtils from "ApplicationUtils" /* 10113 */;
+import Constants3 from "Constants" /* 10114 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12312 */;
+import BountyActionCreators from "BountyActionCreators" /* 13842 */;
+import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 14200 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15263 */;
+import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15271 */;
+import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15304 */;
+import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15409 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5775 */;
@@ -60,9 +60,9 @@ let closure_18;
 let map1;
 let tmp;
 let tmp3;
-const authorizeCallbackDefault = tmp(10114);
-const FamilyCenterNativeUtils = tmp3(12596);
-const CreateGuildModalActionCreatorsDefault = tmp(13710);
+const authorizeCallbackDefault = tmp(10115);
+const FamilyCenterNativeUtils = tmp3(12597);
+const CreateGuildModalActionCreatorsDefault = tmp(13711);
 let closure_4 = ["code", "state"];
 PostConnectionCallbackStore.addPostConnectionCallback;
 let closure_9 = PremiumPlanPurchasedStore.handleMobileWebCheckoutStatus;
@@ -258,7 +258,7 @@ export default function handleSupportedURL(payload) {
     if (flag2) {
       const obj35 = payload(inviteCode[31]);
       obj35.startDiceRoll(channelId2, diceCount, diceSides);
-      const obj24 = { guildId: guildId2, channelId: channelId2, messageId: "Array", navigationSettings: obj26 };
+      const obj24 = { guildId: guildId2, channelId: channelId2, messageId: "t", navigationSettings: obj26 };
       obj26 = { safe, navigationReplace, waitForConnection, skipMessageFetch, isAppStartupNavigation };
       rootNavigationRef1(inviteCode[32])(obj24);
       flag2 = true;
@@ -281,7 +281,7 @@ export default function handleSupportedURL(payload) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -338,7 +338,7 @@ export default function handleSupportedURL(payload) {
             return obj6;
           }
           inviteCode = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp22) {
           inviteCode = 3;
           throw tmp22;
@@ -415,7 +415,7 @@ export default function handleSupportedURL(payload) {
               });
             } else {
               const obj3 = { callback: authorizeCallbackDefault };
-              const openOAuth2Modal = tmp4(10112).openOAuth2Modal;
+              const openOAuth2Modal = tmp4(10113).openOAuth2Modal;
               ApplicationUtils;
               let merged = Object.assign(payload.props);
               openOAuth2Modal(obj3);
@@ -434,7 +434,7 @@ export default function handleSupportedURL(payload) {
           pathname(null != remoteAuthFingerprint ? (() => {
             const obj = ModalActionCreatorsDefault;
             const obj2 = { remoteAuthFingerprint };
-            obj.pushLazy(asyncRequire(15274, dependencyMap.paths), obj2, "REMOTE_AUTH_MODAL");
+            obj.pushLazy(asyncRequire(15275, dependencyMap.paths), obj2, "REMOTE_AUTH_MODAL");
           }) : (() => {
             let paths;
             let tmp = inviteCode;
@@ -495,7 +495,7 @@ export default function handleSupportedURL(payload) {
                 const obj4 = { value, done: true };
                 return obj4;
               } else {
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -563,7 +563,7 @@ export default function handleSupportedURL(payload) {
                     const result = obj3.openGuildEventDetails(obj10);
                   }
                   c4 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } catch (tmp34) {
                 c4 = 3;
@@ -594,7 +594,7 @@ export default function handleSupportedURL(payload) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -640,7 +640,7 @@ export default function handleSupportedURL(payload) {
                   obj4.disconnectRemote();
                 }
                 c2 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               } catch (tmp36) {
                 c2 = 3;
                 throw tmp36;
@@ -705,7 +705,7 @@ export default function handleSupportedURL(payload) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -804,7 +804,7 @@ export default function handleSupportedURL(payload) {
                   }
                 }
                 c8 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               } catch (tmp29) {
                 c8 = 3;
                 throw tmp29;
@@ -889,7 +889,7 @@ export default function handleSupportedURL(payload) {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "HermesInternal", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } else {
                     try {
@@ -938,7 +938,7 @@ export default function handleSupportedURL(payload) {
                         }
                       }
                       inviteCode = 3;
-                      return { value: "HermesInternal", done: null };
+                      return { value: "JSON", done: "JSON" };
                     } catch (tmp15) {
                       inviteCode = 3;
                       throw tmp15;

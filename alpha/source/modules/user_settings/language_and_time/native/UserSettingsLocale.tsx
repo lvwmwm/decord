@@ -1,9 +1,9 @@
-// Module ID: 17043
-// Function ID: 17044
+// Module ID: 17051
+// Function ID: 17052
 // Name: UserSettingsLocale
-// Dependencies: [5, 19, 17, 2190, 2189, 21, 5043, 575, 6018, 504, 7480, 7251, 1112, 7253, 5730, 17044, 2]
+// Dependencies: [5, 19, 17, 2190, 2189, 21, 5043, 575, 6018, 504, 7480, 7251, 1112, 7253, 5730, 17052, 2]
 
-// Module 17043 (UserSettingsLocale)
+// Module 17051 (UserSettingsLocale)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -11,7 +11,7 @@ import intl2 from "intl" /* 1112 */;
 import IntlLoaderStore from "IntlLoaderStore" /* 2190 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import TableRadioRow2 from "TableRadioRow" /* 7253 */;
-import flags from "flags" /* 17044 */;
+import flags from "flags" /* 17052 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2189 */;
@@ -38,7 +38,7 @@ let obj = function _handleLanguageChange() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -70,7 +70,7 @@ let obj = function _handleLanguageChange() {
           obj = closure_130_1(closure_130_2[8]);
           obj.updateLocale(closure_0);
           c4 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp13) {
         c4 = 3;

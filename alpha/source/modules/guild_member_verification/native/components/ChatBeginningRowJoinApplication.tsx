@@ -1,10 +1,10 @@
-// Module ID: 13638
-// Function ID: 13639
+// Module ID: 13639
+// Function ID: 13640
 // Name: ChatBeginningRowJoinApplication
-// Dependencies: [19, 17, 4975, 1387, 1071, 21, 5043, 575, 13639, 504, 13640, 7052, 5634, 1112, 5079, 6863, 5641, 2]
+// Dependencies: [19, 17, 4975, 1387, 1071, 21, 5043, 575, 13640, 504, 13641, 7052, 5634, 1112, 5079, 6863, 5641, 2]
 // Exports: default
 
-// Module 13638 (ChatBeginningRowJoinApplication)
+// Module 13639 (ChatBeginningRowJoinApplication)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

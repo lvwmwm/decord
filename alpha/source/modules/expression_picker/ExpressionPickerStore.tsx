@@ -1,10 +1,10 @@
-// Module ID: 18236
-// Function ID: 18237
+// Module ID: 18244
+// Function ID: 18245
 // Name: ExpressionPickerStore
 // Dependencies: [1227, 6117, 1258, 5233, 1263, 2]
 // Exports: closeExpressionPicker, openExpressionPicker, setExpressionPickerView, setSearchQuery, setShowEmojiPacks, toggleExpressionPicker, toggleMultiExpressionPicker
 
-// Module 18236 (ExpressionPickerStore)
+// Module 18244 (ExpressionPickerStore)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1227 */;
 import uniqueIdDefault from "uniqueId" /* 6117 */;
 import module_1258_mod from "module_1258" /* 1258 */;
@@ -67,7 +67,7 @@ export function closeExpressionPicker(arg0, arg1) {
     if (null !== state.activeView) {
       const obj = state(1263);
       obj.batchUpdates(() => {
-        const obj = { activeView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, showSelectedEmojiPackId: "Array", lastActiveView: state1.activeView };
+        const obj = { activeView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, showSelectedEmojiPackId: "t", lastActiveView: state1.activeView };
         return state.setState(obj);
       });
     }
@@ -112,7 +112,7 @@ export function toggleMultiExpressionPicker(arg0, arg1) {
         if (null !== state1.activeView) {
           const obj4 = state1(1263);
           obj4.batchUpdates(() => {
-            const obj = { activeView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, showSelectedEmojiPackId: "Array", lastActiveView: state1.activeView };
+            const obj = { activeView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, showSelectedEmojiPackId: "t", lastActiveView: state1.activeView };
             return state.setState(obj);
           });
         }
@@ -155,7 +155,7 @@ export function toggleExpressionPicker(activeView, activeViewType, activeChannel
         if (null !== state1.activeView) {
           const obj3 = require("react-native");
           obj3.batchUpdates(() => {
-            const obj = { activeView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, showSelectedEmojiPackId: "Array", lastActiveView: state1.activeView };
+            const obj = { activeView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, showSelectedEmojiPackId: "t", lastActiveView: state1.activeView };
             return state.setState(obj);
           });
         }
@@ -190,7 +190,7 @@ export function setExpressionPickerView(activeView) {
   _require = activeView;
   let obj = require("react-native");
   obj.batchUpdates(() => {
-    const obj = { activeView, lastActiveView: withEqualityFnResult.getState().activeView, showEmojiPacks: false, showSelectedEmojiPackId: "url" };
+    const obj = { activeView, lastActiveView: withEqualityFnResult.getState().activeView, showEmojiPacks: false, showSelectedEmojiPackId: "assign" };
     return withEqualityFnResult.setState(obj);
   });
 }
@@ -198,7 +198,7 @@ export function setShowEmojiPacks(showEmojiPacks) {
   _require = showEmojiPacks;
   let obj = require("react-native");
   obj.batchUpdates(() => {
-    const obj = { showEmojiPacks, showSelectedEmojiPackId: "Array" };
+    const obj = { showEmojiPacks, showSelectedEmojiPackId: "isArray" };
     return withEqualityFnResult.setState(obj);
   });
 }

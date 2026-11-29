@@ -1,10 +1,10 @@
-// Module ID: 17247
-// Function ID: 17248
+// Module ID: 17255
+// Function ID: 17256
 // Name: DevToolsDismissableContentsScreen
-// Dependencies: [32, 19, 17, 4879, 21, 5043, 575, 4876, 17248, 7549, 6140, 5702, 6144, 4873, 5750, 6156, 17249, 7406, 5634, 9741, 6988, 1629, 10337, 504, 7482, 2]
+// Dependencies: [32, 19, 17, 4879, 21, 5043, 575, 4876, 17256, 7549, 6140, 5702, 6144, 4873, 5750, 6156, 17257, 7406, 5634, 9741, 6988, 1629, 10338, 504, 7482, 2]
 // Exports: default
 
-// Module 17247 (DevToolsDismissableContentsScreen)
+// Module 17255 (DevToolsDismissableContentsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
@@ -20,8 +20,8 @@ import fuzzysearchDefault from "fuzzysearch" /* 6988 */;
 import SearchBar from "SearchBar" /* 7406 */;
 import TableSwitchRow3 from "TableSwitchRow" /* 7549 */;
 import SearchEmpty from "SearchEmpty" /* 9741 */;
-import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17248 */;
-import DoubleCheckmarkIcon from "DoubleCheckmarkIcon" /* 17249 */;
+import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17256 */;
+import DoubleCheckmarkIcon from "DoubleCheckmarkIcon" /* 17257 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 4879 */;
@@ -130,12 +130,12 @@ export default function DevToolsDismissableContentsScreen() {
   let items4;
   let obj4;
   let tmp5;
-  const f112167 = (localeCompare, arg1) => localeCompare.localeCompare(arg1);
+  const f112222 = (localeCompare, arg1) => localeCompare.localeCompare(arg1);
   let tmp = callback1();
   let tmp2 = useSafeAreaInsetsDefault();
   const ref = initialSearchQuery.useRef(null);
   importDefault = initialSearchQuery.useRef(0);
-  let obj = ref(10337);
+  let obj = ref(10338);
   let tmp4 = _slicedToArray(obj.useLocalStorageState("devtools-dc-search", ""), 2);
   [dependencyMap, tmp5] = tmp4;
   _slicedToArray = tmp5;
@@ -173,7 +173,7 @@ export default function DevToolsDismissableContentsScreen() {
       }
       continue;
     }
-    const sorted = items.sort(f112167);
+    const sorted = items.sort(f112222);
     return items;
   });
   let items = [closure_6];
@@ -219,7 +219,7 @@ export default function DevToolsDismissableContentsScreen() {
       }
       continue;
     }
-    const sorted = items.sort(f112167);
+    const sorted = items.sort(f112222);
     tmp2(items);
     callback();
   }, items1);

@@ -1,16 +1,16 @@
-// Module ID: 15242
-// Function ID: 15243
+// Module ID: 15243
+// Function ID: 15244
 // Name: ActivityTrackingStore
-// Dependencies: [2140, 1231, 502, 2159, 2163, 5851, 4946, 1071, 1088, 510, 6361, 11974, 4887, 8410, 504, 572, 2]
+// Dependencies: [2140, 1231, 502, 2159, 2163, 5851, 4946, 1071, 1088, 510, 6361, 11976, 4887, 8410, 504, 572, 2]
 
-// Module 15242 (ActivityTrackingStore)
+// Module 15243 (ActivityTrackingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import GameAnalyticsUtils from "GameAnalyticsUtils" /* 8410 */;
-import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11974 */;
+import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11976 */;
 import RunningGameStore from "RunningGameStore" /* 2140 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

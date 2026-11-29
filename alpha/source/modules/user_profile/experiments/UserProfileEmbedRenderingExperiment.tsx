@@ -1,10 +1,10 @@
-// Module ID: 19795
-// Function ID: 19796
+// Module ID: 19804
+// Function ID: 19805
 // Name: UserProfileEmbedRenderingExperiment
 // Dependencies: [1451, 2]
 // Exports: getIsUserProfileEmbedRenderingEnabled, useIsUserProfileEmbedRenderingEnabled
 
-// Module 19795 (UserProfileEmbedRenderingExperiment)
+// Module 19804 (UserProfileEmbedRenderingExperiment)
 import ApexExperiment from "ApexExperiment" /* 1451 */;
 import size from "module_2" /* 2 */;
 

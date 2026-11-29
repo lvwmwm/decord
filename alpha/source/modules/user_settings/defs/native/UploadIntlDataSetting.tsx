@@ -1,20 +1,20 @@
-// Module ID: 17169
-// Function ID: 17170
+// Module ID: 17177
+// Function ID: 17178
 // Name: UploadIntlDataSetting
-// Dependencies: [5, 17, 1071, 21, 560, 1263, 1378, 1116, 1150, 1112, 1379, 1285, 5725, 5747, 11970, 12435, 16356, 2]
+// Dependencies: [5, 17, 1071, 21, 560, 1263, 1378, 1116, 1150, 1112, 1379, 1285, 5725, 5747, 11972, 12436, 16357, 2]
 
-// Module 17169 (UploadIntlDataSetting)
+// Module 17177 (UploadIntlDataSetting)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
 import AssetRegistry from "AssetRegistry" /* 1150 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
-import FileUpIcon from "FileUpIcon" /* 12435 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16356 */;
+import FileUpIcon from "FileUpIcon" /* 12436 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16357 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import module_560 from "module_560" /* 560 */;
-import SettingBuilders from "SettingBuilders" /* 11970 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;
@@ -41,7 +41,7 @@ let obj = function _serializeIntlData() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let tmp32;
@@ -174,7 +174,7 @@ obj = function _handleUploadIntlDataSettingPress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -260,7 +260,7 @@ obj = function _handleUploadIntlDataSettingPress() {
           c3 = 0;
           onUploadIntlDataRequestFinish();
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp28) {
         url = tmp28;

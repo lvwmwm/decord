@@ -1,10 +1,10 @@
-// Module ID: 17947
-// Function ID: 17948
+// Module ID: 17955
+// Function ID: 17956
 // Name: ConjureNumberBadge
 // Dependencies: [19, 17, 21, 575, 5043, 5598, 1186, 2]
 // Exports: default
 
-// Module 17947 (ConjureNumberBadge)
+// Module 17955 (ConjureNumberBadge)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1186 */;
 import LinearGradientDefault from "LinearGradient" /* 5598 */;

@@ -1,10 +1,10 @@
-// Module ID: 14574
-// Function ID: 14575
+// Module ID: 14575
+// Function ID: 14576
 // Name: useProfileSortedGames
-// Dependencies: [19, 8727, 14575, 14576, 12, 1255, 14577, 8954, 8957, 7175, 2]
+// Dependencies: [19, 8727, 14576, 14577, 12, 1255, 14578, 8954, 8957, 7175, 2]
 // Exports: useProfileSortedGames
 
-// Module 14574 (useProfileSortedGames)
+// Module 14575 (useProfileSortedGames)
 import _modDef12 from "module_12" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1255 */;
 import react from "react" /* 19 */;

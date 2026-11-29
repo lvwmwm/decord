@@ -1,10 +1,10 @@
-// Module ID: 14191
-// Function ID: 14192
+// Module ID: 14192
+// Function ID: 14193
 // Name: useGameProfileSummaryExpansion
 // Dependencies: [32, 19, 8755, 2]
 // Exports: useGameProfileSummaryExpansion
 
-// Module 14191 (useGameProfileSummaryExpansion)
+// Module 14192 (useGameProfileSummaryExpansion)
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

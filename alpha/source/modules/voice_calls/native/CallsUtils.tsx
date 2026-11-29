@@ -1,7 +1,7 @@
 // Module ID: 8637
 // Function ID: 8638
 // Name: CallsUtils
-// Dependencies: [32, 5, 19, 17, 6813, 4892, 2132, 4946, 5691, 5863, 8638, 7872, 8640, 6047, 1112, 7873, 5996, 6035, 2019, 8450, 6797, 12, 8641, 8642, 8643, 1379, 504, 8644, 8639, 10387, 5864, 2]
+// Dependencies: [32, 5, 19, 17, 6813, 4892, 2132, 4946, 5691, 5863, 8638, 7872, 8640, 6047, 1112, 7873, 5996, 6035, 2019, 8450, 6797, 12, 8641, 8642, 8643, 1379, 504, 8644, 8639, 10388, 5864, 2]
 // Exports: getAudioDeviceToDisplayText, handleDisconnect, handleToggleSelfDeaf, handleToggleSelfMute, handleToggleVideo, showCameraDisabledAlert, showMinOSScreenshareRequirementAlert, showScreenshareDisabledAlert, showServerDeafenAlert, showServerMuteAlert, showSuppressedAlert, showTabletRequirementAlert, useImmediateMaskedSpeakerStates
 
 // Module 8637 (CallsUtils)
@@ -18,7 +18,7 @@ import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8450 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8641 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 8642 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 8643 */;
-import useIsVideoModeDefault from "useIsVideoMode" /* 10387 */;
+import useIsVideoModeDefault from "useIsVideoMode" /* 10388 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -96,13 +96,13 @@ let obj = function _handleToggleVideo() {
       obj = closure_131_1(closure_131_3[16]);
       obj.setVideoEnabled(true);
     }
-    await "HermesInternal";
+    await "JSON";
     closure_2 = tmp;
     flag3 = closure_1;
     if (closure_1 === undefined) {
       flag3 = true;
     }
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

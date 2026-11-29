@@ -1,15 +1,15 @@
-// Module ID: 19365
-// Function ID: 19366
+// Module ID: 19376
+// Function ID: 19377
 // Name: UnreadBadge
-// Dependencies: [19, 17, 6123, 6168, 21, 5043, 18988, 5649, 9011, 2]
+// Dependencies: [19, 17, 6123, 6168, 21, 5043, 19000, 5649, 9011, 2]
 
-// Module 19365 (UnreadBadge)
+// Module 19376 (UnreadBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import useFontScale from "useFontScale" /* 5649 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6123 */;
 import ReadStateConstants from "ReadStateConstants" /* 6168 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 18988 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19000 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5043 */;
 import size_mod from "module_2" /* 2 */;

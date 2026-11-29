@@ -1,13 +1,13 @@
-// Module ID: 14141
-// Function ID: 14142
+// Module ID: 14142
+// Function ID: 14143
 // Name: MediaModalOverlayAltText
-// Dependencies: [19, 21, 5043, 575, 1629, 4868, 6152, 12013, 5634, 1112, 2]
+// Dependencies: [19, 21, 5043, 575, 1629, 4868, 6152, 12015, 5634, 1112, 2]
 
-// Module 14141 (MediaModalOverlayAltText)
+// Module 14142 (MediaModalOverlayAltText)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12013 */;
+import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12015 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5043 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 15025
-// Function ID: 15026
+// Module ID: 15026
+// Function ID: 15027
 // Name: UserProfileAddableWidgetCategories
 // Dependencies: [6174, 2]
 // Exports: partitionAddableWidgets
 
-// Module 15025 (UserProfileAddableWidgetCategories)
+// Module 15026 (UserProfileAddableWidgetCategories)
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 6174 */;
 import size from "module_2" /* 2 */;
 

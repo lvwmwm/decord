@@ -1,10 +1,10 @@
-// Module ID: 15320
-// Function ID: 15321
+// Module ID: 15321
+// Function ID: 15322
 // Name: MobileNativeUpdateUtils
 // Dependencies: [5, 5759, 3, 1285, 5722, 1379, 1091, 2]
 // Exports: checkForNewerBuild, openBuildInstaller
 
-// Module 15320 (MobileNativeUpdateUtils)
+// Module 15321 (MobileNativeUpdateUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import HTTPUtils from "HTTPUtils" /* 1285 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
@@ -30,7 +30,7 @@ let obj = function _checkForNewerBuild() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

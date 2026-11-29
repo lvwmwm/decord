@@ -1,7 +1,7 @@
 // Module ID: 16578
 // Function ID: 16579
 // Name: BountiesModalEndedCtaButtons
-// Dependencies: [21, 5043, 575, 9929, 1654, 5253, 5256, 16572, 5641, 9931, 6878, 6876, 8393, 1112, 2]
+// Dependencies: [21, 5043, 575, 9930, 1654, 5253, 5256, 16572, 5641, 9932, 6878, 6876, 8393, 1112, 2]
 // Exports: default
 
 // Module 16578 (BountiesModalEndedCtaButtons)
@@ -10,7 +10,7 @@ import _modDef1654 from "module_1654" /* 1654 */;
 import QuestContent from "QuestContent" /* 6876 */;
 import AdCreativeType from "AdCreativeType" /* 6878 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9931 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9932 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5043 */;
 import size from "module_2" /* 2 */;
@@ -51,7 +51,7 @@ export default function BountiesModalEndedCtaButtons(bounty) {
     flag = false;
   }
   let tmp = closure_5();
-  let obj = bounty(9929);
+  let obj = bounty(9930);
   dependencyMap = obj.useGetQuestImpressionId();
   const items = [closure_6, , , ];
   const useAnimatedStyle = bounty(1654).useAnimatedStyle;

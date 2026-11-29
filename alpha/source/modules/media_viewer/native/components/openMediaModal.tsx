@@ -85,7 +85,7 @@ let obj = function _openMediaModal() {
       closure_1_11.markSessionStarted(obj4);
       closure_1_12();
     });
-    await "HermesInternal";
+    await "JSON";
     initialIndex = tmp;
     ({ originViewOrOriginLayout: c0, initialIndex } = closure_0);
     if (initialIndex === undefined) {
@@ -97,7 +97,7 @@ let obj = function _openMediaModal() {
     }
     let obj4 = {};
     let closure_7 = Object.assign(tmp24, Object.assign({ originViewOrOriginLayout: 0, initialIndex: 0, initialSources: 0, analyticsSource: 0, channelId: 0, onClose: 0, openAs: 0 }));
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

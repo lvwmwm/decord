@@ -1,12 +1,12 @@
-// Module ID: 19822
-// Function ID: 19823
+// Module ID: 19831
+// Function ID: 19832
 // Name: isFullScreenVerificationModalRequired
-// Dependencies: [502, 7263, 19823, 2]
+// Dependencies: [502, 7263, 19832, 2]
 // Exports: default
 
-// Module 19822 (isFullScreenVerificationModalRequired)
+// Module 19831 (isFullScreenVerificationModalRequired)
 import VerificationUtilsDefault from "VerificationUtils" /* 7263 */;
-import SafetyFlowsLegacyRequiredActionsExperiment from "SafetyFlowsLegacyRequiredActionsExperiment" /* 19823 */;
+import SafetyFlowsLegacyRequiredActionsExperiment from "SafetyFlowsLegacyRequiredActionsExperiment" /* 19832 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

@@ -1,7 +1,7 @@
 // Module ID: 8245
 // Function ID: 8246
 // Name: MessageActionCreators
-// Dependencies: [32, 5, 8246, 5849, 7006, 8247, 8248, 8341, 8343, 8302, 6927, 6813, 502, 4892, 8344, 4914, 5762, 6391, 4975, 6014, 6932, 8351, 1387, 1071, 8353, 7867, 5048, 17, 3, 5761, 8354, 5765, 8356, 8357, 6013, 8362, 6876, 8383, 1256, 5763, 5774, 8400, 5790, 8403, 1112, 2188, 8128, 572, 10097, 5836, 10071, 8938, 1285, 6393, 7579, 9, 8263, 6782, 11, 4921, 4941, 8252, 14365, 10779, 10440, 14366, 2174, 8347, 1405, 7626, 12239, 14367, 6790, 12287, 14371, 10067, 9614, 9642, 7007, 1088, 8231, 2118, 8114, 5050, 11153, 6046, 2]
+// Dependencies: [32, 5, 8246, 5849, 7006, 8247, 8248, 8341, 8343, 8302, 6927, 6813, 502, 4892, 8344, 4914, 5762, 6391, 4975, 6014, 6932, 8351, 1387, 1071, 8353, 7867, 5048, 17, 3, 5761, 8354, 5765, 8356, 8357, 6013, 8362, 6876, 8383, 1256, 5763, 5774, 8400, 5790, 8403, 1112, 2188, 8128, 572, 10098, 5836, 10072, 8938, 1285, 6393, 7579, 9, 8263, 6782, 11, 4921, 4941, 8252, 14366, 10780, 10441, 14367, 2174, 8347, 1405, 7626, 12240, 14368, 6790, 12288, 14372, 10068, 9614, 9642, 7007, 1088, 8231, 2118, 8114, 5050, 11154, 6046, 2]
 
 // Module 8245 (MessageActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
@@ -26,11 +26,11 @@ import MessageEmbedConstants from "MessageEmbedConstants" /* 8353 */;
 import appMessageEmbedTracking from "appMessageEmbedTracking" /* 8357 */;
 import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 8400 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8938 */;
-import createNonce from "createNonce" /* 10071 */;
-import createMessage from "createMessage" /* 10097 */;
-import getInviteURLDefault from "getInviteURL" /* 10440 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 11153 */;
-import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 14366 */;
+import createNonce from "createNonce" /* 10072 */;
+import createMessage from "createMessage" /* 10098 */;
+import getInviteURLDefault from "getInviteURL" /* 10441 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 11154 */;
+import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 14367 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
@@ -447,7 +447,7 @@ let obj17 = {
   sendExplicitMediaClydeError(c0, attachments, EXPLICIT_MEDIA_ADD_MEDIA_TO_FORUM_POST_BLOCKED) {
     let message;
     let messageName;
-    const f93241 = () => {
+    const f93287 = () => {
       let intl;
       const obj = { message: intl.string(require("intl").t.i4AbAS), messageName: "BOT_GUILD_EXPLICIT_CONTENT" };
       intl = require("intl").intl;
@@ -471,8 +471,8 @@ let obj17 = {
         intl = require("intl").intl;
         return obj;
       });
-      ({ message, messageName } = withResult1.otherwise(f93241));
-      withResult1.otherwise(f93241);
+      ({ message, messageName } = withResult1.otherwise(f93287));
+      withResult1.otherwise(f93287);
       const obj8 = createNonce;
       const nonce = obj8.createNonce();
       obj17.sendBotMessage(c0, message, messageName, nonce);
@@ -576,7 +576,7 @@ let obj17 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -619,7 +619,7 @@ let obj17 = {
               return obj7;
             } else {
               c3 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
         } catch (tmp10) {
@@ -834,7 +834,7 @@ let obj17 = {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -919,7 +919,7 @@ let obj17 = {
             }
           }
           after = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp63) {
           after = 3;
           throw tmp63;
@@ -941,7 +941,7 @@ let obj17 = {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -1025,7 +1025,7 @@ let obj17 = {
             }
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp26) {
           c3 = 3;
           throw tmp26;
@@ -1428,7 +1428,7 @@ let obj17 = {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c7;
@@ -1795,7 +1795,7 @@ let obj17 = {
                 if (null == channel) {
                   c7 = 0;
                   c9 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 } else {
                   attachments2 = channel.attachments;
                   uploader = channel.uploader;
@@ -1803,7 +1803,7 @@ let obj17 = {
                   if (tmp205) {
                     c7 = 0;
                     c9 = 3;
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                   let tmp45 = attachments2;
                   if (null != attachments2) {
@@ -2431,7 +2431,7 @@ let obj17 = {
             let obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -2509,7 +2509,7 @@ let obj17 = {
                 obj5.focusMessage(obj6);
               });
               c3 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp12) {
             c3 = 3;
@@ -2538,7 +2538,7 @@ let obj17 = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -2579,7 +2579,7 @@ let obj17 = {
               patch(request);
             }
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp8) {
           c3 = 3;
@@ -2608,7 +2608,7 @@ let obj17 = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -2649,7 +2649,7 @@ let obj17 = {
               patch(request);
             }
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp8) {
           c3 = 3;
@@ -2690,9 +2690,9 @@ let obj17 = {
         const obj = id(c3[47]);
         const obj2 = { type: "MESSAGE_DELETE", id, channelId, local };
         const dispatchResult = obj.dispatch(obj2);
-        dispatchResult.then(f142039);
+        dispatchResult.then(f142126);
       }
-      const f142039 = () => {
+      const f142126 = () => {
         const AccessibilityAnnouncer = channelId(closure_1_3[83]).AccessibilityAnnouncer;
         const announce = AccessibilityAnnouncer.announce;
         const intl = channelId(closure_1_3[44]).intl;
@@ -2708,7 +2708,7 @@ let obj17 = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -2753,11 +2753,11 @@ let obj17 = {
               const obj = id(c3[47]);
               const obj2 = { type: "MESSAGE_DELETE", id, channelId, local };
               const dispatchResult = obj.dispatch(obj2);
-              dispatchResult.then(f142039);
+              dispatchResult.then(f142126);
             });
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp9) {
           c3 = 3;
           throw tmp9;
@@ -2817,7 +2817,7 @@ let obj17 = {
       intl3 = body(c3[44]).intl;
       intl4 = body(c3[44]).intl;
       show(obj7);
-      await "HermesInternal";
+      await "JSON";
       return arg1;
     })();
   },

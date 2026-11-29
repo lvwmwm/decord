@@ -1,16 +1,16 @@
-// Module ID: 17155
-// Function ID: 17156
+// Module ID: 17163
+// Function ID: 17164
 // Name: UserSettingsAppIcons
-// Dependencies: [5, 32, 19, 17, 1387, 1071, 9659, 5068, 21, 5043, 504, 13908, 2109, 6379, 16066, 5725, 1112, 16067, 6874, 5069, 5071, 5073, 9102, 9696, 9587, 8088, 17156, 9637, 2]
+// Dependencies: [5, 32, 19, 17, 1387, 1071, 9659, 5068, 21, 5043, 504, 13909, 2109, 6379, 16067, 5725, 1112, 16068, 6874, 5069, 5071, 5073, 9102, 9696, 9587, 8088, 17164, 9637, 2]
 
-// Module 17155 (UserSettingsAppIcons)
+// Module 17163 (UserSettingsAppIcons)
 import react_native from "react-native" /* 17 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5068 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6379 */;
 import openPremiumModalDefault from "openPremiumModal" /* 9102 */;
 import AppIconConstants from "AppIconConstants" /* 9659 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9696 */;
-import AppIconRowsDefault from "AppIconRows" /* 17156 */;
+import AppIconRowsDefault from "AppIconRows" /* 17164 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -64,7 +64,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c5;
@@ -170,7 +170,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
             c5 = 0;
             closure_132_7(null);
             c8 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp68) {
           closure_6 = tmp68;
@@ -204,7 +204,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -305,7 +305,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
             return obj;
           }
           c1 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp23) {
           c1 = 3;
           throw tmp23;
@@ -320,7 +320,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
   obj = stateFromStores(504);
   let items = [setPending];
   stateFromStores = obj.useStateFromStores(items, () => setPending.getCurrentUser());
-  let obj2 = stateFromStores(13908);
+  let obj2 = stateFromStores(13909);
   importDefault = obj2.useCurrentAppIcon();
   let obj3 = stateFromStores(2109);
   const isPremiumResult = obj3.isPremium(stateFromStores);

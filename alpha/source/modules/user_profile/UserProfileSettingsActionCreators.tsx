@@ -1,10 +1,10 @@
-// Module ID: 11954
-// Function ID: 11955
+// Module ID: 11956
+// Function ID: 11957
 // Name: UserProfileSettingsActionCreators
 // Dependencies: [4955, 1387, 6163, 5933, 8579, 572, 2]
 // Exports: setPendingChanges
 
-// Module 11954 (UserProfileSettingsActionCreators)
+// Module 11956 (UserProfileSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import isEqualDefault from "isEqual" /* 5933 */;
 import GuildTagUtils from "GuildTagUtils" /* 8579 */;

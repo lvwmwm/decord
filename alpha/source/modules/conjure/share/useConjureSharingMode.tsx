@@ -1,10 +1,10 @@
-// Module ID: 18483
-// Function ID: 18484
+// Module ID: 18491
+// Function ID: 18492
 // Name: useConjureSharingMode
-// Dependencies: [5, 32, 19, 6934, 1112, 4245, 504, 18484, 18485, 7667, 6935, 2]
+// Dependencies: [5, 32, 19, 6934, 1112, 4245, 504, 18492, 18493, 7667, 6935, 2]
 // Exports: conjureSharingOptions, default
 
-// Module 18483 (useConjureSharingMode)
+// Module 18491 (useConjureSharingMode)
 import intl4 from "intl" /* 1112 */;
 import _modDef4245 from "module_4245" /* 4245 */;
 import ConjureProjectStore2 from "ConjureProjectStore" /* 6934 */;
@@ -65,7 +65,7 @@ export default function useConjureSharingMode(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;

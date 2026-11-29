@@ -1,9 +1,9 @@
-// Module ID: 20118
-// Function ID: 20119
+// Module ID: 20127
+// Function ID: 20128
 // Name: GuildSettingsRoleItem
-// Dependencies: [5, 19, 17, 1071, 21, 5043, 575, 5634, 7077, 7536, 6047, 1112, 12062, 6991, 6118, 7944, 5750, 7554, 7552, 5598, 1255, 1089, 8557, 6144, 7155, 1186, 9723, 7161, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5043, 575, 5634, 7077, 7536, 6047, 1112, 12064, 6991, 6118, 7944, 5750, 7554, 7552, 5598, 1255, 1089, 8557, 6144, 7155, 1186, 9723, 7161, 2]
 
-// Module 20118 (GuildSettingsRoleItem)
+// Module 20127 (GuildSettingsRoleItem)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5634 */;
@@ -167,7 +167,7 @@ const memoResult = react.memo(function GuildSettingsRoleItem(guildId) {
                         const obj4 = { value, done: true };
                         return obj4;
                       } else {
-                        return { value: "HermesInternal", done: null };
+                        return { value: "JSON", done: "JSON" };
                       }
                     } else {
                       try {
@@ -201,7 +201,7 @@ const memoResult = react.memo(function GuildSettingsRoleItem(guildId) {
                         const obj2 = require("GuildActionCreators");
                         obj2.deleteRole(guildId, tmp.id);
                         c2 = 3;
-                        return { value: "HermesInternal", done: null };
+                        return { value: "JSON", done: "JSON" };
                       } catch (tmp15) {
                         c2 = 3;
                         throw tmp15;

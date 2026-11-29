@@ -1,14 +1,14 @@
-// Module ID: 14702
-// Function ID: 14703
+// Module ID: 14703
+// Function ID: 14704
 // Name: LinkExternalMediumIcon
-// Dependencies: [19, 21, 575, 5729, 14703, 2]
+// Dependencies: [19, 21, 575, 5729, 14704, 2]
 // Exports: LinkExternalMediumIcon
 
-// Module 14702 (LinkExternalMediumIcon)
+// Module 14703 (LinkExternalMediumIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5729 */;
-import AssetRegistry from "AssetRegistry" /* 14703 */;
+import AssetRegistry from "AssetRegistry" /* 14704 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 13689
-// Function ID: 13690
+// Module ID: 13690
+// Function ID: 13691
 // Name: NewUserPermissionsOnboarding
 // Dependencies: [19, 17, 21, 5043, 5597, 575, 5634, 5641, 1112, 2]
 // Exports: default
 
-// Module 13689 (NewUserPermissionsOnboarding)
+// Module 13690 (NewUserPermissionsOnboarding)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import NavigatorConstants from "NavigatorConstants" /* 5597 */;

@@ -1,21 +1,21 @@
-// Module ID: 17586
-// Function ID: 17587
+// Module ID: 17594
+// Function ID: 17595
 // Name: SafetyGuildSettingDirectMessages
-// Dependencies: [4914, 17578, 9556, 11971, 16330, 17581, 4868, 6046, 1112, 6118, 7351, 17587, 11970, 2]
+// Dependencies: [4914, 17586, 9556, 11973, 16331, 17589, 4868, 6046, 1112, 6118, 7351, 17595, 11972, 2]
 
-// Module 17586 (SafetyGuildSettingDirectMessages)
+// Module 17594 (SafetyGuildSettingDirectMessages)
 import intl5 from "intl" /* 1112 */;
 import UserSettings from "UserSettings" /* 4868 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
 import AlertDefault from "Alert" /* 6118 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingRendererConstants from "SettingRendererConstants" /* 11971 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16330 */;
-import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 17581 */;
-import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 17587 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 11973 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16331 */;
+import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 17589 */;
+import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 17595 */;
 import GuildStore from "GuildStore" /* 4914 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17578 */;
-import SettingBuilders from "SettingBuilders" /* 11970 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17586 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -161,7 +161,7 @@ let obj = function _handleURL() {
             }
             openInBrowser();
             c8 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           } else {
             tryHandleUniversalLink = closure_132_1(closure_132_2[15])(tryHandleUniversalLink);
             let obj6 = /^https?:/i;
@@ -215,7 +215,7 @@ let obj = function _handleURL() {
       } else if (2 === tmp4) {
         c6 = 0;
         c8 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } else if (3 === tmp4) {
         if (arg0 === 1) {
           c8 = 3;
@@ -268,7 +268,7 @@ let obj = function _handleURL() {
           let tmp7 = openInBrowser();
         }
       }
-      await "HermesInternal";
+      await "JSON";
       tryHandleUniversalLink = closure_0;
       let obj4 = closure_2;
       if (closure_2 === undefined) {
@@ -336,7 +336,7 @@ let obj = function _handleURL() {
           presentFailedToast(intl.string(closure_2_0(tmp2[11]).t.XiqzAp));
         }
       };
-      return "Path";
+      return "formatToPlainString";
     })();
     let nextResult = iter.next();
     return iter;

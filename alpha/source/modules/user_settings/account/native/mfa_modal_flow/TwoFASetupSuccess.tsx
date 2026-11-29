@@ -1,10 +1,10 @@
-// Module ID: 16276
-// Function ID: 16277
+// Module ID: 16277
+// Function ID: 16278
 // Name: TwoFASetupSuccess
-// Dependencies: [5, 32, 19, 17, 21, 5043, 575, 6843, 1112, 16265, 7313, 16266, 5730, 16277, 5634, 1186, 5641, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5043, 575, 6843, 1112, 16266, 7313, 16267, 5730, 16278, 5634, 1186, 5641, 2]
 // Exports: default
 
-// Module 16276 (TwoFASetupSuccess)
+// Module 16277 (TwoFASetupSuccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
@@ -13,8 +13,8 @@ import Text_Text from "Text/Text" /* 5634 */;
 import components_Button_Button from "components/Button/Button" /* 5641 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import NativeCeremoniesDefault from "NativeCeremonies" /* 7313 */;
-import TwoFASetupModal from "TwoFASetupModal" /* 16266 */;
-import AssetRegistry from "AssetRegistry" /* 16277 */;
+import TwoFASetupModal from "TwoFASetupModal" /* 16267 */;
+import AssetRegistry from "AssetRegistry" /* 16278 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -84,9 +84,9 @@ export default function TwoFASetupSuccess() {
           obj.close();
           c4 = 0;
         }
-        await "HermesInternal";
+        await "JSON";
         ({ ticket: c0, credential: c1 } = closure_0);
-        return "Path";
+        return "formatToPlainString";
       });
       return obj(...arguments);
     };

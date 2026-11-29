@@ -1,10 +1,10 @@
-// Module ID: 11534
-// Function ID: 11535
+// Module ID: 11536
+// Function ID: 11537
 // Name: QuickSwitcherActionCreators
-// Dependencies: [5, 32, 6870, 11535, 4896, 4892, 2163, 4946, 5076, 8947, 1071, 4899, 1073, 8948, 1256, 7817, 572, 11538, 6126, 8601, 6129, 6797, 7847, 11540, 8750, 8755, 7604, 11541, 6310, 6380, 11542, 11537, 11536, 7573, 7819, 2]
+// Dependencies: [5, 32, 6870, 11537, 4896, 4892, 2163, 4946, 5076, 8947, 1071, 4899, 1073, 8948, 1256, 7817, 572, 11540, 6126, 8601, 6129, 6797, 7847, 11542, 8750, 8755, 7604, 11543, 6310, 6380, 11544, 11539, 11538, 7573, 7819, 2]
 // Exports: hide, search, selectResult, switchToResultInNewTab, toggle, trackOpen
 
-// Module 11534 (QuickSwitcherActionCreators)
+// Module 11536 (QuickSwitcherActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
@@ -24,15 +24,15 @@ import transitionToGuild from "transitionToGuild" /* 8601 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8750 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import _mod8948 from "module_8948" /* 8948 */;
-import ChannelTabRoutes from "ChannelTabRoutes" /* 11536 */;
-import TabsExperiment from "TabsExperiment" /* 11537 */;
-import ChannelTabsActionCreators from "ChannelTabsActionCreators" /* 11538 */;
-import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 11540 */;
-import PlaygroundAccessExperiment from "PlaygroundAccessExperiment" /* 11541 */;
-import showChannelTabLimitToast from "showChannelTabLimitToast" /* 11542 */;
+import ChannelTabRoutes from "ChannelTabRoutes" /* 11538 */;
+import TabsExperiment from "TabsExperiment" /* 11539 */;
+import ChannelTabsActionCreators from "ChannelTabsActionCreators" /* 11540 */;
+import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 11542 */;
+import PlaygroundAccessExperiment from "PlaygroundAccessExperiment" /* 11543 */;
+import showChannelTabLimitToast from "showChannelTabLimitToast" /* 11544 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelTabsStore from "ChannelTabsStore" /* 11535 */;
+import ChannelTabsStore from "ChannelTabsStore" /* 11537 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2163 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
@@ -354,7 +354,7 @@ let obj = function _openInviteFromQuickSwitcher() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -391,7 +391,7 @@ let obj = function _openInviteFromQuickSwitcher() {
               obj.dispatch(obj7);
             }
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp19) {
           c4 = 3;
@@ -533,7 +533,7 @@ export function switchToResultInNewTab(type) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -570,7 +570,7 @@ export function switchToResultInNewTab(type) {
                       const obj8 = { sourceTabId: closure_129_3, newTabPickerSelection: closure_129_2 };
                       obj.openChannelTabActive(tmp4, null, closure_129_1, obj8);
                       c3 = 3;
-                      return { value: "HermesInternal", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } catch (tmp20) {
                     c3 = 3;

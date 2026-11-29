@@ -1,10 +1,10 @@
-// Module ID: 11352
-// Function ID: 11353
+// Module ID: 11353
+// Function ID: 11354
 // Name: makeUserListPillData
 // Dependencies: [19, 21, 5099, 1186, 2]
 // Exports: default
 
-// Module 11352 (makeUserListPillData)
+// Module 11353 (makeUserListPillData)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1186 */;
 import UserUtilsDefault from "UserUtils" /* 5099 */;
@@ -18,7 +18,7 @@ export default function makeUserListPillData(id) {
   let obj2;
   const obj = { id: id.id, text: obj2.getName(id), icon: null };
   obj2 = UserUtilsDefault;
-  ({ user: id, guildId: "Array", size: native.AvatarSizes.XXSMALL });
+  ({ user: id, guildId: "t", size: native.AvatarSizes.XXSMALL });
   const Avatar = native.Avatar;
   return obj;
 };

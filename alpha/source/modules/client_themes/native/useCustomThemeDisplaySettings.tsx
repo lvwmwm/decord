@@ -19,14 +19,14 @@ export function useCustomThemeDisplaySettings(stateFromStores) {
   let tmp5;
   let tmp6;
   let tmpResult;
-  const f87919 = () => {
+  const f87965 = () => {
     const items = [CustomThemeMobileStore.getCustomTheme(), CustomThemeMobileStore.getBaseTheme(), CustomThemeMobileStore.getPreviewTheme()];
     return items;
   };
   let items = [CustomThemeMobileStore];
   const obj = get_initialized;
-  [tmp4, tmp5, tmp6] = obj.useStateFromStoresArray(items, f87919);
-  _slicedToArray(obj.useStateFromStoresArray(items, f87919), 3);
+  [tmp4, tmp5, tmp6] = obj.useStateFromStoresArray(items, f87965);
+  _slicedToArray(obj.useStateFromStoresArray(items, f87965), 3);
   if (undefined !== tmp6) {
     return tmp6;
   } else {

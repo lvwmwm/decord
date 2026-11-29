@@ -1,10 +1,10 @@
-// Module ID: 14908
-// Function ID: 14909
+// Module ID: 14909
+// Function ID: 14910
 // Name: isOnPlayStation
 // Dependencies: [7768, 2]
 // Exports: default
 
-// Module 14908 (isOnPlayStation)
+// Module 14909 (isOnPlayStation)
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7768 */;
 import size from "module_2" /* 2 */;
 

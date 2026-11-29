@@ -1,17 +1,17 @@
-// Module ID: 12448
-// Function ID: 12449
+// Module ID: 12449
+// Function ID: 12450
 // Name: ForumPostGridHeader
-// Dependencies: [19, 17, 8169, 4899, 21, 5043, 12449, 12451, 12460, 12461, 12462, 2]
+// Dependencies: [19, 17, 8169, 4899, 21, 5043, 12450, 12452, 12461, 12462, 12463, 2]
 // Exports: default
 
-// Module 12448 (ForumPostGridHeader)
+// Module 12449 (ForumPostGridHeader)
 import react_native from "react-native" /* 17 */;
 import ChannelConstants from "ChannelConstants" /* 4899 */;
 import ForumConstants from "ForumConstants" /* 8169 */;
-import ForumPostPinIconDefault from "ForumPostPinIcon" /* 12449 */;
-import ForumPostUsername from "ForumPostUsername" /* 12451 */;
-import ForumPostTimestampDefault from "ForumPostTimestamp" /* 12460 */;
-import ForumPostTitleDefault from "ForumPostTitle" /* 12462 */;
+import ForumPostPinIconDefault from "ForumPostPinIcon" /* 12450 */;
+import ForumPostUsername from "ForumPostUsername" /* 12452 */;
+import ForumPostTimestampDefault from "ForumPostTimestamp" /* 12461 */;
+import ForumPostTitleDefault from "ForumPostTitle" /* 12463 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5043 */;
@@ -45,7 +45,7 @@ export default function ForumPostGridHeader(arg0) {
   const obj4 = { thread, hasUnreads, format: ForumTimestampFormats.POSTED_DURATION_AGO, textStyle: tmp.timestampText };
   items[2] = metroRequire(ForumPostTimestampDefault, obj4);
   if (isNew) {
-    isNew = tmp8(tmp10(12461), {});
+    isNew = tmp8(tmp10(12462), {});
   }
   items[3] = isNew;
   items1 = [metroImportDefault(View, obj2), ];

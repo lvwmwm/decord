@@ -1,10 +1,10 @@
-// Module ID: 20410
-// Function ID: 20411
+// Module ID: 20419
+// Function ID: 20420
 // Name: SafetyFlowsActionCreators
 // Dependencies: [5, 1071, 6135, 1264, 5793, 2]
 // Exports: completeTask, getCurrentTask, resendVerificationCode
 
-// Module 20410 (SafetyFlowsActionCreators)
+// Module 20419 (SafetyFlowsActionCreators)
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1264 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6135 */;
@@ -64,7 +64,7 @@ obj = function _resendVerificationCode() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

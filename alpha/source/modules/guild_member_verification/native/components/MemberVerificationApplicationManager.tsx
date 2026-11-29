@@ -1,9 +1,9 @@
-// Module ID: 19756
-// Function ID: 19757
+// Module ID: 19765
+// Function ID: 19766
 // Name: MemberVerificationApplicationManager
 // Dependencies: [5076, 5077, 7475, 6047, 5079, 6997, 7005, 2]
 
-// Module 19756 (MemberVerificationApplicationManager)
+// Module 19765 (MemberVerificationApplicationManager)
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5079 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;

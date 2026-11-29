@@ -1,10 +1,10 @@
-// Module ID: 13146
-// Function ID: 13147
+// Module ID: 13147
+// Function ID: 13148
 // Name: AppLauncherTextInputOption
-// Dependencies: [32, 19, 17, 1390, 21, 5043, 7294, 12153, 2118, 9544, 13143, 10090, 1186, 13147, 1379, 13148, 2019, 9538, 2]
+// Dependencies: [32, 19, 17, 1390, 21, 5043, 7294, 12154, 2118, 9544, 13144, 10091, 1186, 13148, 1379, 13149, 2019, 9538, 2]
 // Exports: default
 
-// Module 13146 (AppLauncherTextInputOption)
+// Module 13147 (AppLauncherTextInputOption)
 import react_native from "react-native" /* 17 */;
 import EmojiConstants from "EmojiConstants" /* 1390 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2019 */;
@@ -156,7 +156,7 @@ export default function AppLauncherTextInputOption(initialValue) {
     autoFocus: false,
     value,
     style: items4,
-    selectionColor: "Array",
+    selectionColor: "t",
     maxLength,
     autoComplete: null,
     onChangeText,

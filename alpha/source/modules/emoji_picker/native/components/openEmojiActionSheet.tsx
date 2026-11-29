@@ -1,19 +1,17 @@
 // Module ID: 9755
 // Function ID: 9756
 // Name: openEmojiActionSheet
-// Dependencies: [1390, 1413, 2019, 5257, 9756, 2120, 2]
+// Dependencies: [1390, 1413, 9756, 2]
 // Exports: openEmojiActionSheet
 
 // Module 9755 (openEmojiActionSheet)
 import EmojiConstants from "EmojiConstants" /* 1390 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2019 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 9756 */;
 import size from "module_2" /* 2 */;
 
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;
-let result = size.fileFinishedImporting("modules/emoji_picker/native/components/openEmojiActionSheet.tsx");
+const result = size.fileFinishedImporting("modules/emoji_picker/native/components/openEmojiActionSheet.tsx");
 
 export function openEmojiActionSheet(uniqueName) {
   let url;
@@ -29,18 +27,14 @@ export function openEmojiActionSheet(uniqueName) {
         obj = { surrogate: uniqueName.surrogates, content: ":" + name + ":" };
         const obj4 = { surrogate: uniqueName.surrogates, content: ":" + name + ":" };
       }
-      const obj5 = KeyboardManagerUtils;
-      const result = obj5.dismissGlobalKeyboard();
-      const obj6 = ActionSheetActionCreatorsDefault;
-      const obj7 = { emojiNode: obj };
-      obj6.openLazy(asyncRequire(9756, dependencyMap.paths), "MessageEmojiActionSheet", obj7, "stack");
+      showEmojiActionSheetDefault(obj);
     }
     obj = { id: uniqueName.id, alt: name, src: url };
     if (null != uniqueName.id) {
-      const obj10 = { id: null, animated: null, size: EMOJI_URL_BASE_SIZE };
+      const obj6 = { id: null, animated: null, size: EMOJI_URL_BASE_SIZE };
       ({ id: obj3.id, animated: obj3.animated } = uniqueName);
       const obj2 = AvatarUtilsDefault;
-      url = obj2.getEmojiURL(obj10);
+      url = obj2.getEmojiURL(obj6);
     } else {
       url = uniqueName.url;
     }

@@ -1,10 +1,10 @@
-// Module ID: 10324
-// Function ID: 10325
+// Module ID: 10325
+// Function ID: 10326
 // Name: useRequestToSpeakPermission
 // Dependencies: [32, 19, 4892, 1071, 504, 4980, 7839, 2]
 // Exports: useRequestToSpeakPermission
 
-// Module 10324 (useRequestToSpeakPermission)
+// Module 10325 (useRequestToSpeakPermission)
 import Constants from "Constants" /* 1071 */;
 import StageChannelActionCreators from "StageChannelActionCreators" /* 7839 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

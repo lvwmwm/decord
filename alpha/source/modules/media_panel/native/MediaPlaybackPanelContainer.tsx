@@ -1,13 +1,13 @@
-// Module ID: 19620
-// Function ID: 19621
+// Module ID: 19629
+// Function ID: 19630
 // Name: MediaPlaybackPanelContainer
-// Dependencies: [19, 21, 15990, 4960, 19621, 19623, 2]
+// Dependencies: [19, 21, 15991, 4960, 19630, 19632, 2]
 
-// Module 19620 (MediaPlaybackPanelContainer)
+// Module 19629 (MediaPlaybackPanelContainer)
 import Fragment from "Fragment" /* 21 */;
 import react2 from "react" /* 4960 */;
-import MediaPlayerManager from "MediaPlayerManager" /* 15990 */;
-import MediaPlaybackPanelControllerDefault from "MediaPlaybackPanelController" /* 19621 */;
+import MediaPlayerManager from "MediaPlayerManager" /* 15991 */;
+import MediaPlaybackPanelControllerDefault from "MediaPlaybackPanelController" /* 19630 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

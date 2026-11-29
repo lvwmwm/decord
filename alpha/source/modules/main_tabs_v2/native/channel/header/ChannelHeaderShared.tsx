@@ -1,10 +1,10 @@
-// Module ID: 11901
-// Function ID: 11902
+// Module ID: 11903
+// Function ID: 11904
 // Name: ChannelHeaderShared
-// Dependencies: [32, 19, 17, 4985, 1387, 21, 5043, 575, 6152, 1379, 9809, 5634, 1186, 11902, 9617, 5607, 7096, 11903, 1112, 5659, 5730, 1413, 11565, 8633, 2]
+// Dependencies: [32, 19, 17, 4985, 1387, 21, 5043, 575, 6152, 1379, 9810, 5634, 1186, 11904, 9617, 5607, 7096, 11905, 1112, 5659, 5730, 1413, 11567, 8633, 2]
 // Exports: renderAppSubTitle, renderChannelIcon, renderChannelIconRaw, renderChannelTitle, renderEmptyIcon, renderGroupDMIcon, renderMemberCountText, renderParentChannelSubTitle, renderTitleWrapper, renderUserAvatar
 
-// Module 11901 (ChannelHeaderShared)
+// Module 11903 (ChannelHeaderShared)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import native from "native" /* 1186 */;
@@ -18,10 +18,10 @@ import Pressables from "Pressables" /* 6152 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 7096 */;
 import BotTagDefault from "BotTag" /* 8633 */;
 import GroupDMAvatarDefault from "GroupDMAvatar" /* 9617 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9809 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11565 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11902 */;
-import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 11903 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9810 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11567 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11904 */;
+import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 11905 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -136,7 +136,7 @@ function UserAvatar(user) {
   let tmp3;
   user = user.user;
   ({ status, isMobileOnline, isVROnline } = user);
-  const obj = { user, avatarDecoration: user.avatarDecoration, guildId: "Boolean", size: native.AvatarSizes.REFRESH_MEDIUM_32, status: tmp3, isMobileOnline, isVROnline, style: tmp.channelIcon, autoStatusCutout: null };
+  const obj = { user, avatarDecoration: user.avatarDecoration, guildId: "Boolean", size: native.AvatarSizes.REFRESH_MEDIUM_32, status: tmp3, isMobileOnline, isVROnline, style: tmp.channelIcon, autoStatusCutout: true };
   tmp = closure_12();
   const Avatar = native.Avatar;
   tmp3 = null;

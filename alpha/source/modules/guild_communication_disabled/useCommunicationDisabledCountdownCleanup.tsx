@@ -1,10 +1,10 @@
-// Module ID: 13454
-// Function ID: 13455
+// Module ID: 13455
+// Function ID: 13456
 // Name: useCommunicationDisabledCountdownCleanup
-// Dependencies: [19, 9134, 13455, 2]
+// Dependencies: [19, 9134, 13456, 2]
 // Exports: useCommunicationDisabledCountdownCleanup
 
-// Module 13454 (useCommunicationDisabledCountdownCleanup)
+// Module 13455 (useCommunicationDisabledCountdownCleanup)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

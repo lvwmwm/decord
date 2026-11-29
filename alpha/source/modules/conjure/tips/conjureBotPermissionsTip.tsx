@@ -1,10 +1,10 @@
-// Module ID: 18692
-// Function ID: 18693
+// Module ID: 18700
+// Function ID: 18701
 // Name: conjureBotPermissionsTip
 // Dependencies: [2]
 // Exports: isBotPermissionsReviewPending, resolveBotPermissionsTip
 
-// Module 18692 (conjureBotPermissionsTip)
+// Module 18700 (conjureBotPermissionsTip)
 import size from "module_2" /* 2 */;
 
 function resolveBotPermissionsTip(publish) {

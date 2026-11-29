@@ -1,13 +1,13 @@
-// Module ID: 19602
-// Function ID: 19603
+// Module ID: 19611
+// Function ID: 19612
 // Name: useShowConnectedControls
-// Dependencies: [19, 4892, 18255, 11789, 8620, 504, 2]
+// Dependencies: [19, 4892, 18263, 11791, 8620, 504, 2]
 // Exports: default
 
-// Module 19602 (useShowConnectedControls)
+// Module 19611 (useShowConnectedControls)
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8620 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11789 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18255 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18263 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import size from "module_2" /* 2 */;

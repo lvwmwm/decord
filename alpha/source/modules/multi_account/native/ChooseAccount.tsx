@@ -1,19 +1,19 @@
-// Module ID: 17668
-// Function ID: 17669
+// Module ID: 17676
+// Function ID: 17677
 // Name: ChooseAccount
-// Dependencies: [5, 19, 17, 13393, 13394, 1071, 21, 5043, 575, 1501, 17669, 1256, 13396, 6047, 1112, 1186, 5257, 7543, 7330, 5634, 7040, 17670, 6152, 8626, 8088, 17671, 2]
+// Dependencies: [5, 19, 17, 13394, 13395, 1071, 21, 5043, 575, 1501, 17677, 1256, 13397, 6047, 1112, 1186, 5257, 7543, 7330, 5634, 7040, 17678, 6152, 8626, 8088, 17679, 2]
 // Exports: default
 
-// Module 17668 (ChooseAccount)
+// Module 17676 (ChooseAccount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
-import MultiAccountStore from "MultiAccountStore" /* 13393 */;
+import MultiAccountStore from "MultiAccountStore" /* 13394 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import Constants_mod from "Constants" /* 13394 */;
+import Constants_mod from "Constants" /* 13395 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
@@ -78,7 +78,7 @@ export default function ChooseAccount() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -130,7 +130,7 @@ export default function ChooseAccount() {
               obj2.removeAccount(closure_0.id);
             }
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp22) {
           c4 = 3;
@@ -250,7 +250,7 @@ export default function ChooseAccount() {
     }
   };
   const FormRow = require("module_8088").FormRow;
-  obj7 = { themedColor: multiAccountUsers(575).colors.TEXT_LINK, size: require("native").Icon.Sizes.SMALL_20, source: multiAccountUsers(17671) };
+  obj7 = { themedColor: multiAccountUsers(575).colors.TEXT_LINK, size: require("native").Icon.Sizes.SMALL_20, source: multiAccountUsers(17679) };
   Icon = require("module_8088").FormRow.Icon;
   intl3 = require("intl").intl;
   items[1] = closure_11(FormRow, obj6);

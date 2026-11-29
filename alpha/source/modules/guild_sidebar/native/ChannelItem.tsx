@@ -1,9 +1,9 @@
-// Module ID: 17851
-// Function ID: 17852
+// Module ID: 17859
+// Function ID: 17860
 // Name: ChannelItem
-// Dependencies: [109, 19, 17, 6014, 4985, 1387, 1071, 4899, 6168, 21, 5043, 575, 6868, 13351, 1413, 5730, 17852, 7141, 7096, 504, 1186, 7081, 17853, 5659, 1098, 2]
+// Dependencies: [109, 19, 17, 6014, 4985, 1387, 1071, 4899, 6168, 21, 5043, 575, 6868, 13352, 1413, 5730, 17860, 7141, 7096, 504, 1186, 7081, 17861, 5659, 1098, 2]
 
-// Module 17851 (ChannelItem)
+// Module 17859 (ChannelItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1098 */;
@@ -13,8 +13,8 @@ import ReadStateConstants from "ReadStateConstants" /* 6168 */;
 import LegacyTokens from "LegacyTokens" /* 6868 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 7096 */;
 import BookCheckIcon2 from "BookCheckIcon" /* 7141 */;
-import BaseChannelItem from "BaseChannelItem" /* 13351 */;
-import AssetRegistryDefault from "AssetRegistry" /* 17852 */;
+import BaseChannelItem from "BaseChannelItem" /* 13352 */;
+import AssetRegistryDefault from "AssetRegistry" /* 17860 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import PresenceStore from "PresenceStore" /* 6014 */;
@@ -113,7 +113,7 @@ function ChannelIcon(arg0) {
     }
     const obj8 = { mode: tmp3, source: tmp13, isChannelLive, style: channelIconLive };
     channelIconLive = undefined;
-    const BaseChannelIcon = tmp10(13351).BaseChannelIcon;
+    const BaseChannelIcon = tmp10(13352).BaseChannelIcon;
     const tmp17 = map1;
     if (isChannelLive) {
       channelIconLive = tmp.channelIconLive;
@@ -148,7 +148,7 @@ function DMChannelIcon(userId) {
     return obj;
   }, items3);
   ({ status, isMobileOnline, isVROnline } = stateFromStoresObject);
-  const obj3 = { user: stateFromStores, guildId: "o", size: userId(1186).AvatarSizes.XSMALL_20, style: tmp.dmAvatar, status, isMobileOnline, isVROnline, statusStyle: items4 };
+  const obj3 = { user: stateFromStores, guildId: "Button", size: userId(1186).AvatarSizes.XSMALL_20, style: tmp.dmAvatar, status, isMobileOnline, isVROnline, statusStyle: items4 };
   const Avatar = userId(1186).Avatar;
   items4 = [tmp.avatarStatus, ];
   const tmp4 = closure_13;

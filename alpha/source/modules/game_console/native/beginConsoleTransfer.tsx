@@ -1,13 +1,13 @@
-// Module ID: 10511
-// Function ID: 10512
+// Module ID: 10512
+// Function ID: 10513
 // Name: beginConsoleTransfer
-// Dependencies: [5, 1071, 10512, 10514, 5257, 10521, 2120, 1264, 10525, 2]
+// Dependencies: [5, 1071, 10513, 10515, 5257, 10522, 2120, 1264, 10526, 2]
 // Exports: beginConsoleTransfer
 
-// Module 10511 (beginConsoleTransfer)
+// Module 10512 (beginConsoleTransfer)
 import Constants from "Constants" /* 1071 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 10512 */;
-import transferToXboxDefault from "transferToXbox" /* 10525 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 10513 */;
+import transferToXboxDefault from "transferToXbox" /* 10526 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ let obj = function _beginConsoleTransfer() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -92,7 +92,7 @@ let obj = function _beginConsoleTransfer() {
             return { value, done: true };
           }
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp35) {
           c5 = 3;
           throw tmp35;

@@ -1,15 +1,15 @@
-// Module ID: 18721
-// Function ID: 18722
+// Module ID: 18729
+// Function ID: 18730
 // Name: ConjureSetupAskCard
-// Dependencies: [5, 19, 17, 5044, 21, 5043, 575, 18722, 504, 1654, 5644, 5645, 15464, 7322, 18524, 5634, 7525, 5641, 1112, 18723, 18525, 18533, 18526, 4245, 2]
+// Dependencies: [5, 19, 17, 5044, 21, 5043, 575, 18730, 504, 1654, 5644, 5645, 15465, 7322, 18525, 5634, 7525, 5641, 1112, 18731, 18526, 18534, 18527, 4245, 2]
 // Exports: default
 
-// Module 18721 (ConjureSetupAskCard)
+// Module 18729 (ConjureSetupAskCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import spring_spring from "spring/spring" /* 5644 */;
 import springPresets from "springPresets" /* 5645 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 18723 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 18731 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
@@ -44,7 +44,7 @@ function InlineSettingsForm(projectId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -75,7 +75,7 @@ function InlineSettingsForm(projectId) {
             return obj;
           }
           c0 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp4) {
           c0 = 3;
           throw tmp4;
@@ -86,7 +86,7 @@ function InlineSettingsForm(projectId) {
   };
   ({ onSaved, onInputFocusChange } = projectId);
   obj = { projectId: projectId.projectId, scopeKeys: projectId.form.request.keys, notifyAgent: true, onSaved, isPreview: true, onInputFocusChange };
-  const tmp = obj(18526)(obj);
+  const tmp = obj(18527)(obj);
   _require = tmp;
   const obj2 = { children: items };
   items = [tmp.fields, ];

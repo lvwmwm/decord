@@ -451,7 +451,7 @@ class UserSearchManager extends AutomaticLifecycleManager {
     applyArgumentsResult._handleConnectionOpenSupplemental = function _handleConnectionOpenSupplemental(guilds) {
       guilds = guilds.guilds;
       const timerId = setTimeout(() => {
-        const f138490 = (activity_instances) => {
+        const f138571 = (activity_instances) => {
           let closure_0 = activity_instances;
           const items = [];
           activity_instances = activity_instances.activity_instances;
@@ -510,8 +510,8 @@ class UserSearchManager extends AutomaticLifecycleManager {
           return items;
         });
         const obj2 = _modDef12;
-        let items = [...obj2.flatMap(guilds, f138490)];
-        obj2.flatMap(guilds, f138490);
+        let items = [...obj2.flatMap(guilds, f138571)];
+        obj2.flatMap(guilds, f138571);
         require.updateUsers(items, "connection_open_supplemental");
       }, 3000);
     };

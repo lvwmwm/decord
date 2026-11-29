@@ -1,10 +1,10 @@
-// Module ID: 9794
-// Function ID: 9795
+// Module ID: 9795
+// Function ID: 9796
 // Name: ExpressionPickerCategories
 // Dependencies: [19, 17, 21, 5043, 575, 5235, 2]
 // Exports: default
 
-// Module 9794 (ExpressionPickerCategories)
+// Module 9795 (ExpressionPickerCategories)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

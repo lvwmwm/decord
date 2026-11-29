@@ -1,17 +1,17 @@
-// Module ID: 12303
-// Function ID: 12304
+// Module ID: 12304
+// Function ID: 12305
 // Name: tryJoinAsFrame
-// Dependencies: [5, 4891, 6933, 4892, 6014, 1071, 6937, 8402, 10087, 12300, 10197, 4964, 12304, 2151, 5687, 10102, 10101, 9997, 6942, 12307, 12308, 7847, 2]
+// Dependencies: [5, 4891, 6933, 4892, 6014, 1071, 6937, 8402, 10088, 12301, 10198, 4964, 12305, 2151, 5687, 10103, 10102, 9998, 6942, 12308, 12309, 7847, 2]
 // Exports: tryJoinAsFrame, tryStartAsEmbeddedApp
 
-// Module 12303 (tryJoinAsFrame)
+// Module 12304 (tryJoinAsFrame)
 import Constants from "Constants" /* 1071 */;
 import FramesConstants from "FramesConstants" /* 6937 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7847 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 10087 */;
-import handleJoinEmbeddedActivityDefault from "handleJoinEmbeddedActivity" /* 10197 */;
-import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12300 */;
-import handleUsePrimaryEntryPointAppCommandDefault from "handleUsePrimaryEntryPointAppCommand" /* 12308 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 10088 */;
+import handleJoinEmbeddedActivityDefault from "handleJoinEmbeddedActivity" /* 10198 */;
+import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12301 */;
+import handleUsePrimaryEntryPointAppCommandDefault from "handleUsePrimaryEntryPointAppCommand" /* 12309 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
@@ -47,7 +47,7 @@ let obj = function _tryJoinAsFrame() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -194,7 +194,7 @@ obj = function _startFrame() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -241,7 +241,7 @@ obj = function _startFrame() {
               frameParticipantId = undefined;
               referrerId = 1;
               source = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === referrerId) {
             if (arg0 === 1) {
@@ -348,7 +348,7 @@ obj = function _startActivity() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;

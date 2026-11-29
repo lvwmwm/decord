@@ -1,12 +1,12 @@
-// Module ID: 10147
-// Function ID: 10148
+// Module ID: 10148
+// Function ID: 10149
 // Name: useVideoReadyTimeout
-// Dependencies: [19, 1088, 4887, 10146, 5868, 5951, 10148, 2]
+// Dependencies: [19, 1088, 4887, 10147, 5868, 5951, 10149, 2]
 // Exports: default
 
-// Module 10147 (useVideoReadyTimeout)
+// Module 10148 (useVideoReadyTimeout)
 import DurationsDefault from "Durations" /* 1088 */;
-import VideoStreamReadyActionCreators from "VideoStreamReadyActionCreators" /* 10148 */;
+import VideoStreamReadyActionCreators from "VideoStreamReadyActionCreators" /* 10149 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

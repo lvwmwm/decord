@@ -1,10 +1,10 @@
-// Module ID: 11419
-// Function ID: 11420
+// Module ID: 11420
+// Function ID: 11421
 // Name: getNavigationModalPresentation
 // Dependencies: [1379, 7309, 5000, 8911, 1495, 2]
 // Exports: default
 
-// Module 11419 (getNavigationModalPresentation)
+// Module 11420 (getNavigationModalPresentation)
 import DeviceUtils from "DeviceUtils" /* 5000 */;
 import useIsWindowLarge from "useIsWindowLarge" /* 7309 */;
 import DeviceOrientation from "DeviceOrientation" /* 8911 */;

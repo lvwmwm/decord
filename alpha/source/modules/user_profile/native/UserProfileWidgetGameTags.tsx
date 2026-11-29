@@ -1,9 +1,9 @@
-// Module ID: 14600
-// Function ID: 14601
+// Module ID: 14601
+// Function ID: 14602
 // Name: UserProfileWidgetGameTags
-// Dependencies: [19, 17, 502, 6137, 21, 7293, 575, 6124, 5043, 5634, 1112, 7247, 14565, 14577, 5052, 6382, 6109, 14601, 2]
+// Dependencies: [19, 17, 502, 6137, 21, 7293, 575, 6124, 5043, 5634, 1112, 7247, 14566, 14578, 5052, 6382, 6109, 14602, 2]
 
-// Module 14600 (UserProfileWidgetGameTags)
+// Module 14601 (UserProfileWidgetGameTags)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5052 */;
@@ -11,8 +11,8 @@ import Text_Text from "Text/Text" /* 5634 */;
 import Constants from "Constants" /* 6137 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6382 */;
 import IconSize from "IconSize" /* 7293 */;
-import WidgetUtils from "WidgetUtils" /* 14577 */;
-import openUserProfileAddTagActionSheetDefault from "openUserProfileAddTagActionSheet" /* 14601 */;
+import WidgetUtils from "WidgetUtils" /* 14578 */;
+import openUserProfileAddTagActionSheetDefault from "openUserProfileAddTagActionSheet" /* 14602 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

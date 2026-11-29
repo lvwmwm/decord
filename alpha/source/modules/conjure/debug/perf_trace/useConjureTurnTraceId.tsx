@@ -1,10 +1,10 @@
-// Module ID: 18710
-// Function ID: 18711
+// Module ID: 18718
+// Function ID: 18719
 // Name: useConjureTurnTraceId
-// Dependencies: [7694, 18604, 7660, 504, 2]
+// Dependencies: [7694, 18611, 7660, 504, 2]
 // Exports: default
 
-// Module 18710 (useConjureTurnTraceId)
+// Module 18718 (useConjureTurnTraceId)
 import ConjureDebugStore from "ConjureDebugStore" /* 7694 */;
 import size from "module_2" /* 2 */;
 

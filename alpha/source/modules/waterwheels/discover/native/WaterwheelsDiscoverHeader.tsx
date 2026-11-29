@@ -1,20 +1,20 @@
-// Module ID: 18044
-// Function ID: 18045
+// Module ID: 18052
+// Function ID: 18053
 // Name: WaterwheelsDiscoverHeader
-// Dependencies: [19, 17, 8925, 18037, 21, 575, 5043, 5259, 18045, 504, 14575, 17225, 5634, 1112, 2655, 5641, 7756, 18061, 2]
+// Dependencies: [19, 17, 8925, 18045, 21, 575, 5043, 5259, 18053, 504, 14576, 17233, 5634, 1112, 2655, 5641, 7756, 18069, 2]
 // Exports: default
 
-// Module 18044 (WaterwheelsDiscoverHeader)
+// Module 18052 (WaterwheelsDiscoverHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef2655 from "module_2655" /* 2655 */;
 import HapticUtils from "HapticUtils" /* 5259 */;
-import useGameRecordsDefault from "useGameRecords" /* 14575 */;
-import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18045 */;
-import InterestGameCoverDefault from "InterestGameCover" /* 18061 */;
+import useGameRecordsDefault from "useGameRecords" /* 14576 */;
+import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18053 */;
+import InterestGameCoverDefault from "InterestGameCover" /* 18069 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8925 */;
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18037 */;
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18045 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
 import size_mod from "module_2" /* 2 */;

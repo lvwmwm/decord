@@ -1,10 +1,10 @@
-// Module ID: 10742
-// Function ID: 10743
+// Module ID: 10743
+// Function ID: 10744
 // Name: FavoritesActionCreators
-// Dependencies: [5, 4884, 4896, 502, 4892, 4914, 4975, 4946, 5076, 4895, 4905, 1071, 1082, 4917, 1098, 1195, 1226, 12, 10743, 10745, 6046, 1112, 4873, 11, 10753, 10754, 10755, 1088, 5702, 4876, 2]
+// Dependencies: [5, 4884, 4896, 502, 4892, 4914, 4975, 4946, 5076, 4895, 4905, 1071, 1082, 4917, 1098, 1195, 1226, 12, 10744, 10746, 6046, 1112, 4873, 11, 10754, 10755, 10756, 1088, 5702, 4876, 2]
 // Exports: addFavoriteCategory, addFavoriteChannels, addFavoriteChannelsToCategory, autoAddJoinedThreadToFavorites, pruneInactiveFavoriteThreads, removeFavoriteCategory, resetFavoritesGuild, setFavoriteCategoriesCollapsed, setFavoriteChannelNickname, setFavoritesAutoAddJoinedThreads, setFavoritesGuildVisibility, setFavoritesGuildVisibilityFromSettings, setFavoritesPruneInactiveThreads, toggleFavoriteGuildMuted, updateFavoriteChannelParent, updateFavoriteChannels
 
-// Module 10742 (FavoritesActionCreators)
+// Module 10743 (FavoritesActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import Constants2 from "Constants" /* 1082 */;
@@ -17,9 +17,9 @@ import ChannelRecord from "ChannelRecord" /* 4896 */;
 import FavoritesUtils from "FavoritesUtils" /* 4917 */;
 import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 5702 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
-import FavoritesHooks from "FavoritesHooks" /* 10743 */;
-import openFavoritesGuildLimitUpsellDefault from "openFavoritesGuildLimitUpsell" /* 10745 */;
-import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10753 */;
+import FavoritesHooks from "FavoritesHooks" /* 10744 */;
+import openFavoritesGuildLimitUpsellDefault from "openFavoritesGuildLimitUpsell" /* 10746 */;
+import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10754 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -47,7 +47,7 @@ let closure_22;
 let map1;
 let tmp3;
 const router_utils = tmp3(1098);
-const f98310 = (type) => type.type !== closure_1_0(closure_1_2[15]).FavoriteChannelType.CATEGORY;
+const f98356 = (type) => type.type !== closure_1_0(closure_1_2[15]).FavoriteChannelType.CATEGORY;
 function getNextPositionFromChannels(arg0) {
   let num = 0;
   let num2 = 0;
@@ -150,7 +150,7 @@ function cleanupChannelParentId(favoriteChannels, id) {
 }
 function countFavoritesAgainstLimit(arg0) {
   const arr = _modDef12;
-  return arr.filter(arg0, f98310).length;
+  return arr.filter(arg0, f98356).length;
 }
 function getReachedLimit(favoriteChannels, arg1) {
   let canUpsellFavoriteLimit;
@@ -167,7 +167,7 @@ function getReachedLimit(favoriteChannels, arg1) {
     if (arg1 !== preloaded_user_settings.FavoriteChannelType.CATEGORY) {
       tmp5 = null;
       const tmp2Result = _modDef12;
-      if (tmp2Result.filter(favoriteChannels, f98310).length >= favoriteLimit) {
+      if (tmp2Result.filter(favoriteChannels, f98356).length >= favoriteLimit) {
         tmp5 = { limit: favoriteLimit, canUpsell: canUpsellFavoriteLimit };
         const obj3 = { limit: favoriteLimit, canUpsell: canUpsellFavoriteLimit };
       }
@@ -433,13 +433,13 @@ let obj = function _addFavoriteChannelsToParent() {
           let tmp13 = closure_133_1(closure_133_2[25])();
         }
       }
-      await "HermesInternal";
+      await "JSON";
       let obj4 = closure_3;
       if (closure_3 === undefined) {
         obj4 = {};
       }
       flag = obj4.silent ?? false;
-      return "Path";
+      return "formatToPlainString";
     })();
     let nextResult = iter.next();
     return iter;
@@ -463,9 +463,9 @@ obj = function _addFavoriteChannels() {
     }
     const obj5 = { parentId };
     await tmp7(tmp8, obj5, c2);
-    await "HermesInternal";
+    await "JSON";
     ({ channelIds: c0, parentId: c1, source: c2 } = closure_0);
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };
@@ -534,7 +534,7 @@ function removeFavoriteChannel(id, arg1) {
             }
             favoriteChannels = favoriteChannels.favoriteChannels;
             const arr = _modDef12;
-            const result = trackFavoritesGuildRemoveFromFavorites(tmp9, arr.filter(favoriteChannels, f98310).length);
+            const result = trackFavoritesGuildRemoveFromFavorites(tmp9, arr.filter(favoriteChannels, f98356).length);
           }
         }
     };
@@ -568,7 +568,7 @@ obj = function _removeInactiveFavoriteThreads() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -629,7 +629,7 @@ obj = function _removeInactiveFavoriteThreads() {
           return obj;
         } else {
           c2 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp10) {
         c2 = 3;
@@ -655,7 +655,7 @@ obj = function _pruneInactiveFavoriteThreads() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -739,7 +739,7 @@ obj = function _pruneInactiveFavoriteThreads() {
           return obj;
         }
         c3 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp26) {
         c3 = 3;
         throw tmp26;
@@ -789,7 +789,7 @@ obj = function _addFavoriteCategory() {
           if (CATEGORY !== closure_2_0(closure_2_2[15]).FavoriteChannelType.CATEGORY) {
             tmp6 = null;
             const tmp4Result = closure_2_1(closure_2_2[17]);
-            if (tmp4Result.filter(favoriteChannels, f98310).length >= favoriteLimit) {
+            if (tmp4Result.filter(favoriteChannels, f98356).length >= favoriteLimit) {
               tmp6 = { limit: favoriteLimit, canUpsell: canUpsellFavoriteLimit };
               const obj3 = { limit: favoriteLimit, canUpsell: canUpsellFavoriteLimit };
             }
@@ -834,9 +834,9 @@ obj = function _addFavoriteChannelsToCategory() {
     let closure_0 = arg0;
     const obj5 = { categoryName };
     await closure_130_35(c0, obj5, c2);
-    await "HermesInternal";
+    await "JSON";
     ({ channelIds: c0, categoryName: c1, source: c2 } = closure_0);
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };
@@ -873,7 +873,7 @@ obj = function _autoAddJoinedThreadToFavorites() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -922,7 +922,7 @@ obj = function _autoAddJoinedThreadToFavorites() {
           return obj;
         }
         c2 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp15) {
         c2 = 3;
         throw tmp15;
@@ -1049,7 +1049,7 @@ export function setFavoritesAutoAddJoinedThreads(arg0) {
               if (CATEGORY !== preloaded_user_settings.FavoriteChannelType.CATEGORY) {
                 tmp15 = null;
                 const tmp30Result = _modDef12;
-                if (tmp30Result.filter(favoriteChannels, f98310).length >= favoriteLimit) {
+                if (tmp30Result.filter(favoriteChannels, f98356).length >= favoriteLimit) {
                   tmp15 = { limit: favoriteLimit, canUpsell: canUpsellFavoriteLimit };
                   obj = { limit: favoriteLimit, canUpsell: canUpsellFavoriteLimit };
                 }

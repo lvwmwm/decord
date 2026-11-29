@@ -1,10 +1,10 @@
-// Module ID: 19845
-// Function ID: 19846
+// Module ID: 19854
+// Function ID: 19855
 // Name: useConnectGuardianGate
 // Dependencies: [32, 19, 8213, 504, 8215, 5604, 2]
 // Exports: useConnectGuardianGate
 
-// Module 19845 (useConnectGuardianGate)
+// Module 19854 (useConnectGuardianGate)
 import get_initialized from "get initialized" /* 504 */;
 import useMountEffectDefault from "useMountEffect" /* 5604 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

@@ -1,10 +1,10 @@
-// Module ID: 18455
-// Function ID: 18456
+// Module ID: 18463
+// Function ID: 18464
 // Name: conjureBuilderOpened
 // Dependencies: [19, 6934, 504, 7714, 2]
 // Exports: useTrackConjureBuilderOpened
 
-// Module 18455 (conjureBuilderOpened)
+// Module 18463 (conjureBuilderOpened)
 import ConjureAnalytics from "ConjureAnalytics" /* 7714 */;
 import react from "react" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;

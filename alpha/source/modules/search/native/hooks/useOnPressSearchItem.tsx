@@ -1,10 +1,10 @@
-// Module ID: 18968
-// Function ID: 18969
+// Module ID: 18980
+// Function ID: 18981
 // Name: useOnPressSearchItem
-// Dependencies: [5, 19, 8306, 4892, 13308, 9020, 18969, 9019, 1071, 4899, 13294, 13325, 1380, 5724, 1112, 7812, 5722, 1501, 13414, 18970, 13297, 9041, 9059, 1107, 6849, 8805, 7847, 6126, 8450, 2120, 6833, 14711, 7081, 7125, 7031, 1098, 13321, 2]
+// Dependencies: [5, 19, 8306, 4892, 13309, 9020, 18981, 9019, 1071, 4899, 13295, 13326, 1380, 5724, 1112, 7812, 5722, 1501, 13415, 18982, 13298, 9041, 9059, 1107, 6849, 8805, 7847, 6126, 8450, 2120, 6833, 14712, 7081, 7125, 7031, 1098, 13322, 2]
 // Exports: useOnPressConversationCitation, useOnPressDMItem, useOnPressGroupDMItem, useOnPressGuildTextChannel, useOnPressGuildVoiceChannel, useOnPressMediaItem, useOnPressMessageItem, useOnPressSearchHistoryText, useOnPressSearchLink
 
-// Module 18968 (useOnPressSearchItem)
+// Module 18980 (useOnPressSearchItem)
 import intl2 from "intl" /* 1112 */;
 import URLUtilsDefault from "URLUtils" /* 1380 */;
 import ChannelConstants from "ChannelConstants" /* 4899 */;
@@ -12,15 +12,15 @@ import ToastUtils from "ToastUtils" /* 5724 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 7812 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7847 */;
 import TrackingConstants from "TrackingConstants" /* 9019 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13294 */;
-import TrackingDefault from "Tracking" /* 13321 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13325 */;
-import SearchNavigatorConstants from "SearchNavigatorConstants" /* 18969 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13295 */;
+import TrackingDefault from "Tracking" /* 13322 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13326 */;
+import SearchNavigatorConstants from "SearchNavigatorConstants" /* 18981 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ConversationPreviewStore from "ConversationPreviewStore" /* 8306 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
-import SearchQueryStore from "SearchQueryStore" /* 13308 */;
+import SearchQueryStore from "SearchQueryStore" /* 13309 */;
 import SearchConstants from "SearchConstants" /* 9020 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -66,7 +66,7 @@ let obj = function _handleVoiceOrStageChannelConnectPress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -96,7 +96,7 @@ let obj = function _handleVoiceOrStageChannelConnectPress() {
         } else {
           value.openGuildVoiceModal(closure_0, "Channel List");
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp11) {
         c3 = 3;
@@ -234,7 +234,7 @@ export function useOnPressConversationCitation(searchContext) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -301,7 +301,7 @@ export function useOnPressConversationCitation(searchContext) {
               }
             });
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         }
       } catch (tmp9) {
@@ -538,7 +538,7 @@ export function useOnPressGuildVoiceChannel(searchContext) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -583,7 +583,7 @@ export function useOnPressGuildVoiceChannel(searchContext) {
               }
             }
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else if (arg0 === 1) {
           c3 = 3;

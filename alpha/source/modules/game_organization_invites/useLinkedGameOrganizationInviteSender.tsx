@@ -1,14 +1,14 @@
-// Module ID: 15382
-// Function ID: 15383
+// Module ID: 15383
+// Function ID: 15384
 // Name: useLinkedGameOrganizationInviteSender
-// Dependencies: [19, 10497, 4914, 504, 12133, 12145, 12148, 2]
+// Dependencies: [19, 10498, 4914, 504, 12135, 12147, 12150, 2]
 // Exports: default
 
-// Module 15382 (useLinkedGameOrganizationInviteSender)
-import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10497 */;
-import getGameOrganizationInviteSendStateKeyDefault from "getGameOrganizationInviteSendStateKey" /* 12133 */;
-import sendGameOrganizationInviteDefault from "sendGameOrganizationInvite" /* 12145 */;
-import showGameOrganizationInviteErrorToastDefault from "showGameOrganizationInviteErrorToast" /* 12148 */;
+// Module 15383 (useLinkedGameOrganizationInviteSender)
+import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10498 */;
+import getGameOrganizationInviteSendStateKeyDefault from "getGameOrganizationInviteSendStateKey" /* 12135 */;
+import sendGameOrganizationInviteDefault from "sendGameOrganizationInvite" /* 12147 */;
+import showGameOrganizationInviteErrorToastDefault from "showGameOrganizationInviteErrorToast" /* 12150 */;
 import react_mod from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import size from "module_2" /* 2 */;
@@ -43,7 +43,7 @@ export default function useLinkedGameOrganizationInviteSender(arg0) {
   });
   let tmp3 = null;
   if (null != stateFromStores) {
-    tmp3 = stateFromStores(12133)(stateFromStores);
+    tmp3 = stateFromStores(12135)(stateFromStores);
   }
   dependencyMap = tmp3;
   let tmp5 = closure_4((arg0) => {

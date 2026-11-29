@@ -1,15 +1,15 @@
-// Module ID: 16413
-// Function ID: 16414
+// Module ID: 16414
+// Function ID: 16415
 // Name: FamilyCenterActivitySection
-// Dependencies: [32, 19, 17, 8214, 21, 5043, 575, 8217, 8219, 16408, 5634, 5724, 1112, 2847, 12599, 16414, 6152, 2]
+// Dependencies: [32, 19, 17, 8214, 21, 5043, 575, 8217, 8219, 16409, 5634, 5724, 1112, 2847, 12600, 16415, 6152, 2]
 // Exports: default
 
-// Module 16413 (FamilyCenterActivitySection)
+// Module 16414 (FamilyCenterActivitySection)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8217 */;
 import FamilyCenterUtils from "FamilyCenterUtils" /* 8219 */;
-import useFamilyCenterActivities from "useFamilyCenterActivities" /* 16408 */;
+import useFamilyCenterActivities from "useFamilyCenterActivities" /* 16409 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -101,9 +101,9 @@ export default function FamilyCenterActivitySection(displayType) {
   let tmp20Result;
   displayType = displayType.displayType;
   const tmp = closure_13();
-  let obj = displayType(16408);
+  let obj = displayType(16409);
   const actionsForDisplayType = obj.useActionsForDisplayType(displayType);
-  const obj2 = displayType(16408);
+  const obj2 = displayType(16409);
   const actionTotalsForDisplayType = obj2.useActionTotalsForDisplayType(displayType);
   const callback = react.useCallback(() => {
     const presentFailedToast = displayType(closure_2[11]).presentFailedToast;
@@ -111,7 +111,7 @@ export default function FamilyCenterActivitySection(displayType) {
     const intl = displayType(closure_2[12]).intl;
     presentFailedToast(intl.string(loadMore(closure_2[13]).Wu8BK2));
   }, []);
-  const obj3 = displayType(12599);
+  const obj3 = displayType(12600);
   const familyCenterActions = obj3.useFamilyCenterActions({ onError: callback });
   const loadMore = familyCenterActions.loadMore;
   const isMoreLoading = familyCenterActions.isMoreLoading;

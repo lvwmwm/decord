@@ -1,10 +1,10 @@
-// Module ID: 11556
-// Function ID: 11557
+// Module ID: 11558
+// Function ID: 11559
 // Name: useAppChannelRunningApp
-// Dependencies: [6936, 1071, 6937, 504, 11557, 1112, 2]
+// Dependencies: [6936, 1071, 6937, 504, 11559, 1112, 2]
 // Exports: default
 
-// Module 11556 (useAppChannelRunningApp)
+// Module 11558 (useAppChannelRunningApp)
 import Constants from "Constants" /* 1071 */;
 import FramesStore from "FramesStore" /* 6936 */;
 import FramesConstants from "FramesConstants" /* 6937 */;
@@ -49,7 +49,7 @@ export default function useAppChannelRunningApp(arg0) {
     }
     return tmp4;
   }, items1);
-  let tmp4 = stateFromStores(11557)(stateFromStores);
+  let tmp4 = stateFromStores(11559)(stateFromStores);
   const items2 = [FramesStore];
   const items3 = [stateFromStores];
   const obj2 = require("get initialized");

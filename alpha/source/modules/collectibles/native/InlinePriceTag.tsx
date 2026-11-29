@@ -1,10 +1,10 @@
-// Module ID: 11298
-// Function ID: 11299
+// Module ID: 11299
+// Function ID: 11300
 // Name: InlinePriceTag
-// Dependencies: [19, 17, 9105, 1071, 21, 5043, 5634, 2113, 6322, 6323, 9466, 1112, 9416, 2174, 11299, 11246, 11256, 504, 11264, 1379, 11078, 9638, 11300, 575, 2]
+// Dependencies: [19, 17, 9105, 1071, 21, 5043, 5634, 2113, 6322, 6323, 9466, 1112, 9416, 2174, 11300, 11247, 11257, 504, 11265, 1379, 11079, 9638, 11301, 575, 2]
 // Exports: default
 
-// Module 11298 (InlinePriceTag)
+// Module 11299 (InlinePriceTag)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -18,10 +18,10 @@ import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6322 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 6323 */;
 import useCurrentUser from "useCurrentUser" /* 9416 */;
 import OrbsIcon from "OrbsIcon" /* 9466 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 11246 */;
-import useVirtualCurrencyData from "useVirtualCurrencyData" /* 11256 */;
-import CollectiblesShopPricePlaceholder from "CollectiblesShopPricePlaceholder" /* 11264 */;
-import useProductDisableState from "useProductDisableState" /* 11299 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 11247 */;
+import useVirtualCurrencyData from "useVirtualCurrencyData" /* 11257 */;
+import CollectiblesShopPricePlaceholder from "CollectiblesShopPricePlaceholder" /* 11265 */;
+import useProductDisableState from "useProductDisableState" /* 11300 */;
 import react from "react" /* 19 */;
 import IAPStore from "IAPStore" /* 9105 */;
 import Fragment from "Fragment" /* 21 */;
@@ -32,7 +32,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp6;
-const ExpressiveNitroUpsellDefault = tmp6(11300);
+const ExpressiveNitroUpsellDefault = tmp6(11301);
 function PriceTag(color) {
   let icon;
   let items;
@@ -259,7 +259,7 @@ export default function InlinePriceTag(product) {
       }
       if (shopDiscountSource === CollectiblesUtils.ShopDiscountSource.THIRDPARTY) {
         const obj17 = { color: "interactive-text-active", style: tmp.nitroIcon };
-        tmp26Result5 = tmp26(tmp2(11078).TagIcon, obj17);
+        tmp26Result5 = tmp26(tmp2(11079).TagIcon, obj17);
       } else {
         const obj18 = { color: "interactive-text-active", style: tmp.nitroIcon };
         tmp26Result5 = tmp26(tmp2(9638).NitroWheelIcon, obj18);

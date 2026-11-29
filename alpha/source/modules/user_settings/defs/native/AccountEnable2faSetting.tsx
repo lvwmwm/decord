@@ -1,16 +1,16 @@
-// Module ID: 16264
-// Function ID: 16265
+// Module ID: 16265
+// Function ID: 16266
 // Name: AccountEnable2faSetting
-// Dependencies: [1387, 9556, 16192, 16265, 6046, 1112, 11970, 2]
+// Dependencies: [1387, 9556, 16193, 16266, 6046, 1112, 11972, 2]
 
-// Module 16264 (AccountEnable2faSetting)
+// Module 16265 (AccountEnable2faSetting)
 import intl3 from "intl" /* 1112 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingsAccountUtils from "SettingsAccountUtils" /* 16192 */;
-import TwoFASetupModalActionCreatorsDefault from "TwoFASetupModalActionCreators" /* 16265 */;
+import SettingsAccountUtils from "SettingsAccountUtils" /* 16193 */;
+import TwoFASetupModalActionCreatorsDefault from "TwoFASetupModalActionCreators" /* 16266 */;
 import UserStore from "UserStore" /* 1387 */;
-import SettingBuilders from "SettingBuilders" /* 11970 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

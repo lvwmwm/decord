@@ -1,10 +1,10 @@
-// Module ID: 13138
-// Function ID: 13139
+// Module ID: 13139
+// Function ID: 13140
 // Name: AppLauncherChoicesOption
-// Dependencies: [32, 19, 21, 5043, 575, 2019, 5257, 13139, 2120, 13143, 8088, 5634, 6156, 2]
+// Dependencies: [32, 19, 21, 5043, 575, 2019, 5257, 13140, 2120, 13144, 8088, 5634, 6156, 2]
 // Exports: default
 
-// Module 13138 (AppLauncherChoicesOption)
+// Module 13139 (AppLauncherChoicesOption)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2019 */;
@@ -84,7 +84,7 @@ export default function AppLauncherChoicesOption(option) {
     };
     index = undefined;
     ActionSheetActionCreatorsDefault;
-    const tmp4 = asyncRequire(13139, dependencyMap.paths);
+    const tmp4 = asyncRequire(13140, dependencyMap.paths);
     if (first != null) {
       index = first.index;
     }

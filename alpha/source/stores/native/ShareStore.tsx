@@ -1,9 +1,9 @@
-// Module ID: 15838
-// Function ID: 15839
+// Module ID: 15839
+// Function ID: 15840
 // Name: ShareStore
 // Dependencies: [502, 4892, 4914, 4946, 5076, 1387, 1071, 1255, 8692, 1264, 1256, 504, 572, 2]
 
-// Module 15838 (ShareStore)
+// Module 15839 (ShareStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

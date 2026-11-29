@@ -1,9 +1,9 @@
-// Module ID: 17199
-// Function ID: 17200
+// Module ID: 17207
+// Function ID: 17208
 // Name: CacheActionsSetting
-// Dependencies: [5, 32, 19, 5849, 21, 5257, 5725, 5747, 1112, 504, 4868, 17200, 7546, 7507, 6140, 6144, 12435, 17204, 17201, 10662, 7047, 17205, 5754, 11970, 2]
+// Dependencies: [5, 32, 19, 5849, 21, 5257, 5725, 5747, 1112, 504, 4868, 17208, 7546, 7507, 6140, 6144, 12436, 17212, 17209, 10663, 7047, 17213, 5754, 11972, 2]
 
-// Module 17199 (CacheActionsSetting)
+// Module 17207 (CacheActionsSetting)
 import react from "react" /* 19 */;
 import get_initialized from "get initialized" /* 504 */;
 import UserSettings from "UserSettings" /* 4868 */;
@@ -11,15 +11,15 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5747 */;
 import BrowserManager from "BrowserManager" /* 5754 */;
-import CacheActionsDiskUsageSection from "CacheActionsDiskUsageSection" /* 17200 */;
-import DiskUsageManagerDefault from "DiskUsageManager" /* 17201 */;
-import CacheActionCreators from "CacheActionCreators" /* 17204 */;
-import FileWarningIcon from "FileWarningIcon" /* 17205 */;
+import CacheActionsDiskUsageSection from "CacheActionsDiskUsageSection" /* 17208 */;
+import DiskUsageManagerDefault from "DiskUsageManager" /* 17209 */;
+import CacheActionCreators from "CacheActionCreators" /* 17212 */;
+import FileWarningIcon from "FileWarningIcon" /* 17213 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
 import Fragment from "Fragment" /* 21 */;
-import SettingBuilders from "SettingBuilders" /* 11970 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -34,9 +34,9 @@ const TableRow4 = tmp(6144);
 const ActivityIndicator_ActivityIndicator = tmp(7047);
 const BottomSheetTitleHeader2 = tmp(7507);
 const ActionSheet2 = tmp(7546);
-const FileIcon = tmp(10662);
-const FileUpIcon = tmp(12435);
-const CacheActionsDiskUsageSectionDefault = tmp10(17200);
+const FileIcon = tmp(10663);
+const FileUpIcon = tmp(12436);
+const CacheActionsDiskUsageSectionDefault = tmp10(17208);
 function handleCacheActionPress(text) {
   const obj = ToastActionCreatorsDefault;
   const obj2 = { text, icon: CircleInformationIcon.CircleInformationIcon };
@@ -92,7 +92,7 @@ function CacheActionsActionSheet() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -124,7 +124,7 @@ function CacheActionsActionSheet() {
             const intl = closure_128_0(closure_128_2[8]).intl;
             closure_128_10(intl.string(closure_128_0(closure_128_2[8]).t.GgUIfl));
             c2 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp14) {
           c2 = 3;
@@ -170,7 +170,7 @@ function CacheActionsActionSheet() {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -206,7 +206,7 @@ function CacheActionsActionSheet() {
             const intl = closure_128_0(closure_128_2[8]).intl;
             closure_128_10(intl.string(closure_128_0(closure_128_2[8]).t["23xR5w"]));
             c2 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp20) {
           c2 = 3;

@@ -1,10 +1,10 @@
-// Module ID: 10047
-// Function ID: 10048
+// Module ID: 10048
+// Function ID: 10049
 // Name: EmbeddedActivitiesActionCreators
-// Dependencies: [32, 5, 10048, 2165, 6933, 8421, 502, 4892, 4914, 4975, 1387, 5691, 4891, 2145, 1071, 1364, 4889, 10086, 10071, 9997, 10101, 10102, 10106, 10107, 572, 7688, 7680, 10108, 7684, 5793, 6399, 2151, 5687, 10109, 10110, 2118, 10111, 10117, 10091, 1256, 10118, 10126, 6833, 10127, 6046, 1112, 5690, 10128, 1264, 6135, 4964, 6942, 6129, 1285, 7819, 5777, 8245, 7847, 8345, 4877, 4876, 2]
+// Dependencies: [32, 5, 10049, 2165, 6933, 8421, 502, 4892, 4914, 4975, 1387, 5691, 4891, 2145, 1071, 1364, 4889, 10087, 10072, 9998, 10102, 10103, 10107, 10108, 572, 7688, 7680, 10109, 7684, 5793, 6399, 2151, 5687, 10110, 10111, 2118, 10112, 10118, 10092, 1256, 10119, 10127, 6833, 10128, 6046, 1112, 5690, 10129, 1264, 6135, 4964, 6942, 6129, 1285, 7819, 5777, 8245, 7847, 8345, 4877, 4876, 2]
 // Exports: consumeRequestToReactToSeriousThermalState, dismissNewActivityIndicator, disregardSeriousThermalState, maybeDisconnectFromCurrentActivity, refreshProxyTicket, requestRespondToSeriousThermalState, runPrimaryAppCommandOrJoinEmbeddedActivity, sendEmbeddedActivityInvite, sendEmbeddedActivityInviteUser, updateActivityPanelMode, updateActivityPopoutWindowLayout, updateFocusedActivityLayout, uploadImageAttachment, validateTestMode
 
-// Module 10047 (EmbeddedActivitiesActionCreators)
+// Module 10048 (EmbeddedActivitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1285 */;
 import ApplicationConstants from "ApplicationConstants" /* 1364 */;
@@ -15,7 +15,7 @@ import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4964 */;
 import ChannelRTCParticipants from "ChannelRTCParticipants" /* 6942 */;
 import createProxyTicket2 from "createProxyTicket" /* 7688 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10048 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10049 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
@@ -101,7 +101,7 @@ let obj = function _runPrimaryAppCommandOrJoinEmbeddedActivity() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c15;
@@ -153,7 +153,7 @@ let obj = function _runPrimaryAppCommandOrJoinEmbeddedActivity() {
               PRIVATE_CHANNEL = undefined;
               c16 = 1;
               c17 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c16) {
             if (arg0 === 1) {
@@ -474,7 +474,7 @@ obj = function _maybeSendPrimaryAppCommand() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -514,7 +514,7 @@ obj = function _maybeSendPrimaryAppCommand() {
               user = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -785,7 +785,7 @@ obj = function _joinEmbeddedActivity() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -834,7 +834,7 @@ obj = function _joinEmbeddedActivity() {
             obj33 = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {
@@ -1110,7 +1110,7 @@ obj = function _uploadImageAttachment() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c6;
@@ -1208,9 +1208,9 @@ obj = function _sendEmbeddedActivityInvite() {
       obj = closure_130_1(closure_130_2[56]);
       obj.sendInvite(c1, code.code, c3, c4);
     }
-    await "HermesInternal";
+    await "JSON";
     ({ activityChannelId: c0, invitedChannelId: c1, applicationId: c2, location: c3, inviteAnalyticsMetadata: c4 } = closure_0);
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };
@@ -1234,7 +1234,7 @@ obj = function _sendEmbeddedActivityInviteUser() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1266,7 +1266,7 @@ obj = function _sendEmbeddedActivityInviteUser() {
             content = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c3) {
           if (arg0 === 1) {
@@ -1326,7 +1326,7 @@ obj = function _sendEmbeddedActivityInviteUser() {
             const obj2 = closure_130_1(closure_130_2[56]);
             obj2.sendInvite(closure_7, code.code, c3, c4, content);
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         }
       } catch (tmp30) {
@@ -1350,7 +1350,7 @@ obj = function _validateTestMode() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -1420,7 +1420,7 @@ obj = function _refreshProxyTicket() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

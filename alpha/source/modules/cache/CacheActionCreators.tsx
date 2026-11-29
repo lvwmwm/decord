@@ -1,10 +1,10 @@
-// Module ID: 17204
-// Function ID: 17205
+// Module ID: 17212
+// Function ID: 17213
 // Name: CacheActionCreators
 // Dependencies: [5, 4892, 8251, 572, 2]
 // Exports: clearCaches, writeCaches
 
-// Module 17204 (CacheActionCreators)
+// Module 17212 (CacheActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -58,13 +58,13 @@ let obj = function _writeCaches() {
       obj = { value, done: true };
       return obj;
     }
-    await "HermesInternal";
+    await "JSON";
     promisesToWaitOn = tmp;
     flag = closure_0;
     if (closure_0 === undefined) {
       flag = false;
     }
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

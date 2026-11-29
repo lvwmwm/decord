@@ -1,14 +1,14 @@
-// Module ID: 12304
-// Function ID: 12305
+// Module ID: 12305
+// Function ID: 12306
 // Name: joinFrameActivity
-// Dependencies: [5, 2165, 4892, 5691, 6937, 1071, 10192, 572, 10087, 5687, 10105, 10007, 1112, 10128, 12305, 11974, 10002, 5793, 11518, 10104, 7635, 7847, 12284, 2]
+// Dependencies: [5, 2165, 4892, 5691, 6937, 1071, 10193, 572, 10088, 5687, 10106, 10008, 1112, 10129, 12306, 11976, 10003, 5793, 11520, 10105, 7635, 7847, 12285, 2]
 // Exports: default
 
-// Module 12304 (joinFrameActivity)
+// Module 12305 (joinFrameActivity)
 import FramesConstants from "FramesConstants" /* 6937 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7847 */;
-import Constants2 from "Constants" /* 10192 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 12284 */;
+import Constants2 from "Constants" /* 10193 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 12285 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -47,7 +47,7 @@ let obj = function _joinFrameActivity() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c8;
@@ -105,7 +105,7 @@ let obj = function _joinFrameActivity() {
                 };
                 preferredChannelId = 1;
                 c10 = 1;
-                return { value: "Path", done: true };
+                return { value: "formatToPlainString", done: true };
               }
               break;
             }
@@ -473,7 +473,7 @@ obj = function _getVoiceChannelAppChannelId() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -563,7 +563,7 @@ obj = function _getActivityChannelId() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -590,7 +590,7 @@ obj = function _getActivityChannelId() {
         } else if (1 === c3) {
           c4 = 0;
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;

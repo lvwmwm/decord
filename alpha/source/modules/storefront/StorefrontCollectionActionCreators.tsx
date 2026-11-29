@@ -1,18 +1,18 @@
-// Module ID: 11614
-// Function ID: 11615
+// Module ID: 11616
+// Function ID: 11617
 // Name: StorefrontCollectionActionCreators
-// Dependencies: [5, 2189, 11281, 6331, 1071, 11610, 11613, 572, 5803, 5793, 2]
+// Dependencies: [5, 2189, 11282, 6331, 1071, 11612, 11615, 572, 5803, 5793, 2]
 // Exports: maybeFetchCollectionsAfter, maybeFetchCollectionsForApplication, maybeFetchCollectionsForApplicationPage, maybeFetchCollectionsWithProducts
 
-// Module 11614 (StorefrontCollectionActionCreators)
+// Module 11616 (StorefrontCollectionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import StoreUtils from "StoreUtils" /* 5803 */;
-import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 11610 */;
-import StorefrontCacheUtils from "StorefrontCacheUtils" /* 11613 */;
+import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 11612 */;
+import StorefrontCacheUtils from "StorefrontCacheUtils" /* 11615 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2189 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11281 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11282 */;
 import StorefrontCollectionRecord from "StorefrontCollectionRecord" /* 6331 */;
 import size from "module_2" /* 2 */;
 
@@ -124,7 +124,7 @@ let obj = function _maybeFetchCollectionsWithProducts() {
       dispatch2(obj11);
       c5 = 0;
     }
-    await "HermesInternal";
+    await "JSON";
     closure_3 = tmp;
     ({ collectionIds: c0, includeUnpublishedProducts } = closure_0);
     if (includeUnpublishedProducts === undefined) {
@@ -138,7 +138,7 @@ let obj = function _maybeFetchCollectionsWithProducts() {
       obj5 = {};
     }
     const flag4 = obj5.retryAfterError ?? false;
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };
@@ -252,7 +252,7 @@ obj = function _maybeFetchCollectionsForApplicationPage() {
                   const _Date = Date;
                   if (Date.now() - collectionPageFetchedAt <= TWELVE_HOURS_MS) {
                     c7 = 3;
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 }
               }
@@ -300,13 +300,13 @@ obj = function _maybeFetchCollectionsForApplicationPage() {
       dispatch2(obj13);
       c5 = 0;
     }
-    await "HermesInternal";
+    await "JSON";
     let obj7 = closure_1;
     if (closure_1 === undefined) {
       obj7 = {};
     }
     flag = obj7.retryAfterError ?? false;
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };
@@ -348,7 +348,7 @@ obj = function _maybeFetchCollectionsAfter() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -394,7 +394,7 @@ obj = function _maybeFetchCollectionsAfter() {
                         const _Date = Date;
                         if (Date.now() - collectionsAfterFetchedAt <= TWELVE_HOURS_MS) {
                           c6 = 3;
-                          return { value: "HermesInternal", done: null };
+                          return { value: "JSON", done: "JSON" };
                         }
                       }
                     }
@@ -440,7 +440,7 @@ obj = function _maybeFetchCollectionsAfter() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp46) {
           closure_3 = tmp46;
           if (0 === c4) {
@@ -502,7 +502,7 @@ obj = function _maybeFetchCollectionsForApplication() {
                   }
                 }
                 c6 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
             skuTypes = 1;
@@ -561,7 +561,7 @@ obj = function _maybeFetchCollectionsForApplication() {
       dispatch2(obj14);
       skuTypes = 0;
     }
-    await "HermesInternal";
+    await "JSON";
     ({ applicationId: c0, includeUnpublishedProducts } = closure_0);
     if (includeUnpublishedProducts === undefined) {
       includeUnpublishedProducts = false;
@@ -572,7 +572,7 @@ obj = function _maybeFetchCollectionsForApplication() {
     if (includePricing === undefined) {
       includePricing = false;
     }
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

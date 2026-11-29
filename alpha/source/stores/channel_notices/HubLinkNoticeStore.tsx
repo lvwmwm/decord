@@ -1,9 +1,9 @@
-// Module ID: 15256
-// Function ID: 15257
+// Module ID: 15257
+// Function ID: 15258
 // Name: HubLinkNoticeStore
 // Dependencies: [7563, 4914, 1071, 504, 572, 2]
 
-// Module 15256 (HubLinkNoticeStore)
+// Module 15257 (HubLinkNoticeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

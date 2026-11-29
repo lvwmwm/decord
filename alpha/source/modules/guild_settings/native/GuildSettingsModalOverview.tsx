@@ -1,10 +1,10 @@
-// Module ID: 19929
-// Function ID: 19930
+// Module ID: 19938
+// Function ID: 19939
 // Name: GuildSettingsModalOverview
-// Dependencies: [19, 4910, 4892, 4973, 5664, 4975, 4985, 1387, 8575, 1071, 21, 5043, 575, 1112, 5104, 5724, 7191, 7751, 8574, 11770, 19930, 1405, 7543, 6047, 6118, 7274, 5659, 6140, 6144, 10609, 19699, 7587, 7549, 7251, 7253, 2188, 19933, 1413, 11806, 7440, 7013, 8088, 6115, 5617, 1501, 504, 2]
+// Dependencies: [19, 4910, 4892, 4973, 5664, 4975, 4985, 1387, 8575, 1071, 21, 5043, 575, 1112, 5104, 5724, 7191, 7751, 8574, 11772, 19939, 1405, 7543, 6047, 6118, 7274, 5659, 6140, 6144, 10610, 19708, 7587, 7549, 7251, 7253, 2188, 19942, 1413, 11808, 7440, 7013, 8088, 6115, 5617, 1501, 504, 2]
 // Exports: default
 
-// Module 19929 (GuildSettingsModalOverview)
+// Module 19938 (GuildSettingsModalOverview)
 import nativeDefault from "native" /* 575 */;
 import intl13 from "intl" /* 1112 */;
 import FlagUtils from "FlagUtils" /* 1405 */;
@@ -30,9 +30,9 @@ import TableSwitchRow8 from "TableSwitchRow" /* 7549 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 7751 */;
 import _mod8088 from "module_8088" /* 8088 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8574 */;
-import openChannelPickerDefault from "openChannelPicker" /* 11770 */;
-import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11806 */;
-import AssetChooserDefault from "AssetChooser" /* 19933 */;
+import openChannelPickerDefault from "openChannelPicker" /* 11772 */;
+import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11808 */;
+import AssetChooserDefault from "AssetChooser" /* 19942 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import GuildChannelStore from "GuildChannelStore" /* 4973 */;
@@ -465,7 +465,7 @@ class GuildSettingsModalOverview extends PureComponent {
       const intl = intl13.intl;
       channelName = intl.string(intl13.t.ibUhoa);
     }
-    const tmpResult = tmp(10609);
+    const tmpResult = tmp(10610);
     const result = tmpResult.isEligibleForRoleSubscriptionPurchaseSystemMessageSettings(guild);
     let hasFlagResult = result;
     if (!hasFlagResult) {
@@ -477,7 +477,7 @@ class GuildSettingsModalOverview extends PureComponent {
       const tmpResult14 = tmp(1405);
       hasFlagResult1 = tmpResult14.hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_ROLE_SUBSCRIPTION_PURCHASE_NOTIFICATION_REPLIES);
     }
-    const tmpResult15 = tmp(19699);
+    const tmpResult15 = tmp(19708);
     let result1 = tmpResult15.isPastVcActivityMessagesEnabled(guild.id, "GuildSettingsModalOverview");
     if (!result1) {
       const tmpResult16 = tmp(1405);

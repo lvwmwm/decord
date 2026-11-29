@@ -1,9 +1,9 @@
-// Module ID: 14464
-// Function ID: 14465
+// Module ID: 14465
+// Function ID: 14466
 // Name: EditCollectiblesCTAButton
-// Dependencies: [19, 5044, 1073, 1625, 21, 5043, 1629, 504, 14465, 1654, 5644, 2174, 6323, 11630, 1112, 5259, 14466, 11271, 6310, 5257, 5641, 2]
+// Dependencies: [19, 5044, 1073, 1625, 21, 5043, 1629, 504, 14466, 1654, 5644, 2174, 6323, 11632, 1112, 5259, 14467, 11272, 6310, 5257, 5641, 2]
 
-// Module 14464 (EditCollectiblesCTAButton)
+// Module 14465 (EditCollectiblesCTAButton)
 import Fragment from "Fragment" /* 21 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl4 from "intl" /* 1112 */;
@@ -12,8 +12,8 @@ import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import HapticUtils from "HapticUtils" /* 5259 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6310 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 11271 */;
-import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 14466 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 11272 */;
+import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 14467 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
 import createStyles from "createStyles" /* 5043 */;

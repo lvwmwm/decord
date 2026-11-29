@@ -1,11 +1,11 @@
-// Module ID: 16225
-// Function ID: 16226
+// Module ID: 16226
+// Function ID: 16227
 // Name: AgeNoticeLazy
-// Dependencies: [2, 16226, 16227]
+// Dependencies: [2, 16227, 16228]
 
-// Module 16225 (AgeNoticeLazy)
-import AgeNoticeVisibility from "AgeNoticeVisibility" /* 16226 */;
-import useShowAgeNoticePromoSheet from "useShowAgeNoticePromoSheet" /* 16227 */;
+// Module 16226 (AgeNoticeLazy)
+import AgeNoticeVisibility from "AgeNoticeVisibility" /* 16227 */;
+import useShowAgeNoticePromoSheet from "useShowAgeNoticePromoSheet" /* 16228 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/age_assurance/age_notice/native/AgeNoticeLazy.tsx");

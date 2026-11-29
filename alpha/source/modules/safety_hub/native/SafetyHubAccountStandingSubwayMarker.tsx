@@ -1,10 +1,10 @@
-// Module ID: 16256
-// Function ID: 16257
+// Module ID: 16257
+// Function ID: 16258
 // Name: SafetyHubAccountStandingSubwayMarker
 // Dependencies: [19, 17, 21, 5043, 575, 1112, 5634, 2]
 // Exports: default
 
-// Module 16256 (SafetyHubAccountStandingSubwayMarker)
+// Module 16257 (SafetyHubAccountStandingSubwayMarker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;

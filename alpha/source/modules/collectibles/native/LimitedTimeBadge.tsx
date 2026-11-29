@@ -1,10 +1,10 @@
-// Module ID: 11228
-// Function ID: 11229
+// Module ID: 11229
+// Function ID: 11230
 // Name: LimitedTimeBadge
 // Dependencies: [19, 17, 2189, 1191, 21, 5043, 575, 1112, 504, 5050, 9134, 5634, 2]
 // Exports: default
 
-// Module 11228 (LimitedTimeBadge)
+// Module 11229 (LimitedTimeBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;

@@ -1,12 +1,12 @@
-// Module ID: 10030
-// Function ID: 10031
+// Module ID: 10031
+// Function ID: 10032
 // Name: useIsViewingActivity
-// Dependencies: [6933, 10018, 5219, 10015, 504, 2]
+// Dependencies: [6933, 10019, 5219, 10016, 504, 2]
 // Exports: useIsViewingActivity
 
-// Module 10030 (useIsViewingActivity)
-import ChannelCallModalDefault from "ChannelCallModal" /* 10015 */;
-import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10018 */;
+// Module 10031 (useIsViewingActivity)
+import ChannelCallModalDefault from "ChannelCallModal" /* 10016 */;
+import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10019 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
 import size from "module_2" /* 2 */;
 

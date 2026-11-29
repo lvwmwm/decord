@@ -1,13 +1,13 @@
-// Module ID: 12108
-// Function ID: 12109
+// Module ID: 12110
+// Function ID: 12111
 // Name: getGroupDMRecipientLimit
-// Dependencies: [1387, 12109, 1071, 1389, 2109, 12110, 2]
+// Dependencies: [1387, 12111, 1071, 1389, 2109, 12112, 2]
 // Exports: default
 
-// Module 12108 (getGroupDMRecipientLimit)
+// Module 12110 (getGroupDMRecipientLimit)
 import PremiumConstants from "PremiumConstants" /* 1389 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2109 */;
-import GroupDMConstants from "GroupDMConstants" /* 12109 */;
+import GroupDMConstants from "GroupDMConstants" /* 12111 */;
 import UserStore from "UserStore" /* 1387 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -41,7 +41,7 @@ export default function getGroupDMRecipientLimit() {
       const obj3 = PremiumTypeUtils;
       const tmp2 = require;
       if (obj3.isPremium(currentUser, PremiumTypes.TIER_2)) {
-        const tmp2Result = tmp2(12110);
+        const tmp2Result = tmp2(12112);
         if (tmp2Result.getGroupDMNitroCapConfig("getGroupDMRecipientLimit").enabled) {
           tmp5 = closure_3;
         }

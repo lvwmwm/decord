@@ -1,10 +1,10 @@
-// Module ID: 11381
-// Function ID: 11382
+// Module ID: 11382
+// Function ID: 11383
 // Name: UserProfileVoiceActivityIcon
 // Dependencies: [19, 4975, 1082, 21, 504, 9023, 7128, 7162, 7163, 7165, 7164, 7167, 2]
 // Exports: default
 
-// Module 11381 (UserProfileVoiceActivityIcon)
+// Module 11382 (UserProfileVoiceActivityIcon)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1082 */;
 import isRoleRequiredDefault from "isRoleRequired" /* 7128 */;

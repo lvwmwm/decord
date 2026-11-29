@@ -1,10 +1,10 @@
-// Module ID: 15022
-// Function ID: 15023
+// Module ID: 15023
+// Function ID: 15024
 // Name: ConjureCustomWidgetSheet
-// Dependencies: [5, 32, 19, 17, 7693, 21, 5043, 575, 7602, 1112, 4245, 7667, 15020, 11462, 7671, 7546, 7507, 7440, 5641, 2]
+// Dependencies: [5, 32, 19, 17, 7693, 21, 5043, 575, 7602, 1112, 4245, 7667, 15021, 11464, 7671, 7546, 7507, 7440, 5641, 2]
 // Exports: default
 
-// Module 15022 (ConjureCustomWidgetSheet)
+// Module 15023 (ConjureCustomWidgetSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4245 from "module_4245" /* 4245 */;
@@ -80,7 +80,7 @@ export default function ConjureCustomWidgetSheet() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -163,7 +163,7 @@ export default function ConjureCustomWidgetSheet() {
           closure_129_3(false);
         }
         c5 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp55) {
         dependencyMap = tmp55;
         if (0 === c3) {
@@ -183,7 +183,7 @@ export default function ConjureCustomWidgetSheet() {
   BottomSheetTitleHeader = value(7507).BottomSheetTitleHeader;
   intl = value(1112).intl;
   obj3 = { style: tmp.body, children: items1 };
-  let obj4 = { label: intl2.string(_modDef4245["09BSx3"]), placeholder: intl3.string(_modDef4245.K7zdCZ), description: intl4.string(_modDef4245.SKwzvJ), errorMessage: tmp5, value, onChange: callback, maxLength: tmp12(15020).CONJURE_CUSTOM_WIDGET_PROMPT_MAX_LENGTH, disabled: tmp7 };
+  let obj4 = { label: intl2.string(_modDef4245["09BSx3"]), placeholder: intl3.string(_modDef4245.K7zdCZ), description: intl4.string(_modDef4245.SKwzvJ), errorMessage: tmp5, value, onChange: callback, maxLength: tmp12(15021).CONJURE_CUSTOM_WIDGET_PROMPT_MAX_LENGTH, disabled: tmp7 };
   const TextArea = value(7440).TextArea;
   intl2 = value(1112).intl;
   intl3 = value(1112).intl;

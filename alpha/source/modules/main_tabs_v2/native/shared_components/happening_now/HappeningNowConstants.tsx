@@ -1,9 +1,9 @@
-// Module ID: 16914
-// Function ID: 16915
+// Module ID: 16922
+// Function ID: 16923
 // Name: HappeningNowConstants
 // Dependencies: [1186, 2]
 
-// Module 16914 (HappeningNowConstants)
+// Module 16922 (HappeningNowConstants)
 import native from "native" /* 1186 */;
 import size from "module_2" /* 2 */;
 

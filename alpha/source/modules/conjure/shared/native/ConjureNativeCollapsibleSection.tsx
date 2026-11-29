@@ -1,10 +1,10 @@
-// Module ID: 18788
-// Function ID: 18789
+// Module ID: 18796
+// Function ID: 18797
 // Name: ConjureNativeCollapsibleSection
-// Dependencies: [19, 17, 21, 5043, 575, 5634, 9817, 7558, 8490, 2]
+// Dependencies: [19, 17, 21, 5043, 575, 5634, 9818, 7558, 8490, 2]
 // Exports: ConjureNativeCollapsibleMeta, default
 
-// Module 18788 (ConjureNativeCollapsibleSection)
+// Module 18796 (ConjureNativeCollapsibleSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5634 */;
@@ -61,7 +61,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
   ({ hideLabel, children } = showHeader);
   const tmp = closure_6();
   if (flag3) {
-    ChevronSmallRightIcon = tmp2(9817).ChevronSmallDownIcon;
+    ChevronSmallRightIcon = tmp2(9818).ChevronSmallDownIcon;
     tmp4 = tmp2;
   } else {
     ChevronSmallRightIcon = tmp2(7558).ChevronSmallRightIcon;

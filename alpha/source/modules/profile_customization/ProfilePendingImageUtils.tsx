@@ -1,10 +1,10 @@
-// Module ID: 16041
-// Function ID: 16042
+// Module ID: 16042
+// Function ID: 16043
 // Name: ProfilePendingImageUtils
 // Dependencies: [7346, 1255, 2]
 // Exports: createPendingImage
 
-// Module 16041 (ProfilePendingImageUtils)
+// Module 16042 (ProfilePendingImageUtils)
 import GlobalUtils from "GlobalUtils" /* 1255 */;
 import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7346 */;
 import size from "module_2" /* 2 */;
@@ -23,11 +23,11 @@ export function createPendingImage(assetOrigin) {
   }
   ({ imageUri, staticImageUri, description, originalAsset, originalMd5 } = assetOrigin);
   if (ProfilePendingImageTypes.AssetOriginTypes.NEW_ASSET === NEW_ASSET) {
-    return { assetOrigin: NEW_ASSET, imageUri, staticImageUri, description, originalAsset: "Array", originalMd5 };
+    return { assetOrigin: NEW_ASSET, imageUri, staticImageUri, description, originalAsset: "t", originalMd5 };
   } else if (ProfilePendingImageTypes.AssetOriginTypes.EDITED_ARCHIVED_ASSET === NEW_ASSET) {
     return { assetOrigin: NEW_ASSET, imageUri, staticImageUri, description, originalAsset, originalMd5 };
   } else if (ProfilePendingImageTypes.AssetOriginTypes.ARCHIVED_ASSET === NEW_ASSET) {
-    return { assetOrigin: NEW_ASSET, imageUri, description: "Array", originalAsset };
+    return { assetOrigin: NEW_ASSET, imageUri, description: "t", originalAsset };
   } else {
     const tmp3Result = GlobalUtils;
     tmp3Result.assertNever(NEW_ASSET);

@@ -1,20 +1,20 @@
-// Module ID: 19102
-// Function ID: 19103
+// Module ID: 19113
+// Function ID: 19114
 // Name: AddFriendsScreen
-// Dependencies: [32, 5, 19, 17, 8322, 4985, 1387, 13701, 1071, 13679, 21, 5043, 575, 13677, 7819, 5724, 1112, 10440, 13681, 1379, 6379, 6380, 7405, 19103, 5604, 1256, 6133, 563, 12, 5099, 17780, 7515, 10592, 10457, 7047, 11355, 6144, 5728, 7156, 19104, 19105, 19107, 19108, 2]
+// Dependencies: [32, 5, 19, 17, 8322, 4985, 1387, 13702, 1071, 13680, 21, 5043, 575, 13678, 7819, 5724, 1112, 10441, 13682, 1379, 6379, 6380, 7405, 19114, 5604, 1256, 6133, 563, 12, 5099, 17788, 7515, 10593, 10458, 7047, 11356, 6144, 5728, 7156, 19115, 19116, 19118, 19119, 2]
 // Exports: default
 
-// Module 19102 (AddFriendsScreen)
+// Module 19113 (AddFriendsScreen)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6133 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7819 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13677 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13679 */;
-import FriendsScreenConstants from "FriendsScreenConstants" /* 13701 */;
-import IncomingRequestRow from "IncomingRequestRow" /* 19105 */;
-import ContactSuggestionRow2 from "ContactSuggestionRow" /* 19107 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13678 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13680 */;
+import FriendsScreenConstants from "FriendsScreenConstants" /* 13702 */;
+import IncomingRequestRow from "IncomingRequestRow" /* 19116 */;
+import ContactSuggestionRow2 from "ContactSuggestionRow" /* 19118 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -65,7 +65,7 @@ let props = function _handleShare() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -118,7 +118,7 @@ let props = function _handleShare() {
           PJf9P9 = closure_130_0(closure_130_2[16]).t.PJf9P9;
           closure_0(obj7);
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp19) {
         let closure_3 = tmp19;
@@ -134,12 +134,12 @@ let props = function _handleShare() {
   return obj(...arguments);
 };
 function areHydratedGameFriendRequestRowStatesEqual(arr, arg1) {
-  const f117352 = (user, index) => user.user === closure_0[index].user && user.applicationId === closure_0[index].applicationId;
+  const f117427 = (user, index) => user.user === closure_0[index].user && user.applicationId === closure_0[index].applicationId;
   let closure_0 = arg1;
   let tmp = arr === arg1;
   if (!tmp) {
-    tmp = arr.length === arg1.length && arr.every(f117352);
-    const tmp2 = arr.length === arg1.length && arr.every(f117352);
+    tmp = arr.length === arg1.length && arr.every(f117427);
+    const tmp2 = arr.length === arg1.length && arr.every(f117427);
   }
   return tmp;
 }

@@ -1,10 +1,10 @@
-// Module ID: 14268
-// Function ID: 14269
+// Module ID: 14269
+// Function ID: 14270
 // Name: MapleSyrupExperiments
 // Dependencies: [1451, 2]
 // Exports: useMapleSyrup1Enabled, useMapleSyrup2Treatment, useMapleSyrup3Enabled
 
-// Module 14268 (MapleSyrupExperiments)
+// Module 14269 (MapleSyrupExperiments)
 import ApexExperiment_mod from "ApexExperiment" /* 1451 */;
 import size from "module_2" /* 2 */;
 

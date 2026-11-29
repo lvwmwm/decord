@@ -1,14 +1,14 @@
-// Module ID: 19073
-// Function ID: 19074
+// Module ID: 19084
+// Function ID: 19085
 // Name: ChannelDetailsMoreButton
-// Dependencies: [19, 21, 11407, 9008, 9005, 1112, 8626, 2]
+// Dependencies: [19, 21, 11408, 9008, 9005, 1112, 8626, 2]
 // Exports: default
 
-// Module 19073 (ChannelDetailsMoreButton)
+// Module 19084 (ChannelDetailsMoreButton)
 import Fragment from "Fragment" /* 21 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8626 */;
 import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9008 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11407 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11408 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

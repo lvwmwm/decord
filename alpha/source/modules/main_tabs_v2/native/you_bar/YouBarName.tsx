@@ -1,17 +1,17 @@
-// Module ID: 18187
-// Function ID: 18188
+// Module ID: 18195
+// Function ID: 18196
 // Name: YouBarName
-// Dependencies: [19, 17, 6813, 4892, 4975, 6014, 4985, 7654, 5691, 21, 5043, 575, 9809, 8723, 9817, 504, 9489, 9529, 6015, 11366, 11367, 18188, 11364, 11382, 5634, 5099, 2]
+// Dependencies: [19, 17, 6813, 4892, 4975, 6014, 4985, 7654, 5691, 21, 5043, 575, 9810, 8723, 9818, 504, 9489, 9529, 6015, 11367, 11368, 18196, 11365, 11383, 5634, 5099, 2]
 
-// Module 18187 (YouBarName)
+// Module 18195 (YouBarName)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildTagDefault from "GuildTag" /* 8723 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9809 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 9817 */;
-import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 11366 */;
-import useUserVoiceActivity from "useUserVoiceActivity" /* 11367 */;
-import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 18188 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9810 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 9818 */;
+import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 11367 */;
+import useUserVoiceActivity from "useUserVoiceActivity" /* 11368 */;
+import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 18196 */;
 import react from "react" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -86,7 +86,7 @@ const memoResult = react.memo(function YouName(userId) {
   let obj4 = { style: tmp.statusRow, children: tmp10Result };
   if (stateFromStores1) {
     let obj5 = { userId, emojiSize: 16, maxFontSizeMultiplier: 1.75 };
-    tmp10Result = tmp12(stateFromStores(11364), obj5);
+    tmp10Result = tmp12(stateFromStores(11365), obj5);
   } else {
     let emoji;
     const tmp13 = closure_13;
@@ -96,7 +96,7 @@ const memoResult = react.memo(function YouName(userId) {
     let tmp12Result2 = null;
     if (null != emoji) {
       const obj6 = { size: 16, style: tmp.statusEmoji, emoji: customStatusActivity.emoji };
-      tmp12Result2 = tmp12(stateFromStores(11382), obj6);
+      tmp12Result2 = tmp12(stateFromStores(11383), obj6);
     }
     const items3 = [tmp12Result2, ];
     const obj7 = { variant: "body-xs/medium", color: "text-muted", lineClamp: 1, ellipsizeMode: "tail", maxFontSizeMultiplier: 1.75, style: tmp.statusText, children: humanizeStatusResult };

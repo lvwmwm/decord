@@ -1,16 +1,16 @@
-// Module ID: 14193
-// Function ID: 14194
+// Module ID: 14194
+// Function ID: 14195
 // Name: GameProfileLinkAccount
-// Dependencies: [19, 17, 2165, 1387, 21, 5043, 575, 7309, 14194, 14195, 7512, 504, 8755, 1112, 5730, 1186, 5634, 5641, 11671, 2]
+// Dependencies: [19, 17, 2165, 1387, 21, 5043, 575, 7309, 14195, 14196, 7512, 504, 8755, 1112, 5730, 1186, 5634, 5641, 11673, 2]
 // Exports: default
 
-// Module 14193 (GameProfileLinkAccount)
+// Module 14194 (GameProfileLinkAccount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7309 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
-import GameProfileSection from "GameProfileSection" /* 14194 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 14195 */;
+import GameProfileSection from "GameProfileSection" /* 14195 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 14196 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
 import UserStore from "UserStore" /* 1387 */;
@@ -105,7 +105,7 @@ let closure_11 = react.memo(function GameProfileLinkAccountSkeleton() {
   let tmp5Result = !tmp4;
   if (tmp5Result) {
     const obj13 = { style: tmp.skeletonCardContentBodySecondary };
-    tmp5Result = tmp5(tmp2(14195), obj13);
+    tmp5Result = tmp5(tmp2(14196), obj13);
   }
   items4[2] = tmp5Result;
   const obj14 = { showViewAllSkeleton: false, skeletonTitleWidth: 90, children: metroImportDefault(View, obj) };
@@ -180,7 +180,7 @@ export default function GameProfileLinkAccount(analyticsLocations) {
                   const obj10 = { style: tmp.ellipse };
                   items5[2] = closure_7(View, obj10);
                   items4[1] = closure_8(View, obj7);
-                  const obj11 = { size: trackAction(startAuthorization[15]).AvatarSizes.LARGE_48, user: stateFromStores, guildId: "Array", style: tmp.userAvatar };
+                  const obj11 = { size: trackAction(startAuthorization[15]).AvatarSizes.LARGE_48, user: stateFromStores, guildId: "t", style: tmp.userAvatar };
                   const Avatar = tmp5(tmp3[15]).Avatar;
                   items4[2] = closure_7(Avatar, obj11);
                   tmp16Result = tmp16(tmp17, obj5);

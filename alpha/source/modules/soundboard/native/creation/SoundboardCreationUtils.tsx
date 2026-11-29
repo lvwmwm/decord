@@ -1,10 +1,10 @@
-// Module ID: 20035
-// Function ID: 20036
+// Module ID: 20044
+// Function ID: 20045
 // Name: SoundboardCreationUtils
-// Dependencies: [32, 5, 1112, 6047, 10702, 1379, 10703, 20036, 1148, 9495, 10407, 7544, 5257, 20037, 2120, 20039, 2]
+// Dependencies: [32, 5, 1112, 6047, 10703, 1379, 10704, 20045, 1148, 9495, 10408, 7544, 5257, 20046, 2120, 20048, 2]
 // Exports: createSoundboardSound, showAddSoundboardSoundOptions
 
-// Module 20035 (SoundboardCreationUtils)
+// Module 20044 (SoundboardCreationUtils)
 import intl5 from "intl" /* 1112 */;
 import asyncRequire from "asyncRequire" /* 2120 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
@@ -53,7 +53,7 @@ let obj = function _pickSoundboardSoundFile() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c5;
@@ -426,7 +426,7 @@ obj = function _createSoundboardSound() {
       await closure_132_10(uri, "audio/ogg");
       closure_5 = tmp;
       ({ guildId: c0, name: c1, volume: c2, emojiId: c3, emojiName: c4, localSource: c5, durationMs: c6, trim: c7 } = closure_0);
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -457,7 +457,7 @@ export function showAddSoundboardSoundOptions(guildId) {
     onPress() {
       obj = ActionSheetActionCreatorsDefault;
       const obj2 = { guildId, analyticsSource: "guild_settings_record" };
-      return obj.openLazy(asyncRequire(20037, dependencyMap.paths), "SoundboardRecordSoundActionSheet", obj2);
+      return obj.openLazy(asyncRequire(20046, dependencyMap.paths), "SoundboardRecordSoundActionSheet", obj2);
     }
   };
   intl2 = require("intl").intl;
@@ -480,7 +480,7 @@ export function showAddSoundboardSoundOptions(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -515,7 +515,7 @@ export function showAddSoundboardSoundOptions(guildId) {
             tmp4(c2[15])(obj);
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp16) {
         c3 = 3;

@@ -1,9 +1,9 @@
-// Module ID: 20367
-// Function ID: 20368
+// Module ID: 20376
+// Function ID: 20377
 // Name: UserSettingsNativeBridgeManager
 // Dependencies: [17, 1231, 7475, 1379, 2]
 
-// Module 20367 (UserSettingsNativeBridgeManager)
+// Module 20376 (UserSettingsNativeBridgeManager)
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;

@@ -157,12 +157,12 @@ let obj = function _startLurking() {
       if (onSuccess != null) {
         tmp118();
       }
-      await "HermesInternal";
+      await "JSON";
       obj4 = closure_2;
       if (closure_2 === undefined) {
         obj4 = {};
       }
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;

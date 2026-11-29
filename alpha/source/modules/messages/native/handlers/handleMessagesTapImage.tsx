@@ -1,10 +1,10 @@
-// Module ID: 12032
-// Function ID: 12033
+// Module ID: 12034
+// Function ID: 12035
 // Name: handleMessagesTapImage
-// Dependencies: [8302, 4985, 1387, 1071, 8851, 12030, 1094, 8811, 5722, 6405, 8805, 5659, 7096, 2]
+// Dependencies: [8302, 4985, 1387, 1071, 8851, 12032, 1094, 8811, 5722, 6405, 8805, 5659, 7096, 2]
 // Exports: handleMessagesTapImage
 
-// Module 12032 (handleMessagesTapImage)
+// Module 12034 (handleMessagesTapImage)
 import Constants from "Constants" /* 1071 */;
 import LinkingDefault from "Linking" /* 5722 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 8811 */;
@@ -241,6 +241,6 @@ export function handleMessagesTapImage(tapImageData) {
       tmp12 = message1;
     }
   } else {
-    embedId(12030);
+    embedId(12032);
   }
 }

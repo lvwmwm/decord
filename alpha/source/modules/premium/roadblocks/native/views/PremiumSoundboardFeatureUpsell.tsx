@@ -1,10 +1,10 @@
-// Module ID: 18251
-// Function ID: 18252
+// Module ID: 18259
+// Function ID: 18260
 // Name: PremiumSoundboardFeatureUpsell
 // Dependencies: [19, 17, 21, 5043, 575, 1629, 1091, 9752, 9598, 2]
 // Exports: default
 
-// Module 18251 (PremiumSoundboardFeatureUpsell)
+// Module 18259 (PremiumSoundboardFeatureUpsell)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

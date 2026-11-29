@@ -1,10 +1,10 @@
-// Module ID: 12539
-// Function ID: 12540
+// Module ID: 12540
+// Function ID: 12541
 // Name: AutomodQuarantineUtils
 // Dependencies: [19, 9438, 502, 4955, 4914, 4975, 5076, 1071, 4961, 1081, 563, 4981, 1112, 9440, 8109, 2]
 // Exports: useCurrentUserHasAutomodQuarantinedProfile, useGuildAutomodProfileQuarantineErrors, useOpenFixQuarantinedProfileModal
 
-// Module 12539 (AutomodQuarantineUtils)
+// Module 12540 (AutomodQuarantineUtils)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl4 from "intl" /* 1112 */;
 import GuildMemberConstants from "GuildMemberConstants" /* 4961 */;
@@ -58,7 +58,7 @@ export function useGuildAutomodProfileQuarantineErrors(id) {
     if (id == null) {
       guildId = SelectedGuildStore.getGuildId();
     }
-    const obj = { nick: "displayName", bio: "isArray" };
+    const obj = { nick: "t", bio: "formatToPlainString" };
     const guild = GuildStore.getGuild(guildId);
     if (null != guild) {
       if (null != guildId) {

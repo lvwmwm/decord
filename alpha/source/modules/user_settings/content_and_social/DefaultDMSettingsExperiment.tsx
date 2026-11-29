@@ -1,10 +1,10 @@
-// Module ID: 17590
-// Function ID: 17591
+// Module ID: 17598
+// Function ID: 17599
 // Name: DefaultDMSettingsExperiment
 // Dependencies: [5705, 6830, 6825, 2]
 // Exports: shouldAgeVerifyForDMDefaultOff
 
-// Module 17590 (DefaultDMSettingsExperiment)
+// Module 17598 (DefaultDMSettingsExperiment)
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5705 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 6825 */;
 import AgeGatedFeature from "AgeGatedFeature" /* 6830 */;

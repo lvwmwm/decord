@@ -89,12 +89,12 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
     const obj = { value, done: true };
     return obj;
   }
-  await "HermesInternal";
+  await "JSON";
   flag = closure_1;
   if (closure_1 === undefined) {
     flag = false;
   }
-  return "Path";
+  return "formatToPlainString";
 });
 const fetchStore = createFetchStore(GameStore, obj);
 const result = size.fileFinishedImporting("modules/games/hooks/useGame.tsx");

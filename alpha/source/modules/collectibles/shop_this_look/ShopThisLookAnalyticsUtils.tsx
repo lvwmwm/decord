@@ -1,10 +1,10 @@
-// Module ID: 14880
-// Function ID: 14881
+// Module ID: 14881
+// Function ID: 14882
 // Name: ShopThisLookAnalyticsUtils
 // Dependencies: [1071, 2113, 1256, 2]
 // Exports: trackShopThisLookMenuAction, trackShopThisLookRowAction
 
-// Module 14880 (ShopThisLookAnalyticsUtils)
+// Module 14881 (ShopThisLookAnalyticsUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;

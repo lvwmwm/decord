@@ -1,10 +1,10 @@
-// Module ID: 12508
-// Function ID: 12509
+// Module ID: 12509
+// Function ID: 12510
 // Name: TransferOwnership
-// Dependencies: [5, 32, 19, 17, 1387, 12507, 1071, 21, 5043, 575, 5607, 1501, 504, 38, 8574, 12505, 5724, 6807, 7052, 5634, 5730, 12509, 1186, 1112, 5099, 6140, 7181, 5641, 2]
+// Dependencies: [5, 32, 19, 17, 1387, 12508, 1071, 21, 5043, 575, 5607, 1501, 504, 38, 8574, 12506, 5724, 6807, 7052, 5634, 5730, 12510, 1186, 1112, 5099, 6140, 7181, 5641, 2]
 // Exports: default
 
-// Module 12508 (TransferOwnership)
+// Module 12509 (TransferOwnership)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1186 */;
@@ -15,7 +15,7 @@ import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1387 */;
-import TransferOwnershipConstants from "TransferOwnershipConstants" /* 12507 */;
+import TransferOwnershipConstants from "TransferOwnershipConstants" /* 12508 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
 import size_mod from "module_2" /* 2 */;
@@ -87,7 +87,7 @@ export default function TransferOwnership(guild) {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -140,7 +140,7 @@ export default function TransferOwnership(guild) {
             closure_128_2.push(constants.CONFIRM_EMAIL_CODE);
           }
           c2 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp22) {
           c2 = 3;
           throw tmp22;
@@ -194,7 +194,7 @@ export default function TransferOwnership(guild) {
   let obj5 = { style: tmp5.background, keyboardShouldPersistTaps: "handled", alwaysBounceVertical: false, children: null };
   const obj6 = { style: { paddingTop: toUser(575).space.PX_16, paddingHorizontal: token }, children: null };
   const obj8 = { style: tmp5.header, children: null };
-  const obj9 = { source: toUser(12509), style: tmp5.arrow };
+  const obj9 = { source: toUser(12510), style: tmp5.arrow };
   ({ paddingTop: toUser(575).space.PX_16, paddingHorizontal: token });
   let tmp15 = toUser(5730);
   const items1 = [closure_12(tmp15, obj9), , , ];
@@ -203,7 +203,7 @@ export default function TransferOwnership(guild) {
   let Avatar = guild(1186).Avatar;
   items2 = [closure_12(Avatar, obj11), ];
   const obj12 = { style: tmp5.avatarFauxBorder, children: closure_12(Avatar2, obj13) };
-  obj13 = { user: toUser, guildId: "r", size: guild(1186).AvatarSizes.XXLARGE, style: tmp5.otherUserAvatar };
+  obj13 = { user: toUser, guildId: "isArray", size: guild(1186).AvatarSizes.XXLARGE, style: tmp5.otherUserAvatar };
   Avatar2 = guild(1186).Avatar;
   items2[1] = closure_12(nickname, obj12);
   items1[1] = closure_14(nickname, obj10);

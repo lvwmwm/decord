@@ -1,16 +1,14 @@
-// Module ID: 16626
-// Function ID: 16627
+// Module ID: 16628
+// Function ID: 16629
 // Name: HexagonCampaignThemeLegal
-// Dependencies: [19, 17, 5068, 21, 5043, 575, 5634, 1112, 4663, 16101, 5730, 16627, 2]
+// Dependencies: [19, 17, 5068, 21, 5043, 575, 5634, 1112, 4663, 16102, 16629, 2]
 // Exports: default
 
-// Module 16626 (HexagonCampaignThemeLegal)
+// Module 16628 (HexagonCampaignThemeLegal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4663 from "module_4663" /* 4663 */;
 import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import AssetRegistryDefault from "AssetRegistry" /* 16627 */;
 import react from "react" /* 19 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5068 */;
 import Fragment from "Fragment" /* 21 */;
@@ -25,7 +23,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp2;
-const openHexagonCampaignLearnMore = tmp2(16101);
+const openHexagonCampaignLearnMore = tmp2(16102);
 const View = react_native.View;
 ({ HEXAGON_CAMPAIGN_NON_PREMIUM_CUTOFF_AT_MS: closure_4, HEXAGON_CAMPAIGN_PREMIUM_CUTOFF_AT_MS: hasOwnProperty } = HexagonCampaignConstants);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
@@ -54,7 +52,6 @@ export default function HexagonCampaignThemeLegal(animatedStyles) {
   let obj = { animated: tmp2, variant: "body-xs/medium", color: str, style: items, children: intl.format(_modDef4663.y2YmJv, obj2) };
   let Text = animatedStyles(5634).Text;
   let headerSecondary;
-  const tmp4 = animatedStyles;
   if (animatedStyles != null) {
     headerSecondary = animatedStyles.headerSecondary;
   }
@@ -81,13 +78,12 @@ export default function HexagonCampaignThemeLegal(animatedStyles) {
     }
   };
   const tmp3Result = closure_6(Text, obj);
-  let tmp9 = tmp3Result;
+  let tmp8 = tmp3Result;
   if (flag) {
     const obj3 = { style: tmp.legalWithLogo, children: items1 };
-    const obj4 = { source: AssetRegistryDefault, style: tmp.logo, resizeMode: "contain", accessible: false };
-    const tmp7Result = FastImageDefault;
-    items1 = [tmp3(tmp7Result, obj4), tmp3Result];
-    tmp9 = closure_7(View, obj3);
+    const obj4 = { style: tmp.logo, resizeMode: "contain", accessible: false };
+    items1 = [tmp3(tmp4(16629).HexagonCampaignLegalLogoImage, obj4), tmp3Result];
+    tmp8 = closure_7(View, obj3);
   }
-  return tmp9;
+  return tmp8;
 };

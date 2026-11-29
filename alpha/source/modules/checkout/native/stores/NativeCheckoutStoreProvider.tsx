@@ -215,10 +215,10 @@ export default function NativeCheckoutStoreProviderWrapper(orderRequired) {
         v2(isGift);
       }
       closure_1_10(false);
-      yield "HermesInternal";
+      yield "JSON";
       isGift = tmp4;
       ({ orderLineItems: c0, subscriptionFacet: c1 } = orderLineItems);
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -240,7 +240,7 @@ export default function NativeCheckoutStoreProviderWrapper(orderRequired) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -283,7 +283,7 @@ export default function NativeCheckoutStoreProviderWrapper(orderRequired) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp12) {
         if (0 === c3) {

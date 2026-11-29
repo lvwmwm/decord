@@ -1,10 +1,10 @@
-// Module ID: 19162
-// Function ID: 19163
+// Module ID: 19173
+// Function ID: 19174
 // Name: openConjureDeleteAppChannelAlert
-// Dependencies: [5, 32, 19, 21, 12511, 19163, 1112, 4245, 6052, 12513, 6115, 5634, 6048, 2]
+// Dependencies: [5, 32, 19, 21, 12512, 19174, 1112, 4245, 6052, 12514, 6115, 5634, 6048, 2]
 // Exports: default
 
-// Module 19162 (openConjureDeleteAppChannelAlert)
+// Module 19173 (openConjureDeleteAppChannelAlert)
 import useAlertStore from "useAlertStore" /* 6048 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -52,7 +52,7 @@ function ConjureDeleteAppChannelAlert(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -100,7 +100,7 @@ function ConjureDeleteAppChannelAlert(arg0) {
             throw error;
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp31) {
           c3 = 3;
           throw tmp31;

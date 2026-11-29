@@ -1,13 +1,13 @@
-// Module ID: 15106
-// Function ID: 15107
+// Module ID: 15107
+// Function ID: 15108
 // Name: InputHost
-// Dependencies: [5, 3, 15105, 15107, 15108, 5857, 2]
+// Dependencies: [5, 3, 15106, 15108, 15109, 5857, 2]
 
-// Module 15106 (InputHost)
+// Module 15107 (InputHost)
 import LoggerDefault from "Logger" /* 3 */;
 import RTCConnection from "RTCConnection" /* 5857 */;
-import InputEvent from "InputEvent" /* 15105 */;
-import PassTheControllerExperimentDefault from "PassTheControllerExperiment" /* 15108 */;
+import InputEvent from "InputEvent" /* 15106 */;
+import PassTheControllerExperimentDefault from "PassTheControllerExperiment" /* 15109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -73,7 +73,7 @@ class InputHost {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -110,7 +110,7 @@ class InputHost {
           } else {
             pid.hook = value;
             c2 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp9) {
           c2 = 3;

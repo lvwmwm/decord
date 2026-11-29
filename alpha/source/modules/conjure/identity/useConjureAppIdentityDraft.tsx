@@ -1,10 +1,10 @@
-// Module ID: 18478
-// Function ID: 18479
+// Module ID: 18486
+// Function ID: 18487
 // Name: useConjureAppIdentityDraft
-// Dependencies: [32, 19, 18479, 7667, 2]
+// Dependencies: [32, 19, 18487, 7667, 2]
 // Exports: default
 
-// Module 18478 (useConjureAppIdentityDraft)
+// Module 18486 (useConjureAppIdentityDraft)
 import ConjureActionCreators from "ConjureActionCreators" /* 7667 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -23,7 +23,7 @@ export default function useConjureAppIdentityDraft(arg0) {
   let tmp7;
   let trimmed;
   let closure_0 = arg0;
-  const tmp = first(18479)(arg0);
+  const tmp = first(18487)(arg0);
   let obj = trimmed;
   const items = [arg0];
   const effect = trimmed.useEffect(() => {

@@ -1,18 +1,18 @@
-// Module ID: 19492
-// Function ID: 19493
+// Module ID: 19503
+// Function ID: 19504
 // Name: useSpeakerTooltips
-// Dependencies: [32, 19, 19490, 11788, 4889, 21, 19493, 19458, 10271, 11789, 1654, 1707, 9562, 19474, 1112, 4876, 19495, 9569, 2]
+// Dependencies: [32, 19, 19501, 11790, 4889, 21, 19504, 19469, 10272, 11791, 1654, 1707, 9562, 19485, 1112, 4876, 19506, 9569, 2]
 // Exports: default
 
-// Module 19492 (useSpeakerTooltips)
+// Module 19503 (useSpeakerTooltips)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1112 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11788 */;
-import VoicePanelConsoleFacepile from "VoicePanelConsoleFacepile" /* 19495 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11790 */;
+import VoicePanelConsoleFacepile from "VoicePanelConsoleFacepile" /* 19506 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConsoleVoiceUpsellStore from "ConsoleVoiceUpsellStore" /* 19490 */;
+import ConsoleVoiceUpsellStore from "ConsoleVoiceUpsellStore" /* 19501 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -46,13 +46,13 @@ export default function useSpeakerTooltips(targetRef, arg1) {
   let tmp17;
   let tmp18;
   let voiceUpsellDismissed;
-  const f118524 = () => {
+  const f118599 = () => {
     const obj = memo2;
     if (memo2.visible) {
       obj.onDismiss();
     }
   };
-  const f118525 = () => {
+  const f118600 = () => {
     const tmp = closure_1;
     if (!tmp) {
       callback1();
@@ -195,16 +195,16 @@ export default function useSpeakerTooltips(targetRef, arg1) {
     }
   }, items7);
   const items8 = [memo1];
-  const callback = obj2.useCallback(f118524, items8);
+  const callback = obj2.useCallback(f118599, items8);
   const items9 = [tmp, callback];
-  const effect1 = obj2.useEffect(f118525, items9);
+  const effect1 = obj2.useEffect(f118600, items9);
   const tmp6Result3 = require("useCoachmark");
   const coachmark = tmp6Result3.useCoachmark(targetRef, memo1);
   importDefault = tmp;
   const items10 = [memo2];
-  const callback1 = obj2.useCallback(f118524, items10);
+  const callback1 = obj2.useCallback(f118599, items10);
   const items11 = [tmp, callback1];
-  const effect2 = obj2.useEffect(f118525, items11);
+  const effect2 = obj2.useEffect(f118600, items11);
   const tmp6Result4 = require("useCoachmark");
   const coachmark1 = tmp6Result4.useCoachmark(targetRef, memo2);
 };

@@ -1,15 +1,15 @@
-// Module ID: 14559
-// Function ID: 14560
+// Module ID: 14560
+// Function ID: 14561
 // Name: CtaButton
-// Dependencies: [8813, 12593, 6825, 1112, 12595, 3595, 2]
+// Dependencies: [8813, 12594, 6825, 1112, 12596, 3595, 2]
 // Exports: createCtaButtons
 
-// Module 14559 (CtaButton)
+// Module 14560 (CtaButton)
 import intl5 from "intl" /* 1112 */;
 import _modDef3595 from "module_3595" /* 3595 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 6825 */;
-import CtaButtonUtils from "CtaButtonUtils" /* 12593 */;
-import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12595 */;
+import CtaButtonUtils from "CtaButtonUtils" /* 12594 */;
+import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12596 */;
 import ExplicitMediaStore from "ExplicitMediaStore" /* 8813 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ export function createCtaButtons(id, channel_id, arg2) {
     ({ reportFpTextColor: obj10.textColor, reportFpBackgroundColor: obj10.backgroundColor } = arg2);
     prop = undefined;
     if (ExplicitMediaStore.canSubmitFpReport(id)) {
-      prop = tmp(12593).CtaButtonType.MARK_AS_FALSE_POSITIVE;
+      prop = tmp(12594).CtaButtonType.MARK_AS_FALSE_POSITIVE;
     }
     return { ctaButton: obj3 };
   } else if (CtaButtonUtils.CtaButtonType.AGE_VERIFICATION_RETRY === ctaButtonType) {
@@ -47,7 +47,7 @@ export function createCtaButtons(id, channel_id, arg2) {
     const obj7 = { text: string(result ? t.DVywUB : t["/nicWo"]), textColor: null, backgroundColor: null, callback: prop1 };
     prop1 = undefined;
     if (needsAgeVerificationResult) {
-      prop1 = tmp(12593).CtaButtonType.AGE_VERIFICATION_RETRY;
+      prop1 = tmp(12594).CtaButtonType.AGE_VERIFICATION_RETRY;
     }
     const obj8 = { ctaButton: obj7, secondaryCtaButton: tmp7 };
     tmp7 = undefined;
@@ -58,7 +58,7 @@ export function createCtaButtons(id, channel_id, arg2) {
       ({ reportFpTextColor: obj9.textColor, reportFpBackgroundColor: obj9.backgroundColor } = arg2);
       prop2 = undefined;
       if (needsAgeVerificationResult) {
-        prop2 = tmp(12593).CtaButtonType.AGE_VERIFICATION_MANUAL_REVIEW;
+        prop2 = tmp(12594).CtaButtonType.AGE_VERIFICATION_MANUAL_REVIEW;
       }
       tmp7 = obj11;
     }

@@ -1,16 +1,16 @@
-// Module ID: 15327
-// Function ID: 15328
+// Module ID: 15328
+// Function ID: 15329
 // Name: ServerTagPreviewActionSheet
-// Dependencies: [19, 17, 8543, 21, 5043, 575, 8544, 8545, 15328, 5257, 5634, 1112, 5641, 7395, 7546, 7507, 2]
+// Dependencies: [19, 17, 8543, 21, 5043, 575, 8544, 8545, 15329, 5257, 5634, 1112, 5641, 7395, 7546, 7507, 2]
 // Exports: default
 
-// Module 15327 (ServerTagPreviewActionSheet)
+// Module 15328 (ServerTagPreviewActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import GuildProfileStore from "GuildProfileStore" /* 8543 */;
 import GuildProfileActionCreators from "GuildProfileActionCreators" /* 8545 */;
-import GuildSettingsServerTagPreviewDefault from "GuildSettingsServerTagPreview" /* 15328 */;
+import GuildSettingsServerTagPreviewDefault from "GuildSettingsServerTagPreview" /* 15329 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5043 */;

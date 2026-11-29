@@ -1,16 +1,16 @@
-// Module ID: 14281
-// Function ID: 14282
+// Module ID: 14282
+// Function ID: 14283
 // Name: YouScreenNavIcon
-// Dependencies: [19, 17, 21, 14282, 575, 9421, 5043, 14283, 1112, 8490, 5210, 5634, 2]
+// Dependencies: [19, 17, 21, 14283, 575, 9421, 5043, 14284, 1112, 8490, 5210, 5634, 2]
 
-// Module 14281 (YouScreenNavIcon)
+// Module 14282 (YouScreenNavIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import mergeProps from "mergeProps" /* 5210 */;
 import ClipView from "ClipView" /* 9421 */;
-import getIconSize from "getIconSize" /* 14282 */;
-import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 14283 */;
+import getIconSize from "getIconSize" /* 14283 */;
+import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 14284 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5043 */;

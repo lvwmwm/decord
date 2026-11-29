@@ -1,7 +1,7 @@
 // Module ID: 16491
 // Function ID: 16492
 // Name: FriendRequestsMutualGuildsSetting
-// Dependencies: [19, 9556, 1071, 16330, 4868, 7351, 1405, 11970, 1112, 2]
+// Dependencies: [19, 9556, 1071, 16331, 4868, 7351, 1405, 11972, 1112, 2]
 
 // Module 16491 (FriendRequestsMutualGuildsSetting)
 import Constants from "Constants" /* 1071 */;
@@ -10,9 +10,9 @@ import FlagUtilsAll from "FlagUtils" /* 1405 */;
 import UserSettings from "UserSettings" /* 4868 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7351 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16330 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16331 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 11970 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

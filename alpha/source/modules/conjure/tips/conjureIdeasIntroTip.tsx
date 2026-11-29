@@ -1,11 +1,11 @@
-// Module ID: 18695
-// Function ID: 18696
+// Module ID: 18703
+// Function ID: 18704
 // Name: conjureIdeasIntroTip
-// Dependencies: [18692, 2]
+// Dependencies: [18700, 2]
 // Exports: resolveIdeasIntroTip
 
-// Module 18695 (conjureIdeasIntroTip)
-import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 18692 */;
+// Module 18703 (conjureIdeasIntroTip)
+import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 18700 */;
 import size from "module_2" /* 2 */;
 
 function resolveIdeasIntroTip(agentIdle) {

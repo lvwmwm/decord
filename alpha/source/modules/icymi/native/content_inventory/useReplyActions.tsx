@@ -1,10 +1,10 @@
-// Module ID: 18362
-// Function ID: 18363
+// Module ID: 18370
+// Function ID: 18371
 // Name: useReplyActions
-// Dependencies: [5, 19, 4892, 8117, 1387, 1390, 5048, 504, 8591, 10063, 7847, 18363, 5099, 8345, 8245, 18361, 5257, 5725, 1112, 16401, 8924, 9538, 5625, 18363, 2120, 2]
+// Dependencies: [5, 19, 4892, 8117, 1387, 1390, 5048, 504, 8591, 10064, 7847, 18371, 5099, 8345, 8245, 18369, 5257, 5725, 1112, 16402, 8924, 9538, 5625, 18371, 2120, 2]
 // Exports: useReplyActions
 
-// Module 18362 (useReplyActions)
+// Module 18370 (useReplyActions)
 import EmojiConstants from "EmojiConstants" /* 1390 */;
 import asyncRequire from "asyncRequire" /* 2120 */;
 import MessageConstants from "MessageConstants" /* 5048 */;
@@ -101,7 +101,7 @@ export function useReplyActions(content) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -206,7 +206,7 @@ export function useReplyActions(content) {
             open("content_inventory_message_sent", obj18);
           }
           c4 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp69) {
           c4 = 3;
           throw tmp69;
@@ -255,7 +255,7 @@ export function useReplyActions(content) {
             obj2.feedItemActioned(obj3);
             const obj5 = { content, author: tmp, sendMessage, onPressEmoji: callback1 };
             const obj4 = ActionSheetActionCreatorsDefault;
-            obj4.openLazy(asyncRequire(18363, tmp10.paths), "ReactActionSheet", obj5);
+            obj4.openLazy(asyncRequire(18371, tmp10.paths), "ReactActionSheet", obj5);
           }
         }, items6),
       openEmojiPicker: callback2

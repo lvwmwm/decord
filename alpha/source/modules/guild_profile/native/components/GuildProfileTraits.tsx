@@ -1,10 +1,10 @@
-// Module ID: 14314
-// Function ID: 14315
+// Module ID: 14315
+// Function ID: 14316
 // Name: GuildProfileTraits
 // Dependencies: [19, 17, 21, 5043, 575, 1413, 4993, 7488, 5634, 2]
 // Exports: default
 
-// Module 14314 (GuildProfileTraits)
+// Module 14315 (GuildProfileTraits)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;

@@ -114,9 +114,9 @@ function pnpm_decayTs3(arg0, arg1) {
       callback,
       velocity: num,
       initialVelocity: 0,
-      current: "dispatch",
+      current: "fill",
       lastTimestamp: null,
-      startTimestamp: "ACTIVITY_USER_ACTION",
+      startTimestamp: true,
       reduceMotion: closure_6(obj.reduceMotion)
     };
     num = obj.velocity;

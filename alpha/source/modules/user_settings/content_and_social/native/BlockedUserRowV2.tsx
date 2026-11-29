@@ -1,10 +1,10 @@
-// Module ID: 16316
-// Function ID: 16317
+// Module ID: 16317
+// Function ID: 16318
 // Name: BlockedUserRowV2
-// Dependencies: [19, 1387, 21, 7850, 6379, 1112, 6133, 6144, 1186, 16317, 5641, 504, 2]
+// Dependencies: [19, 1387, 21, 7850, 6379, 1112, 6133, 6144, 1186, 16318, 5641, 504, 2]
 // Exports: default
 
-// Module 16316 (BlockedUserRowV2)
+// Module 16317 (BlockedUserRowV2)
 import Fragment from "Fragment" /* 21 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6133 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7850 */;
@@ -30,7 +30,7 @@ function BlockedUserRow(userRecord) {
   }
   const formatToPlainStringResult = formatToPlainString(izBDZN, { name: username });
   const TableRow = tmp2(6144).TableRow;
-  let obj2 = { user: userRecord, guildId: "Array", size: tmp2(1186).AvatarSizes.REFRESH_MEDIUM_32 };
+  let obj2 = { user: userRecord, guildId: "t", size: tmp2(1186).AvatarSizes.REFRESH_MEDIUM_32 };
   const Avatar = tmp2(1186).Avatar;
   const items = [{ name: "activate" }, { name: "unblock", label: formatToPlainStringResult }];
   ({

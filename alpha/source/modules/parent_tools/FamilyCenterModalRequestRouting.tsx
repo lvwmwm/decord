@@ -1,10 +1,10 @@
-// Module ID: 12598
-// Function ID: 12599
+// Module ID: 12599
+// Function ID: 12600
 // Name: FamilyCenterModalRequestRouting
 // Dependencies: [5, 8214, 8219, 8215, 2]
 // Exports: getRequestErrorTarget, resolveConnectionPrereqTarget
 
-// Module 12598 (FamilyCenterModalRequestRouting)
+// Module 12599 (FamilyCenterModalRequestRouting)
 import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8215 */;
 import FamilyCenterUtils from "FamilyCenterUtils" /* 8219 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -51,7 +51,7 @@ let obj = function _resolveConnectionPrereqTarget() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;

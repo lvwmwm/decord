@@ -1,9 +1,9 @@
-// Module ID: 11357
-// Function ID: 11358
+// Module ID: 11358
+// Function ID: 11359
 // Name: UserRow
-// Dependencies: [19, 17, 5044, 2165, 8326, 4892, 6014, 4985, 8945, 1071, 21, 1359, 5043, 575, 7847, 38, 11358, 11359, 5724, 11360, 7850, 8327, 504, 1186, 5634, 5099, 11364, 6379, 6944, 1112, 11383, 10762, 7186, 5641, 2154, 9023, 7137, 6133, 2120, 11384, 11385, 9366, 7077, 9080, 6771, 8714, 9809, 8633, 11387, 8723, 11388, 7181, 11291, 6144, 2]
+// Dependencies: [19, 17, 5044, 2165, 8326, 4892, 6014, 4985, 8945, 1071, 21, 1359, 5043, 575, 7847, 38, 11359, 11360, 5724, 11361, 7850, 8327, 504, 1186, 5634, 5099, 11365, 6379, 6944, 1112, 11384, 10763, 7186, 5641, 2154, 9023, 7137, 6133, 2120, 11385, 11386, 9366, 7077, 9080, 6771, 8714, 9810, 8633, 11388, 8723, 11389, 7181, 11292, 6144, 2]
 
-// Module 11357 (UserRow)
+// Module 11358 (UserRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -22,12 +22,12 @@ import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreator
 import UserRowConstants from "UserRowConstants" /* 8945 */;
 import PhoneCallIcon from "PhoneCallIcon" /* 9023 */;
 import BoostGemIcon2 from "BoostGemIcon" /* 9366 */;
-import XLargeIcon from "XLargeIcon" /* 10762 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 11359 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 11360 */;
-import ActivityStatusDefault from "ActivityStatus" /* 11364 */;
-import ActionButtonDefault from "ActionButton" /* 11383 */;
-import CrownIcon2 from "CrownIcon" /* 11385 */;
+import XLargeIcon from "XLargeIcon" /* 10763 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 11360 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 11361 */;
+import ActivityStatusDefault from "ActivityStatus" /* 11365 */;
+import ActionButtonDefault from "ActionButton" /* 11384 */;
+import CrownIcon2 from "CrownIcon" /* 11386 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
@@ -115,7 +115,7 @@ const UserRowModes = UserRowConstants.UserRowModes;
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = Fragment);
 let obj;
 if (PlatformUtils.isIOS()) {
-  obj = { lineHeight: "top" };
+  obj = { lineHeight: "isArray" };
 }
 let closure_18 = { CALL: "call", MESSAGE: "message", ACCEPT: "accept", DECLINE: "decline", CANCEL: "cancel", ACCEPT_SUGGESTION: "accept-suggestion", IGNORE_SUGGESTION: "ignore-suggestion", TOGGLE: "toggle" };
 let createStyles = createStyles_mod;
@@ -293,7 +293,7 @@ const memoResult = react.memo(function UserRow(type) {
     let zFfSFQ2;
     const items = [];
     if (NONE !== UserRowModes.ACTIONS) {
-      let obj2 = { accessibilityActions: items, actions: "Array" };
+      let obj2 = { accessibilityActions: items, actions: "isArray" };
       return obj2;
     } else {
       let tmp9;
@@ -434,7 +434,7 @@ const memoResult = react.memo(function UserRow(type) {
           onPress() {
                 let obj3;
                 const current = closure_1_26.current;
-                const obj2 = { userId: current.id, context: obj3, type: "HermesInternal", fromFriendSuggestion: null };
+                const obj2 = { userId: current.id, context: obj3, type: "JSON", fromFriendSuggestion: null };
                 obj3 = { location: isMobileOnline };
                 obj = user(NONE[20]);
                 obj.addRelationship(obj2);
@@ -577,7 +577,7 @@ const memoResult = react.memo(function UserRow(type) {
       if (analyticsLocations.DECLINE !== actionName) {
         if (analyticsLocations.CANCEL !== actionName) {
           if (analyticsLocations.ACCEPT_SUGGESTION === actionName) {
-            const obj4 = { userId: user.id, context: obj7, type: "HermesInternal", fromFriendSuggestion: null };
+            const obj4 = { userId: user.id, context: obj7, type: "JSON", fromFriendSuggestion: null };
             obj7 = { location: Friends_v2 };
             const obj2 = RelationshipActionCreatorsDefault;
             obj2.addRelationship(obj4);

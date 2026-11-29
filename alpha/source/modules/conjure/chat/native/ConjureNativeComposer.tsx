@@ -1,10 +1,10 @@
-// Module ID: 18852
-// Function ID: 18853
+// Module ID: 18864
+// Function ID: 18865
 // Name: ConjureNativeComposer
-// Dependencies: [5, 32, 19, 17, 5044, 7703, 18664, 11085, 21, 575, 5043, 1112, 4245, 5607, 11084, 7942, 18853, 14767, 18854, 1379, 12995, 12442, 18662, 18537, 18701, 18855, 18498, 18539, 504, 18826, 10702, 13528, 10310, 10703, 12435, 11742, 5257, 18565, 13200, 18733, 16526, 5741, 13207, 9068, 9632, 13214, 5104, 18856, 5634, 2]
+// Dependencies: [5, 32, 19, 17, 5044, 7703, 18672, 11086, 21, 575, 5043, 1112, 4245, 5607, 11085, 7942, 18865, 14768, 18866, 1379, 12996, 12443, 18670, 18538, 18709, 18867, 18506, 18540, 504, 18834, 10703, 13529, 10311, 10704, 12436, 11744, 5257, 18566, 13201, 18741, 16526, 5741, 13208, 9068, 9632, 13215, 5104, 18868, 5634, 2]
 // Exports: default
 
-// Module 18852 (ConjureNativeComposer)
+// Module 18864 (ConjureNativeComposer)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
@@ -13,32 +13,32 @@ import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5257 */;
 import useToken from "useToken" /* 5607 */;
 import SendMessageIcon from "SendMessageIcon" /* 5741 */;
 import PlusLargeIcon from "PlusLargeIcon" /* 9632 */;
-import MusicIcon from "MusicIcon" /* 10310 */;
-import ImageCarousel from "ImageCarousel" /* 11084 */;
-import ImageCarouselConstants from "ImageCarouselConstants" /* 11085 */;
-import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11742 */;
-import FileUpIcon from "FileUpIcon" /* 12435 */;
-import ChatInputParser from "ChatInputParser" /* 12442 */;
-import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 12995 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13200 */;
-import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13207 */;
-import ImagesIcon from "ImagesIcon" /* 13528 */;
+import MusicIcon from "MusicIcon" /* 10311 */;
+import ImageCarousel from "ImageCarousel" /* 11085 */;
+import ImageCarouselConstants from "ImageCarouselConstants" /* 11086 */;
+import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11744 */;
+import FileUpIcon from "FileUpIcon" /* 12436 */;
+import ChatInputParser from "ChatInputParser" /* 12443 */;
+import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 12996 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13201 */;
+import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13208 */;
+import ImagesIcon from "ImagesIcon" /* 13529 */;
 import FiltersHorizontalIcon from "FiltersHorizontalIcon" /* 16526 */;
-import conjureStoredAttachments2 from "conjureStoredAttachments" /* 18537 */;
-import ConjureModelSettingsSheet from "ConjureModelSettingsSheet" /* 18565 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 18662 */;
-import conjureMentions from "conjureMentions" /* 18701 */;
-import StopIcon from "StopIcon" /* 18733 */;
-import conjurePickedFiles from "conjurePickedFiles" /* 18826 */;
-import conjureComposerPills from "conjureComposerPills" /* 18853 */;
-import ConjureChatActionCreators from "ConjureChatActionCreators" /* 18854 */;
+import conjureStoredAttachments2 from "conjureStoredAttachments" /* 18538 */;
+import ConjureModelSettingsSheet from "ConjureModelSettingsSheet" /* 18566 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 18670 */;
+import conjureMentions from "conjureMentions" /* 18709 */;
+import StopIcon from "StopIcon" /* 18741 */;
+import conjurePickedFiles from "conjurePickedFiles" /* 18834 */;
+import conjureComposerPills from "conjureComposerPills" /* 18865 */;
+import ConjureChatActionCreators from "ConjureChatActionCreators" /* 18866 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
 import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7703 */;
-import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 18664 */;
+import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 18672 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
 import size_mod from "module_2" /* 2 */;
@@ -663,7 +663,7 @@ export default function ConjureNativeComposer(projectId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -694,7 +694,7 @@ export default function ConjureNativeComposer(projectId) {
         } else {
           projectId(value);
           onSend = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp9) {
         onSend = 3;
@@ -735,7 +735,7 @@ export default function ConjureNativeComposer(projectId) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -784,7 +784,7 @@ export default function ConjureNativeComposer(projectId) {
               }));
             }
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp16) {
           c4 = 3;
@@ -890,7 +890,7 @@ export default function ConjureNativeComposer(projectId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -943,7 +943,7 @@ export default function ConjureNativeComposer(projectId) {
           closure_128_44();
         }
         onSend = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp25) {
         onSend = 3;
         throw tmp25;

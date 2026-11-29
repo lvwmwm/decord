@@ -1,9 +1,9 @@
-// Module ID: 19886
-// Function ID: 19887
+// Module ID: 19895
+// Function ID: 19896
 // Name: StageBoostUpsellManager
 // Dependencies: [5258, 4892, 4975, 4946, 6800, 7475, 5257, 6811, 8640, 4900, 6860, 2120, 2]
 
-// Module 19886 (StageBoostUpsellManager)
+// Module 19895 (StageBoostUpsellManager)
 import asyncRequire from "asyncRequire" /* 2120 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 4900 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;

@@ -1,7 +1,7 @@
 // Module ID: 9412
 // Function ID: 9413
 // Name: ProductPurchaseSuccessModal
-// Dependencies: [32, 717, 19, 17, 5044, 1071, 21, 5043, 575, 2113, 9411, 7198, 7247, 1112, 1654, 5644, 5253, 5259, 6321, 9413, 5607, 5598, 9416, 9417, 504, 9425, 9429, 9441, 8911, 9432, 5730, 7480, 9444, 9467, 9418, 9484, 11288, 11951, 5634, 6323, 5641, 2]
+// Dependencies: [32, 717, 19, 17, 5044, 1071, 21, 5043, 575, 2113, 9411, 7198, 7247, 1112, 1654, 5644, 5253, 5259, 6321, 9413, 5607, 5598, 9416, 9417, 504, 9425, 9429, 9441, 8911, 9432, 5730, 7480, 9444, 9467, 9418, 9484, 11289, 11953, 5634, 6323, 5641, 2]
 // Exports: default
 
 // Module 9412 (ProductPurchaseSuccessModal)
@@ -484,12 +484,12 @@ export default function ProductPurchaseSuccessModal(orbBalancePriorToPurchase) {
       tmp43Result2 = tmp43(tmp4(9484), obj16);
     } else if (require("CollectiblesItemType").CollectiblesItemType.PROFILE_FRAME === type) {
       const obj17 = { user: currentUser, profileFrame: product.items[0] };
-      tmp43Result2 = tmp43(tmp4(11288), obj17);
+      tmp43Result2 = tmp43(tmp4(11289), obj17);
     } else {
       tmp43Result2 = null;
       if (require("CollectiblesItemType").CollectiblesItemType.NAMEPLATE === type) {
         const obj18 = { user: currentUser, nameplate: product.items[0], animate: true };
-        tmp43Result2 = tmp43(tmp2(11951).NameplatePreview, obj18);
+        tmp43Result2 = tmp43(tmp2(11953).NameplatePreview, obj18);
       }
     }
     items14 = [tmp44(View, obj12), ];

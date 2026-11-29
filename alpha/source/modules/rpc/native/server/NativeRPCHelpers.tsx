@@ -1,13 +1,13 @@
-// Module ID: 10221
-// Function ID: 10222
+// Module ID: 10222
+// Function ID: 10223
 // Name: NativeRPCHelpers
-// Dependencies: [5, 5797, 1071, 10222, 7644, 2]
+// Dependencies: [5, 5797, 1071, 10223, 7644, 2]
 // Exports: getDeprecatedVoiceSettings, getVoiceSettings, validateSocketClient
 
-// Module 10221 (NativeRPCHelpers)
+// Module 10222 (NativeRPCHelpers)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 5797 */;
-import RPCHelpers from "RPCHelpers" /* 10222 */;
+import RPCHelpers from "RPCHelpers" /* 10223 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ let closure_0 = _asyncToGenerator(async function(arg0, value, arg2) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

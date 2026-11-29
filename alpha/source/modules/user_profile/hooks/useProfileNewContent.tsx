@@ -1,13 +1,13 @@
-// Module ID: 15034
-// Function ID: 15035
+// Module ID: 15035
+// Function ID: 15036
 // Name: useProfileNewContent
-// Dependencies: [11117, 1387, 6163, 15035, 15036, 504, 6308, 6307, 11116, 2]
+// Dependencies: [11118, 1387, 6163, 15036, 15037, 504, 6308, 6307, 11117, 2]
 // Exports: default
 
-// Module 15034 (useProfileNewContent)
+// Module 15035 (useProfileNewContent)
 import ProfileReadStateUtils from "ProfileReadStateUtils" /* 6307 */;
 import ProfileReadStateSection from "ProfileReadStateSection" /* 6308 */;
-import WishlistStore from "WishlistStore" /* 11117 */;
+import WishlistStore from "WishlistStore" /* 11118 */;
 import UserStore from "UserStore" /* 1387 */;
 import UserProfileStore from "UserProfileStore" /* 6163 */;
 import size from "module_2" /* 2 */;

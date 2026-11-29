@@ -1,10 +1,10 @@
-// Module ID: 18035
-// Function ID: 18036
+// Module ID: 18043
+// Function ID: 18044
 // Name: selectDiscoverServerAction
 // Dependencies: [8933, 2]
 // Exports: selectDiscoverServerAction
 
-// Module 18035 (selectDiscoverServerAction)
+// Module 18043 (selectDiscoverServerAction)
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8933 */;
 import size from "module_2" /* 2 */;
 

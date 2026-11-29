@@ -1,9 +1,9 @@
-// Module ID: 17970
-// Function ID: 17971
+// Module ID: 17978
+// Function ID: 17979
 // Name: VoiceConnectFeedbackExperiment
 // Dependencies: [1452, 2]
 
-// Module 17970 (VoiceConnectFeedbackExperiment)
+// Module 17978 (VoiceConnectFeedbackExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

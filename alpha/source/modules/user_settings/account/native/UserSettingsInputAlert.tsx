@@ -1,9 +1,9 @@
-// Module ID: 16283
-// Function ID: 16284
+// Module ID: 16284
+// Function ID: 16285
 // Name: UserSettingsInputAlert
 // Dependencies: [19, 21, 1285, 6115, 5634, 7274, 6118, 7048, 2]
 
-// Module 16283 (UserSettingsInputAlert)
+// Module 16284 (UserSettingsInputAlert)
 import HTTPUtils from "HTTPUtils" /* 1285 */;
 import Stack_Stack from "Stack/Stack" /* 6115 */;
 import AlertDefault from "Alert" /* 6118 */;
@@ -16,7 +16,7 @@ let closure_4;
 let tmp2;
 const KeyboardAwareViewDefault = tmp2(7048);
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
-const hasOwnProperty = { input: "", error: "analyticsLocations" };
+const hasOwnProperty = { input: "", error: "assign" };
 const PureComponent = react.PureComponent;
 class UserSettingsInputAlert extends PureComponent {
   constructor() {

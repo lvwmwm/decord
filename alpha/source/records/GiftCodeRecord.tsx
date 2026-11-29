@@ -1,9 +1,9 @@
-// Module ID: 11144
-// Function ID: 11145
+// Module ID: 11145
+// Function ID: 11146
 // Name: GiftCodeRecord
 // Dependencies: [1407, 9145, 9164, 2171, 1389, 2169, 1405, 2]
 
-// Module 11144 (GiftCodeRecord)
+// Module 11145 (GiftCodeRecord)
 import PremiumConstants from "PremiumConstants" /* 1389 */;
 import _modDef2169 from "module_2169" /* 2169 */;
 import Record from "Record" /* 1407 */;

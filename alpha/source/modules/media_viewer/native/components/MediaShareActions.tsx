@@ -1,7 +1,7 @@
 // Module ID: 8913
 // Function ID: 8914
 // Name: MediaShareActions
-// Dependencies: [19, 8914, 4892, 6391, 8937, 1071, 6788, 21, 563, 8938, 8838, 5257, 8811, 6403, 8691, 8807, 7538, 5724, 7812, 5722, 8940, 6126, 5222, 12231, 2120, 12215, 8695, 5745, 1112, 9001, 12879, 5739, 14110, 11742, 7147, 7546, 7548, 2]
+// Dependencies: [19, 8914, 4892, 6391, 8937, 1071, 6788, 21, 563, 8938, 8838, 5257, 8811, 6403, 8691, 8807, 7538, 5724, 7812, 5722, 8940, 6126, 5222, 12232, 2120, 12216, 8695, 5745, 1112, 9001, 12880, 5739, 14111, 11744, 7147, 7546, 7548, 2]
 // Exports: default
 
 // Module 8913 (MediaShareActions)
@@ -26,9 +26,9 @@ import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8807 */
 import MediaSourceUtil from "MediaSourceUtil" /* 8811 */;
 import ForwardModalUtils from "ForwardModalUtils" /* 8940 */;
 import ForwardingIconDefault from "ForwardingIcon" /* 9001 */;
-import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11742 */;
-import ShareIcon from "ShareIcon" /* 12879 */;
-import WindowLaunchIcon from "WindowLaunchIcon" /* 14110 */;
+import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11744 */;
+import ShareIcon from "ShareIcon" /* 12880 */;
+import WindowLaunchIcon from "WindowLaunchIcon" /* 14111 */;
 import react from "react" /* 19 */;
 import ICYMIStore from "ICYMIStore" /* 8914 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -158,14 +158,14 @@ function useMediaShareActions(source) {
       if ("embed" !== source.accessoryType) {
         const attachmentId = tmp8.attachmentId;
         if (null != attachmentId) {
-          const obj3 = { message: stateFromStores, source: "media-viewer", initialSelectedDestinations: "Array", forwardOptions: obj4 };
+          const obj3 = { message: stateFromStores, source: "media-viewer", initialSelectedDestinations: "t", forwardOptions: obj4 };
           obj4 = { onlyAttachmentIds: items };
           items = [attachmentId];
           const obj5 = ForwardModalUtils;
           obj5.openForwardModal(obj3);
         }
       } else {
-        const obj6 = { message: stateFromStores, source: "media-viewer", initialSelectedDestinations: "Array", forwardOptions: obj7 };
+        const obj6 = { message: stateFromStores, source: "media-viewer", initialSelectedDestinations: "t", forwardOptions: obj7 };
         obj7 = { onlyEmbedIndices: items1 };
         items1 = [source.mediaIndex];
         const obj2 = ForwardModalUtils;
@@ -199,7 +199,7 @@ function useMediaShareActions(source) {
       const obj2 = { messageId: null, channelId: null, attachmentId };
       ({ messageId: obj3.messageId, channelId: obj3.channelId } = source);
       const tmpResult = ActionSheetActionCreatorsDefault;
-      tmpResult.openLazy(asyncRequire(12231, tmp2.paths), closure_11, obj2);
+      tmpResult.openLazy(asyncRequire(12232, tmp2.paths), closure_11, obj2);
     }
   }, items8);
   let tmpResult = tmp(tmp2[25]);

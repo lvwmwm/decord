@@ -1,14 +1,14 @@
-// Module ID: 17372
-// Function ID: 17373
+// Module ID: 17380
+// Function ID: 17381
 // Name: DevToolsPerformanceTestingScreen
-// Dependencies: [19, 17, 21, 5043, 575, 1501, 1629, 6140, 17212, 6144, 16030, 2]
+// Dependencies: [19, 17, 21, 5043, 575, 1501, 1629, 6140, 17220, 6144, 16031, 2]
 
-// Module 17372 (DevToolsPerformanceTestingScreen)
+// Module 17380 (DevToolsPerformanceTestingScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import DevToolsNavigator from "DevToolsNavigator" /* 16030 */;
+import DevToolsNavigator from "DevToolsNavigator" /* 16031 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5043 */;
 import size from "module_2" /* 2 */;

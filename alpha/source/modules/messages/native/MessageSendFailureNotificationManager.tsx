@@ -1,14 +1,14 @@
-// Module ID: 20362
-// Function ID: 20363
+// Module ID: 20371
+// Function ID: 20372
 // Name: MessageSendFailureNotificationManager
-// Dependencies: [4946, 5076, 1387, 2119, 1071, 7728, 10627, 10629, 10278, 1112, 7475, 2]
+// Dependencies: [4946, 5076, 1387, 2119, 1071, 7728, 10628, 10630, 10279, 1112, 7475, 2]
 
-// Module 20362 (MessageSendFailureNotificationManager)
+// Module 20371 (MessageSendFailureNotificationManager)
 import intl3 from "intl" /* 1112 */;
 import Constants2 from "Constants" /* 7728 */;
-import PushNotificationDefault from "PushNotification" /* 10278 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10627 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10629 */;
+import PushNotificationDefault from "PushNotification" /* 10279 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10628 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10630 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
 import UserStore from "UserStore" /* 1387 */;

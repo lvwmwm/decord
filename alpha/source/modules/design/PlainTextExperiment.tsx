@@ -1,10 +1,10 @@
-// Module ID: 16022
-// Function ID: 16023
+// Module ID: 16023
+// Function ID: 16024
 // Name: PlainTextExperiment
 // Dependencies: [1451, 2]
 // Exports: usePlainTextExperiment
 
-// Module 16022 (PlainTextExperiment)
+// Module 16023 (PlainTextExperiment)
 import ApexExperiment from "ApexExperiment" /* 1451 */;
 import size from "module_2" /* 2 */;
 

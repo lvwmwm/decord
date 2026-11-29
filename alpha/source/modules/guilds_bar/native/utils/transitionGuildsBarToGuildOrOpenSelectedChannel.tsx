@@ -1,10 +1,10 @@
-// Module ID: 18043
-// Function ID: 18044
+// Module ID: 18051
+// Function ID: 18052
 // Name: transitionGuildsBarToGuildOrOpenSelectedChannel
 // Dependencies: [4946, 5076, 1071, 5220, 5219, 6126, 8601, 2]
 // Exports: default
 
-// Module 18043 (transitionGuildsBarToGuildOrOpenSelectedChannel)
+// Module 18051 (transitionGuildsBarToGuildOrOpenSelectedChannel)
 import Constants from "Constants" /* 1071 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5219 */;
 import RootNavigationRef from "RootNavigationRef" /* 5220 */;

@@ -1,9 +1,9 @@
-// Module ID: 11437
-// Function ID: 11438
+// Module ID: 11438
+// Function ID: 11439
 // Name: DetailedGuildIdentityUserRow
 // Dependencies: [19, 17, 1387, 21, 5043, 575, 6807, 5099, 8632, 1186, 504, 8088, 6144, 2]
 
-// Module 11437 (DetailedGuildIdentityUserRow)
+// Module 11438 (DetailedGuildIdentityUserRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -51,7 +51,7 @@ const memoResult = react.memo(function DetailedGuildIdentityUser(contentHeight) 
     let tmp8Result = null;
     const obj3 = { style: tmp.mainIdentity, children: items1 };
     if (hasAvatarForGuildResult) {
-      const obj4 = { size: native.AvatarSizes.SIZE_16, style: tmp.primaryAvatar, user, guildId: "Array" };
+      const obj4 = { size: native.AvatarSizes.SIZE_16, style: tmp.primaryAvatar, user, guildId: "t" };
       const Avatar = native.Avatar;
       tmp8Result = tmp8(Avatar, obj4);
     }

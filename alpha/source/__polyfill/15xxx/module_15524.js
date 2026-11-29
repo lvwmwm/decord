@@ -1,19 +1,12 @@
 // Module ID: 15524
 // Function ID: 15525
-// Dependencies: [15510]
+// Dependencies: [15512]
 
 // Module 15524
-import _mod15510 from "module_15510" /* 15510 */;
+import _mod15512 from "module_15512" /* 15512 */;
 
 
 export default (arg0, arg1) => {
-  const tmp = _mod15510(arg0, arg1);
-  let prerelease = null;
-  if (tmp) {
-    prerelease = null;
-    if (tmp.prerelease.length) {
-      prerelease = tmp.prerelease;
-    }
-  }
-  return prerelease;
+  const tmp = new _mod15512(arg0, arg1);
+  return tmp.patch;
 };

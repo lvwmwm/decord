@@ -1,7 +1,7 @@
 // Module ID: 16571
 // Function ID: 16572
 // Name: BountiesModalAdvertiserCta
-// Dependencies: [19, 5044, 6871, 21, 5253, 5256, 16572, 9929, 9931, 6878, 8393, 6876, 16573, 16535, 504, 1654, 16536, 9575, 2]
+// Dependencies: [19, 5044, 6871, 21, 5253, 5256, 16572, 9930, 9932, 6878, 8393, 6876, 16573, 16535, 504, 1654, 16536, 9575, 2]
 // Exports: default
 
 // Module 16571 (BountiesModalAdvertiserCta)
@@ -13,7 +13,7 @@ import QuestContent from "QuestContent" /* 6876 */;
 import AdCreativeType from "AdCreativeType" /* 6878 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
 import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 9575 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9931 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9932 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
 import size from "module_2" /* 2 */;

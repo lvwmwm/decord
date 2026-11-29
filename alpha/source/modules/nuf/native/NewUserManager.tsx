@@ -1,18 +1,18 @@
-// Module ID: 19807
-// Function ID: 19808
+// Module ID: 19816
+// Function ID: 19817
 // Name: NewUserManager
-// Dependencies: [5, 7306, 7462, 1387, 5848, 13707, 1071, 13761, 19808, 13677, 13706, 1091, 10429, 572, 7475, 13684, 13792, 2]
+// Dependencies: [5, 7306, 7462, 1387, 5848, 13708, 1071, 13762, 19817, 13678, 13707, 1091, 10430, 572, 7475, 13685, 13793, 2]
 
-// Module 19807 (NewUserManager)
+// Module 19816 (NewUserManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10429 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13677 */;
-import NUFActionCreators from "NUFActionCreators" /* 13706 */;
-import NUFConstants from "NUFConstants" /* 13707 */;
-import HubConstants from "HubConstants" /* 13761 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 19808 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13678 */;
+import NUFActionCreators from "NUFActionCreators" /* 13707 */;
+import NUFConstants from "NUFConstants" /* 13708 */;
+import HubConstants from "HubConstants" /* 13762 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 19817 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import PhoneStore from "PhoneStore" /* 7306 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7462 */;
@@ -183,11 +183,11 @@ class NewUserManager extends AutomaticLifecycleManager {
         const obj = { skip: flag };
         closure_132_1.handleOnboardingStep(obj);
       }
-      await "HermesInternal";
+      await "JSON";
       flag = closure_0.skip ?? false;
       flag2 = tmp80.skipAttempt ?? false;
       flag3 = tmp80.back ?? false;
-      return "Path";
+      return "formatToPlainString";
     });
     applyArgumentsResult.handleOnboardingStep = function() {
       return closure_0(...arguments);

@@ -1,10 +1,10 @@
-// Module ID: 14313
-// Function ID: 14314
+// Module ID: 14314
+// Function ID: 14315
 // Name: GuildProfileGamesActionSheet
-// Dependencies: [19, 17, 21, 8746, 8755, 6144, 14308, 5043, 14312, 8725, 1112, 5257, 8724, 2120, 5271, 5275, 6140, 2]
+// Dependencies: [19, 17, 21, 8746, 8755, 6144, 14309, 5043, 14313, 8725, 1112, 5257, 8724, 2120, 5271, 5275, 6140, 2]
 // Exports: default
 
-// Module 14313 (GuildProfileGamesActionSheet)
+// Module 14314 (GuildProfileGamesActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2120 */;
@@ -43,7 +43,7 @@ export default function GuildProfileGamesActionSheet(profile) {
   const id = profile.id;
   const gameActivity = profile.gameActivity;
   const tmp = closure_7();
-  let obj = id(14312);
+  let obj = id(14313);
   const allGuildProfileGames = obj.useAllGuildProfileGames(profile);
   const obj2 = id(8725);
   const bottomSheetRef = obj2.useBottomSheetRef().bottomSheetRef;

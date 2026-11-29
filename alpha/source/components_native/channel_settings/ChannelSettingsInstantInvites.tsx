@@ -1,18 +1,18 @@
-// Module ID: 19177
-// Function ID: 19178
+// Module ID: 19188
+// Function ID: 19189
 // Name: ChannelSettingsInstantInvites
-// Dependencies: [32, 19, 17, 8113, 4892, 1071, 21, 5043, 575, 1629, 504, 8112, 11426, 1186, 11444, 11445, 1112, 7395, 19178, 7411, 2]
+// Dependencies: [32, 19, 17, 8113, 4892, 1071, 21, 5043, 575, 1629, 504, 8112, 11427, 1186, 11445, 11446, 1112, 7395, 19189, 7411, 2]
 // Exports: default
 
-// Module 19177 (ChannelSettingsInstantInvites)
+// Module 19188 (ChannelSettingsInstantInvites)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
 import FastestListDefault from "FastestList" /* 7411 */;
-import InstantInvite from "InstantInvite" /* 11426 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11444 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11445 */;
+import InstantInvite from "InstantInvite" /* 11427 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11445 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11446 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelSettingsStore from "ChannelSettingsStore" /* 8113 */;
@@ -153,7 +153,7 @@ export default function ConnectedChannelSettingsInstantInvites() {
   const tmp19 = closure_9;
   if (memo1.length > 0) {
     const obj8 = { item: memo1[0], onMeasured: callback };
-    tmp19Result = tmp19(tmp2(19178), obj8);
+    tmp19Result = tmp19(tmp2(19189), obj8);
   }
   items8[1] = tmp19Result;
   tmp17Result = tmp17(tmp18, obj7);

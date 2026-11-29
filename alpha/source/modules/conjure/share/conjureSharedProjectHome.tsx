@@ -1,10 +1,10 @@
-// Module ID: 12006
-// Function ID: 12007
+// Module ID: 12008
+// Function ID: 12009
 // Name: conjureSharedProjectHome
 // Dependencies: [4914, 6935, 2]
 // Exports: canLaunchSharedProject, getSharedProjectHomeGuildId
 
-// Module 12006 (conjureSharedProjectHome)
+// Module 12008 (conjureSharedProjectHome)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 6935 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import size from "module_2" /* 2 */;

@@ -1,15 +1,15 @@
-// Module ID: 12235
-// Function ID: 12236
+// Module ID: 12236
+// Function ID: 12237
 // Name: PollsActionCreators
-// Dependencies: [5, 4976, 8302, 502, 4892, 8117, 6799, 6391, 8124, 11933, 1071, 38, 6046, 1112, 6991, 6995, 12236, 12242, 6013, 12, 504, 572, 5625, 12261, 5050, 12246, 8245, 10065, 5792, 2]
+// Dependencies: [5, 4976, 8302, 502, 4892, 8117, 6799, 6391, 8124, 11935, 1071, 38, 6046, 1112, 6991, 6995, 12237, 12243, 6013, 12, 504, 572, 5625, 12262, 5050, 12247, 8245, 10066, 5792, 2]
 
-// Module 12235 (PollsActionCreators)
+// Module 12236 (PollsActionCreators)
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6013 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6991 */;
 import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6995 */;
 import DraftStore from "DraftStore" /* 8117 */;
-import PollInteractionUtilsAll from "PollInteractionUtils" /* 12236 */;
+import PollInteractionUtilsAll from "PollInteractionUtils" /* 12237 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LurkingStore from "LurkingStore" /* 4976 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8302 */;
@@ -18,7 +18,7 @@ import ChannelStore from "ChannelStore" /* 4892 */;
 import GuildVerificationStore from "GuildVerificationStore" /* 6799 */;
 import MessageStore from "MessageStore" /* 6391 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8124 */;
-import PollsInteractionStore from "PollsInteractionStore" /* 11933 */;
+import PollsInteractionStore from "PollsInteractionStore" /* 11935 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -236,10 +236,10 @@ let obj = function _optimisticallySetAnswers() {
         obj = { value, done: true };
         return obj;
       }
-      await "HermesInternal";
+      await "JSON";
       closure_2 = tmp;
       ({ channelId: c0, messageId: c1, answerIds: c2 } = channelId);
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -397,10 +397,10 @@ obj = function _handlePollSubmitVote() {
           }
         });
       }
-      await "HermesInternal";
+      await "JSON";
       answerIds = tmp5;
       ({ channelId: c0, messageId: c1 } = closure_0);
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -426,7 +426,7 @@ obj = function _handleClearPollVote() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -446,7 +446,7 @@ obj = function _handleClearPollVote() {
               channel = undefined;
               c3 = 1;
               c4 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {
@@ -485,7 +485,7 @@ obj = function _handleClearPollVote() {
                 }
               }
               c4 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else if (arg0 === 1) {
             c4 = 3;
@@ -615,9 +615,9 @@ obj = function _handlePollActionTapped() {
         obj = { value, done: true };
         return obj;
       }
-      await "HermesInternal";
+      await "JSON";
       ({ channelId: c0, messageId: c1, type: c2 } = closure_0);
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -653,7 +653,7 @@ obj = function _createPoll() {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -681,7 +681,7 @@ obj = function _createPoll() {
                 obj5 = undefined;
                 layout_type = 1;
                 c6 = 1;
-                return { value: "Path", done: true };
+                return { value: "formatToPlainString", done: true };
               }
             } else if (1 === layout_type) {
               if (arg0 === 1) {
@@ -786,7 +786,7 @@ obj = function _createPoll() {
                 duration = 0;
               }
               c6 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp33) {
             closure_3 = tmp33;
@@ -845,9 +845,9 @@ obj = function _endPollEarly() {
         c4 = 3;
         return { value, done: true };
       }
-      await "HermesInternal";
+      await "JSON";
       ({ channelId: c0, messageId: c1 } = closure_0);
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;

@@ -123,8 +123,8 @@ export function normalizeCSSTransitionProperties(prevTransitionProperties) {
       }
     }
     if (flag) {
-      tmp20 = { specificProperties: "Array", settings };
-      const obj3 = { specificProperties: "Array", settings };
+      tmp20 = { specificProperties: "t", settings };
+      const obj3 = { specificProperties: "t", settings };
     } else {
       tmp20 = null;
       if (set.size) {

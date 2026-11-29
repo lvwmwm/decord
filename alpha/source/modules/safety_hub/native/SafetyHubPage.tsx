@@ -1,10 +1,10 @@
-// Module ID: 16250
-// Function ID: 16251
+// Module ID: 16251
+// Function ID: 16252
 // Name: SafetyHubPage
-// Dependencies: [19, 17, 502, 7912, 7886, 1071, 21, 6839, 12552, 8083, 7941, 1112, 504, 3595, 5634, 16251, 1400, 16252, 5043, 575, 16253, 12592, 12550, 16247, 5604, 12549, 1256, 5811, 5816, 5257, 16254, 2120, 16255, 16257, 2]
+// Dependencies: [19, 17, 502, 7912, 7886, 1071, 21, 6839, 12553, 8083, 7941, 1112, 504, 3595, 5634, 16252, 1400, 16253, 5043, 575, 16254, 12593, 12551, 16248, 5604, 12550, 1256, 5811, 5816, 5257, 16255, 2120, 16256, 16258, 2]
 // Exports: default
 
-// Module 16250 (SafetyHubPage)
+// Module 16251 (SafetyHubPage)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1112 */;
@@ -19,10 +19,10 @@ import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /
 import SafetyHubConstants from "SafetyHubConstants" /* 7886 */;
 import InlineNotice6 from "InlineNotice" /* 7941 */;
 import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8083 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12549 */;
-import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12552 */;
-import useAvailableAgeVerificationMethods from "useAvailableAgeVerificationMethods" /* 16251 */;
-import useShouldShowInitialGoogleWalletBanner from "useShouldShowInitialGoogleWalletBanner" /* 16252 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12550 */;
+import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12553 */;
+import useAvailableAgeVerificationMethods from "useAvailableAgeVerificationMethods" /* 16252 */;
+import useShouldShowInitialGoogleWalletBanner from "useShouldShowInitialGoogleWalletBanner" /* 16253 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -265,7 +265,7 @@ export default function SafetyHubPage(visible) {
     if (tmp) {
       if (null != safetyHubFetchError) {
         const obj2 = ActionSheetActionCreatorsDefault;
-        obj2.openLazy(asyncRequire(16254, dependencyMap.paths), "SafetyHubErrorActionSheet", {});
+        obj2.openLazy(asyncRequire(16255, dependencyMap.paths), "SafetyHubErrorActionSheet", {});
       }
     }
     const obj = ActionSheetActionCreatorsDefault;

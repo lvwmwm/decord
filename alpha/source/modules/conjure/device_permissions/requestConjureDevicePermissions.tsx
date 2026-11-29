@@ -1,17 +1,17 @@
-// Module ID: 11472
-// Function ID: 11473
+// Module ID: 11474
+// Function ID: 11475
 // Name: requestConjureDevicePermissions
-// Dependencies: [5, 2165, 6936, 11473, 6937, 1088, 11474, 5827, 11475, 572, 2]
+// Dependencies: [5, 2165, 6936, 11475, 6937, 1088, 11476, 5827, 11477, 572, 2]
 // Exports: default, getConjureDevicePermissionStatus
 
-// Module 11472 (requestConjureDevicePermissions)
+// Module 11474 (requestConjureDevicePermissions)
 import DurationsDefault from "Durations" /* 1088 */;
 import FramesConstants from "FramesConstants" /* 6937 */;
-import conjureDevicePermissions from "conjureDevicePermissions" /* 11474 */;
+import conjureDevicePermissions from "conjureDevicePermissions" /* 11476 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
 import FramesStore from "FramesStore" /* 6936 */;
-import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 11473 */;
+import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 11475 */;
 import size from "module_2" /* 2 */;
 
 let application, c1, c5, c6, closure_3, frameByIframeId;
@@ -47,7 +47,7 @@ let obj = function _requestConjureDevicePermissions() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -118,7 +118,7 @@ let obj = function _requestConjureDevicePermissions() {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -162,7 +162,7 @@ let obj = function _requestConjureDevicePermissions() {
             };
             c5 = 1;
             c6 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {

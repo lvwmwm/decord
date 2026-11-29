@@ -1,9 +1,9 @@
-// Module ID: 15306
-// Function ID: 15307
+// Module ID: 15307
+// Function ID: 15308
 // Name: RoleSubscriptionsOnboardingGuildPickerFeatureSpec
 // Dependencies: [5660, 4910, 1112, 504, 7617, 7618, 4967, 2]
 
-// Module 15306 (RoleSubscriptionsOnboardingGuildPickerFeatureSpec)
+// Module 15307 (RoleSubscriptionsOnboardingGuildPickerFeatureSpec)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1112 */;
 import GuildRecord from "GuildRecord" /* 4910 */;

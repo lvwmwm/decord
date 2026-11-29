@@ -1,17 +1,17 @@
-// Module ID: 11608
-// Function ID: 11609
+// Module ID: 11610
+// Function ID: 11611
 // Name: useCollectiblesShopProducts
-// Dependencies: [32, 19, 11281, 11609, 6312, 6313, 11610, 11611, 504, 6310, 11612, 11614, 2]
+// Dependencies: [32, 19, 11282, 11611, 6312, 6313, 11612, 11613, 504, 6310, 11614, 11616, 2]
 // Exports: useCollectiblesShopProduct, useCollectiblesShopProducts, useFetchResolvedAbsent
 
-// Module 11608 (useCollectiblesShopProducts)
+// Module 11610 (useCollectiblesShopProducts)
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6310 */;
-import CollectiblesShopManager2 from "CollectiblesShopManager" /* 11611 */;
-import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 11612 */;
+import CollectiblesShopManager2 from "CollectiblesShopManager" /* 11613 */;
+import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 11614 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11281 */;
-import StorefrontProductStore from "StorefrontProductStore" /* 11609 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11282 */;
+import StorefrontProductStore from "StorefrontProductStore" /* 11611 */;
 import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 6312 */;
 import CollectiblesProductRecord from "CollectiblesProductRecord" /* 6313 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ const require = globalThis.__r;
 let _require, set, set2;
 
 let tmp;
-const StorefrontCollectionActionCreators = tmp(11614);
+const StorefrontCollectionActionCreators = tmp(11616);
 function computeEntryState(arg0) {
   let needsCategory;
   let product;
@@ -456,10 +456,10 @@ export function useCollectiblesShopProducts(resolvedSkuIds, arg1) {
   }, items6);
   const items7 = [memo1];
   const memo2 = memo.useMemo(() => {
-    const f128536 = (item) => "" !== item;
+    const f128611 = (item) => "" !== item;
     const values = Object.values(memo1);
-    const items = [...new Set(values.filter(f128536))];
-    new Set(values.filter(f128536));
+    const items = [...new Set(values.filter(f128611))];
+    new Set(values.filter(f128611));
     return items;
   }, items7);
   const items8 = [flag, memo2.join(",")];

@@ -1,15 +1,15 @@
-// Module ID: 14409
-// Function ID: 14410
+// Module ID: 14410
+// Function ID: 14411
 // Name: PurchaseNotificationSystemMessage
-// Dependencies: [2118, 14410, 2]
+// Dependencies: [2118, 14411, 2]
 // Exports: createPurchaseNotificationSystemMessage
 
-// Module 14409 (PurchaseNotificationSystemMessage)
+// Module 14410 (PurchaseNotificationSystemMessage)
 import Server from "Server" /* 2118 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
-const GuildProductPurchaseSystemMessage = tmp2(14410);
+const GuildProductPurchaseSystemMessage = tmp2(14411);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/PurchaseNotificationSystemMessage.tsx");
 
 export function createPurchaseNotificationSystemMessage(message) {

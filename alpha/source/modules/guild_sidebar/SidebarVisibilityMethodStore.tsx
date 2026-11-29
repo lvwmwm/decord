@@ -1,10 +1,10 @@
-// Module ID: 9860
-// Function ID: 9861
+// Module ID: 9861
+// Function ID: 9862
 // Name: SidebarVisibilityMethodStore
 // Dependencies: [560, 2]
 // Exports: getVisibleChannelIdsMethod, getVisibleGuildIdsMethod, setGetVisibleChannelIds, setGetVisibleGuildIds
 
-// Module 9860 (SidebarVisibilityMethodStore)
+// Module 9861 (SidebarVisibilityMethodStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

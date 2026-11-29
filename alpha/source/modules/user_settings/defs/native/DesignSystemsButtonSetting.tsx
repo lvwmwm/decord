@@ -1,12 +1,12 @@
-// Module ID: 17415
-// Function ID: 17416
+// Module ID: 17423
+// Function ID: 17424
 // Name: DesignSystemsButtonSetting
-// Dependencies: [9556, 1071, 11970, 17416, 2]
+// Dependencies: [9556, 1071, 11972, 17424, 2]
 
-// Module 17415 (DesignSystemsButtonSetting)
+// Module 17423 (DesignSystemsButtonSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingBuilders from "SettingBuilders" /* 11970 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

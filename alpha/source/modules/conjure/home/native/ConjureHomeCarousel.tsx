@@ -1,9 +1,9 @@
-// Module ID: 18858
-// Function ID: 18859
+// Module ID: 18870
+// Function ID: 18871
 // Name: ConjureHomeCarousel
-// Dependencies: [19, 17, 5044, 2119, 1071, 21, 575, 7756, 7172, 18859, 13364, 10079, 12278, 5043, 1654, 18861, 5730, 1413, 5634, 16522, 18862, 18870, 504, 1502, 8487, 1112, 4245, 2]
+// Dependencies: [19, 17, 5044, 2119, 1071, 21, 575, 7756, 7172, 18871, 13365, 10080, 12279, 5043, 1654, 18873, 5730, 1413, 5634, 16522, 18874, 18882, 504, 1502, 8487, 1112, 4245, 2]
 
-// Module 18858 (ConjureHomeCarousel)
+// Module 18870 (ConjureHomeCarousel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -11,13 +11,13 @@ import _mod1654 from "module_1654" /* 1654 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import AppsIcon from "AppsIcon" /* 7172 */;
 import GameControllerIcon from "GameControllerIcon" /* 7756 */;
-import ShieldIcon from "ShieldIcon" /* 10079 */;
-import RobotIcon from "RobotIcon" /* 12278 */;
-import ScreenIcon from "ScreenIcon" /* 13364 */;
+import ShieldIcon from "ShieldIcon" /* 10080 */;
+import RobotIcon from "RobotIcon" /* 12279 */;
+import ScreenIcon from "ScreenIcon" /* 13365 */;
 import LocalSvgDefault from "LocalSvg" /* 16522 */;
-import WidgetsIcon from "WidgetsIcon" /* 18859 */;
-import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 18861 */;
-import conjureHomeInspirationArtDefault from "conjureHomeInspirationArt" /* 18862 */;
+import WidgetsIcon from "WidgetsIcon" /* 18871 */;
+import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 18873 */;
+import conjureHomeInspirationArtDefault from "conjureHomeInspirationArt" /* 18874 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
 import AppStateStore from "AppStateStore" /* 2119 */;
@@ -42,7 +42,7 @@ let size1;
 let tmp3;
 const AvatarUtils = tmp3(1413);
 const Text_Text = tmp3(5634);
-const conjureHomeInspirationEntries = tmp3(18870);
+const conjureHomeInspirationEntries = tmp3(18882);
 let View = react_native.View;
 const AppStates = Constants.AppStates;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);

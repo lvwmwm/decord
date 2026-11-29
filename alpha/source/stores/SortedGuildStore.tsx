@@ -73,7 +73,7 @@ function convertNodeToGuildFolder(type) {
     ({ id: obj2.folderId, name: obj2.folderName, color: obj2.folderColor, expanded: obj2.expanded, children } = type);
     return obj3;
   } else if (GuildsTree.GuildsNodeType.GUILD === type) {
-    const obj = { folderId: "Array", guildIds: items };
+    const obj = { folderId: "t", guildIds: items };
     items = [type.id];
     return obj;
   } else {

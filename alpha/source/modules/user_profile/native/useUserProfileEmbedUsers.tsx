@@ -1,12 +1,12 @@
-// Module ID: 11979
-// Function ID: 11980
+// Module ID: 11981
+// Function ID: 11982
 // Name: useUserProfileEmbedUsers
-// Dependencies: [19, 1231, 4892, 4955, 4985, 1387, 6163, 11980, 504, 1451, 11982, 2]
+// Dependencies: [19, 1231, 4892, 4955, 4985, 1387, 6163, 11982, 504, 1451, 11984, 2]
 // Exports: default
 
-// Module 11979 (useUserProfileEmbedUsers)
-import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11980 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11982 */;
+// Module 11981 (useUserProfileEmbedUsers)
+import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11982 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11984 */;
 import react_mod from "react" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
 import ChannelStore from "ChannelStore" /* 4892 */;

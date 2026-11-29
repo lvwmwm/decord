@@ -1,9 +1,9 @@
-// Module ID: 17991
-// Function ID: 17992
+// Module ID: 17999
+// Function ID: 18000
 // Name: ChannelListLegendList
-// Dependencies: [19, 21, 17992, 1654, 1707, 7428, 11578, 2]
+// Dependencies: [19, 21, 18000, 1654, 1707, 7428, 11580, 2]
 
-// Module 17991 (ChannelListLegendList)
+// Module 17999 (ChannelListLegendList)
 import FastList from "FastList" /* 7428 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -16,7 +16,7 @@ let hasOwnProperty;
 let metroRequire;
 ({ Fragment: closure_4, jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let closure_7 = [];
-let closure_8 = { item: "sa", positionPercentage: false };
+let closure_8 = { item: "fileFinishedImporting", positionPercentage: false };
 let closure_9 = { zIndex: 5 };
 let closure_10 = { code: "(function ChannelListLegendListTsx1(event){let[scrollPosValue,onScrollWorklet,onScroll,scheduleOnRN]=this.__closure;scrollPosValue.set(event.contentOffset.y);onScrollWorklet(event.contentOffset.y,event.contentSize.height,event.layoutMeasurement.height);if(onScroll!=null){scheduleOnRN(onScroll);}})" };
 const memoResult = react.memo(function ChannelListLegendList(listViewportHeight) {

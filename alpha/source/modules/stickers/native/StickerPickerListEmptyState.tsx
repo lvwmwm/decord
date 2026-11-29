@@ -1,9 +1,9 @@
-// Module ID: 10864
-// Function ID: 10865
+// Module ID: 10865
+// Function ID: 10866
 // Name: StickerPickerListEmptyState
-// Dependencies: [19, 17, 1071, 21, 5043, 575, 9745, 5275, 1186, 1112, 10865, 2]
+// Dependencies: [19, 17, 1071, 21, 5043, 575, 9745, 5275, 1186, 1112, 10866, 2]
 
-// Module 10864 (StickerPickerListEmptyState)
+// Module 10865 (StickerPickerListEmptyState)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -43,7 +43,7 @@ const memoResult = react.memo(function StickerPickerListEmptyState(insetBottom) 
   if (inActionSheet) {
     tmp7 = modalDismissGuardRefreshControl;
   }
-  ({ body: intl.string(insetTop(1112).t.jyiGfc), bodyStyle: null, containerStyle: null, imageStyle: null, source: insetBottom(10865), titleStyle: { marginBottom: 0 } });
+  ({ body: intl.string(insetTop(1112).t.jyiGfc), bodyStyle: null, containerStyle: null, imageStyle: null, source: insetBottom(10866), titleStyle: { marginBottom: 0 } });
   const RefreshEmptyState = tmp3(1186).RefreshEmptyState;
   intl = tmp3(1112).intl;
   ({ emptyStateBody: obj3.bodyStyle, emptyStateContainer: obj3.containerStyle, emptyStateImage: obj3.imageStyle } = tmp);

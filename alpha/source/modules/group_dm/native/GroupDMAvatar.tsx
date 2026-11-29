@@ -71,7 +71,7 @@ class FacepileGroupDMAvatar {
       items = [point];
       return obj;
     }, items1);
-    const obj3 = { style: tmp.firstFace, size: pileSizeOverride, guildId: "r", cutout: memo1, animate };
+    const obj3 = { style: tmp.firstFace, size: pileSizeOverride, guildId: "isArray", cutout: memo1, animate };
     const Avatar = tmp2(1186).Avatar;
     const tmp10 = View;
     const tmp9 = closure_6;
@@ -83,7 +83,7 @@ class FacepileGroupDMAvatar {
     }
     const merged = Object.assign(obj5);
     items3 = [closure_5(Avatar, obj3), ];
-    const obj6 = { status, statusSizeOverride: require("native").StatusSizes.REFRESH_MEDIUM_10, autoStatusCutout: true, style: tmp.secondFace, size: pileSizeOverride, guildId: "Array", animate };
+    const obj6 = { status, statusSizeOverride: require("native").StatusSizes.REFRESH_MEDIUM_10, autoStatusCutout: true, style: tmp.secondFace, size: pileSizeOverride, guildId: "t", animate };
     const Avatar2 = tmp2(1186).Avatar;
     if (null == users) {
       obj8 = { source: sources[1] };

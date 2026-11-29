@@ -1,9 +1,9 @@
-// Module ID: 19903
-// Function ID: 19904
+// Module ID: 19912
+// Function ID: 19913
 // Name: UserOfferManager
 // Dependencies: [1387, 9140, 1082, 7475, 9268, 2109, 9316, 2]
 
-// Module 19903 (UserOfferManager)
+// Module 19912 (UserOfferManager)
 import Constants from "Constants" /* 1082 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2109 */;
 import ACOMExperiments from "ACOMExperiments" /* 9268 */;
@@ -31,7 +31,7 @@ class UserOfferManager extends AutomaticLifecycleManager {
       currentUser = currentUser.getCurrentUser();
       const NitroACOMSubscriptionExperiment = ACOMExperiments.NitroACOMSubscriptionExperiment;
       if (NitroACOMSubscriptionExperiment.getConfig({ location: "UserOfferManager.handlePostConnectionOpen" }).enabled) {
-        tmp4 = { offerId: "Array", paymentGatewayOverride: constants.APPLE_ADVANCED_COMMERCE };
+        tmp4 = { offerId: "t", paymentGatewayOverride: constants.APPLE_ADVANCED_COMMERCE };
       }
       let isPremiumResult = null == currentUser || !currentUser.verified;
       if (!isPremiumResult) {

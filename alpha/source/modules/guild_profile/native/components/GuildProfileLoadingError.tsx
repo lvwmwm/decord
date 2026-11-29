@@ -1,10 +1,10 @@
-// Module ID: 14315
-// Function ID: 14316
+// Module ID: 14316
+// Function ID: 14317
 // Name: GuildProfileLoadingError
 // Dependencies: [19, 17, 21, 8729, 5252, 5607, 575, 5598, 7942, 5634, 1112, 6152, 2]
 // Exports: default
 
-// Module 14315 (GuildProfileLoadingError)
+// Module 14316 (GuildProfileLoadingError)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;

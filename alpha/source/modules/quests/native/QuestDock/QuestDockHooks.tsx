@@ -1,10 +1,10 @@
-// Module ID: 16684
-// Function ID: 16685
+// Module ID: 16692
+// Function ID: 16693
 // Name: QuestDockHooks
-// Dependencies: [32, 19, 16685, 6871, 16687, 504, 16688, 16691, 11816, 16689, 16693, 1654, 9796, 1707, 16686, 1088, 9929, 9858, 9862, 16695, 8393, 6874, 5257, 16696, 2120, 1495, 9904, 9014, 5607, 575, 2]
+// Dependencies: [32, 19, 16693, 6871, 16695, 504, 16696, 16699, 11818, 16697, 16701, 1654, 9797, 1707, 16694, 1088, 9930, 9859, 9863, 16703, 8393, 6874, 5257, 16704, 2120, 1495, 9905, 9014, 5607, 575, 2]
 // Exports: useActionSheetPressHandler, useBountyPreviewImageUrl, useIsQuestDockExpanded, useQuestDockAppThemedBackgroundColor, useQuestDockDismissalReset, useQuestDockExpandHandler, useQuestDockExternalOffset, useQuestDockModeAnimatedReaction
 
-// Module 16684 (QuestDockHooks)
+// Module 16692 (QuestDockHooks)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
@@ -15,20 +15,20 @@ import useToken from "useToken" /* 5607 */;
 import QuestTypes from "QuestTypes" /* 6874 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
 import ClientThemesOverrides from "ClientThemesOverrides" /* 9014 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9858 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9862 */;
-import AssetUtils from "AssetUtils" /* 9904 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11816 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 16688 */;
-import useYouBarMargins from "useYouBarMargins" /* 16689 */;
-import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 16691 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 16693 */;
-import AdCreativeUtils from "AdCreativeUtils" /* 16695 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9859 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
+import AssetUtils from "AssetUtils" /* 9905 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11818 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 16696 */;
+import useYouBarMargins from "useYouBarMargins" /* 16697 */;
+import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 16699 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 16701 */;
+import AdCreativeUtils from "AdCreativeUtils" /* 16703 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 16685 */;
+import QuestDockStore from "QuestDockStore" /* 16693 */;
 import QuestConstants from "QuestConstants" /* 6871 */;
-import QuestDockConstants from "QuestDockConstants" /* 16687 */;
+import QuestDockConstants from "QuestDockConstants" /* 16695 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -44,8 +44,8 @@ let metroRequire;
 let tmp;
 let unpackModuleId;
 const _mod1707 = tmp(1707);
-const cheapWorkletShallowEqual = tmp(9796);
-const QuestDockUtils = tmp(16686);
+const cheapWorkletShallowEqual = tmp(9797);
+const QuestDockUtils = tmp(16694);
 ({ DEFAULT_PORTRAIT_ASPECT_RATIO: metroRequire, QuestDockMode: metroImportDefault } = QuestConstants);
 ({ QUEST_DOCK_CLOSED_HEIGHT: metroImportAll, QUEST_DOCK_COLLAPSED_HEIGHT: c9, QUEST_DOCK_EXTERNAL_OFFSET_CLOSED: c10, QUEST_DOCK_EXTERNAL_OFFSET_COLLAPSED_WITH_YOU_BAR: unpackModuleId, QUEST_DOCK_EXTERNAL_OFFSET_EXPANDED_WITH_YOU_BAR: closure_12, QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED: map1 } = QuestDockConstants);
 let closure_14 = { code: "(function QuestDockHooksTsx1(){let[restingQuestDockMode,minExpandedContentHeight,windowDimensions,safeArea,youBarHorizontalMargin]=this.__closure;return{restingQuestDockMode:restingQuestDockMode.get(),minExpandedContentHeight:minExpandedContentHeight.get(),windowWidth:windowDimensions.get().width,windowHeight:windowDimensions.get().height,safeArea:safeArea.get(),youBarHorizontalMargin:youBarHorizontalMargin};})" };
@@ -356,7 +356,7 @@ export function useActionSheetPressHandler(questCreative) {
     captureAdUserAction(obj);
     const obj3 = ActionSheetActionCreatorsDefault;
     const obj4 = { creative, impressionId: questImpressionId };
-    obj3.openLazy(asyncRequire(16696, dependencyMap.paths), "QuestDockContextMenuActionSheet", obj4);
+    obj3.openLazy(asyncRequire(16704, dependencyMap.paths), "QuestDockContextMenuActionSheet", obj4);
   }, items);
 }
 export function useQuestDockExpandHandler(questDockCreative) {

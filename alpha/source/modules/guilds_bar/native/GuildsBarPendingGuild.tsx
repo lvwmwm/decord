@@ -1,13 +1,13 @@
-// Module ID: 18139
-// Function ID: 18140
+// Module ID: 18147
+// Function ID: 18148
 // Name: GuildsBarPendingGuild
-// Dependencies: [19, 5077, 4910, 5076, 6164, 21, 5043, 575, 18090, 5607, 504, 7052, 18121, 18093, 5079, 6997, 18043, 18128, 18082, 1654, 18110, 5730, 2]
+// Dependencies: [19, 5077, 4910, 5076, 6164, 21, 5043, 575, 18098, 5607, 504, 7052, 18129, 18101, 5079, 6997, 18051, 18136, 18090, 1654, 18118, 5730, 2]
 
-// Module 18139 (GuildsBarPendingGuild)
+// Module 18147 (GuildsBarPendingGuild)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import GuildIcon from "GuildIcon" /* 7052 */;
-import getGuildsBarGuildMenuItemsDefault from "getGuildsBarGuildMenuItems" /* 18082 */;
+import getGuildsBarGuildMenuItemsDefault from "getGuildsBarGuildMenuItems" /* 18090 */;
 import react from "react" /* 19 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5077 */;
 import GuildRecord from "GuildRecord" /* 4910 */;
@@ -153,7 +153,7 @@ const memoResult = react.memo(function GuildsBarPendingGuild(guildId) {
     const tmp5Result2 = token(stateFromStores[11]);
     tmp19Result = tmp19(tmp5Result2, obj9);
   }
-  return <tmp5Result id={guildId} accessibilityActions={accessibilityActions} onAccessibilityAction={onAccessibilityAction} cutouts={cutouts} selected={stateFromStores} sharedId={sharedValue} circle={!stateFromStores} overState="Path" unread={null} label={str} config={memo} styles={guildsBarAnimatedWrapperStyles} externalChildren={badge} expandedChildren={null}>{tmp19Result}</tmp5Result>;
+  return <tmp5Result id={guildId} accessibilityActions={accessibilityActions} onAccessibilityAction={onAccessibilityAction} cutouts={cutouts} selected={stateFromStores} sharedId={sharedValue} circle={!stateFromStores} overState="formatToPlainString" unread={null} label={str} config={memo} styles={guildsBarAnimatedWrapperStyles} externalChildren={badge} expandedChildren={null}>{tmp19Result}</tmp5Result>;
 });
 size = size_mod;
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarPendingGuild.tsx");

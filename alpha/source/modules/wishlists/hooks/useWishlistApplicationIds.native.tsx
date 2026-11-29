@@ -1,10 +1,10 @@
-// Module ID: 11650
-// Function ID: 11651
+// Module ID: 11652
+// Function ID: 11653
 // Name: useWishlistApplicationIds
 // Dependencies: [19, 1071, 2]
 // Exports: useWishlistApplicationIds
 
-// Module 11650 (useWishlistApplicationIds)
+// Module 11652 (useWishlistApplicationIds)
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

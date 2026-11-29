@@ -667,7 +667,7 @@ let obj = {
         if (queryMode === tmp6(8948).AutocompleterResultTypes.VOICE_CHANNEL) {
           _null.setOptions({ voiceChannelGuildFilter: null }, true);
         } else {
-          _null.setOptions({ userFilters: null, voiceChannelGuildFilter: "Array" }, true);
+          _null.setOptions({ userFilters: null, voiceChannelGuildFilter: "isArray" }, true);
         }
       }
       if (queryMode === _mod8948.AutocompleterResultTypes.USER) {

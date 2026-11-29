@@ -1,10 +1,10 @@
-// Module ID: 19097
-// Function ID: 19098
+// Module ID: 19108
+// Function ID: 19109
 // Name: NewMessageScreen
-// Dependencies: [5, 32, 19, 17, 4896, 4892, 4985, 7578, 8945, 1071, 21, 1654, 5634, 5043, 575, 1379, 7847, 7579, 572, 504, 1256, 19098, 5253, 19099, 9005, 1112, 11781, 18634, 6379, 6380, 5618, 5604, 12110, 12108, 12107, 9017, 1098, 12111, 5724, 10549, 10550, 5734, 5733, 11545, 5641, 13330, 19036, 2]
+// Dependencies: [5, 32, 19, 17, 4896, 4892, 4985, 7578, 8945, 1071, 21, 1654, 5634, 5043, 575, 1379, 7847, 7579, 572, 504, 1256, 19109, 5253, 19110, 9005, 1112, 11783, 18642, 6379, 6380, 5618, 5604, 12112, 12110, 12109, 9017, 1098, 12113, 5724, 10550, 10551, 5734, 5733, 11547, 5641, 13331, 19047, 2]
 // Exports: default
 
-// Module 19097 (NewMessageScreen)
+// Module 19108 (NewMessageScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1098 */;
@@ -24,12 +24,12 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7847 */;
 import UserRowConstants from "UserRowConstants" /* 8945 */;
 import HeaderShared from "HeaderShared" /* 9005 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10549 */;
-import GroupPlusIcon from "GroupPlusIcon" /* 10550 */;
-import NoResultsDefault from "NoResults" /* 11545 */;
-import ChatViewDefault from "ChatView" /* 11781 */;
-import useOnMessageSendDefault from "useOnMessageSend" /* 19098 */;
-import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19099 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10550 */;
+import GroupPlusIcon from "GroupPlusIcon" /* 10551 */;
+import NoResultsDefault from "NoResults" /* 11547 */;
+import ChatViewDefault from "ChatView" /* 11783 */;
+import useOnMessageSendDefault from "useOnMessageSend" /* 19109 */;
+import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19110 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -57,10 +57,10 @@ let obj2;
 let obj3;
 let str;
 let tmp2;
-const getGroupDMRecipientLimitDefault = tmp2(12108);
-const GroupDMNitroCapExperimentDefault = tmp2(12110);
-const NewMessageUserListDefault = tmp2(13330);
-const GroupDMNitroUpsellBannerDefault = tmp2(19036);
+const getGroupDMRecipientLimitDefault = tmp2(12110);
+const GroupDMNitroCapExperimentDefault = tmp2(12112);
+const NewMessageUserListDefault = tmp2(13331);
+const GroupDMNitroUpsellBannerDefault = tmp2(19047);
 function isPrivateChannelMatch(arr, channel) {
   const recipients = channel.recipients;
   if (recipients.length !== arr.length) {
@@ -127,7 +127,7 @@ let obj = function _findMatchingPrivateChannelId() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -293,7 +293,7 @@ function ChatPreview(channelId) {
   const obj3 = { guildId, channelId, chatInputRef: ref, HACK_fixModalInteraction: true, alwaysRespectKeyboard: true, screenIndex: "new-message", secondaryTextFieldRef: tagListInputRef };
   items2[0] = closure_17(ChatViewDefault, obj3);
   const obj4 = { portal: obj5.isAndroid() };
-  const PortalKeyboardRenderer = channelId(18634).PortalKeyboardRenderer;
+  const PortalKeyboardRenderer = channelId(18642).PortalKeyboardRenderer;
   obj5 = channelId(1379);
   items2[1] = closure_17(PortalKeyboardRenderer, obj4);
   return closure_17(View, obj);
@@ -436,7 +436,7 @@ export default function NewMessageScreen(navigation) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -475,7 +475,7 @@ export default function NewMessageScreen(navigation) {
               }
               tmp8(FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID);
               c3 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp17) {
             c3 = 3;
@@ -523,9 +523,9 @@ export default function NewMessageScreen(navigation) {
         tmp82 = new tmp8(obj);
         dispatch(obj2);
         return () => {
-          const obj2 = { type: "CHANNEL_DELETE", channel: { id: first(closure_1_2[17]).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "Array", parent_id: "isArray" } };
+          const obj2 = { type: "CHANNEL_DELETE", channel: { id: first(closure_1_2[17]).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "round" } };
           obj = FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID(closure_1_2[18]);
-          ({ id: first(closure_1_2[17]).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "Array", parent_id: "isArray" });
+          ({ id: first(closure_1_2[17]).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "round" });
           obj.dispatch(obj2);
         };
       }
@@ -535,7 +535,7 @@ export default function NewMessageScreen(navigation) {
   const effect3 = obj.useEffect(() => {
     const tmp2 = null != stateFromStores && tmp.id === navigation(closure_2[17]).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID;
     if (tmp2) {
-      const obj2 = { type: "LOAD_MESSAGES_SUCCESS", channelId: stateFromStores.id, messages: [], isBefore: false, isAfter: false, hasMoreBefore: false, hasMoreAfter: false, limit: 0, jump: "Path", isStale: "custom" };
+      const obj2 = { type: "LOAD_MESSAGES_SUCCESS", channelId: stateFromStores.id, messages: [], isBefore: false, isAfter: false, hasMoreBefore: false, hasMoreAfter: false, limit: 0, jump: "formatToPlainString", isStale: "custom" };
       obj = require("Dispatcher");
       obj.dispatch(obj2);
     }
@@ -545,13 +545,13 @@ export default function NewMessageScreen(navigation) {
   const config = tmp2Result.useConfig({ location: "NewMessageScreen" });
   const tmp20 = getGroupDMRecipientLimitDefault({ useNitroCapExperiment: true });
   relationshipCount = tmp20;
-  let obj4 = navigation(12107);
+  let obj4 = navigation(12109);
   const result = obj4.shouldUseGroupDMParticipantLimitUI(config.enabled, tmp20);
   c10 = result;
-  navigation(12107);
+  navigation(12109);
   enabled = config.enabled;
   if (enabled) {
-    const tmp13Result = navigation(12107);
+    const tmp13Result = navigation(12109);
     enabled = tmp13Result.isGroupDMNitroUpsellAudience(tmp23);
   }
   const items7 = [navigation, selectedUserIds.length, FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, tmp20, result];
@@ -599,7 +599,7 @@ export default function NewMessageScreen(navigation) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -651,7 +651,7 @@ export default function NewMessageScreen(navigation) {
               closure_1_5(items);
               closure_1_7(false);
               c4 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             } else {
               c3 = 1;
               c4 = 1;

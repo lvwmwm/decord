@@ -1,9 +1,9 @@
-// Module ID: 19487
-// Function ID: 19488
+// Module ID: 19498
+// Function ID: 19499
 // Name: VoicePanelTitleButton
-// Dependencies: [19, 17, 2165, 4897, 4892, 5693, 21, 5043, 575, 14324, 1112, 5642, 7500, 504, 5659, 8662, 8490, 11789, 6807, 19488, 6115, 7101, 19430, 19485, 6861, 6855, 10505, 5634, 7155, 10272, 10327, 7105, 8620, 1092, 19484, 18217, 2]
+// Dependencies: [19, 17, 2165, 4897, 4892, 5693, 21, 5043, 575, 14325, 1112, 5642, 7500, 504, 5659, 8662, 8490, 11791, 6807, 19499, 6115, 7101, 19441, 19496, 6861, 6855, 10506, 5634, 7155, 10273, 10328, 7105, 8620, 1092, 19495, 18225, 2]
 
-// Module 19487 (VoicePanelTitleButton)
+// Module 19498 (VoicePanelTitleButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
@@ -18,14 +18,14 @@ import AssetRegistryDefault from "AssetRegistry" /* 7101 */;
 import GroupIcon2 from "GroupIcon" /* 7155 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 7500 */;
 import native from "native" /* 8490 */;
-import useStageSummaryDefault from "useStageSummary" /* 10327 */;
-import MicrophoneIcon2 from "MicrophoneIcon" /* 10505 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11789 */;
-import ShieldLockIcon2 from "ShieldLockIcon" /* 14324 */;
-import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18217 */;
-import QuestActivityButtonDefault from "QuestActivityButton" /* 19430 */;
-import VoicePanelHeaderUserState from "VoicePanelHeaderUserState" /* 19485 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 19488 */;
+import useStageSummaryDefault from "useStageSummary" /* 10328 */;
+import MicrophoneIcon2 from "MicrophoneIcon" /* 10506 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
+import ShieldLockIcon2 from "ShieldLockIcon" /* 14325 */;
+import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18225 */;
+import QuestActivityButtonDefault from "QuestActivityButton" /* 19441 */;
+import VoicePanelHeaderUserState from "VoicePanelHeaderUserState" /* 19496 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 19499 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
 import StageInstanceStore from "StageInstanceStore" /* 4897 */;
@@ -185,7 +185,7 @@ function StageButton(channelId) {
   const obj2 = channelId(504);
   const stateFromStores1 = obj2.useStateFromStores(items2, () => ChannelStore.getChannel(channelId));
   const tmp6 = useChannelNameDefault(stateFromStores1);
-  const obj3 = channelId(10272);
+  const obj3 = channelId(10273);
   const isStageUnifiedCall = obj3.useIsStageUnifiedCall(stateFromStores1, "VoicePanelTitleButton");
   let topic;
   const tmp8 = useStageSummaryDefault(channelId);
@@ -226,7 +226,7 @@ const memoResult = react.memo(function VoicePanelTitleButton() {
   let channelId;
   let channelType;
   let focused;
-  const context = react.useContext(channelId(11789));
+  const context = react.useContext(channelId(11791));
   const guildId = context.guildId;
   channelId = context.channelId;
   ({ channelType, focused } = context);
@@ -239,7 +239,7 @@ const memoResult = react.memo(function VoicePanelTitleButton() {
     return id;
   });
   const GUILD_STAGE_VOICE = guildId(1092).ChannelTypes.GUILD_STAGE_VOICE;
-  const tmp3 = channelId(19484)(derivedStateFromSharedValue, channelId, guildId);
+  const tmp3 = channelId(19495)(derivedStateFromSharedValue, channelId, guildId);
   const items = [guildId, channelId];
   const onPress = react.useCallback(() => {
     const obj = VoicePanelSettingsActionCreators;

@@ -1,10 +1,10 @@
-// Module ID: 15990
-// Function ID: 15991
+// Module ID: 15991
+// Function ID: 15992
 // Name: MediaPlayerManager
-// Dependencies: [17, 4891, 6965, 4892, 6391, 4975, 2119, 1071, 5669, 15991, 1082, 3, 560, 1263, 2122, 5220, 572, 1379, 558, 8245, 6963, 2]
+// Dependencies: [17, 4891, 6965, 4892, 6391, 4975, 2119, 1071, 5669, 15992, 1082, 3, 560, 1263, 2122, 5220, 572, 1379, 558, 8245, 6963, 2]
 // Exports: isPlaybackComplete
 
-// Module 15990 (MediaPlayerManager)
+// Module 15991 (MediaPlayerManager)
 import LoggerDefault from "Logger" /* 3 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -21,7 +21,7 @@ import ChannelStore from "ChannelStore" /* 4892 */;
 import MessageStore from "MessageStore" /* 6391 */;
 import PermissionStore from "PermissionStore" /* 4975 */;
 import AppStateStore from "AppStateStore" /* 2119 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 15991 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 15992 */;
 import module_560 from "module_560" /* 560 */;
 import LifecycleManager from "LifecycleManager" /* 2122 */;
 import size from "module_2" /* 2 */;
@@ -46,20 +46,20 @@ const authStore3 = tmp6;
 const useMediaPlayerManagerStore = module_560.create((arg0) => {
   let closure_0 = arg0;
   let obj = {
-    activeMediaPlayerSource: "HermesInternal",
-    mediaSourceMessage: "Promise",
-    canAccessMedia: "sa",
+    activeMediaPlayerSource: "JSON",
+    mediaSourceMessage: "String",
+    canAccessMedia: "fileFinishedImporting",
     isPlaying: false,
     wasPipClosedByUser: null,
     progress: null,
-    rate: "Path",
-    showPip: "Suomi",
+    rate: "formatToPlainString",
+    showPip: 272,
     closePip() {
       const obj = react_native;
       obj.batchUpdates(() => closure_1_0({ showPip: false }));
     },
     displayedMediaItemIdsPerChannel: {},
-    currentlyDisplayedChannelId: true
+    currentlyDisplayedChannelId: 0.45
   };
   return obj;
 });
@@ -320,7 +320,7 @@ class MediaPlayerManager extends LifecycleManager {
       const tmp8 = source;
       if (!tmp7(activeMediaPlayerSource, tmp8)) {
         const setState = tmp.setState;
-        obj = { activeMediaPlayerSource: source, mediaSourceMessage: orFetchMediaSourceMessage, progress: "sa", rate: false, isPlaying: false, wasPipClosedByUser: "INTERACTION_FAILURE" };
+        obj = { activeMediaPlayerSource: source, mediaSourceMessage: orFetchMediaSourceMessage, progress: "fileFinishedImporting", rate: false, isPlaying: false, wasPipClosedByUser: "__setInternalHeight" };
         orFetchMediaSourceMessage = undefined;
         if (null != source) {
           orFetchMediaSourceMessage = self.getOrFetchMediaSourceMessage(tmp4);

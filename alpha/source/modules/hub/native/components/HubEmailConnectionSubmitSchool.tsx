@@ -1,10 +1,10 @@
-// Module ID: 13782
-// Function ID: 13783
+// Module ID: 13783
+// Function ID: 13784
 // Name: HubEmailConnectionSubmitSchool
-// Dependencies: [5, 32, 19, 17, 13761, 1071, 21, 5043, 575, 1501, 5618, 13775, 5792, 13769, 1186, 1112, 5634, 7273, 5641, 2]
+// Dependencies: [5, 32, 19, 17, 13762, 1071, 21, 5043, 575, 1501, 5618, 13776, 5792, 13770, 1186, 1112, 5634, 7273, 5641, 2]
 // Exports: default
 
-// Module 13782 (HubEmailConnectionSubmitSchool)
+// Module 13783 (HubEmailConnectionSubmitSchool)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1112 */;
@@ -13,8 +13,8 @@ import useNavigation from "useNavigation" /* 1501 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5618 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import FreeFormInputGroupDefault from "FreeFormInputGroup" /* 7273 */;
-import HubConstants from "HubConstants" /* 13761 */;
-import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13769 */;
+import HubConstants from "HubConstants" /* 13762 */;
+import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13770 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -87,7 +87,7 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -142,7 +142,7 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
             c3 = 0;
             closure_129_3(false);
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp41) {
           closure_2 = tmp41;

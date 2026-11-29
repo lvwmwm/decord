@@ -1,10 +1,10 @@
-// Module ID: 16761
-// Function ID: 16762
+// Module ID: 16769
+// Function ID: 16770
 // Name: QuestBottomSheetConsoleConnect
-// Dependencies: [19, 17, 1071, 21, 575, 5043, 9893, 9929, 9931, 5257, 8109, 16719, 2120, 9858, 9862, 6878, 8393, 6874, 7747, 6140, 6144, 14233, 1112, 8784, 2]
+// Dependencies: [19, 17, 1071, 21, 575, 5043, 9894, 9930, 9932, 5257, 8109, 16727, 2120, 9859, 9863, 6878, 8393, 6874, 7747, 6140, 6144, 14234, 1112, 8784, 2]
 // Exports: default
 
-// Module 16761 (QuestBottomSheetConsoleConnect)
+// Module 16769 (QuestBottomSheetConsoleConnect)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
@@ -18,10 +18,10 @@ import authorizeConnectionDefault from "authorizeConnection" /* 7747 */;
 import openUserSettings from "openUserSettings" /* 8109 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
 import XboxNeutralIcon from "XboxNeutralIcon" /* 8784 */;
-import captureAdUserAction3 from "captureAdUserAction" /* 9858 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9862 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9931 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 14233 */;
+import captureAdUserAction3 from "captureAdUserAction" /* 9859 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9932 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 14234 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment_mod from "Fragment" /* 21 */;
@@ -118,11 +118,11 @@ export default function QuestBottomSheetConsoleConnect(quest) {
   function openQuestBottomSheet() {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { questId: quest.id, initialStep: importDefault, sourceQuestContent: dependencyMap };
-    obj.openLazy(asyncRequire(16719, dependencyMap.paths), "QuestBottomSheet", obj2);
+    obj.openLazy(asyncRequire(16727, dependencyMap.paths), "QuestBottomSheet", obj2);
   }
-  let obj = quest(9893);
+  let obj = quest(9894);
   const xboxAndPlaystationAccounts = obj.useConnectedAccounts().xboxAndPlaystationAccounts;
-  let obj2 = quest(9929);
+  let obj2 = quest(9930);
   let closure_4 = obj2.useGetQuestImpressionId();
   const items = [quest, xboxAndPlaystationAccounts];
   let obj3 = {

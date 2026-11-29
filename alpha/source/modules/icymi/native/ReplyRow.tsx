@@ -1,10 +1,10 @@
-// Module ID: 18365
-// Function ID: 18366
+// Module ID: 18373
+// Function ID: 18374
 // Name: ReplyRow
-// Dependencies: [19, 17, 21, 18310, 575, 6152, 5634, 9705, 2]
+// Dependencies: [19, 17, 21, 18318, 575, 6152, 5634, 9705, 2]
 // Exports: ContentInventoryReplyRow
 
-// Module 18365 (ReplyRow)
+// Module 18373 (ReplyRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5634 */;
@@ -12,7 +12,7 @@ import Pressables from "Pressables" /* 6152 */;
 import ReactionIcon from "ReactionIcon" /* 9705 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 18310 */;
+import createICYMIStyles from "createICYMIStyles" /* 18318 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

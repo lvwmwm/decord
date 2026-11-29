@@ -1,10 +1,10 @@
-// Module ID: 11382
-// Function ID: 11383
+// Module ID: 11383
+// Function ID: 11384
 // Name: ActivityEmoji
 // Dependencies: [19, 21, 5043, 4868, 1413, 9705, 7488, 2]
 // Exports: default
 
-// Module 11382 (ActivityEmoji)
+// Module 11383 (ActivityEmoji)
 import Fragment from "Fragment" /* 21 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
 import EmojiDefault from "Emoji" /* 7488 */;

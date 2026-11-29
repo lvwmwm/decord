@@ -1,10 +1,10 @@
-// Module ID: 10350
-// Function ID: 10351
+// Module ID: 10351
+// Function ID: 10352
 // Name: ChannelCallActionBar
-// Dependencies: [19, 17, 4891, 6933, 5852, 6813, 502, 2132, 10023, 5693, 5855, 21, 5043, 10032, 10351, 504, 8640, 6811, 10352, 8637, 10045, 10033, 1112, 10354, 10355, 10013, 10384, 10385, 6129, 8420, 6816, 10001, 10386, 10041, 10387, 6379, 6380, 10036, 10388, 10502, 10530, 2]
+// Dependencies: [19, 17, 4891, 6933, 5852, 6813, 502, 2132, 10024, 5693, 5855, 21, 5043, 10033, 10352, 504, 8640, 6811, 10353, 8637, 10046, 10034, 1112, 10355, 10356, 10014, 10385, 10386, 6129, 8420, 6816, 10002, 10387, 10042, 10388, 6379, 6380, 10037, 10389, 10503, 10531, 2]
 // Exports: default, useActionBarPrimaryButton, useActionBarSecondButtons
 
-// Module 10350 (ChannelCallActionBar)
+// Module 10351 (ChannelCallActionBar)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1112 */;
 import CallConstants from "CallConstants" /* 5693 */;
@@ -14,19 +14,19 @@ import useAnalyticsLocations from "useAnalyticsLocations" /* 6379 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
 import StreamActionCreators from "StreamActionCreators" /* 8420 */;
 import CallsUtils from "CallsUtils" /* 8637 */;
-import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10001 */;
-import VoiceChatHooks from "VoiceChatHooks" /* 10013 */;
-import useActionBarHeight from "useActionBarHeight" /* 10032 */;
-import CallBarActionAll from "CallBarAction" /* 10033 */;
-import useIsFiveButtonLayout from "useIsFiveButtonLayout" /* 10036 */;
-import useIsRemoteDefault from "useIsRemote" /* 10041 */;
-import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 10045 */;
-import CameraLottie2 from "CameraLottie" /* 10352 */;
-import useScreenshareUtilsDefault from "useScreenshareUtils" /* 10355 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10384 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10385 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10386 */;
-import ChannelCallMicButton from "ChannelCallMicButton" /* 10502 */;
+import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10002 */;
+import VoiceChatHooks from "VoiceChatHooks" /* 10014 */;
+import useActionBarHeight from "useActionBarHeight" /* 10033 */;
+import CallBarActionAll from "CallBarAction" /* 10034 */;
+import useIsFiveButtonLayout from "useIsFiveButtonLayout" /* 10037 */;
+import useIsRemoteDefault from "useIsRemote" /* 10042 */;
+import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 10046 */;
+import CameraLottie2 from "CameraLottie" /* 10353 */;
+import useScreenshareUtilsDefault from "useScreenshareUtils" /* 10356 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10385 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10386 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10387 */;
+import ChannelCallMicButton from "ChannelCallMicButton" /* 10503 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
@@ -34,7 +34,7 @@ import GameConsoleStore from "GameConsoleStore" /* 5852 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10023 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10024 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
 import size from "module_2" /* 2 */;
@@ -247,7 +247,7 @@ class DisconnectStreamButton {
             stopStream(obj2.encodeStreamKey(stateFromStores));
           }
       };
-      const PrimaryActionButton = stateFromStores(10033).PrimaryActionButton;
+      const PrimaryActionButton = stateFromStores(10034).PrimaryActionButton;
       intl = tmp(1112).intl;
       tmp4 = closure_15(PrimaryActionButton, obj3);
     }
@@ -324,7 +324,7 @@ function useActionBarSecondButton(channel) {
 function useActionBarPrimaryButtons(channel) {
   let currentEmbeddedActivity;
   channel = channel.channel;
-  let obj = channel(10013);
+  let obj = channel(10014);
   const isConnectedToVoiceChannel = obj.useIsConnectedToVoiceChannel(channel);
   const items = [ChannelRTCStore, AuthenticationStore];
   const obj2 = channel(504);
@@ -418,7 +418,7 @@ export default function ChannelCallActionBar(arg0) {
   tmp12 = View;
   if (shouldShowConnectingScreen) {
     obj4 = { channel };
-    tmp13Result = tmp11(tmp9(10388).CallConnectingActionBar, obj4);
+    tmp13Result = tmp11(tmp9(10389).CallConnectingActionBar, obj4);
   } else {
     let tmp11Result5;
     let tmp11Result6;
@@ -448,7 +448,7 @@ export default function ChannelCallActionBar(arg0) {
     items[2] = closure_15(ChannelCallMicButton.ChannelCallMicButton, obj8);
     if (obj5.END_REMOTE === END_REMOTE) {
       const obj9 = { channel, isSmallSize: isFiveButtonLayout };
-      tmp11Result6 = tmp11(tmp9(10530).DisconnectRemoteButton, obj9);
+      tmp11Result6 = tmp11(tmp9(10531).DisconnectRemoteButton, obj9);
     } else if (obj5.END_STREAM === END_REMOTE) {
       const obj10 = { channel, isSmallSize: isFiveButtonLayout };
       tmp11Result6 = tmp11(DisconnectStreamButton, obj10);

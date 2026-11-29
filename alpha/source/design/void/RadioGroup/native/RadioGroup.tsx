@@ -1,9 +1,9 @@
-// Module ID: 15590
-// Function ID: 15591
+// Module ID: 15591
+// Function ID: 15592
 // Name: RadioGroup
-// Dependencies: [19, 17, 1082, 21, 5043, 575, 5105, 7495, 15591, 2]
+// Dependencies: [19, 17, 1082, 21, 5043, 575, 5105, 7495, 15592, 2]
 
-// Module 15590 (RadioGroup)
+// Module 15591 (RadioGroup)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;

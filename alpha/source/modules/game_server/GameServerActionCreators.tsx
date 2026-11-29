@@ -1,22 +1,22 @@
-// Module ID: 13477
-// Function ID: 13478
+// Module ID: 13478
+// Function ID: 13479
 // Name: GameServerActionCreators
-// Dependencies: [2189, 1387, 13478, 8299, 1071, 572, 13479, 5803, 1285, 13481, 10373, 1256, 13482, 13480, 2]
+// Dependencies: [2189, 1387, 13479, 8299, 1071, 572, 13480, 5803, 1285, 13482, 10374, 1256, 13483, 13481, 2]
 // Exports: acceptGameServerToS, disableGameServerForGuild, enableGameServerForGuild, fetchGameServerCatalog, fetchGameServerGlobalCatalog, fetchGameServerInstances, fetchGameServerInstructions, fetchGameServerRegions, fetchMyGameServerRegions, fetchMyGameServers, optimisticallyMarkGameServerResizing, resetGameServerRegionState, updateGameServerForGuild, updateGameServerRegionPingState, updateMyGameServerName, wakeGameServer, wakeMyGameServer
 
-// Module 13477 (GameServerActionCreators)
+// Module 13478 (GameServerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import HTTPUtils from "HTTPUtils" /* 1285 */;
 import StoreUtils from "StoreUtils" /* 5803 */;
 import GameServerConstants from "GameServerConstants" /* 8299 */;
-import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 10373 */;
-import GameServerMocks from "GameServerMocks" /* 13479 */;
-import GameServerStatus from "GameServerStatus" /* 13480 */;
-import regionResponseToRegionDefault from "regionResponseToRegion" /* 13482 */;
+import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 10374 */;
+import GameServerMocks from "GameServerMocks" /* 13480 */;
+import GameServerStatus from "GameServerStatus" /* 13481 */;
+import regionResponseToRegionDefault from "regionResponseToRegion" /* 13483 */;
 import LocaleStore from "LocaleStore" /* 2189 */;
 import UserStore from "UserStore" /* 1387 */;
-import OwnedGameServersStore from "OwnedGameServersStore" /* 13478 */;
+import OwnedGameServersStore from "OwnedGameServersStore" /* 13479 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let _require;
 
 let metroImportAll;
 let metroImportDefault;
-const f104704 = (body) => {
+const f104759 = (body) => {
   body = body.body;
   let game_servers = body.game_servers;
   const dispatch = closure_1_1(closure_1_2[5]).dispatch;
@@ -288,7 +288,7 @@ export function fetchMyGameServers() {
   const HTTP = HTTPUtils.HTTP;
   const obj = { url: metroImportAll.GAME_SERVERS_ME, rejectWithError: true, oldFormErrors: true, retries: 3 };
   const value = HTTP.get(obj);
-  return value.then(f104704);
+  return value.then(f104759);
 }
 export function optimisticallyMarkGameServerResizing(arg0) {
   let obj2;
@@ -296,7 +296,7 @@ export function optimisticallyMarkGameServerResizing(arg0) {
   const gameServers = OwnedGameServersStore.getGameServers();
   const found = gameServers.find((subscription_id) => subscription_id.subscription_id === closure_0);
   if (null != found) {
-    const obj = { type: "GAME_SERVER_UPDATE", guildId: "Array", gameServer: obj2 };
+    const obj = { type: "GAME_SERVER_UPDATE", guildId: "t", gameServer: obj2 };
     obj2 = { status: GameServerStatus.GameServerStatus.STARTING };
     const dispatch = DispatcherDefault.dispatch;
     DispatcherDefault;
@@ -315,7 +315,7 @@ export function updateMyGameServerName(arg0, name) {
   if (null == found) {
     resolved = Promise.resolve();
   } else {
-    let obj = { type: "GAME_SERVER_UPDATE", guildId: "Array", gameServer: obj2 };
+    let obj = { type: "GAME_SERVER_UPDATE", guildId: "t", gameServer: obj2 };
     obj2 = { name };
     const dispatch = DispatcherDefault.dispatch;
     DispatcherDefault;
@@ -330,7 +330,7 @@ export function updateMyGameServerName(arg0, name) {
       const HTTP = closure_0(dependencyMap[8]).HTTP;
       const obj = { url: constants.GAME_SERVERS_ME, rejectWithError: true, oldFormErrors: true, retries: 3 };
       const value = HTTP.get(obj);
-      const nextPromise = value.then(f104704);
+      const nextPromise = value.then(f104759);
       nextPromise.catch(() => {
 
       });
@@ -339,7 +339,7 @@ export function updateMyGameServerName(arg0, name) {
       const HTTP = closure_0(dependencyMap[8]).HTTP;
       const obj = { url: constants.GAME_SERVERS_ME, rejectWithError: true, oldFormErrors: true, retries: 3 };
       const value = HTTP.get(obj);
-      const nextPromise = value.then(f104704);
+      const nextPromise = value.then(f104759);
       nextPromise.catch(() => {
 
       });
@@ -357,7 +357,7 @@ export function wakeMyGameServer(arg0) {
   if (null != found) {
     let tmp3 = dependencyMap;
     let tmp4 = DispatcherDefault;
-    let obj = { type: "GAME_SERVER_UPDATE", guildId: "Array", gameServer: obj2 };
+    let obj = { type: "GAME_SERVER_UPDATE", guildId: "t", gameServer: obj2 };
     obj2 = { status: require("GameServerStatus").GameServerStatus.STARTING };
     let dispatch = tmp4.dispatch;
     let merged = Object.assign(found);
@@ -378,14 +378,14 @@ export function wakeMyGameServer(arg0) {
       const merged = Object.assign(body);
       tmp4 = obj;
     }
-    const obj2 = { type: "GAME_SERVER_UPDATE", guildId: "Array", gameServer: tmp4 };
+    const obj2 = { type: "GAME_SERVER_UPDATE", guildId: "t", gameServer: tmp4 };
     dispatch(obj2);
   });
   return nextPromise.catch((error) => {
     const HTTP = closure_0(dependencyMap[8]).HTTP;
     let obj = { url: constants.GAME_SERVERS_ME, rejectWithError: true, oldFormErrors: true, retries: 3 };
     const value = HTTP.get(obj);
-    const nextPromise = value.then(f104704);
+    const nextPromise = value.then(f104759);
     nextPromise.catch(() => {
 
     });

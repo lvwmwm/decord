@@ -1,10 +1,10 @@
-// Module ID: 12602
-// Function ID: 12603
+// Module ID: 12603
+// Function ID: 12604
 // Name: useAgeSpecificText
 // Dependencies: [8217, 2]
 // Exports: useAgeSpecificText
 
-// Module 12602 (useAgeSpecificText)
+// Module 12603 (useAgeSpecificText)
 import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8217 */;
 import size from "module_2" /* 2 */;
 

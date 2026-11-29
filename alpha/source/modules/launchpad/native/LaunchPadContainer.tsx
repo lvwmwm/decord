@@ -1,23 +1,23 @@
-// Module ID: 19348
-// Function ID: 19349
+// Module ID: 19359
+// Function ID: 19360
 // Name: LaunchPadContainer
-// Dependencies: [19, 17, 11966, 21, 5043, 19349, 6053, 5303, 19350, 11967, 19378, 8620, 13004, 1654, 5644, 17735, 2]
+// Dependencies: [19, 17, 11968, 21, 5043, 19360, 6053, 5303, 19361, 11969, 19389, 8620, 13005, 1654, 5644, 17743, 2]
 // Exports: default
 
-// Module 19348 (LaunchPadContainer)
+// Module 19359 (LaunchPadContainer)
 import _mod1654 from "module_1654" /* 1654 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
 import spring_spring from "spring/spring" /* 5644 */;
 import OverlayViewDefault from "OverlayView" /* 6053 */;
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8620 */;
-import useLaunchPadTypeDefault from "useLaunchPadType" /* 11967 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13004 */;
-import useLaunchPadGestureDefault from "useLaunchPadGesture" /* 19349 */;
-import LaunchPadWrapperDefault from "LaunchPadWrapper" /* 19350 */;
-import useLaunchPadStateDefault from "useLaunchPadState" /* 19378 */;
+import useLaunchPadTypeDefault from "useLaunchPadType" /* 11969 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13005 */;
+import useLaunchPadGestureDefault from "useLaunchPadGesture" /* 19360 */;
+import LaunchPadWrapperDefault from "LaunchPadWrapper" /* 19361 */;
+import useLaunchPadStateDefault from "useLaunchPadState" /* 19389 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 11966 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 11968 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
 import size from "module_2" /* 2 */;
@@ -171,7 +171,7 @@ export default function LaunchPadContainer(children) {
   LaunchPadContainerTsx3.__initData = tmp16;
   const animatedStyle = useAnimatedStyle(LaunchPadContainerTsx3);
   let obj2 = { value: gestureRef, children: items7 };
-  const Provider = tmp2(17735).Provider;
+  const Provider = tmp2(17743).Provider;
   const obj3 = { gesture, children: metroImportDefault(tmp25, obj4) };
   obj4 = { style: tmp.wrapper, children: metroImportDefault(View, obj5) };
   const GestureDetector = tmp9(5303).GestureDetector;

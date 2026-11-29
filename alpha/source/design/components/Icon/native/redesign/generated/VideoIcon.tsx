@@ -1,14 +1,14 @@
-// Module ID: 10640
-// Function ID: 10641
+// Module ID: 10641
+// Function ID: 10642
 // Name: VideoIcon
-// Dependencies: [19, 21, 575, 5729, 10641, 2]
+// Dependencies: [19, 21, 575, 5729, 10642, 2]
 // Exports: VideoIcon
 
-// Module 10640 (VideoIcon)
+// Module 10641 (VideoIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5729 */;
-import AssetRegistry from "AssetRegistry" /* 10641 */;
+import AssetRegistry from "AssetRegistry" /* 10642 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

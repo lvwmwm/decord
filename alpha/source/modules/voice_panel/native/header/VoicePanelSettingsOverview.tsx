@@ -1,9 +1,9 @@
-// Module ID: 18219
-// Function ID: 18220
+// Module ID: 18227
+// Function ID: 18228
 // Name: VoicePanelSettingsOverview
-// Dependencies: [19, 4891, 6933, 10023, 502, 4892, 2132, 4975, 1387, 5854, 1071, 5693, 8682, 21, 5043, 575, 504, 18220, 5659, 10272, 10327, 8708, 8662, 7055, 5634, 14324, 1112, 7161, 7, 5725, 18217, 8691, 6144, 6155, 17192, 8190, 6156, 572, 7549, 4868, 5996, 6129, 8112, 10388, 5257, 18221, 2120, 8685, 8713, 18222, 18205, 18206, 11918, 8648, 18223, 10455, 18224, 8654, 18225, 10640, 10354, 10550, 10549, 2]
+// Dependencies: [19, 4891, 6933, 10024, 502, 4892, 2132, 4975, 1387, 5854, 1071, 5693, 8682, 21, 5043, 575, 504, 18228, 5659, 10273, 10328, 8708, 8662, 7055, 5634, 14325, 1112, 7161, 7, 5725, 18225, 8691, 6144, 6155, 17200, 8190, 6156, 572, 7549, 4868, 5996, 6129, 8112, 10389, 5257, 18229, 2120, 8685, 8713, 18230, 18213, 18214, 11920, 8648, 18231, 10456, 18232, 8654, 18233, 10641, 10355, 10551, 10550, 2]
 
-// Module 18219 (VoicePanelSettingsOverview)
+// Module 18227 (VoicePanelSettingsOverview)
 import LogAggregator from "LogAggregator" /* 7 */;
 import get_initialized from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -28,15 +28,15 @@ import SecureFramesConstants from "SecureFramesConstants" /* 8682 */;
 import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 8685 */;
 import showShareActionSheet from "showShareActionSheet" /* 8691 */;
 import useIsSecureFramesUIEnabled from "useIsSecureFramesUIEnabled" /* 8708 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 10272 */;
-import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 10388 */;
-import WrenchIcon from "WrenchIcon" /* 17192 */;
-import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18217 */;
-import getChannelInfoSubtitleDefault from "getChannelInfoSubtitle" /* 18220 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 10273 */;
+import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 10389 */;
+import WrenchIcon from "WrenchIcon" /* 17200 */;
+import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18225 */;
+import getChannelInfoSubtitleDefault from "getChannelInfoSubtitle" /* 18228 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10023 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10024 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import MediaEngineStore from "MediaEngineStore" /* 2132 */;
@@ -83,7 +83,7 @@ class VoicePanelSettingsOverviewHeader {
     const tmp7 = channelId(5659)(stateFromStores1);
     const obj3 = StageChannelUnifiedCallExperiment;
     const isStageUnifiedCall = obj3.useIsStageUnifiedCall(stateFromStores1, "VoicePanelSettingsOverviewHeader");
-    const tmp9 = channelId(10327)(channelId);
+    const tmp9 = channelId(10328)(channelId);
     const obj4 = useIsSecureFramesUIEnabled;
     let isSecureFramesUIEnabled = obj4.useIsSecureFramesUIEnabled({ channelId });
     const obj5 = useIsSecureFramesVerified;
@@ -98,7 +98,7 @@ class VoicePanelSettingsOverviewHeader {
     const tmp6 = channelId;
     if (isCallSecureFramesVerified) {
       const obj9 = { style: tmp.secureFramesIcon, size: "xs", accessibilityLabel: intl.string(intl18.t.mR9cf3) };
-      const ShieldLockIcon = tmp2(14324).ShieldLockIcon;
+      const ShieldLockIcon = tmp2(14325).ShieldLockIcon;
       intl = tmp2(1112).intl;
       isCallSecureFramesVerified = tmp15(ShieldLockIcon, obj9);
     }
@@ -314,7 +314,7 @@ const memoResult = react.memo(function VoicePanelSettingsOverview(guildId) {
   const callback4 = stateFromStores1.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { channelId };
-    obj.openLazy(asyncRequire(18221, dependencyMap.paths), closure_17, obj2);
+    obj.openLazy(asyncRequire(18229, dependencyMap.paths), closure_17, obj2);
   }, items10);
   const callback5 = stateFromStores1.useCallback(() => {
     if (null != stateFromStores4) {

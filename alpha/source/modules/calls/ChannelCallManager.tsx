@@ -1,16 +1,16 @@
-// Module ID: 19692
-// Function ID: 19693
+// Module ID: 19701
+// Function ID: 19702
 // Name: ChannelCallManager
-// Dependencies: [10300, 6940, 10600, 5100, 5691, 5854, 10299, 7475, 2]
+// Dependencies: [10301, 6940, 10601, 5100, 5691, 5854, 10300, 7475, 2]
 
-// Module 19692 (ChannelCallManager)
-import SoundpackStore from "SoundpackStore" /* 10300 */;
+// Module 19701 (ChannelCallManager)
+import SoundpackStore from "SoundpackStore" /* 10301 */;
 import CallStore from "CallStore" /* 6940 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 10600 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 10601 */;
 import StreamerModeStore from "StreamerModeStore" /* 5100 */;
 import VoiceStateStore from "VoiceStateStore" /* 5691 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5854 */;
-import SoundUtils from "SoundUtils" /* 10299 */;
+import SoundUtils from "SoundUtils" /* 10300 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 14543
-// Function ID: 14544
+// Module ID: 14544
+// Function ID: 14545
 // Name: getCanSendInvite
-// Dependencies: [1071, 12286, 8402, 12288, 12289, 12290, 2]
+// Dependencies: [1071, 12287, 8402, 12289, 12290, 12291, 2]
 // Exports: getCanSendInvite
 
-// Module 14543 (getCanSendInvite)
-import isInviteActiveDefault from "isInviteActive" /* 12286 */;
-import _slicedToArray from "_slicedToArray" /* 12288 */;
-import hasPartySize from "hasPartySize" /* 12289 */;
+// Module 14544 (getCanSendInvite)
+import isInviteActiveDefault from "isInviteActive" /* 12287 */;
+import _slicedToArray from "_slicedToArray" /* 12289 */;
+import hasPartySize from "hasPartySize" /* 12290 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -37,7 +37,7 @@ export function getCanSendInvite(applicationActivity, author, application1, id3)
         let isPartyFullResult = !hasPartySizeResult;
         const tmp5 = require;
         if (hasPartySizeResult) {
-          const tmp5Result = tmp5(12290);
+          const tmp5Result = tmp5(12291);
           isPartyFullResult = tmp5Result.isPartyFull(partySize);
         }
         return !isPartyFullResult;

@@ -1,9 +1,9 @@
-// Module ID: 11245
-// Function ID: 11246
+// Module ID: 11246
+// Function ID: 11247
 // Name: CollectiblesShopCardCardDetailsV2
-// Dependencies: [19, 17, 9105, 1071, 21, 5043, 575, 11213, 6322, 11246, 11248, 11256, 6323, 11264, 5634, 1112, 9466, 1379, 11078, 9638, 9416, 2174, 5607, 5040, 11265, 11266, 504, 5598, 11267, 2]
+// Dependencies: [19, 17, 9105, 1071, 21, 5043, 575, 11214, 6322, 11247, 11249, 11257, 6323, 11265, 5634, 1112, 9466, 1379, 11079, 9638, 9416, 2174, 5607, 5040, 11266, 11267, 504, 5598, 11268, 2]
 
-// Module 11245 (CollectiblesShopCardCardDetailsV2)
+// Module 11246 (CollectiblesShopCardCardDetailsV2)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
@@ -23,7 +23,7 @@ let metroRequire;
 let obj2;
 let size;
 let tmp4;
-const CollectiblesShopCardVariantsDefault = tmp4(11267);
+const CollectiblesShopCardVariantsDefault = tmp4(11268);
 const View = react_native.View;
 ({ CurrencyCodes: metroRequire, VerticalGradient: metroImportDefault } = Constants);
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);
@@ -68,15 +68,15 @@ const memoResult = react.memo((arg0) => {
   ({ product, hasShopDiscount } = arg0);
   ({ styles, collectibleProductState } = arg0);
   ({ discountSource, isFetchingGoogleSkus, preferVCPrice, isDisabled } = arg0);
-  let obj = hasShopDiscount(11213);
+  let obj = hasShopDiscount(11214);
   const defaultVariantIndex = obj.useDefaultVariantIndex(product);
   const obj2 = hasShopDiscount(6322);
   const selectedProduct = obj2.getSelectedProduct(product, defaultVariantIndex);
-  const obj3 = hasShopDiscount(11246);
+  const obj3 = hasShopDiscount(11247);
   const formattedPriceForCollectiblesProduct = obj3.getFormattedPriceForCollectiblesProduct(selectedProduct, hasShopDiscount, true);
-  const obj4 = hasShopDiscount(11248);
+  const obj4 = hasShopDiscount(11249);
   const isFiatExclusiveTargetedOfferPromotion = obj4.useIsFiatExclusiveTargetedOfferPromotion(selectedProduct);
-  const obj5 = hasShopDiscount(11256);
+  const obj5 = hasShopDiscount(11257);
   const virtualCurrencyData = obj5.useVirtualCurrencyData(selectedProduct, hasShopDiscount);
   ({ price, canAfford } = virtualCurrencyData);
   const items = [selectedProduct, hasShopDiscount];
@@ -92,7 +92,7 @@ const memoResult = react.memo((arg0) => {
   }, items1);
   if (isFetchingGoogleSkus) {
     if (null == formattedPriceForCollectiblesProduct) {
-      return closure_8(hasShopDiscount(11264).CollectiblesShopPricePlaceholder, {});
+      return closure_8(hasShopDiscount(11265).CollectiblesShopPricePlaceholder, {});
     }
   }
   if ("partiallyOwnedBundle" === collectibleProductState) {
@@ -178,7 +178,7 @@ const memoResult = react.memo((arg0) => {
         let tmp21;
         if (discountSource === hasShopDiscount(6323).ShopDiscountSource.THIRDPARTY) {
           const obj23 = { size: "xs", color: "mobile-text-heading-primary", style: styles.wheelIcon };
-          tmp21 = closure_8(tmp(11078).TagIcon, obj23);
+          tmp21 = closure_8(tmp(11079).TagIcon, obj23);
         } else {
           const obj24 = { size: "xs", color: "mobile-text-heading-primary", style: styles.wheelIcon };
           tmp21 = closure_8(tmp(9638).NitroWheelIcon, obj24);
@@ -245,9 +245,9 @@ const memoResult1 = react.memo(function CardDetailsV2(arg0) {
   isInImprovedMobileShopLoading(5040);
   const obj6 = isInImprovedMobileShopLoading(5040);
   const hexToRgbaString2Result = hexToRgbaString2(obj6.hexWithOpacity(token, 0));
-  const obj7 = isInImprovedMobileShopLoading(11265);
+  const obj7 = isInImprovedMobileShopLoading(11266);
   const cardProductName = obj7.getCardProductName(product);
-  const obj8 = isInImprovedMobileShopLoading(11266);
+  const obj8 = isInImprovedMobileShopLoading(11267);
   isInImprovedMobileShopLoading = obj8.useIsInImprovedMobileShopLoading();
   const items = [IAPStore];
   const items1 = [isInImprovedMobileShopLoading];

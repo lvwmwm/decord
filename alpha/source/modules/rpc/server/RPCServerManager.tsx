@@ -1,9 +1,9 @@
-// Module ID: 15870
-// Function ID: 15871
+// Module ID: 15871
+// Function ID: 15872
 // Name: RPCServerManager
-// Dependencies: [32, 8375, 4892, 4955, 4914, 2132, 6014, 5851, 4985, 4946, 1387, 5691, 5797, 1071, 6937, 10192, 5855, 1379, 572, 1256, 15871, 504, 1255, 10223, 15876, 10224, 7637, 5845, 15877, 15879, 7642, 10222, 8390, 2]
+// Dependencies: [32, 8375, 4892, 4955, 4914, 2132, 6014, 5851, 4985, 4946, 1387, 5691, 5797, 1071, 6937, 10193, 5855, 1379, 572, 1256, 15872, 504, 1255, 10224, 15877, 10225, 7637, 5845, 15878, 15880, 7642, 10223, 8390, 2]
 
-// Module 15870 (RPCServerManager)
+// Module 15871 (RPCServerManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1255 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
@@ -14,13 +14,13 @@ import Constants3 from "Constants" /* 5855 */;
 import FramesConstants from "FramesConstants" /* 6937 */;
 import transformUserDefault from "transformUser" /* 7642 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 8390 */;
-import Constants4 from "Constants" /* 10192 */;
-import RPCHelpers from "RPCHelpers" /* 10222 */;
-import transformMessage from "transformMessage" /* 10223 */;
-import getRemoteIconURLDefault from "getRemoteIconURL" /* 10224 */;
-import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 15871 */;
-import useThermalState from "useThermalState" /* 15877 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 15879 */;
+import Constants4 from "Constants" /* 10193 */;
+import RPCHelpers from "RPCHelpers" /* 10223 */;
+import transformMessage from "transformMessage" /* 10224 */;
+import getRemoteIconURLDefault from "getRemoteIconURL" /* 10225 */;
+import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 15872 */;
+import useThermalState from "useThermalState" /* 15878 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 15880 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import QuestStore from "QuestStore" /* 8375 */;
 import ChannelStore from "ChannelStore" /* 4892 */;

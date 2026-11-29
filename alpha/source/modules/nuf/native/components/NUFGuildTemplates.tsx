@@ -1,10 +1,10 @@
-// Module ID: 13708
-// Function ID: 13709
+// Module ID: 13709
+// Function ID: 13710
 // Name: NUFGuildTemplates
-// Dependencies: [5, 19, 17, 5080, 1071, 13709, 7335, 21, 6991, 13466, 12155, 13710, 13790, 1256, 1264, 7191, 13684, 1098, 13712, 13741, 13288, 1112, 13755, 13756, 13791, 13769, 7355, 2]
+// Dependencies: [5, 19, 17, 5080, 1071, 13710, 7335, 21, 6991, 13467, 12156, 13711, 13791, 1256, 1264, 7191, 13685, 1098, 13713, 13742, 13289, 1112, 13756, 13757, 13792, 13770, 7355, 2]
 // Exports: default
 
-// Module 13708 (NUFGuildTemplates)
+// Module 13709 (NUFGuildTemplates)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
@@ -12,7 +12,7 @@ import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 126
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6991 */;
 import NavigatorHeader from "NavigatorHeader" /* 7191 */;
 import Navigator2 from "Navigator" /* 7355 */;
-import create_guild_CreateGuildConstants from "create_guild/CreateGuildConstants" /* 13709 */;
+import create_guild_CreateGuildConstants from "create_guild/CreateGuildConstants" /* 13710 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import DefaultRouteStore from "DefaultRouteStore" /* 5080 */;
@@ -43,7 +43,7 @@ let obj = function _onCreateGuild() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -84,7 +84,7 @@ let obj = function _onCreateGuild() {
           const obj9 = closure_130_1(closure_130_2[13]);
           obj9.track(closure_130_7.USER_FLOW_TRANSITION, obj10);
           c4 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp8) {
         c4 = 3;
@@ -111,7 +111,7 @@ obj = function _onCreateServer() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -143,7 +143,7 @@ obj = function _onCreateServer() {
             return { value, done: true };
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp7) {
           c3 = 3;
           throw tmp7;
@@ -271,7 +271,7 @@ export default function NUFGuildTemplates() {
     ({ impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_ADD_ACCEPT_INVITE, impressionProperties, fullscreen: true, headerTitle: headerTitle4, headerLeft, render: render4 });
     obj[constants.CHANNEL_PROMPT] = { impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_ADD_CHANNEL_PROMPT, impressionProperties, fullscreen: true, headerTitle: headerTitle5, render: render5 };
     const obj9 = {
-      impressionName: "Array",
+      impressionName: "t",
       impressionProperties,
       fullscreen: true,
       ignoreKeyboard: null,

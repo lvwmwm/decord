@@ -1,11 +1,11 @@
-// Module ID: 12384
-// Function ID: 12385
+// Module ID: 12385
+// Function ID: 12386
 // Name: useConjureSharedProjectCoverAction
-// Dependencies: [19, 12385, 12386, 10104, 2]
+// Dependencies: [19, 12386, 12387, 10105, 2]
 // Exports: default
 
-// Module 12384 (useConjureSharedProjectCoverAction)
-import openFrameDefault from "openFrame" /* 10104 */;
+// Module 12385 (useConjureSharedProjectCoverAction)
+import openFrameDefault from "openFrame" /* 10105 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

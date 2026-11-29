@@ -1,17 +1,17 @@
-// Module ID: 12338
-// Function ID: 12339
+// Module ID: 12339
+// Function ID: 12340
 // Name: GameOrganizationCantJoinActionSheet
-// Dependencies: [19, 4914, 11925, 21, 5257, 12339, 504, 8601, 2651, 10748, 7507, 1112, 5641, 2]
+// Dependencies: [19, 4914, 11927, 21, 5257, 12340, 504, 8601, 2651, 10749, 7507, 1112, 5641, 2]
 // Exports: default
 
-// Module 12338 (GameOrganizationCantJoinActionSheet)
+// Module 12339 (GameOrganizationCantJoinActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import transitionToGuild from "transitionToGuild" /* 8601 */;
-import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12339 */;
+import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12340 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 4914 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11925 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11927 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -59,7 +59,7 @@ export default function GameOrganizationCantJoinActionSheet(arg0) {
     } else {
       lXyJMS = _modDef2651["IIR/NZ"];
     }
-    const PromoSheet = tmp5(10748).PromoSheet;
+    const PromoSheet = tmp5(10749).PromoSheet;
     const intl = tmp5(1112).intl;
     const obj3 = { displayNoun: str };
     const intl2 = tmp5(1112).intl;

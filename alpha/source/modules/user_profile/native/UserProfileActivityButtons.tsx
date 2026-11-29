@@ -1,10 +1,10 @@
-// Module ID: 14941
-// Function ID: 14942
+// Module ID: 14942
+// Function ID: 14943
 // Name: UserProfileActivityButtons
-// Dependencies: [5, 19, 4891, 4892, 7462, 5664, 4914, 7655, 4975, 4985, 4946, 7654, 5691, 1071, 7632, 21, 5043, 575, 6379, 4964, 563, 14942, 6833, 14943, 8401, 5641, 1112, 7172, 5257, 6130, 12299, 11378, 1186, 8846, 12282, 5722, 14944, 9524, 5220, 7834, 8450, 6178, 1413, 7747, 8109, 8761, 12284, 1380, 7812, 2]
+// Dependencies: [5, 19, 4891, 4892, 7462, 5664, 4914, 7655, 4975, 4985, 4946, 7654, 5691, 1071, 7632, 21, 5043, 575, 6379, 4964, 563, 14943, 6833, 14944, 8401, 5641, 1112, 7172, 5257, 6130, 12300, 11379, 1186, 8846, 12283, 5722, 14945, 9524, 5220, 7834, 8450, 6178, 1413, 7747, 8109, 8761, 12285, 1380, 7812, 2]
 // Exports: ConnectPlatformButton, CustomActivityButton, JoinActivityButton, JoinGameActivityButton, PlayOnSpotifyButton, VoiceChannelButtons, WatchActivityButton
 
-// Module 14941 (UserProfileActivityButtons)
+// Module 14942 (UserProfileActivityButtons)
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -21,10 +21,10 @@ import authorizeConnectionDefault from "authorizeConnection" /* 7747 */;
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7834 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8450 */;
 import isStreamingDefault from "isStreaming" /* 9524 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 12299 */;
-import getActivityChannelIdDefault from "getActivityChannelId" /* 14942 */;
-import getActivityJoinability from "getActivityJoinability" /* 14943 */;
-import getStreamURLDefault from "getStreamURL" /* 14944 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 12300 */;
+import getActivityChannelIdDefault from "getActivityChannelId" /* 14943 */;
+import getActivityJoinability from "getActivityJoinability" /* 14944 */;
+import getStreamURLDefault from "getStreamURL" /* 14945 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
@@ -210,7 +210,7 @@ export function PlayOnSpotifyButton(arg0) {
   const tmp = closure_20();
   let tmp4 = null;
   const tmp2 = sync_id;
-  if (sync_id(11378)(activity)) {
+  if (sync_id(11379)(activity)) {
     tmp4 = null;
     if (null != sync_id) {
       const Button = components_Button_Button.Button;
@@ -232,7 +232,7 @@ export function PlayOnSpotifyButton(arg0) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c3;
@@ -259,7 +259,7 @@ export function PlayOnSpotifyButton(arg0) {
             } else if (1 === c4) {
               c3 = 0;
               c5 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             } else if (arg0 === 1) {
               c5 = 3;
               throw value;
@@ -491,7 +491,7 @@ export function CustomActivityButton(index) {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 let tmp17;
@@ -537,13 +537,13 @@ export function CustomActivityButton(index) {
                       if (id.button_urls.length <= closure_129_2) {
                         c3 = 0;
                         c5 = 3;
-                        return { value: "HermesInternal", done: null };
+                        return { value: "JSON", done: "JSON" };
                       } else {
                         tmp = id.button_urls[closure_129_2];
                         if (typeof tmp !== "string") {
                           c3 = 0;
                           c5 = 3;
-                          return { value: "HermesInternal", done: null };
+                          return { value: "JSON", done: "JSON" };
                         } else {
                           const obj8 = tmp(tmp17[47]);
                           tmp17 = obj8.safeParseWithQuery(tmp);
@@ -574,12 +574,12 @@ export function CustomActivityButton(index) {
                           }
                           c3 = 0;
                           c5 = 3;
-                          return { value: "HermesInternal", done: null };
+                          return { value: "JSON", done: "JSON" };
                         }
                       }
                     }
                     c5 = 3;
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } catch (tmp17) {
                   if (0 === c3) {

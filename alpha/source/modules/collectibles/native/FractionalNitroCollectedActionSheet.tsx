@@ -1,18 +1,18 @@
-// Module ID: 11628
-// Function ID: 11629
+// Module ID: 11630
+// Function ID: 11631
 // Name: FractionalNitroCollectedActionSheet
-// Dependencies: [19, 17, 1071, 1389, 21, 5043, 575, 11236, 5730, 11629, 5252, 6356, 5050, 9249, 9250, 5634, 1112, 2188, 5722, 5271, 9126, 6152, 9463, 5641, 5257, 5606, 2]
+// Dependencies: [19, 17, 1071, 1389, 21, 5043, 575, 11237, 5730, 11631, 5252, 6356, 5050, 9249, 9250, 5634, 1112, 2188, 5722, 5271, 9126, 6152, 9463, 5641, 5257, 5606, 2]
 // Exports: default
 
-// Module 11628 (FractionalNitroCollectedActionSheet)
+// Module 11630 (FractionalNitroCollectedActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
 import shared from "shared" /* 5050 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import FastImageDefault from "FastImage" /* 5730 */;
-import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 11236 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11629 */;
+import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 11237 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11631 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import PremiumConstants from "PremiumConstants" /* 1389 */;

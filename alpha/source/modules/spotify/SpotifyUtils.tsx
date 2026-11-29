@@ -1,15 +1,15 @@
-// Module ID: 12283
-// Function ID: 12284
+// Module ID: 12284
+// Function ID: 12285
 // Name: SpotifyUtils
-// Dependencies: [5, 2140, 7634, 7631, 7632, 1071, 1088, 6178, 7633, 12284, 2]
+// Dependencies: [5, 2140, 7634, 7631, 7632, 1071, 1088, 6178, 7633, 12285, 2]
 // Exports: ensureSpotifyPlayable, ensureSpotifyPremium, getSpotifyMetadataFromActivity, isSpotifyPlayable, isSpotifyPremium
 
-// Module 12283 (SpotifyUtils)
+// Module 12284 (SpotifyUtils)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import PlatformsDefault from "Platforms" /* 6178 */;
 import SpotifyActionCreators from "SpotifyActionCreators" /* 7633 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 12284 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 12285 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import RunningGameStore from "RunningGameStore" /* 2140 */;
 import SpotifyProtocolStore from "SpotifyProtocolStore" /* 7634 */;
@@ -52,7 +52,7 @@ let value = function _getSpotifyMetadataFromActivity() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

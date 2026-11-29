@@ -1,13 +1,13 @@
-// Module ID: 15199
-// Function ID: 15200
+// Module ID: 15200
+// Function ID: 15201
 // Name: InstallTime
-// Dependencies: [502, 510, 15200, 5827, 2]
+// Dependencies: [502, 510, 15201, 5827, 2]
 // Exports: getFirstInstallTimeElapsed
 
-// Module 15199 (InstallTime)
+// Module 15200 (InstallTime)
 import Storage4 from "Storage" /* 510 */;
 import TimeUtils from "TimeUtils" /* 5827 */;
-import react_nativeDefault from "react-native" /* 15200 */;
+import react_nativeDefault from "react-native" /* 15201 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

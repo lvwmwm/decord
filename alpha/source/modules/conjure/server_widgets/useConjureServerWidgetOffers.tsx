@@ -1,19 +1,19 @@
-// Module ID: 15000
-// Function ID: 15001
+// Module ID: 15001
+// Function ID: 15002
 // Name: useConjureServerWidgetOffers
-// Dependencies: [5, 19, 11483, 4914, 1387, 14999, 559, 11482, 1285, 504, 1451, 6969, 15001, 14573, 6174, 15002, 15003, 2]
+// Dependencies: [5, 19, 11485, 4914, 1387, 15000, 559, 11484, 1285, 504, 1451, 6969, 15002, 14574, 6174, 15003, 15004, 2]
 // Exports: default
 
-// Module 15000 (useConjureServerWidgetOffers)
+// Module 15001 (useConjureServerWidgetOffers)
 import BackoffDefault from "Backoff" /* 559 */;
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 6174 */;
-import useAddableWidgets from "useAddableWidgets" /* 15003 */;
+import useAddableWidgets from "useAddableWidgets" /* 15004 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 11483 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 11485 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import UserStore from "UserStore" /* 1387 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 14999 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15000 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ let obj = function _loadWidgetConfigs() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c9;
@@ -72,7 +72,7 @@ let obj = function _loadWidgetConfigs() {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {
@@ -91,7 +91,7 @@ let obj = function _loadWidgetConfigs() {
                       closure_0 = undefined;
                       if (closure_0()) {
                         c6 = 3;
-                        const obj5 = { value: { v: "top" }, done: true };
+                        const obj5 = { value: { v: "isArray" }, done: true };
                         return obj5;
                       } else {
                         c4 = 1;
@@ -146,7 +146,7 @@ let obj = function _loadWidgetConfigs() {
                         return obj10;
                       } else if (closure_130_0()) {
                         c6 = 3;
-                        const obj11 = { value: { v: "top" }, done: true };
+                        const obj11 = { value: { v: "isArray" }, done: true };
                         return obj11;
                       } else {
                         c4 = 2;
@@ -170,7 +170,7 @@ let obj = function _loadWidgetConfigs() {
                       c4 = 0;
                     }
                     c6 = 3;
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } catch (tmp30) {
                   closure_3 = tmp30;
@@ -189,7 +189,7 @@ let obj = function _loadWidgetConfigs() {
             closure_2 = closure_0[Symbol.iterator]();
             if (closure_2 === undefined) {
               c12 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             } else {
               c9 = 1;
               c3 = tmp29;

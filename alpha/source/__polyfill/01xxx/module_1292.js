@@ -35,7 +35,7 @@ let obj2 = {
   encodeDotInKeys: false,
   encoder: _mod1291.encode,
   encodeValuesOnly: false,
-  filter: "r",
+  filter: "isArray",
   format: _mod1289.default,
   formatter: _mod1289.formatters[_mod1289.default],
   indices: false,

@@ -1,10 +1,10 @@
-// Module ID: 13886
-// Function ID: 13887
+// Module ID: 13887
+// Function ID: 13888
 // Name: useReferralProgramBannerDetails
 // Dependencies: [19, 1387, 9142, 504, 6134, 2]
 // Exports: useReferralProgramBannerDetails
 
-// Module 13886 (useReferralProgramBannerDetails)
+// Module 13887 (useReferralProgramBannerDetails)
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1387 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 9142 */;

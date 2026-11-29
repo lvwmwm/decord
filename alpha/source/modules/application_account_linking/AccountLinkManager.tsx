@@ -1,15 +1,15 @@
-// Module ID: 19322
-// Function ID: 19323
+// Module ID: 19333
+// Function ID: 19334
 // Name: AccountLinkManager
-// Dependencies: [32, 5, 6389, 19323, 1071, 1088, 1285, 7475, 2]
+// Dependencies: [32, 5, 6389, 19334, 1071, 1088, 1285, 7475, 2]
 // Exports: claimIncentivizedAccountLinkingReward
 
-// Module 19322 (AccountLinkManager)
+// Module 19333 (AccountLinkManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthorizedAppsStore from "AuthorizedAppsStore" /* 6389 */;
-import AccountLinkStore from "AccountLinkStore" /* 19323 */;
+import AccountLinkStore from "AccountLinkStore" /* 19334 */;
 import Constants from "Constants" /* 1071 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
 import size from "module_2" /* 2 */;
@@ -57,7 +57,7 @@ let obj = function _claimIncentivizedAccountLinkingReward() {
         if ("already_awarded" === status) {
           c4 = 0;
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } else {
           if (c1 != null) {
             c1();
@@ -65,9 +65,9 @@ let obj = function _claimIncentivizedAccountLinkingReward() {
           c4 = 0;
         }
       }
-      await "HermesInternal";
+      await "JSON";
       ({ applicationId: c0, onSuccess: c1, onError: c2 } = closure_0);
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;

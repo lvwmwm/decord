@@ -1,9 +1,9 @@
-// Module ID: 17824
-// Function ID: 17825
+// Module ID: 17832
+// Function ID: 17833
 // Name: HappeningNowCardEvent
-// Dependencies: [19, 17, 2189, 1387, 16914, 1071, 21, 5043, 575, 1186, 9421, 504, 12472, 8467, 8604, 1256, 8614, 1413, 8603, 16915, 7155, 5634, 2026, 5730, 1112, 2]
+// Dependencies: [19, 17, 2189, 1387, 16922, 1071, 21, 5043, 575, 1186, 9421, 504, 12473, 8467, 8604, 1256, 8614, 1413, 8603, 16923, 7155, 5634, 2026, 5730, 1112, 2]
 
-// Module 17824 (HappeningNowCardEvent)
+// Module 17832 (HappeningNowCardEvent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,7 +14,7 @@ import ClipView from "ClipView" /* 9421 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2189 */;
 import UserStore from "UserStore" /* 1387 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 16914 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 16922 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
 import size_mod from "module_2" /* 2 */;

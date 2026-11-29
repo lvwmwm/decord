@@ -1,10 +1,10 @@
-// Module ID: 17932
-// Function ID: 17933
+// Module ID: 17940
+// Function ID: 17941
 // Name: SearchableDestinationListRow
-// Dependencies: [19, 21, 8948, 8946, 11357, 8325, 11404, 11406, 1255, 2]
+// Dependencies: [19, 21, 8948, 8946, 11358, 8325, 11405, 11407, 1255, 2]
 // Exports: default
 
-// Module 17932 (SearchableDestinationListRow)
+// Module 17940 (SearchableDestinationListRow)
 import Fragment from "Fragment" /* 21 */;
 import GlobalUtils from "GlobalUtils" /* 1255 */;
 import UserSearchUtils from "UserSearchUtils" /* 8325 */;
@@ -35,12 +35,12 @@ export default function SearchableDestinationListRow(result) {
       };
     }
     if (_mod8948.AutocompleterResultTypes.USER === type) {
-      onPressDestination(11357);
+      onPressDestination(11358);
       const merged1 = Object.assign(merged);
       const tmp2Result = UserSearchUtils;
       return <tmp18 user={record} type={tmp2Result.getRelationshipType(record.id)} onPress={fn} />;
     } else if (_mod8948.AutocompleterResultTypes.GROUP_DM === type) {
-      onPressDestination(11404);
+      onPressDestination(11405);
       const merged2 = Object.assign(merged);
       return <tmp12 channel={record} onPress={fn} />;
     } else {
@@ -50,7 +50,7 @@ export default function SearchableDestinationListRow(result) {
           return tmp2Result2.assertNever(type);
         }
       }
-      onPressDestination(11406);
+      onPressDestination(11407);
       const merged3 = Object.assign(merged);
       return <tmp6 channel={record} onPress={fn} />;
     }

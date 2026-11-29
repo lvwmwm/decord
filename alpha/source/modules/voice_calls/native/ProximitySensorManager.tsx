@@ -1,11 +1,11 @@
-// Module ID: 19866
-// Function ID: 19867
+// Module ID: 19875
+// Function ID: 19876
 // Name: ProximitySensorManager
-// Dependencies: [4891, 6813, 5851, 5863, 19867, 5864, 1379, 7475, 2]
+// Dependencies: [4891, 6813, 5851, 5863, 19876, 5864, 1379, 7475, 2]
 
-// Module 19866 (ProximitySensorManager)
+// Module 19875 (ProximitySensorManager)
 import VoiceCallTypes from "VoiceCallTypes" /* 5864 */;
-import react_nativeDefault from "react-native" /* 19867 */;
+import react_nativeDefault from "react-native" /* 19876 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;

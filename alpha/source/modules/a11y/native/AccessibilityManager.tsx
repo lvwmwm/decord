@@ -1,18 +1,18 @@
-// Module ID: 15844
-// Function ID: 15845
+// Module ID: 15845
+// Function ID: 15846
 // Name: AccessibilityManager
-// Dependencies: [5, 17, 5044, 1071, 1194, 15845, 572, 1256, 15848, 11794, 15846, 5103, 5050, 2]
+// Dependencies: [5, 17, 5044, 1071, 1194, 15846, 572, 1256, 15849, 11796, 15847, 5103, 5050, 2]
 
-// Module 15844 (AccessibilityManager)
+// Module 15845 (AccessibilityManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ThemeConstants from "ThemeConstants" /* 1194 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import ThemeActionCreators from "ThemeActionCreators" /* 5103 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11794 */;
-import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 15845 */;
-import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 15846 */;
-import react_native from "react-native" /* 15848 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11796 */;
+import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 15846 */;
+import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 15847 */;
+import react_native from "react-native" /* 15849 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native2 from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
@@ -71,7 +71,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -104,7 +104,7 @@ let obj = {
             closure_0 = value;
             const result = closure_129_0.updateScreenReaderEnabled(closure_0);
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp11) {
           c3 = 3;

@@ -1,15 +1,15 @@
-// Module ID: 15312
-// Function ID: 15313
+// Module ID: 15313
+// Function ID: 15314
 // Name: ShareScreenModal
-// Dependencies: [5, 32, 19, 4892, 15262, 21, 3, 6130, 8692, 504, 7847, 1092, 15313, 2]
+// Dependencies: [5, 32, 19, 4892, 15263, 21, 3, 6130, 8692, 504, 7847, 1092, 15314, 2]
 // Exports: default
 
-// Module 15312 (ShareScreenModal)
+// Module 15313 (ShareScreenModal)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15262 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15263 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -63,7 +63,7 @@ export default function ShareScreenModal(text) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -110,7 +110,7 @@ export default function ShareScreenModal(text) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp21) {
             closure_2 = tmp21;
             if (0 === c3) {
@@ -152,7 +152,7 @@ export default function ShareScreenModal(text) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c3;
@@ -200,7 +200,7 @@ export default function ShareScreenModal(text) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp21) {
             closure_2 = tmp21;
             if (0 === c3) {

@@ -1,10 +1,10 @@
-// Module ID: 10782
-// Function ID: 10783
+// Module ID: 10783
+// Function ID: 10784
 // Name: getPreCompressionFileSize
 // Dependencies: [5, 8137, 2]
 // Exports: getPreCompressionFileSize
 
-// Module 10782 (getPreCompressionFileSize)
+// Module 10783 (getPreCompressionFileSize)
 import utils_UploadUtils from "utils/UploadUtils" /* 8137 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -25,7 +25,7 @@ let obj = function _getPreCompressionFileSize() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

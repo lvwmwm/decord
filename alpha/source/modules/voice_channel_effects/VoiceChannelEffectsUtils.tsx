@@ -1,38 +1,38 @@
-// Module ID: 10160
-// Function ID: 10161
+// Module ID: 10161
+// Function ID: 10162
 // Name: VoiceChannelEffectsUtils
-// Dependencies: [1387, 10161, 10162, 10163, 10164, 10165, 10166, 10167, 10168, 10169, 10170, 10171, 10172, 10173, 10174, 10175, 10176, 10177, 10178, 10179, 10180, 10181, 10182, 10183, 12, 1448, 1413, 4989, 4993, 1112, 2]
+// Dependencies: [1387, 10162, 10163, 10164, 10165, 10166, 10167, 10168, 10169, 10170, 10171, 10172, 10173, 10174, 10175, 10176, 10177, 10178, 10179, 10180, 10181, 10182, 10183, 10184, 12, 1448, 1413, 4989, 4993, 1112, 2]
 // Exports: getEffectAnnouncement, getEffectUrl, sampleAnimationId
 
-// Module 10160 (VoiceChannelEffectsUtils)
+// Module 10161 (VoiceChannelEffectsUtils)
 import intl4 from "intl" /* 1112 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1448 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 4989 */;
-import _modDef10162 from "module_10162" /* 10162 */;
-import _modDef10163 from "module_10163" /* 10163 */;
-import _modDef10164 from "module_10164" /* 10164 */;
-import _modDef10165 from "module_10165" /* 10165 */;
-import _modDef10166 from "module_10166" /* 10166 */;
-import _modDef10167 from "module_10167" /* 10167 */;
-import _modDef10168 from "module_10168" /* 10168 */;
-import _modDef10169 from "module_10169" /* 10169 */;
-import _modDef10170 from "module_10170" /* 10170 */;
-import _modDef10171 from "module_10171" /* 10171 */;
-import _modDef10172 from "module_10172" /* 10172 */;
-import _modDef10173 from "module_10173" /* 10173 */;
-import _modDef10174 from "module_10174" /* 10174 */;
-import _modDef10175 from "module_10175" /* 10175 */;
-import _modDef10176 from "module_10176" /* 10176 */;
-import _modDef10177 from "module_10177" /* 10177 */;
-import _modDef10178 from "module_10178" /* 10178 */;
-import _modDef10179 from "module_10179" /* 10179 */;
-import _modDef10180 from "module_10180" /* 10180 */;
-import _modDef10181 from "module_10181" /* 10181 */;
-import _modDef10182 from "module_10182" /* 10182 */;
-import _modDef10183 from "module_10183" /* 10183 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10163 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10164 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10165 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10166 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 10167 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 10168 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 10169 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 10170 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 10171 */;
+import AssetRegistryDefault10 from "AssetRegistry" /* 10172 */;
+import AssetRegistryDefault11 from "AssetRegistry" /* 10173 */;
+import AssetRegistryDefault12 from "AssetRegistry" /* 10174 */;
+import AssetRegistryDefault13 from "AssetRegistry" /* 10175 */;
+import AssetRegistryDefault14 from "AssetRegistry" /* 10176 */;
+import AssetRegistryDefault15 from "AssetRegistry" /* 10177 */;
+import AssetRegistryDefault16 from "AssetRegistry" /* 10178 */;
+import AssetRegistryDefault17 from "AssetRegistry" /* 10179 */;
+import AssetRegistryDefault18 from "AssetRegistry" /* 10180 */;
+import AssetRegistryDefault19 from "AssetRegistry" /* 10181 */;
+import AssetRegistryDefault20 from "AssetRegistry" /* 10182 */;
+import AssetRegistryDefault21 from "AssetRegistry" /* 10183 */;
+import AssetRegistryDefault22 from "AssetRegistry" /* 10184 */;
 import UserStore from "UserStore" /* 1387 */;
-import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 10161 */;
+import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 10162 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -41,8 +41,8 @@ let src;
 let VoiceChannelEffectAnimationType;
 let closure_4;
 ({ EMOJI_SIZE: closure_4, VoiceChannelEffectAnimationType } = VoiceChannelEffectsConstants);
-const items = [_modDef10162];
-const items1 = [_modDef10163, _modDef10164, _modDef10165, _modDef10166, _modDef10167, _modDef10168, _modDef10169, _modDef10170, _modDef10171, _modDef10172, _modDef10173, _modDef10174, _modDef10175, _modDef10176, _modDef10177, _modDef10178, _modDef10179, _modDef10180, _modDef10181, _modDef10182, _modDef10183];
+const items = [AssetRegistryDefault];
+const items1 = [AssetRegistryDefault2, AssetRegistryDefault3, AssetRegistryDefault4, AssetRegistryDefault5, AssetRegistryDefault6, AssetRegistryDefault7, AssetRegistryDefault8, AssetRegistryDefault9, AssetRegistryDefault10, AssetRegistryDefault11, AssetRegistryDefault12, AssetRegistryDefault13, AssetRegistryDefault14, AssetRegistryDefault15, AssetRegistryDefault16, AssetRegistryDefault17, AssetRegistryDefault18, AssetRegistryDefault19, AssetRegistryDefault20, AssetRegistryDefault21, AssetRegistryDefault22];
 const AnimationTypeToAnimations = { [VoiceChannelEffectAnimationType.BASIC]: items, [VoiceChannelEffectAnimationType.PREMIUM]: items1 };
 const memoizeResult = module_12.memoize((src) => {
   const promise = new Promise((arg0) => {
@@ -120,28 +120,28 @@ export function getEffectUrl(emoji) {
 export function getEffectAnnouncement(items) {
   let username2;
   let username4;
-  const f97422 = (item) => {
+  const f97468 = (item) => {
     let tmp = item[emojiName];
     if (tmp == null) {
       tmp = null;
     }
     return tmp;
   };
-  const f97423 = (item) => null != item;
+  const f97469 = (item) => null != item;
   if (items.length < 1) {
     return "";
   } else {
     let joined;
     const userId = "userId";
     const arr = module_12(items);
-    const mapped = arr.map(f97422);
-    const found = mapped.filter(f97423);
+    const mapped = arr.map(f97468);
+    const found = mapped.filter(f97469);
     const iter = found.uniq();
     const valueResult = iter.value();
     const emojiName = "emojiName";
     const arr4 = module_12(items);
-    const mapped1 = arr4.map(f97422);
-    const found1 = mapped1.filter(f97423);
+    const mapped1 = arr4.map(f97468);
+    const found1 = mapped1.filter(f97469);
     const iter2 = found1.uniq();
     const valueResult2 = iter2.value();
     if (valueResult2.length < 2) {

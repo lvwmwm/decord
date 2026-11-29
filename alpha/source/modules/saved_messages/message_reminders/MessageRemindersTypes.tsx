@@ -1,9 +1,9 @@
-// Module ID: 11740
-// Function ID: 11741
+// Module ID: 11742
+// Function ID: 11743
 // Name: MessageRemindersTypes
 // Dependencies: [2169, 1112, 2]
 
-// Module 11740 (MessageRemindersTypes)
+// Module 11742 (MessageRemindersTypes)
 import intl3 from "intl" /* 1112 */;
 import _modDef2169 from "module_2169" /* 2169 */;
 import size from "module_2" /* 2 */;

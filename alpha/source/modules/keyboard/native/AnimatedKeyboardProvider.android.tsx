@@ -1,10 +1,10 @@
-// Module ID: 16025
-// Function ID: 16026
+// Module ID: 16026
+// Function ID: 16027
 // Name: AnimatedKeyboardProvider
-// Dependencies: [1641, 2, 16026]
+// Dependencies: [1641, 2, 16027]
 
-// Module 16025 (AnimatedKeyboardProvider)
-import AnimatedKeyboardProviderControllerDefault from "AnimatedKeyboardProviderController" /* 16026 */;
+// Module 16026 (AnimatedKeyboardProvider)
+import AnimatedKeyboardProviderControllerDefault from "AnimatedKeyboardProviderController" /* 16027 */;
 import react_native from "react-native" /* 1641 */;
 import size from "module_2" /* 2 */;
 

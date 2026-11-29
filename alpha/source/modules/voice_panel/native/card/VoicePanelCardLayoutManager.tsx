@@ -1,20 +1,20 @@
-// Module ID: 11792
-// Function ID: 11793
+// Module ID: 11794
+// Function ID: 11795
 // Name: VoicePanelCardLayoutManager
-// Dependencies: [32, 19, 17, 6933, 11790, 11793, 5693, 1654, 11794, 558, 10157, 11795, 11796, 1263, 2]
+// Dependencies: [32, 19, 17, 6933, 11792, 11795, 5693, 1654, 11796, 558, 10158, 11797, 11798, 1263, 2]
 // Exports: useCardLayoutCoordsSubscription, useManagerSubscription, useTargetDimensionsSubscription
 
-// Module 11792 (VoicePanelCardLayoutManager)
+// Module 11794 (VoicePanelCardLayoutManager)
 import react_native from "react-native" /* 17 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import react_native2 from "react-native" /* 1263 */;
 import CallConstants from "CallConstants" /* 5693 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11794 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11796 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11790 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11793 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11792 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11795 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

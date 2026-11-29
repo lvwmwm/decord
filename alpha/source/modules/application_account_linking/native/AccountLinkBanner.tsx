@@ -1,10 +1,10 @@
-// Module ID: 17923
-// Function ID: 17924
+// Module ID: 17931
+// Function ID: 17932
 // Name: AccountLinkBanner
-// Dependencies: [19, 17, 1387, 4889, 21, 575, 7519, 6124, 5647, 5043, 563, 6379, 6380, 6145, 6152, 7247, 1186, 5634, 1112, 5641, 11671, 2]
+// Dependencies: [19, 17, 1387, 4889, 21, 575, 7519, 6124, 5647, 5043, 563, 6379, 6380, 6145, 6152, 7247, 1186, 5634, 1112, 5641, 11673, 2]
 // Exports: getScaledAccountLinkBannerHeight
 
-// Module 17923 (AccountLinkBanner)
+// Module 17931 (AccountLinkBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
@@ -77,7 +77,7 @@ function AccountLinkLargeBanner(arg0) {
     const obj9 = { style: tmp.ellipsisDot };
     items3[2] = closure_6(View, obj9);
     items2[1] = closure_7(View, obj6);
-    const obj10 = { user: stateFromStores, size: require("native").AvatarSizes.LARGE_48, guildId: "Array" };
+    const obj10 = { user: stateFromStores, size: require("native").AvatarSizes.LARGE_48, guildId: "t" };
     const Avatar = tmp2(tmp3[16]).Avatar;
     items2[2] = closure_6(Avatar, obj10);
     items1[1] = closure_7(View, obj4);

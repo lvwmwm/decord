@@ -1,14 +1,14 @@
-// Module ID: 11734
-// Function ID: 11735
+// Module ID: 11736
+// Function ID: 11737
 // Name: BookmarkIcon
-// Dependencies: [19, 21, 575, 5729, 11735, 2]
+// Dependencies: [19, 21, 575, 5729, 11737, 2]
 // Exports: BookmarkIcon
 
-// Module 11734 (BookmarkIcon)
+// Module 11736 (BookmarkIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5729 */;
-import AssetRegistry from "AssetRegistry" /* 11735 */;
+import AssetRegistry from "AssetRegistry" /* 11737 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

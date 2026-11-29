@@ -1,17 +1,17 @@
-// Module ID: 14223
-// Function ID: 14224
+// Module ID: 14224
+// Function ID: 14225
 // Name: GameProfileHttpUtils
-// Dependencies: [5, 6333, 2189, 8752, 1071, 14224, 572, 5803, 1285, 504, 559, 1088, 14202, 2]
+// Dependencies: [5, 6333, 2189, 8752, 1071, 14225, 572, 5803, 1285, 504, 559, 1088, 14203, 2]
 // Exports: getGameAnnouncements, getShopCollection
 
-// Module 14223 (GameProfileHttpUtils)
+// Module 14224 (GameProfileHttpUtils)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1285 */;
 import StoreUtils from "StoreUtils" /* 5803 */;
-import SimilarGamesConstants from "SimilarGamesConstants" /* 14224 */;
+import SimilarGamesConstants from "SimilarGamesConstants" /* 14225 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import StorefrontProductRecord from "StorefrontProductRecord" /* 6333 */;
 import LocaleStore from "LocaleStore" /* 2189 */;
@@ -38,7 +38,7 @@ let obj = function _getShopCollection() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -92,7 +92,7 @@ let obj = function _getShopCollection() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp12) {
           closure_3 = tmp12;
@@ -123,7 +123,7 @@ obj = function _fetchSimilarGames() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -167,7 +167,7 @@ obj = function _fetchSimilarGames() {
             obj = closure_131_1(closure_131_2[6]);
             obj.dispatch(obj7);
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           c5 = 3;
@@ -195,7 +195,7 @@ obj = function _getGameAnnouncements() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -265,7 +265,7 @@ obj = function _getGameAnnouncements() {
               c7 = 0;
             }
             c9 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp21) {
           closure_6 = tmp21;
@@ -335,7 +335,7 @@ let closure_11 = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -363,7 +363,7 @@ let closure_11 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       }
       c1 = 3;
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp6) {
       c1 = 3;
       throw tmp6;

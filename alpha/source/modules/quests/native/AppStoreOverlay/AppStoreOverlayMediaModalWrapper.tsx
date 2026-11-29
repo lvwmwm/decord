@@ -1,10 +1,10 @@
-// Module ID: 9946
-// Function ID: 9947
+// Module ID: 9947
+// Function ID: 9948
 // Name: AppStoreOverlayMediaModalWrapper
-// Dependencies: [19, 5258, 1071, 21, 9945, 6130, 8870, 8871, 2]
+// Dependencies: [19, 5258, 1071, 21, 9946, 6130, 8870, 8871, 2]
 // Exports: default
 
-// Module 9946 (AppStoreOverlayMediaModalWrapper)
+// Module 9947 (AppStoreOverlayMediaModalWrapper)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;

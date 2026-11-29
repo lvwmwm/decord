@@ -1,15 +1,15 @@
-// Module ID: 19663
-// Function ID: 19664
+// Module ID: 19672
+// Function ID: 19673
 // Name: AgeAssuranceGateModal
-// Dependencies: [19, 4892, 1096, 19664, 21, 19665, 7191, 1264, 19666, 11785, 504, 5659, 6825, 6838, 7355, 1112, 2]
+// Dependencies: [19, 4892, 1096, 19673, 21, 19674, 7191, 1264, 19675, 11787, 504, 5659, 6825, 6838, 7355, 1112, 2]
 // Exports: default
 
-// Module 19663 (AgeAssuranceGateModal)
+// Module 19672 (AgeAssuranceGateModal)
 import Fragment from "Fragment" /* 21 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 6838 */;
-import ExistingUserAgeGateConstants from "ExistingUserAgeGateConstants" /* 19664 */;
-import ageGateNavigationCallbacks from "ageGateNavigationCallbacks" /* 19665 */;
+import ExistingUserAgeGateConstants from "ExistingUserAgeGateConstants" /* 19673 */;
+import ageGateNavigationCallbacks from "ageGateNavigationCallbacks" /* 19674 */;
 import react_mod from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import size from "module_2" /* 2 */;

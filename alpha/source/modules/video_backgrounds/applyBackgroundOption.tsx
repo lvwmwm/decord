@@ -71,7 +71,7 @@ obj = function _applyBackgroundOption() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c7;
@@ -95,11 +95,11 @@ obj = function _applyBackgroundOption() {
             if (null == closure_2) {
               applyBackgroundMediaFilterSettings(closure_0, closure_1, BaseConnectionEvent.FilterSettingsGraph.NONE);
               c9 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             } else if (closure_2 === metroImportDefault) {
               applyBackgroundMediaFilterSettings(closure_0, closure_1, BaseConnectionEvent.FilterSettingsGraph.BACKGROUND_BLUR);
               c9 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             } else {
               if (typeof closure_2 !== "string") {
                 let isAnimatedIconHashResult;
@@ -184,7 +184,7 @@ obj = function _applyBackgroundOption() {
           }
         }
         c9 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp47) {
         let closure_6 = tmp47;
         if (0 === c7) {
@@ -220,14 +220,14 @@ obj = function _applyBackgroundOptionLive() {
         obj = closure_131_0(closure_131_2[10]);
         const result = obj.trackBackgroundOptionUpdated(closure_0, location, "Enabled");
       }
-      await "HermesInternal";
+      await "JSON";
       flag = track.track;
       const tmp22 = track;
       if (flag === undefined) {
         flag = true;
       }
       location = tmp22.location;
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -255,14 +255,14 @@ obj = function _applyBackgroundOptionPreview() {
         obj = closure_132_0(closure_132_2[10]);
         const result1 = obj.trackBackgroundOptionUpdated(closure_0, location, "Preview");
       }
-      await "HermesInternal";
+      await "JSON";
       flag = track.track;
       const tmp15 = track;
       if (flag === undefined) {
         flag = true;
       }
       location = tmp15.location;
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;

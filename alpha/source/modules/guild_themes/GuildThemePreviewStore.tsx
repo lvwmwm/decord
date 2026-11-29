@@ -141,7 +141,7 @@ let obj = {
     if (null == closure_5.guildId) {
       return false;
     } else {
-      const obj2 = { presetId: tmp, customUserThemeSettings: "Array" };
+      const obj2 = { presetId: tmp, customUserThemeSettings: "isArray" };
       const obj3 = _mod12;
       const isEqualResult = obj3.isEqual(closure_5.draft, obj2);
       let flag = !isEqualResult;
@@ -165,7 +165,7 @@ let obj = {
     if (null == closure_5.guildId) {
       return false;
     } else {
-      const obj2 = { presetId: "Array", customUserThemeSettings: obj3 };
+      const obj2 = { presetId: "t", customUserThemeSettings: obj3 };
       obj3 = { colors: items, gradientColorStops: [], gradientAngle: tmp2, baseMix: tmp3 };
       items = [];
       HermesBuiltin.arraySpread(items, colors, 0);

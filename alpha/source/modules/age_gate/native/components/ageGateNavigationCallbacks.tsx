@@ -1,10 +1,10 @@
-// Module ID: 19665
-// Function ID: 19666
+// Module ID: 19674
+// Function ID: 19675
 // Name: ageGateNavigationCallbacks
 // Dependencies: [5076, 1096, 1071, 6838, 6991, 6130, 1256, 2]
 // Exports: generateOnBack, onGateClose, renderHeaderTitle
 
-// Module 19665 (ageGateNavigationCallbacks)
+// Module 19674 (ageGateNavigationCallbacks)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;

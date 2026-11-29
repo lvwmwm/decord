@@ -1,18 +1,18 @@
-// Module ID: 18012
-// Function ID: 18013
+// Module ID: 18020
+// Function ID: 18021
 // Name: MobileGameCommunitiesActionCreators
-// Dependencies: [5, 15211, 17252, 1071, 15212, 17253, 1285, 1489, 572, 504, 1088, 2]
+// Dependencies: [5, 15212, 17260, 1071, 15213, 17261, 1285, 1489, 572, 504, 1088, 2]
 // Exports: dismissGuild
 
-// Module 18012 (MobileGameCommunitiesActionCreators)
+// Module 18020 (MobileGameCommunitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1285 */;
 import _modDef1489 from "module_1489" /* 1489 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15211 */;
-import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17252 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15212 */;
+import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17260 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
@@ -43,7 +43,7 @@ let obj = function _fetchDetectedGameCommunities() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -87,7 +87,7 @@ let obj = function _fetchDetectedGameCommunities() {
           const obj7 = { type: "MOBILE_GAME_COMMUNITIES_FETCH_SUCCESS", guilds, gameIds };
           obj.dispatch(obj7);
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp13) {
         c3 = 3;
@@ -130,7 +130,7 @@ let closure_8 = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -162,7 +162,7 @@ let closure_8 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       }
       c0 = 3;
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp7) {
       c0 = 3;
       throw tmp7;

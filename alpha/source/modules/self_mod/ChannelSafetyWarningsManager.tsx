@@ -1,12 +1,12 @@
-// Module ID: 19694
-// Function ID: 19695
+// Module ID: 19703
+// Function ID: 19704
 // Name: ChannelSafetyWarningsManager
-// Dependencies: [4892, 4946, 11520, 11866, 19695, 7475, 2]
+// Dependencies: [4892, 4946, 11522, 11868, 19704, 7475, 2]
 
-// Module 19694 (ChannelSafetyWarningsManager)
-import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11520 */;
-import InappropriateConversationUtils from "InappropriateConversationUtils" /* 11866 */;
-import showTakeoverModal2 from "showTakeoverModal" /* 19695 */;
+// Module 19703 (ChannelSafetyWarningsManager)
+import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11522 */;
+import InappropriateConversationUtils from "InappropriateConversationUtils" /* 11868 */;
+import showTakeoverModal2 from "showTakeoverModal" /* 19704 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;

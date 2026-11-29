@@ -1,14 +1,14 @@
-// Module ID: 14598
-// Function ID: 14599
+// Module ID: 14599
+// Function ID: 14600
 // Name: QuoteIcon
-// Dependencies: [19, 21, 575, 5729, 14599, 2]
+// Dependencies: [19, 21, 575, 5729, 14600, 2]
 // Exports: QuoteIcon
 
-// Module 14598 (QuoteIcon)
+// Module 14599 (QuoteIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5729 */;
-import AssetRegistry from "AssetRegistry" /* 14599 */;
+import AssetRegistry from "AssetRegistry" /* 14600 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// Module ID: 11160
-// Function ID: 11161
+// Module ID: 11161
+// Function ID: 11162
 // Name: PremiumGiftFeaturesCard
-// Dependencies: [19, 17, 9163, 1389, 1082, 21, 575, 5043, 6822, 504, 9167, 9702, 11161, 11162, 9709, 9713, 9711, 5634, 1112, 9718, 5641, 11163, 11152, 11164, 5104, 5598, 11165, 11175, 5752, 2153, 2]
+// Dependencies: [19, 17, 9163, 1389, 1082, 21, 575, 5043, 6822, 504, 9167, 9702, 11162, 11163, 9709, 9713, 9711, 5634, 1112, 9718, 5641, 11164, 11153, 11165, 5104, 5598, 11166, 11176, 5752, 2153, 2]
 
-// Module 11160 (PremiumGiftFeaturesCard)
+// Module 11161 (PremiumGiftFeaturesCard)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,13 +17,13 @@ import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 9709
 import PremiumFeaturesLogoDefault from "PremiumFeaturesLogo" /* 9711 */;
 import PremiumFeaturesWumpusDefault from "PremiumFeaturesWumpus" /* 9713 */;
 import PremiumFeatureListDefault from "PremiumFeatureList" /* 9718 */;
-import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 11152 */;
-import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 11161 */;
-import useShouldShowGiftingPromotionDecoDefault from "useShouldShowGiftingPromotionDeco" /* 11162 */;
-import MarketingComponentHooks from "MarketingComponentHooks" /* 11163 */;
-import SlayerStorefrontTimeUtils from "SlayerStorefrontTimeUtils" /* 11164 */;
-import PremiumGiftPromotionDetailsDefault from "PremiumGiftPromotionDetails" /* 11165 */;
-import PremiumGiftCountdownBadgeDefault from "PremiumGiftCountdownBadge" /* 11175 */;
+import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 11153 */;
+import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 11162 */;
+import useShouldShowGiftingPromotionDecoDefault from "useShouldShowGiftingPromotionDeco" /* 11163 */;
+import MarketingComponentHooks from "MarketingComponentHooks" /* 11164 */;
+import SlayerStorefrontTimeUtils from "SlayerStorefrontTimeUtils" /* 11165 */;
+import PremiumGiftPromotionDetailsDefault from "PremiumGiftPromotionDetails" /* 11166 */;
+import PremiumGiftCountdownBadgeDefault from "PremiumGiftCountdownBadge" /* 11176 */;
 import react from "react" /* 19 */;
 import PromotionsStore from "PromotionsStore" /* 9163 */;
 import PremiumConstants from "PremiumConstants" /* 1389 */;

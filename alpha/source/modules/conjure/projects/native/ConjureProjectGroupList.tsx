@@ -1,10 +1,10 @@
-// Module ID: 14295
-// Function ID: 14296
+// Module ID: 14296
+// Function ID: 14297
 // Name: ConjureProjectGroupList
-// Dependencies: [19, 17, 4914, 7706, 6934, 21, 5043, 575, 2019, 5257, 7575, 14296, 11462, 7047, 5634, 14277, 504, 14297, 6408, 1112, 4245, 6144, 7052, 12417, 14294, 6140, 14298, 7558, 9817, 8490, 14287, 14300, 5641, 7667, 2]
+// Dependencies: [19, 17, 4914, 7706, 6934, 21, 5043, 575, 2019, 5257, 7575, 14297, 11464, 7047, 5634, 14278, 504, 14298, 6408, 1112, 4245, 6144, 7052, 12418, 14295, 6140, 14299, 7558, 9818, 8490, 14288, 14301, 5641, 7667, 2]
 // Exports: default
 
-// Module 14295 (ConjureProjectGroupList)
+// Module 14296 (ConjureProjectGroupList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2019 */;
@@ -16,11 +16,11 @@ import getTimestampStringDefault from "getTimestampString" /* 6408 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 7047 */;
 import GuildIcon from "GuildIcon" /* 7052 */;
 import conjureServerProject from "conjureServerProject" /* 7575 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11462 */;
-import useConjureProjectGroupsDefault from "useConjureProjectGroups" /* 14287 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 14294 */;
-import openConjureProject from "openConjureProject" /* 14296 */;
-import useConjureProjectGroupState from "useConjureProjectGroupState" /* 14298 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11464 */;
+import useConjureProjectGroupsDefault from "useConjureProjectGroups" /* 14288 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 14295 */;
+import openConjureProject from "openConjureProject" /* 14297 */;
+import useConjureProjectGroupState from "useConjureProjectGroupState" /* 14299 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7706 */;
@@ -115,7 +115,7 @@ function ProjectGroup(arg0) {
   if (collapsed) {
     ChevronSmallDownIcon = tmp2(7558).ChevronSmallRightIcon;
   } else {
-    ChevronSmallDownIcon = tmp2(9817).ChevronSmallDownIcon;
+    ChevronSmallDownIcon = tmp2(9818).ChevronSmallDownIcon;
   }
   let tmp8 = null;
   const tmp7 = authStore;
@@ -245,7 +245,7 @@ let closure_15 = react.memo(function ProjectRow(project) {
     hideServer = false;
   }
   const tmp = closure_11();
-  let obj = project(14277);
+  let obj = project(14278);
   const conjureHomeProjectState = obj.useConjureHomeProjectState(project.id);
   let obj2 = project(504);
   const items = [ConjurePublishStatusStore];
@@ -261,11 +261,11 @@ let closure_15 = react.memo(function ProjectRow(project) {
     }
     return publishState;
   }, items1);
-  let obj3 = project(14277);
+  let obj3 = project(14278);
   let result = obj3.conjureHomeProjectShowsDraft(conjureHomeProjectState, stateFromStores);
-  let obj4 = project(14277);
+  let obj4 = project(14278);
   let result1 = obj4.conjureProjectLastActivityTime(project);
-  const obj5 = project(14297);
+  const obj5 = project(14298);
   const conjureProjectShareTargetDetails = obj5.useConjureProjectShareTargetDetails(project);
   if (!hideServer) {
     tmp11 = conjureProjectShareTargetDetails;
@@ -301,7 +301,7 @@ let closure_15 = react.memo(function ProjectRow(project) {
     }
     if (label == null) {
       let stringResult2 = null;
-      const tmp2Result = project(14297);
+      const tmp2Result = project(14298);
       if (tmp2Result.isConjureProjectWithoutServer(project)) {
         const intl2 = tmp2(1112).intl;
         stringResult2 = intl2.string(_modDef4245.poYQxw);
@@ -344,7 +344,7 @@ let closure_15 = react.memo(function ProjectRow(project) {
         } else {
           const obj11 = { style: tmp.userIconWrapper, children: closure_8(UserIcon, obj12) };
           obj12 = { size: "xxs", color: nativeDefault.colors.TEXT_SUBTLE };
-          UserIcon = tmp2(12417).UserIcon;
+          UserIcon = tmp2(12418).UserIcon;
           tmp28Result4 = tmp28(tmp46, obj11);
         }
         items4[1] = tmp28Result4;

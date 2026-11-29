@@ -1,9 +1,9 @@
-// Module ID: 19607
-// Function ID: 19608
+// Module ID: 19616
+// Function ID: 19617
 // Name: VoicePanelVoiceControls
-// Dependencies: [19, 17, 4892, 11788, 21, 5043, 575, 1654, 11789, 19602, 10126, 4868, 19482, 10392, 14355, 10272, 6115, 19608, 6140, 19618, 1112, 10417, 504, 13073, 5273, 5303, 1626, 7055, 7480, 13237, 2]
+// Dependencies: [19, 17, 4892, 11790, 21, 5043, 575, 1654, 11791, 19611, 10127, 4868, 19493, 10393, 14356, 10273, 6115, 19617, 6140, 19627, 1112, 10418, 504, 13074, 5273, 5303, 1626, 7055, 7480, 13238, 2]
 
-// Module 19607 (VoicePanelVoiceControls)
+// Module 19616 (VoicePanelVoiceControls)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
@@ -11,16 +11,16 @@ import MetaQuestUtils from "MetaQuestUtils" /* 1626 */;
 import UserSettings from "UserSettings" /* 4868 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
 import Stack_Stack from "Stack/Stack" /* 6115 */;
-import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 10126 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 10272 */;
-import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 10392 */;
-import UserSettingsVoiceProcessing from "UserSettingsVoiceProcessing" /* 10417 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11788 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11789 */;
-import useSelectedActiveStreamDefault from "useSelectedActiveStream" /* 14355 */;
-import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 19482 */;
-import useShowConnectedControlsDefault from "useShowConnectedControls" /* 19602 */;
-import VoicePanelVoiceControlsButtons from "VoicePanelVoiceControlsButtons" /* 19608 */;
+import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 10127 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 10273 */;
+import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 10393 */;
+import UserSettingsVoiceProcessing from "UserSettingsVoiceProcessing" /* 10418 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11790 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
+import useSelectedActiveStreamDefault from "useSelectedActiveStream" /* 14356 */;
+import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 19493 */;
+import useShowConnectedControlsDefault from "useShowConnectedControls" /* 19611 */;
+import VoicePanelVoiceControlsButtons from "VoicePanelVoiceControlsButtons" /* 19617 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import Fragment from "Fragment" /* 21 */;
@@ -36,7 +36,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp;
-const StreamVolumeMovedNoticeDefault = tmp(19618);
+const StreamVolumeMovedNoticeDefault = tmp(19627);
 function NOOP() {
 
 }
@@ -79,7 +79,7 @@ let closure_10 = react.memo(function ListItems(arg0) {
   }
   if (tmp10) {
     const obj5 = { channel, openTab };
-    tmp10 = hasOwnProperty(tmp4(19608).StageButtons, obj5);
+    tmp10 = hasOwnProperty(tmp4(19617).StageButtons, obj5);
   }
   const children = [tmp10, , , , , , , ];
   let tmp9Result = tmp3 && !isStageUnifiedCall;
@@ -90,13 +90,13 @@ let closure_10 = react.memo(function ListItems(arg0) {
     const items1 = [hasOwnProperty(VoicePanelVoiceControlsButtons.ActivitiesButton, obj6), ];
     if (MobileGoLiveEntrypointExperiment.MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_CHAT === treatment) {
       const obj7 = { openTab };
-      tmp13Result = tmp13(tmp4(19608).ChatButton, obj7);
+      tmp13Result = tmp13(tmp4(19617).ChatButton, obj7);
     } else if (MobileGoLiveEntrypointExperiment.MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_SOUNDBOARD === treatment) {
       const obj8 = { channel };
-      tmp13Result = tmp13(tmp4(19608).SoundboardButton, obj8);
+      tmp13Result = tmp13(tmp4(19617).SoundboardButton, obj8);
     } else {
       const obj9 = { channel };
-      tmp13Result = tmp13(tmp4(19608).ScreenshareButton, obj9);
+      tmp13Result = tmp13(tmp4(19617).ScreenshareButton, obj9);
     }
     const obj10 = { hasIcons: true, children: items1 };
     items1[1] = tmp13Result;
@@ -106,11 +106,11 @@ let closure_10 = react.memo(function ListItems(arg0) {
   let tmp15 = !isStageUnifiedCall;
   if (tmp15) {
     const obj11 = { channel, connected: tmp3 };
-    tmp15 = hasOwnProperty(tmp4(19608).GameConsoles, obj11);
+    tmp15 = hasOwnProperty(tmp4(19617).GameConsoles, obj11);
   }
   children[2] = tmp15;
   if (nonContextualStreamOutputPresent) {
-    StreamVolumeItem = tmp4(19608).StreamVolumeItem;
+    StreamVolumeItem = tmp4(19617).StreamVolumeItem;
   } else {
     StreamVolumeItem = StreamVolumeMovedNoticeDefault;
   }
@@ -122,14 +122,14 @@ let closure_10 = react.memo(function ListItems(arg0) {
   let tmp17Result = !isStageUnifiedCall;
   if (tmp17Result) {
     const obj13 = { channelId };
-    tmp17Result = tmp17(tmp4(19608).HideNonVideoParticipants, obj13);
+    tmp17Result = tmp17(tmp4(19617).HideNonVideoParticipants, obj13);
   }
   items2[2] = tmp17Result;
   items2[3] = hasOwnProperty(VoicePanelVoiceControlsButtons.HideSelfVideo, {});
   let tmp17Result3 = tmp3;
   if (tmp17Result3) {
     const obj14 = { channel, connected: tmp3 };
-    tmp17Result3 = tmp17(tmp4(19608).InviteButton, obj14);
+    tmp17Result3 = tmp17(tmp4(19617).InviteButton, obj14);
   }
   items2[4] = tmp17Result3;
   children[4] = metroRequire(TableRowGroup2, obj12);
@@ -141,7 +141,7 @@ let closure_10 = react.memo(function ListItems(arg0) {
   let tmp17Result4 = null != tmp7;
   if (tmp17Result4) {
     const obj16 = { stream: tmp7 };
-    tmp17Result4 = tmp17(tmp4(19608).ReportStreamIssueButton, obj16);
+    tmp17Result4 = tmp17(tmp4(19617).ReportStreamIssueButton, obj16);
   }
   items3[1] = tmp17Result4;
   children[6] = metroRequire(TableRowGroup3, { hasIcons: true, children: items3 });

@@ -1,7 +1,7 @@
 // Module ID: 8646
 // Function ID: 8647
 // Name: VoicePanelAudioOutputActionSheet
-// Dependencies: [19, 17, 5852, 8638, 4892, 5853, 8645, 1071, 21, 5043, 5257, 563, 8647, 8648, 1112, 7251, 7253, 6155, 8637, 10509, 10270, 14326, 5075, 4876, 14327, 5271, 7507, 7055, 2]
+// Dependencies: [19, 17, 5852, 8638, 4892, 5853, 8645, 1071, 21, 5043, 5257, 563, 8647, 8648, 1112, 7251, 7253, 6155, 8637, 10510, 10271, 14327, 5075, 4876, 14328, 5271, 7507, 7055, 2]
 
 // Module 8646 (VoicePanelAudioOutputActionSheet)
 import react_native from "react-native" /* 17 */;
@@ -13,7 +13,7 @@ import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 507
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import NativeViewDefault from "NativeView" /* 7055 */;
 import VoicePanelHeaderConstants from "VoicePanelHeaderConstants" /* 8645 */;
-import useOnConnectToConsole from "useOnConnectToConsole" /* 14326 */;
+import useOnConnectToConsole from "useOnConnectToConsole" /* 14327 */;
 import react from "react" /* 19 */;
 import GameConsoleStore from "GameConsoleStore" /* 5852 */;
 import AudioManagerStore from "AudioManagerStore" /* 8638 */;
@@ -102,8 +102,8 @@ function VoicePanelAudioConsoleSection(channel) {
   let awaitingRemoteSessionInfo;
   let tmp2 = dependencyMap;
   let tmp = closure_13();
-  arr = arr(10509)();
-  dependencyMap = arr(10270)();
+  arr = arr(10510)();
+  dependencyMap = arr(10271)();
   let obj = channel(563);
   const items = [awaitingRemoteSessionInfo];
   const stateFromStores = obj.useStateFromStores(items, () => awaitingRemoteSessionInfo.getAwaitingRemoteSessionInfo());

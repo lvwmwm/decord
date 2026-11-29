@@ -1,18 +1,18 @@
-// Module ID: 19383
-// Function ID: 19384
+// Module ID: 19394
+// Function ID: 19395
 // Name: FrameView
-// Dependencies: [32, 19, 6934, 6937, 21, 6971, 504, 572, 7691, 19384, 10201, 19385, 6047, 1112, 6938, 19386, 10218, 15961, 10250, 2]
+// Dependencies: [32, 19, 6934, 6937, 21, 6971, 504, 572, 7691, 19395, 10202, 19396, 6047, 1112, 6938, 19397, 10219, 15962, 10251, 2]
 // Exports: default
 
-// Module 19383 (FrameView)
+// Module 19394 (FrameView)
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl3 from "intl" /* 1112 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
 import FramesConstants from "FramesConstants" /* 6937 */;
 import leaveFrame from "leaveFrame" /* 7691 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 15961 */;
-import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 19384 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 15962 */;
+import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 19395 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;

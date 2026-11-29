@@ -1,7 +1,7 @@
 // Module ID: 8943
 // Function ID: 8944
 // Name: ForwardModal
-// Dependencies: [5, 32, 19, 17, 8303, 8306, 8914, 4892, 6391, 8937, 8944, 8945, 21, 5043, 575, 1495, 8946, 504, 8941, 8940, 7197, 8963, 5725, 1112, 1255, 8965, 6048, 8966, 8967, 6126, 9000, 9001, 6801, 5259, 5260, 5724, 7538, 1379, 9004, 7751, 5739, 10592, 11532, 14114, 11546, 2]
+// Dependencies: [5, 32, 19, 17, 8303, 8306, 8914, 4892, 6391, 8937, 8944, 8945, 21, 5043, 575, 1495, 8946, 504, 8941, 8940, 7197, 8963, 5725, 1112, 1255, 8965, 6048, 8966, 8967, 6126, 9000, 9001, 6801, 5259, 5260, 5724, 7538, 1379, 9004, 7751, 5739, 10593, 11534, 14115, 11548, 2]
 // Exports: default
 
 // Module 8943 (ForwardModal)
@@ -210,7 +210,7 @@ export default function ForwardModal(message) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -367,7 +367,7 @@ export default function ForwardModal(message) {
             }
           }
           c4 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp94) {
           c4 = 3;
           throw tmp94;

@@ -1,10 +1,10 @@
-// Module ID: 19881
-// Function ID: 19882
+// Module ID: 19890
+// Function ID: 19891
 // Name: SettingTreeCacheLifecycleManager
-// Dependencies: [7475, 16202, 2]
+// Dependencies: [7475, 16203, 2]
 
-// Module 19881 (SettingTreeCacheLifecycleManager)
-import SettingTreeManagerDefault from "SettingTreeManager" /* 16202 */;
+// Module 19890 (SettingTreeCacheLifecycleManager)
+import SettingTreeManagerDefault from "SettingTreeManager" /* 16203 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
 import size from "module_2" /* 2 */;
 

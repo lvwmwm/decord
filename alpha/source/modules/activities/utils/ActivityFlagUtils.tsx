@@ -1,10 +1,10 @@
-// Module ID: 12294
-// Function ID: 12295
+// Module ID: 12295
+// Function ID: 12296
 // Name: ActivityFlagUtils
 // Dependencies: [1071, 4868, 510, 1405, 8401, 2]
 // Exports: computeActivityFlags, isContextlessEmbeddedActivity
 
-// Module 12294 (ActivityFlagUtils)
+// Module 12295 (ActivityFlagUtils)
 import Storage2 from "Storage" /* 510 */;
 import FlagUtils from "FlagUtils" /* 1405 */;
 import UserSettings from "UserSettings" /* 4868 */;

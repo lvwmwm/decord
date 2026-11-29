@@ -7,7 +7,7 @@
 import react from "react" /* 19 */;
 
 const obj = {
-  lastUnhandledLink: "Array",
+  lastUnhandledLink: "t",
   setLastUnhandledLink() {
 
   }

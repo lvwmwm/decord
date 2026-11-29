@@ -1,10 +1,10 @@
-// Module ID: 14942
-// Function ID: 14943
+// Module ID: 14943
+// Function ID: 14944
 // Name: getActivityChannelId
 // Dependencies: [4896, 4892, 5691, 2]
 // Exports: default
 
-// Module 14942 (getActivityChannelId)
+// Module 14943 (getActivityChannelId)
 import ChannelRecord from "ChannelRecord" /* 4896 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import VoiceStateStore from "VoiceStateStore" /* 5691 */;

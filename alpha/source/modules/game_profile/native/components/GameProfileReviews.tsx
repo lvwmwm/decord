@@ -1,10 +1,10 @@
-// Module ID: 14176
-// Function ID: 14177
+// Module ID: 14177
+// Function ID: 14178
 // Name: GameProfileReviews
-// Dependencies: [19, 17, 21, 5043, 575, 7929, 14177, 5057, 8753, 5722, 14179, 14180, 8755, 1112, 8770, 5634, 2162, 14182, 5730, 14188, 8766, 14189, 2]
+// Dependencies: [19, 17, 21, 5043, 575, 7929, 14178, 5057, 8753, 5722, 14180, 14181, 8755, 1112, 8770, 5634, 2162, 14183, 5730, 14189, 8766, 14190, 2]
 // Exports: default
 
-// Module 14176 (GameProfileReviews)
+// Module 14177 (GameProfileReviews)
 import nativeDefault from "native" /* 575 */;
 import react2 from "react" /* 5057 */;
 import Text_Text from "Text/Text" /* 5634 */;
@@ -12,7 +12,7 @@ import LinkingDefault from "Linking" /* 5722 */;
 import AppleNeutralIcon from "AppleNeutralIcon" /* 7929 */;
 import useOpenExternalUrlFromGameProfileDefault from "useOpenExternalUrlFromGameProfile" /* 8753 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
-import GooglePlayNeutralIcon from "GooglePlayNeutralIcon" /* 14177 */;
+import GooglePlayNeutralIcon from "GooglePlayNeutralIcon" /* 14178 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -56,10 +56,10 @@ function SteamReviewRow(url) {
   const tmp4 = trackAction(8753);
   const tmp4Result = tmp4(trackAction(5722).openURL);
   dependencyMap = tmp4Result;
-  const obj = url(14179);
+  const obj = url(14180);
   const result = obj.calculateSteamReviewScoreDescription(rating, ratingCount, isRecentRating);
   const items = [tmp4Result, url, trackAction];
-  const obj2 = url(14180);
+  const obj2 = url(14181);
   const steamReviewScoreDescriptionColor = obj2.getSteamReviewScoreDescriptionColor(result);
   const obj3 = {
     onPress: react.useCallback(() => {
@@ -88,7 +88,7 @@ function SteamReviewRow(url) {
     linkText = tmp.linkText;
   }
   items3[1] = linkText;
-  tmp2Result = url(14180);
+  tmp2Result = url(14181);
   items4 = [closure_6(Text, obj7), ];
   let tmp11Result = null != ratingCount && result !== tmp2(2162).SteamReviewScoreDescription.NO_USER_REVIEWS;
   if (tmp11Result) {
@@ -139,7 +139,7 @@ function OpenCriticReview(url) {
     opencritic = reviews.opencritic;
   }
   if (opencritic == null) {
-    opencritic = { topCriticRating: "Array", topCriticRatingCount: "channel_id", tier: "i" };
+    opencritic = { topCriticRating: "from", topCriticRatingCount: "match", tier: "AnalyticEvents" };
   }
   ({ tier, topCriticRating } = opencritic);
   if (topCriticRating == null) {
@@ -159,11 +159,11 @@ function OpenCriticReview(url) {
     closure_2(url);
   }, items);
   if (null != tier) {
-    const obj2 = url(14182);
+    const obj2 = url(14183);
     str = obj2.getOpenCriticTierText(tier);
   }
   if (null != tier) {
-    const obj4 = url(14182);
+    const obj4 = url(14183);
     openCriticCircleRatingColor = obj4.getOpenCriticCircleRatingColor(tier);
   } else {
     openCriticCircleRatingColor = { foregroundColor: "", backgroundColor: "" };
@@ -183,7 +183,7 @@ function OpenCriticReview(url) {
     obj7 = { source: obj8, style: tmp.opencriticTopCriticImage, accessible: true, accessibilityLabel: str };
     obj8 = { uri: tmp11Result.getOpenCriticTierImage(tier) };
     tmp2Result = trackAction(5730);
-    tmp11Result = url(14182);
+    tmp11Result = url(14183);
     tmp12Result = tmp12(tmp13, obj6);
   }
   items2 = [tmp12Result, , ];
@@ -199,7 +199,7 @@ function OpenCriticReview(url) {
         items3[1] = obj10;
         intl3 = tmp11(1112).intl;
         const obj11 = { rating: topCriticRating, strokeColor: foregroundColor, size: 32 };
-        items4 = [closure_6(tmp2(14188), obj11), ];
+        items4 = [closure_6(tmp2(14189), obj11), ];
         const obj12 = { style: tmp.opencriticTopCriticRatingContainer, children: closure_6(Text2, obj13) };
         const _Math = Math;
         obj13 = { variant: "body-xs/semibold", color: "text-overlay-light", children: Math.floor(topCriticRating) };
@@ -215,7 +215,7 @@ function OpenCriticReview(url) {
     if (null == tier) {
       const obj14 = { variant: "body-xs/medium", color: tmp11Result2.getSteamReviewScoreDescriptionColor(url(2162).SteamReviewScoreDescription.NO_USER_REVIEWS), children: intl4.string(url(1112).t["0xYzpO"]) };
       const Text3 = tmp11(5634).Text;
-      tmp11Result2 = url(14180);
+      tmp11Result2 = url(14181);
       intl4 = tmp11(1112).intl;
       tmp12Result2 = tmp12(Text3, obj14);
     }

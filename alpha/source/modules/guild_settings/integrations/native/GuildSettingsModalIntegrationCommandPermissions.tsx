@@ -1,17 +1,17 @@
-// Module ID: 20067
-// Function ID: 20068
+// Module ID: 20076
+// Function ID: 20077
 // Name: GuildSettingsModalIntegrationCommandPermissions
-// Dependencies: [5, 32, 19, 20068, 1071, 21, 1501, 504, 20069, 20071, 20070, 5793, 7191, 20072, 7751, 1112, 6115, 575, 20073, 12151, 5634, 7941, 20074, 20088, 2]
+// Dependencies: [5, 32, 19, 20077, 1071, 21, 1501, 504, 20078, 20080, 20079, 5793, 7191, 20081, 7751, 1112, 6115, 575, 20082, 12152, 5634, 7941, 20083, 20097, 2]
 // Exports: default
 
-// Module 20067 (GuildSettingsModalIntegrationCommandPermissions)
+// Module 20076 (GuildSettingsModalIntegrationCommandPermissions)
 import Constants from "Constants" /* 1071 */;
 import NavigatorHeader from "NavigatorHeader" /* 7191 */;
-import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 20071 */;
+import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 20080 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20068 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20077 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -102,7 +102,7 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -155,7 +155,7 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
           closure_129_5(false);
         }
         c5 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp31) {
         if (0 === hasChanges) {
           c5 = 3;

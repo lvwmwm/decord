@@ -1,10 +1,10 @@
-// Module ID: 9997
-// Function ID: 9998
+// Module ID: 9998
+// Function ID: 9999
 // Name: FramesActionCreators
-// Dependencies: [5, 5691, 9998, 9999, 5687, 2]
+// Dependencies: [5, 5691, 9999, 10000, 5687, 2]
 
-// Module 9997 (FramesActionCreators)
-import launchFrameAll from "launchFrame" /* 9999 */;
+// Module 9998 (FramesActionCreators)
+import launchFrameAll from "launchFrame" /* 10000 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import VoiceStateStore from "VoiceStateStore" /* 5691 */;
 import size from "module_2" /* 2 */;
@@ -33,7 +33,7 @@ let obj = function _launchFrameOnNative() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

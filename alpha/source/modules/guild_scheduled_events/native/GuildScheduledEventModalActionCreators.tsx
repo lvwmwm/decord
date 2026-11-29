@@ -1,7 +1,7 @@
 // Module ID: 8474
 // Function ID: 8475
 // Name: GuildScheduledEventModalActionCreators
-// Dependencies: [5, 19, 4892, 4973, 4914, 4975, 5775, 4898, 8475, 1071, 21, 6130, 38, 8476, 2120, 5257, 8515, 8612, 14332, 14340, 6048, 8479, 5725, 1112, 8609, 8484, 14341, 8594, 7538, 5724, 10429, 7819, 8614, 8471, 8467, 14342, 8192, 4868, 1495, 8603, 7543, 2]
+// Dependencies: [5, 19, 4892, 4973, 4914, 4975, 5775, 4898, 8475, 1071, 21, 6130, 38, 8476, 2120, 5257, 8515, 8612, 14333, 14341, 6048, 8479, 5725, 1112, 8609, 8484, 14342, 8594, 7538, 5724, 10430, 7819, 8614, 8471, 8467, 14343, 8192, 4868, 1495, 8603, 7543, 2]
 // Exports: closeGuildEventListActionSheet, handleGuildScheduledEventRsvp, openDeleteGuildEventActionSheet, openGuildEventListActionSheet, openShareEvent, openStartGuildEventModal, showGuildEventModeratorActionSheet, transitionToEventDetailsFromInvite, updateRsvp
 
 // Module 8474 (GuildScheduledEventModalActionCreators)
@@ -20,8 +20,8 @@ import ReportModals from "ReportModals" /* 8192 */;
 import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 8479 */;
 import GuildEventRsvpUtils from "GuildEventRsvpUtils" /* 8484 */;
 import useCanInviteForGuildEvent from "useCanInviteForGuildEvent" /* 8594 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10429 */;
-import restoreEventRecurrenceDefault from "restoreEventRecurrence" /* 14342 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
+import restoreEventRecurrenceDefault from "restoreEventRecurrence" /* 14343 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -44,7 +44,7 @@ let closure_16;
 let closure_17;
 let closure_18;
 let map1;
-const f93799 = () => event(paths[14])(paths[19], paths.paths);
+const f93845 = () => event(paths[14])(paths[19], paths.paths);
 function openCreateOrEditGuildEventModal(guild, arg1) {
   let guildEvent;
   let recurrenceId;
@@ -85,7 +85,7 @@ let obj = function _transitionToEventDetailsFromInvite() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -120,7 +120,7 @@ let obj = function _transitionToEventDetailsFromInvite() {
               const result = obj.openGuildEventDetails(obj7);
             }
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp22) {
           c5 = 3;
@@ -155,10 +155,10 @@ export function openStartGuildEventModal(event, nextRecurrenceIdInEvent, onClose
   obj.hideAllActionSheets();
   const obj2 = ModalActionCreatorsDefault;
   const obj3 = { event, recurrenceId: nextRecurrenceIdInEvent, onCloseActionSheet };
-  obj2.pushLazy(asyncRequire(14332, dependencyMap.paths), obj3, closure_15);
+  obj2.pushLazy(asyncRequire(14333, dependencyMap.paths), obj3, closure_15);
 }
 export function openDeleteGuildEventActionSheet(eventId, guildId, recurrenceId) {
-  react.lazy(f93799);
+  react.lazy(f93845);
   obj = useAlertStore;
   obj.openAlert("DeleteEventAlert", <lazyResult eventId={arg0} guildId={arg1} recurrenceId={arg2} />);
 }
@@ -364,7 +364,7 @@ export function showGuildEventModeratorActionSheet(event, arg1, recurrenceId) {
                   const obj2 = { event: guildScheduledEvent, recurrenceId, guildId, onRsvp };
                   obj.openLazy(event(paths[14])(paths[26], paths.paths), "GuildEventRsvpPickerActionSheet", obj2, "stack");
                 },
-                onRsvp: "cix"
+                onRsvp: "d"
               };
               obj.handleRsvp(obj2);
             }
@@ -393,8 +393,8 @@ export function showGuildEventModeratorActionSheet(event, arg1, recurrenceId) {
                           obj = ActionSheetActionCreatorsDefault;
                           obj.hideAllActionSheets();
                           const obj2 = ModalActionCreatorsDefault;
-                          const obj3 = { event, recurrenceId, onCloseActionSheet: "Array" };
-                          obj2.pushLazy(asyncRequire(14332, dependencyMap.paths), obj3, closure_15);
+                          const obj3 = { event, recurrenceId, onCloseActionSheet: "t" };
+                          obj2.pushLazy(asyncRequire(14333, dependencyMap.paths), obj3, closure_15);
                         }
             };
             const push = items.push;
@@ -473,7 +473,7 @@ export function showGuildEventModeratorActionSheet(event, arg1, recurrenceId) {
               onPress() {
                           let id;
                           ({ id, guild_id } = event);
-                          react.lazy(f93799);
+                          react.lazy(f93845);
                           obj = useAlertStore;
                           obj.openAlert("DeleteEventAlert", <lazyResult eventId={id} guildId={guild_id} recurrenceId={recurrenceId} />);
                         }
@@ -496,9 +496,9 @@ export function showGuildEventModeratorActionSheet(event, arg1, recurrenceId) {
                       let id;
                       let paths;
                       ({ id, guild_id } = event);
-                      react.lazy(f93799);
+                      react.lazy(f93845);
                       obj = useAlertStore;
-                      obj.openAlert("DeleteEventAlert", <lazyResult eventId={id} guildId={guild_id} recurrenceId="Array" />);
+                      obj.openAlert("DeleteEventAlert", <lazyResult eventId={id} guildId={guild_id} recurrenceId="t" />);
                     }
           };
           push6(obj9);

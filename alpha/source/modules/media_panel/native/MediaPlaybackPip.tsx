@@ -1,16 +1,16 @@
-// Module ID: 19624
-// Function ID: 19625
+// Module ID: 19633
+// Function ID: 19634
 // Name: MediaPlaybackPip
-// Dependencies: [32, 19, 17, 4892, 6391, 4985, 1387, 1071, 19399, 21, 5043, 575, 5607, 504, 5659, 8818, 5634, 19625, 5598, 8245, 7604, 1654, 5253, 1112, 8490, 7195, 10762, 1256, 15990, 4960, 19622, 8858, 7798, 19626, 2]
+// Dependencies: [32, 19, 17, 4892, 6391, 4985, 1387, 1071, 19410, 21, 5043, 575, 5607, 504, 5659, 8818, 5634, 19634, 5598, 8245, 7604, 1654, 5253, 1112, 8490, 7195, 10763, 1256, 15991, 4960, 19631, 8858, 7798, 19635, 2]
 // Exports: default
 
-// Module 19624 (MediaPlaybackPip)
+// Module 19633 (MediaPlaybackPip)
 import nativeDefault from "native" /* 575 */;
 import _modDef1654 from "module_1654" /* 1654 */;
 import useChannelName from "useChannelName" /* 5659 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
-import MediaPlayerManagerDefault from "MediaPlayerManager" /* 15990 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 19399 */;
+import MediaPlayerManagerDefault from "MediaPlayerManager" /* 15991 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 19410 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -124,7 +124,7 @@ function MediaInfo(message) {
         if (memo) {
           const obj6 = { style: { flex: 1 }, children: items3 };
           const obj7 = { spacing: 20, speed: 0.2, children: tmp14 };
-          items3 = [closure_15(message(19625).Marquee, obj7), ];
+          items3 = [closure_15(message(19634).Marquee, obj7), ];
           const obj8 = { start: { x: 0, y: 0 }, end: { x: 1, y: 0 }, locations: [0, 0.1, 0.2, 0.8, 0.9, 1], colors: items4, style: tmp.infoContainerGradient };
           items4 = [token, `${tmp5}CC`, `${tmp5}00`, `${tmp5}00`, `${tmp5}CC`, token];
           items3[1] = closure_15(first(5598), obj8);
@@ -226,7 +226,7 @@ function PiPControls(message) {
   items5 = [, ];
   ({ pipButton: arr6[0], backButton: arr6[1] } = tmp);
   items4[1] = closure_15(closure_6, obj2);
-  const obj3 = { disabled: !visible, style: items6, onPress: handleClosePip, accessible: true, accessibilityRole: "button", accessibilityLabel: string2Result, children: closure_15(message(10762).XLargeIcon, { size: "sm" }) };
+  const obj3 = { disabled: !visible, style: items6, onPress: handleClosePip, accessible: true, accessibilityRole: "button", accessibilityLabel: string2Result, children: closure_15(message(10763).XLargeIcon, { size: "sm" }) };
   items6 = [, ];
   ({ pipButton: arr7[0], dismissButton: arr7[1] } = tmp);
   items4[2] = closure_15(closure_6, obj3);

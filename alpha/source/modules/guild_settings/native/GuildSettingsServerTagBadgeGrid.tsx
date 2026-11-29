@@ -1,16 +1,16 @@
-// Module ID: 20053
-// Function ID: 20054
+// Module ID: 20062
+// Function ID: 20063
 // Name: GuildSettingsServerTagBadgeGrid
-// Dependencies: [19, 17, 8580, 21, 575, 5043, 20054, 13474, 6115, 5634, 1112, 20055, 20056, 15331, 7558, 2]
+// Dependencies: [19, 17, 8580, 21, 575, 5043, 20063, 13475, 6115, 5634, 1112, 20064, 20065, 15332, 7558, 2]
 // Exports: default
 
-// Module 20053 (GuildSettingsServerTagBadgeGrid)
+// Module 20062 (GuildSettingsServerTagBadgeGrid)
 import nativeDefault from "native" /* 575 */;
 import GuildTagConstants from "GuildTagConstants" /* 8580 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13474 */;
-import useGuildTagBadgeCollectionDefault from "useGuildTagBadgeCollection" /* 20054 */;
-import GuildSettingsServerTagPickerCellDefault from "GuildSettingsServerTagPickerCell" /* 20055 */;
-import getGuildTagBadgeLabelDefault from "getGuildTagBadgeLabel" /* 20056 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13475 */;
+import useGuildTagBadgeCollectionDefault from "useGuildTagBadgeCollection" /* 20063 */;
+import GuildSettingsServerTagPickerCellDefault from "GuildSettingsServerTagPickerCell" /* 20064 */;
+import getGuildTagBadgeLabelDefault from "getGuildTagBadgeLabel" /* 20065 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

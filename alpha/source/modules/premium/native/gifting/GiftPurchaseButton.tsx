@@ -1,10 +1,10 @@
-// Module ID: 14058
-// Function ID: 14059
+// Module ID: 14059
+// Function ID: 14060
 // Name: GiftPurchaseButton
-// Dependencies: [5, 19, 17, 2179, 9105, 1389, 21, 5648, 5634, 504, 9114, 9280, 9698, 6379, 11148, 6047, 1112, 2174, 11114, 5642, 14059, 2]
+// Dependencies: [5, 19, 17, 2179, 9105, 1389, 21, 5648, 5634, 504, 9114, 9280, 9698, 6379, 11149, 6047, 1112, 2174, 11115, 5642, 14060, 2]
 // Exports: default
 
-// Module 14058 (GiftPurchaseButton)
+// Module 14059 (GiftPurchaseButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import PremiumConstants from "PremiumConstants" /* 1389 */;
@@ -77,7 +77,7 @@ export default function GiftPurchaseButton(variant) {
     const obj10 = { recipientUserId: closure_129_2, premiumType, planInterval, analyticsLocation: closure_129_1, analyticsLocations: closure_129_4, order };
     const obj9 = order(recipientUserId[18]);
     obj9.openGiftModal(obj10);
-    yield "HermesInternal";
+    yield "JSON";
     const obj6 = { title: intl.string(order(recipientUserId[16]).t.R0RpRX), body: intl2.string(order(recipientUserId[16]).t.CKsXk3) };
     const show = tmp(recipientUserId[15]).show;
     const tmp8 = tmp(recipientUserId[15]);

@@ -1,14 +1,14 @@
-// Module ID: 13008
-// Function ID: 13009
+// Module ID: 13009
+// Function ID: 13010
 // Name: useAppLauncherOnboardingContent
-// Dependencies: [32, 10049, 4892, 4889, 5075, 4876, 504, 13009, 13014, 9562, 2]
+// Dependencies: [32, 10050, 4892, 4889, 5075, 4876, 504, 13010, 13015, 9562, 2]
 // Exports: default
 
-// Module 13008 (useAppLauncherOnboardingContent)
+// Module 13009 (useAppLauncherOnboardingContent)
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
-import useCanShowAppLauncherOnboardingDefault from "useCanShowAppLauncherOnboarding" /* 13014 */;
+import useCanShowAppLauncherOnboardingDefault from "useCanShowAppLauncherOnboarding" /* 13015 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10049 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10050 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import size from "module_2" /* 2 */;
 

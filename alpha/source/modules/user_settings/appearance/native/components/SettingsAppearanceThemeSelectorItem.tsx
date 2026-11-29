@@ -1,10 +1,10 @@
-// Module ID: 16893
-// Function ID: 16894
+// Module ID: 16901
+// Function ID: 16902
 // Name: SettingsAppearanceThemeSelectorItem
-// Dependencies: [19, 17, 1191, 16892, 1082, 21, 5043, 575, 5041, 5065, 10592, 1186, 16894, 563, 5607, 16895, 5249, 1241, 5105, 6152, 1112, 2]
+// Dependencies: [19, 17, 1191, 16900, 1082, 21, 5043, 575, 5041, 5065, 10593, 1186, 16902, 563, 5607, 16903, 5249, 1241, 5105, 6152, 1112, 2]
 // Exports: default
 
-// Module 16893 (SettingsAppearanceThemeSelectorItem)
+// Module 16901 (SettingsAppearanceThemeSelectorItem)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,10 +15,10 @@ import themes from "themes" /* 5065 */;
 import react_native2 from "react-native" /* 5105 */;
 import MobileThemesUtils from "MobileThemesUtils" /* 5249 */;
 import useToken from "useToken" /* 5607 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10592 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10593 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1191 */;
-import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 16892 */;
+import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 16900 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
 import size_mod from "module_2" /* 2 */;
@@ -32,8 +32,8 @@ let tmp;
 let tmp5;
 let tmp8;
 const native = tmp(1186);
-const AssetRegistryDefault = tmp8(16894);
-const SynchronizeIconNativeDefault = tmp5(16895);
+const AssetRegistryDefault = tmp8(16902);
+const SynchronizeIconNativeDefault = tmp5(16903);
 function GradientThemeBackground(arg0) {
   let isThemeLocked;
   let item;
@@ -114,7 +114,7 @@ function CustomThemeBackground(arg0) {
   items[1] = obj2;
   const obj4 = { componentStyles: obj5, mix: true, mixColorOverride: isThemeDarkResult ? closure_10 : closure_11, customTheme: item };
   obj5 = { borderRadius: nativeDefault.radii.sm };
-  const CustomThemedGradient = tmp(10592).CustomThemedGradient;
+  const CustomThemedGradient = tmp(10593).CustomThemedGradient;
   items1 = [metroRequire(CustomThemedGradient, obj4), ];
   if (isThemeLocked) {
     const obj6 = { source: AssetRegistryDefault, style: tmp4.lock };

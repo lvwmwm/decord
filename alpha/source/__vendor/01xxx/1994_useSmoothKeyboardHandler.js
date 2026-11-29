@@ -169,12 +169,12 @@ export const useSmoothKeyboardHandler = (arg0, items4) => {
   pnpm_useSmoothKeyboardHandlerTs3.__initData = tmp27;
   const items7 = [closure_7, tmp9, arg0];
   [tmp36, tmp37, tmp38] = items7;
-  pnpm_useSmoothKeyboardHandlerTs4 = function pnpm_useSmoothKeyboardHandlerTs4(arg0) {
+  pnpm_useSmoothKeyboardHandlerTs4 = function pnpm_useSmoothKeyboardHandlerTs4(height) {
     const tmp = c0;
     if (tmp) {
       const onMove = _undefined.onMove;
       if (onMove != null) {
-        onMove(arg0);
+        onMove(height);
       }
     }
   };

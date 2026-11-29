@@ -1,15 +1,15 @@
-// Module ID: 19484
-// Function ID: 19485
+// Module ID: 19495
+// Function ID: 19496
 // Name: useStableParticipant
-// Dependencies: [6933, 502, 2132, 1387, 5693, 558, 504, 6807, 6944, 10157, 2]
+// Dependencies: [6933, 502, 2132, 1387, 5693, 558, 504, 6807, 6944, 10158, 2]
 // Exports: default, isStableActivityParticipant, isStableParticipantWithUser, isStableStreamParticipant, isStableUserParticipant, stableParticipantHasVideo
 
-// Module 19484 (useStableParticipant)
+// Module 19495 (useStableParticipant)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import CallConstants from "CallConstants" /* 5693 */;
 import NicknameUtils from "NicknameUtils" /* 6807 */;
 import useAvatarDecoration from "useAvatarDecoration" /* 6944 */;
-import participantHasVideoDefault from "participantHasVideo" /* 10157 */;
+import participantHasVideoDefault from "participantHasVideo" /* 10158 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2132 */;
@@ -57,7 +57,7 @@ export default function useStableParticipant(id, arg1, arg2) {
         const user = UserStore.getUser(tmp);
         if (null != user) {
           const id3 = user.id;
-          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: obj5.getName(closure_2, tmp3, user), userAvatarDecoration: obj6.getAvatarDecoration(user, closure_2), streamId: "Promise", ringing: null, hasVideo: "2026-03-video-capture-device-no-reuse", isSelf: id3 === id1 };
+          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: obj5.getName(closure_2, tmp3, user), userAvatarDecoration: obj6.getAvatarDecoration(user, closure_2), streamId: "String", ringing: null, hasVideo: "APP_LAUNCHER_SET_ACTIVE_COMMAND", isSelf: id3 === id1 };
           id1 = AuthenticationStore.getId();
           obj5 = NicknameUtils;
           obj6 = useAvatarDecoration;

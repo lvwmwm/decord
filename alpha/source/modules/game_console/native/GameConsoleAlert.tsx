@@ -1,10 +1,10 @@
-// Module ID: 10518
-// Function ID: 10519
+// Module ID: 10519
+// Function ID: 10520
 // Name: GameConsoleAlert
 // Dependencies: [19, 17, 5852, 21, 5043, 504, 5634, 2]
 // Exports: SelfDismissibleAlertBody
 
-// Module 10518 (GameConsoleAlert)
+// Module 10519 (GameConsoleAlert)
 import react_native from "react-native" /* 17 */;
 import react from "react" /* 19 */;
 import GameConsoleStore from "GameConsoleStore" /* 5852 */;

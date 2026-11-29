@@ -1,9 +1,9 @@
-// Module ID: 17770
-// Function ID: 17771
+// Module ID: 17778
+// Function ID: 17779
 // Name: MessagesItemChannelContent
-// Dependencies: [19, 17, 6932, 6168, 21, 5043, 575, 1186, 9078, 7289, 10673, 11498, 5065, 5252, 504, 16936, 2169, 6983, 17771, 11, 5659, 17772, 5607, 9809, 9810, 5634, 8723, 8633, 10639, 5704, 11364, 1112, 17774, 2]
+// Dependencies: [19, 17, 6932, 6168, 21, 5043, 575, 1186, 9078, 7289, 10674, 11500, 5065, 5252, 504, 16944, 2169, 6983, 17779, 11, 5659, 17780, 5607, 9810, 9811, 5634, 8723, 8633, 10640, 5704, 11365, 1112, 17782, 2]
 
-// Module 17770 (MessagesItemChannelContent)
+// Module 17778 (MessagesItemChannelContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,12 +16,12 @@ import isChangelogChannelDefault from "isChangelogChannel" /* 6983 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7289 */;
 import BotTagDefault from "BotTag" /* 8633 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 9078 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9809 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10673 */;
-import ActivityStatusDefault from "ActivityStatus" /* 11364 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 11498 */;
-import useMessagePreviewsDefault from "useMessagePreviews" /* 16936 */;
-import usePrivateChannelWaveDefault from "usePrivateChannelWave" /* 17772 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9810 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10674 */;
+import ActivityStatusDefault from "ActivityStatus" /* 11365 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 11500 */;
+import useMessagePreviewsDefault from "useMessagePreviews" /* 16944 */;
+import usePrivateChannelWaveDefault from "usePrivateChannelWave" /* 17780 */;
 import react from "react" /* 19 */;
 import ReadStateStore from "ReadStateStore" /* 6932 */;
 import Fragment from "Fragment" /* 21 */;
@@ -171,8 +171,8 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
   if (tmp12) {
     tmp12 = !tmp3(6983)(channel.id);
   }
-  const useRelativeTimestamp = channel(17771).useRelativeTimestamp;
-  channel(17771);
+  const useRelativeTimestamp = channel(17779).useRelativeTimestamp;
+  channel(17779);
   let id = stateFromStores;
   const extractTimestamp = SnowflakeUtilsDefault.extractTimestamp;
   SnowflakeUtilsDefault;
@@ -200,7 +200,7 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
       if (channel.recipients.length > 0) {
         const obj8 = { userId: channel.recipients[0], userName: tmp18, effectDisplayType: channelSelected ? EffectDisplayType.STATIC : EffectDisplayType.PLAIN };
         const tmp3Result4 = UsernameWithEffectsDefault;
-        EffectDisplayType = tmp(9810).EffectDisplayType;
+        EffectDisplayType = tmp(9811).EffectDisplayType;
         const merged = Object.assign(obj4);
         tmp25Result = tmp25(tmp3Result4, obj8);
         tmp22 = tmp25;
@@ -286,7 +286,7 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
         let str6 = "text-muted";
         const obj20 = { message: tmp11, channel, color: str7, layout: channel(5704).ChannelListLayoutTypes.COZY_DRAWER_SMOL, muted };
         str7 = "text-muted";
-        const ChannelRowPreview = tmp(10639).ChannelRowPreview;
+        const ChannelRowPreview = tmp(10640).ChannelRowPreview;
         if (!((muted || ignored || blocked) && !channelSelected)) {
           if (channelSelected) {
             str6 = "mobile-text-heading-primary";
@@ -318,7 +318,7 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
       const tmp43 = closure_8;
       if (waveShouldShow) {
         const obj23 = { wavePressed, hasNameplate };
-        tmp22Result8 = tmp22(tmp3(17774), obj23);
+        tmp22Result8 = tmp22(tmp3(17782), obj23);
       }
       const obj24 = { children: items9 };
       items9[1] = tmp22Result8;

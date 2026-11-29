@@ -1,14 +1,14 @@
-// Module ID: 19942
-// Function ID: 19943
+// Module ID: 19951
+// Function ID: 19952
 // Name: AutomodTriggerConfigs
-// Dependencies: [19, 12530, 1112, 18812, 19943, 2]
+// Dependencies: [19, 12531, 1112, 18820, 19952, 2]
 // Exports: checkTriggerTypeForFlag, getAvailableActionTypes, getDefaultTriggerMetadataForTriggerType, useAvailableTriggerTypes, validateRuleByTriggerConfigOrThrow
 
-// Module 19942 (AutomodTriggerConfigs)
+// Module 19951 (AutomodTriggerConfigs)
 import intl2 from "intl" /* 1112 */;
-import guild_automod_PermissionUtils from "guild_automod/PermissionUtils" /* 18812 */;
+import guild_automod_PermissionUtils from "guild_automod/PermissionUtils" /* 18820 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 12530 */;
+import Constants from "Constants" /* 12531 */;
 import size from "module_2" /* 2 */;
 
 let availableActionTypes;

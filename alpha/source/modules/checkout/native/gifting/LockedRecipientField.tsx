@@ -1,10 +1,10 @@
-// Module ID: 11346
-// Function ID: 11347
+// Module ID: 11347
+// Function ID: 11348
 // Name: LockedRecipientField
 // Dependencies: [19, 17, 21, 5043, 575, 1186, 5634, 5099, 2]
 // Exports: default
 
-// Module 11346 (LockedRecipientField)
+// Module 11347 (LockedRecipientField)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1186 */;
@@ -35,7 +35,7 @@ export default function LockedRecipientField(user) {
   user = user.user;
   const tmp = closure_6();
   const obj = { style: tmp.container, children: items };
-  const obj2 = { style: tmp.avatar, user, guildId: "Array", size: native.AvatarSizes.NORMAL };
+  const obj2 = { style: tmp.avatar, user, guildId: "t", size: native.AvatarSizes.NORMAL };
   const Avatar = native.Avatar;
   items = [React3(Avatar, obj2), ];
   const obj3 = { variant: "body-md/semibold", children: obj4.getName(user) };

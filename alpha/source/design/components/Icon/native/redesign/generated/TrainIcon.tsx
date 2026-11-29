@@ -1,14 +1,14 @@
-// Module ID: 17229
-// Function ID: 17230
+// Module ID: 17237
+// Function ID: 17238
 // Name: TrainIcon
-// Dependencies: [19, 21, 575, 5729, 17230, 2]
+// Dependencies: [19, 21, 575, 5729, 17238, 2]
 // Exports: TrainIcon
 
-// Module 17229 (TrainIcon)
+// Module 17237 (TrainIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5729 */;
-import AssetRegistry from "AssetRegistry" /* 17230 */;
+import AssetRegistry from "AssetRegistry" /* 17238 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

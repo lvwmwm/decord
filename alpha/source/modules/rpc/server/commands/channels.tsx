@@ -1,17 +1,17 @@
-// Module ID: 15893
-// Function ID: 15894
+// Module ID: 15894
+// Function ID: 15895
 // Name: channels
-// Dependencies: [32, 5, 4896, 4892, 4914, 4975, 5851, 4946, 6852, 5691, 5797, 1071, 15872, 5687, 7644, 11472, 15876, 10222, 15880, 5781, 7647, 12, 7638, 6939, 6797, 6801, 1098, 7819, 2]
+// Dependencies: [32, 5, 4896, 4892, 4914, 4975, 5851, 4946, 6852, 5691, 5797, 1071, 15873, 5687, 7644, 11474, 15877, 10223, 15881, 5781, 7647, 12, 7638, 6939, 6797, 6801, 1098, 7819, 2]
 
-// Module 15893 (channels)
+// Module 15894 (channels)
 import OAuth2Scopes from "OAuth2Scopes" /* 5781 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 6939 */;
 import isPostMessageSocketDefault from "isPostMessageSocket" /* 7638 */;
 import RPCErrorDefault from "RPCError" /* 7644 */;
 import botScopedAccess from "botScopedAccess" /* 7647 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7819 */;
-import RPCHelpers from "RPCHelpers" /* 10222 */;
-import guildVoice from "guildVoice" /* 15876 */;
+import RPCHelpers from "RPCHelpers" /* 10223 */;
+import guildVoice from "guildVoice" /* 15877 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelRecord from "ChannelRecord" /* 4896 */;
@@ -24,7 +24,7 @@ import SpeakingStore from "SpeakingStore" /* 6852 */;
 import VoiceStateStore from "VoiceStateStore" /* 5691 */;
 import Constants_mod from "Constants" /* 5797 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15880 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15881 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, speaking_available, state;
@@ -65,10 +65,10 @@ let obj = function _validateUserAllowsJoiningVoice() {
         const tmp11 = new closure_130_1(closure_130_2[14])(obj, "The user has not allowed this app to join voice channels");
         throw tmp11;
       }
-      await "HermesInternal";
+      await "JSON";
       closure_2 = tmp4;
       ({ frame: c0, iframeId: c1 } = closure_0);
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -90,7 +90,7 @@ obj = function _getGuildVoiceSnapshot() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -271,7 +271,7 @@ let obj4 = {
     const socket = args.socket;
     let guild;
     const botScopeOnly = args.botScopeOnly;
-    obj = socket(15876);
+    obj = socket(15877);
     if (obj.isGuildVoiceSocket(socket)) {
       const self3 = this;
       const self4 = this;
@@ -393,7 +393,7 @@ let obj8 = {
   handler(args) {
     let server;
     let socket;
-    const f109417 = function(type) {
+    const f109472 = function(type) {
       if (null == type) {
         const _HermesInternal = HermesInternal;
         const self5 = this;
@@ -611,8 +611,8 @@ let obj8 = {
           const tmp = new channel_id(flag2[14])(obj, "Request to select voice channel timed out.");
           throw tmp;
         });
-        const then = catchPromise.then(f109417).then;
-        catchPromise.then(f109417);
+        const then = catchPromise.then(f109472).then;
+        catchPromise.then(f109472);
         let closure_0 = obj9(function*(arg0, value) {
           function validateUserAllowsJoiningVoice() {
             return closure_1_18(...arguments);
@@ -628,7 +628,7 @@ let obj8 = {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -671,7 +671,7 @@ let obj8 = {
                   }
                   c5 = 1;
                   c6 = 1;
-                  return { value: "Path", done: true };
+                  return { value: "formatToPlainString", done: true };
                 }
               } else {
                 if (1 === c5) {

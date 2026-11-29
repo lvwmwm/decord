@@ -1,7 +1,7 @@
 // Module ID: 16516
 // Function ID: 16517
 // Name: OrbWalletComponents
-// Dependencies: [19, 17, 1071, 1389, 6871, 21, 5043, 575, 9638, 5634, 16514, 6380, 16512, 1112, 2387, 9820, 5730, 16517, 9453, 7047, 16518, 7941, 5257, 9890, 6874, 5718, 2188, 11257, 5641, 14304, 13111, 8800, 2]
+// Dependencies: [19, 17, 1071, 1389, 6871, 21, 5043, 575, 9638, 5634, 16514, 6380, 16512, 1112, 2387, 9821, 5730, 16517, 9453, 7047, 16518, 7941, 5257, 9891, 6874, 5718, 2188, 11258, 5641, 14305, 13112, 8800, 2]
 // Exports: OrbBalanceHeader, OrbChallengesCard, OrbWalletFooter
 
 // Module 16516 (OrbWalletComponents)
@@ -19,10 +19,10 @@ import QuestConstants from "QuestConstants" /* 6871 */;
 import QuestTypes from "QuestTypes" /* 6874 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 7047 */;
 import NitroWheelIcon2 from "NitroWheelIcon" /* 9638 */;
-import useIsPremiumSubscriber from "useIsPremiumSubscriber" /* 9820 */;
-import QuestUtils from "QuestUtils" /* 9890 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13111 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14304 */;
+import useIsPremiumSubscriber from "useIsPremiumSubscriber" /* 9821 */;
+import QuestUtils from "QuestUtils" /* 9891 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13112 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14305 */;
 import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 16512 */;
 import OrbWalletUtils from "OrbWalletUtils" /* 16514 */;
 import _modDef16517 from "module_16517" /* 16517 */;
@@ -269,7 +269,7 @@ export function OrbWalletFooter() {
   const tmp2 = orbWalletAnalyticsPage;
   let obj = orbWalletAnalyticsPage(16514);
   orbWalletAnalyticsPage = obj.useOrbWalletAnalyticsPage();
-  let obj2 = orbWalletAnalyticsPage(11257);
+  let obj2 = orbWalletAnalyticsPage(11258);
   const totalRedeemed = obj2.useFetchVirtualCurrencyTotalRedeemed().totalRedeemed;
   let items = [orbWalletAnalyticsPage];
   const items1 = [orbWalletAnalyticsPage];

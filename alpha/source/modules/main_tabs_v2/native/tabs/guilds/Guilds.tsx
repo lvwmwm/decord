@@ -1,9 +1,9 @@
-// Module ID: 17747
-// Function ID: 17748
+// Module ID: 17755
+// Function ID: 17756
 // Name: guilds/Guilds
-// Dependencies: [32, 19, 5849, 9430, 1071, 21, 5222, 9, 5225, 5219, 5220, 572, 1107, 17748, 5215, 9894, 17749, 5104, 16691, 17750, 18157, 18200, 16778, 17732, 2]
+// Dependencies: [32, 19, 5849, 9430, 1071, 21, 5222, 9, 5225, 5219, 5220, 572, 1107, 17756, 5215, 9895, 17757, 5104, 16699, 17758, 18165, 18208, 16786, 17740, 2]
 
-// Module 17747 (guilds/Guilds)
+// Module 17755 (guilds/Guilds)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -37,13 +37,13 @@ const memoResult = react.memo(function GuildsOnly() {
   let tmp12;
   let tmp = enabled;
   let tmp2 = dependencyMap;
-  let obj = enabled(17748);
+  let obj = enabled(17756);
   const trackTabPerformance = obj.useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
   const tmp4 = first;
   const tmp5 = first(5215)();
-  let obj2 = enabled(9894);
+  let obj2 = enabled(9895);
   const isEligibleForQuests = obj2.getIsEligibleForQuests();
-  const GuildsRenderExperiment = enabled(17749).GuildsRenderExperiment;
+  const GuildsRenderExperiment = enabled(17757).GuildsRenderExperiment;
   enabled = GuildsRenderExperiment.useConfig({ location: "GuildsOnly" }).enabled;
   first = undefined;
   dependencyMap = undefined;
@@ -135,12 +135,12 @@ const memoResult = react.memo(function GuildsOnly() {
   if (!enabled) {
     const obj3 = { gradient: tmp5, children: tmp12(QuestDockExternalCoordinationContextProvider, obj4) };
     const ThemeContextProvider = tmp(5104).ThemeContextProvider;
-    QuestDockExternalCoordinationContextProvider = tmp(16691).QuestDockExternalCoordinationContextProvider;
-    const items1 = [closure_8(tmp4(17750), {}), closure_8(tmp4(18157), {}), closure_8(tmp4(18200), { placement: "channel-list" }), , ];
+    QuestDockExternalCoordinationContextProvider = tmp(16699).QuestDockExternalCoordinationContextProvider;
+    const items1 = [closure_8(tmp4(17758), {}), closure_8(tmp4(18165), {}), closure_8(tmp4(18208), { placement: "channel-list" }), , ];
     obj4 = { children: items1 };
-    items1[3] = isEligibleForQuests && closure_8(tmp4(16778), {});
-    isEligibleForQuests && closure_8(tmp4(16778), {});
-    items1[4] = closure_8(tmp(17732).BackgroundChatHost, {});
+    items1[3] = isEligibleForQuests && closure_8(tmp4(16786), {});
+    isEligibleForQuests && closure_8(tmp4(16786), {});
+    items1[4] = closure_8(tmp(17740).BackgroundChatHost, {});
     tmp11Result = tmp11(ThemeContextProvider, obj3);
     tmp12 = closure_9;
   } else {

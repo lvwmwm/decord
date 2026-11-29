@@ -1,22 +1,22 @@
-// Module ID: 20356
-// Function ID: 20357
+// Module ID: 20365
+// Function ID: 20366
 // Name: ContentInventoryManager
-// Dependencies: [5, 5849, 7462, 6796, 6957, 12623, 8756, 8762, 1071, 1088, 12, 15031, 572, 15191, 20357, 7475, 2]
+// Dependencies: [5, 5849, 7462, 6796, 6957, 12624, 8756, 8762, 1071, 1088, 12, 15032, 572, 15192, 20366, 7475, 2]
 
-// Module 20356 (ContentInventoryManager)
+// Module 20365 (ContentInventoryManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ContentInventoryConstants from "ContentInventoryConstants" /* 8762 */;
-import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 15031 */;
-import ContentInventoryExperiments from "ContentInventoryExperiments" /* 15191 */;
-import ContentInventoryFeature from "ContentInventoryFeature" /* 20357 */;
+import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 15032 */;
+import ContentInventoryExperiments from "ContentInventoryExperiments" /* 15192 */;
+import ContentInventoryFeature from "ContentInventoryFeature" /* 20366 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7462 */;
 import IdleStore from "IdleStore" /* 6796 */;
 import WindowStore from "WindowStore" /* 6957 */;
-import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 12623 */;
+import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 12624 */;
 import ContentInventoryStore from "ContentInventoryStore" /* 8756 */;
 import module_12 from "module_12" /* 12 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
@@ -258,14 +258,14 @@ let actions = function _fetchInventory() {
         }
         c5 = 0;
       }
-      await "HermesInternal";
+      await "JSON";
       refresh_token = tmp;
       force = tmp4;
       ({ feedId: c0, feature: c1, force } = feedId);
       if (force === undefined) {
         force = false;
       }
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;

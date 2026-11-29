@@ -1,10 +1,10 @@
-// Module ID: 9819
-// Function ID: 9820
+// Module ID: 9820
+// Function ID: 9821
 // Name: useTieredTenureBadgeClickHandler
-// Dependencies: [19, 1387, 1389, 6385, 1071, 7557, 9820, 9821, 6176, 504, 8109, 5257, 9824, 2120, 9824, 1256, 2]
+// Dependencies: [19, 1387, 1389, 6385, 1071, 7557, 9821, 9822, 6176, 504, 8109, 5257, 9825, 2120, 9825, 1256, 2]
 // Exports: useTieredTenureBadgeClickHandler
 
-// Module 9819 (useTieredTenureBadgeClickHandler)
+// Module 9820 (useTieredTenureBadgeClickHandler)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import PremiumConstants from "PremiumConstants" /* 1389 */;
 import asyncRequire from "asyncRequire" /* 2120 */;
@@ -12,7 +12,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257
 import Constants2 from "Constants" /* 6385 */;
 import Constants3 from "Constants" /* 7557 */;
 import openUserSettings from "openUserSettings" /* 8109 */;
-import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 9824 */;
+import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 9825 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1387 */;
 import Constants from "Constants" /* 1071 */;
@@ -71,7 +71,7 @@ export function useTieredTenureBadgeClickHandler(id, userId, themeType) {
       } else {
         const openLazy = ActionSheetActionCreatorsDefault.openLazy;
         const obj = { userId };
-        const tmp5 = asyncRequire(9824, dependencyMap.paths);
+        const tmp5 = asyncRequire(9825, dependencyMap.paths);
         openLazy(tmp5, TieredTenureBadgeActionSheet.TIERED_TENURE_BADGE_ACTION_SHEET_KEY, obj, "stack");
       }
       const tmp15 = canUseTenureBadge;

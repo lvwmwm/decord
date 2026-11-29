@@ -1,10 +1,10 @@
-// Module ID: 15478
-// Function ID: 15479
+// Module ID: 15479
+// Function ID: 15480
 // Name: DEFAULT_TOAST_POSITION
 // Dependencies: [32, 19, 5054, 5727, 5057, 5052, 2]
 // Exports: useToastContainer
 
-// Module 15478 (DEFAULT_TOAST_POSITION)
+// Module 15479 (DEFAULT_TOAST_POSITION)
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5052 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

@@ -1,12 +1,12 @@
-// Module ID: 12627
-// Function ID: 12628
+// Module ID: 12628
+// Function ID: 12629
 // Name: CheckpointSessionAnalyticsManager
-// Dependencies: [12628, 1269, 6767, 2]
+// Dependencies: [12629, 1269, 6767, 2]
 
-// Module 12627 (CheckpointSessionAnalyticsManager)
+// Module 12628 (CheckpointSessionAnalyticsManager)
 import v1 from "v1" /* 1269 */;
 import CheckpointNavigation from "CheckpointNavigation" /* 6767 */;
-import CheckpointStore from "CheckpointStore" /* 12628 */;
+import CheckpointStore from "CheckpointStore" /* 12629 */;
 import size from "module_2" /* 2 */;
 
 class CheckpointSessionAnalyticsManager {

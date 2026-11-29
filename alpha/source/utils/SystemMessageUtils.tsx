@@ -1,9 +1,9 @@
-// Module ID: 10607
-// Function ID: 10608
+// Module ID: 10608
+// Function ID: 10609
 // Name: SystemMessageUtils
-// Dependencies: [32, 4986, 502, 4892, 4914, 4985, 1387, 1071, 1112, 11, 7179, 10608, 6807, 5659, 10609, 10611, 6770, 6393, 10612, 10613, 8240, 10614, 2]
+// Dependencies: [32, 4986, 502, 4892, 4914, 4985, 1387, 1071, 1112, 11, 7179, 10609, 6807, 5659, 10610, 10612, 6770, 6393, 10613, 10614, 8240, 10615, 2]
 
-// Module 10607 (SystemMessageUtils)
+// Module 10608 (SystemMessageUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl21 from "intl" /* 1112 */;
 import useChannelName from "useChannelName" /* 5659 */;
@@ -11,12 +11,12 @@ import MessageRecordUtils from "MessageRecordUtils" /* 6393 */;
 import useMessageAuthor from "useMessageAuthor" /* 6770 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
 import markup_MarkupParser from "markup/MarkupParser" /* 7179 */;
-import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 10608 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 10609 */;
-import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 10611 */;
-import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 10612 */;
-import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 10613 */;
-import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 10614 */;
+import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 10609 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 10610 */;
+import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 10612 */;
+import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 10613 */;
+import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 10614 */;
+import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 10615 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import MessageRecord from "MessageRecord" /* 4986 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

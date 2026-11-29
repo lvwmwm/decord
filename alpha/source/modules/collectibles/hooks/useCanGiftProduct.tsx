@@ -1,10 +1,10 @@
-// Module ID: 11633
-// Function ID: 11634
+// Module ID: 11635
+// Function ID: 11636
 // Name: useCanGiftProduct
 // Dependencies: [9416, 6323, 6322, 2174, 2113, 2186, 2]
 // Exports: useCanGiftProduct
 
-// Module 11633 (useCanGiftProduct)
+// Module 11635 (useCanGiftProduct)
 import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2186 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6322 */;

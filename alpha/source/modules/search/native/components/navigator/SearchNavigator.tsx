@@ -1,17 +1,17 @@
-// Module ID: 19221
-// Function ID: 19222
+// Module ID: 19232
+// Function ID: 19233
 // Name: SearchNavigator
-// Dependencies: [19, 9019, 18969, 1071, 21, 9048, 7355, 13321, 19122, 19222, 9005, 19216, 19217, 9059, 9060, 1359, 9085, 2]
+// Dependencies: [19, 9019, 18981, 1071, 21, 9048, 7355, 13322, 19133, 19233, 9005, 19227, 19228, 9059, 9060, 1359, 9085, 2]
 
-// Module 19221 (SearchNavigator)
+// Module 19232 (SearchNavigator)
 import Constants from "Constants" /* 1071 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1359 */;
 import TrackingConstants from "TrackingConstants" /* 9019 */;
 import ConversationNavigatorHeader from "ConversationNavigatorHeader" /* 9060 */;
-import TrackingDefault from "Tracking" /* 13321 */;
-import SearchNavigatorConstants from "SearchNavigatorConstants" /* 18969 */;
-import AppFrameContainerDefault from "AppFrameContainer" /* 19122 */;
-import SearchNavigatorPreviewHeaderDefault from "SearchNavigatorPreviewHeader" /* 19216 */;
+import TrackingDefault from "Tracking" /* 13322 */;
+import SearchNavigatorConstants from "SearchNavigatorConstants" /* 18981 */;
+import AppFrameContainerDefault from "AppFrameContainer" /* 19133 */;
+import SearchNavigatorPreviewHeaderDefault from "SearchNavigatorPreviewHeader" /* 19227 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import NativeStackView from "NativeStackView" /* 9048 */;

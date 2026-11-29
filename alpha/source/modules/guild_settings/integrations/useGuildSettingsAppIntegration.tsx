@@ -1,10 +1,10 @@
-// Module ID: 20065
-// Function ID: 20066
+// Module ID: 20074
+// Function ID: 20075
 // Name: useGuildSettingsAppIntegration
 // Dependencies: [8575, 504, 2]
 // Exports: default
 
-// Module 20065 (useGuildSettingsAppIntegration)
+// Module 20074 (useGuildSettingsAppIntegration)
 import GuildSettingsStore from "GuildSettingsStore" /* 8575 */;
 import size from "module_2" /* 2 */;
 

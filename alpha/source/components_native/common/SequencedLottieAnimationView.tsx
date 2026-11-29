@@ -1,17 +1,18 @@
-// Module ID: 14833
-// Function ID: 14834
+// Module ID: 14834
+// Function ID: 14835
 // Name: SequencedLottieAnimationView
-// Dependencies: [109, 19, 17, 21, 5629, 2]
+// Dependencies: [109, 19, 17, 21, 1116, 5629, 2]
 
-// Module 14833 (SequencedLottieAnimationView)
+// Module 14834 (SequencedLottieAnimationView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
+import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
 import LottieViewDefault from "LottieView" /* 5629 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-let closure_2 = ["source", "style"];
+let closure_3 = ["source", "style"];
 const View = react_native.View;
 const jsx = Fragment.jsx;
 const PureComponent = react.PureComponent;
@@ -56,29 +57,29 @@ class SequencedLottieAnimationView extends PureComponent {
     self.currentScene = nextScene;
   }
   render() {
-    let source;
-    let style;
     const props = this.props;
-    ({ source, style } = props);
-    let json;
-    const tmp = _objectWithoutProperties(props, closure_2);
-    if (typeof source === "object") {
-      if (!source.uri) {
-        const _JSON = JSON;
-        json = JSON.stringify(source);
+    const style = props.style;
+    const source = props.source;
+    const tmp = _objectWithoutProperties(props, closure_3);
+    const obj = AssetJsonUtils;
+    const lottieJson = obj.loadLottieJson(source);
+    if (null == lottieJson) {
+      return null;
+    } else {
+      let tmp4;
+      if (typeof lottieJson === "object") {
+        if (!lottieJson.uri) {
+          tmp4 = { aspectRatio: lottieJson.w / lottieJson.h };
+          const obj2 = { aspectRatio: lottieJson.w / lottieJson.h };
+        }
       }
+      const items = [tmp4, style];
+      const items1 = [tmp4, style];
+      LottieViewDefault;
+      const merged = Object.assign(tmp);
+      ({ handleSetRef: obj4.ref, handleComplete: obj4.onAnimationFinish } = this);
+      return <View style={items}>{null}</View>;
     }
-    let tmp4;
-    if (undefined !== json) {
-      tmp4 = { aspectRatio: source.w / source.h };
-      const obj = { aspectRatio: source.w / source.h };
-    }
-    const items = [tmp4, style];
-    const items1 = [tmp4, style];
-    LottieViewDefault;
-    const merged = Object.assign(tmp);
-    ({ handleSetRef: obj3.ref, handleComplete: obj3.onAnimationFinish } = this);
-    return <View style={items}>{null}</View>;
   }
 }
 const prototype = SequencedLottieAnimationView.prototype;

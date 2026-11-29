@@ -1,17 +1,17 @@
-// Module ID: 11408
-// Function ID: 11409
+// Module ID: 11409
+// Function ID: 11410
 // Name: ChannelLongPressActionSheet
-// Dependencies: [5, 19, 11409, 6850, 4897, 6951, 4896, 7474, 4892, 8286, 4914, 4975, 6932, 4985, 4946, 6167, 1387, 1071, 11410, 21, 7834, 2120, 8450, 1112, 11411, 6133, 5737, 7847, 5659, 10059, 9625, 11413, 5739, 6130, 11425, 3857, 11446, 1098, 9632, 7140, 11448, 10741, 4245, 11449, 5257, 11451, 11462, 11495, 10550, 10429, 11497, 7470, 5220, 7247, 11499, 7942, 11500, 11501, 11503, 10757, 10758, 10760, 7290, 7467, 11505, 8598, 7476, 7471, 11507, 8112, 7139, 11509, 11510, 7163, 7137, 11511, 11512, 6129, 7835, 9791, 8192, 11513, 11514, 10314, 11515, 7288, 6991, 10455, 5743, 8530, 11082, 7538, 5724, 6379, 6380, 10743, 504, 4900, 6975, 9027, 4868, 7052, 1186, 11519, 11526, 11527, 11549, 7602, 11555, 11556, 1451, 10235, 11558, 11463, 7546, 1626, 11572, 7548, 2]
+// Dependencies: [5, 19, 11410, 6850, 4897, 6951, 4896, 7474, 4892, 8286, 4914, 4975, 6932, 4985, 4946, 6167, 1387, 1071, 11411, 21, 7834, 2120, 8450, 1112, 11412, 6133, 5737, 7847, 5659, 10060, 9625, 11414, 5739, 6130, 11426, 3857, 11447, 1098, 9632, 7140, 11449, 10742, 4245, 11450, 5257, 11452, 11464, 11497, 10551, 10430, 11499, 7470, 5220, 7247, 11501, 7942, 11502, 11503, 11505, 10758, 10759, 10761, 7290, 7467, 11507, 8598, 7476, 7471, 11509, 8112, 7139, 11511, 11512, 7163, 7137, 11513, 11514, 6129, 7835, 9792, 8192, 11515, 11516, 10315, 11517, 7288, 6991, 10456, 5743, 8530, 11083, 7538, 5724, 6379, 6380, 10744, 504, 4900, 6975, 9027, 4868, 7052, 1186, 11521, 11528, 11529, 11551, 7602, 11557, 11558, 1451, 10236, 11560, 11465, 7546, 1626, 11574, 7548, 2]
 // Exports: default
 
-// Module 11408 (ChannelLongPressActionSheet)
+// Module 11409 (ChannelLongPressActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2120 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 4900 */;
 import ActionSheetRow2 from "ActionSheetRow" /* 7548 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 10235 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 11409 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 11410 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 10236 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 11410 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 11411 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 6850 */;
@@ -65,7 +65,7 @@ let obj = function _handleVoiceOrStageChannelConnectPress() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -114,7 +114,7 @@ let obj = function _handleVoiceOrStageChannelConnectPress() {
               value.connectAndOpen(guildStageVoice);
             }
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp11) {
           c3 = 3;
@@ -949,7 +949,7 @@ function ChannelLongPressActionSheetConnected(channel) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -978,7 +978,7 @@ function ChannelLongPressActionSheetConnected(channel) {
                     } else {
                       value.openEndStageModal(closure_128_0);
                       paths = 3;
-                      return { value: "HermesInternal", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } catch (tmp9) {
                     paths = 3;

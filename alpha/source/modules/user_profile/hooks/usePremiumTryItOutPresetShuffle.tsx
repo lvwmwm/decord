@@ -1,18 +1,18 @@
-// Module ID: 16137
-// Function ID: 16138
+// Module ID: 16138
+// Function ID: 16139
 // Name: usePremiumTryItOutPresetShuffle
-// Dependencies: [19, 6376, 1071, 5252, 5050, 16138, 9435, 16041, 7346, 1256, 1112, 2]
+// Dependencies: [19, 6376, 1071, 5252, 5050, 16139, 9435, 16042, 7346, 1256, 1112, 2]
 // Exports: default
 
-// Module 16137 (usePremiumTryItOutPresetShuffle)
+// Module 16138 (usePremiumTryItOutPresetShuffle)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import shared from "shared" /* 5050 */;
 import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7346 */;
 import UserProfileActionCreators from "UserProfileActionCreators" /* 9435 */;
-import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16041 */;
-import TryItOutPresets from "TryItOutPresets" /* 16138 */;
+import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16042 */;
+import TryItOutPresets from "TryItOutPresets" /* 16139 */;
 import react from "react" /* 19 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6376 */;
 import size from "module_2" /* 2 */;
@@ -38,7 +38,7 @@ export default function usePremiumTryItOutPresetShuffle() {
     UserProfileActionCreators;
     obj4 = ProfilePendingImageUtils;
     themeColors = tryItOutPresetConfig.themeColors;
-    obj3 = { assetOrigin: ProfilePendingImageTypes.AssetOriginTypes.NEW_ASSET, imageUri: tryItOutPresetConfig.getBannerSrc(false), staticImageUri: tryItOutPresetConfig.getBannerSrc(true), description: tryItOutPresetConfig.getBannerAltText(), originalAsset: "find" };
+    obj3 = { assetOrigin: ProfilePendingImageTypes.AssetOriginTypes.NEW_ASSET, imageUri: tryItOutPresetConfig.getBannerSrc(false), staticImageUri: tryItOutPresetConfig.getBannerSrc(true), description: tryItOutPresetConfig.getBannerAltText(), originalAsset: "getGuild" };
     setTryItOutPreset(obj2);
   }, items);
   const items1 = [callback];

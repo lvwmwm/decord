@@ -1,17 +1,17 @@
-// Module ID: 15313
-// Function ID: 15314
+// Module ID: 15314
+// Function ID: 15315
 // Name: ShareScreen
-// Dependencies: [5, 32, 19, 17, 4896, 4892, 4975, 1071, 8944, 8945, 21, 5043, 575, 1112, 15314, 8946, 15315, 15316, 1256, 8967, 6126, 1379, 8692, 10065, 14129, 2120, 6048, 15317, 15318, 7198, 9004, 1626, 11532, 15319, 2]
+// Dependencies: [5, 32, 19, 17, 4896, 4892, 4975, 1071, 8944, 8945, 21, 5043, 575, 1112, 15315, 8946, 15316, 15317, 1256, 8967, 6126, 1379, 8692, 10066, 14130, 2120, 6048, 15318, 15319, 7198, 9004, 1626, 11534, 15320, 2]
 // Exports: default
 
-// Module 15313 (ShareScreen)
+// Module 15314 (ShareScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1112 */;
 import ForwardConstants from "ForwardConstants" /* 8944 */;
 import UserRowConstants from "UserRowConstants" /* 8945 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15317 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15318 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15318 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15319 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -173,7 +173,7 @@ export default function ShareScreen(appEntryKey) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -280,7 +280,7 @@ export default function ShareScreen(appEntryKey) {
                                   } else if (arg0 === 2) {
                                     return { value, done: true };
                                   } else {
-                                    return { value: "HermesInternal", done: null };
+                                    return { value: "JSON", done: "JSON" };
                                   }
                                 } else {
                                   try {
@@ -301,7 +301,7 @@ export default function ShareScreen(appEntryKey) {
                                         tmp = undefined;
                                         c5 = 1;
                                         c6 = 1;
-                                        return { value: "Path", done: true };
+                                        return { value: "formatToPlainString", done: true };
                                       }
                                     } else if (1 === c5) {
                                       if (arg0 === 1) {
@@ -414,7 +414,7 @@ export default function ShareScreen(appEntryKey) {
                 closure_129_6(false);
                 closure_129_7.current = false;
                 React = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
             closure_10 = React.lazy(() => closure_1_0(paths[25])(paths[24], paths.paths));
@@ -456,7 +456,7 @@ export default function ShareScreen(appEntryKey) {
           return obj20;
         }
         React = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp102) {
         paths = tmp102;
         if (0 === c3) {

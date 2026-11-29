@@ -1,15 +1,15 @@
-// Module ID: 20279
-// Function ID: 20280
+// Module ID: 20288
+// Function ID: 20289
 // Name: FormImagePicker
-// Dependencies: [5, 19, 17, 21, 5043, 575, 8137, 1448, 12547, 1112, 5730, 18499, 9625, 5634, 5641, 2]
+// Dependencies: [5, 19, 17, 21, 5043, 575, 8137, 1448, 12548, 1112, 5730, 18507, 9625, 5634, 5641, 2]
 // Exports: default
 
-// Module 20279 (FormImagePicker)
+// Module 20288 (FormImagePicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1448 */;
 import utils_UploadUtilsDefault from "utils/UploadUtils" /* 8137 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12547 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12548 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -46,7 +46,7 @@ let obj = function _pickImage() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -83,7 +83,7 @@ let obj = function _pickImage() {
               size(obj);
             }
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp16) {
           c4 = 3;
@@ -168,7 +168,7 @@ class ImagePickerIcon {
       tmp10 = tmp12;
     } else {
       tmp10 = closure_6;
-      tmp12Result = closure_6(tmp9(18499).ImagePlusIcon, {});
+      tmp12Result = closure_6(tmp9(18507).ImagePlusIcon, {});
     }
     items3 = [tmp12Result, ];
     let tmp10Result = null != image && !flag;

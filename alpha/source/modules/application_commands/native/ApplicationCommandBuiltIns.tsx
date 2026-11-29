@@ -1,9 +1,9 @@
-// Module ID: 10058
-// Function ID: 10059
+// Module ID: 10059
+// Function ID: 10060
 // Name: application_commands/ApplicationCommandBuiltIns
-// Dependencies: [4985, 1387, 7073, 2118, 5695, 1112, 5659, 10059, 7847, 8245, 2]
+// Dependencies: [4985, 1387, 7073, 2118, 5695, 1112, 5659, 10060, 7847, 8245, 2]
 
-// Module 10058 (application_commands/ApplicationCommandBuiltIns)
+// Module 10059 (application_commands/ApplicationCommandBuiltIns)
 import Server from "Server" /* 2118 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7073 */;
@@ -69,8 +69,8 @@ let obj = {
             }
           }
       };
-      const openLeaveGroupDMConfirmationAlert = channel(10059).openLeaveGroupDMConfirmationAlert;
-      channel(10059);
+      const openLeaveGroupDMConfirmationAlert = channel(10060).openLeaveGroupDMConfirmationAlert;
+      channel(10060);
       intl3 = tmp5(1112).intl;
       intl4 = tmp5(1112).intl;
       const result = openLeaveGroupDMConfirmationAlert(obj6);

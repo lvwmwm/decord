@@ -1,13 +1,13 @@
-// Module ID: 12504
-// Function ID: 12505
+// Module ID: 12505
+// Function ID: 12506
 // Name: GuildEnableCommunicationAlert
-// Dependencies: [5, 32, 19, 17, 1387, 4957, 1071, 21, 5043, 8828, 5604, 1256, 12503, 5725, 1112, 6118, 5634, 6807, 11424, 2]
+// Dependencies: [5, 32, 19, 17, 1387, 4957, 1071, 21, 5043, 8828, 5604, 1256, 12504, 5725, 1112, 6118, 5634, 6807, 11425, 2]
 // Exports: default
 
-// Module 12504 (GuildEnableCommunicationAlert)
+// Module 12505 (GuildEnableCommunicationAlert)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import CountDownDefault from "CountDown" /* 11424 */;
+import CountDownDefault from "CountDown" /* 11425 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -69,7 +69,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -103,7 +103,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
             intl = tmp3(c2[14]).intl;
             open("GUILD_ENABLE_COMMUNICATION_SUCCESS", obj6);
             c2 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp8) {
           c2 = 3;

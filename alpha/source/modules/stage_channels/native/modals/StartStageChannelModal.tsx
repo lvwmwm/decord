@@ -1,10 +1,10 @@
-// Module ID: 14336
-// Function ID: 14337
+// Module ID: 14337
+// Function ID: 14338
 // Name: StartStageChannelModal
-// Dependencies: [5, 32, 19, 17, 4897, 6800, 1071, 4898, 21, 5043, 575, 6130, 6152, 1112, 1186, 7444, 8628, 7052, 504, 7562, 8088, 5634, 12547, 14337, 14338, 5604, 1256, 2019, 7839, 7566, 5792, 13190, 14339, 7869, 5641, 7480, 7048, 2]
+// Dependencies: [5, 32, 19, 17, 4897, 6800, 1071, 4898, 21, 5043, 575, 6130, 6152, 1112, 1186, 7444, 8628, 7052, 504, 7562, 8088, 5634, 12548, 14338, 14339, 5604, 1256, 2019, 7839, 7566, 5792, 13191, 14340, 7869, 5641, 7480, 7048, 2]
 // Exports: default
 
-// Module 14336 (StartStageChannelModal)
+// Module 14337 (StartStageChannelModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -201,7 +201,7 @@ export default function StartStageChannelModal(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -291,7 +291,7 @@ export default function StartStageChannelModal(arg0) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp61) {
           if (0 === c3) {
             c5 = 3;

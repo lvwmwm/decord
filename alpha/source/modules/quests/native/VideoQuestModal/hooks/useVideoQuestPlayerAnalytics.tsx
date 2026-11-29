@@ -1,10 +1,10 @@
-// Module ID: 16733
-// Function ID: 16734
+// Module ID: 16741
+// Function ID: 16742
 // Name: useVideoQuestPlayerAnalytics
-// Dependencies: [5, 19, 17, 5981, 1071, 9929, 8394, 8393, 6876, 16551, 8383, 8249, 1379, 8362, 8382, 9990, 16734, 16541, 8378, 6874, 16552, 5811, 5816, 6878, 2]
+// Dependencies: [5, 19, 17, 5981, 1071, 9930, 8394, 8393, 6876, 16551, 8383, 8249, 1379, 8362, 8382, 9991, 16742, 16541, 8378, 6874, 16552, 5811, 5816, 6878, 2]
 // Exports: default
 
-// Module 16733 (useVideoQuestPlayerAnalytics)
+// Module 16741 (useVideoQuestPlayerAnalytics)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 5811 */;
@@ -16,7 +16,7 @@ import DiscordVideoPlayerTypes from "DiscordVideoPlayerTypes" /* 8378 */;
 import AnalyticsActions from "AnalyticsActions" /* 8383 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
 import AdDataUtils from "AdDataUtils" /* 8394 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9990 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9991 */;
 import AdsVideoTypes from "AdsVideoTypes" /* 16541 */;
 import AdsVideoUtils from "AdsVideoUtils" /* 16552 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -84,7 +84,7 @@ export default function useVideoQuestPlayerAnalytics(duration) {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c6;
@@ -174,7 +174,7 @@ export default function useVideoQuestPlayerAnalytics(duration) {
             trackQuestEvent(obj11);
             c6 = 0;
             c8 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp49) {
           closure_5 = tmp49;

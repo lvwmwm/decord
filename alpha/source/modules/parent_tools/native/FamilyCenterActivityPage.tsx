@@ -1,17 +1,17 @@
-// Module ID: 16386
-// Function ID: 16387
+// Module ID: 16387
+// Function ID: 16388
 // Name: FamilyCenterActivityPage
-// Dependencies: [19, 17, 21, 5043, 575, 8212, 7480, 16387, 16389, 16399, 12601, 16403, 2]
+// Dependencies: [19, 17, 21, 5043, 575, 8212, 7480, 16388, 16390, 16400, 12602, 16404, 2]
 // Exports: default
 
-// Module 16386 (FamilyCenterActivityPage)
+// Module 16387 (FamilyCenterActivityPage)
 import nativeDefault from "native" /* 575 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7480 */;
 import useUserLinks from "useUserLinks" /* 8212 */;
-import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12601 */;
-import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16387 */;
-import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 16389 */;
-import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow" /* 16399 */;
+import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12602 */;
+import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16388 */;
+import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 16390 */;
+import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow" /* 16400 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -56,7 +56,7 @@ export default function FamilyCenterActivityPage() {
     items1[2] = hasOwnProperty(_false, obj5);
     tmp3Result = tmp5(metroRequire, obj4);
   } else {
-    tmp3Result = tmp3(tmp7(16403), {});
+    tmp3Result = tmp3(tmp7(16404), {});
   }
   items[1] = tmp3Result;
   obj6 = { bottom: true, children: metroImportDefault(_false, obj3) };

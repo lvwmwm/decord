@@ -1,13 +1,13 @@
-// Module ID: 10097
-// Function ID: 10098
+// Module ID: 10098
+// Function ID: 10099
 // Name: createMessage
-// Dependencies: [8302, 1406, 1387, 1071, 38, 10071, 2]
+// Dependencies: [8302, 1406, 1387, 1071, 38, 10072, 2]
 // Exports: createBotMessage, default, userRecordToServer
 
-// Module 10097 (createMessage)
+// Module 10098 (createMessage)
 import _modDef38 from "module_38" /* 38 */;
 import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8302 */;
-import createNonce from "createNonce" /* 10071 */;
+import createNonce from "createNonce" /* 10072 */;
 import UserRecord from "UserRecord" /* 1406 */;
 import UserStore from "UserStore" /* 1387 */;
 import Constants from "Constants" /* 1071 */;

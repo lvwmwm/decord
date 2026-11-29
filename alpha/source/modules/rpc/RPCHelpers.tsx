@@ -1,10 +1,10 @@
-// Module ID: 10222
-// Function ID: 10223
+// Module ID: 10223
+// Function ID: 10224
 // Name: RPCHelpers
-// Dependencies: [5, 2165, 2143, 4896, 4914, 2132, 6391, 6014, 1387, 5691, 5797, 1071, 1380, 5668, 1088, 12, 7643, 8245, 10223, 6807, 7642, 1382, 5781, 1285, 7644, 5684, 10225, 2]
+// Dependencies: [5, 2165, 2143, 4896, 4914, 2132, 6391, 6014, 1387, 5691, 5797, 1071, 1380, 5668, 1088, 12, 7643, 8245, 10224, 6807, 7642, 1382, 5781, 1285, 7644, 5684, 10226, 2]
 // Exports: containsSameValues, getDeprecatedVoiceSettingsWithShortcut, getVoiceConnectionState, getVoiceSettingsWithShortcut, hasMessageReadPermission, isMatchingOrigin, processSocketThrottlers, transformApplicationRelationship, transformBaseRelationship, transformBigFlag, transformChannel, transformGuildMember, transformRole, transformVoiceState, validateActivityInvite, validateApplication, validateOriginAndUpdateSocket, validatePostMessageTransport, validateSocketApplication
 
-// Module 10222 (RPCHelpers)
+// Module 10223 (RPCHelpers)
 import _modDef12 from "module_12" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1285 */;
@@ -17,8 +17,8 @@ import transformUserDefault from "transformUser" /* 7642 */;
 import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7643 */;
 import RPCErrorDefault from "RPCError" /* 7644 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
-import transformMessage from "transformMessage" /* 10223 */;
-import LeakyBucketDefault from "LeakyBucket" /* 10225 */;
+import transformMessage from "transformMessage" /* 10224 */;
+import LeakyBucketDefault from "LeakyBucket" /* 10226 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
 import ApplicationRecord from "ApplicationRecord" /* 2143 */;
@@ -81,7 +81,7 @@ let obj = function _validateSocketApplication() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -181,7 +181,7 @@ let obj = function _validateSocketApplication() {
             const obj10 = { id, parentId, name, icon, coverImage, flags, bot, embeddedSurfaces };
             transport.application = obj10;
             c8 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
           closure_5 = transport.transport === closure_133_14.POST_MESSAGE && !closure_133_4.isHydrated(closure_1);
           const tmp29 = transport.transport === closure_133_14.POST_MESSAGE && !closure_133_4.isHydrated(closure_1);
@@ -218,7 +218,7 @@ obj = function _processSocketThrottlers() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c6;
@@ -271,7 +271,7 @@ obj = function _processSocketThrottlers() {
         } else {
           c6 = 0;
           c7 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp19) {
         let closure_5 = tmp19;
@@ -617,18 +617,18 @@ export function getDeprecatedVoiceSettingsWithShortcut(fn) {
   let sorted;
   let sorted1;
   let tmp2;
-  const f127656 = (index, index2) => index.index - index2.index;
-  const f127657 = (id) => ({ id: id.id, name: id.name });
+  const f127729 = (index, index2) => index.index - index2.index;
+  const f127730 = (id) => ({ id: id.id, name: id.name });
   const settings = MediaEngineStore.getSettings();
   obj = { input: obj3, output: obj5, mode: { type: settings.mode, auto_threshold: settings.modeOptions.autoThreshold, threshold: settings.modeOptions.threshold, shortcut: tmp2, delay: settings.modeOptions.delay }, automatic_gain_control: null, echo_cancellation: null, noise_suppression: null, qos: null, silence_warning: null, deaf: null, mute: null };
-  obj3 = { available_devices: sorted.map(f127657), device_id: null, volume: null };
+  obj3 = { available_devices: sorted.map(f127730), device_id: null, volume: null };
   tmp2 = fn(settings);
   const values = Object.values(MediaEngineStore.getInputDevices());
-  sorted = values.sort(f127656);
+  sorted = values.sort(f127729);
   ({ inputDeviceId: obj2.device_id, inputVolume: obj2.volume } = settings);
-  obj5 = { available_devices: sorted1.map(f127657), device_id: null, volume: null };
+  obj5 = { available_devices: sorted1.map(f127730), device_id: null, volume: null };
   const values2 = Object.values(MediaEngineStore.getOutputDevices());
-  sorted1 = values2.sort(f127656);
+  sorted1 = values2.sort(f127729);
   ({ outputDeviceId: obj4.device_id, outputVolume: obj4.volume } = settings);
   ({ automaticGainControl: obj.automatic_gain_control, echoCancellation: obj.echo_cancellation, noiseSuppression: obj.noise_suppression, qos: obj.qos, silenceWarning: obj.silence_warning, deaf: obj.deaf, mute: obj.mute } = settings);
   return obj;

@@ -1,7 +1,7 @@
 // Module ID: 16494
 // Function ID: 16495
 // Name: PremiumTabBadge
-// Dependencies: [32, 19, 17, 2179, 1389, 9127, 21, 5043, 575, 5050, 5252, 5634, 6116, 1264, 1186, 16495, 9137, 9160, 2174, 5075, 4876, 504, 9562, 9371, 13923, 9400, 9167, 16496, 1112, 5598, 1091, 1379, 2]
+// Dependencies: [32, 19, 17, 2179, 1389, 9127, 21, 5043, 575, 5050, 5252, 5634, 6116, 1264, 1186, 16495, 9137, 9160, 2174, 5075, 4876, 504, 9562, 9371, 13924, 9400, 9167, 16496, 1112, 5598, 1091, 1379, 2]
 // Exports: default
 
 // Module 16494 (PremiumTabBadge)
@@ -28,7 +28,7 @@ import hooks_usePremiumDiscountOffer from "hooks/usePremiumDiscountOffer" /* 916
 import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferralProgram" /* 9371 */;
 import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 9400 */;
 import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9562 */;
-import ReferralProgramUtils from "ReferralProgramUtils" /* 13923 */;
+import ReferralProgramUtils from "ReferralProgramUtils" /* 13924 */;
 import PremiumTabBadgeCopy from "PremiumTabBadgeCopy" /* 16496 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

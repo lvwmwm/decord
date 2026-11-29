@@ -1,19 +1,19 @@
-// Module ID: 12912
-// Function ID: 12913
+// Module ID: 12913
+// Function ID: 12914
 // Name: CheckpointFriendsStatsScreen
-// Dependencies: [32, 19, 17, 5044, 12628, 6396, 12639, 21, 575, 5043, 12868, 504, 12913, 12914, 12858, 5099, 6767, 12915, 1654, 1495, 12917, 12860, 1112, 3495, 12677, 12918, 3463, 12919, 2]
+// Dependencies: [32, 19, 17, 5044, 12629, 6396, 12640, 21, 575, 5043, 12869, 504, 12914, 12915, 12859, 5099, 6767, 12916, 1654, 1495, 12918, 12861, 1112, 3495, 12678, 12919, 3463, 12920, 2]
 // Exports: default
 
-// Module 12912 (CheckpointFriendsStatsScreen)
+// Module 12913 (CheckpointFriendsStatsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CheckpointConstants from "CheckpointConstants" /* 6396 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 12868 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 12869 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import CheckpointStore from "CheckpointStore" /* 12628 */;
-import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 12639 */;
+import CheckpointStore from "CheckpointStore" /* 12629 */;
+import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 12640 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
 import size_mod from "module_2" /* 2 */;
@@ -326,7 +326,7 @@ export default function CheckpointFriendsStatsScreen(arg0) {
       }
       tmp36Result7 = tmp36Result6;
     } else {
-      const obj25 = { animationState, sidekickUser: user3, firstUser: tmp12, secondUser: tmp13, twoFriends: stateFromStores.length < 2, isReducedMotion: stateFromStores2, artboardFrame: "sa" };
+      const obj25 = { animationState, sidekickUser: user3, firstUser: tmp12, secondUser: tmp13, twoFriends: stateFromStores.length < 2, isReducedMotion: stateFromStores2, artboardFrame: "fileFinishedImporting" };
       user3 = undefined;
       const tmp23Result16 = width(height[20]);
       if (stateFromStores1 != null) {

@@ -1,10 +1,10 @@
-// Module ID: 20124
-// Function ID: 20125
+// Module ID: 20133
+// Function ID: 20134
 // Name: RoleIconUploadUtils
 // Dependencies: [5, 1071, 1390, 1413, 1492, 2]
 // Exports: fetchCustomEmojiAsPngDataUri
 
-// Module 20124 (RoleIconUploadUtils)
+// Module 20133 (RoleIconUploadUtils)
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1390 */;
 import AvatarUtils from "AvatarUtils" /* 1413 */;
@@ -28,7 +28,7 @@ let obj = function _fetchCustomEmojiAsPngDataUri() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

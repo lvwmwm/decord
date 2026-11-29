@@ -1,10 +1,10 @@
-// Module ID: 16622
-// Function ID: 16623
+// Module ID: 16624
+// Function ID: 16625
 // Name: saveHexagonCampaignDisplayNameStyles
 // Dependencies: [5, 7338, 2]
 // Exports: saveHexagonCampaignDisplayNameStyles
 
-// Module 16622 (saveHexagonCampaignDisplayNameStyles)
+// Module 16624 (saveHexagonCampaignDisplayNameStyles)
 import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7338 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ let obj = function _saveHexagonCampaignDisplayNameStyles() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

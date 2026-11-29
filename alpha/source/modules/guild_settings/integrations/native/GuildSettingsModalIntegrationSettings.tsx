@@ -1,22 +1,21 @@
-// Module ID: 20059
-// Function ID: 20060
+// Module ID: 20068
+// Function ID: 20069
 // Name: GuildSettingsModalIntegrationSettings
-// Dependencies: [19, 17, 4949, 8575, 21, 20060, 1112, 5043, 575, 7253, 6152, 6144, 20061, 6140, 7549, 5104, 5634, 6178, 5730, 1413, 5050, 8088, 6115, 2169, 7251, 20062, 5617, 8574, 504, 5252, 19995, 2]
+// Dependencies: [19, 17, 4949, 8575, 21, 20069, 1112, 5043, 575, 7253, 6152, 6144, 20070, 6140, 7549, 5104, 5634, 6178, 5730, 1413, 5050, 8088, 6115, 2169, 7251, 20071, 5617, 8574, 504, 20004, 5252, 2]
 // Exports: default
 
-// Module 20059 (GuildSettingsModalIntegrationSettings)
+// Module 20068 (GuildSettingsModalIntegrationSettings)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1112 */;
 import native from "native" /* 5104 */;
-import useThemeDefault from "useTheme" /* 5252 */;
 import TableRowGroup4 from "TableRowGroup" /* 6140 */;
 import TableRow4 from "TableRow" /* 6144 */;
 import Pressables from "Pressables" /* 6152 */;
 import TableRadioRow3 from "TableRadioRow" /* 7253 */;
 import TableSwitchRow2 from "TableSwitchRow" /* 7549 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8574 */;
-import AssetRegistryDefault from "AssetRegistry" /* 20061 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20070 */;
 import react from "react" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 4949 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 8575 */;
@@ -195,7 +194,7 @@ class GuildSettingsModalIntegrationSettings extends PureComponent {
       tmp15Result2 = tmp15(5050);
       tmp19Result = closure_6(tmp16Result, obj5);
     }
-    const values = Object.values(tmp12(20060).IntegrationExpireGracePeriodTypes);
+    const values = Object.values(tmp12(20069).IntegrationExpireGracePeriodTypes);
     const found = values.filter(function isInteger(item) {
       return Number.isInteger(item);
     });
@@ -247,11 +246,11 @@ class GuildSettingsModalIntegrationSettings extends PureComponent {
     items1[1] = closure_7(TableRowGroup2, obj9);
     const obj15 = { title: stringResult, value: integration.expire_behavior, onChange: self.handleExpireBehaviorChange, hasIcons: false, children: items3 };
     const TableRadioGroup = tmp15(7251).TableRadioGroup;
-    const obj16 = { value: tmp15(20062).IntegrationExpireBehaviorTypes.REMOVE_ROLE, label: intl6.string(tmp15(1112).t["6kpw4i"]) };
+    const obj16 = { value: tmp15(20071).IntegrationExpireBehaviorTypes.REMOVE_ROLE, label: intl6.string(tmp15(1112).t["6kpw4i"]) };
     const TableRadioRow = tmp15(7253).TableRadioRow;
     intl6 = tmp15(1112).intl;
     items3 = [closure_6(TableRadioRow, obj16), ];
-    const obj17 = { value: tmp15(20062).IntegrationExpireBehaviorTypes.KICK, label: intl7.string(tmp15(1112).t.fQUQIJ) };
+    const obj17 = { value: tmp15(20071).IntegrationExpireBehaviorTypes.KICK, label: intl7.string(tmp15(1112).t.fQUQIJ) };
     const TableRadioRow2 = tmp15(7253).TableRadioRow;
     intl7 = tmp15(1112).intl;
     items3[1] = closure_6(TableRadioRow2, obj17);
@@ -276,44 +275,50 @@ const prototype = GuildSettingsModalIntegrationSettings.prototype;
 GuildSettingsModalIntegrationSettings.contextType = native.ThemeContext;
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/native/GuildSettingsModalIntegrationSettings.tsx");
 
-export default function ConnectedGuildSettingsModalIntegrationSettings(arg0) {
-  let contentContainerStyle;
-  let integrationId;
-  let props;
+export default function ConnectedGuildSettingsModalIntegrationSettings(integrationId) {
   let guild;
-  ({ integrationId, contentContainerStyle } = arg0);
+  integrationId = integrationId.integrationId;
+  const contentContainerStyle = integrationId.contentContainerStyle;
   const items = [GuildSettingsStore];
-  const obj = guild(504);
-  const stateFromStores = obj.useStateFromStores(items, () => props.getProps());
-  guild = stateFromStores.guild;
-  integrations = stateFromStores.integrations;
-  const items1 = [GuildRoleStore];
-  const obj2 = guild(504);
+  const obj = integrationId(504);
+  const stateFromStores = obj.useStateFromStores(items, () => guild.getGuild(), []);
+  const items1 = [GuildSettingsStore];
+  const items2 = [integrationId];
+  const obj2 = integrationId(504);
   const stateFromStores1 = obj2.useStateFromStores(items1, () => {
+    integrations = GuildSettingsStore.getProps().integrations;
+    let found;
+    if (integrations != null) {
+      found = integrations.find((id) => {
+        let hasItem = id.id === closure_1_0;
+        if (hasItem) {
+          const SUPPORTED_SETTINGS_INTEGRATION_PLATFORMS = integrationId(dependencyMap[29]).SUPPORTED_SETTINGS_INTEGRATION_PLATFORMS;
+          hasItem = SUPPORTED_SETTINGS_INTEGRATION_PLATFORMS.includes(id.type);
+        }
+        return hasItem;
+      });
+    }
+    return found;
+  }, items2);
+  const items3 = [GuildRoleStore];
+  const obj3 = integrationId(504);
+  const stateFromStores2 = obj3.useStateFromStores(items3, () => {
     let rolesSnapshot;
-    if (null != guild) {
+    if (null != stateFromStores) {
       rolesSnapshot = GuildRoleStore.getRolesSnapshot(tmp.id);
     }
     return rolesSnapshot;
   });
-  let found;
-  const tmp3 = useThemeDefault();
-  if (integrations != null) {
-    found = integrations.filter((type) => {
-      const SUPPORTED_SETTINGS_INTEGRATION_PLATFORMS = guild(dependencyMap[30]).SUPPORTED_SETTINGS_INTEGRATION_PLATFORMS;
-      return SUPPORTED_SETTINGS_INTEGRATION_PLATFORMS.includes(type.type);
-    });
-  }
-  let tmp6 = null;
-  if (null != guild) {
-    tmp6 = null;
-    if (null != tmp5) {
-      tmp6 = null;
-      if (null != stateFromStores1) {
-        const obj3 = { guildId: guild.id, guildRoles: stateFromStores1, integration: tmp5, theme: tmp3, contentContainerStyle };
-        tmp6 = closure_6(GuildSettingsModalIntegrationSettings, obj3);
+  let tmp5 = null;
+  if (null != stateFromStores) {
+    tmp5 = null;
+    if (null != stateFromStores1) {
+      tmp5 = null;
+      if (null != stateFromStores2) {
+        const obj4 = { guildId: stateFromStores.id, guildRoles: stateFromStores2, integration: stateFromStores1, theme: tmp4, contentContainerStyle };
+        tmp5 = closure_6(GuildSettingsModalIntegrationSettings, obj4);
       }
     }
   }
-  return tmp6;
+  return tmp5;
 };

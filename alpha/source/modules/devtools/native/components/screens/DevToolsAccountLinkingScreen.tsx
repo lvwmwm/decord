@@ -1,10 +1,10 @@
-// Module ID: 17371
-// Function ID: 17372
+// Module ID: 17379
+// Function ID: 17380
 // Name: DevToolsAccountLinkingScreen
 // Dependencies: [32, 19, 17, 2165, 6389, 4914, 5076, 21, 5043, 575, 504, 7517, 1629, 7515, 7512, 6140, 6144, 5634, 7274, 5641, 5730, 2]
 // Exports: default
 
-// Module 17371 (DevToolsAccountLinkingScreen)
+// Module 17379 (DevToolsAccountLinkingScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -57,10 +57,9 @@ export default function DevToolsAccountLinkingScreen() {
   let items6;
   let items9;
   let newestTokenForApplication;
+  let obj20;
   let obj21;
   let obj22;
-  let obj23;
-  let obj8;
   let str5;
   let str7;
   let tmp18Result;
@@ -184,54 +183,55 @@ export default function DevToolsAccountLinkingScreen() {
   } else {
     tmp18Result = tmp18(tmp8(6144).TableRow, { label: "No guild selected" });
   }
-  items6 = [closure_11(TableRowGroup, obj6), , , ];
-  const obj7 = { style: obj8, children: closure_11(value(7274).TextInput, { label: "Application ID", value, onChange: tmp5[1] }) };
-  obj8 = { padding: nativeDefault.space.PX_12 };
+  items6 = [closure_11(TableRowGroup, obj6), , , , ];
   const TableRowGroup2 = tmp8(6140).TableRowGroup;
-  const items7 = [closure_11(closure_6, obj7), , ];
+  const obj7 = { label: closure_11(value(7274).TextInput, { label: "Application ID", value, onChange: tmp5[1] }) };
   let TableRow = tmp8(6144).TableRow;
+  const items7 = [closure_11(TableRow, obj7), , ];
+  const TableRow2 = tmp8(6144).TableRow;
   if (null != getOrFetchApplication) {
     str = getOrFetchApplication.name;
   }
-  const obj9 = { title: "Application", hasIcons: false, children: items7 };
-  const obj10 = { label: "Name: " + str };
-  items7[1] = closure_11(TableRow, obj10);
-  const obj11 = { label: "Linked Games: " + str2 };
-  const TableRow2 = tmp8(6144).TableRow;
-  items7[2] = closure_11(TableRow2, obj11);
-  items6[1] = closure_12(TableRowGroup2, obj9);
-  const TableRowGroup3 = tmp8(6140).TableRowGroup;
+  const obj8 = { title: "Application", hasIcons: false, children: items7 };
+  const obj9 = { label: "Name: " + str };
+  items7[1] = closure_11(TableRow2, obj9);
+  const obj10 = { label: "Linked Games: " + str2 };
   const TableRow3 = tmp8(6144).TableRow;
+  items7[2] = closure_11(TableRow3, obj10);
+  items6[1] = closure_12(TableRowGroup2, obj8);
+  const TableRowGroup3 = tmp8(6140).TableRowGroup;
+  const TableRow4 = tmp8(6144).TableRow;
   let str4 = "text-feedback-critical";
   const Text = tmp8(5634).Text;
   if (debug.hasConnectionEntrypointUrl) {
     str4 = "text-feedback-positive";
   }
-  const obj12 = { variant: "body-sm/semibold", color: str4, children: str5 };
+  const obj11 = { variant: "body-sm/semibold", color: str4, children: str5 };
   str5 = "Not set";
   if (debug.hasConnectionEntrypointUrl) {
     str5 = "Set";
   }
-  const items8 = [, , ];
-  const obj13 = { label: "Connection Entrypoint URL", trailing: closure_11(Text, obj12) };
-  items8[0] = closure_11(TableRow3, obj13);
-  const TableRow4 = tmp8(6144).TableRow;
+  const items8 = [, ];
+  const obj12 = { label: "Connection Entrypoint URL", trailing: closure_11(Text, obj11) };
+  items8[0] = closure_11(TableRow4, obj12);
+  const TableRow5 = tmp8(6144).TableRow;
   let str6 = "text-muted";
   const Text2 = tmp8(5634).Text;
   if (hasAlreadyLinked) {
     str6 = "text-feedback-positive";
   }
-  const obj14 = { variant: "body-sm/semibold", color: str6, children: str7 };
+  const obj13 = { variant: "body-sm/semibold", color: str6, children: str7 };
   str7 = "No";
   if (hasAlreadyLinked) {
     str7 = "Yes";
   }
-  const obj15 = { title: "Authorization", hasIcons: false, children: items8 };
-  const obj16 = { label: "Already Linked", trailing: closure_11(Text2, obj14) };
-  items8[1] = closure_11(TableRow4, obj16);
-  const obj17 = { style: tmp.buttonRow, children: items9 };
+  const obj14 = { title: "Authorization", hasIcons: false, children: items8 };
+  const obj15 = { label: "Already Linked", trailing: closure_11(Text2, obj13) };
+  items8[1] = closure_11(TableRow5, obj15);
+  items6[2] = closure_12(TableRowGroup3, obj14);
+  const obj16 = { style: tmp.buttonRow, children: items9 };
   items9 = [, ];
-  const obj18 = {
+  const obj17 = {
     disabled: !canStartAuthorization,
     onPress() {
       return react({});
@@ -239,12 +239,12 @@ export default function DevToolsAccountLinkingScreen() {
     variant: "primary",
     text: "Start Authorization"
   };
-  items9[0] = closure_11(value(5641).Button, obj18);
-  const obj19 = { disabled: !tmp15, onPress: callback, variant: "critical-primary", text: "Deauthorize" };
-  items9[1] = closure_11(value(5641).Button, obj19);
-  items8[2] = closure_12(closure_6, obj17);
-  items6[2] = closure_12(TableRowGroup3, obj15);
+  items9[0] = closure_11(value(5641).Button, obj17);
+  const obj18 = { disabled: !tmp15, onPress: callback, variant: "critical-primary", text: "Deauthorize" };
+  items9[1] = closure_11(value(5641).Button, obj18);
+  items6[3] = closure_12(closure_6, obj16);
   let prop;
+  const tmp22 = closure_6;
   if (connectionApp != null) {
     prop = connectionApp.applicationAccountLinkBenefitConfig;
   }
@@ -253,24 +253,24 @@ export default function DevToolsAccountLinkingScreen() {
     let tmp18Result2 = null != connectionApp.applicationAccountLinkBenefitConfig.reward_image;
     const TableRowGroup4 = tmp8(6140).TableRowGroup;
     if (tmp18Result2) {
-      const obj20 = { style: obj21, children: closure_11(FastImageDefault, obj22) };
-      obj22 = { source: obj23, style: tmp.rewardImage };
-      obj21 = { padding: nativeDefault.space.PX_12 };
-      obj23 = { uri: connectionApp.applicationAccountLinkBenefitConfig.reward_image };
-      tmp18Result2 = tmp18(tmp22, obj20);
+      const obj19 = { style: obj20, children: closure_11(FastImageDefault, obj21) };
+      obj21 = { source: obj22, style: tmp.rewardImage };
+      obj20 = { padding: nativeDefault.space.PX_12 };
+      obj22 = { uri: connectionApp.applicationAccountLinkBenefitConfig.reward_image };
+      tmp18Result2 = tmp18(tmp22, obj19);
     }
     const items10 = [tmp18Result2, ];
     let str8 = connectionApp.applicationAccountLinkBenefitConfig.reward_name;
-    const TableRow5 = tmp8(6144).TableRow;
+    const TableRow6 = tmp8(6144).TableRow;
     if (str8 == null) {
       str8 = "Unnamed Reward";
     }
-    const obj24 = { title: "Reward Configuration", hasIcons: false, children: items10 };
+    const obj23 = { title: "Reward Configuration", hasIcons: false, children: items10 };
     let _HermesInternal = HermesInternal;
-    const obj25 = { label: "Reward: " + str8 };
-    items10[1] = closure_11(TableRow5, obj25);
-    tmp16Result = tmp16(TableRowGroup4, obj24);
+    const obj24 = { label: "Reward: " + str8 };
+    items10[1] = closure_11(TableRow6, obj24);
+    tmp16Result = tmp16(TableRowGroup4, obj23);
   }
-  items6[3] = tmp16Result;
+  items6[4] = tmp16Result;
   return closure_12(tmp17, obj4);
 };

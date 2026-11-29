@@ -1,10 +1,10 @@
-// Module ID: 10569
-// Function ID: 10570
+// Module ID: 10570
+// Function ID: 10571
 // Name: StageSectionHeader
 // Dependencies: [19, 17, 21, 5043, 575, 1654, 5253, 5634, 1186, 7508, 2]
 // Exports: default
 
-// Module 10569 (StageSectionHeader)
+// Module 10570 (StageSectionHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1654 from "module_1654" /* 1654 */;
 import timing_timing from "timing/timing" /* 5253 */;

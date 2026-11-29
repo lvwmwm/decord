@@ -1,10 +1,10 @@
-// Module ID: 10362
-// Function ID: 10363
+// Module ID: 10363
+// Function ID: 10364
 // Name: GoLiveAutoQualityExperiment
 // Dependencies: [1246, 6029, 5943, 1452, 504, 510, 8420, 2]
 // Exports: getGoLiveAutoQualityExperimentConfig, maybeMigrateToAutoQuality, useGoLiveAutoQualityExperimentConfig
 
-// Module 10362 (GoLiveAutoQualityExperiment)
+// Module 10363 (GoLiveAutoQualityExperiment)
 import Storage3 from "Storage" /* 510 */;
 import StreamSettingsConstants from "StreamSettingsConstants" /* 5943 */;
 import StreamActionCreators from "StreamActionCreators" /* 8420 */;

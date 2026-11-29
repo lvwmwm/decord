@@ -1,10 +1,10 @@
-// Module ID: 10082
-// Function ID: 10083
+// Module ID: 10083
+// Function ID: 10084
 // Name: useCanToggleCommunicationDisableOnUser
 // Dependencies: [4910, 4914, 4975, 1387, 1071, 4980, 504, 2]
 // Exports: default
 
-// Module 10082 (useCanToggleCommunicationDisableOnUser)
+// Module 10083 (useCanToggleCommunicationDisableOnUser)
 import Constants from "Constants" /* 1071 */;
 import GuildRecord from "GuildRecord" /* 4910 */;
 import PermissionUtilsAll from "PermissionUtils" /* 4980 */;

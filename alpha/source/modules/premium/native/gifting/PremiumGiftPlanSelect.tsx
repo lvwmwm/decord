@@ -1,15 +1,15 @@
-// Module ID: 11142
-// Function ID: 11143
+// Module ID: 11143
+// Function ID: 11144
 // Name: PremiumGiftPlanSelect
-// Dependencies: [32, 19, 17, 6383, 9163, 1389, 1071, 21, 5043, 575, 671, 1501, 1629, 1495, 11143, 5273, 7197, 504, 11154, 6138, 11115, 11155, 11160, 9036, 1654, 1186, 5253, 11176, 11157, 6380, 11177, 11211, 10019, 1112, 7247, 5730, 11679, 5598, 5597, 5634, 2]
+// Dependencies: [32, 19, 17, 6383, 9163, 1389, 1071, 21, 5043, 575, 671, 1501, 1629, 1495, 11144, 5273, 7197, 504, 11155, 6138, 11116, 11156, 11161, 9036, 1654, 1186, 5253, 11177, 11158, 6380, 11178, 11212, 10020, 1112, 7247, 5730, 11681, 5598, 5597, 5634, 2]
 // Exports: default
 
-// Module 11142 (PremiumGiftPlanSelect)
+// Module 11143 (PremiumGiftPlanSelect)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1389 */;
-import PremiumGiftFeaturesCardDefault from "PremiumGiftFeaturesCard" /* 11160 */;
+import PremiumGiftFeaturesCardDefault from "PremiumGiftFeaturesCard" /* 11161 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -481,7 +481,7 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
     const tmp58 = currentIndex;
     tmp59 = c7;
     if (tmp57Result) {
-      const obj32 = { style: tmp13.avatar, guildId: "r", size: null != nextTier ? AvatarSizes.LARGE_48 : AvatarSizes.XLARGE, user: recipientUser };
+      const obj32 = { style: tmp13.avatar, guildId: "isArray", size: null != nextTier ? AvatarSizes.LARGE_48 : AvatarSizes.XLARGE, user: recipientUser };
       const Avatar = tmp(tmp2[25]).Avatar;
       AvatarSizes = tmp(tmp2[25]).AvatarSizes;
       tmp57Result = tmp57(Avatar, obj32);

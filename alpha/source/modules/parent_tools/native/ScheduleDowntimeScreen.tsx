@@ -1,10 +1,10 @@
-// Module ID: 16452
-// Function ID: 16453
+// Module ID: 16453
+// Function ID: 16454
 // Name: ScheduleDowntimeScreen
-// Dependencies: [5, 32, 19, 17, 1387, 1071, 21, 5257, 8507, 2120, 5043, 575, 7941, 1112, 2847, 1501, 7350, 10602, 563, 16453, 16454, 5724, 5750, 5634, 6140, 7549, 6144, 7480, 5641, 2]
+// Dependencies: [5, 32, 19, 17, 1387, 1071, 21, 5257, 8507, 2120, 5043, 575, 7941, 1112, 2847, 1501, 7350, 10603, 563, 16454, 16455, 5724, 5750, 5634, 6140, 7549, 6144, 7480, 5641, 2]
 // Exports: default
 
-// Module 16452 (ScheduleDowntimeScreen)
+// Module 16453 (ScheduleDowntimeScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl11 from "intl" /* 1112 */;
@@ -12,7 +12,7 @@ import asyncRequire from "asyncRequire" /* 2120 */;
 import _modDef2847 from "module_2847" /* 2847 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import InlineNotice2 from "InlineNotice" /* 7941 */;
-import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 10602 */;
+import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 10603 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -118,7 +118,7 @@ export default function ScheduleDowntimeScreen() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -199,7 +199,7 @@ export default function ScheduleDowntimeScreen() {
             closure_128_18(false);
           }
           c4 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp48) {
           closure_2 = tmp48;
           if (0 === c3) {
@@ -370,7 +370,7 @@ export default function ScheduleDowntimeScreen() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -443,7 +443,7 @@ export default function ScheduleDowntimeScreen() {
           closure_129_18(false);
         }
         c5 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp41) {
         closure_3 = tmp41;
         if (0 === c4) {
@@ -546,7 +546,7 @@ export default function ScheduleDowntimeScreen() {
       arrow: true,
       onPress: function handleStartTimePress() {
           const intl = intl11.intl;
-          const f131958 = (first1) => {
+          const f132033 = (first1) => {
             closure_1_12(first1);
             obj = closure_2_0(rule[17]);
             const result = (obj.timeToMinutes(first1) + 540) % 1440;

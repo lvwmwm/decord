@@ -1,10 +1,10 @@
-// Module ID: 18034
-// Function ID: 18035
+// Module ID: 18042
+// Function ID: 18043
 // Name: WaterwheelsDiscoverCard
-// Dependencies: [32, 19, 17, 2141, 4914, 1071, 21, 575, 5043, 4906, 504, 18035, 5649, 8933, 5730, 5634, 8736, 7558, 1112, 2655, 5641, 18024, 11446, 5598, 8799, 18036, 6159, 14310, 17754, 7756, 18023, 18022, 2]
+// Dependencies: [32, 19, 17, 2141, 4914, 1071, 21, 575, 5043, 4906, 504, 18043, 5649, 8933, 5730, 5634, 8736, 7558, 1112, 2655, 5641, 18032, 11447, 5598, 8799, 18044, 6159, 14311, 17762, 7756, 18031, 18030, 2]
 // Exports: default
 
-// Module 18034 (WaterwheelsDiscoverCard)
+// Module 18042 (WaterwheelsDiscoverCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1112 */;
@@ -14,11 +14,11 @@ import Text_Text from "Text/Text" /* 5634 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import GameControllerIcon2 from "GameControllerIcon" /* 7756 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8933 */;
-import useChannelListWidthDefault from "useChannelListWidth" /* 17754 */;
-import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18022 */;
-import WaterwheelsPostCardDefault from "WaterwheelsPostCard" /* 18023 */;
-import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18024 */;
-import selectDiscoverServerAction from "selectDiscoverServerAction" /* 18035 */;
+import useChannelListWidthDefault from "useChannelListWidth" /* 17762 */;
+import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18030 */;
+import WaterwheelsPostCardDefault from "WaterwheelsPostCard" /* 18031 */;
+import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18032 */;
+import selectDiscoverServerAction from "selectDiscoverServerAction" /* 18043 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -364,7 +364,7 @@ function ServerRowCard(server) {
     const obj7 = { icon: unpackModuleId(ServerIcon, obj8), text: intl3.string(_modDef2655["2iP+h2"]) };
     obj8 = { size: "sm", color: nativeDefault.colors.ICON_MUTED, accessible: false };
     const tmp17 = WaterwheelsSectionLabelDefault;
-    ServerIcon = tmp9(11446).ServerIcon;
+    ServerIcon = tmp9(11447).ServerIcon;
     intl3 = tmp9(1112).intl;
     tmp14 = unpackModuleId(tmp17, obj7);
   }
@@ -625,7 +625,7 @@ function GamePoster(game) {
     children: items3
   };
   intl2 = tmp2(1112).intl;
-  const obj4 = { style: tmp.posterClip, children: closure_11(game(18036).GameCoverFromURLs, obj5) };
+  const obj4 = { style: tmp.posterClip, children: closure_11(game(18044).GameCoverFromURLs, obj5) };
   obj5 = { gameId: game.gameId, name: game.name, coverUrl: game.coverUrl, iconGame: stateFromStores, width: 114, aspectRatio: 0.6909090909090909 };
   items3 = [closure_11(closure_7, obj4), , ];
   const obj6 = { pointerEvents: "none", style: tmp.posterBorder };
@@ -636,7 +636,7 @@ function GamePoster(game) {
   const tmp8 = closure_5;
   if (null != game.l30Rank) {
     const obj7 = { style: tmp.posterRank, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_11(Badge, obj8) };
-    obj8 = { type: obj9, variant: "inverted", icon: game(14310).FireIcon };
+    obj8 = { type: obj9, variant: "inverted", icon: game(14311).FireIcon };
     obj9 = { text: intl3.formatToPlainString(game(1112).t.UA6RoE, obj10) };
     Badge = tmp2(6159).Badge;
     intl3 = tmp2(1112).intl;

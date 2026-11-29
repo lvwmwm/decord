@@ -1,16 +1,16 @@
-// Module ID: 15421
-// Function ID: 15422
+// Module ID: 15422
+// Function ID: 15423
 // Name: AILoader
-// Dependencies: [19, 17, 15422, 21, 5043, 1654, 5253, 15423, 5104, 2]
+// Dependencies: [19, 17, 15423, 21, 5043, 1654, 5253, 15424, 5104, 2]
 
-// Module 15421 (AILoader)
+// Module 15422 (AILoader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _mod1654 from "module_1654" /* 1654 */;
 import timing_timing from "timing/timing" /* 5253 */;
-import AIGlyphText from "AIGlyphText" /* 15423 */;
+import AIGlyphText from "AIGlyphText" /* 15424 */;
 import react from "react" /* 19 */;
-import AILoaderConstants from "AILoaderConstants" /* 15422 */;
+import AILoaderConstants from "AILoaderConstants" /* 15423 */;
 import createStyles from "createStyles" /* 5043 */;
 import size_mod from "module_2" /* 2 */;
 

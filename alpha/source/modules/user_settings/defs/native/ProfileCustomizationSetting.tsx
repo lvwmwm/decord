@@ -1,12 +1,12 @@
-// Module ID: 16034
-// Function ID: 16035
+// Module ID: 16035
+// Function ID: 16036
 // Name: ProfileCustomizationSetting
-// Dependencies: [1071, 11970, 1112, 16035, 2]
+// Dependencies: [1071, 11972, 1112, 16036, 2]
 
-// Module 16034 (ProfileCustomizationSetting)
+// Module 16035 (ProfileCustomizationSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import SettingBuilders from "SettingBuilders" /* 11970 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

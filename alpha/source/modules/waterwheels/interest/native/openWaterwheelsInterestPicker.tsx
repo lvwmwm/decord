@@ -1,10 +1,10 @@
-// Module ID: 18045
-// Function ID: 18046
+// Module ID: 18053
+// Function ID: 18054
 // Name: openWaterwheelsInterestPicker
-// Dependencies: [5, 502, 8925, 18017, 572, 18046, 6130, 18047, 2120, 18047, 2]
+// Dependencies: [5, 502, 8925, 18025, 572, 18054, 6130, 18055, 2120, 18055, 2]
 // Exports: default
 
-// Module 18045 (openWaterwheelsInterestPicker)
+// Module 18053 (openWaterwheelsInterestPicker)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8925 */;
@@ -84,7 +84,7 @@ let obj = function _openWaterwheelsInterestPicker() {
       c4 = 0;
       cleanup();
     }
-    await "HermesInternal";
+    await "JSON";
     flag = closure_0;
     if (closure_0 === undefined) {
       flag = false;
@@ -109,7 +109,7 @@ let obj = function _openWaterwheelsInterestPicker() {
         assert.dispose();
       }
     };
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

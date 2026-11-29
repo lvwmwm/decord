@@ -1,10 +1,10 @@
-// Module ID: 13405
-// Function ID: 13406
+// Module ID: 13406
+// Function ID: 13407
 // Name: EmojiSuggestionBarUtils
-// Dependencies: [32, 19, 5044, 1071, 21, 1186, 1654, 5644, 5104, 5253, 1707, 504, 6379, 6380, 13371, 13406, 13408, 9724, 9587, 2]
+// Dependencies: [32, 19, 5044, 1071, 21, 1186, 1654, 5644, 5104, 5253, 1707, 504, 6379, 6380, 13372, 13407, 13409, 9724, 9587, 2]
 // Exports: EmojiEntranceAnimation, getEmojiEntranceKey, getEmojiIdentity, sortEmojisForDisplay, useEmojiSuggestionBarState, useSuggestionBarHeight
 
-// Module 13405 (EmojiSuggestionBarUtils)
+// Module 13406 (EmojiSuggestionBarUtils)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1186 */;
@@ -210,13 +210,13 @@ export function useEmojiSuggestionBarState(merged, MAX_SUGGESTIONS_LARGE, minUnl
   const stateFromStores = obj2.useStateFromStores(items, () => setDataImmediate.useReducedMotion);
   let tmp5 = chatInputStateRef(6379);
   analyticsLocations = tmp5(chatInputStateRef(6380).EMOJI_SUGGESTIONS).analyticsLocations;
-  const tmp6 = chatInputStateRef(13371)(tmp3, 16);
+  const tmp6 = chatInputStateRef(13372)(tmp3, 16);
   setData = tmp6.setData;
   setDataImmediate = tmp6.setDataImmediate;
   const items1 = [setData];
   const imperativeHandle = setData.useImperativeHandle(ref, () => ({ setData }), items1);
   let obj3 = { channel, text, selectionStart, selectionEnd, enabled: focused, maxCount: MAX_SUGGESTIONS_LARGE, minUnlockedEmojis };
-  const tmp8 = chatInputStateRef(13406);
+  const tmp8 = chatInputStateRef(13407);
   if (focused) {
     focused = !suppressed;
   }

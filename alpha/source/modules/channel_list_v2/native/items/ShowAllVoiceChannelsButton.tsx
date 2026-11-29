@@ -1,11 +1,11 @@
-// Module ID: 17924
-// Function ID: 17925
+// Module ID: 17932
+// Function ID: 17933
 // Name: ShowAllVoiceChannelsButton
-// Dependencies: [19, 8292, 21, 504, 17925, 1495, 5641, 1112, 7167, 2]
+// Dependencies: [19, 8292, 21, 504, 17933, 1495, 5641, 1112, 7167, 2]
 
-// Module 17924 (ShowAllVoiceChannelsButton)
+// Module 17932 (ShowAllVoiceChannelsButton)
 import Fragment from "Fragment" /* 21 */;
-import VoiceCategoryActionCreators from "VoiceCategoryActionCreators" /* 17925 */;
+import VoiceCategoryActionCreators from "VoiceCategoryActionCreators" /* 17933 */;
 import react from "react" /* 19 */;
 import ChannelListVoiceCategoryStore from "ChannelListVoiceCategoryStore" /* 8292 */;
 import size from "module_2" /* 2 */;

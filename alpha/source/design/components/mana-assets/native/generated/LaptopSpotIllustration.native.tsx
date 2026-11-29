@@ -1,26 +1,26 @@
-// Module ID: 13916
-// Function ID: 13917
+// Module ID: 13917
+// Function ID: 13918
 // Name: LaptopSpotIllustration
-// Dependencies: [19, 21, 13917, 13918, 13919, 7261, 5730, 2]
+// Dependencies: [19, 21, 13918, 13919, 13920, 7261, 5730, 2]
 // Exports: LaptopSpotIllustration
 
-// Module 13916 (LaptopSpotIllustration)
+// Module 13917 (LaptopSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7261 */;
-import _modDef13917 from "module_13917" /* 13917 */;
 import _modDef13918 from "module_13918" /* 13918 */;
 import _modDef13919 from "module_13919" /* 13919 */;
+import _modDef13920 from "module_13920" /* 13920 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef13917 };
+let obj2 = { uri: _modDef13918 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef13918 };
+let obj3 = { uri: _modDef13919 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef13919 };
-({ uri: _modDef13919 });
+obj[3] = { uri: _modDef13920 };
+({ uri: _modDef13920 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/LaptopSpotIllustration.native.tsx");
 

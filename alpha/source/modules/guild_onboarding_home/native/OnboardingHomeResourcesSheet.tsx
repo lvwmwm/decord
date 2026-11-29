@@ -1,16 +1,16 @@
-// Module ID: 18425
-// Function ID: 18426
+// Module ID: 18433
+// Function ID: 18434
 // Name: OnboardingHomeResourcesSheet
-// Dependencies: [19, 18423, 21, 5607, 575, 18424, 13240, 5257, 7546, 7548, 1413, 5730, 2]
+// Dependencies: [19, 18431, 21, 5607, 575, 18432, 13241, 5257, 7546, 7548, 1413, 5730, 2]
 // Exports: default
 
-// Module 18425 (OnboardingHomeResourcesSheet)
+// Module 18433 (OnboardingHomeResourcesSheet)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13240 */;
-import OnboardingHomeConstants from "OnboardingHomeConstants" /* 18423 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 18424 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13241 */;
+import OnboardingHomeConstants from "OnboardingHomeConstants" /* 18431 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 18432 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 

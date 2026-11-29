@@ -1,10 +1,10 @@
-// Module ID: 14489
-// Function ID: 14490
+// Module ID: 14490
+// Function ID: 14491
 // Name: SurveyIndication
-// Dependencies: [6842, 1112, 8822, 5050, 14490, 14491, 2]
+// Dependencies: [6842, 1112, 8822, 5050, 14491, 14492, 2]
 // Exports: createSurveyIndication
 
-// Module 14489 (SurveyIndication)
+// Module 14490 (SurveyIndication)
 import intl2 from "intl" /* 1112 */;
 import PushNotificationConstants from "PushNotificationConstants" /* 6842 */;
 import size from "module_2" /* 2 */;
@@ -37,9 +37,9 @@ export function createSurveyIndication(message, forcedTheme, pushFeedbackType) {
   tmp2(8822);
   const tmp2Result2 = tmp2(5050);
   if (tmp2Result2.isThemeDark(forcedTheme)) {
-    tmp8Result = tmp8(14490);
-  } else {
     tmp8Result = tmp8(14491);
+  } else {
+    tmp8Result = tmp8(14492);
   }
   return obj2;
 }

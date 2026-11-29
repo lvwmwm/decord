@@ -1,10 +1,10 @@
-// Module ID: 11219
-// Function ID: 11220
+// Module ID: 11220
+// Function ID: 11221
 // Name: CollectiblesWishlistUtils
 // Dependencies: [2113, 1112, 6323, 2]
 // Exports: getProductNameAndTypeFromSku, isWishlistableCollectiblesProduct
 
-// Module 11219 (CollectiblesWishlistUtils)
+// Module 11220 (CollectiblesWishlistUtils)
 import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 6323 */;
 import size from "module_2" /* 2 */;

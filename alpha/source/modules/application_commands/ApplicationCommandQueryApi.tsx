@@ -1,22 +1,22 @@
-// Module ID: 10096
-// Function ID: 10097
+// Module ID: 10097
+// Function ID: 10098
 // Name: ApplicationCommandQueryApi
-// Dependencies: [32, 19, 4914, 10048, 7073, 1071, 8184, 10054, 504, 10056, 1255, 2118, 10053, 10084, 5695, 2]
+// Dependencies: [32, 19, 4914, 10049, 7073, 1071, 8184, 10055, 504, 10057, 1255, 2118, 10054, 10085, 5695, 2]
 // Exports: executeQuery, getCachedApplicationSection, getCachedCommand, getCachedResults, getChangeKeys, useAccessibleCommandsForApplication, useCachedResults, useCommand, useCommandsForApplication, useDiscovery, useQuery
 
-// Module 10096 (ApplicationCommandQueryApi)
+// Module 10097 (ApplicationCommandQueryApi)
 import Constants from "Constants" /* 1071 */;
 import Server from "Server" /* 2118 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7073 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8184 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10054 */;
-import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10056 */;
-import CommandPermissionUtils from "CommandPermissionUtils" /* 10084 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10055 */;
+import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10057 */;
+import CommandPermissionUtils from "CommandPermissionUtils" /* 10085 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 4914 */;
-import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10048 */;
+import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10049 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -79,7 +79,7 @@ let result = size.fileFinishedImporting("modules/application_commands/Applicatio
 export function getCachedCommand(type, commandId, applicationId) {
   let closure_0 = applicationId;
   if (null == commandId) {
-    return { application: "Array", command: "channel_id", section: "i" };
+    return { application: "from", command: "match", section: "AnalyticEvents" };
   } else {
     const userState = ApplicationCommandIndexStore.getUserState();
     const result2 = userState.result;
@@ -130,7 +130,7 @@ export function getCachedCommand(type, commandId, applicationId) {
         }
       }
     }
-    return { application: "Array", command: "channel_id", section: "i" };
+    return { application: "from", command: "match", section: "AnalyticEvents" };
   }
 }
 export function getCachedApplicationSection(type, CHAT, applicationId) {
@@ -448,7 +448,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "displayName", application: "isArray" };
+    return { command: "t", application: "formatToPlainString" };
   }, items);
 }
 export function useCommandsForApplication(arg0, arg1, arg2) {

@@ -91,7 +91,7 @@ export function BaseButton(style) {
   const buttonPressAnimationProps = obj.useButtonPressAnimationProps(pressed, scaleAmountInPx, onLayout, onPressIn, onPressOut);
   const style2 = buttonPressAnimationProps.style;
   if (null == pressed) {
-    const obj2 = { animatedScaleStyles: "Array", buttonAnimationProps: obj3 };
+    const obj2 = { animatedScaleStyles: "t", buttonAnimationProps: obj3 };
     obj4 = obj2;
     obj3 = { onLayout, onPressIn, onPressOut };
   } else {

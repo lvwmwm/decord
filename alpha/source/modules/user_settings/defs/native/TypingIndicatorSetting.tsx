@@ -1,22 +1,22 @@
-// Module ID: 16975
-// Function ID: 16976
+// Module ID: 16983
+// Function ID: 16984
 // Name: TypingIndicatorSetting
-// Dependencies: [19, 1071, 21, 16976, 16233, 4876, 16232, 4873, 11970, 1112, 4247, 16977, 12972, 16979, 2]
+// Dependencies: [19, 1071, 21, 16984, 16234, 4876, 16233, 4873, 11972, 1112, 4247, 16985, 12973, 16987, 2]
 
-// Module 16975 (TypingIndicatorSetting)
+// Module 16983 (TypingIndicatorSetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import _modDef4247 from "module_4247" /* 4247 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4873 */;
 import dismissible_content from "dismissible_content" /* 4876 */;
-import CustomTypingIndicatorExperiment from "CustomTypingIndicatorExperiment" /* 12972 */;
-import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16232 */;
-import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 16976 */;
-import ChatDotsIcon from "ChatDotsIcon" /* 16977 */;
+import CustomTypingIndicatorExperiment from "CustomTypingIndicatorExperiment" /* 12973 */;
+import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16233 */;
+import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 16984 */;
+import ChatDotsIcon from "ChatDotsIcon" /* 16985 */;
 import react from "react" /* 19 */;
-import DismissibleBadgeUtils_mod from "DismissibleBadgeUtils" /* 16233 */;
-import SettingBuilders from "SettingBuilders" /* 11970 */;
+import DismissibleBadgeUtils_mod from "DismissibleBadgeUtils" /* 16234 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -52,7 +52,7 @@ let obj = {
   usePreNavigationAction() {
     let closure_2;
     let enabled;
-    let obj = enabled(16976);
+    let obj = enabled(16984);
     enabled = obj.useCustomTypingIndicatorNewPresetsConfig(TypingIndicatorSetting).enabled;
     const tmp = closure_6();
     let closure_1 = tmp;

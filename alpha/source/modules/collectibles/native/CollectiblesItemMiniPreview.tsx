@@ -1,9 +1,9 @@
-// Module ID: 11286
-// Function ID: 11287
+// Module ID: 11287
+// Function ID: 11288
 // Name: CollectiblesItemMiniPreview
-// Dependencies: [19, 17, 6316, 2111, 6317, 6318, 9507, 9468, 21, 575, 5043, 9418, 11170, 5730, 11171, 9471, 2110, 9480, 2]
+// Dependencies: [19, 17, 6316, 2111, 6317, 6318, 9507, 9468, 21, 575, 5043, 9418, 11171, 5730, 11172, 9471, 2110, 9480, 2]
 
-// Module 11286 (CollectiblesItemMiniPreview)
+// Module 11287 (CollectiblesItemMiniPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import utils from "utils" /* 2110 */;
@@ -17,8 +17,8 @@ import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 9468 
 import ProfileEffectDefault from "ProfileEffect" /* 9471 */;
 import NameplateDefault from "Nameplate" /* 9480 */;
 import ProfileFrameConstants from "ProfileFrameConstants" /* 9507 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 11170 */;
-import _modDef11171 from "module_11171" /* 11171 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 11171 */;
+import _modDef11172 from "module_11172" /* 11172 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
@@ -72,7 +72,7 @@ const memoResult = react.memo(function CollectiblesItemMiniPreview(arg0) {
     const obj7 = { style: items, children: authStore(View, obj8) };
     obj8 = { style: tmp.profileEffect, accessible: false, importantForAccessibility: "no", children: items1 };
     const obj9 = { source: obj10, style: tmp.sampleProfile, resizeMode: "cover" };
-    obj10 = { uri: _modDef11171 };
+    obj10 = { uri: _modDef11172 };
     const tmp17 = FastImageDefault;
     items1 = [React4(tmp17, obj9), ];
     const obj11 = { skuId: item.skuId, bannerAdjustment: 0, useThumbnail: true };

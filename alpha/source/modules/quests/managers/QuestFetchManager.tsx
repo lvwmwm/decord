@@ -1,14 +1,14 @@
-// Module ID: 20359
-// Function ID: 20360
+// Module ID: 20368
+// Function ID: 20369
 // Name: QuestFetchManager
-// Dependencies: [5, 8375, 1088, 7475, 9894, 1242, 9895, 1379, 6962, 20360, 2]
+// Dependencies: [5, 8375, 1088, 7475, 9895, 1242, 9896, 1379, 6962, 20369, 2]
 
-// Module 20359 (QuestFetchManager)
+// Module 20368 (QuestFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1242 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
-import QuestsEligibility from "QuestsEligibility" /* 9894 */;
-import QuestActionCreators from "QuestActionCreators" /* 9895 */;
+import QuestsEligibility from "QuestsEligibility" /* 9895 */;
+import QuestActionCreators from "QuestActionCreators" /* 9896 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import QuestStore from "QuestStore" /* 8375 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
@@ -57,7 +57,7 @@ class QuestFetchManager extends AutomaticLifecycleManager {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -76,7 +76,7 @@ class QuestFetchManager extends AutomaticLifecycleManager {
                 obj._fetch("post_connect_recurring");
               }
               c0 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp6) {
             c0 = 3;

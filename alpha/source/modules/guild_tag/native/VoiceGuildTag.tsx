@@ -1,10 +1,10 @@
-// Module ID: 17860
-// Function ID: 17861
+// Module ID: 17868
+// Function ID: 17869
 // Name: VoiceGuildTag
 // Dependencies: [19, 17, 1387, 8580, 21, 1379, 5043, 575, 504, 8579, 8723, 5634, 2]
 // Exports: default
 
-// Module 17860 (VoiceGuildTag)
+// Module 17868 (VoiceGuildTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildTagConstants from "GuildTagConstants" /* 8580 */;

@@ -1,7 +1,7 @@
 // Module ID: 8418
 // Function ID: 8419
 // Name: VoiceEngineStreamingManager
-// Dependencies: [5, 17, 6813, 4892, 4946, 1071, 2145, 3, 4887, 4868, 572, 1285, 8419, 2122, 2134, 38, 8420, 6129, 6816, 1495, 1379, 10355, 10278, 1112, 2]
+// Dependencies: [5, 17, 6813, 4892, 4946, 1071, 2145, 3, 4887, 4868, 572, 1285, 8419, 2122, 2134, 38, 8420, 6129, 6816, 1495, 1379, 10356, 10279, 1112, 2]
 
 // Module 8418 (VoiceEngineStreamingManager)
 import LoggerDefault from "Logger" /* 3 */;
@@ -18,7 +18,7 @@ import Timers from "Timers" /* 4887 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
 import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 8419 */;
 import StreamActionCreators from "StreamActionCreators" /* 8420 */;
-import PushNotificationDefault from "PushNotification" /* 10278 */;
+import PushNotificationDefault from "PushNotification" /* 10279 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -35,7 +35,7 @@ let c9;
 let metroImportAll;
 let tmp2;
 let unpackModuleId;
-const useScreenshareUtils = tmp2(10355);
+const useScreenshareUtils = tmp2(10356);
 function handleThumbnailUpload() {
   return obj(...arguments);
 }
@@ -55,7 +55,7 @@ let obj = function _handleThumbnailUpload() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c5;
@@ -111,7 +111,7 @@ let obj = function _handleThumbnailUpload() {
           c5 = 0;
         }
         c7 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp21) {
         closure_4 = tmp21;
         if (0 === c5) {

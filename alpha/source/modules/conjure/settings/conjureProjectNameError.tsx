@@ -1,10 +1,10 @@
-// Module ID: 18487
-// Function ID: 18488
+// Module ID: 18495
+// Function ID: 18496
 // Name: conjureProjectNameError
 // Dependencies: [1112, 4245, 6935, 2]
 // Exports: conjureProjectNameError
 
-// Module 18487 (conjureProjectNameError)
+// Module 18495 (conjureProjectNameError)
 import intl3 from "intl" /* 1112 */;
 import _modDef4245 from "module_4245" /* 4245 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 6935 */;

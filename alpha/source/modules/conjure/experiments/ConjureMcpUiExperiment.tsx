@@ -1,10 +1,10 @@
-// Module ID: 18605
-// Function ID: 18606
+// Module ID: 18612
+// Function ID: 18613
 // Name: ConjureMcpUiExperiment
 // Dependencies: [1451, 2]
 // Exports: useIsConjureMcpUiEnabled
 
-// Module 18605 (ConjureMcpUiExperiment)
+// Module 18612 (ConjureMcpUiExperiment)
 import ApexExperiment from "ApexExperiment" /* 1451 */;
 import size from "module_2" /* 2 */;
 

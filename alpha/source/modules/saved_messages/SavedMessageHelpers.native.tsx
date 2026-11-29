@@ -1,14 +1,14 @@
-// Module ID: 11732
-// Function ID: 11733
+// Module ID: 11734
+// Function ID: 11735
 // Name: SavedMessageHelpers
-// Dependencies: [5, 11726, 1071, 11733, 11729, 6046, 1112, 11721, 11722, 5725, 5752, 11734, 5052, 2]
+// Dependencies: [5, 11728, 1071, 11735, 11731, 6046, 1112, 11723, 11724, 5725, 5752, 11736, 5052, 2]
 // Exports: addOrUpdateSavedMessage, removeSavedMessage
 
-// Module 11732 (SavedMessageHelpers)
+// Module 11734 (SavedMessageHelpers)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11726 */;
-import SavedMessagesConstants from "SavedMessagesConstants" /* 11733 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11728 */;
+import SavedMessagesConstants from "SavedMessagesConstants" /* 11735 */;
 import size from "module_2" /* 2 */;
 
 let text;
@@ -33,7 +33,7 @@ let obj = function _addOrUpdateSavedMessage() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -56,7 +56,7 @@ let obj = function _addOrUpdateSavedMessage() {
               BookmarkIcon = undefined;
               text = 1;
               c4 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === text) {
             if (arg0 === 1) {
@@ -180,7 +180,7 @@ let obj = function _addOrUpdateSavedMessage() {
               }
             }
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp43) {
           c4 = 3;
@@ -209,7 +209,7 @@ obj = function _removeSavedMessage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -234,7 +234,7 @@ obj = function _removeSavedMessage() {
             ClockIcon = undefined;
             text = 1;
             c4 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {
@@ -309,7 +309,7 @@ obj = function _removeSavedMessage() {
             stringResult = intl2.string(closure_130_0(closure_130_2[6]).t.D0tS02);
           }
           c4 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp49) {
         c4 = 3;

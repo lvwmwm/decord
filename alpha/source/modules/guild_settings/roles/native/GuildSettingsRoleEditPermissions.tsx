@@ -1,10 +1,10 @@
-// Module ID: 20130
-// Function ID: 20131
+// Module ID: 20139
+// Function ID: 20140
 // Name: GuildSettingsRoleEditPermissions
-// Dependencies: [32, 19, 17, 4910, 4975, 1387, 1071, 21, 5043, 575, 4980, 38, 5634, 1112, 5257, 20131, 2120, 18809, 20128, 7406, 1256, 1083, 18813, 7549, 6140, 1186, 8566, 2]
+// Dependencies: [32, 19, 17, 4910, 4975, 1387, 1071, 21, 5043, 575, 4980, 38, 5634, 1112, 5257, 20140, 2120, 18817, 20137, 7406, 1256, 1083, 18821, 7549, 6140, 1186, 8566, 2]
 // Exports: default
 
-// Module 20130 (GuildSettingsRoleEditPermissions)
+// Module 20139 (GuildSettingsRoleEditPermissions)
 import nativeDefault from "native" /* 575 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
@@ -118,7 +118,7 @@ export default function GuildSettingsRoleEditPermission(guild) {
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           ActionSheetActionCreatorsDefault;
           const obj = { permissionsEdited, onPermissionsChanged: dependencyMap, guildId: guild.id };
-          const tmp3 = asyncRequire(20131, dependencyMap.paths);
+          const tmp3 = asyncRequire(20140, dependencyMap.paths);
           openLazy(tmp3, "role-permission-templates-" + guild.id + "-" + role.id, obj);
         },
       accessibilityRole: "button"
@@ -126,7 +126,7 @@ export default function GuildSettingsRoleEditPermission(guild) {
     tmp19Result = tmp19(Text, obj3);
   }
   const tmp19Result3 = closure_14(closure_6, { children: tmp19Result });
-  const tmp15Result = role(18809);
+  const tmp15Result = role(18817);
   const guildPermissionSpec = tmp15Result.generateGuildPermissionSpec(guild);
   const mapped = guildPermissionSpec.map((permissions) => {
     const obj = {
@@ -146,7 +146,7 @@ export default function GuildSettingsRoleEditPermission(guild) {
   const mapped1 = found.map((title) => ({ title: title.title, data: title.permissions }));
   const children = [, , , ];
   const tmp25 = mapped1.length > 0;
-  children[0] = closure_14(role(20128), { role });
+  children[0] = closure_14(role(20137), { role });
   let obj6 = { children: tmp19(guild(7406).SearchBar, obj7) };
   obj7 = {
     size: "md",

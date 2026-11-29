@@ -1,9 +1,9 @@
-// Module ID: 16861
-// Function ID: 16862
+// Module ID: 16869
+// Function ID: 16870
 // Name: PremiumRestoreSubscriptionSetting
-// Dependencies: [1387, 21, 9112, 6047, 1112, 16862, 2120, 504, 1379, 11970, 9638, 2]
+// Dependencies: [1387, 21, 9112, 6047, 1112, 16870, 2120, 504, 1379, 11972, 9638, 2]
 
-// Module 16861 (PremiumRestoreSubscriptionSetting)
+// Module 16869 (PremiumRestoreSubscriptionSetting)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1112 */;
@@ -11,7 +11,7 @@ import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 
 import BillingActionCreatorsDefault from "BillingActionCreators" /* 9112 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 9638 */;
 import UserStore from "UserStore" /* 1387 */;
-import SettingBuilders from "SettingBuilders" /* 11970 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

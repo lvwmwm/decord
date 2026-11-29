@@ -1,15 +1,15 @@
-// Module ID: 11707
-// Function ID: 11708
+// Module ID: 11709
+// Function ID: 11710
 // Name: ForumPostTagsActionSheet
-// Dependencies: [32, 19, 17, 8169, 21, 5043, 1112, 10771, 7546, 7507, 11708, 5641, 9032, 5257, 2]
+// Dependencies: [32, 19, 17, 8169, 21, 5043, 1112, 10772, 7546, 7507, 11710, 5641, 9032, 5257, 2]
 // Exports: default
 
-// Module 11707 (ForumPostTagsActionSheet)
+// Module 11709 (ForumPostTagsActionSheet)
 import react_native from "react-native" /* 17 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import ForumConstants from "ForumConstants" /* 8169 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9032 */;
-import AvailableForumTagDefault from "AvailableForumTag" /* 11708 */;
+import AvailableForumTagDefault from "AvailableForumTag" /* 11710 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -75,7 +75,7 @@ export default function ForumPostTagsActionSheet(thread) {
   let tmp3 = closure_9();
   let tmp4 = thread;
   const tmp5 = dependencyMap;
-  let obj = thread(10771);
+  let obj = thread(10772);
   let appliedTags = obj.useAppliedTags(thread);
   const useState = first.useState;
   let _Set = Set;
@@ -85,7 +85,7 @@ export default function ForumPostTagsActionSheet(thread) {
   const _Set1 = new _Set(appliedTags);
   [first, closure_5] = useState(_Set1);
   closure_6 = first.size >= closure_6;
-  const tmp4Result = tmp4(10771);
+  const tmp4Result = tmp4(10772);
   const visibleForumTags = tmp4Result.useVisibleForumTags(parentChannel);
   let obj2 = {
     onDismiss() {

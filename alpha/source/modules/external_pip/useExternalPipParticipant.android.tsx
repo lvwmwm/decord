@@ -1,16 +1,16 @@
-// Module ID: 19397
-// Function ID: 19398
+// Module ID: 19408
+// Function ID: 19409
 // Name: useExternalPipParticipant
-// Dependencies: [19, 6933, 15240, 6813, 502, 2132, 5851, 5693, 11790, 19398, 10157, 504, 2]
+// Dependencies: [19, 6933, 15241, 6813, 502, 2132, 5851, 5693, 11792, 19409, 10158, 504, 2]
 // Exports: default
 
-// Module 19397 (useExternalPipParticipant)
+// Module 19408 (useExternalPipParticipant)
 import CallConstants from "CallConstants" /* 5693 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11790 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 19398 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11792 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 19409 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
-import PIPSpeakerStore from "PIPSpeakerStore" /* 15240 */;
+import PIPSpeakerStore from "PIPSpeakerStore" /* 15241 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2132 */;
@@ -41,7 +41,7 @@ function getExternalPipSelectedParticipant(batchedStoreListener, selectedPartici
         obj = { participantType: null, selectedParticipantId: null, selectedParticipantSpeaking: participant.type === tmp12.USER && participant.speaking, selectedParticipantStreamId: tmp3, selectedParticipantUserId: participant.user.id };
         ({ type: obj.participantType, id: obj.selectedParticipantId } = participant);
         tmp3 = undefined;
-        const tmp7Result = tmp7(10157);
+        const tmp7Result = tmp7(10158);
         if (tmp7Result.canRenderParticipantVideo(participant)) {
           const streamId = participant.streamId;
           tmp3 = streamId;
@@ -54,7 +54,7 @@ function getExternalPipSelectedParticipant(batchedStoreListener, selectedPartici
 }
 const ParticipantTypes = CallConstants.ParticipantTypes;
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
-let closure_9 = { participantType: "Path", selectedParticipantId: "text", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: "absolute" };
+let closure_9 = { participantType: "formatToPlainString", selectedParticipantId: "delete", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: 0.565 };
 let items = [ChannelRTCStore, ApplicationStreamingStore, AuthenticationStore, MediaEngineStore];
 const result = size.fileFinishedImporting("modules/external_pip/useExternalPipParticipant.android.tsx");
 

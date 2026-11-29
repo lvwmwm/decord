@@ -104,7 +104,7 @@ let obj = function _networkAwareRetry() {
     if (closure_1 === undefined) {
       num14 = 3;
     }
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

@@ -1,10 +1,10 @@
-// Module ID: 18299
-// Function ID: 18300
+// Module ID: 18307
+// Function ID: 18308
 // Name: ForYouShowAllRow
-// Dependencies: [19, 17, 1071, 13701, 21, 5043, 10644, 575, 1379, 1501, 1256, 1186, 5649, 18294, 6152, 18295, 15487, 5634, 1112, 7500, 2]
+// Dependencies: [19, 17, 1071, 13702, 21, 5043, 10645, 575, 1379, 1501, 1256, 1186, 5649, 18302, 6152, 18303, 15488, 5634, 1112, 7500, 2]
 // Exports: ForYouSuggestedFriendShowAllRow
 
-// Module 18299 (ForYouShowAllRow)
+// Module 18307 (ForYouShowAllRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -15,11 +15,11 @@ import PlatformUtils from "PlatformUtils" /* 1379 */;
 import useFontScale from "useFontScale" /* 5649 */;
 import Pressables from "Pressables" /* 6152 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7500 */;
-import ChannelListLayout from "ChannelListLayout" /* 10644 */;
-import FriendsScreenConstants from "FriendsScreenConstants" /* 13701 */;
-import AvatarDuoPile2 from "AvatarDuoPile" /* 15487 */;
-import ChannelPressableWrapper from "ChannelPressableWrapper" /* 18294 */;
-import ChannelWrapper from "ChannelWrapper" /* 18295 */;
+import ChannelListLayout from "ChannelListLayout" /* 10645 */;
+import FriendsScreenConstants from "FriendsScreenConstants" /* 13702 */;
+import AvatarDuoPile2 from "AvatarDuoPile" /* 15488 */;
+import ChannelPressableWrapper from "ChannelPressableWrapper" /* 18302 */;
+import ChannelWrapper from "ChannelWrapper" /* 18303 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5043 */;
@@ -131,7 +131,7 @@ export function ForYouSuggestedFriendShowAllRow(suggestedFriends) {
       return substr.map((user) => {
         let AvatarSizes;
         let isLayoutCompactResult;
-        const obj = { user: user.user, guildId: "Array", size: isLayoutCompactResult ? AvatarSizes.XSMALL_20 : AvatarSizes.SMALL };
+        const obj = { user: user.user, guildId: "t", size: isLayoutCompactResult ? AvatarSizes.XSMALL_20 : AvatarSizes.SMALL };
         const Avatar = suggestedFriends(messagesTabLayout[11]).Avatar;
         const obj2 = suggestedFriends(messagesTabLayout[6]);
         isLayoutCompactResult = obj2.isLayoutCompact(closure_1_2);

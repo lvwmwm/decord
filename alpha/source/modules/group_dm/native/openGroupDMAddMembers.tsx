@@ -1,15 +1,15 @@
-// Module ID: 12106
-// Function ID: 12107
+// Module ID: 12108
+// Function ID: 12109
 // Name: openGroupDMAddMembers
-// Dependencies: [4892, 1387, 12107, 12108, 12110, 12111, 5724, 5219, 2]
+// Dependencies: [4892, 1387, 12109, 12110, 12112, 12113, 5724, 5219, 2]
 // Exports: default, showGroupDMAddMembersRoadblock
 
-// Module 12106 (openGroupDMAddMembers)
+// Module 12108 (openGroupDMAddMembers)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5219 */;
 import ToastUtils from "ToastUtils" /* 5724 */;
-import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12107 */;
-import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12108 */;
-import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12111 */;
+import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12109 */;
+import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12110 */;
+import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12113 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import UserStore from "UserStore" /* 1387 */;
 import size from "module_2" /* 2 */;
@@ -36,7 +36,7 @@ function getGroupDMAddMembersAction(id, CHANNEL_TEXT_AREA) {
       }
       const obj = { memberCount: num + 1, recipientLimit: getGroupDMRecipientLimitDefault({ useNitroCapExperiment: true }), audience: getGroupDMNitroAudience(premiumType, flag), showUpsell: tmp5Result.getConfig(obj2).enabled };
       premiumType = undefined;
-      getGroupDMNitroAudience = tmp2(12107).getGroupDMNitroAudience;
+      getGroupDMNitroAudience = tmp2(12109).getGroupDMNitroAudience;
       GroupDMNitroUpsellModel;
       const tmp5 = importDefault;
       if (currentUser != null) {
@@ -50,7 +50,7 @@ function getGroupDMAddMembersAction(id, CHANNEL_TEXT_AREA) {
         flag = false;
       }
       obj2 = { location: CHANNEL_TEXT_AREA };
-      tmp5Result = tmp5(12110);
+      tmp5Result = tmp5(12112);
       return getGroupDMAddMembersEntryAction(obj);
     }
   }

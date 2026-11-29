@@ -78,12 +78,12 @@ let obj = function _retryMeasurements() {
       const obj8 = { value: closure_1(closure_5), done: true };
       return obj8;
     }
-    await "HermesInternal";
+    await "JSON";
     num10 = closure_4;
     if (closure_4 === undefined) {
       num10 = 0;
     }
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

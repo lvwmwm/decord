@@ -1,16 +1,16 @@
-// Module ID: 18015
-// Function ID: 18016
+// Module ID: 18023
+// Function ID: 18024
 // Name: WaterwheelsDiscoverPanel
-// Dependencies: [5, 32, 19, 17, 1246, 502, 1387, 21, 5043, 575, 16693, 18016, 18019, 18026, 5257, 18029, 18034, 8933, 18041, 7482, 1112, 2655, 8922, 504, 18042, 17785, 18044, 2]
+// Dependencies: [5, 32, 19, 17, 1246, 502, 1387, 21, 5043, 575, 16701, 18024, 18027, 18034, 5257, 18037, 18042, 8933, 18049, 7482, 1112, 2655, 8922, 504, 18050, 17793, 18052, 2]
 // Exports: default
 
-// Module 18015 (WaterwheelsDiscoverPanel)
+// Module 18023 (WaterwheelsDiscoverPanel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8933 */;
-import WaterwheelsDiscoverCardDefault from "WaterwheelsDiscoverCard" /* 18034 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18042 */;
+import WaterwheelsDiscoverCardDefault from "WaterwheelsDiscoverCard" /* 18042 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18050 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -59,7 +59,7 @@ function WaterwheelsDiscoverFeed(enabled) {
   let tmp = closure_14();
   const tmp2 = youBarTotalHeight;
   const tmp3 = dependencyMap;
-  let obj = youBarTotalHeight(16693);
+  let obj = youBarTotalHeight(16701);
   youBarTotalHeight = obj.useYouBarTotalHeight();
   let tmp5 = entries(memo.useState(() => {
     set = new Set();
@@ -81,10 +81,10 @@ function WaterwheelsDiscoverFeed(enabled) {
       return set;
     });
   }, []);
-  let obj2 = youBarTotalHeight(18016);
+  let obj2 = youBarTotalHeight(18024);
   const waterwheelsActions = obj2.useWaterwheelsActions(callback);
   let tmp9 = joiningGuildIds;
-  const tmp10 = joiningGuildIds(18019)(enabled);
+  const tmp10 = joiningGuildIds(18027)(enabled);
   ({ snapshot, entries } = tmp10);
   ({ status, retry } = tmp10);
   const items = [entries];
@@ -107,10 +107,10 @@ function WaterwheelsDiscoverFeed(enabled) {
   }, items);
   const items1 = [joiningGuildIds, memo];
   const memo1 = memo.useMemo(() => ({ joiningGuildIds, serverRunStartKeys: memo }), items1);
-  let tmp13 = joiningGuildIds(18026)(snapshot.loadId, entries);
+  let tmp13 = joiningGuildIds(18034)(snapshot.loadId, entries);
   const trackAction = tmp13.trackAction;
   ({ visible, viewabilityConfigCallbackPairs } = tmp13);
-  let obj3 = youBarTotalHeight(18019);
+  let obj3 = youBarTotalHeight(18027);
   const waterwheelsDiscoverInitialRequest = obj3.useWaterwheelsDiscoverInitialRequest(enabled, visible, snapshot);
   const useCallback = memo.useCallback;
   let closure_0 = waterwheelsActions((arg0, arg1, arg2) => {
@@ -130,7 +130,7 @@ function WaterwheelsDiscoverFeed(enabled) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -183,7 +183,7 @@ function WaterwheelsDiscoverFeed(enabled) {
               disposeResult.dispose();
             }
             c8 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
           v3 = 3;
           disposeResult = closure_0;
@@ -263,7 +263,7 @@ function WaterwheelsDiscoverFeed(enabled) {
   }, items5);
   const tmp20 = trackAction;
   if ("cards" !== status) {
-    let obj4 = { style: items6, children: tmp19(tmp9(18041), obj5) };
+    let obj4 = { style: items6, children: tmp19(tmp9(18049), obj5) };
     items6 = [tmp.feed, memo2.contentContainer];
     obj5 = { status, onRetry: retry, retryAfterAt: snapshot.retryAfterAt };
     obj6 = obj4;
@@ -274,7 +274,7 @@ function WaterwheelsDiscoverFeed(enabled) {
     FlashList = tmp2(7482).FlashList;
     if ("error" === snapshot.status) {
       const obj13 = { onRetry: retry, retryAfterAt: snapshot.retryAfterAt };
-      tmp19Result = tmp19(tmp2(18041).WaterwheelsDiscoverRefreshError, obj13);
+      tmp19Result = tmp19(tmp2(18049).WaterwheelsDiscoverRefreshError, obj13);
     }
     ({ contentContainer: obj8.contentContainerStyle, scrollIndicator: obj8.scrollIndicatorInsets } = memo2);
     intl = tmp2(1112).intl;
@@ -325,10 +325,10 @@ export default function WaterwheelsDiscoverPanel(style) {
   const obj3 = { style, children: tmp9 };
   tmp9 = null;
   const tmp7 = gateReady;
-  const tmp8 = gateReady(17785);
+  const tmp8 = gateReady(17793);
   if (waterwheelsDiscoverEnabled) {
     const obj4 = { style: tmp.content, children: items2 };
-    items2 = [closure_10(tmp7(18044), {}), ];
+    items2 = [closure_10(tmp7(18052), {}), ];
     const obj5 = { enabled: waterwheelsDiscoverEnabled };
     items2[1] = closure_10(WaterwheelsDiscoverFeed, obj5, userId);
     tmp9 = closure_11(View, obj4);

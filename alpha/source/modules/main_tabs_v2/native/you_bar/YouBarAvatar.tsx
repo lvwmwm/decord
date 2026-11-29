@@ -1,9 +1,9 @@
-// Module ID: 18186
-// Function ID: 18187
+// Module ID: 18194
+// Function ID: 18195
 // Name: YouBarAvatar
-// Dependencies: [5, 32, 19, 17, 5044, 7654, 1387, 16690, 1071, 21, 5043, 575, 504, 1186, 5104, 1654, 6944, 9421, 5644, 1707, 5607, 9420, 14462, 5259, 8109, 2120, 5303, 2]
+// Dependencies: [5, 32, 19, 17, 5044, 7654, 1387, 16698, 1071, 21, 5043, 575, 504, 1186, 5104, 1654, 6944, 9421, 5644, 1707, 5607, 9420, 14463, 5259, 8109, 2120, 5303, 2]
 
-// Module 18186 (YouBarAvatar)
+// Module 18194 (YouBarAvatar)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1186 */;
@@ -18,7 +18,7 @@ import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7654 */;
 import UserStore from "UserStore" /* 1387 */;
-import YouBarConstants from "YouBarConstants" /* 16690 */;
+import YouBarConstants from "YouBarConstants" /* 16698 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
 import size_mod from "module_2" /* 2 */;
@@ -274,7 +274,7 @@ function YouBarAvatarLarge(transitionState) {
     obj5 = { style: size2 };
     size2 = { width: tmp5, height: tmp5, borderRadius: tmp5 / 2, backgroundColor: token };
     items8 = [closure_22(tmp40Result, obj4), , , ];
-    const obj6 = { user: stateFromStores, guildId: "Array", size, animate: true, needsOffscreenAlphaCompositing: null, status: OFFLINE, statusSizeOverride, cutout: memo, statusStyle: rect };
+    const obj6 = { user: stateFromStores, guildId: "t", size, animate: true, needsOffscreenAlphaCompositing: null, status: OFFLINE, statusSizeOverride, cutout: memo, statusStyle: rect };
     const Avatar = tmp2(1186).Avatar;
     const tmp49 = sharedValue3;
     if (OFFLINE === StatusTypes.UNKNOWN) {
@@ -303,13 +303,13 @@ function YouBarAvatarLarge(transitionState) {
     if (tmp46Result) {
       const obj9 = { size: tmp2Result20.getDecorationSizeForAvatarSize(size), avatarDecoration, decorationStyle: rect1, animate: stateFromStores1 && "always", cutout: getDecorationCutoutForAvatarCutout(memo, (tmp2Result24.getDecorationSizeForAvatarSize(size) - tmp5) / 2) };
       const tmp40Result4 = OFFLINE(9420);
-      tmp2Result20 = tmp2(14462);
+      tmp2Result20 = tmp2(14463);
       rect1 = { position: "absolute", top: -tmp2Result21.getDecorationSizeForAvatarSize(size) - tmp5 / 2, left: -tmp2Result22.getDecorationSizeForAvatarSize(size) - tmp5 / 2 };
-      tmp2Result21 = tmp2(14462);
-      tmp2Result22 = tmp2(14462);
-      getDecorationCutoutForAvatarCutout = tmp2(14462).getDecorationCutoutForAvatarCutout;
-      tmp2(14462);
-      tmp2Result24 = tmp2(14462);
+      tmp2Result21 = tmp2(14463);
+      tmp2Result22 = tmp2(14463);
+      getDecorationCutoutForAvatarCutout = tmp2(14463).getDecorationCutoutForAvatarCutout;
+      tmp2(14463);
+      tmp2Result24 = tmp2(14463);
       tmp46Result = tmp46(tmp40Result4, obj9, avatarDecoration.asset);
     }
     items8[3] = tmp46Result;
@@ -434,7 +434,7 @@ function YouBarAvatar(transitionState) {
     const obj4 = { style: items5, children: closure_22(Avatar, obj5) };
     items5 = [rect, animatedStyle];
     const View = sharedValue(1654).View;
-    obj5 = { user: stateFromStores, guildId: "Array", size: size2, animate: true, needsOffscreenAlphaCompositing: null, avatarDecoration, status: OFFLINE, autoStatusCutout: "/assets/.cache/intl/bW9kdWxlcy91c2VyX3NldHRpbmdzL2Rldl90b29scw==" };
+    obj5 = { user: stateFromStores, guildId: "t", size: size2, animate: true, needsOffscreenAlphaCompositing: null, avatarDecoration, status: OFFLINE, autoStatusCutout: "/assets/.cache/intl/bW9kdWxlcy91c2VyX3NldHRpbmdzL2Rldl90b29scw==" };
     Avatar = tmp(1186).Avatar;
     if (OFFLINE === StatusTypes.UNKNOWN) {
       OFFLINE = StatusTypes.OFFLINE;
@@ -540,7 +540,7 @@ const memoResult = react.memo(function YouBarAvatarAnimated(isLargeAvatar) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -572,7 +572,7 @@ const memoResult = react.memo(function YouBarAvatarAnimated(isLargeAvatar) {
           value.openUserSettings();
           closure_128_2(false);
           _undefined = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp11) {
         _undefined = 3;

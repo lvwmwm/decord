@@ -1,10 +1,10 @@
-// Module ID: 11351
-// Function ID: 11352
+// Module ID: 11352
+// Function ID: 11353
 // Name: useUserListData
-// Dependencies: [109, 32, 19, 8326, 8322, 8323, 1406, 4985, 1387, 1071, 4970, 8321, 8951, 572, 8325, 6990, 12, 1112, 10447, 2]
+// Dependencies: [109, 32, 19, 8326, 8322, 8323, 1406, 4985, 1387, 1071, 4970, 8321, 8951, 572, 8325, 6990, 12, 1112, 10448, 2]
 // Exports: default
 
-// Module 11351 (useUserListData)
+// Module 11352 (useUserListData)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -131,7 +131,7 @@ function parseUserSearchResults(affinitySuggestionsLimit) {
   let withFriendSuggestions;
   let withFriends;
   let withGuildMembers;
-  const f99981 = (items) => items.items;
+  const f100027 = (items) => items.items;
   ({ data, withFriends, excludeCurrentUser } = affinitySuggestionsLimit);
   ({ withGuildMembers, withAffinitySuggestions, withFriendSuggestions, withFriendRequests, withFriendRequestsIncoming, withFriendRequestsOutgoing, withFriendRequestsSpam } = affinitySuggestionsLimit);
   if (excludeCurrentUser === undefined) {
@@ -198,8 +198,8 @@ function parseUserSearchResults(affinitySuggestionsLimit) {
   } else {
     items11 = [];
   }
-  let items9 = [{ title: null, items: items11.flatMap(f99981) }];
-  const obj = { title: null, items: items11.flatMap(f99981) };
+  let items9 = [{ title: null, items: items11.flatMap(f100027) }];
+  const obj = { title: null, items: items11.flatMap(f100027) };
   const obj2 = { title: intl.string(intl6.t.HbJ7eD), items: valueResult2 };
   intl = intl6.intl;
   if (withAffinitySuggestions) {

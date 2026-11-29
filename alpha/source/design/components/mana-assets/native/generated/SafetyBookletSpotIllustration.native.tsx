@@ -1,26 +1,26 @@
-// Module ID: 11841
-// Function ID: 11842
+// Module ID: 11843
+// Function ID: 11844
 // Name: SafetyBookletSpotIllustration
-// Dependencies: [19, 21, 11842, 11843, 11844, 7261, 5730, 2]
+// Dependencies: [19, 21, 11844, 11845, 11846, 7261, 5730, 2]
 // Exports: SafetyBookletSpotIllustration
 
-// Module 11841 (SafetyBookletSpotIllustration)
+// Module 11843 (SafetyBookletSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7261 */;
-import _modDef11842 from "module_11842" /* 11842 */;
-import _modDef11843 from "module_11843" /* 11843 */;
 import _modDef11844 from "module_11844" /* 11844 */;
+import _modDef11845 from "module_11845" /* 11845 */;
+import _modDef11846 from "module_11846" /* 11846 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef11842 };
+let obj2 = { uri: _modDef11844 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef11843 };
+let obj3 = { uri: _modDef11845 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef11844 };
-({ uri: _modDef11844 });
+obj[3] = { uri: _modDef11846 };
+({ uri: _modDef11846 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SafetyBookletSpotIllustration.native.tsx");
 

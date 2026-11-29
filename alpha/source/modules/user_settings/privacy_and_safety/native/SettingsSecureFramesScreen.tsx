@@ -1,10 +1,10 @@
-// Module ID: 17556
-// Function ID: 17557
+// Module ID: 17564
+// Function ID: 17565
 // Name: SettingsSecureFramesScreen
-// Dependencies: [19, 17, 1387, 1071, 21, 5043, 575, 504, 17557, 5099, 6134, 6379, 6133, 6144, 1186, 1112, 6156, 5607, 1501, 17555, 5634, 7482, 8681, 2]
+// Dependencies: [19, 17, 1387, 1071, 21, 5043, 575, 504, 17565, 5099, 6134, 6379, 6133, 6144, 1186, 1112, 6156, 5607, 1501, 17563, 5634, 7482, 8681, 2]
 // Exports: default
 
-// Module 17556 (SettingsSecureFramesScreen)
+// Module 17564 (SettingsSecureFramesScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -60,7 +60,7 @@ function UserListItem(userId) {
   let tmp8Result = null != stateFromStores;
   const TableRow = userId(analyticsLocations[13]).TableRow;
   if (tmp8Result) {
-    const obj4 = { user: stateFromStores, guildId: "Array", size: userId(analyticsLocations[14]).AvatarSizes.REFRESH_MEDIUM_32 };
+    const obj4 = { user: stateFromStores, guildId: "t", size: userId(analyticsLocations[14]).AvatarSizes.REFRESH_MEDIUM_32 };
     const Avatar = tmp(tmp2[14]).Avatar;
     tmp8Result = tmp8(Avatar, obj4);
   }

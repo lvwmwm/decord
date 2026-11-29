@@ -1,13 +1,13 @@
-// Module ID: 18908
-// Function ID: 18909
+// Module ID: 18920
+// Function ID: 18921
 // Name: ConjureDebugLabels
-// Dependencies: [1112, 4245, 18909, 2]
+// Dependencies: [1112, 4245, 18921, 2]
 // Exports: analyticsMemoryValue, analyticsRoleLabel, analyticsUnavailableReason, debugEnvLabel, debugLogFilterLabel, debugYesNo, filterDebugLogs, forceCompactionStatus, isRenderableLog, sandboxRestartStatus
 
-// Module 18908 (ConjureDebugLabels)
+// Module 18920 (ConjureDebugLabels)
 import intl6 from "intl" /* 1112 */;
 import _modDef4245 from "module_4245" /* 4245 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 18909 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 18921 */;
 import size from "module_2" /* 2 */;
 
 let log;
@@ -210,7 +210,7 @@ export function analyticsMemoryValue(found) {
     }
     const obj = { p50: formatBytes(num), p999: formatBytes2(num2) };
     num2 = found.memory_p999_bytes;
-    formatBytes2 = tmp2(18909).formatBytes;
+    formatBytes2 = tmp2(18921).formatBytes;
     ConjureDebugFormat;
     if (num2 == null) {
       num2 = found.memory_p50_bytes;

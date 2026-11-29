@@ -1,10 +1,10 @@
-// Module ID: 20132
-// Function ID: 20133
+// Module ID: 20141
+// Function ID: 20142
 // Name: GuildSettingsRoleMembers
-// Dependencies: [32, 19, 17, 7486, 1071, 21, 5043, 575, 5725, 1112, 20110, 12472, 504, 6046, 8574, 1186, 1256, 5257, 20111, 2120, 11437, 7944, 7284, 7406, 5747, 5634, 6144, 13103, 2]
+// Dependencies: [32, 19, 17, 7486, 1071, 21, 5043, 575, 5725, 1112, 20119, 12473, 504, 6046, 8574, 1186, 1256, 5257, 20120, 2120, 11438, 7944, 7284, 7406, 5747, 5634, 6144, 13104, 2]
 // Exports: default
 
-// Module 20132 (GuildSettingsRoleMembers)
+// Module 20141 (GuildSettingsRoleMembers)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -147,7 +147,7 @@ export default function GuildSettingsRoleMembers(guild) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     ActionSheetActionCreatorsDefault;
     const obj2 = { guild, role };
-    const tmp3 = asyncRequire(20111, dependencyMap.paths);
+    const tmp3 = asyncRequire(20120, dependencyMap.paths);
     openLazy(tmp3, "role-add-members-" + guild.id + "-" + role.id, obj2);
   }, items3);
   closure_6 = found.useCallback((item) => {

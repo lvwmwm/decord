@@ -1,10 +1,10 @@
-// Module ID: 11621
-// Function ID: 11622
+// Module ID: 11623
+// Function ID: 11624
 // Name: MobileOrbCheckoutFlow
 // Dependencies: [2]
 // Exports: getMobileCheckoutFlow
 
-// Module 11621 (MobileOrbCheckoutFlow)
+// Module 11623 (MobileOrbCheckoutFlow)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/virtual_currency/checkout/native/MobileOrbCheckoutFlow.tsx");

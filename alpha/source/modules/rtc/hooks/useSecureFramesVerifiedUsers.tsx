@@ -1,10 +1,10 @@
-// Module ID: 17555
-// Function ID: 17556
+// Module ID: 17563
+// Function ID: 17564
 // Name: useSecureFramesVerifiedUsers
 // Dependencies: [8665, 504, 2]
 // Exports: useSecureFramesVerifiedUserIds
 
-// Module 17555 (useSecureFramesVerifiedUsers)
+// Module 17563 (useSecureFramesVerifiedUsers)
 import get_initialized from "get initialized" /* 504 */;
 import VerifiedKeyStore from "VerifiedKeyStore" /* 8665 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 20109
-// Function ID: 20110
+// Module ID: 20118
+// Function ID: 20119
 // Name: GuildSettingsRoleTemplate
-// Dependencies: [32, 19, 17, 5044, 4914, 20105, 1071, 21, 5043, 575, 7309, 1495, 5273, 1654, 1256, 6013, 8860, 6152, 5634, 11177, 1186, 12052, 5641, 1112, 2]
+// Dependencies: [32, 19, 17, 5044, 4914, 20114, 1071, 21, 5043, 575, 7309, 1495, 5273, 1654, 1256, 6013, 8860, 6152, 5634, 11178, 1186, 12054, 5641, 1112, 2]
 // Exports: default
 
-// Module 20109 (GuildSettingsRoleTemplate)
+// Module 20118 (GuildSettingsRoleTemplate)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1186 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
@@ -13,13 +13,13 @@ import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5273 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6013 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7309 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12052 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12054 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
 import GuildStore from "GuildStore" /* 4914 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20105 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20114 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
@@ -43,7 +43,7 @@ let tmp2;
 let unpackModuleId;
 const _mod1654 = tmp11(1654);
 const _modDef8860 = tmp2(8860);
-const PaginationDefault = tmp2(11177);
+const PaginationDefault = tmp2(11178);
 let _slicedToArray = _slicedToArray_mod;
 ({ View: hasOwnProperty, Dimensions, ScrollView: metroRequire } = react_native);
 ({ PermissionTemplateTypes: c9, PermissionTemplates: c10, DEFAULT_TEMPLATE_TYPE: unpackModuleId } = GuildSettingsRoleConstants);

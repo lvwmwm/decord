@@ -1,17 +1,17 @@
-// Module ID: 17968
-// Function ID: 17969
+// Module ID: 17976
+// Function ID: 17977
 // Name: VoiceChannel
-// Dependencies: [5, 19, 17, 8286, 4975, 6932, 6167, 5854, 6123, 1071, 21, 575, 7125, 7031, 2120, 8450, 8464, 17967, 17969, 10013, 504, 17960, 9529, 7067, 8847, 8588, 1256, 17961, 17851, 11407, 1112, 6801, 17863, 17856, 13030, 2]
+// Dependencies: [5, 19, 17, 8286, 4975, 6932, 6167, 5854, 6123, 1071, 21, 575, 7125, 7031, 2120, 8450, 8464, 17975, 17977, 10014, 504, 17968, 9529, 7067, 8847, 8588, 1256, 17969, 17859, 11408, 1112, 6801, 17871, 17864, 13031, 2]
 
-// Module 17968 (VoiceChannel)
+// Module 17976 (VoiceChannel)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import SortedVoiceStateStore2 from "SortedVoiceStateStore" /* 5854 */;
 import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 8588 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11407 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13030 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11408 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13031 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 8286 */;
@@ -52,7 +52,7 @@ let obj = function _handleVoiceChannelPress() {
       }
       await require("asyncRequire")(paths[15], paths.paths);
       value.openGuildVoiceModal(guildId, "Channel List");
-      await "HermesInternal";
+      await "JSON";
       return value.openMemberVerificationModal(guildId);
     })();
   });

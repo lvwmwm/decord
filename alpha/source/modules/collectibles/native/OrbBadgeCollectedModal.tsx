@@ -1,15 +1,15 @@
-// Module ID: 11627
-// Function ID: 11628
+// Module ID: 11629
+// Function ID: 11630
 // Name: OrbBadgeCollectedModal
-// Dependencies: [19, 17, 5044, 21, 5043, 575, 7191, 6130, 11257, 9444, 504, 5730, 9276, 8881, 9277, 7480, 11235, 5634, 1112, 5641, 9435, 11246, 7355, 2]
+// Dependencies: [19, 17, 5044, 21, 5043, 575, 7191, 6130, 11258, 9444, 504, 5730, 9276, 8881, 9277, 7480, 11236, 5634, 1112, 5641, 9435, 11247, 7355, 2]
 // Exports: default
 
-// Module 11627 (OrbBadgeCollectedModal)
+// Module 11629 (OrbBadgeCollectedModal)
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
 import NavigatorHeader from "NavigatorHeader" /* 7191 */;
 import BalanceWidgetPill from "BalanceWidgetPill" /* 9444 */;
-import _mod11257 from "module_11257" /* 11257 */;
+import _mod11258 from "module_11258" /* 11258 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
@@ -80,7 +80,7 @@ function OrbBadgeCollectedRootScreen(modalKey) {
   obj7 = { style: tmp.body, children: items4 };
   const SafeAreaPaddingView = tmp2(7480).SafeAreaPaddingView;
   const obj8 = { source: obj9, style: tmp.orbBadge };
-  obj9 = { uri: tmp12(11235) };
+  obj9 = { uri: tmp12(11236) };
   const tmp12Result = tmp12(5730);
   items4 = [tmp13(tmp12Result, obj8), ];
   const obj10 = { style: tmp.bottomContainer, children: items6 };
@@ -154,7 +154,7 @@ export default function OrbBadgeCollectedModal(arg0) {
       }), { tintColor: "white" });
     },
     headerRight() {
-      const obj = _mod11257;
+      const obj = _mod11258;
       const obj2 = { initialRenderedBalance: orbBalancePriorToPurchase, balance: obj.useFetchVirtualCurrencyBalance().balance };
       return metroRequire(BalanceWidgetPill.BalanceWidgetPill, obj2);
     },

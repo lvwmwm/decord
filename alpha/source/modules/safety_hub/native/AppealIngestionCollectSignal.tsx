@@ -1,10 +1,10 @@
-// Module ID: 12584
-// Function ID: 12585
+// Module ID: 12585
+// Function ID: 12586
 // Name: AppealIngestionCollectSignal
-// Dependencies: [19, 17, 7886, 21, 5043, 575, 5105, 8088, 7885, 12548, 572, 5257, 12585, 2120, 1112, 12563, 5634, 2]
+// Dependencies: [19, 17, 7886, 21, 5043, 575, 5105, 8088, 7885, 12549, 572, 5257, 12586, 2120, 1112, 12564, 5634, 2]
 // Exports: default
 
-// Module 12584 (AppealIngestionCollectSignal)
+// Module 12585 (AppealIngestionCollectSignal)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
@@ -103,20 +103,20 @@ export default function AppealIngestionCollectSignal(isDsaEligible) {
           }
       };
       const tmpResult = ActionSheetActionCreatorsDefault;
-      tmpResult.openLazy(asyncRequire(12585, tmp2.paths), "AppealIngestionFreeTextAppealReasonActionSheet", obj3);
+      tmpResult.openLazy(asyncRequire(12586, tmp2.paths), "AppealIngestionFreeTextAppealReasonActionSheet", obj3);
     }
   }
   let tmp = closure_8();
   const formRow = tmp;
-  let obj = isDsaEligible(12548);
+  let obj = isDsaEligible(12549);
   dependencyMap = obj.useSafetyHubAppealSignal();
   const intl = isDsaEligible(1112).intl;
   const stringResult = intl.string(isDsaEligible(1112).t["C5q+pW"]);
   const intl2 = isDsaEligible(1112).intl;
   let obj2 = { children: items };
   const stringResult1 = intl2.string(isDsaEligible(1112).t.VEcRhw);
-  const AppealIngestionModalScreen = isDsaEligible(12563).AppealIngestionModalScreen;
-  items = [closure_6(isDsaEligible(12563).AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: stringResult1 }), ];
+  const AppealIngestionModalScreen = isDsaEligible(12564).AppealIngestionModalScreen;
+  items = [closure_6(isDsaEligible(12564).AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: stringResult1 }), ];
   let obj3 = { style: tmp.container, children: closure_7(Form, obj4) };
   obj4 = { style: tmp.form, children: items1 };
   Form = isDsaEligible(8088).Form;

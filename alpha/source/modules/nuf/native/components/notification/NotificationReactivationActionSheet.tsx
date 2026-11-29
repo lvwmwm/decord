@@ -1,19 +1,19 @@
-// Module ID: 19847
-// Function ID: 19848
+// Module ID: 19856
+// Function ID: 19857
 // Name: NotificationReactivationActionSheet
-// Dependencies: [19, 17, 13390, 1071, 21, 5043, 575, 1256, 13391, 5257, 5271, 5730, 19848, 5634, 1112, 6863, 5641, 2]
+// Dependencies: [19, 17, 13391, 1071, 21, 5043, 575, 1256, 13392, 5257, 5271, 5730, 19857, 5634, 1112, 6863, 5641, 2]
 // Exports: default
 
-// Module 19847 (NotificationReactivationActionSheet)
+// Module 19856 (NotificationReactivationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import FastImageDefault from "FastImage" /* 5730 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13390 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13391 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19848 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13391 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13392 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19857 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
@@ -61,7 +61,7 @@ export default function NotificationReactivationActionSheet(location) {
   const callback1 = react.useCallback(() => {
     const SKIP_STEP = EventActionType.SKIP_STEP;
     const obj = AnalyticsUtilsDefault;
-    const obj2 = { action_type: SKIP_STEP, action_location: _location, permission_granted: "Array" };
+    const obj2 = { action_type: SKIP_STEP, action_location: _location, permission_granted: "t" };
     obj.track(AnalyticEvents.NOTIFICATION_PERMISSION_PREPROMPT_ACKED, obj2);
     const obj3 = ActionSheetActionCreatorsDefault;
     obj3.hideActionSheet();

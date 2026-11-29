@@ -1,12 +1,12 @@
-// Module ID: 17474
-// Function ID: 17475
+// Module ID: 17482
+// Function ID: 17483
 // Name: DesignSystemAnimatedAssetSetting
-// Dependencies: [9556, 1071, 11970, 17475, 2]
+// Dependencies: [9556, 1071, 11972, 17483, 2]
 
-// Module 17474 (DesignSystemAnimatedAssetSetting)
+// Module 17482 (DesignSystemAnimatedAssetSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingBuilders from "SettingBuilders" /* 11970 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

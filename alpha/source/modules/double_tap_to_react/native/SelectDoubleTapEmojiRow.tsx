@@ -1,9 +1,9 @@
-// Module ID: 13355
-// Function ID: 13356
+// Module ID: 13356
+// Function ID: 13357
 // Name: SelectDoubleTapEmojiRow
 // Dependencies: [19, 17, 5044, 5272, 1390, 21, 5043, 1379, 575, 504, 6152, 7488, 1413, 9542, 1495, 4993, 9550, 9538, 5625, 9705, 2]
 
-// Module 13355 (SelectDoubleTapEmojiRow)
+// Module 13356 (SelectDoubleTapEmojiRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
@@ -146,7 +146,7 @@ const memoResult = react.memo(function SelectDoubleTapEmojiRow(selectedEmoji) {
   const items = [onPressEmoji];
   const stateFromStores = obj2.useStateFromStores(items, () => onPressEmoji.useReducedMotion);
   const found = frequentlyUsedReactionEmojis.filter((emoji) => {
-    const obj2 = { emoji, channel: "Array", intention: constants.DEFAULT_REACT_EMOJI };
+    const obj2 = { emoji, channel: "t", intention: constants.DEFAULT_REACT_EMOJI };
     const obj = onPressEmoji(substr[15]);
     return !obj.isEmojiFilteredOrLocked(obj2);
   });
@@ -180,7 +180,7 @@ const memoResult = react.memo(function SelectDoubleTapEmojiRow(selectedEmoji) {
   const obj4 = {
     accessibilityRole: "button",
     onPress() {
-      const obj = { onPressEmoji, channel: "r", pickerIntention: metroImportAll.DEFAULT_REACT_EMOJI, reactionType: MessageReactionsTypes.ReactionTypes.NORMAL, startExpanded: null };
+      const obj = { onPressEmoji, channel: "isArray", pickerIntention: metroImportAll.DEFAULT_REACT_EMOJI, reactionType: MessageReactionsTypes.ReactionTypes.NORMAL, startExpanded: null };
       const openEmojiPickerActionSheet = openEmojiPickerActionSheet2.openEmojiPickerActionSheet;
       openEmojiPickerActionSheet2;
       const result = openEmojiPickerActionSheet(obj, "stack");

@@ -1,15 +1,15 @@
-// Module ID: 11466
-// Function ID: 11467
+// Module ID: 11468
+// Function ID: 11469
 // Name: publishConjureCopy
-// Dependencies: [5, 6934, 1071, 11467, 11469, 11471, 11486, 1112, 4245, 572, 11481, 1098, 8601, 2]
+// Dependencies: [5, 6934, 1071, 11469, 11471, 11473, 11488, 1112, 4245, 572, 11483, 1098, 8601, 2]
 // Exports: openConjureCopy, publishConjureCopy
 
-// Module 11466 (publishConjureCopy)
+// Module 11468 (publishConjureCopy)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1098 */;
 import transitionToGuild from "transitionToGuild" /* 8601 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 11467 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 11469 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 11469 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 11471 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
 import size from "module_2" /* 2 */;
@@ -70,7 +70,7 @@ let obj = function _publishConjureCopy() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

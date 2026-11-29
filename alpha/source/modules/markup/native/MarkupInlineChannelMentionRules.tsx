@@ -1,10 +1,10 @@
-// Module ID: 10655
-// Function ID: 10656
+// Module ID: 10656
+// Function ID: 10657
 // Name: MarkupInlineChannelMentionRules
 // Dependencies: [19, 21, 7178, 1186, 1255, 2]
 // Exports: createInlineChannelReact, inlineChannelMentionReact, inlineChannelReact
 
-// Module 10655 (MarkupInlineChannelMentionRules)
+// Module 10656 (MarkupInlineChannelMentionRules)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1186 */;
 import GlobalUtils from "GlobalUtils" /* 1255 */;

@@ -1,10 +1,10 @@
-// Module ID: 9865
-// Function ID: 9866
+// Module ID: 9866
+// Function ID: 9867
 // Name: BadgeDirectoryUpdatesExperiment
 // Dependencies: [1451, 2]
 // Exports: useIsBadgeDirectoryUpdatesEnabled
 
-// Module 9865 (BadgeDirectoryUpdatesExperiment)
+// Module 9866 (BadgeDirectoryUpdatesExperiment)
 import ApexExperiment from "ApexExperiment" /* 1451 */;
 import size from "module_2" /* 2 */;
 

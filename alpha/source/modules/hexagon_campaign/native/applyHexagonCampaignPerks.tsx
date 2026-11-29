@@ -1,15 +1,15 @@
-// Module ID: 16616
-// Function ID: 16617
+// Module ID: 16618
+// Function ID: 16619
 // Name: applyHexagonCampaignPerks
-// Dependencies: [5, 1387, 15837, 5068, 1240, 13908, 16617, 5071, 16618, 16066, 16619, 5069, 16622, 16623, 2]
+// Dependencies: [5, 1387, 15838, 5068, 1240, 13909, 16619, 5071, 16620, 16067, 16621, 5069, 16624, 16625, 2]
 // Exports: applyHexagonCampaignPerks
 
-// Module 16616 (applyHexagonCampaignPerks)
+// Module 16618 (applyHexagonCampaignPerks)
 import ClientThemesConstants from "ClientThemesConstants" /* 1240 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5068 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1387 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 15837 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 15838 */;
 import size from "module_2" /* 2 */;
 
 let c5, constants;
@@ -36,7 +36,7 @@ let obj = function _applyHexagonCampaignPerks() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -93,7 +93,7 @@ let obj = function _applyHexagonCampaignPerks() {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -148,7 +148,7 @@ let obj = function _applyHexagonCampaignPerks() {
             };
             analyticsLocations = 1;
             c5 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {

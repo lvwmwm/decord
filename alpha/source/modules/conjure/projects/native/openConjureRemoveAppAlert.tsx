@@ -1,13 +1,13 @@
-// Module ID: 18618
-// Function ID: 18619
+// Module ID: 18626
+// Function ID: 18627
 // Name: openConjureRemoveAppAlert
-// Dependencies: [32, 5, 19, 21, 5043, 12515, 1112, 4245, 5725, 6052, 12513, 6115, 5634, 12511, 12516, 7667, 6048, 2]
+// Dependencies: [32, 5, 19, 21, 5043, 12516, 1112, 4245, 5725, 6052, 12514, 6115, 5634, 12512, 12517, 7667, 6048, 2]
 // Exports: ConjureRemoveBotAlert, default
 
-// Module 18618 (openConjureRemoveAppAlert)
+// Module 18626 (openConjureRemoveAppAlert)
 import useAlertStore from "useAlertStore" /* 6048 */;
-import useConjureRemoveFromServer from "useConjureRemoveFromServer" /* 12515 */;
-import conjureRemoveApp from "conjureRemoveApp" /* 12516 */;
+import useConjureRemoveFromServer from "useConjureRemoveFromServer" /* 12516 */;
+import conjureRemoveApp from "conjureRemoveApp" /* 12517 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -50,7 +50,7 @@ function ConjureRemoveFromServerAlert(target) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -92,7 +92,7 @@ function ConjureRemoveFromServerAlert(target) {
               obj = tmp4(c2[8]);
               obj.open("CONJURE_APP_REMOVED", obj6);
               c3 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
         } catch (tmp20) {
@@ -104,7 +104,7 @@ function ConjureRemoveFromServerAlert(target) {
     return obj(...arguments);
   };
   const tmp = obj;
-  const tmp3 = obj(12515)(target);
+  const tmp3 = obj(12516)(target);
   ({ optionalItems, notes, error, submit: c0 } = tmp3);
   const body = tmp3.body;
   const tmp4 = closure_9();
@@ -118,7 +118,7 @@ function ConjureRemoveFromServerAlert(target) {
   Stack = require("Stack/Stack").Stack;
   if (optionalItems.length > 0) {
     let obj5 = { items: [], optionalItems };
-    tmp5Result = tmp5(tmp(12513), obj5);
+    tmp5Result = tmp5(tmp(12514), obj5);
   }
   items = [
     tmp5Result,
@@ -181,7 +181,7 @@ function ConjureRemoveTestBotAlert(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c2;
@@ -226,7 +226,7 @@ function ConjureRemoveTestBotAlert(arg0) {
           } else {
             c2 = 0;
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp19) {
           if (0 === c2) {
@@ -309,7 +309,7 @@ function ConjureDeleteProjectInServerAlert(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -359,7 +359,7 @@ function ConjureDeleteProjectInServerAlert(arg0) {
               throw error;
             } else {
               c3 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
         } catch (tmp20) {
@@ -449,7 +449,7 @@ export function ConjureRemoveBotAlert(app) {
   app = app.app;
   let conjureServerApp;
   ({ applicationId, onPlainConfirm } = app);
-  let obj = conjureServerApp(12511);
+  let obj = conjureServerApp(12512);
   conjureServerApp = obj.useConjureServerApp(app.guildId, applicationId);
   if (conjureServerApp == null) {
     conjureServerApp = app;

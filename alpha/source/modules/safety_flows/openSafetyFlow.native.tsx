@@ -1,10 +1,10 @@
-// Module ID: 20407
-// Function ID: 20408
+// Module ID: 20416
+// Function ID: 20417
 // Name: openSafetyFlow
-// Dependencies: [5, 4886, 1071, 20408, 6130, 20409, 19851, 20410, 8062, 20411, 2120, 2]
+// Dependencies: [5, 4886, 1071, 20417, 6130, 20418, 19860, 20419, 8062, 20420, 2120, 2]
 // Exports: openSafetyFlow
 
-// Module 20407 (openSafetyFlow)
+// Module 20416 (openSafetyFlow)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 4886 */;
@@ -88,7 +88,7 @@ let obj = function _openSafetyFlow() {
       } else {
         c5 = 0;
         c7 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       if (4 === c6) {
@@ -105,7 +105,7 @@ let obj = function _openSafetyFlow() {
           if (null == task) {
             c5 = 0;
             c7 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           } else {
             const obj20 = closure_131_0(closure_131_2[6]);
             if (!obj20.isAppStoreConsentReinstatementEnabledForSession()) {
@@ -148,7 +148,7 @@ let obj = function _openSafetyFlow() {
         if (null == value) {
           c5 = 0;
           c7 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       }
       let initialScreen = getInitialScreenForTask(task);
@@ -159,14 +159,14 @@ let obj = function _openSafetyFlow() {
       pushLazy(tmp27, obj19, closure_131_0(closure_131_2[5]).SAFETY_FLOWS_MODAL_KEY);
       c5 = 0;
     }
-    await "HermesInternal";
+    await "JSON";
     initialScreen = tmp4;
     let obj6 = closure_0;
     if (closure_0 === undefined) {
       obj6 = {};
     }
     requiredAction = obj6.requiredAction;
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

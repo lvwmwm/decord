@@ -1,10 +1,10 @@
-// Module ID: 10061
-// Function ID: 10062
+// Module ID: 10062
+// Function ID: 10063
 // Name: ThreadCreationHooks
-// Dependencies: [32, 5, 19, 9029, 502, 4892, 8117, 6391, 8351, 1111, 1071, 5048, 7628, 8345, 8534, 1112, 10062, 11, 1285, 8180, 10063, 8347, 1405, 8128, 10065, 8116, 6013, 8245, 6046, 572, 5050, 1088, 10071, 10072, 2]
+// Dependencies: [32, 5, 19, 9029, 502, 4892, 8117, 6391, 8351, 1111, 1071, 5048, 7628, 8345, 8534, 1112, 10063, 11, 1285, 8180, 10064, 8347, 1405, 8128, 10066, 8116, 6013, 8245, 6046, 572, 5050, 1088, 10072, 10073, 2]
 // Exports: createThread, useCreateForumPostCommon, useCreateThreadCommon, usePrivateThreadMode
 
-// Module 10061 (ThreadCreationHooks)
+// Module 10062 (ThreadCreationHooks)
 import HTTPUtils from "HTTPUtils" /* 1285 */;
 import MessageConstants from "MessageConstants" /* 5048 */;
 import ThreadHooks from "ThreadHooks" /* 7628 */;
@@ -174,7 +174,7 @@ let obj = function _createThread_() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -587,7 +587,7 @@ export function useCreateThreadCommon(parentChannel) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -687,7 +687,7 @@ export function useCreateThreadCommon(parentChannel) {
             obj = parentMessageId(threadSettings[20]);
             obj.clearAll(user.id, closure_2_9.FirstThreadMessage);
             c7 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp41) {
           c7 = 3;
@@ -772,7 +772,7 @@ export function useCreateForumPostCommon(parentChannel) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let tmp90;

@@ -1,10 +1,10 @@
-// Module ID: 11824
-// Function ID: 11825
+// Module ID: 11826
+// Function ID: 11827
 // Name: StickyWrapper
 // Dependencies: [19, 17, 21, 1359, 2]
 // Exports: StickyWrapper
 
-// Module 11824 (StickyWrapper)
+// Module 11826 (StickyWrapper)
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1359 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

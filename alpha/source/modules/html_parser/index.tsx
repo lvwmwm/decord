@@ -1,14 +1,14 @@
-// Module ID: 9951
-// Function ID: 9952
+// Module ID: 9952
+// Function ID: 9953
 // Name: DEFAULT_MAX_HTML_LENGTH
-// Dependencies: [9952, 9953, 9977, 9978, 2]
+// Dependencies: [9953, 9954, 9978, 9979, 2]
 // Exports: parseHTMLFromText
 
-// Module 9951 (DEFAULT_MAX_HTML_LENGTH)
-import _mod9953 from "module_9953" /* 9953 */;
-import HTMLParserRunUtils from "HTMLParserRunUtils" /* 9977 */;
-import HTMLParserLinkUtils from "HTMLParserLinkUtils" /* 9978 */;
-import HTMLParserConstants from "HTMLParserConstants" /* 9952 */;
+// Module 9952 (DEFAULT_MAX_HTML_LENGTH)
+import _mod9954 from "module_9954" /* 9954 */;
+import HTMLParserRunUtils from "HTMLParserRunUtils" /* 9978 */;
+import HTMLParserLinkUtils from "HTMLParserLinkUtils" /* 9979 */;
+import HTMLParserConstants from "HTMLParserConstants" /* 9953 */;
 import size from "module_2" /* 2 */;
 
 let c1, constants, map, regex;
@@ -355,7 +355,7 @@ function parseMarkupRuns(markup, keepInvalidAnchors) {
     keepInvalidAnchors = keepInvalidAnchors.keepInvalidAnchors;
   }
   const tmp2 = obj;
-  const Parser = obj(9953).Parser;
+  const Parser = obj(9954).Parser;
   class tmp4 extends Parser {
     onclosetag(arg0, arg1) {
       const markup = obj.markup;
@@ -523,7 +523,7 @@ function parseMarkupRuns(markup, keepInvalidAnchors) {
                     };
                     const self5 = this;
                     const self6 = this;
-                    const parser = new _mod9953.Parser(obj, { decodeEntities: true, recognizeSelfClosing: true });
+                    const parser = new _mod9954.Parser(obj, { decodeEntities: true, recognizeSelfClosing: true });
                     parser.end(markup);
                     map1 = map;
                   } else {
@@ -640,7 +640,7 @@ function parseMarkupRuns(markup, keepInvalidAnchors) {
     };
     let self = this;
     let self2 = this;
-    let parser = new tmp2(9953).Parser(obj3, { decodeEntities: true });
+    let parser = new tmp2(9954).Parser(obj3, { decodeEntities: true });
     let str2 = "&lt;";
     parser.end(str.replace(/</g, "&lt;"));
   }

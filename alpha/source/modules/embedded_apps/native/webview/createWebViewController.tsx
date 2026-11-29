@@ -1,15 +1,15 @@
-// Module ID: 10207
-// Function ID: 10208
+// Module ID: 10208
+// Function ID: 10209
 // Name: createWebViewController
-// Dependencies: [5, 10208, 1071, 5797, 7896, 10209, 1242, 10210, 10213, 1107, 2]
+// Dependencies: [5, 10209, 1071, 5797, 7896, 10210, 1242, 10211, 10214, 1107, 2]
 // Exports: default
 
-// Module 10207 (createWebViewController)
+// Module 10208 (createWebViewController)
 import Constants2 from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import SentryUtilsDefault from "SentryUtils" /* 1242 */;
-import EmbeddedAppConstants from "EmbeddedAppConstants" /* 10208 */;
-import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 10213 */;
+import EmbeddedAppConstants from "EmbeddedAppConstants" /* 10209 */;
+import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 10214 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 5797 */;
 import size from "module_2" /* 2 */;
@@ -45,7 +45,7 @@ export default function createWebViewController(id, contextSource) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c5;
@@ -87,7 +87,7 @@ export default function createWebViewController(id, contextSource) {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp18) {
           closure_4 = tmp18;
@@ -120,7 +120,7 @@ export default function createWebViewController(id, contextSource) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -161,7 +161,7 @@ export default function createWebViewController(id, contextSource) {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp15) {
         if (0 === c4) {

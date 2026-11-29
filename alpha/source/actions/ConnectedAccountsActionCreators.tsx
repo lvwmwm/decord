@@ -216,7 +216,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -323,7 +323,7 @@ let obj = {
       } else {
         logger.error("Two-way link: missing authorize location");
       }
-      await "HermesInternal";
+      await "JSON";
       return arg1;
     })();
   },

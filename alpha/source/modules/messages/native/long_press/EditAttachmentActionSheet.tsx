@@ -1,15 +1,15 @@
-// Module ID: 12233
-// Function ID: 12234
+// Module ID: 12234
+// Function ID: 12235
 // Name: EditAttachmentActionSheet
-// Dependencies: [5, 32, 19, 6391, 5048, 1071, 11699, 21, 8725, 8818, 1405, 1112, 5052, 8245, 7546, 7507, 6115, 575, 5634, 7440, 7181, 5641, 2]
+// Dependencies: [5, 32, 19, 6391, 5048, 1071, 11701, 21, 8725, 8818, 1405, 1112, 5052, 8245, 7546, 7507, 6115, 575, 5634, 7440, 7181, 5641, 2]
 // Exports: default
 
-// Module 12233 (EditAttachmentActionSheet)
+// Module 12234 (EditAttachmentActionSheet)
 import Constants from "Constants" /* 1071 */;
 import MessageConstants from "MessageConstants" /* 5048 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5052 */;
 import react2 from "react" /* 8725 */;
-import AttachmentConstants from "AttachmentConstants" /* 11699 */;
+import AttachmentConstants from "AttachmentConstants" /* 11701 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -81,7 +81,7 @@ export default function EditAttachmentActionSheet(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -144,7 +144,7 @@ export default function EditAttachmentActionSheet(arg0) {
             c2 = 0;
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp25) {
           if (0 === c2) {
             c3 = 3;

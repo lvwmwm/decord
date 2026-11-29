@@ -1,13 +1,13 @@
-// Module ID: 11952
-// Function ID: 11953
+// Module ID: 11954
+// Function ID: 11955
 // Name: usePendingAvatarSettings
-// Dependencies: [19, 6376, 11953, 563, 11954, 6375, 9435, 2]
+// Dependencies: [19, 6376, 11955, 563, 11956, 6375, 9435, 2]
 // Exports: default
 
-// Module 11952 (usePendingAvatarSettings)
+// Module 11954 (usePendingAvatarSettings)
 import react from "react" /* 19 */;
 import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 6375 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 11954 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 11956 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6376 */;
 import size from "module_2" /* 2 */;
 
@@ -23,7 +23,7 @@ export default function usePendingAvatarSettings(isTryItOut) {
   let pendingErrors;
   isTryItOut = isTryItOut.isTryItOut;
   const guildId = isTryItOut.guildId;
-  const tmp2 = guildId(11953)(isTryItOut.analyticsLocations);
+  const tmp2 = guildId(11955)(isTryItOut.analyticsLocations);
   dependencyMap = tmp2;
   let obj = isTryItOut(563);
   const items = [UserProfileSettingsStore];

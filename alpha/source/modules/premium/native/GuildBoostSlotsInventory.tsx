@@ -1,10 +1,10 @@
-// Module ID: 13969
-// Function ID: 13970
+// Module ID: 13970
+// Function ID: 13971
 // Name: GuildBoostSlotsInventory
-// Dependencies: [19, 17, 1191, 4914, 10365, 2179, 1071, 21, 5043, 575, 6822, 9134, 5634, 1112, 11, 6152, 6864, 7052, 5730, 13970, 504, 1413, 13971, 13975, 5806, 10367, 12, 2]
+// Dependencies: [19, 17, 1191, 4914, 10366, 2179, 1071, 21, 5043, 575, 6822, 9134, 5634, 1112, 11, 6152, 6864, 7052, 5730, 13971, 504, 1413, 13972, 13976, 5806, 10368, 12, 2]
 // Exports: default
 
-// Module 13969 (GuildBoostSlotsInventory)
+// Module 13970 (GuildBoostSlotsInventory)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
@@ -18,12 +18,12 @@ import actions_BillingActionCreatorsAll from "actions/BillingActionCreators" /* 
 import BoostingActionCreators from "BoostingActionCreators" /* 6864 */;
 import GuildIcon from "GuildIcon" /* 7052 */;
 import useCountdownDefault from "useCountdown" /* 9134 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 10367 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13970 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 10368 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13971 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1191 */;
 import GuildStore from "GuildStore" /* 4914 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 10365 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 10366 */;
 import SubscriptionStore from "SubscriptionStore" /* 2179 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
@@ -44,7 +44,7 @@ let size;
 let size1;
 let tmp2;
 let unpackModuleId;
-const SubscriptionPlaceholderPattern = tmp2(13971);
+const SubscriptionPlaceholderPattern = tmp2(13972);
 function GuildBoostSlotCooldown(cooldownEndsAt) {
   let days;
   let hours;
@@ -323,7 +323,7 @@ function BoostedGuild(arg0) {
     tmp11Result = tmp11(tmp10, obj8);
   }
   items3[1] = tmp11Result;
-  items3[2] = closure_10(tmp12(13975), { guild: stateFromStores, theme: stateFromStores1 });
+  items3[2] = closure_10(tmp12(13976), { guild: stateFromStores, theme: stateFromStores1 });
   items4 = [closure_11(View, obj6), ];
   const obj9 = { guild: stateFromStores, numGuildBoostSlots: guildBoostSlots.length };
   items4[1] = closure_10(BoostedGuildInfo, obj9);

@@ -1,10 +1,10 @@
-// Module ID: 20342
-// Function ID: 20343
+// Module ID: 20351
+// Function ID: 20352
 // Name: useInviteAssignableRoles
 // Dependencies: [19, 4950, 4949, 4975, 1387, 1071, 504, 4980, 2]
 // Exports: default
 
-// Module 20342 (useInviteAssignableRoles)
+// Module 20351 (useInviteAssignableRoles)
 import Constants from "Constants" /* 1071 */;
 import GuildRoleRecord from "GuildRoleRecord" /* 4950 */;
 import PermissionUtilsAll from "PermissionUtils" /* 4980 */;

@@ -1,18 +1,18 @@
-// Module ID: 11804
-// Function ID: 11805
+// Module ID: 11806
+// Function ID: 11807
 // Name: SummaryStore
-// Dependencies: [32, 5660, 8947, 4892, 4914, 6932, 4946, 6167, 1387, 11805, 8948, 504, 11, 1088, 11806, 572, 11807, 12, 2]
+// Dependencies: [32, 5660, 8947, 4892, 4914, 6932, 4946, 6167, 1387, 11807, 8948, 504, 11, 1088, 11808, 572, 11809, 12, 2]
 
-// Module 11804 (SummaryStore)
+// Module 11806 (SummaryStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _mod8948 from "module_8948" /* 8948 */;
-import SummaryConstants from "SummaryConstants" /* 11805 */;
-import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11806 */;
-import Summary from "Summary" /* 11807 */;
+import SummaryConstants from "SummaryConstants" /* 11807 */;
+import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11808 */;
+import Summary from "Summary" /* 11809 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ExperimentStore from "ExperimentStore" /* 5660 */;
 import QuickSwitcherStore from "QuickSwitcherStore" /* 8947 */;

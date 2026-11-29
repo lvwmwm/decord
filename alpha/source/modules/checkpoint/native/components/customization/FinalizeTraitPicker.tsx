@@ -1,10 +1,10 @@
-// Module ID: 12925
-// Function ID: 12926
+// Module ID: 12926
+// Function ID: 12927
 // Name: FinalizeTraitPicker
-// Dependencies: [19, 17, 21, 5043, 12926, 575, 6765, 12928, 5634, 1112, 3495, 12927, 12935, 12936, 12931, 12937, 6442, 6443, 2]
+// Dependencies: [19, 17, 21, 5043, 12927, 575, 6765, 12929, 5634, 1112, 3495, 12928, 12936, 12937, 12932, 12938, 6442, 6443, 2]
 // Exports: default
 
-// Module 12925 (FinalizeTraitPicker)
+// Module 12926 (FinalizeTraitPicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
@@ -12,13 +12,13 @@ import _modDef3495 from "module_3495" /* 3495 */;
 import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6442 */;
 import CheckpointTrait from "CheckpointTrait" /* 6443 */;
 import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6765 */;
-import TraitOptionList from "TraitOptionList" /* 12926 */;
-import TraitOptionItem from "TraitOptionItem" /* 12927 */;
-import TraitPicker from "TraitPicker" /* 12928 */;
-import useTraitPicker from "useTraitPicker" /* 12931 */;
-import useLastColorwayIdByOutfitIdDefault from "useLastColorwayIdByOutfitId" /* 12935 */;
-import useLastMoreTabOptionDefault from "useLastMoreTabOption" /* 12936 */;
-import FinalizeTraitTabs from "FinalizeTraitTabs" /* 12937 */;
+import TraitOptionList from "TraitOptionList" /* 12927 */;
+import TraitOptionItem from "TraitOptionItem" /* 12928 */;
+import TraitPicker from "TraitPicker" /* 12929 */;
+import useTraitPicker from "useTraitPicker" /* 12932 */;
+import useLastColorwayIdByOutfitIdDefault from "useLastColorwayIdByOutfitId" /* 12936 */;
+import useLastMoreTabOptionDefault from "useLastMoreTabOption" /* 12937 */;
+import FinalizeTraitTabs from "FinalizeTraitTabs" /* 12938 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;

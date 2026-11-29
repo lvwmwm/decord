@@ -1,10 +1,10 @@
-// Module ID: 15112
-// Function ID: 15113
+// Module ID: 15113
+// Function ID: 15114
 // Name: GatewaySocket
-// Dependencies: [32, 5, 1361, 1071, 3, 15113, 15115, 1088, 15116, 559, 15117, 15124, 15126, 15145, 10, 9, 5049, 15122, 1379, 1285, 1256, 38, 504, 8313, 8317, 8320, 8318, 500, 15146, 15129, 1353, 5811, 5816, 1242, 572, 2]
+// Dependencies: [32, 5, 1361, 1071, 3, 15114, 15116, 1088, 15117, 559, 15118, 15125, 15127, 15146, 10, 9, 5049, 15123, 1379, 1285, 1256, 38, 504, 8313, 8317, 8320, 8318, 500, 15147, 15130, 1353, 5811, 5816, 1242, 572, 2]
 // Exports: setAccountSwitchUserId
 
-// Module 15112 (GatewaySocket)
+// Module 15113 (GatewaySocket)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import _modDef38 from "module_38" /* 38 */;
@@ -18,13 +18,13 @@ import ClientModDetectionUtils from "ClientModDetectionUtils" /* 1353 */;
 import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5049 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 5811 */;
 import MetricEvents from "MetricEvents" /* 5816 */;
-import GatewayEncodingDefault from "GatewayEncoding" /* 15113 */;
-import GatewaySocketOpCodes2 from "GatewaySocketOpCodes" /* 15116 */;
-import GatewaySocketDispatcherDefault from "GatewaySocketDispatcher" /* 15117 */;
-import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 15122 */;
-import ConnectionStateDefault from "ConnectionState" /* 15124 */;
-import GatewayCompressionHandler from "GatewayCompressionHandler" /* 15126 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15145 */;
+import GatewayEncodingDefault from "GatewayEncoding" /* 15114 */;
+import GatewaySocketOpCodes2 from "GatewaySocketOpCodes" /* 15117 */;
+import GatewaySocketDispatcherDefault from "GatewaySocketDispatcher" /* 15118 */;
+import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 15123 */;
+import ConnectionStateDefault from "ConnectionState" /* 15125 */;
+import GatewayCompressionHandler from "GatewayCompressionHandler" /* 15127 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15146 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1361 */;
@@ -195,7 +195,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
         logger.info("Skipping _connect because socket is paused");
       } else {
         const tmp5 = self;
-        self.connectionState = self(15124).CONNECTING;
+        self.connectionState = self(15125).CONNECTING;
         self.nextReconnectIsImmediate = false;
         let compressionHandler = self.compressionHandler;
         const algorithm = compressionHandler.getAlgorithm();
@@ -243,7 +243,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
         const str1 = str11.toString();
         ({ compressionHandler: compressionHandler2, _handleClose } = self);
         let closure_1 = _handleClose.bind(self);
-        const f107957 = (byteLength, compressed_byte_size) => {
+        const f108012 = (byteLength, compressed_byte_size) => {
           let compressionHandler;
           let d;
           let num3;
@@ -318,7 +318,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
         let closure_3 = 0;
         compressionHandler2.dataReady((arg0) => {
           try {
-            f107957(arg0, closure_3);
+            f108012(arg0, closure_3);
             closure_3 = 0;
           } catch (tmp5) {
             closure_3 = 0;
@@ -400,7 +400,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
           }
         }
         if (null == tmp30) {
-          const tmp46 = tmp5(15115)(str1);
+          const tmp46 = tmp5(15116)(str1);
           tmp46.binaryType = "arraybuffer";
           tmp30 = tmp46;
         }
@@ -798,7 +798,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -934,7 +934,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
             closure_1_9.warn("Skipping identify because connectionState or identifyStartTime has changed");
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp87) {
           c3 = 3;
           throw tmp87;
@@ -1026,7 +1026,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
   }
   isConnected() {
     const self = this;
-    const tmp3 = this.connectionState === ConnectionStateDefault.IDENTIFYING || self.connectionState === tmp(15124).RESUMING || self.connectionState === tmp(15124).SESSION_ESTABLISHED;
+    const tmp3 = this.connectionState === ConnectionStateDefault.IDENTIFYING || self.connectionState === tmp(15125).RESUMING || self.connectionState === tmp(15125).SESSION_ESTABLISHED;
     return tmp3;
   }
   connect() {

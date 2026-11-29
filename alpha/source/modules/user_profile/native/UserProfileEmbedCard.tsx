@@ -1,10 +1,10 @@
-// Module ID: 11981
-// Function ID: 11982
+// Module ID: 11983
+// Function ID: 11984
 // Name: UserProfileEmbedCard
 // Dependencies: [4985, 1387, 6163, 4868, 6162, 6807, 8822, 2]
 // Exports: userProfileEmbedCardKey
 
-// Module 11981 (UserProfileEmbedCard)
+// Module 11983 (UserProfileEmbedCard)
 import useDisplayProfile from "useDisplayProfile" /* 6162 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;

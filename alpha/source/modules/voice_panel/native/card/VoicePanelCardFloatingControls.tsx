@@ -1,9 +1,9 @@
-// Module ID: 19528
-// Function ID: 19529
+// Module ID: 19539
+// Function ID: 19540
 // Name: VoicePanelCardFloatingControls
-// Dependencies: [19, 17, 5044, 4891, 6813, 5851, 11790, 11788, 11793, 1071, 5693, 21, 1654, 1186, 5043, 575, 11789, 19488, 19529, 10580, 19530, 19486, 1112, 10402, 8650, 8649, 7055, 19531, 7278, 5644, 19484, 8420, 6816, 10001, 19434, 19533, 19534, 504, 19513, 19535, 5104, 8717, 8749, 7176, 8747, 8755, 8723, 19536, 5273, 6379, 6133, 8662, 6771, 8714, 5634, 14324, 19462, 2]
+// Dependencies: [19, 17, 5044, 4891, 6813, 5851, 11792, 11790, 11795, 1071, 5693, 21, 1654, 1186, 5043, 575, 11791, 19499, 8785, 10581, 10583, 19497, 1112, 10403, 8650, 8649, 7055, 19540, 7278, 5644, 19495, 8420, 6816, 10002, 19445, 19542, 19543, 504, 19524, 19544, 5104, 8717, 8749, 7176, 8747, 8755, 8723, 19545, 5273, 6379, 6133, 8662, 6771, 8714, 5634, 14325, 19473, 2]
 
-// Module 19528 (VoicePanelCardFloatingControls)
+// Module 19539 (VoicePanelCardFloatingControls)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -22,23 +22,23 @@ import usePlayingGameActivitiesDefault from "usePlayingGameActivities" /* 8717 *
 import useShouldOpenGameProfileModal from "useShouldOpenGameProfileModal" /* 8747 */;
 import useResolveGameDefault from "useResolveGame" /* 8749 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
-import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10001 */;
-import VoiceXIcon from "VoiceXIcon" /* 10402 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11788 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11789 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11793 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 19434 */;
-import useStableParticipant from "useStableParticipant" /* 19484 */;
-import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 19486 */;
-import getRandomNumberInRangeDefault from "getRandomNumberInRange" /* 19513 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19534 */;
+import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10002 */;
+import VoiceXIcon from "VoiceXIcon" /* 10403 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11790 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11795 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 19445 */;
+import useStableParticipant from "useStableParticipant" /* 19495 */;
+import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 19497 */;
+import getRandomNumberInRangeDefault from "getRandomNumberInRange" /* 19524 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19543 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11790 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11792 */;
 import CallConstants from "CallConstants" /* 5693 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5043 */;
@@ -61,8 +61,8 @@ let tmp;
 let tmp10;
 const useGameProfileObscuredDefault = tmp(7176);
 const GuildTagDefault = tmp(8723);
-const AssetRegistryDefault2 = tmp10(19535);
-const GameTagChipletDefault = tmp(19536);
+const AssetRegistryDefault2 = tmp10(19544);
+const GameTagChipletDefault = tmp(19545);
 function StreamIcon(voicePlatform) {
   let items2;
   let tmp4;
@@ -99,13 +99,13 @@ function StreamIcon(voicePlatform) {
   VoicePanelCardFloatingControlsTsx1.__workletHash = 5506814510669;
   VoicePanelCardFloatingControlsTsx1.__initData = tmp4;
   const animatedStyle = obj.useAnimatedStyle(VoicePanelCardFloatingControlsTsx1);
-  let tmp2Result = tmp2(19488);
+  let tmp2Result = tmp2(19499);
   if (voicePlatform === constants2.XBOX) {
-    tmp2Result = tmp2(19529);
+    tmp2Result = tmp2(8785);
   } else if (voicePlatform === constants2.MOBILE) {
-    tmp2Result = tmp2(10580);
+    tmp2Result = tmp2(10581);
   } else if (voicePlatform === constants2.QUEST) {
-    tmp2Result = tmp2(19530);
+    tmp2Result = tmp2(10583);
   }
   const obj2 = { source: tmp2Result, style: items2 };
   items2 = [tmp.iconWithoutBackground, animatedStyle];
@@ -167,7 +167,7 @@ function AnimatedLabelIcon(icon) {
     const tmp9 = NativeViewDefault;
     intl2 = tmp2(1112).intl;
     obj13 = { size: "xs", color: nativeDefault.colors.WHITE };
-    StageModeratorIcon = tmp2(19531).StageModeratorIcon;
+    StageModeratorIcon = tmp2(19540).StageModeratorIcon;
     return authStore3(tmp9, obj12);
   } else if (useVoicePanelCardUserStateIcons.VoicePanelCardUserStateIconType.USER_DISCONNECTED_ICON === type) {
     const obj = { style: tmp.iconContainer, onPress: icon.onPress, accessibilityRole: "button", accessibilityLabel: intl.string(intl6.t.HFwRpk), children: authStore3(CircleErrorIcon, obj14) };
@@ -277,7 +277,7 @@ let closure_32 = react.memo(function CloseButton(participant) {
   participant = participant.participant;
   let guildId;
   ({ controlsHidden, isSelf, layout } = participant);
-  guildId = react.useContext(guildId(11789)).guildId;
+  guildId = react.useContext(guildId(11791)).guildId;
   const items = [guildId, participant];
   const tmp = closure_23();
   const tmp2 = useControlsHideStyles(controlsHidden, closure_27);
@@ -306,9 +306,9 @@ let closure_32 = react.memo(function CloseButton(participant) {
       const result = leaveEmbeddedActivity(obj2);
     }
   }, items);
-  obj2 = { icon: guildId(19533), onPress: callback, accessibilityLabel: stringResult };
-  tmp6 = guildId(19434);
-  const obj3 = participant(19484);
+  obj2 = { icon: guildId(19542), onPress: callback, accessibilityLabel: stringResult };
+  tmp6 = guildId(19445);
+  const obj3 = participant(19495);
   let result = obj3.isStableActivityParticipant(participant);
   const intl = participant(1112).intl;
   const string = intl.string;
@@ -652,7 +652,7 @@ let closure_48 = react.memo(function FloatingParticipantLabel(controlsHidden) {
   let tmp32;
   let tmp33;
   let tmp37;
-  const f118623 = (type) => type.type !== channelId(analyticsLocations[21]).VoicePanelCardUserStateIconType.STREAM_ICON;
+  const f118698 = (type) => type.type !== channelId(analyticsLocations[21]).VoicePanelCardUserStateIconType.STREAM_ICON;
   ({ label, layout, participant } = controlsHidden);
   channelId = undefined;
   let id;
@@ -696,7 +696,7 @@ let closure_48 = react.memo(function FloatingParticipantLabel(controlsHidden) {
   const tmp4Result7 = tmp4(tmp2[53]);
   const displayNameStylesFont = tmp4Result7.useDisplayNameStylesFont({ displayNameStyles: tmp12 });
   const length = tmpResultResult.length;
-  const items1 = [closure_45, tmpResultResult.filter(f118623).length >= 1, focused, connected, mode, closure_10, controlsHidden];
+  const items1 = [closure_45, tmpResultResult.filter(f118698).length >= 1, focused, connected, mode, closure_10, controlsHidden];
   let c0;
   let c1;
   let c2;
@@ -704,7 +704,7 @@ let closure_48 = react.memo(function FloatingParticipantLabel(controlsHidden) {
   let c4;
   let c5;
   [tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20] = items1;
-  const length2 = tmpResultResult.filter(f118623).length;
+  const length2 = tmpResultResult.filter(f118698).length;
   const tmp4Result8 = tmp4(tmp2[12]);
   class VoicePanelCardFloatingControlsTsx10 {
     constructor() {
@@ -884,13 +884,13 @@ const memoResult = react.memo(function FloatingControls(arg0) {
   ({ isRinging, layout } = arg0);
   let guildId;
   let tmp = guildId;
-  const context = react.useContext(guildId(11789));
+  const context = react.useContext(guildId(11791));
   guildId = context.guildId;
   ({ channelId, controlsSpecs, focused, mode } = context);
   let obj = participant(504);
   const items = [RTCConnectionStore];
   let stateFromStores = obj.useStateFromStores(items, () => connected.isConnected());
-  const obj2 = participant(19484);
+  const obj2 = participant(19495);
   const items1 = [EmbeddedActivitiesStore, ApplicationStreamingStore];
   const tmp6 = obj2.isStableParticipantWithUser(participant) && participant.isSelf;
   const tmp4Result = participant(504);
@@ -917,7 +917,7 @@ const memoResult = react.memo(function FloatingControls(arg0) {
   let c3;
   let c4;
   [tmp9, tmp10, tmp11, tmp12, tmp13, tmp14] = items2;
-  const tmp8 = tmp(19462)(guildId, channelId, participant.id);
+  const tmp8 = tmp(19473)(guildId, channelId, participant.id);
   const tmp4Result3 = participant(1654);
   class VoicePanelCardFloatingControlsTsx13 {
     constructor() {
@@ -953,7 +953,7 @@ const memoResult = react.memo(function FloatingControls(arg0) {
   }
   if (stateFromStores) {
     const obj6 = { controlsHidden: derivedValue, participantId: participant.id, targetName: label, isActivityParticipant: tmp4Result4.isStableActivityParticipant(participant), layout };
-    tmp4Result4 = participant(19484);
+    tmp4Result4 = participant(19495);
     stateFromStores = closure_16(closure_34, obj6);
   }
   children[2] = stateFromStores;

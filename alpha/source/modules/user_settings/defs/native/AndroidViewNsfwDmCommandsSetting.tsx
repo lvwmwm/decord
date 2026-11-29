@@ -1,9 +1,9 @@
-// Module ID: 16354
-// Function ID: 16355
+// Module ID: 16355
+// Function ID: 16356
 // Name: AndroidViewNsfwDmCommandsSetting
-// Dependencies: [9556, 7570, 6833, 7571, 6825, 1379, 7870, 6828, 4868, 11970, 1112, 2]
+// Dependencies: [9556, 7570, 6833, 7571, 6825, 1379, 7870, 6828, 4868, 11972, 1112, 2]
 
-// Module 16354 (AndroidViewNsfwDmCommandsSetting)
+// Module 16355 (AndroidViewNsfwDmCommandsSetting)
 import intl2 from "intl" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 6825 */;
@@ -13,7 +13,7 @@ import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils
 import useNSFWAllowed from "useNSFWAllowed" /* 7571 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7870 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingBuilders from "SettingBuilders" /* 11970 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

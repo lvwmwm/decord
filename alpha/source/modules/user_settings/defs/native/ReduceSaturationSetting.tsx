@@ -1,19 +1,19 @@
-// Module ID: 17034
-// Function ID: 17035
+// Module ID: 17042
+// Function ID: 17043
 // Name: ReduceSaturationSetting
-// Dependencies: [19, 5044, 9556, 21, 15847, 16931, 13103, 11970, 1112, 1186, 2]
+// Dependencies: [19, 5044, 9556, 21, 15848, 16939, 13104, 11972, 1112, 1186, 2]
 
-// Module 17034 (ReduceSaturationSetting)
+// Module 17042 (ReduceSaturationSetting)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
 import native from "native" /* 1186 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 13103 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 15847 */;
-import CircleMinusIcon from "CircleMinusIcon" /* 16931 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 13104 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 15848 */;
+import CircleMinusIcon from "CircleMinusIcon" /* 16939 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import SettingBuilders from "SettingBuilders" /* 11970 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

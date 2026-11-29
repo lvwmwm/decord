@@ -1,10 +1,10 @@
-// Module ID: 13354
-// Function ID: 13355
+// Module ID: 13355
+// Function ID: 13356
 // Name: DoubleTapToReactActionSheet
-// Dependencies: [5, 32, 19, 17, 5044, 6883, 1071, 1390, 21, 5043, 1379, 575, 1654, 5253, 5604, 504, 5644, 4868, 4989, 9550, 1413, 7488, 1256, 6380, 9557, 1707, 5257, 7546, 5634, 1112, 13246, 13355, 5641, 2]
+// Dependencies: [5, 32, 19, 17, 5044, 6883, 1071, 1390, 21, 5043, 1379, 575, 1654, 5253, 5604, 504, 5644, 4868, 4989, 9550, 1413, 7488, 1256, 6380, 9557, 1707, 5257, 7546, 5634, 1112, 13247, 13356, 5641, 2]
 // Exports: default
 
-// Module 13354 (DoubleTapToReactActionSheet)
+// Module 13355 (DoubleTapToReactActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -395,7 +395,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -439,7 +439,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
           return obj.showDoubleTapEmojiUpdatedToast(obj2);
         }, 500);
         c3 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp24) {
         c3 = 3;
         throw tmp24;

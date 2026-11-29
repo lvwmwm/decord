@@ -1,9 +1,9 @@
-// Module ID: 12426
-// Function ID: 12427
+// Module ID: 12427
+// Function ID: 12428
 // Name: SelectActionComponentViewNativeComponent
 // Dependencies: [106, 65, 2]
 
-// Module 12426 (SelectActionComponentViewNativeComponent)
+// Module 12427 (SelectActionComponentViewNativeComponent)
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

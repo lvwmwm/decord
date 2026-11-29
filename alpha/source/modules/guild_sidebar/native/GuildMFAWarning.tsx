@@ -1,10 +1,10 @@
-// Module ID: 17928
-// Function ID: 17929
+// Module ID: 17936
+// Function ID: 17937
 // Name: GuildMFAWarning
-// Dependencies: [5, 19, 1071, 21, 5043, 575, 6124, 2188, 2120, 5722, 6152, 5730, 17929, 5634, 1112, 1186, 2]
+// Dependencies: [5, 19, 1071, 21, 5043, 575, 6124, 2188, 2120, 5722, 6152, 5730, 17937, 5634, 1112, 1186, 2]
 // Exports: default, getScaledGuildMFAWarningHeight
 
-// Module 17928 (GuildMFAWarning)
+// Module 17936 (GuildMFAWarning)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import native from "native" /* 1186 */;
@@ -12,7 +12,7 @@ import Text_Text from "Text/Text" /* 5634 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6124 */;
 import Pressables from "Pressables" /* 6152 */;
-import AssetRegistryDefault from "AssetRegistry" /* 17929 */;
+import AssetRegistryDefault from "AssetRegistry" /* 17937 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
@@ -45,7 +45,7 @@ let obj = function _handlePress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -79,7 +79,7 @@ let obj = function _handlePress() {
           obj = closure_129_1(closure_129_2[9]);
           obj.openURL(articleURL.getArticleURL(closure_129_4.SETTING_UP_TWO_FACTOR));
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp16) {
         c3 = 3;

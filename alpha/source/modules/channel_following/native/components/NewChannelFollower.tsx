@@ -1,18 +1,18 @@
-// Module ID: 11767
-// Function ID: 11768
+// Module ID: 11769
+// Function ID: 11770
 // Name: NewChannelFollower
-// Dependencies: [32, 19, 17, 4896, 4892, 4973, 4914, 4975, 6164, 1071, 21, 5043, 575, 8725, 5252, 504, 5659, 5604, 5050, 11768, 11769, 5271, 5275, 5730, 7052, 1186, 7096, 5634, 1112, 6115, 6140, 6144, 5257, 8500, 2120, 11770, 8088, 6863, 5641, 11773, 5606, 2]
+// Dependencies: [32, 19, 17, 4896, 4892, 4973, 4914, 4975, 6164, 1071, 21, 5043, 575, 8725, 5252, 504, 5659, 5604, 5050, 11770, 11771, 5271, 5275, 5730, 7052, 1186, 7096, 5634, 1112, 6115, 6140, 6144, 5257, 8500, 2120, 11772, 8088, 6863, 5641, 11775, 5606, 2]
 // Exports: default
 
-// Module 11767 (NewChannelFollower)
+// Module 11769 (NewChannelFollower)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1112 */;
 import asyncRequire from "asyncRequire" /* 2120 */;
 import ChannelRecord from "ChannelRecord" /* 4896 */;
 import GuildChannelStore2 from "GuildChannelStore" /* 4973 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import openChannelPickerDefault from "openChannelPicker" /* 11770 */;
-import ChannelFollowerActionCreatorsDefault from "ChannelFollowerActionCreators" /* 11773 */;
+import openChannelPickerDefault from "openChannelPicker" /* 11772 */;
+import ChannelFollowerActionCreatorsDefault from "ChannelFollowerActionCreators" /* 11775 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

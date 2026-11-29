@@ -1,10 +1,10 @@
-// Module ID: 17977
-// Function ID: 17978
+// Module ID: 17985
+// Function ID: 17986
 // Name: GuildRoleSubscriptionsUpsellActionSheet
-// Dependencies: [19, 17, 1071, 4889, 21, 5043, 5271, 5730, 17978, 5634, 1112, 5641, 8574, 2]
+// Dependencies: [19, 17, 1071, 4889, 21, 5043, 5271, 5730, 17986, 5634, 1112, 5641, 8574, 2]
 // Exports: default
 
-// Module 17977 (GuildRoleSubscriptionsUpsellActionSheet)
+// Module 17985 (GuildRoleSubscriptionsUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1112 */;
@@ -14,7 +14,7 @@ import Text_Text from "Text/Text" /* 5634 */;
 import components_Button_Button from "components/Button/Button" /* 5641 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8574 */;
-import AssetRegistryDefault from "AssetRegistry" /* 17978 */;
+import AssetRegistryDefault from "AssetRegistry" /* 17986 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5043 */;

@@ -1,7 +1,7 @@
 // Module ID: 16532
 // Function ID: 16533
 // Name: BountiesModalContentScroll
-// Dependencies: [32, 19, 17, 8374, 6871, 16533, 1071, 4889, 21, 1359, 575, 5043, 1654, 1495, 1629, 16534, 9893, 8362, 16529, 5253, 5256, 8383, 9932, 1107, 504, 16537, 16538, 1269, 8393, 16539, 9895, 6878, 6876, 9990, 1707, 16540, 16579, 16543, 13849, 16580, 7482, 16584, 5598, 16585, 5104, 16098, 2]
+// Dependencies: [32, 19, 17, 8374, 6871, 16533, 1071, 4889, 21, 1359, 575, 5043, 1654, 1495, 1629, 16534, 9894, 8362, 16529, 5253, 5256, 8383, 9933, 1107, 504, 16537, 16538, 1269, 8393, 16539, 9896, 6878, 6876, 9991, 1707, 16540, 16579, 16543, 13850, 16580, 7482, 16584, 5598, 16585, 5104, 16099, 2]
 // Exports: default
 
 // Module 16532 (BountiesModalContentScroll)
@@ -17,10 +17,10 @@ import AdCreativeType from "AdCreativeType" /* 6878 */;
 import QuestDataUtils from "QuestDataUtils" /* 8362 */;
 import AnalyticsActions from "AnalyticsActions" /* 8383 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
-import QuestActionCreators from "QuestActionCreators" /* 9895 */;
-import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9932 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9990 */;
-import shared_ThemeTypes from "shared/ThemeTypes" /* 16098 */;
+import QuestActionCreators from "QuestActionCreators" /* 9896 */;
+import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9933 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9991 */;
+import shared_ThemeTypes from "shared/ThemeTypes" /* 16099 */;
 import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 16529 */;
 import BountiesScrollVideoItem2 from "BountiesScrollVideoItem" /* 16540 */;
 import BountiesScrollRecapPage from "BountiesScrollRecapPage" /* 16580 */;
@@ -305,7 +305,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
     size = { top: rect.top, left: Math.floor(rect.left + (diff - result1) / 2), width: Math.floor(result1), height: Math.floor(result) };
     return size;
   }, items);
-  let obj2 = initialBountyId(9893);
+  let obj2 = initialBountyId(9894);
   const questHomeBounties = obj2.useQuestHomeBounties().questHomeBounties;
   const data = height(react.useState(() => {
     let items;
@@ -1131,7 +1131,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
               return authStore4(BountiesScrollRecapPage.BountiesScrollRecapPage, obj);
             }
       };
-      QuestContentImpressionTrackerNative = tmp5(13849).QuestContentImpressionTrackerNative;
+      QuestContentImpressionTrackerNative = tmp5(13850).QuestContentImpressionTrackerNative;
       tmp194Result = tmp194(View, obj15);
     }
     items70 = [tmp194Result, , , , , ];

@@ -1,10 +1,10 @@
-// Module ID: 14200
-// Function ID: 14201
+// Module ID: 14201
+// Function ID: 14202
 // Name: GameProfileAnnouncements
-// Dependencies: [19, 17, 8792, 21, 1112, 5043, 575, 14195, 7309, 14194, 14201, 14202, 5634, 5730, 14203, 14205, 4865, 9705, 6379, 14222, 8755, 8750, 14225, 14174, 2]
+// Dependencies: [19, 17, 8792, 21, 1112, 5043, 575, 14196, 7309, 14195, 14202, 14203, 5634, 5730, 14204, 14206, 4865, 9705, 6379, 14223, 8755, 8750, 14226, 14175, 2]
 // Exports: default
 
-// Module 14200 (GameProfileAnnouncements)
+// Module 14201 (GameProfileAnnouncements)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import DateUtils from "DateUtils" /* 4865 */;
@@ -14,12 +14,12 @@ import useIsWindowLargeDefault from "useIsWindowLarge" /* 7309 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8750 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import GameProfileConstants from "GameProfileConstants" /* 8792 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 14195 */;
-import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 14201 */;
-import AnnouncementMessageUtils from "AnnouncementMessageUtils" /* 14202 */;
-import ImageWithPlaceholder from "ImageWithPlaceholder" /* 14203 */;
-import AnnouncementMarkupDefault from "AnnouncementMarkup" /* 14205 */;
-import navigateToGameAnnouncementDefault from "navigateToGameAnnouncement" /* 14225 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 14196 */;
+import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 14202 */;
+import AnnouncementMessageUtils from "AnnouncementMessageUtils" /* 14203 */;
+import ImageWithPlaceholder from "ImageWithPlaceholder" /* 14204 */;
+import AnnouncementMarkupDefault from "AnnouncementMarkup" /* 14206 */;
+import navigateToGameAnnouncementDefault from "navigateToGameAnnouncement" /* 14226 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -411,7 +411,7 @@ function PollAnnouncementCard(message) {
     obj9 = { createdAt: date, expiryLabel: tmp11Result.getPollExpiryLabel(poll) };
     t0FTsH = tmp11(1112).t.t0FTsH;
     date = new Date(message.timestamp);
-    tmp11Result = message(14202);
+    tmp11Result = message(14203);
     items[2] = closure_7(closure_4, obj7);
     return closure_7(tmp8, obj2);
   }

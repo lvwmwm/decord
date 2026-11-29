@@ -1,16 +1,16 @@
-// Module ID: 12376
-// Function ID: 12377
+// Module ID: 12377
+// Function ID: 12378
 // Name: prefetchGameOrganizationAccountLinkState
-// Dependencies: [5, 2165, 6389, 11924, 11925, 6971, 7514, 7517, 2]
+// Dependencies: [5, 2165, 6389, 11926, 11927, 6971, 7514, 7517, 2]
 // Exports: default
 
-// Module 12376 (prefetchGameOrganizationAccountLinkState)
+// Module 12377 (prefetchGameOrganizationAccountLinkState)
 import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 6389 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 6971 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11925 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11927 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11924 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11926 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, invite;
@@ -29,7 +29,7 @@ let obj = function _prefetchGameOrganizationAccountLinkState() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -70,7 +70,7 @@ let obj = function _prefetchGameOrganizationAccountLinkState() {
         } else if (1 === c5) {
           c4 = 0;
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } else if (arg0 === 1) {
           c6 = 3;
           throw value;
@@ -98,7 +98,7 @@ let obj = function _prefetchGameOrganizationAccountLinkState() {
           }
         }
         c6 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp17) {
         if (0 === c4) {
           c6 = 3;

@@ -1,10 +1,10 @@
-// Module ID: 10111
-// Function ID: 10112
+// Module ID: 10112
+// Function ID: 10113
 // Name: installApplicationOnDemandIfNeeded
-// Dependencies: [5, 2143, 2165, 1071, 10100, 6971, 5658, 6013, 5228, 10112, 2]
+// Dependencies: [5, 2143, 2165, 1071, 10101, 6971, 5658, 6013, 5228, 10113, 2]
 // Exports: installApplicationOnDemandIfNeeded
 
-// Module 10111 (installApplicationOnDemandIfNeeded)
+// Module 10112 (installApplicationOnDemandIfNeeded)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2143 */;
@@ -32,7 +32,7 @@ let obj = function _installApplicationOnDemandIfNeeded() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -65,7 +65,7 @@ let obj = function _installApplicationOnDemandIfNeeded() {
             let scopes;
             c3 = 1;
             c4 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else {
           if (1 === tmp4) {

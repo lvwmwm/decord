@@ -1,10 +1,10 @@
-// Module ID: 20056
-// Function ID: 20057
+// Module ID: 20065
+// Function ID: 20066
 // Name: getGuildTagBadgeLabel
 // Dependencies: [8580, 1112, 1255, 2]
 // Exports: default
 
-// Module 20056 (getGuildTagBadgeLabel)
+// Module 20065 (getGuildTagBadgeLabel)
 import intl42 from "intl" /* 1112 */;
 import GlobalUtils from "GlobalUtils" /* 1255 */;
 import GuildTagConstants from "GuildTagConstants" /* 8580 */;

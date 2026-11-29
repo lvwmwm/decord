@@ -1,15 +1,15 @@
-// Module ID: 19827
-// Function ID: 19828
+// Module ID: 19836
+// Function ID: 19837
 // Name: NewUserModal
-// Dependencies: [19, 17, 21, 9048, 5043, 575, 19828, 2120, 6048, 7355, 19826, 6130, 19825, 7197, 19829, 1379, 17719, 19830, 13698, 13686, 19831, 19838, 19844, 2]
+// Dependencies: [19, 17, 21, 9048, 5043, 575, 19837, 2120, 6048, 7355, 19835, 6130, 19834, 7197, 19838, 1379, 17727, 19839, 13699, 13687, 19840, 19847, 19853, 2]
 // Exports: default
 
-// Module 19827 (NewUserModal)
+// Module 19836 (NewUserModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
-import NewUserUtils from "NewUserUtils" /* 19826 */;
-import InterestPickerPicksContextDefault from "InterestPickerPicksContext" /* 19829 */;
+import NewUserUtils from "NewUserUtils" /* 19835 */;
+import InterestPickerPicksContextDefault from "InterestPickerPicksContext" /* 19838 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import NativeStackView from "NativeStackView" /* 9048 */;

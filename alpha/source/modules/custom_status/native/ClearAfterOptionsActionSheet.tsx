@@ -1,10 +1,10 @@
-// Module ID: 13870
-// Function ID: 13871
+// Module ID: 13871
+// Function ID: 13872
 // Name: ClearAfterOptionsActionSheet
-// Dependencies: [32, 19, 17, 9532, 21, 5043, 575, 5271, 7507, 1112, 7251, 7253, 13871, 5641, 5257, 2]
+// Dependencies: [32, 19, 17, 9532, 21, 5043, 575, 5271, 7507, 1112, 7251, 7253, 13872, 5641, 5257, 2]
 // Exports: default
 
-// Module 13870 (ClearAfterOptionsActionSheet)
+// Module 13871 (ClearAfterOptionsActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;

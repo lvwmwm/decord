@@ -1,19 +1,19 @@
-// Module ID: 16786
-// Function ID: 16787
+// Module ID: 16794
+// Function ID: 16795
 // Name: QuestDockEnrolledHeader
-// Dependencies: [32, 19, 17, 16687, 21, 575, 5043, 16721, 9893, 13846, 6874, 6124, 16731, 5634, 2]
+// Dependencies: [32, 19, 17, 16695, 21, 575, 5043, 16729, 9894, 13847, 6874, 6124, 16739, 5634, 2]
 
-// Module 16786 (QuestDockEnrolledHeader)
+// Module 16794 (QuestDockEnrolledHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6124 */;
 import QuestTypes from "QuestTypes" /* 6874 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9893 */;
-import QuestCopyHooks from "QuestCopyHooks" /* 13846 */;
-import QuestDockConstants from "QuestDockConstants" /* 16687 */;
-import QuestDockCreativeContext from "QuestDockCreativeContext" /* 16721 */;
-import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 16731 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9894 */;
+import QuestCopyHooks from "QuestCopyHooks" /* 13847 */;
+import QuestDockConstants from "QuestDockConstants" /* 16695 */;
+import QuestDockCreativeContext from "QuestDockCreativeContext" /* 16729 */;
+import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 16739 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

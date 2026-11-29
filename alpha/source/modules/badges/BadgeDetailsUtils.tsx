@@ -1,16 +1,16 @@
-// Module ID: 9879
-// Function ID: 9880
+// Module ID: 9880
+// Function ID: 9881
 // Name: BadgeDetailsUtils
-// Dependencies: [6383, 1389, 6138, 1112, 6384, 9871, 2153, 2]
+// Dependencies: [6383, 1389, 6138, 1112, 6384, 9872, 2153, 2]
 // Exports: getBadgeArtUrls, getBadgeCtaVariant, getBadgeDescriptionText, getBadgeProgressDisplay, getBadgeStatusText, getBadgeTitle, isLegacyDisplayBadge, isUpgradeableNitroViewer, shouldShowLegacyUnavailableNotice
 
-// Module 9879 (BadgeDetailsUtils)
+// Module 9880 (BadgeDetailsUtils)
 import intl5 from "intl" /* 1112 */;
 import PremiumConstants from "PremiumConstants" /* 1389 */;
 import StringUtils from "StringUtils" /* 2153 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6383 */;
 import BadgeIdResolution from "BadgeIdResolution" /* 6384 */;
-import BadgeUtils from "BadgeUtils" /* 9871 */;
+import BadgeUtils from "BadgeUtils" /* 9872 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
@@ -83,7 +83,7 @@ export function getBadgeTitle(badge, displayTier) {
     name2 = badge.name;
   }
   if (tmp3) {
-    const obj2 = { isNitro: tmp3, eyebrow: "Array", displayName: combined };
+    const obj2 = { isNitro: tmp3, eyebrow: "t", displayName: combined };
     combined = name2;
     if (null != name) {
       const _HermesInternal = HermesInternal;
@@ -97,7 +97,7 @@ export function getBadgeTitle(badge, displayTier) {
         const obj3 = { isNitro: tmp3, eyebrow: name2, displayName: name };
       }
     }
-    obj = { isNitro: tmp3, eyebrow: "Array", displayName: name2 };
+    obj = { isNitro: tmp3, eyebrow: "t", displayName: name2 };
   }
   return obj;
 }

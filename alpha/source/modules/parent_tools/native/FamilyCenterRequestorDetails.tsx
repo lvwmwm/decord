@@ -1,16 +1,16 @@
-// Module ID: 16437
-// Function ID: 16438
+// Module ID: 16438
+// Function ID: 16439
 // Name: FamilyCenterRequestorDetails
-// Dependencies: [19, 17, 21, 5043, 1186, 575, 8212, 16406, 5634, 2]
+// Dependencies: [19, 17, 21, 5043, 1186, 575, 8212, 16407, 5634, 2]
 // Exports: default
 
-// Module 16437 (FamilyCenterRequestorDetails)
+// Module 16438 (FamilyCenterRequestorDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1186 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import useUserLinks from "useUserLinks" /* 8212 */;
-import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 16406 */;
+import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 16407 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
@@ -39,7 +39,7 @@ export default function FamilyCenterRequestorDetails(otherUser) {
   const obj2 = { style: tmp.container, children: items };
   const obj = useUserLinks;
   const linkTimestampText = obj.useLinkTimestampText(otherUser.id, status);
-  const obj3 = { avatarStyle: tmp.avatar, user: otherUser, guildId: "HermesInternal", disablePlaceholder: null, avatarDecoration: otherUser.avatarDecoration };
+  const obj3 = { avatarStyle: tmp.avatar, user: otherUser, guildId: "JSON", disablePlaceholder: null, avatarDecoration: otherUser.avatarDecoration };
   items = [React3(native.Avatar, obj3), ];
   const obj4 = { style: tmp.detailsContainer, children: items1 };
   items1 = [React3(FamilyCenterUsernameHeaderDefault, { user: otherUser }), React3(Text_Text.Text, { variant: "body-xs/semibold", color: "text-muted", children: linkTimestampText })];

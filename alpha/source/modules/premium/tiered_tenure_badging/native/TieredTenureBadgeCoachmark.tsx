@@ -1,17 +1,17 @@
-// Module ID: 9855
-// Function ID: 9856
+// Module ID: 9856
+// Function ID: 9857
 // Name: TieredTenureBadgeCoachmark
-// Dependencies: [32, 19, 17, 1071, 4889, 21, 5043, 9825, 5730, 6176, 4876, 9562, 1112, 8109, 9569, 2]
+// Dependencies: [32, 19, 17, 1071, 4889, 21, 5043, 9826, 5730, 6176, 4876, 9562, 1112, 8109, 9569, 2]
 // Exports: default
 
-// Module 9855 (TieredTenureBadgeCoachmark)
+// Module 9856 (TieredTenureBadgeCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
 import dismissible_content from "dismissible_content" /* 4876 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
-import useMobileTenureBadgeImages2 from "useMobileTenureBadgeImages" /* 9825 */;
+import useMobileTenureBadgeImages2 from "useMobileTenureBadgeImages" /* 9826 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5043 */;

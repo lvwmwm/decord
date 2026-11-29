@@ -1,10 +1,10 @@
-// Module ID: 12025
-// Function ID: 12026
+// Module ID: 12027
+// Function ID: 12028
 // Name: useRelativeTimestampUpdates
-// Dependencies: [19, 8225, 6120, 7328, 7091, 10657, 1088, 2]
+// Dependencies: [19, 8225, 6120, 7328, 7091, 10658, 1088, 2]
 // Exports: default
 
-// Module 12025 (useRelativeTimestampUpdates)
+// Module 12027 (useRelativeTimestampUpdates)
 import DurationsDefault from "Durations" /* 1088 */;
 import MarkupTypes from "MarkupTypes" /* 6120 */;
 import TimestampUtils from "TimestampUtils" /* 7091 */;
@@ -144,7 +144,7 @@ export default function useRelativeTimestampUpdates(isActive) {
                     set = new Set();
                     tmp14.shownIn = set;
                   }
-                  let tmp53Result = tmp53(10657);
+                  let tmp53Result = tmp53(10658);
                   tmp14.dueAt = timestamp + tmp53Result.getTimestampUpdateInterval(tmp8.parsed, timestamp);
                   let result = obj.set(tmp8, tmp14);
                 }

@@ -1,18 +1,18 @@
-// Module ID: 15992
-// Function ID: 15993
+// Module ID: 15993
+// Function ID: 15994
 // Name: SoundboardManager
-// Dependencies: [5, 2132, 4946, 6923, 3, 15993, 10407, 15994, 15995, 10299, 2]
+// Dependencies: [5, 2132, 4946, 6923, 3, 15994, 10408, 15995, 15996, 10300, 2]
 
-// Module 15992 (SoundboardManager)
+// Module 15993 (SoundboardManager)
 import LoggerDefault from "Logger" /* 3 */;
-import SoundUtils from "SoundUtils" /* 10299 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 10407 */;
-import getVolumeForSoundDefault from "getVolumeForSound" /* 15994 */;
+import SoundUtils from "SoundUtils" /* 10300 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 10408 */;
+import getVolumeForSoundDefault from "getVolumeForSound" /* 15995 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import MediaEngineStore from "MediaEngineStore" /* 2132 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
 import SoundboardStore from "SoundboardStore" /* 6923 */;
-import BaseSoundboardManager from "BaseSoundboardManager" /* 15993 */;
+import BaseSoundboardManager from "BaseSoundboardManager" /* 15994 */;
 import size from "module_2" /* 2 */;
 
 let closure_2;
@@ -58,7 +58,7 @@ class SoundboardManager extends BaseSoundboardManager {
             if (null != value) {
               value.stop();
             }
-            const tmp14 = tmp6(15995)(soundId);
+            const tmp14 = tmp6(15996)(soundId);
             const obj2 = SoundUtils;
             const sound = obj2.createSound(tmp14, "soundboard_sound", tmp8);
             sound.volume = tmp8;
@@ -104,10 +104,10 @@ class SoundboardManager extends BaseSoundboardManager {
         const obj3 = closure_0(closure_2[6]);
         const result = obj3.reportSoundFinishedPlaying(c2, c3);
       }
-      await "HermesInternal";
+      await "JSON";
       closure_2 = tmp;
       ({ sound: c0, soundKey: c1, soundId: c2, userId: c3 } = closure_0);
-      return "Path";
+      return "formatToPlainString";
     });
     applyArgumentsResult._playSoundWithListener = function() {
       return closure_0(...arguments);

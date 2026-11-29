@@ -1,10 +1,10 @@
-// Module ID: 14741
-// Function ID: 14742
+// Module ID: 14742
+// Function ID: 14743
 // Name: OAuth2AuthorizeContent
 // Dependencies: [32, 19, 17, 21, 5043, 575, 1495, 1629, 7048, 8789, 2]
 // Exports: default
 
-// Module 14741 (OAuth2AuthorizeContent)
+// Module 14742 (OAuth2AuthorizeContent)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;

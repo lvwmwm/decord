@@ -1,10 +1,10 @@
-// Module ID: 13330
-// Function ID: 13331
+// Module ID: 13331
+// Function ID: 13332
 // Name: NewMessageUserList
-// Dependencies: [32, 19, 17, 4892, 4985, 1387, 8945, 21, 5043, 575, 6988, 5099, 5659, 12, 11351, 1112, 5634, 11353, 11355, 11545, 13331, 2]
+// Dependencies: [32, 19, 17, 4892, 4985, 1387, 8945, 21, 5043, 575, 6988, 5099, 5659, 12, 11352, 1112, 5634, 11354, 11356, 11547, 13332, 2]
 // Exports: default, useSearchGDMNames
 
-// Module 13330 (NewMessageUserList)
+// Module 13331 (NewMessageUserList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;

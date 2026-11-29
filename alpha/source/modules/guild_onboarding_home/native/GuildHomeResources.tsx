@@ -1,18 +1,18 @@
-// Module ID: 18430
-// Function ID: 18431
+// Module ID: 18438
+// Function ID: 18439
 // Name: GuildHomeResources
-// Dependencies: [19, 17, 4892, 4973, 6391, 4975, 1071, 21, 5043, 575, 504, 8930, 12455, 18431, 8245, 13240, 1413, 6152, 5634, 7067, 5730, 18424, 1098, 1112, 18432, 5641, 2]
+// Dependencies: [19, 17, 4892, 4973, 6391, 4975, 1071, 21, 5043, 575, 504, 8930, 12456, 18439, 8245, 13241, 1413, 6152, 5634, 7067, 5730, 18432, 1098, 1112, 18440, 5641, 2]
 // Exports: default
 
-// Module 18430 (GuildHomeResources)
+// Module 18438 (GuildHomeResources)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1098 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13240 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 18424 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18432 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13241 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 18432 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18440 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import GuildChannelStore from "GuildChannelStore" /* 4973 */;
@@ -70,9 +70,9 @@ function ResourceChannelRow(channelId) {
   if (length > 0) {
     first = forumPostMediaProperties[0];
   }
-  const tmp2Result = channelId(12455);
+  const tmp2Result = channelId(12456);
   let flag = tmp2Result.useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
-  const tmp11 = stateFromStores(18431)(firstResult);
+  const tmp11 = stateFromStores(18439)(firstResult);
   const tmp12 = null != stateFromStores && null == stateFromStores2.first() && !stateFromStores2.loadingMore && !stateFromStores2.ready && !stateFromStores2.hasFetched;
   dependencyMap = tmp12;
   const items3 = [channelId, tmp12];
@@ -140,7 +140,7 @@ function ResourceChannelRow(channelId) {
             tmp19Result6 = null;
             if (null != first) {
               const obj17 = { channel: stateFromStores, media: first, isEmbed: firstMediaIsEmbed, embedLeftBorderColor: getEmbedColor(firstResult, flag), firstMessageId: id, containerStyle: tmp.thumbnail };
-              const ForumPostMediaThumbnail = tmp2(12455).ForumPostMediaThumbnail;
+              const ForumPostMediaThumbnail = tmp2(12456).ForumPostMediaThumbnail;
               getEmbedColor = tmp2(8930).getEmbedColor;
               channelId(8930);
               if (flag == null) {

@@ -1,12 +1,12 @@
-// Module ID: 15363
-// Function ID: 15364
+// Module ID: 15364
+// Function ID: 15365
 // Name: GuildBadgeMoneyBag
-// Dependencies: [19, 21, 15333, 7946, 2]
+// Dependencies: [19, 21, 15334, 7946, 2]
 // Exports: GuildBadgeMoneyBag
 
-// Module 15363 (GuildBadgeMoneyBag)
+// Module 15364 (GuildBadgeMoneyBag)
 import inlineStyles from "inlineStyles" /* 7946 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15333 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15334 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

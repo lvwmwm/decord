@@ -1,13 +1,13 @@
-// Module ID: 19765
-// Function ID: 19766
+// Module ID: 19774
+// Function ID: 19775
 // Name: InteractionModalManager
-// Dependencies: [5, 2165, 8244, 1071, 6400, 19766, 2120, 1256, 4918, 1242, 19767, 15989, 5687, 19770, 7475, 2]
+// Dependencies: [5, 2165, 8244, 1071, 6400, 19775, 2120, 1256, 4918, 1242, 19776, 15990, 5687, 19779, 7475, 2]
 
-// Module 19765 (InteractionModalManager)
+// Module 19774 (InteractionModalManager)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 15989 */;
-import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 19767 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 15990 */;
+import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 19776 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
 import InteractionStore from "InteractionStore" /* 8244 */;
@@ -78,7 +78,7 @@ let obj = function _handleInteractionModalCreate() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -121,7 +121,7 @@ let obj = function _handleInteractionModalCreate() {
               obj.addBreadcrumb(obj8);
             }
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp18) {
           c4 = 3;

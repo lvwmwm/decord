@@ -1,10 +1,10 @@
-// Module ID: 19197
-// Function ID: 19198
+// Module ID: 19208
+// Function ID: 19209
 // Name: IntegrationsSettingsWebhooksOverview
-// Dependencies: [5, 19, 4892, 4973, 4914, 4975, 1387, 19198, 1071, 21, 5043, 575, 1501, 1413, 6144, 1186, 1112, 11, 5099, 504, 19199, 8090, 19200, 5104, 2188, 5634, 19202, 6140, 8088, 6115, 5617, 2]
+// Dependencies: [5, 19, 4892, 4973, 4914, 4975, 1387, 19209, 1071, 21, 5043, 575, 1501, 1413, 6144, 1186, 1112, 11, 5099, 504, 19210, 8090, 19211, 5104, 2188, 5634, 19213, 6140, 8088, 6115, 5617, 2]
 // Exports: default
 
-// Module 19197 (IntegrationsSettingsWebhooksOverview)
+// Module 19208 (IntegrationsSettingsWebhooksOverview)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
@@ -14,7 +14,7 @@ import native from "native" /* 5104 */;
 import NavScrim from "NavScrim" /* 5617 */;
 import Stack_Stack from "Stack/Stack" /* 6115 */;
 import _mod8088 from "module_8088" /* 8088 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19199 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19210 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -22,7 +22,7 @@ import GuildChannelStore_mod from "GuildChannelStore" /* 4973 */;
 import GuildStore from "GuildStore" /* 4914 */;
 import PermissionStore from "PermissionStore" /* 4975 */;
 import UserStore from "UserStore" /* 1387 */;
-import WebhooksStore from "WebhooksStore" /* 19198 */;
+import WebhooksStore from "WebhooksStore" /* 19209 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5043 */;
@@ -159,7 +159,7 @@ function CreateWebhookButton(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -205,7 +205,7 @@ function CreateWebhookButton(guild) {
           }
         }
         c4 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp17) {
         c4 = 3;
         throw tmp17;
@@ -276,7 +276,7 @@ class WebhooksOverview extends PureComponent {
     }
     children[1] = tmp4Result;
     if (0 === found.length) {
-      const obj2 = { Illustration: webhookType(19202).WebhookEmpty, title: stringResult };
+      const obj2 = { Illustration: webhookType(19213).WebhookEmpty, title: stringResult };
       const EmptyState = tmp5(1186).EmptyState;
       if (webhookType === tmp7.CHANNEL_FOLLOWER) {
         const intl2 = tmp5(1112).intl;

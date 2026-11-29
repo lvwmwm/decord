@@ -1,13 +1,13 @@
-// Module ID: 18019
-// Function ID: 18020
+// Module ID: 18027
+// Function ID: 18028
 // Name: useWaterwheelsDiscoverFeed
-// Dependencies: [19, 1246, 8914, 502, 1387, 8925, 8924, 504, 8921, 18020, 18025, 2]
+// Dependencies: [19, 1246, 8914, 502, 1387, 8925, 8924, 504, 8921, 18028, 18033, 2]
 // Exports: default, useWaterwheelsDiscoverInitialRequest
 
-// Module 18019 (useWaterwheelsDiscoverFeed)
+// Module 18027 (useWaterwheelsDiscoverFeed)
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8924 */;
-import useWaterwheelsCardEligibilityDefault from "useWaterwheelsCardEligibility" /* 18020 */;
-import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18025 */;
+import useWaterwheelsCardEligibilityDefault from "useWaterwheelsCardEligibility" /* 18028 */;
+import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18033 */;
 import react_mod from "react" /* 19 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1246 */;
 import ICYMIStore from "ICYMIStore" /* 8914 */;
@@ -51,7 +51,7 @@ export default function useWaterwheelsDiscoverFeed(arg0) {
     const obj = WaterwheelsDiscoverFeedState;
     return obj.selectWaterwheelsDiscoverEntries(EMPTY_DISCOVER_SNAPSHOT, closure_1);
   }, items1);
-  const tmpResult = EMPTY_DISCOVER_SNAPSHOT(18025);
+  const tmpResult = EMPTY_DISCOVER_SNAPSHOT(18033);
   const obj2 = { snapshot: EMPTY_DISCOVER_SNAPSHOT, entries: memo, status: tmpResult.getWaterwheelsDiscoverFeedStatus(EMPTY_DISCOVER_SNAPSHOT, memo.length), retry: requestWaterwheelsDiscover };
   return obj2;
 };

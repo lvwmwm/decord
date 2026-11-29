@@ -1,18 +1,18 @@
-// Module ID: 12358
-// Function ID: 12359
+// Module ID: 12359
+// Function ID: 12360
 // Name: GameOrganizationBenefitsCarousel
-// Dependencies: [32, 19, 17, 21, 575, 5043, 6145, 6115, 5634, 9695, 12359, 1112, 12360, 1186, 1495, 2]
+// Dependencies: [32, 19, 17, 21, 575, 5043, 6145, 6115, 5634, 9695, 12360, 1112, 12361, 1186, 1495, 2]
 // Exports: default
 
-// Module 12358 (GameOrganizationBenefitsCarousel)
+// Module 12359 (GameOrganizationBenefitsCarousel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import Card_Card from "Card/Card" /* 6145 */;
-import GameOrganizationBenefits from "GameOrganizationBenefits" /* 12359 */;
-import GameOrganizationBenefitIllustrations from "GameOrganizationBenefitIllustrations" /* 12360 */;
+import GameOrganizationBenefits from "GameOrganizationBenefits" /* 12360 */;
+import GameOrganizationBenefitIllustrations from "GameOrganizationBenefitIllustrations" /* 12361 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -123,18 +123,18 @@ function BenefitsCarousel(cardWidth) {
     })
   };
   tmp13 = displayNoun(9695);
-  prop = cardWidth(12359).GAME_ORGANIZATION_BENEFITS;
+  prop = cardWidth(12360).GAME_ORGANIZATION_BENEFITS;
   const children = [closure_6(closure_5, obj), ];
   let tmp11Result = null;
   const tmp10 = closure_5;
   const tmp11 = closure_6;
   const tmp9 = closure_7;
-  if (cardWidth(12359).GAME_ORGANIZATION_BENEFITS.length > 1) {
+  if (cardWidth(12360).GAME_ORGANIZATION_BENEFITS.length > 1) {
     tmp11Result = null;
     if (tmp6 > 0) {
       tmp11Result = null;
       if (first > tmp6) {
-        const obj3 = { containerStyle: tmp2.pagination, numberOfItems: cardWidth(12359).GAME_ORGANIZATION_BENEFITS.length, currentIndex: tmp4 };
+        const obj3 = { containerStyle: tmp2.pagination, numberOfItems: cardWidth(12360).GAME_ORGANIZATION_BENEFITS.length, currentIndex: tmp4 };
         const CarouselPagination = tmp14(1186).CarouselPagination;
         tmp11Result = tmp11(CarouselPagination, obj3);
       }

@@ -1,15 +1,15 @@
-// Module ID: 20157
-// Function ID: 20158
+// Module ID: 20166
+// Function ID: 20167
 // Name: GuildSettingsModalCommunityIntro
-// Dependencies: [19, 17, 4914, 4975, 8575, 1071, 21, 5043, 575, 10828, 1112, 5634, 9779, 5747, 1501, 504, 8574, 20158, 5730, 2188, 5641, 20162, 5724, 5617, 2]
+// Dependencies: [19, 17, 4914, 4975, 8575, 1071, 21, 5043, 575, 10829, 1112, 5634, 9780, 5747, 1501, 504, 8574, 20167, 5730, 2188, 5641, 20171, 5724, 5617, 2]
 // Exports: default
 
-// Module 20157 (GuildSettingsModalCommunityIntro)
+// Module 20166 (GuildSettingsModalCommunityIntro)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import ToastUtils from "ToastUtils" /* 5724 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8574 */;
-import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 20162 */;
+import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 20171 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GuildStore from "GuildStore" /* 4914 */;

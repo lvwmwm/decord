@@ -1,10 +1,10 @@
-// Module ID: 12583
-// Function ID: 12584
+// Module ID: 12584
+// Function ID: 12585
 // Name: AppealIngestionExternalLink
 // Dependencies: [19, 17, 21, 5043, 575, 6152, 5722, 5634, 1186, 8203, 2]
 // Exports: default
 
-// Module 12583 (AppealIngestionExternalLink)
+// Module 12584 (AppealIngestionExternalLink)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1186 */;

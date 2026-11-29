@@ -1,15 +1,15 @@
-// Module ID: 11634
-// Function ID: 11635
+// Module ID: 11636
+// Function ID: 11637
 // Name: UnlockWithNitroButton
-// Dependencies: [19, 9105, 6329, 1073, 21, 504, 9114, 11635, 1112, 5642, 5634, 9638, 2]
+// Dependencies: [19, 9105, 6329, 1073, 21, 504, 9114, 11637, 1112, 5642, 5634, 9638, 2]
 // Exports: UnlockWithNitroButton
 
-// Module 11634 (UnlockWithNitroButton)
+// Module 11636 (UnlockWithNitroButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import premium_ProductIds from "premium/ProductIds" /* 9114 */;
-import useOpenNitroSubscribeActionSheetDefault from "useOpenNitroSubscribeActionSheet" /* 11635 */;
+import useOpenNitroSubscribeActionSheetDefault from "useOpenNitroSubscribeActionSheet" /* 11637 */;
 import react from "react" /* 19 */;
 import IAPStore from "IAPStore" /* 9105 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6329 */;

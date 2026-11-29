@@ -1,15 +1,15 @@
-// Module ID: 13290
-// Function ID: 13291
+// Module ID: 13291
+// Function ID: 13292
 // Name: GuildDirectoryRow
-// Dependencies: [5, 32, 19, 17, 4892, 4914, 1071, 21, 5043, 575, 504, 7482, 8601, 6991, 10441, 1195, 6995, 1413, 1112, 6145, 7052, 4906, 5634, 13268, 5641, 2]
+// Dependencies: [5, 32, 19, 17, 4892, 4914, 1071, 21, 5043, 575, 504, 7482, 8601, 6991, 10442, 1195, 6995, 1413, 1112, 6145, 7052, 4906, 5634, 13269, 5641, 2]
 
-// Module 13290 (GuildDirectoryRow)
+// Module 13291 (GuildDirectoryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
 import GuildIconDefault from "GuildIcon" /* 7052 */;
-import GuildDirectoryMoreMenuDefault from "GuildDirectoryMoreMenu" /* 13268 */;
+import GuildDirectoryMoreMenuDefault from "GuildDirectoryMoreMenu" /* 13269 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -72,7 +72,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -148,7 +148,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
                   closure_129_3(false);
                 }
                 c5 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               } else {
                 let guildId;
                 const setHubProgressActionComplete = closure_0(ref[14]).setHubProgressActionComplete;
@@ -166,7 +166,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
               closure_129_3(false);
             }
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp64) {
           ref = tmp64;

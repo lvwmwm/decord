@@ -1,7 +1,7 @@
 // Module ID: 16493
 // Function ID: 16494
 // Name: PremiumSetting
-// Dependencies: [19, 1387, 2179, 1071, 21, 2174, 1112, 9110, 9305, 16494, 11970, 9638, 16497, 2]
+// Dependencies: [19, 1387, 2179, 1071, 21, 2174, 1112, 9110, 9305, 16494, 11972, 9638, 16497, 2]
 
 // Module 16493 (PremiumSetting)
 import Fragment from "Fragment" /* 21 */;
@@ -14,7 +14,7 @@ import PremiumTabBadgeDefault from "PremiumTabBadge" /* 16494 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1387 */;
 import SubscriptionStore from "SubscriptionStore" /* 2179 */;
-import SettingBuilders from "SettingBuilders" /* 11970 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// Module ID: 13429
-// Function ID: 13430
+// Module ID: 13430
+// Function ID: 13431
 // Name: useChangelogIdFromChannel
 // Dependencies: [6391, 504, 2]
 // Exports: default
 
-// Module 13429 (useChangelogIdFromChannel)
+// Module 13430 (useChangelogIdFromChannel)
 import MessageStore from "MessageStore" /* 6391 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 20321
-// Function ID: 20322
+// Module ID: 20330
+// Function ID: 20331
 // Name: GuildRoleSubscriptionTierTemplateSelectedActionSheet
 // Dependencies: [19, 17, 4889, 21, 5043, 575, 5271, 6115, 5634, 1112, 5641, 2]
 // Exports: default
 
-// Module 20321 (GuildRoleSubscriptionTierTemplateSelectedActionSheet)
+// Module 20330 (GuildRoleSubscriptionTierTemplateSelectedActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;

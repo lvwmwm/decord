@@ -1,17 +1,17 @@
-// Module ID: 15247
-// Function ID: 15248
+// Module ID: 15248
+// Function ID: 15249
 // Name: getApplicationIdForActivity
-// Dependencies: [14537, 15248, 15249, 2145, 11378, 9524, 14907, 2]
+// Dependencies: [14538, 15249, 15250, 2145, 11379, 9524, 14908, 2]
 // Exports: default
 
-// Module 15247 (getApplicationIdForActivity)
+// Module 15248 (getApplicationIdForActivity)
 import Constants from "Constants" /* 2145 */;
 import isStreamingDefault from "isStreaming" /* 9524 */;
-import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 11378 */;
-import SpotifyApplicationRecord from "SpotifyApplicationRecord" /* 14537 */;
-import isOnXboxDefault from "isOnXbox" /* 14907 */;
-import TwitchApplicationRecord from "TwitchApplicationRecord" /* 15248 */;
-import XboxApplicationRecord from "XboxApplicationRecord" /* 15249 */;
+import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 11379 */;
+import SpotifyApplicationRecord from "SpotifyApplicationRecord" /* 14538 */;
+import isOnXboxDefault from "isOnXbox" /* 14908 */;
+import TwitchApplicationRecord from "TwitchApplicationRecord" /* 15249 */;
+import XboxApplicationRecord from "XboxApplicationRecord" /* 15250 */;
 import size from "module_2" /* 2 */;
 
 const SpotifyApplication = SpotifyApplicationRecord.SpotifyApplication;

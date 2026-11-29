@@ -1,9 +1,9 @@
-// Module ID: 19298
-// Function ID: 19299
+// Module ID: 19309
+// Function ID: 19310
 // Name: PremiumDiscountOfferActionSheetContent
-// Dependencies: [19, 17, 1389, 21, 5043, 575, 12417, 1112, 14730, 7140, 8129, 2174, 17328, 5634, 17332, 5641, 9638, 2]
+// Dependencies: [19, 17, 1389, 21, 5043, 575, 12418, 1112, 14731, 7140, 8129, 2174, 17336, 5634, 17340, 5641, 9638, 2]
 
-// Module 19298 (PremiumDiscountOfferActionSheetContent)
+// Module 19309 (PremiumDiscountOfferActionSheetContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1112 */;
@@ -14,10 +14,10 @@ import components_Button_Button from "components/Button/Button" /* 5641 */;
 import FolderIcon from "FolderIcon" /* 7140 */;
 import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8129 */;
 import NitroWheelIcon2 from "NitroWheelIcon" /* 9638 */;
-import UserIcon from "UserIcon" /* 12417 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 14730 */;
-import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 17328 */;
-import PremiumPerksListDefault from "PremiumPerksList" /* 17332 */;
+import UserIcon from "UserIcon" /* 12418 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 14731 */;
+import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 17336 */;
+import PremiumPerksListDefault from "PremiumPerksList" /* 17340 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5043 */;

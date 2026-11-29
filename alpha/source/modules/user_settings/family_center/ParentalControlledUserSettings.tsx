@@ -1,17 +1,17 @@
-// Module ID: 16331
-// Function ID: 16332
+// Module ID: 16332
+// Function ID: 16333
 // Name: ParentalControlledUserSettings
-// Dependencies: [4870, 1071, 16332, 4868, 558, 1226, 1195, 16333, 2]
+// Dependencies: [4870, 1071, 16333, 4868, 558, 1226, 1195, 16334, 2]
 
-// Module 16331 (ParentalControlledUserSettings)
+// Module 16332 (ParentalControlledUserSettings)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import Constants from "Constants" /* 1071 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
 import wrappers from "wrappers" /* 1226 */;
 import UserSettings from "UserSettings" /* 4868 */;
 import DMSafetyConstants from "DMSafetyConstants" /* 4870 */;
-import SpendingLimitUtils from "SpendingLimitUtils" /* 16333 */;
-import ParentalControlledUserSettingsDefinitions_mod from "ParentalControlledUserSettingsDefinitions" /* 16332 */;
+import SpendingLimitUtils from "SpendingLimitUtils" /* 16334 */;
+import ParentalControlledUserSettingsDefinitions_mod from "ParentalControlledUserSettingsDefinitions" /* 16333 */;
 import size from "module_2" /* 2 */;
 
 let oneTimePurchaseLimit;

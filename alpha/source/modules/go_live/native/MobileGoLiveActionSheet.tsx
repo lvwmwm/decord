@@ -1,10 +1,10 @@
-// Module ID: 10359
-// Function ID: 10360
+// Module ID: 10360
+// Function ID: 10361
 // Name: MobileGoLiveActionSheet
-// Dependencies: [32, 19, 6029, 6813, 4892, 4914, 4946, 1387, 5943, 1071, 5855, 21, 5043, 575, 1359, 5257, 10359, 2120, 1264, 504, 10360, 10375, 6379, 6380, 1654, 8420, 5996, 7324, 1112, 2587, 10376, 10378, 7055, 5634, 5729, 9636, 5271, 5275, 7480, 6140, 7251, 9587, 1091, 7253, 9752, 9598, 9637, 7549, 5641, 10355, 2]
+// Dependencies: [32, 19, 6029, 6813, 4892, 4914, 4946, 1387, 5943, 1071, 5855, 21, 5043, 575, 1359, 5257, 10360, 2120, 1264, 504, 10361, 10376, 6379, 6380, 1654, 8420, 5996, 7324, 1112, 2587, 10377, 10379, 7055, 5634, 5729, 9636, 5271, 5275, 7480, 6140, 7251, 9587, 1091, 7253, 9752, 9598, 9637, 7549, 5641, 10356, 2]
 // Exports: showMobileGoLiveActionSheet
 
-// Module 10359 (MobileGoLiveActionSheet)
+// Module 10360 (MobileGoLiveActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -21,9 +21,9 @@ import MobilePhoneIcon from "MobilePhoneIcon" /* 7324 */;
 import StreamActionCreators from "StreamActionCreators" /* 8420 */;
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9587 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9636 */;
-import getStreamSettingsForPreset from "getStreamSettingsForPreset" /* 10360 */;
-import SpeedometerIcon from "SpeedometerIcon" /* 10376 */;
-import ImageSparkleIcon from "ImageSparkleIcon" /* 10378 */;
+import getStreamSettingsForPreset from "getStreamSettingsForPreset" /* 10361 */;
+import SpeedometerIcon from "SpeedometerIcon" /* 10377 */;
+import ImageSparkleIcon from "ImageSparkleIcon" /* 10379 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 6029 */;
@@ -397,6 +397,6 @@ export function showMobileGoLiveActionSheet(location_stack) {
   const obj = { impressionName: discord_common_AnalyticsUtils.ImpressionNames.MOBILE_GO_LIVE_ACTION_SHEET, impressionProperties: obj2 };
   ActionSheetActionCreatorsDefault;
   obj2 = { location_stack };
-  const tmp2 = asyncRequire(10359, dependencyMap.paths);
+  const tmp2 = asyncRequire(10360, dependencyMap.paths);
   openLazy(tmp2, MobileGoLiveActionSheet_str, obj);
 }

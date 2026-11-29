@@ -1,7 +1,7 @@
 // Module ID: 16530
 // Function ID: 16531
 // Name: BountiesModal
-// Dependencies: [19, 21, 16531, 16532, 16586, 13855, 11626, 2]
+// Dependencies: [19, 21, 16531, 16532, 16586, 13856, 11628, 2]
 
 // Module 16530 (BountiesModal)
 import Fragment from "Fragment" /* 21 */;

@@ -1,10 +1,10 @@
-// Module ID: 11172
-// Function ID: 11173
+// Module ID: 11173
+// Function ID: 11174
 // Name: NameplateCardPreview
 // Dependencies: [17, 21, 5043, 575, 38, 2113, 2110, 9479, 1186, 2]
 // Exports: default
 
-// Module 11172 (NameplateCardPreview)
+// Module 11173 (NameplateCardPreview)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;

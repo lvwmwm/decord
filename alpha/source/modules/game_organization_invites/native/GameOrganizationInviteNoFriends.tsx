@@ -1,10 +1,10 @@
-// Module ID: 15383
-// Function ID: 15384
+// Module ID: 15384
+// Function ID: 15385
 // Name: GameOrganizationInviteNoFriends
 // Dependencies: [19, 21, 5043, 575, 5257, 5220, 6115, 5634, 1112, 2651, 5641, 2]
 // Exports: default
 
-// Module 15383 (GameOrganizationInviteNoFriends)
+// Module 15384 (GameOrganizationInviteNoFriends)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
 import _modDef2651 from "module_2651" /* 2651 */;

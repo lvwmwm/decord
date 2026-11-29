@@ -1,10 +1,10 @@
-// Module ID: 16886
-// Function ID: 16887
+// Module ID: 16894
+// Function ID: 16895
 // Name: SettingsAppearanceThemePickerScreen
-// Dependencies: [5, 32, 19, 17, 5067, 1238, 1387, 1192, 1191, 1193, 1194, 5068, 1082, 21, 5043, 575, 1379, 1112, 16887, 11758, 16889, 1495, 563, 5249, 1195, 1241, 5065, 5622, 16619, 5071, 1502, 6379, 6380, 7198, 8487, 8617, 1654, 1707, 5040, 5213, 5253, 5256, 16618, 16066, 16067, 6874, 5725, 5104, 9012, 5634, 7047, 6152, 7197, 16620, 16891, 8618, 16897, 16909, 16918, 7480, 10019, 2]
+// Dependencies: [5, 32, 19, 17, 5067, 1238, 1387, 1192, 1191, 1193, 1194, 5068, 1082, 21, 5043, 575, 1379, 1112, 16895, 11760, 16897, 1495, 563, 5249, 1195, 1241, 5065, 5622, 16621, 5071, 1502, 6379, 6380, 7198, 8487, 8617, 1654, 1707, 5040, 5213, 5253, 5256, 16620, 16067, 16068, 6874, 5725, 5104, 9012, 5634, 7047, 6152, 7197, 16622, 16899, 8618, 16905, 16917, 16926, 7480, 10020, 2]
 // Exports: default
 
-// Module 16886 (SettingsAppearanceThemePickerScreen)
+// Module 16894 (SettingsAppearanceThemePickerScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -14,14 +14,14 @@ import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5068 */;
 import MobileThemesUtils from "MobileThemesUtils" /* 5249 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import QuestTypes from "QuestTypes" /* 6874 */;
-import ThemeDarkIcon from "ThemeDarkIcon" /* 11758 */;
-import HexagonActionCreators from "HexagonActionCreators" /* 16066 */;
-import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 16067 */;
-import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues" /* 16618 */;
-import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 16619 */;
-import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 16620 */;
-import ThemeLightIcon from "ThemeLightIcon" /* 16887 */;
-import ThemeMidnightIcon from "ThemeMidnightIcon" /* 16889 */;
+import ThemeDarkIcon from "ThemeDarkIcon" /* 11760 */;
+import HexagonActionCreators from "HexagonActionCreators" /* 16067 */;
+import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 16068 */;
+import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues" /* 16620 */;
+import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 16621 */;
+import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 16622 */;
+import ThemeLightIcon from "ThemeLightIcon" /* 16895 */;
+import ThemeMidnightIcon from "ThemeMidnightIcon" /* 16897 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -420,7 +420,7 @@ function ThemePicker(defaultIndex) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -517,7 +517,7 @@ function ThemePicker(defaultIndex) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -556,7 +556,7 @@ function ThemePicker(defaultIndex) {
                 callback(tmp11);
                 close();
                 c2 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
           }
@@ -571,7 +571,7 @@ function ThemePicker(defaultIndex) {
           close();
         }
         c2 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp18) {
         c2 = 3;
         throw tmp18;
@@ -626,7 +626,7 @@ function ThemePicker(defaultIndex) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -670,7 +670,7 @@ function ThemePicker(defaultIndex) {
               closure_1_9.dispatch(data.data.action);
             }
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp21) {
             c4 = 3;
             throw tmp21;

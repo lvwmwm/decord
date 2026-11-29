@@ -1,10 +1,10 @@
-// Module ID: 9764
-// Function ID: 9765
+// Module ID: 9765
+// Function ID: 9766
 // Name: CustomEmojiContent
-// Dependencies: [19, 17, 7053, 4998, 5076, 1387, 1071, 21, 5043, 575, 2174, 1256, 9102, 5257, 9758, 504, 6379, 4997, 4992, 4967, 9542, 4868, 9765, 8109, 9759, 9762, 5725, 1112, 9766, 9768, 9770, 2120, 7745, 1186, 5641, 5730, 5634, 9771, 8088, 9772, 9773, 2]
+// Dependencies: [19, 17, 7053, 4998, 5076, 1387, 1071, 21, 5043, 575, 2174, 1256, 9102, 5257, 9759, 504, 6379, 4997, 4992, 4967, 9542, 4868, 9766, 8109, 9760, 9763, 5725, 1112, 9767, 9769, 9771, 2120, 7745, 1186, 5641, 5730, 5634, 9772, 8088, 9773, 9774, 2]
 // Exports: default
 
-// Module 9764 (CustomEmojiContent)
+// Module 9765 (CustomEmojiContent)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
@@ -16,10 +16,10 @@ import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
 import ExpressionSourceRecord from "ExpressionSourceRecord" /* 7053 */;
 import openUserSettings from "openUserSettings" /* 8109 */;
 import openPremiumModalDefault from "openPremiumModal" /* 9102 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 9762 */;
-import StarOutlineIcon from "StarOutlineIcon" /* 9766 */;
-import StarIcon from "StarIcon" /* 9768 */;
-import guild_GuildUtils from "guild/GuildUtils" /* 9771 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 9763 */;
+import StarOutlineIcon from "StarOutlineIcon" /* 9767 */;
+import StarIcon from "StarIcon" /* 9769 */;
+import guild_GuildUtils from "guild/GuildUtils" /* 9772 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import SubscriptionRoleStore from "SubscriptionRoleStore" /* 4998 */;
@@ -254,7 +254,7 @@ export default function CustomEmojiContent(emojiNode) {
       handleOpenEmojiOptionsMenu = function handleOpenEmojiOptionsMenu() {
         const obj = ActionSheetActionCreatorsDefault;
         const obj2 = { emojiSrc: emojiNode.src };
-        obj.openLazy(asyncRequire(9770, dependencyMap.paths), "EmojiOptionsActionSheet", obj2, "stack");
+        obj.openLazy(asyncRequire(9771, dependencyMap.paths), "EmojiOptionsActionSheet", obj2, "stack");
       };
       intl4 = tmp2(tmp3[27]).intl;
       obj18 = { color: expressionSourceGuild(tmp3[9]).colors.INTERACTIVE_TEXT_DEFAULT };
@@ -385,26 +385,21 @@ export default function CustomEmojiContent(emojiNode) {
         onPress: function handleAddRemoveFavorite() {
               let intl;
               let intl2;
-              const obj = ActionSheetActionCreatorsDefault;
-              obj.hideAllActionSheets();
-              const obj2 = AnalyticsUtilsDefault;
-              const obj3 = { nonce };
-              obj2.track(constants.CLOSE_POPOUT, obj3);
-              const obj4 = EmojiActionCreators;
+              const obj = EmojiActionCreators;
               if (isFavoriteEmoji) {
-                obj4.unfavoriteEmoji(customEmojiFromJoinedGuild);
-                const obj5 = { text: intl2.string(intl5.t.in1rga), icon: StarOutlineIcon.StarOutlineIcon };
+                obj.unfavoriteEmoji(customEmojiFromJoinedGuild);
+                const obj2 = { text: intl2.string(intl5.t.in1rga), icon: StarOutlineIcon.StarOutlineIcon };
                 const open2 = ToastActionCreatorsDefault.open;
                 ToastActionCreatorsDefault;
-                intl2 = tmp5(1112).intl;
-                open2("EMOJI_UNFAVORITED", obj5);
+                intl2 = intl5.intl;
+                open2("EMOJI_UNFAVORITED", obj2);
               } else {
-                obj4.favoriteEmoji(customEmojiFromJoinedGuild);
-                obj6 = { text: intl.string(intl5.t.mE2e8A), icon: StarIcon.StarIcon, iconColor: nativeDefault.colors.ICON_FEEDBACK_WARNING };
+                obj.favoriteEmoji(customEmojiFromJoinedGuild);
+                const obj3 = { text: intl.string(intl5.t.mE2e8A), icon: StarIcon.StarIcon, iconColor: nativeDefault.colors.ICON_FEEDBACK_WARNING };
                 const open = ToastActionCreatorsDefault.open;
                 ToastActionCreatorsDefault;
-                intl = tmp5(1112).intl;
-                open("EMOJI_FAVORITED", obj6);
+                intl = intl5.intl;
+                open("EMOJI_FAVORITED", obj3);
               }
             }
       };

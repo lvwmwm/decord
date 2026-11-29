@@ -1,15 +1,15 @@
-// Module ID: 16715
-// Function ID: 16716
+// Module ID: 16723
+// Function ID: 16724
 // Name: useAdRefreshLoop
-// Dependencies: [19, 8363, 6871, 9894, 8364, 6962, 9925, 16716, 6874, 504, 2]
+// Dependencies: [19, 8363, 6871, 9895, 8364, 6962, 9926, 16724, 6874, 504, 2]
 // Exports: useAdRefreshLoop
 
-// Module 16715 (useAdRefreshLoop)
+// Module 16723 (useAdRefreshLoop)
 import react from "react" /* 19 */;
 import QuestConstants from "QuestConstants" /* 6871 */;
 import DiscordAppStateDefault from "DiscordAppState" /* 6962 */;
-import QuestsEligibility from "QuestsEligibility" /* 9894 */;
-import AdDeliveryActionCreators from "AdDeliveryActionCreators" /* 9925 */;
+import QuestsEligibility from "QuestsEligibility" /* 9895 */;
+import AdDeliveryActionCreators from "AdDeliveryActionCreators" /* 9926 */;
 import AdDeliveryStore from "AdDeliveryStore" /* 8363 */;
 import size from "module_2" /* 2 */;
 
@@ -17,7 +17,7 @@ const require = globalThis.__r;
 let _require;
 
 function maybeRefreshAd(arr, QUEST_HOME_BANNER_DESKTOP, fn, arg3, refetchOnFocus) {
-  const f111125 = (item) => {
+  const f111180 = (item) => {
     const obj = require("AdDecisionUtils");
     return obj.isAdDecisionValid(item);
   };
@@ -25,8 +25,8 @@ function maybeRefreshAd(arr, QUEST_HOME_BANNER_DESKTOP, fn, arg3, refetchOnFocus
   const isEligibleForQuests = obj.getIsEligibleForQuests();
   let tmp5 = !isEligibleForQuests;
   if (isEligibleForQuests) {
-    tmp5 = arr.length > 0 && arr.every(f111125);
-    arr.length > 0 && arr.every(f111125);
+    tmp5 = arr.length > 0 && arr.every(f111180);
+    arr.length > 0 && arr.every(f111180);
   }
   if (!tmp5) {
     const obj2 = DiscordAppStateDefault;
@@ -38,7 +38,7 @@ function maybeRefreshAd(arr, QUEST_HOME_BANNER_DESKTOP, fn, arg3, refetchOnFocus
       }
     } else if (arr.length > 0) {
       const _Math = Math;
-      const clearQuestAdDecision = tmp2(9925).clearQuestAdDecision;
+      const clearQuestAdDecision = tmp2(9926).clearQuestAdDecision;
       const items = [];
       AdDeliveryActionCreators;
       HermesBuiltin.arraySpread(items, arr.map((ttlMillis) => ttlMillis.ttlMillis), 0);

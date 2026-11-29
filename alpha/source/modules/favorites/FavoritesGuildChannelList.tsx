@@ -1,16 +1,16 @@
-// Module ID: 18068
-// Function ID: 18069
+// Module ID: 18076
+// Function ID: 18077
 // Name: FavoritesGuildChannelList
-// Dependencies: [32, 19, 4891, 5849, 5775, 6931, 4977, 4896, 7474, 4892, 8286, 4914, 4975, 6932, 4946, 6167, 4895, 4974, 4905, 8293, 1082, 8287, 1195, 10756, 12, 10755, 1255, 10743, 2]
+// Dependencies: [32, 19, 4891, 5849, 5775, 6931, 4977, 4896, 7474, 4892, 8286, 4914, 4975, 6932, 4946, 6167, 4895, 4974, 4905, 8293, 1082, 8287, 1195, 10757, 12, 10756, 1255, 10744, 2]
 // Exports: useFavoritesGuildChannelList
 
-// Module 18068 (FavoritesGuildChannelList)
+// Module 18076 (FavoritesGuildChannelList)
 import Constants from "Constants" /* 1082 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
 import createFavoritesGuildChannelRecord from "createFavoritesGuildChannelRecord" /* 4974 */;
 import ChannelListState from "ChannelListState" /* 8287 */;
 import GuildSidebarConstants from "GuildSidebarConstants" /* 8293 */;
-import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10756 */;
+import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10757 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
@@ -92,7 +92,7 @@ function computeFavoritesState(favoriteChannels, arg1) {
   let closure_12;
   let closure_3;
   let closure_4;
-  const f133353 = (arg0) => {
+  const f133428 = (arg0) => {
     let position;
     let record;
     let sum;
@@ -129,7 +129,7 @@ function computeFavoritesState(favoriteChannels, arg1) {
     let tmp2 = FavoriteStore;
     favoriteChannels = FavoriteStore.getFavoriteChannels();
   }
-  let obj2 = favoriteChannels(10755);
+  let obj2 = favoriteChannels(10756);
   set = new Set(obj2.getAutoAddedThreadsCategoryIds(favoriteChannels));
   const isGuildCollapsedResult = UserGuildSettingsStore.isGuildCollapsed(id);
   dependencyMap = isGuildCollapsedResult;
@@ -272,14 +272,14 @@ function computeFavoritesState(favoriteChannels, arg1) {
           activeJoinedUnreadThreadsForParent = closure_3_6.getActiveJoinedRelevantThreadsForParent(isPrivate.guild_id, isPrivate.id);
         });
         const found = mapped.filter(favoriteChannels(_undefined[26]).isNotNullish);
-        const iter = found.sortBy(f133353);
+        const iter = found.sortBy(f133428);
         closure_7 = iter.value();
       }
       return closure_7;
     },
     set: undefined
   });
-  let obj5 = favoriteChannels(10743);
+  let obj5 = favoriteChannels(10744);
   const favoritesCategories = obj5.getFavoritesCategories(favoriteChannels);
   let found = favoritesCategories.filter((id) => null != id.id);
   let mapped = found.map((id) => {
@@ -416,7 +416,7 @@ function computeFavoritesState(favoriteChannels, arg1) {
               });
               let tmp4 = items;
               const found = mapped.filter(items(_undefined[26]).isNotNullish);
-              const iter = found.sortBy(f133353);
+              const iter = found.sortBy(f133428);
               closure_1 = iter.value();
             }
             return closure_1;

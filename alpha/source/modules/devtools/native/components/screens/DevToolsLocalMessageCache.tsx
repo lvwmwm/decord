@@ -1,10 +1,10 @@
-// Module ID: 17218
-// Function ID: 17219
+// Module ID: 17226
+// Function ID: 17227
 // Name: DevToolsLocalMessageCache
 // Dependencies: [17, 4892, 21, 5043, 575, 6144, 6115, 6140, 8263, 5634, 2]
 // Exports: default
 
-// Module 17218 (DevToolsLocalMessageCache)
+// Module 17226 (DevToolsLocalMessageCache)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5634 */;

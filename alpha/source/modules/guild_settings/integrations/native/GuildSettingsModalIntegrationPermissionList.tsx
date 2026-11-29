@@ -1,16 +1,16 @@
-// Module ID: 20087
-// Function ID: 20088
+// Module ID: 20096
+// Function ID: 20097
 // Name: GuildSettingsModalIntegrationPermissionList
-// Dependencies: [19, 21, 5043, 18809, 7186, 7247, 575, 6115, 5634, 18800, 6140, 2]
+// Dependencies: [19, 21, 5043, 18817, 7186, 7247, 575, 6115, 5634, 18808, 6140, 2]
 // Exports: default
 
-// Module 20087 (GuildSettingsModalIntegrationPermissionList)
+// Module 20096 (GuildSettingsModalIntegrationPermissionList)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import Stack_Stack from "Stack/Stack" /* 6115 */;
 import TableRowGroup from "TableRowGroup" /* 6140 */;
-import getGuildPermissionNameDefault from "getGuildPermissionName" /* 18800 */;
-import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 18809 */;
+import getGuildPermissionNameDefault from "getGuildPermissionName" /* 18808 */;
+import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 18817 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5043 */;

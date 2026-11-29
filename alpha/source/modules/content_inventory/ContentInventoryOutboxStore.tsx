@@ -1,9 +1,9 @@
-// Module ID: 11138
-// Function ID: 11139
+// Module ID: 11139
+// Function ID: 11140
 // Name: ContentInventoryOutboxStore
 // Dependencies: [504, 8757, 572, 2]
 
-// Module 11138 (ContentInventoryOutboxStore)
+// Module 11139 (ContentInventoryOutboxStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import matchUtils from "matchUtils" /* 8757 */;

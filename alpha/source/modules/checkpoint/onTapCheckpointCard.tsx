@@ -1,10 +1,10 @@
-// Module ID: 12625
-// Function ID: 12626
+// Module ID: 12626
+// Function ID: 12627
 // Name: onTapCheckpointCard
-// Dependencies: [5, 4892, 6769, 12626, 12633, 2]
+// Dependencies: [5, 4892, 6769, 12627, 12634, 2]
 // Exports: onTapCheckpointCard
 
-// Module 12625 (onTapCheckpointCard)
+// Module 12626 (onTapCheckpointCard)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import size from "module_2" /* 2 */;
@@ -46,9 +46,9 @@ let obj = function _onTapCheckpointCard() {
         c4 = 3;
         return { value, done: true };
       }
-      await "HermesInternal";
+      await "JSON";
       ({ message: c0, authorId: c1 } = closure_0);
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;

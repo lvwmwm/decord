@@ -1,10 +1,10 @@
-// Module ID: 12125
-// Function ID: 12126
+// Module ID: 12127
+// Function ID: 12128
 // Name: ChannelMembersActionSheet
-// Dependencies: [19, 17, 4892, 4955, 4949, 4914, 4975, 1071, 21, 5043, 575, 1629, 504, 1501, 5659, 12126, 8527, 1112, 5271, 7507, 6152, 5257, 8112, 12127, 10455, 8090, 12124, 10550, 7941, 5275, 8556, 5634, 2]
+// Dependencies: [19, 17, 4892, 4955, 4949, 4914, 4975, 1071, 21, 5043, 575, 1629, 504, 1501, 5659, 12128, 8527, 1112, 5271, 7507, 6152, 5257, 8112, 12129, 10456, 8090, 12126, 10551, 7941, 5275, 8556, 5634, 2]
 // Exports: default
 
-// Module 12125 (ChannelMembersActionSheet)
+// Module 12127 (ChannelMembersActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,11 +17,11 @@ import useChannelNameDefault from "useChannelName" /* 5659 */;
 import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8112 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 8527 */;
 import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 8556 */;
-import SettingsIcon from "SettingsIcon" /* 10455 */;
-import GroupPlusIcon from "GroupPlusIcon" /* 10550 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12124 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12126 */;
-import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12127 */;
+import SettingsIcon from "SettingsIcon" /* 10456 */;
+import GroupPlusIcon from "GroupPlusIcon" /* 10551 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12126 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12128 */;
+import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12129 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import GuildMemberStore from "GuildMemberStore" /* 4955 */;

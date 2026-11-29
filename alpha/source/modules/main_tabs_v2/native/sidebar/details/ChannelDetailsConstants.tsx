@@ -1,9 +1,9 @@
-// Module ID: 11410
-// Function ID: 11411
+// Module ID: 11411
+// Function ID: 11412
 // Name: ChannelDetailsConstants
 // Dependencies: [9020, 2]
 
-// Module 11410 (ChannelDetailsConstants)
+// Module 11411 (ChannelDetailsConstants)
 import SearchConstants from "SearchConstants" /* 9020 */;
 import size from "module_2" /* 2 */;
 

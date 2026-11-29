@@ -1,22 +1,22 @@
-// Module ID: 16797
-// Function ID: 16798
+// Module ID: 16805
+// Function ID: 16806
 // Name: QuestDockEnrolledBody
-// Dependencies: [5, 19, 17, 8375, 16685, 6871, 16687, 21, 5043, 575, 16691, 16688, 8620, 16681, 16724, 6874, 16720, 16719, 16722, 16721, 1629, 8390, 2]
+// Dependencies: [5, 19, 17, 8375, 16693, 6871, 16695, 21, 5043, 575, 16699, 16696, 8620, 16689, 16732, 6874, 16728, 16727, 16730, 16729, 1629, 8390, 2]
 
-// Module 16797 (QuestDockEnrolledBody)
+// Module 16805 (QuestDockEnrolledBody)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
 import QuestTypes from "QuestTypes" /* 6874 */;
-import QuestBottomSheet from "QuestBottomSheet" /* 16719 */;
-import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 16720 */;
-import QuestBottomSheetFooterDefault from "QuestBottomSheetFooter" /* 16722 */;
+import QuestBottomSheet from "QuestBottomSheet" /* 16727 */;
+import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 16728 */;
+import QuestBottomSheetFooterDefault from "QuestBottomSheetFooter" /* 16730 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import QuestStore from "QuestStore" /* 8375 */;
-import QuestDockStore from "QuestDockStore" /* 16685 */;
+import QuestDockStore from "QuestDockStore" /* 16693 */;
 import QuestConstants from "QuestConstants" /* 6871 */;
-import QuestDockConstants from "QuestDockConstants" /* 16687 */;
+import QuestDockConstants from "QuestDockConstants" /* 16695 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
 import size from "module_2" /* 2 */;
@@ -83,7 +83,7 @@ function EnrolledBodyWatchTask(quest) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -130,7 +130,7 @@ function EnrolledBodyWatchTask(quest) {
               c1(constants.COLLAPSED);
             }
             c2 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp24) {
             c2 = 3;
             throw tmp24;
@@ -209,10 +209,10 @@ const memoResult = react.memo(function QuestDockEnrolledBody() {
   let items2;
   let minExpandedContentHeight;
   let tmp5Result;
-  let obj = minExpandedContentHeight(16721);
+  let obj = minExpandedContentHeight(16729);
   const questDockQuest = obj.useQuestDockQuest();
   const tmp2 = closure_15();
-  minExpandedContentHeight = react.useContext(minExpandedContentHeight(16688).QuestDockGestureContext).minExpandedContentHeight;
+  minExpandedContentHeight = react.useContext(minExpandedContentHeight(16696).QuestDockGestureContext).minExpandedContentHeight;
   const items = [minExpandedContentHeight];
   const bottom = useSafeAreaInsetsDefault().bottom;
   const items1 = [minExpandedContentHeight];

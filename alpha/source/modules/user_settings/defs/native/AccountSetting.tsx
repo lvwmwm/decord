@@ -1,13 +1,13 @@
-// Module ID: 16188
-// Function ID: 16189
+// Module ID: 16189
+// Function ID: 16190
 // Name: AccountSetting
-// Dependencies: [1071, 11970, 1112, 11411, 16189, 2]
+// Dependencies: [1071, 11972, 1112, 11412, 16190, 2]
 
-// Module 16188 (AccountSetting)
+// Module 16189 (AccountSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import UserCircleIcon from "UserCircleIcon" /* 11411 */;
-import SettingBuilders from "SettingBuilders" /* 11970 */;
+import UserCircleIcon from "UserCircleIcon" /* 11412 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

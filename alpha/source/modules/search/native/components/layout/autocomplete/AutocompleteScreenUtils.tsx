@@ -1,10 +1,10 @@
-// Module ID: 19069
-// Function ID: 19070
+// Module ID: 19080
+// Function ID: 19081
 // Name: AutocompleteScreenUtils
-// Dependencies: [4955, 4985, 1387, 13308, 9020, 1071, 1112, 9001, 5739, 14738, 11091, 9619, 10640, 7153, 13523, 10642, 12417, 12278, 19070, 13301, 5099, 2]
+// Dependencies: [4955, 4985, 1387, 13309, 9020, 1071, 1112, 9001, 5739, 14739, 11092, 9619, 10641, 7153, 13524, 10643, 12418, 12279, 19081, 13302, 5099, 2]
 // Exports: getSearchFilterAuthorTypeIcon, getSearchFilterHasIcon, getSearchQueryChannelIds, getSearchQueryUserIds, toSearchListChannelItem, toSearchListUserItem
 
-// Module 19069 (AutocompleteScreenUtils)
+// Module 19080 (AutocompleteScreenUtils)
 import Constants from "Constants" /* 1071 */;
 import intl10 from "intl" /* 1112 */;
 import UserUtilsDefault from "UserUtils" /* 5099 */;
@@ -13,19 +13,19 @@ import ImageIcon from "ImageIcon" /* 7153 */;
 import ForwardingIconDefault from "ForwardingIcon" /* 9001 */;
 import SearchConstants from "SearchConstants" /* 9020 */;
 import AttachmentIcon from "AttachmentIcon" /* 9619 */;
-import VideoIcon from "VideoIcon" /* 10640 */;
-import StickerIcon from "StickerIcon" /* 10642 */;
-import PollsIcon from "PollsIcon" /* 11091 */;
-import RobotIcon from "RobotIcon" /* 12278 */;
-import UserIcon from "UserIcon" /* 12417 */;
-import SearchUtils from "SearchUtils" /* 13301 */;
-import SoundboardIcon from "SoundboardIcon" /* 13523 */;
-import EmbedIcon from "EmbedIcon" /* 14738 */;
-import WebhookIcon from "WebhookIcon" /* 19070 */;
+import VideoIcon from "VideoIcon" /* 10641 */;
+import StickerIcon from "StickerIcon" /* 10643 */;
+import PollsIcon from "PollsIcon" /* 11092 */;
+import RobotIcon from "RobotIcon" /* 12279 */;
+import UserIcon from "UserIcon" /* 12418 */;
+import SearchUtils from "SearchUtils" /* 13302 */;
+import SoundboardIcon from "SoundboardIcon" /* 13524 */;
+import EmbedIcon from "EmbedIcon" /* 14739 */;
+import WebhookIcon from "WebhookIcon" /* 19081 */;
 import GuildMemberStore from "GuildMemberStore" /* 4955 */;
 import RelationshipStore from "RelationshipStore" /* 4985 */;
 import UserStore from "UserStore" /* 1387 */;
-import SearchQueryStore from "SearchQueryStore" /* 13308 */;
+import SearchQueryStore from "SearchQueryStore" /* 13309 */;
 import size from "module_2" /* 2 */;
 
 let set;

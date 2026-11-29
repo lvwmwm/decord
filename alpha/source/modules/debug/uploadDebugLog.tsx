@@ -1,10 +1,10 @@
-// Module ID: 10701
-// Function ID: 10702
+// Module ID: 10702
+// Function ID: 10703
 // Name: uploadDebugLog
 // Dependencies: [1071, 1285, 2]
 // Exports: default
 
-// Module 10701 (uploadDebugLog)
+// Module 10702 (uploadDebugLog)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1285 */;
 import size from "module_2" /* 2 */;

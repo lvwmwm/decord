@@ -1,10 +1,10 @@
-// Module ID: 18080
-// Function ID: 18081
+// Module ID: 18088
+// Function ID: 18089
 // Name: useGuildsBarGesture
-// Dependencies: [5, 19, 17, 4914, 6164, 18081, 18078, 1654, 551, 5259, 5050, 12, 1242, 1112, 7428, 17757, 5607, 575, 4958, 11544, 1263, 6991, 6018, 9070, 1379, 1629, 5273, 18082, 18083, 9070, 16691, 5303, 1707, 2]
+// Dependencies: [5, 19, 17, 4914, 6164, 18089, 18086, 1654, 551, 5259, 5050, 12, 1242, 1112, 7428, 17765, 5607, 575, 4958, 11546, 1263, 6991, 6018, 9070, 1379, 1629, 5273, 18090, 18091, 9070, 16699, 5303, 1707, 2]
 // Exports: default
 
-// Module 18080 (useGuildsBarGesture)
+// Module 18088 (useGuildsBarGesture)
 import react_native from "react-native" /* 17 */;
 import intl15 from "intl" /* 1112 */;
 import SentryUtilsDefault from "SentryUtils" /* 1242 */;
@@ -20,8 +20,8 @@ import ContextMenuState from "ContextMenuState" /* 9070 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 4914 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18081 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18078 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18089 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18086 */;
 import "module_1654";
 import module_1654_mod from "module_1654" /* 1654 */;
 import debounce from "debounce" /* 551 */;
@@ -268,7 +268,7 @@ function getItemAndNodeFromTouchEvent(arg0, arg1, fastListRef, map) {
     sectionItemFromPosition = current.getSectionItemFromPosition(bound, map);
   }
   if (sectionItemFromPosition == null) {
-    sectionItemFromPosition = { item: "sa", positionPercentage: false };
+    sectionItemFromPosition = { item: "fileFinishedImporting", positionPercentage: false };
   }
   const item = sectionItemFromPosition.item;
   let tmp6;
@@ -594,7 +594,7 @@ export default function useGuildsBarGesture() {
                             const obj3 = { value, done: true };
                             return obj3;
                           } else {
-                            return { value: "HermesInternal", done: null };
+                            return { value: "JSON", done: "JSON" };
                           }
                         } else {
                           let c3;
@@ -631,7 +631,7 @@ export default function useGuildsBarGesture() {
                                 c3 = 0;
                               }
                               c0 = 3;
-                              return { value: "HermesInternal", done: null };
+                              return { value: "JSON", done: "JSON" };
                             }
                           } catch (tmp8) {
                             closure_2 = tmp8;
@@ -702,7 +702,7 @@ export default function useGuildsBarGesture() {
         const close = menu.requestClose(-1 === activeIndex.get());
       }
     }
-    setStateShallow({ dragSpecs: "displayName", overSpecs: "isArray" });
+    setStateShallow({ dragSpecs: "t", overSpecs: "formatToPlainString" });
     const value = gestureState.get();
     if (null != value.mode) {
       const obj10 = { mode: null };
@@ -834,7 +834,7 @@ export default function useGuildsBarGesture() {
             showContextMenu(size);
           }
         }
-        const obj9 = { dragSpecs: obj3, overSpecs: "Array", windowSize: sum };
+        const obj9 = { dragSpecs: obj3, overSpecs: "t", windowSize: sum };
         setStateShallow(obj9);
         const obj10 = { mode: "pressed", initialY: absoluteY, initialX: absoluteX, absoluteY, absoluteX };
         const result1 = gestureState.set(obj10);

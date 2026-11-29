@@ -1,9 +1,9 @@
-// Module ID: 15881
-// Function ID: 15882
+// Module ID: 15882
+// Function ID: 15883
 // Name: definitions
-// Dependencies: [1082, 10192, 7768, 10218, 1092, 5687, 2173, 5781, 2146, 15882, 15878, 15883, 5777, 6015, 11376, 15884, 2]
+// Dependencies: [1082, 10193, 7768, 10219, 1092, 5687, 2173, 5781, 2146, 15883, 15879, 15884, 5777, 6015, 11377, 15885, 2]
 
-// Module 15881 (definitions)
+// Module 15882 (definitions)
 import Constants2 from "Constants" /* 1082 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2146 */;
@@ -13,13 +13,13 @@ import InviteTargetTypes from "InviteTargetTypes" /* 5777 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 5781 */;
 import ActivityTypes from "ActivityTypes" /* 6015 */;
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7768 */;
-import ActivityPlatform from "ActivityPlatform" /* 10218 */;
-import StatusDisplayTypes from "StatusDisplayTypes" /* 11376 */;
-import ThermalStates from "ThermalStates" /* 15878 */;
-import SKUTypes from "SKUTypes" /* 15882 */;
-import discord_common_helpers from "discord_common/helpers" /* 15883 */;
-import contextMenuIcons from "contextMenuIcons" /* 15884 */;
-import Constants from "Constants" /* 10192 */;
+import ActivityPlatform from "ActivityPlatform" /* 10219 */;
+import StatusDisplayTypes from "StatusDisplayTypes" /* 11377 */;
+import ThermalStates from "ThermalStates" /* 15879 */;
+import SKUTypes from "SKUTypes" /* 15883 */;
+import discord_common_helpers from "discord_common/helpers" /* 15884 */;
+import contextMenuIcons from "contextMenuIcons" /* 15885 */;
+import Constants from "Constants" /* 10193 */;
 import size_mod from "module_2" /* 2 */;
 
 let ActivityIntent;
@@ -1258,7 +1258,7 @@ let obj14 = {
 };
 let obj15 = {
   embeddedAppSDK: true,
-  request: "Array",
+  request: "t",
   response(string) {
     let stringResult;
     const obj = { image_url: stringResult.required() };
@@ -1268,7 +1268,7 @@ let obj15 = {
 };
 let obj16 = {
   embeddedAppSDK: true,
-  response: "Array",
+  response: "t",
   request(string) {
     let requiredResult;
     const obj = { mediaUrl: requiredResult.max(1024) };
@@ -1329,7 +1329,7 @@ let obj17 = {
     return obj;
   }
 };
-let obj18 = { embeddedAppSDK: true, request: "Array", response: ActivityInstanceParticipants };
+let obj18 = { embeddedAppSDK: true, request: "t", response: ActivityInstanceParticipants };
 let obj19 = {
   request(string) {
     let maxResult;
@@ -1346,7 +1346,7 @@ let obj19 = {
   }
 };
 let obj20 = {
-  request: "Array",
+  request: "t",
   response(object) {
     return VoiceCapabilities(object);
   }
@@ -1389,7 +1389,7 @@ let obj21 = {
   }
 };
 let obj22 = {
-  request: "Array",
+  request: "t",
   response(string) {
     let allowResult;
     let allowResult1;
@@ -1717,7 +1717,7 @@ let obj24 = {
   }
 };
 let obj25 = {
-  request: "Array",
+  request: "t",
   response(boolean) {
     let booleanResult;
     let booleanResult1;
@@ -1731,7 +1731,7 @@ let obj25 = {
   }
 };
 let obj26 = {
-  request: "Array",
+  request: "t",
   response(boolean) {
     let booleanResult;
     let validResult;
@@ -2040,7 +2040,7 @@ const obj35 = {
   }
 };
 const obj36 = {
-  request: "Array",
+  request: "t",
   response(boolean) {
     let booleanResult;
     const obj = { hidden: booleanResult.required() };
@@ -2090,7 +2090,7 @@ const obj38 = {
   }
 };
 const obj39 = {
-  request: "Array",
+  request: "t",
   response(array) {
     let items;
     let obj2;
@@ -2176,7 +2176,7 @@ const obj41 = {
 };
 const obj42 = {
   embeddedAppSDK: true,
-  request: "Array",
+  request: "t",
   response(array) {
     let items;
     let numberResult;
@@ -2213,11 +2213,11 @@ const obj43 = {
     minResult = stringResult1.min(0);
     return obj;
   },
-  response: "Path"
+  response: "formatToPlainString"
 };
 const obj44 = {
   embeddedAppSDK: true,
-  request: "Array",
+  request: "t",
   response(object) {
     let obj2;
     let obj8;
@@ -2253,7 +2253,7 @@ const obj45 = {
 };
 const obj46 = {
   embeddedAppSDK: true,
-  request: "Array",
+  request: "t",
   response(arg0) {
     const obj = User(arg0);
     return obj.allow(null);
@@ -2288,7 +2288,7 @@ const obj48 = {
 };
 const obj49 = {
   embeddedAppSDK: true,
-  request: "Array",
+  request: "t",
   response(string) {
     let allowResult;
     let allowResult1;
@@ -2306,7 +2306,7 @@ const obj49 = {
 };
 const obj50 = {
   embeddedAppSDK: true,
-  request: "Array",
+  request: "t",
   response(string) {
     let stringResult;
     const obj = { ticket: stringResult.required() };
@@ -2346,7 +2346,7 @@ const obj52 = {
   }
 };
 const obj53 = {
-  request: "Array",
+  request: "t",
   response(number) {
     let obj2;
     const obj = { layout_mode: obj2.required() };
@@ -2355,7 +2355,7 @@ const obj53 = {
   }
 };
 const obj54 = {
-  request: "Array",
+  request: "t",
   response(boolean) {
     let booleanResult;
     const obj = { opened: booleanResult.required() };
@@ -2390,11 +2390,11 @@ const obj56 = {
     maxResult1 = stringResult1.max(1000);
     return obj;
   },
-  response: "Path"
+  response: "formatToPlainString"
 };
 const obj57 = {
   embeddedAppSDK: true,
-  request: "Array",
+  request: "t",
   response(boolean) {
     let booleanResult;
     const obj = { enabled: booleanResult.required() };
@@ -2404,7 +2404,7 @@ const obj57 = {
 };
 const obj58 = {
   embeddedAppSDK: true,
-  request: "Array",
+  request: "t",
   response(boolean) {
     let booleanResult;
     const obj = { iosKeyboardResizesView: booleanResult.optional() };
@@ -2414,7 +2414,7 @@ const obj58 = {
 };
 const obj59 = {
   embeddedAppSDK: true,
-  request: "Array",
+  request: "t",
   response(string) {
     let stringResult;
     const obj = { locale: stringResult.required() };
@@ -2434,7 +2434,7 @@ const obj60 = {
     obj4 = joiEnum(number, "EmbeddedActivityOrientationLockState", { nullable: true });
     return obj;
   },
-  response: "Path"
+  response: "formatToPlainString"
 };
 const obj61 = {
   embeddedAppSDK: true,
@@ -2472,7 +2472,7 @@ const obj62 = {
 };
 const obj63 = {
   embeddedAppSDK: true,
-  request: "Array",
+  request: "t",
   response(string) {
     let metaResult;
     const obj = { permissions: metaResult.required() };
@@ -2484,7 +2484,7 @@ const obj63 = {
 };
 const obj64 = {
   embeddedAppSDK: true,
-  request: "Array",
+  request: "t",
   response(array) {
     let itemsResult;
     const obj = { skus: itemsResult.required() };
@@ -2495,7 +2495,7 @@ const obj64 = {
 };
 const obj65 = {
   embeddedAppSDK: true,
-  request: "Array",
+  request: "t",
   response(array) {
     let itemsResult;
     const obj = { entitlements: itemsResult.required() };
@@ -2564,7 +2564,7 @@ const obj68 = {
   }
 };
 const obj69 = {
-  request: "Array",
+  request: "t",
   response(arg0) {
     const obj = Channel(arg0);
     return obj.allow(null);
@@ -2714,7 +2714,7 @@ const obj73 = {
   }
 };
 const obj74 = {
-  request: "Array",
+  request: "t",
   response(array) {
     let allowResult;
     let itemsResult;
@@ -3025,7 +3025,7 @@ const obj80 = {
 };
 const obj81 = {
   embeddedAppSDK: true,
-  subscribeArgs: "Array",
+  subscribeArgs: "t",
   payload(number) {
     let obj2;
     const obj = { layout_mode: obj2.required() };
@@ -3035,7 +3035,7 @@ const obj81 = {
 };
 const obj82 = {
   embeddedAppSDK: true,
-  subscribeArgs: "Array",
+  subscribeArgs: "t",
   payload(arg0) {
     return User(arg0);
   }
@@ -3055,7 +3055,7 @@ const obj83 = {
 };
 const obj84 = {
   embeddedAppSDK: true,
-  subscribeArgs: "Array",
+  subscribeArgs: "t",
   payload(object) {
     let obj2;
     const obj = { entitlement: obj2.required() };
@@ -3065,7 +3065,7 @@ const obj84 = {
 };
 const obj85 = {
   embeddedAppSDK: true,
-  subscribeArgs: "Array",
+  subscribeArgs: "t",
   payload(number) {
     let obj2;
     const obj = { thermal_state: obj2.required() };
@@ -3073,10 +3073,10 @@ const obj85 = {
     return obj;
   }
 };
-const obj86 = { embeddedAppSDK: true, subscribeArgs: "Array", payload: ActivityInstanceParticipants };
+const obj86 = { embeddedAppSDK: true, subscribeArgs: "t", payload: ActivityInstanceParticipants };
 const obj87 = {
   embeddedAppSDK: true,
-  subscribeArgs: "Array",
+  subscribeArgs: "t",
   payload: function Relationship(object) {
     let numberResult;
     let obj2;
@@ -3097,7 +3097,7 @@ const obj87 = {
 };
 const obj88 = {
   embeddedAppSDK: true,
-  subscribeArgs: "Array",
+  subscribeArgs: "t",
   payload(string) {
     let obj4;
     let stringResult;
@@ -3153,6 +3153,6 @@ let size = size_mod;
 const result = size.fileFinishedImporting("../discord_common/js/packages/rpc-schema/definitions.tsx");
 
 export { RPCEnums };
-export const RPCCommandSchemas = { [discord_common_helpers.RPCCommand.INITIATE_IMAGE_UPLOAD]: obj15, [discord_common_helpers.RPCCommand.OPEN_SHARE_MOMENT_DIALOG]: obj16, [discord_common_helpers.RPCCommand.AUTHENTICATE]: obj17, [discord_common_helpers.RPCCommand.GET_ACTIVITY_INSTANCE_CONNECTED_PARTICIPANTS]: obj18, [discord_common_helpers.RPCCommand.RELAUNCH_FRAME]: obj19, [discord_common_helpers.RPCCommand.GET_VOICE_CAPABILITIES]: obj20, [discord_common_helpers.RPCCommand.GET_VOICE_SESSION_PARTICIPANTS]: obj21, [discord_common_helpers.RPCCommand.START_VOICE_SESSION]: obj22, [discord_common_helpers.RPCCommand.UPDATE_VOICE_SPATIAL]: obj23, [discord_common_helpers.RPCCommand.SET_VOICE_SPATIAL_ACOUSTICS]: obj24, [discord_common_helpers.RPCCommand.ENABLE_VOICE_SPATIAL]: obj11, [discord_common_helpers.RPCCommand.DISABLE_VOICE_SPATIAL]: obj11, [discord_common_helpers.RPCCommand.STOP_VOICE_SESSION]: obj11, [discord_common_helpers.RPCCommand.GET_APPLICATION_STREAMING_VIEW_CAPABILITIES]: obj25, [discord_common_helpers.RPCCommand.START_APPLICATION_STREAMING_VIEW]: obj13, [discord_common_helpers.RPCCommand.SUSPEND_APPLICATION_STREAMING_VIEW]: obj11, [discord_common_helpers.RPCCommand.RESUME_APPLICATION_STREAMING_VIEW]: obj11, [discord_common_helpers.RPCCommand.SET_APPLICATION_STREAMING_VIEW_FIT]: obj12, [discord_common_helpers.RPCCommand.WATCH_APPLICATION_STREAMING_VIEW_ON_DISCORD]: obj11, [discord_common_helpers.RPCCommand.STOP_APPLICATION_STREAMING_VIEW]: obj11, [discord_common_helpers.RPCCommand.GET_CAMERA_VIEW_CAPABILITIES]: obj26, [discord_common_helpers.RPCCommand.START_CAMERA_VIEW]: obj13, [discord_common_helpers.RPCCommand.SUSPEND_CAMERA_VIEW]: obj11, [discord_common_helpers.RPCCommand.RESUME_CAMERA_VIEW]: obj11, [discord_common_helpers.RPCCommand.SET_CAMERA_VIEW_FIT]: obj12, [discord_common_helpers.RPCCommand.STOP_CAMERA_VIEW]: obj11, [discord_common_helpers.RPCCommand.SHARE_INTERACTION]: obj27, [discord_common_helpers.RPCCommand.SHARE_LINK]: obj28, [discord_common_helpers.RPCCommand.SHARE_CONTENT]: obj29, [discord_common_helpers.RPCCommand.OPEN_CONTEXT_MENU]: obj30, [discord_common_helpers.RPCCommand.OPEN_USER_POPOUT]: obj31, [discord_common_helpers.RPCCommand.OPEN_MEDIA_VIEWER]: obj32, [discord_common_helpers.RPCCommand.OPEN_USER_PROFILE]: obj33, [discord_common_helpers.RPCCommand.OPEN_GAME_PROFILE]: obj34, [discord_common_helpers.RPCCommand.SHOW_TOOLTIP]: obj35, [discord_common_helpers.RPCCommand.HIDE_TOOLTIP]: obj36, [discord_common_helpers.RPCCommand.SHOW_TOAST]: obj37, [discord_common_helpers.RPCCommand.SHOW_CONFIRM_MODAL]: obj38, [discord_common_helpers.RPCCommand.GET_DEVICE_PERMISSIONS]: obj39, [discord_common_helpers.RPCCommand.REQUEST_DEVICE_PERMISSIONS]: obj40, [discord_common_helpers.RPCCommand.CAPTURE_SCREEN]: obj41, [discord_common_helpers.RPCCommand.GET_RELATIONSHIPS]: obj42, [discord_common_helpers.RPCCommand.INVITE_USER_EMBEDDED]: obj43, [discord_common_helpers.RPCCommand.GET_CONTEXT]: obj44, [discord_common_helpers.RPCCommand.GET_USER]: obj45, [discord_common_helpers.RPCCommand.GET_CURRENT_USER]: obj46, [discord_common_helpers.RPCCommand.GET_QUEST_ENROLLMENT_STATUS]: obj47, [discord_common_helpers.RPCCommand.QUEST_START_TIMER]: obj48, [discord_common_helpers.RPCCommand.GET_QUEST]: obj49, [discord_common_helpers.RPCCommand.REQUEST_PROXY_TICKET_REFRESH]: obj50, [discord_common_helpers.RPCCommand.SET_RUNS_IN_BACKGROUND]: obj51, [discord_common_helpers.RPCCommand.SET_FRAME_RELAUNCH_DEEP_LINK]: obj52, [discord_common_helpers.RPCCommand.FRAME_PICTURE_IN_PICTURE_HANDSHAKE]: obj53, [discord_common_helpers.RPCCommand.FRAME_PICTURE_IN_PICTURE_OPEN]: obj54, [discord_common_helpers.RPCCommand.SET_AUDIO_SESSION_TYPE]: obj55, [discord_common_helpers.RPCCommand.CAPTURE_LOG]: obj56, [discord_common_helpers.RPCCommand.ENCOURAGE_HW_ACCELERATION]: obj57, [discord_common_helpers.RPCCommand.GET_PLATFORM_BEHAVIORS]: obj58, [discord_common_helpers.RPCCommand.USER_SETTINGS_GET_LOCALE]: obj59, [discord_common_helpers.RPCCommand.SET_ORIENTATION_LOCK_STATE]: obj60, [discord_common_helpers.RPCCommand.SET_CONFIG]: obj61, [discord_common_helpers.RPCCommand.OPEN_INVITE_DIALOG]: { embeddedAppSDK: true, request: "id", response: "" }, [discord_common_helpers.RPCCommand.OPEN_EXTERNAL_LINK]: obj62, [discord_common_helpers.RPCCommand.GET_CHANNEL_PERMISSIONS]: obj63, [discord_common_helpers.RPCCommand.GET_SKUS_EMBEDDED]: obj64, [discord_common_helpers.RPCCommand.GET_ENTITLEMENTS_EMBEDDED]: obj65, [discord_common_helpers.RPCCommand.START_PURCHASE]: obj66, [discord_common_helpers.RPCCommand.GET_CHANNEL]: obj67, [discord_common_helpers.RPCCommand.GET_CHANNELS]: obj68, [discord_common_helpers.RPCCommand.GET_SELECTED_VOICE_CHANNEL]: obj69, [discord_common_helpers.RPCCommand.SELECT_VOICE_CHANNEL]: obj70, [discord_common_helpers.RPCCommand.SELECT_TEXT_CHANNEL]: obj71, [discord_common_helpers.RPCCommand.CREATE_CHANNEL_INVITE]: obj72, [discord_common_helpers.RPCCommand.GET_GUILD]: obj73, [discord_common_helpers.RPCCommand.GET_GUILDS]: obj74, [discord_common_helpers.RPCCommand.GET_ROLES]: obj75, [discord_common_helpers.RPCCommand.GET_CURRENT_USER_GUILD_MEMBER]: obj76, [discord_common_helpers.RPCCommand.GET_GUILD_MEMBER]: obj77, [discord_common_helpers.RPCCommand.AUTHORIZE]: obj78, [discord_common_helpers.RPCCommand.SET_ACTIVITY]: obj79 };
+export const RPCCommandSchemas = { [discord_common_helpers.RPCCommand.INITIATE_IMAGE_UPLOAD]: obj15, [discord_common_helpers.RPCCommand.OPEN_SHARE_MOMENT_DIALOG]: obj16, [discord_common_helpers.RPCCommand.AUTHENTICATE]: obj17, [discord_common_helpers.RPCCommand.GET_ACTIVITY_INSTANCE_CONNECTED_PARTICIPANTS]: obj18, [discord_common_helpers.RPCCommand.RELAUNCH_FRAME]: obj19, [discord_common_helpers.RPCCommand.GET_VOICE_CAPABILITIES]: obj20, [discord_common_helpers.RPCCommand.GET_VOICE_SESSION_PARTICIPANTS]: obj21, [discord_common_helpers.RPCCommand.START_VOICE_SESSION]: obj22, [discord_common_helpers.RPCCommand.UPDATE_VOICE_SPATIAL]: obj23, [discord_common_helpers.RPCCommand.SET_VOICE_SPATIAL_ACOUSTICS]: obj24, [discord_common_helpers.RPCCommand.ENABLE_VOICE_SPATIAL]: obj11, [discord_common_helpers.RPCCommand.DISABLE_VOICE_SPATIAL]: obj11, [discord_common_helpers.RPCCommand.STOP_VOICE_SESSION]: obj11, [discord_common_helpers.RPCCommand.GET_APPLICATION_STREAMING_VIEW_CAPABILITIES]: obj25, [discord_common_helpers.RPCCommand.START_APPLICATION_STREAMING_VIEW]: obj13, [discord_common_helpers.RPCCommand.SUSPEND_APPLICATION_STREAMING_VIEW]: obj11, [discord_common_helpers.RPCCommand.RESUME_APPLICATION_STREAMING_VIEW]: obj11, [discord_common_helpers.RPCCommand.SET_APPLICATION_STREAMING_VIEW_FIT]: obj12, [discord_common_helpers.RPCCommand.WATCH_APPLICATION_STREAMING_VIEW_ON_DISCORD]: obj11, [discord_common_helpers.RPCCommand.STOP_APPLICATION_STREAMING_VIEW]: obj11, [discord_common_helpers.RPCCommand.GET_CAMERA_VIEW_CAPABILITIES]: obj26, [discord_common_helpers.RPCCommand.START_CAMERA_VIEW]: obj13, [discord_common_helpers.RPCCommand.SUSPEND_CAMERA_VIEW]: obj11, [discord_common_helpers.RPCCommand.RESUME_CAMERA_VIEW]: obj11, [discord_common_helpers.RPCCommand.SET_CAMERA_VIEW_FIT]: obj12, [discord_common_helpers.RPCCommand.STOP_CAMERA_VIEW]: obj11, [discord_common_helpers.RPCCommand.SHARE_INTERACTION]: obj27, [discord_common_helpers.RPCCommand.SHARE_LINK]: obj28, [discord_common_helpers.RPCCommand.SHARE_CONTENT]: obj29, [discord_common_helpers.RPCCommand.OPEN_CONTEXT_MENU]: obj30, [discord_common_helpers.RPCCommand.OPEN_USER_POPOUT]: obj31, [discord_common_helpers.RPCCommand.OPEN_MEDIA_VIEWER]: obj32, [discord_common_helpers.RPCCommand.OPEN_USER_PROFILE]: obj33, [discord_common_helpers.RPCCommand.OPEN_GAME_PROFILE]: obj34, [discord_common_helpers.RPCCommand.SHOW_TOOLTIP]: obj35, [discord_common_helpers.RPCCommand.HIDE_TOOLTIP]: obj36, [discord_common_helpers.RPCCommand.SHOW_TOAST]: obj37, [discord_common_helpers.RPCCommand.SHOW_CONFIRM_MODAL]: obj38, [discord_common_helpers.RPCCommand.GET_DEVICE_PERMISSIONS]: obj39, [discord_common_helpers.RPCCommand.REQUEST_DEVICE_PERMISSIONS]: obj40, [discord_common_helpers.RPCCommand.CAPTURE_SCREEN]: obj41, [discord_common_helpers.RPCCommand.GET_RELATIONSHIPS]: obj42, [discord_common_helpers.RPCCommand.INVITE_USER_EMBEDDED]: obj43, [discord_common_helpers.RPCCommand.GET_CONTEXT]: obj44, [discord_common_helpers.RPCCommand.GET_USER]: obj45, [discord_common_helpers.RPCCommand.GET_CURRENT_USER]: obj46, [discord_common_helpers.RPCCommand.GET_QUEST_ENROLLMENT_STATUS]: obj47, [discord_common_helpers.RPCCommand.QUEST_START_TIMER]: obj48, [discord_common_helpers.RPCCommand.GET_QUEST]: obj49, [discord_common_helpers.RPCCommand.REQUEST_PROXY_TICKET_REFRESH]: obj50, [discord_common_helpers.RPCCommand.SET_RUNS_IN_BACKGROUND]: obj51, [discord_common_helpers.RPCCommand.SET_FRAME_RELAUNCH_DEEP_LINK]: obj52, [discord_common_helpers.RPCCommand.FRAME_PICTURE_IN_PICTURE_HANDSHAKE]: obj53, [discord_common_helpers.RPCCommand.FRAME_PICTURE_IN_PICTURE_OPEN]: obj54, [discord_common_helpers.RPCCommand.SET_AUDIO_SESSION_TYPE]: obj55, [discord_common_helpers.RPCCommand.CAPTURE_LOG]: obj56, [discord_common_helpers.RPCCommand.ENCOURAGE_HW_ACCELERATION]: obj57, [discord_common_helpers.RPCCommand.GET_PLATFORM_BEHAVIORS]: obj58, [discord_common_helpers.RPCCommand.USER_SETTINGS_GET_LOCALE]: obj59, [discord_common_helpers.RPCCommand.SET_ORIENTATION_LOCK_STATE]: obj60, [discord_common_helpers.RPCCommand.SET_CONFIG]: obj61, [discord_common_helpers.RPCCommand.OPEN_INVITE_DIALOG]: { embeddedAppSDK: true, request: "color", response: "" }, [discord_common_helpers.RPCCommand.OPEN_EXTERNAL_LINK]: obj62, [discord_common_helpers.RPCCommand.GET_CHANNEL_PERMISSIONS]: obj63, [discord_common_helpers.RPCCommand.GET_SKUS_EMBEDDED]: obj64, [discord_common_helpers.RPCCommand.GET_ENTITLEMENTS_EMBEDDED]: obj65, [discord_common_helpers.RPCCommand.START_PURCHASE]: obj66, [discord_common_helpers.RPCCommand.GET_CHANNEL]: obj67, [discord_common_helpers.RPCCommand.GET_CHANNELS]: obj68, [discord_common_helpers.RPCCommand.GET_SELECTED_VOICE_CHANNEL]: obj69, [discord_common_helpers.RPCCommand.SELECT_VOICE_CHANNEL]: obj70, [discord_common_helpers.RPCCommand.SELECT_TEXT_CHANNEL]: obj71, [discord_common_helpers.RPCCommand.CREATE_CHANNEL_INVITE]: obj72, [discord_common_helpers.RPCCommand.GET_GUILD]: obj73, [discord_common_helpers.RPCCommand.GET_GUILDS]: obj74, [discord_common_helpers.RPCCommand.GET_ROLES]: obj75, [discord_common_helpers.RPCCommand.GET_CURRENT_USER_GUILD_MEMBER]: obj76, [discord_common_helpers.RPCCommand.GET_GUILD_MEMBER]: obj77, [discord_common_helpers.RPCCommand.AUTHORIZE]: obj78, [discord_common_helpers.RPCCommand.SET_ACTIVITY]: obj79 };
 export const RPCEventSchemas = { [discord_common_helpers.RPCEvent.VOICE_STATE_UPDATE]: obj80, [discord_common_helpers.RPCEvent.SPEAKING_START]: obj14, [discord_common_helpers.RPCEvent.SPEAKING_STOP]: obj14, [discord_common_helpers.RPCEvent.ACTIVITY_LAYOUT_MODE_UPDATE]: obj81, [discord_common_helpers.RPCEvent.CURRENT_USER_UPDATE]: obj82, [discord_common_helpers.RPCEvent.CURRENT_GUILD_MEMBER_UPDATE]: obj83, [discord_common_helpers.RPCEvent.ENTITLEMENT_CREATE]: obj84, [discord_common_helpers.RPCEvent.THERMAL_STATE_UPDATE]: obj85, [discord_common_helpers.RPCEvent.ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE]: obj86, [discord_common_helpers.RPCEvent.RELATIONSHIP_UPDATE]: obj87, [discord_common_helpers.RPCEvent.ACTIVITY_JOIN]: obj88, [discord_common_helpers.RPCEvent.QUEST_ENROLLMENT_STATUS_UPDATE]: obj89 };
 export const RPCNamedSchemas = items;

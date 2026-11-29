@@ -1,10 +1,10 @@
-// Module ID: 10526
-// Function ID: 10527
+// Module ID: 10527
+// Function ID: 10528
 // Name: getXboxURIForChannel
 // Dependencies: [4914, 2132, 4985, 1387, 7767, 1071, 5659, 1112, 1285, 2]
 // Exports: default
 
-// Module 10526 (getXboxURIForChannel)
+// Module 10527 (getXboxURIForChannel)
 import HTTPUtils from "HTTPUtils" /* 1285 */;
 import useChannelName from "useChannelName" /* 5659 */;
 import GuildStore from "GuildStore" /* 4914 */;

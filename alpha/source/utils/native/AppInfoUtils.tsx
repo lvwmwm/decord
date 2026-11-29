@@ -1,10 +1,10 @@
-// Module ID: 19690
-// Function ID: 19691
+// Module ID: 19699
+// Function ID: 19700
 // Name: react-native
 // Dependencies: [1378, 2]
 // Exports: getAppMajorVersion
 
-// Module 19690 (react-native)
+// Module 19699 (react-native)
 import react_native from "react-native" /* 1378 */;
 import size from "module_2" /* 2 */;
 

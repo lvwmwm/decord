@@ -1,10 +1,10 @@
-// Module ID: 15388
-// Function ID: 15389
+// Module ID: 15389
+// Function ID: 15390
 // Name: GuildAntiRaidReportModal
-// Dependencies: [5, 32, 19, 17, 15389, 21, 5043, 575, 1629, 5634, 5722, 1112, 6140, 7181, 5641, 7191, 11421, 7328, 12491, 7355, 2]
+// Dependencies: [5, 32, 19, 17, 15390, 21, 5043, 575, 1629, 5634, 5722, 1112, 6140, 7181, 5641, 7191, 11422, 7328, 12492, 7355, 2]
 // Exports: default
 
-// Module 15388 (GuildAntiRaidReportModal)
+// Module 15389 (GuildAntiRaidReportModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
@@ -16,7 +16,7 @@ import NavigatorHeader from "NavigatorHeader" /* 7191 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildReportRaidModalConstants from "GuildReportRaidModalConstants" /* 15389 */;
+import GuildReportRaidModalConstants from "GuildReportRaidModalConstants" /* 15390 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
 import size from "module_2" /* 2 */;
@@ -133,7 +133,7 @@ export default function GuildAntiRaidReportModal(onCloseModal) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -169,7 +169,7 @@ export default function GuildAntiRaidReportModal(onCloseModal) {
           closure_128_0();
         }
         first = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp15) {
         first = 3;
         throw tmp15;

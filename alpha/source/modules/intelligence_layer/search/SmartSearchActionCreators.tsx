@@ -1,18 +1,18 @@
-// Module ID: 13339
-// Function ID: 13340
+// Module ID: 13340
+// Function ID: 13341
 // Name: SmartSearchActionCreators
-// Dependencies: [5, 4985, 13298, 13295, 13296, 1071, 13297, 13340, 13341, 13299, 13324, 572, 1285, 6393, 2]
+// Dependencies: [5, 4985, 13299, 13296, 13297, 1071, 13298, 13341, 13342, 13300, 13325, 572, 1285, 6393, 2]
 // Exports: fetchAnswer, setResultFeedback
 
-// Module 13339 (SmartSearchActionCreators)
+// Module 13340 (SmartSearchActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 13296 */;
-import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 13298 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13324 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 13297 */;
+import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 13299 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13325 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import RelationshipStore from "RelationshipStore" /* 4985 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 13295 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 13296 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _fetchAnswer() {
@@ -151,10 +151,10 @@ let obj = function _fetchAnswer() {
       const result1 = trackSmartSearchAnswerReturned2(obj15);
       c4 = 0;
     }
-    await "HermesInternal";
+    await "JSON";
     let closure_2 = tmp;
     ({ searchContext: c0, searchQueryString: c1, SearchSessionAnalyticsManager: c2 } = closure_0);
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

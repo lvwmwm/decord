@@ -1,10 +1,10 @@
-// Module ID: 17662
-// Function ID: 17663
+// Module ID: 17670
+// Function ID: 17671
 // Name: RegistrationStepsUtils
-// Dependencies: [5, 19, 16218, 6840, 17663, 17664, 1071, 21, 1264, 17665, 17672, 17673, 17685, 17686, 17692, 7305, 17694, 17695, 7404, 7401, 17699, 17700, 17706, 17707, 1502, 2153, 17675, 5792, 7312, 17714, 2]
+// Dependencies: [5, 19, 16219, 6840, 17671, 17672, 1071, 21, 1264, 17673, 17680, 17681, 17693, 17694, 17700, 7305, 17702, 17703, 7404, 7401, 17707, 17708, 17714, 17715, 1502, 2153, 17683, 5792, 7312, 17722, 2]
 // Exports: getAllAuthScreens, getNextRegistrationTransitionStep, getPreviousAuthState, getPreviousRegistrationTransitionStep, getRegistrationSteps, handleNextOrSubmitRegistration
 
-// Module 17662 (RegistrationStepsUtils)
+// Module 17670 (RegistrationStepsUtils)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1264 */;
@@ -12,24 +12,24 @@ import Link from "Link" /* 1502 */;
 import StringUtils from "StringUtils" /* 2153 */;
 import PromoEmailConsentStore from "PromoEmailConsentStore" /* 6840 */;
 import LoginDefault from "Login" /* 7305 */;
-import WelcomeDefault from "Welcome" /* 17665 */;
-import RegistrationUtils from "RegistrationUtils" /* 17672 */;
-import RegisterIdentity from "RegisterIdentity" /* 17673 */;
-import register from "register" /* 17675 */;
-import RegisterDisplayNameDefault from "RegisterDisplayName" /* 17685 */;
-import RegisterAccountInformationDefault from "RegisterAccountInformation" /* 17686 */;
-import VerifyPhoneDefault from "VerifyPhone" /* 17692 */;
-import components_MFADefault from "components/MFA" /* 17694 */;
-import AccountDisabledOrDeletionScheduledDefault from "AccountDisabledOrDeletionScheduled" /* 17695 */;
-import ExternalLinkDefault from "ExternalLink" /* 17699 */;
-import RegisterAgeGateDefault from "RegisterAgeGate" /* 17700 */;
-import AgeGateUnderageDefault from "AgeGateUnderage" /* 17706 */;
-import CompanionRemoteAuth from "CompanionRemoteAuth" /* 17707 */;
+import WelcomeDefault from "Welcome" /* 17673 */;
+import RegistrationUtils from "RegistrationUtils" /* 17680 */;
+import RegisterIdentity from "RegisterIdentity" /* 17681 */;
+import register from "register" /* 17683 */;
+import RegisterDisplayNameDefault from "RegisterDisplayName" /* 17693 */;
+import RegisterAccountInformationDefault from "RegisterAccountInformation" /* 17694 */;
+import VerifyPhoneDefault from "VerifyPhone" /* 17700 */;
+import components_MFADefault from "components/MFA" /* 17702 */;
+import AccountDisabledOrDeletionScheduledDefault from "AccountDisabledOrDeletionScheduled" /* 17703 */;
+import ExternalLinkDefault from "ExternalLink" /* 17707 */;
+import RegisterAgeGateDefault from "RegisterAgeGate" /* 17708 */;
+import AgeGateUnderageDefault from "AgeGateUnderage" /* 17714 */;
+import CompanionRemoteAuth from "CompanionRemoteAuth" /* 17715 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16218 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 17663 */;
-import RegistrationConstants from "RegistrationConstants" /* 17664 */;
+import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16219 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 17671 */;
+import RegistrationConstants from "RegistrationConstants" /* 17672 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, c7, c8, state;
@@ -68,7 +68,7 @@ let obj = function _handleNextOrSubmitRegistration() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -106,7 +106,7 @@ let obj = function _handleNextOrSubmitRegistration() {
           return obj;
         }
         c3 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp11) {
         c3 = 3;
         throw tmp11;
@@ -122,7 +122,7 @@ obj = function _handleRegistrationSubmit() {
   let state2;
   obj = _asyncToGenerator(async (arg0, value, arg2) => {
     let closure_4;
-    let obj6;
+    let obj4;
     let closure_0 = arg0;
     let closure_1 = value;
     let closure_2 = arg2;
@@ -133,16 +133,16 @@ obj = function _handleRegistrationSubmit() {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
+        const obj3 = { value, done: true };
+        return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c6;
       let closure_5;
       try {
-        let obj5;
+        let obj6;
         let authenticationErrorsFromAPIError;
         c8 = 2;
         if (0 === c7) {
@@ -151,33 +151,33 @@ obj = function _handleRegistrationSubmit() {
             throw value;
           } else if (arg0 === 2) {
             c8 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
+            const obj5 = { value, done: true };
+            return obj5;
           } else {
             let closure_3 = tmp4;
-            obj5 = undefined;
+            obj6 = undefined;
             authenticationErrorsFromAPIError = undefined;
             closure_5 = undefined;
             const result = UniqueUsernamesStore.registrationUsernameSuggestion();
             const registrationOptions = state2.getState().registrationOptions;
-            let tmp46 = null;
+            let tmp34 = null;
             const obj10 = StringUtils;
             if (!obj10.isNullOrEmpty(result)) {
-              tmp46 = registrationOptions.username === result;
+              tmp34 = registrationOptions.username === result;
             }
-            obj5 = { usedUsernameSuggestion: tmp46 };
+            obj6 = { usedUsernameSuggestion: tmp34 };
             const merged = Object.assign(registrationOptions);
             state = state.getState();
             if (state.required) {
-              obj5.promoEmailConsent = state;
+              obj6.promoEmailConsent = state;
             }
             metroImportDefault(true);
             metroRequire({});
             c6 = 1;
             c7 = 2;
             c8 = 1;
-            const obj7 = { value: obj6.registerFull(obj5), done: false };
-            obj6 = register;
+            const obj7 = { value: obj4.registerFull(obj6), done: false };
+            obj4 = register;
             return obj7;
           }
         } else {
@@ -186,8 +186,8 @@ obj = function _handleRegistrationSubmit() {
             let closure_6 = closure_5;
             closure_132_7(false);
             if (closure_6 instanceof closure_132_0(closure_132_2[27]).APIError) {
-              const obj4 = closure_132_0(closure_132_2[28]);
-              authenticationErrorsFromAPIError = obj4.getAuthenticationErrorsFromAPIError(closure_6);
+              const obj2 = closure_132_0(closure_132_2[28]);
+              authenticationErrorsFromAPIError = obj2.getAuthenticationErrorsFromAPIError(closure_6);
               closure_132_6(authenticationErrorsFromAPIError);
               closure_5 = closure_132_10(closure_0);
               if (null != closure_5) {
@@ -195,7 +195,7 @@ obj = function _handleRegistrationSubmit() {
               }
             } else {
               c8 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else if (arg0 === 1) {
             c8 = 3;
@@ -203,23 +203,23 @@ obj = function _handleRegistrationSubmit() {
           } else if (arg0 === 2) {
             c6 = 0;
             c8 = 3;
-            const obj8 = { value, done: true };
-            return obj8;
+            obj = { value, done: true };
+            return obj;
           } else {
-            obj = { step: closure_132_10(closure_0), actionType: closure_132_13.SUCCESS, overrideRegistrationOptions: obj5 };
-            closure_2(obj);
-            const obj9 = { step: closure_132_11.REGISTER, actionType: closure_132_13.SUCCESS, overrideRegistrationOptions: obj5 };
+            const obj8 = { step: closure_132_10(closure_0), actionType: closure_132_13.SUCCESS, overrideRegistrationOptions: obj6 };
+            closure_2(obj8);
+            const obj9 = { step: closure_132_11.REGISTER, actionType: closure_132_13.SUCCESS, overrideRegistrationOptions: obj6 };
             closure_2(obj9);
             c6 = 0;
           }
           c8 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
-      } catch (tmp58) {
-        closure_5 = tmp58;
+      } catch (tmp46) {
+        closure_5 = tmp46;
         if (0 === c6) {
           c8 = 3;
-          throw tmp58;
+          throw tmp46;
         } else {
           c7 = 1;
         }

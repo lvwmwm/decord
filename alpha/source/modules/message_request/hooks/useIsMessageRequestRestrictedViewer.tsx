@@ -1,10 +1,10 @@
-// Module ID: 13432
-// Function ID: 13433
+// Module ID: 13433
+// Function ID: 13434
 // Name: useIsMessageRequestRestrictedViewer
 // Dependencies: [6825, 5705, 5713, 2]
 // Exports: useIsMessageRequestRestrictedViewer
 
-// Module 13432 (useIsMessageRequestRestrictedViewer)
+// Module 13433 (useIsMessageRequestRestrictedViewer)
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5705 */;
 import SettingsDefaultFeature from "SettingsDefaultFeature" /* 5713 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 6825 */;

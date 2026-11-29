@@ -1,10 +1,10 @@
-// Module ID: 10064
-// Function ID: 10065
+// Module ID: 10065
+// Function ID: 10066
 // Name: imagePreConvert
 // Dependencies: [32, 5, 8127, 8156, 8164, 2120, 7340, 2]
 // Exports: itemNeedsImagePreConversion, maybePreConvertImageItem
 
-// Module 10064 (imagePreConvert)
+// Module 10065 (imagePreConvert)
 import asyncRequire from "asyncRequire" /* 2120 */;
 import UploadPlatform from "UploadPlatform" /* 8127 */;
 import imageFilename from "imageFilename" /* 8156 */;
@@ -53,7 +53,7 @@ let value = function _maybePreConvertImageItem() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

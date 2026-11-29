@@ -1,10 +1,10 @@
-// Module ID: 10121
-// Function ID: 10122
+// Module ID: 10122
+// Function ID: 10123
 // Name: confirmActivityChangeAlert
 // Dependencies: [4985, 1387, 5659, 6046, 1112, 2153, 2]
 // Exports: default
 
-// Module 10121 (confirmActivityChangeAlert)
+// Module 10122 (confirmActivityChangeAlert)
 import intl7 from "intl" /* 1112 */;
 import StringUtils from "StringUtils" /* 2153 */;
 import useChannelName from "useChannelName" /* 5659 */;

@@ -1,14 +1,14 @@
-// Module ID: 11149
-// Function ID: 11150
+// Module ID: 11150
+// Function ID: 11151
 // Name: GiftingPromotionUtils
-// Dependencies: [32, 19, 9163, 504, 11150, 11151, 11152, 9167, 5075, 4876, 2]
+// Dependencies: [32, 19, 9163, 504, 11151, 11152, 11153, 9167, 5075, 4876, 2]
 // Exports: combinePromotionStyles, createBackgroundStyle, createGradientStyle, getRewardAssetIdMap, shouldShowGiftPromotionReminderNotice, useFetchClaimableGiftingPromotionRewardSkuIds, useIsPlanEligibleForGiftingPromotion, useShouldAutoSelectGiftingPromotionReward
 
-// Module 11149 (GiftingPromotionUtils)
+// Module 11150 (GiftingPromotionUtils)
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5075 */;
 import MarketingSurfaceType from "MarketingSurfaceType" /* 9167 */;
-import GiftingPromotionPlanEligibility from "GiftingPromotionPlanEligibility" /* 11151 */;
-import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 11152 */;
+import GiftingPromotionPlanEligibility from "GiftingPromotionPlanEligibility" /* 11152 */;
+import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 11153 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import PromotionsStore from "PromotionsStore" /* 9163 */;

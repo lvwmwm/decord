@@ -1,17 +1,17 @@
-// Module ID: 10191
-// Function ID: 10192
+// Module ID: 10192
+// Function ID: 10193
 // Name: ActivityTile
-// Dependencies: [5, 32, 19, 17, 4891, 1387, 1071, 1190, 10192, 21, 1186, 5043, 575, 504, 1255, 7515, 6807, 5099, 10193, 6379, 6380, 9754, 1112, 10195, 10197, 10199, 10200, 6152, 10201, 10251, 5634, 5642, 5104, 2]
+// Dependencies: [5, 32, 19, 17, 4891, 1387, 1071, 1190, 10193, 21, 1186, 5043, 575, 504, 1255, 7515, 6807, 5099, 10194, 6379, 6380, 9754, 1112, 10196, 10198, 10200, 10201, 6152, 10202, 10252, 5634, 5642, 5104, 2]
 // Exports: default
 
-// Module 10191 (ActivityTile)
+// Module 10192 (ActivityTile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1186 */;
 import FormConstants from "FormConstants" /* 1190 */;
 import native2 from "native" /* 5104 */;
-import Constants2 from "Constants" /* 10192 */;
-import handlePressJoinActivityDefault from "handlePressJoinActivity" /* 10200 */;
+import Constants2 from "Constants" /* 10193 */;
+import handlePressJoinActivityDefault from "handlePressJoinActivity" /* 10201 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -70,7 +70,7 @@ function ActivityTileInner(participant) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -109,7 +109,7 @@ function ActivityTileInner(participant) {
             const result = obj.setOrientationLockState(closure_128_3);
           }
           c2 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp17) {
           c2 = 3;
           throw tmp17;

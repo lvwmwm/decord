@@ -1,7 +1,7 @@
 // Module ID: 16513
 // Function ID: 16514
 // Name: OrbWalletActionSheet
-// Dependencies: [19, 17, 1387, 15237, 16511, 1071, 1389, 21, 5043, 575, 16514, 6379, 16515, 504, 6380, 1112, 2387, 5634, 15239, 16512, 16516, 9820, 1256, 16519, 15238, 11257, 5257, 5104, 16523, 5271, 2]
+// Dependencies: [19, 17, 1387, 15238, 16511, 1071, 1389, 21, 5043, 575, 16514, 6379, 16515, 504, 6380, 1112, 2387, 5634, 15240, 16512, 16516, 9821, 1256, 16519, 15239, 11258, 5257, 5104, 16523, 5271, 2]
 
 // Module 16513 (OrbWalletActionSheet)
 import react_native from "react-native" /* 17 */;
@@ -13,8 +13,8 @@ import PremiumConstants from "PremiumConstants" /* 1389 */;
 import _modDef2387 from "module_2387" /* 2387 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
-import OrbChallengesStore2 from "OrbChallengesStore" /* 15237 */;
-import OrbChallengeActionCreators from "OrbChallengeActionCreators" /* 15239 */;
+import OrbChallengesStore2 from "OrbChallengesStore" /* 15238 */;
+import OrbChallengeActionCreators from "OrbChallengeActionCreators" /* 15240 */;
 import OrbWalletConstants from "OrbWalletConstants" /* 16511 */;
 import OrbWalletCards from "OrbWalletCards" /* 16519 */;
 import react from "react" /* 19 */;

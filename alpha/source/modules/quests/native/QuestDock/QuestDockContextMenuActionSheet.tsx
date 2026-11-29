@@ -1,10 +1,10 @@
-// Module ID: 16696
-// Function ID: 16697
+// Module ID: 16704
+// Function ID: 16705
 // Name: QuestDockContextMenuActionSheet
-// Dependencies: [5, 19, 6871, 1071, 21, 16695, 13840, 6878, 9914, 1112, 6874, 8393, 9858, 9862, 7548, 14702, 8088, 9931, 5257, 7546, 8388, 16697, 9890, 7247, 9895, 16699, 13841, 9893, 8800, 16700, 16702, 16704, 7290, 8109, 5743, 7538, 9463, 16706, 2]
+// Dependencies: [5, 19, 6871, 1071, 21, 16703, 13841, 6878, 9915, 1112, 6874, 8393, 9859, 9863, 7548, 14703, 8088, 9932, 5257, 7546, 8388, 16705, 9891, 7247, 9896, 16707, 13842, 9894, 8800, 16708, 16710, 16712, 7290, 8109, 5743, 7538, 9463, 16714, 2]
 // Exports: default
 
-// Module 16696 (QuestDockContextMenuActionSheet)
+// Module 16704 (QuestDockContextMenuActionSheet)
 import Constants from "Constants" /* 1071 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import QuestConstants from "QuestConstants" /* 6871 */;
@@ -13,13 +13,13 @@ import AdCreativeType from "AdCreativeType" /* 6878 */;
 import ClipboardUtils from "ClipboardUtils" /* 7538 */;
 import openUserSettings from "openUserSettings" /* 8109 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9858 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9862 */;
-import QuestUtils from "QuestUtils" /* 9890 */;
-import QuestActionCreators from "QuestActionCreators" /* 9895 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9914 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9931 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 16706 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9859 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
+import QuestUtils from "QuestUtils" /* 9891 */;
+import QuestActionCreators from "QuestActionCreators" /* 9896 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9915 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9932 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 16714 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -81,7 +81,7 @@ function QuestDockPreviewTools(quest) {
   dependencyMap = undefined;
   c3 = undefined;
   c4 = undefined;
-  let obj = quest(9893);
+  let obj = quest(9894);
   const questPreviewActions = obj.useQuestPreviewActions(quest.id);
   ({ handleComplete: c1, handleProgress: c2, handleResetDismissibilityClick: c3, handleResetStatusClick: c4 } = questPreviewActions);
   let obj2 = { title: intl.string(quest(1112).t["Ape+mm"]), hasIcons: true, children: items };
@@ -113,7 +113,7 @@ function QuestDockPreviewTools(quest) {
     }
   };
   const ActionSheetRow2 = quest(7548).ActionSheetRow;
-  obj7 = { IconComponent: quest(16700).RedoIcon };
+  obj7 = { IconComponent: quest(16708).RedoIcon };
   Icon2 = quest(7548).ActionSheetRow.Icon;
   obj8 = { text: intl3.string(quest(1112).t.cKSLr4) };
   FormLabel2 = quest(8088).FormLabel;
@@ -129,7 +129,7 @@ function QuestDockPreviewTools(quest) {
     }
   };
   const ActionSheetRow3 = quest(7548).ActionSheetRow;
-  obj10 = { IconComponent: quest(16702).UndoIcon };
+  obj10 = { IconComponent: quest(16710).UndoIcon };
   Icon3 = quest(7548).ActionSheetRow.Icon;
   obj11 = { text: intl4.string(quest(1112).t.taqkwK) };
   FormLabel3 = quest(8088).FormLabel;
@@ -145,7 +145,7 @@ function QuestDockPreviewTools(quest) {
     }
   };
   const ActionSheetRow4 = quest(7548).ActionSheetRow;
-  obj13 = { IconComponent: quest(16704).UnsendIcon };
+  obj13 = { IconComponent: quest(16712).UnsendIcon };
   Icon4 = quest(7548).ActionSheetRow.Icon;
   obj14 = { text: intl5.string(quest(1112).t.JF6W66) };
   FormLabel4 = quest(8088).FormLabel;
@@ -408,7 +408,7 @@ export default function QuestDockContextMenuActionSheet(creative) {
           obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -466,7 +466,7 @@ export default function QuestDockContextMenuActionSheet(creative) {
             return obj;
           }
           c2 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp28) {
           c2 = 3;
           throw tmp28;

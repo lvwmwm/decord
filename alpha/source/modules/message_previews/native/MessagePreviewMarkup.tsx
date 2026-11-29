@@ -1,10 +1,10 @@
-// Module ID: 10649
-// Function ID: 10650
+// Module ID: 10650
+// Function ID: 10651
 // Name: MessagePreviewMarkup
-// Dependencies: [6120, 7071, 7072, 10650, 2069, 7067, 5704, 1455, 2]
+// Dependencies: [6120, 7071, 7072, 10651, 2069, 7067, 5704, 1455, 2]
 // Exports: getMessagePreviewASTParser, renderASTToReact, renderMeasuredMessagePreviewMarkup, renderMessagePreviewMarkup
 
-// Module 10649 (MessagePreviewMarkup)
+// Module 10650 (MessagePreviewMarkup)
 import LRUCacheDefault from "LRUCache" /* 1455 */;
 import _modDef2069 from "module_2069" /* 2069 */;
 import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5704 */;
@@ -12,7 +12,7 @@ import MarkupTypes from "MarkupTypes" /* 6120 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 7067 */;
 import combineMarkupRulesDefault from "combineMarkupRules" /* 7071 */;
 import MarkupRulesDefault from "MarkupRules" /* 7072 */;
-import MarkupMessagePreviewReactRulesDefault from "MarkupMessagePreviewReactRules" /* 10650 */;
+import MarkupMessagePreviewReactRulesDefault from "MarkupMessagePreviewReactRules" /* 10651 */;
 import size from "module_2" /* 2 */;
 
 function parseMessagePreviewMarkup(fontScale) {

@@ -1,10 +1,10 @@
-// Module ID: 14390
-// Function ID: 14391
+// Module ID: 14391
+// Function ID: 14392
 // Name: useIsStickerReplyEnabled
 // Dependencies: [4955, 4975, 1387, 1071, 7628, 2]
 // Exports: computeIsStickerReplyEnabled
 
-// Module 14390 (useIsStickerReplyEnabled)
+// Module 14391 (useIsStickerReplyEnabled)
 import Constants from "Constants" /* 1071 */;
 import ThreadHooks from "ThreadHooks" /* 7628 */;
 import GuildMemberStore from "GuildMemberStore" /* 4955 */;

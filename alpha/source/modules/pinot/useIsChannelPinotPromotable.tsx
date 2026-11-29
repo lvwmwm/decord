@@ -1,10 +1,10 @@
-// Module ID: 11885
-// Function ID: 11886
+// Module ID: 11887
+// Function ID: 11888
 // Name: useIsChannelPinotPromotable
 // Dependencies: [4896, 4892, 4949, 4914, 1071, 8553, 504, 8551, 2]
 // Exports: useIsChannelPinotPromotable, usePinotPromotableChannelId
 
-// Module 11885 (useIsChannelPinotPromotable)
+// Module 11887 (useIsChannelPinotPromotable)
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 4896 */;
 import PinotEligibility from "PinotEligibility" /* 8551 */;

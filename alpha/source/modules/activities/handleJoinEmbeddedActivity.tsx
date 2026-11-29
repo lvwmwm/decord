@@ -1,10 +1,10 @@
-// Module ID: 10197
-// Function ID: 10198
+// Module ID: 10198
+// Function ID: 10199
 // Name: handleJoinEmbeddedActivity
-// Dependencies: [5, 2165, 4892, 4946, 1387, 4891, 2145, 5689, 4964, 10008, 10118, 10117, 5690, 10128, 10109, 10198, 10047, 2]
+// Dependencies: [5, 2165, 4892, 4946, 1387, 4891, 2145, 5689, 4964, 10009, 10119, 10118, 5690, 10129, 10110, 10199, 10048, 2]
 // Exports: default
 
-// Module 10197 (handleJoinEmbeddedActivity)
+// Module 10198 (handleJoinEmbeddedActivity)
 import Constants from "Constants" /* 2145 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
@@ -43,7 +43,7 @@ let obj = function _handleJoinEmbeddedActivityInternal() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -80,7 +80,7 @@ let obj = function _handleJoinEmbeddedActivityInternal() {
               let closure_17;
               analyticsLocations = 1;
               componentId = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === analyticsLocations) {
             if (arg0 === 1) {

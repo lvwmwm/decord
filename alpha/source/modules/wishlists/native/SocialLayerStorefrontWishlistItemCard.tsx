@@ -1,15 +1,15 @@
-// Module ID: 11677
-// Function ID: 11678
+// Module ID: 11679
+// Function ID: 11680
 // Name: SocialLayerStorefrontWishlistItemCard
-// Dependencies: [19, 2165, 11675, 21, 5043, 575, 504, 11173, 5730, 11167, 2]
+// Dependencies: [19, 2165, 11677, 21, 5043, 575, 504, 11174, 5730, 11168, 2]
 // Exports: default
 
-// Module 11677 (SocialLayerStorefrontWishlistItemCard)
+// Module 11679 (SocialLayerStorefrontWishlistItemCard)
 import nativeDefault from "native" /* 575 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 11173 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 11174 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
-import SentGiftsStore from "SentGiftsStore" /* 11675 */;
+import SentGiftsStore from "SentGiftsStore" /* 11677 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
 import size_mod from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ let createStyles = createStyles_mod;
 let obj = { applicationIcon: size, nestedCard: obj2 };
 size = { position: "absolute", top: nativeDefault.space.PX_8, left: nativeDefault.space.PX_8, width: 24, height: 24, borderRadius: nativeDefault.radii.sm, zIndex: 1 };
 createStyles = createStyles.createStyles;
-obj2 = { shadowColor: "Array", shadowOffset: { width: 0, height: 0 }, shadowOpacity: 0, shadowRadius: 0, elevation: "visible", overflow: null, borderRadius: nativeDefault.radii.none };
+obj2 = { shadowColor: "t", shadowOffset: { width: 0, height: 0 }, shadowOpacity: 0, shadowRadius: 0, elevation: "visible", overflow: null, borderRadius: nativeDefault.radii.none };
 let closure_9 = createStyles(obj);
 size = size_mod;
 const result = size.fileFinishedImporting("modules/wishlists/native/SocialLayerStorefrontWishlistItemCard.tsx");

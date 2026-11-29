@@ -1,13 +1,13 @@
-// Module ID: 15355
-// Function ID: 15356
+// Module ID: 15356
+// Function ID: 15357
 // Name: GuildBadgeBunny
-// Dependencies: [19, 21, 1269, 15333, 7946, 2]
+// Dependencies: [19, 21, 1269, 15334, 7946, 2]
 // Exports: GuildBadgeBunny
 
-// Module 15355 (GuildBadgeBunny)
+// Module 15356 (GuildBadgeBunny)
 import v1 from "v1" /* 1269 */;
 import inlineStyles from "inlineStyles" /* 7946 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15333 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15334 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

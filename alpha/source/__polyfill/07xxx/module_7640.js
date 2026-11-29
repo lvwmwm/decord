@@ -2024,21 +2024,21 @@ let fn = () => {
               return null;
             }
           };
-          closure_0.cloneWithShallow = (arg0, arg1) => {
-            const tmp = arg0;
+          closure_0.cloneWithShallow = (dependencyMap, movedAt) => {
+            const tmp = dependencyMap;
             if (tmp) {
               let str = "undefined";
-              if (undefined !== arg0) {
-                str = fn(arg0);
+              if (undefined !== dependencyMap) {
+                str = fn(dependencyMap);
               }
               if ("object" === str) {
-                const storeResult = obj.store(arg0, arg1);
-                const cloneResult = closure_0.clone(arg0);
-                obj.restore(cloneResult, arg0, storeResult);
+                const storeResult = obj.store(dependencyMap, movedAt);
+                const cloneResult = closure_0.clone(dependencyMap);
+                obj.restore(cloneResult, dependencyMap, storeResult);
                 return cloneResult;
               }
             }
-            return arg0;
+            return dependencyMap;
           };
           obj.store = (arg0, arg1) => {
             let num;
@@ -2084,7 +2084,7 @@ let fn = () => {
               } while (sum < parts.length);
             }
           };
-          closure_0.applyToDefaultsWithShallow = (arg0, arg1, arg2) => {
+          closure_0.applyToDefaultsWithShallow = (arg0, dependencyMap, movedAt) => {
             let tmp = arg0;
             const assert = closure_0.assert;
             if (arg0) {
@@ -2095,34 +2095,34 @@ let fn = () => {
               tmp = "object" === str;
             }
             assert(tmp, "Invalid defaults value: must be an object");
-            let tmp4 = !arg1;
+            let tmp4 = !dependencyMap;
             const assert2 = obj.assert;
-            if (arg1) {
-              tmp4 = true === arg1;
+            if (dependencyMap) {
+              tmp4 = true === dependencyMap;
             }
             if (!tmp4) {
               let str3 = "undefined";
-              if (undefined !== arg1) {
-                str3 = fn(arg1);
+              if (undefined !== dependencyMap) {
+                str3 = fn(dependencyMap);
               }
               tmp4 = "object" === str3;
             }
             assert2(tmp4, "Invalid options value: must be true, falsy or an object");
-            let isArray = arg2;
+            let isArray = movedAt;
             const assert3 = obj.assert;
-            if (arg2) {
+            if (movedAt) {
               const _Array = Array;
-              isArray = Array.isArray(arg2);
+              isArray = Array.isArray(movedAt);
             }
             assert3(isArray, "Invalid keys");
-            if (arg1) {
-              const cloneWithShallowResult = closure_0.cloneWithShallow(arg0, arg2);
-              if (true === arg1) {
+            if (dependencyMap) {
+              const cloneWithShallowResult = closure_0.cloneWithShallow(arg0, movedAt);
+              if (true === dependencyMap) {
                 return cloneWithShallowResult;
               } else {
-                const storeResult = closure_0.store(arg1, arg2);
-                closure_0.merge(cloneWithShallowResult, arg1, false, false);
-                closure_0.restore(cloneWithShallowResult, arg1, storeResult);
+                const storeResult = closure_0.store(dependencyMap, movedAt);
+                closure_0.merge(cloneWithShallowResult, dependencyMap, false, false);
+                closure_0.restore(cloneWithShallowResult, dependencyMap, storeResult);
                 return cloneWithShallowResult;
               }
             } else {
@@ -20262,7 +20262,7 @@ let fn = () => {
               isIntegerResult = arg0 >= 0;
             }
             assertResult = assert(isIntegerResult, "limit must be a positive integer");
-            return this._test("min", arg0, function() { /* body not rendered: F143068 */ });
+            return this._test("min", arg0, function() { /* body not rendered: F143156 */ });
           }
           max(arg0) {
             closure_0 = arg0;
@@ -20274,7 +20274,7 @@ let fn = () => {
               isIntegerResult = arg0 >= 0;
             }
             assertResult = assert(isIntegerResult, "limit must be a positive integer");
-            return this._test("max", arg0, function() { /* body not rendered: F143069 */ });
+            return this._test("max", arg0, function() { /* body not rendered: F143157 */ });
           }
           length(arg0) {
             closure_0 = arg0;
@@ -20286,7 +20286,7 @@ let fn = () => {
               isIntegerResult = arg0 >= 0;
             }
             assertResult = assert(isIntegerResult, "limit must be a positive integer");
-            return this._test("length", arg0, function() { /* body not rendered: F143070 */ });
+            return this._test("length", arg0, function() { /* body not rendered: F143158 */ });
           }
         }
         if (typeof tmp !== "function") {

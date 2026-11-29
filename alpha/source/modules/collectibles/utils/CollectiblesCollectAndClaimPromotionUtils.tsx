@@ -1,21 +1,21 @@
-// Module ID: 11280
-// Function ID: 11281
+// Module ID: 11281
+// Function ID: 11282
 // Name: CollectiblesCollectAndClaimPromotionUtils
-// Dependencies: [11281, 11128, 6311, 1073, 6323, 2]
+// Dependencies: [11282, 11129, 6311, 1073, 6323, 2]
 // Exports: getBundleChildSkuIds, getCollectAndClaimPromotionForCollectiblesProduct, getCollectiblesPromotionSurface
 
-// Module 11280 (CollectiblesCollectAndClaimPromotionUtils)
+// Module 11281 (CollectiblesCollectAndClaimPromotionUtils)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 6323 */;
-import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 11128 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11281 */;
+import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 11129 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11282 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6311 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, set;
 
-const f99902 = (skuId) => skuId.skuId;
+const f99948 = (skuId) => skuId.skuId;
 function getCollectionQualifyingSkuCount(bundledProducts, collectionId) {
   let _Set1;
   _require = collectionId;
@@ -47,7 +47,7 @@ function getCollectionQualifyingSkuCount(bundledProducts, collectionId) {
       const self3 = this;
       const self4 = this;
       const items = [];
-      set = new Set(bundledProducts.map(f99902));
+      set = new Set(bundledProducts.map(f99948));
       HermesBuiltin.arraySpread(items, set, 0);
       items1 = items;
     } else {
@@ -99,7 +99,7 @@ export function getBundleChildSkuIds(bundledProducts) {
     const self = this;
     const self2 = this;
     const items = [];
-    set = new Set(bundledProducts.map(f99902));
+    set = new Set(bundledProducts.map(f99948));
     HermesBuiltin.arraySpread(items, set, 0);
     return items;
   } else {

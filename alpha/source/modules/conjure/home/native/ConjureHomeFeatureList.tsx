@@ -1,9 +1,9 @@
-// Module ID: 18876
-// Function ID: 18877
+// Module ID: 18888
+// Function ID: 18889
 // Name: ConjureHomeFeatureList
-// Dependencies: [19, 17, 21, 5043, 575, 7525, 5598, 8800, 5634, 9789, 12278, 1112, 4245, 5607, 5752, 10079, 671, 18877, 2]
+// Dependencies: [19, 17, 21, 5043, 575, 7525, 5598, 8800, 5634, 9790, 12279, 1112, 4245, 5607, 5752, 10080, 671, 18889, 2]
 
-// Module 18876 (ConjureHomeFeatureList)
+// Module 18888 (ConjureHomeFeatureList)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import intl3 from "intl" /* 1112 */;
@@ -11,8 +11,8 @@ import _modDef4245 from "module_4245" /* 4245 */;
 import LinearGradientDefault from "LinearGradient" /* 5598 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import CircleCheckIcon2 from "CircleCheckIcon" /* 7525 */;
-import ShieldIcon2 from "ShieldIcon" /* 10079 */;
-import RobotIcon2 from "RobotIcon" /* 12278 */;
+import ShieldIcon2 from "ShieldIcon" /* 10080 */;
+import RobotIcon2 from "RobotIcon" /* 12279 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -120,7 +120,7 @@ rect1 = { position: "absolute", top: nativeDefault.space.PX_6, right: nativeDefa
 size11 = { width: nativeDefault.space.PX_12, height: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG };
 ({ borderWidth: 2, borderColor: nativeDefault.colors.STATUS_ONLINE, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND });
 size12 = { width: 36, height: nativeDefault.space.PX_4 };
-rect2 = { top: "r", bottom: nativeDefault.space.PX_6, left: nativeDefault.space.PX_6 };
+rect2 = { top: "isArray", bottom: nativeDefault.space.PX_6, left: nativeDefault.space.PX_6 };
 size13 = { width: 20, height: nativeDefault.space.PX_4, backgroundColor: nativeDefault.colors.TEXT_OVERLAY_LIGHT };
 ({ flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_6, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_FEEDBACK_CRITICAL, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_CRITICAL });
 ({ flex: 1, gap: nativeDefault.space.PX_6 });
@@ -203,13 +203,13 @@ let closure_14 = {
     items5 = [styles.pill, { right: nativeDefault.space.PX_6 }];
     const obj10 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
     ({ right: nativeDefault.space.PX_6 });
-    const HeartIcon = styles(9789).HeartIcon;
+    const HeartIcon = styles(9790).HeartIcon;
     items6 = [closure_5(HeartIcon, obj10), , ];
     const obj11 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-    const HeartIcon2 = styles(9789).HeartIcon;
+    const HeartIcon2 = styles(9790).HeartIcon;
     items6[1] = closure_5(HeartIcon2, obj11);
     const obj12 = { size: "xxs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT };
-    const HeartIcon3 = styles(9789).HeartIcon;
+    const HeartIcon3 = styles(9790).HeartIcon;
     items6[2] = closure_5(HeartIcon3, obj12);
     items1[5] = closure_6(closure_4, obj8);
     return closure_6(tmp, obj);

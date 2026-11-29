@@ -1,19 +1,17 @@
-// Module ID: 20063
-// Function ID: 20064
+// Module ID: 20072
+// Function ID: 20073
 // Name: GuildSettingsModalIntegrationPlatform
-// Dependencies: [19, 17, 8575, 1071, 21, 5043, 575, 19995, 19965, 6178, 5730, 1413, 5050, 6140, 6144, 7549, 1112, 8574, 6047, 6118, 5607, 1501, 504, 5252, 7191, 7751, 8109, 2188, 8088, 6115, 5634, 5617, 2]
+// Dependencies: [19, 17, 8575, 1071, 21, 5043, 575, 20004, 19974, 6178, 5730, 1413, 5050, 6140, 6144, 7549, 1112, 8574, 6047, 6118, 5607, 1501, 504, 5252, 8109, 2188, 8088, 6115, 5634, 5617, 2]
 // Exports: default
 
-// Module 20063 (GuildSettingsModalIntegrationPlatform)
+// Module 20072 (GuildSettingsModalIntegrationPlatform)
 import nativeDefault from "native" /* 575 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
 import AlertDefault from "Alert" /* 6118 */;
 import PlatformsDefault from "Platforms" /* 6178 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7751 */;
 import openUserSettings from "openUserSettings" /* 8109 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8574 */;
-import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 19995 */;
+import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 20004 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 8575 */;
@@ -22,16 +20,16 @@ import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5043 */;
 import size from "module_2" /* 2 */;
 
-let constants2, dependencyMap, navigation;
+let dependencyMap, navigation;
 
 let c10;
-let c3;
 let c9;
 let closure_12;
 let closure_4;
+let hasOwnProperty;
+let map1;
 let metroImportAll;
 let metroImportDefault;
-let metroRequire;
 let obj2;
 let tmp;
 let unpackModuleId;
@@ -41,13 +39,13 @@ const shared = tmp(5050);
 const TableRowGroup2 = tmp(6140);
 const TableRow2 = tmp(6144);
 const TableSwitchRow2 = tmp(7549);
-const IntegrationTypes = tmp(19965);
-({ ActivityIndicator: c3, View: closure_4 } = react_native);
-({ GuildSettingsSections: metroRequire, HelpdeskArticles: metroImportDefault, PlatformTypes: metroImportAll, UserSettingsSections: c9 } = Constants);
-({ jsx: c10, jsxs: unpackModuleId, Fragment: closure_12 } = Fragment);
+const IntegrationTypes = tmp(19974);
+({ ActivityIndicator: closure_4, View: hasOwnProperty } = react_native);
+({ GuildSettingsSections: metroImportDefault, HelpdeskArticles: metroImportAll, PlatformTypes: c9, UserSettingsSections: c10 } = Constants);
+({ jsx: unpackModuleId, jsxs: closure_12, Fragment: map1 } = Fragment);
 let obj = { form: obj2, trailingWrapper: { flexDirection: "row", alignItems: "center" }, platformIcon: { width: 24, height: 24 } };
 obj2 = { paddingTop: nativeDefault.space.PX_16 };
-let closure_13 = createStyles.createStyles(obj);
+let closure_14 = createStyles.createStyles(obj);
 const Component = react.Component;
 class IntegrationItem extends Component {
   constructor() {
@@ -163,19 +161,19 @@ class IntegrationItem extends Component {
         const icon = value.icon;
         const obj2 = { source: makeSource(tmpResult2.isThemeDark(theme) ? icon.darkPNG : icon.lightPNG), style: styles.platformIcon };
         tmpResult2 = shared;
-        tmp12Result = authStore(tmp8Result, obj2);
+        tmp12Result = unpackModuleId(tmp8Result, obj2);
       }
       const TableRowGroup = TableRowGroup2.TableRowGroup;
       let str1;
       const TableRow = TableRow2.TableRow;
-      const tmp15 = unpackModuleId;
+      const tmp15 = authStore2;
       if (integration.user != null) {
         str1 = str2.toString();
       }
       const obj3 = {
         label: str1,
         subLabel: combined,
-        trailing: authStore(tmp18, obj4),
+        trailing: unpackModuleId(tmp18, obj4),
         arrow: integration.enabled && !integration.syncing,
         icon: tmp12Result,
         disabled: syncing2,
@@ -186,9 +184,9 @@ class IntegrationItem extends Component {
       };
       obj4 = { style: styles.trailingWrapper, children: syncing };
       syncing = integration.syncing;
-      tmp18 = React3;
+      tmp18 = hasOwnProperty;
       if (syncing) {
-        syncing = tmp16(_false, { animating: true, size: "small" });
+        syncing = tmp16(React3, { animating: true, size: "small" });
       }
       let enabled = integration.enabled;
       syncing2 = !enabled;
@@ -196,12 +194,12 @@ class IntegrationItem extends Component {
         syncing2 = integration.syncing;
       }
       const obj5 = { hasIcons: true, children: items };
-      items = [authStore(TableRow, obj3), ];
+      items = [unpackModuleId(TableRow, obj3), ];
       const _Boolean = Boolean;
       const obj6 = { value: Boolean(self.state.enabled), disabled: true === integration.syncing, onValueChange: self.handleToggleEnabled, label: intl.string(intl6.t.vQC6vR) };
       const TableSwitchRow = TableSwitchRow2.TableSwitchRow;
       intl = intl6.intl;
-      items[1] = authStore(TableSwitchRow, obj6);
+      items[1] = unpackModuleId(TableSwitchRow, obj6);
       return tmp15(TableRowGroup, obj5);
     } else {
       return null;
@@ -213,140 +211,96 @@ const result = size.fileFinishedImporting("modules/guild_settings/integrations/n
 
 export default function GuildSettingsModalIntegrationPlatform(platformType) {
   let Stack;
-  let _undefined;
-  let c5;
   let found;
-  let guild;
-  let items2;
   let items3;
-  let name;
-  let obj10;
+  let items4;
+  let obj8;
   let obj9;
   let styles;
-  let theme;
-  let tmp3Result3;
-  let tmp3Result4;
+  let tmp3Result;
+  let tmp3Result2;
   platformType = platformType.platformType;
   const closeGuildSettings = platformType.closeGuildSettings;
-  c5 = undefined;
-  guild = undefined;
-  function onSave() {
-    if (null != guild) {
-      const obj2 = { features: guild.features };
-      const obj = GuildSettingsActionCreatorsDefault;
-      obj.saveGuild(guild.id, obj2);
-    }
-  }
-  let tmp = platformType;
   const contentContainerStyle = platformType.contentContainerStyle;
   let obj = platformType(5607);
-  let tmp3 = closeGuildSettings;
   const token = obj.useToken(closeGuildSettings(575).modules.mobile.TABLE_ROW_PADDING);
-  const tmp5 = closure_13();
+  const tmp5 = closure_14();
   dependencyMap = tmp5;
   let obj2 = platformType(1501);
   navigation = obj2.useNavigation();
-  const items = [c5];
+  const items = [GuildSettingsStore];
   const obj3 = platformType(504);
-  const stateFromStoresObject = obj3.useStateFromStoresObject(items, () => {
-    const obj = { guild: c5.getGuild(), submitting: c5.isSubmitting(), hasChanges: c5.hasChanges() };
-    return obj;
-  });
-  const submitting = stateFromStoresObject.submitting;
-  ({ hasChanges: c5, guild } = stateFromStoresObject);
-  constants2 = closeGuildSettings(5252)();
-  const items1 = [c5];
+  const stateFromStores = obj3.useStateFromStores(items, () => GuildSettingsStore.getGuild(), []);
+  const theme = closeGuildSettings(5252)();
+  const items1 = [GuildSettingsStore];
   const obj4 = platformType(504);
-  const stateFromStores = obj4.useStateFromStores(items1, () => c5.getProps().integrations);
-  if (stateFromStores != null) {
-    found = stateFromStores.filter((type) => type.type === platformType);
+  const stateFromStores1 = obj4.useStateFromStores(items1, () => GuildSettingsStore.getProps().integrations);
+  if (stateFromStores1 != null) {
+    found = stateFromStores1.filter((type) => type.type === platformType);
   }
-  if (null == guild) {
-    return null;
-  } else {
-    let formatResult;
-    let fn;
+  const items2 = [navigation, platformType];
+  const layoutEffect = navigation.useLayoutEffect(() => {
     const setOptions = navigation.setOptions;
-    if (submitting) {
-      fn = () => null;
-    }
-    const obj5 = {
-      headerLeft: fn,
-      title: name,
-      headerRight() {
-          let intl;
-          let tmp3;
-          const tmp = submitting;
-          if (tmp) {
-            tmp3 = authStore(NavigatorHeader.HeaderSubmittingIndicator, {});
-          } else {
-            tmp3 = null;
-            if (c5) {
-              const obj = { text: intl.string(intl6.t["R3BPH+"]), onPress: onSave };
-              const HeaderActionButton = HeaderActionButton2.HeaderActionButton;
-              intl = intl6.intl;
-              tmp3 = authStore(HeaderActionButton, obj);
-            }
-          }
-          return tmp3;
-        }
-    };
-    const tmp3Result = tmp3(6178);
-    const value = tmp3Result.get(platformType);
-    name = undefined;
+    const obj = PlatformsDefault;
+    const value = obj.get(platformType);
+    let name;
     if (value != null) {
       name = value.name;
     }
+    setOptions({ title: name });
+  }, items2);
+  if (null == stateFromStores) {
+    return null;
+  } else {
+    let formatResult;
     function onConectTap() {
       closeGuildSettings();
       const obj = openUserSettings;
       const obj2 = { screen: constants.CONNECTIONS, isRootScreen: true };
       obj.openUserSettings(obj2);
     }
-    setOptions(obj5);
-    if (onSave.YOUTUBE === platformType) {
-      let intl = tmp(1112).intl;
+    if (constants3.YOUTUBE === platformType) {
+      const intl = tmp(1112).intl;
       const format = intl.format;
-      const obj6 = { connectAction: onConectTap, helpdeskArticle: tmp3Result3.getArticleURL(constants2.YOUTUBE_INTEGRATION) };
+      const obj5 = { connectAction: onConectTap, helpdeskArticle: tmp3Result.getArticleURL(constants2.YOUTUBE_INTEGRATION) };
       const v4OSAQ9 = tmp(1112).t["4OSAQ9"];
-      tmp3Result3 = tmp3(2188);
-      formatResult = format(v4OSAQ9, obj6);
-    } else if (tmp11.TWITCH === platformType) {
+      tmp3Result = closeGuildSettings(2188);
+      formatResult = format(v4OSAQ9, obj5);
+    } else if (tmp16.TWITCH === platformType) {
       const intl2 = tmp(1112).intl;
       const format2 = intl2.format;
-      const obj7 = { connectAction: onConectTap, helpdeskArticle: tmp3Result4.getArticleURL(constants2.TWITCH_INTEGRATION) };
+      const obj6 = { connectAction: onConectTap, helpdeskArticle: tmp3Result2.getArticleURL(constants2.TWITCH_INTEGRATION) };
       const ro1jEN = tmp(1112).t.ro1jEN;
-      tmp3Result4 = tmp3(2188);
-      formatResult = format2(ro1jEN, obj7);
+      tmp3Result2 = closeGuildSettings(2188);
+      formatResult = format2(ro1jEN, obj6);
     }
-    const obj8 = { style: tmp5.form, contentContainerStyle, children: closure_11(Stack, obj9) };
+    const obj7 = { style: tmp5.form, contentContainerStyle, children: closure_12(Stack, obj8) };
     const Form = tmp(8088).Form;
-    obj9 = { style: obj10, spacing: tmp3(575).space.PX_24, children: items2 };
-    obj10 = { paddingHorizontal: token };
+    obj8 = { style: obj9, spacing: closeGuildSettings(575).space.PX_24, children: items3 };
+    obj9 = { paddingHorizontal: token };
     Stack = tmp(6115).Stack;
     let mapped;
-    const tmp16 = closure_12;
+    const tmp13 = closure_13;
     if (found != null) {
-      mapped = found.map((integration, index) => {
-        const integrationId = index;
+      mapped = found.map((integration) => {
         let obj = {
-          guild,
+          guild: stateFromStores,
           theme,
           integration,
           styles,
           onPress() {
-            const obj = { integrationId };
-            navigation.push(metroRequire.INTEGRATION_SETTINGS, obj);
+            const obj = { integrationId: integration.id };
+            navigation.push(metroImportDefault.INTEGRATION_SETTINGS, obj);
           }
         };
-        return closure_1_10(IntegrationItem, obj, integration.id);
+        return closure_1_11(IntegrationItem, obj, integration.id);
       });
     }
-    items2 = [mapped, ];
-    const obj11 = { children: items3 };
-    const obj12 = { variant: "body-sm/medium", color: "text-muted", children: formatResult };
-    items2[1] = closure_10(tmp(5634).Text, obj12);
-    items3 = [closure_10(Form, obj8), closure_10(tmp(5617).NavScrim, {})];
-    return closure_11(tmp16, obj11);
+    items3 = [mapped, ];
+    const obj10 = { children: items4 };
+    const obj11 = { variant: "body-sm/medium", color: "text-muted", children: formatResult };
+    items3[1] = closure_11(platformType(5634).Text, obj11);
+    items4 = [closure_11(Form, obj7), closure_11(tmp(5617).NavScrim, {})];
+    return closure_12(tmp13, obj10);
   }
 };

@@ -1,10 +1,10 @@
-// Module ID: 20119
-// Function ID: 20120
+// Module ID: 20128
+// Function ID: 20129
 // Name: GuildSettingsRoleEdit
-// Dependencies: [109, 5, 19, 17, 4950, 502, 4955, 4949, 4914, 8575, 20106, 20101, 1071, 20108, 21, 5043, 575, 5104, 7191, 7751, 1112, 6013, 20110, 12, 1256, 8527, 20120, 5725, 6991, 12062, 6046, 1186, 6140, 6144, 7941, 20121, 20130, 20132, 20133, 6115, 8088, 1501, 504, 4980, 5617, 2]
+// Dependencies: [109, 5, 19, 17, 4950, 502, 4955, 4949, 4914, 8575, 20115, 20110, 1071, 20117, 21, 5043, 575, 5104, 7191, 7751, 1112, 6013, 20119, 12, 1256, 8527, 20129, 5725, 6991, 12064, 6046, 1186, 6140, 6144, 7941, 20130, 20139, 20141, 20142, 6115, 8088, 1501, 504, 4980, 5617, 2]
 // Exports: default
 
-// Module 20119 (GuildSettingsRoleEdit)
+// Module 20128 (GuildSettingsRoleEdit)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -24,16 +24,16 @@ import NavigatorHeader2 from "NavigatorHeader" /* 7191 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 7751 */;
 import InlineNotice2 from "InlineNotice" /* 7941 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 8527 */;
-import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12062 */;
-import GuildSettingsConstants from "GuildSettingsConstants" /* 20101 */;
-import GuildSettingsRolesStore2 from "GuildSettingsRolesStore" /* 20106 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20108 */;
-import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20110 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20120 */;
-import GuildSettingsRoleEditDisplayDefault from "GuildSettingsRoleEditDisplay" /* 20121 */;
-import GuildSettingsRoleEditPermissionsDefault from "GuildSettingsRoleEditPermissions" /* 20130 */;
-import GuildSettingsRoleMembersDefault from "GuildSettingsRoleMembers" /* 20132 */;
-import GuildSettingsRoleEditConnectionsControlsDefault from "GuildSettingsRoleEditConnectionsControls" /* 20133 */;
+import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12064 */;
+import GuildSettingsConstants from "GuildSettingsConstants" /* 20110 */;
+import GuildSettingsRolesStore2 from "GuildSettingsRolesStore" /* 20115 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20117 */;
+import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20119 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20129 */;
+import GuildSettingsRoleEditDisplayDefault from "GuildSettingsRoleEditDisplay" /* 20130 */;
+import GuildSettingsRoleEditPermissionsDefault from "GuildSettingsRoleEditPermissions" /* 20139 */;
+import GuildSettingsRoleMembersDefault from "GuildSettingsRoleMembers" /* 20141 */;
+import GuildSettingsRoleEditConnectionsControlsDefault from "GuildSettingsRoleEditConnectionsControls" /* 20142 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -340,7 +340,7 @@ class GuildSettingsRoleEdit extends PureComponent {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -379,7 +379,7 @@ class GuildSettingsRoleEdit extends PureComponent {
             obj2.deleteRole(closure_128_1.id, closure_128_2.id);
             closure_128_3.pop();
             c2 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp17) {
             c2 = 3;
             throw tmp17;

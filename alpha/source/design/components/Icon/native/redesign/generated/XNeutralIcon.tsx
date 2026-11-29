@@ -1,13 +1,13 @@
-// Module ID: 14240
-// Function ID: 14241
+// Module ID: 14241
+// Function ID: 14242
 // Name: XNeutralIcon
-// Dependencies: [19, 21, 5729, 14241, 2]
+// Dependencies: [19, 21, 5729, 14242, 2]
 // Exports: XNeutralIcon
 
-// Module 14240 (XNeutralIcon)
+// Module 14241 (XNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import BaseIconImage2 from "BaseIconImage" /* 5729 */;
-import AssetRegistry from "AssetRegistry" /* 14241 */;
+import AssetRegistry from "AssetRegistry" /* 14242 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

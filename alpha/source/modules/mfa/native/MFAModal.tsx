@@ -1,17 +1,17 @@
-// Module ID: 17301
-// Function ID: 17302
+// Module ID: 17309
+// Function ID: 17310
 // Name: MFAModal
-// Dependencies: [5, 19, 17, 21, 7315, 6130, 1112, 17302, 7751, 7752, 7191, 17303, 17304, 17309, 17312, 17313, 17314, 7355, 6047, 2]
+// Dependencies: [5, 19, 17, 21, 7315, 6130, 1112, 17310, 7751, 7752, 7191, 17311, 17312, 17317, 17320, 17321, 17322, 7355, 6047, 2]
 // Exports: openMFAModal
 
-// Module 17301 (MFAModal)
+// Module 17309 (MFAModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
 import NavigatorHeader from "NavigatorHeader" /* 7191 */;
 import MFAUtils from "MFAUtils" /* 7315 */;
-import MfaStepsTypes from "MfaStepsTypes" /* 17302 */;
+import MfaStepsTypes from "MfaStepsTypes" /* 17310 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -59,10 +59,10 @@ class MFAModal {
         yield data(obj5);
         const obj = finish(cancel[5]);
         obj.popWithKey(callback1);
-        yield "HermesInternal";
+        yield "JSON";
         data = tmp;
         ({ mfaType: c0, data: c1 } = closure_0);
-        return "Path";
+        return "formatToPlainString";
       })();
       iter.next();
       return iter;

@@ -1,18 +1,18 @@
-// Module ID: 20096
-// Function ID: 20097
+// Module ID: 20105
+// Function ID: 20106
 // Name: GuildSettingsModalIntegrationCommand
-// Dependencies: [5, 32, 19, 4955, 20068, 21, 5043, 575, 1501, 504, 20069, 20071, 20070, 5793, 7191, 20072, 7751, 1112, 8088, 6115, 5730, 1413, 2118, 5634, 8185, 7941, 20074, 5617, 20065, 2]
+// Dependencies: [5, 32, 19, 4955, 20077, 21, 5043, 575, 1501, 504, 20078, 20080, 20079, 5793, 7191, 20081, 7751, 1112, 8088, 6115, 5730, 1413, 2118, 5634, 8185, 7941, 20083, 5617, 20074, 2]
 // Exports: default
 
-// Module 20096 (GuildSettingsModalIntegrationCommand)
+// Module 20105 (GuildSettingsModalIntegrationCommand)
 import nativeDefault from "native" /* 575 */;
 import NavigatorHeader from "NavigatorHeader" /* 7191 */;
-import useGuildSettingsAppIntegrationDefault from "useGuildSettingsAppIntegration" /* 20065 */;
+import useGuildSettingsAppIntegrationDefault from "useGuildSettingsAppIntegration" /* 20074 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20068 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20077 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;
 import size_mod from "module_2" /* 2 */;
@@ -107,7 +107,7 @@ function CommandPermissions(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -156,7 +156,7 @@ function CommandPermissions(guildId) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp21) {
         if (0 === c3) {

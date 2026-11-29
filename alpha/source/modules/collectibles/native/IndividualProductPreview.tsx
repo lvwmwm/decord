@@ -1,18 +1,18 @@
-// Module ID: 11287
-// Function ID: 11288
+// Module ID: 11288
+// Function ID: 11289
 // Name: IndividualProductPreview
-// Dependencies: [19, 17, 1073, 21, 5043, 575, 5598, 9416, 9484, 11288, 11289, 11290, 2113, 1074, 11292, 11295, 2]
+// Dependencies: [19, 17, 1073, 21, 5043, 575, 5598, 9416, 9484, 11289, 11290, 11291, 2113, 1074, 11293, 11296, 2]
 // Exports: IndividualProductPreview
 
-// Module 11287 (IndividualProductPreview)
+// Module 11288 (IndividualProductPreview)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
 import LinearGradientDefault from "LinearGradient" /* 5598 */;
 import useCurrentUser from "useCurrentUser" /* 9416 */;
 import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 9484 */;
-import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 11288 */;
-import AvatarDecorationProductPreviewDefault from "AvatarDecorationProductPreview" /* 11289 */;
-import NameplateProductPreviewDefault from "NameplateProductPreview" /* 11290 */;
+import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 11289 */;
+import AvatarDecorationProductPreviewDefault from "AvatarDecorationProductPreview" /* 11290 */;
+import NameplateProductPreviewDefault from "NameplateProductPreview" /* 11291 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -151,11 +151,11 @@ export function IndividualProductPreview(arg0) {
     let tmp5;
     const ALL = tmp(1074).FractionalPremiumSKUsSets.ALL;
     if (ALL.has(product.skuId)) {
-      tmp5 = metroImportDefault(tmp(11292).FractionalNitroPreview, {});
+      tmp5 = metroImportDefault(tmp(11293).FractionalNitroPreview, {});
     } else {
       tmp5 = null;
       if (product.skuId === hasOwnProperty.ORB_PROFILE_BADGE) {
-        tmp5 = metroImportDefault(tmp(11295).OrbBadgePreview, {});
+        tmp5 = metroImportDefault(tmp(11296).OrbBadgePreview, {});
       }
     }
     return tmp5;

@@ -1,12 +1,12 @@
-// Module ID: 10026
-// Function ID: 10027
+// Module ID: 10027
+// Function ID: 10028
 // Name: useShouldForcePipOrientation
-// Dependencies: [4891, 6933, 502, 5693, 10027, 504, 6942, 2146, 8911, 2]
+// Dependencies: [4891, 6933, 502, 5693, 10028, 504, 6942, 2146, 8911, 2]
 // Exports: useShouldForcePipOrientation
 
-// Module 10026 (useShouldForcePipOrientation)
+// Module 10027 (useShouldForcePipOrientation)
 import ChannelRTCParticipants from "ChannelRTCParticipants" /* 6942 */;
-import usePipVideoOrStreamDefault from "usePipVideoOrStream" /* 10027 */;
+import usePipVideoOrStreamDefault from "usePipVideoOrStream" /* 10028 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

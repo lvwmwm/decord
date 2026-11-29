@@ -1,13 +1,13 @@
-// Module ID: 11746
-// Function ID: 11747
+// Module ID: 11748
+// Function ID: 11749
 // Name: ForLaterCardReminderHeader
-// Dependencies: [21, 11736, 9621, 5752, 2]
+// Dependencies: [21, 11738, 9621, 5752, 2]
 // Exports: ForLaterCardReminderHeader
 
-// Module 11746 (ForLaterCardReminderHeader)
+// Module 11748 (ForLaterCardReminderHeader)
 import Fragment from "Fragment" /* 21 */;
 import ClockIcon from "ClockIcon" /* 5752 */;
-import SavedMessageUtils from "SavedMessageUtils" /* 11736 */;
+import SavedMessageUtils from "SavedMessageUtils" /* 11738 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

@@ -1,16 +1,16 @@
-// Module ID: 9993
-// Function ID: 9994
+// Module ID: 9994
+// Function ID: 9995
 // Name: QuestMatchingUtils
-// Dependencies: [32, 2165, 7656, 6871, 2145, 7768, 8390, 8381, 8388, 9994, 2]
+// Dependencies: [32, 2165, 7656, 6871, 2145, 7768, 8390, 8381, 8388, 9995, 2]
 // Exports: getActivityQuestForApplicationId, getEligibleQuestsForApplicationId, getQuestApplicationIdsForRunningGame, getQuestByApplicationId, getQuestsFromActivities
 
-// Module 9993 (QuestMatchingUtils)
+// Module 9994 (QuestMatchingUtils)
 import Constants from "Constants" /* 2145 */;
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7768 */;
 import QuestExpirationUtils from "QuestExpirationUtils" /* 8381 */;
 import utils_QuestUtils from "utils/QuestUtils" /* 8388 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 8390 */;
-import getApplicationIdsForGameDefault from "getApplicationIdsForGame" /* 9994 */;
+import getApplicationIdsForGameDefault from "getApplicationIdsForGame" /* 9995 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
 import SocialSdkApplicationStore from "SocialSdkApplicationStore" /* 7656 */;

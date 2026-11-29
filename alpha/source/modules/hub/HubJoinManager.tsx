@@ -1,9 +1,9 @@
-// Module ID: 13785
-// Function ID: 13786
+// Module ID: 13786
+// Function ID: 13787
 // Name: HubJoinManager
 // Dependencies: [4914, 1071, 2122, 572, 8601, 2]
 
-// Module 13785 (HubJoinManager)
+// Module 13786 (HubJoinManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import transitionToGuild from "transitionToGuild" /* 8601 */;

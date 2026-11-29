@@ -1,10 +1,10 @@
-// Module ID: 12977
-// Function ID: 12978
+// Module ID: 12978
+// Function ID: 12979
 // Name: CustomTypingIndicatorDynamicAsset
-// Dependencies: [19, 17, 21, 5043, 6115, 5730, 5634, 1112, 12973, 2]
+// Dependencies: [19, 17, 21, 5043, 6115, 5730, 5634, 1112, 12974, 2]
 // Exports: default
 
-// Module 12977 (CustomTypingIndicatorDynamicAsset)
+// Module 12978 (CustomTypingIndicatorDynamicAsset)
 import react_native from "react-native" /* 17 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import react from "react" /* 19 */;

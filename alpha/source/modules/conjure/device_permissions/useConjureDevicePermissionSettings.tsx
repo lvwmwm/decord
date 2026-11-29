@@ -1,13 +1,13 @@
-// Module ID: 14081
-// Function ID: 14082
+// Module ID: 14082
+// Function ID: 14083
 // Name: useConjureDevicePermissionSettings
-// Dependencies: [19, 11473, 14077, 504, 572, 2]
+// Dependencies: [19, 11475, 14078, 504, 572, 2]
 // Exports: default
 
-// Module 14081 (useConjureDevicePermissionSettings)
+// Module 14082 (useConjureDevicePermissionSettings)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import react from "react" /* 19 */;
-import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 11473 */;
+import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 11475 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

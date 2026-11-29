@@ -1,9 +1,9 @@
-// Module ID: 18393
-// Function ID: 18394
+// Module ID: 18401
+// Function ID: 18402
 // Name: StandaloneChannelScreen
-// Dependencies: [19, 17, 4892, 9006, 1071, 4899, 21, 5043, 575, 1629, 9014, 504, 4917, 11446, 1112, 5219, 9068, 9007, 5621, 11883, 14094, 9017, 18394, 1502, 11968, 7081, 7580, 5252, 5222, 11907, 6968, 9022, 1186, 10592, 18399, 13804, 18416, 18433, 18451, 18924, 18928, 11781, 18940, 18941, 12961, 2]
+// Dependencies: [19, 17, 4892, 9006, 1071, 4899, 21, 5043, 575, 1629, 9014, 504, 4917, 11447, 1112, 5219, 9068, 9007, 5621, 11885, 14095, 9017, 18402, 1502, 11970, 7081, 7580, 5252, 5222, 11909, 6968, 9022, 1186, 10593, 18407, 13805, 18424, 18441, 18459, 18936, 18940, 11783, 18952, 18953, 12962, 2]
 
-// Module 18393 (StandaloneChannelScreen)
+// Module 18401 (StandaloneChannelScreen)
 import nativeDefault from "native" /* 575 */;
 import ChannelConstants from "ChannelConstants" /* 4899 */;
 import FavoritesUtils from "FavoritesUtils" /* 4917 */;

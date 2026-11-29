@@ -1,10 +1,10 @@
-// Module ID: 11255
-// Function ID: 11256
+// Module ID: 11256
+// Function ID: 11257
 // Name: CollectiblesPromotionDiscountUtils
 // Dependencies: [7595, 2]
 // Exports: getPromotionFiatPercentOff
 
-// Module 11255 (CollectiblesPromotionDiscountUtils)
+// Module 11256 (CollectiblesPromotionDiscountUtils)
 import StorefrontTypes from "StorefrontTypes" /* 7595 */;
 import size from "module_2" /* 2 */;
 

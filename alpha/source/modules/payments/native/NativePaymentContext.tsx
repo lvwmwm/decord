@@ -1,10 +1,10 @@
-// Module ID: 11313
-// Function ID: 11314
+// Module ID: 11314
+// Function ID: 11315
 // Name: NativePaymentContext
-// Dependencies: [32, 19, 2178, 1082, 21, 9123, 9270, 7614, 11314, 504, 2]
+// Dependencies: [32, 19, 2178, 1082, 21, 9123, 9270, 7614, 11315, 504, 2]
 // Exports: NativePaymentContextProvider
 
-// Module 11313 (NativePaymentContext)
+// Module 11314 (NativePaymentContext)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1082 */;
 import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7614 */;

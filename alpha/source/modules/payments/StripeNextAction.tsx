@@ -1,10 +1,10 @@
-// Module ID: 11263
-// Function ID: 11264
+// Module ID: 11264
+// Function ID: 11265
 // Name: StripeNextAction
-// Dependencies: [5, 11262, 5808, 2]
+// Dependencies: [5, 11263, 5808, 2]
 // Exports: reopenStripeNextAction
 
-// Module 11263 (StripeNextAction)
+// Module 11264 (StripeNextAction)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -83,11 +83,11 @@ let obj = function _handleStripeNextAction() {
           throw new closure_131_4(error.message);
         }
       }
-      await "HermesInternal";
+      await "JSON";
       closure_3 = tmp4;
       ({ client_secret: c0, instructions_url: c1 } = closure_0);
       closure_2 = closure_1;
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -108,7 +108,7 @@ obj = function _reopenStripeNextAction() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c5;
@@ -153,7 +153,7 @@ obj = function _reopenStripeNextAction() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp25) {
         closure_4 = tmp25;

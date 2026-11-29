@@ -1,10 +1,10 @@
-// Module ID: 9771
-// Function ID: 9772
+// Module ID: 9772
+// Function ID: 9773
 // Name: guild/GuildUtils
 // Dependencies: [6991, 6995, 2]
 // Exports: handleJoinGuild
 
-// Module 9771 (guild/GuildUtils)
+// Module 9772 (guild/GuildUtils)
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6991 */;
 import size from "module_2" /* 2 */;
 

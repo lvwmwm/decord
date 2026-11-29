@@ -1,10 +1,10 @@
-// Module ID: 14373
-// Function ID: 14374
+// Module ID: 14374
+// Function ID: 14375
 // Name: ForumPostActions
-// Dependencies: [1071, 8822, 7187, 8599, 1242, 5740, 1112, 2188, 14374, 7444, 1413, 8847, 4987, 4993, 2]
+// Dependencies: [1071, 8822, 7187, 8599, 1242, 5740, 1112, 2188, 14375, 7444, 1413, 8847, 4987, 4993, 2]
 // Exports: createDefaultReaction, createForumPostActions
 
-// Module 14373 (ForumPostActions)
+// Module 14374 (ForumPostActions)
 import Constants from "Constants" /* 1071 */;
 import ReactionUtils from "ReactionUtils" /* 4987 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
@@ -37,7 +37,7 @@ export function createDefaultReaction(arg0) {
         if (str2 == null) {
           str2 = "";
         }
-        const obj4 = { id: emojiId, name: "a", animated: customGuildEmoji.animated, src: obj6.getEmojiURL(obj5), displayName: obj8.getAccessibilityLabelOrCheapFallbackUnsafe(obj7) };
+        const obj4 = { id: emojiId, name: "Array", animated: customGuildEmoji.animated, src: obj6.getEmojiURL(obj5), displayName: obj8.getAccessibilityLabelOrCheapFallbackUnsafe(obj7) };
         obj5 = { id: emojiId, animated: customGuildEmoji.animated, size: 48 };
         obj6 = emojiId(str2[10]);
         obj7 = {
@@ -57,11 +57,11 @@ export function createDefaultReaction(arg0) {
       if (emojiName == null) {
         str = "";
       }
-      let obj = { id: "Array", name: emojiName, animated: null, src: obj2.getURL(emojiName), displayName: obj3.getAccessibilityLabelOrCheapFallbackUnsafe(obj9) };
+      let obj = { id: "t", name: emojiName, animated: null, src: obj2.getURL(emojiName), displayName: obj3.getAccessibilityLabelOrCheapFallbackUnsafe(obj9) };
       obj2 = emojiId(str2[13]);
       obj9 = {
         expensive() {
-              const obj2 = { id: "Array", name: str, animated: null };
+              const obj2 = { id: "t", name: str, animated: null };
               const obj = ReactionUtils;
               return obj.getAccessibleEmojiDisplayName(false, 0, obj2);
             },
@@ -130,7 +130,7 @@ export function createForumPostActions(arg0) {
   }
   let tmp14;
   if (showMediaPostSharePrompt) {
-    const obj = { title: intl2.string(tmp8(1112).t["5uAO7d"]), subtitle: formatToParts(YtCu5p, obj2), cta: intl4.string(tmp8(1112).t.C5UQC9), icon: tmp8Result3.getAssetUriForEmbed(tmp6(14374)), closeIcon: tmp8Result4.getAssetUriForEmbed(tmp6(7444)) };
+    const obj = { title: intl2.string(tmp8(1112).t["5uAO7d"]), subtitle: formatToParts(YtCu5p, obj2), cta: intl4.string(tmp8(1112).t.C5UQC9), icon: tmp8Result3.getAssetUriForEmbed(tmp6(14375)), closeIcon: tmp8Result4.getAssetUriForEmbed(tmp6(7444)) };
     intl2 = tmp8(1112).intl;
     const intl3 = tmp8(1112).intl;
     formatToParts = intl3.formatToParts;

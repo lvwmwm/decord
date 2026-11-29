@@ -1,9 +1,9 @@
-// Module ID: 14103
-// Function ID: 14104
+// Module ID: 14104
+// Function ID: 14105
 // Name: GuildChannelHeader
-// Dependencies: [32, 19, 17, 14104, 5849, 4896, 7653, 4892, 5664, 4914, 4985, 1387, 1071, 4889, 21, 5607, 575, 504, 11901, 7293, 9586, 1112, 5659, 14099, 11883, 5634, 9562, 4876, 2188, 7096, 9569, 10768, 7603, 7602, 14105, 14094, 2]
+// Dependencies: [32, 19, 17, 14105, 5849, 4896, 7653, 4892, 5664, 4914, 4985, 1387, 1071, 4889, 21, 5607, 575, 504, 11903, 7293, 9586, 1112, 5659, 14100, 11885, 5634, 9562, 4876, 2188, 7096, 9569, 10769, 7603, 7602, 14106, 14095, 2]
 
-// Module 14103 (GuildChannelHeader)
+// Module 14104 (GuildChannelHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
@@ -12,11 +12,11 @@ import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */
 import ChannelRecord from "ChannelRecord" /* 4896 */;
 import useChannelName from "useChannelName" /* 5659 */;
 import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 9586 */;
-import ChannelHeader from "ChannelHeader" /* 14094 */;
-import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 14105 */;
+import ChannelHeader from "ChannelHeader" /* 14095 */;
+import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 14106 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14104 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14105 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
 import ChannelMemberStore from "ChannelMemberStore" /* 7653 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -98,7 +98,7 @@ function GuildChannelMemberCount(channel) {
     if (null != online) {
       let num2 = 500;
     }
-    const tmpResult = tmp(11901);
+    const tmpResult = tmp(11903);
     let tmp6 = tmpResult;
     let tmp7 = online;
     let tmp8 = total;

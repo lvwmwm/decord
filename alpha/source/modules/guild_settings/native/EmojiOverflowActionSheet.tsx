@@ -1,13 +1,13 @@
-// Module ID: 20014
-// Function ID: 20015
+// Module ID: 20023
+// Function ID: 20024
 // Name: EmojiOverflowActionSheet
-// Dependencies: [5, 19, 17, 21, 5043, 7546, 5730, 1413, 5634, 6140, 6144, 5750, 1112, 9762, 9625, 5792, 5724, 7247, 2]
+// Dependencies: [5, 19, 17, 21, 5043, 7546, 5730, 1413, 5634, 6140, 6144, 5750, 1112, 9763, 9625, 5792, 5724, 7247, 2]
 // Exports: default
 
-// Module 20014 (EmojiOverflowActionSheet)
+// Module 20023 (EmojiOverflowActionSheet)
 import react_native from "react-native" /* 17 */;
 import FastImageDefault from "FastImage" /* 5730 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 9762 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 9763 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -105,7 +105,7 @@ export default function EmojiOverflowActionSheet(emoji) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             let c4;
@@ -177,7 +177,7 @@ export default function EmojiOverflowActionSheet(emoji) {
                 }
                 closure_130_4();
                 c6 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp38) {
               closure_3 = tmp38;

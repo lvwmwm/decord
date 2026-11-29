@@ -1,22 +1,22 @@
-// Module ID: 13712
-// Function ID: 13713
+// Module ID: 13713
+// Function ID: 13714
 // Name: GuildTemplates
-// Dependencies: [32, 19, 17, 13709, 7335, 1071, 21, 5043, 5597, 575, 5634, 1112, 1501, 1629, 5641, 13684, 1256, 13279, 13713, 7480, 6140, 2]
+// Dependencies: [32, 19, 17, 13710, 7335, 1071, 21, 5043, 5597, 575, 5634, 1112, 1501, 1629, 5641, 13685, 1256, 13280, 13714, 7480, 6140, 2]
 // Exports: default
 
-// Module 13712 (GuildTemplates)
+// Module 13713 (GuildTemplates)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import NavigatorConstants from "NavigatorConstants" /* 5597 */;
 import Text_Text from "Text/Text" /* 5634 */;
-import ListSelectionItemDefault from "ListSelectionItem" /* 13279 */;
-import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13684 */;
-import CreateGuildIcons from "CreateGuildIcons" /* 13713 */;
+import ListSelectionItemDefault from "ListSelectionItem" /* 13280 */;
+import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13685 */;
+import CreateGuildIcons from "CreateGuildIcons" /* 13714 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CreateGuildConstants_mod from "create_guild/CreateGuildConstants" /* 13709 */;
+import CreateGuildConstants_mod from "create_guild/CreateGuildConstants" /* 13710 */;
 import CreateGuildConstants_mod2 from "CreateGuildConstants" /* 7335 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;

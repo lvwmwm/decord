@@ -1,16 +1,16 @@
-// Module ID: 18167
-// Function ID: 18168
+// Module ID: 18175
+// Function ID: 18176
 // Name: useYouBarAccessibilityLabel
-// Dependencies: [6813, 4892, 4975, 6014, 4985, 7654, 5691, 1071, 5099, 4868, 9529, 8579, 504, 11366, 11367, 11373, 1112, 6015, 11375, 2]
+// Dependencies: [6813, 4892, 4975, 6014, 4985, 7654, 5691, 1071, 5099, 4868, 9529, 8579, 504, 11367, 11368, 11374, 1112, 6015, 11376, 2]
 // Exports: useYouBarAccessibilityLabel
 
-// Module 18167 (useYouBarAccessibilityLabel)
+// Module 18175 (useYouBarAccessibilityLabel)
 import Constants from "Constants" /* 1071 */;
 import UserUtils from "UserUtils" /* 5099 */;
-import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 11366 */;
-import useUserVoiceActivity from "useUserVoiceActivity" /* 11367 */;
-import isGameActivityDefault from "isGameActivity" /* 11373 */;
-import getActivityStatusTextDefault from "getActivityStatusText" /* 11375 */;
+import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 11367 */;
+import useUserVoiceActivity from "useUserVoiceActivity" /* 11368 */;
+import isGameActivityDefault from "isGameActivity" /* 11374 */;
+import getActivityStatusTextDefault from "getActivityStatusText" /* 11376 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import PermissionStore from "PermissionStore" /* 4975 */;

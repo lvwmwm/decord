@@ -1,10 +1,10 @@
-// Module ID: 19600
-// Function ID: 19601
+// Module ID: 19609
+// Function ID: 19610
 // Name: openStageAudienceSheet
-// Dependencies: [6800, 5257, 10323, 2120, 2]
+// Dependencies: [6800, 5257, 10324, 2120, 2]
 // Exports: default
 
-// Module 19600 (openStageAudienceSheet)
+// Module 19609 (openStageAudienceSheet)
 import asyncRequire from "asyncRequire" /* 2120 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import StageChannelsConstants from "StageChannelsConstants" /* 6800 */;
@@ -16,5 +16,5 @@ const result = size.fileFinishedImporting("modules/stage_channels/native/openSta
 export default function openStageAudienceSheet(channelId) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { channelId };
-  obj.openLazy(asyncRequire(10323, dependencyMap.paths), STAGE_AUDIENCE_SHEET_KEY, obj2);
+  obj.openLazy(asyncRequire(10324, dependencyMap.paths), STAGE_AUDIENCE_SHEET_KEY, obj2);
 };

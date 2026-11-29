@@ -1,18 +1,18 @@
-// Module ID: 11451
-// Function ID: 11452
+// Module ID: 11452
+// Function ID: 11453
 // Name: ConjureRemixSheet
-// Dependencies: [5, 32, 19, 17, 4914, 21, 5043, 575, 11452, 11455, 8487, 11453, 1112, 4245, 11456, 5257, 11464, 6155, 7172, 5724, 11465, 11466, 7546, 7507, 7480, 5634, 5641, 7274, 6935, 6140, 6144, 7052, 7251, 7253, 5743, 11495, 2]
+// Dependencies: [5, 32, 19, 17, 4914, 21, 5043, 575, 11453, 11456, 8487, 11454, 1112, 4245, 11457, 5257, 11466, 6155, 7172, 5724, 11467, 11468, 7546, 7507, 7480, 5634, 5641, 7274, 6935, 6140, 6144, 7052, 7251, 7253, 5743, 11497, 2]
 // Exports: default
 
-// Module 11451 (ConjureRemixSheet)
+// Module 11452 (ConjureRemixSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5257 */;
 import TableRowIcon4 from "TableRowIcon" /* 6155 */;
 import AppsIcon from "AppsIcon" /* 7172 */;
-import ConjureRemix from "ConjureRemix" /* 11453 */;
-import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 11455 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11464 */;
+import ConjureRemix from "ConjureRemix" /* 11454 */;
+import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 11456 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11466 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -211,7 +211,7 @@ export default function ConjureRemixSheet(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -286,13 +286,13 @@ export default function ConjureRemixSheet(project) {
                 if (null != _var) {
                   if (onRemixed.ok) {
                     c4 = 3;
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   } else {
                     const obj8 = _var(shareTicket[19]);
                     obj8.presentError(onRemixed.message);
                     if (!onRemixed.kept) {
                       const obj9 = _var(shareTicket[20]);
-                      const conjureRemixLeave = obj9.requestConjureRemixLeave(_var);
+                      const conjureProjectLeave = obj9.requestConjureProjectLeave(_var, { type: "remix_not_created" });
                     }
                     c4 = 3;
                     const obj13 = { value: undefined, done: true };
@@ -355,7 +355,7 @@ export default function ConjureRemixSheet(project) {
           closure_130_1(projectId, guildId);
         }
         c4 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp75) {
         c4 = 3;
         throw tmp75;

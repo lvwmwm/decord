@@ -79,7 +79,7 @@ obj = function _maybeFetchRecipientEligibility() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -136,7 +136,7 @@ obj = function _maybeFetchRecipientEligibility() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp23) {
           if (0 === c3) {
             c5 = 3;
@@ -166,7 +166,7 @@ obj = function _createReferralTrials() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         while (true) {
@@ -277,7 +277,7 @@ obj = function _createReferralTrial() {
         obj7.sendClydeError(currentlySelectedChannelId, tmp40.body.code);
       }
     }
-    closure_0 = await "HermesInternal";
+    closure_0 = await "JSON";
     let fromServer = null;
     if (null != closure_0.body) {
       fromServer = closure_130_4.createFromServer(closure_0.body);
@@ -308,7 +308,7 @@ obj = function _resolveReferralTrialOffer() {
       const obj7 = { type: "BILLING_REFERRAL_RESOLVE_FAIL", userTrialOfferId };
       const obj5 = closure_131_1(closure_131_2[8]);
       obj5.dispatch(obj7);
-      userTrialOffer = await "HermesInternal";
+      userTrialOffer = await "JSON";
       let fromServer = null;
       if (null != userTrialOffer.body) {
         fromServer = closure_131_4.createFromServer(userTrialOffer.body);

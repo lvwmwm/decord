@@ -1,10 +1,10 @@
-// Module ID: 12576
-// Function ID: 12577
+// Module ID: 12577
+// Function ID: 12578
 // Name: NavigationTTIDebugFreeze
 // Dependencies: [5226, 2]
 // Exports: armNavigationTTIDebugFreeze, disarmNavigationTTIDebugFreeze, emitNavigationTTIDebugCheckpoint, getNavigationTTIDebugFreezeTarget, subscribeNavigationTTIDebugFreezeTarget
 
-// Module 12576 (NavigationTTIDebugFreeze)
+// Module 12577 (NavigationTTIDebugFreeze)
 import react_native from "react-native" /* 5226 */;
 import size from "module_2" /* 2 */;
 

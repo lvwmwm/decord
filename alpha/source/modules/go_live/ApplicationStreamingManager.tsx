@@ -1,15 +1,15 @@
-// Module ID: 20398
-// Function ID: 20399
+// Module ID: 20407
+// Function ID: 20408
 // Name: go_live/ApplicationStreamingManager
-// Dependencies: [6813, 502, 4892, 5664, 5942, 4946, 8404, 1387, 6814, 1071, 12, 8420, 1088, 572, 6816, 4887, 7475, 6035, 20378, 2]
+// Dependencies: [6813, 502, 4892, 5664, 5942, 4946, 8404, 1387, 6814, 1071, 12, 8420, 1088, 572, 6816, 4887, 7475, 6035, 20387, 2]
 
-// Module 20398 (go_live/ApplicationStreamingManager)
+// Module 20407 (go_live/ApplicationStreamingManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AVError from "AVError" /* 6035 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
 import StreamActionCreators from "StreamActionCreators" /* 8420 */;
-import AVErrorContext from "AVErrorContext" /* 20378 */;
+import AVErrorContext from "AVErrorContext" /* 20387 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -56,7 +56,7 @@ let c17 = null;
 const set = new Set();
 class BaseApplicationStreamingManager extends AutomaticLifecycleManager {
   constructor() {
-    const f120913 = (item) => {
+    const f120986 = (item) => {
       if (!streamMarkedFull.isStreamMarkedFull(item)) {
         set.delete(item);
       }
@@ -151,7 +151,7 @@ class BaseApplicationStreamingManager extends AutomaticLifecycleManager {
         closure_1_13[streamKey].stop();
       }
       delete tmp[streamKey];
-      const item = set.forEach(f120913);
+      const item = set.forEach(f120986);
       const obj2 = StreamKeyUtils;
       const decodeStreamKeyResult = obj2.decodeStreamKey(streamKey);
       memberCount = memberCount.getMemberCount(decodeStreamKeyResult.guildId);
@@ -165,7 +165,7 @@ class BaseApplicationStreamingManager extends AutomaticLifecycleManager {
         closure_1_13[streamKey].stop();
       }
       delete tmp[streamKey];
-      const item = set.forEach(f120913);
+      const item = set.forEach(f120986);
       if (!paused) {
         const rTCConnection = StreamRTCConnectionStore.getRTCConnection(streamKey);
         let mediaEngineConnectionId;
@@ -221,7 +221,7 @@ class BaseApplicationStreamingManager extends AutomaticLifecycleManager {
       channelId = channelId.channelId;
       if (null != channelId) {
         c17 = null;
-        const item = set.forEach(f120913);
+        const item = set.forEach(f120986);
         const allApplicationStreamsForChannel = authStore.getAllApplicationStreamsForChannel(channelId);
         const found = allApplicationStreamsForChannel.find((ownerId) => {
           let tmp = ownerId.ownerId !== id.getId();
@@ -280,7 +280,7 @@ class BaseApplicationStreamingManager extends AutomaticLifecycleManager {
             tmp3 = set.size > 0;
           }
           if (tmp3) {
-            item = set.forEach(f120913);
+            item = set.forEach(f120986);
           }
           if (null != channelId) {
             if (selfStream) {

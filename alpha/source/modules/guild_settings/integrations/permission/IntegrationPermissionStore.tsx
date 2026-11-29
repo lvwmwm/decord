@@ -1,16 +1,16 @@
-// Module ID: 20068
-// Function ID: 20069
+// Module ID: 20077
+// Function ID: 20078
 // Name: IntegrationPermissionStore
 // Dependencies: [8184, 8185, 504, 572, 2]
 
-// Module 20068 (IntegrationPermissionStore)
+// Module 20077 (IntegrationPermissionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8184 */;
 import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8185 */;
 import size from "module_2" /* 2 */;
 
-let c5, c6, closure_3, obj2;
+let c5, c6, closure_3;
 
 function handleClear() {
   applicationId = undefined;
@@ -26,11 +26,11 @@ class IntegrationPermissionStore extends Store {
     return closure_3;
   }
   getCommands() {
-    return obj2;
+    return obj;
   }
   getCommand(commandId) {
     let tmp2;
-    if (obj2 != null) {
+    if (obj != null) {
       tmp2 = tmp[commandId];
     }
     return tmp2;
@@ -75,17 +75,17 @@ let obj = {
     if (applicationId.applicationId !== applicationId) {
       return false;
     } else if (commandId !== tmp) {
-      if (null != obj2) {
+      if (null != obj) {
         if (null != tmp5) {
-          obj2 = { permissions: obj3.keyPermissions(permissions) };
+          const obj2 = { permissions: obj3.keyPermissions(permissions) };
           const merged = Object.assign(tmp5);
-          obj2[commandId] = obj2;
+          obj[commandId] = obj2;
           obj3 = IntegrationPermissionUtils;
         }
       }
       return false;
     } else {
-      const obj = IntegrationPermissionUtils;
+      obj = IntegrationPermissionUtils;
       closure_3 = obj.keyPermissions(permissions);
     }
   },
@@ -99,7 +99,7 @@ let obj = {
       c5 = permissions;
     } else {
       c6 = { commandId, permissions };
-      const obj = { commandId, permissions };
+      obj = { commandId, permissions };
     }
   },
   INTEGRATION_PERMISSION_SETTINGS_RESET: function handleIntegrationPermissionSettingsReset(commandId) {
@@ -124,7 +124,7 @@ let obj = {
       return false;
     } else {
       const _Object = Object;
-      obj2 = {};
+      obj = {};
       const fromEntriesResult = Object.fromEntries(permissions.map((item) => {
         const items = [, ];
         ({ id: arr[0], permissions: arr[1] } = item);
@@ -135,16 +135,16 @@ let obj = {
       while (iter !== undefined) {
         let tmp4 = nextResult;
         if (nextResult.application_id === applicationId) {
-          let tmp6 = require;
-          let obj = ApplicationCommandUtils;
-          let obj3 = { rootCommand: tmp4, command: tmp4, applicationId: tmp4.application_id };
-          let command = obj.buildCommand(obj3);
-          let tmp10 = fromEntriesResult[tmp4.id];
-          if (null != tmp10) {
-            let tmp6Result = tmp6(8185);
-            command.permissions = tmp6Result.keyPermissions(tmp11);
+          let tmp14 = require;
+          let obj3 = ApplicationCommandUtils;
+          let obj2 = { rootCommand: tmp4, command: tmp4, applicationId: tmp4.application_id };
+          let command = obj3.buildCommand(obj2);
+          let tmp18 = fromEntriesResult[tmp4.id];
+          if (null != tmp18) {
+            let tmp14Result = tmp14(8185);
+            command.permissions = tmp14Result.keyPermissions(tmp19);
           }
-          obj2[tmp4.id] = command;
+          obj[tmp4.id] = command;
         }
         continue;
       }

@@ -1,10 +1,10 @@
-// Module ID: 18507
-// Function ID: 18508
+// Module ID: 18515
+// Function ID: 18516
 // Name: useConjureProjectSettingsDraft
-// Dependencies: [5, 32, 19, 6934, 504, 18508, 18478, 18510, 7719, 18484, 18483, 6935, 7602, 18511, 7692, 11469, 1112, 4245, 18487, 7667, 2]
+// Dependencies: [5, 32, 19, 6934, 504, 18516, 18486, 18518, 7719, 18492, 18491, 6935, 7602, 18519, 7692, 11471, 1112, 4245, 18495, 7667, 2]
 // Exports: default
 
-// Module 18507 (useConjureProjectSettingsDraft)
+// Module 18515 (useConjureProjectSettingsDraft)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -324,7 +324,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -467,7 +467,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -526,7 +526,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
           c3 = 0;
         }
         c4 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp13) {
         tmp14 = c3;
         if (0 === c3) {
@@ -570,7 +570,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;

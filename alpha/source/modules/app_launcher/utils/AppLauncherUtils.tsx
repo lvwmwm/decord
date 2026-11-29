@@ -1,10 +1,10 @@
-// Module ID: 10088
-// Function ID: 10089
+// Module ID: 10089
+// Function ID: 10090
 // Name: AppLauncherUtils
-// Dependencies: [109, 5, 10048, 2143, 10089, 1071, 7073, 5048, 1112, 2151, 5687, 6973, 5694, 1379, 2118, 5695, 10091, 8345, 8245, 6046, 1413, 10090, 10099, 8184, 10100, 2]
+// Dependencies: [109, 5, 10049, 2143, 10090, 1071, 7073, 5048, 1112, 2151, 5687, 6973, 5694, 1379, 2118, 5695, 10092, 8345, 8245, 6046, 1413, 10091, 10100, 8184, 10101, 2]
 // Exports: appLauncherShowsRecommendations, ensureRecommendationSectionsOnlyContainActivities, executeAppLauncherCommand, formatPrimaryEntryPointCommandName, getApplicationDetails, getConjureProjectId, getEmbeddedActivityConfig, getInstallAppProps, getInstallAppPropsFromProfileApplication, getInstallableApplication, getSectionDescription, getSectionName, getShelfBadgeNameIfActive, isActivityApp, isAppAvailableInAppLauncher, isApplicationAdSupported, isApplicationMonetizedWithIAP, isConjureAppWithoutIcon, isPartnerApplication, isPromotedApplication, isRealApplication
 
-// Module 10088 (AppLauncherUtils)
+// Module 10089 (AppLauncherUtils)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
@@ -17,14 +17,14 @@ import getPlatformDefault from "getPlatform" /* 5694 */;
 import ApplicationFlagUtils from "ApplicationFlagUtils" /* 6973 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7073 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8184 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 10090 */;
-import ApplicationDirectoryCollectionItemType from "ApplicationDirectoryCollectionItemType" /* 10099 */;
-import ApplicationInstallUtils from "ApplicationInstallUtils" /* 10100 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 10091 */;
+import ApplicationDirectoryCollectionItemType from "ApplicationDirectoryCollectionItemType" /* 10100 */;
+import ApplicationInstallUtils from "ApplicationInstallUtils" /* 10101 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10048 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10049 */;
 import ApplicationRecord from "ApplicationRecord" /* 2143 */;
-import AppLauncherStore from "AppLauncherStore" /* 10089 */;
+import AppLauncherStore from "AppLauncherStore" /* 10090 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -201,7 +201,7 @@ export function executeAppLauncherCommand(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -277,7 +277,7 @@ export function executeAppLauncherCommand(arg0) {
           }
           maxSizeCallback = 0;
           commandOrigin = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp37) {
         commandTargetId = tmp37;

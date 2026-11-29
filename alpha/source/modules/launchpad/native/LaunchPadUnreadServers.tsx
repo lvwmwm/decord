@@ -1,15 +1,15 @@
-// Module ID: 19356
-// Function ID: 19357
+// Module ID: 19367
+// Function ID: 19368
 // Name: LaunchPadUnreadServers
-// Dependencies: [19, 17, 4892, 6932, 1387, 1071, 21, 5043, 575, 8601, 19357, 504, 1186, 9617, 5730, 14511, 7847, 6126, 9010, 17841, 1495, 19362, 1112, 7428, 2]
+// Dependencies: [19, 17, 4892, 6932, 1387, 1071, 21, 5043, 575, 8601, 19368, 504, 1186, 9617, 5730, 14512, 7847, 6126, 9010, 17849, 1495, 19373, 1112, 7428, 2]
 
-// Module 19356 (LaunchPadUnreadServers)
+// Module 19367 (LaunchPadUnreadServers)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import transitionToChannel from "transitionToChannel" /* 6126 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7847 */;
 import transitionToGuild from "transitionToGuild" /* 8601 */;
-import isGuildSelectableDefault from "isGuildSelectable" /* 19362 */;
+import isGuildSelectableDefault from "isGuildSelectable" /* 19373 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -55,7 +55,7 @@ let closure_13 = react.memo(function GuildItemInner(guildId) {
   const callback = react.useCallback(() => {
     onGuildSelect(guildId);
   }, items);
-  let obj = { style: tmp.guildWrapper, children: closure_10(onGuildSelect(19357), obj2) };
+  let obj = { style: tmp.guildWrapper, children: closure_10(onGuildSelect(19368), obj2) };
   const callback1 = react.useCallback(() => {
     const obj = transitionToGuild;
     obj.transitionToGuild(guildId);
@@ -103,7 +103,7 @@ let closure_14 = react.memo(function PrivateChannelItemInner(channelId) {
   }
   if (type === ChannelTypes.DM) {
     if (null != stateFromStores1) {
-      let obj2 = { style: tmp.privateChannelIcon, user: stateFromStores1, guildId: "Array", size: tmp2(tmp3[12]).AvatarSizes.LARGE_48 };
+      let obj2 = { style: tmp.privateChannelIcon, user: stateFromStores1, guildId: "t", size: tmp2(tmp3[12]).AvatarSizes.LARGE_48 };
       const Avatar = tmp2(tmp3[12]).Avatar;
       tmp9Result = closure_10(Avatar, obj2);
     }

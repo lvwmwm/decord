@@ -1,10 +1,10 @@
-// Module ID: 15283
-// Function ID: 15284
+// Module ID: 15284
+// Function ID: 15285
 // Name: QRScannerModal
-// Dependencies: [32, 19, 17, 1071, 8214, 21, 1379, 15284, 575, 7394, 1629, 1380, 5837, 6130, 15274, 2120, 8109, 12596, 5722, 6047, 1112, 12547, 7444, 1186, 2]
+// Dependencies: [32, 19, 17, 1071, 8214, 21, 1379, 15285, 575, 7394, 1629, 1380, 5837, 6130, 15275, 2120, 8109, 12597, 5722, 6047, 1112, 12548, 7444, 1186, 2]
 // Exports: default
 
-// Module 15283 (QRScannerModal)
+// Module 15284 (QRScannerModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
@@ -17,9 +17,9 @@ import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
 import openUserSettings from "openUserSettings" /* 8109 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8214 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12547 */;
-import FamilyCenterNativeUtils from "FamilyCenterNativeUtils" /* 12596 */;
-import QRScannerNativeComponentDefault from "QRScannerNativeComponent" /* 15284 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12548 */;
+import FamilyCenterNativeUtils from "FamilyCenterNativeUtils" /* 12597 */;
+import QRScannerNativeComponentDefault from "QRScannerNativeComponent" /* 15285 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -124,7 +124,7 @@ export default function QRScannerModal(showHelp) {
                 tmp22Result.pop();
                 const obj2 = { remoteAuthFingerprint: result };
                 const tmp22Result4 = ModalActionCreatorsDefault;
-                tmp22Result4.pushLazy(asyncRequire(15274, dependencyMap.paths), obj2);
+                tmp22Result4.pushLazy(asyncRequire(15275, dependencyMap.paths), obj2);
               } else {
                 let match;
                 if (url.pathname != null) {

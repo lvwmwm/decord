@@ -1,9 +1,9 @@
-// Module ID: 12240
-// Function ID: 12241
+// Module ID: 12241
+// Function ID: 12242
 // Name: MessageReactionsStore
 // Dependencies: [4976, 1406, 4892, 1387, 504, 9092, 572, 2]
 
-// Module 12240 (MessageReactionsStore)
+// Module 12241 (MessageReactionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ReactionActionCreatorsAll from "ReactionActionCreators" /* 9092 */;

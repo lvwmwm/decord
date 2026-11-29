@@ -1,10 +1,10 @@
-// Module ID: 20024
-// Function ID: 20025
+// Module ID: 20033
+// Function ID: 20034
 // Name: useLoadGuildStickerWithCreator
-// Dependencies: [5, 32, 19, 1387, 6928, 504, 10832, 2]
+// Dependencies: [5, 32, 19, 1387, 6928, 504, 10833, 2]
 // Exports: default
 
-// Module 20024 (useLoadGuildStickerWithCreator)
+// Module 20033 (useLoadGuildStickerWithCreator)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -45,7 +45,7 @@ export default function useLoadGuildStickersWithCreator(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c3;
@@ -87,7 +87,7 @@ export default function useLoadGuildStickersWithCreator(arg0) {
                 c3 = 0;
               }
               c4 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp16) {
             let closure_2 = tmp16;

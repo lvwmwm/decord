@@ -1,10 +1,10 @@
-// Module ID: 14456
-// Function ID: 14457
+// Module ID: 14457
+// Function ID: 14458
 // Name: transformEmbeds
-// Dependencies: [17, 1071, 8850, 8849, 6777, 14457, 14458, 1379, 8822, 6403, 1112, 1089, 14424, 4865, 8812, 8817, 6825, 14459, 2]
+// Dependencies: [17, 1071, 8850, 8849, 6777, 14458, 14459, 1379, 8822, 6403, 1112, 1089, 14425, 4865, 8812, 8817, 6825, 14460, 2]
 // Exports: default
 
-// Module 14456 (transformEmbeds)
+// Module 14457 (transformEmbeds)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -19,10 +19,10 @@ import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8817 
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8849 */;
 import sanitizeMediaDimension from "sanitizeMediaDimension" /* 8850 */;
-import MarkupParsers from "MarkupParsers" /* 14424 */;
-import utils from "utils" /* 14457 */;
-import isConjureProjectLinkEmbedDefault from "isConjureProjectLinkEmbed" /* 14458 */;
-import NativeChatCapabilities from "NativeChatCapabilities" /* 14459 */;
+import MarkupParsers from "MarkupParsers" /* 14425 */;
+import utils from "utils" /* 14458 */;
+import isConjureProjectLinkEmbedDefault from "isConjureProjectLinkEmbed" /* 14459 */;
+import NativeChatCapabilities from "NativeChatCapabilities" /* 14460 */;
 import size from "module_2" /* 2 */;
 
 let borderLeftColor, type;
@@ -252,7 +252,7 @@ export default function transformEmbeds(arg0) {
                       if (null != type.url) {
                         let parseEmbedTitleMarkup;
                         if ("" !== type.url) {
-                          parseEmbedTitleMarkup = tmp3(14424).parseEmbedTitleMarkupWithoutLinks;
+                          parseEmbedTitleMarkup = tmp3(14425).parseEmbedTitleMarkupWithoutLinks;
                         }
                         if (type.type === MessageEmbedTypes.RICH) {
                           let rawTitle;
@@ -422,7 +422,7 @@ export default function transformEmbeds(arg0) {
                         }
                         rawTitle = type.rawTitle;
                       }
-                      parseEmbedTitleMarkup = tmp3(14424).parseEmbedTitleMarkup;
+                      parseEmbedTitleMarkup = tmp3(14425).parseEmbedTitleMarkup;
                     }
                     let tmp27 = null == tmp25;
                     if (!tmp27) {

@@ -1,18 +1,18 @@
-// Module ID: 13891
-// Function ID: 13892
+// Module ID: 13892
+// Function ID: 13893
 // Name: ReferralProgramShareActionSheet
-// Dependencies: [5, 32, 19, 17, 1387, 9142, 1071, 21, 5043, 575, 504, 13892, 38, 1255, 11352, 13893, 1112, 5052, 13894, 6379, 6380, 1256, 9143, 5257, 13895, 2120, 5724, 7507, 5634, 5730, 13900, 13901, 11353, 7047, 5641, 5271, 8561, 11355, 2]
+// Dependencies: [5, 32, 19, 17, 1387, 9142, 1071, 21, 5043, 575, 504, 13893, 38, 1255, 11353, 13894, 1112, 5052, 13895, 6379, 6380, 1256, 9143, 5257, 13896, 2120, 5724, 7507, 5634, 5730, 13901, 13902, 11354, 7047, 5641, 5271, 8561, 11356, 2]
 // Exports: default
 
-// Module 13891 (ReferralProgramShareActionSheet)
+// Module 13892 (ReferralProgramShareActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl8 from "intl" /* 1112 */;
 import GlobalUtils from "GlobalUtils" /* 1255 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5052 */;
-import makeUserListPillDataDefault from "makeUserListPillData" /* 11352 */;
-import ReferralProgramShareActionSheetUtils from "ReferralProgramShareActionSheetUtils" /* 13894 */;
+import makeUserListPillDataDefault from "makeUserListPillData" /* 11353 */;
+import ReferralProgramShareActionSheetUtils from "ReferralProgramShareActionSheetUtils" /* 13895 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -202,7 +202,7 @@ export default function ReferralProgramShareActionSheet(actionSheetKey) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -252,7 +252,7 @@ export default function ReferralProgramShareActionSheet(actionSheetKey) {
               c3 = 0;
             }
             v3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp16) {
           if (0 === c3) {

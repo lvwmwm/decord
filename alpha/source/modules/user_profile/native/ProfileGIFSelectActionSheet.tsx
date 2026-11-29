@@ -1,16 +1,16 @@
-// Module ID: 16053
-// Function ID: 16054
+// Module ID: 16054
+// Function ID: 16055
 // Name: ProfileGIFSelectActionSheet
-// Dependencies: [32, 5, 19, 17, 21, 5043, 575, 16040, 7340, 16041, 9503, 9435, 11954, 6375, 7346, 5257, 5271, 7507, 1112, 9638, 10807, 2]
+// Dependencies: [32, 5, 19, 17, 21, 5043, 575, 16041, 7340, 16042, 9503, 9435, 11956, 6375, 7346, 5257, 5271, 7507, 1112, 9638, 10808, 2]
 // Exports: default
 
-// Module 16053 (ProfileGIFSelectActionSheet)
+// Module 16054 (ProfileGIFSelectActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5271 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7507 */;
-import GIFPickerDefault from "GIFPicker" /* 10807 */;
-import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 16040 */;
+import GIFPickerDefault from "GIFPicker" /* 10808 */;
+import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 16041 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -56,7 +56,7 @@ export default function ProfileGIFSelectActionSheet(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -182,7 +182,7 @@ export default function ProfileGIFSelectActionSheet(arg0) {
                 let result = obj8.announcePendingAvatarChange("set");
               }
             } else if (constants.BANNER === tmp63) {
-              const obj18 = { assetOrigin: closure_0(closure_2[14]).AssetOriginTypes.NEW_ASSET, imageUri, description: "", originalAsset: "Array", originalMd5 };
+              const obj18 = { assetOrigin: closure_0(closure_2[14]).AssetOriginTypes.NEW_ASSET, imageUri, description: "", originalAsset: "t", originalMd5 };
               const createPendingImage2 = closure_0(closure_2[9]).createPendingImage;
               const tmp71 = closure_0(closure_2[9]);
               banner = createPendingImage2(obj18);
@@ -198,7 +198,7 @@ export default function ProfileGIFSelectActionSheet(arg0) {
             const obj10 = src(closure_2[15]);
             obj10.hideActionSheet();
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp53) {
           c5 = 3;

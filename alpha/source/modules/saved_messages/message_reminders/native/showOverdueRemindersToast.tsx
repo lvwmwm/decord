@@ -1,15 +1,15 @@
-// Module ID: 19876
-// Function ID: 19877
+// Module ID: 19885
+// Function ID: 19886
 // Name: showOverdueRemindersToast
-// Dependencies: [11726, 11723, 5725, 1112, 5752, 2]
+// Dependencies: [11728, 11725, 5725, 1112, 5752, 2]
 // Exports: showOverdueRemindersToast
 
-// Module 19876 (showOverdueRemindersToast)
+// Module 19885 (showOverdueRemindersToast)
 import intl2 from "intl" /* 1112 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
 import ClockIcon from "ClockIcon" /* 5752 */;
-import MessageRemindersSeenStorage from "MessageRemindersSeenStorage" /* 11723 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11726 */;
+import MessageRemindersSeenStorage from "MessageRemindersSeenStorage" /* 11725 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11728 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/saved_messages/message_reminders/native/showOverdueRemindersToast.tsx");

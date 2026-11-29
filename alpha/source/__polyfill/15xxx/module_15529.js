@@ -1,12 +1,14 @@
 // Module ID: 15529
 // Function ID: 15530
-// Dependencies: [15528]
+// Dependencies: [15512]
 
 // Module 15529
-import _mod15528 from "module_15528" /* 15528 */;
+import _mod15512 from "module_15512" /* 15512 */;
 
 
-export default (arr, arg1) => {
-  let closure_0 = arg1;
-  return arr.sort((arg0, arg1) => _mod15528(arg0, arg1, closure_0));
+export default (arg0, arg1, arg2) => {
+  const obj = new _mod15512(arg0, arg2);
+  const tmp = new _mod15512(arg1, arg2);
+  const tmp2 = obj.compare(tmp) || obj.compareBuild(tmp);
+  return tmp2;
 };

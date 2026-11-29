@@ -1,17 +1,17 @@
-// Module ID: 20021
-// Function ID: 20022
+// Module ID: 20030
+// Function ID: 20031
 // Name: GuildSettingsModalStickers
-// Dependencies: [19, 17, 4914, 4975, 1387, 1071, 4871, 21, 1112, 10364, 20022, 9366, 13993, 5043, 575, 1629, 504, 8472, 20024, 7395, 5634, 5798, 5641, 20025, 8088, 20031, 6144, 10682, 1186, 6807, 6156, 20032, 2]
+// Dependencies: [19, 17, 4914, 4975, 1387, 1071, 4871, 21, 1112, 10365, 20031, 9366, 13994, 5043, 575, 1629, 504, 8472, 20033, 7395, 5634, 5798, 5641, 20034, 8088, 20040, 6144, 10683, 1186, 6807, 6156, 20041, 2]
 
-// Module 20021 (GuildSettingsModalStickers)
+// Module 20030 (GuildSettingsModalStickers)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
 import StickersConstants from "StickersConstants" /* 4871 */;
 import BoostGemIcon from "BoostGemIcon" /* 9366 */;
-import BoostTier3Icon from "BoostTier3Icon" /* 13993 */;
-import BoostGemOutlineIcon from "BoostGemOutlineIcon" /* 20022 */;
-import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20025 */;
-import showGuildSettingsModalStickerInfoActionSheet from "showGuildSettingsModalStickerInfoActionSheet" /* 20032 */;
+import BoostTier3Icon from "BoostTier3Icon" /* 13994 */;
+import BoostGemOutlineIcon from "BoostGemOutlineIcon" /* 20031 */;
+import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20034 */;
+import showGuildSettingsModalStickerInfoActionSheet from "showGuildSettingsModalStickerInfoActionSheet" /* 20041 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GuildStore from "GuildStore" /* 4914 */;
@@ -19,7 +19,7 @@ import PermissionStore from "PermissionStore" /* 4975 */;
 import UserStore from "UserStore" /* 1387 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import GuildBoostingUtils_mod from "GuildBoostingUtils" /* 10364 */;
+import GuildBoostingUtils_mod from "GuildBoostingUtils" /* 10365 */;
 import createStyles from "createStyles" /* 5043 */;
 import size_mod from "module_2" /* 2 */;
 

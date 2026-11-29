@@ -1,16 +1,16 @@
-// Module ID: 13702
-// Function ID: 13703
+// Module ID: 13703
+// Function ID: 13704
 // Name: ContactSyncInviteFriends
-// Dependencies: [19, 17, 1387, 1071, 21, 5043, 575, 504, 5730, 13703, 5634, 1112, 5641, 1256, 5099, 8691, 2]
+// Dependencies: [19, 17, 1387, 1071, 21, 5043, 575, 504, 5730, 13704, 5634, 1112, 5641, 1256, 5099, 8691, 2]
 // Exports: default
 
-// Module 13702 (ContactSyncInviteFriends)
+// Module 13703 (ContactSyncInviteFriends)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import FastImageDefault from "FastImage" /* 5730 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13703 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13704 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1387 */;
 import Constants from "Constants" /* 1071 */;

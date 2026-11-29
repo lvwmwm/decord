@@ -130,7 +130,7 @@ export function useRoleIconPropsForPreview(guildId, role) {
       const obj = RoleIconUtils;
       const roleIconData = obj.getRoleIconData(tmp, undefined);
       if (null != roleIconData) {
-        const obj3 = { src: roleIconData.customIconSrc, name: null, roleId: null, size: "Array", unicodeEmoji: roleIconData.unicodeEmoji };
+        const obj3 = { src: roleIconData.customIconSrc, name: null, roleId: null, size: "t", unicodeEmoji: roleIconData.unicodeEmoji };
         ({ name: obj2.name, id: obj2.roleId } = stateFromStores);
         tmp2 = obj3;
       }

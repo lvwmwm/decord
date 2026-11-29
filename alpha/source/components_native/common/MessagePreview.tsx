@@ -1,10 +1,10 @@
-// Module ID: 19176
-// Function ID: 19177
+// Module ID: 19187
+// Function ID: 19188
 // Name: MessagePreview
-// Dependencies: [19, 8937, 1071, 21, 504, 1112, 18970, 9087, 2]
+// Dependencies: [19, 8937, 1071, 21, 504, 1112, 18982, 9087, 2]
 // Exports: default
 
-// Module 19176 (MessagePreview)
+// Module 19187 (MessagePreview)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
 import react from "react" /* 19 */;

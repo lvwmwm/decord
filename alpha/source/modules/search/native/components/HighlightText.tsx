@@ -1,10 +1,10 @@
-// Module ID: 10654
-// Function ID: 10655
+// Module ID: 10655
+// Function ID: 10656
 // Name: HighlightText
 // Dependencies: [19, 1071, 21, 5043, 5040, 575, 1186, 2]
 // Exports: default
 
-// Module 10654 (HighlightText)
+// Module 10655 (HighlightText)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

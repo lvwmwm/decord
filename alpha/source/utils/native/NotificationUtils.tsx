@@ -1,14 +1,14 @@
-// Module ID: 13397
-// Function ID: 13398
+// Module ID: 13398
+// Function ID: 13399
 // Name: NotificationUtils
-// Dependencies: [5, 13389, 1071, 13392, 1256, 10278, 7879, 10299, 2]
+// Dependencies: [5, 13390, 1071, 13393, 1256, 10279, 7879, 10300, 2]
 
-// Module 13397 (NotificationUtils)
+// Module 13398 (NotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import PushNotificationDefault from "PushNotification" /* 10278 */;
-import SoundUtils from "SoundUtils" /* 10299 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13389 */;
+import PushNotificationDefault from "PushNotification" /* 10279 */;
+import SoundUtils from "SoundUtils" /* 10300 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13390 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -89,7 +89,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -103,7 +103,7 @@ let obj = {
             return obj;
           } else {
             c0 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp3) {
           c0 = 3;

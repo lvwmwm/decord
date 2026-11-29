@@ -1,10 +1,10 @@
-// Module ID: 16131
-// Function ID: 16132
+// Module ID: 16132
+// Function ID: 16133
 // Name: UserProfileTypingIndicatorEditButton
-// Dependencies: [32, 19, 1071, 4889, 21, 1501, 12973, 9562, 4876, 6379, 6380, 1112, 16096, 4247, 12986, 2]
+// Dependencies: [32, 19, 1071, 4889, 21, 1501, 12974, 9562, 4876, 6379, 6380, 1112, 16097, 4247, 12987, 2]
 // Exports: default
 
-// Module 16131 (UserProfileTypingIndicatorEditButton)
+// Module 16132 (UserProfileTypingIndicatorEditButton)
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
@@ -26,7 +26,7 @@ export default function UserProfileTypingIndicatorEditButton(isTryItOut) {
   let analyticsLocations;
   let obj = isTryItOut(1501);
   const nativeStackNavigation = obj.useNativeStackNavigation();
-  const obj2 = isTryItOut(12973);
+  const obj2 = isTryItOut(12974);
   const currentCustomTypingIndicatorConfig = obj2.useCurrentCustomTypingIndicatorConfig(isTryItOut);
   const useSelectedDismissibleContent = isTryItOut(9562).useSelectedDismissibleContent;
   const items = [];
@@ -52,11 +52,11 @@ export default function UserProfileTypingIndicatorEditButton(isTryItOut) {
   }, items1);
   const intl = tmp(1112).intl;
   const string = intl.string;
-  const tmpResult = isTryItOut(12973);
+  const tmpResult = isTryItOut(12974);
   const stringResult = string(tmpResult.getCustomTypingIndicatorSuggestionMessage(currentCustomTypingIndicatorConfig.typingSuggestion));
-  const UserProfileEditFormButton = tmp(16096).UserProfileEditFormButton;
+  const UserProfileEditFormButton = tmp(16097).UserProfileEditFormButton;
   const intl2 = tmp(1112).intl;
   ({ showPremiumIcon: true, showNewBadge: first === isTryItOut(4876).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE });
-  const UserProfileEditFormLabelBadges = tmp(16096).UserProfileEditFormLabelBadges;
+  const UserProfileEditFormLabelBadges = tmp(16097).UserProfileEditFormLabelBadges;
   return <UserProfileEditFormButton label={intl2.string(nativeStackNavigation(4247)["pT+BVM"])} labelTrailing={null} leading={null} buttonText={stringResult} accessibilityValue={{ text: stringResult }} onPress={tmp12} />;
 };

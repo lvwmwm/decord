@@ -1,10 +1,10 @@
-// Module ID: 14076
-// Function ID: 14077
+// Module ID: 14077
+// Function ID: 14078
 // Name: useConjureDevicePermissionsAppName
 // Dependencies: [2165, 6934, 504, 6945, 2]
 // Exports: default
 
-// Module 14076 (useConjureDevicePermissionsAppName)
+// Module 14077 (useConjureDevicePermissionsAppName)
 import isConjureApplicationDefault from "isConjureApplication" /* 6945 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;

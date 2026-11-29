@@ -1,19 +1,19 @@
-// Module ID: 11862
-// Function ID: 11863
+// Module ID: 11864
+// Function ID: 11865
 // Name: useHelpLineVisibility
-// Dependencies: [19, 2189, 8213, 8217, 563, 11503, 2]
+// Dependencies: [19, 2189, 8213, 8217, 563, 11505, 2]
 // Exports: useShouldShowHelplineLink, useShouldShowThroughlineLink
 
-// Module 11862 (useHelpLineVisibility)
+// Module 11864 (useHelpLineVisibility)
 import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8217 */;
-import MessageRequestActionCreators from "MessageRequestActionCreators" /* 11503 */;
+import MessageRequestActionCreators from "MessageRequestActionCreators" /* 11505 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2189 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
 import size from "module_2" /* 2 */;
 
-const f101168 = () => userCountry.getUserCountry();
-const f101169 = () => locale.locale;
+const f101223 = () => userCountry.getUserCountry();
+const f101224 = () => locale.locale;
 const set = new Set(["US"]);
 const set1 = new Set(["en-US", "es-ES"]);
 const result = size.fileFinishedImporting("modules/parent_tools/hooks/useHelpLineVisibility.tsx");
@@ -23,11 +23,11 @@ export function useShouldShowHelplineLink() {
   const items = [FamilyCenterStore];
   const tmp = useIsInAdultAgeGroupDefault();
   const obj = stateFromStores(563);
-  stateFromStores = obj.useStateFromStores(items, f101168);
+  stateFromStores = obj.useStateFromStores(items, f101223);
   const items1 = [LocaleStore];
   const items2 = [stateFromStores];
   const obj2 = stateFromStores(563);
-  const stateFromStores1 = obj2.useStateFromStores(items1, f101169);
+  const stateFromStores1 = obj2.useStateFromStores(items1, f101224);
   const effect = react.useEffect(() => {
     if (null == stateFromStores) {
       const obj = MessageRequestActionCreators;
@@ -45,11 +45,11 @@ export function useShouldShowThroughlineLink() {
   const tmp2 = useIsInAdultAgeGroupDefault();
   let obj = stateFromStores(563);
   const items = [FamilyCenterStore];
-  stateFromStores = obj.useStateFromStores(items, f101168);
+  stateFromStores = obj.useStateFromStores(items, f101223);
   const items1 = [LocaleStore];
   const items2 = [stateFromStores];
   const obj2 = stateFromStores(563);
-  const stateFromStores1 = obj2.useStateFromStores(items1, f101169);
+  const stateFromStores1 = obj2.useStateFromStores(items1, f101224);
   const effect = react.useEffect(() => {
     if (null == stateFromStores) {
       const obj = MessageRequestActionCreators;

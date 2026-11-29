@@ -1,10 +1,10 @@
-// Module ID: 16132
-// Function ID: 16133
+// Module ID: 16133
+// Function ID: 16134
 // Name: UserProfilePrimaryGuildEditButton
-// Dependencies: [19, 4914, 8580, 21, 5043, 575, 504, 16133, 14317, 8579, 11954, 1112, 1379, 5634, 16096, 5257, 16134, 2120, 7052, 8723, 2]
+// Dependencies: [19, 4914, 8580, 21, 5043, 575, 504, 16134, 14318, 8579, 11956, 1112, 1379, 5634, 16097, 5257, 16135, 2120, 7052, 8723, 2]
 // Exports: default
 
-// Module 16132 (UserProfilePrimaryGuildEditButton)
+// Module 16133 (UserProfilePrimaryGuildEditButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2120 */;
@@ -142,7 +142,7 @@ export default function UserProfilePrimaryGuildEditButton(arg0) {
     return <UserProfileEditFormButton label={intl2.string(pendingPrimaryGuildId(handleSelectPrimaryGuild[11]).t["DUD+5n"])} buttonText={name} accessibilityValue={obj5} onPress={function handleOpenSelectPrimaryGuild() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { availableGuilds: userAvailableGuildsWithTags, selectedGuildId: pendingPrimaryGuildId, onSelectGuild: handleSelectPrimaryGuild };
-      obj.openLazy(asyncRequire(16134, dependencyMap.paths), "UserPrimaryGuildListBottomSheet", obj2);
+      obj.openLazy(asyncRequire(16135, dependencyMap.paths), "UserPrimaryGuildListBottomSheet", obj2);
     }} leading={tmp23Result} trailing={tmp23Result2} disabled={disabled} />;
   }
   return null;

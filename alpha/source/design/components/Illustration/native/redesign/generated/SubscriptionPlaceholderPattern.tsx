@@ -1,10 +1,10 @@
-// Module ID: 13971
-// Function ID: 13972
+// Module ID: 13972
+// Function ID: 13973
 // Name: SubscriptionPlaceholderPattern
-// Dependencies: [19, 21, 8567, 13972, 13973, 13974, 5050, 5730, 2]
+// Dependencies: [19, 21, 8567, 13973, 13974, 13975, 5050, 5730, 2]
 // Exports: SubscriptionPlaceholderPattern, getSubscriptionPlaceholderPatternSource, useSubscriptionPlaceholderPatternSource
 
-// Module 13971 (SubscriptionPlaceholderPattern)
+// Module 13972 (SubscriptionPlaceholderPattern)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5050 */;
 import FastImageDefault from "FastImage" /* 5730 */;

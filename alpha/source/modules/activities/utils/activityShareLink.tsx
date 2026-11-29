@@ -1,10 +1,10 @@
-// Module ID: 15913
-// Function ID: 15914
+// Module ID: 15914
+// Function ID: 15915
 // Name: activityShareLink
 // Dependencies: [5761, 1380, 1112, 2]
 // Exports: resolveActivityShareMessageContent
 
-// Module 15913 (activityShareLink)
+// Module 15914 (activityShareLink)
 import URLUtilsDefault from "URLUtils" /* 1380 */;
 import findCodedLinks from "findCodedLinks" /* 5761 */;
 import size from "module_2" /* 2 */;

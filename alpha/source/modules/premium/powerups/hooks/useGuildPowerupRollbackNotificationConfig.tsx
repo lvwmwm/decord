@@ -1,14 +1,14 @@
-// Module ID: 13494
-// Function ID: 13495
+// Module ID: 13495
+// Function ID: 13496
 // Name: useGuildPowerupRollbackNotificationConfig
-// Dependencies: [8297, 13495, 4876, 1112, 2879, 504, 8301, 13496, 2]
+// Dependencies: [8297, 13496, 4876, 1112, 2879, 504, 8301, 13497, 2]
 // Exports: default, getGuildThemeRollbackNotificationConfig
 
-// Module 13494 (useGuildPowerupRollbackNotificationConfig)
+// Module 13495 (useGuildPowerupRollbackNotificationConfig)
 import intl3 from "intl" /* 1112 */;
 import _modDef2879 from "module_2879" /* 2879 */;
 import dismissible_content from "dismissible_content" /* 4876 */;
-import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13495 */;
+import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13496 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8297 */;
 import size from "module_2" /* 2 */;
 

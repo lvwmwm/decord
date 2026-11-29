@@ -1,14 +1,14 @@
-// Module ID: 15895
-// Function ID: 15896
+// Module ID: 15896
+// Function ID: 15897
 // Name: commands/confirmModal
-// Dependencies: [5797, 1071, 15896, 15880, 15873, 15897, 2]
+// Dependencies: [5797, 1071, 15897, 15881, 15874, 15898, 2]
 
-// Module 15895 (commands/confirmModal)
+// Module 15896 (commands/confirmModal)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 5797 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 15873 */;
-import _asyncToGeneratorDefault from "_asyncToGenerator" /* 15896 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 15880 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 15874 */;
+import _asyncToGeneratorDefault from "_asyncToGenerator" /* 15897 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 15881 */;
 import size from "module_2" /* 2 */;
 
 let c1, title;

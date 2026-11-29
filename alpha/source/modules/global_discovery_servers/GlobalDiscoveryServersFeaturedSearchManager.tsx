@@ -1,12 +1,12 @@
-// Module ID: 20371
-// Function ID: 20372
+// Module ID: 20380
+// Function ID: 20381
 // Name: GlobalDiscoveryServersFeaturedSearchManager
-// Dependencies: [5, 15205, 8576, 1071, 7475, 20372, 572, 1285, 1489, 20373, 8936, 2]
+// Dependencies: [5, 15206, 8576, 1071, 7475, 20381, 572, 1285, 1489, 20382, 8936, 2]
 
-// Module 20371 (GlobalDiscoveryServersFeaturedSearchManager)
+// Module 20380 (GlobalDiscoveryServersFeaturedSearchManager)
 import Constants from "Constants" /* 1071 */;
 import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 8576 */;
-import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15205 */;
+import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15206 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
 import size from "module_2" /* 2 */;
@@ -55,7 +55,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c5;
@@ -139,7 +139,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
             c5 = 0;
           }
           constants = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp41) {
           closure_4 = tmp41;
           if (0 === c5) {
@@ -226,13 +226,13 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
           obj18.dispatch(obj17);
           c4 = 0;
         }
-        await "HermesInternal";
+        await "JSON";
         closure_1 = tmp4;
         ({ categoryId: c0, forceRefresh } = categoryId);
         if (forceRefresh === undefined) {
           forceRefresh = false;
         }
-        return "Path";
+        return "formatToPlainString";
       })();
       iter.next();
       return iter;

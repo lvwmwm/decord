@@ -1,26 +1,26 @@
-// Module ID: 15279
-// Function ID: 15280
+// Module ID: 15280
+// Function ID: 15281
 // Name: QrSuccessSpotIllustration
-// Dependencies: [19, 21, 15280, 15281, 15282, 7261, 5730, 2]
+// Dependencies: [19, 21, 15281, 15282, 15283, 7261, 5730, 2]
 // Exports: QrSuccessSpotIllustration
 
-// Module 15279 (QrSuccessSpotIllustration)
+// Module 15280 (QrSuccessSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7261 */;
-import _modDef15280 from "module_15280" /* 15280 */;
 import _modDef15281 from "module_15281" /* 15281 */;
 import _modDef15282 from "module_15282" /* 15282 */;
+import _modDef15283 from "module_15283" /* 15283 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef15280 };
+let obj2 = { uri: _modDef15281 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef15281 };
+let obj3 = { uri: _modDef15282 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef15282 };
-({ uri: _modDef15282 });
+obj[3] = { uri: _modDef15283 };
+({ uri: _modDef15283 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/QrSuccessSpotIllustration.native.tsx");
 

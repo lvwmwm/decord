@@ -1,10 +1,10 @@
-// Module ID: 9863
-// Function ID: 9864
+// Module ID: 9864
+// Function ID: 9865
 // Name: BadgeManagementExperiment
 // Dependencies: [1451, 2]
 // Exports: useIsBadgeManagementEnabled
 
-// Module 9863 (BadgeManagementExperiment)
+// Module 9864 (BadgeManagementExperiment)
 import ApexExperiment from "ApexExperiment" /* 1451 */;
 import size from "module_2" /* 2 */;
 

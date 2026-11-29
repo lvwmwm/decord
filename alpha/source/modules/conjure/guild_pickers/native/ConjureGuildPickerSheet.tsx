@@ -1,15 +1,15 @@
-// Module ID: 18552
-// Function ID: 18553
+// Module ID: 18553
+// Function ID: 18554
 // Name: ConjureGuildPickerSheet
-// Dependencies: [32, 19, 4892, 4914, 21, 6405, 18527, 18528, 7485, 8834, 5257, 12416, 7096, 6155, 12411, 8588, 2]
+// Dependencies: [32, 19, 4892, 4914, 21, 6405, 18528, 18529, 7485, 8834, 5257, 12417, 7096, 6155, 12412, 8588, 2]
 // Exports: default
 
-// Module 18552 (ConjureGuildPickerSheet)
+// Module 18553 (ConjureGuildPickerSheet)
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import InteractionComponentTypes from "InteractionComponentTypes" /* 6405 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 7096 */;
-import MentionableSelectOptionParts from "MentionableSelectOptionParts" /* 12416 */;
+import MentionableSelectOptionParts from "MentionableSelectOptionParts" /* 12417 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
@@ -29,7 +29,7 @@ export default function ConjureGuildPickerSheet(guildId) {
   let channelFilter;
   let str;
   let title;
-  const f133932 = (id) => ({ id: id.value, label: id.label });
+  const f133995 = (id) => ({ id: id.value, label: id.label });
   guildId = guildId.guildId;
   const type = guildId.type;
   const maxPicks = guildId.maxPicks;
@@ -132,7 +132,7 @@ export default function ConjureGuildPickerSheet(guildId) {
         } else {
           items = [value];
         }
-        onSubmit(items.map(f133932));
+        onSubmit(items.map(f133995));
         obj = ActionSheetActionCreatorsDefault;
         obj.hideActionSheet();
       } else if (hasItem) {
@@ -144,7 +144,7 @@ export default function ConjureGuildPickerSheet(guildId) {
       }
     },
     submitSelection() {
-      onSubmit(first.map(f133932));
+      onSubmit(first.map(f133995));
       obj = ActionSheetActionCreatorsDefault;
       obj.hideActionSheet();
     },

@@ -1,10 +1,10 @@
-// Module ID: 19154
-// Function ID: 19155
+// Module ID: 19165
+// Function ID: 19166
 // Name: UserProfileYourFriendsCard
-// Dependencies: [32, 19, 17, 8323, 4985, 1387, 1071, 21, 1186, 5043, 504, 14974, 10447, 12, 1255, 6144, 5634, 1112, 2]
+// Dependencies: [32, 19, 17, 8323, 4985, 1387, 1071, 21, 1186, 5043, 504, 14975, 10448, 12, 1255, 6144, 5634, 1112, 2]
 // Exports: default
 
-// Module 19154 (UserProfileYourFriendsCard)
+// Module 19165 (UserProfileYourFriendsCard)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -96,7 +96,7 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
         items = [];
         const obj3 = { translateX: 4 * (first.length - 1 - index) };
         items[0] = obj3;
-        ({ user, guildId: "r", size: closure_0(closure_2[8]).AvatarSizes.XSMALL, cutout: tmp3 });
+        ({ user, guildId: "isArray", size: closure_0(closure_2[8]).AvatarSizes.XSMALL, cutout: tmp3 });
         const CutoutableAvatarImage = closure_0(closure_2[8]).CutoutableAvatarImage;
         tmp3 = undefined;
         if (index < first.length - 1) {

@@ -1,9 +1,9 @@
-// Module ID: 16731
-// Function ID: 16732
+// Module ID: 16739
+// Function ID: 16740
 // Name: QuestProgressIndicator
-// Dependencies: [19, 17, 5044, 21, 1654, 7946, 5043, 575, 504, 5253, 6152, 1112, 5628, 16652, 13842, 2]
+// Dependencies: [19, 17, 5044, 21, 1654, 7946, 5043, 575, 504, 5253, 6152, 1112, 5628, 16660, 13843, 2]
 
-// Module 16731 (QuestProgressIndicator)
+// Module 16739 (QuestProgressIndicator)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import timing_timing from "timing/timing" /* 5253 */;

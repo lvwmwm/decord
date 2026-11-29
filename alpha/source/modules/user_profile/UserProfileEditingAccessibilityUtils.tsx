@@ -1,14 +1,14 @@
-// Module ID: 16165
-// Function ID: 16166
+// Module ID: 16166
+// Function ID: 16167
 // Name: UserProfileEditingAccessibilityUtils
-// Dependencies: [1112, 16093, 9812, 3303, 7346, 2]
+// Dependencies: [1112, 16094, 9813, 3303, 7346, 2]
 // Exports: getAvatarAccessibleValue, getBannerAccessibleValue, getDisplayNameStyleAccessibleValue
 
-// Module 16165 (UserProfileEditingAccessibilityUtils)
+// Module 16166 (UserProfileEditingAccessibilityUtils)
 import intl5 from "intl" /* 1112 */;
 import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7346 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 9812 */;
-import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16093 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 9813 */;
+import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16094 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/UserProfileEditingAccessibilityUtils.tsx");

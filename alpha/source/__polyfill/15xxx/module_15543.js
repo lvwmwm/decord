@@ -1,19 +1,18 @@
 // Module ID: 15543
 // Function ID: 15544
-// Dependencies: [15540]
+// Dependencies: [15541]
 
 // Module 15543
-import _mod15540 from "module_15540" /* 15540 */;
-
-let set;
+import _mod15541 from "module_15541" /* 15541 */;
 
 
-export default (arg0, arg1) => {
-  set = new _mod15540(arg0, arg1).set;
-  return set.map((arr) => {
-    const mapped = arr.map((value) => value.value);
-    const str = mapped.join(" ");
-    const str2 = str.trim();
-    return str2.split(" ");
-  });
+export default function(arg0, arg1, arg2) {
+  try {
+    const self = this;
+    const self2 = this;
+    const tmp5 = new _mod15541(arg1, arg2);
+    return tmp5.test(arg0);
+  } catch (err) {
+    return false;
+  }
 };

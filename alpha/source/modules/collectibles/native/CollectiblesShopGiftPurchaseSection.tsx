@@ -1,10 +1,10 @@
-// Module ID: 11583
-// Function ID: 11584
+// Module ID: 11585
+// Function ID: 11586
 // Name: CollectiblesShopGiftPurchaseSection
-// Dependencies: [5, 32, 19, 17, 6383, 9119, 1071, 1389, 21, 5043, 575, 5618, 504, 6138, 6379, 11584, 1256, 11585, 572, 6130, 6047, 11587, 2120, 1379, 11176, 11157, 5634, 1112, 5641, 2]
+// Dependencies: [5, 32, 19, 17, 6383, 9119, 1071, 1389, 21, 5043, 575, 5618, 504, 6138, 6379, 11586, 1256, 11587, 572, 6130, 6047, 11589, 2120, 1379, 11177, 11158, 5634, 1112, 5641, 2]
 // Exports: default
 
-// Module 11583 (CollectiblesShopGiftPurchaseSection)
+// Module 11585 (CollectiblesShopGiftPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
@@ -216,7 +216,7 @@ export default function CollectiblesShopGiftPurchaseSection(product) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -253,7 +253,7 @@ export default function CollectiblesShopGiftPurchaseSection(product) {
               closure_128_9();
             }
             c2 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp14) {
           c2 = 3;

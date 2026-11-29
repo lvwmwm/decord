@@ -1,17 +1,17 @@
-// Module ID: 18947
-// Function ID: 18948
+// Module ID: 18959
+// Function ID: 18960
 // Name: SearchBarActivityIcon
-// Dependencies: [19, 17, 6953, 13308, 9020, 21, 5043, 575, 563, 13301, 1654, 5253, 7407, 1379, 2]
+// Dependencies: [19, 17, 6953, 13309, 9020, 21, 5043, 575, 563, 13302, 1654, 5253, 7407, 1379, 2]
 
-// Module 18947 (SearchBarActivityIcon)
+// Module 18959 (SearchBarActivityIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import timing_timing from "timing/timing" /* 5253 */;
 import SearchConstants from "SearchConstants" /* 9020 */;
-import SearchUtils from "SearchUtils" /* 13301 */;
+import SearchUtils from "SearchUtils" /* 13302 */;
 import react from "react" /* 19 */;
 import SearchMessageStore from "SearchMessageStore" /* 6953 */;
-import SearchQueryStore from "SearchQueryStore" /* 13308 */;
+import SearchQueryStore from "SearchQueryStore" /* 13309 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5043 */;
 import size from "module_2" /* 2 */;

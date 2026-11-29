@@ -1,9 +1,9 @@
-// Module ID: 12076
-// Function ID: 12077
+// Module ID: 12078
+// Function ID: 12079
 // Name: contentHandlers
-// Dependencies: [5, 12074, 8998, 7816, 5722, 12077, 12033, 6133, 6380, 5257, 12091, 2120, 11, 4868, 1112, 7538, 5724, 6046, 12149, 2]
+// Dependencies: [5, 12076, 8998, 7816, 5722, 12079, 12035, 6133, 6380, 5257, 12093, 2120, 11, 4868, 1112, 7538, 5724, 6046, 9756, 2]
 
-// Module 12076 (contentHandlers)
+// Module 12078 (contentHandlers)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import ToastUtils from "ToastUtils" /* 5724 */;
@@ -11,8 +11,8 @@ import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6133 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
 import ClipboardUtils from "ClipboardUtils" /* 7538 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12074 */;
-import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 12149 */;
+import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 9756 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12076 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -49,7 +49,7 @@ let obj = {
     let roleId;
     let roleName;
     let userId;
-    let obj = parsedUserId(12033);
+    let obj = parsedUserId(12035);
     const nativeSyntheticEventData = obj.getNativeSyntheticEventData(nativeEvent);
     ({ userId, channelId, roleName, parsedUserId } = nativeSyntheticEventData);
     ({ roleId, guildId } = nativeSyntheticEventData);
@@ -64,7 +64,7 @@ let obj = {
         if (null != guildId) {
           const obj3 = { guildId, roleId, channelId };
           const obj7 = ActionSheetActionCreatorsDefault;
-          obj7.openLazy(parsedUserId(2120)(12091, dependencyMap.paths), "RoleMembersActionSheet", obj3);
+          obj7.openLazy(parsedUserId(2120)(12093, dependencyMap.paths), "RoleMembersActionSheet", obj3);
         }
       }
       if ("@everyone" === roleName) {
@@ -72,7 +72,7 @@ let obj = {
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           const obj4 = { guildId, roleId: obj6.castGuildIdAsEveryoneGuildRoleId(guildId), channelId };
           ActionSheetActionCreatorsDefault;
-          const tmp12 = parsedUserId(2120)(12091, dependencyMap.paths);
+          const tmp12 = parsedUserId(2120)(12093, dependencyMap.paths);
           obj6 = SnowflakeUtilsDefault;
           openLazy(tmp12, "RoleMembersActionSheet", obj4);
         }
@@ -163,10 +163,10 @@ let closure_6 = _asyncToGenerator(async (arg0) => {
       const obj2 = closure_130_1(closure_130_3[4]);
       obj2.openURL(closure_1);
     }
-    await "HermesInternal";
+    await "JSON";
     closure_1 = tmp;
     attachmentUrl = nativeEvent.nativeEvent.data.attachmentUrl;
-    return "Path";
+    return "formatToPlainString";
   })();
   iter.next();
   return iter;
@@ -212,10 +212,10 @@ let closure_5 = _asyncToGenerator(async (arg0) => {
       }
       const result = openPlaintextFilePreview(obj);
     }
-    await "HermesInternal";
+    await "JSON";
     url = tmp;
     ({ attachmentUrl: c0, fileName: c1 } = nativeEvent.nativeEvent.data);
-    return "Path";
+    return "formatToPlainString";
   })();
   iter.next();
   return iter;
@@ -255,10 +255,10 @@ let closure_4 = _asyncToGenerator(async (arg0) => {
       const obj = { urlString };
       closure_130_1(closure_130_3[1])(obj);
     }
-    await "HermesInternal";
+    await "JSON";
     urlString = tmp;
     attachmentUrl = nativeEvent.nativeEvent.data.attachmentUrl;
-    return "Path";
+    return "formatToPlainString";
   })();
   iter.next();
   return iter;

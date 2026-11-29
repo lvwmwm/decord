@@ -1,11 +1,10 @@
 // Module ID: 15737
 // Function ID: 15738
-// Dependencies: [15738, 15803]
+// Dependencies: [15738, 15806]
 
 // Module 15737
-import _mod15803 from "module_15803" /* 15803 */;
+import _mod15806 from "module_15806" /* 15806 */;
 import module_15738 from "module_15738" /* 15738 */;
 
-const obj = { target: "Object", stat: true, arity: 2, forced: Object.assign !== _mod15803 };
-const obj2 = { assign: _mod15803 };
-module_15738(obj, obj2);
+
+export default _mod15806.Object.assign;

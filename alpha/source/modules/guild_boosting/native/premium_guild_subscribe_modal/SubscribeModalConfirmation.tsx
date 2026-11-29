@@ -1,10 +1,10 @@
-// Module ID: 14816
-// Function ID: 14817
+// Module ID: 14817
+// Function ID: 14818
 // Name: SubscribeModalConfirmation
-// Dependencies: [5, 19, 17, 13560, 4914, 10365, 2179, 1071, 9127, 21, 5043, 5040, 575, 504, 10364, 5730, 14817, 5634, 1112, 14818, 14819, 5641, 14828, 5598, 1091, 1256, 13587, 38, 10367, 6047, 14832, 2120, 2]
+// Dependencies: [5, 19, 17, 13561, 4914, 10366, 2179, 1071, 9127, 21, 5043, 5040, 575, 504, 10365, 5730, 14818, 5634, 1112, 14819, 14820, 5641, 14829, 5598, 1091, 1256, 13588, 38, 10368, 6047, 14833, 2120, 2]
 // Exports: default
 
-// Module 14816 (SubscribeModalConfirmation)
+// Module 14817 (SubscribeModalConfirmation)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1112 */;
@@ -13,16 +13,16 @@ import Text_Text from "Text/Text" /* 5634 */;
 import components_Button_Button from "components/Button/Button" /* 5641 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import ColorConstants from "ColorConstants" /* 9127 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 10364 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14817 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14818 */;
-import PremiumGuildPreviewDefault from "PremiumGuildPreview" /* 14819 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 10365 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14818 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14819 */;
+import PremiumGuildPreviewDefault from "PremiumGuildPreview" /* 14820 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13560 */;
+import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13561 */;
 import GuildStore from "GuildStore" /* 4914 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 10365 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 10366 */;
 import SubscriptionStore from "SubscriptionStore" /* 2179 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -151,7 +151,7 @@ function TransferConfirmation(previousGuildSubscriptionSlots) {
   const onPremiumGuildSubscribe = previousGuildSubscriptionSlots.onPremiumGuildSubscribe;
   ({ guild, isModifyingSubscription } = previousGuildSubscriptionSlots);
   const tmp = closure_20();
-  const obj = prop(14828);
+  const obj = prop(14829);
   const guildSubscriptionRemovalSource = obj.useGuildSubscriptionRemovalSource();
   const items = [GuildStore];
   const obj2 = prop(504);
@@ -188,13 +188,13 @@ function TransferConfirmation(previousGuildSubscriptionSlots) {
     intl3 = tmp2(1112).intl;
     items2 = [closure_17(Text3, obj10), , , ];
     const obj11 = { style: tmp.guildPreview, guild: stateFromStores };
-    items2[1] = closure_17(onPremiumGuildSubscribe(14819), obj11);
+    items2[1] = closure_17(onPremiumGuildSubscribe(14820), obj11);
     const obj12 = { style: tmp.previewHeader, variant: "body-sm/medium", color: "text-default", children: intl4.format(prop(1112).t.ct6oxD, obj13) };
     const Text4 = tmp2(5634).Text;
     intl4 = tmp2(1112).intl;
     obj13 = { slotCount: prop.length };
     items2[2] = closure_17(Text4, obj12);
-    const obj14 = { style: items3, start: prop(1091).HorizontalGradient.START, end: prop(1091).HorizontalGradient.END, colors: Gradients.PREMIUM_GUILD, children: closure_17(onPremiumGuildSubscribe(14819), obj15) };
+    const obj14 = { style: items3, start: prop(1091).HorizontalGradient.START, end: prop(1091).HorizontalGradient.END, colors: Gradients.PREMIUM_GUILD, children: closure_17(onPremiumGuildSubscribe(14820), obj15) };
     items3 = [, ];
     ({ guildPreview: arr5[0], activeTransferGuildCardBorder: arr5[1] } = tmp);
     obj15 = { guild };
@@ -258,7 +258,7 @@ export default function SubscribeModalConfirmation(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c4;
@@ -374,7 +374,7 @@ export default function SubscribeModalConfirmation(arg0) {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
           const obj12 = { disablePowerupAutoApply: null != closure_130_3 };
           c5 = 3;

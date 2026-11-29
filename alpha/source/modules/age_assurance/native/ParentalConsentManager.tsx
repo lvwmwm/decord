@@ -1,12 +1,12 @@
-// Module ID: 19850
-// Function ID: 19851
+// Module ID: 19859
+// Function ID: 19860
 // Name: ParentalConsentManager
-// Dependencies: [1071, 7475, 19851, 8062, 2]
+// Dependencies: [1071, 7475, 19860, 8062, 2]
 
-// Module 19850 (ParentalConsentManager)
+// Module 19859 (ParentalConsentManager)
 import Constants from "Constants" /* 1071 */;
 import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8062 */;
-import AppStoreConsentReinstatement from "AppStoreConsentReinstatement" /* 19851 */;
+import AppStoreConsentReinstatement from "AppStoreConsentReinstatement" /* 19860 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
 import size from "module_2" /* 2 */;
 

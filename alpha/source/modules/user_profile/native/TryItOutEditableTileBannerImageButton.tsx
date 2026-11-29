@@ -1,10 +1,10 @@
-// Module ID: 16171
-// Function ID: 16172
+// Module ID: 16172
+// Function ID: 16173
 // Name: TryItOutEditableTileBannerImageButton
-// Dependencies: [19, 17, 5044, 6376, 6163, 21, 1089, 575, 504, 4868, 6162, 16172, 16173, 1112, 16165, 5730, 1413, 2]
+// Dependencies: [19, 17, 5044, 6376, 6163, 21, 1089, 575, 504, 4868, 6162, 16173, 16174, 1112, 16166, 5730, 1413, 2]
 // Exports: default
 
-// Module 16171 (TryItOutEditableTileBannerImageButton)
+// Module 16172 (TryItOutEditableTileBannerImageButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,8 +13,8 @@ import AvatarUtils from "AvatarUtils" /* 1413 */;
 import UserSettings from "UserSettings" /* 4868 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import useDisplayProfileDefault from "useDisplayProfile" /* 6162 */;
-import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16165 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16173 */;
+import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16166 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16174 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
@@ -57,7 +57,7 @@ function EditableTileBannerImageButtonBase(bannerChange) {
   if (primaryColor == null) {
     primaryColor = closure_9;
   }
-  const hex = tmp5(16172)(primaryColor).hex;
+  const hex = tmp5(16173)(primaryColor).hex;
   UserProfileEditableTileBaseDefault;
   const intl = tmp(1112).intl;
   const tmpResult = UserProfileEditingAccessibilityUtils;

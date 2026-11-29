@@ -1,23 +1,23 @@
-// Module ID: 12382
-// Function ID: 12383
+// Module ID: 12383
+// Function ID: 12384
 // Name: ConjureProjectAboutSheet
-// Dependencies: [5, 19, 17, 21, 5043, 575, 12383, 8487, 11463, 12384, 5257, 12381, 1112, 4245, 7546, 7507, 7480, 12387, 5634, 11564, 12004, 6115, 12388, 11570, 12390, 5641, 2]
+// Dependencies: [5, 19, 17, 21, 5043, 575, 12384, 8487, 11465, 12385, 5257, 12382, 1112, 4245, 7546, 7507, 7480, 12388, 5634, 11566, 12006, 6115, 12389, 11572, 12391, 5641, 2]
 // Exports: default
 
-// Module 12382 (ConjureProjectAboutSheet)
+// Module 12383 (ConjureProjectAboutSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4245 from "module_4245" /* 4245 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8487 */;
-import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 11564 */;
-import ConjureCreatorBylineDefault from "ConjureCreatorByline" /* 11570 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12004 */;
-import openConjureProjectAboutSheet from "openConjureProjectAboutSheet" /* 12381 */;
-import useConjureSharedProjectDefault from "useConjureSharedProject" /* 12383 */;
-import useConjureSharedProjectCoverActionDefault from "useConjureSharedProjectCoverAction" /* 12384 */;
-import useConjureProjectCreator from "useConjureProjectCreator" /* 12388 */;
-import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12390 */;
+import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 11566 */;
+import ConjureCreatorBylineDefault from "ConjureCreatorByline" /* 11572 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12006 */;
+import openConjureProjectAboutSheet from "openConjureProjectAboutSheet" /* 12382 */;
+import useConjureSharedProjectDefault from "useConjureSharedProject" /* 12384 */;
+import useConjureSharedProjectCoverActionDefault from "useConjureSharedProjectCoverAction" /* 12385 */;
+import useConjureProjectCreator from "useConjureProjectCreator" /* 12389 */;
+import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12391 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -142,7 +142,7 @@ export default function ConjureProjectAboutSheet(arg0) {
       project = tmp3.project;
     }
   }
-  let obj = run(11463);
+  let obj = run(11465);
   let tmp9 = null;
   if (obj.useIsConjureMobileEnabled(null != project, "ConjureProjectAboutSheet")) {
     tmp9 = project;
@@ -173,7 +173,7 @@ export default function ConjureProjectAboutSheet(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -205,7 +205,7 @@ export default function ConjureProjectAboutSheet(arg0) {
             obj.hideActionSheet(tmp3(c2[11]).CONJURE_PROJECT_ABOUT_SHEET_KEY);
           }
           c2 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp10) {
         c2 = 3;
@@ -243,7 +243,7 @@ export default function ConjureProjectAboutSheet(arg0) {
   obj6 = { style: tmp5Result.body, children: items4 };
   if (null != application) {
     const obj7 = { application, action: type, launching, onPress: callback };
-    const items1 = [closure_6(tmp(12387), obj7), , ];
+    const items1 = [closure_6(tmp(12388), obj7), , ];
     let tmp14Result4 = null;
     const tmp21 = closure_8;
     if (launchFailed) {

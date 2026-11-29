@@ -1,9 +1,9 @@
-// Module ID: 18447
-// Function ID: 18448
+// Module ID: 18455
+// Function ID: 18456
 // Name: JoinRequestOtherApplications
-// Dependencies: [19, 17, 21, 5043, 575, 5079, 7525, 7284, 18448, 5634, 1112, 18444, 4865, 2]
+// Dependencies: [19, 17, 21, 5043, 575, 5079, 7525, 7284, 18456, 5634, 1112, 18452, 4865, 2]
 
-// Module 18447 (JoinRequestOtherApplications)
+// Module 18455 (JoinRequestOtherApplications)
 import nativeDefault from "native" /* 575 */;
 import DateUtils from "DateUtils" /* 4865 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5079 */;

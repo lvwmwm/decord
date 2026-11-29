@@ -1,10 +1,10 @@
-// Module ID: 13396
-// Function ID: 13397
+// Module ID: 13397
+// Function ID: 13398
 // Name: MultiAccountActionCreators
-// Dependencies: [5, 502, 4946, 13393, 1071, 3, 1097, 572, 1285, 1256, 6839, 2]
+// Dependencies: [5, 502, 4946, 13394, 1071, 3, 1097, 572, 1285, 1256, 6839, 2]
 // Exports: invalidatePushSyncTokens, moveAccount, removeAccount, reportAccountSwitchTimeout, switchAccount, updatePushSyncToken, validateMultiAccountTokens
 
-// Module 13396 (MultiAccountActionCreators)
+// Module 13397 (MultiAccountActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import TokenManagerAll from "TokenManager" /* 1097 */;
@@ -12,7 +12,7 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import MultiAccountStore from "MultiAccountStore" /* 13393 */;
+import MultiAccountStore from "MultiAccountStore" /* 13394 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -134,11 +134,11 @@ export function validateMultiAccountTokens() {
       const obj3 = DispatcherDefault;
       obj3.dispatch(obj22);
     }
-    await "HermesInternal";
+    await "JSON";
     closure_3 = tmp;
     closure_2 = tmp4;
     id = closure_0.id;
-    return "Path";
+    return "formatToPlainString";
   });
   const item = forEach(function() {
     return closure_0(...arguments);

@@ -1,10 +1,10 @@
-// Module ID: 16610
-// Function ID: 16611
+// Module ID: 16612
+// Function ID: 16613
 // Name: QuestHomeOrbShopCarousel
-// Dependencies: [32, 19, 17, 1191, 8374, 8375, 6871, 21, 575, 16597, 5043, 504, 5634, 1112, 14227, 7482, 16098, 16611, 11212, 8383, 8393, 11215, 5104, 2]
+// Dependencies: [32, 19, 17, 1191, 8374, 8375, 6871, 21, 575, 16599, 5043, 504, 5634, 1112, 14228, 7482, 16099, 16613, 11213, 8383, 8393, 11216, 5104, 2]
 // Exports: default, useQuestHomeOrbShopCarouselData
 
-// Module 16610 (QuestHomeOrbShopCarousel)
+// Module 16612 (QuestHomeOrbShopCarousel)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,10 +12,10 @@ import intl3 from "intl" /* 1112 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import QuestConstants from "QuestConstants" /* 6871 */;
 import AnalyticsActions from "AnalyticsActions" /* 8383 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 11215 */;
-import SkeletonCardDefault from "SkeletonCard" /* 14227 */;
-import usePopularOrbShopProducts from "usePopularOrbShopProducts" /* 16597 */;
-import QuestHomeOrbShopRewardCardDefault from "QuestHomeOrbShopRewardCard" /* 16611 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 11216 */;
+import SkeletonCardDefault from "SkeletonCard" /* 14228 */;
+import usePopularOrbShopProducts from "usePopularOrbShopProducts" /* 16599 */;
+import QuestHomeOrbShopRewardCardDefault from "QuestHomeOrbShopRewardCard" /* 16613 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1191 */;

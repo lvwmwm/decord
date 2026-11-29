@@ -1,10 +1,10 @@
-// Module ID: 11529
-// Function ID: 11530
+// Module ID: 11531
+// Function ID: 11532
 // Name: FavoritesGuildAddChannelModal
-// Dependencies: [5, 32, 19, 17, 4905, 8945, 21, 5043, 575, 11530, 11531, 8946, 1255, 5724, 1112, 10742, 11528, 1495, 1379, 9004, 3857, 10592, 11532, 11546, 11548, 2]
+// Dependencies: [5, 32, 19, 17, 4905, 8945, 21, 5043, 575, 11532, 11533, 8946, 1255, 5724, 1112, 10743, 11530, 1495, 1379, 9004, 3857, 10593, 11534, 11548, 11550, 2]
 // Exports: default
 
-// Module 11529 (FavoritesGuildAddChannelModal)
+// Module 11531 (FavoritesGuildAddChannelModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
@@ -46,8 +46,8 @@ export default function FavoritesGuildAddChannelModal(parentId) {
   const source = parentId.source;
   const tmp = closure_11();
   const tmp3 = dependencyMap;
-  const tmp4 = first(11530)();
-  first(11531)(source);
+  const tmp4 = first(11532)();
+  first(11533)(source);
   const tmp2 = first;
   [first, dependencyMap] = react.useState([]);
   const callback = react.useCallback((arg0) => {
@@ -65,7 +65,7 @@ export default function FavoritesGuildAddChannelModal(parentId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -116,7 +116,7 @@ export default function FavoritesGuildAddChannelModal(parentId) {
             presentError(intl.string(_null(c2[14]).t.R0RpRX));
           }
           c4 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp32) {
         c4 = 3;
@@ -134,22 +134,22 @@ export default function FavoritesGuildAddChannelModal(parentId) {
     }, items1),
     children: items2
   };
-  let obj2 = { title: intl.string(first(3857).Rp35U1), onClose: parentId(11528).closeFavoritesGuildAddChannelModal };
+  let obj2 = { title: intl.string(first(3857).Rp35U1), onClose: parentId(11530).closeFavoritesGuildAddChannelModal };
   const tmp12 = first(9004);
   intl = parentId(1112).intl;
   items2 = [closure_9(tmp12, obj2), ];
   let obj3 = { style: tmp.container, children: items3 };
-  items3 = [closure_9(first(10592), { absolute: true }), , ];
+  items3 = [closure_9(first(10593), { absolute: true }), , ];
   let obj4 = { rowMode: UserRowModes.TOGGLE, initialSelectedDestinations: [], onSelectedDestinationChange: callback, channelFilter: tmp4, insetEnd: num, disableGradient: true, disableStickySections: true, disableSelection: first.length >= closure_7 };
   num = 0;
-  const tmp14 = first(11532);
+  const tmp14 = first(11534);
   if (first.length > 0) {
     num = tmp2(575).space.PX_80;
   }
   items3[1] = closure_9(tmp14, obj4);
   let obj5 = { isVisible: length > 0, floatingBackgroundColor: tmp.container.backgroundColor, text: tmp13Result.getFavoritesAddButtonLabel(first.length), onPress: callback1 };
-  const ModalFloatingAction = tmp13(11546).ModalFloatingAction;
-  tmp13Result = parentId(11548);
+  const ModalFloatingAction = tmp13(11548).ModalFloatingAction;
+  tmp13Result = parentId(11550);
   items3[2] = closure_9(ModalFloatingAction, obj5);
   items2[1] = closure_10(View, obj3);
   return closure_10(View, obj);

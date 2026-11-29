@@ -1,9 +1,9 @@
-// Module ID: 19355
-// Function ID: 19356
+// Module ID: 19366
+// Function ID: 19367
 // Name: LaunchPad
-// Dependencies: [32, 19, 17, 5258, 8285, 6964, 6931, 4896, 502, 4892, 8385, 6976, 4914, 15251, 6932, 6164, 6167, 5691, 1071, 21, 575, 5043, 6152, 5634, 504, 1654, 5228, 1707, 7406, 1112, 14916, 8598, 17209, 1379, 16030, 11512, 8960, 5219, 8961, 8948, 1495, 1629, 8949, 13835, 1256, 19356, 19363, 17403, 19376, 19377, 2]
+// Dependencies: [32, 19, 17, 5258, 8285, 6964, 6931, 4896, 502, 4892, 8385, 6976, 4914, 15252, 6932, 6164, 6167, 5691, 1071, 21, 575, 5043, 6152, 5634, 504, 1654, 5228, 1707, 7406, 1112, 14917, 8598, 17217, 1379, 16031, 11514, 8960, 5219, 8961, 8948, 1495, 1629, 8949, 13836, 1256, 19367, 19374, 17411, 19387, 19388, 2]
 
-// Module 19355 (LaunchPad)
+// Module 19366 (LaunchPad)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5634 */;
 import Pressables from "Pressables" /* 6152 */;
 import _mod8948 from "module_8948" /* 8948 */;
 import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 8960 */;
-import hideLaunchPadDefault from "hideLaunchPad" /* 11512 */;
+import hideLaunchPadDefault from "hideLaunchPad" /* 11514 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5258 */;
@@ -26,7 +26,7 @@ import ChannelStore from "ChannelStore" /* 4892 */;
 import DeveloperExperimentStore from "DeveloperExperimentStore" /* 8385 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 6976 */;
 import GuildStore from "GuildStore" /* 4914 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15251 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15252 */;
 import ReadStateStore from "ReadStateStore" /* 6932 */;
 import SortedGuildStore from "SortedGuildStore" /* 6164 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
@@ -53,7 +53,7 @@ let obj3;
 let obj4;
 let size;
 let tmp;
-const DevToolsNavigator = tmp(16030);
+const DevToolsNavigator = tmp(16031);
 function TabButton(selected) {
   let accessibilityLabel;
   let colors;

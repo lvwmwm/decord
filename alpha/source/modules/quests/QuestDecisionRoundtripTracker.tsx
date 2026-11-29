@@ -1,9 +1,9 @@
-// Module ID: 9897
-// Function ID: 9898
+// Module ID: 9898
+// Function ID: 9899
 // Name: QuestDecisionRoundtripTracker
-// Dependencies: [8363, 5981, 1071, 6878, 8364, 6793, 1256, 8249, 9898, 2]
+// Dependencies: [8363, 5981, 1071, 6878, 8364, 6793, 1256, 8249, 9899, 2]
 
-// Module 9897 (QuestDecisionRoundtripTracker)
+// Module 9898 (QuestDecisionRoundtripTracker)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import NetStats from "NetStats" /* 6793 */;
@@ -58,7 +58,7 @@ function trackRoundtrip(apiResponseTimestamp, transition_case, fetched_at) {
     if (fetchedAt == null) {
       fetchedAt = null;
     }
-    tmp2Result = tmp2(9898);
+    tmp2Result = tmp2(9899);
     track(QUEST_DECISION_ROUNDTRIP, obj3);
   }
 }

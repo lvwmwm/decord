@@ -1,10 +1,10 @@
-// Module ID: 19148
-// Function ID: 19149
+// Module ID: 19159
+// Function ID: 19160
 // Name: NitroBadgeUnhiddenCoachmark
-// Dependencies: [19, 1071, 4889, 19145, 1112, 5722, 2188, 9569, 2]
+// Dependencies: [19, 1071, 4889, 19156, 1112, 5722, 2188, 9569, 2]
 // Exports: default
 
-// Module 19148 (NitroBadgeUnhiddenCoachmark)
+// Module 19159 (NitroBadgeUnhiddenCoachmark)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
@@ -24,7 +24,7 @@ export default function NitroBadgeUnhiddenCoachmark(markAsDismissed) {
   let visible;
   ({ targetRef, visible } = markAsDismissed);
   markAsDismissed = markAsDismissed.markAsDismissed;
-  const tmp = markAsDismissed(19145)(targetRef, visible);
+  const tmp = markAsDismissed(19156)(targetRef, visible);
   dependencyMap = tmp;
   const items = [visible, tmp, markAsDismissed];
   const memo = react.useMemo(() => {

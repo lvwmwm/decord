@@ -1,10 +1,10 @@
-// Module ID: 19963
-// Function ID: 19964
+// Module ID: 19972
+// Function ID: 19973
 // Name: ApplicationTriggerFields
-// Dependencies: [19, 21, 19964, 1112, 5634, 6140, 6144, 5654, 5257, 19966, 2120, 2]
+// Dependencies: [19, 21, 19973, 1112, 5634, 6140, 6144, 5654, 5257, 19975, 2120, 2]
 // Exports: default
 
-// Module 19963 (ApplicationTriggerFields)
+// Module 19972 (ApplicationTriggerFields)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2120 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
@@ -76,7 +76,7 @@ export default function ApplicationTriggerFields(rule) {
               return tmp(obj);
             }
         };
-        obj.openLazy(asyncRequire(19966, dependencyMap.paths), "AutomodSelectApplication", obj2);
+        obj.openLazy(asyncRequire(19975, dependencyMap.paths), "AutomodSelectApplication", obj2);
       }
     }
   };

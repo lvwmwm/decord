@@ -1,10 +1,10 @@
-// Module ID: 12266
-// Function ID: 12267
+// Module ID: 12267
+// Function ID: 12268
 // Name: EmojiReactionRowButton
 // Dependencies: [19, 17, 1390, 21, 5043, 575, 5050, 6152, 1112, 9705, 7488, 1413, 4992, 2]
 // Exports: EmojiPickerRowButton, EmojiReactionRowButton, getEmojiKey
 
-// Module 12266 (EmojiReactionRowButton)
+// Module 12267 (EmojiReactionRowButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

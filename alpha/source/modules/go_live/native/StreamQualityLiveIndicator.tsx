@@ -1,10 +1,10 @@
-// Module ID: 10154
-// Function ID: 10155
+// Module ID: 10155
+// Function ID: 10156
 // Name: StreamQualityLiveIndicator
-// Dependencies: [19, 17, 1071, 1389, 5855, 21, 5043, 575, 10017, 9754, 6379, 1654, 5253, 1186, 6028, 10155, 1256, 9102, 9696, 2174, 6152, 5730, 9694, 2]
+// Dependencies: [19, 17, 1071, 1389, 5855, 21, 5043, 575, 10018, 9754, 6379, 1654, 5253, 1186, 6028, 10156, 1256, 9102, 9696, 2174, 6152, 5730, 9694, 2]
 // Exports: default
 
-// Module 10154 (StreamQualityLiveIndicator)
+// Module 10155 (StreamQualityLiveIndicator)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

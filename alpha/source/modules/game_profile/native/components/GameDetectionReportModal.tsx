@@ -1,10 +1,10 @@
-// Module ID: 14254
-// Function ID: 14255
+// Module ID: 14255
+// Function ID: 14256
 // Name: GameDetectionReportModal
-// Dependencies: [32, 19, 17, 21, 5043, 575, 1501, 8755, 8954, 10872, 8957, 6130, 1112, 7751, 7247, 7191, 5634, 7251, 7253, 7274, 5641, 7440, 7355, 2]
+// Dependencies: [32, 19, 17, 21, 5043, 575, 1501, 8755, 8954, 10873, 8957, 6130, 1112, 7751, 7247, 7191, 5634, 7251, 7253, 7274, 5641, 7440, 7355, 2]
 // Exports: default
 
-// Module 14254 (GameDetectionReportModal)
+// Module 14255 (GameDetectionReportModal)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1112 */;
 import NavigatorHeader from "NavigatorHeader" /* 7191 */;
@@ -180,7 +180,7 @@ function ReportContent(applicationId) {
     intl4 = tmp2(tmp3[12]).intl;
     items3 = [tmp17(Text2, obj6), ];
     const obj7 = {
-      value: "Array",
+      value: "t",
       onChange(arg0) {
           let closure_0 = arg0;
           const timerId = setTimeout(() => {

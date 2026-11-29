@@ -1,15 +1,15 @@
-// Module ID: 14218
-// Function ID: 14219
+// Module ID: 14219
+// Function ID: 14220
 // Name: transformNativeMarkupMention
-// Dependencies: [7095, 7072, 6120, 7080, 14219, 2]
+// Dependencies: [7095, 7072, 6120, 7080, 14220, 2]
 // Exports: applyChannelMentionIcons, transformNativeMention
 
-// Module 14218 (transformNativeMarkupMention)
+// Module 14219 (transformNativeMarkupMention)
 import MarkupTypes from "MarkupTypes" /* 6120 */;
 import MarkupRules from "MarkupRules" /* 7072 */;
 import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 7080 */;
 import PlatformMarkupRules from "PlatformMarkupRules" /* 7095 */;
-import StaticMentionRoutes from "StaticMentionRoutes" /* 14219 */;
+import StaticMentionRoutes from "StaticMentionRoutes" /* 14220 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupMention.tsx");
@@ -31,16 +31,16 @@ export function transformNativeMention(value, allowGameMentions) {
     const str9 = value.value;
     const str1 = str9.toString();
     const _HermesInternal2 = HermesInternal;
-    const obj5 = { fullMatch: "<@" + str1 + ">", id: str1, everyoneOrHere: "Array" };
+    const obj5 = { fullMatch: "<@" + str1 + ">", id: str1, everyoneOrHere: "t" };
     const hydrateUserMention = MarkupRules.hydrateUserMention;
     MarkupRules;
     return hydrateUserMention(obj5, allowGameMentions);
   } else if ("everyone" === type) {
     const obj15 = MarkupRules;
-    return obj15.hydrateUserMention({ fullMatch: "@everyone", id: "analyticsLocations", everyoneOrHere: false }, allowGameMentions);
+    return obj15.hydrateUserMention({ fullMatch: "@everyone", id: "assign", everyoneOrHere: false }, allowGameMentions);
   } else if ("here" === type) {
     const obj14 = MarkupRules;
-    return obj14.hydrateUserMention({ fullMatch: "@here", id: "analyticsLocations", everyoneOrHere: false }, allowGameMentions);
+    return obj14.hydrateUserMention({ fullMatch: "@here", id: "assign", everyoneOrHere: false }, allowGameMentions);
   } else if ("role" === type) {
     const obj13 = MarkupRules;
     const str8 = value.value;

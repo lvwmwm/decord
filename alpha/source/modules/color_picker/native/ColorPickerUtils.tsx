@@ -1,10 +1,10 @@
-// Module ID: 16048
-// Function ID: 16049
+// Module ID: 16049
+// Function ID: 16050
 // Name: ColorPickerUtils
 // Dependencies: [2]
 // Exports: hslToRgbWorklet, hsvToRgbWorklet, normalizeValue
 
-// Module 16048 (ColorPickerUtils)
+// Module 16049 (ColorPickerUtils)
 import size from "module_2" /* 2 */;
 
 let tmp2;

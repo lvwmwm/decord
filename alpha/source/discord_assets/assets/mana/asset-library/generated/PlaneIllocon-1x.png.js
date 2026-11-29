@@ -1,8 +1,8 @@
-// Module ID: 20429
-// Function ID: 20430
+// Module ID: 20438
+// Function ID: 20439
 // Dependencies: [2]
 
-// Module 20429
+// Module 20438
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/PlaneIllocon-1x.png.js");

@@ -1,10 +1,10 @@
-// Module ID: 11686
-// Function ID: 11687
+// Module ID: 11688
+// Function ID: 11689
 // Name: PremiumGiftSuccess
-// Dependencies: [19, 17, 9163, 4889, 21, 5043, 575, 1629, 11143, 38, 11687, 11162, 11150, 504, 4877, 4876, 11688, 11689, 11690, 2]
+// Dependencies: [19, 17, 9163, 4889, 21, 5043, 575, 1629, 11144, 38, 11689, 11163, 11151, 504, 4877, 4876, 11690, 11691, 11692, 2]
 // Exports: default
 
-// Module 11686 (PremiumGiftSuccess)
+// Module 11688 (PremiumGiftSuccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import dismissible_content from "dismissible_content" /* 4876 */;

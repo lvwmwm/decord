@@ -1,10 +1,10 @@
-// Module ID: 13760
-// Function ID: 13761
+// Module ID: 13761
+// Function ID: 13762
 // Name: InviteDetails
-// Dependencies: [32, 19, 17, 13393, 1406, 1387, 1071, 13761, 21, 5043, 575, 6868, 5774, 1186, 13666, 5099, 1112, 7056, 5634, 1413, 5730, 1256, 504, 13762, 8593, 5641, 6863, 2]
+// Dependencies: [32, 19, 17, 13394, 1406, 1387, 1071, 13762, 21, 5043, 575, 6868, 5774, 1186, 13667, 5099, 1112, 7056, 5634, 1413, 5730, 1256, 504, 13763, 8593, 5641, 6863, 2]
 // Exports: default
 
-// Module 13760 (InviteDetails)
+// Module 13761 (InviteDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1112 */;
@@ -15,12 +15,12 @@ import Text_Text from "Text/Text" /* 5634 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 5774 */;
 import LegacyTokens from "LegacyTokens" /* 6868 */;
 import GuildBadgeDefault from "GuildBadge" /* 7056 */;
-import GuildInviteIconDefault from "GuildInviteIcon" /* 13666 */;
-import HubConstants from "HubConstants" /* 13761 */;
-import InviteRolesListDefault from "InviteRolesList" /* 13762 */;
+import GuildInviteIconDefault from "GuildInviteIcon" /* 13667 */;
+import HubConstants from "HubConstants" /* 13762 */;
+import InviteRolesListDefault from "InviteRolesList" /* 13763 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13393 */;
+import MultiAccountStore from "MultiAccountStore" /* 13394 */;
 import UserRecord from "UserRecord" /* 1406 */;
 import UserStore from "UserStore" /* 1387 */;
 import Constants from "Constants" /* 1071 */;
@@ -89,7 +89,7 @@ function InviteDestinationIcon(invite) {
       if (null != invite.inviter) {
         const self = this;
         const self2 = this;
-        const obj3 = { avatarStyle: tmp.avatar, user: tmp12, guildId: "Array", size: native.AvatarSizes.XLARGE };
+        const obj3 = { avatarStyle: tmp.avatar, user: tmp12, guildId: "t", size: native.AvatarSizes.XLARGE };
         const Avatar = tmp4(1186).Avatar;
         tmp12 = new UserRecord(invite.inviter);
         tmp2Result = tmp2(Avatar, obj3);

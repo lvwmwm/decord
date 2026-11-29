@@ -60,9 +60,9 @@ let obj = function _discardDraftOrder() {
     } else {
       c4 = 0;
     }
-    await "HermesInternal";
+    await "JSON";
     ({ checkoutSucceeded: c0, order: c1 } = closure_0);
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

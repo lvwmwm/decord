@@ -1,10 +1,10 @@
-// Module ID: 19206
-// Function ID: 19207
+// Module ID: 19217
+// Function ID: 19218
 // Name: IntegrationsSettingsEditWebhook
-// Dependencies: [19, 4973, 4975, 4985, 1387, 1071, 21, 5043, 575, 5104, 1379, 9012, 7191, 9005, 1112, 19199, 11770, 1285, 7538, 6047, 6118, 5634, 8088, 6115, 19207, 1413, 7274, 6140, 6144, 5659, 1186, 7096, 1501, 5617, 2]
+// Dependencies: [19, 4973, 4975, 4985, 1387, 1071, 21, 5043, 575, 5104, 1379, 9012, 7191, 9005, 1112, 19210, 11772, 1285, 7538, 6047, 6118, 5634, 8088, 6115, 19218, 1413, 7274, 6140, 6144, 5659, 1186, 7096, 1501, 5617, 2]
 // Exports: default
 
-// Module 19206 (IntegrationsSettingsEditWebhook)
+// Module 19217 (IntegrationsSettingsEditWebhook)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1112 */;
 import HTTPUtils from "HTTPUtils" /* 1285 */;
@@ -18,8 +18,8 @@ import AlertDefault from "Alert" /* 6118 */;
 import ClipboardUtils from "ClipboardUtils" /* 7538 */;
 import HeaderShared from "HeaderShared" /* 9005 */;
 import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9012 */;
-import openChannelPickerDefault from "openChannelPicker" /* 11770 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19199 */;
+import openChannelPickerDefault from "openChannelPicker" /* 11772 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19210 */;
 import react from "react" /* 19 */;
 import PermissionStore from "PermissionStore" /* 4975 */;
 import RelationshipStore from "RelationshipStore" /* 4985 */;
@@ -41,7 +41,7 @@ let obj2;
 let obj3;
 let tmp8;
 let unpackModuleId;
-const IconLabelBlockDefault = tmp8(19207);
+const IconLabelBlockDefault = tmp8(19218);
 let closure_3 = GuildChannelStore.GUILD_SELECTABLE_CHANNELS_KEY;
 ({ Endpoints: metroImportDefault, NON_USER_BOT_DISCRIMINATOR: metroImportAll, Permissions: c9, WebhookTypes: c10 } = Constants);
 ({ jsx: unpackModuleId, jsxs: closure_12, Fragment: map1 } = Fragment);
@@ -233,7 +233,7 @@ class EditWebhook extends PureComponent {
         navigation.setOptions(obj2);
       } else {
         const obj3 = {
-          headerRight: "Array",
+          headerRight: "t",
           headerLeft() {
                 const obj = { navigation, type: "back" };
                 return unpackModuleId(PressableNavigatorModalIconDefault, obj);

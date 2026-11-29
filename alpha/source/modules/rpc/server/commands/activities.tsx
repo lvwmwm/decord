@@ -1,14 +1,14 @@
-// Module ID: 15940
-// Function ID: 15941
+// Module ID: 15941
+// Function ID: 15942
 // Name: activities
-// Dependencies: [5, 1071, 15880, 15879, 10222, 2151, 7644, 7638, 6939, 6938, 7688, 2]
+// Dependencies: [5, 1071, 15881, 15880, 10223, 2151, 7644, 7638, 6939, 6938, 7688, 2]
 
-// Module 15940 (activities)
-import RPCHelpers from "RPCHelpers" /* 10222 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 15879 */;
+// Module 15941 (activities)
+import RPCHelpers from "RPCHelpers" /* 10223 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 15880 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15880 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15881 */;
 import size from "module_2" /* 2 */;
 
 let c5, closure_2, constants;
@@ -50,7 +50,7 @@ let obj3 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;

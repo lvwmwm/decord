@@ -1,17 +1,17 @@
-// Module ID: 19967
-// Function ID: 19968
+// Module ID: 19976
+// Function ID: 19977
 // Name: KeywordFilterTriggerFields
-// Dependencies: [19, 12530, 1071, 21, 6140, 19961, 1112, 2188, 2]
+// Dependencies: [19, 12531, 1071, 21, 6140, 19970, 1112, 2188, 2]
 // Exports: default
 
-// Module 19967 (KeywordFilterTriggerFields)
+// Module 19976 (KeywordFilterTriggerFields)
 import Constants2 from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1112 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
 import TableRowGroup2 from "TableRowGroup" /* 6140 */;
-import KeywordsRowDefault from "KeywordsRow" /* 19961 */;
+import KeywordsRowDefault from "KeywordsRow" /* 19970 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 12530 */;
+import Constants from "Constants" /* 12531 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

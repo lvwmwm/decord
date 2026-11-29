@@ -1,10 +1,10 @@
-// Module ID: 13681
-// Function ID: 13682
+// Module ID: 13682
+// Function ID: 13683
 // Name: ContactSyncUtils
-// Dependencies: [5, 17, 7462, 13680, 13679, 1071, 1359, 6135, 1264, 572, 13682, 4868, 1242, 504, 1405, 2188, 5722, 6130, 2]
+// Dependencies: [5, 17, 7462, 13681, 13680, 1071, 1359, 6135, 1264, 572, 13683, 4868, 1242, 504, 1405, 2188, 5722, 6130, 2]
 // Exports: adminDeleteContactSync, bulkAddFriends, checkContactPermissions, getContacts, getImageForContactId, getOpenLearnMoreUrl, getStoredContacts, handleOpenLearnMoreLink, isContactSyncAvailable, isContactSyncEnabled, transitionToAddFriendsLandingPage, uploadContacts, useContactSyncAccount, useContactSyncEnabled, useContactSyncUserIsDiscoverable
 
-// Module 13681 (ContactSyncUtils)
+// Module 13682 (ContactSyncUtils)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import SentryUtilsDefault from "SentryUtils" /* 1242 */;
@@ -16,11 +16,11 @@ import UserSettings from "UserSettings" /* 4868 */;
 import LinkingDefault from "Linking" /* 5722 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6135 */;
-import ContactSyncManager from "ContactSyncManager" /* 13682 */;
+import ContactSyncManager from "ContactSyncManager" /* 13683 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7462 */;
-import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13680 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13679 */;
+import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13681 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13680 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -52,7 +52,7 @@ let obj = function _uploadContacts() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -79,7 +79,7 @@ let obj = function _uploadContacts() {
             body = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {

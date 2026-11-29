@@ -1,19 +1,19 @@
-// Module ID: 19441
-// Function ID: 19442
+// Module ID: 19452
+// Function ID: 19453
 // Name: FramePanelFocusedView
-// Dependencies: [19, 6936, 6937, 5669, 21, 504, 19422, 19438, 19442, 19443, 19445, 9997, 18933, 18630, 15963, 19447, 19448, 2]
+// Dependencies: [19, 6936, 6937, 5669, 21, 504, 19433, 19449, 19453, 19454, 19456, 9998, 18945, 18638, 15964, 19458, 19459, 2]
 
-// Module 19441 (FramePanelFocusedView)
+// Module 19452 (FramePanelFocusedView)
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5669 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9997 */;
-import FrameRenderTargetDefault from "FrameRenderTarget" /* 18630 */;
-import ConjureFrameUpdateBarDefault from "ConjureFrameUpdateBar" /* 18933 */;
-import ActivityPanelFocusedView from "ActivityPanelFocusedView" /* 19422 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 19438 */;
-import PlayableActivityFrameHeaderDefault from "PlayableActivityFrameHeader" /* 19443 */;
-import FramePanelHeaderDefault from "FramePanelHeader" /* 19445 */;
-import PlayableFrameImpressionTrackerDefault from "PlayableFrameImpressionTracker" /* 19447 */;
-import PlayableFrameBannerDefault from "PlayableFrameBanner" /* 19448 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9998 */;
+import FrameRenderTargetDefault from "FrameRenderTarget" /* 18638 */;
+import ConjureFrameUpdateBarDefault from "ConjureFrameUpdateBar" /* 18945 */;
+import ActivityPanelFocusedView from "ActivityPanelFocusedView" /* 19433 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 19449 */;
+import PlayableActivityFrameHeaderDefault from "PlayableActivityFrameHeader" /* 19454 */;
+import FramePanelHeaderDefault from "FramePanelHeader" /* 19456 */;
+import PlayableFrameImpressionTrackerDefault from "PlayableFrameImpressionTracker" /* 19458 */;
+import PlayableFrameBannerDefault from "PlayableFrameBanner" /* 19459 */;
 import react from "react" /* 19 */;
 import FramesStore from "FramesStore" /* 6936 */;
 import FramesConstants from "FramesConstants" /* 6937 */;
@@ -25,7 +25,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroRequire;
 let tmp2;
-const FrameStackLevel = tmp2(15963);
+const FrameStackLevel = tmp2(15964);
 ({ asLaunched: hasOwnProperty, FrameLayoutModes: metroRequire } = FramesConstants);
 const ActivityPanelModes = ActivityPanelConstants.ActivityPanelModes;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);

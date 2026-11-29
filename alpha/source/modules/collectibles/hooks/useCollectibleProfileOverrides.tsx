@@ -1,10 +1,10 @@
-// Module ID: 11276
-// Function ID: 11277
+// Module ID: 11277
+// Function ID: 11278
 // Name: useCollectibleProfileOverrides
 // Dependencies: [19, 6316, 6317, 6318, 9432, 2113, 2]
 // Exports: useCollectibleProfileOverrides
 
-// Module 11276 (useCollectibleProfileOverrides)
+// Module 11277 (useCollectibleProfileOverrides)
 import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
 import AvatarDecorationRecord from "AvatarDecorationRecord" /* 6316 */;
 import ProfileEffectRecord from "ProfileEffectRecord" /* 6317 */;

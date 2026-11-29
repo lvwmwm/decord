@@ -1,10 +1,10 @@
-// Module ID: 14059
-// Function ID: 14060
+// Module ID: 14060
+// Function ID: 14061
 // Name: renderPremiumButtonText
 // Dependencies: [19, 17, 1389, 21, 5043, 5040, 575, 2174, 1112, 1186, 2]
 // Exports: default
 
-// Module 14059 (renderPremiumButtonText)
+// Module 14060 (renderPremiumButtonText)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;

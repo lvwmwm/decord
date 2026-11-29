@@ -1,9 +1,9 @@
 // Module ID: 15545
 // Function ID: 15546
-// Dependencies: [15540, 15511]
+// Dependencies: [15541, 15512]
 
 // Module 15545
-import _mod15511 from "module_15511" /* 15511 */;
+import _mod15512 from "module_15512" /* 15512 */;
 
 const require = globalThis.__r;
 let _require, c1, dependencyMap;
@@ -19,18 +19,18 @@ export default function(arr, arg1, arg2) {
     let tmp = arg1;
     let self = this;
     let self2 = this;
-    const tmp6 = new require("module_15540")(arg1, arg2);
+    const tmp6 = new require("module_15541")(arg1, arg2);
     let tmp7 = tmp6;
     regex = tmp6;
     const item = arr.forEach(function(item) {
       if (regex.test(item)) {
-        const tmp = c1 && 1 !== closure_2.compare(item);
+        const tmp = c1 && -1 !== closure_2.compare(item);
         if (!tmp) {
           c1 = item;
           const self = this;
           const self2 = this;
-          closure_2 = new _mod15511(c1, closure_0);
-          const tmp7 = new _mod15511(c1, closure_0);
+          closure_2 = new _mod15512(c1, closure_0);
+          const tmp7 = new _mod15512(c1, closure_0);
         }
       }
     });

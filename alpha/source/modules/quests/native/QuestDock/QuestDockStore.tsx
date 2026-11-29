@@ -1,13 +1,13 @@
-// Module ID: 16685
-// Function ID: 16686
+// Module ID: 16693
+// Function ID: 16694
 // Name: QuestDockStore
-// Dependencies: [6871, 504, 16686, 572, 2]
+// Dependencies: [6871, 504, 16694, 572, 2]
 
-// Module 16685 (QuestDockStore)
+// Module 16693 (QuestDockStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import QuestConstants from "QuestConstants" /* 6871 */;
-import QuestDockUtils from "QuestDockUtils" /* 16686 */;
+import QuestDockUtils from "QuestDockUtils" /* 16694 */;
 import size from "module_2" /* 2 */;
 
 const QuestDockMode = QuestConstants.QuestDockMode;

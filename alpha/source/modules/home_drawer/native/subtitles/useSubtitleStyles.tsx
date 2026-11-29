@@ -1,9 +1,9 @@
-// Module ID: 18118
-// Function ID: 18119
+// Module ID: 18126
+// Function ID: 18127
 // Name: useSubtitleStyles
 // Dependencies: [5043, 2]
 
-// Module 18118 (useSubtitleStyles)
+// Module 18126 (useSubtitleStyles)
 import createStyles from "createStyles" /* 5043 */;
 import size from "module_2" /* 2 */;
 

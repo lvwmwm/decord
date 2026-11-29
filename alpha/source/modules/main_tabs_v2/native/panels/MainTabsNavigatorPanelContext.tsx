@@ -1,9 +1,9 @@
-// Module ID: 11815
-// Function ID: 11816
+// Module ID: 11817
+// Function ID: 11818
 // Name: MainTabsNavigatorPanelContext
 // Dependencies: [19, 5303, 7429, 2]
 
-// Module 11815 (MainTabsNavigatorPanelContext)
+// Module 11817 (MainTabsNavigatorPanelContext)
 import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
 import react from "react" /* 19 */;
 import "ReanimatedHelperTypes";

@@ -1,17 +1,17 @@
-// Module ID: 19659
-// Function ID: 19660
+// Module ID: 19668
+// Function ID: 19669
 // Name: AcceptInviteManager
-// Dependencies: [502, 4892, 4955, 4914, 5762, 4975, 8334, 1071, 5774, 1098, 5257, 6130, 19660, 2120, 7475, 19661, 14199, 2]
+// Dependencies: [502, 4892, 4955, 4914, 5762, 4975, 8334, 1071, 5774, 1098, 5257, 6130, 19669, 2120, 7475, 19670, 14200, 2]
 
-// Module 19659 (AcceptInviteManager)
+// Module 19668 (AcceptInviteManager)
 import router_utils from "router_utils" /* 1098 */;
 import asyncRequire from "asyncRequire" /* 2120 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 5774 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
 import AcceptInviteConstants from "AcceptInviteConstants" /* 8334 */;
-import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 14199 */;
-import FriendInviteUtils from "FriendInviteUtils" /* 19661 */;
+import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 14200 */;
+import FriendInviteUtils from "FriendInviteUtils" /* 19670 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import GuildMemberStore from "GuildMemberStore" /* 4955 */;
@@ -92,7 +92,7 @@ class AcceptInviteManager extends AutomaticLifecycleManager {
                 }
                 const obj3 = { location: str };
                 acceptFriendInvite(invite, obj3);
-                const tmp32Result = tmp32(14199);
+                const tmp32Result = tmp32(14200);
                 tmp32Result.clearDisplayedInvite();
                 flag = false;
               }
@@ -158,7 +158,7 @@ class AcceptInviteManager extends AutomaticLifecycleManager {
             obj.hideActionSheet();
             const obj5 = { code: tmp, isRegistration: _isRegistration, deeplinkAttemptId, inviteInstanceId };
             const obj2 = ModalActionCreatorsDefault;
-            obj2.pushLazy(asyncRequire(19660, dependencyMap.paths), obj5, ACCEPT_INVITE_MODAL_KEY);
+            obj2.pushLazy(asyncRequire(19669, dependencyMap.paths), obj5, ACCEPT_INVITE_MODAL_KEY);
             flag = false;
           }
         }

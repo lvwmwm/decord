@@ -1,16 +1,16 @@
-// Module ID: 12340
-// Function ID: 12341
+// Module ID: 12341
+// Function ID: 12342
 // Name: GameOrganizationJoinModal
-// Dependencies: [19, 11925, 12341, 21, 7355, 7191, 12342, 12346, 11626, 12373, 1112, 12339, 2]
+// Dependencies: [19, 11927, 12342, 21, 7355, 7191, 12343, 12347, 11628, 12374, 1112, 12340, 2]
 // Exports: default
 
-// Module 12340 (GameOrganizationJoinModal)
+// Module 12341 (GameOrganizationJoinModal)
 import Fragment from "Fragment" /* 21 */;
 import NavigatorHeader from "NavigatorHeader" /* 7191 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11925 */;
-import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12339 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11927 */;
+import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12340 */;
 import react from "react" /* 19 */;
-import GameOrganizationJoinModalConstants from "GameOrganizationJoinModalConstants" /* 12341 */;
+import GameOrganizationJoinModalConstants from "GameOrganizationJoinModalConstants" /* 12342 */;
 import size from "module_2" /* 2 */;
 
 function SingleCharacterJoinModal(code) {
@@ -34,7 +34,7 @@ function SingleCharacterJoinModal(code) {
     obj3 = NavigatorHeader;
     return obj;
   }, items);
-  return jsx(code(11626).Modal, { screens: navigatorScreens, initialRouteName: GameOrganizationJoinScenes.ACCEPT, gradientColor: "purple" });
+  return jsx(code(11628).Modal, { screens: navigatorScreens, initialRouteName: GameOrganizationJoinScenes.ACCEPT, gradientColor: "purple" });
 }
 function MultiCharacterJoinModal(code) {
   code = code.code;
@@ -71,7 +71,7 @@ function MultiCharacterJoinModal(code) {
     obj5 = NavigatorHeader;
     return obj;
   }, items);
-  const StepModal = code(12373).StepModal;
+  const StepModal = code(12374).StepModal;
   const intl = code(1112).intl;
   return <StepModal screens={navigatorScreens} initialRouteName={GameOrganizationJoinScenes.VIEW} steps={items} headerBackTitle={intl.string(code(1112).t["13/7kX"])} gradientColor="purple" />;
 }

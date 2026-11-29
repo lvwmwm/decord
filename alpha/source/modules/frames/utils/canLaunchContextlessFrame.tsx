@@ -1,12 +1,12 @@
-// Module ID: 10086
-// Function ID: 10087
+// Module ID: 10087
+// Function ID: 10088
 // Name: canLaunchContextlessFrame
-// Dependencies: [10087, 5687, 2]
+// Dependencies: [10088, 5687, 2]
 // Exports: canLaunchContextlessFrame
 
-// Module 10086 (canLaunchContextlessFrame)
+// Module 10087 (canLaunchContextlessFrame)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 10087 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 10088 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/utils/canLaunchContextlessFrame.tsx");

@@ -1,18 +1,18 @@
-// Module ID: 10371
-// Function ID: 10372
+// Module ID: 10372
+// Function ID: 10373
 // Name: GameServerStore
-// Dependencies: [10372, 10373, 504, 572, 2]
+// Dependencies: [10373, 10374, 504, 572, 2]
 
-// Module 10371 (GameServerStore)
+// Module 10372 (GameServerStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getPowerupEntitlementPriceDefault from "getPowerupEntitlementPrice" /* 10372 */;
-import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 10373 */;
+import getPowerupEntitlementPriceDefault from "getPowerupEntitlementPrice" /* 10373 */;
+import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 10374 */;
 import size from "module_2" /* 2 */;
 
 let sku;
 
-const f97769 = (acc, item) => {
+const f97815 = (acc, item) => {
   let num = getPowerupEntitlementPriceDefault(item);
   if (num == null) {
     num = 0;
@@ -41,7 +41,7 @@ function handleGameServerInstanceCreated(arg0) {
 }
 let c2 = 86400000;
 let obj2 = {};
-let obj = { catalog: {}, hasFetchedCatalog: false, catalogLastFetchedAt: "r" };
+let obj = { catalog: {}, hasFetchedCatalog: false, catalogLastFetchedAt: "isArray" };
 const PersistedStore = get_initializedDefault.PersistedStore;
 class GameServerStore extends PersistedStore {
   initialize(arg0) {
@@ -234,7 +234,7 @@ obj = {
     ({ guildId, unlockedGameServers } = arg0);
     const values = Object.values(unlockedGameServers);
     obj = {};
-    const reduced = values.reduce(f97769, 0);
+    const reduced = values.reduce(f97815, 0);
     const merged = Object.assign(obj2);
     if (null == obj2[guildId]) {
       obj2 = { catalog: {}, instances: {}, instructions: {}, entitlements: {} };
@@ -291,7 +291,7 @@ obj = {
     });
     const values = Object.values(tmp2.entitlements);
     obj2 = {};
-    const reduced = values.reduce(f97769, 0);
+    const reduced = values.reduce(f97815, 0);
     const merged = Object.assign(obj2);
     const obj3 = { appliedBoosts: reduced };
     const merged1 = Object.assign(tmp2);
@@ -312,7 +312,7 @@ obj = {
     });
     const values = Object.values(tmp2.entitlements);
     obj2 = {};
-    const reduced = values.reduce(f97769, 0);
+    const reduced = values.reduce(f97815, 0);
     const merged = Object.assign(obj2);
     const obj3 = { appliedBoosts: reduced };
     const merged1 = Object.assign(tmp2);

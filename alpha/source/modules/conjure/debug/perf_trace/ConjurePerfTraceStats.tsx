@@ -1,10 +1,10 @@
-// Module ID: 18901
-// Function ID: 18902
+// Module ID: 18913
+// Function ID: 18914
 // Name: ConjurePerfTraceStats
 // Dependencies: [7717, 2]
 // Exports: sumPerfTraceStats
 
-// Module 18901 (ConjurePerfTraceStats)
+// Module 18913 (ConjurePerfTraceStats)
 import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7717 */;
 import size from "module_2" /* 2 */;
 
@@ -78,7 +78,7 @@ export function sumPerfTraceStats(memo) {
   let obj = {
     categories: PERF_CATEGORIES.map((category) => {
       let closure_0 = category;
-      const f134358 = (categories) => {
+      const f134438 = (categories) => {
         categories = categories.categories;
         const found = categories.find((category) => category.category === closure_1_0);
         let num;
@@ -90,20 +90,20 @@ export function sumPerfTraceStats(memo) {
         }
         return num;
       };
-      const obj = { category, ms: mapped.reduce((acc, item) => acc + f134358(item), 0) };
+      const obj = { category, ms: mapped.reduce((acc, item) => acc + f134438(item), 0) };
       return obj;
     }),
-    busyMs: mapped.reduce((acc, item) => acc + f134358(item), 0),
-    model: { calls: mapped.reduce((acc, item) => acc + f134358(item), 0), input: mapped.reduce((acc, item) => acc + f134358(item), 0), output: mapped.reduce((acc, item) => acc + f134358(item), 0), cacheRead: mapped.reduce((acc, item) => acc + f134358(item), 0), cacheWrite: mapped.reduce((acc, item) => acc + f134358(item), 0), costUsd: mapped.reduce((acc, item) => acc + f134358(item), 0) }
+    busyMs: mapped.reduce((acc, item) => acc + f134438(item), 0),
+    model: { calls: mapped.reduce((acc, item) => acc + f134438(item), 0), input: mapped.reduce((acc, item) => acc + f134438(item), 0), output: mapped.reduce((acc, item) => acc + f134438(item), 0), cacheRead: mapped.reduce((acc, item) => acc + f134438(item), 0), cacheWrite: mapped.reduce((acc, item) => acc + f134438(item), 0), costUsd: mapped.reduce((acc, item) => acc + f134438(item), 0) }
   };
   PERF_CATEGORIES = ConjurePerfTraceLayout.PERF_CATEGORIES;
-  const f116746 = (busyMs) => busyMs.busyMs;
-  const f116747 = (model) => model.model.calls;
-  const f116748 = (model) => model.model.input;
-  const f116749 = (model) => model.model.output;
-  const f116750 = (model) => model.model.cacheRead;
-  const f116751 = (model) => model.model.cacheWrite;
-  const f116752 = (model) => model.model.costUsd;
-  ({ calls: mapped.reduce((acc, item) => acc + f134358(item), 0), input: mapped.reduce((acc, item) => acc + f134358(item), 0), output: mapped.reduce((acc, item) => acc + f134358(item), 0), cacheRead: mapped.reduce((acc, item) => acc + f134358(item), 0), cacheWrite: mapped.reduce((acc, item) => acc + f134358(item), 0), costUsd: mapped.reduce((acc, item) => acc + f134358(item), 0) });
+  const f116821 = (busyMs) => busyMs.busyMs;
+  const f116822 = (model) => model.model.calls;
+  const f116823 = (model) => model.model.input;
+  const f116824 = (model) => model.model.output;
+  const f116825 = (model) => model.model.cacheRead;
+  const f116826 = (model) => model.model.cacheWrite;
+  const f116827 = (model) => model.model.costUsd;
+  ({ calls: mapped.reduce((acc, item) => acc + f134438(item), 0), input: mapped.reduce((acc, item) => acc + f134438(item), 0), output: mapped.reduce((acc, item) => acc + f134438(item), 0), cacheRead: mapped.reduce((acc, item) => acc + f134438(item), 0), cacheWrite: mapped.reduce((acc, item) => acc + f134438(item), 0), costUsd: mapped.reduce((acc, item) => acc + f134438(item), 0) });
   return obj;
 }

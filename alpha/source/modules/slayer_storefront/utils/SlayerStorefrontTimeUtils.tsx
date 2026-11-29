@@ -1,10 +1,10 @@
-// Module ID: 11164
-// Function ID: 11165
+// Module ID: 11165
+// Function ID: 11166
 // Name: SlayerStorefrontTimeUtils
 // Dependencies: [32, 19, 2169, 1088, 9135, 1112, 4145, 2]
 // Exports: useIsLimitedOfferExpired, useTickingFormattedLimitedOfferTimeLeft
 
-// Module 11164 (SlayerStorefrontTimeUtils)
+// Module 11165 (SlayerStorefrontTimeUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl4 from "intl" /* 1112 */;
 import _modDef2169 from "module_2169" /* 2169 */;

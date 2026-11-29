@@ -246,7 +246,7 @@ function SceneView(arg0) {
   const memo1 = obj3.useMemo(() => {
     const tmp = closure_5;
     if (tmp) {
-      return { href: "Array", title };
+      return { href: "t", title };
     }
   }, items1);
   let preventRemove;

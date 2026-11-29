@@ -1,10 +1,10 @@
-// Module ID: 10800
-// Function ID: 10801
+// Module ID: 10801
+// Function ID: 10802
 // Name: ExpressionPickerActionSheet
-// Dependencies: [19, 4892, 5272, 10801, 21, 1654, 5230, 1627, 504, 10802, 5257, 1495, 1629, 5597, 1379, 9580, 5271, 10803, 2]
+// Dependencies: [19, 4892, 5272, 10802, 21, 1654, 5230, 1627, 504, 10803, 5257, 1495, 1629, 5597, 1379, 9580, 5271, 10804, 2]
 // Exports: default
 
-// Module 10800 (ExpressionPickerActionSheet)
+// Module 10801 (ExpressionPickerActionSheet)
 import get_initialized from "get initialized" /* 504 */;
 import PlatformUtils from "PlatformUtils" /* 1379 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
@@ -15,9 +15,9 @@ import useKeyboardType from "useKeyboardType" /* 5230 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 5272 */;
 import NavigatorConstants from "NavigatorConstants" /* 5597 */;
-import StickerPickerConstants from "StickerPickerConstants" /* 10801 */;
-import react_native from "react-native" /* 10802 */;
-import ExpressionPickerDefault from "ExpressionPicker" /* 10803 */;
+import StickerPickerConstants from "StickerPickerConstants" /* 10802 */;
+import react_native from "react-native" /* 10803 */;
+import ExpressionPickerDefault from "ExpressionPicker" /* 10804 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import Fragment from "Fragment" /* 21 */;

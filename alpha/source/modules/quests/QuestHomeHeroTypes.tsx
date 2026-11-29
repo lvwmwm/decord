@@ -1,15 +1,15 @@
-// Module ID: 9922
-// Function ID: 9923
+// Module ID: 9923
+// Function ID: 9924
 // Name: QuestHomeHeroTypes
-// Dependencies: [9904, 8365, 1242, 9923, 9924, 2]
+// Dependencies: [9905, 8365, 1242, 9924, 9925, 2]
 // Exports: questHomeHeroFromServer
 
-// Module 9922 (QuestHomeHeroTypes)
+// Module 9923 (QuestHomeHeroTypes)
 import SentryUtilsDefault from "SentryUtils" /* 1242 */;
 import QuestServerUtils from "QuestServerUtils" /* 8365 */;
-import AssetUtils from "AssetUtils" /* 9904 */;
-import QuestSeriesExperiment2 from "QuestSeriesExperiment" /* 9923 */;
-import QuestHomeHeroCta from "QuestHomeHeroCta" /* 9924 */;
+import AssetUtils from "AssetUtils" /* 9905 */;
+import QuestSeriesExperiment2 from "QuestSeriesExperiment" /* 9924 */;
+import QuestHomeHeroCta from "QuestHomeHeroCta" /* 9925 */;
 import size from "module_2" /* 2 */;
 
 function questSeriesFromServer(quest_series) {

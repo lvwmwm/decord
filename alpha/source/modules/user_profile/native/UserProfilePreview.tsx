@@ -1,7 +1,7 @@
 // Module ID: 9485
 // Function ID: 9486
 // Name: UserProfilePreview
-// Dependencies: [32, 19, 17, 6376, 7557, 21, 5043, 575, 504, 6162, 9486, 9488, 9489, 9490, 6375, 9491, 9503, 8579, 9504, 9505, 5104, 9506, 9497, 9511, 9473, 9521, 9526, 9528, 9808, 13873, 9471, 2]
+// Dependencies: [32, 19, 17, 6376, 7557, 21, 5043, 575, 504, 6162, 9486, 9488, 9489, 9490, 6375, 9491, 9503, 8579, 9504, 9505, 5104, 9506, 9497, 9511, 9473, 9521, 9526, 9528, 9809, 13874, 9471, 2]
 // Exports: default
 
 // Module 9485 (UserProfilePreview)
@@ -302,7 +302,7 @@ export default function UserProfilePreview(compact) {
   }
   items8 = [tmp31Result5, , ];
   const obj17 = { user, themeType: constants.PREVIEW, displayName, pronouns: tmp47, badges: items1, badgeContainerBackground: containerBackground, showBadgeToastOnPress: false, pendingDisplayNameStyles, primaryGuildOverride: tmp49, guildId, hideBadges: flag3 };
-  const tmp4Result10 = isPremiumTryItOut(9808);
+  const tmp4Result10 = isPremiumTryItOut(9809);
   if (displayName == null) {
     displayName = pendingGlobalName;
   }
@@ -328,7 +328,7 @@ export default function UserProfilePreview(compact) {
     items9 = [tmp9.card, tmp8.aboutMeCard, ];
     const obj20 = { backgroundColor: containerBackground };
     items9[2] = obj20;
-    tmp31Result6 = tmp31(tmp4(13873), obj19);
+    tmp31Result6 = tmp31(tmp4(13874), obj19);
   }
   items8[2] = tmp31Result6;
   items6[1] = closure_10(tmp4Result9, obj14);

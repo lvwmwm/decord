@@ -1,15 +1,15 @@
-// Module ID: 17297
-// Function ID: 17298
+// Module ID: 17305
+// Function ID: 17306
 // Name: DevToolsBountyQaScreen
-// Dependencies: [5, 32, 19, 17, 8363, 21, 5043, 575, 5725, 1629, 504, 6874, 8364, 13841, 9895, 5634, 7251, 7253, 6140, 6144, 16702, 16700, 7290, 6878, 2]
+// Dependencies: [5, 32, 19, 17, 8363, 21, 5043, 575, 5725, 1629, 504, 6874, 8364, 13842, 9896, 5634, 7251, 7253, 6140, 6144, 16710, 16708, 7290, 6878, 2]
 // Exports: default
 
-// Module 17297 (DevToolsBountyQaScreen)
+// Module 17305 (DevToolsBountyQaScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
 import AdCreativeType from "AdCreativeType" /* 6878 */;
-import QuestActionCreators from "QuestActionCreators" /* 9895 */;
+import QuestActionCreators from "QuestActionCreators" /* 9896 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -63,7 +63,7 @@ export default function DevToolsBountyQaScreen() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c2;
@@ -84,7 +84,7 @@ export default function DevToolsBountyQaScreen() {
                   closure_1_12("No dock bounty in memory. Pick a lookback window.", "bounty-qa-missing-id");
                   c2 = 0;
                   c3 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 } else {
                   c1 = 3;
                   c3 = 1;
@@ -132,7 +132,7 @@ export default function DevToolsBountyQaScreen() {
               c2 = 0;
             }
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp26) {
           if (0 === c2) {

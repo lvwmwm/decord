@@ -1,17 +1,17 @@
-// Module ID: 14070
-// Function ID: 14071
+// Module ID: 14071
+// Function ID: 14072
 // Name: useConjureAppChannelSoundButton
-// Dependencies: [19, 6936, 6937, 7602, 5687, 14071, 504, 14072, 10402, 7167, 1112, 4245, 5725, 9997, 2]
+// Dependencies: [19, 6936, 6937, 7602, 5687, 14072, 504, 14073, 10403, 7167, 1112, 4245, 5725, 9998, 2]
 // Exports: default
 
-// Module 14070 (useConjureAppChannelSoundButton)
+// Module 14071 (useConjureAppChannelSoundButton)
 import intl2 from "intl" /* 1112 */;
 import _modDef4245 from "module_4245" /* 4245 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
 import FramesConstants from "FramesConstants" /* 6937 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9997 */;
-import VoiceXIcon from "VoiceXIcon" /* 10402 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9998 */;
+import VoiceXIcon from "VoiceXIcon" /* 10403 */;
 import react from "react" /* 19 */;
 import FramesStore from "FramesStore" /* 6936 */;
 import size from "module_2" /* 2 */;

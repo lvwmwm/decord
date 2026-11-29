@@ -1,16 +1,16 @@
-// Module ID: 16327
-// Function ID: 16328
+// Module ID: 16328
+// Function ID: 16329
 // Name: FamilyCenterSettingsNotice
-// Dependencies: [19, 7840, 21, 8212, 16195, 2847, 9158, 6355, 5724, 1112, 2]
+// Dependencies: [19, 7840, 21, 8212, 16196, 2847, 9158, 6355, 5724, 1112, 2]
 // Exports: default
 
-// Module 16327 (FamilyCenterSettingsNotice)
+// Module 16328 (FamilyCenterSettingsNotice)
 import Fragment from "Fragment" /* 21 */;
 import _modDef2847 from "module_2847" /* 2847 */;
 import LayerActionCreators from "LayerActionCreators" /* 6355 */;
 import Constants from "Constants" /* 7840 */;
 import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 9158 */;
-import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 16195 */;
+import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 16196 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

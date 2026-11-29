@@ -1,15 +1,15 @@
-// Module ID: 13711
-// Function ID: 13712
+// Module ID: 13712
+// Function ID: 13713
 // Name: CreateGuildModal
-// Dependencies: [19, 17, 4973, 7335, 1071, 21, 13466, 10436, 1256, 6991, 13710, 1264, 7191, 13712, 13741, 13288, 1112, 13750, 9005, 13755, 13756, 13769, 9036, 7355, 2]
+// Dependencies: [19, 17, 4973, 7335, 1071, 21, 13467, 10437, 1256, 6991, 13711, 1264, 7191, 13713, 13742, 13289, 1112, 13751, 9005, 13756, 13757, 13770, 9036, 7355, 2]
 // Exports: default
 
-// Module 13711 (CreateGuildModal)
+// Module 13712 (CreateGuildModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1264 */;
 import NavigatorHeader from "NavigatorHeader" /* 7191 */;
-import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13710 */;
+import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13711 */;
 import react from "react" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 4973 */;
 import CreateGuildConstants from "CreateGuildConstants" /* 7335 */;
@@ -190,7 +190,7 @@ export default function CreateGuildModal(channel) {
     impressionProperties[metroRequire.JOIN_SERVER] = obj7;
     impressionProperties[tmp.ACCEPT_INVITE] = { impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_ADD_ACCEPT_INVITE, impressionProperties, fullscreen: true, headerTitle: headerTitle2, headerLeft, render: render2 };
     const obj9 = {
-      impressionName: "Array",
+      impressionName: "t",
       impressionProperties,
       fullscreen: true,
       ignoreKeyboard: null,

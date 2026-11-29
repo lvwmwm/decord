@@ -1,13 +1,13 @@
-// Module ID: 9872
-// Function ID: 9873
+// Module ID: 9873
+// Function ID: 9874
 // Name: useBadgeDirectoryBadgeIndicators
-// Dependencies: [19, 9873, 9871, 6388, 504, 2]
+// Dependencies: [19, 9874, 9872, 6388, 504, 2]
 // Exports: dismissBadgeDirectoryBadgeIndicator, isNewIndicatorBadgeId, useBadgeDirectoryBadgeIndicators, useDismissBadgeDirectoryBadgeIndicator
 
-// Module 9872 (useBadgeDirectoryBadgeIndicators)
-import BadgeUtils from "BadgeUtils" /* 9871 */;
+// Module 9873 (useBadgeDirectoryBadgeIndicators)
+import BadgeUtils from "BadgeUtils" /* 9872 */;
 import react from "react" /* 19 */;
-import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 9873 */;
+import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 9874 */;
 import size from "module_2" /* 2 */;
 
 let badge_id;

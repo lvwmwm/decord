@@ -1,16 +1,16 @@
-// Module ID: 10820
-// Function ID: 10821
+// Module ID: 10821
+// Function ID: 10822
 // Name: GIFPickerNoResults
-// Dependencies: [19, 17, 1071, 21, 5043, 575, 10805, 9741, 1112, 9745, 5275, 1186, 2]
+// Dependencies: [19, 17, 1071, 21, 5043, 575, 10806, 9741, 1112, 9745, 5275, 1186, 2]
 
-// Module 10820 (GIFPickerNoResults)
+// Module 10821 (GIFPickerNoResults)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import SearchEmpty from "SearchEmpty" /* 9741 */;
 import useModalDismissGuardRefreshControl from "useModalDismissGuardRefreshControl" /* 9745 */;
-import useExpressionPickerInsetsDefault from "useExpressionPickerInsets" /* 10805 */;
+import useExpressionPickerInsetsDefault from "useExpressionPickerInsets" /* 10806 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5043 */;
 import size from "module_2" /* 2 */;

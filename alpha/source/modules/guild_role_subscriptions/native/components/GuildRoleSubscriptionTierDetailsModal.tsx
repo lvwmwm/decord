@@ -1,24 +1,24 @@
-// Module ID: 20315
-// Function ID: 20316
+// Module ID: 20324
+// Function ID: 20325
 // Name: GuildRoleSubscriptionTierDetailsModal
-// Dependencies: [32, 19, 17, 16823, 1071, 21, 20278, 20288, 16843, 16830, 20273, 6140, 1112, 20279, 7274, 7440, 20316, 20280, 2]
+// Dependencies: [32, 19, 17, 16831, 1071, 21, 20287, 20297, 16851, 16838, 20282, 6140, 1112, 20288, 7274, 7440, 20325, 20289, 2]
 // Exports: default
 
-// Module 20315 (GuildRoleSubscriptionTierDetailsModal)
+// Module 20324 (GuildRoleSubscriptionTierDetailsModal)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl8 from "intl" /* 1112 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 16830 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 16843 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20273 */;
-import FormStylesDefault from "FormStyles" /* 20278 */;
-import FormImagePicker from "FormImagePicker" /* 20279 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20280 */;
-import EditStateContextProvider from "EditStateContextProvider" /* 20288 */;
-import FormPriceTierDefault from "FormPriceTier" /* 20316 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 16838 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 16851 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20282 */;
+import FormStylesDefault from "FormStyles" /* 20287 */;
+import FormImagePicker from "FormImagePicker" /* 20288 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20289 */;
+import EditStateContextProvider from "EditStateContextProvider" /* 20297 */;
+import FormPriceTierDefault from "FormPriceTier" /* 20325 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 16823 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 16831 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

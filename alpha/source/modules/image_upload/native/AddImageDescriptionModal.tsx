@@ -1,15 +1,15 @@
-// Module ID: 11698
-// Function ID: 11699
+// Module ID: 11700
+// Function ID: 11701
 // Name: AddImageDescriptionModal
-// Dependencies: [32, 19, 17, 8117, 8124, 11699, 21, 5043, 575, 504, 1495, 1501, 5618, 9800, 9005, 1112, 10063, 11697, 7440, 11418, 2]
+// Dependencies: [32, 19, 17, 8117, 8124, 11701, 21, 5043, 575, 504, 1495, 1501, 5618, 9801, 9005, 1112, 10064, 11699, 7440, 11419, 2]
 // Exports: default
 
-// Module 11698 (AddImageDescriptionModal)
+// Module 11700 (AddImageDescriptionModal)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import DraftStore from "DraftStore" /* 8117 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 11418 */;
-import AttachmentConstants from "AttachmentConstants" /* 11699 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 11419 */;
+import AttachmentConstants from "AttachmentConstants" /* 11701 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -142,7 +142,7 @@ let obj = { contentContainer: obj2, imageContainer: obj3, image: size, placehold
 obj2 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 createStyles = createStyles.createStyles;
 obj3 = { alignItems: "center", borderRadius: nativeDefault.radii.sm };
-size = { width: "100%", resizeMode: "contain", height: "Array", borderRadius: nativeDefault.radii.sm };
+size = { width: "100%", resizeMode: "contain", height: "t", borderRadius: nativeDefault.radii.sm };
 obj4 = { color: nativeDefault.colors.TEXT_MUTED };
 let closure_13 = createStyles(obj);
 size = size_mod;

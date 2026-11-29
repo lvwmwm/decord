@@ -1,10 +1,10 @@
-// Module ID: 12891
-// Function ID: 12892
+// Module ID: 12892
+// Function ID: 12893
 // Name: CheckpointEmphasis
 // Dependencies: [19, 17, 6396, 21, 1359, 6765, 5043, 575, 5649, 6124, 7946, 5634, 2]
 // Exports: default
 
-// Module 12891 (CheckpointEmphasis)
+// Module 12892 (CheckpointEmphasis)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import useFontScale from "useFontScale" /* 5649 */;

@@ -1,10 +1,10 @@
-// Module ID: 10772
-// Function ID: 10773
+// Module ID: 10773
+// Function ID: 10774
 // Name: ReportToModUtils
-// Dependencies: [8119, 4892, 4914, 6391, 1387, 10773, 10774, 7624, 8294, 7622, 1083, 4980, 8939, 8812, 8815, 10775, 2]
+// Dependencies: [8119, 4892, 4914, 6391, 1387, 10774, 10775, 7624, 8294, 7622, 1083, 4980, 8939, 8812, 8815, 10776, 2]
 // Exports: canAccessReportsChannel, canReportMessageToMods, getReportToModChannelId, isModeratorReportChannel, isModeratorReportChannelId, isModeratorReportMessage, isModeratorReportOrPostChannel, isModeratorReportOrPostChannelId, isModeratorReportPostChannel, isModeratorReportPostChannelId, isModeratorReportThreadStarterMessage, isSafeToTransitionToReportForCurrentUser, isUserAuthorOfReportedMessage, sortedModeratorReportTags
 
-// Module 10772 (ReportToModUtils)
+// Module 10773 (ReportToModUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 4980 */;
 import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7622 */;
@@ -12,9 +12,9 @@ import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReporting
 import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 8294 */;
 import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8812 */;
 import SelfModUtils from "SelfModUtils" /* 8939 */;
-import ReportToModConstants from "ReportToModConstants" /* 10773 */;
-import ReportUtils from "ReportUtils" /* 10774 */;
-import ForumChannelTypes from "ForumChannelTypes" /* 10775 */;
+import ReportToModConstants from "ReportToModConstants" /* 10774 */;
+import ReportUtils from "ReportUtils" /* 10775 */;
+import ForumChannelTypes from "ForumChannelTypes" /* 10776 */;
 import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8119 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import GuildStore from "GuildStore" /* 4914 */;

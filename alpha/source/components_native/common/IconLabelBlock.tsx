@@ -1,9 +1,9 @@
-// Module ID: 19207
-// Function ID: 19208
+// Module ID: 19218
+// Function ID: 19219
 // Name: IconLabelBlock
-// Dependencies: [109, 19, 17, 21, 5043, 575, 5104, 1186, 5634, 11422, 5730, 5050, 2]
+// Dependencies: [109, 19, 17, 21, 5043, 575, 5104, 1186, 5634, 11423, 5730, 5050, 2]
 
-// Module 19207 (IconLabelBlock)
+// Module 19218 (IconLabelBlock)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1186 */;
@@ -11,7 +11,7 @@ import shared from "shared" /* 5050 */;
 import native2 from "native" /* 5104 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import FastImageDefault from "FastImage" /* 5730 */;
-import IconUploaderDefault from "IconUploader" /* 11422 */;
+import IconUploaderDefault from "IconUploader" /* 11423 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,10 +1,10 @@
-// Module ID: 14116
-// Function ID: 14117
+// Module ID: 14117
+// Function ID: 14118
 // Name: ShareFooterLayout
 // Dependencies: [19, 17, 21, 5043, 575, 5618, 1654, 5644, 5645, 5634, 2]
 // Exports: default
 
-// Module 14116 (ShareFooterLayout)
+// Module 14117 (ShareFooterLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1654 from "module_1654" /* 1654 */;

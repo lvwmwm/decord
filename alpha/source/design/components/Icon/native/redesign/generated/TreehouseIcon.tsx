@@ -1,14 +1,14 @@
-// Module ID: 17223
-// Function ID: 17224
+// Module ID: 17231
+// Function ID: 17232
 // Name: TreehouseIcon
-// Dependencies: [19, 21, 575, 5729, 17224, 2]
+// Dependencies: [19, 21, 575, 5729, 17232, 2]
 // Exports: TreehouseIcon
 
-// Module 17223 (TreehouseIcon)
+// Module 17231 (TreehouseIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5729 */;
-import AssetRegistry from "AssetRegistry" /* 17224 */;
+import AssetRegistry from "AssetRegistry" /* 17232 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

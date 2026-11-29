@@ -1,9 +1,9 @@
-// Module ID: 15307
-// Function ID: 15308
+// Module ID: 15308
+// Function ID: 15309
 // Name: RoleSubscriptionsCreateTierFromTemplatePickerFeatureSpec
-// Dependencies: [5660, 4975, 1071, 1112, 504, 15308, 2]
+// Dependencies: [5660, 4975, 1071, 1112, 504, 15309, 2]
 
-// Module 15307 (RoleSubscriptionsCreateTierFromTemplatePickerFeatureSpec)
+// Module 15308 (RoleSubscriptionsCreateTierFromTemplatePickerFeatureSpec)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1112 */;
 import ExperimentStore from "ExperimentStore" /* 5660 */;

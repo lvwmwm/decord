@@ -1,10 +1,10 @@
-// Module ID: 19560
-// Function ID: 19561
+// Module ID: 19569
+// Function ID: 19570
 // Name: StreamEnded
-// Dependencies: [19, 21, 8567, 19561, 19562, 5050, 5730, 2]
+// Dependencies: [19, 21, 8567, 19570, 19571, 5050, 5730, 2]
 // Exports: StreamEnded, getStreamEndedSource, useStreamEndedSource
 
-// Module 19560 (StreamEnded)
+// Module 19569 (StreamEnded)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5050 */;
 import FastImageDefault from "FastImage" /* 5730 */;

@@ -1,10 +1,10 @@
-// Module ID: 11161
-// Function ID: 11162
+// Module ID: 11162
+// Function ID: 11163
 // Name: usePremiumProductPricingString
 // Dependencies: [1389, 9698, 2174, 2]
 // Exports: default
 
-// Module 11161 (usePremiumProductPricingString)
+// Module 11162 (usePremiumProductPricingString)
 import PremiumConstants from "PremiumConstants" /* 1389 */;
 import PremiumUtils from "PremiumUtils" /* 2174 */;
 import usePremiumPlanPriceDefault from "usePremiumPlanPrice" /* 9698 */;

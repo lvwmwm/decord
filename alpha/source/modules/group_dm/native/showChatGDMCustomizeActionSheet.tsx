@@ -1,10 +1,10 @@
-// Module ID: 11413
-// Function ID: 11414
+// Module ID: 11414
+// Function ID: 11415
 // Name: showChatGDMCustomizeActionSheet
-// Dependencies: [5257, 6130, 11414, 2120, 2]
+// Dependencies: [5257, 6130, 11415, 2120, 2]
 // Exports: default
 
-// Module 11413 (showChatGDMCustomizeActionSheet)
+// Module 11414 (showChatGDMCustomizeActionSheet)
 import asyncRequire from "asyncRequire" /* 2120 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
@@ -16,5 +16,5 @@ export default function showChatGDMCustomizeActionSheet(merged) {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet();
   const obj2 = ModalActionCreatorsDefault;
-  obj2.pushLazy(asyncRequire(11414, dependencyMap.paths), merged, "customize-group-dm", { presentation: "modal" });
+  obj2.pushLazy(asyncRequire(11415, dependencyMap.paths), merged, "customize-group-dm", { presentation: "modal" });
 };

@@ -1,19 +1,19 @@
-// Module ID: 15887
-// Function ID: 15888
+// Module ID: 15888
+// Function ID: 15889
 // Name: application
-// Dependencies: [2165, 5797, 1071, 10219, 10222, 15888, 6973, 7644, 15889, 1256, 1285, 9314, 2]
+// Dependencies: [2165, 5797, 1071, 10220, 10223, 15889, 6973, 7644, 15890, 1256, 1285, 9314, 2]
 
-// Module 15887 (application)
+// Module 15888 (application)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
 import HTTPUtils from "HTTPUtils" /* 1285 */;
 import Constants2 from "Constants" /* 5797 */;
 import ApplicationFlagUtils from "ApplicationFlagUtils" /* 6973 */;
 import RPCErrorDefault from "RPCError" /* 7644 */;
 import TestModeUtils from "TestModeUtils" /* 9314 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 10219 */;
-import RPCHelpers from "RPCHelpers" /* 10222 */;
-import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 15888 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 15889 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 10220 */;
+import RPCHelpers from "RPCHelpers" /* 10223 */;
+import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 15889 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 15890 */;
 import ApplicationStore from "ApplicationStore" /* 2165 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

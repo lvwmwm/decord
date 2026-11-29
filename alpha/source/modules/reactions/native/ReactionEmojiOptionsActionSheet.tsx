@@ -1,10 +1,10 @@
-// Module ID: 12253
-// Function ID: 12254
+// Module ID: 12254
+// Function ID: 12255
 // Name: ReactionEmojiOptionsActionSheet
-// Dependencies: [19, 17, 5044, 6883, 7053, 5076, 1071, 21, 5043, 575, 9763, 4868, 504, 9542, 1413, 5257, 9762, 5725, 1112, 9766, 9768, 7538, 5724, 9092, 7546, 7488, 5634, 4501, 2188, 6140, 6144, 2]
+// Dependencies: [19, 17, 5044, 6883, 7053, 5076, 1071, 21, 5043, 575, 9764, 4868, 504, 9542, 1413, 5257, 9763, 5725, 1112, 9767, 9769, 7538, 5724, 9092, 7546, 7488, 5634, 4501, 2188, 6140, 6144, 2]
 // Exports: default
 
-// Module 12253 (ReactionEmojiOptionsActionSheet)
+// Module 12254 (ReactionEmojiOptionsActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,9 +14,9 @@ import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
 import ExpressionSourceRecord from "ExpressionSourceRecord" /* 7053 */;
 import ClipboardUtils from "ClipboardUtils" /* 7538 */;
 import ReactionActionCreatorsAll from "ReactionActionCreators" /* 9092 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 9762 */;
-import StarOutlineIcon from "StarOutlineIcon" /* 9766 */;
-import StarIcon from "StarIcon" /* 9768 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 9763 */;
+import StarOutlineIcon from "StarOutlineIcon" /* 9767 */;
+import StarIcon from "StarIcon" /* 9769 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5044 */;
 import EmojiStore from "EmojiStore" /* 6883 */;

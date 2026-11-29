@@ -1,10 +1,10 @@
-// Module ID: 12280
-// Function ID: 12281
+// Module ID: 12281
+// Function ID: 12282
 // Name: canEditMessage
 // Dependencies: [1071, 6978, 6393, 5657, 2]
 // Exports: default
 
-// Module 12280 (canEditMessage)
+// Module 12281 (canEditMessage)
 import isForwardMessageDefault from "isForwardMessage" /* 5657 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6393 */;
 import isSystemMessageDefault from "isSystemMessage" /* 6978 */;

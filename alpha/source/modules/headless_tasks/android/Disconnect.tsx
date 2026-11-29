@@ -1,11 +1,11 @@
-// Module ID: 20480
-// Function ID: 20481
+// Module ID: 20489
+// Function ID: 20490
 // Name: Disconnect
-// Dependencies: [4892, 20481, 8637, 2]
+// Dependencies: [4892, 20490, 8637, 2]
 
-// Module 20480 (Disconnect)
+// Module 20489 (Disconnect)
 import CallsUtils from "CallsUtils" /* 8637 */;
-import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 20481 */;
+import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 20490 */;
 import ChannelStore from "ChannelStore" /* 4892 */;
 import size from "module_2" /* 2 */;
 

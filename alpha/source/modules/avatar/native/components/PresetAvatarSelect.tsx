@@ -1,24 +1,24 @@
-// Module ID: 19811
-// Function ID: 19812
+// Module ID: 19820
+// Function ID: 19821
 // Name: PresetAvatarSelect
-// Dependencies: [19, 17, 21, 19812, 19813, 19814, 19815, 19816, 19817, 19818, 19819, 1112, 5043, 575, 5634, 6152, 5730, 2]
+// Dependencies: [19, 17, 21, 19821, 19822, 19823, 19824, 19825, 19826, 19827, 19828, 1112, 5043, 575, 5634, 6152, 5730, 2]
 // Exports: default
 
-// Module 19811 (PresetAvatarSelect)
+// Module 19820 (PresetAvatarSelect)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import Text_Text from "Text/Text" /* 5634 */;
 import FastImageDefault from "FastImage" /* 5730 */;
 import Pressables from "Pressables" /* 6152 */;
-import defaultAvatar1Default from "defaultAvatar1" /* 19812 */;
-import defaultAvatar2Default from "defaultAvatar2" /* 19813 */;
-import defaultAvatar3Default from "defaultAvatar3" /* 19814 */;
-import defaultAvatar4Default from "defaultAvatar4" /* 19815 */;
-import defaultAvatar5Default from "defaultAvatar5" /* 19816 */;
-import defaultAvatar6Default from "defaultAvatar6" /* 19817 */;
-import defaultAvatar7Default from "defaultAvatar7" /* 19818 */;
-import defaultAvatar8Default from "defaultAvatar8" /* 19819 */;
+import defaultAvatar1Default from "defaultAvatar1" /* 19821 */;
+import defaultAvatar2Default from "defaultAvatar2" /* 19822 */;
+import defaultAvatar3Default from "defaultAvatar3" /* 19823 */;
+import defaultAvatar4Default from "defaultAvatar4" /* 19824 */;
+import defaultAvatar5Default from "defaultAvatar5" /* 19825 */;
+import defaultAvatar6Default from "defaultAvatar6" /* 19826 */;
+import defaultAvatar7Default from "defaultAvatar7" /* 19827 */;
+import defaultAvatar8Default from "defaultAvatar8" /* 19828 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5043 */;

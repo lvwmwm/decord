@@ -1,10 +1,10 @@
-// Module ID: 14772
-// Function ID: 14773
+// Module ID: 14773
+// Function ID: 14774
 // Name: isGuildSpaceEmbeddedActivity
 // Dependencies: [4892, 4891, 7768, 4964, 1092, 2]
 // Exports: default
 
-// Module 14772 (isGuildSpaceEmbeddedActivity)
+// Module 14773 (isGuildSpaceEmbeddedActivity)
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4964 */;
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7768 */;
 import ChannelStore from "ChannelStore" /* 4892 */;

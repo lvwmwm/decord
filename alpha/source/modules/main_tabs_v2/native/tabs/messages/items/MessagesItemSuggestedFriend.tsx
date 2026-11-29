@@ -1,10 +1,10 @@
-// Module ID: 17776
-// Function ID: 17777
+// Module ID: 17784
+// Function ID: 17785
 // Name: MessagesItemSuggestedFriend
-// Dependencies: [32, 19, 17, 4985, 1071, 21, 5043, 575, 6124, 6133, 2120, 563, 1112, 5099, 17777, 17778, 1256, 6152, 1186, 5634, 5641, 5741, 7482, 11579, 2]
+// Dependencies: [32, 19, 17, 4985, 1071, 21, 5043, 575, 6124, 6133, 2120, 563, 1112, 5099, 17785, 17786, 1256, 6152, 1186, 5634, 5641, 5741, 7482, 11581, 2]
 // Exports: getMessagesItemSuggestedFriendHeight
 
-// Module 17776 (MessagesItemSuggestedFriend)
+// Module 17784 (MessagesItemSuggestedFriend)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
@@ -13,9 +13,9 @@ import asyncRequire from "asyncRequire" /* 2120 */;
 import UserUtilsDefault from "UserUtils" /* 5099 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6124 */;
 import defaultMVCPConfig from "defaultMVCPConfig" /* 7482 */;
-import LegendList from "LegendList" /* 11579 */;
-import FriendSuggestionUtils from "FriendSuggestionUtils" /* 17777 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 17778 */;
+import LegendList from "LegendList" /* 11581 */;
+import FriendSuggestionUtils from "FriendSuggestionUtils" /* 17785 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 17786 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 4985 */;
@@ -134,7 +134,7 @@ let closure_12 = react.memo(function MessagesItemSuggestedFriendView(height) {
   }, items4);
   let obj3 = { accessibilityRole: "button", style: memo, onPress: callback, collapsable: false, children: items5 };
   const PressableHighlight = tmp4(tmp5[17]).PressableHighlight;
-  let obj4 = { style: tmp.avatar, user: suggestedFriend.user, guildId: "Array", size: tmp4(tmp5[18]).AvatarSizes.REFRESH_MEDIUM_32 };
+  let obj4 = { style: tmp.avatar, user: suggestedFriend.user, guildId: "t", size: tmp4(tmp5[18]).AvatarSizes.REFRESH_MEDIUM_32 };
   const Avatar = tmp4(tmp5[18]).Avatar;
   items5 = [closure_9(Avatar, obj4), , ];
   let obj5 = { style: tmp.textContainer, children: items6 };
