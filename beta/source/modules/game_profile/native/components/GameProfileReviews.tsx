@@ -139,7 +139,7 @@ function OpenCriticReview(url) {
     opencritic = reviews.opencritic;
   }
   if (opencritic == null) {
-    opencritic = { topCriticRating: "flex", topCriticRatingCount: "channel_id", tier: "find" };
+    opencritic = { topCriticRating: "Array", topCriticRatingCount: "channel_id", tier: "length" };
   }
   ({ tier, topCriticRating } = opencritic);
   if (topCriticRating == null) {

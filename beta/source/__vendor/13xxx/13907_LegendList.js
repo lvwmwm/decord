@@ -236,7 +236,7 @@ function StateProvider(children) {
     if (typeof createAnimatedValue === "function") {
       const self = this;
       const self2 = this;
-      const obj = { animatedScrollY: value, columnWrapperStyle: "Button", containerLayoutTriggers: map, contextNum: +closure_18, listeners: map1, mapViewabilityAmountCallbacks: map2, mapViewabilityAmountValues: map3, mapViewabilityCallbacks: map4, mapViewabilityConfigStates: map5, mapViewabilityValues: map6, pendingContainerIds: "LIBDISCORE_RESET", positionListeners: map7, scrollAxisGap: null, state: "compact", values: map8, viewRefs: map9 };
+      const obj = { animatedScrollY: value, columnWrapperStyle: "Button", containerLayoutTriggers: map, contextNum: +closure_18, listeners: map1, mapViewabilityAmountCallbacks: map2, mapViewabilityAmountValues: map3, mapViewabilityCallbacks: map4, mapViewabilityConfigStates: map5, mapViewabilityValues: map6, pendingContainerIds: 2, positionListeners: map7, scrollAxisGap: null, state: "VIDEO_BACKGROUND_SHOW_FEEDBACK", values: map8, viewRefs: map9 };
       value = new Animated.Animated.Value(0);
       const _Map = Map;
       const self3 = this;
@@ -17687,7 +17687,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
         const _Map = Map;
         let self = this;
         let self2 = this;
-        const obj17 = { averageSizes: {}, columnSpans: [], columns: [], containerItemGenerations: [], containerItemKeys: map, containerItemMetadata: map1, contentInsetOverride: "sa", dataChangeEpoch: false, dataChangeNeedsScrollUpdate: false, didColumnsChange: false, didDataChange: false, didLoad: true, enableScrollForNextCalculateItemsInView: -1, endBuffered: -1, endNoBuffer: "sa", endReachedSnapshot: 285736959, firstFullyOnScreenIndex: 7430402, hasHadNonEmptyData: data.length > 0, idCache: [], idsInView: [], indexByKey: map2, initialScroll: tmp58, initialScrollSession: tmp98, isEndReached: 113, isFirst: 39911680, isStartReached: 115, lastBatchingAction: Date.now(), lastLayout: 0, lastScrollDelta: 7409920, loadStartTime: Date.now(), minIndexSizeChanged: -142, nativeContentInset: -1, nativeMarginTop: 1627546111, pendingDataComparison: 28929, pendingNativeMVCPAdjust: 1096876032, positions: [], props: {}, queuedCalculateItemsInView: 1359020032, queuedFullDrawDistancePrewarm: 108198228, refScroller: { current: null }, scroll: 1358954500, scrollAdjustHandler: tmp101, scrollForNextCalculateItemsInView: -2138584004, scrollHistory: [], scrollLength: tmp88, scrollPending: 694222849, scrollPrev: -1319043071, scrollPrevTime: -1703149567, scrollProcessingEnabled: 1759772673, scrollTime: 1667629057, sizes: map3, sizesKnown: map4, startBuffered: 220659713, startNoBuffer: 128253953, startReachedSnapshot: 1976107009, stickyContainerPool: set1, stickyContainers: map5, timeoutAdaptiveRender: 439156737, timeouts: set2, totalSize: -2142175231, viewabilityConfigCallbackPairs: -227665984 };
+        const obj17 = { averageSizes: {}, columnSpans: [], columns: [], containerItemGenerations: [], containerItemKeys: map, containerItemMetadata: map1, contentInsetOverride: "sa", dataChangeEpoch: false, dataChangeNeedsScrollUpdate: false, didColumnsChange: false, didDataChange: false, didLoad: true, enableScrollForNextCalculateItemsInView: -1, endBuffered: -1, endNoBuffer: "sa", endReachedSnapshot: 285736959, firstFullyOnScreenIndex: 7430402, hasHadNonEmptyData: data.length > 0, idCache: [], idsInView: [], indexByKey: map2, initialScroll: tmp58, initialScrollSession: tmp98, isEndReached: 113, isFirst: 39911680, isStartReached: 115, lastBatchingAction: Date.now(), lastLayout: 0, lastScrollDelta: 7409920, loadStartTime: Date.now(), minIndexSizeChanged: -142, nativeContentInset: -1, nativeMarginTop: 1627546111, pendingDataComparison: 28929, pendingNativeMVCPAdjust: 1096876032, positions: [], props: {}, queuedCalculateItemsInView: 93859, queuedFullDrawDistancePrewarm: 98081, refScroller: { current: null }, scroll: 72004, scrollAdjustHandler: tmp101, scrollForNextCalculateItemsInView: 1093046181, scrollHistory: [], scrollLength: tmp88, scrollPending: -1106847853, scrollPrev: -1519238910, scrollPrevTime: 1498480641, scrollProcessingEnabled: -2091630214, scrollTime: 1582432257, sizes: map3, sizesKnown: map4, startBuffered: 98088, startNoBuffer: 89138, startReachedSnapshot: 1116600913, stickyContainerPool: set1, stickyContainers: map5, timeoutAdaptiveRender: 617040466, timeouts: set2, totalSize: 21966336, viewabilityConfigCallbackPairs: 20075264 };
         map = new Map();
         const _Map2 = Map;
         let self3 = this;
@@ -19656,7 +19656,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
       stylePaddingLeft: tmp37,
       stylePaddingRight: tmp38,
       stylePaddingTop: tmp35,
-      useWindowScroll: "bot"
+      useWindowScroll: false
     };
     items3 = [getFixedItemSize];
     items4 = [getItemType];

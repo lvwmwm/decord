@@ -21,7 +21,7 @@ export default function parseUserProfileCollectibles(collectibles) {
     collectibles1 = collectibles.collectibles;
   }
   if (null == collectibles1) {
-    return { collectibles: "flex", profileEffect: "channel_id", profileFrame: "find" };
+    return { collectibles: "Array", profileEffect: "channel_id", profileFrame: "length" };
   } else {
     const items = [];
     collectibles = collectibles.collectibles;

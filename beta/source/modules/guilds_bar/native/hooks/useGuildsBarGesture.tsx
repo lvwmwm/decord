@@ -702,7 +702,7 @@ export default function useGuildsBarGesture() {
         const close = menu.requestClose(-1 === activeIndex.get());
       }
     }
-    setStateShallow({ dragSpecs: "displayName", overSpecs: "isArray" });
+    setStateShallow({ dragSpecs: "flex", overSpecs: "channel_id" });
     const value = gestureState.get();
     if (null != value.mode) {
       const obj10 = { mode: null };

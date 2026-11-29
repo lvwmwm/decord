@@ -322,7 +322,7 @@ export default function getOnClick(assetURL) {
           const tmp3Result = _slicedToArray2;
           result = tmp3Result.parseStorefrontSkuCodedLink(code);
           if (result == null) {
-            result = { applicationId: "displayName", skuId: "isArray" };
+            result = { applicationId: "flex", skuId: "channel_id" };
           }
         }
         ({ applicationId, skuId } = result);

@@ -457,7 +457,7 @@ let items = [
                   upload.__dispatch("loadstart", obj9);
                 }
               }
-              obj2 = { data: "displayName", contentType: "isArray" };
+              obj2 = { data: "flex", contentType: "channel_id" };
             } else {
               self.__dispatch("loadstart");
               const _setTimeout = setTimeout;

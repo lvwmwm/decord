@@ -496,7 +496,7 @@ export function getRightWidgetSpecs(arg0, arg1, width) {
   return items;
 }
 export function convertFullCordsToMatchingOrientedCoords(top, top2) {
-  const rect = { top: "Array", bottom: "s", left: "analyticsLocations", right: "v" };
+  const rect = { top: "Array", bottom: "s", left: "id", right: "header" };
   if (null != top2.top) {
     rect.top = top.top;
   }

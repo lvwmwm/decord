@@ -7472,7 +7472,7 @@ let fn = () => {
         }
       }
     },
-    { crypto: "format" }
+    { crypto: "r" }
   ];
   obj[116] = items115;
   const items116 = [

@@ -268,7 +268,7 @@ class FeedbackWidget {
                 let fileName1;
                 uri1 = undefined;
                 if (self._hasScreenshot()) {
-                  obj10.setState({ filename: "flex", attachment: "channel_id", attachmentUri: "find" });
+                  obj10.setState({ filename: "Array", attachment: "channel_id", attachmentUri: "length" });
                 } else {
                   imagePicker = obj10.props.imagePicker;
                   if (imagePicker) {

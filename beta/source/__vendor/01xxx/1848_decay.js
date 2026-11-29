@@ -116,7 +116,7 @@ function pnpm_decayTs3(arg0, arg1) {
       initialVelocity: 0,
       current: "dispatch",
       lastTimestamp: null,
-      startTimestamp: 154,
+      startTimestamp: "User Profile Activity Card",
       reduceMotion: closure_6(obj.reduceMotion)
     };
     num = obj.velocity;

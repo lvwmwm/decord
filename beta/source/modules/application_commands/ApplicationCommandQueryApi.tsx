@@ -79,7 +79,7 @@ let result = size.fileFinishedImporting("modules/application_commands/Applicatio
 export function getCachedCommand(type, commandId, applicationId) {
   let closure_0 = applicationId;
   if (null == commandId) {
-    return { application: "flex", command: "channel_id", section: "find" };
+    return { application: "Array", command: "channel_id", section: "length" };
   } else {
     const userState = ApplicationCommandIndexStore.getUserState();
     const result2 = userState.result;
@@ -130,7 +130,7 @@ export function getCachedCommand(type, commandId, applicationId) {
         }
       }
     }
-    return { application: "flex", command: "channel_id", section: "find" };
+    return { application: "Array", command: "channel_id", section: "length" };
   }
 }
 export function getCachedApplicationSection(type, CHAT, applicationId) {
@@ -448,7 +448,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "displayName", application: "isArray" };
+    return { command: "flex", application: "channel_id" };
   }, items);
 }
 export function useCommandsForApplication(arg0, arg1, arg2) {
