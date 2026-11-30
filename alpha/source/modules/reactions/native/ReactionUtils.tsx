@@ -1,30 +1,30 @@
 // Module ID: 9093
 // Function ID: 9094
 // Name: reactions/ReactionUtils
-// Dependencies: [4892, 6391, 5076, 1387, 1071, 1390, 21, 4987, 5259, 5260, 9092, 2174, 5257, 9094, 2120, 5228, 9538, 5625, 6013, 14066, 14067, 14068, 14069, 9705, 9560, 6046, 1112, 5634, 2]
+// Dependencies: [4893, 6392, 5077, 1388, 1071, 1391, 21, 4988, 5260, 5261, 9092, 2175, 5258, 9094, 2121, 5229, 9538, 5626, 6014, 14066, 14067, 14068, 14069, 9705, 9560, 6047, 1112, 5635, 2]
 // Exports: handleAddNewReactions, handleOutOfSuperReactions, handleRemoveAllReactions, handleViewPreviewReactions, handleViewReactions
 
 // Module 9093 (reactions/ReactionUtils)
 import Fragment from "Fragment" /* 21 */;
-import EmojiConstants from "EmojiConstants" /* 1390 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import PremiumUtils from "PremiumUtils" /* 2174 */;
-import ReactionUtils from "ReactionUtils" /* 4987 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5260 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 5625 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6013 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import PremiumUtils from "PremiumUtils" /* 2175 */;
+import ReactionUtils from "ReactionUtils" /* 4988 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5261 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 5626 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
 import ReactionActionCreators from "ReactionActionCreators" /* 9092 */;
 import SuperReactionIcon from "SuperReactionIcon" /* 9560 */;
 import ReactionIcon from "ReactionIcon" /* 9705 */;
 import AssetRegistryDefault from "AssetRegistry" /* 14068 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 14069 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -55,7 +55,7 @@ export function handleOutOfSuperReactions(onDismiss) {
     if (!obj.isPremium(currentUser)) {
       const obj3 = { onDismiss };
       const obj2 = ActionSheetActionCreatorsDefault;
-      openLazyResult = obj2.openLazy(tmp2(2120)(9094, tmp3.paths), "SuperReactionUpsellActionSheet", obj3);
+      openLazyResult = obj2.openLazy(tmp2(2121)(9094, tmp3.paths), "SuperReactionUpsellActionSheet", obj3);
     }
     return openLazyResult;
   }

@@ -1,21 +1,21 @@
 // Module ID: 13215
 // Function ID: 13216
 // Name: chat_input/ChatInputNativeComponent
-// Dependencies: [19, 5067, 21, 5043, 575, 1112, 5252, 5050, 5040, 1379, 13003, 13216, 12997, 2]
+// Dependencies: [19, 5068, 21, 5044, 575, 1112, 5253, 5051, 5041, 1380, 13003, 13216, 12997, 2]
 
 // Module 13215 (chat_input/ChatInputNativeComponent)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import ColorUtils from "ColorUtils" /* 5040 */;
-import shared from "shared" /* 5050 */;
-import useTheme from "useTheme" /* 5252 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
+import shared from "shared" /* 5051 */;
+import useTheme from "useTheme" /* 5253 */;
 import ChatInputNativeComponent2 from "ChatInputNativeComponent" /* 12997 */;
 import MobileMarkdownFormatMenuExperiment from "MobileMarkdownFormatMenuExperiment" /* 13216 */;
 import react from "react" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5067 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5068 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

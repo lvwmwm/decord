@@ -1,31 +1,31 @@
 // Module ID: 16008
 // Function ID: 16009
 // Name: AppContainer
-// Dependencies: [32, 19, 17, 6964, 4892, 4946, 5076, 1071, 4899, 21, 5043, 575, 1654, 10044, 16009, 6132, 1107, 1243, 5220, 6054, 7392, 16011, 6966, 5219, 1098, 5252, 6113, 1256, 5221, 16012, 7397, 1502, 1255, 16013, 1707, 1379, 12013, 16014, 16022, 5160, 16024, 1498, 10233, 13830, 13836, 16025, 5235, 16026, 16028, 16029, 16030, 17664, 1242, 2]
+// Dependencies: [32, 19, 17, 6965, 4893, 4947, 5077, 1071, 4900, 21, 5044, 575, 1655, 10044, 16009, 6133, 1107, 1244, 5221, 6055, 7393, 16011, 6967, 5220, 1098, 5253, 6114, 1257, 5222, 16012, 7398, 1503, 1256, 16013, 1708, 1380, 12013, 16014, 16022, 5161, 16024, 1499, 10233, 13830, 13836, 16025, 5236, 16026, 16028, 16029, 16030, 17664, 1243, 2]
 
 // Module 16008 (AppContainer)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1098 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import SentryInitUtils from "SentryInitUtils" /* 1243 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1498 */;
-import Link from "Link" /* 1502 */;
-import ChannelConstants from "ChannelConstants" /* 4899 */;
-import ManaContext from "ManaContext" /* 5160 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5219 */;
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
-import getInitialNavigationStateDefault from "getInitialNavigationState" /* 5221 */;
-import Portal from "Portal" /* 5235 */;
-import useThemeDefault from "useTheme" /* 5252 */;
-import enableScreens from "enableScreens" /* 6054 */;
-import BackPressTracking from "BackPressTracking" /* 6113 */;
-import ModalDispatchQueueDefault from "ModalDispatchQueue" /* 6132 */;
-import NavigationHistoryStore from "NavigationHistoryStore" /* 6964 */;
-import getChannelDetailsFromRouteDefault from "getChannelDetailsFromRoute" /* 6966 */;
-import useNavigationTheme from "useNavigationTheme" /* 7397 */;
+import SentryInitUtils from "SentryInitUtils" /* 1244 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1499 */;
+import Link from "Link" /* 1503 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import ManaContext from "ManaContext" /* 5161 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import getInitialNavigationStateDefault from "getInitialNavigationState" /* 5222 */;
+import Portal from "Portal" /* 5236 */;
+import useThemeDefault from "useTheme" /* 5253 */;
+import enableScreens from "enableScreens" /* 6055 */;
+import BackPressTracking from "BackPressTracking" /* 6114 */;
+import ModalDispatchQueueDefault from "ModalDispatchQueue" /* 6133 */;
+import NavigationHistoryStore from "NavigationHistoryStore" /* 6965 */;
+import getChannelDetailsFromRouteDefault from "getChannelDetailsFromRoute" /* 6967 */;
+import useNavigationTheme from "useNavigationTheme" /* 7398 */;
 import useIsScreenLandscape from "useIsScreenLandscape" /* 10044 */;
 import WebViewContext from "WebViewContext" /* 10233 */;
 import StartupProfiler from "StartupProfiler" /* 12013 */;
@@ -44,15 +44,15 @@ import SafeAreaProvider2 from "SafeAreaProvider" /* 16029 */;
 import DevToolsLazyDefault from "DevToolsLazy" /* 16030 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
-import module_1654 from "module_1654" /* 1654 */;
-import config from "config" /* 7392 */;
-import SentryUtils from "SentryUtils" /* 1242 */;
+import createStyles from "createStyles" /* 5044 */;
+import module_1655 from "module_1655" /* 1655 */;
+import config from "config" /* 7393 */;
+import SentryUtils from "SentryUtils" /* 1243 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -231,8 +231,8 @@ const isStaticChannelRoute = ChannelConstants.isStaticChannelRoute;
 let obj = { flex: { flex: 1 }, rootBackgroundColor: obj2 };
 obj2 = { backgroundColor: nativeDefault.colors.ANDROID_NAVIGATION_BAR_BACKGROUND };
 let closure_17 = createStyles.createStyles(obj);
-let obj3 = { level: module_1654.ReanimatedLogLevel.error, strict: false };
-let result = module_1654.configureReanimatedLogger(obj3);
+let obj3 = { level: module_1655.ReanimatedLogLevel.error, strict: false };
+let result = module_1655.configureReanimatedLogger(obj3);
 try {
   const _module4 = enableScreens;
   _module4.enableFreeze();

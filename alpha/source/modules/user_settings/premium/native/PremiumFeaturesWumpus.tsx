@@ -1,16 +1,16 @@
 // Module ID: 9713
 // Function ID: 9714
 // Name: PremiumFeaturesWumpus
-// Dependencies: [19, 1389, 21, 5043, 7309, 9148, 9714, 9715, 9716, 9717, 9150, 5730, 2]
+// Dependencies: [19, 1390, 21, 5044, 7310, 9148, 9714, 9715, 9716, 9717, 9150, 5731, 2]
 // Exports: default
 
 // Module 9713 (PremiumFeaturesWumpus)
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9148 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 9150 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -34,7 +34,7 @@ export default function PremiumFeaturesWumpus(premiumType) {
   let wumpusImageSource;
   premiumType = premiumType.premiumType;
   const tmp = closure_7();
-  const tmp2 = premiumType(7309)();
+  const tmp2 = premiumType(7310)();
   dependencyMap = tmp2;
   const items = [premiumType, tmp2];
   const memo = react.useMemo(() => {
@@ -58,10 +58,10 @@ export default function PremiumFeaturesWumpus(premiumType) {
   ({ wumpusImageSource, cloudsImageSource } = memo);
   let tmp4 = closure_6;
   let obj = { style: tmp.clouds, resizeMode: "contain", source: cloudsImageSource };
-  const items1 = [closure_4(premiumType(5730), obj), ];
+  const items1 = [closure_4(premiumType(5731), obj), ];
   const items2 = [tmp.wumpus, ];
   let wumpusLeft = premiumType === PremiumTypes.TIER_0;
-  const tmp7 = premiumType(5730);
+  const tmp7 = premiumType(5731);
   const tmp5 = closure_5;
   const tmp6 = closure_4;
   if (wumpusLeft) {

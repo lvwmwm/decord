@@ -1,19 +1,19 @@
 // Module ID: 16974
 // Function ID: 16975
 // Name: DisplayNameStylesGummyCustomColorSheet
-// Dependencies: [19, 17, 1396, 21, 5043, 575, 1654, 1395, 1089, 5259, 5257, 5271, 16967, 1112, 5641, 16975, 16052, 2]
+// Dependencies: [19, 17, 1397, 21, 5044, 575, 1655, 1396, 1089, 5260, 5258, 5272, 16967, 1112, 5642, 16975, 16052, 2]
 // Exports: default
 
 // Module 16974 (DisplayNameStylesGummyCustomColorSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1395 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
+import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1396 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
 import react from "react" /* 19 */;
-import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1396 */;
+import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1397 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -49,10 +49,10 @@ export default function DisplayNameStylesGummyCustomColorSheet(onSelect) {
   onSelect = onSelect.onSelect;
   const initialColor = onSelect.initialColor;
   const tmp = closure_9();
-  const useSharedValue = onSelect(1654).useSharedValue;
-  const tmp2 = onSelect(1654);
-  const wrapHue = onSelect(1395).wrapHue;
-  onSelect(1395);
+  const useSharedValue = onSelect(1655).useSharedValue;
+  const tmp2 = onSelect(1655);
+  const wrapHue = onSelect(1396).wrapHue;
+  onSelect(1396);
   let obj = onSelect(1089);
   const sharedValue = useSharedValue(wrapHue(obj.int2hslRaw(initialColor).h));
   const items = [sharedValue, onSelect];
@@ -69,12 +69,12 @@ export default function DisplayNameStylesGummyCustomColorSheet(onSelect) {
     obj3.hideActionSheet();
   }, items);
   let obj2 = { header: closure_7(tmp7, obj3), children: closure_8(View, obj5) };
-  const BottomSheet = onSelect(5271).BottomSheet;
+  const BottomSheet = onSelect(5272).BottomSheet;
   obj3 = { title: intl.string(onSelect(1112).t.WTqQ5e), trailing: closure_7(Button, obj4) };
   tmp7 = sharedValue(16967);
   intl = onSelect(1112).intl;
   obj4 = { variant: "primary", size: "sm", text: intl2.string(onSelect(1112).t.XqMe3N), onPress: callback1 };
-  Button = onSelect(5641).Button;
+  Button = onSelect(5642).Button;
   intl2 = onSelect(1112).intl;
   obj5 = { style: tmp.body, children: items1 };
   const obj6 = { style: tmp.previewWrapper, children: closure_7(View, obj7) };

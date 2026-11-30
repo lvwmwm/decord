@@ -1,16 +1,16 @@
 // Module ID: 19383
 // Function ID: 19384
 // Name: shared/DMChannel
-// Dependencies: [19, 6168, 21, 6126, 11408, 5043, 575, 19000, 18143, 16944, 11, 5649, 19375, 6152, 18999, 19376, 10640, 5704, 5659, 2]
+// Dependencies: [19, 6169, 21, 6127, 11408, 5044, 575, 19000, 18143, 16944, 11, 5650, 19375, 6153, 18999, 19376, 10640, 5705, 5660, 2]
 
 // Module 19383 (shared/DMChannel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
-import ReadStateConstants from "ReadStateConstants" /* 6168 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
+import ReadStateConstants from "ReadStateConstants" /* 6169 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11408 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -53,7 +53,7 @@ const memoResult = react.memo(function DMChannel(navigationReplace) {
       str = "text-default";
     }
   }
-  const tmp5Result = channel(5649);
+  const tmp5Result = channel(5650);
   const fontScale = tmp5Result.useFontScale();
   const items = [tmp.pressable, { borderRadius: tmp4.container.borderRadius }];
   const tmp2Result3 = flag(19375);
@@ -69,14 +69,14 @@ const memoResult = react.memo(function DMChannel(navigationReplace) {
     }, items2)
   };
   items1 = [channel.id, flag];
-  const PressableHighlight = tmp5(6152).PressableHighlight;
+  const PressableHighlight = tmp5(6153).PressableHighlight;
   items2 = [channel.id];
   const merged = Object.assign(obj3);
-  const obj4 = { channel, unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES, muted, mentionCount, unreadBadge: null, subtitle: tmp11Result, latestMessageTimestamp: extractTimestampResult, channelName: flag(5659)(channel), fontScale };
+  const obj4 = { channel, unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES, muted, mentionCount, unreadBadge: null, subtitle: tmp11Result, latestMessageTimestamp: extractTimestampResult, channelName: flag(5660)(channel), fontScale };
   tmp11Result = null != tmp7;
   const tmp2Result4 = flag(18999);
   if (tmp11Result) {
-    const obj6 = { channel, message: tmp7, color: str, muted, layout: channel(5704).ChannelListLayoutTypes.COMPACT };
+    const obj6 = { channel, message: tmp7, color: str, muted, layout: channel(5705).ChannelListLayoutTypes.COMPACT };
     const ChannelRowPreview = tmp5(10640).ChannelRowPreview;
     tmp11Result = tmp11(ChannelRowPreview, obj6);
   }

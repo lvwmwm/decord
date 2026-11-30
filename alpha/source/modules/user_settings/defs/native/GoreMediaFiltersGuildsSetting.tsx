@@ -1,13 +1,13 @@
 // Module ID: 16348
 // Function ID: 16349
 // Name: GoreMediaFiltersGuildsSetting
-// Dependencies: [9556, 8211, 16331, 16340, 8938, 8210, 16341, 1112, 1195, 11972, 2]
+// Dependencies: [9556, 8212, 16331, 16340, 8938, 8211, 16341, 1112, 1196, 11972, 2]
 
 // Module 16348 (GoreMediaFiltersGuildsSetting)
 import intl4 from "intl" /* 1112 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
-import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8210 */;
-import useUserIsTeen from "useUserIsTeen" /* 8211 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8211 */;
+import useUserIsTeen from "useUserIsTeen" /* 8212 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8938 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16331 */;

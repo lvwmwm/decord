@@ -1,18 +1,18 @@
 // Module ID: 16190
 // Function ID: 16191
 // Name: SettingsAccountScreen
-// Dependencies: [32, 19, 17, 16191, 9556, 1071, 21, 5043, 575, 1501, 6145, 5730, 16192, 5634, 1112, 5641, 504, 16193, 7315, 6843, 6140, 16194, 11972, 16195, 16198, 5604, 12550, 2]
+// Dependencies: [32, 19, 17, 16191, 9556, 1071, 21, 5044, 575, 1502, 6146, 5731, 16192, 5635, 1112, 5642, 504, 16193, 7316, 6844, 6141, 16194, 11972, 16195, 16198, 5605, 12550, 2]
 
 // Module 16190 (SettingsAccountScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
-import useMountEffectDefault from "useMountEffect" /* 5604 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import TableRowGroup from "TableRowGroup" /* 6140 */;
-import WebAuthnActionCreators from "WebAuthnActionCreators" /* 6843 */;
-import MFAUtils from "MFAUtils" /* 7315 */;
+import useMountEffectDefault from "useMountEffect" /* 5605 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import TableRowGroup from "TableRowGroup" /* 6141 */;
+import WebAuthnActionCreators from "WebAuthnActionCreators" /* 6844 */;
+import MFAUtils from "MFAUtils" /* 7316 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12550 */;
 import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16194 */;
@@ -22,7 +22,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import WebAuthnStore from "WebAuthnStore" /* 16191 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -119,7 +119,7 @@ function AccountTwoFALabel() {
   const obj3 = { children: items3 };
   items3 = [tmp11, ];
   const obj4 = { title: intl.string(tmp(1112).t.fuTmEJ) };
-  const TableRowGroupTitle = tmp(6140).TableRowGroupTitle;
+  const TableRowGroupTitle = tmp(6141).TableRowGroupTitle;
   intl = tmp(1112).intl;
   items3[1] = closure_10(TableRowGroupTitle, obj4);
   return tmp9(tmp10, obj3);

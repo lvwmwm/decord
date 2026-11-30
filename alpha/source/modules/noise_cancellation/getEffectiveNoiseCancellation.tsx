@@ -1,11 +1,11 @@
 // Module ID: 10421
 // Function ID: 10422
 // Name: getEffectiveNoiseCancellation
-// Dependencies: [1379, 10422, 2]
+// Dependencies: [1380, 10422, 2]
 // Exports: default
 
 // Module 10421 (getEffectiveNoiseCancellation)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import WindowsEffectsExperiment from "WindowsEffectsExperiment" /* 10422 */;
 import size from "module_2" /* 2 */;
 

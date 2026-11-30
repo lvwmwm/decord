@@ -1,12 +1,12 @@
 // Module ID: 18044
 // Function ID: 18045
 // Name: GameCover
-// Dependencies: [32, 19, 17, 18045, 21, 575, 5635, 5043, 18046, 5730, 18047, 18048, 2]
+// Dependencies: [32, 19, 17, 18045, 21, 575, 5636, 5044, 18046, 5731, 18047, 18048, 2]
 // Exports: GameCoverFromURLs, default
 
 // Module 18044 (GameCover)
 import nativeDefault from "native" /* 575 */;
-import TextVariants from "TextVariants" /* 5635 */;
+import TextVariants from "TextVariants" /* 5636 */;
 import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18045 */;
 import useCoverColor from "useCoverColor" /* 18046 */;
 import InterestPickerPerformance from "InterestPickerPerformance" /* 18048 */;
@@ -14,7 +14,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_7;
@@ -116,12 +116,12 @@ function NoCover(arg0) {
   if (tmp20) {
     const obj3 = { accessible: false, source: obj4, style: tmp6.texture, blurRadius: 32, resizeMode: "cover", fadeDuration: 0 };
     obj4 = { uri: iconURL };
-    tmp20 = metroImportAll(tmp4(5730), obj3);
+    tmp20 = metroImportAll(tmp4(5731), obj3);
   }
   items2 = [tmp20, , , ];
   let tmp22 = tmp14;
   if (tmp22) {
-    const obj5 = { style: items3, children: metroImportAll(tmp4(5730), obj6) };
+    const obj5 = { style: items3, children: metroImportAll(tmp4(5731), obj6) };
     items3 = [tmp6.art, tmp15.art];
     obj6 = {
       source: obj7,
@@ -152,7 +152,7 @@ function NoCover(arg0) {
     };
     items4 = [tmp6.icon, tmp15.icon];
     obj9 = { uri: iconURL };
-    tmp11 = metroImportAll(tmp4(5730), obj8);
+    tmp11 = metroImportAll(tmp4(5731), obj8);
   }
   items2[2] = tmp11;
   let tmp26Result = !compact;

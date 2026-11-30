@@ -1,9 +1,9 @@
-// Module ID: 5704
-// Function ID: 5705
+// Module ID: 5705
+// Function ID: 5706
 // Name: ChannelListLayoutTypes
 // Dependencies: [2]
 
-// Module 5704 (ChannelListLayoutTypes)
+// Module 5705 (ChannelListLayoutTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/ChannelListLayoutTypes.tsx");

@@ -1,12 +1,12 @@
 // Module ID: 16797
 // Function ID: 16798
 // Name: useIsQuestDockContentVisible
-// Dependencies: [19, 16693, 6871, 16785, 504, 2]
+// Dependencies: [19, 16693, 6872, 16785, 504, 2]
 // Exports: default
 
 // Module 16797 (useIsQuestDockContentVisible)
 import get_initialized from "get initialized" /* 504 */;
-import QuestConstants from "QuestConstants" /* 6871 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
 import reactDefault from "react" /* 16785 */;
 import react from "react" /* 19 */;
 import QuestDockStore from "QuestDockStore" /* 16693 */;

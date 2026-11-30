@@ -1,13 +1,13 @@
 // Module ID: 13747
 // Function ID: 13748
 // Name: WorldIllocon
-// Dependencies: [19, 21, 13748, 13749, 13750, 7261, 5730, 2]
+// Dependencies: [19, 21, 13748, 13749, 13750, 7262, 5731, 2]
 // Exports: WorldIllocon
 
 // Module 13747 (WorldIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import react_native from "react-native" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef13748 from "module_13748" /* 13748 */;
 import _modDef13749 from "module_13749" /* 13749 */;
 import _modDef13750 from "module_13750" /* 13750 */;
@@ -43,6 +43,6 @@ export function WorldIllocon(size) {
   }, items);
   obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
   FastImageDefault;
-  obj2 = num(7261);
+  obj2 = num(7262);
   return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
 }

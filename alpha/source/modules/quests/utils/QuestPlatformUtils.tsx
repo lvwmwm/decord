@@ -1,22 +1,22 @@
 // Module ID: 9932
 // Function ID: 9933
 // Name: QuestPlatformUtils
-// Dependencies: [6871, 1071, 8390, 6879, 9859, 9863, 6878, 7747, 1112, 1379, 9915, 5754, 9933, 8383, 1107, 9928, 5718, 9934, 9937, 1269, 9984, 9986, 9987, 8393, 8109, 572, 2]
+// Dependencies: [6872, 1071, 8391, 6880, 9859, 9863, 6879, 7748, 1112, 1380, 9915, 5755, 9933, 8384, 1107, 9928, 5719, 9934, 9937, 1270, 9984, 9986, 9987, 8394, 8110, 572, 2]
 // Exports: getExpiredCredentialsHintMessage, getPlatformTypeForHintMessage, isQuestSupportedOnWeb, openAdGameLinkDirectly, openAddConsoleConnectionModal, openAuthorizationConnectionModal, openConsoleConnectionSettings, openGameLinkDirectly, openSingleConsoleConnectionModal, supportedTaskPlatforms
 
 // Module 9932 (QuestPlatformUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import BrowserManager from "BrowserManager" /* 5754 */;
-import QuestConstants from "QuestConstants" /* 6871 */;
-import AdCreativeType from "AdCreativeType" /* 6878 */;
-import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6879 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 7747 */;
-import openUserSettings from "openUserSettings" /* 8109 */;
-import AnalyticsActions from "AnalyticsActions" /* 8383 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 8390 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import BrowserManager from "BrowserManager" /* 5755 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
+import AdCreativeType from "AdCreativeType" /* 6879 */;
+import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6880 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 7748 */;
+import openUserSettings from "openUserSettings" /* 8110 */;
+import AnalyticsActions from "AnalyticsActions" /* 8384 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 8391 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
 import captureAdUserAction3 from "captureAdUserAction" /* 9859 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
 import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9933 */;
@@ -39,7 +39,7 @@ function supportedConsoles(quest) {
     let tmp2 = require;
     if (FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_XBOX === item10013) {
       let arr = items.push(metroRequire.XBOX);
-    } else if (tmp2(6879).FirstPartyQuestTaskTypes.PLAY_ON_PLAYSTATION === item10013) {
+    } else if (tmp2(6880).FirstPartyQuestTaskTypes.PLAY_ON_PLAYSTATION === item10013) {
       let arr3 = items.push(metroRequire.PLAYSTATION);
     }
     continue;

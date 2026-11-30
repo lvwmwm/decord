@@ -1,12 +1,12 @@
-// Module ID: 7415
-// Function ID: 7416
+// Module ID: 7416
+// Function ID: 7417
 // Name: FastestListLogger
-// Dependencies: [3, 1242, 2]
+// Dependencies: [3, 1243, 2]
 // Exports: logFastestListError
 
-// Module 7415 (FastestListLogger)
+// Module 7416 (FastestListLogger)
 import LoggerDefault from "Logger" /* 3 */;
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import size from "module_2" /* 2 */;
 
 const logger = new LoggerDefault("FastestList");

@@ -1,25 +1,25 @@
 // Module ID: 12444
 // Function ID: 12445
 // Name: ApplicationCommandOptionValueParser
-// Dependencies: [32, 19, 6931, 4896, 4973, 4955, 4949, 4985, 1387, 7074, 12, 1255, 5659, 6869, 2118, 8345, 2]
+// Dependencies: [32, 19, 6932, 4897, 4974, 4956, 4950, 4986, 1388, 7075, 12, 1256, 5660, 6870, 2119, 8346, 2]
 // Exports: getRoles, parseOptionValuesForSend, useApplicationCommandOptionValueParser
 
 // Module 12444 (ApplicationCommandOptionValueParser)
 import _modDef12 from "module_12" /* 12 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import Server from "Server" /* 2118 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
-import useChannelName from "useChannelName" /* 5659 */;
-import MessageParser from "MessageParser" /* 8345 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import Server from "Server" /* 2119 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import useChannelName from "useChannelName" /* 5660 */;
+import MessageParser from "MessageParser" /* 8346 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6931 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildRoleStore from "GuildRoleStore" /* 4949 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 7074 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6932 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 7075 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -28,7 +28,7 @@ let _require, dependencyMap;
 
 let closure_12;
 let map1;
-const f102694 = (id) => ({ id: id.id, text: id.name });
+const f102705 = (id) => ({ id: id.id, text: id.name });
 function getUsers(getGuildId) {
   let mapped;
   let user;
@@ -116,7 +116,7 @@ class ApplicationCommandOptionValueParser {
       let tmp17;
       let tmp7;
       let tmp8;
-      const f102699 = (text) => -text.text.length;
+      const f102710 = (text) => -text.text.length;
       const trimmed = text.trim();
       const tmp = obj;
       const arr2 = closure_2_15(obj.channel);
@@ -127,7 +127,7 @@ class ApplicationCommandOptionValueParser {
         sortedRoles = [];
       }
       const arr4 = closure_2_1(closure_2_2[10])(sortedRoles);
-      let closure_2 = arr4.map(f102694);
+      let closure_2 = arr4.map(f102705);
       let closure_3 = arr2.map((text) => {
         obj = { text: str.split("#")[0] };
         const merged = Object.assign(text);
@@ -140,7 +140,7 @@ class ApplicationCommandOptionValueParser {
           let firstResult = null;
           if (trimmed[0] === closure_2_12) {
             let closure_1 = str.substr(arr.length);
-            const sortByResult = obj.sortBy(f102699);
+            const sortByResult = obj.sortBy(f102710);
             const found = sortByResult.filter((text) => {
               const str = text.text;
               const formatted = closure_1.toLowerCase();
@@ -162,7 +162,7 @@ class ApplicationCommandOptionValueParser {
               let firstResult1 = null;
               if (trimmed[0] === closure_2_12) {
                 closure_1 = str.substr(arr.length);
-                const sortByResult1 = obj6.sortBy(f102699);
+                const sortByResult1 = obj6.sortBy(f102710);
                 const found1 = sortByResult1.filter((text) => {
                   const str = text.text;
                   const formatted = closure_1.toLowerCase();
@@ -224,7 +224,7 @@ class ApplicationCommandOptionValueParser {
           let firstResult = null;
           if (str[0] === arr) {
             let closure_1 = str.substr(arr.length);
-            const sortByResult = obj.sortBy(f102699);
+            const sortByResult = obj.sortBy(f102710);
             const found = sortByResult.filter((text) => {
               const str = text.text;
               const formatted = closure_1.toLowerCase();
@@ -260,7 +260,7 @@ class ApplicationCommandOptionValueParser {
           let firstResult = null;
           if (trimmed[0] === closure_2_13) {
             let closure_1 = trimmed.substr(arr7.length);
-            let sortByResult = obj8.sortBy(f102699);
+            let sortByResult = obj8.sortBy(f102710);
             let found = sortByResult.filter((text) => {
               const str = text.text;
               const formatted = closure_1.toLowerCase();
@@ -328,7 +328,7 @@ export function getRoles(guild_id) {
     sortedRoles = [];
   }
   const arr2 = _modDef12(sortedRoles);
-  return arr2.map(f102694);
+  return arr2.map(f102705);
 }
 export { getChannels };
 export { ApplicationCommandOptionValueParser };
@@ -380,7 +380,7 @@ export function useApplicationCommandOptionValueParser(channel) {
         let tmp17;
         let tmp7;
         let tmp8;
-        const f102699 = (text) => -text.text.length;
+        const f102710 = (text) => -text.text.length;
         const trimmed = text.trim();
         const tmp = obj;
         const arr2 = closure_2_15(obj.channel);
@@ -391,7 +391,7 @@ export function useApplicationCommandOptionValueParser(channel) {
           sortedRoles = [];
         }
         const arr4 = closure_2_1(closure_2_2[10])(sortedRoles);
-        let closure_2 = arr4.map(f102694);
+        let closure_2 = arr4.map(f102705);
         let closure_3 = arr2.map((text) => {
           obj = { text: str.split("#")[0] };
           const merged = Object.assign(text);
@@ -404,7 +404,7 @@ export function useApplicationCommandOptionValueParser(channel) {
             let firstResult = null;
             if (trimmed[0] === closure_2_12) {
               let closure_1 = str.substr(arr.length);
-              const sortByResult = obj.sortBy(f102699);
+              const sortByResult = obj.sortBy(f102710);
               const found = sortByResult.filter((text) => {
                 const str = text.text;
                 const formatted = closure_1.toLowerCase();
@@ -426,7 +426,7 @@ export function useApplicationCommandOptionValueParser(channel) {
                 let firstResult1 = null;
                 if (trimmed[0] === closure_2_12) {
                   closure_1 = str.substr(arr.length);
-                  const sortByResult1 = obj6.sortBy(f102699);
+                  const sortByResult1 = obj6.sortBy(f102710);
                   const found1 = sortByResult1.filter((text) => {
                     const str = text.text;
                     const formatted = closure_1.toLowerCase();
@@ -488,7 +488,7 @@ export function useApplicationCommandOptionValueParser(channel) {
             let firstResult = null;
             if (str[0] === arr) {
               let closure_1 = str.substr(arr.length);
-              const sortByResult = obj.sortBy(f102699);
+              const sortByResult = obj.sortBy(f102710);
               const found = sortByResult.filter((text) => {
                 const str = text.text;
                 const formatted = closure_1.toLowerCase();
@@ -524,7 +524,7 @@ export function useApplicationCommandOptionValueParser(channel) {
             let firstResult = null;
             if (trimmed[0] === closure_2_13) {
               let closure_1 = trimmed.substr(arr7.length);
-              let sortByResult = obj8.sortBy(f102699);
+              let sortByResult = obj8.sortBy(f102710);
               let found = sortByResult.filter((text) => {
                 const str = text.text;
                 const formatted = closure_1.toLowerCase();

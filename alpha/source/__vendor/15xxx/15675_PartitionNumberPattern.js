@@ -1,7 +1,7 @@
 // Module ID: 15675
 // Function ID: 15676
 // Name: PartitionNumberPattern
-// Dependencies: [1158, 15648, 15670, 15649, 15663, 15665]
+// Dependencies: [1159, 15648, 15670, 15649, 15663, 15665]
 // Exports: PartitionNumberPattern
 
 // Module 15675 (PartitionNumberPattern)
@@ -10,12 +10,12 @@ import UNICODE_EXTENSION_SEQUENCE_REGEX from "UNICODE_EXTENSION_SEQUENCE_REGEX" 
 import ComputeExponent from "ComputeExponent" /* 15663 */;
 import FormatNumericToString from "FormatNumericToString" /* 15665 */;
 import formatToParts2 from "formatToParts" /* 15670 */;
-import module_1158_mod from "module_1158" /* 1158 */;
+import module_1159_mod from "module_1159" /* 1159 */;
 
-let module_1158 = module_1158_mod;
-const module_15648 = module_1158.__importDefault(_mod15648);
-module_1158 = module_1158_mod;
-const formatToParts = module_1158.__importDefault(formatToParts2);
+let module_1159 = module_1159_mod;
+const module_15648 = module_1159.__importDefault(_mod15648);
+module_1159 = module_1159_mod;
+const formatToParts = module_1159.__importDefault(formatToParts2);
 
 export function PartitionNumberPattern(internalSlots, isNaN) {
   let dataLocaleData;

@@ -1,14 +1,14 @@
 // Module ID: 12024
 // Function ID: 12025
 // Name: computeScrollData
-// Dependencies: [5044, 8225, 12018, 6784, 2]
+// Dependencies: [5045, 8226, 12018, 6785, 2]
 // Exports: default, findMessageRowIndex
 
 // Module 12024 (computeScrollData)
-import flow_Client from "flow/Client" /* 6784 */;
+import flow_Client from "flow/Client" /* 6785 */;
 import NativeChatUtils from "NativeChatUtils" /* 12018 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8225 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8226 */;
 import size from "module_2" /* 2 */;
 
 let c3;

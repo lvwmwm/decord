@@ -1,17 +1,17 @@
 // Module ID: 17896
 // Function ID: 17897
 // Name: GuildHeaderCoachmarks
-// Dependencies: [32, 19, 4975, 1071, 4889, 21, 504, 17897, 13509, 17904, 13502, 13503, 4876, 9562, 13499, 17905, 17906, 2]
+// Dependencies: [32, 19, 4976, 1071, 4890, 21, 504, 17897, 13509, 17904, 13502, 13503, 4877, 9562, 13499, 17905, 17906, 2]
 // Exports: default
 
 // Module 17896 (GuildHeaderCoachmarks)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import size from "module_2" /* 2 */;
 
 const Permissions = Constants.Permissions;
@@ -68,9 +68,9 @@ export default function GuildHeaderCoachmarks(arg0) {
   if (first == null) {
     first = tmp12Result[0];
   }
-  if (tmp(4876).DismissibleContent.BOOST_PROGRESS_BAR_MOBILE_COACHMARK === first) {
+  if (tmp(4877).DismissibleContent.BOOST_PROGRESS_BAR_MOBILE_COACHMARK === first) {
     return jsx(stateFromStores(17905), { targetRef, guild, markAsDismissed: tmp15 });
-  } else if (tmp(4876).DismissibleContent.BOOST_TO_UNLOCK_COACHMARK === first) {
+  } else if (tmp(4877).DismissibleContent.BOOST_TO_UNLOCK_COACHMARK === first) {
     let tmp21 = null;
     if (null != tmp8) {
       tmp21 = jsx(tmp4(17906), { guildId: guild.id, powerup: tmp8, targetRef, markAsDismissed: tmp20 });

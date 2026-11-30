@@ -1,17 +1,17 @@
 // Module ID: 14167
 // Function ID: 14168
 // Name: MediaViewerItemPresenter
-// Dependencies: [19, 17, 21, 1379, 5000, 14166, 8810, 14165, 1654, 14147, 14168, 2]
+// Dependencies: [19, 17, 21, 1380, 5001, 14166, 8810, 14165, 1655, 14147, 14168, 2]
 // Exports: default
 
 // Module 14167 (MediaViewerItemPresenter)
 import Fragment from "Fragment" /* 21 */;
-import DeviceUtils from "DeviceUtils" /* 5000 */;
+import DeviceUtils from "DeviceUtils" /* 5001 */;
 import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 14147 */;
 import MediaViewerItemTransformPresenterDefault from "MediaViewerItemTransformPresenter" /* 14168 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;

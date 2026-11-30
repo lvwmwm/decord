@@ -1,12 +1,12 @@
-// Module ID: 5224
-// Function ID: 5225
+// Module ID: 5225
+// Function ID: 5226
 // Name: useBaseAppContainerDimensions
-// Dependencies: [19, 1495, 1629, 2]
+// Dependencies: [19, 1496, 1630, 2]
 // Exports: default, getBaseAppContainerDimensions
 
-// Module 5224 (useBaseAppContainerDimensions)
-import useWindowDimensions from "useWindowDimensions" /* 1495 */;
-import useSafeAreaInsets from "useSafeAreaInsets" /* 1629 */;
+// Module 5225 (useBaseAppContainerDimensions)
+import useWindowDimensions from "useWindowDimensions" /* 1496 */;
+import useSafeAreaInsets from "useSafeAreaInsets" /* 1630 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 

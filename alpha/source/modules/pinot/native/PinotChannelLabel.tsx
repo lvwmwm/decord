@@ -1,19 +1,19 @@
 // Module ID: 11896
 // Function ID: 11897
 // Name: PinotChannelLabel
-// Dependencies: [19, 17, 21, 5043, 1112, 3563, 11897, 11898, 11903, 2]
+// Dependencies: [19, 17, 21, 5044, 1112, 3564, 11897, 11898, 11903, 2]
 // Exports: PinotChannelLabel, getPinotChannelLabelText
 
 // Module 11896 (PinotChannelLabel)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
-import _modDef3563 from "module_3563" /* 3563 */;
+import _modDef3564 from "module_3564" /* 3564 */;
 import PinotChannelLabelAnchor from "PinotChannelLabelAnchor" /* 11897 */;
 import useAttachPinotMemberCoachmark from "useAttachPinotMemberCoachmark" /* 11898 */;
 import ChannelHeaderShared from "ChannelHeaderShared" /* 11903 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -26,7 +26,7 @@ const result = size.fileFinishedImporting("modules/pinot/native/PinotChannelLabe
 
 export function getPinotChannelLabelText() {
   const intl = intl2.intl;
-  return intl.string(_modDef3563.uneDIi);
+  return intl.string(_modDef3564.uneDIi);
 }
 export function PinotChannelLabel(arg0) {
   let channel;
@@ -45,7 +45,7 @@ export function PinotChannelLabel(arg0) {
   const obj2 = useAttachPinotMemberCoachmark;
   const attachPinotMemberCoachmark = obj2.useAttachPinotMemberCoachmark(ref1, channel, "bottom");
   const items = [ref];
-  ({ children: intl.string(_modDef3563.uneDIi) });
+  ({ children: intl.string(_modDef3564.uneDIi) });
   const SubtitleText = ChannelHeaderShared.SubtitleText;
   intl = intl2.intl;
   return <View ref={react.useCallback((current) => {

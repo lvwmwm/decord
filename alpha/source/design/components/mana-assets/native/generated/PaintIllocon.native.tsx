@@ -1,13 +1,13 @@
 // Module ID: 13734
 // Function ID: 13735
 // Name: PaintIllocon
-// Dependencies: [19, 21, 13735, 13736, 13737, 7261, 5730, 2]
+// Dependencies: [19, 21, 13735, 13736, 13737, 7262, 5731, 2]
 // Exports: PaintIllocon
 
 // Module 13734 (PaintIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import react_native from "react-native" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef13735 from "module_13735" /* 13735 */;
 import _modDef13736 from "module_13736" /* 13736 */;
 import _modDef13737 from "module_13737" /* 13737 */;
@@ -43,6 +43,6 @@ export function PaintIllocon(size) {
   }, items);
   obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
   FastImageDefault;
-  obj2 = num(7261);
+  obj2 = num(7262);
   return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
 }

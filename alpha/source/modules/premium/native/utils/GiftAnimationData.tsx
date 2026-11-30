@@ -1,11 +1,11 @@
 // Module ID: 11322
 // Function ID: 11323
 // Name: GiftAnimationData
-// Dependencies: [1389, 11321, 11323, 11324, 11325, 11326, 11327, 11328, 11329, 11330, 11331, 11332, 11333, 11334, 11335, 11336, 11337, 11338, 11339, 11340, 11341, 11342, 11343, 11344, 11345, 11346, 2]
+// Dependencies: [1390, 11321, 11323, 11324, 11325, 11326, 11327, 11328, 11329, 11330, 11331, 11332, 11333, 11334, 11335, 11336, 11337, 11338, 11339, 11340, 11341, 11342, 11343, 11344, 11345, 11346, 2]
 // Exports: getGiftAnimationData, getLottieType
 
 // Module 11322 (GiftAnimationData)
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import PremiumGiftingUtils from "PremiumGiftingUtils" /* 11321 */;
 import AssetRegistry from "AssetRegistry" /* 11323 */;
 import AssetRegistry2 from "AssetRegistry" /* 11324 */;

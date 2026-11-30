@@ -1,12 +1,12 @@
 // Module ID: 20246
 // Function ID: 20247
 // Name: AvatarGraggleExample
-// Dependencies: [19, 21, 20247, 20248, 20249, 7261, 5730, 2]
+// Dependencies: [19, 21, 20247, 20248, 20249, 7262, 5731, 2]
 // Exports: AvatarGraggleExample
 
 // Module 20246 (AvatarGraggleExample)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef20247 from "module_20247" /* 20247 */;
 import _modDef20248 from "module_20248" /* 20248 */;
 import _modDef20249 from "module_20249" /* 20249 */;

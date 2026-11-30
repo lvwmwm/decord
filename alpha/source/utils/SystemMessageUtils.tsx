@@ -1,16 +1,16 @@
 // Module ID: 10608
 // Function ID: 10609
 // Name: SystemMessageUtils
-// Dependencies: [32, 4986, 502, 4892, 4914, 4985, 1387, 1071, 1112, 11, 7179, 10609, 6807, 5659, 10610, 10612, 6770, 6393, 10613, 10614, 8240, 10615, 2]
+// Dependencies: [32, 4987, 502, 4893, 4915, 4986, 1388, 1071, 1112, 11, 7180, 10609, 6808, 5660, 10610, 10612, 6771, 6394, 10613, 10614, 8241, 10615, 2]
 
 // Module 10608 (SystemMessageUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl21 from "intl" /* 1112 */;
-import useChannelName from "useChannelName" /* 5659 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6393 */;
-import useMessageAuthor from "useMessageAuthor" /* 6770 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 7179 */;
+import useChannelName from "useChannelName" /* 5660 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6394 */;
+import useMessageAuthor from "useMessageAuthor" /* 6771 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 7180 */;
 import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 10609 */;
 import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 10610 */;
 import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 10612 */;
@@ -18,12 +18,12 @@ import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSy
 import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 10614 */;
 import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 10615 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import MessageRecord from "MessageRecord" /* 4986 */;
+import MessageRecord from "MessageRecord" /* 4987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

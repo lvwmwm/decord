@@ -1,22 +1,22 @@
 // Module ID: 18817
 // Function ID: 18818
 // Name: PermissionSpecUtils
-// Dependencies: [4896, 4914, 1071, 7842, 18818, 7608, 7086, 18819, 1112, 2188, 7628, 6811, 18820, 7627, 18821, 8574, 8116, 2]
+// Dependencies: [4897, 4915, 1071, 7843, 18818, 7609, 7087, 18819, 1112, 2189, 7629, 6812, 18820, 7628, 18821, 8575, 8117, 2]
 
 // Module 18817 (PermissionSpecUtils)
 import intl34 from "intl" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
-import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 7086 */;
-import useIsCreatorMonetizationEnabledGuild from "useIsCreatorMonetizationEnabledGuild" /* 7608 */;
-import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperiment" /* 7627 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7842 */;
-import Tracking from "Tracking" /* 8116 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8574 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 7087 */;
+import useIsCreatorMonetizationEnabledGuild from "useIsCreatorMonetizationEnabledGuild" /* 7609 */;
+import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperiment" /* 7628 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7843 */;
+import Tracking from "Tracking" /* 8117 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8575 */;
 import useGuildEligibleForStageChannels from "useGuildEligibleForStageChannels" /* 18818 */;
 import HangoutWindowExperiment from "HangoutWindowExperiment" /* 18819 */;
 import permissions_PermissionUtilsAll from "permissions/PermissionUtils" /* 18821 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -79,7 +79,7 @@ let obj = {
     const VoiceInThreadsExperiment = require("ThreadHooks").VoiceInThreadsExperiment;
     let obj2 = { guildId: guild_id, location: "3ad37d_1" };
     const enabled = VoiceInThreadsExperiment.getCurrentConfig(obj2).enabled && set.has(stateFromStores.type);
-    const tmp4Result = tmp4(6811);
+    const tmp4Result = tmp4(6812);
     const isStageVideoEnabledResult = tmp4Result.isStageVideoEnabled(guild_id);
     const tmp4Result2 = tmp4(18820);
     let result = tmp4Result2.canCurrentUserManageMessageFilters(guild_id);

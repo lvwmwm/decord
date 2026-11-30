@@ -1,14 +1,14 @@
 // Module ID: 13209
 // Function ID: 13210
 // Name: useChatInputFloatingBounce
-// Dependencies: [32, 19, 12969, 1654, 5253, 1707, 5644, 2]
+// Dependencies: [32, 19, 12969, 1655, 5254, 1708, 5645, 2]
 // Exports: default
 
 // Module 13209 (useChatInputFloatingBounce)
-import _mod1654 from "module_1654" /* 1654 */;
-import _mod1707 from "module_1707" /* 1707 */;
-import timing_timing from "timing/timing" /* 5253 */;
-import spring_spring from "spring/spring" /* 5644 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import spring_spring from "spring/spring" /* 5645 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChatInputConstants from "ChatInputConstants" /* 12969 */;
@@ -98,7 +98,7 @@ export default function useChatInputFloatingBounce(visible) {
     if (tmp) {
       const items = [closure_8, , ];
       const withTiming2 = timing_timing.withTiming;
-      items[1] = _mod1707.scheduleOnRN;
+      items[1] = _mod1708.scheduleOnRN;
       items[2] = hasOwnProperty;
       let c0;
       let c1;
@@ -116,7 +116,7 @@ export default function useChatInputFloatingBounce(visible) {
       let withDelayResult = withTiming2Result;
       set3 = sharedValue.set;
       if (num > 0) {
-        const obj2 = _mod1654;
+        const obj2 = _mod1655;
         withDelayResult = obj2.withDelay(tmp40, withTiming2Result);
       }
       set3(withDelayResult);
@@ -125,7 +125,7 @@ export default function useChatInputFloatingBounce(visible) {
       let withDelayResult1 = withSpringResult;
       set4 = sharedValue2.set;
       if (num > 0) {
-        const obj4 = _mod1654;
+        const obj4 = _mod1655;
         withDelayResult1 = obj4.withDelay(tmp40, withSpringResult);
       }
       set4(withDelayResult1);
@@ -133,7 +133,7 @@ export default function useChatInputFloatingBounce(visible) {
       set = sharedValue.set;
       const items2 = [closure_9, , ];
       const withTiming = timing_timing.withTiming;
-      items2[1] = _mod1707.scheduleOnRN;
+      items2[1] = _mod1708.scheduleOnRN;
       items2[2] = function handleExitFinished() {
         const current = ref.current;
         let currentResult;

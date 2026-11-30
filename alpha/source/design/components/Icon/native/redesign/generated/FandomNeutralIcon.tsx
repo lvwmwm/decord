@@ -1,13 +1,13 @@
 // Module ID: 14251
 // Function ID: 14252
 // Name: FandomNeutralIcon
-// Dependencies: [19, 21, 575, 5729, 14252, 2]
+// Dependencies: [19, 21, 575, 5730, 14252, 2]
 // Exports: FandomNeutralIcon
 
 // Module 14251 (FandomNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5729 */;
+import BaseIconImage2 from "BaseIconImage" /* 5730 */;
 import AssetRegistry from "AssetRegistry" /* 14252 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

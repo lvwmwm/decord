@@ -1,15 +1,15 @@
 // Module ID: 20377
 // Function ID: 20378
 // Name: ForwardGuildBreadcrumbManager
-// Dependencies: [11930, 4914, 1071, 19796, 20378, 7475, 19807, 2]
+// Dependencies: [11930, 4915, 1071, 19796, 20378, 7476, 19807, 2]
 
 // Module 20377 (ForwardGuildBreadcrumbManager)
 import Constants from "Constants" /* 1071 */;
 import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 19807 */;
 import BasicGuildActionCreators from "BasicGuildActionCreators" /* 20378 */;
 import BasicGuildStore from "BasicGuildStore" /* 11930 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;

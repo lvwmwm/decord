@@ -1,12 +1,12 @@
 // Module ID: 12141
 // Function ID: 12142
 // Name: CharacterFallbackAbstractUI
-// Dependencies: [19, 21, 12142, 12143, 12144, 7261, 5730, 2]
+// Dependencies: [19, 21, 12142, 12143, 12144, 7262, 5731, 2]
 // Exports: CharacterFallbackAbstractUI
 
 // Module 12141 (CharacterFallbackAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef12142 from "module_12142" /* 12142 */;
 import _modDef12143 from "module_12143" /* 12143 */;
 import _modDef12144 from "module_12144" /* 12144 */;

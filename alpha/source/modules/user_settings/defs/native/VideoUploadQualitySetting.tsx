@@ -1,13 +1,13 @@
 // Module ID: 17092
 // Function ID: 17093
 // Name: VideoUploadQualitySetting
-// Dependencies: [1193, 9556, 504, 17091, 4868, 1112, 11972, 2]
+// Dependencies: [1194, 9556, 504, 17091, 4869, 1112, 11972, 2]
 
 // Module 17092 (VideoUploadQualitySetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1112 */;
-import UnsyncedUserSettingsStore2 from "UnsyncedUserSettingsStore" /* 1193 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import UnsyncedUserSettingsStore2 from "UnsyncedUserSettingsStore" /* 1194 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import UserSettingsText from "UserSettingsText" /* 17091 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;

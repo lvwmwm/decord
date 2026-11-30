@@ -1,32 +1,32 @@
 // Module ID: 10430
 // Function ID: 10431
 // Name: instant_invite/InstantInviteUtils
-// Dependencies: [8247, 4896, 4892, 10431, 4973, 5762, 6014, 1387, 10435, 10436, 1071, 1256, 5777, 8400, 10437, 10438, 5763, 5257, 8691, 5724, 10441, 7538, 8414, 38, 10433, 2]
+// Dependencies: [8248, 4897, 4893, 10431, 4974, 5763, 6015, 1388, 10435, 10436, 1071, 1257, 5778, 8401, 10437, 10438, 5764, 5258, 8692, 5725, 10441, 7539, 8415, 38, 10433, 2]
 // Exports: getShareMessage, handleCopy, handleOpenInviteActionsheet, handleOpenShareSheet, handlePressSettings, hasDeferredInvite, isAppInstalled, showInstantInviteActionSheetForChannel, showVanityUrlInviteActionSheet
 
 // Module 10430 (instant_invite/InstantInviteUtils)
 import _modDef38 from "module_38" /* 38 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5763 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5777 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 8400 */;
-import DCDSendUtils from "DCDSendUtils" /* 8414 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5764 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5778 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 8401 */;
+import DCDSendUtils from "DCDSendUtils" /* 8415 */;
 import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10433 */;
 import InstantInviteConstants from "InstantInviteConstants" /* 10436 */;
 import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10437 */;
 import openInstantInviteActionSheetDefault from "openInstantInviteActionSheet" /* 10438 */;
 import getInviteURLDefault from "getInviteURL" /* 10441 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 8247 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 8248 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import CreateInviteModalStore from "CreateInviteModalStore" /* 10431 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import InviteStore from "InviteStore" /* 5762 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import UserStore from "UserStore" /* 1387 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import InviteStore from "InviteStore" /* 5763 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import UserStore from "UserStore" /* 1388 */;
 import DisplayedInviteStore from "DisplayedInviteStore" /* 10435 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -275,7 +275,7 @@ export function handleOpenShareSheet(code, channel, message, ADD_FRIENDS_WIDGET)
     if (flag) {
       trackOptionClicked(code, channel, constants2.SHARE, ADD_FRIENDS_WIDGET);
     }
-    const tmp26Result = tmp26(5257);
+    const tmp26Result = tmp26(5258);
     tmp26Result.hideAllActionSheets();
     const obj2 = {
       message,
@@ -287,7 +287,7 @@ export function handleOpenShareSheet(code, channel, message, ADD_FRIENDS_WIDGET)
           }
         }
     };
-    const tmp21Result = tmp21(8691);
+    const tmp21Result = tmp21(8692);
     tmp21Result.showShareActionSheet(obj2, ADD_FRIENDS_WIDGET);
   }
 }
@@ -345,7 +345,7 @@ export function handleCopy(code, channel, GROUP_DM, arg3) {
     if (flag) {
       trackOptionClicked(code, channel, constants2.COPY);
     }
-    const tmp13Result = tmp13(5724);
+    const tmp13Result = tmp13(5725);
     tmp13Result.presentLinkCopied();
   }
 }

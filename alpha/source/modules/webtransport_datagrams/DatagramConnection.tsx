@@ -1,12 +1,12 @@
 // Module ID: 15101
 // Function ID: 15102
 // Name: DatagramConnection
-// Dependencies: [5871, 15102, 15103, 5960, 2]
+// Dependencies: [5872, 15102, 15103, 5961, 2]
 
 // Module 15101 (DatagramConnection)
-import RTCConnectionEvent from "RTCConnectionEvent" /* 5960 */;
+import RTCConnectionEvent from "RTCConnectionEvent" /* 5961 */;
 import DatagramEvent from "DatagramEvent" /* 15102 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5871 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5872 */;
 import size from "module_2" /* 2 */;
 
 const React2 = { Closed: 0, [0]: "Closed", Connecting: 1, [1]: "Connecting", Connected: 2, [2]: "Connected" };
@@ -47,7 +47,7 @@ class DatagramConnection extends TypedEventEmitter {
       self.started = true;
       self.state = Connecting.Connecting;
       let rtc = self.rtc;
-      rtc.on(self(5960).RTCConnectionEvent.WebTransportAck, self.webTransportAck);
+      rtc.on(self(5961).RTCConnectionEvent.WebTransportAck, self.webTransportAck);
       const _setTimeout = setTimeout;
       self.connectTimeout = setTimeout(() => {
         if (self.state === Connecting.Connecting) {

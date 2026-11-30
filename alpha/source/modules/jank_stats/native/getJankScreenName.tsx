@@ -1,11 +1,11 @@
 // Module ID: 17747
 // Function ID: 17748
 // Name: getJankScreenName
-// Dependencies: [17748, 5220, 17749, 2]
+// Dependencies: [17748, 5221, 17749, 2]
 // Exports: default, getBaseScreenName, getChatPanelScreenName, getComponentDisplayName, getPanelListScreenName, getWideViewScreenName, isModalScreenName
 
 // Module 17747 (getJankScreenName)
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
 import getScreenAnalyticsName from "getScreenAnalyticsName" /* 17749 */;
 import JankScreenConstants from "JankScreenConstants" /* 17748 */;
 import size from "module_2" /* 2 */;
@@ -15,7 +15,7 @@ let c3;
 let closure_4;
 let hasOwnProperty;
 let metroRequire;
-const f113374 = (name) => name.name === tabs;
+const f113386 = (name) => name.name === tabs;
 function resolveScreenName(items) {
   const params = tmp.params;
   if (items[items.length - 1].name === channel) {
@@ -181,7 +181,7 @@ export default function getJankScreenName() {
               let tmp14 = tmp11;
               if (name === channel) {
                 let routes1 = tmp9.routes;
-                let found = routes1.find(f113374);
+                let found = routes1.find(f113386);
                 if (found == null) {
                   found = tmp11;
                 }
@@ -327,7 +327,7 @@ export function getPanelListScreenName() {
         let tmp6 = tmp3;
         if (name === channel) {
           let routes1 = rootState.routes;
-          let found = routes1.find(f113374);
+          let found = routes1.find(f113386);
           if (found == null) {
             found = tmp3;
           }

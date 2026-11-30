@@ -1,10 +1,10 @@
-// Module ID: 1405
-// Function ID: 1406
+// Module ID: 1406
+// Function ID: 1407
 // Name: FlagUtils
 // Dependencies: [2]
 // Exports: addFlag, hasAnyFlag, hasFlag, removeFlag, removeFlags, setFlag, toggleFlag
 
-// Module 1405 (FlagUtils)
+// Module 1406 (FlagUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/utils/FlagUtils.tsx");

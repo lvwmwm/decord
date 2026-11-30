@@ -1,19 +1,19 @@
-// Module ID: 7011
-// Function ID: 7012
+// Module ID: 7012
+// Function ID: 7013
 // Name: MemberVerificationActionCreators
-// Dependencies: [5, 4948, 4955, 5762, 1387, 1071, 1285, 5763, 572, 7012, 7016, 5079, 7017, 6046, 1112, 5792, 1256, 2]
+// Dependencies: [5, 4949, 4956, 5763, 1388, 1071, 1286, 5764, 572, 7013, 7017, 5080, 7018, 6047, 1112, 5793, 1257, 2]
 // Exports: showCoachmark
 
-// Module 7011 (MemberVerificationActionCreators)
+// Module 7012 (MemberVerificationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import HTTPUtils from "HTTPUtils" /* 1285 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5763 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5764 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 4948 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import InviteStore from "InviteStore" /* 5762 */;
-import UserStore from "UserStore" /* 1387 */;
+import ImpersonateStore from "ImpersonateStore" /* 4949 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import InviteStore from "InviteStore" /* 5763 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

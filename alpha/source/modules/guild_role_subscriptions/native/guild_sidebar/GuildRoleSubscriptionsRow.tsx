@@ -1,7 +1,7 @@
 // Module ID: 17942
 // Function ID: 17943
 // Name: GuildRoleSubscriptionsRow
-// Dependencies: [19, 1071, 4899, 6123, 21, 5043, 575, 1098, 5257, 17943, 2120, 13352, 1112, 13826, 2]
+// Dependencies: [19, 1071, 4900, 6124, 21, 5044, 575, 1098, 5258, 17943, 2121, 13352, 1112, 13826, 2]
 // Exports: default
 
 // Module 17942 (GuildRoleSubscriptionsRow)
@@ -9,14 +9,14 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1098 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ChannelConstants from "ChannelConstants" /* 4899 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6123 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6124 */;
 import BaseChannelItemDefault from "BaseChannelItem" /* 13352 */;
 import AssetRegistryDefault from "AssetRegistry" /* 13826 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;

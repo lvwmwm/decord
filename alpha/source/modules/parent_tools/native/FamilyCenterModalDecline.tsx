@@ -1,17 +1,17 @@
 // Module ID: 16444
 // Function ID: 16445
 // Name: FamilyCenterModalDecline
-// Dependencies: [19, 17, 21, 5043, 575, 8217, 6130, 5724, 1112, 12600, 38, 7888, 7890, 16440, 7752, 5634, 2847, 16407, 11625, 6863, 5641, 7191, 11628, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 8218, 6131, 5725, 1112, 12600, 38, 7889, 7891, 16440, 7753, 5635, 2848, 16407, 11625, 6864, 5642, 7192, 11628, 2]
 // Exports: default
 
 // Module 16444 (FamilyCenterModalDecline)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -36,7 +36,7 @@ function FamilyCenterModalDeclineScreen(otherUser) {
   otherUser = otherUser.otherUser;
   let declineLinkRequest;
   const tmp = closure_7();
-  const tmp2 = declineLinkRequest(8217)();
+  const tmp2 = declineLinkRequest(8218)();
   const callback = react.useCallback(() => {
     const arr = declineLinkRequest(dependencyMap[6]);
     arr.pop();
@@ -57,26 +57,26 @@ function FamilyCenterModalDeclineScreen(otherUser) {
   }, items);
   declineLinkRequest(38)(!tmp2, "FamilyCenterDeclineLinkModal should only be rendered for teens.");
   const obj2 = { children: items4 };
-  const ModalScreen = otherUser(7888).ModalScreen;
+  const ModalScreen = otherUser(7889).ModalScreen;
   const obj3 = { children: items2 };
   const obj4 = { style: tmp.header, children: items1 };
-  const ModalContent = otherUser(7890).ModalContent;
-  const obj5 = { otherUser, iconSrc: declineLinkRequest(7752) };
+  const ModalContent = otherUser(7891).ModalContent;
+  const obj5 = { otherUser, iconSrc: declineLinkRequest(7753) };
   const tmp8 = declineLinkRequest(16440);
   items1 = [closure_5(tmp8, obj5), , ];
-  const obj6 = { style: tmp.headerText, variant: "body-lg/semibold", children: intl.string(declineLinkRequest(2847).teIRCR) };
-  const Text = otherUser(5634).Text;
+  const obj6 = { style: tmp.headerText, variant: "body-lg/semibold", children: intl.string(declineLinkRequest(2848).teIRCR) };
+  const Text = otherUser(5635).Text;
   intl = otherUser(1112).intl;
   items1[1] = closure_5(Text, obj6);
   items1[2] = closure_5(declineLinkRequest(16407), { user: otherUser });
   items2 = [closure_6(View, obj4), ];
   const obj7 = { style: tmp.body, children: items3 };
-  const obj8 = { style: tmp.noticeHeader, variant: "body-sm/medium", color: "mobile-text-heading-primary", children: intl2.string(declineLinkRequest(2847).cXgKMD) };
-  const Text2 = otherUser(5634).Text;
+  const obj8 = { style: tmp.noticeHeader, variant: "body-sm/medium", color: "mobile-text-heading-primary", children: intl2.string(declineLinkRequest(2848).cXgKMD) };
+  const Text2 = otherUser(5635).Text;
   intl2 = otherUser(1112).intl;
   items3 = [closure_5(Text2, obj8), ];
-  const obj9 = { variant: "body-sm/normal", color: "text-default", children: intl3.string(declineLinkRequest(2847).LcM8BS) };
-  const Text3 = otherUser(5634).Text;
+  const obj9 = { variant: "body-sm/normal", color: "text-default", children: intl3.string(declineLinkRequest(2848).LcM8BS) };
+  const Text3 = otherUser(5635).Text;
   intl3 = otherUser(1112).intl;
   items3[1] = closure_5(Text3, obj9);
   items2[1] = closure_6(View, obj7);
@@ -84,13 +84,13 @@ function FamilyCenterModalDeclineScreen(otherUser) {
   const obj10 = { children: closure_6(ButtonGroup, obj11) };
   const ModalFooter = otherUser(11625).ModalFooter;
   obj11 = { children: items5 };
-  ButtonGroup = otherUser(6863).ButtonGroup;
-  const obj12 = { variant: "destructive", disabled: isDeclineLoading, loading: isDeclineLoading, text: intl4.string(declineLinkRequest(2847).dKxFcn), onPress: callback2 };
-  const Button = otherUser(5641).Button;
+  ButtonGroup = otherUser(6864).ButtonGroup;
+  const obj12 = { variant: "destructive", disabled: isDeclineLoading, loading: isDeclineLoading, text: intl4.string(declineLinkRequest(2848).dKxFcn), onPress: callback2 };
+  const Button = otherUser(5642).Button;
   intl4 = otherUser(1112).intl;
   items5 = [closure_5(Button, obj12), ];
-  const obj13 = { variant: "tertiary", text: intl5.string(otherUser(1112).t["ETE/oC"]), onPress: declineLinkRequest(6130).pop };
-  const Button2 = otherUser(5641).Button;
+  const obj13 = { variant: "tertiary", text: intl5.string(otherUser(1112).t["ETE/oC"]), onPress: declineLinkRequest(6131).pop };
+  const Button2 = otherUser(5642).Button;
   intl5 = otherUser(1112).intl;
   items5[1] = closure_5(Button2, obj13);
   items4[1] = closure_5(ModalFooter, obj10);

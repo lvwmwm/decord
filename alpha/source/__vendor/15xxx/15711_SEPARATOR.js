@@ -1,11 +1,11 @@
 // Module ID: 15711
 // Function ID: 15712
 // Name: SEPARATOR
-// Dependencies: [1158]
+// Dependencies: [1159]
 // Exports: isStructurallyValidLanguageTag, isUnicodeLanguageSubtag, isUnicodeRegionSubtag, isUnicodeScriptSubtag, isUnicodeVariantSubtag, parseUnicodeLocaleId
 
 // Module 15711 (SEPARATOR)
-import _mod1158 from "module_1158" /* 1158 */;
+import _mod1159 from "module_1159" /* 1159 */;
 
 function parseUnicodeLanguageId(locale) {
   let parts = locale;
@@ -153,8 +153,8 @@ export function parseUnicodeLocaleId(locale) {
   const parts = locale.split(exports.SEPARATOR);
   const lang = parseUnicodeLanguageId(parts);
   const items = [];
-  const __assign = _mod1158.__assign;
-  _mod1158;
+  const __assign = _mod1159.__assign;
+  _mod1159;
   if (parts.length) {
     const obj2 = {};
     while (true) {

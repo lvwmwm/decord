@@ -1,7 +1,7 @@
 // Module ID: 13477
 // Function ID: 13478
 // Name: useLoadGuildPowerups
-// Dependencies: [19, 7625, 13478, 13484, 2]
+// Dependencies: [19, 7626, 13478, 13484, 2]
 // Exports: default
 
 // Module 13477 (useLoadGuildPowerups)

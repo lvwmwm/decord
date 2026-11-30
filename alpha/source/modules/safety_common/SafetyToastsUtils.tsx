@@ -1,19 +1,19 @@
-// Module ID: 7846
-// Function ID: 7847
+// Module ID: 7847
+// Function ID: 7848
 // Name: SafetyToastsUtils
-// Dependencies: [4892, 1387, 7840, 6807, 5099, 1112, 3499, 3013, 2847, 2]
+// Dependencies: [4893, 1388, 7841, 6808, 5100, 1112, 3500, 3014, 2848, 2]
 // Exports: getSafetyToastTypeContent
 
-// Module 7846 (SafetyToastsUtils)
+// Module 7847 (SafetyToastsUtils)
 import intl21 from "intl" /* 1112 */;
-import _modDef2847 from "module_2847" /* 2847 */;
-import _modDef3013 from "module_3013" /* 3013 */;
-import _modDef3499 from "module_3499" /* 3499 */;
-import UserUtilsDefault from "UserUtils" /* 5099 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
-import Constants from "Constants" /* 7840 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
+import _modDef2848 from "module_2848" /* 2848 */;
+import _modDef3014 from "module_3014" /* 3014 */;
+import _modDef3500 from "module_3500" /* 3500 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+import Constants from "Constants" /* 7841 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const SafetyToastType = Constants.SafetyToastType;
@@ -70,13 +70,13 @@ export function getSafetyToastTypeContent(BLOCK_SUCCESS, id, channelId) {
     return intl13.string(intl21.t.c6kn6F);
   } else if (SafetyToastType.AGE_VERIFICATION_FAE_FAILED === BLOCK_SUCCESS) {
     const intl12 = intl21.intl;
-    return intl12.string(_modDef3499["9F2y52"]);
+    return intl12.string(_modDef3500["9F2y52"]);
   } else if (SafetyToastType.AGE_VERIFICATION_ID_FAILED === BLOCK_SUCCESS) {
     const intl11 = intl21.intl;
-    return intl11.string(_modDef3499["40UKek"]);
+    return intl11.string(_modDef3500["40UKek"]);
   } else if (SafetyToastType.AGE_VERIFICATION_UNDERAGE === BLOCK_SUCCESS) {
     const intl10 = intl21.intl;
-    return intl10.string(_modDef3499.XBGt7g);
+    return intl10.string(_modDef3500.XBGt7g);
   } else if (SafetyToastType.AGE_VERIFICATION_VERIFIED === BLOCK_SUCCESS) {
     const intl9 = intl21.intl;
     return intl9.string(intl21.t["7nKAXx"]);
@@ -85,7 +85,7 @@ export function getSafetyToastTypeContent(BLOCK_SUCCESS, id, channelId) {
     return intl8.string(intl21.t.zBpoc7);
   } else if (SafetyToastType.REPORT_TO_MOD_SUCCESS === BLOCK_SUCCESS) {
     const intl7 = intl21.intl;
-    return intl7.string(_modDef3013.iBypeZ);
+    return intl7.string(_modDef3014.iBypeZ);
   } else if (SafetyToastType.SAFETY_FEEDBACK_SUCCESS === BLOCK_SUCCESS) {
     const intl6 = intl21.intl;
     return intl6.string(intl21.t.TcFR5k);
@@ -94,13 +94,13 @@ export function getSafetyToastTypeContent(BLOCK_SUCCESS, id, channelId) {
     return intl5.string(intl21.t["susqq/"]);
   } else if (SafetyToastType.AGE_VERIFICATION_METHOD_UNAVAILABLE === BLOCK_SUCCESS) {
     const intl4 = intl21.intl;
-    return intl4.string(_modDef3499.vVwFCK);
+    return intl4.string(_modDef3500.vVwFCK);
   } else if (SafetyToastType.FAMILY_CENTER_TEEN_SETTINGS_SAVE_ERROR === BLOCK_SUCCESS) {
     const intl3 = intl21.intl;
-    return intl3.string(_modDef2847.fZG8IY);
+    return intl3.string(_modDef2848.fZG8IY);
   } else if (SafetyToastType.FAMILY_CENTER_TEEN_SETTINGS_LOAD_ERROR === BLOCK_SUCCESS) {
     const intl2 = intl21.intl;
-    return intl2.string(_modDef2847.onKDuP);
+    return intl2.string(_modDef2848.onKDuP);
   } else {
     const intl = intl21.intl;
     return intl.string(intl21.t["+c5xtT"]);

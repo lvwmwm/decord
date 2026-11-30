@@ -1,7 +1,7 @@
 // Module ID: 18332
 // Function ID: 18333
 // Name: ICYMIInfoModal
-// Dependencies: [19, 21, 7355, 18333, 7191, 18334, 1264, 6130, 7751, 1112, 15843, 18342, 18348, 11628, 12374, 2]
+// Dependencies: [19, 21, 7356, 18333, 7192, 18334, 1265, 6131, 7752, 1112, 15843, 18342, 18348, 11628, 12374, 2]
 // Exports: default
 
 // Module 18332 (ICYMIInfoModal)
@@ -20,7 +20,7 @@ export default function ICYMIInfoModal(extendedOnboarding) {
   const skipIntro = extendedOnboarding.skipIntro;
   let tmp = extendedOnboarding;
   const tmp2 = dependencyMap;
-  let obj = extendedOnboarding(7355);
+  let obj = extendedOnboarding(7356);
   let items = [extendedOnboarding, skipIntro];
   const navigatorScreens = obj.useNavigatorScreens(() => {
     let headerCloseButton;

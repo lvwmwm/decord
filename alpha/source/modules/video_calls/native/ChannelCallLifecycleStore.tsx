@@ -1,15 +1,15 @@
 // Module ID: 10024
 // Function ID: 10025
 // Name: ChannelCallLifecycleStore
-// Dependencies: [4946, 10011, 8911, 1344, 504, 572, 2]
+// Dependencies: [4947, 10011, 8911, 1345, 504, 572, 2]
 
 // Module 10024 (ChannelCallLifecycleStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef1344 from "module_1344" /* 1344 */;
+import _modDef1345 from "module_1345" /* 1345 */;
 import DeviceOrientation from "DeviceOrientation" /* 8911 */;
 import ChannelCallConstants from "ChannelCallConstants" /* 10011 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 import size_mod from "module_2" /* 2 */;
 
 let voiceChannelId;
@@ -20,10 +20,10 @@ let c5 = false;
 let c6 = false;
 let visible = false;
 let obj = {};
-let size = { x: "t", y: "Symbol", width: "fill", height: "", screenOrientation: DeviceOrientation.OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: -820489984, isInitialized: 99569921, isVisible: -2061584335 };
+let size = { x: "t", y: "Symbol", width: "code", height: "accessible", screenOrientation: DeviceOrientation.OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "<string:3951369912>", isInitialized: "<string:1069463633>", isVisible: "house_buildings" };
 const VOICE_CONTROLS_TOGGLE_BUTTON = VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON;
 obj[VOICE_CONTROLS_TOGGLE_BUTTON] = size;
-const size1 = { x: "t", y: "Symbol", width: "fill", height: "", screenOrientation: DeviceOrientation.OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: -820489984, isInitialized: 99569921, isVisible: -2061584335 };
+const size1 = { x: "t", y: "Symbol", width: "code", height: "accessible", screenOrientation: DeviceOrientation.OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "<string:3951369912>", isInitialized: "<string:1069463633>", isVisible: "house_buildings" };
 const CAMERA_PREVIEW_PICTURE_IN_PICTURE = VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE;
 obj[CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
 let c10 = true;

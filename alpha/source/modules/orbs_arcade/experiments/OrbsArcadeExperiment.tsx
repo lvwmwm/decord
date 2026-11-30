@@ -1,10 +1,10 @@
 // Module ID: 16649
 // Function ID: 16650
 // Name: OrbsArcadeExperiment
-// Dependencies: [1451, 2]
+// Dependencies: [1452, 2]
 
 // Module 16649 (OrbsArcadeExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-09-orbs-arcade", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

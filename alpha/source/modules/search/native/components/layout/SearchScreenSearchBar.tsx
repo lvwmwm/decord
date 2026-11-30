@@ -1,18 +1,18 @@
 // Module ID: 18957
 // Function ID: 18958
 // Name: SearchScreenSearchBar
-// Dependencies: [19, 17, 21, 5043, 5210, 7298, 2019, 18958, 18960, 18965, 2]
+// Dependencies: [19, 17, 21, 5044, 5211, 7299, 2020, 18958, 18960, 18965, 2]
 
 // Module 18957 (SearchScreenSearchBar)
 import react_native from "react-native" /* 17 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2019 */;
-import mergeProps from "mergeProps" /* 5210 */;
-import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7298 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
+import mergeProps from "mergeProps" /* 5211 */;
+import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7299 */;
 import SearchBarDefault from "SearchBar" /* 18958 */;
 import SearchFilterSuggestionsDefault from "SearchFilterSuggestions" /* 18960 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;

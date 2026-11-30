@@ -1,26 +1,26 @@
 // Module ID: 10023
 // Function ID: 10024
 // Name: CameraPreview
-// Dependencies: [32, 19, 17, 4891, 6933, 9091, 6813, 502, 10024, 10010, 10011, 1071, 5693, 21, 5303, 1707, 1186, 504, 10025, 10018, 10033, 10019, 10044, 1629, 10031, 8911, 6831, 10026, 5597, 1654, 5253, 10045, 1112, 10046, 10130, 10131, 10028, 10013, 6942, 10255, 10256, 2]
+// Dependencies: [32, 19, 17, 4892, 6934, 9091, 6814, 502, 10024, 10010, 10011, 1071, 5694, 21, 5304, 1708, 1187, 504, 10025, 10018, 10033, 10019, 10044, 1630, 10031, 8911, 6832, 10026, 5598, 1655, 5254, 10045, 1112, 10046, 10130, 10131, 10028, 10013, 6943, 10255, 10256, 2]
 // Exports: default
 
 // Module 10023 (CameraPreview)
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 1186 */;
-import NavigatorConstants from "NavigatorConstants" /* 5597 */;
+import native from "native" /* 1187 */;
+import NavigatorConstants from "NavigatorConstants" /* 5598 */;
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9091 */;
 import ChannelCallStore from "ChannelCallStore" /* 10010 */;
 import PictureInPicture from "PictureInPicture" /* 10026 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10024 */;
 import ChannelCallConstants from "ChannelCallConstants" /* 10011 */;
-import CallConstants from "CallConstants" /* 5693 */;
+import CallConstants from "CallConstants" /* 5694 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -101,7 +101,7 @@ function CameraPreview(arg0) {
   let closure_6 = tmp11;
   const obj3 = participantScreenIsFocused(10044);
   const isScreenLandscape = obj3.useIsScreenLandscape();
-  const rect = stateFromStores(1629)();
+  const rect = stateFromStores(1630)();
   const bottom = rect.bottom;
   const top = rect.top;
   ({ left, right } = rect);
@@ -114,7 +114,7 @@ function CameraPreview(arg0) {
   const OrientationType = participantScreenIsFocused(8911).OrientationType;
   const tmp15 = isScreenLandscape ? OrientationType.LANDSCAPE : OrientationType.PORTRAIT;
   closure_9 = tmp15;
-  const tmp16 = tmp4(6831)(tmp15);
+  const tmp16 = tmp4(6832)(tmp15);
   let tmp17 = tmp16;
   if (tmp16 == null) {
     screenOrientation = undefined;
@@ -159,9 +159,9 @@ function CameraPreview(arg0) {
     _undefined2(sum3);
   }, items3);
   const items4 = [closure_27, , , , ];
-  const useAnimatedStyle = tmp(1654).useAnimatedStyle;
-  tmp(1654);
-  items4[1] = tmp(5253).withTiming;
+  const useAnimatedStyle = tmp(1655).useAnimatedStyle;
+  tmp(1655);
+  items4[1] = tmp(5254).withTiming;
   items4[2] = tmp21;
   items4[3] = obj;
   items4[4] = tmp23;
@@ -208,7 +208,7 @@ function CameraPreview(arg0) {
   if (null != tmp34) {
     const obj9 = { gesture: tmp36, children: closure_21(closure_6, obj10) };
     obj10 = { style: closure_5.absoluteFill };
-    const GestureDetector = tmp(5303).GestureDetector;
+    const GestureDetector = tmp(5304).GestureDetector;
     tmp39 = closure_21(GestureDetector, obj9);
   }
   const items9 = [tmp39, ];
@@ -218,7 +218,7 @@ function CameraPreview(arg0) {
   const obj13 = { flex: 1, marginLeft: left + closure_15, marginRight: right + closure_15 };
   items10[0] = obj13;
   items10[1] = animatedStyle;
-  View = tmp4(1654).View;
+  View = tmp4(1655).View;
   obj14 = { channel, preferredPosition: first, onMove: tmp6[1], isInCallScreen: true, marginTop: tmp21, marginBottom: tmp23, children: closure_21(tmp4Result2, obj15) };
   obj15 = {
     ref,

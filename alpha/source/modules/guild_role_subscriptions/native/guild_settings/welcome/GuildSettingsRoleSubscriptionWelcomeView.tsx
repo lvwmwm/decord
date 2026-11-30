@@ -1,17 +1,17 @@
 // Module ID: 20213
 // Function ID: 20214
 // Name: GuildSettingsRoleSubscriptionWelcomeView
-// Dependencies: [32, 19, 17, 16831, 1071, 20214, 21, 5043, 575, 13184, 1112, 20215, 5634, 20216, 1501, 5257, 20218, 2120, 20218, 8088, 5641, 1186, 7278, 20224, 20237, 20262, 20265, 20270, 20271, 1502, 6116, 1264, 5597, 20212, 5724, 7480, 20272, 2]
+// Dependencies: [32, 19, 17, 16831, 1071, 20214, 21, 5044, 575, 13184, 1112, 20215, 5635, 20216, 1502, 5258, 20218, 2121, 20218, 8089, 5642, 1187, 7279, 20224, 20237, 20262, 20265, 20270, 20271, 1503, 6117, 1265, 5598, 20212, 5725, 7481, 20272, 2]
 // Exports: default
 
 // Module 20213 (GuildSettingsRoleSubscriptionWelcomeView)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import NavigatorConstants from "NavigatorConstants" /* 5597 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import NavigatorConstants from "NavigatorConstants" /* 5598 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import ErrorBlockDefault from "ErrorBlock" /* 13184 */;
 import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 16831 */;
 import CreatorMonetizationEligibilityConstants from "CreatorMonetizationEligibilityConstants" /* 20214 */;
@@ -24,7 +24,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,11 +1,11 @@
 // Module ID: 13629
 // Function ID: 13630
 // Name: UserProfileConfirmRemoveGameFriend
-// Dependencies: [19, 21, 6382, 11360, 6052, 1112, 6052, 2]
+// Dependencies: [19, 21, 6383, 11360, 6053, 1112, 6053, 2]
 // Exports: default
 
 // Module 13629 (UserProfileConfirmRemoveGameFriend)
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6382 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6383 */;
 import PeopleUtilsDefault from "PeopleUtils" /* 11360 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -38,17 +38,17 @@ export default function UserProfileConfirmRemoveGameFriend(applicationId) {
     obj2.removeFriend(obj3);
   }, items);
   let obj = { title: intl.formatToPlainString(userId(1112).t.fBKKfq, { name: userDisplayName }), content: intl2.formatToPlainString(userId(1112).t.dsU5bl, { name: userDisplayName, gameName }), actions: closure_5(AlertActions, obj2) };
-  const AlertModal = userId(6052).AlertModal;
+  const AlertModal = userId(6053).AlertModal;
   intl = userId(1112).intl;
   intl2 = userId(1112).intl;
   obj2 = { children: items1 };
-  AlertActions = userId(6052).AlertActions;
+  AlertActions = userId(6053).AlertActions;
   let obj3 = { variant: "destructive", text: intl3.string(userId(1112).t.RLcE6x), onPress: callback };
-  const AlertActionButton = userId(6052).AlertActionButton;
+  const AlertActionButton = userId(6053).AlertActionButton;
   intl3 = userId(1112).intl;
   items1 = [closure_4(AlertActionButton, obj3, "confirm-remove"), ];
   const obj4 = { variant: "secondary", text: intl4.string(userId(1112).t["eN6+rI"]) };
-  const AlertActionButton2 = userId(6052).AlertActionButton;
+  const AlertActionButton2 = userId(6053).AlertActionButton;
   intl4 = userId(1112).intl;
   items1[1] = closure_4(AlertActionButton2, obj4, "nevermind");
   return closure_4(AlertModal, obj);

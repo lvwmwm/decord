@@ -1,16 +1,16 @@
 // Module ID: 10145
 // Function ID: 10146
 // Name: VideoRenderer
-// Dependencies: [32, 19, 17, 21, 5043, 5968, 10146, 10148, 1495, 1379, 8911, 10150, 10151, 10153, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 5969, 10146, 10148, 1496, 1380, 8911, 10150, 10151, 10153, 2]
 
 // Module 10145 (VideoRenderer)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import useWindowDimensions from "useWindowDimensions" /* 1495 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import useWindowDimensions from "useWindowDimensions" /* 1496 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -72,7 +72,7 @@ const memoResult = react.memo(function VideoRenderer(gestureEnabled) {
   let tmp2 = onReady();
   let tmp3 = resizeMode;
   const tmp4 = dependencyMap;
-  let obj = resizeMode(5968);
+  let obj = resizeMode(5969);
   const surfaceDirectRendererExperiment = obj.useSurfaceDirectRendererExperiment(userId, { location: "VideoRenderer" });
   let tmp6 = first1(react.useState(0), 2);
   let width = tmp6[0];
@@ -255,7 +255,7 @@ const memoResult = react.memo(function VideoRenderer(gestureEnabled) {
     tmp35 = closure_8(tmp18(10150), obj3);
   }
   const tmp37 = store === tmp3(8911).OrientationType.PORTRAIT;
-  const tmp3Result = tmp3(1379);
+  const tmp3Result = tmp3(1380);
   if (tmp3Result.isAndroid()) {
     const obj4 = { onLayout: callback2, style: items10, children: items12 };
     items10 = [tmp2.center, closure_6.absoluteFillObject];

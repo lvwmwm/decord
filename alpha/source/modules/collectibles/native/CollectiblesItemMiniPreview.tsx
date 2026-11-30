@@ -1,17 +1,17 @@
 // Module ID: 11287
 // Function ID: 11288
 // Name: CollectiblesItemMiniPreview
-// Dependencies: [19, 17, 6316, 2111, 6317, 6318, 9507, 9468, 21, 575, 5043, 9418, 11171, 5730, 11172, 9471, 2110, 9480, 2]
+// Dependencies: [19, 17, 6317, 2112, 6318, 6319, 9507, 9468, 21, 575, 5044, 9418, 11171, 5731, 11172, 9471, 2111, 9480, 2]
 
 // Module 11287 (CollectiblesItemMiniPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import utils from "utils" /* 2110 */;
-import NameplateRecord from "NameplateRecord" /* 2111 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 6316 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 6317 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 6318 */;
+import utils from "utils" /* 2111 */;
+import NameplateRecord from "NameplateRecord" /* 2112 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 6317 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 6318 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 6319 */;
 import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9418 */;
 import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 9468 */;
 import ProfileEffectDefault from "ProfileEffect" /* 9471 */;
@@ -21,7 +21,7 @@ import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 1117
 import _modDef11172 from "module_11172" /* 11172 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;

@@ -1,21 +1,21 @@
 // Module ID: 11226
 // Function ID: 11227
 // Name: CollectiblesBadges
-// Dependencies: [19, 17, 1389, 21, 5043, 575, 5634, 1112, 9709, 7161, 9638, 2]
+// Dependencies: [19, 17, 1390, 21, 5044, 575, 5635, 1112, 9709, 7162, 9638, 2]
 // Exports: IconBadgePill, IconTextBadge, LimitedTimeBadge, LockBadge, NewBadge, PremiumBadge
 
 // Module 11226 (CollectiblesBadges)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import LockIcon3 from "LockIcon" /* 7161 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import LockIcon3 from "LockIcon" /* 7162 */;
 import NitroWheelIcon3 from "NitroWheelIcon" /* 9638 */;
 import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 9709 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

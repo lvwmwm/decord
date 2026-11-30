@@ -1,7 +1,7 @@
 // Module ID: 15667
 // Function ID: 15668
 // Name: ToRawPrecision
-// Dependencies: [1158, 15648, 15649, 15651, 15661]
+// Dependencies: [1159, 15648, 15649, 15651, 15661]
 // Exports: ToRawPrecision
 
 // Module 15667 (ToRawPrecision)
@@ -9,9 +9,9 @@ import _mod15648 from "module_15648" /* 15648 */;
 import UNICODE_EXTENSION_SEQUENCE_REGEX from "UNICODE_EXTENSION_SEQUENCE_REGEX" /* 15649 */;
 import TEN from "TEN" /* 15651 */;
 import ApplyUnsignedRoundingMode from "ApplyUnsignedRoundingMode" /* 15661 */;
-import module_1158 from "module_1158" /* 1158 */;
+import module_1159 from "module_1159" /* 1159 */;
 
-const module_15648 = module_1158.__importDefault(_mod15648);
+const module_15648 = module_1159.__importDefault(_mod15648);
 
 export function ToRawPrecision(ZERO, minimumSignificantDigits, maximumSignificantDigits, result) {
   let ceilResult1;

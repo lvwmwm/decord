@@ -1,13 +1,13 @@
 // Module ID: 19392
 // Function ID: 19393
 // Name: AppComponents
-// Dependencies: [21, 18642, 1379, 5219, 18387, 19282, 5234, 19301, 10595, 15471, 6052, 19393, 5053, 19401, 19411, 19420, 19447, 19461, 19629, 2]
+// Dependencies: [21, 18642, 1380, 5220, 18387, 19282, 5235, 19301, 10595, 15471, 6053, 19393, 5054, 19401, 19411, 19420, 19447, 19461, 19629, 2]
 
 // Module 19392 (AppComponents)
-import AccessibilityAnnouncerLiveRegion from "AccessibilityAnnouncerLiveRegion" /* 5053 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5219 */;
-import PortalKeyboard from "PortalKeyboard" /* 5234 */;
-import AlertModal from "AlertModal" /* 6052 */;
+import AccessibilityAnnouncerLiveRegion from "AccessibilityAnnouncerLiveRegion" /* 5054 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
+import PortalKeyboard from "PortalKeyboard" /* 5235 */;
+import AlertModal from "AlertModal" /* 6053 */;
 import NotificationsDefault from "Notifications" /* 10595 */;
 import ContextMenuContainer from "ContextMenuContainer" /* 15471 */;
 import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 18642 */;
@@ -21,7 +21,7 @@ import FramePanelContainerDefault from "FramePanelContainer" /* 19447 */;
 import VoicePanelContainerDefault from "VoicePanelContainer" /* 19461 */;
 import MediaPlaybackPanelContainerDefault from "MediaPlaybackPanelContainer" /* 19629 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1379 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
 import AppFreezer_mod from "AppFreezer" /* 18387 */;
 import size from "module_2" /* 2 */;
 

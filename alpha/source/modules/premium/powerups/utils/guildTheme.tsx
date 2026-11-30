@@ -1,13 +1,13 @@
 // Module ID: 13497
 // Function ID: 13498
 // Name: guildTheme
-// Dependencies: [8297, 8298, 504, 8301, 13498, 13493, 2]
+// Dependencies: [8298, 8299, 504, 8302, 13498, 13493, 2]
 // Exports: shouldShowGuildThemeRollback, useShouldShowGuildThemeRollback
 
 // Module 13497 (guildTheme)
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8298 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8299 */;
 import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13498 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8297 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8298 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -26,7 +26,7 @@ export function useShouldShowGuildThemeRollback(guildId, useMarketablePowerupPer
   const stateFromStores = obj.useStateFromStores(items, () => GuildPowerupsStore.getStateForGuild(guildId));
   let tmp4;
   if (stateFromStores != null) {
-    tmp4 = stateFromStores.allPowerups[tmp(undefined, 8301).GUILD_POWERUP_GUILD_THEME_SKU_ID];
+    tmp4 = stateFromStores.allPowerups[tmp(undefined, 8302).GUILD_POWERUP_GUILD_THEME_SKU_ID];
   }
   const tmp5 = usePowerupActiveStatusDefault(guildId, tmp4);
   const tmpResult = require("ServerThemeExperiment");

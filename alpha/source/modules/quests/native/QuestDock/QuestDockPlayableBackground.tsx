@@ -1,19 +1,19 @@
 // Module ID: 16826
 // Function ID: 16827
 // Name: QuestDockPlayableBackground
-// Dependencies: [19, 17, 16693, 6871, 16695, 21, 5043, 563, 16812, 16814, 16729, 9905, 5607, 575, 671, 16811, 2]
+// Dependencies: [19, 17, 16693, 6872, 16695, 21, 5044, 563, 16812, 16814, 16729, 9905, 5608, 575, 671, 16811, 2]
 
 // Module 16826 (QuestDockPlayableBackground)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import QuestConstants from "QuestConstants" /* 6871 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
 import AssetUtils from "AssetUtils" /* 9905 */;
 import QuestDockConstants from "QuestDockConstants" /* 16695 */;
 import react from "react" /* 19 */;
 import QuestDockStore from "QuestDockStore" /* 16693 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 function QuestDockBackgroundSmokeArt() {
@@ -57,7 +57,7 @@ const memoResult = react.memo(function QuestDockPlayableBackground(previewImageU
     const obj = AssetUtils;
     return obj.getMimetype(questDockPlayable.videoPreview);
   }, items);
-  const obj2 = questDockPlayable(5607);
+  const obj2 = questDockPlayable(5608);
   token = obj2.useToken(token(575).colors.BACKGROUND_BRAND);
   const items1 = [token];
   const memo1 = react.useMemo(() => {

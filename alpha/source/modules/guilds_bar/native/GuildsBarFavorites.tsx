@@ -1,7 +1,7 @@
 // Module ID: 18114
 // Function ID: 18115
 // Name: GuildsBarFavorites
-// Dependencies: [19, 4895, 1071, 21, 18098, 10744, 504, 18115, 18101, 18051, 17877, 1112, 18116, 9769, 575, 2]
+// Dependencies: [19, 4896, 1071, 21, 18098, 10744, 504, 18115, 18101, 18051, 17877, 1112, 18116, 9769, 575, 2]
 
 // Module 18114 (GuildsBarFavorites)
 import Fragment from "Fragment" /* 21 */;
@@ -15,7 +15,7 @@ import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18098
 import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /* 18101 */;
 import useFavoritesGuildUnreadsDefault from "useFavoritesGuildUnreads" /* 18115 */;
 import react from "react" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 4895 */;
+import FavoriteStore from "FavoriteStore" /* 4896 */;
 import size from "module_2" /* 2 */;
 
 const GuildsBarAnimatedItemWrapperDefault = GuildsBarAnimatedItemWrapper;

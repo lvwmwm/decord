@@ -1,12 +1,12 @@
 // Module ID: 9875
 // Function ID: 9876
 // Name: openBadgeDetailsSheet
-// Dependencies: [5257, 9876, 2120, 2]
+// Dependencies: [5258, 9876, 2121, 2]
 // Exports: openBadgeDetailsSheet
 
 // Module 9875 (openBadgeDetailsSheet)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "badge-details";

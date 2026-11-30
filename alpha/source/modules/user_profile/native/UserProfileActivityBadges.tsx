@@ -1,23 +1,23 @@
 // Module ID: 14911
 // Function ID: 14912
 // Name: UserProfileActivityBadges
-// Dependencies: [19, 17, 21, 5043, 14682, 8401, 7666, 7172, 6015, 11371, 10311, 7756, 14912, 14913, 575, 14914, 8589, 7155, 5634, 12208, 2]
+// Dependencies: [19, 17, 21, 5044, 14682, 8402, 7667, 7173, 6016, 11371, 10311, 7757, 14912, 14913, 575, 14914, 8590, 7156, 5635, 12208, 2]
 // Exports: EpisodeBadge, PartyBadge, TimestampBadge
 
 // Module 14911 (UserProfileActivityBadges)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ActivityTypes from "ActivityTypes" /* 6015 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 7666 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 8401 */;
-import utils from "utils" /* 8589 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ActivityTypes from "ActivityTypes" /* 6016 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 7667 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 8402 */;
+import utils from "utils" /* 8590 */;
 import useTimestampTickedNow from "useTimestampTickedNow" /* 14912 */;
 import shouldShowActivityTimeBarDefault from "shouldShowActivityTimeBar" /* 14913 */;
 import Badges from "Badges" /* 14914 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -73,11 +73,11 @@ export function TimestampBadge(activity) {
             } else if (activity.type === ActivityTypes.ActivityTypes.LISTENING) {
               AppsIcon = tmp2(10311).MusicIcon;
             } else {
-              AppsIcon = tmp2(7756).GameControllerIcon;
+              AppsIcon = tmp2(7757).GameControllerIcon;
             }
           }
         }
-        AppsIcon = tmp2(7172).AppsIcon;
+        AppsIcon = tmp2(7173).AppsIcon;
       }
       const obj2 = { style: tmp.container, children: items };
       const obj3 = { size: "xxs", color: nativeDefault.colors.TEXT_FEEDBACK_POSITIVE };
@@ -102,7 +102,7 @@ export function PartyBadge(activity) {
       if (null != richGameStateBadgeText) {
         const obj = { style: tmp.container, children: items };
         const obj2 = { size: "xxs", color: nativeDefault.colors.TEXT_MUTED };
-        const GroupIcon = tmp9(7155).GroupIcon;
+        const GroupIcon = tmp9(7156).GroupIcon;
         items = [React3(GroupIcon, obj2), ];
         const obj3 = { variant: "body-sm/medium", color: "text-muted", children: richGameStateBadgeText };
         items[1] = React3(Text_Text.Text, obj3);

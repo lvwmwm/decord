@@ -1,25 +1,25 @@
 // Module ID: 13219
 // Function ID: 13220
 // Name: ChatInputSendButton
-// Dependencies: [32, 19, 17, 5044, 8351, 12969, 21, 5043, 575, 5607, 13208, 13220, 13201, 5741, 1112, 504, 5104, 13225, 1654, 2]
+// Dependencies: [32, 19, 17, 5045, 8352, 12969, 21, 5044, 575, 5608, 13208, 13220, 13201, 5742, 1112, 504, 5105, 13225, 1655, 2]
 
 // Module 13219 (ChatInputSendButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import _modDef1654 from "module_1654" /* 1654 */;
-import useToken from "useToken" /* 5607 */;
-import SendMessageIcon from "SendMessageIcon" /* 5741 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import useToken from "useToken" /* 5608 */;
+import SendMessageIcon from "SendMessageIcon" /* 5742 */;
 import ChatInputConstants from "ChatInputConstants" /* 12969 */;
 import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13201 */;
 import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13208 */;
 import useChatInputFloatingWidthDefault from "useChatInputFloatingWidth" /* 13225 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import SlowmodeStore from "SlowmodeStore" /* 8351 */;
-import createStyles from "createStyles" /* 5043 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import SlowmodeStore from "SlowmodeStore" /* 8352 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -62,11 +62,11 @@ class ChatInputSendButton {
     react = undefined;
     canSendVoiceMessage = undefined;
     const ref = channel.ref;
-    let obj = channel(5607);
+    let obj = channel(5608);
     const token = obj.useToken(onSendMessage(575).modules.mobile.CHAT_INPUT_SEND_BUTTON_WIDTH);
-    const obj2 = channel(5607);
+    const obj2 = channel(5608);
     const token1 = obj2.useToken(onSendMessage(575).modules.mobile.CHAT_INPUT_SEND_BUTTON_HEIGHT);
-    const obj3 = channel(5607);
+    const obj3 = channel(5608);
     const token2 = obj3.useToken(onSendMessage(575).modules.mobile.CHAT_INPUT_ACTION_BUTTON_MARGIN);
     let items = [AccessibilityStore];
     const tmp7 = closure_11(token, token1);
@@ -113,14 +113,14 @@ class ChatInputSendButton {
         tmp15Result = tmp15(tmp3(13220), obj8);
       } else {
         ({ button: obj11.style, buttonActive: obj11.activeStyle, iconActive: obj11.activeIconStyle } = tmp7);
-        const obj9 = { active: true, style: null, activeStyle: null, activeIconStyle: null, IconComponent: channel(5741).SendMessageIcon, accessibilityLabel: intl.string(channel(1112).t.TXNS7S), onPress: onSendMessage, disabled: !tmp12 };
+        const obj9 = { active: true, style: null, activeStyle: null, activeIconStyle: null, IconComponent: channel(5742).SendMessageIcon, accessibilityLabel: intl.string(channel(1112).t.TXNS7S), onPress: onSendMessage, disabled: !tmp12 };
         const tmp3Result = onSendMessage(13201);
         intl = tmp(1112).intl;
         tmp15Result = tmp15(tmp3Result, obj9);
       }
       return <tmp19 style={size}>{tmp15Result}</tmp19>;
     } else {
-      return <FloatingSlot buttonWidth={token} buttonHeight={token1} buttonMargin={token2} sendVoiceMessageEnabled={canSendVoiceMessage}>{jsx(channel(5104).TransitionGroup, { items: memo, renderItem: renderChatInputSendButton, getItemKey: getChatInputSendButtonItemKey })}</FloatingSlot>;
+      return <FloatingSlot buttonWidth={token} buttonHeight={token1} buttonMargin={token2} sendVoiceMessageEnabled={canSendVoiceMessage}>{jsx(channel(5105).TransitionGroup, { items: memo, renderItem: renderChatInputSendButton, getItemKey: getChatInputSendButtonItemKey })}</FloatingSlot>;
     }
   }
 }
@@ -136,7 +136,7 @@ function FloatingSlot(arg0) {
   const obj = { expanded: !sendVoiceMessageEnabled, collapsedWidth: buttonHeight + 2 * buttonMargin, expandedWidth: buttonWidth + 2 * buttonMargin };
   items[0] = { height: buttonHeight };
   items[1] = useChatInputFloatingWidthDefault(obj).animatedStyle;
-  return jsx(_modDef1654.View, { style: items, children });
+  return jsx(_modDef1655.View, { style: items, children });
 }
 let react = react_mod;
 const View = react_native.View;

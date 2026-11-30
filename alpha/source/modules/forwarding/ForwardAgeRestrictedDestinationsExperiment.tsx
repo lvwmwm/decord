@@ -1,10 +1,10 @@
 // Module ID: 8964
 // Function ID: 8965
 // Name: ForwardAgeRestrictedDestinationsExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1453, 2]
 
 // Module 8964 (ForwardAgeRestrictedDestinationsExperiment)
-import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1452 */;
+import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,11 +1,11 @@
 // Module ID: 18493
 // Function ID: 18494
 // Name: conjureSharingMode
-// Dependencies: [6935, 18494, 2]
+// Dependencies: [6936, 18494, 2]
 // Exports: conjureSharingChange, conjureSharingMode
 
 // Module 18493 (conjureSharingMode)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6935 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
 import conjureSharingFlags from "conjureSharingFlags" /* 18494 */;
 import size from "module_2" /* 2 */;
 

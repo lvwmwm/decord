@@ -1,7 +1,7 @@
 // Module ID: 20188
 // Function ID: 20189
 // Name: GuildSettingsModalAnalytics
-// Dependencies: [5, 19, 17, 2189, 1071, 21, 5043, 575, 504, 20189, 1256, 11641, 11645, 6115, 5634, 1112, 7941, 5641, 20208, 5617, 2]
+// Dependencies: [5, 19, 17, 2190, 1071, 21, 5044, 575, 504, 20189, 1257, 11641, 11645, 6116, 5635, 1112, 7942, 5642, 20208, 5618, 2]
 // Exports: default
 
 // Module 20188 (GuildSettingsModalAnalytics)
@@ -10,10 +10,10 @@ import nativeDefault from "native" /* 575 */;
 import GuildSettingsAnalyticsCardDefault from "GuildSettingsAnalyticsCard" /* 20208 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c1;
@@ -121,9 +121,9 @@ export default function GuildSettingsModalAnalytics(guildId) {
     }
   }), items1);
   obj4 = { spacing: nativeDefault.space.PX_16, children: items3 };
-  Stack = guildId(6115).Stack;
+  Stack = guildId(6116).Stack;
   let obj5 = { variant: "body-sm/medium", color: "text-default", children: str.trim() };
-  const Text = guildId(5634).Text;
+  const Text = guildId(5635).Text;
   const intl = guildId(1112).intl;
   str = intl.string(guildId(1112).t.NIZ60a);
   items3 = [closure_9(Text, obj5), , , , ];
@@ -133,21 +133,21 @@ export default function GuildSettingsModalAnalytics(guildId) {
   if (null != notice) {
     const obj7 = { type: null, message: null, role: null };
     ({ type: obj6.type, message: obj6.message, role: obj6.role } = notice);
-    tmp9Result = tmp9(tmp2(7941).InlineNotice, obj7);
+    tmp9Result = tmp9(tmp2(7942).InlineNotice, obj7);
   }
   items3[1] = tmp9Result;
   const obj8 = { variant: "body-sm/medium", color: "text-muted", children: intl2.string(tmp2(1112).t.A5vswv) };
-  const Text2 = tmp2(5634).Text;
+  const Text2 = tmp2(5635).Text;
   intl2 = tmp2(1112).intl;
   items3[2] = closure_9(Text2, obj8);
   const obj9 = { text: intl3.string(tmp2(1112).t.Uskgxx), onPress: callback };
-  const Button = tmp2(5641).Button;
+  const Button = tmp2(5642).Button;
   intl3 = tmp2(1112).intl;
   items3[3] = closure_9(Button, obj9);
   let tmp7Result = null;
   if (null != analytics) {
     const obj10 = { spacing: nativeDefault.space.PX_8, children: items4 };
-    const Stack2 = tmp2(6115).Stack;
+    const Stack2 = tmp2(6116).Stack;
     const obj11 = { metricKey: "visitors", title: intl4.string(tmp2(1112).t.i0NorT), description: intl5.string(tmp2(1112).t.KiRbLJ) };
     const tmp11Result = GuildSettingsAnalyticsCardDefault;
     intl4 = tmp2(1112).intl;
@@ -179,6 +179,6 @@ export default function GuildSettingsModalAnalytics(guildId) {
   }
   const obj15 = { children: items5 };
   items3[4] = tmp7Result;
-  items5 = [tmp9(tmp10, obj3), tmp9(tmp2(5617).NavScrim, {})];
+  items5 = [tmp9(tmp10, obj3), tmp9(tmp2(5618).NavScrim, {})];
   return closure_10(tmp8, obj15);
 };

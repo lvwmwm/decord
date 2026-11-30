@@ -1,16 +1,16 @@
 // Module ID: 10636
 // Function ID: 10637
 // Name: InAppNotificationContainer
-// Dependencies: [32, 19, 17, 10276, 10629, 1071, 21, 1654, 5043, 10637, 10686, 10689, 10690, 10735, 10736, 11722, 11759, 11762, 11763, 1359, 11765, 10628, 504, 5604, 5253, 1707, 1256, 5303, 5644, 1186, 7480, 10667, 2]
+// Dependencies: [32, 19, 17, 10276, 10629, 1071, 21, 1655, 5044, 10637, 10686, 10689, 10690, 10735, 10736, 11722, 11759, 11762, 11763, 1360, 11765, 10628, 504, 5605, 5254, 1708, 1257, 5304, 5645, 1187, 7481, 10667, 2]
 // Exports: default
 
 // Module 10636 (InAppNotificationContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import _mod1707 from "module_1707" /* 1707 */;
-import timing_timing from "timing/timing" /* 5253 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import timing_timing from "timing/timing" /* 5254 */;
 import InAppNotificationUtils from "InAppNotificationUtils" /* 10628 */;
 import MessageNotificationDefault from "MessageNotification" /* 10637 */;
 import MessageFailedToSendNotificationDefault from "MessageFailedToSendNotification" /* 10686 */;
@@ -27,7 +27,7 @@ import react from "react" /* 19 */;
 import NativeMenuStore from "NativeMenuStore" /* 10276 */;
 import InAppNotificationConstants from "InAppNotificationConstants" /* 10629 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let set, set2;
@@ -77,8 +77,8 @@ const StyleSheet = react_native.StyleSheet;
 ({ DEFAULT_ANIMATION_TIMING: metroImportDefault, extrapolateConfig: metroImportAll, MIN_SWIPE_DISTANCE: c9, MIN_SWIPE_VELOCITY: c10, PAN_INPUT_RANGE: unpackModuleId, NOTIFICATION_CONTAINER_MARGIN } = InAppNotificationConstants);
 ({ InAppNotificationTypes: closure_12, AnalyticEvents: map1 } = Constants);
 const jsx = Fragment.jsx;
-let obj = { duration: 200, easing: Easing.in(_mod1654.Easing.ease) };
-Easing = _mod1654.Easing;
+let obj = { duration: 200, easing: Easing.in(_mod1655.Easing.ease) };
+Easing = _mod1655.Easing;
 let obj2 = { safeAreaContainer: { position: "absolute", left: 0, right: 0, backgroundColor: "transparent", marginTop: 8, top: 0, bottom: 0 }, animatedContainer: { marginLeft: NOTIFICATION_CONTAINER_MARGIN, marginRight: NOTIFICATION_CONTAINER_MARGIN } };
 let closure_16 = createStyles.createStyles(obj2);
 let closure_18 = { code: "(function InAppNotificationContainerTsx1(){let[scheduleOnRN,setInitialized]=this.__closure;return scheduleOnRN(setInitialized,true);})" };
@@ -194,7 +194,7 @@ export default function InAppNotificationContainer(notification) {
     set = sharedValue3.set;
     const withTiming = timing_timing.withTiming;
     timing_timing;
-    items[1] = _mod1707.scheduleOnRN;
+    items[1] = _mod1708.scheduleOnRN;
     items[2] = closure_9;
     let c0;
     let c1;

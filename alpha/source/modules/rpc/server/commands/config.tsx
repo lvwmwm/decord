@@ -1,12 +1,12 @@
 // Module ID: 15895
 // Function ID: 15896
 // Name: commands/config
-// Dependencies: [5797, 1071, 15881, 7644, 572, 2]
+// Dependencies: [5798, 1071, 15881, 7645, 572, 2]
 
 // Module 15895 (commands/config)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import RPCErrorDefault from "RPCError" /* 7644 */;
-import Constants_mod from "Constants" /* 5797 */;
+import RPCErrorDefault from "RPCError" /* 7645 */;
+import Constants_mod from "Constants" /* 5798 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 15881 */;
 import size from "module_2" /* 2 */;

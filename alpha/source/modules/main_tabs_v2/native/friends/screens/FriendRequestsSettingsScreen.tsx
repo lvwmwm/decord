@@ -1,7 +1,7 @@
 // Module ID: 19126
 // Function ID: 19127
 // Name: FriendRequestsSettingsScreen
-// Dependencies: [19, 17, 21, 5043, 575, 10593, 19127, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 10593, 19127, 2]
 // Exports: default
 
 // Module 19126 (FriendRequestsSettingsScreen)
@@ -11,7 +11,7 @@ import ThemedGradientDefault from "ThemedGradient" /* 10593 */;
 import UserSettingsFriendRequestsDefault from "UserSettingsFriendRequests" /* 19127 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3;

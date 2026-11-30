@@ -1,12 +1,12 @@
 // Module ID: 14860
 // Function ID: 14861
 // Name: UserProfileFixedBackground
-// Dependencies: [32, 19, 17, 21, 5104, 9490, 9527, 5598, 2]
+// Dependencies: [32, 19, 17, 21, 5105, 9490, 9527, 5599, 2]
 
 // Module 14860 (UserProfileFixedBackground)
 import Fragment from "Fragment" /* 21 */;
-import native from "native" /* 5104 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
+import native from "native" /* 5105 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
 import useUserProfileColors from "useUserProfileColors" /* 9490 */;
 import useUserProfileGradientColors from "useUserProfileGradientColors" /* 9527 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

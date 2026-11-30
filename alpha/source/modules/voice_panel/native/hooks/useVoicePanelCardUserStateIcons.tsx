@@ -1,19 +1,19 @@
 // Module ID: 19497
 // Function ID: 19498
 // Name: useVoicePanelCardUserStateIcons
-// Dependencies: [19, 6853, 4892, 5851, 5691, 5693, 11791, 8650, 563, 10536, 5868, 10393, 17977, 10273, 19466, 5725, 1112, 7278, 575, 2]
+// Dependencies: [19, 6854, 4893, 5852, 5692, 5694, 11791, 8651, 563, 10536, 5869, 10393, 17977, 10273, 19466, 5726, 1112, 7279, 575, 2]
 // Exports: default
 
 // Module 19497 (useVoicePanelCardUserStateIcons)
-import CallConstants from "CallConstants" /* 5693 */;
-import VoiceStateIconUtils from "VoiceStateIconUtils" /* 8650 */;
+import CallConstants from "CallConstants" /* 5694 */;
+import VoiceStateIconUtils from "VoiceStateIconUtils" /* 8651 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
 import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 19466 */;
 import react from "react" /* 19 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6853 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6854 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -61,8 +61,8 @@ export default function useVoicePanelCardUserStateIcons(arg0, id, guildId) {
   }
   muteDeafenIconState = useMuteDeafenIconState(tmp7, guildId);
   let tmp10;
-  const useVideoIconState = tmp4(8650).useVideoIconState;
-  tmp4(8650);
+  const useVideoIconState = tmp4(8651).useVideoIconState;
+  tmp4(8651);
   if (arg0 === tmp6.USER) {
     tmp10 = id;
   }
@@ -88,7 +88,7 @@ export default function useVoicePanelCardUserStateIcons(arg0, id, guildId) {
   if (arg0 === tmp6.STREAM) {
     tmp15 = id;
   }
-  const effectiveVolume = tmp2Result(tmp15, tmp4(5868).MediaEngineContextTypes.STREAM).effectiveVolume;
+  const effectiveVolume = tmp2Result(tmp15, tmp4(5869).MediaEngineContextTypes.STREAM).effectiveVolume;
   const tmp2Result2 = MobileAudioOutputExperimentDefault;
   showTileVolumeIndicator = tmp2Result2.useConfig({ location: "useVoicePanelCardUserStateIcons" }).showTileVolumeIndicator;
   if (showTileVolumeIndicator) {

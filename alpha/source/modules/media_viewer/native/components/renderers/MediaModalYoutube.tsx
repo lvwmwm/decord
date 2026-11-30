@@ -1,7 +1,7 @@
 // Module ID: 14150
 // Function ID: 14151
 // Name: MediaModalYoutube
-// Dependencies: [32, 19, 2119, 1071, 21, 8879, 6831, 8807, 8811, 14151, 1379, 2]
+// Dependencies: [32, 19, 2120, 1071, 21, 8879, 6832, 8807, 8811, 14151, 1380, 2]
 
 // Module 14150 (MediaModalYoutube)
 import Fragment from "Fragment" /* 21 */;
@@ -9,7 +9,7 @@ import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8807 */
 import MediaModalWebViewBase from "MediaModalWebViewBase" /* 8879 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AppStateStore from "AppStateStore" /* 2119 */;
+import AppStateStore from "AppStateStore" /* 2120 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -47,9 +47,9 @@ const memoResult = react.memo(function MediaModalYoutube(visible) {
   [playerState, dependencyMap] = react.useState(visible(8879).PlayerState.UNREADY);
   [first1, _slicedToArray] = react.useState(undefined);
   let tmp7 = playerState;
-  const tmp8 = playerState(6831)(playerState);
+  const tmp8 = playerState(6832)(playerState);
   react = tmp8;
-  const tmp9 = playerState(6831)(visible);
+  const tmp9 = playerState(6832)(visible);
   let closure_5 = tmp9;
   const ref = react.useRef(null);
   const effect = react.useEffect(() => {
@@ -172,7 +172,7 @@ const memoResult = react.memo(function MediaModalYoutube(visible) {
         return jsx(tmp7(14151), { videoId: youtubeVideoIdFromURI.videoId });
       }
     }
-    const tmpResult2 = tmp(1379);
+    const tmpResult2 = tmp(1380);
     const isAndroidResult = tmpResult2.isAndroid();
     let tmp17 = jsx;
     let str2 = "";

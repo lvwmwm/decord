@@ -1,24 +1,24 @@
 // Module ID: 19582
 // Function ID: 19583
 // Name: VoicePanelFloatingCTAContainer
-// Dependencies: [32, 19, 4892, 11792, 11795, 1082, 21, 13162, 575, 5043, 6115, 8090, 5104, 11791, 19469, 9563, 563, 19466, 19583, 1654, 13236, 11546, 5644, 11077, 2]
+// Dependencies: [32, 19, 4893, 11792, 11795, 1082, 21, 13162, 575, 5044, 6116, 8091, 5105, 11791, 19469, 9563, 563, 19466, 19583, 1655, 13236, 11546, 5645, 11077, 2]
 // Exports: getFloatingCTATotalViewHeight, renderVoicePanelFloatingCTA
 
 // Module 19582 (VoicePanelFloatingCTAContainer)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import native from "native" /* 5104 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
-import RowButton2 from "RowButton" /* 8090 */;
+import native from "native" /* 5105 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
+import RowButton2 from "RowButton" /* 8091 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11792 */;
 import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11795 */;
 import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13162 */;
 import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 19466 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import createStyles from "createStyles" /* 5043 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let rect;

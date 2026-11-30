@@ -1,20 +1,20 @@
 // Module ID: 16857
 // Function ID: 16858
 // Name: GuildRoleSubscriptionTierTemplatesUtils
-// Dependencies: [5, 19, 4892, 4968, 16852, 16858, 1071, 4899, 563, 1405, 572, 8526, 7617, 15309, 2]
+// Dependencies: [5, 19, 4893, 4969, 16852, 16858, 1071, 4900, 563, 1406, 572, 8527, 7618, 15309, 2]
 // Exports: announceCreateTemplateChannels, announceDeleteTemplateChannels, createChannelsFromTemplateTierBenefits, getTemplateTierCreationAnalyticsContext, isEligibleForNewBadge, useChannelWithTemplateFallback, useSuggestedUnusedPrices
 
 // Module 16857 (GuildRoleSubscriptionTierTemplatesUtils)
 import react from "react" /* 19 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import FlagUtilsAll from "FlagUtils" /* 1405 */;
-import ChannelConstants from "ChannelConstants" /* 4899 */;
-import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 7617 */;
+import FlagUtilsAll from "FlagUtils" /* 1406 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 7618 */;
 import GuildRoleSubscriptionEditStore from "GuildRoleSubscriptionEditStore" /* 16852 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 4968 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 4969 */;
 import GuildRoleSubscriptionTierTemplatesStore from "GuildRoleSubscriptionTierTemplatesStore" /* 16858 */;
 import size from "module_2" /* 2 */;
 

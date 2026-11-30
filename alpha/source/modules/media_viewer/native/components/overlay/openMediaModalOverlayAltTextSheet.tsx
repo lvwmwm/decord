@@ -1,12 +1,12 @@
 // Module ID: 12015
 // Function ID: 12016
 // Name: openMediaModalOverlayAltTextSheet
-// Dependencies: [5257, 12016, 2120, 2]
+// Dependencies: [5258, 12016, 2121, 2]
 // Exports: default
 
 // Module 12015 (openMediaModalOverlayAltTextSheet)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_viewer/native/components/overlay/openMediaModalOverlayAltTextSheet.tsx");

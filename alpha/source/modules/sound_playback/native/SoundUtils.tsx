@@ -1,18 +1,18 @@
 // Module ID: 10304
 // Function ID: 10305
 // Name: sound_playback/SoundUtils
-// Dependencies: [5, 17, 3, 1626, 10305, 10306, 559, 1379, 2]
+// Dependencies: [5, 17, 3, 1627, 10305, 10306, 559, 1380, 2]
 
 // Module 10304 (sound_playback/SoundUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import BackoffDefault from "Backoff" /* 559 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import _modDef10305 from "module_10305" /* 10305 */;
 import _modDef10306 from "module_10306" /* 10306 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import "MetaQuestUtils";
-import MetaQuestUtils_mod from "MetaQuestUtils" /* 1626 */;
+import MetaQuestUtils_mod from "MetaQuestUtils" /* 1627 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2;

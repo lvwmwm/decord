@@ -1,16 +1,16 @@
 // Module ID: 15663
 // Function ID: 15664
 // Name: ComputeExponent
-// Dependencies: [1158, 15648, 15664, 15665]
+// Dependencies: [1159, 15648, 15664, 15665]
 // Exports: ComputeExponent
 
 // Module 15663 (ComputeExponent)
 import _mod15648 from "module_15648" /* 15648 */;
 import ComputeExponentForMagnitude from "ComputeExponentForMagnitude" /* 15664 */;
 import FormatNumericToString from "FormatNumericToString" /* 15665 */;
-import module_1158 from "module_1158" /* 1158 */;
+import module_1159 from "module_1159" /* 1159 */;
 
-const module_15648 = module_1158.__importDefault(_mod15648);
+const module_15648 = module_1159.__importDefault(_mod15648);
 
 export function ComputeExponent(internalSlots, timesResult) {
   if (timesResult.isZero()) {

@@ -1,13 +1,13 @@
 // Module ID: 9521
 // Function ID: 9522
 // Name: UserProfileAvatar
-// Dependencies: [19, 17, 6137, 7557, 21, 9488, 9522, 6381, 9525, 1112, 2]
+// Dependencies: [19, 17, 6138, 7558, 21, 9488, 9522, 6382, 9525, 1112, 2]
 // Exports: OpenableUserProfileAvatar
 
 // Module 9521 (UserProfileAvatar)
 import react_native from "react-native" /* 17 */;
-import Constants from "Constants" /* 6137 */;
-import Constants2 from "Constants" /* 7557 */;
+import Constants from "Constants" /* 6138 */;
+import Constants2 from "Constants" /* 7558 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9488 */;
 import HeaderAvatarDefault from "HeaderAvatar" /* 9522 */;
 import openUserProfileAvatarMediaViewerDefault from "openUserProfileAvatarMediaViewer" /* 9525 */;

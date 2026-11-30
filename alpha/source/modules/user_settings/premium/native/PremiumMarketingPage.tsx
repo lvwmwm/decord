@@ -1,21 +1,21 @@
 // Module ID: 13927
 // Function ID: 13928
 // Name: PremiumMarketingPage
-// Dependencies: [32, 19, 17, 1387, 1071, 4889, 21, 5043, 575, 6868, 13928, 13911, 13912, 1501, 6379, 13921, 1629, 13929, 1654, 9400, 9167, 5075, 4876, 4877, 13930, 1112, 13242, 2174, 504, 9137, 9160, 13931, 13932, 9406, 13935, 9696, 13940, 13945, 13962, 7353, 1256, 13965, 2]
+// Dependencies: [32, 19, 17, 1388, 1071, 4890, 21, 5044, 575, 6869, 13928, 13911, 13912, 1502, 6380, 13921, 1630, 13929, 1655, 9400, 9167, 5076, 4877, 4878, 13930, 1112, 13242, 2175, 504, 9137, 9160, 13931, 13932, 9406, 13935, 9696, 13940, 13945, 13962, 7354, 1257, 13965, 2]
 // Exports: default
 
 // Module 13927 (PremiumMarketingPage)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 4877 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5075 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6379 */;
-import LegacyTokens from "LegacyTokens" /* 6868 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 4878 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5076 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
+import LegacyTokens from "LegacyTokens" /* 6869 */;
 import MarketingPageBannerTileDefault from "MarketingPageBannerTile" /* 9406 */;
 import NitroMobileRefreshExperiment from "NitroMobileRefreshExperiment" /* 13928 */;
 import PremiumMarketingFloatingSubscribeExperimentDefault from "PremiumMarketingFloatingSubscribeExperiment" /* 13929 */;
@@ -24,9 +24,9 @@ import HeaderDefault from "Header" /* 13932 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let navigation, set;
@@ -108,7 +108,7 @@ export default function PremiumMarketingPage(userHasSubscription) {
   const commonTriggerPoint = obj.useCommonTriggerPoint(userHasSubscription(13912).OpenNitroTriggerPoint);
   const tmp4 = bottom();
   let closure_8 = tmp4;
-  let obj2 = userHasSubscription(1501);
+  let obj2 = userHasSubscription(1502);
   navigation = obj2.useNavigation();
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   let obj3 = react;
@@ -130,7 +130,7 @@ export default function PremiumMarketingPage(userHasSubscription) {
   ref = obj3.useRef(0);
   ref2 = obj3.useRef(0);
   ref3 = obj3.useRef(0);
-  const tmpResult = tmp(1654);
+  const tmpResult = tmp(1655);
   sharedValue = tmpResult.useSharedValue(false);
   onLayout = obj3.useCallback((nativeEvent) => {
     const layout = nativeEvent.nativeEvent.layout;
@@ -315,7 +315,7 @@ export default function PremiumMarketingPage(userHasSubscription) {
   let obj6 = { style: items4, children: null };
   items4[2] = { paddingTop: num };
   let tmp21 = c11;
-  let items5 = [c11(tmp6(7353), {}), , ];
+  let items5 = [c11(tmp6(7354), {}), , ];
   let obj7 = {
     contentContainerStyle: tmp4.scrollContainer,
     onScroll: function handleScroll(nativeEvent) {

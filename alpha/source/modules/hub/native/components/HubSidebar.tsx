@@ -1,23 +1,23 @@
 // Module ID: 17948
 // Function ID: 17949
 // Name: HubSidebar
-// Dependencies: [19, 17, 4973, 4946, 1071, 6123, 21, 5043, 575, 13352, 1186, 504, 17949, 17950, 17233, 1112, 6126, 13800, 13264, 5733, 10430, 2]
+// Dependencies: [19, 17, 4974, 4947, 1071, 6124, 21, 5044, 575, 13352, 1187, 504, 17949, 17950, 17233, 1112, 6127, 13800, 13264, 5734, 10430, 2]
 // Exports: default
 
 // Module 17948 (HubSidebar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6123 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6124 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
 import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13264 */;
 import BaseChannelItem from "BaseChannelItem" /* 13352 */;
 import react from "react" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const BaseChannelItemDefault = BaseChannelItem;
@@ -51,7 +51,7 @@ function HubItem(arg0) {
   const tmp7 = BaseChannelItemDefault;
   if (null != unreadCount) {
     const obj2 = { value: unreadCount };
-    tmp6Result = tmp6(tmp5(1186).Badge, obj2);
+    tmp6Result = tmp6(tmp5(1187).Badge, obj2);
   }
   return metroImportDefault(tmp7, obj);
 }
@@ -125,7 +125,7 @@ export default function HubSidebar(guild) {
     intl2 = tmp(1112).intl;
     items4[2] = closure_7(HubItem, obj7);
     const obj8 = {
-      IconComponent: tmp(5733).UserPlusIcon,
+      IconComponent: tmp(5734).UserPlusIcon,
       label: intl3.string(tmp(1112).t.MJQOuJ),
       handleItemClick() {
           const obj = instant_invite_InstantInviteUtils;

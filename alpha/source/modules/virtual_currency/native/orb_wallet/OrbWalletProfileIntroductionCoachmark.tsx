@@ -1,12 +1,12 @@
 // Module ID: 19160
 // Function ID: 19161
 // Name: OrbWalletProfileIntroductionCoachmark
-// Dependencies: [19, 4889, 1112, 19161, 9569, 2]
+// Dependencies: [19, 4890, 1112, 19161, 9569, 2]
 // Exports: default
 
 // Module 19160 (OrbWalletProfileIntroductionCoachmark)
 import intl4 from "intl" /* 1112 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
 import _modDef19161 from "module_19161" /* 19161 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

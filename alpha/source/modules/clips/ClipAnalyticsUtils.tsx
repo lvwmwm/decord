@@ -1,21 +1,21 @@
-// Module ID: 8403
-// Function ID: 8404
+// Module ID: 8404
+// Function ID: 8405
 // Name: ClipAnalyticsUtils
-// Dependencies: [6029, 6813, 5851, 8404, 2139, 8131, 1071, 6816, 6038, 5933, 1256, 2]
+// Dependencies: [6030, 6814, 5852, 8405, 2140, 8132, 1071, 6817, 6039, 5934, 1257, 2]
 // Exports: getClipBaseProperties, getClipContextProperties, getClipSaveFailureAnalytics, getClipSavedAnalytics, getClipType, getPreSaveClipAnalytics, trackClipEdited
 
-// Module 8403 (ClipAnalyticsUtils)
+// Module 8404 (ClipAnalyticsUtils)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import isEqualDefault from "isEqual" /* 5933 */;
-import VideoQualityStats from "VideoQualityStats" /* 6038 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 6029 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8404 */;
-import ClipsStore from "ClipsStore" /* 2139 */;
-import ClipsConstants from "ClipsConstants" /* 8131 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import isEqualDefault from "isEqual" /* 5934 */;
+import VideoQualityStats from "VideoQualityStats" /* 6039 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 6030 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8405 */;
+import ClipsStore from "ClipsStore" /* 2140 */;
+import ClipsConstants from "ClipsConstants" /* 8132 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -76,69 +76,69 @@ function getPostSaveClipAnalytics(arg0, framesEncodedByEncoder) {
   if (num2 == null) {
     num2 = 0;
   }
-  num3 = map.get(tmp3(6038).Encoders.NVIDIA_DIRECT_3D);
+  num3 = map.get(tmp3(6039).Encoders.NVIDIA_DIRECT_3D);
   if (num3 == null) {
     num3 = 0;
   }
-  num4 = map.get(tmp3(6038).Encoders.OPENH264);
+  num4 = map.get(tmp3(6039).Encoders.OPENH264);
   if (num4 == null) {
     num4 = 0;
   }
-  num5 = map.get(tmp3(6038).Encoders.VIDEOTOOLBOX);
+  num5 = map.get(tmp3(6039).Encoders.VIDEOTOOLBOX);
   if (num5 == null) {
     num5 = 0;
   }
-  num6 = map.get(tmp3(6038).Encoders.AMD_DIRECT_3D);
+  num6 = map.get(tmp3(6039).Encoders.AMD_DIRECT_3D);
   if (num6 == null) {
     num6 = 0;
   }
-  num7 = map.get(tmp3(6038).Encoders.AMD_VAAPI);
+  num7 = map.get(tmp3(6039).Encoders.AMD_VAAPI);
   if (num7 == null) {
     num7 = 0;
   }
-  num8 = map.get(tmp3(6038).Encoders.INTEL);
+  num8 = map.get(tmp3(6039).Encoders.INTEL);
   if (num8 == null) {
     num8 = 0;
   }
-  num9 = map.get(tmp3(6038).Encoders.INTEL_DIRECT_3D);
+  num9 = map.get(tmp3(6039).Encoders.INTEL_DIRECT_3D);
   if (num9 == null) {
     num9 = 0;
   }
-  num10 = map.get(tmp3(6038).Encoders.WMF_DIRECT_3D_INTEL);
+  num10 = map.get(tmp3(6039).Encoders.WMF_DIRECT_3D_INTEL);
   if (num10 == null) {
     num10 = 0;
   }
-  num11 = map.get(tmp3(6038).Encoders.WMF_DIRECT_3D_NVIDIA);
+  num11 = map.get(tmp3(6039).Encoders.WMF_DIRECT_3D_NVIDIA);
   if (num11 == null) {
     num11 = 0;
   }
-  num12 = map.get(tmp3(6038).Encoders.WMF_DIRECT_3D_AMD);
+  num12 = map.get(tmp3(6039).Encoders.WMF_DIRECT_3D_AMD);
   if (num12 == null) {
     num12 = 0;
   }
-  let num13 = map.get(tmp3(6038).Encoders.WMF_DIRECT_3D);
+  let num13 = map.get(tmp3(6039).Encoders.WMF_DIRECT_3D);
   if (num13 == null) {
     num13 = 0;
   }
-  let num14 = map.get(tmp3(6038).Encoders.WMF_DIRECT_3D_INTEL);
+  let num14 = map.get(tmp3(6039).Encoders.WMF_DIRECT_3D_INTEL);
   if (num14 == null) {
     num14 = 0;
   }
   const sum = num13 + num14;
-  let num15 = map.get(tmp3(6038).Encoders.WMF_DIRECT_3D_NVIDIA);
+  let num15 = map.get(tmp3(6039).Encoders.WMF_DIRECT_3D_NVIDIA);
   if (num15 == null) {
     num15 = 0;
   }
   sum1 = sum + num15;
-  num16 = map.get(tmp3(6038).Encoders.WMF_DIRECT_3D_AMD);
+  num16 = map.get(tmp3(6039).Encoders.WMF_DIRECT_3D_AMD);
   if (num16 == null) {
     num16 = 0;
   }
-  num17 = map.get(tmp3(6038).Encoders.UNCATEGORIZED);
+  num17 = map.get(tmp3(6039).Encoders.UNCATEGORIZED);
   if (num17 == null) {
     num17 = 0;
   }
-  num18 = map.get(tmp3(6038).Encoders.UNKNOWN);
+  num18 = map.get(tmp3(6039).Encoders.UNKNOWN);
   if (num18 == null) {
     num18 = 0;
   }

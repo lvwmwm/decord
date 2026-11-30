@@ -1,19 +1,19 @@
 // Module ID: 9376
 // Function ID: 9377
 // Name: PremiumPerkCard
-// Dependencies: [19, 17, 1389, 1071, 21, 5649, 9377, 2174, 9378, 9379, 8109, 6380, 1112, 9381, 9382, 9383, 9384, 9385, 9386, 9387, 9388, 9389, 9390, 9391, 9392, 9393, 9394, 9395, 9396, 9397, 5634, 2188, 5043, 575, 5730, 9398, 5641, 2]
+// Dependencies: [19, 17, 1390, 1071, 21, 5650, 9377, 2175, 9378, 9379, 8110, 6381, 1112, 9381, 9382, 9383, 9384, 9385, 9386, 9387, 9388, 9389, 9390, 9391, 9392, 9393, 9394, 9395, 9396, 9397, 5635, 2189, 5044, 575, 5731, 9398, 5642, 2]
 // Exports: default, usePerkCardHeight, usePremiumPerkCard
 
 // Module 9376 (PremiumPerkCard)
 import nativeDefault from "native" /* 575 */;
 import intl38 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import useFontScale from "useFontScale" /* 5649 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
-import openUserSettings from "openUserSettings" /* 8109 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import useFontScale from "useFontScale" /* 5650 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
+import openUserSettings from "openUserSettings" /* 8110 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9381 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 9382 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 9383 */;
@@ -36,7 +36,7 @@ import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -46,7 +46,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let tmp12;
-const HelpdeskUtilsDefault = tmp12(2188);
+const HelpdeskUtilsDefault = tmp12(2189);
 ({ View: closure_4, ScrollView: hasOwnProperty } = react_native);
 const PremiumTypes = PremiumConstants.PremiumTypes;
 ({ HelpdeskArticles: metroImportDefault, UserSettingsSections: metroImportAll } = Constants);
@@ -124,7 +124,7 @@ export default function PremiumPerkCard(variant) {
       items1 = [React4(FastImageDefault, obj3), ];
       const obj4 = { style: tmp4.imageOverlayTextContainer, children: React4(Text, obj5) };
       obj5 = { style: tmp4.imageOverlayText, variant: "body-md/semibold", children: imageOverlayText.toUpperCase() };
-      Text = tmp6(5634).Text;
+      Text = tmp6(5635).Text;
       items1[1] = React4(React3, obj4);
       tmp15 = authStore(React3, obj2);
     } else {
@@ -142,7 +142,7 @@ export default function PremiumPerkCard(variant) {
   }
   if (null != description) {
     const obj8 = { variant: "body-sm/normal", children: description };
-    tmp20 = React4(tmp6(5634).Text, obj8);
+    tmp20 = React4(tmp6(5635).Text, obj8);
   } else {
     tmp20 = null;
     if (null != bodyComponent) {
@@ -250,7 +250,7 @@ export function usePremiumPerkCard() {
   const tmp = subscriptionPlansLoaded;
   let obj = subscriptionPlansLoaded(9377);
   subscriptionPlansLoaded = obj.useSubscriptionPlansLoaded();
-  let obj2 = subscriptionPlansLoaded(2174);
+  let obj2 = subscriptionPlansLoaded(2175);
   const maxFileSizeForPremiumType = obj2.getMaxFileSizeForPremiumType(PremiumTypes.TIER_2);
   let obj3 = subscriptionPlansLoaded(9378);
   const isUserEligibleForThirdPartyPerks = obj3.useIsUserEligibleForThirdPartyPerks();
@@ -348,7 +348,7 @@ export function usePremiumPerkCard() {
     stringResult = intl36.string(tmp(1112).t["/VzCKE"]);
   }
   obj23 = { variant: "body-sm/normal", children: format(prop, obj24) };
-  Text = tmp(5634).Text;
+  Text = tmp(5635).Text;
   const intl37 = tmp(1112).intl;
   format = intl37.format;
   obj24 = { termsLink: tmp12Result.getArticleURL(NITRO_2_POINT_0.NITRO_2_POINT_0) };

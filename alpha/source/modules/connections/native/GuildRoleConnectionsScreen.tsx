@@ -1,28 +1,28 @@
 // Module ID: 12062
 // Function ID: 12063
 // Name: GuildRoleConnectionsScreen
-// Dependencies: [32, 19, 17, 1406, 502, 4955, 4949, 1071, 21, 5043, 575, 1186, 5252, 504, 1256, 6013, 6991, 5257, 12063, 2120, 12052, 12060, 6178, 1413, 5050, 5634, 1112, 2188, 12058, 7552, 10571, 2]
+// Dependencies: [32, 19, 17, 1407, 502, 4956, 4950, 1071, 21, 5044, 575, 1187, 5253, 504, 1257, 6014, 6992, 5258, 12063, 2121, 12052, 12060, 6179, 1414, 5051, 5635, 1112, 2189, 12058, 7553, 10571, 2]
 // Exports: default
 
 // Module 12062 (GuildRoleConnectionsScreen)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6013 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6991 */;
+import native from "native" /* 1187 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
 import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12060 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserRecord from "UserRecord" /* 1406 */;
+import UserRecord from "UserRecord" /* 1407 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildRoleStore from "GuildRoleStore" /* 4949 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, id, role, set;
@@ -77,7 +77,7 @@ export default function GuildRoleConnectionsScreen(guildId) {
   dependencyMap = tmp;
   let tmp3 = dependencyMap;
   const tmp2 = onCloseModal;
-  _slicedToArray = onCloseModal(5252)();
+  _slicedToArray = onCloseModal(5253)();
   let obj = guildId(504);
   let items = [GuildRoleStore];
   const stateFromStores = obj.useStateFromStores(items, () => GuildRoleStore.getSortedRoles(guildId));
@@ -115,12 +115,12 @@ export default function GuildRoleConnectionsScreen(guildId) {
     let obj4 = { style: tmp.container, children: closure_15(closure_7, obj5) };
     obj5 = { contentContainerStyle: tmp.content, children: items5 };
     obj6 = { style: tmp.infoText, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: format(prop, obj7) };
-    const Text = tmp4(5634).Text;
+    const Text = tmp4(5635).Text;
     const intl = tmp4(1112).intl;
     format = intl.format;
     obj7 = { helpdeskArticleUrl: tmp2Result.getArticleURL(constants2.CONNECTION_DETAILS) };
     prop = tmp4(1112).t["Y+TsEV"];
-    tmp2Result = tmp2(2188);
+    tmp2Result = tmp2(2189);
     items5 = [closure_14(Text, obj6), ];
     const obj8 = {
       style: tmp.verifiedRoles,

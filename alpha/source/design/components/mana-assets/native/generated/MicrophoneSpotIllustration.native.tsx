@@ -1,12 +1,12 @@
 // Module ID: 10291
 // Function ID: 10292
 // Name: MicrophoneSpotIllustration
-// Dependencies: [19, 21, 10292, 10293, 10294, 7261, 5730, 2]
+// Dependencies: [19, 21, 10292, 10293, 10294, 7262, 5731, 2]
 // Exports: MicrophoneSpotIllustration
 
 // Module 10291 (MicrophoneSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef10292 from "module_10292" /* 10292 */;
 import _modDef10293 from "module_10293" /* 10293 */;
 import _modDef10294 from "module_10294" /* 10294 */;

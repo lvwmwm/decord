@@ -1,7 +1,7 @@
 // Module ID: 20486
 // Function ID: 20487
 // Name: executeHeadlessTask
-// Dependencies: [5, 17, 502, 19639, 1071, 3, 1242, 10358, 15, 9, 15146, 1256, 1264, 19737, 4887, 2]
+// Dependencies: [5, 17, 502, 19639, 1071, 3, 1243, 10358, 15, 9, 15146, 1257, 1265, 19737, 4888, 2]
 // Exports: default
 
 // Module 20486 (executeHeadlessTask)
@@ -10,8 +10,8 @@ import TTITrackerDefault from "TTITracker" /* 9 */;
 import fast_connect from "fast_connect" /* 15 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10358 */;
 import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15146 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

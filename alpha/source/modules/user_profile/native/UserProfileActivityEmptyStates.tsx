@@ -1,7 +1,7 @@
 // Module ID: 15033
 // Function ID: 15034
 // Name: UserProfileActivityEmptyStates
-// Dependencies: [32, 19, 17, 1071, 21, 1112, 5043, 575, 5634, 6807, 12, 7847, 5257, 5641, 8109, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 1112, 5044, 575, 5635, 6808, 12, 7848, 5258, 5642, 8110, 2]
 
 // Module 15033 (UserProfileActivityEmptyStates)
 import _mod12 from "module_12" /* 12 */;
@@ -9,15 +9,15 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7847 */;
-import openUserSettings from "openUserSettings" /* 8109 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
+import openUserSettings from "openUserSettings" /* 8110 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -130,7 +130,7 @@ const memoResult = react.memo(function UserProfileActivityEmptyOtherUser(user) {
   let name;
   ({ guildId, channelId } = user);
   let tmp = closure_10();
-  let obj = name(6807);
+  let obj = name(6808);
   name = obj.getName(guildId, channelId, user);
   const intl = user(1112).intl;
   items = [user.id];
@@ -157,7 +157,7 @@ const memoResult = react.memo(function UserProfileActivityEmptyOtherUser(user) {
     obj3.hideAllActionSheets();
   }, items);
   obj4 = { size: "sm", variant: "secondary", text: intl2.string(user(1112).t["g33r/P"]), onPress: callback };
-  Button = user(5641).Button;
+  Button = user(5642).Button;
   intl2 = user(1112).intl;
   return closure_7(EmptyState, obj2);
 });

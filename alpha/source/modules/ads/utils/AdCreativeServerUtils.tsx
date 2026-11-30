@@ -1,11 +1,11 @@
 // Module ID: 9902
 // Function ID: 9903
 // Name: AdCreativeServerUtils
-// Dependencies: [6878, 9903, 9919, 2]
+// Dependencies: [6879, 9903, 9919, 2]
 // Exports: adCreativeFromServer
 
 // Module 9902 (AdCreativeServerUtils)
-import AdCreativeType from "AdCreativeType" /* 6878 */;
+import AdCreativeType from "AdCreativeType" /* 6879 */;
 import BountyTypes from "BountyTypes" /* 9903 */;
 import PlayableTypes from "PlayableTypes" /* 9919 */;
 import size from "module_2" /* 2 */;

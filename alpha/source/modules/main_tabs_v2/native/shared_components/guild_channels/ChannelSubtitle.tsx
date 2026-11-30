@@ -1,7 +1,7 @@
 // Module ID: 18993
 // Function ID: 18994
 // Name: guild_channels/ChannelSubtitle
-// Dependencies: [19, 21, 10645, 5634, 17968, 10650, 10659, 2]
+// Dependencies: [19, 21, 10645, 5635, 17968, 10650, 10659, 2]
 // Exports: renderChannelSubtitle
 
 // Module 18993 (guild_channels/ChannelSubtitle)
@@ -76,7 +76,7 @@ export function renderChannelSubtitle(arg0) {
     obj3 = ChannelListLayout;
     const tmp10 = require;
     if (typeof subtitle === "string") {
-      const Text = tmp10(5634).Text;
+      const Text = tmp10(5635).Text;
       const merged = Object.assign(obj2);
       tmp9 = <Text>{subtitle}</Text>;
     } else {

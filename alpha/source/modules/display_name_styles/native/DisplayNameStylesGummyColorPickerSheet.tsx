@@ -1,18 +1,18 @@
 // Module ID: 16970
 // Function ID: 16971
 // Name: DisplayNameStylesGummyColorPickerSheet
-// Dependencies: [32, 19, 17, 1396, 16971, 1071, 21, 1395, 5043, 575, 9813, 1398, 16972, 558, 5259, 16973, 1256, 5257, 5271, 16967, 5641, 1112, 16976, 16096, 2]
+// Dependencies: [32, 19, 17, 1397, 16971, 1071, 21, 1396, 5044, 575, 9813, 1399, 16972, 558, 5260, 16973, 1257, 5258, 5272, 16967, 5642, 1112, 16976, 16096, 2]
 // Exports: default
 
 // Module 16970 (DisplayNameStylesGummyColorPickerSheet)
 import shallowEqual from "shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1396 */;
-import DisplayNameEffect from "DisplayNameEffect" /* 1398 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1397 */;
+import DisplayNameEffect from "DisplayNameEffect" /* 1399 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
 import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 9813 */;
 import DisplayNameStylesColorPickerConstants from "DisplayNameStylesColorPickerConstants" /* 16971 */;
 import showGummyCustomColorSheetDefault from "showGummyCustomColorSheet" /* 16973 */;
@@ -20,8 +20,8 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1395 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1396 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -39,8 +39,8 @@ let obj5;
 let size;
 let tmp2;
 const intl3 = tmp2(1112);
-const Sheet_BottomSheet = tmp2(5271);
-const components_Button_Button = tmp2(5641);
+const Sheet_BottomSheet = tmp2(5272);
+const components_Button_Button = tmp2(5642);
 ({ View: hasOwnProperty, Pressable: metroRequire, StyleSheet } = react_native);
 let closure_7 = DisplayNameStylesConstants.DISPLAY_NAME_STYLES_GUMMY_PRESETS;
 const SHEET_CONTENT_MAX_WIDTH = DisplayNameStylesColorPickerConstants.SHEET_CONTENT_MAX_WIDTH;

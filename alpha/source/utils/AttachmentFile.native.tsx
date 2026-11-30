@@ -1,14 +1,14 @@
-// Module ID: 8136
-// Function ID: 8137
+// Module ID: 8137
+// Function ID: 8138
 // Name: AttachmentFile
-// Dependencies: [5, 3, 38, 8127, 8137, 8128, 2]
+// Dependencies: [5, 3, 38, 8128, 8138, 8129, 2]
 // Exports: cancelGetAttachmentFile, fileIsInAppDir, getAttachmentFile
 
-// Module 8136 (AttachmentFile)
+// Module 8137 (AttachmentFile)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
-import UploadPlatform from "UploadPlatform" /* 8127 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 8137 */;
+import UploadPlatform from "UploadPlatform" /* 8128 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 8138 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -193,7 +193,7 @@ export function fileIsInAppDir(uri) {
     const tmp2 = require;
     if (startsWithResult) {
       const startsWith = replaced.startsWith;
-      const tmp2Result = tmp2(8137);
+      const tmp2Result = tmp2(8138);
       startsWithResult = startsWith(tmp2Result.getAppDir());
     }
     return startsWithResult;

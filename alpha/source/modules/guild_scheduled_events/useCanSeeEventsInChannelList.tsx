@@ -1,12 +1,12 @@
 // Module ID: 13345
 // Function ID: 13346
 // Name: useCanSeeEventsInChannelList
-// Dependencies: [8613, 8464, 13346, 2]
+// Dependencies: [8614, 8465, 13346, 2]
 // Exports: default
 
 // Module 13345 (useCanSeeEventsInChannelList)
-import useGuildScheduledEventsDefault from "useGuildScheduledEvents" /* 8464 */;
-import useCanCreateAnEventDefault from "useCanCreateAnEvent" /* 8613 */;
+import useGuildScheduledEventsDefault from "useGuildScheduledEvents" /* 8465 */;
+import useCanCreateAnEventDefault from "useCanCreateAnEvent" /* 8614 */;
 import useIsHubForGuildDefault from "useIsHubForGuild" /* 13346 */;
 import size from "module_2" /* 2 */;
 

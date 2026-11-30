@@ -1,12 +1,12 @@
 // Module ID: 19652
 // Function ID: 19653
 // Name: DisguiseSpotIllustration
-// Dependencies: [19, 21, 19653, 19654, 19655, 7261, 5730, 2]
+// Dependencies: [19, 21, 19653, 19654, 19655, 7262, 5731, 2]
 // Exports: DisguiseSpotIllustration
 
 // Module 19652 (DisguiseSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef19653 from "module_19653" /* 19653 */;
 import _modDef19654 from "module_19654" /* 19654 */;
 import _modDef19655 from "module_19655" /* 19655 */;

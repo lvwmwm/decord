@@ -1,11 +1,11 @@
 // Module ID: 10228
 // Function ID: 10229
 // Name: PostMessageProxySocket
-// Dependencies: [1071, 10229, 7644, 10217, 2]
+// Dependencies: [1071, 10229, 7645, 10217, 2]
 
 // Module 10228 (PostMessageProxySocket)
 import Constants from "Constants" /* 1071 */;
-import RPCErrorDefault from "RPCError" /* 7644 */;
+import RPCErrorDefault from "RPCError" /* 7645 */;
 import RPCOpcodesDefault from "RPCOpcodes" /* 10217 */;
 import BaseSocket from "BaseSocket" /* 10229 */;
 import size from "module_2" /* 2 */;

@@ -1,25 +1,25 @@
 // Module ID: 9733
 // Function ID: 9734
 // Name: EmojiPickerListRow
-// Dependencies: [19, 17, 1191, 9541, 1227, 21, 5043, 575, 1379, 671, 7161, 9734, 6152, 5730, 5050, 7489, 7490, 1186, 9735, 2]
+// Dependencies: [19, 17, 1192, 9541, 1228, 21, 5044, 575, 1380, 671, 7162, 9734, 6153, 5731, 5051, 7490, 7491, 1187, 9735, 2]
 
 // Module 9733 (EmojiPickerListRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1227 */;
-import shared from "shared" /* 5050 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import Pressables from "Pressables" /* 6152 */;
-import LockIcon from "LockIcon" /* 7161 */;
+import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1228 */;
+import shared from "shared" /* 5051 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import Pressables from "Pressables" /* 6153 */;
+import LockIcon from "LockIcon" /* 7162 */;
 import getEmojiItemUrlDefault from "getEmojiItemUrl" /* 9734 */;
 import EmojiPickerListRowViewDefault from "EmojiPickerListRowView" /* 9735 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 import EmojiPickerListConstants from "EmojiPickerListConstants" /* 9541 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -84,9 +84,9 @@ class EmojiItem {
       const tmp2Result = FastImageDefault;
       const tmp6Result = shared;
       if (tmp6Result.isThemeDark(ThemeStore.theme)) {
-        tmp2Result2 = tmp2(7489);
-      } else {
         tmp2Result2 = tmp2(7490);
+      } else {
+        tmp2Result2 = tmp2(7491);
       }
       obj3 = { uri: tmp4 };
       tmp10Result = tmp10(tmp2Result, obj2);
@@ -94,7 +94,7 @@ class EmojiItem {
     } else {
       tmp8 = metroImportDefault;
       const obj4 = { allowFontScaling: false, style: tmp.surrogates, children: emoji.surrogates };
-      tmp10Result = metroImportDefault(tmp6(1186).LegacyText, obj4);
+      tmp10Result = metroImportDefault(tmp6(1187).LegacyText, obj4);
     }
     items1 = [tmp10Result, ];
     if (disabled) {

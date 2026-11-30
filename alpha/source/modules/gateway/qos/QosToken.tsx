@@ -1,12 +1,12 @@
 // Module ID: 500
 // Function ID: 501
 // Name: QosToken
-// Dependencies: [501, 3, 15638, 1234, 2]
+// Dependencies: [501, 3, 15638, 1235, 2]
 // Exports: buildQosToken
 
 // Module 500 (QosToken)
 import LoggerDefault from "Logger" /* 3 */;
-import ProtoUtils from "ProtoUtils" /* 1234 */;
+import ProtoUtils from "ProtoUtils" /* 1235 */;
 import qos_token from "qos_token" /* 15638 */;
 import DerivedQosDataStore from "DerivedQosDataStore" /* 501 */;
 import size from "module_2" /* 2 */;

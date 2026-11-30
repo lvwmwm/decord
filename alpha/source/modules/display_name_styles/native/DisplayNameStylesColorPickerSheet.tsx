@@ -1,16 +1,16 @@
 // Module ID: 16982
 // Function ID: 16983
 // Name: DisplayNameStylesColorPickerSheet
-// Dependencies: [32, 19, 17, 16971, 1071, 21, 5043, 575, 8725, 9814, 16972, 1112, 1089, 5259, 5257, 16046, 1256, 5271, 16967, 3303, 5641, 16976, 2]
+// Dependencies: [32, 19, 17, 16971, 1071, 21, 5044, 575, 8725, 9814, 16972, 1112, 1089, 5260, 5258, 16046, 1257, 5272, 16967, 3304, 5642, 16976, 2]
 // Exports: default
 
 // Module 16982 (DisplayNameStylesColorPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import _modDef3303 from "module_3303" /* 3303 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import _modDef3304 from "module_3304" /* 3304 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
 import useDisplayNameStylesEffectDefaultColorsDefault from "useDisplayNameStylesEffectDefaultColors" /* 9814 */;
 import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 16046 */;
 import DisplayNameStylesSheetHeaderDefault from "DisplayNameStylesSheetHeader" /* 16967 */;
@@ -21,7 +21,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -136,12 +136,12 @@ export default function DisplayNameStylesColorPickerSheet(arg0) {
     obj4.hideActionSheet();
   }, items3);
   let obj4 = { backgroundStyles: tmp.sheetBackground, ref: bottomSheetRef, header: closure_8(tmp4Result, obj5), children: closure_8(closure_5, obj7) };
-  const BottomSheet = tmp2(5271).BottomSheet;
-  obj5 = { title: intl2.string(_modDef3303["6OxgN7"]), trailing: closure_8(Button, obj6) };
+  const BottomSheet = tmp2(5272).BottomSheet;
+  obj5 = { title: intl2.string(_modDef3304["6OxgN7"]), trailing: closure_8(Button, obj6) };
   tmp4Result = DisplayNameStylesSheetHeaderDefault;
   intl2 = tmp2(1112).intl;
   obj6 = { text: intl3.string(onSelectColor(1112).t.XqMe3N), onPress: callback2, variant: "primary", size: "sm" };
-  Button = tmp2(5641).Button;
+  Button = tmp2(5642).Button;
   intl3 = tmp2(1112).intl;
   obj7 = { style: tmp.container, children: closure_9(closure_5, obj8) };
   let tmp19;
@@ -173,7 +173,7 @@ export default function DisplayNameStylesColorPickerSheet(arg0) {
   ];
   items6 = [closure_9(closure_5, obj9), ];
   const obj10 = { text: intl4.string(onSelectColor(1112).t.yBZMsQ), onPress, variant: "secondary", size: "md", grow: true };
-  const Button2 = tmp2(5641).Button;
+  const Button2 = tmp2(5642).Button;
   intl4 = tmp2(1112).intl;
   items6[1] = closure_8(Button2, obj10);
   return closure_8(BottomSheet, obj4);

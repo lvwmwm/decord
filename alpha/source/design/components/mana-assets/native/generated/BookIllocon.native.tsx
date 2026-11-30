@@ -1,13 +1,13 @@
 // Module ID: 13730
 // Function ID: 13731
 // Name: BookIllocon
-// Dependencies: [19, 21, 13731, 13732, 13733, 7261, 5730, 2]
+// Dependencies: [19, 21, 13731, 13732, 13733, 7262, 5731, 2]
 // Exports: BookIllocon
 
 // Module 13730 (BookIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import react_native from "react-native" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef13731 from "module_13731" /* 13731 */;
 import _modDef13732 from "module_13732" /* 13732 */;
 import _modDef13733 from "module_13733" /* 13733 */;
@@ -43,6 +43,6 @@ export function BookIllocon(size) {
   }, items);
   obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
   FastImageDefault;
-  obj2 = num(7261);
+  obj2 = num(7262);
   return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
 }

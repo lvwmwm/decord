@@ -1,12 +1,12 @@
 // Module ID: 18008
 // Function ID: 18009
 // Name: useGameClaimCoachmark
-// Dependencies: [4975, 1071, 18009, 504, 17929, 2]
+// Dependencies: [4976, 1071, 18009, 504, 17929, 2]
 // Exports: useCanShowGameClaimCoachmark
 
 // Module 18008 (useGameClaimCoachmark)
 import Constants from "Constants" /* 1071 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

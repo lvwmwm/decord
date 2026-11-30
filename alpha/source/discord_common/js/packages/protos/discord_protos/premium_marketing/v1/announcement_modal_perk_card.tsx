@@ -1,10 +1,10 @@
 // Module ID: 9208
 // Function ID: 9209
 // Name: announcement_modal_perk_card
-// Dependencies: [32, 1196, 9174, 9170, 2]
+// Dependencies: [32, 1197, 9174, 9170, 2]
 
 // Module 9208 (announcement_modal_perk_card)
-import _mod1196 from "module_1196" /* 1196 */;
+import _mod1197 from "module_1197" /* 1197 */;
 import localized_string from "localized_string" /* 9170 */;
 import theme_aware_asset from "theme_aware_asset" /* 9174 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -30,7 +30,7 @@ const T5 = function T() {
   return require("localized_string").LocalizedString;
 };
 const AnnouncementModalPerkIcon = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", NITRO_WHEEL: 1, [1]: "NITRO_WHEEL", XBOX: 2, [2]: "XBOX", GAME_CONTROLLER: 3, [3]: "GAME_CONTROLLER", ORBS: 4, [4]: "ORBS", SHOP: 5, [5]: "SHOP", GIFT: 6, [6]: "GIFT", BOOST_GEM: 7, [7]: "BOOST_GEM", REACTION: 8, [8]: "REACTION", STICKER: 9, [9]: "STICKER", UPLOAD: 10, [10]: "UPLOAD", PAINT_PALETTE: 11, [11]: "PAINT_PALETTE", SCREEN_STREAM: 12, [12]: "SCREEN_STREAM", SOUNDBOARD: 13, [13]: "SOUNDBOARD", SPARKLES: 14, [14]: "SPARKLES" };
-const MessageType = _mod1196.MessageType;
+const MessageType = _mod1197.MessageType;
 class AnnouncementModalPerkCard$Type extends MessageType {
   constructor() {
     const items = [, , , , ];
@@ -53,9 +53,9 @@ class AnnouncementModalPerkCard$Type extends MessageType {
     const obj = { title: "", body: "" };
     const _Object = Object;
     const obj2 = { enumerable: false, value: this };
-    _Object.defineProperty(obj, _mod1196.MESSAGE_TYPE, obj2);
+    _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, obj2);
     if (undefined !== partialSettings) {
-      const tmpResult = _mod1196;
+      const tmpResult = _mod1197;
       const result = tmpResult.reflectionMergePartial(this, obj, partialSettings);
     }
     return obj;
@@ -103,7 +103,7 @@ class AnnouncementModalPerkCard$Type extends MessageType {
             let skipResult = pos.skip(tmp6);
             if (false !== onRead) {
               if (true === onRead) {
-                onRead = _mod1196.UnknownFieldHandler.onRead;
+                onRead = _mod1197.UnknownFieldHandler.onRead;
               }
               let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
             }
@@ -118,7 +118,7 @@ class AnnouncementModalPerkCard$Type extends MessageType {
       const ThemeAwareAsset = theme_aware_asset.ThemeAwareAsset;
       internalBinaryWrite = ThemeAwareAsset.internalBinaryWrite;
       asset = asset.asset;
-      const tagResult = tag.tag(1, _mod1196.WireType.LengthDelimited);
+      const tagResult = tag.tag(1, _mod1197.WireType.LengthDelimited);
       const internalBinaryWriteResult = internalBinaryWrite(asset, tagResult.fork(), writeUnknownFields);
       const joined = internalBinaryWriteResult.join();
     }
@@ -126,7 +126,7 @@ class AnnouncementModalPerkCard$Type extends MessageType {
       const LocalizedString = localized_string.LocalizedString;
       internalBinaryWrite2 = LocalizedString.internalBinaryWrite;
       const titleLocalized = asset.titleLocalized;
-      const tagResult1 = tag.tag(2, _mod1196.WireType.LengthDelimited);
+      const tagResult1 = tag.tag(2, _mod1197.WireType.LengthDelimited);
       const internalBinaryWrite2Result = internalBinaryWrite2(titleLocalized, tagResult1.fork(), writeUnknownFields);
       const joined1 = internalBinaryWrite2Result.join();
     }
@@ -134,22 +134,22 @@ class AnnouncementModalPerkCard$Type extends MessageType {
       const LocalizedString2 = localized_string.LocalizedString;
       internalBinaryWrite3 = LocalizedString2.internalBinaryWrite;
       const bodyLocalized = asset.bodyLocalized;
-      const tagResult2 = tag.tag(3, _mod1196.WireType.LengthDelimited);
+      const tagResult2 = tag.tag(3, _mod1197.WireType.LengthDelimited);
       const internalBinaryWrite3Result = internalBinaryWrite3(bodyLocalized, tagResult2.fork(), writeUnknownFields);
       const joined2 = internalBinaryWrite3Result.join();
     }
     if ("" !== asset.title) {
-      const tagResult3 = tag.tag(4, _mod1196.WireType.LengthDelimited);
+      const tagResult3 = tag.tag(4, _mod1197.WireType.LengthDelimited);
       tagResult3.string(asset.title);
     }
     if ("" !== asset.body) {
-      const tagResult4 = tag.tag(5, _mod1196.WireType.LengthDelimited);
+      const tagResult4 = tag.tag(5, _mod1197.WireType.LengthDelimited);
       tagResult4.string(asset.body);
     }
     let onWrite = writeUnknownFields.writeUnknownFields;
     if (false !== onWrite) {
       if (1 == onWrite) {
-        onWrite = _mod1196.UnknownFieldHandler.onWrite;
+        onWrite = _mod1197.UnknownFieldHandler.onWrite;
       }
       const self = this;
       onWrite(this.typeName, asset, tag);
@@ -174,7 +174,7 @@ let items = [
   { no: 5, name: "body", kind: "scalar", T: 9 }
 ];
 let tmp4 = new tmp("discord_protos.premium_marketing.v1.AnnouncementModalPerkCard", items, tmp3, "create", "internalBinaryRead", tmp2, "internalBinaryWrite", AnnouncementModalPerkCard$Type, tmp, require);
-const MessageType2 = _mod1196.MessageType;
+const MessageType2 = _mod1197.MessageType;
 class AnnouncementModalIconPerkCard$Type extends MessageType2 {
   constructor() {
     let items = [, , , , ];
@@ -197,9 +197,9 @@ class AnnouncementModalIconPerkCard$Type extends MessageType2 {
     const obj = { icon: 0, title: "", body: "" };
     const _Object = Object;
     const obj2 = { enumerable: false, value: this };
-    _Object.defineProperty(obj, _mod1196.MESSAGE_TYPE, obj2);
+    _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, obj2);
     if (undefined !== partialSettings) {
-      const tmpResult = _mod1196;
+      const tmpResult = _mod1197;
       const result = tmpResult.reflectionMergePartial(this, obj, partialSettings);
     }
     return obj;
@@ -246,7 +246,7 @@ class AnnouncementModalIconPerkCard$Type extends MessageType2 {
             let skipResult = pos.skip(tmp6);
             if (false !== onRead) {
               if (true === onRead) {
-                onRead = _mod1196.UnknownFieldHandler.onRead;
+                onRead = _mod1197.UnknownFieldHandler.onRead;
               }
               let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
             }
@@ -258,14 +258,14 @@ class AnnouncementModalIconPerkCard$Type extends MessageType2 {
   }
   internalBinaryWrite(icon, tag, writeUnknownFields) {
     if (0 !== icon.icon) {
-      const tagResult = tag.tag(6, _mod1196.WireType.Varint);
+      const tagResult = tag.tag(6, _mod1197.WireType.Varint);
       tagResult.int32(icon.icon);
     }
     if (icon.titleLocalized) {
       const LocalizedString = localized_string.LocalizedString;
       internalBinaryWrite = LocalizedString.internalBinaryWrite;
       const titleLocalized = icon.titleLocalized;
-      const tagResult1 = tag.tag(2, _mod1196.WireType.LengthDelimited);
+      const tagResult1 = tag.tag(2, _mod1197.WireType.LengthDelimited);
       const internalBinaryWriteResult = internalBinaryWrite(titleLocalized, tagResult1.fork(), writeUnknownFields);
       const joined = internalBinaryWriteResult.join();
     }
@@ -273,22 +273,22 @@ class AnnouncementModalIconPerkCard$Type extends MessageType2 {
       const LocalizedString2 = localized_string.LocalizedString;
       internalBinaryWrite2 = LocalizedString2.internalBinaryWrite;
       const bodyLocalized = icon.bodyLocalized;
-      const tagResult2 = tag.tag(3, _mod1196.WireType.LengthDelimited);
+      const tagResult2 = tag.tag(3, _mod1197.WireType.LengthDelimited);
       const internalBinaryWrite2Result = internalBinaryWrite2(bodyLocalized, tagResult2.fork(), writeUnknownFields);
       const joined1 = internalBinaryWrite2Result.join();
     }
     if ("" !== icon.title) {
-      const tagResult3 = tag.tag(4, _mod1196.WireType.LengthDelimited);
+      const tagResult3 = tag.tag(4, _mod1197.WireType.LengthDelimited);
       tagResult3.string(icon.title);
     }
     if ("" !== icon.body) {
-      const tagResult4 = tag.tag(5, _mod1196.WireType.LengthDelimited);
+      const tagResult4 = tag.tag(5, _mod1197.WireType.LengthDelimited);
       tagResult4.string(icon.body);
     }
     let onWrite = writeUnknownFields.writeUnknownFields;
     if (false !== onWrite) {
       if (1 == onWrite) {
-        onWrite = _mod1196.UnknownFieldHandler.onWrite;
+        onWrite = _mod1197.UnknownFieldHandler.onWrite;
       }
       const self = this;
       onWrite(this.typeName, icon, tag);

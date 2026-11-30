@@ -1,7 +1,7 @@
 // Module ID: 17355
 // Function ID: 17356
 // Name: DevToolsGuildTagBadgesModal
-// Dependencies: [19, 21, 9048, 7355, 9005, 11420, 17356, 2]
+// Dependencies: [19, 21, 9048, 7356, 9005, 11420, 17356, 2]
 
 // Module 17355 (DevToolsGuildTagBadgesModal)
 import Fragment from "Fragment" /* 21 */;

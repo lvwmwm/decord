@@ -1,12 +1,12 @@
 // Module ID: 9645
 // Function ID: 9646
 // Name: NitroScheduleMessageSpotIllustration
-// Dependencies: [19, 21, 9646, 9647, 9648, 7261, 5730, 2]
+// Dependencies: [19, 21, 9646, 9647, 9648, 7262, 5731, 2]
 // Exports: NitroScheduleMessageSpotIllustration
 
 // Module 9645 (NitroScheduleMessageSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef9646 from "module_9646" /* 9646 */;
 import _modDef9647 from "module_9647" /* 9647 */;
 import _modDef9648 from "module_9648" /* 9648 */;

@@ -1,16 +1,16 @@
 // Module ID: 10438
 // Function ID: 10439
 // Name: openInstantInviteActionSheet
-// Dependencies: [5257, 10439, 2120, 1264, 2]
+// Dependencies: [5258, 10439, 2121, 1265, 2]
 // Exports: default
 
 // Module 10438 (openInstantInviteActionSheet)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
-const discord_common_AnalyticsUtils = tmp3(1264);
+const discord_common_AnalyticsUtils = tmp3(1265);
 const result = size.fileFinishedImporting("modules/instant_invite/native/components/openInstantInviteActionSheet.tsx");
 
 export default function openInstantInviteActionSheet(invite_channel_id) {

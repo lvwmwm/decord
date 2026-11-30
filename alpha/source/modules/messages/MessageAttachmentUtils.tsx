@@ -1,7 +1,7 @@
 // Module ID: 12459
 // Function ID: 12460
 // Name: MessageAttachmentUtils
-// Dependencies: [4975, 1071, 8812, 8817, 8816, 8930, 563, 4868, 8854, 1112, 2]
+// Dependencies: [4976, 1071, 8812, 8817, 8816, 8930, 563, 4869, 8854, 1112, 2]
 // Exports: getObscureReasonForAttachment, getObscureReasonForEmbed, getObscureReasonForUnfurledMediaItem, getObscuredAlt, useShouldObscure
 
 // Module 12459 (MessageAttachmentUtils)
@@ -12,7 +12,7 @@ import ObscureMediaModels from "ObscureMediaModels" /* 8816 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8817 */;
 import computeGlobalSpoilerDisplayDefault from "computeGlobalSpoilerDisplay" /* 8854 */;
 import ForumPostMediaUtils from "ForumPostMediaUtils" /* 8930 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import size from "module_2" /* 2 */;
 
 function getForumPostShouldObscure(media, arg1, enabledHarmTypesBitmaskForChannelType) {
@@ -162,7 +162,7 @@ export function useShouldObscure(channel) {
     const canResult = null != channel && PermissionStore.can(Permissions.MANAGE_MESSAGES, tmp);
     return canResult;
   });
-  const RenderSpoilers = channel(4868).RenderSpoilers;
+  const RenderSpoilers = channel(4869).RenderSpoilers;
   const setting = RenderSpoilers.useSetting();
   const obj2 = channel(8812);
   const enabledHarmTypesBitmaskForChannelType = obj2.getEnabledHarmTypesBitmaskForChannelType(channel(8817).ContentHarmTypeChannel.GUILD);

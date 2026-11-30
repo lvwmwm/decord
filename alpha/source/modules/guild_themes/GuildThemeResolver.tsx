@@ -1,13 +1,13 @@
-// Module ID: 5246
-// Function ID: 5247
+// Module ID: 5247
+// Function ID: 5248
 // Name: GuildThemeResolver
-// Dependencies: [5247, 5216, 504, 2]
+// Dependencies: [5248, 5217, 504, 2]
 // Exports: getActiveGuildTheme, isRenderableGuildThemeSettings, resolveRenderableGuildThemeSettings, useActiveGuildTheme, useActiveGuildThemeForGuildId, useEnabledGuildThemeForGuildId, useIsGuildThemePreviewActive
 
-// Module 5246 (GuildThemeResolver)
+// Module 5247 (GuildThemeResolver)
 import get_initialized from "get initialized" /* 504 */;
-import GuildThemePresets from "GuildThemePresets" /* 5216 */;
-import GuildThemePreviewStore from "GuildThemePreviewStore" /* 5247 */;
+import GuildThemePresets from "GuildThemePresets" /* 5217 */;
+import GuildThemePreviewStore from "GuildThemePreviewStore" /* 5248 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_themes/GuildThemeResolver.tsx");

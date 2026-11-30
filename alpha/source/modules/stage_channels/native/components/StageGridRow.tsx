@@ -1,17 +1,17 @@
 // Module ID: 10572
 // Function ID: 10573
 // Name: StageGridRow
-// Dependencies: [19, 17, 21, 5043, 10564, 6855, 10044, 10573, 10563, 2]
+// Dependencies: [19, 17, 21, 5044, 10564, 6856, 10044, 10573, 10563, 2]
 
 // Module 10572 (StageGridRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6855 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6856 */;
 import useIsScreenLandscape from "useIsScreenLandscape" /* 10044 */;
 import SpeakerTileDefault from "SpeakerTile" /* 10563 */;
 import MediaTileDefault from "MediaTile" /* 10573 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let type;

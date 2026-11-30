@@ -1,16 +1,16 @@
 // Module ID: 10059
 // Function ID: 10060
 // Name: application_commands/ApplicationCommandBuiltIns
-// Dependencies: [4985, 1387, 7073, 2118, 5695, 1112, 5659, 10060, 7847, 8245, 2]
+// Dependencies: [4986, 1388, 7074, 2119, 5696, 1112, 5660, 10060, 7848, 8246, 2]
 
 // Module 10059 (application_commands/ApplicationCommandBuiltIns)
-import Server from "Server" /* 2118 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7073 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7847 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import Server from "Server" /* 2119 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7074 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ let obj = {
     let intl4;
     channel = channel.channel;
     if (null != channel) {
-      const obj4 = channel(5659);
+      const obj4 = channel(5660);
       const channelName = obj4.computeChannelName(channel, UserStore, RelationshipStore);
       const intl5 = channel(1112).intl;
       const obj2 = { name: channelName };

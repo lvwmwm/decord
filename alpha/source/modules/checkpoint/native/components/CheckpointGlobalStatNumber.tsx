@@ -1,7 +1,7 @@
 // Module ID: 12889
 // Function ID: 12890
 // Name: CheckpointGlobalStatNumber
-// Dependencies: [19, 17, 21, 5043, 575, 12860, 12890, 12891, 12862, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 12860, 12890, 12891, 12862, 2]
 // Exports: default
 
 // Module 12889 (CheckpointGlobalStatNumber)
@@ -12,7 +12,7 @@ import CheckpointGlobeAnimationDefault from "CheckpointGlobeAnimation" /* 12862 
 import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 12890 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,18 +1,18 @@
 // Module ID: 14445
 // Function ID: 14446
 // Name: FriendRequestAcceptedSystemMessage
-// Dependencies: [4892, 1387, 12010, 14380, 5043, 575, 1112, 8822, 14446, 14381, 2]
+// Dependencies: [4893, 1388, 12010, 14380, 5044, 575, 1112, 8822, 14446, 14381, 2]
 // Exports: createFriendRequestAcceptedSystemMessage
 
 // Module 14445 (FriendRequestAcceptedSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
 import AssetRegistryDefault from "AssetRegistry" /* 14446 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/FriendRequestAcceptedSystemMessage.tsx");

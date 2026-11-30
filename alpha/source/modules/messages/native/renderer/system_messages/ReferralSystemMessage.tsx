@@ -1,7 +1,7 @@
 // Module ID: 14439
 // Function ID: 14440
 // Name: ReferralSystemMessage
-// Dependencies: [9142, 502, 5043, 575, 14440, 14381, 8822, 9639, 14442, 2]
+// Dependencies: [9142, 502, 5044, 575, 14440, 14381, 8822, 9639, 14442, 2]
 // Exports: createReferralSystemMessage
 
 // Module 14439 (ReferralSystemMessage)
@@ -12,7 +12,7 @@ import ReferralTrialEmbedRedesign from "ReferralTrialEmbedRedesign" /* 14440 */;
 import ReferralTrialEmbed from "ReferralTrialEmbed" /* 14442 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 9142 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj = { iconTintColor: nativeDefault.colors.ICON_STRONG, iconDividerColor: nativeDefault.colors.ICON_STRONG };

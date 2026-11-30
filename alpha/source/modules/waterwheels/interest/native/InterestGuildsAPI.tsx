@@ -1,7 +1,7 @@
 // Module ID: 19843
 // Function ID: 19844
 // Name: InterestGuildsAPI
-// Dependencies: [5, 1071, 19844, 1285, 1256, 2]
+// Dependencies: [5, 1071, 19844, 1286, 1257, 2]
 // Exports: createInterestGuildsResource
 
 // Module 19843 (InterestGuildsAPI)

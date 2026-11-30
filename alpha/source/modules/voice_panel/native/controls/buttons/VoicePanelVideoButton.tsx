@@ -1,13 +1,13 @@
 // Module ID: 19601
 // Function ID: 19602
 // Name: VoicePanelVideoButton
-// Dependencies: [19, 17, 21, 11791, 19589, 18216, 19590, 1112, 14113, 5174, 10641, 14959, 2]
+// Dependencies: [19, 17, 21, 11791, 19589, 18216, 19590, 1112, 14113, 5175, 10641, 14959, 2]
 // Exports: default
 
 // Module 19601 (VoicePanelVideoButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import CameraRive2 from "CameraRive" /* 5174 */;
+import CameraRive2 from "CameraRive" /* 5175 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

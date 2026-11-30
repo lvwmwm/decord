@@ -1,11 +1,11 @@
 // Module ID: 16949
 // Function ID: 16950
 // Name: ExactSearchResultCountsSetting
-// Dependencies: [9556, 1112, 11972, 4868, 2]
+// Dependencies: [9556, 1112, 11972, 4869, 2]
 
 // Module 16949 (ExactSearchResultCountsSetting)
 import intl2 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;

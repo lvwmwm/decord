@@ -1,17 +1,17 @@
 // Module ID: 16614
 // Function ID: 16615
 // Name: QuestHomeOrbShopRewardCardAssetTile
-// Dependencies: [32, 19, 17, 1073, 21, 11213, 575, 5043, 9418, 38, 2113, 5730, 9419, 9420, 9432, 9467, 11236, 1074, 11237, 9469, 11171, 11173, 11214, 6322, 5040, 5607, 2]
+// Dependencies: [32, 19, 17, 1073, 21, 11213, 575, 5044, 9418, 38, 2114, 5731, 9419, 9420, 9432, 9467, 11236, 1074, 11237, 9469, 11171, 11173, 11214, 6323, 5041, 5608, 2]
 
 // Module 16614 (QuestHomeOrbShopRewardCardAssetTile)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import ColorUtils from "ColorUtils" /* 5040 */;
-import useToken from "useToken" /* 5607 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6322 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
+import useToken from "useToken" /* 5608 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6323 */;
 import AvatarDecorationSampleV2 from "AvatarDecorationSampleV2" /* 9418 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9419 */;
 import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 9420 */;
@@ -21,7 +21,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -99,13 +99,13 @@ function ProductPreviewInner(cardHeight) {
     }
     return size1;
   }, items1);
-  if (product.type === cardWidth(2113).CollectiblesItemType.BUNDLE) {
+  if (product.type === cardWidth(2114).CollectiblesItemType.BUNDLE) {
     const obj2 = { deco: firstAvatarDecoration, pfx: firstProfileEffect, nameplate: firstNameplate, size: "small", previewAssets: product.previewAssets, disableStaticBackground: true, targetSize: memo1 };
     return closure_7(cardHeight(9467), obj2);
   } else if (product.skuId === EXTERNAL_PRODUCT_SKU_IDS.ORB_PROFILE_BADGE) {
     const obj3 = { source: obj4, style: tmp.externalProductImage };
     obj4 = { uri: cardHeight(11236) };
-    const tmp33 = cardHeight(5730);
+    const tmp33 = cardHeight(5731);
     return closure_7(tmp33, obj3);
   } else {
     const ALL = tmp2(1074).FractionalPremiumSKUsSets.ALL;
@@ -119,7 +119,7 @@ function ProductPreviewInner(cardHeight) {
       if (first != null) {
         type = first.type;
       }
-      if (cardWidth(2113).CollectiblesItemType.AVATAR_DECORATION === type) {
+      if (cardWidth(2114).CollectiblesItemType.AVATAR_DECORATION === type) {
         let tmp24Result;
         if (flag) {
           const obj5 = { item: first, size: avatarDecorationSize };
@@ -137,11 +137,11 @@ function ProductPreviewInner(cardHeight) {
           tmp24Result = tmp24(cardHeight(9418), obj6);
         }
         return tmp24Result;
-      } else if (cardWidth(2113).CollectiblesItemType.PROFILE_EFFECT === type) {
+      } else if (cardWidth(2114).CollectiblesItemType.PROFILE_EFFECT === type) {
         const obj7 = { style: tmp.profileEffectContainer, children: closure_7(cardHeight(9469), obj8) };
         obj8 = { item: first, hideBackground: true };
         return closure_7(closure_5, obj7);
-      } else if (cardWidth(2113).CollectiblesItemType.PROFILE_FRAME === type) {
+      } else if (cardWidth(2114).CollectiblesItemType.PROFILE_FRAME === type) {
         if (flag) {
           let profileFrameContainer;
           if (null != memo) {
@@ -170,7 +170,7 @@ function ProductPreviewInner(cardHeight) {
           return closure_7(tmp15, obj9);
         }
         profileFrameContainer = tmp.profileFrameContainer;
-      } else if (cardWidth(2113).CollectiblesItemType.NAMEPLATE === type) {
+      } else if (cardWidth(2114).CollectiblesItemType.NAMEPLATE === type) {
         const obj11 = { item: first };
         return closure_7(cardHeight(11173), obj11);
       } else {

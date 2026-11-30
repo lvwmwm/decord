@@ -1,7 +1,7 @@
 // Module ID: 20290
 // Function ID: 20291
 // Name: GuildSettingsRoleSubscriptionContainer
-// Dependencies: [19, 17, 4914, 1071, 21, 5043, 504, 20265, 13184, 20215, 1112, 16839, 20282, 2]
+// Dependencies: [19, 17, 4915, 1071, 21, 5044, 504, 20265, 13184, 20215, 1112, 16839, 20282, 2]
 // Exports: default
 
 // Module 20290 (GuildSettingsRoleSubscriptionContainer)
@@ -13,9 +13,9 @@ import useOnboardingMonetizationEnableFlowDefault from "useOnboardingMonetizatio
 import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20282 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3;

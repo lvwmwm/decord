@@ -1,11 +1,11 @@
-// Module ID: 5988
-// Function ID: 5989
+// Module ID: 5989
+// Function ID: 5990
 // Name: ProcessBoostExperiment
-// Dependencies: [5855, 1451, 2]
+// Dependencies: [5856, 1452, 2]
 
-// Module 5988 (ProcessBoostExperiment)
-import Constants from "Constants" /* 5855 */;
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+// Module 5989 (ProcessBoostExperiment)
+import Constants from "Constants" /* 5856 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

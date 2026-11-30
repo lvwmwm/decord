@@ -1,7 +1,7 @@
 // Module ID: 12267
 // Function ID: 12268
 // Name: EmojiReactionRowButton
-// Dependencies: [19, 17, 1390, 21, 5043, 575, 5050, 6152, 1112, 9705, 7488, 1413, 4992, 2]
+// Dependencies: [19, 17, 1391, 21, 5044, 575, 5051, 6153, 1112, 9705, 7489, 1414, 4993, 2]
 // Exports: EmojiPickerRowButton, EmojiReactionRowButton, getEmojiKey
 
 // Module 12267 (EmojiReactionRowButton)
@@ -9,13 +9,13 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import EmojiConstants from "EmojiConstants" /* 1390 */;
-import EmojiTypes from "EmojiTypes" /* 4992 */;
-import shared from "shared" /* 5050 */;
-import Pressables from "Pressables" /* 6152 */;
-import EmojiDefault from "Emoji" /* 7488 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
+import EmojiTypes from "EmojiTypes" /* 4993 */;
+import shared from "shared" /* 5051 */;
+import Pressables from "Pressables" /* 6153 */;
+import EmojiDefault from "Emoji" /* 7489 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const Platform = react_native.Platform;
@@ -48,7 +48,7 @@ export function EmojiPickerRowButton(iconSize) {
   const isThemeLightResult = obj2.isThemeLight(theme);
   const unsafe_rawColors = nativeDefault.unsafe_rawColors;
   const tmp5 = isThemeLightResult ? unsafe_rawColors.PRIMARY_500 : unsafe_rawColors.PRIMARY_300;
-  const PressableOpacity = tmp2(6152).PressableOpacity;
+  const PressableOpacity = tmp2(6153).PressableOpacity;
   const intl = tmp2(1112).intl;
   const items = [tmp.emojiContainer, styles];
   const ReactionIcon = tmp2(9705).ReactionIcon;
@@ -92,7 +92,7 @@ export function EmojiReactionRowButton(emoji) {
     if (null != emoji.id) {
       const obj6 = { id: null, animated: null, size: EMOJI_URL_BASE_SIZE };
       ({ id: obj4.id, animated: obj4.animated } = emoji);
-      const tmp9Result = tmp9(1413);
+      const tmp9Result = tmp9(1414);
       url = tmp9Result.getEmojiURL(obj6);
     } else {
       url = emoji.url;

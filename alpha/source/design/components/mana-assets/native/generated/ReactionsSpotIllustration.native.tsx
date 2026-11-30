@@ -1,12 +1,12 @@
 // Module ID: 9599
 // Function ID: 9600
 // Name: ReactionsSpotIllustration
-// Dependencies: [19, 21, 9600, 9601, 9602, 7261, 5730, 2]
+// Dependencies: [19, 21, 9600, 9601, 9602, 7262, 5731, 2]
 // Exports: ReactionsSpotIllustration
 
 // Module 9599 (ReactionsSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef9600 from "module_9600" /* 9600 */;
 import _modDef9601 from "module_9601" /* 9601 */;
 import _modDef9602 from "module_9602" /* 9602 */;

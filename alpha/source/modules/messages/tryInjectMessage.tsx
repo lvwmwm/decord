@@ -1,12 +1,12 @@
 // Module ID: 12957
 // Function ID: 12958
 // Name: tryInjectMessage
-// Dependencies: [502, 1071, 10098, 6393, 1405, 12958, 12959, 2]
+// Dependencies: [502, 1071, 10098, 6394, 1406, 12958, 12959, 2]
 // Exports: tryCreateInjectedMessage
 
 // Module 12957 (tryInjectMessage)
-import FlagUtils from "FlagUtils" /* 1405 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6393 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6394 */;
 import createMessageDefault from "createMessage" /* 10098 */;
 import ChannelRecipientPrivateUserDataFlags from "ChannelRecipientPrivateUserDataFlags" /* 12958 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

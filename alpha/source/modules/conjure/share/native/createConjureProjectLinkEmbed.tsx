@@ -1,20 +1,20 @@
 // Module ID: 14532
 // Function ID: 14533
 // Name: createConjureProjectLinkEmbed
-// Dependencies: [17, 12944, 5043, 575, 1112, 4245, 11569, 12005, 12394, 12946, 14376, 12006, 2]
+// Dependencies: [17, 12944, 5044, 575, 1112, 4246, 11569, 12005, 12394, 12946, 14376, 12006, 2]
 // Exports: default
 
 // Module 14532 (createConjureProjectLinkEmbed)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4245 from "module_4245" /* 4245 */;
+import _modDef4246 from "module_4246" /* 4246 */;
 import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11569 */;
 import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12005 */;
 import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12006 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
 import CodedLinksConstants from "CodedLinksConstants" /* 12944 */;
 import CodedLinksTypes from "CodedLinksTypes" /* 12946 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const processColor = react_native.processColor;
@@ -56,9 +56,9 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
       const intl7 = tmp(1112).intl;
       const string = intl7.string;
       if ("expired" === conjureProjectLinkCard.type) {
-        mQma36 = tmp6(4245).wahvH2;
+        mQma36 = tmp6(4246).wahvH2;
       } else {
-        mQma36 = tmp6(4245).mQma36;
+        mQma36 = tmp6(4246).mQma36;
       }
       const stringResult = string(mQma36);
       const obj3 = { displayType: CodedLinksTypes.ConjureProjectEmbedDisplayType.NO_ACCESS, title: null, description: null, creatorContent: null, creatorAvatarUrl: null, projectTypes: [], noticeText: stringResult, iconUrl: null, iconFallback: null, coverUrl: null, installLabel: null, remixLabel: null, coverAction: null, coverActionLabel: null, accessibilityLabel: stringResult };
@@ -86,7 +86,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
       if ("ready" === conjureProjectLinkCard.type) {
         creator = conjureProjectLinkCard.creator;
       }
-      const obj4 = { displayType: "ready" === conjureProjectLinkCard.type ? ConjureProjectEmbedDisplayType.READY : ConjureProjectEmbedDisplayType.INFO_ONLY, title: application.name, description: tmp21, creatorContent: formatToPartsResult, creatorAvatarUrl, projectTypes: mapped, noticeText: stringResult1, iconUrl: iconURL, iconFallback: tmp27, coverUrl: coverImageURL, installLabel: stringResult2, remixLabel: null, coverAction, coverActionLabel: stringResult3, accessibilityLabel: intl6.formatToPlainString(_modDef4245.c8DqSD, obj8) };
+      const obj4 = { displayType: "ready" === conjureProjectLinkCard.type ? ConjureProjectEmbedDisplayType.READY : ConjureProjectEmbedDisplayType.INFO_ONLY, title: application.name, description: tmp21, creatorContent: formatToPartsResult, creatorAvatarUrl, projectTypes: mapped, noticeText: stringResult1, iconUrl: iconURL, iconFallback: tmp27, coverUrl: coverImageURL, installLabel: stringResult2, remixLabel: null, coverAction, coverActionLabel: stringResult3, accessibilityLabel: intl6.formatToPlainString(_modDef4246.c8DqSD, obj8) };
       const merged3 = Object.assign(obj2);
       ConjureProjectEmbedDisplayType = tmp(12946).ConjureProjectEmbedDisplayType;
       tmp21 = null;
@@ -99,7 +99,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
         const formatToParts = intl.formatToParts;
         const obj5 = { name: creator.name, nameOnClick: obj6 };
         obj6 = { linkColor: defaultUsernameColor };
-        const dMdop9 = tmp6(4245).dMdop9;
+        const dMdop9 = tmp6(4246).dMdop9;
         const merged4 = Object.assign(creator.onClick);
         defaultUsernameColor = creator.onClick.linkColor;
         if (defaultUsernameColor == null) {
@@ -125,7 +125,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
       stringResult1 = null;
       if ("ready" !== conjureProjectLinkCard.type) {
         const intl2 = tmp(1112).intl;
-        stringResult1 = intl2.string(tmp6(4245)["2DSRxV"]);
+        stringResult1 = intl2.string(tmp6(4246)["2DSRxV"]);
       }
       tmp27 = null;
       if (null == iconURL) {
@@ -156,11 +156,11 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
       stringResult2 = null;
       if (tmp15) {
         const intl3 = tmp(1112).intl;
-        stringResult2 = intl3.string(tmp6(4245).XWgAfc);
+        stringResult2 = intl3.string(tmp6(4246).XWgAfc);
       }
       if ("launch" === coverAction) {
         const intl5 = tmp(1112).intl;
-        stringResult3 = intl5.string(tmp6(4245)["1cF7L4"]);
+        stringResult3 = intl5.string(tmp6(4246)["1cF7L4"]);
       } else {
         stringResult3 = null;
         if ("open" === coverAction) {

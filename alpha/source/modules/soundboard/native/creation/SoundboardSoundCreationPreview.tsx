@@ -1,25 +1,25 @@
 // Module ID: 20053
 // Function ID: 20054
 // Name: SoundboardSoundCreationPreview
-// Dependencies: [32, 5, 19, 17, 5044, 6925, 6001, 21, 5043, 575, 5607, 1654, 8887, 7328, 10304, 1379, 20045, 504, 5253, 9514, 15995, 5724, 1112, 7047, 20054, 20055, 5634, 5641, 2]
+// Dependencies: [32, 5, 19, 17, 5045, 6926, 6002, 21, 5044, 575, 5608, 1655, 8887, 7329, 10304, 1380, 20045, 504, 5254, 9514, 15995, 5725, 1112, 7048, 20054, 20055, 5635, 5642, 2]
 // Exports: default
 
 // Module 20053 (SoundboardSoundCreationPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import timing_timing from "timing/timing" /* 5253 */;
-import useToken from "useToken" /* 5607 */;
-import Constants from "Constants" /* 6001 */;
-import SoundboardConstants from "SoundboardConstants" /* 6925 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import useToken from "useToken" /* 5608 */;
+import Constants from "Constants" /* 6002 */;
+import SoundboardConstants from "SoundboardConstants" /* 6926 */;
 import TextTrackTypeDefault from "TextTrackType" /* 8887 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5, dependencyMap, diff, set;
@@ -32,7 +32,7 @@ let obj4;
 let size;
 let tmp3;
 let unpackModuleId;
-const _modDef1654 = tmp3(1654);
+const _modDef1655 = tmp3(1655);
 function PlayheadLine(arg0) {
   let items2;
   let progress;
@@ -50,7 +50,7 @@ function PlayheadLine(arg0) {
   let c1;
   let c2;
   [tmp5, tmp6, tmp7, tmp8] = items;
-  const obj2 = _mod1654;
+  const obj2 = _mod1655;
   class SoundboardSoundCreationPreviewTsx1 {
     constructor() {
       obj = { left: null, opacity: null };
@@ -71,7 +71,7 @@ function PlayheadLine(arg0) {
   const animatedStyle = obj2.useAnimatedStyle(SoundboardSoundCreationPreviewTsx1);
   const obj3 = { pointerEvents: "none", style: items2 };
   items2 = [tmp.playheadLine, animatedStyle, { backgroundColor: token }];
-  return authStore(_modDef1654.View, obj3);
+  return authStore(_modDef1655.View, obj3);
 }
 let react = react_mod;
 const View = react_native.View;
@@ -115,11 +115,11 @@ let closure_16 = PlatformUtils.isIOS() ? (function VideoPreviewPlayer(onLoad) {
   uri = uri.uri;
   let volume = uri.volume;
   ({ onLoad, onEnd, onError } = uri);
-  let tmp = volume(7328)(onLoad);
+  let tmp = volume(7329)(onLoad);
   dependencyMap = tmp;
-  const tmp2 = volume(7328)(onEnd);
+  const tmp2 = volume(7329)(onEnd);
   let closure_3 = tmp2;
-  const tmp3 = volume(7328)(onError);
+  const tmp3 = volume(7329)(onError);
   let closure_4 = tmp3;
   const items = [uri, volume, tmp, tmp2, tmp3];
   const effect = react.useEffect(() => {
@@ -429,7 +429,7 @@ export default function SoundboardSoundCreationPreview(source) {
     if (!tmp2) {
       const result = sharedValue.set(tmp.fromRatio);
       set = sharedValue.set;
-      const obj = { duration: first2.durationMs, easing: _mod1654.Easing.linear };
+      const obj = { duration: first2.durationMs, easing: _mod1655.Easing.linear };
       const withTiming = timing_timing.withTiming;
       const toRatio = tmp.toRatio;
       timing_timing;

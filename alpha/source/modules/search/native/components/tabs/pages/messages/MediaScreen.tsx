@@ -1,21 +1,21 @@
 // Module ID: 19050
 // Function ID: 19051
 // Name: MediaScreen
-// Dependencies: [19, 6850, 4892, 6953, 13309, 9020, 13311, 1071, 21, 19044, 18983, 19051, 504, 19052, 13295, 5219, 13302, 8806, 18980, 16341, 7870, 6828, 19053, 19057, 18987, 2]
+// Dependencies: [19, 6851, 4893, 6954, 13309, 9020, 13311, 1071, 21, 19044, 18983, 19051, 504, 19052, 13295, 5220, 13302, 8806, 18980, 16341, 7871, 6829, 19053, 19057, 18987, 2]
 
 // Module 19050 (MediaScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6828 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7870 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6829 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7871 */;
 import SearchPlatformUtils from "SearchPlatformUtils" /* 13295 */;
 import SearchPlatformConstants from "SearchPlatformConstants" /* 13311 */;
 import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16341 */;
 import BaseMessagesScreen from "BaseMessagesScreen" /* 19053 */;
 import react from "react" /* 19 */;
-import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 6850 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import SearchMessageStore from "SearchMessageStore" /* 6953 */;
+import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 6851 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SearchMessageStore from "SearchMessageStore" /* 6954 */;
 import SearchQueryStore from "SearchQueryStore" /* 13309 */;
 import SearchConstants from "SearchConstants" /* 9020 */;
 import size from "module_2" /* 2 */;

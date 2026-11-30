@@ -1,9 +1,9 @@
-// Module ID: 5860
-// Function ID: 5861
+// Module ID: 5861
+// Function ID: 5862
 // Name: MediaEngineStatsStore
 // Dependencies: [502, 504, 572, 2]
 
-// Module 5860 (MediaEngineStatsStore)
+// Module 5861 (MediaEngineStatsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

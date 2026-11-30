@@ -1,28 +1,28 @@
 // Module ID: 19757
 // Function ID: 19758
 // Name: GameConsoleManager
-// Dependencies: [5, 502, 2132, 5851, 5853, 5691, 5852, 7767, 5855, 3, 38, 5996, 10511, 7475, 4887, 10513, 1255, 6046, 1112, 19758, 10517, 2]
+// Dependencies: [5, 502, 2133, 5852, 5854, 5692, 5853, 7768, 5856, 3, 38, 5997, 10511, 7476, 4888, 10513, 1256, 6047, 1112, 19758, 10517, 2]
 
 // Module 19757 (GameConsoleManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import intl3 from "intl" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import Timers from "Timers" /* 4887 */;
-import Constants from "Constants" /* 5855 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5996 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import Timers from "Timers" /* 4888 */;
+import Constants from "Constants" /* 5856 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5997 */;
 import GameConsoleActionCreators from "GameConsoleActionCreators" /* 10513 */;
 import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 10517 */;
 import _modDef19758 from "module_19758" /* 19758 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import SessionsStore from "SessionsStore" /* 5853 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
-import GameConsoleStore from "GameConsoleStore" /* 5852 */;
-import GameConsoleConstants from "GameConsoleConstants" /* 7767 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import SessionsStore from "SessionsStore" /* 5854 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import GameConsoleStore from "GameConsoleStore" /* 5853 */;
+import GameConsoleConstants from "GameConsoleConstants" /* 7768 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, channelId, sessionById, sessionId;

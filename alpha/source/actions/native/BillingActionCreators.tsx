@@ -1,7 +1,7 @@
 // Module ID: 9112
 // Function ID: 9113
 // Name: BillingActionCreators
-// Dependencies: [109, 5, 19, 9113, 9115, 9116, 1387, 2179, 9105, 1071, 1082, 21, 3, 1251, 510, 1256, 1285, 4856, 9280, 9114, 9282, 9268, 572, 5806, 1379, 7614, 12, 9110, 9305, 1112, 9230, 6047, 9234, 2120, 6130, 9103, 9152, 2185, 9157, 7600, 5792, 9307, 9308, 5794, 6135, 1264, 9309, 9310, 4904, 9311, 9260, 9312, 1269, 2]
+// Dependencies: [109, 5, 19, 9113, 9115, 9116, 1388, 2180, 9105, 1071, 1082, 21, 3, 1252, 510, 1257, 1286, 4857, 9280, 9114, 9282, 9268, 572, 5807, 1380, 7615, 12, 9110, 9305, 1112, 9230, 6048, 9234, 2121, 6131, 9103, 9152, 2186, 9157, 7601, 5793, 9307, 9308, 5795, 6136, 1265, 9309, 9310, 4905, 9311, 9260, 9312, 1270, 2]
 // Exports: applyTransactionFromListener, cancelGenericSubscription, createGenericSubscription, migrateToACOM, mobilePurchaseSKU, modifyGenericSubscription, resubscribeGenericSubscription
 
 // Module 9112 (BillingActionCreators)
@@ -11,14 +11,14 @@ import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1082 */;
 import intl9 from "intl" /* 1112 */;
-import _modDef1251 from "module_1251" /* 1251 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1264 */;
-import BillingUtils from "BillingUtils" /* 4856 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5792 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5806 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6135 */;
-import OrderActionCreators from "OrderActionCreators" /* 7600 */;
+import _modDef1252 from "module_1252" /* 1252 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import BillingUtils from "BillingUtils" /* 4857 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5793 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5807 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6136 */;
+import OrderActionCreators from "OrderActionCreators" /* 7601 */;
 import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 9110 */;
 import premium_ProductIds from "premium/ProductIds" /* 9114 */;
 import showSpendingLimitReachedAlert from "showSpendingLimitReachedAlert" /* 9157 */;
@@ -36,8 +36,8 @@ import react from "react" /* 19 */;
 import GenericIAPStore from "GenericIAPStore" /* 9113 */;
 import GiftPromotionStore from "GiftPromotionStore" /* 9115 */;
 import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 9116 */;
-import UserStore from "UserStore" /* 1387 */;
-import SubscriptionStore from "SubscriptionStore" /* 2179 */;
+import UserStore from "UserStore" /* 1388 */;
+import SubscriptionStore from "SubscriptionStore" /* 2180 */;
 import IAPStore from "IAPStore" /* 9105 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -54,8 +54,8 @@ let closure_18;
 let tmp2;
 let tmp5;
 let unpackModuleId;
-const AnalyticsUtilsDefault = tmp2(1256);
-const HTTPUtils = tmp5(1285);
+const AnalyticsUtilsDefault = tmp2(1257);
+const HTTPUtils = tmp5(1286);
 function applyAppleReceipt(arg0) {
   let appStoreRegion;
   let encodedReceipt;
@@ -89,7 +89,7 @@ function applyAppleReceipt(arg0) {
   if (null != jwsRepresentations) {
     first = jwsRepresentations[0];
   }
-  obj = _modDef1251;
+  obj = _modDef1252;
   const v3Result = obj.v3(first);
   require = v3Result;
   let Storage = Storage2.Storage;
@@ -398,7 +398,7 @@ function handlePurchaseException(code, purchase_type, arg2, orderId) {
       if (!(code instanceof V6OrEarlierAPIError.BillingError)) {
         const self = this;
         const self2 = this;
-        billingError = new tmp(5792).BillingError(code);
+        billingError = new tmp(5793).BillingError(code);
       }
       orderSigningConstraintsError = billingError;
     }
@@ -499,9 +499,9 @@ function handlePurchaseException(code, purchase_type, arg2, orderId) {
         if (!(code instanceof V6OrEarlierAPIError.BillingError)) {
           const self3 = this;
           const self4 = this;
-          billingError1 = new tmp(5792).BillingError(code);
+          billingError1 = new tmp(5793).BillingError(code);
         }
-        const tmp35 = message4 === stringResult && flag && billingError1.code !== tmp(5794).ErrorCodes.UNKNOWN && -1 !== billingError1.code && null != billingError1.message;
+        const tmp35 = message4 === stringResult && flag && billingError1.code !== tmp(5795).ErrorCodes.UNKNOWN && -1 !== billingError1.code && null != billingError1.message;
         if (tmp35) {
           message4 = billingError1.message;
         }

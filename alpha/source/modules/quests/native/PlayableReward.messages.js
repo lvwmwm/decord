@@ -1,11 +1,11 @@
-// Module ID: 4727
-// Function ID: 4728
-// Dependencies: [1116, 4728, 1151, 2]
+// Module ID: 4728
+// Function ID: 4729
+// Dependencies: [1116, 4729, 1152, 2]
 
-// Module 4727
+// Module 4728
 import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
-import AssetRegistry from "AssetRegistry" /* 4728 */;
-import module_1151_mod from "module_1151" /* 1151 */;
+import AssetRegistry from "AssetRegistry" /* 4729 */;
+import module_1152_mod from "module_1152" /* 1152 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
@@ -15,10 +15,10 @@ let obj = {
     return jsonAsset.then((result) => ({ default: result }));
   }
 };
-let module_1151 = module_1151_mod;
-const loader = module_1151.createLoader(obj, "en-US");
-module_1151 = module_1151_mod;
-const messagesProxy = module_1151.makeMessagesProxy(loader);
+let module_1152 = module_1152_mod;
+const loader = module_1152.createLoader(obj, "en-US");
+module_1152 = module_1152_mod;
+const messagesProxy = module_1152.makeMessagesProxy(loader);
 const result = size.fileFinishedImporting("modules/quests/native/PlayableReward.messages.js");
 
 export default messagesProxy;

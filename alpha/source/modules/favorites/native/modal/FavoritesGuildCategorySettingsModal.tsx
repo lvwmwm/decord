@@ -1,22 +1,22 @@
 // Module ID: 17855
 // Function ID: 17856
 // Name: FavoritesGuildCategorySettingsModal
-// Dependencies: [32, 19, 17, 4895, 4905, 21, 5043, 575, 1501, 504, 4917, 10743, 9005, 1112, 6046, 1186, 6115, 7274, 6140, 6144, 5750, 11417, 11419, 2]
+// Dependencies: [32, 19, 17, 4896, 4906, 21, 5044, 575, 1502, 504, 4918, 10743, 9005, 1112, 6047, 1187, 6116, 7275, 6141, 6145, 5751, 11417, 11419, 2]
 // Exports: default
 
 // Module 17855 (FavoritesGuildCategorySettingsModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import FavoritesConstants from "FavoritesConstants" /* 4905 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
+import native from "native" /* 1187 */;
+import FavoritesConstants from "FavoritesConstants" /* 4906 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
 import FavoritesActionCreators from "FavoritesActionCreators" /* 10743 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 4895 */;
+import FavoriteStore from "FavoriteStore" /* 4896 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

@@ -1,11 +1,11 @@
 // Module ID: 17573
 // Function ID: 17574
 // Name: UseDataForQuests3PSetting
-// Dependencies: [9556, 4868, 17571, 16331, 11972, 1112, 17572, 2]
+// Dependencies: [9556, 4869, 17571, 16331, 11972, 1112, 17572, 2]
 
 // Module 17573 (UseDataForQuests3PSetting)
 import intl2 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16331 */;
 import useAdPersonalizationTogglesDisabled from "useAdPersonalizationTogglesDisabled" /* 17571 */;

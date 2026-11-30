@@ -1,12 +1,12 @@
 // Module ID: 9755
 // Function ID: 9756
 // Name: openEmojiActionSheet
-// Dependencies: [1390, 1413, 9756, 2]
+// Dependencies: [1391, 1414, 9756, 2]
 // Exports: openEmojiActionSheet
 
 // Module 9755 (openEmojiActionSheet)
-import EmojiConstants from "EmojiConstants" /* 1390 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 9756 */;
 import size from "module_2" /* 2 */;
 

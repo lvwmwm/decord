@@ -1,13 +1,13 @@
 // Module ID: 8766
 // Function ID: 8767
 // Name: useSteamWebsiteUrl
-// Dependencies: [2141, 1071, 504, 8767, 8765, 2153, 2]
+// Dependencies: [2142, 1071, 504, 8767, 8765, 2154, 2]
 // Exports: buildSteamStoreUrl, useSteamWebsiteUrl
 
 // Module 8766 (useSteamWebsiteUrl)
 import Constants from "Constants" /* 1071 */;
 import SteamReleaseStatus from "SteamReleaseStatus" /* 8767 */;
-import GameStore from "GameStore" /* 2141 */;
+import GameStore from "GameStore" /* 2142 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -59,7 +59,7 @@ export function useSteamWebsiteUrl(id) {
             id = first.id;
           }
           let combined = null;
-          const tmp11Result = tmp11(2153);
+          const tmp11Result = tmp11(2154);
           if (!tmp11Result.isNullOrEmpty(id)) {
             const _encodeURIComponent = encodeURIComponent;
             const _HermesInternal = HermesInternal;

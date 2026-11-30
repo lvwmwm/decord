@@ -1,14 +1,14 @@
 // Module ID: 9936
 // Function ID: 9937
 // Name: AppStoreMetadataActionCreators
-// Dependencies: [5, 2189, 1071, 1088, 572, 1285, 559, 2]
+// Dependencies: [5, 2190, 1071, 1088, 572, 1286, 559, 2]
 // Exports: fetchAppStoreMetadata, getAppStoreMetadataCacheKey
 
 // Module 9936 (AppStoreMetadataActionCreators)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

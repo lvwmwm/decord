@@ -1,7 +1,7 @@
 // Module ID: 19291
 // Function ID: 19292
 // Name: Suppressed
-// Dependencies: [19, 15251, 21, 19292, 1112, 19293, 19294, 6118, 2]
+// Dependencies: [19, 15251, 21, 19292, 1112, 19293, 19294, 6119, 2]
 
 // Module 19291 (Suppressed)
 import Fragment from "Fragment" /* 21 */;
@@ -46,7 +46,7 @@ class Suppressed extends Component {
       tmp6 = importDefault;
       tmp7 = AssetRegistryDefault2;
     }
-    return jsx(tmp6(6118), { title: stringResult, body: stringResult1, iconSource: tmp7, onConfirm: this.close });
+    return jsx(tmp6(6119), { title: stringResult, body: stringResult1, iconSource: tmp7, onConfirm: this.close });
   }
 }
 const prototype = Suppressed.prototype;

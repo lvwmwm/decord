@@ -1,10 +1,10 @@
 // Module ID: 14504
 // Function ID: 14505
 // Name: CustomActivityLinkRecord
-// Dependencies: [14505, 7651, 2]
+// Dependencies: [14505, 7652, 2]
 
 // Module 14504 (CustomActivityLinkRecord)
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7651 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7652 */;
 import utils_CustomActivityLinkUtils from "utils/CustomActivityLinkUtils" /* 14505 */;
 import size from "module_2" /* 2 */;
 

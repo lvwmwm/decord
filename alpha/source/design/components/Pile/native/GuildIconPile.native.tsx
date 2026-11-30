@@ -1,11 +1,11 @@
 // Module ID: 13625
 // Function ID: 13626
 // Name: GuildIconPile
-// Dependencies: [19, 21, 7052, 11576, 12390, 9421, 11577, 2]
+// Dependencies: [19, 21, 7053, 11576, 12390, 9421, 11577, 2]
 // Exports: GuildIconPile
 
 // Module 13625 (GuildIconPile)
-import GuildIcon from "GuildIcon" /* 7052 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
 import ClipView from "ClipView" /* 9421 */;
 import Pile2 from "Pile" /* 11576 */;
 import ListUtils from "ListUtils" /* 12390 */;

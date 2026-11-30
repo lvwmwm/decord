@@ -1,12 +1,12 @@
 // Module ID: 11530
 // Function ID: 11531
 // Name: openFavoritesGuildAddChannelModal
-// Dependencies: [8942, 11531, 2120, 6130, 2]
+// Dependencies: [8942, 11531, 2121, 6131, 2]
 // Exports: closeFavoritesGuildAddChannelModal, default
 
 // Module 11530 (openFavoritesGuildAddChannelModal)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import showSearchableDestinationListModalDefault from "showSearchableDestinationListModal" /* 8942 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 8651
-// Function ID: 8652
+// Module ID: 8652
+// Function ID: 8653
 // Name: useLocalSelfMuteDeaf
-// Dependencies: [502, 2132, 504, 2]
+// Dependencies: [502, 2133, 504, 2]
 // Exports: useLocalSelfMuteDeaf, withLocalSelfMuteDeaf
 
-// Module 8651 (useLocalSelfMuteDeaf)
+// Module 8652 (useLocalSelfMuteDeaf)
 import get_initialized from "get initialized" /* 504 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
 import size from "module_2" /* 2 */;
 
 function getLocalSelfMuteDeaf() {

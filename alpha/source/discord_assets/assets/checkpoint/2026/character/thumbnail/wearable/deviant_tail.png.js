@@ -1,8 +1,8 @@
-// Module ID: 6726
-// Function ID: 6727
+// Module ID: 6727
+// Function ID: 6728
 // Dependencies: [2]
 
-// Module 6726
+// Module 6727
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/wearable/deviant_tail.png.js");

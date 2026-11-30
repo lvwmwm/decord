@@ -1,18 +1,18 @@
 // Module ID: 11235
 // Function ID: 11236
 // Name: CollectiblesShopCardAssetTileV2
-// Dependencies: [32, 19, 17, 1073, 21, 11213, 575, 5043, 8709, 7161, 6322, 2113, 9432, 9467, 5730, 11236, 1074, 11237, 9418, 9469, 11171, 11173, 5040, 5607, 11214, 2]
+// Dependencies: [32, 19, 17, 1073, 21, 11213, 575, 5044, 8710, 7162, 6323, 2114, 9432, 9467, 5731, 11236, 1074, 11237, 9418, 9469, 11171, 11173, 5041, 5608, 11214, 2]
 
 // Module 11235 (CollectiblesShopCardAssetTileV2)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import ColorUtils from "ColorUtils" /* 5040 */;
-import useToken from "useToken" /* 5607 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6322 */;
-import LockIcon from "LockIcon" /* 7161 */;
-import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8709 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
+import useToken from "useToken" /* 5608 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6323 */;
+import LockIcon from "LockIcon" /* 7162 */;
+import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8710 */;
 import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9418 */;
 import BundleSampleV2Default from "BundleSampleV2" /* 9467 */;
 import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 9469 */;
@@ -25,7 +25,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -112,7 +112,7 @@ function ProductPreviewInner(arg0) {
     size = { width: COLLECTIBLES_SHOP_CARD_WIDTH, height: CollectiblesShopCardV2.COLLECTIBLES_SHOP_CARD_HEIGHT };
     return size;
   }, items);
-  if (product.type === cardWidth(2113).CollectiblesItemType.BUNDLE) {
+  if (product.type === cardWidth(2114).CollectiblesItemType.BUNDLE) {
     const obj2 = { deco: firstAvatarDecoration, pfx: firstProfileEffect, nameplate: firstNameplate, size: "small", previewAssets: product.previewAssets, disableStaticBackground: disableBundleStaticBackground, mutedStaticBackground: muteBundleStaticBackground, targetSize: memo };
     return closure_7(BundleSampleV2Default, obj2);
   } else if (product.skuId === EXTERNAL_PRODUCT_SKU_IDS.ORB_PROFILE_BADGE) {
@@ -132,19 +132,19 @@ function ProductPreviewInner(arg0) {
       if (first != null) {
         type = first.type;
       }
-      if (cardWidth(2113).CollectiblesItemType.AVATAR_DECORATION === type) {
+      if (cardWidth(2114).CollectiblesItemType.AVATAR_DECORATION === type) {
         const obj5 = { item: first, size: 100 };
         return closure_7(AvatarDecorationSampleV2Default, obj5);
-      } else if (cardWidth(2113).CollectiblesItemType.PROFILE_EFFECT === type) {
+      } else if (cardWidth(2114).CollectiblesItemType.PROFILE_EFFECT === type) {
         const obj6 = { style: tmp.profileEffectContainer, children: closure_7(ProfileEffectSampleV2Default, obj7) };
         obj7 = { item: first, hideBackground: true };
         return closure_7(closure_5, obj6);
-      } else if (cardWidth(2113).CollectiblesItemType.PROFILE_FRAME === type) {
+      } else if (cardWidth(2114).CollectiblesItemType.PROFILE_FRAME === type) {
         const obj8 = { style: tmp.profileFrameContainer, children: closure_7(tmp15, obj9) };
         obj9 = { profileFrame: first, previewWidth: cardWidth(11213).COLLECTIBLES_SHOP_CARD_WIDTH - nativeDefault.space.PX_32, previewHeight, profileBackgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
         tmp15 = ProfileFrameSamplePreviewDefault;
         return closure_7(closure_5, obj8);
-      } else if (cardWidth(2113).CollectiblesItemType.NAMEPLATE === type) {
+      } else if (cardWidth(2114).CollectiblesItemType.NAMEPLATE === type) {
         const obj10 = { item: first };
         return closure_7(NameplateCardPreviewDefault, obj10);
       } else {

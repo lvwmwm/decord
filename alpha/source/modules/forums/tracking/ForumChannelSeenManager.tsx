@@ -1,7 +1,7 @@
 // Module ID: 9034
 // Function ID: 9035
 // Name: ForumChannelSeenManager
-// Dependencies: [9035, 9033, 8116, 8121, 2]
+// Dependencies: [9035, 9033, 8117, 8122, 2]
 // Exports: getForumPostSeenManagerId, markForumPostItemAsSeen, markForumPostItemAsUnseen
 
 // Module 9034 (ForumChannelSeenManager)

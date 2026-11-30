@@ -1,19 +1,19 @@
 // Module ID: 11709
 // Function ID: 11710
 // Name: ForumPostTagsActionSheet
-// Dependencies: [32, 19, 17, 8169, 21, 5043, 1112, 10772, 7546, 7507, 11710, 5641, 9032, 5257, 2]
+// Dependencies: [32, 19, 17, 8170, 21, 5044, 1112, 10772, 7547, 7508, 11710, 5642, 9032, 5258, 2]
 // Exports: default
 
 // Module 11709 (ForumPostTagsActionSheet)
 import react_native from "react-native" /* 17 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import ForumConstants from "ForumConstants" /* 8169 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ForumConstants from "ForumConstants" /* 8170 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9032 */;
 import AvailableForumTagDefault from "AvailableForumTag" /* 11710 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -98,9 +98,9 @@ export default function ForumPostTagsActionSheet(thread) {
     header: toggleTag(BottomSheetTitleHeader, obj3),
     children: items
   };
-  const ActionSheet = tmp4(7546).ActionSheet;
+  const ActionSheet = tmp4(7547).ActionSheet;
   obj3 = { title, subtitle: intl2.string(tmp4(1112).t["+HS9+m"]), subtitleStyle: tmp3.subtitle };
-  BottomSheetTitleHeader = tmp4(7507).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = tmp4(7508).BottomSheetTitleHeader;
   intl2 = tmp4(1112).intl;
   items = [, ];
   const obj4 = {
@@ -136,7 +136,7 @@ export default function ForumPostTagsActionSheet(thread) {
       obj2.hideActionSheet();
     }
   };
-  Button = tmp4(5641).Button;
+  Button = tmp4(5642).Button;
   intl3 = tmp4(1112).intl;
   items[1] = toggleTag(closure_5, obj5);
   return closure_8(ActionSheet, obj2);

@@ -1,16 +1,16 @@
 // Module ID: 12483
 // Function ID: 12484
 // Name: Checkbox
-// Dependencies: [17, 21, 5043, 5105, 1112, 6115, 7182, 5634, 2]
+// Dependencies: [17, 21, 5044, 5106, 1112, 6116, 7183, 5635, 2]
 // Exports: Checkbox
 
 // Module 12483 (Checkbox)
 import intl3 from "intl" /* 1112 */;
-import react_native from "react-native" /* 5105 */;
-import FormCheckbox from "FormCheckbox" /* 7182 */;
+import react_native from "react-native" /* 5106 */;
+import FormCheckbox from "FormCheckbox" /* 7183 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -64,15 +64,15 @@ export function Checkbox(onToggle) {
     const _HermesInternal2 = HermesInternal;
     str = ", " + description;
   }
-  Stack = tmp2(6115).Stack;
+  Stack = tmp2(6116).Stack;
   const items = [React3(FormCheckbox.FormCheckbox, { checked }), ];
   const obj3 = { style: tmp.textContainer, children: items2 };
   const obj4 = { style: tmp.labelContainer, children: hasOwnProperty(Text, { variant: "body-md/medium", children: items1 }) };
   items1 = [label, ];
-  Text = tmp2(5634).Text;
+  Text = tmp2(5635).Text;
   if (required) {
     const obj5 = { variant: "body-md/semibold", color: "text-feedback-critical", "aria-label": intl2.string(intl3.t.EkokLy), children: [" ", "*"] };
-    const Text2 = tmp2(5634).Text;
+    const Text2 = tmp2(5635).Text;
     intl2 = tmp2(1112).intl;
     required = tmp10(Text2, obj5);
   }
@@ -81,7 +81,7 @@ export function Checkbox(onToggle) {
   let tmp5Result = null != description;
   if (tmp5Result) {
     const obj6 = { variant: "body-sm/normal", color: "text-subtle", children: description };
-    tmp5Result = tmp5(tmp2(5634).Text, obj6);
+    tmp5Result = tmp5(tmp2(5635).Text, obj6);
   }
   obj7 = { direction: "horizontal", children: items };
   items2[1] = tmp5Result;

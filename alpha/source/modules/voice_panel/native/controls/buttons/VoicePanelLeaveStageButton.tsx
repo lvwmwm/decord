@@ -1,14 +1,14 @@
 // Module ID: 19610
 // Function ID: 19611
 // Name: VoicePanelLeaveStageButton
-// Dependencies: [19, 4892, 21, 11791, 504, 19589, 19590, 7839, 1112, 10319, 2]
+// Dependencies: [19, 4893, 21, 11791, 504, 19589, 19590, 7840, 1112, 10319, 2]
 // Exports: default
 
 // Module 19610 (VoicePanelLeaveStageButton)
 import Fragment from "Fragment" /* 21 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 7839 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 7840 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

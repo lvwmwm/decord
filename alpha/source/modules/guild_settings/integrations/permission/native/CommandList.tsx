@@ -1,7 +1,7 @@
 // Module ID: 20097
 // Function ID: 20098
 // Name: CommandList
-// Dependencies: [19, 21, 5043, 20098, 20014, 1112, 6115, 575, 6140, 7406, 6144, 2118, 12152, 9045, 8185, 6158, 2]
+// Dependencies: [19, 21, 5044, 20098, 20014, 1112, 6116, 575, 6141, 7407, 6145, 2119, 12152, 9045, 8186, 6159, 2]
 // Exports: default
 
 // Module 20097 (CommandList)
@@ -9,7 +9,7 @@ import nativeDefault from "native" /* 575 */;
 import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20014 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -37,13 +37,13 @@ export default function CommandList(onPressCommand) {
     if (0 !== tmp6) {
       let tmp13Result;
       let obj2 = { spacing: nativeDefault.space.PX_8, children: items };
-      const Stack = tmp2(6115).Stack;
+      const Stack = tmp2(6116).Stack;
       const obj3 = { title: intl2.string(tmp2(1112).t["0hKkS+"]), style: tmp.title };
-      const TableRowGroupTitle = tmp2(6140).TableRowGroupTitle;
+      const TableRowGroupTitle = tmp2(6141).TableRowGroupTitle;
       intl2 = tmp2(1112).intl;
       items = [closure_3(TableRowGroupTitle, obj3), , ];
       const obj4 = { size: "md", accessibilityLabel: intl3.string(tmp2(1112).t["5h0QOP"]), onChange: tmp5 };
-      const SearchBar = tmp2(7406).SearchBar;
+      const SearchBar = tmp2(7407).SearchBar;
       intl3 = tmp2(1112).intl;
       items[1] = closure_3(SearchBar, obj4);
       const tmp11 = closure_4;
@@ -89,7 +89,7 @@ export default function CommandList(onPressCommand) {
                   return closure_1_3(TableRow, obj, type.id);
                 })
         };
-        const TableRowGroup = tmp2(6140).TableRowGroup;
+        const TableRowGroup = tmp2(6141).TableRowGroup;
         tmp13Result = tmp13(TableRowGroup, obj5);
       } else {
         const obj6 = { text: intl4.string(tmp2(1112).t["Xe+fJM"]) };

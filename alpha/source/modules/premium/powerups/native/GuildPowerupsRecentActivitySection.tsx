@@ -1,7 +1,7 @@
 // Module ID: 13578
 // Function ID: 13579
 // Name: GuildPowerupsRecentActivitySection
-// Dependencies: [17, 5044, 21, 5043, 575, 13579, 4865, 504, 9080, 9366, 13581, 13583, 1186, 5634, 13585, 1112, 2]
+// Dependencies: [17, 5045, 21, 5044, 575, 13579, 4866, 504, 9080, 9366, 13581, 13583, 1187, 5635, 13585, 1112, 2]
 // Exports: default
 
 // Module 13578 (GuildPowerupsRecentActivitySection)
@@ -9,14 +9,14 @@ import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import DateUtils from "DateUtils" /* 4865 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import DateUtils from "DateUtils" /* 4866 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 9080 */;
 import useMaybeGetSortedBoosts from "useMaybeGetSortedBoosts" /* 13579 */;
 import getBoostRowMessageTextDefault from "getBoostRowMessageText" /* 13585 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const useMaybeGetSortedBoostsDefault = useMaybeGetSortedBoosts;
@@ -76,20 +76,20 @@ function GuildPowerupsRecentActivityRow(row) {
     const obj7 = { style: tmp.boostMessage, children: items2 };
     if (tmp19Result) {
       const obj8 = { size: "small", color: roleColor, colors: roleColorStrings };
-      tmp19Result = tmp19(tmp2(1186).RoleDot, obj8);
+      tmp19Result = tmp19(tmp2(1187).RoleDot, obj8);
     }
     items2 = [tmp19Result, , , ];
     const obj9 = { variant: "body-md/medium", color: "interactive-text-active", lineClamp: 1, style: items3, gradientColors: tmp23, children: username };
     items3 = [tmp.username, {}];
     tmp23 = undefined;
-    const Text = tmp2(5634).Text;
+    const Text = tmp2(5635).Text;
     if (isRoleStyleAndRoleColorsEligibleForERC) {
       tmp23 = processColorStringsArray;
     }
     items2[1] = hasOwnProperty(Text, obj9);
     items2[2] = hasOwnProperty(Text_Text.Text, { variant: "body-md/medium", color: "interactive-text-active", children: " " });
     const obj10 = { variant: "body-md/medium", lineClamp: 1, style: tmp.messageText, children: getBoostRowMessageTextDefault(row) };
-    const Text2 = tmp2(5634).Text;
+    const Text2 = tmp2(5635).Text;
     items2[3] = hasOwnProperty(Text2, obj10);
     items1[1] = metroRequire(View, obj7);
     const obj11 = { variant: "body-xs/medium", color: "text-subtle", style: tmp.timestamp, children: calendarFormatResult };

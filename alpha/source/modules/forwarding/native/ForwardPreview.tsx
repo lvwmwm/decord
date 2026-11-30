@@ -1,7 +1,7 @@
 // Module ID: 14118
 // Function ID: 14119
 // Name: ForwardPreview
-// Dependencies: [19, 17, 21, 5043, 575, 5252, 8839, 8224, 9081, 14119, 6419, 12, 14120, 1112, 13529, 9948, 7153, 9619, 5730, 1494, 9421, 5634, 14121, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 5253, 8839, 8225, 9081, 14119, 6420, 12, 14120, 1112, 13529, 9948, 7154, 9619, 5731, 1495, 9421, 5635, 14121, 2]
 // Exports: ForwardPreview
 
 // Module 14118 (ForwardPreview)
@@ -9,11 +9,11 @@ import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1494 */;
-import useThemeDefault from "useTheme" /* 5252 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import checkpoint_CheckpointMessageComponentUtils from "checkpoint/CheckpointMessageComponentUtils" /* 6419 */;
+import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1495 */;
+import useThemeDefault from "useTheme" /* 5253 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import checkpoint_CheckpointMessageComponentUtils from "checkpoint/CheckpointMessageComponentUtils" /* 6420 */;
 import RowGeneratorTypes from "RowGeneratorTypes" /* 8839 */;
 import ChatItemDefault from "ChatItem" /* 9081 */;
 import ClipView from "ClipView" /* 9421 */;
@@ -23,7 +23,7 @@ import MosaicMediaType from "MosaicMediaType" /* 14120 */;
 import CheckpointForwardPreviewDefault from "CheckpointForwardPreview" /* 14121 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const ClipViewDefault = ClipView;
@@ -51,7 +51,7 @@ function MessagePreview(contentMessage) {
   } else {
     TEXT_SUBTLE = tmp(575).colors.TEXT_SUBTLE;
   }
-  let obj = attachmentCount(5043);
+  let obj = attachmentCount(5044);
   const tmp4 = obj.createNativeStyleProperties({ seeMoreLabelColor: TEXT_SUBTLE })(tmp3);
   importDefault = tmp4;
   const items = [tmp4.seeMoreLabelColor, attachmentCount];
@@ -212,7 +212,7 @@ export function ForwardPreview(message) {
       const obj13 = { count: num };
       const formatToPlainStringResult1 = intl2.formatToPlainString(intl5.t.h4pFfU, obj13);
       if (1 === num) {
-        ImagesIcon = tmp2(7153).ImageIcon;
+        ImagesIcon = tmp2(7154).ImageIcon;
       } else {
         ImagesIcon = tmp2(13529).ImagesIcon;
       }
@@ -252,7 +252,7 @@ export function ForwardPreview(message) {
   const obj22 = { style: tmp.contentWrapper, children: items6 };
   if (tmp36Result) {
     const obj23 = { variant: "body-md/medium", children: tmp2Result2.getCheckpointLabel(checkpointDataFromMessage) };
-    const Text = tmp2(5634).Text;
+    const Text = tmp2(5635).Text;
     tmp2Result2 = checkpoint_CheckpointMessageComponentUtils;
     tmp36Result = tmp36(Text, obj23);
   }
@@ -279,7 +279,7 @@ export function ForwardPreview(message) {
     let tmp36Result7 = null != tmp8;
     if (tmp36Result7) {
       let str3 = "body-md/medium";
-      const Text2 = tmp2(5634).Text;
+      const Text2 = tmp2(5635).Text;
       if (hasContent) {
         str3 = "body-sm/medium";
       }

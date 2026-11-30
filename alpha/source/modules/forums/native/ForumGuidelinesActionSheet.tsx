@@ -1,23 +1,23 @@
 // Module ID: 10796
 // Function ID: 10797
 // Name: ForumGuidelinesActionSheet
-// Dependencies: [32, 19, 17, 8169, 21, 5043, 575, 9028, 1629, 10797, 1379, 10798, 5257, 7480, 5642, 1112, 5082, 5666, 8112, 5271, 5275, 6152, 5634, 9625, 7067, 10796, 2120, 2]
+// Dependencies: [32, 19, 17, 8170, 21, 5044, 575, 9028, 1630, 10797, 1380, 10798, 5258, 7481, 5643, 1112, 5083, 5667, 8113, 5272, 5276, 6153, 5635, 9625, 7068, 10796, 2121, 2]
 // Exports: default, openForumGuidelinesActionSheet
 
 // Module 10796 (ForumGuidelinesActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import LinkUtils from "LinkUtils" /* 5666 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8112 */;
-import ForumConstants from "ForumConstants" /* 8169 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import LinkUtils from "LinkUtils" /* 5667 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8113 */;
+import ForumConstants from "ForumConstants" /* 8170 */;
 import ForumGuidelinesManagerDefault from "ForumGuidelinesManager" /* 10798 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c9;

@@ -1,23 +1,23 @@
 // Module ID: 13570
 // Function ID: 13571
 // Name: GuildPowerupsPerkCard
-// Dependencies: [19, 17, 21, 5043, 575, 5252, 5050, 13567, 13519, 5598, 5634, 13520, 1186, 1112, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 5253, 5051, 13567, 13519, 5599, 5635, 13520, 1187, 1112, 2]
 // Exports: default
 
 // Module 13570 (GuildPowerupsPerkCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import shared from "shared" /* 5050 */;
-import useThemeDefault from "useTheme" /* 5252 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import native from "native" /* 1187 */;
+import shared from "shared" /* 5051 */;
+import useThemeDefault from "useTheme" /* 5253 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13519 */;
 import GuildPowerupsCardDefault from "GuildPowerupsCard" /* 13567 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -96,7 +96,7 @@ export default function GuildPowerupsPerkCard(arg0) {
   let tmp13Result = "new" === badge;
   if (tmp13Result) {
     const obj9 = { text: intl.string(intl3.t.y2b7CA), style: tmp2.badge };
-    const TextBadge = tmp6(1186).TextBadge;
+    const TextBadge = tmp6(1187).TextBadge;
     intl = tmp6(1112).intl;
     tmp13Result = tmp13(TextBadge, obj9);
   }
@@ -104,7 +104,7 @@ export default function GuildPowerupsPerkCard(arg0) {
   let tmp13Result2 = "beta" === badge;
   if (tmp13Result2) {
     const obj10 = { text: intl2.string(intl3.t.oW0eUd), color: native.BadgeColors.BRAND, style: tmp2.badge };
-    const TextBadge2 = tmp6(1186).TextBadge;
+    const TextBadge2 = tmp6(1187).TextBadge;
     intl2 = tmp6(1112).intl;
     tmp13Result2 = tmp13(TextBadge2, obj10);
   }

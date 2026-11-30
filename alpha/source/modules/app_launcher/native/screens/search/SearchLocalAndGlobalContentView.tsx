@@ -1,17 +1,17 @@
 // Module ID: 13075
 // Function ID: 13076
 // Name: SearchLocalAndGlobalContentView
-// Dependencies: [32, 19, 17, 10049, 13039, 1500, 21, 5043, 575, 13023, 13028, 13076, 10091, 1112, 6144, 10089, 13026, 1629, 7405, 10110, 13038, 5695, 8184, 13077, 13078, 5052, 13061, 13054, 13073, 5634, 13079, 8490, 13080, 2]
+// Dependencies: [32, 19, 17, 10049, 13039, 1501, 21, 5044, 575, 13023, 13028, 13076, 10091, 1112, 6145, 10089, 13026, 1630, 7406, 10110, 13038, 5696, 8185, 13077, 13078, 5053, 13061, 13054, 13073, 5635, 13079, 8491, 13080, 2]
 // Exports: SearchLocalAndGlobalContentView
 
 // Module 13075 (SearchLocalAndGlobalContentView)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5052 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
-import TableRow2 from "TableRow" /* 6144 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8184 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
+import TableRow2 from "TableRow" /* 6145 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8185 */;
 import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10049 */;
 import AppLauncherTypes from "AppLauncherTypes" /* 10091 */;
 import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13023 */;
@@ -19,9 +19,9 @@ import react2 from "react" /* 13026 */;
 import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 13039 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1500 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let nativeEvent, navigation, set;
@@ -101,7 +101,7 @@ function CommandRow(arg0) {
     }
   }, items1);
   const obj4 = { icon: tmp4, label: command.displayName, subLabel: tmpResult2.getSectionName(application), subLabelLineClamp: 1, start: isFirstRow, end: isLastRow, onPress, accessibilityActions: memo, onAccessibilityAction: callback, trailing: closure_10(onPressSend(13076), { hasOptions, sending, onPressSend }) };
-  const TableRow = tmp(6144).TableRow;
+  const TableRow = tmp(6145).TableRow;
   tmpResult2 = tmp(10089);
   return closure_10(TableRow, obj4);
 }

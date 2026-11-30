@@ -1,18 +1,18 @@
 // Module ID: 19344
 // Function ID: 19345
 // Name: UnionOrbsIcon
-// Dependencies: [19, 17, 21, 5043, 575, 6115, 5730, 17543, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 6116, 5731, 17543, 2]
 // Exports: UnionOrbsIcon
 
 // Module 19344 (UnionOrbsIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
 import _modDef17543 from "module_17543" /* 17543 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

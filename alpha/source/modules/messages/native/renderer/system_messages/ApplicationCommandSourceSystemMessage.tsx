@@ -1,12 +1,12 @@
 // Module ID: 14399
 // Function ID: 14400
 // Name: ApplicationCommandSourceSystemMessage
-// Dependencies: [1071, 7074, 14400, 12010, 1112, 14380, 14381, 2]
+// Dependencies: [1071, 7075, 14400, 12010, 1112, 14380, 14381, 2]
 // Exports: createApplicationCommandSourceSystemMessage
 
 // Module 14399 (ApplicationCommandSourceSystemMessage)
 import Constants from "Constants" /* 1071 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 7074 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 7075 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
 import _slicedToArray from "_slicedToArray" /* 14400 */;

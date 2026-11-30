@@ -1,19 +1,19 @@
 // Module ID: 15913
 // Function ID: 15914
 // Name: ActivityShareLinkModal
-// Dependencies: [5, 32, 19, 17, 4892, 1387, 4891, 8945, 5048, 21, 5043, 575, 504, 8946, 13101, 15912, 7515, 1255, 15914, 8245, 8345, 5725, 1112, 7538, 5724, 1495, 1379, 9004, 7751, 5739, 10593, 11534, 11548, 2]
+// Dependencies: [5, 32, 19, 17, 4893, 1388, 4892, 8945, 5049, 21, 5044, 575, 504, 8946, 13101, 15912, 7516, 1256, 15914, 8246, 8346, 5726, 1112, 7539, 5725, 1496, 1380, 9004, 7752, 5740, 10593, 11534, 11548, 2]
 // Exports: default
 
 // Module 15913 (ActivityShareLinkModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import MessageConstants from "MessageConstants" /* 5048 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import LinkIcon from "LinkIcon" /* 5739 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7751 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import MessageConstants from "MessageConstants" /* 5049 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import LinkIcon from "LinkIcon" /* 5740 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7752 */;
 import UserRowConstants from "UserRowConstants" /* 8945 */;
 import formatResults from "formatResults" /* 8946 */;
 import getApplicationInstallURL from "getApplicationInstallURL" /* 13101 */;
@@ -21,11 +21,11 @@ import openActivityShareLinkModal from "openActivityShareLinkModal" /* 15912 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c3, channel, closure_0;

@@ -1,12 +1,12 @@
 // Module ID: 19779
 // Function ID: 19780
 // Name: closeIFrameModal
-// Dependencies: [19777, 6130, 572, 2]
+// Dependencies: [19777, 6131, 572, 2]
 // Exports: default
 
 // Module 19779 (closeIFrameModal)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import InteractionIframeConstants from "InteractionIframeConstants" /* 19777 */;
 import size from "module_2" /* 2 */;
 

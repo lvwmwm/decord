@@ -1,18 +1,18 @@
 // Module ID: 15956
 // Function ID: 15957
 // Name: conjureBackgroundFrameRules
-// Dependencies: [4891, 6936, 1193, 15957, 14748, 6937, 7690, 15873, 5687, 7677, 2]
+// Dependencies: [4892, 6937, 1194, 15957, 14748, 6938, 7691, 15873, 5688, 7678, 2]
 // Exports: isBuilderPreviewFrame, shouldRunInBackgroundOnRelease
 
 // Module 15956 (conjureBackgroundFrameRules)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
-import FramesConstants from "FramesConstants" /* 6937 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7677 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7690 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import FramesConstants from "FramesConstants" /* 6938 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7678 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7691 */;
 import validateConjureAppFrame from "validateConjureAppFrame" /* 15873 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import FramesStore from "FramesStore" /* 6936 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1193 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import FramesStore from "FramesStore" /* 6937 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
 import VoiceChannelAppStore from "VoiceChannelAppStore" /* 15957 */;
 import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14748 */;
 import size from "module_2" /* 2 */;
@@ -37,7 +37,7 @@ export function shouldRunInBackgroundOnRelease(frame) {
     let tmp11 = frame.surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL;
     const tmp10 = require;
     if (tmp11) {
-      const tmp10Result = tmp10(7677);
+      const tmp10Result = tmp10(7678);
       tmp11 = !tmp10Result.isConjurePreviewSurface(frame.surface);
     }
     let isAppVisibleResult = !tmp11;

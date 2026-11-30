@@ -1,15 +1,15 @@
 // Module ID: 11382
 // Function ID: 11383
 // Name: UserProfileVoiceActivityIcon
-// Dependencies: [19, 4975, 1082, 21, 504, 9023, 7128, 7162, 7163, 7165, 7164, 7167, 2]
+// Dependencies: [19, 4976, 1082, 21, 504, 9023, 7129, 7163, 7164, 7166, 7165, 7168, 2]
 // Exports: default
 
 // Module 11382 (UserProfileVoiceActivityIcon)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1082 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 7128 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 7129 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import size from "module_2" /* 2 */;
 
 const Permissions = Constants.Permissions;
@@ -39,27 +39,27 @@ export default function UserProfileVoiceActivityIcon(channel) {
       }
       if (isGuildStageVoiceResult) {
         if (tmp6) {
-          const StageLockIcon = tmp2(7162).StageLockIcon;
+          const StageLockIcon = tmp2(7163).StageLockIcon;
           const merged1 = Object.assign(merged);
           tmp8Result = <StageLockIcon />;
         }
         return tmp8Result;
       }
       if (isGuildStageVoiceResult) {
-        const StageIcon = tmp2(7163).StageIcon;
+        const StageIcon = tmp2(7164).StageIcon;
         const merged2 = Object.assign(merged);
         tmp8Result = <StageIcon />;
       } else if (channel.isNSFW()) {
         const obj4 = {};
-        const VoiceWarningIcon = tmp2(7165).VoiceWarningIcon;
+        const VoiceWarningIcon = tmp2(7166).VoiceWarningIcon;
         const merged3 = Object.assign(merged);
         tmp8Result = tmp8(VoiceWarningIcon, obj4);
       } else {
         let VoiceNormalIcon;
         if (tmp6) {
-          VoiceNormalIcon = tmp2(7164).VoiceLockIcon;
+          VoiceNormalIcon = tmp2(7165).VoiceLockIcon;
         } else {
-          VoiceNormalIcon = tmp2(7167).VoiceNormalIcon;
+          VoiceNormalIcon = tmp2(7168).VoiceNormalIcon;
         }
         const obj5 = {};
         const merged4 = Object.assign(merged);

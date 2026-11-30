@@ -1,21 +1,21 @@
 // Module ID: 14884
 // Function ID: 14885
 // Name: AddFriendNicknameModal
-// Dependencies: [5, 32, 19, 17, 4985, 1387, 21, 5043, 575, 11422, 504, 1112, 6130, 7850, 7048, 6118, 5634, 7281, 5099, 2]
+// Dependencies: [5, 32, 19, 17, 4986, 1388, 21, 5044, 575, 11422, 504, 1112, 6131, 7851, 7049, 6119, 5635, 7282, 5100, 2]
 // Exports: default
 
 // Module 14884 (AddFriendNicknameModal)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3, dependencyMap;
@@ -213,20 +213,20 @@ export default function AddFriendNicknameModal(arg0) {
     onCancel: callback1,
     children: items3
   };
-  tmp3Result = tmp3(7048);
-  tmp3Result3 = tmp3(6118);
+  tmp3Result = tmp3(7049);
+  tmp3Result3 = tmp3(6119);
   intl3 = tmp5(1112).intl;
   intl4 = tmp5(1112).intl;
   let obj6 = { style: tmp.title, accessibilityRole: "header", variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: stringResult };
-  items3 = [closure_9(tmp5(5634).Text, obj6), , ];
+  items3 = [closure_9(tmp5(5635).Text, obj6), , ];
   let obj7 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: intl5.string(tmp5(1112).t["NdQ+lP"]) };
-  const Text = tmp5(5634).Text;
+  const Text = tmp5(5635).Text;
   intl5 = tmp5(1112).intl;
   items3[1] = closure_9(Text, obj7);
   let obj8 = { onChange: callback, autoFocus: true, accessibilityLabel: intl6.string(tmp5(1112).t.pqG6GS), placeholder: tmp3Result4.getName(stateFromStores1), defaultValue: stateFromStores, maxLength: 32, clearable: true };
-  const TextField = tmp5(7281).TextField;
+  const TextField = tmp5(7282).TextField;
   intl6 = tmp5(1112).intl;
-  tmp3Result4 = tmp3(5099);
+  tmp3Result4 = tmp3(5100);
   items3[2] = closure_9(TextField, obj8);
   return closure_9(callback1, obj3);
 };

@@ -1,18 +1,18 @@
 // Module ID: 11650
 // Function ID: 11651
 // Name: useWishlistRecommendations
-// Dependencies: [32, 19, 6163, 502, 11651, 7589, 1088, 504, 11117, 1255, 11125, 11124, 12, 11126, 6309, 11652, 11653, 2]
+// Dependencies: [32, 19, 6164, 502, 11651, 7590, 1088, 504, 11117, 1256, 11125, 11124, 12, 11126, 6310, 11652, 11653, 2]
 // Exports: useRecommendationsForApplicationIds, useRecommendationsForSingleUser, useWishlistRecommendationsForSingleUser
 
 // Module 11650 (useWishlistRecommendations)
 import _mod12 from "module_12" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6309 */;
-import WishlistRecommendationRecord2 from "WishlistRecommendationRecord" /* 7589 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6310 */;
+import WishlistRecommendationRecord2 from "WishlistRecommendationRecord" /* 7590 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 6163 */;
+import UserProfileStore from "UserProfileStore" /* 6164 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import WishlistRecommendationsStore from "WishlistRecommendationsStore" /* 11651 */;
 import size from "module_2" /* 2 */;

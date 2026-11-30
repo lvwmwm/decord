@@ -1,21 +1,21 @@
 // Module ID: 15028
 // Function ID: 15029
 // Name: ConjureCustomWidgetAddOption
-// Dependencies: [19, 17, 21, 5043, 575, 15021, 11465, 5257, 15023, 8090, 11497, 1112, 4245, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 15021, 11465, 5258, 15023, 8091, 11497, 1112, 4246, 2]
 // Exports: default
 
 // Module 15028 (ConjureCustomWidgetAddOption)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5257 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5258 */;
 import ConjureMobileExperiment from "ConjureMobileExperiment" /* 11465 */;
 import MagicWandIcon from "MagicWandIcon" /* 11497 */;
 import ConjureCustomWidget from "ConjureCustomWidget" /* 15021 */;
 import ConjureCustomWidgetSheet from "ConjureCustomWidgetSheet" /* 15023 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -37,10 +37,10 @@ export default function ConjureCustomWidgetAddOption() {
   const isConjureMobileEnabled = obj2.useIsConjureMobileEnabled(canConjureCustomWidget, ConjureCustomWidgetAddOption_str);
   let tmp7 = null;
   if (isConjureMobileEnabled) {
-    ({ icon: null, label: intl.string(_modDef4245["5WHmVU"]), subLabel: intl2.string(_modDef4245.yI85oV), onPress: tmp6 });
-    const RowButton = tmp2(8090).RowButton;
+    ({ icon: null, label: intl.string(_modDef4246["5WHmVU"]), subLabel: intl2.string(_modDef4246.yI85oV), onPress: tmp6 });
+    const RowButton = tmp2(8091).RowButton;
     ({ IconComponent: MagicWandIcon.MagicWandIcon, variant: "secondary" });
-    const Icon = tmp2(8090).RowButton.Icon;
+    const Icon = tmp2(8091).RowButton.Icon;
     intl = tmp2(1112).intl;
     intl2 = tmp2(1112).intl;
     tmp7 = <View style={tmp.container}>{null}</View>;

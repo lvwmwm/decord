@@ -1,7 +1,7 @@
 // Module ID: 11568
 // Function ID: 11569
 // Name: useConjureDefaultAppIcon
-// Dependencies: [19, 5607, 575, 11569, 2]
+// Dependencies: [19, 5608, 575, 11569, 2]
 // Exports: default
 
 // Module 11568 (useConjureDefaultAppIcon)

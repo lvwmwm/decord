@@ -1,7 +1,7 @@
 // Module ID: 12565
 // Function ID: 12566
 // Name: AppealIngestionSpeedBump
-// Dependencies: [19, 17, 7912, 7886, 1071, 21, 5043, 504, 12549, 12566, 1112, 12564, 12567, 12583, 12584, 5634, 2]
+// Dependencies: [19, 17, 7913, 7887, 1071, 21, 5044, 504, 12549, 12566, 1112, 12564, 12567, 12583, 12584, 5635, 2]
 // Exports: default
 
 // Module 12565 (AppealIngestionSpeedBump)
@@ -11,10 +11,10 @@ import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummar
 import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12583 */;
 import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12584 */;
 import react from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 7912 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7886 */;
+import SafetyHubStore from "SafetyHubStore" /* 7913 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7887 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -132,7 +132,7 @@ export default function AppealIngestionSpeedBump(arg0) {
   items2[4] = tmp10Result4;
   if (isDsaEligible) {
     const obj8 = { variant: "body-xs/normal", children: intl6.format(require("intl").t.WMUgCX, {}) };
-    const Text = tmp2(5634).Text;
+    const Text = tmp2(5635).Text;
     intl6 = tmp2(1112).intl;
     isDsaEligible = tmp10(Text, obj8);
   }

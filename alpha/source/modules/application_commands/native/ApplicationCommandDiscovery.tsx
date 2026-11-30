@@ -1,17 +1,17 @@
 // Module ID: 13375
 // Function ID: 13376
 // Name: ApplicationCommandDiscovery
-// Dependencies: [32, 19, 17, 7073, 13376, 10792, 1071, 21, 13377, 5043, 575, 5649, 13378, 10097, 2118, 10055, 5052, 1112, 6013, 12, 13379, 5695, 13380, 13381, 1186, 10866, 2]
+// Dependencies: [32, 19, 17, 7074, 13376, 10792, 1071, 21, 13377, 5044, 575, 5650, 13378, 10097, 2119, 10055, 5053, 1112, 6014, 12, 13379, 5696, 13380, 13381, 1187, 10866, 2]
 // Exports: default
 
 // Module 13375 (ApplicationCommandDiscovery)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import Server from "Server" /* 2118 */;
-import useFontScale from "useFontScale" /* 5649 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6013 */;
+import native from "native" /* 1187 */;
+import Server from "Server" /* 2119 */;
+import useFontScale from "useFontScale" /* 5650 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
 import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10055 */;
 import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 10792 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10866 */;
@@ -22,10 +22,10 @@ import ApplicationCommandsCategoriesDefault from "ApplicationCommandsCategories"
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7073 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7074 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

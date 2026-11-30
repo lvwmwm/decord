@@ -1,14 +1,14 @@
 // Module ID: 8815
 // Function ID: 8816
 // Name: HarmTypeConfiguration
-// Dependencies: [1071, 8816, 6402, 8817, 4868, 8207, 8210, 1195, 2]
+// Dependencies: [1071, 8816, 6403, 8817, 4869, 8208, 8211, 1196, 2]
 
 // Module 8815 (HarmTypeConfiguration)
-import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import MediaTypes from "MediaTypes" /* 6402 */;
-import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8207 */;
-import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8210 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import MediaTypes from "MediaTypes" /* 6403 */;
+import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8208 */;
+import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8211 */;
 import ObscureMediaModels from "ObscureMediaModels" /* 8816 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8817 */;
 import Constants from "Constants" /* 1071 */;
@@ -58,7 +58,7 @@ function getUserSettingsWithDefaults(arg0) {
     const obj = {};
     obj[GUILD2] = prop;
     const FRIEND_DM = tmp15(8817).ContentHarmTypeChannel.FRIEND_DM;
-    const ExplicitContentSettings = tmp15(4868).ExplicitContentSettings;
+    const ExplicitContentSettings = tmp15(4869).ExplicitContentSettings;
     const setting1 = ExplicitContentSettings.getSetting();
     let prop1;
     if (setting1 != null) {
@@ -66,7 +66,7 @@ function getUserSettingsWithDefaults(arg0) {
     }
     obj[FRIEND_DM] = prop1;
     const NON_FRIEND_DM = tmp15(8817).ContentHarmTypeChannel.NON_FRIEND_DM;
-    const ExplicitContentSettings2 = tmp15(4868).ExplicitContentSettings;
+    const ExplicitContentSettings2 = tmp15(4869).ExplicitContentSettings;
     const setting2 = ExplicitContentSettings2.getSetting();
     let prop2;
     if (setting2 != null) {
@@ -143,7 +143,7 @@ const getUserSettingsWithDefaults2 = function getUserSettingsWithDefaults(arg0) 
     const obj = {};
     obj[GUILD2] = goreContentGuilds;
     const FRIEND_DM = tmp15(8817).ContentHarmTypeChannel.FRIEND_DM;
-    const GoreContentSettings = tmp15(4868).GoreContentSettings;
+    const GoreContentSettings = tmp15(4869).GoreContentSettings;
     const setting1 = GoreContentSettings.getSetting();
     let goreContentFriendDm;
     if (setting1 != null) {
@@ -151,7 +151,7 @@ const getUserSettingsWithDefaults2 = function getUserSettingsWithDefaults(arg0) 
     }
     obj[FRIEND_DM] = goreContentFriendDm;
     const NON_FRIEND_DM = tmp15(8817).ContentHarmTypeChannel.NON_FRIEND_DM;
-    const GoreContentSettings2 = tmp15(4868).GoreContentSettings;
+    const GoreContentSettings2 = tmp15(4869).GoreContentSettings;
     const setting2 = GoreContentSettings2.getSetting();
     let prop;
     if (setting2 != null) {

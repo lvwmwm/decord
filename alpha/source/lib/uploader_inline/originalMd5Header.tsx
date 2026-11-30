@@ -1,9 +1,9 @@
-// Module ID: 7342
-// Function ID: 7343
+// Module ID: 7343
+// Function ID: 7344
 // Name: originalMd5Header
 // Dependencies: [2]
 
-// Module 7342 (originalMd5Header)
+// Module 7343 (originalMd5Header)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/uploader_inline/originalMd5Header.tsx");

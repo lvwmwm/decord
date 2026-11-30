@@ -1,11 +1,11 @@
 // Module ID: 10264
 // Function ID: 10265
 // Name: useStageChannelConnectAction
-// Dependencies: [7837, 10263, 2]
+// Dependencies: [7838, 10263, 2]
 // Exports: default, useStageChannelStartEvent
 
 // Module 10264 (useStageChannelConnectAction)
-import useStateChannelIsLiveDefault from "useStateChannelIsLive" /* 7837 */;
+import useStateChannelIsLiveDefault from "useStateChannelIsLive" /* 7838 */;
 import useCurrentUserStageRolesDefault from "useCurrentUserStageRoles" /* 10263 */;
 import size from "module_2" /* 2 */;
 

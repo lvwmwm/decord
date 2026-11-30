@@ -1,21 +1,21 @@
 // Module ID: 14605
 // Function ID: 14606
 // Name: UserProfileWidgetGameCoverGridReorderActionSheet
-// Dependencies: [19, 17, 502, 21, 5043, 575, 14592, 14594, 5303, 6147, 504, 14574, 6171, 14578, 14583, 1654, 14604, 1112, 14606, 14566, 2]
+// Dependencies: [19, 17, 502, 21, 5044, 575, 14592, 14594, 5304, 6148, 504, 14574, 6172, 14578, 14583, 1655, 14604, 1112, 14606, 14566, 2]
 // Exports: default
 
 // Module 14605 (UserProfileWidgetGameCoverGridReorderActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
-import DragHandle from "DragHandle" /* 6147 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
+import DragHandle from "DragHandle" /* 6148 */;
 import WidgetUtils from "WidgetUtils" /* 14578 */;
 import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14592 */;
 import GameCoverImageDefault from "GameCoverImage" /* 14594 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,24 +1,24 @@
 // Module ID: 12495
 // Function ID: 12496
 // Name: ModerateUserActionSheet
-// Dependencies: [19, 4955, 4914, 4975, 1387, 1071, 21, 5043, 504, 12496, 10083, 6807, 5257, 7548, 1112, 10456, 6130, 12497, 2120, 12494, 4962, 12520, 12501, 5737, 12522, 12524, 12526, 5271, 7507, 12528, 6140, 2]
+// Dependencies: [19, 4956, 4915, 4976, 1388, 1071, 21, 5044, 504, 12496, 10083, 6808, 5258, 7549, 1112, 10456, 6131, 12497, 2121, 12494, 4963, 12520, 12501, 5738, 12522, 12524, 12526, 5272, 7508, 12528, 6141, 2]
 
 // Module 12495 (ModerateUserActionSheet)
 import Constants from "Constants" /* 1071 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import useCanToggleCommunicationDisableOnUser from "useCanToggleCommunicationDisableOnUser" /* 10083 */;
 import GuildMemberUtils from "GuildMemberUtils" /* 12496 */;
 import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 12501 */;
 import showKickConfirmModalDefault from "showKickConfirmModal" /* 12522 */;
 import showBanConfirmModalDefault from "showBanConfirmModal" /* 12526 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import UserStore from "UserStore" /* 1387 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c10;

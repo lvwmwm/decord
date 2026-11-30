@@ -1,12 +1,12 @@
 // Module ID: 14772
 // Function ID: 14773
 // Name: PresenceActivityFiltering
-// Dependencies: [2165, 2118, 2]
+// Dependencies: [2166, 2119, 2]
 // Exports: doesGameHaveRichPresence
 
 // Module 14772 (PresenceActivityFiltering)
-import Server from "Server" /* 2118 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
+import Server from "Server" /* 2119 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rich_presence/PresenceActivityFiltering.tsx");

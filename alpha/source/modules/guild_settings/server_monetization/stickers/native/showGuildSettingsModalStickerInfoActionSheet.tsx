@@ -1,12 +1,12 @@
 // Module ID: 20041
 // Function ID: 20042
 // Name: showGuildSettingsModalStickerInfoActionSheet
-// Dependencies: [5257, 20042, 2120, 2]
+// Dependencies: [5258, 20042, 2121, 2]
 // Exports: showGuildSettingsModalStickerInfoActionSheet
 
 // Module 20041 (showGuildSettingsModalStickerInfoActionSheet)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import size from "module_2" /* 2 */;
 
 const GuildSettingsModalStickerInfoActionSheet = "GuildSettingsModalStickerInfoActionSheet";

@@ -1,7 +1,7 @@
 // Module ID: 10865
 // Function ID: 10866
 // Name: StickerPickerListEmptyState
-// Dependencies: [19, 17, 1071, 21, 5043, 575, 9745, 5275, 1186, 1112, 10866, 2]
+// Dependencies: [19, 17, 1071, 21, 5044, 575, 9745, 5276, 1187, 1112, 10866, 2]
 
 // Module 10865 (StickerPickerListEmptyState)
 import react_native from "react-native" /* 17 */;
@@ -9,7 +9,7 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -35,7 +35,7 @@ const memoResult = react.memo(function StickerPickerListEmptyState(insetBottom) 
   const obj = insetTop(9745);
   const modalDismissGuardRefreshControl = obj.useModalDismissGuardRefreshControl();
   if (inActionSheet) {
-    let BottomSheetScrollView = tmp3(5275).BottomSheetScrollView;
+    let BottomSheetScrollView = tmp3(5276).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = ScrollView;
   }
@@ -44,7 +44,7 @@ const memoResult = react.memo(function StickerPickerListEmptyState(insetBottom) 
     tmp7 = modalDismissGuardRefreshControl;
   }
   ({ body: intl.string(insetTop(1112).t.jyiGfc), bodyStyle: null, containerStyle: null, imageStyle: null, source: insetBottom(10866), titleStyle: { marginBottom: 0 } });
-  const RefreshEmptyState = tmp3(1186).RefreshEmptyState;
+  const RefreshEmptyState = tmp3(1187).RefreshEmptyState;
   intl = tmp3(1112).intl;
   ({ emptyStateBody: obj3.bodyStyle, emptyStateContainer: obj3.containerStyle, emptyStateImage: obj3.imageStyle } = tmp);
   return <BottomSheetScrollView contentContainerStyle={memo} keyboardShouldPersistTaps="always" refreshControl={tmp7}>{null}</BottomSheetScrollView>;

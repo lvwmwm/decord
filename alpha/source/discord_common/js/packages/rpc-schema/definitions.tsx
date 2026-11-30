@@ -1,18 +1,18 @@
 // Module ID: 15882
 // Function ID: 15883
 // Name: definitions
-// Dependencies: [1082, 10193, 7768, 10219, 1092, 5687, 2173, 5781, 2146, 15883, 15879, 15884, 5777, 6015, 11377, 15885, 2]
+// Dependencies: [1082, 10193, 7769, 10219, 1092, 5688, 2174, 5782, 2147, 15883, 15879, 15884, 5778, 6016, 11377, 15885, 2]
 
 // Module 15882 (definitions)
 import Constants2 from "Constants" /* 1082 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2146 */;
-import EntitlementTypes from "EntitlementTypes" /* 2173 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5777 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5781 */;
-import ActivityTypes from "ActivityTypes" /* 6015 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7768 */;
+import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2147 */;
+import EntitlementTypes from "EntitlementTypes" /* 2174 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5778 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5782 */;
+import ActivityTypes from "ActivityTypes" /* 6016 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7769 */;
 import ActivityPlatform from "ActivityPlatform" /* 10219 */;
 import StatusDisplayTypes from "StatusDisplayTypes" /* 11377 */;
 import ThermalStates from "ThermalStates" /* 15879 */;

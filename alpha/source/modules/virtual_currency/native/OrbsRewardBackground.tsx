@@ -1,16 +1,16 @@
 // Module ID: 9275
 // Function ID: 9276
 // Name: OrbsRewardBackground
-// Dependencies: [32, 19, 5044, 2119, 21, 504, 1091, 5730, 9276, 8881, 9277, 2]
+// Dependencies: [32, 19, 5045, 2120, 21, 504, 1091, 5731, 9276, 8881, 9277, 2]
 // Exports: OrbsRewardBackground
 
 // Module 9275 (OrbsRewardBackground)
-import FastImageDefault from "FastImage" /* 5730 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import _modDef9276 from "module_9276" /* 9276 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import AppStateStore from "AppStateStore" /* 2119 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AppStateStore from "AppStateStore" /* 2120 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

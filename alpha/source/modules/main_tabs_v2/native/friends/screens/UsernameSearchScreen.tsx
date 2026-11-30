@@ -1,7 +1,7 @@
 // Module ID: 19124
 // Function ID: 19125
 // Name: UsernameSearchScreen
-// Dependencies: [19, 17, 1071, 21, 5043, 575, 1256, 5618, 5273, 9014, 1379, 7048, 10593, 15267, 1112, 2]
+// Dependencies: [19, 17, 1071, 21, 5044, 575, 1257, 5619, 5274, 9014, 1380, 7049, 10593, 15267, 1112, 2]
 // Exports: default
 
 // Module 19124 (UsernameSearchScreen)
@@ -10,7 +10,7 @@ import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -56,7 +56,7 @@ export default function UsernameSearchScreen(navigation) {
     const obj2 = { friend_add_type: constants2.FRIENDS_ADD_BY_USERNAME_MODAL };
     obj.track(constants.FRIEND_ADD_VIEWED, obj2);
   }, []);
-  const insets = ref(5618)().insets;
+  const insets = ref(5619)().insets;
   ref = react.useRef(null);
   const items = [navigation];
   const effect1 = react.useEffect(() => navigation.addListener("transitionEnd", (data) => {
@@ -74,7 +74,7 @@ export default function UsernameSearchScreen(navigation) {
   }), items);
   let obj = navigation(9014);
   const clientThemesOverride = obj.useClientThemesOverride();
-  let obj2 = navigation(1379);
+  let obj2 = navigation(1380);
   let prop = null;
   if (obj2.isIOS()) {
     prop = null;
@@ -89,7 +89,7 @@ export default function UsernameSearchScreen(navigation) {
   obj4 = { style: items1, children: items2 };
   items1 = [tmp.content, clientThemesOverride];
   items2 = [, ];
-  tmp3Result = ref(7048);
+  tmp3Result = ref(7049);
   items2[0] = closure_8(ref(10593), { absolute: true });
   const obj5 = { alwaysBounceVertical: false, keyboardShouldPersistTaps: "handled", contentContainerStyle: items3, children: closure_8(tmp3Result2, obj7) };
   items3 = [tmp.container, prop, { paddingBottom: insets.bottom + tmp3(575).space.PX_16 }];

@@ -1,9 +1,9 @@
-// Module ID: 4979
-// Function ID: 4980
+// Module ID: 4980
+// Function ID: 4981
 // Name: MemberSafetyConstants
 // Dependencies: [1071, 1083, 2]
 
-// Module 4979 (MemberSafetyConstants)
+// Module 4980 (MemberSafetyConstants)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;

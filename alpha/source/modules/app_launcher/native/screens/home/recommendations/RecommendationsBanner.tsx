@@ -1,19 +1,19 @@
 // Module ID: 13063
 // Function ID: 13064
 // Name: RecommendationsBanner
-// Dependencies: [19, 17, 1406, 1071, 21, 5043, 12154, 13055, 10253, 5730, 6162, 9511, 1413, 6369, 2]
+// Dependencies: [19, 17, 1407, 1071, 21, 5044, 12154, 13055, 10253, 5731, 6163, 9511, 1414, 6370, 2]
 
 // Module 13063 (RecommendationsBanner)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import useDisplayProfileDefault from "useDisplayProfile" /* 6162 */;
-import useAvatarColorDefault from "useAvatarColor" /* 6369 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import useDisplayProfileDefault from "useDisplayProfile" /* 6163 */;
+import useAvatarColorDefault from "useAvatarColor" /* 6370 */;
 import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 10253 */;
 import react from "react" /* 19 */;
-import UserRecord from "UserRecord" /* 1406 */;
+import UserRecord from "UserRecord" /* 1407 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let importDefault;
@@ -22,7 +22,7 @@ let metroImportDefault;
 let metroRequire;
 let tmp;
 let tmp3;
-const FastImageDefault = tmp3(5730);
+const FastImageDefault = tmp3(5731);
 const UserProfileBannerDefault = tmp(9511);
 const View = react_native.View;
 ({ BANNER_HEIGHT: metroRequire, EMPTY_STRING_SNOWFLAKE_ID: metroImportDefault } = Constants);

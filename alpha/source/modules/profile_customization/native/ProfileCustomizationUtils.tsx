@@ -1,12 +1,12 @@
 // Module ID: 9512
 // Function ID: 9513
 // Name: profile_customization/ProfileCustomizationUtils
-// Dependencies: [1413, 9513, 1089, 2]
+// Dependencies: [1414, 9513, 1089, 2]
 // Exports: getAvatarSource, useUserProfileBannerBackgroundColor
 
 // Module 9512 (profile_customization/ProfileCustomizationUtils)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import AvatarUtils from "AvatarUtils" /* 1413 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
 import VideoBackground from "VideoBackground" /* 9513 */;
 import size from "module_2" /* 2 */;
 

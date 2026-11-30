@@ -1,11 +1,11 @@
 // Module ID: 14410
 // Function ID: 14411
 // Name: PurchaseNotificationSystemMessage
-// Dependencies: [2118, 14411, 2]
+// Dependencies: [2119, 14411, 2]
 // Exports: createPurchaseNotificationSystemMessage
 
 // Module 14410 (PurchaseNotificationSystemMessage)
-import Server from "Server" /* 2118 */;
+import Server from "Server" /* 2119 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;

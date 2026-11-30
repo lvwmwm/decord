@@ -1,11 +1,11 @@
-// Module ID: 2018
-// Function ID: 2019
+// Module ID: 2019
+// Function ID: 2020
 // Name: KeyboardStateDebugging
-// Dependencies: [3, 1359, 2]
+// Dependencies: [3, 1360, 2]
 
-// Module 2018 (KeyboardStateDebugging)
+// Module 2019 (KeyboardStateDebugging)
 import LoggerDefault from "Logger" /* 3 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1359 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
 import size from "module_2" /* 2 */;
 
 const logger = new LoggerDefault("KeyboardStateDebugging");

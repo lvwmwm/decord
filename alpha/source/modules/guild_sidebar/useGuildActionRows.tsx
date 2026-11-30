@@ -1,19 +1,19 @@
 // Module ID: 18004
 // Function ID: 18005
 // Name: useGuildActionRows
-// Dependencies: [32, 7581, 8293, 1071, 13345, 7621, 7607, 7619, 7588, 7580, 563, 7602, 7583, 13244, 7622, 7585, 12039, 6975, 13509, 17961, 7626, 7625, 18005, 9562, 4876, 2]
+// Dependencies: [32, 7582, 8294, 1071, 13345, 7622, 7608, 7620, 7589, 7581, 563, 7603, 7584, 13244, 7623, 7586, 12039, 6976, 13509, 17961, 7627, 7626, 18005, 9562, 4877, 2]
 // Exports: default
 
 // Module 18004 (useGuildActionRows)
 import Constants from "Constants" /* 1071 */;
-import useIsNewMemberDefault from "useIsNewMember" /* 7583 */;
-import GuildSidebarConstants from "GuildSidebarConstants" /* 8293 */;
+import useIsNewMemberDefault from "useIsNewMember" /* 7584 */;
+import GuildSidebarConstants from "GuildSidebarConstants" /* 8294 */;
 import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12039 */;
 import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13345 */;
 import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13509 */;
 import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 17961 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7581 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7582 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -76,7 +76,7 @@ export default function useGuildActionRows(id) {
     if (isGameServerTabAlwaysOnEnabled) {
       let items2;
       if (!hasItem3) {
-        items2 = [tmp3(4876).DismissibleContent.EMPTY_GAME_SERVER_TAB];
+        items2 = [tmp3(4877).DismissibleContent.EMPTY_GAME_SERVER_TAB];
       }
       const items3 = [];
       const first = _slicedToArray(tmp27(items2, { bypassAutoDismiss: true }), 1)[0];

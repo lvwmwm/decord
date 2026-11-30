@@ -1,23 +1,23 @@
-// Module ID: 5880
-// Function ID: 5881
+// Module ID: 5881
+// Function ID: 5882
 // Name: Connection
-// Dependencies: [32, 5, 5855, 5870, 5881, 2134, 4, 5885, 5929, 5930, 5931, 5879, 5933, 5882, 5934, 5886, 5935, 5938, 2138, 2]
+// Dependencies: [32, 5, 5856, 5871, 5882, 2135, 4, 5886, 5930, 5931, 5932, 5880, 5934, 5883, 5935, 5887, 5936, 5939, 2139, 2]
 
-// Module 5880 (Connection)
-import inject from "inject" /* 2134 */;
-import RosterUpdate from "RosterUpdate" /* 2138 */;
-import VideoQualityManager from "VideoQualityManager" /* 5882 */;
-import discord_common_BaseConnectionEvent from "discord_common/BaseConnectionEvent" /* 5885 */;
-import cloneDeepDefault from "cloneDeep" /* 5886 */;
-import VideoCodecUtils from "VideoCodecUtils" /* 5929 */;
-import isEqualDefault from "isEqual" /* 5933 */;
-import discord_common_VoiceEngine from "discord_common/VoiceEngine" /* 5934 */;
-import reduceDefault from "reduce" /* 5935 */;
+// Module 5881 (Connection)
+import inject from "inject" /* 2135 */;
+import RosterUpdate from "RosterUpdate" /* 2139 */;
+import VideoQualityManager from "VideoQualityManager" /* 5883 */;
+import discord_common_BaseConnectionEvent from "discord_common/BaseConnectionEvent" /* 5886 */;
+import cloneDeepDefault from "cloneDeep" /* 5887 */;
+import VideoCodecUtils from "VideoCodecUtils" /* 5930 */;
+import isEqualDefault from "isEqual" /* 5934 */;
+import discord_common_VoiceEngine from "discord_common/VoiceEngine" /* 5935 */;
+import reduceDefault from "reduce" /* 5936 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import Constants_mod from "Constants" /* 5855 */;
-import Constants_mod2 from "Constants" /* 5870 */;
-import BaseConnection from "BaseConnection" /* 5881 */;
+import Constants_mod from "Constants" /* 5856 */;
+import Constants_mod2 from "Constants" /* 5871 */;
+import BaseConnection from "BaseConnection" /* 5882 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -79,11 +79,11 @@ class Connection extends BaseConnection {
     let obj2 = require("inject");
     let DISABLED = obj2.getVoiceEngine().DegradationPreference.MAINTAIN_FRAMERATE_AND_RESOLUTION;
     if (DISABLED == null) {
-      const tmp11Result = tmp11(2134);
+      const tmp11Result = tmp11(2135);
       DISABLED = tmp11Result.getVoiceEngine().DegradationPreference.DISABLED;
     }
     tmp8.sourceDesktopDegradationPreference = DISABLED;
-    const tmp11Result2 = tmp11(2134);
+    const tmp11Result2 = tmp11(2135);
     tmp8.videoDegradationPreference = tmp11Result2.getVoiceEngine().DegradationPreference.BALANCED;
     tmp8.localPans = {};
     tmp8.remoteAudioSSRCs = {};
@@ -152,7 +152,7 @@ class Connection extends BaseConnection {
           tmp11 = false === obj.soundshareSentSpeakingEvent;
         }
         if (tmp11) {
-          closure_0.emit(tmp3(5885).BaseConnectionEvent.SoundshareSpeaking);
+          closure_0.emit(tmp3(5886).BaseConnectionEvent.SoundshareSpeaking);
           closure_0.soundshareSentSpeakingEvent = true;
         }
       }
@@ -405,7 +405,7 @@ class Connection extends BaseConnection {
               if (diff1 >= 0) {
                 let num = 1;
                 let num2 = 100;
-                const tmp6 = tmp24(5938)(diff1 / (diff + diff1), 0, 1);
+                const tmp6 = tmp24(5939)(diff1 / (diff + diff1), 0, 1);
                 closure_0.emit(discord_common_BaseConnectionEvent.BaseConnectionEvent.OutboundLossRate, 100 * tmp6);
               }
             }
@@ -547,7 +547,7 @@ class Connection extends BaseConnection {
     let items = [obj, ...this.videoStreamParameters];
     address.streamParameters = items;
     address.context = this.context;
-    let obj2 = createVoiceConnection(2134);
+    let obj2 = createVoiceConnection(2135);
     const voiceEngine = obj2.getVoiceEngine();
     if (null != voiceEngine.createOwnStreamConnectionWithOptions) {
       if (self.context === tmp3.STREAM) {
@@ -1713,7 +1713,7 @@ class Connection extends BaseConnection {
           FIXED = constants7.FIXED;
         }
         const emit = self.emit;
-        const Video = tmp8(5885).BaseConnectionEvent.Video;
+        const Video = tmp8(5886).BaseConnectionEvent.Video;
         ({ userId, audioSSRC } = self);
         const ssrc = self.videoStreamParameters[num5].ssrc;
         const ssrc2 = self.videoStreamParameters[num5].ssrc;
@@ -2077,7 +2077,7 @@ class Connection extends BaseConnection {
         tmp7.params["hardware-h264"] = "1";
         let experimentFlags5 = self.experimentFlags;
         if (experimentFlags5.has(tmp8.USE_LIBOPENH264_DECODER)) {
-          let tmp25Result = tmp25(2134);
+          let tmp25Result = tmp25(2135);
           let openH264LibraryPath = tmp25Result.getOpenH264LibraryPath();
           if (null != openH264LibraryPath) {
             tmp7.params.libopenh264 = "1";

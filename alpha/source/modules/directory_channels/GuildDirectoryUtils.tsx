@@ -10,8 +10,8 @@ import _modDef38 from "module_38" /* 38 */;
 import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13261 */;
 import size from "module_2" /* 2 */;
 
-const f104136 = (approximateMemberCount) => approximateMemberCount.approximateMemberCount;
-const f104137 = (createdAt) => createdAt.createdAt;
+const f104147 = (approximateMemberCount) => approximateMemberCount.approximateMemberCount;
+const f104148 = (createdAt) => createdAt.createdAt;
 const DirectoryEntryTypes = GuildDirectoryConstants.DirectoryEntryTypes;
 const result = size.fileFinishedImporting("modules/directory_channels/GuildDirectoryUtils.tsx");
 
@@ -73,24 +73,24 @@ export function guildDirectoryEntryFromServer(entry) {
 }
 export const MAX_CATEGORY_SERVERS = 5;
 export function orderByTotalMemberCount(found) {
-  const items = [f104136];
+  const items = [f104147];
   const obj = _modDef12;
   return obj.orderBy(found, items, ["desc"]);
 }
 export function orderByDateAdded(reactions) {
-  const items = [f104137];
+  const items = [f104148];
   const obj = _modDef12;
   return obj.orderBy(reactions, items, ["desc"]);
 }
 export function rankByDateAdded(arr) {
   const found = arr.filter((featurableInDirectory) => featurableInDirectory.featurableInDirectory);
-  const items = [f104137];
+  const items = [f104148];
   const obj = _modDef12;
   const orderByResult = obj.orderBy(found, items, ["desc"]);
   return orderByResult.slice(0, 5);
 }
 export function rankGuildEntries(arr) {
-  const items = [f104136];
+  const items = [f104147];
   const obj = _modDef12;
   return obj.orderBy(arr, items, ["desc"]);
 }

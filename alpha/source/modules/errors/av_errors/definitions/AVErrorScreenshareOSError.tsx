@@ -1,12 +1,12 @@
 // Module ID: 20398
 // Function ID: 20399
 // Name: AVErrorScreenshareOSError
-// Dependencies: [1379, 6035, 20387, 6816, 2]
+// Dependencies: [1380, 6036, 20387, 6817, 2]
 
 // Module 20398 (AVErrorScreenshareOSError)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import AVError from "AVError" /* 6035 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import AVError from "AVError" /* 6036 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
 import AVErrorContext from "AVErrorContext" /* 20387 */;
 import size from "module_2" /* 2 */;
 

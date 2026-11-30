@@ -1,29 +1,29 @@
 // Module ID: 17518
 // Function ID: 17519
 // Name: HeroBlockOrbsArcadeHeader
-// Dependencies: [32, 19, 17, 5044, 9892, 1071, 21, 575, 9905, 17519, 5043, 9891, 6876, 7946, 5607, 671, 5040, 504, 16610, 1502, 5649, 8881, 5730, 17520, 5598, 5634, 1112, 5641, 5252, 5050, 5104, 2]
+// Dependencies: [32, 19, 17, 5045, 9892, 1071, 21, 575, 9905, 17519, 5044, 9891, 6877, 7947, 5608, 671, 5041, 504, 16610, 1503, 5650, 8881, 5731, 17520, 5599, 5635, 1112, 5642, 5253, 5051, 5105, 2]
 // Exports: default
 
 // Module 17518 (HeroBlockOrbsArcadeHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import shared from "shared" /* 5050 */;
-import native from "native" /* 5104 */;
-import useThemeDefault from "useTheme" /* 5252 */;
-import useToken from "useToken" /* 5607 */;
-import QuestContent from "QuestContent" /* 6876 */;
-import inlineStyles from "inlineStyles" /* 7946 */;
+import shared from "shared" /* 5051 */;
+import native from "native" /* 5105 */;
+import useThemeDefault from "useTheme" /* 5253 */;
+import useToken from "useToken" /* 5608 */;
+import QuestContent from "QuestContent" /* 6877 */;
+import inlineStyles from "inlineStyles" /* 7947 */;
 import QuestUtils from "QuestUtils" /* 9891 */;
 import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9892 */;
 import _modDef17519 from "module_17519" /* 17519 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import AssetUtils from "AssetUtils" /* 9905 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -42,7 +42,7 @@ let obj5;
 let obj6;
 let tmp4;
 let unpackModuleId;
-const Text_Text = tmp4(5634);
+const Text_Text = tmp4(5635);
 function handleVisitArcade() {
   const obj = QuestUtils;
   const obj2 = { mergeExistingRoutes: true, fromContent: QuestContent.QuestContent.ORBS_SHOP_HERO_CTA, scrollToSection: QuestHomeSection.ORBS_ARCADE };
@@ -104,7 +104,7 @@ function RadialGradientLayer(color) {
       items1 = [authStore(Defs, obj4), ];
       const size2 = { width: "100%", height: "100%", fill: "url(#" + id + ")" };
       const _HermesInternal3 = HermesInternal;
-      const Rect = tmp11(7946).Rect;
+      const Rect = tmp11(7947).Rect;
       items1[1] = authStore(Rect, size2);
       tmp6Result = tmp6(tmp9, size1);
     }

@@ -1,12 +1,12 @@
 // Module ID: 10001
 // Function ID: 10002
 // Name: leaveCurrentEmbeddedActivity
-// Dependencies: [4891, 10002, 2]
+// Dependencies: [4892, 10002, 2]
 // Exports: leaveCurrentEmbeddedActivity
 
 // Module 10001 (leaveCurrentEmbeddedActivity)
 import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10002 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/activities/utils/leaveCurrentEmbeddedActivity.tsx");

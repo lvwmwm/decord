@@ -1,19 +1,19 @@
 // Module ID: 8736
 // Function ID: 8737
 // Name: GuildBadgeV2
-// Dependencies: [19, 21, 5043, 1186, 5050, 8735, 8734, 8737, 575, 8740, 2]
+// Dependencies: [19, 21, 5044, 1187, 5051, 8735, 8734, 8737, 575, 8740, 2]
 // Exports: default, hasGuildBadge
 
 // Module 8736 (GuildBadgeV2)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import shared from "shared" /* 5050 */;
+import native from "native" /* 1187 */;
+import shared from "shared" /* 5051 */;
 import GuildTraits from "GuildTraits" /* 8734 */;
 import BadgeCategory from "BadgeCategory" /* 8735 */;
 import GuildBadgeImageSource from "GuildBadgeImageSource" /* 8740 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -57,7 +57,7 @@ export default function GuildBadgeV2(arg0) {
       const guildBadgeImageSource = tmp5Result6.getGuildBadgeImageSource(guild, tmp8);
       let tmp10 = null;
       if (null != guildBadgeImageSource) {
-        const Icon = tmp5(1186).Icon;
+        const Icon = tmp5(1187).Icon;
         const merged1 = Object.assign(merged);
         tmp10 = <Icon size={size} source={guildBadgeImageSource} style={tmp4.icon} disableColor />;
       }

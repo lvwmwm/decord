@@ -1,7 +1,7 @@
 // Module ID: 12502
 // Function ID: 12503
 // Name: GuildDisableCommunicationModal
-// Dependencies: [19, 21, 11417, 11419, 1112, 6807, 12503, 2]
+// Dependencies: [19, 21, 11417, 11419, 1112, 6808, 12503, 2]
 // Exports: default
 
 // Module 12502 (GuildDisableCommunicationModal)

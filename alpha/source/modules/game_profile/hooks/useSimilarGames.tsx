@@ -1,14 +1,14 @@
 // Module ID: 14231
 // Function ID: 14232
 // Name: useSimilarGames
-// Dependencies: [2141, 1387, 14225, 14232, 8798, 14224, 8720, 504, 2]
+// Dependencies: [2142, 1388, 14225, 14232, 8798, 14224, 8720, 504, 2]
 // Exports: default, isShowableSimilarGame
 
 // Module 14231 (useSimilarGames)
 import SimilarGamesConstants from "SimilarGamesConstants" /* 14225 */;
 import GameProfileVisibilityUtils from "GameProfileVisibilityUtils" /* 14232 */;
-import GameStore from "GameStore" /* 2141 */;
-import UserStore from "UserStore" /* 1387 */;
+import GameStore from "GameStore" /* 2142 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

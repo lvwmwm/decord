@@ -1,25 +1,25 @@
 // Module ID: 16124
 // Function ID: 16125
 // Name: EditProfileFrameActionSheet
-// Dependencies: [32, 19, 17, 6329, 6318, 1071, 21, 5043, 575, 6162, 8725, 6379, 6380, 1256, 11956, 9432, 5271, 7507, 1112, 14465, 11151, 504, 16125, 14472, 6375, 6309, 16126, 14478, 14479, 14466, 11289, 5598, 2]
+// Dependencies: [32, 19, 17, 6330, 6319, 1071, 21, 5044, 575, 6163, 8725, 6380, 6381, 1257, 11956, 9432, 5272, 7508, 1112, 14465, 11151, 504, 16125, 14472, 6376, 6310, 16126, 14478, 14479, 14466, 11289, 5599, 2]
 // Exports: default
 
 // Module 16124 (EditProfileFrameActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6309 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 6318 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6310 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 6319 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import useShopProductItems from "useShopProductItems" /* 9432 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 11956 */;
 import EditProfileFrameSection from "EditProfileFrameSection" /* 16126 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6329 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6330 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -162,7 +162,7 @@ function ProfileFrameSectionPreview(arg0) {
   items1 = [closure_9(purchase(11289), { user, guildId, profileFrame: memo, maxWidth: 280 }), ];
   const obj2 = { style: tmp.previewGradient, start: { x: 0, y: 0.6 }, end: { x: 0, y: 1 }, colors: items2 };
   items2 = [, ];
-  const tmp4 = purchase(5598);
+  const tmp4 = purchase(5599);
   items2[0] = "" + tmp.previewGradient.color + "00";
   items2[1] = tmp.previewGradient.color;
   items1[1] = closure_9(tmp4, obj2);

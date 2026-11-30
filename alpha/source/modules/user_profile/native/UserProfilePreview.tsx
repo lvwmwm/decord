@@ -1,7 +1,7 @@
 // Module ID: 9485
 // Function ID: 9486
 // Name: UserProfilePreview
-// Dependencies: [32, 19, 17, 6376, 7557, 21, 5043, 575, 504, 6162, 9486, 9488, 9489, 9490, 6375, 9491, 9503, 8579, 9504, 9505, 5104, 9506, 9497, 9511, 9473, 9521, 9526, 9528, 9809, 13874, 9471, 2]
+// Dependencies: [32, 19, 17, 6377, 7558, 21, 5044, 575, 504, 6163, 9486, 9488, 9489, 9490, 6376, 9491, 9503, 8580, 9504, 9505, 5105, 9506, 9497, 9511, 9473, 9521, 9526, 9528, 9809, 13874, 9471, 2]
 // Exports: default
 
 // Module 9485 (UserProfilePreview)
@@ -10,10 +10,10 @@ import nativeDefault from "native" /* 575 */;
 import scaleProfileFrameDefault from "scaleProfileFrame" /* 9505 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6376 */;
-import Constants from "Constants" /* 7557 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
+import Constants from "Constants" /* 7558 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -156,7 +156,7 @@ export default function UserProfilePreview(compact) {
   });
   ({ pendingAccentColor, pendingThemeColors, pendingAvatarDecoration, pendingProfileEffect, pendingProfileFrame, pendingDisplayNameStyles, pendingPronouns } = stateFromStoresObject);
   ({ pendingAvatar, pendingBanner, pendingGlobalName, pendingLegacyUsernameDisabled, pendingPrimaryGuildId } = stateFromStoresObject);
-  const tmp5 = isPremiumTryItOut(6162)(user.id, guildId);
+  const tmp5 = isPremiumTryItOut(6163)(user.id, guildId);
   ({ theme, primaryColor, secondaryColor } = isPremiumTryItOut(9486)({ user, displayProfile: tmp5, pendingThemeColors, isPreview: isPremiumTryItOut }));
   isPremiumTryItOut(9486)({ user, displayProfile: tmp5, pendingThemeColors, isPreview: isPremiumTryItOut });
   const tmp8 = closure_12(flag, null != primaryColor, maxWidth);
@@ -181,8 +181,8 @@ export default function UserProfilePreview(compact) {
   }
   let obj3 = { pendingValue: pendingProfileEffect, userValue: profileEffect, guildValue: profileEffect1, guildId };
   profileEffect = undefined;
-  const getProfilePreviewValue = tmp(6375).getProfilePreviewValue;
-  tmp(6375);
+  const getProfilePreviewValue = tmp(6376).getProfilePreviewValue;
+  tmp(6376);
   if (tmp5 != null) {
     profileEffect = tmp5.profileEffect;
   }
@@ -198,8 +198,8 @@ export default function UserProfilePreview(compact) {
   if (!flag2) {
     const obj4 = { pendingValue: pendingProfileFrame, userValue: profileFrame, guildValue: profileFrame1, guildId };
     profileFrame = undefined;
-    const getProfilePreviewValue2 = tmp(6375).getProfilePreviewValue;
-    tmp(6375);
+    const getProfilePreviewValue2 = tmp(6376).getProfilePreviewValue;
+    tmp(6376);
     if (tmp5 != null) {
       profileFrame = tmp5.profileFrame;
     }
@@ -222,7 +222,7 @@ export default function UserProfilePreview(compact) {
   const obj5 = { userId: user.id, image: pendingAvatar };
   const tmpResult7 = tmp(9503);
   const pendingAvatarSrc = tmpResult7.getPendingAvatarSrc(obj5);
-  const tmpResult8 = tmp(8579);
+  const tmpResult8 = tmp(8580);
   const userPrimaryGuild = tmpResult8.useUserPrimaryGuild(pendingPrimaryGuildId);
   const arr2 = isPremiumTryItOut(9504)(tmp5, pendingLegacyUsernameDisabled);
   set = new Set(arr2.map((id) => id.id));
@@ -263,7 +263,7 @@ export default function UserProfilePreview(compact) {
   items3 = [tmp8.profileContainer, memo, style];
   let tmp31Result = null != tmp4ResultResult;
   obj8 = { importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, style: { flexShrink: 1 }, children: items4 };
-  const ThemeContextProvider = tmp(5104).ThemeContextProvider;
+  const ThemeContextProvider = tmp(5105).ThemeContextProvider;
   if (tmp31Result) {
     const obj9 = { frame: tmp4ResultResult, filterLayer, profileThemeType: constants.PREVIEW, frameOrder: tmp(9497).ProfileFrameLayerOrder.BACK, containerWidth: null, containerHeight: null };
     ({ width: obj12.containerWidth, height: obj12.containerHeight } = first);

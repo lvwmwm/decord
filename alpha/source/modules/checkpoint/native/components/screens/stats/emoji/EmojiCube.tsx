@@ -1,19 +1,19 @@
 // Module ID: 12907
 // Function ID: 12908
 // Name: EmojiCube
-// Dependencies: [32, 17, 5044, 6396, 21, 5043, 1359, 575, 504, 12859, 1413, 7488, 2]
+// Dependencies: [32, 17, 5045, 6397, 21, 5044, 1360, 575, 504, 12859, 1414, 7489, 2]
 // Exports: default
 
 // Module 12907 (EmojiCube)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import CheckpointConstants from "CheckpointConstants" /* 6396 */;
-import EmojiDefault from "Emoji" /* 7488 */;
+import CheckpointConstants from "CheckpointConstants" /* 6397 */;
+import EmojiDefault from "Emoji" /* 7489 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import createStyles_mod from "createStyles" /* 5043 */;
-import PlatformUtils_mod from "utils/PlatformUtils" /* 1359 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import PlatformUtils_mod from "utils/PlatformUtils" /* 1360 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -111,7 +111,7 @@ export default function EmojiCube(emoji) {
   }
   emojiURL = undefined;
   if (null != emoji.id) {
-    const tmp5 = emojiURL(1413);
+    const tmp5 = emojiURL(1414);
     const obj3 = { id: emoji.id, animated: tmp6, size: 196 * scale };
     tmp6 = !stateFromStores;
     const getEmojiURL = tmp5.getEmojiURL;

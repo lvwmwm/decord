@@ -1,11 +1,11 @@
-// Module ID: 4179
-// Function ID: 4180
-// Dependencies: [1116, 4180, 1151, 2]
+// Module ID: 4180
+// Function ID: 4181
+// Dependencies: [1116, 4181, 1152, 2]
 
-// Module 4179
+// Module 4180
 import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
-import AssetRegistry from "AssetRegistry" /* 4180 */;
-import module_1151_mod from "module_1151" /* 1151 */;
+import AssetRegistry from "AssetRegistry" /* 4181 */;
+import module_1152_mod from "module_1152" /* 1152 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
@@ -15,10 +15,10 @@ let obj = {
     return jsonAsset.then((result) => ({ default: result }));
   }
 };
-let module_1151 = module_1151_mod;
-const loader = module_1151.createLoader(obj, "en-US");
-module_1151 = module_1151_mod;
-const messagesProxy = module_1151.makeMessagesProxy(loader);
+let module_1152 = module_1152_mod;
+const loader = module_1152.createLoader(obj, "en-US");
+module_1152 = module_1152_mod;
+const messagesProxy = module_1152.makeMessagesProxy(loader);
 const result = size.fileFinishedImporting("modules/spatial_audio/SpatialAudio.messages.js");
 
 export default messagesProxy;

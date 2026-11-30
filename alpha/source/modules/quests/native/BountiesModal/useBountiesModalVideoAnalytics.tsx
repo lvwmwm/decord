@@ -1,22 +1,22 @@
 // Module ID: 16550
 // Function ID: 16551
 // Name: useBountiesModalVideoAnalytics
-// Dependencies: [5, 32, 19, 5981, 1071, 9930, 1269, 8394, 8393, 6876, 16551, 8383, 6878, 8249, 1379, 8382, 9991, 16541, 16552, 5811, 5816, 2]
+// Dependencies: [5, 32, 19, 5982, 1071, 9930, 1270, 8395, 8394, 6877, 16551, 8384, 6879, 8250, 1380, 8383, 9991, 16541, 16552, 5812, 5817, 2]
 // Exports: useBountiesModalVideoAnalytics
 
 // Module 16550 (useBountiesModalVideoAnalytics)
 import Constants from "Constants" /* 1071 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5811 */;
-import MetricEvents from "MetricEvents" /* 5816 */;
-import AdCreativeType from "AdCreativeType" /* 6878 */;
-import AnalyticsActions from "AnalyticsActions" /* 8383 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5812 */;
+import MetricEvents from "MetricEvents" /* 5817 */;
+import AdCreativeType from "AdCreativeType" /* 6879 */;
+import AnalyticsActions from "AnalyticsActions" /* 8384 */;
 import VideoQuestUtils from "VideoQuestUtils" /* 9991 */;
 import AdsVideoTypes from "AdsVideoTypes" /* 16541 */;
 import AdsVideoUtils from "AdsVideoUtils" /* 16552 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import NetworkStore from "NetworkStore" /* 5981 */;
+import NetworkStore from "NetworkStore" /* 5982 */;
 import size_mod from "module_2" /* 2 */;
 
 let c5, c6, closure_3, set;

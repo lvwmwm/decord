@@ -1,17 +1,17 @@
 // Module ID: 17670
 // Function ID: 17671
 // Name: RegistrationStepsUtils
-// Dependencies: [5, 19, 16219, 6840, 17671, 17672, 1071, 21, 1264, 17673, 17680, 17681, 17693, 17694, 17700, 7305, 17702, 17703, 7404, 7401, 17707, 17708, 17714, 17715, 1502, 2153, 17683, 5792, 7312, 17722, 2]
+// Dependencies: [5, 19, 16219, 6841, 17671, 17672, 1071, 21, 1265, 17673, 17680, 17681, 17693, 17694, 17700, 7306, 17702, 17703, 7405, 7402, 17707, 17708, 17714, 17715, 1503, 2154, 17683, 5793, 7313, 17722, 2]
 // Exports: getAllAuthScreens, getNextRegistrationTransitionStep, getPreviousAuthState, getPreviousRegistrationTransitionStep, getRegistrationSteps, handleNextOrSubmitRegistration
 
 // Module 17670 (RegistrationStepsUtils)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1264 */;
-import Link from "Link" /* 1502 */;
-import StringUtils from "StringUtils" /* 2153 */;
-import PromoEmailConsentStore from "PromoEmailConsentStore" /* 6840 */;
-import LoginDefault from "Login" /* 7305 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import Link from "Link" /* 1503 */;
+import StringUtils from "StringUtils" /* 2154 */;
+import PromoEmailConsentStore from "PromoEmailConsentStore" /* 6841 */;
+import LoginDefault from "Login" /* 7306 */;
 import WelcomeDefault from "Welcome" /* 17673 */;
 import RegistrationUtils from "RegistrationUtils" /* 17680 */;
 import RegisterIdentity from "RegisterIdentity" /* 17681 */;

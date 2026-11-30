@@ -1,25 +1,25 @@
 // Module ID: 16899
 // Function ID: 16900
 // Name: SettingsAppearanceThemeCarousel
-// Dependencies: [32, 19, 17, 16900, 1071, 5068, 21, 1654, 1186, 5043, 575, 5273, 5249, 16068, 6874, 1626, 5073, 5253, 5256, 12, 16901, 9694, 5634, 11178, 5259, 1112, 16628, 5104, 16106, 16904, 2]
+// Dependencies: [32, 19, 17, 16900, 1071, 5069, 21, 1655, 1187, 5044, 575, 5274, 5250, 16068, 6875, 1627, 5074, 5254, 5257, 12, 16901, 9694, 5635, 11178, 5260, 1112, 16628, 5105, 16106, 16904, 2]
 // Exports: default
 
 // Module 16899 (SettingsAppearanceThemeCarousel)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 1186 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 5249 */;
-import timing_timing from "timing/timing" /* 5253 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
+import native from "native" /* 1187 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 5250 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 16900 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5068 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5069 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1654 from "module_1654" /* 1654 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import module_1655 from "module_1655" /* 1655 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let constants, set, set2;
@@ -42,12 +42,12 @@ let obj9;
 let size;
 let tmp2;
 let unpackModuleId;
-const timingPresets = tmp2(5256);
+const timingPresets = tmp2(5257);
 ({ View: hasOwnProperty, ScrollView: metroRequire } = react_native);
 let ThemeTypes = Constants.ThemeTypes;
 ({ HexagonCampaignPerk: c9, HexagonCampaignPerkAvailability: c10 } = HexagonCampaignConstants);
 ({ jsx: unpackModuleId, jsxs: closure_12, Fragment: map1 } = Fragment);
-let closure_14 = module_1654.createAnimatedComponent(native.Icon);
+let closure_14 = module_1655.createAnimatedComponent(native.Icon);
 let createStyles = createStyles_mod;
 let obj = { container: obj2, textCentered: { textAlign: "center" }, hintContainer: { alignSelf: "stretch" }, hintOverlay: { position: "absolute", top: 0, left: 0, right: 0 }, hidden: { opacity: 0 }, labelGroup: obj3, swatchesGroup: obj4, badgeSlot: obj5, titleContainer: obj6, floatingNuxContainer: obj7, floatingNux: obj8, arrowLeft: obj9, uppercase: { textTransform: "uppercase" }, selectionBorder: size, a11yThemeList: { flexDirection: "row" }, a11yThemeListScroll: { flexGrow: 0 } };
 obj2 = { gap: nativeDefault.space.PX_24, alignItems: "center" };

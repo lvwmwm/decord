@@ -1,7 +1,7 @@
 // Module ID: 14589
 // Function ID: 14590
 // Name: UserProfileWidgetGameDetailsReorderActionSheet
-// Dependencies: [19, 17, 502, 21, 5043, 575, 14583, 14590, 14591, 504, 14574, 6171, 14578, 14604, 1112, 2]
+// Dependencies: [19, 17, 502, 21, 5044, 575, 14583, 14590, 14591, 504, 14574, 6172, 14578, 14604, 1112, 2]
 // Exports: default
 
 // Module 14589 (UserProfileWidgetGameDetailsReorderActionSheet)
@@ -13,7 +13,7 @@ import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14583 */;
 import UserProfileWidgetDraggableCardDefault from "UserProfileWidgetDraggableCard" /* 14590 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;

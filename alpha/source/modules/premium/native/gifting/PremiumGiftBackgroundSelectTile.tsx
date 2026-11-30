@@ -1,14 +1,14 @@
 // Module ID: 11590
 // Function ID: 11591
 // Name: PremiumGiftBackgroundSelectTile
-// Dependencies: [19, 17, 1389, 11591, 21, 11592, 11593, 11594, 11595, 11596, 11597, 11598, 11599, 11600, 5043, 575, 1112, 2911, 5730, 2]
+// Dependencies: [19, 17, 1390, 11591, 21, 11592, 11593, 11594, 11595, 11596, 11597, 11598, 11599, 11600, 5044, 575, 1112, 2912, 5731, 2]
 // Exports: default
 
 // Module 11590 (PremiumGiftBackgroundSelectTile)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import _modDef2911 from "module_2911" /* 2911 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import _modDef2912 from "module_2912" /* 2912 */;
 import PremiumGiftingConstants from "PremiumGiftingConstants" /* 11591 */;
 import AssetRegistryDefault from "AssetRegistry" /* 11592 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 11593 */;
@@ -22,7 +22,7 @@ import _modDef11600 from "module_11600" /* 11600 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let CAKE;
@@ -85,7 +85,7 @@ export default function GiftBackgroundSelectTile(onPress) {
     const intl = intl3.intl;
     formatToPlainString = intl.formatToPlainString;
     obj2 = { giftStyle: intl2.string(GIFT_STYLE_DESCRIPTIONS[giftStyle]) };
-    prop = _modDef2911["+utqaz"];
+    prop = _modDef2912["+utqaz"];
     intl2 = intl3.intl;
     const tmp4 = metroImportDefault;
     const tmp5 = React3;
@@ -96,7 +96,7 @@ export default function GiftBackgroundSelectTile(onPress) {
     }
     items = [selected, ];
     const obj4 = { resizeMode: "contain", style: tmp.image, source: obj[giftStyle] };
-    items[1] = metroRequire(tmp8(5730), obj4);
+    items[1] = metroRequire(tmp8(5731), obj4);
     tmp4Result = tmp4(tmp5, obj);
   }
   return tmp4Result;

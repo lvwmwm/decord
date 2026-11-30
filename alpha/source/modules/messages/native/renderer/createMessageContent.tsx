@@ -1,40 +1,40 @@
-// Module ID: 8243
-// Function ID: 8244
+// Module ID: 8244
+// Function ID: 8245
 // Name: createMessageContent
-// Dependencies: [17, 5044, 2165, 5067, 6883, 8230, 8244, 4976, 11932, 8302, 4977, 8123, 1191, 502, 4892, 4955, 4914, 4985, 11965, 1387, 5048, 8225, 1071, 8580, 5659, 12394, 11, 9031, 6849, 1112, 8822, 14373, 14374, 6779, 1405, 12240, 10615, 4868, 14376, 7077, 14377, 14378, 14379, 6978, 14383, 14455, 14425, 14456, 8812, 8938, 14457, 8823, 14420, 14461, 6770, 1416, 1413, 14463, 1186, 7585, 11390, 11399, 11403, 11391, 11395, 14406, 14481, 1255, 14482, 4962, 6370, 14483, 14484, 4865, 14485, 14486, 8579, 7626, 575, 14487, 9080, 14489, 14490, 14449, 14493, 14494, 14500, 14535, 14537, 14552, 14382, 9626, 14553, 14556, 14559, 14560, 12616, 12011, 2]
+// Dependencies: [17, 5045, 2166, 5068, 6884, 8231, 8245, 4977, 11932, 8303, 4978, 8124, 1192, 502, 4893, 4956, 4915, 4986, 11965, 1388, 5049, 8226, 1071, 8581, 5660, 12394, 11, 9031, 6850, 1112, 8822, 14373, 14374, 6780, 1406, 12240, 10615, 4869, 14376, 7078, 14377, 14378, 14379, 6979, 14383, 14455, 14425, 14456, 8812, 8938, 14457, 8823, 14420, 14461, 6771, 1417, 1414, 14463, 1187, 7586, 11390, 11399, 11403, 11391, 11395, 14406, 14481, 1256, 14482, 4963, 6371, 14483, 14484, 4866, 14485, 14486, 8580, 7627, 575, 14487, 9080, 14489, 14490, 14449, 14493, 14494, 14500, 14535, 14537, 14552, 14382, 9626, 14553, 14556, 14559, 14560, 12616, 12011, 2]
 
-// Module 8243 (createMessageContent)
+// Module 8244 (createMessageContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import intl20 from "intl" /* 1112 */;
-import useChannelName from "useChannelName" /* 5659 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6849 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8225 */;
-import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8302 */;
-import GuildTagConstants from "GuildTagConstants" /* 8580 */;
+import useChannelName from "useChannelName" /* 5660 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6850 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8226 */;
+import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8303 */;
+import GuildTagConstants from "GuildTagConstants" /* 8581 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import transformMessageComponentsDefault from "transformMessageComponents" /* 8823 */;
 import MessageCountUtils from "MessageCountUtils" /* 9031 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
-import AccessibilityStore_mod from "AccessibilityStore" /* 5044 */;
-import ApplicationStore_mod from "ApplicationStore" /* 2165 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5067 */;
-import EmojiStore from "EmojiStore" /* 6883 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8230 */;
-import InteractionStore from "InteractionStore" /* 8244 */;
-import LurkingStore from "LurkingStore" /* 4976 */;
+import AccessibilityStore_mod from "AccessibilityStore" /* 5045 */;
+import ApplicationStore_mod from "ApplicationStore" /* 2166 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5068 */;
+import EmojiStore from "EmojiStore" /* 6884 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8231 */;
+import InteractionStore from "InteractionStore" /* 8245 */;
+import LurkingStore from "LurkingStore" /* 4977 */;
 import MediaPostSharePromptStore from "MediaPostSharePromptStore" /* 11932 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 4977 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8123 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 4978 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8124 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 import UploadStore from "UploadStore" /* 11965 */;
-import UserStore from "UserStore" /* 1387 */;
-import MessageConstants from "MessageConstants" /* 5048 */;
+import UserStore from "UserStore" /* 1388 */;
+import MessageConstants from "MessageConstants" /* 5049 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -1259,7 +1259,7 @@ function createMessageContent(message) {
       }
       applicationIconSource = author.getAvatarSource(undefined);
     }
-    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: "mage", hasBailedAst: null };
+    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: "s", hasBailedAst: "ss" };
   }
 }
 const processColor = react_native.processColor;

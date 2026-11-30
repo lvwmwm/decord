@@ -1,12 +1,12 @@
 // Module ID: 15949
 // Function ID: 15950
 // Name: screenCapture
-// Dependencies: [5797, 1071, 15881, 15873, 2]
+// Dependencies: [5798, 1071, 15881, 15873, 2]
 
 // Module 15949 (screenCapture)
 import Constants2 from "Constants" /* 1071 */;
 import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 15873 */;
-import Constants from "Constants" /* 5797 */;
+import Constants from "Constants" /* 5798 */;
 import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 15881 */;
 import size from "module_2" /* 2 */;
 

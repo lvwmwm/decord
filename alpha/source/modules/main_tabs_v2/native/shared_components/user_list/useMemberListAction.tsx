@@ -1,7 +1,7 @@
 // Module ID: 12097
 // Function ID: 12098
 // Name: useMemberListAction
-// Dependencies: [32, 19, 17, 4892, 4975, 4985, 1387, 10732, 1071, 21, 5043, 563, 12098, 12099, 8527, 12102, 12106, 7405, 12108, 12117, 12118, 1112, 10550, 10551, 5075, 4876, 12120, 12125, 10456, 12126, 2019, 10430, 6115, 8090, 12130, 12132, 2651, 2]
+// Dependencies: [32, 19, 17, 4893, 4976, 4986, 1388, 10732, 1071, 21, 5044, 563, 12098, 12099, 8528, 12102, 12106, 7406, 12108, 12117, 12118, 1112, 10550, 10551, 5076, 4877, 12120, 12125, 10456, 12126, 2020, 10430, 6116, 8091, 12130, 12132, 2652, 2]
 // Exports: default
 
 // Module 12097 (useMemberListAction)
@@ -11,13 +11,13 @@ import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRe
 import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12108 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ const View = react_native.View;
 const USERS_LIST_PADDING_BETWEEN_SECTIONS = UsersFastListConstants.USERS_LIST_PADDING_BETWEEN_SECTIONS;
 ({ Permissions: unpackModuleId, AnalyticsSections: closure_12, InstantInviteSources: map1 } = Constants);
 ({ jsx: closure_14, jsxs: closure_15 } = Fragment);
-let closure_16 = { listActionRenderer: "t", listActionHeight: "formatToPlainString" };
+let closure_16 = { listActionRenderer: "find", listActionHeight: "AnalyticEvents" };
 let closure_17 = [];
 let obj = { wrapper: { paddingTop: USERS_LIST_PADDING_BETWEEN_SECTIONS } };
 let closure_18 = createStyles.createStyles(obj);

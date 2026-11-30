@@ -1,22 +1,22 @@
 // Module ID: 18954
 // Function ID: 18955
 // Name: ChannelDetails
-// Dependencies: [19, 17, 13309, 4892, 9018, 11411, 21, 575, 5043, 504, 13255, 18955, 6379, 6380, 1501, 13415, 5273, 7309, 1629, 1379, 5000, 8250, 13326, 13295, 1654, 5253, 5256, 5644, 13335, 5228, 5303, 18956, 18966, 19083, 19085, 19086, 19087, 19088, 6077, 2]
+// Dependencies: [19, 17, 13309, 4893, 9018, 11411, 21, 575, 5044, 504, 13255, 18955, 6380, 6381, 1502, 13415, 5274, 7310, 1630, 1380, 5001, 8251, 13326, 13295, 1655, 5254, 5257, 5645, 13335, 5229, 5304, 18956, 18966, 19083, 19085, 19086, 19087, 19088, 6078, 2]
 
 // Module 18954 (ChannelDetails)
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13295 */;
 import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13326 */;
 import SearchActionCreatorsDefault from "SearchActionCreators" /* 13335 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import SearchQueryStore from "SearchQueryStore" /* 13309 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import ChannelDetailsStore from "ChannelDetailsStore" /* 9018 */;
 import ChannelDetailsConstants from "ChannelDetailsConstants" /* 11411 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let CHANNEL_DETAILS_TOP_MARGIN;
@@ -34,7 +34,7 @@ let obj5;
 let obj6;
 let tmp;
 let unpackModuleId;
-const DeviceUtils = tmp(5000);
+const DeviceUtils = tmp(5001);
 ({ View: closure_4, StyleSheet } = react_native);
 ({ deleteChannelDetailsSearchState: metroImportDefault, useChannelDetailsSearchActiveSource: metroImportAll, useIsChannelDetailsSearchActive: c9 } = ChannelDetailsStore);
 ({ SPRING_CHANNEL_HEADER: c10, CHANNEL_DETAILS_TOP_MARGIN } = ChannelDetailsConstants);

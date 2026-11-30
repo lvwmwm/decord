@@ -1,7 +1,7 @@
 // Module ID: 9432
 // Function ID: 9433
 // Name: useShopProductItems
-// Dependencies: [19, 2113, 2]
+// Dependencies: [19, 2114, 2]
 // Exports: getProductItems, getPurchasedItem, useShopProductItems
 
 // Module 9432 (useShopProductItems)

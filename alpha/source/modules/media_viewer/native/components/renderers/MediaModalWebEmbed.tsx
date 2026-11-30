@@ -1,11 +1,11 @@
 // Module ID: 14152
 // Function ID: 14153
 // Name: MediaModalWebEmbed
-// Dependencies: [32, 19, 21, 14153, 14156, 8879, 1380, 2]
+// Dependencies: [32, 19, 21, 14153, 14156, 8879, 1381, 2]
 
 // Module 14152 (MediaModalWebEmbed)
 import Fragment from "Fragment" /* 21 */;
-import URLUtilsDefault from "URLUtils" /* 1380 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
 import MediaModalWebViewBase from "MediaModalWebViewBase" /* 8879 */;
 import escapeDefault from "escape" /* 14153 */;
 import EmbedIFrameConfig from "EmbedIFrameConfig" /* 14156 */;

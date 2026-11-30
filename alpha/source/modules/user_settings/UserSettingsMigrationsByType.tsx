@@ -1,9 +1,9 @@
-// Module ID: 1235
-// Function ID: 1236
+// Module ID: 1236
+// Function ID: 1237
 // Name: UserSettingsMigrationsByType
 // Dependencies: [1081, 2]
 
-// Module 1235 (UserSettingsMigrationsByType)
+// Module 1236 (UserSettingsMigrationsByType)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import size from "module_2" /* 2 */;
 

@@ -1,22 +1,22 @@
 // Module ID: 19242
 // Function ID: 19243
 // Name: MessageRequestsScreenWithTabs
-// Dependencies: [19, 17, 21, 5043, 575, 8487, 8617, 1112, 19243, 19259, 8618, 13623, 12580, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 8488, 8618, 1112, 19243, 19259, 8619, 13623, 12580, 2]
 
 // Module 19242 (MessageRequestsScreenWithTabs)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8487 */;
-import SegmentedControlState from "SegmentedControlState" /* 8617 */;
-import SegmentedControl from "SegmentedControl" /* 8618 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8488 */;
+import SegmentedControlState from "SegmentedControlState" /* 8618 */;
+import SegmentedControl from "SegmentedControl" /* 8619 */;
 import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12580 */;
 import SegmentedControlPages from "SegmentedControlPages" /* 13623 */;
 import MessageRequestListDefault from "MessageRequestList" /* 19243 */;
 import SpamMessageListDefault from "SpamMessageList" /* 19259 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

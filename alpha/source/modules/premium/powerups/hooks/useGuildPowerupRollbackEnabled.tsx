@@ -1,11 +1,11 @@
 // Module ID: 13492
 // Function ID: 13493
 // Name: useGuildPowerupRollbackEnabled
-// Dependencies: [8301, 13493, 2]
+// Dependencies: [8302, 13493, 2]
 // Exports: default, isGuildPowerupRollbackEnabled, isGuildPowerupRollbackEnabledForSku
 
 // Module 13492 (useGuildPowerupRollbackEnabled)
-import Powerups from "Powerups" /* 8301 */;
+import Powerups from "Powerups" /* 8302 */;
 import ServerThemeExperiment from "ServerThemeExperiment" /* 13493 */;
 import size from "module_2" /* 2 */;
 

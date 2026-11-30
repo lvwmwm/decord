@@ -1,7 +1,7 @@
 // Module ID: 12587
 // Function ID: 12588
 // Name: AppealIngestionConfirmSubmission
-// Dependencies: [19, 17, 7912, 1071, 21, 5043, 504, 12549, 1112, 12564, 12588, 7885, 5634, 5257, 12586, 2120, 572, 12567, 12583, 2]
+// Dependencies: [19, 17, 7913, 1071, 21, 5044, 504, 12549, 1112, 12564, 12588, 7886, 5635, 5258, 12586, 2121, 572, 12567, 12583, 2]
 // Exports: default
 
 // Module 12587 (AppealIngestionConfirmSubmission)
@@ -9,15 +9,15 @@ import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1112 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 7885 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 7886 */;
 import useSafetyHubClassifications from "useSafetyHubClassifications" /* 12549 */;
 import AppealIngestionModal from "AppealIngestionModal" /* 12564 */;
 import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12583 */;
 import AppealIngestionBreadcrumbsDefault from "AppealIngestionBreadcrumbs" /* 12588 */;
 import react from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 7912 */;
+import SafetyHubStore from "SafetyHubStore" /* 7913 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -99,7 +99,7 @@ export default function AppealIngestionConfirmSubmission(isDsaEligible) {
         },
       children: stringResult2
     };
-    const Text = tmp2(5634).Text;
+    const Text = tmp2(5635).Text;
     if (stateFromStores2.length > 0) {
       const intl4 = tmp2(1112).intl;
       stringResult2 = intl4.string(tmp2(1112).t.tnE3bZ);

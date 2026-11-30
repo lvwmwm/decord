@@ -1,19 +1,19 @@
 // Module ID: 20134
 // Function ID: 20135
 // Name: RoleGradientPickerActionSheet
-// Dependencies: [32, 19, 17, 20117, 21, 5043, 575, 4952, 1255, 5257, 16046, 5271, 7507, 1112, 5641, 5598, 16978, 6152, 1089, 2]
+// Dependencies: [32, 19, 17, 20117, 21, 5044, 575, 4953, 1256, 5258, 16046, 5272, 7508, 1112, 5642, 5599, 16978, 6153, 1089, 2]
 // Exports: default
 
 // Module 20134 (RoleGradientPickerActionSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 16046 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20117 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,25 +1,25 @@
-// Module ID: 5634
-// Function ID: 5635
+// Module ID: 5635
+// Function ID: 5636
 // Name: Text/Text
-// Dependencies: [109, 19, 17, 1082, 21, 1654, 575, 12, 5635, 5636, 5043, 5638, 5639, 1359, 5640, 299, 2]
+// Dependencies: [109, 19, 17, 1082, 21, 1655, 575, 12, 5636, 5637, 5044, 5639, 5640, 1360, 5641, 299, 2]
 // Exports: Heading
 
-// Module 5634 (Text/Text)
+// Module 5635 (Text/Text)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1359 */;
-import TextVariants from "TextVariants" /* 5635 */;
-import PlainTextExperimentContext from "PlainTextExperimentContext" /* 5638 */;
-import PlainTextEligibility from "PlainTextEligibility" /* 5639 */;
-import _modDef5640 from "module_5640" /* 5640 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
+import TextVariants from "TextVariants" /* 5636 */;
+import PlainTextExperimentContext from "PlainTextExperimentContext" /* 5639 */;
+import PlainTextEligibility from "PlainTextEligibility" /* 5640 */;
+import _modDef5641 from "module_5641" /* 5641 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import module_1654 from "module_1654" /* 1654 */;
-import useManaTextMigrationHighlight from "useManaTextMigrationHighlight" /* 5636 */;
-import createStyles from "createStyles" /* 5043 */;
+import module_1655 from "module_1655" /* 1655 */;
+import useManaTextMigrationHighlight from "useManaTextMigrationHighlight" /* 5637 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 class Text {
@@ -92,7 +92,7 @@ class Text {
       StringResult = undefined;
       tmp20 = _objectWithoutProperties(plainTextEligibility, closure_3);
       const tmp21 = jsx;
-      const tmp23 = _modDef5640;
+      const tmp23 = _modDef5641;
       if (null != fontWeight) {
         const _String = String;
         StringResult = String(fontWeight);
@@ -132,7 +132,7 @@ const Text2 = react_native.Text;
 let closure_7 = react_native.unstable_TextAncestorContext;
 const Fonts = Constants.Fonts;
 const jsx = Fragment.jsx;
-let closure_9 = module_1654.createAnimatedComponent(Text2);
+let closure_9 = module_1655.createAnimatedComponent(Text2);
 let items = [{ includeFontPadding: true }];
 let closure_11 = [];
 const keys = Object.keys(nativeDefault.colors);

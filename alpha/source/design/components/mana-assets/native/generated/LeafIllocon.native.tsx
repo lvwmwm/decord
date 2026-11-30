@@ -1,13 +1,13 @@
 // Module ID: 13738
 // Function ID: 13739
 // Name: LeafIllocon
-// Dependencies: [19, 21, 13739, 13740, 13741, 7261, 5730, 2]
+// Dependencies: [19, 21, 13739, 13740, 13741, 7262, 5731, 2]
 // Exports: LeafIllocon
 
 // Module 13738 (LeafIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import react_native from "react-native" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef13739 from "module_13739" /* 13739 */;
 import _modDef13740 from "module_13740" /* 13740 */;
 import _modDef13741 from "module_13741" /* 13741 */;
@@ -43,6 +43,6 @@ export function LeafIllocon(size) {
   }, items);
   obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
   FastImageDefault;
-  obj2 = num(7261);
+  obj2 = num(7262);
   return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
 }

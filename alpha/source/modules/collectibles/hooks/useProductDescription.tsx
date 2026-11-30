@@ -1,13 +1,13 @@
 // Module ID: 11298
 // Function ID: 11299
 // Name: useProductDescription
-// Dependencies: [19, 1112, 2113, 2]
+// Dependencies: [19, 1112, 2114, 2]
 // Exports: useProductDescription
 
 // Module 11298 (useProductDescription)
 import react from "react" /* 19 */;
 import intl7 from "intl" /* 1112 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
 import size from "module_2" /* 2 */;
 
 function getBundleDescription(bundledProducts, flag) {
@@ -41,12 +41,12 @@ function getBundleDescription(bundledProducts, flag) {
         let intl2 = tmp6(1112).intl;
         let obj3 = { itemName: tmp4.name };
         let push2Result = push2(intl2.formatToPlainString(tmp6(1112).t.Ntv9Jt, obj3));
-      } else if (tmp6(2113).CollectiblesItemType.PROFILE_EFFECT === type) {
+      } else if (tmp6(2114).CollectiblesItemType.PROFILE_EFFECT === type) {
         let push = items.push;
         let intl = tmp6(1112).intl;
         let obj = { itemName: tmp4.name };
         let arr = push(intl.formatToPlainString(tmp6(1112).t["3Y8q7a"], obj));
-      } else if (tmp6(2113).CollectiblesItemType.NAMEPLATE === type) {
+      } else if (tmp6(2114).CollectiblesItemType.NAMEPLATE === type) {
         let push3 = items.push;
         let intl6 = tmp6(1112).intl;
         let obj4 = { itemName: tmp4.name };

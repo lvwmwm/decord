@@ -1,12 +1,12 @@
 // Module ID: 12341
 // Function ID: 12342
 // Name: GameOrganizationJoinModal
-// Dependencies: [19, 11927, 12342, 21, 7355, 7191, 12343, 12347, 11628, 12374, 1112, 12340, 2]
+// Dependencies: [19, 11927, 12342, 21, 7356, 7192, 12343, 12347, 11628, 12374, 1112, 12340, 2]
 // Exports: default
 
 // Module 12341 (GameOrganizationJoinModal)
 import Fragment from "Fragment" /* 21 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
 import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11927 */;
 import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12340 */;
 import react from "react" /* 19 */;
@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 
 function SingleCharacterJoinModal(code) {
   code = code.code;
-  let obj = code(7355);
+  let obj = code(7356);
   items = [code];
   const navigatorScreens = obj.useNavigatorScreens(() => {
     let obj3;
@@ -38,7 +38,7 @@ function SingleCharacterJoinModal(code) {
 }
 function MultiCharacterJoinModal(code) {
   code = code.code;
-  let obj = code(7355);
+  let obj = code(7356);
   items = [code];
   const navigatorScreens = obj.useNavigatorScreens(() => {
     let obj3;

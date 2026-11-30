@@ -1,26 +1,26 @@
 // Module ID: 19712
 // Function ID: 19713
 // Name: ConjureTurnNotificationManager
-// Dependencies: [8213, 1231, 10601, 4946, 5076, 7654, 7665, 6934, 1071, 4899, 7475, 7727, 4868, 7670, 10300, 7602, 18709, 2]
+// Dependencies: [8214, 1232, 10601, 4947, 5077, 7655, 7666, 6935, 1071, 4900, 7476, 7728, 4869, 7671, 10300, 7603, 18709, 2]
 
 // Module 19712 (ConjureTurnNotificationManager)
-import UserSettings from "UserSettings" /* 4868 */;
-import ChannelConstants from "ChannelConstants" /* 4899 */;
-import ConjureUtils from "ConjureUtils" /* 7602 */;
-import conjureProjectMute from "conjureProjectMute" /* 7670 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7727 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import ConjureUtils from "ConjureUtils" /* 7603 */;
+import conjureProjectMute from "conjureProjectMute" /* 7671 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7728 */;
 import SoundUtils from "SoundUtils" /* 10300 */;
 import conjureMentions from "conjureMentions" /* 18709 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import NotificationSettingsStore from "NotificationSettingsStore" /* 10601 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7654 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7665 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7666 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 let closure_12;

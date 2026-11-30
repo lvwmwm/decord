@@ -1,12 +1,12 @@
 // Module ID: 10141
 // Function ID: 10142
 // Name: CouchSpotIllustration
-// Dependencies: [19, 21, 10142, 10143, 10144, 7261, 5730, 2]
+// Dependencies: [19, 21, 10142, 10143, 10144, 7262, 5731, 2]
 // Exports: CouchSpotIllustration
 
 // Module 10141 (CouchSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef10142 from "module_10142" /* 10142 */;
 import _modDef10143 from "module_10143" /* 10143 */;
 import _modDef10144 from "module_10144" /* 10144 */;

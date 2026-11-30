@@ -1,7 +1,7 @@
 // Module ID: 17697
 // Function ID: 17698
 // Name: useUsernameRegistrationStep
-// Dependencies: [32, 19, 16219, 17671, 17672, 17668, 1501, 7321, 16217, 16216, 17670, 1502, 1112, 2]
+// Dependencies: [32, 19, 16219, 17671, 17672, 17668, 1502, 7322, 16217, 16216, 17670, 1503, 1112, 2]
 // Exports: useUsernameRegistrationStep
 
 // Module 17697 (useUsernameRegistrationStep)
@@ -81,7 +81,7 @@ export function useUsernameRegistrationStep(REGISTER_ACCOUNT_INFORMATION) {
       const tmp3Result4 = RegistrationStepsUtils;
       const nextAuthState = tmp3Result4.getNextAuthState(REGISTER_ACCOUNT_INFORMATION);
       const dispatch = navigation.dispatch;
-      const StackActions = tmp3(1502).StackActions;
+      const StackActions = tmp3(1503).StackActions;
       dispatch(StackActions.push(nextAuthState));
     }
   }, items);

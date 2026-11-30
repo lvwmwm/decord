@@ -1,7 +1,7 @@
 // Module ID: 13806
 // Function ID: 13807
 // Name: GuildDirectoryCategorySelector
-// Dependencies: [19, 17, 13268, 13261, 21, 5043, 575, 1112, 5607, 671, 8487, 504, 8617, 13272, 13620, 13807, 2]
+// Dependencies: [19, 17, 13268, 13261, 21, 5044, 575, 1112, 5608, 671, 8488, 504, 8618, 13272, 13620, 13807, 2]
 // Exports: default
 
 // Module 13806 (GuildDirectoryCategorySelector)
@@ -13,7 +13,7 @@ import react from "react" /* 19 */;
 import GuildDirectoryStore from "GuildDirectoryStore" /* 13268 */;
 import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13261 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

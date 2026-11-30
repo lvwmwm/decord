@@ -1,22 +1,22 @@
 // Module ID: 11903
 // Function ID: 11904
 // Name: ChannelHeaderShared
-// Dependencies: [32, 19, 17, 4985, 1387, 21, 5043, 575, 6152, 1379, 9810, 5634, 1186, 11904, 9617, 5607, 7096, 11905, 1112, 5659, 5730, 1413, 11567, 8633, 2]
+// Dependencies: [32, 19, 17, 4986, 1388, 21, 5044, 575, 6153, 1380, 9810, 5635, 1187, 11904, 9617, 5608, 7097, 11905, 1112, 5660, 5731, 1414, 11567, 8634, 2]
 // Exports: renderAppSubTitle, renderChannelIcon, renderChannelIconRaw, renderChannelTitle, renderEmptyIcon, renderGroupDMIcon, renderMemberCountText, renderParentChannelSubTitle, renderTitleWrapper, renderUserAvatar
 
 // Module 11903 (ChannelHeaderShared)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import useToken from "useToken" /* 5607 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useChannelName from "useChannelName" /* 5659 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import Pressables from "Pressables" /* 6152 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7096 */;
-import BotTagDefault from "BotTag" /* 8633 */;
+import native from "native" /* 1187 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import useToken from "useToken" /* 5608 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useChannelName from "useChannelName" /* 5660 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import Pressables from "Pressables" /* 6153 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 7097 */;
+import BotTagDefault from "BotTag" /* 8634 */;
 import GroupDMAvatarDefault from "GroupDMAvatar" /* 9617 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9810 */;
 import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11567 */;
@@ -25,10 +25,10 @@ import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let Platform;
@@ -136,7 +136,7 @@ function UserAvatar(user) {
   let tmp3;
   user = user.user;
   ({ status, isMobileOnline, isVROnline } = user);
-  const obj = { user, avatarDecoration: user.avatarDecoration, guildId: "Boolean", size: native.AvatarSizes.REFRESH_MEDIUM_32, status: tmp3, isMobileOnline, isVROnline, style: tmp.channelIcon, autoStatusCutout: true };
+  const obj = { user, avatarDecoration: user.avatarDecoration, guildId: "Boolean", size: native.AvatarSizes.REFRESH_MEDIUM_32, status: tmp3, isMobileOnline, isVROnline, style: tmp.channelIcon, autoStatusCutout: null };
   tmp = closure_12();
   const Avatar = native.Avatar;
   tmp3 = null;
@@ -157,7 +157,7 @@ function ChannelIconRaw(IconComponent) {
     tmp6 = metroImportAll(IconComponent, obj2);
   } else {
     const obj3 = { size: native.Icon.Sizes.SMALL_20, source: icon, color: tmp4.guildChannelIcon.tintColor };
-    const Icon = tmp(1186).Icon;
+    const Icon = tmp(1187).Icon;
     tmp6 = metroImportAll(Icon, obj3);
   }
   return tmp6;

@@ -1,12 +1,12 @@
 // Module ID: 18012
 // Function ID: 18013
 // Name: ChatControllersSpotIllustration
-// Dependencies: [19, 21, 18013, 18014, 18015, 7261, 5730, 2]
+// Dependencies: [19, 21, 18013, 18014, 18015, 7262, 5731, 2]
 // Exports: ChatControllersSpotIllustration
 
 // Module 18012 (ChatControllersSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef18013 from "module_18013" /* 18013 */;
 import _modDef18014 from "module_18014" /* 18014 */;
 import _modDef18015 from "module_18015" /* 18015 */;

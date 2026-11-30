@@ -1,23 +1,23 @@
 // Module ID: 8930
 // Function ID: 8931
 // Name: ForumPostMediaUtils
-// Dependencies: [19, 8123, 4892, 6391, 1387, 1071, 1089, 6403, 4868, 1405, 1380, 1255, 6395, 2118, 6402, 11, 2]
+// Dependencies: [19, 8124, 4893, 6392, 1388, 1071, 1089, 6404, 4869, 1406, 1381, 1256, 6396, 2119, 6403, 11, 2]
 // Exports: getEmbedColor, isValidImageAttachment, isValidVideoAttachment, messageContainsGifOrVideo, shouldShowAddMediaToOriginalPostModal, useFindFirstMediaProperties, useFirstMediaIsEmbed, useForumPostComponentsMedia, useForumPostMediaThumbnail
 
 // Module 8930 (ForumPostMediaUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import URLUtilsDefault from "URLUtils" /* 1380 */;
-import FlagUtils from "FlagUtils" /* 1405 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6395 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6403 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6396 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6404 */;
 import react from "react" /* 19 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8123 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import UserStore from "UserStore" /* 1387 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8124 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -226,7 +226,7 @@ function useForumPostEmbeds(embeds, hasSpoilerEmbeds) {
               }
             }
           });
-          found = mapped.filter(tmp(1255).isNotNullish);
+          found = mapped.filter(tmp(1256).isNotNullish);
         }
         return found;
       }
@@ -325,7 +325,7 @@ function useForumPostMediaProperties(firstResult, flag) {
             return null;
           }
         });
-        items1 = flatMapResult.filter(tmp2(1255).isNotNullish);
+        items1 = flatMapResult.filter(tmp2(1256).isNotNullish);
       }
     }
     items1 = [];
@@ -475,7 +475,7 @@ export function useForumPostComponentsMedia(components) {
             return null;
           }
         });
-        found = flatMapResult.filter(tmp(1255).isNotNullish);
+        found = flatMapResult.filter(tmp(1256).isNotNullish);
       }
       return found;
     }
@@ -603,7 +603,7 @@ export function useFindFirstMediaProperties(firstMessage, hasSpoilerEmbeds) {
             return null;
           }
         });
-        items = flatMapResult.filter(tmp(1255).isNotNullish);
+        items = flatMapResult.filter(tmp(1256).isNotNullish);
       }
     }
     items = [];

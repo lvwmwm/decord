@@ -1,22 +1,22 @@
 // Module ID: 12569
 // Function ID: 12570
 // Name: ClassificationMessageEvidence
-// Dependencies: [32, 19, 17, 1191, 1387, 7912, 7886, 1071, 21, 8224, 5043, 504, 5050, 12570, 12571, 7885, 6403, 8805, 8882, 12572, 9081, 6393, 11, 2]
+// Dependencies: [32, 19, 17, 1192, 1388, 7913, 7887, 1071, 21, 8225, 5044, 504, 5051, 12570, 12571, 7886, 6404, 8805, 8882, 12572, 9081, 6394, 11, 2]
 // Exports: default
 
 // Module 12569 (ClassificationMessageEvidence)
 import Constants from "Constants" /* 1071 */;
-import RowGeneratorDefault from "RowGenerator" /* 8224 */;
+import RowGeneratorDefault from "RowGenerator" /* 8225 */;
 import openMediaModal from "openMediaModal" /* 8805 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
-import UserStore from "UserStore" /* 1387 */;
-import SafetyHubStore from "SafetyHubStore" /* 7912 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7886 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
+import UserStore from "UserStore" /* 1388 */;
+import SafetyHubStore from "SafetyHubStore" /* 7913 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7887 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, filename, width;
@@ -278,8 +278,8 @@ export default function ClassificationEvidence(flaggedContent) {
       const tmp14Result = tmp14(9081);
       const _Date = Date;
       obj8 = { id: first2.id, timestamp: date.toUTCString(), channel_id: "1", type: MessageTypes.DEFAULT, author: tmp27, content: first2.content, attachments: memo };
-      createMessageRecord = tmp2(6393).createMessageRecord;
-      tmp2(6393);
+      createMessageRecord = tmp2(6394).createMessageRecord;
+      tmp2(6394);
       const self = this;
       const self2 = this;
       const tmp14Result2 = tmp14(11);

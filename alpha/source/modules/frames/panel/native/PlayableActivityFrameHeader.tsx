@@ -1,19 +1,19 @@
 // Module ID: 19454
 // Function ID: 19455
 // Name: PlayableActivityFrameHeader
-// Dependencies: [19, 17, 5669, 6871, 21, 5043, 575, 19455, 19449, 19434, 7691, 5303, 16574, 5634, 1112, 4727, 7944, 7247, 6052, 2]
+// Dependencies: [19, 17, 5670, 6872, 21, 5044, 575, 19455, 19449, 19434, 7692, 5304, 16574, 5635, 1112, 4728, 7945, 7248, 6053, 2]
 // Exports: default
 
 // Module 19454 (PlayableActivityFrameHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5669 */;
-import AlertModal from "AlertModal" /* 6052 */;
-import QuestConstants from "QuestConstants" /* 6871 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5670 */;
+import AlertModal from "AlertModal" /* 6053 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -58,7 +58,7 @@ export default function PlayableActivityFrameHeader(arg0) {
   let productName;
   let tmp9;
   let wrapperOffset;
-  const f135049 = () => {
+  const f135063 = () => {
     const obj = require("leaveFrame");
     return obj.leaveFrame(closure_1_0);
   };
@@ -67,7 +67,7 @@ export default function PlayableActivityFrameHeader(arg0) {
   let setMode;
   function onLeave() {
     setMode(ActivityPanelModes.DISCONNECTED);
-    const timerId = setTimeout(f135049, 400);
+    const timerId = setTimeout(f135063, 400);
   }
   let tmp = closure_9();
   const tmp4 = isClaimed(setMode[7])(playable.id);
@@ -133,7 +133,7 @@ export default function PlayableActivityFrameHeader(arg0) {
       } else {
         setMode(ActivityPanelModes.DISCONNECTED);
         const _setTimeout = setTimeout;
-        const timerId = setTimeout(f135049, 400);
+        const timerId = setTimeout(f135063, 400);
       }
     }
   };

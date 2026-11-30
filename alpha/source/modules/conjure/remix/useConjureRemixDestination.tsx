@@ -1,16 +1,16 @@
 // Module ID: 11453
 // Function ID: 11454
 // Name: useConjureRemixDestination
-// Dependencies: [32, 19, 4914, 4975, 6164, 504, 1451, 7602, 11454, 2]
+// Dependencies: [32, 19, 4915, 4976, 6165, 504, 1452, 7603, 11454, 2]
 // Exports: default
 
 // Module 11453 (useConjureRemixDestination)
-import ConjureUtils from "ConjureUtils" /* 7602 */;
+import ConjureUtils from "ConjureUtils" /* 7603 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import SortedGuildStore from "SortedGuildStore" /* 6164 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import SortedGuildStore from "SortedGuildStore" /* 6165 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

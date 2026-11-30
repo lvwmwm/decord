@@ -1,12 +1,12 @@
 // Module ID: 10195
 // Function ID: 10196
 // Name: useCurrentEmbeddedActivity
-// Dependencies: [4891, 504, 2]
+// Dependencies: [4892, 504, 2]
 // Exports: default
 
 // Module 10195 (useCurrentEmbeddedActivity)
 import get_initialized from "get initialized" /* 504 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/useCurrentEmbeddedActivity.tsx");

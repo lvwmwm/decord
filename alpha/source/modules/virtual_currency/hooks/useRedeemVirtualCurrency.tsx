@@ -1,7 +1,7 @@
 // Module ID: 11260
 // Function ID: 11261
 // Name: useRedeemVirtualCurrency
-// Dependencies: [5, 32, 19, 11261, 7600, 9443, 1112, 2]
+// Dependencies: [5, 32, 19, 11261, 7601, 9443, 1112, 2]
 // Exports: useRedeemVirtualCurrency
 
 // Module 11260 (useRedeemVirtualCurrency)

@@ -1,16 +1,16 @@
 // Module ID: 10542
 // Function ID: 10543
 // Name: SingleScreenshare
-// Dependencies: [19, 10010, 21, 5043, 575, 5604, 10543, 6129, 2]
+// Dependencies: [19, 10010, 21, 5044, 575, 5605, 10543, 6130, 2]
 // Exports: default
 
 // Module 10542 (SingleScreenshare)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6129 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6130 */;
 import react from "react" /* 19 */;
 import ChannelCallStore from "ChannelCallStore" /* 10010 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -27,7 +27,7 @@ export default function SingleScreenshare(channel) {
   channel = channel.channel;
   let participant = channel.participant;
   const tmp = closure_5();
-  channel(5604)(() => {
+  channel(5605)(() => {
     closure_1_2();
   });
   let obj = {

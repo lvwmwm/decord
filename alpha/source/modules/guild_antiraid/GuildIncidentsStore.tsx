@@ -1,16 +1,16 @@
 // Module ID: 10597
 // Function ID: 10598
 // Name: GuildIncidentsStore
-// Dependencies: [5660, 1231, 4914, 4975, 10598, 504, 572, 2]
+// Dependencies: [5661, 1232, 4915, 4976, 10598, 504, 572, 2]
 
 // Module 10597 (GuildIncidentsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 10598 */;
-import ExperimentStore from "ExperimentStore" /* 5660 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import ExperimentStore from "ExperimentStore" /* 5661 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import size from "module_2" /* 2 */;
 
 let closure_6;

@@ -1,7 +1,7 @@
 // Module ID: 17514
 // Function ID: 17515
 // Name: HeroBlock
-// Dependencies: [19, 17, 6311, 1073, 21, 5043, 575, 14228, 11213, 16649, 17515, 17518, 17521, 504, 9895, 17522, 17523, 16602, 6379, 6380, 11216, 17533, 17535, 5621, 17536, 1112, 7482, 2]
+// Dependencies: [19, 17, 6312, 1073, 21, 5044, 575, 14228, 11213, 16649, 17515, 17518, 17521, 504, 9895, 17522, 17523, 16602, 6380, 6381, 11216, 17533, 17535, 5622, 17536, 1112, 7483, 2]
 // Exports: default
 
 // Module 17514 (HeroBlock)
@@ -13,9 +13,9 @@ import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 11216
 import SkeletonCardDefault from "SkeletonCard" /* 14228 */;
 import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 16649 */;
 import react_mod from "react" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6311 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6312 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c9;

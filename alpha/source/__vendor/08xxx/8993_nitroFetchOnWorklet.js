@@ -1,11 +1,11 @@
 // Module ID: 8993
 // Function ID: 8994
 // Name: nitroFetchOnWorklet
-// Dependencies: [5, 1707, 8988, 8989, 8990]
+// Dependencies: [5, 1708, 8988, 8989, 8990]
 // Exports: nitroFetchOnWorklet
 
 // Module 8993 (nitroFetchOnWorklet)
-import _mod1707 from "module_1707" /* 1707 */;
+import _mod1708 from "module_1708" /* 1708 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 
 let c7, c8, workletRuntime;
@@ -112,7 +112,7 @@ let obj = function _nitroFetchOnWorklet() {
                 runtimeName = tmp56.runtimeName;
               }
               closure_4 = ensureWorkletRuntime(runtimeName);
-              runOnRuntimeAsync = _mod1707.runOnRuntimeAsync;
+              runOnRuntimeAsync = _mod1708.runOnRuntimeAsync;
               c6 = 0;
             }
           } else if (1 === tmp4) {

@@ -1,22 +1,22 @@
 // Module ID: 12452
 // Function ID: 12453
 // Name: ForumPostUsername
-// Dependencies: [19, 17, 5044, 12448, 21, 5043, 9028, 4902, 11992, 12453, 504, 9080, 1186, 5634, 2]
+// Dependencies: [19, 17, 5045, 12448, 21, 5044, 9028, 4903, 11992, 12453, 504, 9080, 1187, 5635, 2]
 // Exports: ForumPostAuthor, ForumPostMessageAuthor
 
 // Module 12452 (ForumPostUsername)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
-import native from "native" /* 1186 */;
-import ForumLayout from "ForumLayout" /* 4902 */;
+import native from "native" /* 1187 */;
+import ForumLayout from "ForumLayout" /* 4903 */;
 import ForumHooks from "ForumHooks" /* 9028 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 9080 */;
 import useChatWidthDefault from "useChatWidth" /* 11992 */;
 import ForumChannelStore from "ForumChannelStore" /* 12448 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -73,7 +73,7 @@ function ForumPostUsername(arg0) {
       }
       items3 = [tmp24, ];
       let tmp26;
-      const Text = tmp2(5634).Text;
+      const Text = tmp2(5635).Text;
       if (tmp18) {
         tmp26 = processColorStringsArray;
       }

@@ -1,9 +1,9 @@
-// Module ID: 5062
-// Function ID: 5063
+// Module ID: 5063
+// Function ID: 5064
 // Name: ThemeContextProvider/ThemeTypes
 // Dependencies: [2]
 
-// Module 5062 (ThemeContextProvider/ThemeTypes)
+// Module 5063 (ThemeContextProvider/ThemeTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/ThemeContextProvider/ThemeTypes.tsx");

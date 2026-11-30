@@ -1,29 +1,29 @@
 // Module ID: 14349
 // Function ID: 14350
 // Name: VoiceMemberUser
-// Dependencies: [19, 17, 6923, 1191, 502, 6940, 4892, 4955, 2132, 6014, 1071, 21, 5043, 575, 8651, 6943, 504, 5050, 14350, 14351, 1186, 14352, 14353, 14354, 14355, 10185, 5634, 1112, 8088, 8400, 10575, 5219, 8450, 5257, 6152, 7849, 6807, 7863, 5099, 2]
+// Dependencies: [19, 17, 6924, 1192, 502, 6941, 4893, 4956, 2133, 6015, 1071, 21, 5044, 575, 8652, 6944, 504, 5051, 14350, 14351, 1187, 14352, 14353, 14354, 14355, 10185, 5635, 1112, 8089, 8401, 10575, 5220, 8451, 5258, 6153, 7850, 6808, 7864, 5100, 2]
 
 // Module 14349 (VoiceMemberUser)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import UserUtilsDefault from "UserUtils" /* 5099 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5219 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 7849 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 8400 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8450 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 7850 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 8401 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8451 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SoundboardStore from "SoundboardStore" /* 6923 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import SoundboardStore from "SoundboardStore" /* 6924 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 6940 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
+import CallStore from "CallStore" /* 6941 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let Platform;
@@ -77,7 +77,7 @@ function StreamingUserRow(user) {
   const merged = Object.assign(user);
   obj4 = { text: formatResult, style: labelCallScreen };
   labelCallScreen = null;
-  FormSubLabel = tmp3(8088).FormSubLabel;
+  FormSubLabel = tmp3(8089).FormSubLabel;
   const tmp11 = closure_17;
   const tmp8 = closure_13;
   const tmp9 = closure_14;
@@ -142,9 +142,9 @@ function RingButton(channelId) {
         style: isActionSheet ? tmp2.ringingButton : tmp.ringingButton,
         children: closure_12(LegacyText, obj2)
       };
-      const PressableOpacity = channelId(6152).PressableOpacity;
+      const PressableOpacity = channelId(6153).PressableOpacity;
       obj2 = { style: isActionSheet ? tmp2.ringingButtonLabel : tmp.ringingButtonLabel, children: intl.string(channelId(1112).t.bHa9kN) };
-      LegacyText = tmp5(1186).LegacyText;
+      LegacyText = tmp5(1187).LegacyText;
       intl = tmp5(1112).intl;
       tmp4Result = tmp4(PressableOpacity, obj);
     }
@@ -174,9 +174,9 @@ function StopRingButton(channelId) {
         style: isActionSheet ? tmp2.ringingButton : tmp.ringingButton,
         children: closure_12(LegacyText, obj2)
       };
-      const PressableOpacity = channelId(6152).PressableOpacity;
+      const PressableOpacity = channelId(6153).PressableOpacity;
       obj2 = { style: isActionSheet ? tmp2.ringingButtonLabel : tmp.ringingButtonLabel, children: intl.string(channelId(1112).t.ygslb0) };
-      LegacyText = tmp5(1186).LegacyText;
+      LegacyText = tmp5(1187).LegacyText;
       intl = tmp5(1112).intl;
       tmp4Result = tmp4(PressableOpacity, obj);
     }
@@ -235,16 +235,16 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
   ({ isActionSheet, onPress: dependencyMap } = user);
   const isSpectating = user.isSpectating;
   const merged = Object.assign(user, Object.assign({ user: 0, name: 0, channel: 0, voiceState: 0, withStream: 0, isSpectating: 0, isActionSheet: 0, onPress: 0 }));
-  const withLocalSelfMuteDeaf = user(8651).withLocalSelfMuteDeaf;
-  const tmp4 = user(8651);
-  let obj = user(8651);
+  const withLocalSelfMuteDeaf = user(8652).withLocalSelfMuteDeaf;
+  const tmp4 = user(8652);
+  let obj = user(8652);
   const result = withLocalSelfMuteDeaf(voiceState, obj.useLocalSelfMuteDeaf());
   const tmp5 = closure_15();
   const tmp6 = closure_16();
   const id = AuthenticationStore.getId();
   const obj2 = { userId: user.id };
   const items = [SoundboardStore];
-  const tmp9 = channel(6943)(obj2);
+  const tmp9 = channel(6944)(obj2);
   const obj5 = user(504);
   const stateFromStores = obj5.useStateFromStores(items, () => SoundboardStore.isUserPlayingSounds(user.id));
   const items1 = [ThemeStore];
@@ -315,9 +315,9 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
     leading: closure_12(Avatar, obj9),
     trailing: tmp26Result
   };
-  obj9 = { user, guildId: guild_id, size: user(1186).AvatarSizes.REFRESH_MEDIUM_32, speaking: tmp9, playingSoundboard: stateFromStores };
+  obj9 = { user, guildId: guild_id, size: user(1187).AvatarSizes.REFRESH_MEDIUM_32, speaking: tmp9, playingSoundboard: stateFromStores };
   guild_id = undefined;
-  Avatar = tmp2(1186).Avatar;
+  Avatar = tmp2(1187).Avatar;
   if (channel != null) {
     guild_id = channel.guild_id;
   }
@@ -330,41 +330,41 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
       const tmp26 = closure_13;
       const tmp27 = id;
       if (isSpectating) {
-        const obj11 = { size: user(1186).Icon.Sizes.REFRESH_SMALL_16, source: channel(14355), style: tmp22 };
-        const Icon = tmp2(1186).Icon;
+        const obj11 = { size: user(1187).Icon.Sizes.REFRESH_SMALL_16, source: channel(14355), style: tmp22 };
+        const Icon = tmp2(1187).Icon;
         tmp23Result = tmp23(Icon, obj11);
       }
       items4 = [tmp23Result, , , , ];
       let tmp23Result5 = null;
       if (tmp17) {
         let tmp8Result;
-        const tmp2Result = user(5050);
+        const tmp2Result = user(5051);
         if (tmp2Result.isThemeDark(stateFromStores1)) {
           tmp8Result = tmp8(14350);
         } else {
           tmp8Result = tmp8(14351);
         }
-        const obj12 = { size: user(1186).Icon.Sizes.REFRESH_SMALL_16, source: tmp8Result, style: tmp5.voiceStatusIconMargin, color: tmp22.tintColor, disableColor: localMute };
-        const Icon2 = tmp2(1186).Icon;
+        const obj12 = { size: user(1187).Icon.Sizes.REFRESH_SMALL_16, source: tmp8Result, style: tmp5.voiceStatusIconMargin, color: tmp22.tintColor, disableColor: localMute };
+        const Icon2 = tmp2(1187).Icon;
         tmp23Result5 = tmp23(Icon2, obj12);
       }
       items4[1] = tmp23Result5;
       let tmp23Result6 = null;
       if (tmp16) {
-        const obj13 = { size: user(1186).Icon.Sizes.REFRESH_SMALL_16, source: channel(14352), style: tmp22 };
-        const Icon3 = tmp2(1186).Icon;
+        const obj13 = { size: user(1187).Icon.Sizes.REFRESH_SMALL_16, source: channel(14352), style: tmp22 };
+        const Icon3 = tmp2(1187).Icon;
         tmp23Result6 = tmp23(Icon3, obj13);
       }
       items4[2] = tmp23Result6;
       let tmp23Result7 = null;
       if (tmp15) {
         let obj15;
-        const Icon4 = tmp2(1186).Icon;
+        const Icon4 = tmp2(1187).Icon;
         if (localVideoDisabled) {
-          obj15 = { size: user(1186).Icon.Sizes.REFRESH_SMALL_16, source: channel(14353), style: tmp5.voiceStatusIconMargin, disableColor: true };
-          const obj14 = { size: user(1186).Icon.Sizes.REFRESH_SMALL_16, source: channel(14353), style: tmp5.voiceStatusIconMargin, disableColor: true };
+          obj15 = { size: user(1187).Icon.Sizes.REFRESH_SMALL_16, source: channel(14353), style: tmp5.voiceStatusIconMargin, disableColor: true };
+          const obj14 = { size: user(1187).Icon.Sizes.REFRESH_SMALL_16, source: channel(14353), style: tmp5.voiceStatusIconMargin, disableColor: true };
         } else {
-          obj15 = { size: user(1186).Icon.Sizes.REFRESH_SMALL_16, source: channel(14354), style: tmp22 };
+          obj15 = { size: user(1187).Icon.Sizes.REFRESH_SMALL_16, source: channel(14354), style: tmp22 };
         }
         tmp23Result7 = tmp23(Icon4, obj15);
       }
@@ -372,23 +372,23 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
       let tmp23Result8 = null;
       if (flag3) {
         const obj16 = { style: tmp22 };
-        tmp23Result8 = tmp23(tmp2(1186).LiveTag, obj16);
+        tmp23Result8 = tmp23(tmp2(1187).LiveTag, obj16);
       }
       items4[4] = tmp23Result8;
       tmp26Result = tmp26(tmp27, obj10);
     }
   }
   const obj17 = { disabled: flag5, label: closure_12(Label, obj20), subLabel: stringResult };
-  const FormRow = tmp2(8088).FormRow;
+  const FormRow = tmp2(8089).FormRow;
   const merged1 = Object.assign(merged);
   const merged2 = Object.assign(obj4);
   let tmp36 = name;
-  Label = tmp2(8088).FormRow.Label;
+  Label = tmp2(8089).FormRow.Label;
   if (stateFromStores2) {
     const obj18 = { children: items5 };
     items5 = [name, ];
     const obj19 = { variant: "body-md/semibold", lineClamp: 1, color: "status-positive", children: items6 };
-    const Text = tmp2(5634).Text;
+    const Text = tmp2(5635).Text;
     const intl = tmp2(1112).intl;
     items6 = ["\u00A0", intl.string(user(1112).t["pFO/Ph"])];
     items5[1] = closure_13(Text, obj19);
@@ -401,11 +401,11 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
   }
   if (localVideoAutoDisabled) {
     const obj21 = { style: tmp5.autoDisabledVideo, children: items7 };
-    const obj22 = { source: channel(10185), size: user(1186).Icon.Sizes.EXTRA_SMALL, disableColor: true };
-    const Icon5 = tmp2(1186).Icon;
+    const obj22 = { source: channel(10185), size: user(1187).Icon.Sizes.EXTRA_SMALL, disableColor: true };
+    const Icon5 = tmp2(1187).Icon;
     items7 = [closure_12(Icon5, obj22), ];
     const obj23 = { variant: "body-xs/medium", color: "text-default", style: tmp5.autoDisabledVideoLabel, children: intl3.string(user(1112).t.m2Hyj0) };
-    const Text2 = tmp2(5634).Text;
+    const Text2 = tmp2(5635).Text;
     intl3 = tmp2(1112).intl;
     items7[1] = closure_12(Text2, obj23);
     stringResult = closure_13(id, obj21);
@@ -442,7 +442,7 @@ const memoResult = react.memo(function DisconnectedUserRow(user) {
     }
     return hasItem;
   }, items1);
-  const obj2 = channel(6807);
+  const obj2 = channel(6808);
   const name = obj2.getName(channel.guild_id, channel.id, user);
   const obj4 = {
     onPress() {
@@ -452,23 +452,23 @@ const memoResult = react.memo(function DisconnectedUserRow(user) {
     leading: closure_12(Avatar, obj6),
     trailing: tmp7Result
   };
-  const obj3 = user(7863);
+  const obj3 = user(7864);
   const canRing = obj3.useCanRing(user);
   obj5 = { text: name, style: labelCallScreen };
   labelCallScreen = null;
-  Label = user(8088).FormRow.Label;
+  Label = user(8089).FormRow.Label;
   if (isActionSheet) {
     labelCallScreen = tmp.labelCallScreen;
   }
-  obj6 = { user, guildId: channel.guild_id, size: user(1186).AvatarSizes.REFRESH_MEDIUM_32 };
-  Avatar = tmp2(1186).Avatar;
+  obj6 = { user, guildId: channel.guild_id, size: user(1187).AvatarSizes.REFRESH_MEDIUM_32 };
+  Avatar = tmp2(1187).Avatar;
   tmp7Result = null;
   if (canRing) {
     const obj7 = { channelId: channel.id, userId: user.id, isActionSheet };
     tmp7Result = tmp7(stateFromStores ? StopRingButton : RingButton, obj7);
   }
   const obj8 = {};
-  const FormRow = tmp2(8088).FormRow;
+  const FormRow = tmp2(8089).FormRow;
   const merged = Object.assign(obj4);
   return closure_12(FormRow, obj8);
 });

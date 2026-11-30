@@ -1,7 +1,7 @@
 // Module ID: 13601
 // Function ID: 13602
 // Name: UserSettingsAuthedAppDeleteWarningModal
-// Dependencies: [21, 13602, 1112, 13603, 10525, 6052, 2]
+// Dependencies: [21, 13602, 1112, 13603, 10525, 6053, 2]
 // Exports: default
 
 // Module 13601 (UserSettingsAuthedAppDeleteWarningModal)
@@ -72,13 +72,13 @@ export default function UserSettingsAuthedAppDeleteWarningModal(application) {
   items[1] = tmp12;
   const obj8 = { title: formatToPlainStringResult, content: formatToPlainStringResult1, extraContent: hasOwnProperty(React3, { children: items }), actions: hasOwnProperty(React3, obj9) };
   obj9 = { children: items1 };
-  const AlertModal = tmp(6052).AlertModal;
+  const AlertModal = tmp(6053).AlertModal;
   const obj10 = { variant: "destructive", text: intl5.string(intl7.t.xUqheM), onPress: onDelete };
-  const AlertActionButton = tmp(6052).AlertActionButton;
+  const AlertActionButton = tmp(6053).AlertActionButton;
   intl5 = tmp(1112).intl;
   items1 = [_false(AlertActionButton, obj10, "confirm"), ];
   const obj11 = { variant: "secondary", text: intl6.string(intl7.t["ETE/oC"]) };
-  const AlertActionButton2 = tmp(6052).AlertActionButton;
+  const AlertActionButton2 = tmp(6053).AlertActionButton;
   intl6 = tmp(1112).intl;
   items1[1] = _false(AlertActionButton2, obj11, "cancel");
   return _false(AlertModal, obj8);

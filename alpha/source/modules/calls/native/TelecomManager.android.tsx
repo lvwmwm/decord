@@ -1,17 +1,17 @@
 // Module ID: 19903
 // Function ID: 19904
 // Name: TelecomManager
-// Dependencies: [5, 17, 10301, 6813, 502, 6940, 4892, 2132, 10601, 5851, 4985, 5100, 1387, 1071, 5855, 3, 15986, 7475, 19904, 6797, 7849, 8450, 5996, 10352, 10356, 1626, 5659, 10300, 2]
+// Dependencies: [5, 17, 10301, 6814, 502, 6941, 4893, 2133, 10601, 5852, 4986, 5101, 1388, 1071, 5856, 3, 15986, 7476, 19904, 6798, 7850, 8451, 5997, 10352, 10356, 1627, 5660, 10300, 2]
 
 // Module 19903 (TelecomManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1626 */;
-import Constants2 from "Constants" /* 5855 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5996 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6797 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 7849 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8450 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+import Constants2 from "Constants" /* 5856 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5997 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6798 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 7850 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8451 */;
 import useHasVideoPermission from "useHasVideoPermission" /* 10352 */;
 import useScreenshareUtils from "useScreenshareUtils" /* 10356 */;
 import react_nativeDefault from "react-native" /* 15986 */;
@@ -19,17 +19,17 @@ import react_nativeDefault2 from "react-native" /* 19904 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
 import SoundpackStore from "SoundpackStore" /* 10301 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 6940 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
+import CallStore from "CallStore" /* 6941 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
 import NotificationSettingsStore from "NotificationSettingsStore" /* 10601 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import StreamerModeStore from "StreamerModeStore" /* 5100 */;
-import UserStore from "UserStore" /* 1387 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import StreamerModeStore from "StreamerModeStore" /* 5101 */;
+import UserStore from "UserStore" /* 1388 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 let _require, c4, c5, closure_2, map, set;
@@ -660,7 +660,7 @@ class TelecomManager extends AutomaticLifecycleManager {
   handleIncomingCallStoreChange() {
     let logger;
     const self = this;
-    let obj = self(1626);
+    let obj = self(1627);
     if (!obj.isMetaQuest()) {
       if (self.isEnabled()) {
         let tmp = AuthenticationStore;

@@ -1,17 +1,17 @@
 // Module ID: 12215
 // Function ID: 12216
 // Name: canReplyToMessage
-// Dependencies: [32, 4975, 1387, 1071, 1082, 1087, 7628, 8828, 504, 2]
+// Dependencies: [32, 4976, 1388, 1071, 1082, 1087, 7629, 8828, 504, 2]
 // Exports: canReplyToMessage, useCanReplyToMessage
 
 // Module 12215 (canReplyToMessage)
 import Constants2 from "Constants" /* 1082 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
-import ThreadHooks from "ThreadHooks" /* 7628 */;
+import ThreadHooks from "ThreadHooks" /* 7629 */;
 import useUserCommunicationDisabled from "useUserCommunicationDisabled" /* 8828 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import UserStore from "UserStore" /* 1387 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

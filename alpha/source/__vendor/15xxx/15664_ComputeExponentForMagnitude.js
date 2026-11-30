@@ -1,15 +1,15 @@
 // Module ID: 15664
 // Function ID: 15665
 // Name: ComputeExponentForMagnitude
-// Dependencies: [1158, 15648, 15649]
+// Dependencies: [1159, 15648, 15649]
 // Exports: ComputeExponentForMagnitude
 
 // Module 15664 (ComputeExponentForMagnitude)
 import _mod15648 from "module_15648" /* 15648 */;
 import UNICODE_EXTENSION_SEQUENCE_REGEX from "UNICODE_EXTENSION_SEQUENCE_REGEX" /* 15649 */;
-import module_1158 from "module_1158" /* 1158 */;
+import module_1159 from "module_1159" /* 1159 */;
 
-const module_15648 = module_1158.__importDefault(_mod15648);
+const module_15648 = module_1159.__importDefault(_mod15648);
 let _default = module_15648.default;
 const result = _default.set({ toExpPos: 100 });
 

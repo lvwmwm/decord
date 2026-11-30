@@ -1,11 +1,11 @@
-// Module ID: 8473
-// Function ID: 8474
+// Module ID: 8474
+// Function ID: 8475
 // Name: PermissionsConstants
-// Dependencies: [1071, 1083, 4900, 2]
+// Dependencies: [1071, 1083, 4901, 2]
 
-// Module 8473 (PermissionsConstants)
+// Module 8474 (PermissionsConstants)
 import Constants from "Constants" /* 1071 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 4900 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 4901 */;
 import BigFlagUtils_mod from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
 

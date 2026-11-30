@@ -1,13 +1,13 @@
 // Module ID: 20035
 // Function ID: 20036
 // Name: GuildSettingsStickerCreateModal
-// Dependencies: [19, 21, 11416, 1502, 6110, 11419, 1112, 20036, 2]
+// Dependencies: [19, 21, 11416, 1503, 6111, 11419, 1112, 20036, 2]
 // Exports: default
 
 // Module 20035 (GuildSettingsStickerCreateModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
-import Link from "Link" /* 1502 */;
+import Link from "Link" /* 1503 */;
 import GuildSettingsStickerCreateDefault from "GuildSettingsStickerCreate" /* 20036 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -32,7 +32,7 @@ export default function GuildSettingsStickerCreateModal(arg0) {
   stickerId(11416)();
   const obj = Link;
   const isFocused = obj.useIsFocused();
-  stickerId(6110)(() => {
+  stickerId(6111)(() => {
     onFinish(true);
     return true;
   }, isFocused);

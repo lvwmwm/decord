@@ -1,7 +1,7 @@
 // Module ID: 10056
 // Function ID: 10057
 // Name: ApplicationCommandFrecencyHooks
-// Dependencies: [19, 10051, 1081, 4873, 504, 2]
+// Dependencies: [19, 10051, 1081, 4874, 504, 2]
 // Exports: useTopCommands, useTopRealCommands
 
 // Module 10056 (ApplicationCommandFrecencyHooks)

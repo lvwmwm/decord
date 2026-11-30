@@ -1,11 +1,11 @@
 // Module ID: 12380
 // Function ID: 12381
 // Name: handleTapConjureProjectEmbed
-// Dependencies: [5, 6934, 12004, 12007, 10105, 12381, 5724, 1112, 4245, 11465, 12382, 12391, 2120, 2]
+// Dependencies: [5, 6935, 12004, 12007, 10105, 12381, 5725, 1112, 4246, 11465, 12382, 12391, 2121, 2]
 // Exports: default
 
 // Module 12380 (handleTapConjureProjectEmbed)
-import ConjureProjectStore2 from "ConjureProjectStore" /* 6934 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 6935 */;
 import conjureSharedProjectCoverTargetDefault from "conjureSharedProjectCoverTarget" /* 12007 */;
 import launchConjureSharedProjectDefault from "launchConjureSharedProject" /* 12381 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

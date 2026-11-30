@@ -1,18 +1,18 @@
 // Module ID: 14309
 // Function ID: 14310
 // Name: GameIcon
-// Dependencies: [19, 17, 21, 5043, 575, 1413, 14310, 6152, 5730, 14311, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 1414, 14310, 6153, 5731, 14311, 2]
 // Exports: default
 
 // Module 14309 (GameIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import ClanGameplayActivity from "ClanGameplayActivity" /* 14310 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -69,7 +69,7 @@ export default function GameIcon(arg0) {
     if (null != onPress) {
       const obj2 = { style: items1, onPress: callback, children: items2 };
       items1 = [style, tmp.gameIcon];
-      const PressableHighlight = tmp7(6152).PressableHighlight;
+      const PressableHighlight = tmp7(6153).PressableHighlight;
       const obj3 = { style: tmp.gameIconImage, source };
       items2 = [hasOwnProperty(FastImageDefault, obj3), ];
       const tmp13 = metroRequire;

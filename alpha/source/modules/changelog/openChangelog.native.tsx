@@ -1,14 +1,14 @@
 // Module ID: 19700
 // Function ID: 19701
 // Name: openChangelog
-// Dependencies: [4945, 5219, 6130, 17180, 2120, 2]
+// Dependencies: [4946, 5220, 6131, 17180, 2121, 2]
 // Exports: openChangelog
 
 // Module 19700 (openChangelog)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ChangelogConstants from "ChangelogConstants" /* 4945 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5219 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ChangelogConstants from "ChangelogConstants" /* 4946 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import size from "module_2" /* 2 */;
 
 const CHANGELOG_MODAL_KEY = ChangelogConstants.CHANGELOG_MODAL_KEY;

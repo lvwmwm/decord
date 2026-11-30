@@ -1,15 +1,15 @@
 // Module ID: 16177
 // Function ID: 16178
 // Name: UserProfileEditFormTabs
-// Dependencies: [32, 19, 17, 9438, 6137, 7557, 21, 5043, 575, 16176, 5104, 9490, 9527, 1654, 9488, 8487, 14574, 6171, 14581, 5228, 1112, 16178, 14565, 15010, 15074, 8617, 13620, 2]
+// Dependencies: [32, 19, 17, 9438, 6138, 7558, 21, 5044, 575, 16176, 5105, 9490, 9527, 1655, 9488, 8488, 14574, 6172, 14581, 5229, 1112, 16178, 14565, 15010, 15074, 8618, 13620, 2]
 
 // Module 16177 (UserProfileEditFormTabs)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import ChatInputUtils from "ChatInputUtils" /* 5228 */;
-import Constants from "Constants" /* 6137 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 6171 */;
-import Constants2 from "Constants" /* 7557 */;
+import ChatInputUtils from "ChatInputUtils" /* 5229 */;
+import Constants from "Constants" /* 6138 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 6172 */;
+import Constants2 from "Constants" /* 7558 */;
 import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 14565 */;
 import UserProfileWidgetsEmptyStateDefault from "UserProfileWidgetsEmptyState" /* 15010 */;
 import reactDefault from "react" /* 16176 */;
@@ -19,7 +19,7 @@ import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 9438 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let absoluteFill, dependencyMap;
@@ -93,7 +93,7 @@ const memoResult = react.memo(function UserProfileEditFormTabs(userId) {
   dependencyMap = tmp;
   const tmp2 = userId;
   let tmp3 = dependencyMap;
-  let obj = userId(5104);
+  let obj = userId(5105);
   const themeContext = obj.useThemeContext();
   ({ primaryColor, secondaryColor, theme } = themeContext);
   let obj2 = userId(9490);
@@ -107,7 +107,7 @@ const memoResult = react.memo(function UserProfileEditFormTabs(userId) {
       tmp8 = tmp7;
     }
   }
-  let tmp2Result = tmp2(1654);
+  let tmp2Result = tmp2(1655);
   let items1 = [closure_14, stickyTranslateY];
   let c0;
   [tmp9, tmp10] = items1;
@@ -128,7 +128,7 @@ const memoResult = react.memo(function UserProfileEditFormTabs(userId) {
   const items3 = [closure_15, stickyTranslateY];
   c0 = undefined;
   [tmp12, tmp13] = items3;
-  const tmp2Result6 = tmp2(1654);
+  const tmp2Result6 = tmp2(1655);
   class UserProfileEditFormTabsTsx2 {
     constructor() {
       let opacity = 0;
@@ -145,7 +145,7 @@ const memoResult = react.memo(function UserProfileEditFormTabs(userId) {
   const animatedStyle1 = tmp2Result6.useAnimatedStyle(UserProfileEditFormTabsTsx2);
   const tmp16 = containerBackground(9488)();
   card = tmp16;
-  const tmp17 = containerBackground(8487)();
+  const tmp17 = containerBackground(8488)();
   const width = tmp17.width;
   let num = 0;
   ({ ref, onLayout } = tmp17);
@@ -215,13 +215,13 @@ const memoResult = react.memo(function UserProfileEditFormTabs(userId) {
   const tmp2Result8 = tmp2(15074);
   const measuredTabItems = tmp2Result8.useMeasuredTabItems(memo1);
   ({ items, pageHeights } = measuredTabItems);
-  const tmp2Result9 = tmp2(8617);
+  const tmp2Result9 = tmp2(8618);
   const segmentedControlState = tmp2Result9.useSegmentedControlState({ pageWidth: num, defaultIndex: num2, items, onPageChange: callback });
   const items8 = [closure_16, segmentedControlState, 1];
   c0 = undefined;
   let c1;
   [tmp28, tmp29, tmp30] = items8;
-  const tmp2Result10 = tmp2(1654);
+  const tmp2Result10 = tmp2(1655);
   class UserProfileEditFormTabsTsx3 {
     constructor() {
       const visiblePageRange = _undefined.visiblePageRange;
@@ -248,10 +248,10 @@ const memoResult = react.memo(function UserProfileEditFormTabs(userId) {
   let obj3 = { style: tmp.tabbedContainer, ref, onLayout, children: items15 };
   let obj4 = { style: items12, onLayout: onStickyTabsLayout, children: items14 };
   items12 = [tmp.stickyTabs, animatedStyle];
-  const View = tmp15(1654).View;
+  const View = tmp15(1655).View;
   let obj5 = { pointerEvents: "none", style: items13 };
   items13 = [absoluteFill.absoluteFill, { backgroundColor: tmp8 }, animatedStyle1];
-  items14 = [closure_9(containerBackground(1654).View, obj5), ];
+  items14 = [closure_9(containerBackground(1655).View, obj5), ];
   let obj6 = { state: segmentedControlState, variant: str };
   str = undefined;
   const Tabs = tmp2(13620).Tabs;

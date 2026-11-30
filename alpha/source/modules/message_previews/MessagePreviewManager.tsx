@@ -1,21 +1,21 @@
 // Module ID: 16946
 // Function ID: 16947
 // Name: MessagePreviewManager
-// Dependencies: [32, 5, 5849, 4896, 502, 4892, 15216, 1071, 3, 7475, 12, 4921, 572, 1285, 16947, 2]
+// Dependencies: [32, 5, 5850, 4897, 502, 4893, 15216, 1071, 3, 7476, 12, 4922, 572, 1286, 16947, 2]
 
 // Module 16946 (MessagePreviewManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
 import RemoteFetchData from "RemoteFetchData" /* 16947 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 15216 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 let c2, c4, c5, c7, c8, closure_2, importDefault, set;

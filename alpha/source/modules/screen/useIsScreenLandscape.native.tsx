@@ -1,13 +1,13 @@
 // Module ID: 10044
 // Function ID: 10045
 // Name: useIsScreenLandscape
-// Dependencies: [19, 1496, 1498, 2]
+// Dependencies: [19, 1497, 1499, 2]
 // Exports: getIsScreenLandscape, useIsScreenLandscape
 
 // Module 10044 (useIsScreenLandscape)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1498 */;
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1499 */;
 import react from "react" /* 19 */;
-import DimensionsStore from "DimensionsStore" /* 1496 */;
+import DimensionsStore from "DimensionsStore" /* 1497 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/screen/useIsScreenLandscape.native.tsx");

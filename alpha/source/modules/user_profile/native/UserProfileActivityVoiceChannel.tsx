@@ -1,22 +1,22 @@
 // Module ID: 14935
 // Function ID: 14936
 // Name: UserProfileActivityVoiceChannel
-// Dependencies: [17, 4910, 4975, 1082, 21, 5043, 1379, 6379, 6381, 5273, 14936, 5659, 504, 7163, 7167, 1112, 7052, 6152, 5725, 7558, 5634, 8588, 8450, 5257, 14937, 2120, 6133, 14938, 1186, 2]
+// Dependencies: [17, 4911, 4976, 1082, 21, 5044, 1380, 6380, 6382, 5274, 14936, 5660, 504, 7164, 7168, 1112, 7053, 6153, 5726, 7559, 5635, 8589, 8451, 5258, 14937, 2121, 6134, 14938, 1187, 2]
 // Exports: default
 
 // Module 14935 (UserProfileActivityVoiceChannel)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1082 */;
-import native from "native" /* 1186 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import GuildRecord from "GuildRecord" /* 4910 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8450 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import native from "native" /* 1187 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import GuildRecord from "GuildRecord" /* 4911 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8451 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;

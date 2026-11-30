@@ -1,30 +1,30 @@
-// Module ID: 7850
-// Function ID: 7851
+// Module ID: 7851
+// Function ID: 7852
 // Name: RelationshipActionCreators
-// Dependencies: [32, 5, 4985, 1387, 1071, 7851, 7840, 7017, 6046, 6993, 1112, 7852, 7853, 7854, 7855, 7862, 1285, 5099, 5050, 7846, 572, 7845, 2]
+// Dependencies: [32, 5, 4986, 1388, 1071, 7852, 7841, 7018, 6047, 6994, 1112, 7853, 7854, 7855, 7856, 7863, 1286, 5100, 5051, 7847, 572, 7846, 2]
 
-// Module 7850 (RelationshipActionCreators)
+// Module 7851 (RelationshipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl10 from "intl" /* 1112 */;
-import HTTPUtils from "HTTPUtils" /* 1285 */;
-import shared from "shared" /* 5050 */;
-import UserUtilsDefault from "UserUtils" /* 5099 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
-import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6993 */;
-import ContextMenuActionCreators from "ContextMenuActionCreators" /* 7017 */;
-import Constants2 from "Constants" /* 7840 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7845 */;
-import SafetyToastsUtils from "SafetyToastsUtils" /* 7846 */;
-import RelationshipConstants from "RelationshipConstants" /* 7851 */;
-import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 7852 */;
-import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7853 */;
-import FriendsUtils from "FriendsUtils" /* 7854 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7855 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 7862 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import shared from "shared" /* 5051 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
+import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6994 */;
+import ContextMenuActionCreators from "ContextMenuActionCreators" /* 7018 */;
+import Constants2 from "Constants" /* 7841 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7846 */;
+import SafetyToastsUtils from "SafetyToastsUtils" /* 7847 */;
+import RelationshipConstants from "RelationshipConstants" /* 7852 */;
+import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 7853 */;
+import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7854 */;
+import FriendsUtils from "FriendsUtils" /* 7855 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7856 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 7863 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -251,12 +251,12 @@ let obj2 = {
     }
     dependencyMap = UserStore.getUser(userId);
     const relationshipType = RelationshipStore.getRelationshipType(userId);
-    const HTTP = type(1285).HTTP;
+    const HTTP = type(1286).HTTP;
     const request = { url: closure_8.USER_RELATIONSHIP(userId), body, context, oldFormErrors: true, rejectWithError: obj3.rejectWithMigratedError() };
     const put = HTTP.put;
     body = { type, from_friend_suggestion: fromFriendSuggestion, confirm_stranger_request: confirmStrangerRequest };
     const merged = Object.assign(captchaPayload);
-    obj3 = type(1285);
+    obj3 = type(1286);
     const putResult = put(request);
     const nextPromise = putResult.then(() => {
       if (type === constants.BLOCKED) {

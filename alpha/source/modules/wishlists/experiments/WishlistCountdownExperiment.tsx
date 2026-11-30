@@ -1,13 +1,13 @@
 // Module ID: 15061
 // Function ID: 15062
 // Name: WishlistCountdownExperiment
-// Dependencies: [1246, 502, 1451, 504, 2]
+// Dependencies: [1247, 502, 1452, 504, 2]
 // Exports: WishlistCountdownExposure, useWishlistCountdownConfigPeek
 
 // Module 15061 (WishlistCountdownExperiment)
-import ApexExperimentStore from "ApexExperimentStore" /* 1246 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

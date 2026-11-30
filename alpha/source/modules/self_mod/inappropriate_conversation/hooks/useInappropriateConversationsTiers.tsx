@@ -1,7 +1,7 @@
 // Module ID: 11521
 // Function ID: 11522
 // Name: useInappropriateConversationsTiers
-// Dependencies: [1387, 11410, 11522, 504, 11523, 2]
+// Dependencies: [1388, 11410, 11522, 504, 11523, 2]
 // Exports: useInappropriateConversationsTiers
 
 // Module 11521 (useInappropriateConversationsTiers)
@@ -9,7 +9,7 @@ import get_initialized from "get initialized" /* 504 */;
 import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 11410 */;
 import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11522 */;
 import useInappropriateConversationBannerForChannel from "useInappropriateConversationBannerForChannel" /* 11523 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const SafetyWarningTypes = ChannelSafetyWarningsStore.SafetyWarningTypes;

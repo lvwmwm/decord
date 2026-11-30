@@ -1,7 +1,7 @@
 // Module ID: 17953
 // Function ID: 17954
 // Name: ConjureChannelRow
-// Dependencies: [19, 17, 1071, 4899, 6123, 21, 5043, 575, 1098, 17954, 13352, 1112, 4245, 11497, 17955, 2]
+// Dependencies: [19, 17, 1071, 4900, 6124, 21, 5044, 575, 1098, 17954, 13352, 1112, 4246, 11497, 17955, 2]
 // Exports: default
 
 // Module 17953 (ConjureChannelRow)
@@ -10,13 +10,13 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1098 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import ChannelConstants from "ChannelConstants" /* 4899 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6123 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6124 */;
 import BaseChannelItemDefault from "BaseChannelItem" /* 13352 */;
 import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 17954 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -66,7 +66,7 @@ export default function ConjureChannelRow(selected) {
   }
   BaseChannelItemDefault;
   const intl = tmp7(1112).intl;
-  ({ name: intl2.string(_modDef4245.uk6jhJ), mode: DEFAULT });
+  ({ name: intl2.string(_modDef4246.uk6jhJ), mode: DEFAULT });
   const BaseChannelName = tmp7(13352).BaseChannelName;
   intl2 = tmp7(1112).intl;
   ({ mode: DEFAULT, IconComponent: tmp7(11497).MagicWandIcon });
@@ -76,5 +76,5 @@ export default function ConjureChannelRow(selected) {
     const obj4 = { style: tmp.badge, children: null };
     tmp9Result = tmp9(View, obj4);
   }
-  return <tmp3Result onPress={callback} style={tmp.container} accessible accessibilityLabel={intl.string(_modDef4245.uk6jhJ)} accessibilityState={{ selected }} mode={DEFAULT} unread={hasUnread} name={null} icon={null} channelInfo={tmp9Result} />;
+  return <tmp3Result onPress={callback} style={tmp.container} accessible accessibilityLabel={intl.string(_modDef4246.uk6jhJ)} accessibilityState={{ selected }} mode={DEFAULT} unread={hasUnread} name={null} icon={null} channelInfo={tmp9Result} />;
 };

@@ -1,18 +1,18 @@
 // Module ID: 14044
 // Function ID: 14045
 // Name: EntitlementGiftGroupCard
-// Dependencies: [19, 17, 2165, 502, 11937, 2178, 6360, 1071, 1389, 21, 5043, 575, 5104, 11938, 5634, 1112, 5641, 7588, 11174, 1186, 7519, 9818, 7558, 14045, 14046, 14047, 14048, 14049, 14050, 14051, 14052, 11596, 14053, 14054, 14041, 14042, 504, 11946, 14055, 2]
+// Dependencies: [19, 17, 2166, 502, 11937, 2179, 6361, 1071, 1390, 21, 5044, 575, 5105, 11938, 5635, 1112, 5642, 7589, 11174, 1187, 7520, 9818, 7559, 14045, 14046, 14047, 14048, 14049, 14050, 14051, 14052, 11596, 14053, 14054, 14041, 14042, 504, 11946, 14055, 2]
 
 // Module 14044 (EntitlementGiftGroupCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import native2 from "native" /* 5104 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import GameIconDefault from "GameIcon" /* 7519 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7588 */;
+import native from "native" /* 1187 */;
+import native2 from "native" /* 5105 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import GameIconDefault from "GameIcon" /* 7520 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7589 */;
 import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 11174 */;
 import _modDef11596 from "module_11596" /* 11596 */;
 import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 11938 */;
@@ -32,14 +32,14 @@ import AssetRegistryDefault11 from "AssetRegistry" /* 14054 */;
 import getOneTimeGiftCodesDefault from "getOneTimeGiftCodes" /* 14055 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GiftCodeStore from "GiftCodeStore" /* 11937 */;
-import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2178 */;
-import SKUStore from "SKUStore" /* 6360 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2179 */;
+import SKUStore from "SKUStore" /* 6361 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
@@ -170,7 +170,7 @@ class EntitlementGiftGroupCard extends Component {
       tmp6Result = null;
       if (null != source) {
         const obj5 = { resizeMode: "contain", source, disableColor: true, size: native.Icon.Sizes.LARGE, style: tmp.giftIcon };
-        const Icon = tmp2(1186).Icon;
+        const Icon = tmp2(1187).Icon;
         tmp6Result = tmp6(Icon, obj5);
       }
     }
@@ -192,7 +192,7 @@ class EntitlementGiftGroupCard extends Component {
     }
     items4 = [tmp6Result2, ];
     const obj10 = { variant: "body-md/normal", color: "text-subtle", style: tmp.subtitle, children: formatResult };
-    const Text = tmp2(5634).Text;
+    const Text = tmp2(5635).Text;
     const intl = tmp2(1112).intl;
     const format = intl.format;
     const t = tmp2(1112).t;
@@ -209,7 +209,7 @@ class EntitlementGiftGroupCard extends Component {
     if (isOpen) {
       ChevronSmallRightIcon = tmp2(9818).ChevronSmallDownIcon;
     } else {
-      ChevronSmallRightIcon = tmp2(7558).ChevronSmallRightIcon;
+      ChevronSmallRightIcon = tmp2(7559).ChevronSmallRightIcon;
     }
     items1[2] = gesture(ChevronSmallRightIcon, {});
     return gesture(tmp7, obj2);

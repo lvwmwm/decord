@@ -1,12 +1,12 @@
 // Module ID: 13565
 // Function ID: 13566
 // Name: GuildBoostingMarketingConstants
-// Dependencies: [1071, 1389, 1112, 2]
+// Dependencies: [1071, 1390, 1112, 2]
 
 // Module 13565 (GuildBoostingMarketingConstants)
 import intl3 from "intl" /* 1112 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let PerkIcons;

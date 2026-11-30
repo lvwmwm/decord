@@ -1,10 +1,10 @@
 // Module ID: 10279
 // Function ID: 10280
 // Name: PushNotification
-// Dependencies: [17, 1379, 10280, 10281, 10282, 10283, 2]
+// Dependencies: [17, 1380, 10280, 10281, 10282, 10283, 2]
 
 // Module 10279 (PushNotification)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import _modDef10280 from "module_10280" /* 10280 */;
 import react_nativeDefault from "react-native" /* 10282 */;
 import react_nativeDefault2 from "react-native" /* 10283 */;

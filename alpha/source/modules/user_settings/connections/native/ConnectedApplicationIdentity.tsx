@@ -1,18 +1,18 @@
 // Module ID: 16458
 // Function ID: 16459
 // Name: ConnectedApplicationIdentity
-// Dependencies: [5, 32, 19, 17, 21, 5043, 16459, 1112, 1186, 5634, 10525, 6046, 16466, 6118, 1413, 5643, 14674, 7944, 8711, 6143, 6144, 7549, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5044, 16459, 1112, 1187, 5635, 10525, 6047, 16466, 6119, 1414, 5644, 14674, 7945, 8712, 6144, 6145, 7550, 2]
 // Exports: default
 
 // Module 16458 (ConnectedApplicationIdentity)
 import react_native from "react-native" /* 17 */;
 import intl6 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Icon from "Icon" /* 5643 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
-import AlertDefault from "Alert" /* 6118 */;
+import native from "native" /* 1187 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Icon from "Icon" /* 5644 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
+import AlertDefault from "Alert" /* 6119 */;
 import InfoBoxDefault from "InfoBox" /* 10525 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
@@ -25,7 +25,7 @@ let closure_1, v3;
 let metroImportAll;
 let metroImportDefault;
 let tmp;
-const IconDefault = tmp(5643);
+const IconDefault = tmp(5644);
 let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 const View = react_native.View;

@@ -1,23 +1,23 @@
 // Module ID: 18316
 // Function ID: 18317
 // Name: ICYMI
-// Dependencies: [32, 19, 17, 5044, 502, 4914, 8917, 8914, 18317, 4889, 21, 5043, 575, 18318, 7944, 16526, 8924, 5257, 18320, 2120, 5747, 18331, 5634, 1112, 7309, 7480, 10593, 5213, 6152, 18267, 16077, 7247, 18349, 1495, 1629, 1502, 8250, 504, 18200, 18028, 18351, 18354, 9563, 4876, 18341, 1501, 8918, 11723, 11724, 16689, 1092, 18355, 18361, 18366, 18377, 18378, 18379, 18380, 18381, 18382, 18383, 18384, 18385, 9014, 18386, 7482, 8923, 1379, 12580, 5215, 18387, 18319, 5104, 2]
+// Dependencies: [32, 19, 17, 5045, 502, 4915, 8917, 8914, 18317, 4890, 21, 5044, 575, 18318, 7945, 16526, 8924, 5258, 18320, 2121, 5748, 18331, 5635, 1112, 7310, 7481, 10593, 5214, 6153, 18267, 16077, 7248, 18349, 1496, 1630, 1503, 8251, 504, 18200, 18028, 18351, 18354, 9563, 4877, 18341, 1502, 8918, 11723, 11724, 16689, 1092, 18355, 18361, 18366, 18377, 18378, 18379, 18380, 18381, 18382, 18383, 18384, 18385, 9014, 18386, 7483, 8923, 1380, 12580, 5216, 18387, 18319, 5105, 2]
 // Exports: ICYMITab
 
 // Module 18316 (ICYMI)
 import nativeDefault from "native" /* 575 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import intl3 from "intl" /* 1112 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5213 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5215 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5747 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7309 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7480 */;
-import IconButton2 from "IconButton" /* 7944 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5214 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5216 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5748 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7310 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
+import IconButton2 from "IconButton" /* 7945 */;
 import ICYMITypes from "ICYMITypes" /* 8918 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8924 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10593 */;
@@ -42,13 +42,13 @@ import AppFreezerDefault from "AppFreezer" /* 18387 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import ICYMIFiltersStore from "ICYMIFiltersStore" /* 8917 */;
 import ICYMIStore from "ICYMIStore" /* 8914 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import createICYMIStyles from "createICYMIStyles" /* 18318 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -436,12 +436,12 @@ let closure_22 = react.memo(function Header(inNestedNavigator) {
   const obj5 = { style: tmp.headerLeft, children: items1 };
   if (tmp3) {
     const obj6 = { style: tmp.headerClose, accessibilityLabel: intl.string(intl3.t["13/7kX"]), onPress: Notifications.goBack, children: tmp6Result };
-    const PressableOpacity = tmp5(6152).PressableOpacity;
+    const PressableOpacity = tmp5(6153).PressableOpacity;
     intl = tmp5(1112).intl;
     if (inNestedNavigator) {
       tmp6Result = tmp6(tmp5(16077).LeftBackIconWithBadge, { includeNotificationsCount: true });
     } else {
-      tmp6Result = tmp6(tmp5(7247).XSmallIcon, { color: "interactive-text-default" });
+      tmp6Result = tmp6(tmp5(7248).XSmallIcon, { color: "interactive-text-default" });
     }
     tmp6Result2 = tmp6(PressableOpacity, obj6);
   } else {
@@ -510,7 +510,7 @@ export function ICYMITab(route) {
   const merged = Object.assign(obj3);
   items2 = [closure_14(ThemedGradientDefault, { absolute: true }), ];
   const obj7 = { gradient: tmp3, children: closure_14(ICYMI, { inNestedNavigator }, "" + stateFromStores) };
-  const ThemeContextProvider = tmp4(5104).ThemeContextProvider;
+  const ThemeContextProvider = tmp4(5105).ThemeContextProvider;
   items2[1] = closure_14(ThemeContextProvider, obj7);
   return closure_14(tmpResult, obj4);
 }

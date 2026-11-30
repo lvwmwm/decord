@@ -1,17 +1,17 @@
 // Module ID: 19097
 // Function ID: 19098
 // Name: trackFavoritesGuildViewed
-// Dependencies: [1387, 4895, 1071, 1389, 2109, 1256, 10754, 2]
+// Dependencies: [1388, 4896, 1071, 1390, 2110, 1257, 10754, 2]
 // Exports: default
 
 // Module 19097 (trackFavoritesGuildViewed)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import PremiumTypeUtilsDefault from "PremiumTypeUtils" /* 2109 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumTypeUtilsDefault from "PremiumTypeUtils" /* 2110 */;
 import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10754 */;
-import UserStore from "UserStore" /* 1387 */;
-import FavoriteStore from "FavoriteStore" /* 4895 */;
+import UserStore from "UserStore" /* 1388 */;
+import FavoriteStore from "FavoriteStore" /* 4896 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

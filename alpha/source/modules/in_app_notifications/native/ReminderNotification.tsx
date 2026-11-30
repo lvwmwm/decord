@@ -1,27 +1,27 @@
 // Module ID: 11722
 // Function ID: 11723
 // Name: ReminderNotification
-// Dependencies: [19, 17, 4892, 4914, 10629, 1071, 21, 5043, 1186, 5752, 575, 10628, 10681, 504, 1092, 10679, 10638, 10640, 5704, 38, 1112, 10667, 6130, 11723, 11724, 1256, 10677, 2]
+// Dependencies: [19, 17, 4893, 4915, 10629, 1071, 21, 5044, 1187, 5753, 575, 10628, 10681, 504, 1092, 10679, 10638, 10640, 5705, 38, 1112, 10667, 6131, 11723, 11724, 1257, 10677, 2]
 
 // Module 11722 (ReminderNotification)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 1186 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import ClockIcon2 from "ClockIcon" /* 5752 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import native from "native" /* 1187 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ClockIcon2 from "ClockIcon" /* 5753 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import InAppNotificationUtils from "InAppNotificationUtils" /* 10628 */;
 import MessagePreviewTextDefault from "MessagePreviewText" /* 10638 */;
 import MessageNotificationHeaderDefault from "MessageNotificationHeader" /* 10679 */;
 import showForLaterModal from "showForLaterModal" /* 11723 */;
 import SavedMessagesTypes from "SavedMessagesTypes" /* 11724 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import InAppNotificationConstants from "InAppNotificationConstants" /* 10629 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let RIGHT_ACCESSORY_LEFT_MARGIN;
@@ -79,7 +79,7 @@ function NotificationBody(channel) {
   if (!hasPreviewableMedia) {
     let tmp14;
     if (null == message.poll) {
-      const obj5 = { channel, message, color: "text-default", layout: channel(5704).ChannelListLayoutTypes.COZY, variant: messagePreviewTextVariant, muted: false, lineClamp: num };
+      const obj5 = { channel, message, color: "text-default", layout: channel(5705).ChannelListLayoutTypes.COZY, variant: messagePreviewTextVariant, muted: false, lineClamp: num };
       const ChannelRowPreview = tmp(10640).ChannelRowPreview;
       tmp14 = closure_10(ChannelRowPreview, obj5);
     }

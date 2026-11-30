@@ -1,7 +1,7 @@
 // Module ID: 12080
 // Function ID: 12081
 // Name: PlaintextFilePreviewModal
-// Dependencies: [32, 19, 17, 1082, 21, 5043, 575, 6130, 12079, 8840, 12081, 5722, 12083, 5634, 1112, 7047, 12084, 12092, 7491, 7191, 9068, 7751, 7745, 11628, 2]
+// Dependencies: [32, 19, 17, 1082, 21, 5044, 575, 6131, 12079, 8840, 12081, 5723, 12083, 5635, 1112, 7048, 12084, 12092, 7492, 7192, 9068, 7752, 7746, 11628, 2]
 // Exports: default
 
 // Module 12080 (PlaintextFilePreviewModal)
@@ -9,17 +9,17 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl4 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 7047 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
-import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7491 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 7048 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
+import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7492 */;
 import openPlaintextFilePreview from "openPlaintextFilePreview" /* 12079 */;
 import useDownloadedFile from "useDownloadedFile" /* 12083 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -45,7 +45,7 @@ function PlaintextFilePreviewContent(arg0) {
   const fileContents = downloadedFile.fileContents;
   if (downloadedFile.hadError) {
     ({ variant: "body-md/normal", color: "text-muted", children: intl.string(intl4.t.fEptJP) });
-    const Text = tmp2(5634).Text;
+    const Text = tmp2(5635).Text;
     intl = tmp2(1112).intl;
     return <metroRequire style={tmp.errorContainer}>{null}</metroRequire>;
   } else if (null == fileContents) {

@@ -1,21 +1,21 @@
 // Module ID: 16331
 // Function ID: 16332
 // Name: useParentalControlSettings
-// Dependencies: [5, 19, 8216, 7840, 8218, 16332, 16335, 1195, 8210, 7351, 8212, 504, 8215, 7845, 2]
+// Dependencies: [5, 19, 8217, 7841, 8219, 16332, 16335, 1196, 8211, 7352, 8213, 504, 8216, 7846, 2]
 // Exports: useAllowFriendsFromMutualGuildsOnlyForTeen, useDefaultGuildsRestricted, useIsParentallyControlled, useParentalControlledConsent, useParentalControlledExplicitContentSettings, useParentalControlledGoreContentSettings
 
 // Module 16331 (useParentalControlSettings)
-import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7351 */;
-import Constants from "Constants" /* 7840 */;
-import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8210 */;
-import useUserLinks from "useUserLinks" /* 8212 */;
-import useSelectedTeen from "useSelectedTeen" /* 8218 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7352 */;
+import Constants from "Constants" /* 7841 */;
+import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8211 */;
+import useUserLinks from "useUserLinks" /* 8213 */;
+import useSelectedTeen from "useSelectedTeen" /* 8219 */;
 import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16332 */;
 import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16335 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8216 */;
+import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8217 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -124,7 +124,7 @@ export function useDefaultGuildsRestricted() {
 }
 export function useAllowFriendsFromMutualGuildsOnlyForTeen() {
   let controlledSetting;
-  let obj = controlledSetting(8218);
+  let obj = controlledSetting(8219);
   const selectedTeen = obj.useSelectedTeen();
   const ParentalControlledFriendSourceFlags = controlledSetting(16332).ParentalControlledFriendSourceFlags;
   let id;

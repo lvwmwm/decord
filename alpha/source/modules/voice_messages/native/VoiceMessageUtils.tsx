@@ -1,20 +1,20 @@
 // Module ID: 13221
 // Function ID: 13222
 // Name: VoiceMessageUtils
-// Dependencies: [5, 2132, 12967, 12968, 1071, 3, 13222, 206, 12, 5868, 1256, 5259, 1379, 2]
+// Dependencies: [5, 2133, 12967, 12968, 1071, 3, 13222, 206, 12, 5869, 1257, 5260, 1380, 2]
 // Exports: emitVoiceMessageRecorded, endAudioRecording, generateBase64EncodedWaveform, startAudioRecording, triggerHaptic
 
 // Module 13221 (VoiceMessageUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import byteLengthDefault from "byteLength" /* 206 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5868 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5869 */;
 import downsampleWaveformDefault from "downsampleWaveform" /* 13222 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
 import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 12967 */;
 import VoiceMessageConstants from "VoiceMessageConstants" /* 12968 */;
 import module_12 from "module_12" /* 12 */;
@@ -36,7 +36,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let unpackModuleId;
-const f104040 = (item) => Math.min(item, closure_1_13);
+const f104051 = (item) => Math.min(item, closure_1_13);
 let obj = function _startAudioRecording() {
   obj = _asyncToGenerator(async (arg0, value) => {
     let obj5;
@@ -159,7 +159,7 @@ function stopAndGetAudioRecording() {
   if (mapped.length > closure_16) {
     arr3 = downsampleWaveformDefault(mapped, tmp5);
   }
-  const mapped1 = arr3.map(f104040);
+  const mapped1 = arr3.map(f104051);
   const fromByteArray = byteLengthDefault.fromByteArray;
   byteLengthDefault;
   const uint8Array = new Uint8Array(mapped1);
@@ -327,7 +327,7 @@ export function generateBase64EncodedWaveform(items) {
   if (items.length > authStore3) {
     arr = downsampleWaveformDefault(items, tmp);
   }
-  const mapped = arr.map(f104040);
+  const mapped = arr.map(f104051);
   const fromByteArray = byteLengthDefault.fromByteArray;
   byteLengthDefault;
   const uint8Array = new Uint8Array(mapped);

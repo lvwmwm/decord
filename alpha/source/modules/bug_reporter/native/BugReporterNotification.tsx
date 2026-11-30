@@ -1,7 +1,7 @@
 // Module ID: 10690
 // Function ID: 10691
 // Name: BugReporterNotification
-// Dependencies: [19, 17, 10691, 1071, 21, 5043, 575, 5730, 10677, 10638, 10628, 6130, 10630, 10692, 2120, 8109, 2]
+// Dependencies: [19, 17, 10691, 1071, 21, 5044, 575, 5731, 10677, 10638, 10628, 6131, 10630, 10692, 2121, 8110, 2]
 // Exports: BugReporterNotification
 
 // Module 10690 (BugReporterNotification)
@@ -9,13 +9,13 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import InAppNotificationUtils from "InAppNotificationUtils" /* 10628 */;
 import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10630 */;
 import react from "react" /* 19 */;
 import BugReportStore from "BugReportStore" /* 10691 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;

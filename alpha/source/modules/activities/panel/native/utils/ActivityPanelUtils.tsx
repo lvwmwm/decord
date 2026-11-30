@@ -1,17 +1,17 @@
 // Module ID: 19421
 // Function ID: 19422
 // Name: ActivityPanelUtils
-// Dependencies: [4892, 4946, 4891, 5669, 4964, 5690, 1092, 504, 2]
+// Dependencies: [4893, 4947, 4892, 5670, 4965, 5691, 1092, 504, 2]
 // Exports: isActivityPanelFullscreen, isConnectedToActivityInText, useIsActivityPanelFullscreen, useIsConnectedToActivityInText
 
 // Module 19421 (ActivityPanelUtils)
 import get_initialized from "get initialized" /* 504 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4964 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5669 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 5690 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4965 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5670 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 5691 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,11 +1,11 @@
-// Module ID: 5815
-// Function ID: 5816
+// Module ID: 5816
+// Function ID: 5817
 // Name: MonitoringAgentUtils
-// Dependencies: [1358, 2]
+// Dependencies: [1359, 2]
 // Exports: addGlobalTag, getGlobalTagsArray
 
-// Module 5815 (MonitoringAgentUtils)
-import DesignIds from "DesignIds" /* 1358 */;
+// Module 5816 (MonitoringAgentUtils)
+import DesignIds from "DesignIds" /* 1359 */;
 import size from "module_2" /* 2 */;
 
 const obj = { design_id: DesignIds.DesignIds.DESIGN_TABS_IA };

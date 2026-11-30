@@ -1,11 +1,11 @@
-// Module ID: 8139
-// Function ID: 8140
+// Module ID: 8140
+// Function ID: 8141
 // Name: ImagePickerUtils
-// Dependencies: [1626, 2]
+// Dependencies: [1627, 2]
 // Exports: isActionPickSupported, isImageCaptureIntentSupported
 
-// Module 8139 (ImagePickerUtils)
-import MetaQuestUtils from "MetaQuestUtils" /* 1626 */;
+// Module 8140 (ImagePickerUtils)
+import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/image/native/ImagePickerUtils.tsx");

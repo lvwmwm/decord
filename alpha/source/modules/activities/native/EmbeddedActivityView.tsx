@@ -1,13 +1,13 @@
 // Module ID: 10202
 // Function ID: 10203
 // Name: EmbeddedActivityView
-// Dependencies: [109, 32, 19, 17, 4891, 2145, 1364, 10193, 21, 5043, 10200, 1495, 572, 10203, 10204, 10206, 10231, 10194, 504, 10248, 10002, 10249, 6129, 10251, 2]
+// Dependencies: [109, 32, 19, 17, 4892, 2146, 1365, 10193, 21, 5044, 10200, 1496, 572, 10203, 10204, 10206, 10231, 10194, 504, 10248, 10002, 10249, 6130, 10251, 2]
 
 // Module 10202 (EmbeddedActivityView)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationConstants from "ApplicationConstants" /* 1364 */;
-import Constants from "Constants" /* 2145 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6129 */;
+import ApplicationConstants from "ApplicationConstants" /* 1365 */;
+import Constants from "Constants" /* 2146 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6130 */;
 import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10002 */;
 import Constants2 from "Constants" /* 10193 */;
 import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 10203 */;
@@ -16,9 +16,9 @@ import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_14;

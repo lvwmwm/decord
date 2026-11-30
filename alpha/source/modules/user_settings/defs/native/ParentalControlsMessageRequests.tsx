@@ -1,19 +1,19 @@
 // Module ID: 17612
 // Function ID: 17613
 // Name: ParentalControlsMessageRequests
-// Dependencies: [8213, 9556, 8218, 16332, 17598, 7870, 6828, 16336, 16331, 11972, 1112, 2847, 2]
+// Dependencies: [8214, 9556, 8219, 16332, 17598, 7871, 6829, 16336, 16331, 11972, 1112, 2848, 2]
 
 // Module 17612 (ParentalControlsMessageRequests)
 import intl2 from "intl" /* 1112 */;
-import _modDef2847 from "module_2847" /* 2847 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7870 */;
-import useSelectedTeen from "useSelectedTeen" /* 8218 */;
+import _modDef2848 from "module_2848" /* 2848 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7871 */;
+import useSelectedTeen from "useSelectedTeen" /* 8219 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16331 */;
 import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16332 */;
 import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16336 */;
 import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 17598 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let obj = {
   },
   useDescription() {
     const intl = intl2.intl;
-    return intl.string(_modDef2847["7aYkh1"]);
+    return intl.string(_modDef2848["7aYkh1"]);
   },
   parent: MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue() {
@@ -50,7 +50,7 @@ let obj = {
         const obj = DefaultDMSettingsExperiment;
         const tmp2 = require;
         if (obj.shouldAgeVerifyForDMDefaultOff()) {
-          const obj2 = { entryPoint: tmp2(6828).AgeVerificationModalEntryPoint.MESSAGE_REQUESTS_SETTINGS };
+          const obj2 = { entryPoint: tmp2(6829).AgeVerificationModalEntryPoint.MESSAGE_REQUESTS_SETTINGS };
           const showAgeVerificationGetStartedModal = AgeVerificationActionCreatorsDefault.showAgeVerificationGetStartedModal;
           AgeVerificationActionCreatorsDefault;
           const result = showAgeVerificationGetStartedModal(obj2);

@@ -1,20 +1,20 @@
 // Module ID: 14520
 // Function ID: 14521
 // Name: GuildTemplateEmbed
-// Dependencies: [17, 8247, 7867, 5776, 12394, 1112, 8228, 575, 5050, 12395, 12396, 14521, 2]
+// Dependencies: [17, 8248, 7868, 5777, 12394, 1112, 8229, 575, 5051, 12395, 12396, 14521, 2]
 // Exports: createGuildTemplateEmbed
 
 // Module 14520 (GuildTemplateEmbed)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1112 */;
-import shared from "shared" /* 5050 */;
-import Constants from "Constants" /* 5776 */;
-import GuildTemplatesConstants from "GuildTemplatesConstants" /* 7867 */;
-import react_native2 from "react-native" /* 8228 */;
+import shared from "shared" /* 5051 */;
+import Constants from "Constants" /* 5777 */;
+import GuildTemplatesConstants from "GuildTemplatesConstants" /* 7868 */;
+import react_native2 from "react-native" /* 8229 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
 import AssetRegistryDefault from "AssetRegistry" /* 14521 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 8247 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 8248 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;

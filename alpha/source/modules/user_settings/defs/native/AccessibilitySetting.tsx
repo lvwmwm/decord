@@ -1,14 +1,14 @@
 // Module ID: 16953
 // Function ID: 16954
 // Name: AccessibilitySetting
-// Dependencies: [32, 19, 1071, 4889, 21, 4876, 9562, 6159, 11972, 1112, 16954, 16956, 2]
+// Dependencies: [32, 19, 1071, 4890, 21, 4877, 9562, 6160, 11972, 1112, 16954, 16956, 2]
 
 // Module 16953 (AccessibilitySetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
 import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9562 */;
 import AccessibilityIcon from "AccessibilityIcon" /* 16954 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -20,7 +20,7 @@ const require = globalThis.__r;
 let dependencyMap;
 
 let tmp;
-const Badge_Badge = tmp(6159);
+const Badge_Badge = tmp(6160);
 const UserSettingsSections = Constants.UserSettingsSections;
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
 const jsx = Fragment.jsx;

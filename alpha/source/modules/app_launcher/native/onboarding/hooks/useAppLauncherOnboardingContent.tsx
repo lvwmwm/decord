@@ -1,15 +1,15 @@
 // Module ID: 13009
 // Function ID: 13010
 // Name: useAppLauncherOnboardingContent
-// Dependencies: [32, 10050, 4892, 4889, 5075, 4876, 504, 13010, 13015, 9562, 2]
+// Dependencies: [32, 10050, 4893, 4890, 5076, 4877, 504, 13010, 13015, 9562, 2]
 // Exports: default
 
 // Module 13009 (useAppLauncherOnboardingContent)
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
 import useCanShowAppLauncherOnboardingDefault from "useCanShowAppLauncherOnboarding" /* 13015 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10050 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import size from "module_2" /* 2 */;
 
 const constants = DismissibleContentConstants.DismissibleContentGroupName;
@@ -61,11 +61,11 @@ export default function useAppLauncherOnboardingContent(channelId) {
   const tmp3 = useCanShowAppLauncherOnboardingDefault({ channelId });
   const canShowAppsOrActivitiesBanner = tmp3.canShowAppsOrActivitiesBanner;
   if (tmp3.canShowBotsBanner) {
-    items.push(tmp(4876).DismissibleContent.APP_LAUNCHER_ONBOARDING_BOTS_BANNER);
+    items.push(tmp(4877).DismissibleContent.APP_LAUNCHER_ONBOARDING_BOTS_BANNER);
   }
   if (canShowAppsOrActivitiesBanner) {
     const push = items.push;
-    const DismissibleContent = tmp(4876).DismissibleContent;
+    const DismissibleContent = tmp(4877).DismissibleContent;
     if (hasUsedActivities) {
       push(DismissibleContent.APP_LAUNCHER_ONBOARDING_ACTIVITIES_BANNER);
     } else {

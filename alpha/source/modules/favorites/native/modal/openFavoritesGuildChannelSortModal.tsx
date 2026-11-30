@@ -1,12 +1,12 @@
 // Module ID: 17883
 // Function ID: 17884
 // Name: openFavoritesGuildChannelSortModal
-// Dependencies: [6130, 17884, 2120, 2]
+// Dependencies: [6131, 17884, 2121, 2]
 // Exports: closeFavoritesGuildChannelSortModal, default
 
 // Module 17883 (openFavoritesGuildChannelSortModal)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import size from "module_2" /* 2 */;
 
 const FavoritesGuildChannelSortModal = "FavoritesGuildChannelSortModal";

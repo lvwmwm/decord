@@ -1,12 +1,12 @@
 // Module ID: 12631
 // Function ID: 12632
 // Name: CheckpointFlows
-// Dependencies: [6767, 6768, 12632, 12633, 2]
+// Dependencies: [6768, 6769, 12632, 12633, 2]
 // Exports: getCheckpointFlow, getCheckpointReplayRoute, getCheckpointRoutes, hasCheckpointSummaryRoute
 
 // Module 12631 (CheckpointFlows)
-import CheckpointNavigation from "CheckpointNavigation" /* 6767 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6768 */;
+import CheckpointNavigation from "CheckpointNavigation" /* 6768 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6769 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -43,7 +43,7 @@ function getAdjacentCheckpointRoute(arg0) {
     } else {
       let flag2 = isCharacterCreatorEnabled;
       if (!flag2) {
-        let result = item === tmp(6767).CheckpointRoute.INTRODUCTION;
+        let result = item === tmp(6768).CheckpointRoute.INTRODUCTION;
         if (!result) {
           const tmpResult = CheckpointNavigation;
           result = tmpResult.isCheckpointCustomizationRoute(item);
@@ -170,7 +170,7 @@ export function getCheckpointRoutes(flow) {
     } else {
       let flag2 = isCharacterCreatorEnabled;
       if (!flag2) {
-        let result = item === tmp(6767).CheckpointRoute.INTRODUCTION;
+        let result = item === tmp(6768).CheckpointRoute.INTRODUCTION;
         if (!result) {
           const tmpResult = CheckpointNavigation;
           result = tmpResult.isCheckpointCustomizationRoute(item);

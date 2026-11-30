@@ -1,17 +1,17 @@
 // Module ID: 13295
 // Function ID: 13296
 // Name: SearchPlatformUtils
-// Dependencies: [13296, 6953, 13309, 9020, 13311, 1071, 13297, 13302, 8811, 1405, 7298, 1379, 2019, 5739, 1380, 11664, 575, 4868, 13322, 13326, 13335, 13323, 13340, 12, 13298, 13342, 558, 2]
+// Dependencies: [13296, 6954, 13309, 9020, 13311, 1071, 13297, 13302, 8811, 1406, 7299, 1380, 2020, 5740, 1381, 11664, 575, 4869, 13322, 13326, 13335, 13323, 13340, 12, 13298, 13342, 558, 2]
 // Exports: delayUntilNavigationComplete, getFiles, getGridItemSpacingStyles, getLinks, getMedia, getMediaGridItemStyles, getUrlIcon, performKeyboardAwareNavigation, toSearchBarTag
 
 // Module 13295 (SearchPlatformUtils)
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import URLUtilsDefault from "URLUtils" /* 1380 */;
-import FlagUtils from "FlagUtils" /* 1405 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2019 */;
-import LinkIcon from "LinkIcon" /* 5739 */;
-import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7298 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
+import LinkIcon from "LinkIcon" /* 5740 */;
+import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7299 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 8811 */;
 import ClydeIcon from "ClydeIcon" /* 11664 */;
 import SmartSearchConstants from "SmartSearchConstants" /* 13297 */;
@@ -22,7 +22,7 @@ import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /
 import SearchActionCreatorsDefault from "SearchActionCreators" /* 13335 */;
 import SmartSearchActionCreatorsAll from "SmartSearchActionCreators" /* 13340 */;
 import SuggestedSearchStore from "SuggestedSearchStore" /* 13296 */;
-import SearchMessageStore from "SearchMessageStore" /* 6953 */;
+import SearchMessageStore from "SearchMessageStore" /* 6954 */;
 import SearchQueryStore from "SearchQueryStore" /* 13309 */;
 import SearchConstants from "SearchConstants" /* 9020 */;
 import SearchPlatformConstants from "SearchPlatformConstants" /* 13311 */;
@@ -77,7 +77,7 @@ function getUrlIcon(target) {
     if (null == obj.safeParseWithQuery(target)) {
       return LinkIcon.LinkIcon;
     } else {
-      const tmp10Result = tmp10(1380);
+      const tmp10Result = tmp10(1381);
       if (tmp10Result.isDiscordUrl(target)) {
         return ClydeIcon.ClydeIcon;
       } else {
@@ -367,10 +367,10 @@ let obj = {
     let closure_2 = fn2;
     let tmp = arg3;
     function callback() {
-      const tmp = f104209(SearchQueryStore.getManager(searchContext));
+      const tmp = f104220(SearchQueryStore.getManager(searchContext));
       if (null == closure_3) {
         closure_3 = tmp;
-        f104210(tmp, closure_3);
+        f104221(tmp, closure_3);
       }
     }
     const tmp2 = fn(SearchQueryStore.getManager(searchContext));
@@ -388,11 +388,11 @@ let obj = {
   subscribeTextInputValue(searchContext, debounceResult, arg2) {
     let flag = arg2;
     let closure_0 = searchContext;
-    const f104209 = (getTextInputValue) => {
+    const f104220 = (getTextInputValue) => {
       const obj = { textInputValue: getTextInputValue.getTextInputValue(), textInputChangedFromInput: getTextInputValue.getTextValueChangedFromInput() };
       return obj;
     };
-    const f104210 = (textInputValue, textInputValue2) => {
+    const f104221 = (textInputValue, textInputValue2) => {
       let textInputValue1;
       textInputValue = textInputValue.textInputValue;
       const tmp = closure_0;
@@ -402,10 +402,10 @@ let obj = {
       tmp(textInputValue, textInputValue1, textInputValue.textInputChangedFromInput);
     };
     function callback() {
-      const tmp = f104209(SearchQueryStore.getManager(searchContext));
+      const tmp = f104220(SearchQueryStore.getManager(searchContext));
       if (null == closure_3) {
         closure_3 = tmp;
-        f104210(tmp, closure_3);
+        f104221(tmp, closure_3);
       }
     }
     let obj = SearchQueryStore;

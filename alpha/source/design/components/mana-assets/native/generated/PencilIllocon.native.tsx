@@ -1,13 +1,13 @@
 // Module ID: 13715
 // Function ID: 13716
 // Name: PencilIllocon
-// Dependencies: [19, 21, 13716, 13591, 13717, 7261, 5730, 2]
+// Dependencies: [19, 21, 13716, 13591, 13717, 7262, 5731, 2]
 // Exports: PencilIllocon
 
 // Module 13715 (PencilIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import react_native from "react-native" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef13591 from "module_13591" /* 13591 */;
 import _modDef13716 from "module_13716" /* 13716 */;
 import _modDef13717 from "module_13717" /* 13717 */;
@@ -43,6 +43,6 @@ export function PencilIllocon(size) {
   }, items);
   obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
   FastImageDefault;
-  obj2 = num(7261);
+  obj2 = num(7262);
   return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
 }

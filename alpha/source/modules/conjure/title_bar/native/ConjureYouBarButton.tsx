@@ -1,19 +1,19 @@
 // Module ID: 18197
 // Function ID: 18198
 // Name: ConjureYouBarButton
-// Dependencies: [19, 16698, 21, 5043, 575, 14292, 14276, 1502, 18198, 14285, 11497, 14287, 2]
+// Dependencies: [19, 16698, 21, 5044, 575, 14292, 14276, 1503, 18198, 14285, 11497, 14287, 2]
 
 // Module 18197 (ConjureYouBarButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Link from "Link" /* 1502 */;
+import Link from "Link" /* 1503 */;
 import useConjureWandStatusDefault from "useConjureWandStatus" /* 14276 */;
 import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 14287 */;
 import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14292 */;
 import YouBarConstants from "YouBarConstants" /* 16698 */;
 import YouBarButtonDefault from "YouBarButton" /* 18198 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,12 +1,12 @@
 // Module ID: 9047
 // Function ID: 9048
 // Name: ConversationNavigator
-// Dependencies: [32, 19, 9042, 21, 9048, 7355, 9058, 9059, 9060, 575, 9073, 9085, 5220, 9041, 2]
+// Dependencies: [32, 19, 9042, 21, 9048, 7356, 9058, 9059, 9060, 575, 9073, 9085, 5221, 9041, 2]
 // Exports: default, openConversationNavigator
 
 // Module 9047 (ConversationNavigator)
 import nativeDefault from "native" /* 575 */;
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
 import useSelectedConversationDefault from "useSelectedConversation" /* 9058 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

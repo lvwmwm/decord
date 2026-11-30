@@ -1,21 +1,21 @@
 // Module ID: 20084
 // Function ID: 20085
 // Name: useCommandPermissionList
-// Dependencies: [32, 19, 502, 4949, 1387, 6807, 11, 504, 8184, 5695, 8185, 6991, 1112, 2]
+// Dependencies: [32, 19, 502, 4950, 1388, 6808, 11, 504, 8185, 5696, 8186, 6992, 1112, 2]
 // Exports: default, getCommandPermissionEntryRestrictions
 
 // Module 20084 (useCommandPermissionList)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl6 from "intl" /* 1112 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8184 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8185 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8185 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8186 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildRoleStore from "GuildRoleStore" /* 4949 */;
-import UserStore from "UserStore" /* 1387 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

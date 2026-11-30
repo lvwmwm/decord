@@ -1,22 +1,22 @@
 // Module ID: 11291
 // Function ID: 11292
 // Name: NameplateProductPreview
-// Dependencies: [19, 17, 5044, 21, 5043, 575, 9432, 2110, 1112, 5634, 5598, 9416, 9523, 6375, 504, 5099, 6771, 9810, 9811, 1186, 11292, 6144, 2]
+// Dependencies: [19, 17, 5045, 21, 5044, 575, 9432, 2111, 1112, 5635, 5599, 9416, 9523, 6376, 504, 5100, 6772, 9810, 9811, 1187, 11292, 6145, 2]
 // Exports: default
 
 // Module 11291 (NameplateProductPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import utils from "utils" /* 2110 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
-import TableRow2 from "TableRow" /* 6144 */;
+import native from "native" /* 1187 */;
+import utils from "utils" /* 2111 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
+import TableRow2 from "TableRow" /* 6145 */;
 import useShopProductItems from "useShopProductItems" /* 9432 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -126,7 +126,7 @@ export default function NameplateProductPreview(arg0) {
     const obj7 = { user: nameplateSampleUsers.mallow, end: true };
     items = [metroRequire(PlaceholderUser, obj7), , , , , , ];
     const obj8 = { maxFontSizeMultiplier: 2, variant: "body-sm/semibold", accessibilityRole: "header", color: "interactive-text-default", style: tmp.memberListTitle, children: items1 };
-    const Text = tmp2(5634).Text;
+    const Text = tmp2(5635).Text;
     const intl2 = tmp2(1112).intl;
     items1 = [intl2.string(intl4.t["yzW/fZ"]), " \u2014 3"];
     items[1] = metroImportDefault(Text, obj8);
@@ -137,7 +137,7 @@ export default function NameplateProductPreview(arg0) {
     const obj11 = { user: nameplateSampleUsers.locke, end: true };
     items[4] = metroRequire(PlaceholderUser, obj11);
     const obj12 = { maxFontSizeMultiplier: 2, variant: "body-sm/semibold", accessibilityRole: "header", color: "interactive-text-default", style: tmp.memberListTitle, children: items2 };
-    const Text2 = tmp2(5634).Text;
+    const Text2 = tmp2(5635).Text;
     const intl3 = tmp2(1112).intl;
     items2 = [intl3.string(intl4.t["NG43/6"]), " \u2014 12"];
     items[5] = metroImportDefault(Text2, obj12);

@@ -1,16 +1,16 @@
 // Module ID: 10831
 // Function ID: 10832
 // Name: StickerPicker
-// Dependencies: [32, 19, 17, 1387, 6927, 4871, 1071, 21, 5043, 575, 1256, 10832, 10835, 504, 6379, 6380, 10806, 1263, 10840, 10834, 6779, 10841, 9587, 5725, 1112, 10850, 7406, 10860, 10861, 10867, 2]
+// Dependencies: [32, 19, 17, 1388, 6928, 4872, 1071, 21, 5044, 575, 1257, 10832, 10835, 504, 6380, 6381, 10806, 1264, 10840, 10834, 6780, 10841, 9587, 5726, 1112, 10850, 7407, 10860, 10861, 10867, 2]
 
 // Module 10831 (StickerPicker)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import react_native from "react-native" /* 1263 */;
-import StickersConstants from "StickersConstants" /* 4871 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
-import StickersUtils from "StickersUtils" /* 6779 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import react_native from "react-native" /* 1264 */;
+import StickersConstants from "StickersConstants" /* 4872 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
+import StickersUtils from "StickersUtils" /* 6780 */;
 import StickerSendability from "StickerSendability" /* 10834 */;
 import StickersSearchUtils from "StickersSearchUtils" /* 10840 */;
 import openStickerPackDetailActionSheet from "openStickerPackDetailActionSheet" /* 10841 */;
@@ -18,11 +18,11 @@ import showStickerDetailActionSheet from "showStickerDetailActionSheet" /* 10850
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1387 */;
-import StickersStore from "StickersStore" /* 6927 */;
+import UserStore from "UserStore" /* 1388 */;
+import StickersStore from "StickersStore" /* 6928 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const openStickerPackDetailActionSheetDefault = openStickerPackDetailActionSheet;
@@ -86,8 +86,8 @@ const memoResult = react.memo(function StickerPicker(channel) {
   dependencyMap = tmp8;
   let tmp9 = onPressSticker;
   const first = tmp6[0];
-  const tmp10 = onPressSticker(6379);
-  analyticsLocations = tmp10(onPressSticker(6380).STICKER_PICKER).analyticsLocations;
+  const tmp10 = onPressSticker(6380);
+  analyticsLocations = tmp10(onPressSticker(6381).STICKER_PICKER).analyticsLocations;
   let tmp11 = analyticsLocations(react.useState(null), 2);
   [tmp12, c4] = tmp11;
   let tmp13 = onPressSticker(10806)({ hasCategories: true });
@@ -205,12 +205,12 @@ const memoResult = react.memo(function StickerPicker(channel) {
   tmp21 = closure_5;
   obj5 = { style: tmp.container, children: items6 };
   let tmp19Result = null;
-  const AnalyticsLocationProvider = channel(6379).AnalyticsLocationProvider;
+  const AnalyticsLocationProvider = channel(6380).AnalyticsLocationProvider;
   tmp20 = closure_16;
   if (0 !== stickerCategories.length) {
     let obj6 = { style: tmp.header, children: tmp19(SearchBar, obj7) };
     obj7 = { size: "md", placeholder: intl.string(tmp2(1112).t.dt5h1C), onChange: callback, onFocus: callback2, round: true };
-    SearchBar = tmp2(7406).SearchBar;
+    SearchBar = tmp2(7407).SearchBar;
     intl = tmp2(1112).intl;
     tmp19Result = tmp19(tmp21, obj6);
   }

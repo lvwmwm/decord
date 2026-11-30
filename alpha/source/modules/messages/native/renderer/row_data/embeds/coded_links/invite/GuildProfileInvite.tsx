@@ -1,7 +1,7 @@
 // Module ID: 14519
 // Function ID: 14520
 // Name: GuildProfileInvite
-// Dependencies: [32, 2189, 12944, 1071, 5776, 12394, 7012, 5050, 575, 4906, 8731, 8729, 1413, 2154, 2023, 1112, 12378, 8740, 5778, 11, 4953, 7537, 1089, 8228, 8822, 2]
+// Dependencies: [32, 2190, 12944, 1071, 5777, 12394, 7013, 5051, 575, 4907, 8731, 8729, 1414, 2155, 2024, 1112, 12378, 8740, 5779, 11, 4954, 7538, 1089, 8229, 8822, 2]
 // Exports: createGuildProfileInvite
 
 // Module 14519 (GuildProfileInvite)
@@ -10,15 +10,15 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import intl10 from "intl" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 4953 */;
-import Constants2 from "Constants" /* 5776 */;
-import RoleIconUtils from "RoleIconUtils" /* 7537 */;
-import react_native from "react-native" /* 8228 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 4954 */;
+import Constants2 from "Constants" /* 5777 */;
+import RoleIconUtils from "RoleIconUtils" /* 7538 */;
+import react_native from "react-native" /* 8229 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
 import CodedLinksConstants from "CodedLinksConstants" /* 12944 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 import size from "module_2" /* 2 */;
 
 const CodedLinkExtendedType = CodedLinksConstants.CodedLinkExtendedType;
@@ -46,15 +46,15 @@ export function createGuildProfileInvite(invite, theme) {
   const baseColors = tmp4.baseColors;
   const tmp5 = id;
   const colors = tmp4.colors;
-  let obj = id(7012);
+  let obj = id(7013);
   const guildProfileFromInvite = obj.buildGuildProfileFromInvite(invite);
-  let obj2 = id(5050);
+  let obj2 = id(5051);
   const isThemeDarkResult = obj2.isThemeDark(theme);
   const unsafe_rawColors = nativeDefault.unsafe_rawColors;
   let fromGuildProfileResult = null;
   const tmp8 = isThemeDarkResult ? unsafe_rawColors.PRIMARY_660 : unsafe_rawColors.PRIMARY_160;
   if (null != guildProfileFromInvite) {
-    const tmp5Result = tmp5(4906);
+    const tmp5Result = tmp5(4907);
     fromGuildProfileResult = tmp5Result.fromGuildProfile(guildProfileFromInvite);
   }
   const tmp5Result10 = tmp5(8731);
@@ -91,8 +91,8 @@ export function createGuildProfileInvite(invite, theme) {
     guildIconURL = tmp2Result.getGuildIconURL(obj3);
   } else {
     let str;
-    const getAcronym = tmp5(2154).getAcronym;
-    tmp5(2154);
+    const getAcronym = tmp5(2155).getAcronym;
+    tmp5(2155);
     if (guildProfileFromInvite != null) {
       str = guildProfileFromInvite.name;
     }
@@ -113,9 +113,9 @@ export function createGuildProfileInvite(invite, theme) {
       customBanner = guildProfileFromInvite.customBanner;
     }
     if (null != customBanner) {
-      let obj4 = { id: null, splash: null, size: 400 * tmp2(2023)() };
+      let obj4 = { id: null, splash: null, size: 400 * tmp2(2024)() };
       ({ id: obj7.id, customBanner: obj7.splash } = guildProfileFromInvite);
-      const getGuildDiscoverySplashURL = tmp2(1413).getGuildDiscoverySplashURL;
+      const getGuildDiscoverySplashURL = tmp2(1414).getGuildDiscoverySplashURL;
       let num = 400;
       AvatarUtilsDefault;
       const guildDiscoverySplashURL = getGuildDiscoverySplashURL(obj4);
@@ -190,8 +190,8 @@ export function createGuildProfileInvite(invite, theme) {
   }
   let formatToPlainStringResult2;
   if (null != guildProfileFromInvite) {
-    const getEstablishedDate = tmp5(5778).getEstablishedDate;
-    tmp5(5778);
+    const getEstablishedDate = tmp5(5779).getEstablishedDate;
+    tmp5(5779);
     const tmp2Result4 = SnowflakeUtilsDefault;
     const establishedDate = getEstablishedDate(tmp2Result4.extractTimestamp(guildProfileFromInvite.id), LocaleStore.locale);
     const intl8 = tmp5(1112).intl;
@@ -205,7 +205,7 @@ export function createGuildProfileInvite(invite, theme) {
         id = invite.guild.id;
         const items = [];
         HermesBuiltin.arraySpread(items, invite.roles, 0);
-        const sorted = items.sort(tmp5(4953).sortInviteRoles);
+        const sorted = items.sort(tmp5(4954).sortInviteRoles);
         mapped = sorted.map((color) => {
           let intl;
           let obj5;
@@ -263,8 +263,8 @@ export function createGuildProfileInvite(invite, theme) {
   if (GUILD == null) {
     GUILD = InviteTypes.GUILD;
   }
-  tmp5Result16 = tmp5(8228);
-  tmp5Result17 = tmp5(8228);
+  tmp5Result16 = tmp5(8229);
+  tmp5Result17 = tmp5(8229);
   if (found == null) {
     found = [];
   }

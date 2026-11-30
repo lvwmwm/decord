@@ -1,12 +1,12 @@
 // Module ID: 20242
 // Function ID: 20243
 // Name: AvatarLokyExample
-// Dependencies: [19, 21, 20243, 20244, 20245, 7261, 5730, 2]
+// Dependencies: [19, 21, 20243, 20244, 20245, 7262, 5731, 2]
 // Exports: AvatarLokyExample
 
 // Module 20242 (AvatarLokyExample)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef20243 from "module_20243" /* 20243 */;
 import _modDef20244 from "module_20244" /* 20244 */;
 import _modDef20245 from "module_20245" /* 20245 */;

@@ -1,11 +1,11 @@
-// Module ID: 6394
-// Function ID: 6395
+// Module ID: 6395
+// Function ID: 6396
 // Name: InteractionRecord
-// Dependencies: [1407, 1406, 2]
+// Dependencies: [1408, 1407, 2]
 
-// Module 6394 (InteractionRecord)
-import Record from "Record" /* 1407 */;
-import UserRecord from "UserRecord" /* 1406 */;
+// Module 6395 (InteractionRecord)
+import Record from "Record" /* 1408 */;
+import UserRecord from "UserRecord" /* 1407 */;
 import size from "module_2" /* 2 */;
 
 class InteractionRecord extends Record {

@@ -1,11 +1,11 @@
 // Module ID: 8749
 // Function ID: 8750
 // Name: useResolveGame
-// Dependencies: [19, 7515, 8720, 2]
+// Dependencies: [19, 7516, 8720, 2]
 // Exports: default
 
 // Module 8749 (useResolveGame)
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7515 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7516 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

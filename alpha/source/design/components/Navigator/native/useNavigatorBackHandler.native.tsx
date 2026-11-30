@@ -1,7 +1,7 @@
 // Module ID: 11417
 // Function ID: 11418
 // Name: useNavigatorBackHandler
-// Dependencies: [19, 1501, 1379, 2]
+// Dependencies: [19, 1502, 1380, 2]
 // Exports: default
 
 // Module 11417 (useNavigatorBackHandler)

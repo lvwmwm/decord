@@ -1,12 +1,12 @@
 // Module ID: 16675
 // Function ID: 16676
 // Name: GameTrophySpotIllustration
-// Dependencies: [19, 21, 16676, 16677, 16678, 7261, 5730, 2]
+// Dependencies: [19, 21, 16676, 16677, 16678, 7262, 5731, 2]
 // Exports: GameTrophySpotIllustration
 
 // Module 16675 (GameTrophySpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef16676 from "module_16676" /* 16676 */;
 import _modDef16677 from "module_16677" /* 16677 */;
 import _modDef16678 from "module_16678" /* 16678 */;

@@ -1,17 +1,17 @@
 // Module ID: 10111
 // Function ID: 10112
 // Name: getPrimaryAppCommand
-// Dependencies: [5, 19, 4892, 10049, 2118, 10055, 10053, 5658, 2]
+// Dependencies: [5, 19, 4893, 10049, 2119, 10055, 10053, 5659, 2]
 // Exports: default, isPrimaryAppCommandUsableInAppDM, useGetPrimaryAppCommand, useIsPrimaryAppCommandUsableInAppDM, useQueryForPrimaryAppCommand
 
 // Module 10111 (getPrimaryAppCommand)
-import Server from "Server" /* 2118 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 5658 */;
+import Server from "Server" /* 2119 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 5659 */;
 import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 10053 */;
 import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10055 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10049 */;
 import size from "module_2" /* 2 */;
 

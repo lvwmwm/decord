@@ -1,16 +1,16 @@
 // Module ID: 8721
 // Function ID: 8722
 // Name: GameActionCreators
-// Dependencies: [5, 2141, 1071, 1285, 572, 4887, 12, 2]
+// Dependencies: [5, 2142, 1071, 1286, 572, 4888, 12, 2]
 // Exports: fetchGamesWithSupplementalData
 
 // Module 8721 (GameActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1285 */;
-import Timers from "Timers" /* 4887 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import Timers from "Timers" /* 4888 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GameStore from "GameStore" /* 2141 */;
+import GameStore from "GameStore" /* 2142 */;
 import size from "module_2" /* 2 */;
 
 let c1;

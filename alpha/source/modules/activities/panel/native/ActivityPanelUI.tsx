@@ -1,11 +1,11 @@
 // Module ID: 19427
 // Function ID: 19428
 // Name: ActivityPanelUI
-// Dependencies: [19, 17, 5669, 21, 19428, 19433, 18263, 5621, 5104, 19446, 19426, 2]
+// Dependencies: [19, 17, 5670, 21, 19428, 19433, 18263, 5622, 5105, 19446, 19426, 2]
 // Exports: default
 
 // Module 19427 (ActivityPanelUI)
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5669 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5670 */;
 import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18263 */;
 import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19426 */;
 import ActivityPanelSystemUIManagerDefault from "ActivityPanelSystemUIManager" /* 19446 */;
@@ -60,10 +60,10 @@ class BaseActivityPanelUI {
       tmp4 = closure_12;
     }, items);
     const obj = { children: items1 };
-    const LayerScope = mode(5621).LayerScope;
+    const LayerScope = mode(5622).LayerScope;
     items1 = [renderActivityPanelSystemUIManager(), ];
     const obj2 = { items: memo, renderItem: renderActivityOrPIP, getItemKey: getKey, wrapChildren };
-    items1[1] = closure_7(mode(5104).TransitionGroup, obj2);
+    items1[1] = closure_7(mode(5105).TransitionGroup, obj2);
     return closure_8(LayerScope, obj);
   }
 }

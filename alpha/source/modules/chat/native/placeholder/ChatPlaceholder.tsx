@@ -1,7 +1,7 @@
 // Module ID: 13646
 // Function ID: 13647
 // Name: ChatPlaceholder
-// Dependencies: [19, 17, 9091, 21, 5043, 575, 1629, 5618, 1495, 7049, 1654, 13647, 13648, 13649, 2]
+// Dependencies: [19, 17, 9091, 21, 5044, 575, 1630, 5619, 1496, 7050, 1655, 13647, 13648, 13649, 2]
 
 // Module 13646 (ChatPlaceholder)
 import react_native from "react-native" /* 17 */;
@@ -11,7 +11,7 @@ import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9091 */
 import getChatPlaceholderRowHeightDefault from "getChatPlaceholderRowHeight" /* 13648 */;
 import ChatPlaceholderRowDefault from "ChatPlaceholderRow" /* 13649 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -43,13 +43,13 @@ const memoResult = react.memo(function ChatPlaceholder(screenIndex) {
   _require = tmp2;
   let tmp3 = height;
   let tmp4 = dependencyMap;
-  height = height(1495)().height;
-  const rect = height(1629)();
+  height = height(1496)().height;
+  const rect = height(1630)();
   let sum = rect.top + rect.bottom;
   dependencyMap = sum;
-  let diff = height(5618)({ isKeyboardAwareOnAndroid: false, includeKeyboardHeight: true }).insets.bottom - rect.bottom;
-  const tmp7 = height(7049)(diff);
-  let obj = require("module_1654");
+  let diff = height(5619)({ isKeyboardAwareOnAndroid: false, includeKeyboardHeight: true }).insets.bottom - rect.bottom;
+  const tmp7 = height(7050)(diff);
+  let obj = require("module_1655");
   let items = [closure_7, tmp2, tmp7];
   let c0;
   let c1;
@@ -95,7 +95,7 @@ const memoResult = react.memo(function ChatPlaceholder(screenIndex) {
     return items;
   }, items2);
   const items3 = [tmp.placeholder, animatedStyle, tmp13];
-  return jsx(tmp3(1654).View, { style: items3, pointerEvents: "none", children: memo });
+  return jsx(tmp3(1655).View, { style: items3, pointerEvents: "none", children: memo });
 });
 const result = size.fileFinishedImporting("modules/chat/native/placeholder/ChatPlaceholder.tsx");
 

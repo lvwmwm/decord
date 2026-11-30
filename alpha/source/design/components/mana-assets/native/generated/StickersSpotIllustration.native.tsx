@@ -1,12 +1,12 @@
 // Module ID: 9603
 // Function ID: 9604
 // Name: StickersSpotIllustration
-// Dependencies: [19, 21, 9604, 9605, 9606, 7261, 5730, 2]
+// Dependencies: [19, 21, 9604, 9605, 9606, 7262, 5731, 2]
 // Exports: StickersSpotIllustration
 
 // Module 9603 (StickersSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef9604 from "module_9604" /* 9604 */;
 import _modDef9605 from "module_9605" /* 9605 */;
 import _modDef9606 from "module_9606" /* 9606 */;

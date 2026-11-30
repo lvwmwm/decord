@@ -1,7 +1,7 @@
 // Module ID: 15314
 // Function ID: 15315
 // Name: ShareScreen
-// Dependencies: [5, 32, 19, 17, 4896, 4892, 4975, 1071, 8944, 8945, 21, 5043, 575, 1112, 15315, 8946, 15316, 15317, 1256, 8967, 6126, 1379, 8692, 10066, 14130, 2120, 6048, 15318, 15319, 7198, 9004, 1626, 11534, 15320, 2]
+// Dependencies: [5, 32, 19, 17, 4897, 4893, 4976, 1071, 8944, 8945, 21, 5044, 575, 1112, 15315, 8946, 15316, 15317, 1257, 8967, 6127, 1380, 8693, 10066, 14130, 2121, 6049, 15318, 15319, 7199, 9004, 1627, 11534, 15320, 2]
 // Exports: default
 
 // Module 15314 (ShareScreen)
@@ -15,12 +15,12 @@ import ShareEmbedDefault from "ShareEmbed" /* 15319 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let React, attachment_mimetypes, c4, channelId, closure_0, closure_1, closure_4, destination;

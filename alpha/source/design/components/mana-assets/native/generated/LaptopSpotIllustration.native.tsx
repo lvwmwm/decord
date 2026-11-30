@@ -1,12 +1,12 @@
 // Module ID: 13917
 // Function ID: 13918
 // Name: LaptopSpotIllustration
-// Dependencies: [19, 21, 13918, 13919, 13920, 7261, 5730, 2]
+// Dependencies: [19, 21, 13918, 13919, 13920, 7262, 5731, 2]
 // Exports: LaptopSpotIllustration
 
 // Module 13917 (LaptopSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef13918 from "module_13918" /* 13918 */;
 import _modDef13919 from "module_13919" /* 13919 */;
 import _modDef13920 from "module_13920" /* 13920 */;

@@ -1,19 +1,19 @@
 // Module ID: 17946
 // Function ID: 17947
 // Name: DirectoryChannel
-// Dependencies: [19, 4892, 4973, 6123, 6168, 21, 5043, 575, 563, 1098, 11408, 17859, 8588, 2]
+// Dependencies: [19, 4893, 4974, 6124, 6169, 21, 5044, 575, 563, 1098, 11408, 17859, 8589, 2]
 
 // Module 17946 (DirectoryChannel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1098 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6123 */;
-import ReadStateConstants from "ReadStateConstants" /* 6168 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6124 */;
+import ReadStateConstants from "ReadStateConstants" /* 6169 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11408 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import createStyles from "createStyles" /* 5043 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -56,7 +56,7 @@ const memoResult = react.memo(function DirectoryChannel(guildId) {
     const obj3 = { channel: stateFromStores };
     id(17859);
     const obj4 = { selected };
-    tmp7 = <tmp10 onPress={callback} onLongPress={tmp6} style={tmp.container} accessible accessibilityRole="button" accessibilityLabel={id(8588)(obj3)} accessibilityState={obj4} channel={stateFromStores} selected={selected} resolvedUnreadSetting={UnreadSetting.ONLY_MENTIONS} />;
+    tmp7 = <tmp10 onPress={callback} onLongPress={tmp6} style={tmp.container} accessible accessibilityRole="button" accessibilityLabel={id(8589)(obj3)} accessibilityState={obj4} channel={stateFromStores} selected={selected} resolvedUnreadSetting={UnreadSetting.ONLY_MENTIONS} />;
   }
   return tmp7;
 });

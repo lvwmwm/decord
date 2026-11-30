@@ -1,26 +1,26 @@
 // Module ID: 12176
 // Function ID: 12177
 // Name: GuildHighlightsNotificationsActionSheet
-// Dependencies: [32, 19, 17, 4914, 6167, 1071, 12177, 21, 5043, 575, 7052, 5634, 12178, 563, 1112, 12179, 1629, 5271, 5275, 2188, 6145, 8088, 7476, 7471, 5257, 2]
+// Dependencies: [32, 19, 17, 4915, 6168, 1071, 12177, 21, 5044, 575, 7053, 5635, 12178, 563, 1112, 12179, 1630, 5272, 5276, 2189, 6146, 8089, 7477, 7472, 5258, 2]
 // Exports: default
 
 // Module 12176 (GuildHighlightsNotificationsActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import GuildIcon from "GuildIcon" /* 7052 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7471 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7476 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7472 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7477 */;
 import Constants2 from "Constants" /* 12177 */;
 import PushFeedbackActions from "PushFeedbackActions" /* 12178 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;

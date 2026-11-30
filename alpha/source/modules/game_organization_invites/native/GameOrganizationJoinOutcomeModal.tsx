@@ -1,25 +1,25 @@
 // Module ID: 12349
 // Function ID: 12350
 // Name: GameOrganizationJoinOutcomeModal
-// Dependencies: [19, 17, 11927, 21, 5043, 6130, 12350, 7888, 7890, 6115, 575, 12351, 5634, 12355, 11625, 5641, 7355, 7191, 11628, 2]
+// Dependencies: [19, 17, 11927, 21, 5044, 6131, 12350, 7889, 7891, 6116, 575, 12351, 5635, 12355, 11625, 5642, 7356, 7192, 11628, 2]
 // Exports: default
 
 // Module 12349 (GameOrganizationJoinOutcomeModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
-import ModalScreen2 from "ModalScreen" /* 7888 */;
-import ModalContent2 from "ModalContent" /* 7890 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
+import ModalScreen2 from "ModalScreen" /* 7889 */;
+import ModalContent2 from "ModalContent" /* 7891 */;
 import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11927 */;
 import useGameOrganizationJoinOutcomeDefault from "useGameOrganizationJoinOutcome" /* 12350 */;
 import HighFiveSpotIllustration from "HighFiveSpotIllustration" /* 12351 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -86,7 +86,7 @@ export default function GameOrganizationJoinOutcomeModal(code) {
   code = code.code;
   const result = code.result;
   importDefault = result;
-  let obj = code(7355);
+  let obj = code(7356);
   const items = [code, result];
   const navigatorScreens = obj.useNavigatorScreens(() => {
     let obj3;

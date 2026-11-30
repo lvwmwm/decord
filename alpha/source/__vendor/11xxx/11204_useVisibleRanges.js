@@ -1,12 +1,12 @@
 // Module ID: 11204
 // Function ID: 11205
 // Name: useVisibleRanges
-// Dependencies: [19, 1654]
+// Dependencies: [19, 1655]
 // Exports: useVisibleRanges
 
 // Module 11204 (useVisibleRanges)
 import react from "react" /* 19 */;
-import _mod1654 from "module_1654" /* 1654 */;
+import _mod1655 from "module_1655" /* 1655 */;
 
 let tmp2;
 const useRef = react.useRef;
@@ -44,7 +44,7 @@ export function useVisibleRanges(total) {
     windowSize = num;
   }
   const tmp = useRef(null);
-  let obj = _mod1654;
+  let obj = _mod1655;
   let items = [closure_3, windowSize, translation, viewSize, num, loop, isArraysEqual, tmp];
   let c0;
   let c1;

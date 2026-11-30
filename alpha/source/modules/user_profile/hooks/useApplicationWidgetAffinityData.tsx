@@ -1,7 +1,7 @@
 // Module ID: 15015
 // Function ID: 15016
 // Name: useApplicationWidgetAffinityData
-// Dependencies: [19, 11485, 15016, 504, 6174, 7515, 7516, 15017, 2]
+// Dependencies: [19, 11485, 15016, 504, 6175, 7516, 7517, 15017, 2]
 // Exports: default
 
 // Module 15015 (useApplicationWidgetAffinityData)

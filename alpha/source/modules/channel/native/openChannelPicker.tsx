@@ -1,15 +1,15 @@
 // Module ID: 11772
 // Function ID: 11773
 // Name: openChannelPicker
-// Dependencies: [4973, 4914, 5257, 11773, 2120, 1112, 2]
+// Dependencies: [4974, 4915, 5258, 11773, 2121, 1112, 2]
 // Exports: default
 
 // Module 11772 (openChannelPicker)
 import intl2 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel/native/openChannelPicker.tsx");

@@ -1,12 +1,12 @@
 // Module ID: 15127
 // Function ID: 15128
 // Name: GatewayCompressionHandler
-// Dependencies: [15128, 15130, 3, 15129, 7564, 2]
+// Dependencies: [15128, 15130, 3, 15129, 7565, 2]
 // Exports: getCompressionHandler
 
 // Module 15127 (GatewayCompressionHandler)
 import LoggerDefault from "Logger" /* 3 */;
-import ProcessArgs2 from "ProcessArgs" /* 7564 */;
+import ProcessArgs2 from "ProcessArgs" /* 7565 */;
 import react_native from "react-native" /* 15128 */;
 import react_native2 from "react-native" /* 15129 */;
 import _mod15130 from "module_15130" /* 15130 */;

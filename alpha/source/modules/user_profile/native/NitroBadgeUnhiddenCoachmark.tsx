@@ -1,13 +1,13 @@
 // Module ID: 19159
 // Function ID: 19160
 // Name: NitroBadgeUnhiddenCoachmark
-// Dependencies: [19, 1071, 4889, 19156, 1112, 5722, 2188, 9569, 2]
+// Dependencies: [19, 1071, 4890, 19156, 1112, 5723, 2189, 9569, 2]
 // Exports: default
 
 // Module 19159 (NitroBadgeUnhiddenCoachmark)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

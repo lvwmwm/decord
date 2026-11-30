@@ -1,20 +1,20 @@
 // Module ID: 18729
 // Function ID: 18730
 // Name: ConjureSetupAskCard
-// Dependencies: [5, 19, 17, 5044, 21, 5043, 575, 18730, 504, 1654, 5644, 5645, 15465, 7322, 18525, 5634, 7525, 5641, 1112, 18731, 18526, 18534, 18527, 4245, 2]
+// Dependencies: [5, 19, 17, 5045, 21, 5044, 575, 18730, 504, 1655, 5645, 5646, 15465, 7323, 18525, 5635, 7526, 5642, 1112, 18731, 18526, 18534, 18527, 4246, 2]
 // Exports: default
 
 // Module 18729 (ConjureSetupAskCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import spring_spring from "spring/spring" /* 5644 */;
-import springPresets from "springPresets" /* 5645 */;
+import spring_spring from "spring/spring" /* 5645 */;
+import springPresets from "springPresets" /* 5646 */;
 import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 18731 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -93,7 +93,7 @@ function InlineSettingsForm(projectId) {
   let obj3 = {
     variant: "primary",
     size: "sm",
-    text: intl.string(obj(4245).A7dQd9),
+    text: intl.string(obj(4246).A7dQd9),
     loading: tmp.saving,
     disabled: !tmp.canSave,
     onPress: function handleSave() {

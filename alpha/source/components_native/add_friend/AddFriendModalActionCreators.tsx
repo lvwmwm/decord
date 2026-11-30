@@ -1,12 +1,12 @@
 // Module ID: 15264
 // Function ID: 15265
 // Name: AddFriendModalActionCreators
-// Dependencies: [1387, 6130, 15265, 2120, 2]
+// Dependencies: [1388, 6131, 15265, 2121, 2]
 
 // Module 15264 (AddFriendModalActionCreators)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import UserStore from "UserStore" /* 1387 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

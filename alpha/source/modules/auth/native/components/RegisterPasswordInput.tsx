@@ -1,21 +1,21 @@
 // Module ID: 17699
 // Function ID: 17700
 // Name: RegisterPasswordInput
-// Dependencies: [109, 32, 19, 7306, 17671, 21, 5043, 575, 1654, 17696, 1112, 5634, 15486, 7321, 504, 5709, 7274, 5210, 2]
+// Dependencies: [109, 32, 19, 7307, 17671, 21, 5044, 575, 1655, 17696, 1112, 5635, 15486, 7322, 504, 5710, 7275, 5211, 2]
 // Exports: RegisterPasswordInput
 
 // Module 17699 (RegisterPasswordInput)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import _mod1654 from "module_1654" /* 1654 */;
+import _mod1655 from "module_1655" /* 1655 */;
 import usePasswordScore from "usePasswordScore" /* 17696 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PhoneStore from "PhoneStore" /* 7306 */;
+import PhoneStore from "PhoneStore" /* 7307 */;
 import RegistrationUIStore from "RegistrationUIStore" /* 17671 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -63,7 +63,7 @@ function PasswordStrength(passwordScore) {
             }
           }
           const obj = { variant: "body-xs/medium", style: items, animated: true, children: items1 };
-          const Text = tmp9(5634).Text;
+          const Text = tmp9(5635).Text;
           const merged = Object.assign(obj5);
           const merged1 = Object.assign(obj6);
           items = [tmp.passwordStrength, strong];
@@ -87,13 +87,13 @@ obj3 = { color: nativeDefault.colors.TEXT_FEEDBACK_WARNING };
 obj4 = { color: nativeDefault.colors.TEXT_FEEDBACK_POSITIVE };
 let closure_13 = createStyles(obj);
 let obj5 = { entering: FadeIn.duration(300), exiting: FadeOut.duration(300) };
-FadeIn = _mod1654.FadeIn;
-FadeOut = _mod1654.FadeOut;
+FadeIn = _mod1655.FadeIn;
+FadeOut = _mod1655.FadeOut;
 let obj6 = { layout: easingResult.duration(300) };
-const LinearTransition = _mod1654.LinearTransition;
+const LinearTransition = _mod1655.LinearTransition;
 const easing = LinearTransition.easing;
-const Easing = _mod1654.Easing;
-easingResult = easing(Easing.inOut(_mod1654.Easing.quad));
+const Easing = _mod1655.Easing;
+easingResult = easing(Easing.inOut(_mod1655.Easing.quad));
 const result = size.fileFinishedImporting("modules/auth/native/components/RegisterPasswordInput.tsx");
 
 export function RegisterPasswordInput(ref) {
@@ -133,7 +133,7 @@ export function RegisterPasswordInput(ref) {
   dependencyMap = tmp10;
   const tmp11 = closure_9((errors) => errors.errors);
   user = tmp11;
-  const tmp12 = tmp4(7321)("password", tmp11);
+  const tmp12 = tmp4(7322)("password", tmp11);
   const items = [onPasswordChange, tmp11];
   const callback = obj.useCallback((arg0) => {
     if (null != user.password) {
@@ -169,8 +169,8 @@ export function RegisterPasswordInput(ref) {
     closure_2(false);
   }, items4);
   const obj4 = { ref: obj5.mergeRefs(ref, ref1), textContentType: "newPassword", autoComplete: "new-password", onChange: callback, value: password, label: intl.string(onPasswordChange(1112).t["CIGa+7"]), accessibilityHint: intl2.string(onPasswordChange(1112).t.cUVsEG), secureTextEntry: true, revealable: true, returnKeyType, autoCapitalize: "none", onSubmitEditing, onFocus: callback1, onBlur: callback2, errorMessage: tmp12, status: str };
-  const TextInput = onPasswordChange(7274).TextInput;
-  obj5 = onPasswordChange(5210);
+  const TextInput = onPasswordChange(7275).TextInput;
+  obj5 = onPasswordChange(5211);
   intl = onPasswordChange(1112).intl;
   intl2 = onPasswordChange(1112).intl;
   const tmp14 = onPasswordChange;
@@ -189,7 +189,7 @@ export function RegisterPasswordInput(ref) {
     tmp21Result = null;
     if (null == tmp12) {
       obj6 = { style: tmp2.inputHint, variant: "body-xs/medium", color: "text-muted", animated: true, children: memo };
-      const Text = tmp14(5634).Text;
+      const Text = tmp14(5635).Text;
       const merged1 = Object.assign(obj5);
       const merged2 = Object.assign(obj6);
       tmp21Result = tmp21(Text, obj6);

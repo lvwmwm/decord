@@ -1,12 +1,12 @@
 // Module ID: 16654
 // Function ID: 16655
 // Name: openOrbsArcadeSheets
-// Dependencies: [5257, 16655, 2120, 16672, 16674, 2]
+// Dependencies: [5258, 16655, 2121, 16672, 16674, 2]
 // Exports: openOrbsArcadeInfoSheet, openOrbsArcadeRewardUnlockedSheet, openOrbsArcadeRewardsSheet
 
 // Module 16654 (openOrbsArcadeSheets)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/orbs_arcade/native/openOrbsArcadeSheets.tsx");

@@ -1,13 +1,13 @@
 // Module ID: 19321
 // Function ID: 19322
 // Name: ShopIllocon
-// Dependencies: [19, 21, 19322, 19323, 19324, 7261, 5730, 2]
+// Dependencies: [19, 21, 19322, 19323, 19324, 7262, 5731, 2]
 // Exports: ShopIllocon
 
 // Module 19321 (ShopIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import react_native from "react-native" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef19322 from "module_19322" /* 19322 */;
 import _modDef19323 from "module_19323" /* 19323 */;
 import _modDef19324 from "module_19324" /* 19324 */;
@@ -43,6 +43,6 @@ export function ShopIllocon(size) {
   }, items);
   obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
   FastImageDefault;
-  obj2 = num(7261);
+  obj2 = num(7262);
   return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
 }

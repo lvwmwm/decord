@@ -1,16 +1,16 @@
 // Module ID: 13116
 // Function ID: 13117
 // Name: useIsPrimaryEntryPointDisabled
-// Dependencies: [2143, 10127, 13029, 10110, 5694, 1379, 1112, 2]
+// Dependencies: [2144, 10127, 13029, 10110, 5695, 1380, 1112, 2]
 // Exports: default
 
 // Module 13116 (useIsPrimaryEntryPointDisabled)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import getPlatformDefault from "getPlatform" /* 5694 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import getPlatformDefault from "getPlatform" /* 5695 */;
 import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 10110 */;
 import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 10127 */;
 import useActivityShelfItem from "useActivityShelfItem" /* 13029 */;
-import ApplicationRecord from "ApplicationRecord" /* 2143 */;
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_launcher/hooks/useIsPrimaryEntryPointDisabled.tsx");

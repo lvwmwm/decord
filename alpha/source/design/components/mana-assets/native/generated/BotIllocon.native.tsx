@@ -1,13 +1,13 @@
 // Module ID: 18787
 // Function ID: 18788
 // Name: BotIllocon
-// Dependencies: [19, 21, 18788, 18789, 18790, 7261, 5730, 2]
+// Dependencies: [19, 21, 18788, 18789, 18790, 7262, 5731, 2]
 // Exports: BotIllocon
 
 // Module 18787 (BotIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import react_native from "react-native" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef18788 from "module_18788" /* 18788 */;
 import _modDef18789 from "module_18789" /* 18789 */;
 import _modDef18790 from "module_18790" /* 18790 */;
@@ -43,6 +43,6 @@ export function BotIllocon(size) {
   }, items);
   obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
   FastImageDefault;
-  obj2 = num(7261);
+  obj2 = num(7262);
   return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
 }

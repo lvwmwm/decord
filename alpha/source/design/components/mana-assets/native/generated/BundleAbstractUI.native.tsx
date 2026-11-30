@@ -1,12 +1,12 @@
 // Module ID: 16638
 // Function ID: 16639
 // Name: BundleAbstractUI
-// Dependencies: [19, 21, 16639, 16640, 16641, 7261, 5730, 2]
+// Dependencies: [19, 21, 16639, 16640, 16641, 7262, 5731, 2]
 // Exports: BundleAbstractUI
 
 // Module 16638 (BundleAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef16639 from "module_16639" /* 16639 */;
 import _modDef16640 from "module_16640" /* 16640 */;
 import _modDef16641 from "module_16641" /* 16641 */;

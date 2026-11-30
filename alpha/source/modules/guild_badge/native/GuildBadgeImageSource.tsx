@@ -1,13 +1,13 @@
 // Module ID: 8740
 // Function ID: 8741
 // Name: GuildBadgeImageSource
-// Dependencies: [8735, 7057, 7058, 8741, 8742, 8743, 8744, 5050, 8734, 2]
+// Dependencies: [8735, 7058, 7059, 8741, 8742, 8743, 8744, 5051, 8734, 2]
 // Exports: getGuildBadgeImageSource, resolveImageSource
 
 // Module 8740 (GuildBadgeImageSource)
-import shared from "shared" /* 5050 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7057 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 7058 */;
+import shared from "shared" /* 5051 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7058 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 7059 */;
 import GuildTraits from "GuildTraits" /* 8734 */;
 import BadgeCategory from "BadgeCategory" /* 8735 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 8741 */;

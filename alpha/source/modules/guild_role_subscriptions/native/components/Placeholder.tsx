@@ -1,14 +1,14 @@
 // Module ID: 20212
 // Function ID: 20213
 // Name: Placeholder
-// Dependencies: [19, 17, 21, 5043, 2]
+// Dependencies: [19, 17, 21, 5044, 2]
 // Exports: default
 
 // Module 20212 (Placeholder)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const ActivityIndicator = react_native.ActivityIndicator;

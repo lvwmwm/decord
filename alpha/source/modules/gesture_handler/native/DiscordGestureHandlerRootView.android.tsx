@@ -1,7 +1,7 @@
 // Module ID: 16009
 // Function ID: 16010
 // Name: DiscordGestureHandlerRootView
-// Dependencies: [19, 17, 21, 16010, 5303, 2]
+// Dependencies: [19, 17, 21, 16010, 5304, 2]
 // Exports: default
 
 // Module 16009 (DiscordGestureHandlerRootView)

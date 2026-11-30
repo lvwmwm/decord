@@ -1,16 +1,16 @@
 // Module ID: 20208
 // Function ID: 20209
 // Name: GuildSettingsAnalyticsCard
-// Dependencies: [19, 17, 21, 5043, 575, 5725, 6145, 5634, 5747, 1112, 11913, 20209, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 5726, 6146, 5635, 5748, 1112, 11913, 20209, 2]
 // Exports: default
 
 // Module 20208 (GuildSettingsAnalyticsCard)
 import nativeDefault from "native" /* 575 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -58,19 +58,19 @@ export default function GuildSettingsAnalyticsCard(metricKey) {
   }, items);
   let obj = { variant: "secondary", border: "subtle", style: tmp.card, children: items2 };
   let obj2 = { style: tmp.line, children: items1 };
-  const Card = metricKey(6145).Card;
-  items1 = [closure_6(metricKey(5634).Text, { variant: "body-md/medium", color: "text-subtle", children: title }), ];
+  const Card = metricKey(6146).Card;
+  items1 = [closure_6(metricKey(5635).Text, { variant: "body-md/medium", color: "text-subtle", children: title }), ];
   let tmp7Result = null;
   if (null != description) {
     const obj3 = { onPress: callback, hitSlop: 14, accessibilityRole: "button", accessibilityLabel: description, children: closure_6(CircleInformationIcon, obj4) };
     obj4 = { size: "xs", color: description(575).colors.INTERACTIVE_ICON_DEFAULT };
-    CircleInformationIcon = tmp4(5747).CircleInformationIcon;
+    CircleInformationIcon = tmp4(5748).CircleInformationIcon;
     tmp7Result = tmp7(closure_4, obj3);
   }
   items1[1] = tmp7Result;
   items2 = [tmp3(closure_5, obj2), , ];
   let str = "text-muted";
-  const Text = tmp4(5634).Text;
+  const Text = tmp4(5635).Text;
   if (null != localizedNumber) {
     str = "text-strong";
   }
@@ -100,7 +100,7 @@ export default function GuildSettingsAnalyticsCard(metricKey) {
     }
     items3[1] = tmp7Result4;
     const obj9 = { variant: "body-xs/normal", color: "text-subtle", children: subtext };
-    items3[2] = closure_6(metricKey(5634).Text, obj9);
+    items3[2] = closure_6(metricKey(5635).Text, obj9);
     tmp3Result = tmp3(tmp6, obj6);
   }
   items2[2] = tmp3Result;

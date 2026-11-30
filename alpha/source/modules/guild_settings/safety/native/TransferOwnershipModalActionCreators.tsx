@@ -1,11 +1,11 @@
 // Module ID: 12506
 // Function ID: 12507
 // Name: TransferOwnershipModalActionCreators
-// Dependencies: [6130, 12507, 2120, 2]
+// Dependencies: [6131, 12507, 2121, 2]
 
 // Module 12506 (TransferOwnershipModalActionCreators)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import size from "module_2" /* 2 */;
 
 const TRANSFER_OWNERSHIP_MODAL_KEY = "TRANSFER_OWNERSHIP_MODAL_KEY";

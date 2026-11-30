@@ -1,11 +1,11 @@
-// Module ID: 1373
-// Function ID: 1374
+// Module ID: 1374
+// Function ID: 1375
 // Name: ProcessUtils
-// Dependencies: [17, 1374, 2]
+// Dependencies: [17, 1375, 2]
 
-// Module 1373 (ProcessUtils)
+// Module 1374 (ProcessUtils)
 import react_native from "react-native" /* 17 */;
-import ProcessUtilsBase from "ProcessUtilsBase" /* 1374 */;
+import ProcessUtilsBase from "ProcessUtilsBase" /* 1375 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

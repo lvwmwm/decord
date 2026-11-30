@@ -1,21 +1,21 @@
 // Module ID: 19983
 // Function ID: 19984
 // Name: ExemptChannelsActionSheet
-// Dependencies: [19, 7468, 4914, 4985, 1387, 21, 504, 7469, 5659, 7096, 6144, 19982, 1112, 2]
+// Dependencies: [19, 7469, 4915, 4986, 1388, 21, 504, 7470, 5660, 7097, 6145, 19982, 1112, 2]
 // Exports: default
 
 // Module 19983 (ExemptChannelsActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7096 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 7097 */;
 import react from "react" /* 19 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7468 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7469 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const TableRow = tmp(6144);
+const TableRow = tmp(6145);
 function getChannelOptionId(channel) {
   return channel.channel.id;
 }

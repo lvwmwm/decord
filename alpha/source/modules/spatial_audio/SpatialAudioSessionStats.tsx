@@ -1,19 +1,19 @@
-// Module ID: 6033
-// Function ID: 6034
+// Module ID: 6034
+// Function ID: 6035
 // Name: SpatialAudioSessionStats
-// Dependencies: [32, 5, 1246, 502, 2132, 5997, 5998, 5855, 6034, 5999, 5827, 2]
+// Dependencies: [32, 5, 1247, 502, 2133, 5998, 5999, 5856, 6035, 6000, 5828, 2]
 
-// Module 6033 (SpatialAudioSessionStats)
-import SpatialAudioConstants from "SpatialAudioConstants" /* 5998 */;
-import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5999 */;
-import classifyOutputDevice from "classifyOutputDevice" /* 6034 */;
+// Module 6034 (SpatialAudioSessionStats)
+import SpatialAudioConstants from "SpatialAudioConstants" /* 5999 */;
+import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 6000 */;
+import classifyOutputDevice from "classifyOutputDevice" /* 6035 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1246 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import SpatialAudioStore from "SpatialAudioStore" /* 5997 */;
-import Constants from "Constants" /* 5855 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import SpatialAudioStore from "SpatialAudioStore" /* 5998 */;
+import Constants from "Constants" /* 5856 */;
 import size from "module_2" /* 2 */;
 
 const classifyOutputDeviceDefault = classifyOutputDevice;
@@ -181,7 +181,7 @@ class SpatialAudioSessionStats {
     let TimeStampProducer = arg0;
     if (arg0 === undefined) {
       let tmp = obj;
-      TimeStampProducer = obj(5827).TimeStampProducer;
+      TimeStampProducer = obj(5828).TimeStampProducer;
     }
     obj = Object.create(new.target.prototype);
     let obj2 = SpatialAudioForVoiceExperimentDefault;
@@ -207,7 +207,7 @@ class SpatialAudioSessionStats {
     obj.lastOverrideSource = constants.NONE;
     obj.anyOverride = false;
     new Map();
-    obj.outputClassAtStart = obj(6034).OutputDeviceClass.UNKNOWN;
+    obj.outputClassAtStart = obj(6035).OutputDeviceClass.UNKNOWN;
     obj.numOutputClassChanges = 0;
     obj.numStatusChanges = 0;
     obj.numMonoTransitions = 0;

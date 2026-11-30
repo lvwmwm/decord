@@ -1,7 +1,7 @@
 // Module ID: 13330
 // Function ID: 13331
 // Name: SearchPeopleTabStore
-// Dependencies: [4892, 6985, 12, 13331, 11352, 1112, 504, 572, 2]
+// Dependencies: [4893, 6986, 12, 13331, 11352, 1112, 504, 572, 2]
 
 // Module 13330 (SearchPeopleTabStore)
 import _modDef12 from "module_12" /* 12 */;
@@ -10,8 +10,8 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1112 */;
 import useUserListData from "useUserListData" /* 11352 */;
 import NewMessageUserList from "NewMessageUserList" /* 13331 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import FrecencyStore from "FrecencyStore" /* 6985 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import FrecencyStore from "FrecencyStore" /* 6986 */;
 import size from "module_2" /* 2 */;
 
 let results, title;

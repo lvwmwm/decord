@@ -1,26 +1,26 @@
 // Module ID: 16873
 // Function ID: 16874
 // Name: SettingsVoiceScreen
-// Dependencies: [19, 17, 2132, 9556, 1071, 21, 2188, 5043, 5252, 5050, 10424, 10425, 5730, 1112, 5303, 10423, 5634, 10420, 11972, 16198, 2]
+// Dependencies: [19, 17, 2133, 9556, 1071, 21, 2189, 5044, 5253, 5051, 10424, 10425, 5731, 1112, 5304, 10423, 5635, 10420, 11972, 16198, 2]
 // Exports: default
 
 // Module 16873 (SettingsVoiceScreen)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl10 from "intl" /* 1112 */;
-import shared from "shared" /* 5050 */;
-import useThemeDefault from "useTheme" /* 5252 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import shared from "shared" /* 5051 */;
+import useThemeDefault from "useTheme" /* 5253 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import NoiseCancellationUtils from "NoiseCancellationUtils" /* 10420 */;
 import KrispLogo2 from "KrispLogo" /* 10423 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import SettingLayoutDefault from "SettingLayout" /* 16198 */;
 import react from "react" /* 19 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
 import Fragment from "Fragment" /* 21 */;
-import HelpdeskUtils from "HelpdeskUtils" /* 2188 */;
-import createStyles from "createStyles" /* 5043 */;
+import HelpdeskUtils from "HelpdeskUtils" /* 2189 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let mediaEngine;
@@ -50,10 +50,10 @@ function KrispLogo() {
   intl = tmp5(1112).intl;
   items = [metroImportAll(tmp2Result2, obj3), ];
   const obj4 = { accessibilityRole: "link", accessibilityLabel: intl2.string(intl10.t.hvVgAZ), onPress: KrispLogo2.handleKrispLinkPressed, children: metroImportAll(Text, obj5) };
-  const LegacyPressable = tmp5(5303).LegacyPressable;
+  const LegacyPressable = tmp5(5304).LegacyPressable;
   intl2 = tmp5(1112).intl;
   obj5 = { variant: "body-sm/medium", color: "text-link", children: intl3.string(intl10.t.hvVgAZ) };
-  Text = tmp5(5634).Text;
+  Text = tmp5(5635).Text;
   intl3 = tmp5(1112).intl;
   items[1] = metroImportAll(LegacyPressable, obj4);
   return React4(View, obj2);
@@ -65,7 +65,7 @@ function SystemProcessingSubLabel() {
   const obj = NoiseCancellationUtils;
   if (obj.useNoiseCancellationDeferredToSystem()) {
     const obj2 = { variant: "body-sm/medium", children: intl.format(intl10.t.EUNgko, obj3) };
-    const Text = tmp(5634).Text;
+    const Text = tmp(5635).Text;
     intl = tmp(1112).intl;
     obj3 = {
       onSettingsClick() {

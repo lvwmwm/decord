@@ -1,7 +1,7 @@
 // Module ID: 14611
 // Function ID: 14612
 // Name: UserProfileGameCoverGrid
-// Dependencies: [19, 17, 21, 5043, 14566, 14610, 2]
+// Dependencies: [19, 17, 21, 5044, 14566, 14610, 2]
 // Exports: default
 
 // Module 14611 (UserProfileGameCoverGrid)
@@ -10,7 +10,7 @@ import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 1
 import UserProfileWidgetExpandableItems from "UserProfileWidgetExpandableItems" /* 14610 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3;

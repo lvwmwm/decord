@@ -1,7 +1,7 @@
 // Module ID: 12890
 // Function ID: 12891
 // Name: CheckpointCountUpStatNumber
-// Dependencies: [32, 19, 17, 5044, 21, 504, 12891, 12860, 2]
+// Dependencies: [32, 19, 17, 5045, 21, 504, 12891, 12860, 2]
 // Exports: default
 
 // Module 12890 (CheckpointCountUpStatNumber)
@@ -10,7 +10,7 @@ import Fragment from "Fragment" /* 21 */;
 import CheckpointStatNumber from "CheckpointStatNumber" /* 12860 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import size_mod from "module_2" /* 2 */;
 
 const CheckpointStatNumberDefault = CheckpointStatNumber;

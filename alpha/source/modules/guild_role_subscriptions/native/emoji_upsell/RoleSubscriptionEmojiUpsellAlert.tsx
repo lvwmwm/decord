@@ -1,18 +1,18 @@
 // Module ID: 9720
 // Function ID: 9721
 // Name: RoleSubscriptionEmojiUpsellAlert
-// Dependencies: [19, 4914, 4899, 21, 9588, 1112, 1495, 504, 6991, 6118, 9721, 9658, 2]
+// Dependencies: [19, 4915, 4900, 21, 9588, 1112, 1496, 504, 6992, 6119, 9721, 9658, 2]
 // Exports: default
 
 // Module 9720 (RoleSubscriptionEmojiUpsellAlert)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1112 */;
-import ChannelConstants from "ChannelConstants" /* 4899 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6991 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9588 */;
 import CreatorRevenueButton2 from "CreatorRevenueButton" /* 9721 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

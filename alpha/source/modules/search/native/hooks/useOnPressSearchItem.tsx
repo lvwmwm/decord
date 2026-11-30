@@ -1,16 +1,16 @@
 // Module ID: 18980
 // Function ID: 18981
 // Name: useOnPressSearchItem
-// Dependencies: [5, 19, 8306, 4892, 13309, 9020, 18981, 9019, 1071, 4899, 13295, 13326, 1380, 5724, 1112, 7812, 5722, 1501, 13415, 18982, 13298, 9041, 9059, 1107, 6849, 8805, 7847, 6126, 8450, 2120, 6833, 14712, 7081, 7125, 7031, 1098, 13322, 2]
+// Dependencies: [5, 19, 8307, 4893, 13309, 9020, 18981, 9019, 1071, 4900, 13295, 13326, 1381, 5725, 1112, 7813, 5723, 1502, 13415, 18982, 13298, 9041, 9059, 1107, 6850, 8805, 7848, 6127, 8451, 2121, 6834, 14712, 7082, 7126, 7032, 1098, 13322, 2]
 // Exports: useOnPressConversationCitation, useOnPressDMItem, useOnPressGroupDMItem, useOnPressGuildTextChannel, useOnPressGuildVoiceChannel, useOnPressMediaItem, useOnPressMessageItem, useOnPressSearchHistoryText, useOnPressSearchLink
 
 // Module 18980 (useOnPressSearchItem)
 import intl2 from "intl" /* 1112 */;
-import URLUtilsDefault from "URLUtils" /* 1380 */;
-import ChannelConstants from "ChannelConstants" /* 4899 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7812 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7847 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7813 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
 import TrackingConstants from "TrackingConstants" /* 9019 */;
 import SearchPlatformUtils from "SearchPlatformUtils" /* 13295 */;
 import TrackingDefault from "Tracking" /* 13322 */;
@@ -18,8 +18,8 @@ import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /
 import SearchNavigatorConstants from "SearchNavigatorConstants" /* 18981 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8306 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8307 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import SearchQueryStore from "SearchQueryStore" /* 13309 */;
 import SearchConstants from "SearchConstants" /* 9020 */;
 import Constants from "Constants" /* 1071 */;
@@ -434,7 +434,7 @@ export function useOnPressMediaItem(searchContext) {
 }
 export function useOnPressGroupDMItem(searchContext) {
   searchContext = searchContext.searchContext;
-  obj = searchContext(1501);
+  obj = searchContext(1502);
   navigation = obj.useNavigation();
   const items = [navigation, searchContext];
   return react.useCallback((channelId) => {
@@ -463,7 +463,7 @@ export function useOnPressGroupDMItem(searchContext) {
 }
 export function useOnPressDMItem(searchContext) {
   searchContext = searchContext.searchContext;
-  obj = searchContext(1501);
+  obj = searchContext(1502);
   navigation = obj.useNavigation();
   const items = [navigation, searchContext];
   return react.useCallback((userId, arg1) => {

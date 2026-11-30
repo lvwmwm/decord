@@ -1,15 +1,15 @@
 // Module ID: 14358
 // Function ID: 14359
 // Name: CallStateHooks
-// Dependencies: [6933, 502, 6940, 5851, 1071, 5693, 504, 10271, 2]
+// Dependencies: [6934, 502, 6941, 5852, 1071, 5694, 504, 10271, 2]
 // Exports: default
 
 // Module 14358 (CallStateHooks)
-import CallConstants from "CallConstants" /* 5693 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
+import CallConstants from "CallConstants" /* 5694 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 6940 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
+import CallStore from "CallStore" /* 6941 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

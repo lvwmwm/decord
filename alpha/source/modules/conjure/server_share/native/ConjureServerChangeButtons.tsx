@@ -1,7 +1,7 @@
 // Module ID: 18847
 // Function ID: 18848
 // Name: ConjureServerChangeButtons
-// Dependencies: [19, 21, 18848, 6115, 5641, 18849, 18852, 5634, 2]
+// Dependencies: [19, 21, 18848, 6116, 5642, 18849, 18852, 5635, 2]
 // Exports: default
 
 // Module 18847 (ConjureServerChangeButtons)
@@ -49,7 +49,7 @@ export default function ConjureServerChangeButtons(projectId) {
   }
   if (null != done) {
     let tmp9Result = null;
-    const Stack = projectId(6115).Stack;
+    const Stack = projectId(6116).Stack;
     const tmp6 = keep_label;
     if (tmp2) {
       let obj = {
@@ -73,7 +73,7 @@ export default function ConjureServerChangeButtons(projectId) {
             }
       };
       str = "primary";
-      const Button = tmp7(5641).Button;
+      const Button = tmp7(5642).Button;
       const tmp9 = action;
       if ("remove_from_server" === action.kind) {
         str = "critical-secondary";
@@ -94,7 +94,7 @@ export default function ConjureServerChangeButtons(projectId) {
                       return onReply(keep_label);
                     }
           };
-          tmp10 = action(tmp7(5641).Button, obj2);
+          tmp10 = action(tmp7(5642).Button, obj2);
         }
       }
     }
@@ -102,7 +102,7 @@ export default function ConjureServerChangeButtons(projectId) {
     let tmp12 = null;
     if (null != done) {
       const obj3 = { variant: "body-sm/normal", color: "text-muted", children: done };
-      tmp12 = action(tmp7(5634).Text, obj3);
+      tmp12 = action(tmp7(5635).Text, obj3);
     }
     const obj4 = { direction: "vertical", spacing: 8, children: items };
     items[2] = tmp12;

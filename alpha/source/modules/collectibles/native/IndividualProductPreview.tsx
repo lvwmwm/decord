@@ -1,13 +1,13 @@
 // Module ID: 11288
 // Function ID: 11289
 // Name: IndividualProductPreview
-// Dependencies: [19, 17, 1073, 21, 5043, 575, 5598, 9416, 9484, 11289, 11290, 11291, 2113, 1074, 11293, 11296, 2]
+// Dependencies: [19, 17, 1073, 21, 5044, 575, 5599, 9416, 9484, 11289, 11290, 11291, 2114, 1074, 11293, 11296, 2]
 // Exports: IndividualProductPreview
 
 // Module 11288 (IndividualProductPreview)
 import nativeDefault from "native" /* 575 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
 import useCurrentUser from "useCurrentUser" /* 9416 */;
 import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 9484 */;
 import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 11289 */;
@@ -17,7 +17,7 @@ import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;

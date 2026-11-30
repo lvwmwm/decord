@@ -1,39 +1,39 @@
 // Module ID: 19366
 // Function ID: 19367
 // Name: LaunchPad
-// Dependencies: [32, 19, 17, 5258, 8285, 6964, 6931, 4896, 502, 4892, 8385, 6976, 4914, 15252, 6932, 6164, 6167, 5691, 1071, 21, 575, 5043, 6152, 5634, 504, 1654, 5228, 1707, 7406, 1112, 14917, 8598, 17217, 1379, 16031, 11514, 8960, 5219, 8961, 8948, 1495, 1629, 8949, 13836, 1256, 19367, 19374, 17411, 19387, 19388, 2]
+// Dependencies: [32, 19, 17, 5259, 8286, 6965, 6932, 4897, 502, 4893, 8386, 6977, 4915, 15252, 6933, 6165, 6168, 5692, 1071, 21, 575, 5044, 6153, 5635, 504, 1655, 5229, 1708, 7407, 1112, 14917, 8599, 17217, 1380, 16031, 11514, 8960, 5220, 8961, 8948, 1496, 1630, 8949, 13836, 1257, 19367, 19374, 17411, 19387, 19388, 2]
 
 // Module 19366 (LaunchPad)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import ChatInputUtils from "ChatInputUtils" /* 5228 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Pressables from "Pressables" /* 6152 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import ChatInputUtils from "ChatInputUtils" /* 5229 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Pressables from "Pressables" /* 6153 */;
 import _mod8948 from "module_8948" /* 8948 */;
 import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 8960 */;
 import hideLaunchPadDefault from "hideLaunchPad" /* 11514 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5258 */;
-import ChannelListStore from "ChannelListStore" /* 8285 */;
-import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 6964 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6931 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
+import ActionSheetStore from "ActionSheetStore" /* 5259 */;
+import ChannelListStore from "ChannelListStore" /* 8286 */;
+import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 6965 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6932 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 8385 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 6976 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 8386 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 6977 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15252 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
-import SortedGuildStore from "SortedGuildStore" /* 6164 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
+import SortedGuildStore from "SortedGuildStore" /* 6165 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -784,7 +784,7 @@ const memoResult = react.memo(function LaunchPad(arg0) {
   }, []);
   const effect10 = react.useEffect(() => () => clearTimeout(ref.current), []);
   const items16 = [closure_39, sharedState];
-  const tmp50 = require("module_1654");
+  const tmp50 = require("module_1655");
   _require = undefined;
   [tmp51, tmp52] = items16;
   class LaunchPadTsx3 {

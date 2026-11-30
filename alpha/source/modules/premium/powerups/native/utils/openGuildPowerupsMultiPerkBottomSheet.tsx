@@ -1,12 +1,12 @@
 // Module ID: 13545
 // Function ID: 13546
 // Name: openGuildPowerupsMultiPerkBottomSheet
-// Dependencies: [5257, 13546, 2120, 13513, 2]
+// Dependencies: [5258, 13546, 2121, 13513, 2]
 // Exports: default
 
 // Module 13545 (openGuildPowerupsMultiPerkBottomSheet)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import openGuildPowerupsBottomSheet from "openGuildPowerupsBottomSheet" /* 13513 */;
 import size from "module_2" /* 2 */;
 

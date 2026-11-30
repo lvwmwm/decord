@@ -1,14 +1,14 @@
 // Module ID: 14463
 // Function ID: 14464
 // Name: avatar_decorations/AvatarDecorationUtils
-// Dependencies: [1414, 1186, 5257, 14464, 2120, 2]
+// Dependencies: [1415, 1187, 5258, 14464, 2121, 2]
 // Exports: getDecorationCutoutForAvatarCutout, getDecorationSizeForAvatarSize, openAvatarDecorationActionSheet
 
 // Module 14463 (avatar_decorations/AvatarDecorationUtils)
-import native from "native" /* 1186 */;
-import AvatarDecorationConstants from "AvatarDecorationConstants" /* 1414 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import native from "native" /* 1187 */;
+import AvatarDecorationConstants from "AvatarDecorationConstants" /* 1415 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = AvatarDecorationConstants.DECORATION_TO_AVATAR_RATIO;

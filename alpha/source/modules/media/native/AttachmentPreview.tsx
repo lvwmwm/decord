@@ -1,17 +1,17 @@
 // Module ID: 10715
 // Function ID: 10716
 // Name: AttachmentPreview
-// Dependencies: [19, 17, 21, 5043, 575, 10716, 10717, 10718, 10719, 10720, 10721, 10722, 10723, 10724, 10725, 10726, 10727, 10728, 10729, 8133, 5730, 5634, 1379, 1186, 9948, 8881, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 10716, 10717, 10718, 10719, 10720, 10721, 10722, 10723, 10724, 10725, 10726, 10727, 10728, 10729, 8134, 5731, 5635, 1380, 1187, 9948, 8881, 2]
 // Exports: default
 
 // Module 10715 (AttachmentPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import FileUtils from "FileUtils" /* 8133 */;
+import native from "native" /* 1187 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import FileUtils from "FileUtils" /* 8134 */;
 import common_Video from "common/Video" /* 8881 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10716 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 10717 */;
@@ -29,7 +29,7 @@ import AssetRegistryDefault13 from "AssetRegistry" /* 10728 */;
 import AssetRegistryDefault14 from "AssetRegistry" /* 10729 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -138,7 +138,7 @@ let closure_12 = react.memo(function ImageThumbnail(borderRadius) {
       isIOSResult = uri.startsWith("ph://");
     }
     if (!isIOSResult) {
-      const tmp2Result = tmp2(1379);
+      const tmp2Result = tmp2(1380);
       isIOSResult = tmp2Result.isAndroid() && uri.startsWith("content://");
       const isAndroidResult = tmp2Result.isAndroid() && uri.startsWith("content://");
     }

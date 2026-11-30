@@ -1,13 +1,13 @@
 // Module ID: 9745
 // Function ID: 9746
 // Name: useModalDismissGuardRefreshControl
-// Dependencies: [19, 17, 21, 9746, 1379, 2]
+// Dependencies: [19, 17, 21, 9746, 1380, 2]
 // Exports: useModalDismissGuardRefreshControl
 
 // Module 9745 (useModalDismissGuardRefreshControl)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

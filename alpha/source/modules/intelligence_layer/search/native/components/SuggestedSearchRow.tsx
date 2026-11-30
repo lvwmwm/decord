@@ -1,7 +1,7 @@
 // Module ID: 18973
 // Function ID: 18974
 // Name: SuggestedSearchRow
-// Dependencies: [19, 17, 13297, 21, 5043, 575, 13325, 13323, 13326, 13295, 13342, 5634, 18974, 7407, 2]
+// Dependencies: [19, 17, 13297, 21, 5044, 575, 13325, 13323, 13326, 13295, 13342, 5635, 18974, 7408, 2]
 
 // Module 18973 (SuggestedSearchRow)
 import react_native from "react-native" /* 17 */;
@@ -14,7 +14,7 @@ import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /
 import SuggestedSearchActionCreators from "SuggestedSearchActionCreators" /* 13342 */;
 import react from "react" /* 19 */;
 import SmartSearchConstants from "SmartSearchConstants" /* 13297 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let SUGGESTED_SEARCH_COMPACT_LABEL_HEIGHT;

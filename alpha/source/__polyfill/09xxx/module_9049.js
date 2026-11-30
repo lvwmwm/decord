@@ -1,12 +1,12 @@
 // Module ID: 9049
 // Function ID: 9050
-// Dependencies: [19, 21, 1502, 9050]
+// Dependencies: [19, 21, 1503, 9050]
 // Exports: createNativeStackNavigator
 
 // Module 9049
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import Link from "Link" /* 1502 */;
+import Link from "Link" /* 1503 */;
 
 let focused, navigation;
 

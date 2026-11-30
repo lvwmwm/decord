@@ -1,20 +1,20 @@
 // Module ID: 11531
 // Function ID: 11532
 // Name: FavoritesGuildAddChannelModal
-// Dependencies: [5, 32, 19, 17, 4905, 8945, 21, 5043, 575, 11532, 11533, 8946, 1255, 5724, 1112, 10743, 11530, 1495, 1379, 9004, 3857, 10593, 11534, 11548, 11550, 2]
+// Dependencies: [5, 32, 19, 17, 4906, 8945, 21, 5044, 575, 11532, 11533, 8946, 1256, 5725, 1112, 10743, 11530, 1496, 1380, 9004, 3858, 10593, 11534, 11548, 11550, 2]
 // Exports: default
 
 // Module 11531 (FavoritesGuildAddChannelModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import FavoritesConstants from "FavoritesConstants" /* 4905 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import FavoritesConstants from "FavoritesConstants" /* 4906 */;
 import UserRowConstants from "UserRowConstants" /* 8945 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, dependencyMap;
@@ -124,7 +124,7 @@ export default function FavoritesGuildAddChannelModal(parentId) {
       }
     }
   }), items);
-  height = first(1495)({ ignoreKeyboard: true }).height;
+  height = first(1496)({ ignoreKeyboard: true }).height;
   const items1 = [height];
   let obj = {
     style: react.useMemo(() => {
@@ -134,7 +134,7 @@ export default function FavoritesGuildAddChannelModal(parentId) {
     }, items1),
     children: items2
   };
-  let obj2 = { title: intl.string(first(3857).Rp35U1), onClose: parentId(11530).closeFavoritesGuildAddChannelModal };
+  let obj2 = { title: intl.string(first(3858).Rp35U1), onClose: parentId(11530).closeFavoritesGuildAddChannelModal };
   const tmp12 = first(9004);
   intl = parentId(1112).intl;
   items2 = [closure_9(tmp12, obj2), ];

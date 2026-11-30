@@ -1,11 +1,11 @@
 // Module ID: 15248
 // Function ID: 15249
 // Name: getApplicationIdForActivity
-// Dependencies: [14538, 15249, 15250, 2145, 11379, 9524, 14908, 2]
+// Dependencies: [14538, 15249, 15250, 2146, 11379, 9524, 14908, 2]
 // Exports: default
 
 // Module 15248 (getApplicationIdForActivity)
-import Constants from "Constants" /* 2145 */;
+import Constants from "Constants" /* 2146 */;
 import isStreamingDefault from "isStreaming" /* 9524 */;
 import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 11379 */;
 import SpotifyApplicationRecord from "SpotifyApplicationRecord" /* 14538 */;

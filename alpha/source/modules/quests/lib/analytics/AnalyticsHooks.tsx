@@ -1,20 +1,20 @@
 // Module ID: 16611
 // Function ID: 16612
 // Name: AnalyticsHooks
-// Dependencies: [19, 1071, 9930, 8383, 8362, 8394, 8393, 8249, 1269, 1379, 8399, 6874, 6878, 1256, 2]
+// Dependencies: [19, 1071, 9930, 8384, 8363, 8395, 8394, 8250, 1270, 1380, 8400, 6875, 6879, 1257, 2]
 // Exports: useBountyCarouselEmptyStateAnalytics, useQuestHomeEntrypointAnalyticsEvents, useQuestsEmbedFallbackAnalytics, useTrackAdContentClickedWithImpression, useTrackAdContentEventWithImpression, useTrackQuestContentClickedWithImpression, useTrackQuestEventWithImpression
 
 // Module 16611 (AnalyticsHooks)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import v1 from "v1" /* 1269 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import AdCreativeType from "AdCreativeType" /* 6878 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 8249 */;
-import QuestDataUtils from "QuestDataUtils" /* 8362 */;
-import AnalyticsActions from "AnalyticsActions" /* 8383 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
-import QuestHomeSearchSession from "QuestHomeSearchSession" /* 8399 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import v1 from "v1" /* 1270 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import AdCreativeType from "AdCreativeType" /* 6879 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 8250 */;
+import QuestDataUtils from "QuestDataUtils" /* 8363 */;
+import AnalyticsActions from "AnalyticsActions" /* 8384 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
+import QuestHomeSearchSession from "QuestHomeSearchSession" /* 8400 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -253,7 +253,7 @@ export function useQuestHomeEntrypointAnalyticsEvents(questHomeHero) {
   questHomeHero = questHomeHero.questHomeHero;
   const shouldShowQuestHomeHeroContent = questHomeHero.shouldShowQuestHomeHeroContent;
   let memo;
-  const QuestContent = questHomeHero(6874).QuestContent;
+  const QuestContent = questHomeHero(6875).QuestContent;
   const tmp = shouldShowQuestHomeHeroContent ? QuestContent.QUEST_HOME_ENTRYPOINT_THEMED : QuestContent.QUEST_HOME_ENTRYPOINT;
   dependencyMap = tmp;
   const items = [tmp];

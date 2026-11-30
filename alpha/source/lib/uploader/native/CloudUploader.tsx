@@ -1,13 +1,13 @@
 // Module ID: 10778
 // Function ID: 10779
 // Name: CloudUploader
-// Dependencies: [5, 1071, 5048, 3, 10779, 10780, 1112, 10782, 10783, 8158, 10784, 10099, 8125, 8127, 1443, 12, 2]
+// Dependencies: [5, 1071, 5049, 3, 10779, 10780, 1112, 10782, 10783, 8159, 10784, 10099, 8126, 8128, 1444, 12, 2]
 
 // Module 10778 (CloudUploader)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
-import MessageConstants from "MessageConstants" /* 5048 */;
-import UploadPlatform from "UploadPlatform" /* 8127 */;
+import MessageConstants from "MessageConstants" /* 5049 */;
+import UploadPlatform from "UploadPlatform" /* 8128 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import UploaderBase from "UploaderBase" /* 10779 */;
@@ -437,7 +437,7 @@ class CloudUploader extends UploaderBase {
     let mediaEventSubscriptions = this.mediaEventSubscriptions;
     const id = this._file.id;
     set = mediaEventSubscriptions.set;
-    const obj = self(1443);
+    const obj = self(1444);
     let result = set(id, obj.onCompressionProgress((uri) => {
       uri = uri.uri;
       const uploadItems = self.uploadItems;

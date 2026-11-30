@@ -1,19 +1,19 @@
 // Module ID: 19537
 // Function ID: 19538
 // Name: ActivityShelfItem
-// Dependencies: [19, 1071, 1190, 21, 5043, 575, 5040, 13114, 13029, 7055, 19535, 2023, 5695, 10253, 9314, 6152, 5104, 19534, 13057, 1186, 19538, 19536, 6807, 13825, 5634, 13121, 1112, 2]
+// Dependencies: [19, 1071, 1191, 21, 5044, 575, 5041, 13114, 13029, 7056, 19535, 2024, 5696, 10253, 9314, 6153, 5105, 19534, 13057, 1187, 19538, 19536, 6808, 13825, 5635, 13121, 1112, 2]
 // Exports: default
 
 // Module 19537 (ActivityShelfItem)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 1186 */;
-import FormConstants from "FormConstants" /* 1190 */;
-import react_nativeDefault from "react-native" /* 2023 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
-import NativeViewDefault from "NativeView" /* 7055 */;
+import native from "native" /* 1187 */;
+import FormConstants from "FormConstants" /* 1191 */;
+import react_nativeDefault from "react-native" /* 2024 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+import NativeViewDefault from "NativeView" /* 7056 */;
 import TestModeUtils from "TestModeUtils" /* 9314 */;
 import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 10253 */;
 import useActivityShelfItem from "useActivityShelfItem" /* 13029 */;
@@ -26,8 +26,8 @@ import useActivityUsersDefault from "useActivityUsers" /* 19536 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 19538 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
-import ColorUtils_mod from "ColorUtils" /* 5040 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import ColorUtils_mod from "ColorUtils" /* 5041 */;
 import size_mod from "module_2" /* 2 */;
 
 const useActivityShelfItemDefault = useActivityShelfItem;
@@ -64,7 +64,7 @@ function ActivityActionOverlay(arg0) {
   const tmp7 = metroImportDefault;
   if (tmp8) {
     const obj = { style: tmp3.ongoingActivityJoinedContainer };
-    tmp8 = metroRequire(tmp(7055), obj);
+    tmp8 = metroRequire(tmp(7056), obj);
   }
   const items = [tmp8, ];
   let id1;
@@ -190,10 +190,10 @@ export default function ActivityShelfItem(arg0) {
   const tmp8Result = TestModeUtils;
   const isTestModeForApplication = tmp8Result.useIsTestModeForApplication(activityItem.application.id);
   const obj3 = { activeOpacity: 0.7, onPress: onActivityItemSelected2, disabled: activityAction === useActivityShelfItem.ActivityAction.LEAVE, androidRippleConfig: ANDROID_FOREGROUND_RIPPLE, style: items1, children: items4 };
-  const PressableOpacity = tmp8(6152).PressableOpacity;
+  const PressableOpacity = tmp8(6153).PressableOpacity;
   items1 = [tmp.container, { width, height }];
   const obj4 = { theme: ThemeTypes.DARK, children: items3 };
-  const ThemeContextProvider = tmp8(5104).ThemeContextProvider;
+  const ThemeContextProvider = tmp8(5105).ThemeContextProvider;
   const obj5 = { style: tmp.imageOuterContainer, children: items2 };
   const obj6 = { accessibilityLabel: activityItem.application.name, imageBackground: tmp10, aspectRatio: width / height };
   const tmp3Result = NativeViewDefault;
@@ -218,7 +218,7 @@ export default function ActivityShelfItem(arg0) {
       const obj9 = { style: tmp.developerIconContainer, children: metroRequire(Icon, obj10) };
       obj10 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: AssetRegistryDefault2, color: tmp.developerIconColor.color };
       const tmp3Result4 = NativeViewDefault;
-      Icon = tmp8(1186).Icon;
+      Icon = tmp8(1187).Icon;
       tmp15Result3 = tmp15(tmp3Result4, obj9);
     }
   }

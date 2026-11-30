@@ -1,16 +1,16 @@
 // Module ID: 17613
 // Function ID: 17614
 // Name: ParentalControlsFriendRequestsEveryoneSetting
-// Dependencies: [19, 8213, 9556, 1071, 8218, 16332, 7351, 16336, 11972, 1112, 2]
+// Dependencies: [19, 8214, 9556, 1071, 8219, 16332, 7352, 16336, 11972, 1112, 2]
 
 // Module 17613 (ParentalControlsFriendRequestsEveryoneSetting)
 import intl2 from "intl" /* 1112 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7351 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7352 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16332 */;
 import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16336 */;
 import react from "react" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
 import Constants from "Constants" /* 1071 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
@@ -27,7 +27,7 @@ let obj = {
   parent: MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue: function useFriendRequestsEveryoneSettingValue() {
     let controlledSetting;
-    let obj = controlledSetting(8218);
+    let obj = controlledSetting(8219);
     const selectedTeenId = obj.useSelectedTeenId();
     const ParentalControlledFriendSourceFlags = controlledSetting(16332).ParentalControlledFriendSourceFlags;
     controlledSetting = ParentalControlledFriendSourceFlags.useControlledSetting(selectedTeenId);

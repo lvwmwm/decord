@@ -1,16 +1,16 @@
-// Module ID: 2190
-// Function ID: 2191
+// Module ID: 2191
+// Function ID: 2192
 // Name: IntlLoaderStore
-// Dependencies: [5, 2027, 1258, 1112, 2191, 1151, 4793, 4824, 2169, 1242, 2]
+// Dependencies: [5, 2028, 1259, 1112, 2192, 1152, 4794, 4825, 2170, 1243, 2]
 // Exports: setAppLocale, subscribeToIntlLoadingSuccess, useLocaleData
 
-// Module 2190 (IntlLoaderStore)
+// Module 2191 (IntlLoaderStore)
 import intl2 from "intl" /* 1112 */;
-import formatjs from "formatjs" /* 4793 */;
-import moment from "moment" /* 4824 */;
+import formatjs from "formatjs" /* 4794 */;
+import moment from "moment" /* 4825 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_2027 from "module_2027" /* 2027 */;
-import module_1258 from "module_1258" /* 1258 */;
+import module_2028 from "module_2028" /* 2028 */;
+import module_1259 from "module_1259" /* 1259 */;
 import size from "module_2" /* 2 */;
 
 let c0, c2, c3, c4, state;
@@ -330,21 +330,21 @@ obj = function _setMomentLocale() {
   });
   return obj(...arguments);
 };
-const withEqualityFn = module_1258.createWithEqualityFn((arg0, arg1) => {
+const withEqualityFn = module_1259.createWithEqualityFn((arg0, arg1) => {
   let closure_0 = arg0;
   let closure_1 = arg1;
   obj = {
     isLoading: false,
     inProgressLocale: "y",
-    error: "backgroundColor",
-    localeData: "ref",
+    error: "code",
+    localeData: "add",
     setLoadingStarted(inProgressLocale) {
       obj = { isLoading: true, inProgressLocale };
       return closure_0(obj);
     },
     setLoadingSucceeded(arg0) {
       if (closure_1().inProgressLocale === arg0) {
-        closure_0({ isLoading: false, inProgressLocale: "fileFinishedImporting", error: "AnalyticEvents" });
+        closure_0({ isLoading: false, inProgressLocale: "fileFinishedImporting", error: "t" });
       }
     },
     setLoadingFailed(error, arg1) {

@@ -1,15 +1,15 @@
 // Module ID: 9030
 // Function ID: 9031
 // Name: ForumPostUnreadCountStore
-// Dependencies: [6951, 4892, 6932, 504, 38, 572, 2]
+// Dependencies: [6952, 4893, 6933, 504, 38, 572, 2]
 
 // Module 9030 (ForumPostUnreadCountStore)
 import _modDef38 from "module_38" /* 38 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6951 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6952 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
 import size from "module_2" /* 2 */;
 
 let closure_5;

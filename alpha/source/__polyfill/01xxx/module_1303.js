@@ -1,10 +1,15 @@
 // Module ID: 1303
 // Function ID: 1304
-// Dependencies: [1304]
+// Dependencies: []
 
 // Module 1303
-import _mod1304 from "module_1304" /* 1304 */;
+let getPrototypeOf = typeof Reflect !== "undefined";
+if (typeof Reflect !== "undefined") {
+  const _Reflect = Reflect;
+  getPrototypeOf = Reflect.getPrototypeOf;
+}
+if (!getPrototypeOf) {
+  getPrototypeOf = null;
+}
 
-_mod1304.getPrototypeOf || null;
-
-export default _mod1304.getPrototypeOf || null;
+export default getPrototypeOf;

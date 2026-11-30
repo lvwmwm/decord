@@ -1,20 +1,20 @@
 // Module ID: 9737
 // Function ID: 9738
 // Name: EmojiPickerPremiumSearchUpsell
-// Dependencies: [19, 1387, 1071, 1389, 21, 5043, 1256, 9587, 9653, 9598, 9634, 2174, 9738, 1112, 9638, 575, 2]
+// Dependencies: [19, 1388, 1071, 1390, 21, 5044, 1257, 9587, 9653, 9598, 9634, 2175, 9738, 1112, 9638, 575, 2]
 // Exports: useEmojiPickerPremiumSearchUpsellClick, useEmojiPickerPremiumSearchUpsellViewed
 
 // Module 9737 (EmojiPickerPremiumSearchUpsell)
 import Fragment from "Fragment" /* 21 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
 import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 9634 */;
 import PremiumExpressionPickerSearchUpsellDefault from "PremiumExpressionPickerSearchUpsell" /* 9738 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import createStyles from "createStyles" /* 5043 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -92,7 +92,7 @@ const memoResult = react.memo(function EmojiPickerListPremiumSearchUpsell(guildI
     const formatToPlainString = intl.formatToPlainString;
     let obj2 = { planName: tmp2Result.getTierDisplayNameByPlanId(PREMIUM_MONTH_TIER_0.PREMIUM_MONTH_TIER_0) };
     const kWBwlJ = tmp2(1112).t.kWBwlJ;
-    tmp2Result = onPress(2174);
+    tmp2Result = onPress(2175);
     formatToPlainStringResult = formatToPlainString(kWBwlJ, obj2);
   } else {
     formatToPlainStringResult = intl.string(tmp2(1112).t["5t3lw+"]);

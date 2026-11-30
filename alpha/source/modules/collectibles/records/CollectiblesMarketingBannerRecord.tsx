@@ -1,10 +1,10 @@
-// Module ID: 6337
-// Function ID: 6338
+// Module ID: 6338
+// Function ID: 6339
 // Name: CollectiblesMarketingBannerRecord
-// Dependencies: [6336, 2]
+// Dependencies: [6337, 2]
 
-// Module 6337 (CollectiblesMarketingBannerRecord)
-import CollectiblesMarketingType from "CollectiblesMarketingType" /* 6336 */;
+// Module 6338 (CollectiblesMarketingBannerRecord)
+import CollectiblesMarketingType from "CollectiblesMarketingType" /* 6337 */;
 import size from "module_2" /* 2 */;
 
 class CollectiblesMarketingBannerRecord {

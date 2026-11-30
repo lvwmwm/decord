@@ -1,7 +1,7 @@
 // Module ID: 10253
 // Function ID: 10254
 // Name: useEmbeddedActivityBackground
-// Dependencies: [32, 19, 7651, 2]
+// Dependencies: [32, 19, 7652, 2]
 // Exports: default
 
 // Module 10253 (useEmbeddedActivityBackground)

@@ -1,7 +1,7 @@
 // Module ID: 19816
 // Function ID: 19817
 // Name: NewUserManager
-// Dependencies: [5, 7306, 7462, 1387, 5848, 13708, 1071, 13762, 19817, 13678, 13707, 1091, 10430, 572, 7475, 13685, 13793, 2]
+// Dependencies: [5, 7307, 7463, 1388, 5849, 13708, 1071, 13762, 19817, 13678, 13707, 1091, 10430, 572, 7476, 13685, 13793, 2]
 
 // Module 19816 (NewUserManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -14,11 +14,11 @@ import NUFConstants from "NUFConstants" /* 13708 */;
 import HubConstants from "HubConstants" /* 13762 */;
 import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 19817 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import PhoneStore from "PhoneStore" /* 7306 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7462 */;
-import UserStore from "UserStore" /* 1387 */;
-import NewUserStore from "NewUserStore" /* 5848 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import PhoneStore from "PhoneStore" /* 7307 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7463 */;
+import UserStore from "UserStore" /* 1388 */;
+import NewUserStore from "NewUserStore" /* 5849 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 const NewUserTypes = NUFConstants.NewUserTypes;

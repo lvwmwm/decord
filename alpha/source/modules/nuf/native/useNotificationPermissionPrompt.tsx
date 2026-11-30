@@ -1,15 +1,15 @@
 // Module ID: 18388
 // Function ID: 18389
 // Name: useNotificationPermissionPrompt
-// Dependencies: [19, 4885, 5849, 4886, 13390, 504, 4888, 13398, 18389, 18391, 2]
+// Dependencies: [19, 4886, 5850, 4887, 13390, 504, 4889, 13398, 18389, 18391, 2]
 // Exports: default
 
 // Module 18388 (useNotificationPermissionPrompt)
 import NotificationUtilsDefault from "NotificationUtils" /* 13398 */;
 import react from "react" /* 19 */;
-import LoginRequiredActionStore from "LoginRequiredActionStore" /* 4885 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 4886 */;
+import LoginRequiredActionStore from "LoginRequiredActionStore" /* 4886 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 4887 */;
 import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13390 */;
 import size from "module_2" /* 2 */;
 

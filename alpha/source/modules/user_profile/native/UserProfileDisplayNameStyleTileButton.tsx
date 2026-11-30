@@ -1,18 +1,18 @@
 // Module ID: 16165
 // Function ID: 16166
 // Name: UserProfileDisplayNameStyleTileButton
-// Dependencies: [19, 17, 5044, 6376, 21, 5043, 575, 504, 6375, 4868, 6152, 1112, 16166, 9810, 9811, 6156, 2]
+// Dependencies: [19, 17, 5045, 6377, 21, 5044, 575, 504, 6376, 4869, 6153, 1112, 16166, 9810, 9811, 6157, 2]
 // Exports: default
 
 // Module 16165 (UserProfileDisplayNameStyleTileButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 6375 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 6376 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6376 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -54,10 +54,10 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
   let obj2 = user(504);
   const items1 = [AccessibilityStore];
   const stateFromStores = obj2.useStateFromStores(items1, () => useReducedMotion.useReducedMotion);
-  const GifAutoPlay = user(4868).GifAutoPlay;
+  const GifAutoPlay = user(4869).GifAutoPlay;
   const setting = GifAutoPlay.useSetting();
   const obj3 = { accessibilityRole: "button", accessibilityLabel: intl.string(user(1112).t.lsjENp), accessibilityValue: obj4, accessibilityHint: intl2.string(user(1112).t["4lAcxv"]), onPress, style: tmp.button, children: null };
-  const PressableHighlight = user(6152).PressableHighlight;
+  const PressableHighlight = user(6153).PressableHighlight;
   intl = user(1112).intl;
   obj4 = { text: obj5.getDisplayNameStyleAccessibleValue(displayNameStyles) };
   obj5 = user(16166);
@@ -73,7 +73,7 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
     }
     obj7.effectDisplayType = STATIC;
     obj6.children = closure_6(tmp10, obj7);
-    const items2 = [closure_6(tmp9, obj6), closure_6(user(6156).TableRowArrow, {})];
+    const items2 = [closure_6(tmp9, obj6), closure_6(user(6157).TableRowArrow, {})];
     obj3.children = items2;
     return tmp7(PressableHighlight, obj3);
   }

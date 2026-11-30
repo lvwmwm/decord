@@ -1,12 +1,12 @@
 // Module ID: 18171
 // Function ID: 18172
 // Name: PrivateProfileAbstractUI
-// Dependencies: [19, 21, 18172, 18173, 18174, 7261, 5730, 2]
+// Dependencies: [19, 21, 18172, 18173, 18174, 7262, 5731, 2]
 // Exports: PrivateProfileAbstractUI
 
 // Module 18171 (PrivateProfileAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef18172 from "module_18172" /* 18172 */;
 import _modDef18173 from "module_18173" /* 18173 */;
 import _modDef18174 from "module_18174" /* 18174 */;

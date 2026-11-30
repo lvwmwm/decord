@@ -1,7 +1,7 @@
 // Module ID: 17538
 // Function ID: 17539
 // Name: CollectiblesShopCardsGrid
-// Dependencies: [19, 17, 6311, 21, 5043, 11213, 11216, 17537, 12, 2]
+// Dependencies: [19, 17, 6312, 21, 5044, 11213, 11216, 17537, 12, 2]
 // Exports: default
 
 // Module 17538 (CollectiblesShopCardsGrid)
@@ -10,9 +10,9 @@ import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 11213 */;
 import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 11216 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6311 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6312 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const CollectiblesShopCardV2Default = CollectiblesShopCardV2;

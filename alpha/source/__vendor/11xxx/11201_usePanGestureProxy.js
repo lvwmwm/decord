@@ -1,12 +1,12 @@
 // Module ID: 11201
 // Function ID: 11202
 // Name: usePanGestureProxy
-// Dependencies: [19, 5303, 11202]
+// Dependencies: [19, 5304, 11202]
 // Exports: usePanGestureProxy
 
 // Module 11201 (usePanGestureProxy)
 import react from "react" /* 19 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
 
 const useMemo = react.useMemo;
 let closure_3 = { code: "(function pnpm_usePanGestureProxyTs1(e){let[userDefinedConflictGestures]=this.__closure;if(userDefinedConflictGestures.onBegin)userDefinedConflictGestures.onBegin(e);})" };
@@ -47,7 +47,7 @@ export const usePanGestureProxy = (onConfigurePanGesture) => {
     const Gesture = LegacyBaseButton.Gesture;
     const PanResult = Gesture.Pan();
     const withTestIdResult = PanResult.withTestId("rnrc-gesture-handler");
-    let obj = { onBegin: "next", onStart: "code", onUpdate: "match", onEnd: "category", onFinalize: "isArray" };
+    let obj = { onBegin: "t", onStart: "code", onUpdate: "fill", onEnd: "user", onFinalize: "fill" };
     withTestIdResult.onBegin = (onBegin) => {
       obj.onBegin = onBegin;
       return withTestIdResult;

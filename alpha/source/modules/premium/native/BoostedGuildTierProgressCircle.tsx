@@ -1,13 +1,13 @@
 // Module ID: 13976
 // Function ID: 13977
 // Name: BoostedGuildTierProgressCircle
-// Dependencies: [19, 17, 1071, 21, 5043, 575, 13977, 13981, 13982, 13983, 10371, 5730, 10365, 13593, 5634, 2]
+// Dependencies: [19, 17, 1071, 21, 5044, 575, 13977, 13981, 13982, 13983, 10371, 5731, 10365, 13593, 5635, 2]
 // Exports: default
 
 // Module 13976 (BoostedGuildTierProgressCircle)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import GuildBoostingUtils from "GuildBoostingUtils" /* 10365 */;
 import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 10371 */;
 import ProgressCircleDefault from "ProgressCircle" /* 13593 */;
@@ -15,7 +15,7 @@ import Tier048Px from "Tier048Px" /* 13977 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -85,7 +85,7 @@ export default function BoostedGuildTierProgressCircle(arg0) {
       const obj5 = { source: tmp2Result4, style: tmp.guildTierIcon, accessibilityElementsHidden: true, importantForAccessibility: "no" };
       const items = [metroRequire(tmp12, obj5), ];
       const obj6 = { style: tmp.guildTierName, variant: "body-xs/semibold", color: "interactive-text-active", children: tmp19Result.getTierName(guild.premiumTier) };
-      const Text = tmp19(5634).Text;
+      const Text = tmp19(5635).Text;
       tmp19Result = GuildBoostingUtils;
       items[1] = metroRequire(Text, obj6);
       obj4.children = items;

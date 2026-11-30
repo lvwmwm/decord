@@ -1,15 +1,15 @@
 // Module ID: 18559
 // Function ID: 18560
 // Name: ConjureLinkedAppsTab
-// Dependencies: [19, 6934, 21, 6144, 5257, 18560, 6052, 1112, 4245, 6115, 575, 5634, 18561, 18562, 6140, 2]
+// Dependencies: [19, 6935, 21, 6145, 5258, 18560, 6053, 1112, 4246, 6116, 575, 5635, 18561, 18562, 6141, 2]
 // Exports: default
 
 // Module 18559 (ConjureLinkedAppsTab)
 import intl4 from "intl" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5257 */;
-import AlertModal from "AlertModal" /* 6052 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5258 */;
+import AlertModal from "AlertModal" /* 6053 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 import ConjureLinkedAppBuildSheetDefault from "ConjureLinkedAppBuildSheet" /* 18560 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -104,13 +104,13 @@ export default function ConjureLinkedAppsTab(linkedApps) {
   const saved = linkedApps.saved;
   let obj = { spacing: onOpenSettings(575).space.PX_24, children: items1 };
   const tmp4 = onOpenSettings;
-  let Stack = linkedApps(6115).Stack;
+  let Stack = linkedApps(6116).Stack;
   let tmpResult = null;
   if (callers.length > 0) {
     let obj2 = { spacing: tmp4(575).space.PX_16, children: items };
-    const Stack2 = tmp2(6115).Stack;
-    let obj3 = { variant: "body-xs/semibold", color: "text-muted", accessibilityRole: "header", children: intl.formatToPlainString(tmp4(4245).uLPdNT, obj4) };
-    const Text = tmp2(5634).Text;
+    const Stack2 = tmp2(6116).Stack;
+    let obj3 = { variant: "body-xs/semibold", color: "text-muted", accessibilityRole: "header", children: intl.formatToPlainString(tmp4(4246).uLPdNT, obj4) };
+    const Text = tmp2(5635).Text;
     intl = tmp2(1112).intl;
     obj4 = { name: linkedApps.name };
     items = [
@@ -179,9 +179,9 @@ export default function ConjureLinkedAppsTab(linkedApps) {
               const showConfirmModal = tmp.showConfirmModal;
               const obj = {
                 key: "ConjureRemoveLinkedApp-" + project_id,
-                title: intl.formatToPlainString(_modDef4245.zSfIvv, obj2),
-                content: intl2.formatToPlainString(_modDef4245["7TX+mR"], obj3),
-                confirmText: intl3.string(_modDef4245.vDZEGQ),
+                title: intl.formatToPlainString(_modDef4246.zSfIvv, obj2),
+                content: intl2.formatToPlainString(_modDef4246["7TX+mR"], obj3),
+                confirmText: intl3.string(_modDef4246.vDZEGQ),
                 variant: "destructive",
                 onConfirm() {
                   return closure_2_5(closure_0);
@@ -218,10 +218,10 @@ export default function ConjureLinkedAppsTab(linkedApps) {
   let tmpResult2 = null;
   if (targets.length > 0) {
     let obj5 = { spacing: tmp4(575).space.PX_16, children: items2 };
-    const Stack3 = tmp2(6115).Stack;
+    const Stack3 = tmp2(6116).Stack;
     let tmp8 = c4;
-    let obj6 = { variant: "body-xs/semibold", color: "text-muted", accessibilityRole: "header", children: intl2.formatToPlainString(tmp4(4245).L3Bf1s, obj7) };
-    const Text2 = tmp2(5634).Text;
+    let obj6 = { variant: "body-xs/semibold", color: "text-muted", accessibilityRole: "header", children: intl2.formatToPlainString(tmp4(4246).L3Bf1s, obj7) };
+    const Text2 = tmp2(5635).Text;
     intl2 = tmp2(1112).intl;
     obj7 = { name: linkedApps.name };
     items2 = [
@@ -292,7 +292,7 @@ export default function ConjureLinkedAppsTab(linkedApps) {
   if (failed) {
     let tmp10 = c4;
     let str = "text-muted";
-    const Text3 = tmp2(5634).Text;
+    const Text3 = tmp2(5635).Text;
     if (failed) {
       str = "text-feedback-critical";
     }
@@ -307,7 +307,7 @@ export default function ConjureLinkedAppsTab(linkedApps) {
     }
     let intl3 = tmp2(1112).intl;
     string = intl3.string;
-    tmp4Result = tmp4(4245);
+    tmp4Result = tmp4(4246);
     tmp10Result = tmp10(Text3, obj8);
   } else {
     tmp10Result = null;

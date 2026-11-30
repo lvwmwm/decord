@@ -1,21 +1,21 @@
 // Module ID: 11740
 // Function ID: 11741
 // Name: ForLaterCardActionButtons
-// Dependencies: [19, 17, 21, 5043, 5257, 11741, 2120, 11734, 11743, 1112, 11744, 7247, 11746, 9625, 9068, 7944, 7746, 2]
+// Dependencies: [19, 17, 21, 5044, 5258, 11741, 2121, 11734, 11743, 1112, 11744, 7248, 11746, 9625, 9068, 7945, 7747, 2]
 // Exports: default, useForLaterCardMenuItems
 
 // Module 11740 (ForLaterCardActionButtons)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7746 */;
-import IconButton2 from "IconButton" /* 7944 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7747 */;
+import IconButton2 from "IconButton" /* 7945 */;
 import ContextMenu from "ContextMenu" /* 9068 */;
 import SavedMessageHelpers from "SavedMessageHelpers" /* 11734 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -87,7 +87,7 @@ export function useForLaterCardMenuItems(savedMessage) {
   }
   let obj2 = {
     label: string(SvXS1Z),
-    IconComponent: tmp2(7247).XSmallIcon,
+    IconComponent: tmp2(7248).XSmallIcon,
     action() {
       const obj = SavedMessageHelpers;
       return obj.removeSavedMessage(savedMessage.saveData);

@@ -1,23 +1,23 @@
 // Module ID: 12094
 // Function ID: 12095
 // Name: GuildChannelUserList
-// Dependencies: [32, 19, 17, 7653, 4892, 4955, 4914, 4946, 1387, 1071, 21, 8948, 504, 11073, 6990, 550, 12095, 6379, 7405, 4980, 12097, 8527, 6807, 5099, 1112, 6133, 575, 7406, 11356, 2]
+// Dependencies: [32, 19, 17, 7654, 4893, 4956, 4915, 4947, 1388, 1071, 21, 8948, 504, 11073, 6991, 550, 12095, 6380, 7406, 4981, 12097, 8528, 6808, 5100, 1112, 6134, 575, 7407, 11356, 2]
 
 // Module 12094 (GuildChannelUserList)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1112 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4980 */;
-import UserUtilsDefault from "UserUtils" /* 5099 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6133 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
+import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelMemberStore_mod from "ChannelMemberStore" /* 7653 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelMemberStore_mod from "ChannelMemberStore" /* 7654 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

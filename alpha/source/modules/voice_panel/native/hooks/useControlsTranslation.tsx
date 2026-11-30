@@ -1,12 +1,12 @@
 // Module ID: 19585
 // Function ID: 19586
 // Name: useControlsTranslation
-// Dependencies: [19, 11792, 11795, 11791, 1654, 5644, 2]
+// Dependencies: [19, 11792, 11795, 11791, 1655, 5645, 2]
 // Exports: default
 
 // Module 19585 (useControlsTranslation)
-import _mod1654 from "module_1654" /* 1654 */;
-import spring_spring from "spring/spring" /* 5644 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import spring_spring from "spring/spring" /* 5645 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11792 */;
 import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11795 */;
@@ -27,7 +27,7 @@ export default function useControlsTranslation(arg0, arg1, arg2) {
   let tmp7;
   let tmp8;
   const useReducedMotion = react.useContext(VoicePanelStateContextDefault).useReducedMotion;
-  let tmp = _mod1654;
+  let tmp = _mod1655;
   let items = [closure_6, , , , , , ];
   const useAnimatedStyle = tmp.useAnimatedStyle;
   items[1] = spring_spring.withSpring;

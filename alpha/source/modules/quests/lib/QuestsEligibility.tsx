@@ -1,11 +1,11 @@
 // Module ID: 9895
 // Function ID: 9896
 // Name: QuestsEligibility
-// Dependencies: [1626, 2]
+// Dependencies: [1627, 2]
 // Exports: getIsEligibleForQuests
 
 // Module 9895 (QuestsEligibility)
-import MetaQuestUtils from "MetaQuestUtils" /* 1626 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/lib/QuestsEligibility.tsx");

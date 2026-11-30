@@ -1,17 +1,17 @@
 // Module ID: 19555
 // Function ID: 19556
 // Name: VoicePanelDismissableContent
-// Dependencies: [32, 19, 6933, 11792, 5693, 21, 19556, 2120, 11791, 1654, 1707, 4876, 11077, 11078, 2]
+// Dependencies: [32, 19, 6934, 11792, 5694, 21, 19556, 2121, 11791, 1655, 1708, 4877, 11077, 11078, 2]
 
 // Module 19555 (VoicePanelDismissableContent)
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import CallConstants from "CallConstants" /* 5693 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import CallConstants from "CallConstants" /* 5694 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11792 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
@@ -54,7 +54,7 @@ const memoResult = react.memo(function VoicePanelDismissibleContent() {
   let c1;
   let c2;
   [tmp9, tmp10, tmp11, tmp12] = items1;
-  const tmp8 = channelId(1654);
+  const tmp8 = channelId(1655);
   class VoicePanelDismissableContentTsx1 {
     constructor() {
       let tmp;
@@ -75,7 +75,7 @@ const memoResult = react.memo(function VoicePanelDismissibleContent() {
   VoicePanelDismissableContentTsx1.__initData = tmp9;
   const items3 = [closure_11, , ];
   const useAnimatedReaction = tmp8.useAnimatedReaction;
-  items3[1] = channelId(1707).scheduleOnRN;
+  items3[1] = channelId(1708).scheduleOnRN;
   items3[2] = callback;
   c0 = undefined;
   c1 = undefined;
@@ -93,7 +93,7 @@ const memoResult = react.memo(function VoicePanelDismissibleContent() {
   VoicePanelDismissableContentTsx2.__initData = tmp13;
   const animatedReaction = useAnimatedReaction(VoicePanelDismissableContentTsx1, VoicePanelDismissableContentTsx2);
   if (first) {
-    const items5 = [channelId(4876).DismissibleContent.ACTIVITIES_MOBILE_PIP_FAB_NUX];
+    const items5 = [channelId(4877).DismissibleContent.ACTIVITIES_MOBILE_PIP_FAB_NUX];
     items6 = items5;
   } else {
     items6 = [];

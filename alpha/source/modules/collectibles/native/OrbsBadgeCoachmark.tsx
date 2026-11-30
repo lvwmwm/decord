@@ -1,18 +1,18 @@
 // Module ID: 9854
 // Function ID: 9855
 // Name: OrbsBadgeCoachmark
-// Dependencies: [19, 17, 21, 5043, 5730, 9855, 1112, 5220, 9569, 2]
+// Dependencies: [19, 17, 21, 5044, 5731, 9855, 1112, 5221, 9569, 2]
 // Exports: default, useOrbsBadgeCoachmark
 
 // Module 9854 (OrbsBadgeCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import useCoachmark from "useCoachmark" /* 9569 */;
 import _modDef9855 from "module_9855" /* 9855 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 function OrbsBadgeCoachmarkImg() {

@@ -1,12 +1,12 @@
 // Module ID: 14920
 // Function ID: 14921
 // Name: getActivityHeader
-// Dependencies: [1071, 14921, 14922, 6015, 1112, 14924, 14925, 11380, 2]
+// Dependencies: [1071, 14921, 14922, 6016, 1112, 14924, 14925, 11380, 2]
 // Exports: default
 
 // Module 14920 (getActivityHeader)
 import Constants from "Constants" /* 1071 */;
-import ActivityTypes from "ActivityTypes" /* 6015 */;
+import ActivityTypes from "ActivityTypes" /* 6016 */;
 import parseProviderRouteHeadlessSessionIdDefault from "parseProviderRouteHeadlessSessionId" /* 14921 */;
 import getActivityPlatformDefault from "getActivityPlatform" /* 14922 */;
 import isOnMetaHorizonDefault from "isOnMetaHorizon" /* 14924 */;

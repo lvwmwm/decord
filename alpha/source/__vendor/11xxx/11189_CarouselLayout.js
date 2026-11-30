@@ -1,12 +1,12 @@
 // Module ID: 11189
 // Function ID: 11190
 // Name: CarouselLayout
-// Dependencies: [19, 17, 21, 11188, 11183, 11190, 1654, 11195, 11196, 11181, 11199, 5303, 11200, 11203]
+// Dependencies: [19, 17, 21, 11188, 11183, 11190, 1655, 11195, 11196, 11181, 11199, 5304, 11200, 11203]
 
 // Module 11189 (CarouselLayout)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _mod1654 from "module_1654" /* 1654 */;
+import _mod1655 from "module_1655" /* 1655 */;
 import convertToSharedIndex from "convertToSharedIndex" /* 11181 */;
 import react from "react" /* 19 */;
 
@@ -114,13 +114,13 @@ const forwardRefResult = react.forwardRef((arg0, ref) => {
     fixedDirection,
     duration: scrollAnimationDuration,
     onScrollEnd() {
-      const obj = _mod1654;
+      const obj = _mod1655;
       return obj.runOnJS(callback)();
     },
     onScrollStart() {
       let tmp2 = onScrollStart;
       if (tmp2) {
-        const obj = _mod1654;
+        const obj = _mod1655;
         tmp2 = obj.runOnJS(tmp)();
       }
       return tmp2;

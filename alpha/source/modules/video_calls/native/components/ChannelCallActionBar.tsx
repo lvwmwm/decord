@@ -1,19 +1,19 @@
 // Module ID: 10351
 // Function ID: 10352
 // Name: ChannelCallActionBar
-// Dependencies: [19, 17, 4891, 6933, 5852, 6813, 502, 2132, 10024, 5693, 5855, 21, 5043, 10033, 10352, 504, 8640, 6811, 10353, 8637, 10046, 10034, 1112, 10355, 10356, 10014, 10385, 10386, 6129, 8420, 6816, 10002, 10387, 10042, 10388, 6379, 6380, 10037, 10389, 10503, 10531, 2]
+// Dependencies: [19, 17, 4892, 6934, 5853, 6814, 502, 2133, 10024, 5694, 5856, 21, 5044, 10033, 10352, 504, 8641, 6812, 10353, 8638, 10046, 10034, 1112, 10355, 10356, 10014, 10385, 10386, 6130, 8421, 6817, 10002, 10387, 10042, 10388, 6380, 6381, 10037, 10389, 10503, 10531, 2]
 // Exports: default, useActionBarPrimaryButton, useActionBarSecondButtons
 
 // Module 10351 (ChannelCallActionBar)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1112 */;
-import CallConstants from "CallConstants" /* 5693 */;
-import Constants from "Constants" /* 5855 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6129 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 6379 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
-import StreamActionCreators from "StreamActionCreators" /* 8420 */;
-import CallsUtils from "CallsUtils" /* 8637 */;
+import CallConstants from "CallConstants" /* 5694 */;
+import Constants from "Constants" /* 5856 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6130 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 6380 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
+import StreamActionCreators from "StreamActionCreators" /* 8421 */;
+import CallsUtils from "CallsUtils" /* 8638 */;
 import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10002 */;
 import VoiceChatHooks from "VoiceChatHooks" /* 10014 */;
 import useActionBarHeight from "useActionBarHeight" /* 10033 */;
@@ -28,15 +28,15 @@ import AssetRegistryDefault2 from "AssetRegistry" /* 10386 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 10387 */;
 import ChannelCallMicButton from "ChannelCallMicButton" /* 10503 */;
 import react from "react" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
-import GameConsoleStore from "GameConsoleStore" /* 5852 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+import GameConsoleStore from "GameConsoleStore" /* 5853 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
 import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10024 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -409,7 +409,7 @@ export default function ChannelCallActionBar(arg0) {
     END_REMOTE = tmp6[tmp7.END_ACTIVITY] ? tmp7.END_ACTIVITY : tmp7.END_CALL;
   }
   const tmp2Result = useAnalyticsLocationsDefault;
-  const analyticsLocations = tmp2Result(tmp2(6380).CHANNEL_CALL_ACTION_BAR).analyticsLocations;
+  const analyticsLocations = tmp2Result(tmp2(6381).CHANNEL_CALL_ACTION_BAR).analyticsLocations;
   const obj = useIsFiveButtonLayout;
   const isFiveButtonLayout = obj.useIsFiveButtonLayout(channel.id);
   const obj2 = { value: analyticsLocations, children: closure_15(tmp12, obj3) };

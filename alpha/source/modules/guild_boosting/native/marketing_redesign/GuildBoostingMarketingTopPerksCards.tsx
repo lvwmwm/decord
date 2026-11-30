@@ -1,23 +1,23 @@
 // Module ID: 14811
 // Function ID: 14812
 // Name: GuildBoostingMarketingTopPerksCards
-// Dependencies: [19, 17, 5044, 21, 5043, 575, 1112, 5730, 14812, 5628, 14813, 14814, 5634, 13563, 2]
+// Dependencies: [19, 17, 5045, 21, 5044, 575, 1112, 5731, 14812, 5629, 14813, 14814, 5635, 13563, 2]
 // Exports: default
 
 // Module 14811 (GuildBoostingMarketingTopPerksCards)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import LottieAnimationViewDefault from "LottieAnimationView" /* 5628 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import LottieAnimationViewDefault from "LottieAnimationView" /* 5629 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import AssetRegistryDefault from "AssetRegistry" /* 14812 */;
 import AssetRegistry from "AssetRegistry" /* 14813 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 14814 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

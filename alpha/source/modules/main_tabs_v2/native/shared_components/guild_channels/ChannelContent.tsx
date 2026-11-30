@@ -1,20 +1,20 @@
 // Module ID: 18997
 // Function ID: 18998
 // Name: ChannelContent
-// Dependencies: [19, 17, 6123, 6168, 21, 5043, 1379, 10645, 7128, 18998, 7161, 7942, 17861, 5634, 2]
+// Dependencies: [19, 17, 6124, 6169, 21, 5044, 1380, 10645, 7129, 18998, 7162, 7943, 17861, 5635, 2]
 // Exports: renderChannelContent
 
 // Module 18997 (ChannelContent)
 import react_native from "react-native" /* 17 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6123 */;
-import ReadStateConstants from "ReadStateConstants" /* 6168 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 7128 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6124 */;
+import ReadStateConstants from "ReadStateConstants" /* 6169 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 7129 */;
 import ChannelListLayout from "ChannelListLayout" /* 10645 */;
 import guild_channels_ChannelTitleDefault from "guild_channels/ChannelTitle" /* 18998 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1379 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -99,12 +99,12 @@ function ChannelContentComponent(arg0) {
     items2[1] = obj8;
     if (tmp10Result) {
       const obj9 = { size: "xxs", color: "icon-muted", style: tmp.channelTraitIcon };
-      tmp10Result = tmp10(tmp2(7161).LockIcon, obj9);
+      tmp10Result = tmp10(tmp2(7162).LockIcon, obj9);
     }
     items3 = [tmp10Result, , ];
     if (isNSFWResult) {
       const obj10 = { size: "xxs", color: "icon-muted", style: tmp.channelTraitIcon };
-      isNSFWResult = tmp10(tmp2(7942).WarningIcon, obj10);
+      isNSFWResult = tmp10(tmp2(7943).WarningIcon, obj10);
     }
     items3[1] = isNSFWResult;
     if (isSubscriptionGated) {
@@ -138,7 +138,7 @@ function ChannelContentComponent(arg0) {
   const obj15 = { style: tmp10Result6 ? tmp.rightContentAbsolute : tmp.rightBox, children: items7 };
   if (tmp10Result5) {
     const obj16 = { variant: "body-xs/medium", color: "text-muted", style: { marginLeft: "auto" }, maxFontSizeMultiplier: 1.75, children: lastMessageTimestampString };
-    tmp10Result5 = tmp10(tmp2(5634).Text, obj16);
+    tmp10Result5 = tmp10(tmp2(5635).Text, obj16);
   }
   items7 = [tmp10Result5, , ];
   const items8 = [{ alignItems: "center", paddingLeft: 4 }, ];

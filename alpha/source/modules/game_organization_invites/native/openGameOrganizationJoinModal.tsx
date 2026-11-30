@@ -1,7 +1,7 @@
 // Module ID: 12333
 // Function ID: 12334
 // Name: openGameOrganizationJoinModal
-// Dependencies: [5, 11927, 12334, 12338, 6130, 12341, 2120, 2]
+// Dependencies: [5, 11927, 12334, 12338, 6131, 12341, 2121, 2]
 // Exports: default
 
 // Module 12333 (openGameOrganizationJoinModal)

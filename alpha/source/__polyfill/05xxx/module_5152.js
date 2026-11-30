@@ -1,26 +1,26 @@
 // Module ID: 5152
 // Function ID: 5153
-// Dependencies: [32, 5135, 5148]
-// Exports: useRiveEnum
+// Dependencies: [32, 5136, 5149]
+// Exports: useRiveBoolean
 
 // Module 5152
-import react from "react" /* 5135 */;
-import _mod5148 from "module_5148" /* 5148 */;
+import react from "react" /* 5136 */;
+import _mod5149 from "module_5149" /* 5149 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 
-function getEnumProperty(enumProperty, arg1) {
-  return enumProperty.enumProperty(arg1);
+function getBooleanProperty(booleanProperty, arg1) {
+  return booleanProperty.booleanProperty(arg1);
 }
 
-export function useRiveEnum(device, instance) {
+export function useRiveBoolean(reducedMotion, instance) {
   let tmp3;
   let tmp4;
   let tmp5;
   const obj = react;
   const cResult = obj.c(4);
-  const obj2 = _mod5148;
-  [tmp3, tmp4, tmp5] = obj2.useRiveProperty(instance, device, getEnumProperty);
-  _slicedToArray(obj2.useRiveProperty(instance, device, getEnumProperty), 3);
+  const obj2 = _mod5149;
+  [tmp3, tmp4, tmp5] = obj2.useRiveProperty(instance, reducedMotion, getBooleanProperty);
+  _slicedToArray(obj2.useRiveProperty(instance, reducedMotion, getBooleanProperty), 3);
   if (cResult[0] === tmp5) {
     if (cResult[1] === tmp4) {
       let tmp6;

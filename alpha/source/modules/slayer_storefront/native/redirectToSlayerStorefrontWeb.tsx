@@ -1,7 +1,7 @@
 // Module ID: 11660
 // Function ID: 11661
 // Name: redirectToSlayerStorefrontWeb
-// Dependencies: [5, 1071, 3, 5725, 1112, 11641, 4856, 2]
+// Dependencies: [5, 1071, 3, 5726, 1112, 11641, 4857, 2]
 // Exports: default
 
 // Module 11660 (redirectToSlayerStorefrontWeb)

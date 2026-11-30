@@ -1,7 +1,7 @@
 // Module ID: 12064
 // Function ID: 12065
 // Name: ConnectionsRoleActionCreators
-// Dependencies: [5, 1071, 1285, 572, 7487, 2]
+// Dependencies: [5, 1071, 1286, 572, 7488, 2]
 // Exports: fetchRoleConnectionsConfiguration, fetchUserApplicationRoleConnections, putRoleConnectionsConfigurations
 
 // Module 12064 (ConnectionsRoleActionCreators)

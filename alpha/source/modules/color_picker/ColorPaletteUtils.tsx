@@ -1,10 +1,10 @@
-// Module ID: 1399
-// Function ID: 1400
+// Module ID: 1400
+// Function ID: 1401
 // Name: ColorPaletteUtils
 // Dependencies: [2]
 // Exports: getPresetPalettesWithCustom, isCustomColorPalette
 
-// Module 1399 (ColorPaletteUtils)
+// Module 1400 (ColorPaletteUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/color_picker/ColorPaletteUtils.tsx");

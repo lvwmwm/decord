@@ -1,7 +1,7 @@
 // Module ID: 17817
 // Function ID: 17818
 // Name: HappeningNowCardUnifiedVC
-// Dependencies: [19, 4891, 6813, 4985, 21, 17818, 17830, 17831, 563, 17808, 2]
+// Dependencies: [19, 4892, 6814, 4986, 21, 17818, 17830, 17831, 563, 17808, 2]
 // Exports: default, useCallActivityData
 
 // Module 17817 (HappeningNowCardUnifiedVC)
@@ -11,9 +11,9 @@ import HappeningNowCardActivityDefault from "HappeningNowCardActivity" /* 17818 
 import HappeningNowCardEmbeddedActivityDefault from "HappeningNowCardEmbeddedActivity" /* 17830 */;
 import HappeningNowCardVoiceDefault from "HappeningNowCardVoice" /* 17831 */;
 import react from "react" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

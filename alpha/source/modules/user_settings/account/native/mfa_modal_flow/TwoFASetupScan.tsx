@@ -1,16 +1,16 @@
 // Module ID: 16273
 // Function ID: 16274
 // Name: TwoFASetupScan
-// Dependencies: [32, 19, 21, 5043, 575, 7538, 16271, 16267, 7480, 1186, 1112, 5634, 6152, 2]
+// Dependencies: [32, 19, 21, 5044, 575, 7539, 16271, 16267, 7481, 1187, 1112, 5635, 6153, 2]
 // Exports: default
 
 // Module 16273 (TwoFASetupScan)
 import nativeDefault from "native" /* 575 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -49,24 +49,24 @@ export default function TwoFASetupScan(totpSecret) {
   const twoFASetupStyles = obj.useTwoFASetupStyles();
   const TwoFASetupModalScreen = totpSecret(16267).TwoFASetupModalScreen;
   const obj2 = { bottom: true, style: tmp.container, children: items2 };
-  const SafeAreaPaddingView = totpSecret(7480).SafeAreaPaddingView;
+  const SafeAreaPaddingView = totpSecret(7481).SafeAreaPaddingView;
   const obj3 = { style: items1, children: intl.string(totpSecret(1112).t["hg/+aT"]) };
   items1 = [, ];
   ({ modalHeader: arr2[0], text: arr2[1] } = twoFASetupStyles);
-  const LegacyText = totpSecret(1186).LegacyText;
+  const LegacyText = totpSecret(1187).LegacyText;
   intl = totpSecret(1112).intl;
   items2 = [closure_4(LegacyText, obj3), , , ];
   const obj4 = { style: items3, children: intl2.string(totpSecret(1112).t["UQR+Qy"]) };
   items3 = [, ];
   ({ modalBody: arr4[0], text: arr4[1] } = twoFASetupStyles);
-  const LegacyText2 = totpSecret(1186).LegacyText;
+  const LegacyText2 = totpSecret(1187).LegacyText;
   intl2 = totpSecret(1112).intl;
   items2[1] = closure_4(LegacyText2, obj4);
-  items2[2] = closure_4(totpSecret(5634).Text, { variant: "body-md/semibold", style: { textAlign: "center" }, children: totpSecret });
+  items2[2] = closure_4(totpSecret(5635).Text, { variant: "body-md/semibold", style: { textAlign: "center" }, children: totpSecret });
   const obj5 = { accessibilityRole: "button", onPress: callback, children: closure_4(LegacyText3, obj6) };
-  const PressableOpacity = totpSecret(6152).PressableOpacity;
+  const PressableOpacity = totpSecret(6153).PressableOpacity;
   obj6 = { style: tmp.copy, children: stringResult };
-  LegacyText3 = totpSecret(1186).LegacyText;
+  LegacyText3 = totpSecret(1187).LegacyText;
   const intl3 = totpSecret(1112).intl;
   const string = intl3.string;
   const t = totpSecret(1112).t;

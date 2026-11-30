@@ -1,23 +1,23 @@
 // Module ID: 18460
 // Function ID: 18461
 // Name: ConjureChatScene
-// Dependencies: [5, 32, 19, 17, 2165, 1387, 7693, 7668, 6934, 7706, 6937, 21, 5043, 575, 1501, 18461, 1629, 18462, 1643, 1707, 504, 18463, 7667, 11454, 6971, 18464, 14755, 18466, 18467, 5684, 11472, 7727, 18468, 18469, 11462, 11469, 1654, 18470, 1112, 4245, 9818, 18472, 1495, 8617, 7725, 7689, 18473, 18478, 18511, 18512, 5257, 18513, 11452, 18572, 18578, 18588, 5725, 16710, 18592, 5724, 18594, 18595, 18597, 18611, 18612, 7677, 14072, 14079, 1502, 18613, 18614, 12517, 18617, 18618, 18627, 18628, 18629, 11450, 9703, 18630, 7745, 10593, 5634, 5641, 18631, 18632, 11471, 18536, 18651, 5220, 5219, 7197, 2]
+// Dependencies: [5, 32, 19, 17, 2166, 1388, 7694, 7669, 6935, 7707, 6938, 21, 5044, 575, 1502, 18461, 1630, 18462, 1644, 1708, 504, 18463, 7668, 11454, 6972, 18464, 14755, 18466, 18467, 5685, 11472, 7728, 18468, 18469, 11462, 11469, 1655, 18470, 1112, 4246, 9818, 18472, 1496, 8618, 7726, 7690, 18473, 18478, 18511, 18512, 5258, 18513, 11452, 18572, 18578, 18588, 5726, 16710, 18592, 5725, 18594, 18595, 18597, 18611, 18612, 7678, 14072, 14079, 1503, 18613, 18614, 12517, 18617, 18618, 18627, 18628, 18629, 11450, 9703, 18630, 7746, 10593, 5635, 5642, 18631, 18632, 11471, 18536, 18651, 5221, 5220, 7198, 2]
 // Exports: default
 
 // Module 18460 (ConjureChatScene)
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5219 */;
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5257 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 6934 */;
-import FramesConstants from "FramesConstants" /* 6937 */;
-import useNavigatorBackPressHandler from "useNavigatorBackPressHandler" /* 7197 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7667 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7677 */;
-import ConjureConnectionStore2 from "ConjureConnectionStore" /* 7693 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7725 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5258 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 6935 */;
+import FramesConstants from "FramesConstants" /* 6938 */;
+import useNavigatorBackPressHandler from "useNavigatorBackPressHandler" /* 7198 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7668 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7678 */;
+import ConjureConnectionStore2 from "ConjureConnectionStore" /* 7694 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7726 */;
 import ConjureRemixSheet from "ConjureRemixSheet" /* 11452 */;
 import ConjureRemix from "ConjureRemix" /* 11454 */;
 import restartFrames from "restartFrames" /* 14079 */;
@@ -33,12 +33,12 @@ import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import UserStore from "UserStore" /* 1387 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7668 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7706 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import UserStore from "UserStore" /* 1388 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7669 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7707 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const ConjureRemixSheetDefault = ConjureRemixSheet;
@@ -762,7 +762,7 @@ export default function ConjureChatScene(guildId) {
   const memo3 = obj2.useMemo(() => {
     let intl;
     let items2;
-    const obj = { id: "chat", label: intl.string(_modDef4245["1HH2p9"]), page: null };
+    const obj = { id: "chat", label: intl.string(_modDef4246["1HH2p9"]), page: null };
     intl = intl9.intl;
     const items = [obj];
     if (availability.modes.length > 0) {
@@ -809,7 +809,7 @@ export default function ConjureChatScene(guildId) {
       if (closure_25) {
         tmp3 = c30;
       }
-      let obj = { prefix: tmp3, renderTrailingIcon: fn, menuLabel: intl.string(_modDef4245.I2ucou), onShowMenu: fn2 };
+      let obj = { prefix: tmp3, renderTrailingIcon: fn, menuLabel: intl.string(_modDef4246.I2ucou), onShowMenu: fn2 };
       fn = undefined;
       if (closure_25) {
         if (closure_31) {

@@ -1,11 +1,11 @@
 // Module ID: 17723
 // Function ID: 17724
 // Name: useIsHCaptchaModalOpenTracking
-// Dependencies: [19, 17671, 17672, 17668, 5220, 5219, 2]
+// Dependencies: [19, 17671, 17672, 17668, 5221, 5220, 2]
 // Exports: useIsHCaptchaModalOpenTracking
 
 // Module 17723 (useIsHCaptchaModalOpenTracking)
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
 import RegistrationUIStore from "RegistrationUIStore" /* 17671 */;
 import react from "react" /* 19 */;
 import RegistrationConstants from "RegistrationConstants" /* 17672 */;

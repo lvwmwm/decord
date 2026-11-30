@@ -1,11 +1,11 @@
 // Module ID: 15327
 // Function ID: 15328
 // Name: useIsServerThemeAvailableForGuild
-// Dependencies: [13493, 5246, 2]
+// Dependencies: [13493, 5247, 2]
 // Exports: default
 
 // Module 15327 (useIsServerThemeAvailableForGuild)
-import GuildThemeResolver from "GuildThemeResolver" /* 5246 */;
+import GuildThemeResolver from "GuildThemeResolver" /* 5247 */;
 import ServerThemeExperiment from "ServerThemeExperiment" /* 13493 */;
 import size from "module_2" /* 2 */;
 

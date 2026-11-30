@@ -1,7 +1,7 @@
 // Module ID: 17693
 // Function ID: 17694
 // Name: RegisterDisplayName
-// Dependencies: [5, 32, 19, 17, 16219, 17671, 17672, 21, 5043, 575, 1112, 7308, 1501, 17668, 17689, 17670, 1091, 17688, 15486, 16220, 7751, 7321, 7330, 7274, 5641, 7048, 2]
+// Dependencies: [5, 32, 19, 17, 16219, 17671, 17672, 21, 5044, 575, 1112, 7309, 1502, 17668, 17689, 17670, 1091, 17688, 15486, 16220, 7752, 7322, 7331, 7275, 5642, 7049, 2]
 // Exports: default
 
 // Module 17693 (RegisterDisplayName)
@@ -14,7 +14,7 @@ import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16219 */;
 import RegistrationUIStore from "RegistrationUIStore" /* 17671 */;
 import RegistrationConstants from "RegistrationConstants" /* 17672 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

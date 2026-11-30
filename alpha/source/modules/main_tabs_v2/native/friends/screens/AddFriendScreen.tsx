@@ -1,7 +1,7 @@
 // Module ID: 19112
 // Function ID: 19113
 // Name: AddFriendScreen
-// Dependencies: [32, 19, 17, 1387, 1071, 13680, 21, 5043, 575, 13682, 5099, 1256, 1112, 8691, 9005, 1379, 10593, 5634, 15267, 15268, 2]
+// Dependencies: [32, 19, 17, 1388, 1071, 13680, 21, 5044, 575, 13682, 5100, 1257, 1112, 8692, 9005, 1380, 10593, 5635, 15267, 15268, 2]
 // Exports: default
 
 // Module 19112 (AddFriendScreen)
@@ -12,9 +12,9 @@ import ContactSyncUtils from "ContactSyncUtils" /* 13682 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let currentUser, dependencyMap;
@@ -110,18 +110,18 @@ export default function AddFriendScreen(navigation) {
   const items1 = [closure_10(contactSyncAccount(10593), { absolute: true }), ];
   let obj3 = { keyboardShouldPersistTaps: "handled", style: tmp.background, children: items2 };
   let obj4 = { style: tmp.headerText, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(navigation(1112).t.GWMTSE) };
-  const Text = navigation(5634).Text;
+  const Text = navigation(5635).Text;
   intl = navigation(1112).intl;
   items2 = [closure_10(Text, obj4), , , ];
   const obj5 = { style: tmp.subheaderText, variant: "body-sm/medium", color: "text-default", children: intl2.string(navigation(1112).t["Rn/sLl"]) };
-  const Text2 = navigation(5634).Text;
+  const Text2 = navigation(5635).Text;
   intl2 = navigation(1112).intl;
   items2[1] = closure_10(Text2, obj5);
   const obj6 = { style: tmp.input, autoFocusInput: false, sourcePage };
   items2[2] = closure_10(contactSyncAccount(15267), obj6);
   const obj7 = { style: tmp.otherOptionsContainer, children: items3 };
   const obj8 = { accessibilityRole: "header", variant: "body-sm/medium", color: "text-default", children: intl3.string(navigation(1112).t.dukg0Z) };
-  const Text3 = navigation(5634).Text;
+  const Text3 = navigation(5635).Text;
   intl3 = navigation(1112).intl;
   items3 = [closure_10(Text3, obj8), ];
   let tmp10Result = null;

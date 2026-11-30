@@ -1,25 +1,25 @@
 // Module ID: 20432
 // Function ID: 20433
 // Name: ParentalConsentConnectionScreen
-// Dependencies: [5, 32, 19, 17, 8213, 1387, 8214, 21, 5043, 575, 20423, 20422, 12600, 5604, 19868, 16395, 8212, 504, 16393, 20433, 20417, 5725, 1112, 3175, 5257, 16394, 2120, 20426, 11625, 6115, 20434, 11549, 20435, 5634, 2847, 16396, 2]
+// Dependencies: [5, 32, 19, 17, 8214, 1388, 8215, 21, 5044, 575, 20423, 20422, 12600, 5605, 19868, 16395, 8213, 504, 16393, 20433, 20417, 5726, 1112, 3176, 5258, 16394, 2121, 20426, 11625, 6116, 20434, 11549, 20435, 5635, 2848, 16396, 2]
 // Exports: default
 
 // Module 20432 (ParentalConsentConnectionScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import _modDef3175 from "module_3175" /* 3175 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8214 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import _modDef3176 from "module_3176" /* 3176 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8215 */;
 import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16393 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
-import UserStore from "UserStore" /* 1387 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c4, closure_2;
@@ -240,7 +240,7 @@ export default function ParentalConsentConnectionScreen() {
     let intl2;
     let obj2;
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
-    const obj = { linkCode: str2, expiresAt: parsed, onRefresh: getLinkCode, title: intl.string(_modDef3175.dMMSA0), body: intl2.format(_modDef3175["6GaRTu"], obj2) };
+    const obj = { linkCode: str2, expiresAt: parsed, onRefresh: getLinkCode, title: intl.string(_modDef3176.dMMSA0), body: intl2.format(_modDef3176["6GaRTu"], obj2) };
     ActionSheetActionCreatorsDefault;
     const tmp2 = asyncRequire(16394, dependencyMap.paths);
     intl = intl5.intl;

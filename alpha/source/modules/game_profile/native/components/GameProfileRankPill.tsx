@@ -1,18 +1,18 @@
 // Module ID: 8799
 // Function ID: 8800
 // Name: GameProfileRankPill
-// Dependencies: [19, 17, 21, 5043, 575, 8800, 5634, 1112, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 8800, 5635, 1112, 2]
 // Exports: default
 
 // Module 8799 (GameProfileRankPill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import TrophyIcon2 from "TrophyIcon" /* 8800 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

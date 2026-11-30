@@ -1,21 +1,21 @@
 // Module ID: 10677
 // Function ID: 10678
 // Name: Notification
-// Dependencies: [19, 10629, 1071, 21, 5043, 575, 10628, 10667, 1654, 5644, 5253, 1707, 6013, 6152, 10678, 10680, 2]
+// Dependencies: [19, 10629, 1071, 21, 5044, 575, 10628, 10667, 1655, 5645, 5254, 1708, 6014, 6153, 10678, 10680, 2]
 // Exports: NotificationPressable
 
 // Module 10677 (Notification)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import _mod1707 from "module_1707" /* 1707 */;
-import timing_timing from "timing/timing" /* 5253 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6013 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
 import InAppNotificationUtils from "InAppNotificationUtils" /* 10628 */;
 import react from "react" /* 19 */;
 import InAppNotificationConstants from "InAppNotificationConstants" /* 10629 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -138,9 +138,9 @@ export function NotificationPressable(notification) {
           const value = sharedValue1.get();
           set = sharedValue1.set;
           const tmp9 = timing_timing;
-          let obj = { duration: value / 100 * tmp, easing: _mod1654.Easing.linear };
+          let obj = { duration: value / 100 * tmp, easing: _mod1655.Easing.linear };
           const withTiming = tmp9.withTiming;
-          const items = [closure_12, _mod1707.scheduleOnRN, handleDismissNotification];
+          const items = [closure_12, _mod1708.scheduleOnRN, handleDismissNotification];
           let c0;
           let c1;
           [tmp13, tmp14, tmp15] = items;

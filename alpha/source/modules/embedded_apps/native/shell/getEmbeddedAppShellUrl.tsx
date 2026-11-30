@@ -1,11 +1,11 @@
 // Module ID: 10241
 // Function ID: 10242
 // Name: getEmbeddedAppShellUrl
-// Dependencies: [10242, 1380, 2]
+// Dependencies: [10242, 1381, 2]
 // Exports: getEmbeddedAppShellUrl
 
 // Module 10241 (getEmbeddedAppShellUrl)
-import URLUtilsDefault from "URLUtils" /* 1380 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
 import getNativeShellOriginForEmbeddedApp from "getNativeShellOriginForEmbeddedApp" /* 10242 */;
 import size from "module_2" /* 2 */;
 

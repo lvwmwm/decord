@@ -1,13 +1,13 @@
 // Module ID: 13903
 // Function ID: 13904
 // Name: referralBannerContent
-// Dependencies: [13886, 1071, 13887, 13888, 9143, 1112, 2188, 2]
+// Dependencies: [13886, 1071, 13887, 13888, 9143, 1112, 2189, 2]
 // Exports: getAllReferralsSent, getReferralBannerBodyText, getReferralBannerHeadingText, getReferralStatus, getShouldShowSpendOrbsCta
 
 // Module 13903 (referralBannerContent)
 import Constants2 from "Constants" /* 1071 */;
 import intl12 from "intl" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
 import ReferralTrialActionCreators from "ReferralTrialActionCreators" /* 9143 */;
 import useReferralProgramBannerDetails from "useReferralProgramBannerDetails" /* 13887 */;
 import PremiumReferralIncentivesExperiment from "PremiumReferralIncentivesExperiment" /* 13888 */;

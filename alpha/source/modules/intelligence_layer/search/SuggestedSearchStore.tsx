@@ -1,12 +1,12 @@
 // Module ID: 13296
 // Function ID: 13297
 // Name: SuggestedSearchStore
-// Dependencies: [13297, 1455, 13298, 504, 572, 2]
+// Dependencies: [13297, 1456, 13298, 504, 572, 2]
 
 // Module 13296 (SuggestedSearchStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LRUCacheDefault from "LRUCache" /* 1455 */;
+import LRUCacheDefault from "LRUCache" /* 1456 */;
 import SmartSearchUtils from "SmartSearchUtils" /* 13298 */;
 import SmartSearchConstants from "SmartSearchConstants" /* 13297 */;
 import size from "module_2" /* 2 */;

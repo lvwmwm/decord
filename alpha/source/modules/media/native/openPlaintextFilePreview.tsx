@@ -1,12 +1,12 @@
 // Module ID: 12079
 // Function ID: 12080
 // Name: openPlaintextFilePreview
-// Dependencies: [6130, 12080, 2120, 2]
+// Dependencies: [6131, 12080, 2121, 2]
 // Exports: openPlaintextFilePreview
 
 // Module 12079 (openPlaintextFilePreview)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import size from "module_2" /* 2 */;
 
 const PlaintextFilePreview = "PlaintextFilePreview";

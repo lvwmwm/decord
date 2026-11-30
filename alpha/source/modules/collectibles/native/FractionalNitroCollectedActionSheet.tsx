@@ -1,23 +1,23 @@
 // Module ID: 11630
 // Function ID: 11631
 // Name: FractionalNitroCollectedActionSheet
-// Dependencies: [19, 17, 1071, 1389, 21, 5043, 575, 11237, 5730, 11631, 5252, 6356, 5050, 9249, 9250, 5634, 1112, 2188, 5722, 5271, 9126, 6152, 9463, 5641, 5257, 5606, 2]
+// Dependencies: [19, 17, 1071, 1390, 21, 5044, 575, 11237, 5731, 11631, 5253, 6357, 5051, 9249, 9250, 5635, 1112, 2189, 5723, 5272, 9126, 6153, 9463, 5642, 5258, 5607, 2]
 // Exports: default
 
 // Module 11630 (FractionalNitroCollectedActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
-import shared from "shared" /* 5050 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import shared from "shared" /* 5051 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 11237 */;
 import AssetRegistryDefault from "AssetRegistry" /* 11631 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -91,10 +91,10 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
   const tmp = closure_12();
   dependencyMap = tmp;
   const tmp2 = consumed;
-  const tmp4 = consumed(5252)();
+  const tmp4 = consumed(5253)();
   react = tmp4;
   let tmp5 = skuId;
-  let obj = skuId(6356);
+  let obj = skuId(6357);
   const fetchFractionalPremiumInfo = obj.useFetchFractionalPremiumInfo();
   const isFractionalPremiumActive = fetchFractionalPremiumInfo.isFractionalPremiumActive;
   const expiresAt = fetchFractionalPremiumInfo.expiresAt;
@@ -162,7 +162,7 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
     const obj2 = consumed(description[18]);
     obj2.openURL(articleURL);
   }, []);
-  const BottomSheet = skuId(5271).BottomSheet;
+  const BottomSheet = skuId(5272).BottomSheet;
   let tmp11 = closure_11;
   if (consumed) {
     let obj2 = { premiumType: TIER_2.TIER_2 };
@@ -176,7 +176,7 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
   const obj4 = { children: items2 };
   items2 = [tmp12Result, ];
   const obj5 = { style: tmp.questionIconContainer, onPress: callback, children: tmp15(CircleQuestionIcon, obj6) };
-  const PressableOpacity = tmp5(6152).PressableOpacity;
+  const PressableOpacity = tmp5(6153).PressableOpacity;
   obj6 = { style: tmp.questionIcon, color: tmp2(575).colors.WHITE };
   CircleQuestionIcon = tmp5(9463).CircleQuestionIcon;
   items2[1] = tmp15(PressableOpacity, obj5);
@@ -190,7 +190,7 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
     items4 = [memo, memo1, ];
     const obj10 = { size: "lg", text: null, onPress: null };
     const obj9 = { style: tmp.buttonContainer, children: items5 };
-    const Button = tmp5(5641).Button;
+    const Button = tmp5(5642).Button;
     let intl = tmp5(1112).intl;
     const string = intl.string;
     const t = tmp5(1112).t;
@@ -213,7 +213,7 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
           return obj.hideActionSheet();
         }
     };
-    const Button2 = tmp5(5641).Button;
+    const Button2 = tmp5(5642).Button;
     intl2 = tmp5(1112).intl;
     items5[1] = tmp15(Button2, obj11);
     items4[2] = closure_10(expiresAt, obj9);
@@ -221,6 +221,6 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
   }
   const obj12 = { handleDisabled: true, children: items3 };
   items3[1] = tmp15(expiresAt, obj7);
-  items3[2] = tmp15(tmp5(5606).ActionSheetHeaderBar, { variant: "floating" });
+  items3[2] = tmp15(tmp5(5607).ActionSheetHeaderBar, { variant: "floating" });
   return closure_10(BottomSheet, obj12);
 };

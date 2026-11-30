@@ -1,7 +1,7 @@
 // Module ID: 20263
 // Function ID: 20264
 // Name: useHighlightedCreatorGuildDetails
-// Dependencies: [19, 1071, 20264, 1413, 2]
+// Dependencies: [19, 1071, 20264, 1414, 2]
 // Exports: default
 
 // Module 20263 (useHighlightedCreatorGuildDetails)
@@ -13,7 +13,7 @@ import size from "module_2" /* 2 */;
 let roles, set;
 
 let tmp;
-const AvatarUtilsDefault = tmp(1413);
+const AvatarUtilsDefault = tmp(1414);
 const MarketingURLs = Constants.MarketingURLs;
 let result = size.fileFinishedImporting("modules/guild_role_subscriptions/useHighlightedCreatorGuildDetails.tsx");
 

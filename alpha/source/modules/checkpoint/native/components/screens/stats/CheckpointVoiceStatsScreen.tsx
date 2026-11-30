@@ -1,15 +1,15 @@
 // Module ID: 12886
 // Function ID: 12887
 // Name: CheckpointVoiceStatsScreen
-// Dependencies: [19, 17, 12629, 6396, 21, 5043, 575, 12869, 1495, 504, 6768, 1112, 3495, 12863, 12887, 12888, 12859, 10506, 12861, 12889, 12890, 12892, 2]
+// Dependencies: [19, 17, 12629, 6397, 21, 5044, 575, 12869, 1496, 504, 6769, 1112, 3496, 12863, 12887, 12888, 12859, 10506, 12861, 12889, 12890, 12892, 2]
 // Exports: default
 
 // Module 12886 (CheckpointVoiceStatsScreen)
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
-import _modDef3495 from "module_3495" /* 3495 */;
-import CheckpointConstants from "CheckpointConstants" /* 6396 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6768 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
+import _modDef3496 from "module_3496" /* 3496 */;
+import CheckpointConstants from "CheckpointConstants" /* 6397 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6769 */;
 import CheckpointScreenDefault from "CheckpointScreen" /* 12859 */;
 import CheckpointTextDefault from "CheckpointText" /* 12861 */;
 import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12863 */;
@@ -22,7 +22,7 @@ import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import CheckpointStore from "CheckpointStore" /* 12629 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -106,15 +106,15 @@ export default function CheckpointVoiceStatsScreen() {
     return obj.formatCheckpointPeakHour(stateFromStores1);
   }, items2);
   let prop;
-  const getCheckpointTopPercent = stateFromStores1(6768).getCheckpointTopPercent;
-  stateFromStores1(6768);
+  const getCheckpointTopPercent = stateFromStores1(6769).getCheckpointTopPercent;
+  stateFromStores1(6769);
   if (stateFromStores != null) {
     prop = stateFromStores.totalVoiceMinutesPercentile;
   }
   const checkpointTopPercent = getCheckpointTopPercent(prop);
   const intl = tmp4(1112).intl;
   const string = intl.string;
-  const tmp2Result = _modDef3495;
+  const tmp2Result = _modDef3496;
   if (roundResult <= 0) {
     stringResult = string(tmp2Result.ZCwB8J);
   } else {
@@ -125,7 +125,7 @@ export default function CheckpointVoiceStatsScreen() {
     if (null != checkpointTopPercent) {
       const intl2 = tmp4(1112).intl;
       const obj3 = { percent: checkpointTopPercent };
-      formatToPlainStringResult = intl2.formatToPlainString(tmp2(3495)["5vpcvA"], obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(tmp2(3496)["5vpcvA"], obj3);
     }
   }
   const obj4 = { animatedUri: _modDef12887, staticUri: _modDef12888, style: items3 };
@@ -180,8 +180,8 @@ export default function CheckpointVoiceStatsScreen() {
     const obj16 = { accessible: true, accessibilityLabel: formatToPlainString(lw35aH, obj17), style: tmp.number, children: closure_7(CheckpointCountUpStatNumberDefault, obj19) };
     const intl3 = tmp4(1112).intl;
     formatToPlainString = intl3.formatToPlainString;
-    obj17 = { duration: intl4.formatToPlainString(_modDef3495.x7PkHm, obj18) };
-    lw35aH = tmp2(3495).lw35aH;
+    obj17 = { duration: intl4.formatToPlainString(_modDef3496.x7PkHm, obj18) };
+    lw35aH = tmp2(3496).lw35aH;
     intl4 = tmp4(1112).intl;
     obj18 = { minutes: roundResult };
     obj19 = { end: roundResult };
@@ -195,7 +195,7 @@ export default function CheckpointVoiceStatsScreen() {
   }
   if (roundResult <= 0) {
     const intl7 = tmp4(1112).intl;
-    stringResult1 = intl7.string(tmp2(3495).huiTne);
+    stringResult1 = intl7.string(tmp2(3496).huiTne);
   } else if (null != checkpointTopPercent) {
     const intl6 = tmp4(1112).intl;
     const obj21 = {
@@ -205,11 +205,11 @@ export default function CheckpointVoiceStatsScreen() {
           return closure_1_7(CheckpointEmphasisDefault, obj, arg1);
         }
     };
-    stringResult1 = intl6.format(tmp2(3495).RqXsIs, obj21);
+    stringResult1 = intl6.format(tmp2(3496).RqXsIs, obj21);
   } else {
     const intl5 = tmp4(1112).intl;
     const obj22 = { numMinutes: roundResult };
-    stringResult1 = intl5.format(tmp2(3495).Y3poDW, obj22);
+    stringResult1 = intl5.format(tmp2(3496).Y3poDW, obj22);
   }
   const obj23 = { children: items5 };
   items9[3] = closure_7(tmp2Result8, obj20);

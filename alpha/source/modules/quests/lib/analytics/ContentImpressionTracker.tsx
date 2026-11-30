@@ -1,26 +1,26 @@
 // Module ID: 13851
 // Function ID: 13852
 // Name: ContentImpressionTracker
-// Dependencies: [5, 19, 8375, 9862, 1071, 21, 1269, 6878, 8362, 9984, 9985, 9989, 9987, 8394, 8393, 8381, 9896, 9863, 9859, 8382, 8383, 5811, 5816, 9930, 504, 5604, 9931, 2]
+// Dependencies: [5, 19, 8376, 9862, 1071, 21, 1270, 6879, 8363, 9984, 9985, 9989, 9987, 8395, 8394, 8382, 9896, 9863, 9859, 8383, 8384, 5812, 5817, 9930, 504, 5605, 9931, 2]
 // Exports: QuestContentImpressionTracker
 
 // Module 13851 (ContentImpressionTracker)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5811 */;
-import MetricEvents from "MetricEvents" /* 5816 */;
-import AdCreativeType from "AdCreativeType" /* 6878 */;
-import QuestDataUtils from "QuestDataUtils" /* 8362 */;
-import getQuestLogger from "getQuestLogger" /* 8382 */;
-import AnalyticsActions from "AnalyticsActions" /* 8383 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5812 */;
+import MetricEvents from "MetricEvents" /* 5817 */;
+import AdCreativeType from "AdCreativeType" /* 6879 */;
+import QuestDataUtils from "QuestDataUtils" /* 8363 */;
+import getQuestLogger from "getQuestLogger" /* 8383 */;
+import AnalyticsActions from "AnalyticsActions" /* 8384 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
 import IosAttributionEligibility from "IosAttributionEligibility" /* 9984 */;
 import IosAttributionNativeModule from "IosAttributionNativeModule" /* 9985 */;
 import IosAttributionImpressionRegistry from "IosAttributionImpressionRegistry" /* 9987 */;
 import IosAttributionMetrics from "IosAttributionMetrics" /* 9989 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import QuestStore from "QuestStore" /* 8375 */;
+import QuestStore from "QuestStore" /* 8376 */;
 import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 9862 */;
 import size from "module_2" /* 2 */;
 
@@ -376,7 +376,7 @@ class QuestContentImpression {
       minViewTimeSeconds = closure_7;
     }
     ({ isQuestEnrollmentBlocked, onImpression, sourceQuestContent } = arg0);
-    let obj = obj2(1269);
+    let obj = obj2(1270);
     obj2.id = obj.v4();
     obj2.questContent = questContent;
     obj2.questContentPosition = questContentPosition;
@@ -388,7 +388,7 @@ class QuestContentImpression {
     obj2.isQuestEnrollmentBlocked = isQuestEnrollmentBlocked;
     obj2.onImpressionCallback = onImpression;
     obj2.sourceQuestContent = sourceQuestContent;
-    if (adCreativeType === obj2(6878).AdCreativeType.QUEST) {
+    if (adCreativeType === obj2(6879).AdCreativeType.QUEST) {
       let obj3 = { adContentIds, adCreativeType };
       obj2.entity = obj3;
     } else {

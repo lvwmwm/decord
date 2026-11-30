@@ -1,16 +1,16 @@
 // Module ID: 17668
 // Function ID: 17669
 // Name: Auth
-// Dependencies: [32, 19, 17, 13394, 1071, 21, 17669, 17670, 7191, 17680, 7358, 7315, 5043, 575, 17723, 7308, 17675, 1643, 7042, 17724, 7040, 7331, 7355, 1359, 1112, 17725, 8250, 17734, 2]
+// Dependencies: [32, 19, 17, 13394, 1071, 21, 17669, 17670, 7192, 17680, 7359, 7316, 5044, 575, 17723, 7309, 17675, 1644, 7043, 17724, 7041, 7332, 7356, 1360, 1112, 17725, 8251, 17734, 2]
 
 // Module 17668 (Auth)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1643 */;
-import BackgroundImageDefault from "BackgroundImage" /* 7042 */;
-import useWideAuthViewDefault from "useWideAuthView" /* 7308 */;
-import MFAUtils from "MFAUtils" /* 7315 */;
-import _mod7358 from "module_7358" /* 7358 */;
+import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1644 */;
+import BackgroundImageDefault from "BackgroundImage" /* 7043 */;
+import useWideAuthViewDefault from "useWideAuthView" /* 7309 */;
+import MFAUtils from "MFAUtils" /* 7316 */;
+import _mod7359 from "module_7359" /* 7359 */;
 import RegistrationHandoff from "RegistrationHandoff" /* 17669 */;
 import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 17675 */;
 import RegistrationUtils from "RegistrationUtils" /* 17680 */;
@@ -24,7 +24,7 @@ import react_native from "react-native" /* 17 */;
 import MultiAccountStore from "MultiAccountStore" /* 13394 */;
 import Fragment from "Fragment" /* 21 */;
 import RegistrationStepsUtils_mod from "RegistrationStepsUtils" /* 17670 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let importDefault, set;
@@ -40,9 +40,9 @@ let size;
 let tmp;
 let unpackModuleId;
 const intl2 = tmp(1112);
-const utils_PlatformUtils = tmp(1359);
-const react2 = tmp(7331);
-const Navigator3 = tmp(7355);
+const utils_PlatformUtils = tmp(1360);
+const react2 = tmp(7332);
+const Navigator3 = tmp(7356);
 function getInitialAuthRouteStack() {
   let items1;
   obj = RegistrationHandoff;
@@ -112,7 +112,7 @@ function NavigatorWithCaptchaHook() {
     if (tmp9 === AuthStates.WELCOME) {
       tmp19Result = null;
       if (tmp7) {
-        tmp19Result = tmp19(tmp4(7040), {});
+        tmp19Result = tmp19(tmp4(7041), {});
       }
     }
   }
@@ -219,8 +219,8 @@ const screens = fromEntries(RegistrationStepsUtils.map((item) => {
   let tmp8 = null;
   set = new Set(items1);
   if (set.has(tmp)) {
-    tmp8 = { cardStyleInterpolator: _mod7358.CardStyleInterpolators.forFadeFromCenter };
-    const obj4 = { cardStyleInterpolator: _mod7358.CardStyleInterpolators.forFadeFromCenter };
+    tmp8 = { cardStyleInterpolator: _mod7359.CardStyleInterpolators.forFadeFromCenter };
+    const obj4 = { cardStyleInterpolator: _mod7359.CardStyleInterpolators.forFadeFromCenter };
   }
   const merged3 = Object.assign(tmp8);
   items[1] = obj;

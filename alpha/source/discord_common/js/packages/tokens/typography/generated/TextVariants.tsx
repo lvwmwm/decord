@@ -1,9 +1,9 @@
-// Module ID: 5635
-// Function ID: 5636
+// Module ID: 5636
+// Function ID: 5637
 // Name: TextVariants
 // Dependencies: [2]
 
-// Module 5635 (TextVariants)
+// Module 5636 (TextVariants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/tokens/typography/generated/TextVariants.tsx");

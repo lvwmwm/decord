@@ -1,14 +1,14 @@
 // Module ID: 14378
 // Function ID: 14379
 // Name: transformReactions
-// Dependencies: [4993, 1413, 8847, 4987, 11719, 1379, 1242, 2]
+// Dependencies: [4994, 1414, 8847, 4988, 11719, 1380, 1243, 2]
 // Exports: default
 
 // Module 14378 (transformReactions)
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 4993 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 4994 */;
 import getAccessibilityLabelOrCheapFallbackUnsafe2 from "getAccessibilityLabelOrCheapFallbackUnsafe" /* 8847 */;
 import size from "module_2" /* 2 */;
 

@@ -1,11 +1,11 @@
 // Module ID: 11886
 // Function ID: 11887
 // Name: useIsPinotChannelLabelVisible
-// Dependencies: [11887, 8553, 2]
+// Dependencies: [11887, 8554, 2]
 // Exports: useIsPinotChannelLabelVisible
 
 // Module 11886 (useIsPinotChannelLabelVisible)
-import PinotExperiment from "PinotExperiment" /* 8553 */;
+import PinotExperiment from "PinotExperiment" /* 8554 */;
 import useIsChannelPinotPromotable from "useIsChannelPinotPromotable" /* 11887 */;
 import size from "module_2" /* 2 */;
 

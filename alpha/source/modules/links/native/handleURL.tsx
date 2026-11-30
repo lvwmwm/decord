@@ -1,14 +1,14 @@
-// Module ID: 5719
-// Function ID: 5720
+// Module ID: 5720
+// Function ID: 5721
 // Name: handleURL
-// Dependencies: [5, 17, 5258, 1071, 3, 5720, 5721, 5722, 5723, 2069, 5724, 1112, 5754, 1379, 5257, 5757, 1382, 5758, 5845, 5846, 2]
+// Dependencies: [5, 17, 5259, 1071, 3, 5721, 5722, 5723, 5724, 2070, 5725, 1112, 5755, 1380, 5258, 5758, 1383, 5759, 5846, 5847, 2]
 // Exports: default
 
-// Module 5719 (handleURL)
+// Module 5720 (handleURL)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5258 */;
+import ActionSheetStore from "ActionSheetStore" /* 5259 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

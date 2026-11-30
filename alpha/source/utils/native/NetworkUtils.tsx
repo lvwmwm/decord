@@ -1,11 +1,11 @@
-// Module ID: 1480
-// Function ID: 1481
+// Module ID: 1481
+// Function ID: 1482
 // Name: utils/NetworkUtils
-// Dependencies: [3, 1481, 2]
+// Dependencies: [3, 1482, 2]
 
-// Module 1480 (utils/NetworkUtils)
+// Module 1481 (utils/NetworkUtils)
 import LoggerDefault from "Logger" /* 3 */;
-import configure2 from "configure" /* 1481 */;
+import configure2 from "configure" /* 1482 */;
 import size from "module_2" /* 2 */;
 
 const configure_mod = configure2;

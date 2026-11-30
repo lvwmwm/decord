@@ -1,21 +1,21 @@
-// Module ID: 4999
-// Function ID: 5000
+// Module ID: 5000
+// Function ID: 5001
 // Name: EmojiUtilsPlatformed
-// Dependencies: [32, 5, 17, 4990, 5000, 1379, 12, 1413, 2024, 5001, 1492, 5040, 5042, 5655, 2]
+// Dependencies: [32, 5, 17, 4991, 5001, 1380, 12, 1414, 2025, 5002, 1493, 5041, 5043, 5656, 2]
 
-// Module 4999 (EmojiUtilsPlatformed)
+// Module 5000 (EmojiUtilsPlatformed)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import react_nativeDefault from "react-native" /* 2024 */;
-import DeviceUtils from "DeviceUtils" /* 5000 */;
-import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5001 */;
-import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet" /* 5042 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import react_nativeDefault from "react-native" /* 2025 */;
+import DeviceUtils from "DeviceUtils" /* 5001 */;
+import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5002 */;
+import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet" /* 5043 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_4990 from "module_4990" /* 4990 */;
-import MemoizerUtils_mod from "MemoizerUtils" /* 5655 */;
+import module_4991 from "module_4991" /* 4991 */;
+import MemoizerUtils_mod from "MemoizerUtils" /* 5656 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, unicodeVersion;
@@ -24,7 +24,7 @@ let MemoizerUtils;
 function getURL(name) {
   let str;
   if (null == name) {
-    const convert = module_4990.convert;
+    const convert = module_4991.convert;
     const _HermesInternal = HermesInternal;
     str = "asset:/emoji-" + convert.toCodePoint(name) + ".png";
   } else {

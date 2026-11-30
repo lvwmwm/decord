@@ -1,22 +1,22 @@
 // Module ID: 17759
 // Function ID: 17760
 // Name: HomeDrawerStore
-// Dependencies: [1071, 1258, 1654, 5253, 17760, 4958, 2]
+// Dependencies: [1071, 1259, 1655, 5254, 17760, 4959, 2]
 // Exports: computeMaxX
 
 // Module 17759 (HomeDrawerStore)
 import Constants from "Constants" /* 1071 */;
-import _slicedToArray from "_slicedToArray" /* 4958 */;
-import timing_timing from "timing/timing" /* 5253 */;
+import _slicedToArray from "_slicedToArray" /* 4959 */;
+import timing_timing from "timing/timing" /* 5254 */;
 import HomeDrawerAnimations from "HomeDrawerAnimations" /* 17760 */;
-import module_1258 from "module_1258" /* 1258 */;
+import module_1259 from "module_1259" /* 1259 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap, set, set2, set3;
 
 const DM_WIDTH = Constants.DM_WIDTH;
-const withEqualityFn = module_1258.createWithEqualityFn((arg0, arg1) => {
+const withEqualityFn = module_1259.createWithEqualityFn((arg0, arg1) => {
   let closure_0;
   let closure_1;
   let obj2;
@@ -69,11 +69,11 @@ const withEqualityFn = module_1258.createWithEqualityFn((arg0, arg1) => {
       closure_1().lastInteractionAt.current = Date.now();
     }
   };
-  obj2 = require("module_1654");
-  obj3 = require("module_1654");
-  obj4 = require("module_1654");
-  obj5 = require("module_1654");
-  obj6 = require("module_1654");
+  obj2 = require("module_1655");
+  obj3 = require("module_1655");
+  obj4 = require("module_1655");
+  obj5 = require("module_1655");
+  obj6 = require("module_1655");
   return obj;
 }, _slicedToArray.shallow);
 let result = size.fileFinishedImporting("modules/home_drawer/native/HomeDrawerStore.tsx");

@@ -1,11 +1,11 @@
 // Module ID: 20159
 // Function ID: 20160
 // Name: GuildSettingsModalMembersWrapper
-// Dependencies: [19, 21, 7621, 18442, 18444, 2]
+// Dependencies: [19, 21, 7622, 18442, 18444, 2]
 
 // Module 20159 (GuildSettingsModalMembersWrapper)
 import Fragment from "Fragment" /* 21 */;
-import canReviewGuildMemberApplications from "canReviewGuildMemberApplications" /* 7621 */;
+import canReviewGuildMemberApplications from "canReviewGuildMemberApplications" /* 7622 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

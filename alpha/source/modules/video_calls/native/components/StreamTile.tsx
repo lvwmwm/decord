@@ -1,17 +1,17 @@
 // Module ID: 10137
 // Function ID: 10138
 // Name: StreamTile
-// Dependencies: [19, 17, 6813, 502, 1071, 5855, 21, 5043, 575, 5040, 5634, 1186, 504, 10138, 10140, 1112, 6807, 10145, 10155, 10147, 10135, 5303, 6152, 10157, 2]
+// Dependencies: [19, 17, 6814, 502, 1071, 5856, 21, 5044, 575, 5041, 5635, 1187, 504, 10138, 10140, 1112, 6808, 10145, 10155, 10147, 10135, 5304, 6153, 10157, 2]
 // Exports: default
 
 // Module 10137 (StreamTile)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Constants2 from "Constants" /* 5855 */;
-import Pressables from "Pressables" /* 6152 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Constants2 from "Constants" /* 5856 */;
+import Pressables from "Pressables" /* 6153 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
 import useParticipantTileTapGestureDefault from "useParticipantTileTapGesture" /* 10135 */;
 import useVideoStreamErrorDefault from "useVideoStreamError" /* 10138 */;
 import VideoEmptyStateDefault from "VideoEmptyState" /* 10140 */;
@@ -20,11 +20,11 @@ import StreamQualityLiveIndicatorDefault from "StreamQualityLiveIndicator" /* 10
 import AssetRegistryDefault from "AssetRegistry" /* 10157 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
-import ColorUtils_mod from "ColorUtils" /* 5040 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import ColorUtils_mod from "ColorUtils" /* 5041 */;
 import size_mod from "module_2" /* 2 */;
 
 const VideoRendererDefault = VideoRenderer;
@@ -41,7 +41,7 @@ let obj4;
 let size;
 let tmp5;
 let unpackModuleId;
-const native = tmp5(1186);
+const native = tmp5(1187);
 class StreamTextOverlay {
   constructor(subtext) {
     let items;

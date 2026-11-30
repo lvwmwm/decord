@@ -1,7 +1,7 @@
 // Module ID: 13476
 // Function ID: 13477
 // Name: GuildPowerupsModal
-// Dependencies: [19, 17, 8298, 21, 5043, 575, 7625, 13477, 13487, 13507, 1629, 6379, 13512, 13513, 13545, 6130, 10371, 7198, 1112, 2879, 9005, 7191, 13552, 13554, 13562, 13568, 13578, 13586, 2]
+// Dependencies: [19, 17, 8299, 21, 5044, 575, 7626, 13477, 13487, 13507, 1630, 6380, 13512, 13513, 13545, 6131, 10371, 7199, 1112, 2880, 9005, 7192, 13552, 13554, 13562, 13568, 13578, 13586, 2]
 // Exports: default
 
 // Module 13476 (GuildPowerupsModal)
@@ -12,9 +12,9 @@ import GuildPowerupsLevelsSectionDefault from "GuildPowerupsLevelsSection" /* 13
 import GuildPowerupsPerksSectionDefault from "GuildPowerupsPerksSection" /* 13568 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8298 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8299 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let type;

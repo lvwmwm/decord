@@ -1,19 +1,19 @@
 // Module ID: 11759
 // Function ID: 11760
 // Name: RestrictedHoursWarningNotification
-// Dependencies: [19, 17, 10629, 1071, 21, 5043, 575, 11760, 6130, 10630, 8109, 10677, 5634, 2]
+// Dependencies: [19, 17, 10629, 1071, 21, 5044, 575, 11760, 6131, 10630, 8110, 10677, 5635, 2]
 
 // Module 11759 (RestrictedHoursWarningNotification)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import openUserSettings from "openUserSettings" /* 8109 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import openUserSettings from "openUserSettings" /* 8110 */;
 import InAppNotificationConstants from "InAppNotificationConstants" /* 10629 */;
 import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10630 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;

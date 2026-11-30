@@ -1,11 +1,11 @@
 // Module ID: 19431
 // Function ID: 19432
 // Name: useMorphablePanelGesture
-// Dependencies: [19, 11793, 1495, 1629, 1654, 5303, 11796, 19429, 1707, 19432, 5259, 2]
+// Dependencies: [19, 11793, 1496, 1630, 1655, 5304, 11796, 19429, 1708, 19432, 5260, 2]
 // Exports: default
 
 // Module 19431 (useMorphablePanelGesture)
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11796 */;
 import react from "react" /* 19 */;
 import MorphablePanelConstants from "MorphablePanelConstants" /* 11793 */;
@@ -21,8 +21,8 @@ let metroImportAll;
 let metroImportDefault;
 let tmp;
 let tmp7;
-const _mod1707 = tmp(1707);
-const HapticUtils = tmp(5259);
+const _mod1708 = tmp(1708);
+const HapticUtils = tmp(5260);
 const MorphablePanelUtils = tmp(19429);
 const triggerIOSHapticDefault = tmp7(19432);
 ({ IS_IOS: closure_4, MIN_PAN_GESTURE_MOVE: hasOwnProperty, MorphablePanelModes } = MorphablePanelConstants);
@@ -171,7 +171,7 @@ export default function useMorphablePanelGesture(mode) {
     items4[5] = mode;
     items4[6] = MorphablePanelModes;
     items4[7] = hasOwnProperty;
-    items4[8] = _mod1707.scheduleOnRN;
+    items4[8] = _mod1708.scheduleOnRN;
     items4[9] = triggerIOSHapticDefault;
     items4[10] = updateSharedValueIfChangedDefault;
     items4[11] = tmp8;
@@ -225,7 +225,7 @@ export default function useMorphablePanelGesture(mode) {
     const items6 = [closure_13, tmp20, tmp21, tmp11, tmp9, React4, metroImportAll, , , , , ];
     const onChange = onTouchesMove(useMorphablePanelGestureTsx3).onChange;
     onTouchesMove(useMorphablePanelGestureTsx3);
-    items6[7] = _mod1707.scheduleOnRN;
+    items6[7] = _mod1708.scheduleOnRN;
     items6[8] = HapticUtils.triggerHapticFeedback;
     items6[9] = HapticUtils.HapticFeedbackTypes;
     items6[10] = updateSharedValueIfChangedDefault;

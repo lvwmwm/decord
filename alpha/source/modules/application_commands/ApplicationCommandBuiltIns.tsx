@@ -1,25 +1,25 @@
 // Module ID: 10057
 // Function ID: 10058
 // Name: ApplicationCommandBuiltIns
-// Dependencies: [5, 4892, 4975, 1387, 7073, 1071, 10058, 4957, 5048, 5695, 1112, 10059, 2118, 4868, 10061, 9641, 7628, 10062, 1092, 10063, 8245, 8345, 6991, 5099, 1088, 10083, 2169, 7847, 38, 7605, 10084, 2]
+// Dependencies: [5, 4893, 4976, 1388, 7074, 1071, 10058, 4958, 5049, 5696, 1112, 10059, 2119, 4869, 10061, 9641, 7629, 10062, 1092, 10063, 8246, 8346, 6992, 5100, 1088, 10083, 2170, 7848, 38, 7606, 10084, 2]
 // Exports: getBuiltInCommands
 
 // Module 10057 (ApplicationCommandBuiltIns)
-import Server from "Server" /* 2118 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 4957 */;
-import MessageConstants from "MessageConstants" /* 5048 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7073 */;
-import DiceRollActionCreators from "DiceRollActionCreators" /* 7605 */;
-import ThreadHooks from "ThreadHooks" /* 7628 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
+import Server from "Server" /* 2119 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 4958 */;
+import MessageConstants from "MessageConstants" /* 5049 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7074 */;
+import DiceRollActionCreators from "DiceRollActionCreators" /* 7606 */;
+import ThreadHooks from "ThreadHooks" /* 7629 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
 import application_commands_ApplicationCommandBuiltIns from "application_commands/ApplicationCommandBuiltIns" /* 10059 */;
 import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10061 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import DiceRollConstants from "DiceRollConstants" /* 10058 */;
 import size from "module_2" /* 2 */;

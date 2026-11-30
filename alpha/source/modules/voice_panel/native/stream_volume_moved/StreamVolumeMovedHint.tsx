@@ -1,17 +1,17 @@
 // Module ID: 19517
 // Function ID: 19518
 // Name: StreamVolumeMovedHint
-// Dependencies: [19, 17, 14955, 21, 5043, 575, 1654, 1112, 5052, 5634, 2]
+// Dependencies: [19, 17, 14955, 21, 5044, 575, 1655, 1112, 5053, 5635, 2]
 // Exports: default
 
 // Module 19517 (StreamVolumeMovedHint)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5052 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
 import StreamVolumeMovedStore2 from "StreamVolumeMovedStore" /* 14955 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const StreamVolumeMovedStore = StreamVolumeMovedStore2;
@@ -43,9 +43,9 @@ export default function StreamVolumeMovedHint(streamKey) {
   const longPressProgress = streamKey.longPressProgress;
   let tmp = closure_8();
   let items = [closure_9, , , ];
-  const useAnimatedStyle = streamKey(1654).useAnimatedStyle;
-  const tmp4 = streamKey(1654);
-  items[1] = streamKey(1654).interpolate;
+  const useAnimatedStyle = streamKey(1655).useAnimatedStyle;
+  const tmp4 = streamKey(1655);
+  items[1] = streamKey(1655).interpolate;
   items[2] = longPressProgress;
   items[3] = 0.9;
   let c0;
@@ -86,7 +86,7 @@ export default function StreamVolumeMovedHint(streamKey) {
   if (state) {
     let obj2 = { style: items4, children: null };
     items4 = [tmp.pill, animatedStyle];
-    View = state(1654).View;
+    View = state(1655).View;
     tmp14 = <View style={tmp.container} pointerEvents="none">{null}</View>;
   }
   return tmp14;

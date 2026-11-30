@@ -1,7 +1,7 @@
 // Module ID: 15670
 // Function ID: 15671
 // Name: formatToParts
-// Dependencies: [1158, 15648, 15671, 15666, 15672, 15668]
+// Dependencies: [1159, 15648, 15671, 15666, 15672, 15668]
 // Exports: default
 
 // Module 15670 (formatToParts)
@@ -9,9 +9,9 @@ import _mod15648 from "module_15648" /* 15648 */;
 import GetUnsignedRoundingMode from "GetUnsignedRoundingMode" /* 15666 */;
 import ToRawFixed2 from "ToRawFixed" /* 15668 */;
 import S_UNICODE_REGEX from "S_UNICODE_REGEX" /* 15671 */;
-import module_1158 from "module_1158" /* 1158 */;
+import module_1159 from "module_1159" /* 1159 */;
 
-const module_15648 = module_1158.__importDefault(_mod15648);
+const module_15648 = module_1159.__importDefault(_mod15648);
 const regExp = new RegExp("^".concat(S_UNICODE_REGEX.S_UNICODE_REGEX.source));
 const regExp1 = new RegExp("".concat(S_UNICODE_REGEX.S_UNICODE_REGEX.source, "$"));
 const re5 = /[#0](?:[\.,][#0]+)*/g;

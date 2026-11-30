@@ -1,9 +1,9 @@
-// Module ID: 6329
-// Function ID: 6330
+// Module ID: 6330
+// Function ID: 6331
 // Name: CollectiblesPurchaseStore
 // Dependencies: [12, 504, 572, 2]
 
-// Module 6329 (CollectiblesPurchaseStore)
+// Module 6330 (CollectiblesPurchaseStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

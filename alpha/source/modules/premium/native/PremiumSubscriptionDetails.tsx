@@ -1,15 +1,15 @@
 // Module ID: 9318
 // Function ID: 9319
 // Name: PremiumSubscriptionDetails
-// Dependencies: [32, 5, 19, 17, 1387, 9105, 1389, 1071, 21, 575, 5043, 2174, 9238, 9319, 9320, 9235, 9236, 9237, 9239, 9321, 9322, 9323, 9148, 9324, 9325, 9326, 9327, 9328, 9240, 9329, 9330, 9331, 9332, 9333, 9334, 9335, 9243, 9336, 9337, 9338, 9245, 9339, 9340, 9341, 9230, 9280, 9342, 9343, 9152, 9114, 9353, 9112, 1269, 5806, 1501, 504, 38, 9354, 6379, 6325, 5730, 1186, 5641, 1112, 5634, 7942, 9357, 6380, 9358, 9359, 2]
+// Dependencies: [32, 5, 19, 17, 1388, 9105, 1390, 1071, 21, 575, 5044, 2175, 9238, 9319, 9320, 9235, 9236, 9237, 9239, 9321, 9322, 9323, 9148, 9324, 9325, 9326, 9327, 9328, 9240, 9329, 9330, 9331, 9332, 9333, 9334, 9335, 9243, 9336, 9337, 9338, 9245, 9339, 9340, 9341, 9230, 9280, 9342, 9343, 9152, 9114, 9353, 9112, 1270, 5807, 1502, 504, 38, 9354, 6380, 6326, 5731, 1187, 5642, 1112, 5635, 7943, 9357, 6381, 9358, 9359, 2]
 // Exports: default, onCancelClick
 
 // Module 9318 (PremiumSubscriptionDetails)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1112 */;
-import PremiumUtils from "PremiumUtils" /* 2174 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6379 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import PremiumUtils from "PremiumUtils" /* 2175 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9148 */;
 import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 9152 */;
 import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 9230 */;
@@ -49,12 +49,12 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import IAPStore from "IAPStore" /* 9105 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -80,7 +80,7 @@ let tmp4;
 let tmp6;
 let unpackModuleId;
 const _modDef38 = tmp6(38);
-const FastImageDefault = tmp6(5730);
+const FastImageDefault = tmp6(5731);
 const openPremiumPlanWhatYouLoseActionSheetDefault = tmp4(9342);
 const PremiumPlanWhatYouLoseActionSheet = tmp3(9343);
 function handleCancelSubscription() {
@@ -352,7 +352,7 @@ class PremiumSubscriptionHeader {
     const tmp = closure_18();
     let tmp2 = subscription;
     let tmp3 = dependencyMap;
-    obj = subscription(1501);
+    obj = subscription(1502);
     importDefault = obj.useNavigation();
     let obj2 = subscription(504);
     const items = [UserStore];
@@ -391,16 +391,16 @@ class PremiumSubscriptionHeader {
     const obj5 = subscription(9354);
     const appleSubscriptionOwnership = obj5.useAppleSubscriptionOwnership(subscription);
     const isMismatchResult = appleSubscriptionOwnership.isMismatch();
-    obj7 = subscription(2174);
+    obj7 = subscription(2175);
     const premiumBranding = obj7.getPremiumBranding(subscription);
     analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
-    if (premiumBranding === subscription(2174).Branding.PREMIUM_GUILD) {
-      const tmp2Result = tmp2(2174);
+    if (premiumBranding === subscription(2175).Branding.PREMIUM_GUILD) {
+      const tmp2Result = tmp2(2175);
       const coercedPremiumGuildSubscriptionStatus = tmp2Result.getCoercedPremiumGuildSubscriptionStatus(subscription);
       const obj6 = { subscription, user: stateFromStores, price: priceString, renewalInvoicePreview };
       priceString = undefined;
-      const getPremiumGuildHeaderDescription = tmp2(2174).getPremiumGuildHeaderDescription;
-      tmp2(2174);
+      const getPremiumGuildHeaderDescription = tmp2(2175).getPremiumGuildHeaderDescription;
+      tmp2(2175);
       if (stateFromStores1 != null) {
         priceString = stateFromStores1.priceString;
       }
@@ -415,7 +415,7 @@ class PremiumSubscriptionHeader {
       const getPlanDescription = PremiumUtilsDefault.getPlanDescription;
       PremiumUtilsDefault;
       if (null != stateFromStores1) {
-        const tmp2Result5 = tmp2(6325);
+        const tmp2Result5 = tmp2(6326);
         formatRateResult = tmp2Result5.formatRate(stateFromStores1.priceString, tmp38.interval, tmp38.intervalCount);
       }
       premiumGuildHeaderDescription = getPlanDescription(obj8);
@@ -442,7 +442,7 @@ class PremiumSubscriptionHeader {
     items5[1] = closure_16(FastImageDefault, obj14);
     items3[1] = closure_17(closure_7, obj12);
     const obj15 = { style: closure_25[ACTIVE], children: premiumGuildHeaderDescription };
-    items3[2] = closure_16(tmp2(1186).LegacyText, obj15);
+    items3[2] = closure_16(tmp2(1187).LegacyText, obj15);
     let tmp27Result = null;
     const obj16 = { style: tmp.buttonContainer, children: items6 };
     if (tmp20) {
@@ -524,7 +524,7 @@ class PremiumSubscriptionHeader {
           disabled: tmp9,
           loading: tmp9
         };
-        Button = tmp2(5641).Button;
+        Button = tmp2(5642).Button;
         intl = tmp2(1112).intl;
         tmp27Result = tmp27(tmp26, obj17);
       }
@@ -541,7 +541,7 @@ class PremiumSubscriptionHeader {
         text: stringResult,
         size: "sm"
       };
-      Button2 = tmp2(5641).Button;
+      Button2 = tmp2(5642).Button;
       if (subscription.status === constants5.ACCOUNT_HOLD) {
         const intl3 = tmp2(1112).intl;
         stringResult = intl3.string(tmp2(1112).t.SgX7Ra);
@@ -553,13 +553,13 @@ class PremiumSubscriptionHeader {
     }
     items6[1] = tmp27Result4;
     let tmp27Result5 = null;
-    const tmp2Result6 = tmp2(2174);
+    const tmp2Result6 = tmp2(2175);
     if (tmp2Result6.subscriptionHasPremiumGuildPlan(subscription)) {
       tmp27Result5 = null;
       if (null != onClickManagePremiumGuild) {
         const obj21 = { style: tmp.buttonWrapper, children: closure_16(Button3, obj22) };
         obj22 = { onPress: onClickManagePremiumGuild, variant: "primary-overlay", text: intl4.string(tmp2(1112).t.gIVkjm), size: "sm" };
-        Button3 = tmp2(5641).Button;
+        Button3 = tmp2(5642).Button;
         intl4 = tmp2(1112).intl;
         tmp27Result5 = tmp27(tmp26, obj21);
       }
@@ -597,7 +597,7 @@ class PremiumSubscriptionHeader {
         color: "text-overlay-light",
         children: intl5.string(tmp2(1112).t["ETE/oC"])
       };
-      const Text = tmp2(5634).Text;
+      const Text = tmp2(5635).Text;
       intl5 = tmp2(1112).intl;
       tmp27Result6 = tmp27(Text, obj23);
     }
@@ -608,10 +608,10 @@ class PremiumSubscriptionHeader {
     if (isMismatchResult) {
       const obj24 = { accessibilityRole: "alert", style: tmp.appleAccountMismatchNotice, children: items8 };
       const obj25 = { size: "sm", color: nativeDefault.colors.ICON_FEEDBACK_WARNING };
-      const WarningIcon = tmp2(7942).WarningIcon;
+      const WarningIcon = tmp2(7943).WarningIcon;
       items8 = [closure_16(WarningIcon, obj25), ];
       const obj26 = { variant: "body-sm/medium", color: "text-strong", style: tmp.appleAccountMismatchNoticeText, children: intl6.string(tmp2(1112).t.meauFg) };
-      const Text2 = tmp2(5634).Text;
+      const Text2 = tmp2(5635).Text;
       intl6 = tmp2(1112).intl;
       items8[1] = closure_16(Text2, obj26);
       tmp25Result = tmp25(tmp26, obj24);
@@ -754,7 +754,7 @@ export default function PremiumSubscriptionDetails(subscription) {
   if (null != first) {
     const obj3 = { style, children: items };
     const obj4 = { style: tmp.title, accessibilityRole: "header", variant: "body-sm/medium", color: "text-default", children: intl.string(intl7.t.ITurwY) };
-    const Text = tmp4(5634).Text;
+    const Text = tmp4(5635).Text;
     intl = tmp4(1112).intl;
     items = [authStore3(Text, obj4), , , , ];
     let tmp9Result = null != subscription.renewalMutations;
@@ -777,7 +777,7 @@ export default function PremiumSubscriptionDetails(subscription) {
     obj7 = { subscription, renewalInvoicePreview: first, onClickManagePremiumGuild };
     items[3] = authStore3(PremiumSubscriptionHeader, obj7);
     obj8 = { style: tmp.desktopSubtext, variant: "body-sm/medium", children: intl2.string(intl7.t["MTG+3O"]) };
-    const Text2 = tmp4(5634).Text;
+    const Text2 = tmp4(5635).Text;
     intl2 = tmp4(1112).intl;
     items[4] = authStore3(Text2, obj8);
     tmp7Result = tmp7(tmp8, obj3);

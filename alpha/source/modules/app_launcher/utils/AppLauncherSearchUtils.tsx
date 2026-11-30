@@ -1,14 +1,14 @@
 // Module ID: 13038
 // Function ID: 13039
 // Name: AppLauncherSearchUtils
-// Dependencies: [32, 19, 10051, 10049, 10050, 13039, 7073, 7074, 10054, 2118, 10089, 10085, 13011, 13041, 12, 10091, 504, 5658, 13040, 13042, 2]
+// Dependencies: [32, 19, 10051, 10049, 10050, 13039, 7074, 7075, 10054, 2119, 10089, 10085, 13011, 13041, 12, 10091, 504, 5659, 13040, 13042, 2]
 // Exports: bucketApplicationDescriptionContains, bucketApplicationDescriptionStartsWith, bucketApplicationNameContains, bucketApplicationNameStartsWith, bucketCommandNameContains, bucketCommandOptionNameContains, bucketCommandSectionNameContains, bucketCommandSectionNameStartsWith, bucketFullCommandNameStartsWith, bucketOptionNameStartsWithOrCommandAndOptionStartsWith, bucketRootCommandNameStartsWith, defaultApplicationBucketing, defaultCommandBucketing, defaultCommandsSort, filterApplicationAllowed, filterCommandAllowed, sortCommandsByFreceny, useApplicationCommandsInContext, useGlobalSearchResults, useLocalSearchResults
 
 // Module 13038 (AppLauncherSearchUtils)
-import Server from "Server" /* 2118 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 5658 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7073 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 7074 */;
+import Server from "Server" /* 2119 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 5659 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7074 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 7075 */;
 import CommandPermissionContext from "CommandPermissionContext" /* 10054 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 10089 */;
 import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 13039 */;
@@ -48,7 +48,7 @@ function useApplicationsInContext(allowFetch) {
   }
   const usePermissionContext = onlyWithCommands(10054).usePermissionContext;
   const tmp2 = onlyWithCommands(10054);
-  const items = [onlyWithCommands(2118).ApplicationCommandType.CHAT];
+  const items = [onlyWithCommands(2119).ApplicationCommandType.CHAT];
   const hasBaseAccessPermissions = usePermissionContext(channel, items).hasBaseAccessPermissions;
   let tmp3 = closure_9(context, hasBaseAccessPermissions, flag);
   const tmp4 = closure_10(hasBaseAccessPermissions, flag);
@@ -418,7 +418,7 @@ export function filterCommandAllowed(type) {
   if ("channel" === type.type) {
     channel = type.channel;
   }
-  const items = [tmp(2118).ApplicationCommandType.CHAT];
+  const items = [tmp(2119).ApplicationCommandType.CHAT];
   let closure_1 = buildPermissionContext(channel, items);
   let closure_2 = {};
   return (applicationId) => {
@@ -923,7 +923,7 @@ export function useLocalSearchResults(context) {
       if ("channel" === context.type) {
         channel = tmp7.channel;
       }
-      const items = [tmp2(2118).ApplicationCommandType.CHAT];
+      const items = [tmp2(2119).ApplicationCommandType.CHAT];
       buildPermissionContext(channel, items);
       closure_2 = {};
       items1 = [

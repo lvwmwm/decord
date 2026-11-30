@@ -1,23 +1,23 @@
 // Module ID: 16723
 // Function ID: 16724
 // Name: useAdRefreshLoop
-// Dependencies: [19, 8363, 6871, 9895, 8364, 6962, 9926, 16724, 6874, 504, 2]
+// Dependencies: [19, 8364, 6872, 9895, 8365, 6963, 9926, 16724, 6875, 504, 2]
 // Exports: useAdRefreshLoop
 
 // Module 16723 (useAdRefreshLoop)
 import react from "react" /* 19 */;
-import QuestConstants from "QuestConstants" /* 6871 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 6962 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 6963 */;
 import QuestsEligibility from "QuestsEligibility" /* 9895 */;
 import AdDeliveryActionCreators from "AdDeliveryActionCreators" /* 9926 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 8363 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 8364 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
 function maybeRefreshAd(arr, QUEST_HOME_BANNER_DESKTOP, fn, arg3, refetchOnFocus) {
-  const f111180 = (item) => {
+  const f111192 = (item) => {
     const obj = require("AdDecisionUtils");
     return obj.isAdDecisionValid(item);
   };
@@ -25,8 +25,8 @@ function maybeRefreshAd(arr, QUEST_HOME_BANNER_DESKTOP, fn, arg3, refetchOnFocus
   const isEligibleForQuests = obj.getIsEligibleForQuests();
   let tmp5 = !isEligibleForQuests;
   if (isEligibleForQuests) {
-    tmp5 = arr.length > 0 && arr.every(f111180);
-    arr.length > 0 && arr.every(f111180);
+    tmp5 = arr.length > 0 && arr.every(f111192);
+    arr.length > 0 && arr.every(f111192);
   }
   if (!tmp5) {
     const obj2 = DiscordAppStateDefault;

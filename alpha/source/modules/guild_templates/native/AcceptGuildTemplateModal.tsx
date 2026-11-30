@@ -1,20 +1,20 @@
 // Module ID: 12313
 // Function ID: 12314
 // Name: AcceptGuildTemplateModal
-// Dependencies: [5, 32, 19, 8247, 1071, 21, 5043, 5597, 504, 6990, 12314, 7480, 12315, 8137, 12325, 12312, 7191, 7355, 2]
+// Dependencies: [5, 32, 19, 8248, 1071, 21, 5044, 5598, 504, 6991, 12314, 7481, 12315, 8138, 12325, 12312, 7192, 7356, 2]
 // Exports: default
 
 // Module 12313 (AcceptGuildTemplateModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import NavigatorConstants from "NavigatorConstants" /* 5597 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
+import NavigatorConstants from "NavigatorConstants" /* 5598 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
 import AcceptGuildTemplateActionCreatorsDefault from "AcceptGuildTemplateActionCreators" /* 12325 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 8247 */;
-import createStyles from "createStyles" /* 5043 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 8248 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, dependencyMap;
@@ -38,12 +38,12 @@ function ConnectedAcceptGuildTemplate(code) {
   const items = [GuildTemplateStore];
   const stateFromStores = obj.useStateFromStores(items, () => GuildTemplateStore.getGuildTemplate(code));
   const useState = react.useState;
-  let obj2 = name(6990);
+  let obj2 = name(6991);
   [name, dependencyMap] = useState(obj2.getGuildNameSuggestion());
   [first1, _slicedToArray] = react.useState(null);
   [first2, react] = react.useState(null);
   stateFromStores(12314)(stateFromStores);
-  const SafeAreaPaddingView = code(7480).SafeAreaPaddingView;
+  const SafeAreaPaddingView = code(7481).SafeAreaPaddingView;
   let obj4 = {
     code,
     guildTemplate: stateFromStores,
@@ -158,5 +158,5 @@ export default function AcceptGuildTemplateModal(code) {
     obj4 = NavigatorHeader;
     return obj2;
   }, items);
-  return jsx(code(7355).Navigator, { initialRouteName: ACCEPT_GUILD_TEMPLATE, screens: memo });
+  return jsx(code(7356).Navigator, { initialRouteName: ACCEPT_GUILD_TEMPLATE, screens: memo });
 };

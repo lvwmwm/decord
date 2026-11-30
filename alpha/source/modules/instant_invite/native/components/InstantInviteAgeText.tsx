@@ -1,7 +1,7 @@
 // Module ID: 10495
 // Function ID: 10496
 // Name: InstantInviteAgeText
-// Dependencies: [19, 17, 10431, 21, 5043, 504, 5634, 10432, 6152, 10430, 1112, 2]
+// Dependencies: [19, 17, 10431, 21, 5044, 504, 5635, 10432, 6153, 10430, 1112, 2]
 // Exports: default
 
 // Module 10495 (InstantInviteAgeText)
@@ -13,7 +13,7 @@ import InstantInviteUtils from "InstantInviteUtils" /* 10432 */;
 import react from "react" /* 19 */;
 import CreateInviteModalStore from "CreateInviteModalStore" /* 10431 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -48,7 +48,7 @@ export default function InstantInviteAgeText(style) {
     const obj2 = { style: items1, children: items3 };
     items1 = [tmp.inviteAgeContainer, style];
     const obj3 = { variant: "body-md/normal", children: items2 };
-    const Text = tmp2(5634).Text;
+    const Text = tmp2(5635).Text;
     items2 = [, ];
     const tmp2Result = InstantInviteUtils;
     items2[0] = tmp2Result.maxAgeString(stateFromStores.maxAge, stateFromStores.maxUses);
@@ -70,10 +70,10 @@ export default function InstantInviteAgeText(style) {
         hitSlop: { top: 8, left: 8, bottom: 8, right: 8 },
         children: closure_5(Text2, obj5)
       };
-      const PressableOpacity = tmp2(6152).PressableOpacity;
+      const PressableOpacity = tmp2(6153).PressableOpacity;
       intl = tmp2(1112).intl;
       obj5 = { variant: "body-md/medium", color: "text-link", children: intl2.string(intl3.t["VNe8P/"]) };
-      Text2 = tmp2(5634).Text;
+      Text2 = tmp2(5635).Text;
       intl2 = tmp2(1112).intl;
       canEditInvite = closure_5(PressableOpacity, obj4);
     }

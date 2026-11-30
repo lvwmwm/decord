@@ -1,52 +1,30 @@
 // Module ID: 5399
 // Function ID: 5400
-// Dependencies: [5374, 5391, 5365]
-// Exports: usePinchGesture
+// Dependencies: [5375, 5392, 5366]
+// Exports: useLongPressGesture
 
 // Module 5399
-import ComposedGestureName from "ComposedGestureName" /* 5365 */;
-import _mod5374 from "module_5374" /* 5374 */;
-import _mod5391 from "module_5391" /* 5391 */;
+import ComposedGestureName from "ComposedGestureName" /* 5366 */;
+import _mod5375 from "module_5375" /* 5375 */;
+import _mod5392 from "module_5392" /* 5392 */;
 
-let tmp2;
-let tmp3;
-function transformPinchProps(arg0) {
-  const obj = _mod5374;
-  arg0.changeEventCalculator = obj.getChangeEventCalculator(diffCalculator);
-  arg0.fillInDefaultValues = fillInDefaultValues;
-  return arg0;
-}
-const items = [{ code: "(function diffCalculator_Pnpm_usePinchGestureTs1(current,previous){return{scaleChange:previous?current.scale/previous.scale:current.scale};})" }];
-[tmp2] = items;
-function diffCalculator(scale, scale2) {
-  let scaleChange;
-  scale = scale.scale;
-  if (scale2) {
-    scaleChange = scale / scale2.scale;
-  } else {
-    scaleChange = scale;
+function transformLongPressProps(shouldCancelWhenOutside) {
+  if (undefined === shouldCancelWhenOutside.shouldCancelWhenOutside) {
+    shouldCancelWhenOutside.shouldCancelWhenOutside = true;
   }
-  return { scaleChange };
+  return shouldCancelWhenOutside;
 }
-diffCalculator.__workletHash = 797719799396;
-diffCalculator.__initData = tmp2;
-const items1 = [{ code: "(function fillInDefaultValues_Pnpm_usePinchGestureTs2(event){event.scaleChange=1;})" }];
-[tmp3] = items1;
-function fillInDefaultValues(arg0) {
-  arg0.scaleChange = 1;
-}
-fillInDefaultValues.__workletHash = 16688050895505;
-fillInDefaultValues.__initData = tmp3;
-const map = new Map();
-let closure_6 = {};
+const items = [["minDuration", "minDurationMs"], ["maxDistance", "maxDist"]];
+const map = new Map(items);
+let closure_4 = {};
 
-export function usePinchGesture(gestureHandlerProps) {
+export function useLongPressGesture(gestureHandlerProps) {
   let tmp = gestureHandlerProps;
   if (gestureHandlerProps === undefined) {
-    tmp = closure_6;
+    tmp = closure_4;
   }
-  const obj = _mod5374;
-  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp, map, transformPinchProps);
-  const obj2 = _mod5391;
-  return obj2.useGesture(ComposedGestureName.SingleGestureName.Pinch, clonedAndRemappedConfig);
+  const obj = _mod5375;
+  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp, map, transformLongPressProps);
+  const obj2 = _mod5392;
+  return obj2.useGesture(ComposedGestureName.SingleGestureName.LongPress, clonedAndRemappedConfig);
 }

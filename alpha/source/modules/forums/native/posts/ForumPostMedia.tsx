@@ -1,24 +1,24 @@
 // Module ID: 12456
 // Function ID: 12457
 // Name: ForumPostMedia
-// Dependencies: [32, 19, 17, 1191, 1190, 21, 5043, 575, 5730, 5611, 12457, 8938, 12458, 1379, 8816, 6152, 7870, 6828, 12459, 5050, 4868, 10738, 1494, 2]
+// Dependencies: [32, 19, 17, 1192, 1191, 21, 5044, 575, 5731, 5612, 12457, 8938, 12458, 1380, 8816, 6153, 7871, 6829, 12459, 5051, 4869, 10738, 1495, 2]
 // Exports: ForumPostGridMedia, ForumPostMediaThumbnail, useSharedMediaProps
 
 // Module 12456 (ForumPostMedia)
 import nativeDefault from "native" /* 575 */;
-import FormConstants from "FormConstants" /* 1190 */;
-import utils_ImageUtils from "utils/ImageUtils" /* 1494 */;
-import shared from "shared" /* 5050 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5611 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import FormConstants from "FormConstants" /* 1191 */;
+import utils_ImageUtils from "utils/ImageUtils" /* 1495 */;
+import shared from "shared" /* 5051 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5612 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import SpoilerIconDefault from "SpoilerIcon" /* 12457 */;
 import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12459 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ let obj2;
 let obj3;
 let tmp;
 let unpackModuleId;
-const UserSettings = tmp(4868);
+const UserSettings = tmp(4869);
 function ForumPostMediaAndroid(arg0) {
   let androidStyle;
   let blurTheme;

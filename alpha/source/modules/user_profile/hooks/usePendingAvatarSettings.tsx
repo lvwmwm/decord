@@ -1,14 +1,14 @@
 // Module ID: 11954
 // Function ID: 11955
 // Name: usePendingAvatarSettings
-// Dependencies: [19, 6376, 11955, 563, 11956, 6375, 9435, 2]
+// Dependencies: [19, 6377, 11955, 563, 11956, 6376, 9435, 2]
 // Exports: default
 
 // Module 11954 (usePendingAvatarSettings)
 import react from "react" /* 19 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 6375 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 6376 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 11956 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6376 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;

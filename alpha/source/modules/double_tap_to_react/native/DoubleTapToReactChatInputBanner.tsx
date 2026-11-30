@@ -1,7 +1,7 @@
 // Module ID: 13246
 // Function ID: 13247
 // Name: DoubleTapToReactChatInputBanner
-// Dependencies: [32, 19, 17, 5044, 4889, 1390, 21, 5043, 575, 1379, 563, 7488, 1413, 5634, 1112, 13247, 6152, 7247, 6116, 1264, 1654, 5253, 1186, 5257, 13355, 2120, 6831, 5605, 8490, 4868, 9553, 9550, 11077, 4876, 2]
+// Dependencies: [32, 19, 17, 5045, 4890, 1391, 21, 5044, 575, 1380, 563, 7489, 1414, 5635, 1112, 13247, 6153, 7248, 6117, 1265, 1655, 5254, 1187, 5258, 13355, 2121, 6832, 5606, 8491, 4869, 9553, 9550, 11077, 4877, 2]
 // Exports: DoubleTapToReactChatInputBanner
 
 // Module 13246 (DoubleTapToReactChatInputBanner)
@@ -9,23 +9,23 @@ import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import EmojiConstants from "EmojiConstants" /* 1390 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import XSmallIcon from "XSmallIcon" /* 7247 */;
-import EmojiDefault from "Emoji" /* 7488 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import XSmallIcon from "XSmallIcon" /* 7248 */;
+import EmojiDefault from "Emoji" /* 7489 */;
 import canAddNewReactionsDefault from "canAddNewReactions" /* 9553 */;
 import _mod13247 from "module_13247" /* 13247 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1379 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 let easing;
@@ -68,7 +68,7 @@ function DoubleTapToReactChatInputBannerInner(emoji) {
   if (null != emoji.id) {
     const obj5 = { id: emoji.id, animated, size: EMOJI_URL_BASE_SIZE };
     animated = !stateFromStores;
-    const getEmojiURL = tmp8(1413).getEmojiURL;
+    const getEmojiURL = tmp8(1414).getEmojiURL;
     AvatarUtilsDefault;
     if (!stateFromStores) {
       animated = emoji.animated;
@@ -82,12 +82,12 @@ function DoubleTapToReactChatInputBannerInner(emoji) {
   const obj6 = { style: tmp.text, children: items4 };
   const obj7 = { style: tmp.header, children: items3 };
   const obj8 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl.string(intl4.t["6RUX7d"]) };
-  const Text = tmp2(5634).Text;
+  const Text = tmp2(5635).Text;
   intl = tmp2(1112).intl;
   items3 = [React4(Text, obj8), React4(_mod13247.NewBadge, {})];
   items4 = [authStore(View, obj7), ];
   const obj9 = { variant: "body-xs/medium", color: "text-default", children: intl2.format(intl4.t["5/l2rR"], obj10) };
-  const Text2 = tmp2(5634).Text;
+  const Text2 = tmp2(5635).Text;
   intl2 = tmp2(1112).intl;
   obj10 = {
     emojiName: emoji.name,
@@ -103,7 +103,7 @@ function DoubleTapToReactChatInputBannerInner(emoji) {
   items4[1] = React4(Text2, obj9);
   items2[1] = authStore(View, obj6);
   const obj11 = { hitSlop: 8, accessibilityRole: "button", accessibilityLabel: intl3.string(intl4.t.cpT0Cq), onPress: handleDismissBanner, style: tmp.closeButton, children: React4(XSmallIcon.XSmallIcon, { size: "sm", color: "icon-subtle" }) };
-  const PressableOpacity = tmp2(6152).PressableOpacity;
+  const PressableOpacity = tmp2(6153).PressableOpacity;
   intl3 = tmp2(1112).intl;
   items2[2] = React4(PressableOpacity, obj11);
   return authStore(View, obj2);

@@ -1,12 +1,12 @@
 // Module ID: 13936
 // Function ID: 13937
 // Name: NitroWumpusFlightLeft3dIllustration
-// Dependencies: [19, 21, 13937, 13938, 13939, 7261, 5730, 2]
+// Dependencies: [19, 21, 13937, 13938, 13939, 7262, 5731, 2]
 // Exports: NitroWumpusFlightLeft3dIllustration
 
 // Module 13936 (NitroWumpusFlightLeft3dIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef13937 from "module_13937" /* 13937 */;
 import _modDef13938 from "module_13938" /* 13938 */;
 import _modDef13939 from "module_13939" /* 13939 */;

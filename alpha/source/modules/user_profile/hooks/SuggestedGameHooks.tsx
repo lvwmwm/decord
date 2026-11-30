@@ -1,14 +1,14 @@
 // Module ID: 14581
 // Function ID: 14582
 // Name: SuggestedGameHooks
-// Dependencies: [32, 19, 2141, 14573, 14582, 8720, 504, 14580, 2]
+// Dependencies: [32, 19, 2142, 14573, 14582, 8720, 504, 14580, 2]
 // Exports: useFetchSuggestedGames, useSuggestedGames
 
 // Module 14581 (SuggestedGameHooks)
 import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14580 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GameStore from "GameStore" /* 2141 */;
+import GameStore from "GameStore" /* 2142 */;
 import WidgetStore from "WidgetStore" /* 14573 */;
 import size from "module_2" /* 2 */;
 

@@ -1,18 +1,18 @@
 // Module ID: 15970
 // Function ID: 15971
 // Name: crossPlatformRPCEventHandlers
-// Dependencies: [2165, 2140, 4910, 6813, 4892, 4955, 4914, 2132, 5851, 4946, 1387, 5691, 5797, 1071, 10220, 10223, 7644, 6833, 15877, 15872, 5781, 12, 15881, 15873, 7637, 5845, 15880, 1083, 558, 7642, 15971, 2]
+// Dependencies: [2166, 2141, 4911, 6814, 4893, 4956, 4915, 2133, 5852, 4947, 1388, 5692, 5798, 1071, 10220, 10223, 7645, 6834, 15877, 15872, 5782, 12, 15881, 15873, 7638, 5846, 15880, 1083, 558, 7643, 15971, 2]
 
 // Module 15970 (crossPlatformRPCEventHandlers)
 import _modDef12 from "module_12" /* 12 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildRecord from "GuildRecord" /* 4910 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5781 */;
-import frameDeepLinks from "frameDeepLinks" /* 5845 */;
-import getSocketFrameDefault from "getSocketFrame" /* 7637 */;
-import transformUserDefault from "transformUser" /* 7642 */;
-import RPCErrorDefault from "RPCError" /* 7644 */;
+import GuildRecord from "GuildRecord" /* 4911 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5782 */;
+import frameDeepLinks from "frameDeepLinks" /* 5846 */;
+import getSocketFrameDefault from "getSocketFrame" /* 7638 */;
+import transformUserDefault from "transformUser" /* 7643 */;
+import RPCErrorDefault from "RPCError" /* 7645 */;
 import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 10220 */;
 import RPCHelpers from "RPCHelpers" /* 10223 */;
 import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 15872 */;
@@ -20,18 +20,18 @@ import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 15873 */
 import guildVoice from "guildVoice" /* 15877 */;
 import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 15880 */;
 import transformApplicationDefault from "transformApplication" /* 15971 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import RunningGameStore from "RunningGameStore" /* 2140 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import UserStore from "UserStore" /* 1387 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
-import Constants_mod from "Constants" /* 5797 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import RunningGameStore from "RunningGameStore" /* 2141 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import UserStore from "UserStore" /* 1388 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import Constants_mod from "Constants" /* 5798 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15881 */;
 import size from "module_2" /* 2 */;
@@ -93,7 +93,7 @@ function messageEvents(args) {
     const obj4 = RPCHelpers;
     const tmp11 = require;
     if (obj4.hasMessageReadPermission(channel, socket.application.id, socket.authorization.scopes)) {
-      const tmp11Result = tmp11(6833);
+      const tmp11Result = tmp11(6834);
       if (tmp11Result.userCannotSeeNSFWContent(channel)) {
         const _HermesInternal = HermesInternal;
         const self = this;
@@ -595,7 +595,7 @@ const obj36 = {
         if (null != tmp7) {
           takeFrameDeepLinkResult = null;
           if (null != frameDeepLinkChannelId) {
-            const tmp8Result = tmp8(5845);
+            const tmp8Result = tmp8(5846);
             takeFrameDeepLinkResult = tmp8Result.takeFrameDeepLink(frameDeepLinkChannelId, tmp7.applicationId);
           }
         }

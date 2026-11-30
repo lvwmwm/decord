@@ -1,20 +1,20 @@
 // Module ID: 19134
 // Function ID: 19135
 // Name: YouScreenContainer
-// Dependencies: [19, 17, 9430, 21, 5043, 575, 1629, 17756, 1495, 5222, 5000, 19133, 19135, 1359, 2]
+// Dependencies: [19, 17, 9430, 21, 5044, 575, 1630, 17756, 1496, 5223, 5001, 19133, 19135, 1360, 2]
 
 // Module 19134 (YouScreenContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1359 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import DeviceUtils from "DeviceUtils" /* 5000 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import DeviceUtils from "DeviceUtils" /* 5001 */;
 import MainTabsConstants from "MainTabsConstants" /* 9430 */;
 import TabsPerformanceTracker from "TabsPerformanceTracker" /* 17756 */;
 import AppFrameContainerDefault from "AppFrameContainer" /* 19133 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -40,8 +40,8 @@ const memoResult = react.memo(function YouScreenContainer(route) {
       initialTab = params.initialTab;
     }
   }
-  const width = tmp2(1495)().width;
-  const isChatBesideChannelList = tmp2(5222)().isChatBesideChannelList;
+  const width = tmp2(1496)().width;
+  const isChatBesideChannelList = tmp2(5223)().isChatBesideChannelList;
   const tmp4Result = DeviceUtils;
   if (tmp4Result.isDuo()) {
     const obj2 = { children: null };

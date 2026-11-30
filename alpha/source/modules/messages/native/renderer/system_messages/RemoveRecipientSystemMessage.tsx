@@ -1,15 +1,15 @@
 // Module ID: 14385
 // Function ID: 14386
 // Name: RemoveRecipientSystemMessage
-// Dependencies: [4896, 4892, 1387, 12010, 14380, 1112, 14381, 2]
+// Dependencies: [4897, 4893, 1388, 12010, 14380, 1112, 14381, 2]
 // Exports: createRemoveRecipientSystemMessage
 
 // Module 14385 (RemoveRecipientSystemMessage)
-import ChannelRecord from "ChannelRecord" /* 4896 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const THREAD_CHANNEL_TYPES = ChannelRecord.THREAD_CHANNEL_TYPES;

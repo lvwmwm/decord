@@ -1,16 +1,16 @@
 // Module ID: 9455
 // Function ID: 9456
 // Name: BalanceWidgetPillButton
-// Dependencies: [19, 17, 21, 5043, 5641, 9456, 1112, 9457, 2]
+// Dependencies: [19, 17, 21, 5044, 5642, 9456, 1112, 9457, 2]
 
 // Module 9455 (BalanceWidgetPillButton)
 import react_native from "react-native" /* 17 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9456 */;
 import IndicatorDot from "IndicatorDot" /* 9457 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

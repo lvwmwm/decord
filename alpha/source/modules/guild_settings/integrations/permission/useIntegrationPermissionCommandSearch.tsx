@@ -1,7 +1,7 @@
 // Module ID: 20098
 // Function ID: 20099
 // Name: useIntegrationPermissionCommandSearch
-// Dependencies: [32, 19, 20077, 504, 5658, 2118, 20093, 2]
+// Dependencies: [32, 19, 20077, 504, 5659, 2119, 20093, 2]
 // Exports: useIntegrationPermissionCommandSearch
 
 // Module 20098 (useIntegrationPermissionCommandSearch)

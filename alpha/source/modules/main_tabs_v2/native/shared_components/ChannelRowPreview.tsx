@@ -1,16 +1,16 @@
 // Module ID: 10640
 // Function ID: 10641
 // Name: ChannelRowPreview
-// Dependencies: [19, 17, 4985, 21, 7153, 10641, 10311, 9619, 5739, 10643, 9023, 9025, 5649, 10622, 10645, 6124, 10650, 10659, 5252, 5043, 575, 5607, 4868, 8224, 9081, 8839, 8228, 504, 2]
+// Dependencies: [19, 17, 4986, 21, 7154, 10641, 10311, 9619, 5740, 10643, 9023, 9025, 5650, 10622, 10645, 6125, 10650, 10659, 5253, 5044, 575, 5608, 4869, 8225, 9081, 8839, 8229, 504, 2]
 
 // Module 10640 (ChannelRowPreview)
 import react_native from "react-native" /* 17 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import createStyles from "createStyles" /* 5043 */;
-import useToken from "useToken" /* 5607 */;
-import LinkIcon2 from "LinkIcon" /* 5739 */;
-import ImageIcon2 from "ImageIcon" /* 7153 */;
-import RowGeneratorDefault from "RowGenerator" /* 8224 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import createStyles from "createStyles" /* 5044 */;
+import useToken from "useToken" /* 5608 */;
+import LinkIcon2 from "LinkIcon" /* 5740 */;
+import ImageIcon2 from "ImageIcon" /* 7154 */;
+import RowGeneratorDefault from "RowGenerator" /* 8225 */;
 import RowGeneratorTypes from "RowGeneratorTypes" /* 8839 */;
 import PhoneCallIcon2 from "PhoneCallIcon" /* 9023 */;
 import PhoneHangUpIcon2 from "PhoneHangUpIcon" /* 9025 */;
@@ -20,7 +20,7 @@ import VideoIcon2 from "VideoIcon" /* 10641 */;
 import StickerIcon2 from "StickerIcon" /* 10643 */;
 import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10650 */;
 import react_mod from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let _require, dependencyMap;
 let metroImportDefault;
 let metroRequire;
 let tmp2;
-const react_native2 = tmp2(8228);
+const react_native2 = tmp2(8229);
 function PreviewIcon(icon) {
   icon = icon.icon;
   const merged = Object.assign(icon, Object.assign({ icon: 0 }));
@@ -195,7 +195,7 @@ class NativeChannelRowPreview {
       gifAutoPlay = false;
     }
     ({ textColor, gradientStyles, gradientColors } = arg0);
-    const tmp = gifAutoPlay(5252)();
+    const tmp = gifAutoPlay(5253)();
     let obj = createStyles;
     let obj2 = { seeMoreLabelColor: gifAutoPlay(575).colors.TEXT_DEFAULT };
     dependencyMap = obj.createNativeStyleProperties(obj2)(tmp);

@@ -1,13 +1,13 @@
 // Module ID: 18759
 // Function ID: 18760
 // Name: BunnyIllocon
-// Dependencies: [19, 21, 18760, 18761, 18762, 7261, 5730, 2]
+// Dependencies: [19, 21, 18760, 18761, 18762, 7262, 5731, 2]
 // Exports: BunnyIllocon
 
 // Module 18759 (BunnyIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import react_native from "react-native" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef18760 from "module_18760" /* 18760 */;
 import _modDef18761 from "module_18761" /* 18761 */;
 import _modDef18762 from "module_18762" /* 18762 */;
@@ -43,6 +43,6 @@ export function BunnyIllocon(size) {
   }, items);
   obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
   FastImageDefault;
-  obj2 = num(7261);
+  obj2 = num(7262);
   return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
 }

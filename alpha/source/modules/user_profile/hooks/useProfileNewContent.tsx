@@ -1,15 +1,15 @@
 // Module ID: 15035
 // Function ID: 15036
 // Name: useProfileNewContent
-// Dependencies: [11118, 1387, 6163, 15036, 15037, 504, 6308, 6307, 11117, 2]
+// Dependencies: [11118, 1388, 6164, 15036, 15037, 504, 6309, 6308, 11117, 2]
 // Exports: default
 
 // Module 15035 (useProfileNewContent)
-import ProfileReadStateUtils from "ProfileReadStateUtils" /* 6307 */;
-import ProfileReadStateSection from "ProfileReadStateSection" /* 6308 */;
+import ProfileReadStateUtils from "ProfileReadStateUtils" /* 6308 */;
+import ProfileReadStateSection from "ProfileReadStateSection" /* 6309 */;
 import WishlistStore from "WishlistStore" /* 11118 */;
-import UserStore from "UserStore" /* 1387 */;
-import UserProfileStore from "UserProfileStore" /* 6163 */;
+import UserStore from "UserStore" /* 1388 */;
+import UserProfileStore from "UserProfileStore" /* 6164 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

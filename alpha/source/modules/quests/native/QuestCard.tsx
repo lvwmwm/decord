@@ -1,21 +1,21 @@
 // Module ID: 16688
 // Function ID: 16689
 // Name: QuestCard
-// Dependencies: [5, 32, 19, 17, 1387, 8375, 6871, 1082, 21, 575, 5043, 5051, 5040, 6874, 8382, 16611, 9894, 1502, 1495, 9905, 16689, 7482, 5811, 5816, 8393, 504, 9910, 8390, 8381, 8362, 9915, 5252, 11621, 5607, 16725, 9930, 9859, 9863, 6878, 9932, 5257, 16727, 2120, 13847, 6321, 9928, 1112, 9891, 9992, 16732, 9896, 9912, 9913, 5649, 6124, 8755, 1379, 9466, 5634, 16733, 6145, 16770, 5730, 5598, 1091, 16757, 7057, 16739, 13843, 16771, 6115, 5641, 16774, 7944, 10688, 16758, 2]
+// Dependencies: [5, 32, 19, 17, 1388, 8376, 6872, 1082, 21, 575, 5044, 5052, 5041, 6875, 8383, 16611, 9894, 1503, 1496, 9905, 16689, 7483, 5812, 5817, 8394, 504, 9910, 8391, 8382, 8363, 9915, 5253, 11621, 5608, 16725, 9930, 9859, 9863, 6879, 9932, 5258, 16727, 2121, 13847, 6322, 9928, 1112, 9891, 9992, 16732, 9896, 9912, 9913, 5650, 6125, 8755, 1380, 9466, 5635, 16733, 6146, 16770, 5731, 5599, 1091, 16757, 7058, 16739, 13843, 16771, 6116, 5642, 16774, 7945, 10688, 16758, 2]
 
 // Module 16688 (QuestCard)
 import nativeDefault from "native" /* 575 */;
 import intl15 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ColorUtils from "ColorUtils" /* 5040 */;
-import design_shared from "design/shared" /* 5051 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5811 */;
-import MetricEvents from "MetricEvents" /* 5816 */;
-import QuestConstants from "QuestConstants" /* 6871 */;
-import AdCreativeType from "AdCreativeType" /* 6878 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
+import design_shared from "design/shared" /* 5052 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5812 */;
+import MetricEvents from "MetricEvents" /* 5817 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
+import AdCreativeType from "AdCreativeType" /* 6879 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
 import OrbsIcon from "OrbsIcon" /* 9466 */;
 import captureAdUserAction from "captureAdUserAction" /* 9859 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
@@ -29,11 +29,11 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1387 */;
-import QuestStore_mod from "QuestStore" /* 8375 */;
+import UserStore from "UserStore" /* 1388 */;
+import QuestStore_mod from "QuestStore" /* 8376 */;
 import Constants from "Constants" /* 1082 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -749,7 +749,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
         obj6 = { width: result };
         items1[1] = unpackModuleId(metroRequire, obj5);
         const obj7 = { children: format2(prop, obj8) };
-        const Text5 = tmp2(5634).Text;
+        const Text5 = tmp2(5635).Text;
         const merged = Object.assign(obj2);
         const intl4 = tmp2(1112).intl;
         format2 = intl4.format;
@@ -769,7 +769,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
     }
     if (closure_16) {
       const obj9 = { children: defaultRewardName };
-      const Text4 = tmp2(5634).Text;
+      const Text4 = tmp2(5635).Text;
       const merged1 = Object.assign(obj2);
       tmp15Result = unpackModuleId(Text4, obj9);
     } else {
@@ -777,7 +777,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
       if (tmp9) {
         const obj10 = { style: authStore.rewardSubtitleRow, children: items2 };
         const obj11 = { children: intl2.format(intl15.t["0IUT4Y"], obj12) };
-        const Text2 = tmp2(5634).Text;
+        const Text2 = tmp2(5635).Text;
         const merged2 = Object.assign(obj2);
         intl2 = tmp2(1112).intl;
         obj12 = {
@@ -793,7 +793,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
         obj16 = { width: result };
         items3[1] = unpackModuleId(metroRequire, obj15);
         const obj17 = { children: format(prop1, obj18) };
-        const Text3 = tmp2(5634).Text;
+        const Text3 = tmp2(5635).Text;
         const merged3 = Object.assign(obj2);
         const intl3 = tmp2(1112).intl;
         format = intl3.format;
@@ -809,7 +809,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
         tmp15Result = tmp15(tmp16, obj10);
       } else {
         const obj19 = { children: intl.format(intl15.t["0IUT4Y"], obj20) };
-        const Text = tmp2(5634).Text;
+        const Text = tmp2(5635).Text;
         const merged4 = Object.assign(obj2);
         intl = tmp2(1112).intl;
         obj20 = {

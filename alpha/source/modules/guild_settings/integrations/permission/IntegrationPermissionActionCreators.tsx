@@ -1,16 +1,16 @@
 // Module ID: 20080
 // Function ID: 20081
 // Name: IntegrationPermissionActionCreators
-// Dependencies: [5, 1071, 572, 1285, 8181, 12, 8185, 5695, 8184, 2]
+// Dependencies: [5, 1071, 572, 1286, 8182, 12, 8186, 5696, 8185, 2]
 // Exports: clearIntegrationPermissions, editPermissions, getApplicationCommandPermissions, getApplicationCommands, initIntegrationPermissions, resetPermissions, saveApplicationPermissions, saveCommandPermissions
 
 // Module 20080 (IntegrationPermissionActionCreators)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8184 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8185 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8185 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8186 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

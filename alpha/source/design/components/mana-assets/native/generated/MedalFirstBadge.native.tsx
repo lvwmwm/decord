@@ -1,12 +1,12 @@
 // Module ID: 11393
 // Function ID: 11394
 // Name: MedalFirstBadge
-// Dependencies: [19, 21, 11394, 11395, 11396, 7261, 5730, 2]
+// Dependencies: [19, 21, 11394, 11395, 11396, 7262, 5731, 2]
 // Exports: MedalFirstBadge
 
 // Module 11393 (MedalFirstBadge)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef11394 from "module_11394" /* 11394 */;
 import _modDef11395 from "module_11395" /* 11395 */;
 import _modDef11396 from "module_11396" /* 11396 */;

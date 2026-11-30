@@ -1,11 +1,11 @@
-// Module ID: 1409
-// Function ID: 1410
+// Module ID: 1410
+// Function ID: 1411
 // Name: CustomTypingIndicatorTypes
-// Dependencies: [1400, 2]
+// Dependencies: [1401, 2]
 // Exports: getCustomTypingIndicatorEmojisKey, getEffectiveCustomTypingIndicatorAnimation, hasCustomTypingIndicatorEmojis, isValidCustomTypingIndicatorEmojiSelection, parseServerTypingIndicatorStyle, serializeTypingIndicatorStyle
 
-// Module 1409 (CustomTypingIndicatorTypes)
-import user from "user" /* 1400 */;
+// Module 1410 (CustomTypingIndicatorTypes)
+import user from "user" /* 1401 */;
 import size from "module_2" /* 2 */;
 
 let obj = { emojis: [], typingSuggestion: user.TypingSuggestion.UNSPECIFIED, animation: user.TypingIndicatorAnimation.UNSPECIFIED };

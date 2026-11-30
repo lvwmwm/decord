@@ -1,22 +1,22 @@
 // Module ID: 12928
 // Function ID: 12929
 // Name: TraitOptionItem
-// Dependencies: [17, 6396, 21, 575, 6765, 5043, 6397, 9638, 7946, 6444, 5730, 5105, 2]
+// Dependencies: [17, 6397, 21, 575, 6766, 5044, 6398, 9638, 7947, 6445, 5731, 5106, 2]
 // Exports: default
 
 // Module 12928 (TraitOptionItem)
 import nativeDefault from "native" /* 575 */;
-import react_native from "react-native" /* 5105 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6397 */;
-import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6444 */;
-import inlineStyles from "inlineStyles" /* 7946 */;
+import react_native from "react-native" /* 5106 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6398 */;
+import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6445 */;
+import inlineStyles from "inlineStyles" /* 7947 */;
 import react_native2 from "react-native" /* 17 */;
-import CheckpointConstants from "CheckpointConstants" /* 6396 */;
+import CheckpointConstants from "CheckpointConstants" /* 6397 */;
 import Fragment from "Fragment" /* 21 */;
 import "CheckpointCustomizationUtils";
-import CheckpointCustomizationUtils_mod from "CheckpointCustomizationUtils" /* 6765 */;
-import createStyles from "createStyles" /* 5043 */;
+import CheckpointCustomizationUtils_mod from "CheckpointCustomizationUtils" /* 6766 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const inlineStylesDefault = inlineStyles;
@@ -120,14 +120,14 @@ function AssetShape(arg0) {
   num = 1;
   const Polygon = inlineStyles.Polygon;
   if (isSelected) {
-    num = tmp14(6765).TRAIT_OPTION_STROKE_WIDTH;
+    num = tmp14(6766).TRAIT_OPTION_STROKE_WIDTH;
   }
   items1[1] = metroImportAll(Polygon, obj5);
   let tmp13Result = !isNoneOption;
   if (tmp13Result) {
     const _HermesInternal = HermesInternal;
     const obj6 = { points: obj2[size], fill: "url(#" + checkpointTraitGradient + ")" };
-    const Polygon2 = tmp14(7946).Polygon;
+    const Polygon2 = tmp14(7947).Polygon;
     tmp13Result = tmp13(Polygon2, obj6);
   }
   items1[2] = tmp13Result;

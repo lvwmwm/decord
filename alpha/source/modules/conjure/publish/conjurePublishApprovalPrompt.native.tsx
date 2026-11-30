@@ -1,11 +1,11 @@
 // Module ID: 11479
 // Function ID: 11480
 // Name: conjurePublishApprovalPrompt
-// Dependencies: [11478, 11480, 11481, 5722, 2]
+// Dependencies: [11478, 11480, 11481, 5723, 2]
 // Exports: promptPublishApproval
 
 // Module 11479 (conjurePublishApprovalPrompt)
-import LinkingDefault from "Linking" /* 5722 */;
+import LinkingDefault from "Linking" /* 5723 */;
 import ConjurePublishBlockedSheetDefault from "ConjurePublishBlockedSheet" /* 11480 */;
 import size from "module_2" /* 2 */;
 

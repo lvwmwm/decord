@@ -1,11 +1,11 @@
-// Module ID: 7635
-// Function ID: 7636
+// Module ID: 7636
+// Function ID: 7637
 // Name: GameUtils
-// Dependencies: [7636, 7639, 2]
+// Dependencies: [7637, 7640, 2]
 
-// Module 7635 (GameUtils)
-import waitForFrameSubscriptionDefault from "waitForFrameSubscription" /* 7636 */;
-import NativeRPCServerDefault from "NativeRPCServer" /* 7639 */;
+// Module 7636 (GameUtils)
+import waitForFrameSubscriptionDefault from "waitForFrameSubscription" /* 7637 */;
+import NativeRPCServerDefault from "NativeRPCServer" /* 7640 */;
 import size from "module_2" /* 2 */;
 
 let c2 = "not supported";

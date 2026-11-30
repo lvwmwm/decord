@@ -1,22 +1,22 @@
 // Module ID: 16615
 // Function ID: 16616
 // Name: HexagonCampaignQuestHomeHeader
-// Dependencies: [19, 17, 5068, 1071, 21, 5043, 575, 5104, 5074, 5607, 671, 8383, 6878, 8393, 6874, 8249, 16616, 16632, 5598, 16635, 5634, 1112, 16638, 6115, 4663, 16102, 5641, 5050, 2]
+// Dependencies: [19, 17, 5069, 1071, 21, 5044, 575, 5105, 5075, 5608, 671, 8384, 6879, 8394, 6875, 8250, 16616, 16632, 5599, 16635, 5635, 1112, 16638, 6116, 4664, 16102, 5642, 5051, 2]
 // Exports: default
 
 // Module 16615 (HexagonCampaignQuestHomeHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5068 */;
-import QuestTypes from "QuestTypes" /* 6874 */;
-import AdCreativeType from "AdCreativeType" /* 6878 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 8249 */;
-import AnalyticsActions from "AnalyticsActions" /* 8383 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5069 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
+import AdCreativeType from "AdCreativeType" /* 6879 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 8250 */;
+import AnalyticsActions from "AnalyticsActions" /* 8384 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;
@@ -69,11 +69,11 @@ export default function HexagonCampaignQuestHomeHeader() {
   let obj20;
   let token;
   let tmp = closure_10();
-  let obj = isHexagonCampaignQuestHomeHeaderEnabled(5104);
+  let obj = isHexagonCampaignQuestHomeHeaderEnabled(5105);
   const theme = obj.useThemeContext().theme;
-  let obj2 = isHexagonCampaignQuestHomeHeaderEnabled(5074);
+  let obj2 = isHexagonCampaignQuestHomeHeaderEnabled(5075);
   isHexagonCampaignQuestHomeHeaderEnabled = obj2.useIsHexagonCampaignQuestHomeHeaderEnabled("HexagonCampaignQuestHomeHeader");
-  let obj3 = isHexagonCampaignQuestHomeHeaderEnabled(5607);
+  let obj3 = isHexagonCampaignQuestHomeHeaderEnabled(5608);
   token = obj3.useToken(token(575).colors.BACKGROUND_BASE_LOWEST);
   let items = [token];
   const items1 = [isHexagonCampaignQuestHomeHeaderEnabled];
@@ -106,12 +106,12 @@ export default function HexagonCampaignQuestHomeHeader() {
     const obj6 = { style: tmp.bannerImage, resizeMode: "cover", accessible: false };
     items2 = [closure_8(tmp2(16632).HexagonCampaignHeroBackgroundImage, obj6), , , ];
     const obj7 = { colors: memo, locations: [0.716, 0.823, 1], style: absoluteFill.absoluteFill, pointerEvents: "none" };
-    items2[1] = closure_8(token(5598), obj7);
+    items2[1] = closure_8(token(5599), obj7);
     const obj8 = { style: tmp.logo, resizeMode: "contain", accessible: false };
     items2[2] = closure_8(isHexagonCampaignQuestHomeHeaderEnabled(16635).HexagonCampaignLogoImage, obj8);
     const obj9 = { style: tmp.sponsoredTag, children: closure_8(Text, obj10) };
     obj10 = { variant: "body-sm/semibold", color: "text-overlay-light", children: intl.string(isHexagonCampaignQuestHomeHeaderEnabled(1112).t.OJjFi5) };
-    Text = tmp2(5634).Text;
+    Text = tmp2(5635).Text;
     intl = tmp2(1112).intl;
     items2[3] = closure_8(closure_5, obj9);
     items3 = [closure_9(closure_5, obj5), ];
@@ -120,22 +120,22 @@ export default function HexagonCampaignQuestHomeHeader() {
     const obj13 = { style: tmp.cardArt, children: closure_8(isHexagonCampaignQuestHomeHeaderEnabled(16638).BundleAbstractUI, { accessible: false }) };
     items4 = [closure_8(closure_5, obj13), ];
     const obj14 = { direction: "vertical", spacing: token(575).space.PX_12, style: tmp.cardContent, children: items7 };
-    const Stack = tmp2(6115).Stack;
+    const Stack = tmp2(6116).Stack;
     const obj15 = { direction: "vertical", spacing: token(575).space.PX_8, children: items6 };
-    const Stack2 = tmp2(6115).Stack;
+    const Stack2 = tmp2(6116).Stack;
     const obj16 = { direction: "vertical", spacing: token(575).space.PX_4, children: items5 };
-    const Stack3 = tmp2(6115).Stack;
-    const obj17 = { variant: "body-lg/semibold", color: "text-strong", children: intl2.string(token(4663)["fShp/D"]) };
-    const Heading = tmp2(5634).Heading;
+    const Stack3 = tmp2(6116).Stack;
+    const obj17 = { variant: "body-lg/semibold", color: "text-strong", children: intl2.string(token(4664)["fShp/D"]) };
+    const Heading = tmp2(5635).Heading;
     intl2 = tmp2(1112).intl;
     items5 = [closure_8(Heading, obj17), ];
-    const obj18 = { variant: "body-sm/medium", color: "text-default", style: tmp.cardBody, children: intl3.string(token(4663).XLqMej) };
-    const Text2 = tmp2(5634).Text;
+    const obj18 = { variant: "body-sm/medium", color: "text-default", style: tmp.cardBody, children: intl3.string(token(4664).XLqMej) };
+    const Text2 = tmp2(5635).Text;
     intl3 = tmp2(1112).intl;
     items5[1] = closure_8(Text2, obj18);
     items6 = [closure_9(Stack3, obj16), ];
-    const obj19 = { variant: "body-xs/medium", color: "text-subtle", children: intl4.format(token(4663).uL0TOA, obj20) };
-    const Text3 = tmp2(5634).Text;
+    const obj19 = { variant: "body-xs/medium", color: "text-subtle", children: intl4.format(token(4664).uL0TOA, obj20) };
+    const Text3 = tmp2(5635).Text;
     intl4 = tmp2(1112).intl;
     obj20 = {
       learnMoreHook(children, arg1) {
@@ -146,13 +146,13 @@ export default function HexagonCampaignQuestHomeHeader() {
     };
     items6[1] = closure_8(Text3, obj19);
     items7 = [closure_9(Stack2, obj15), ];
-    const Button = tmp2(5641).Button;
+    const Button = tmp2(5642).Button;
     let str = "primary-overlay";
-    const tmp2Result = isHexagonCampaignQuestHomeHeaderEnabled(5050);
+    const tmp2Result = isHexagonCampaignQuestHomeHeaderEnabled(5051);
     if (tmp2Result.isThemeLight(theme)) {
       str = "primary";
     }
-    const obj21 = { variant: str, text: intl5.string(token(4663)["KX1/jp"]), onPress: tmp9, grow: true };
+    const obj21 = { variant: str, text: intl5.string(token(4664)["KX1/jp"]), onPress: tmp9, grow: true };
     intl5 = tmp2(1112).intl;
     items7[1] = closure_8(Button, obj21);
     items4[1] = closure_9(Stack, obj14);

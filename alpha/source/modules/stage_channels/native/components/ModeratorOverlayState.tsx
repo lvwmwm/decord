@@ -1,15 +1,15 @@
 // Module ID: 10261
 // Function ID: 10262
 // Name: ModeratorOverlayState
-// Dependencies: [1258, 1263, 4958, 2]
+// Dependencies: [1259, 1264, 4959, 2]
 // Exports: useModeratorOverlayChannelState
 
 // Module 10261 (ModeratorOverlayState)
-import _slicedToArray from "_slicedToArray" /* 4958 */;
-import module_1258 from "module_1258" /* 1258 */;
+import _slicedToArray from "_slicedToArray" /* 4959 */;
+import module_1259 from "module_1259" /* 1259 */;
 import size from "module_2" /* 2 */;
 
-let closure_2 = module_1258.createWithEqualityFn((arg0, arg1) => {
+let closure_2 = module_1259.createWithEqualityFn((arg0, arg1) => {
   let closure_0 = arg0;
   let closure_1 = arg1;
   let obj = {

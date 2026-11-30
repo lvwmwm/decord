@@ -1,9 +1,9 @@
-// Module ID: 1398
-// Function ID: 1399
+// Module ID: 1399
+// Function ID: 1400
 // Name: DisplayNameEffect
 // Dependencies: [2]
 
-// Module 1398 (DisplayNameEffect)
+// Module 1399 (DisplayNameEffect)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/DisplayNameEffect.tsx");

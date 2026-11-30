@@ -1,18 +1,18 @@
 // Module ID: 13279
 // Function ID: 13280
 // Name: GuildDirectoryTemplates
-// Dependencies: [19, 17, 13261, 13266, 21, 5043, 13280, 1186, 13281, 1501, 1629, 13265, 5634, 1112, 6140, 7301, 2]
+// Dependencies: [19, 17, 13261, 13266, 21, 5044, 13280, 1187, 13281, 1502, 1630, 13265, 5635, 1112, 6141, 7302, 2]
 // Exports: default
 
 // Module 13279 (GuildDirectoryTemplates)
-import native from "native" /* 1186 */;
+import native from "native" /* 1187 */;
 import directory_channels_GuildDirectoryConstants from "directory_channels/GuildDirectoryConstants" /* 13266 */;
 import GuildDirectoryTemplatesIcons from "GuildDirectoryTemplatesIcons" /* 13281 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13261 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

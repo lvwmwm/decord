@@ -1,7 +1,7 @@
 // Module ID: 11640
 // Function ID: 11641
 // Name: useHandleBuyNow
-// Dependencies: [5, 32, 19, 1071, 3, 11587, 6310, 5257, 9411, 1626, 11641, 4856, 5725, 1112, 2]
+// Dependencies: [5, 32, 19, 1071, 3, 11587, 6311, 5258, 9411, 1627, 11641, 4857, 5726, 1112, 2]
 // Exports: default, useHandleBuyNow
 
 // Module 11640 (useHandleBuyNow)

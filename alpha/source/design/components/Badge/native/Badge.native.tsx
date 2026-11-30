@@ -1,19 +1,19 @@
-// Module ID: 6159
-// Function ID: 6160
+// Module ID: 6160
+// Function ID: 6161
 // Name: Badge/Badge
-// Dependencies: [17, 21, 1112, 575, 5043, 5607, 5598, 6160, 5634, 2]
+// Dependencies: [17, 21, 1112, 575, 5044, 5608, 5599, 6161, 5635, 2]
 // Exports: Badge, getBadgeText
 
-// Module 6159 (Badge/Badge)
+// Module 6160 (Badge/Badge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
-import useToken from "useToken" /* 5607 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import BadgeShared from "BadgeShared" /* 6160 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
+import useToken from "useToken" /* 5608 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import BadgeShared from "BadgeShared" /* 6161 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

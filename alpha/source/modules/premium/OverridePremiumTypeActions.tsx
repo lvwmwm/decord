@@ -1,13 +1,13 @@
 // Module ID: 17328
 // Function ID: 17329
 // Name: OverridePremiumTypeActions
-// Dependencies: [1387, 572, 10098, 2]
+// Dependencies: [1388, 572, 10098, 2]
 // Exports: updateClientCreatedAtOverride, updateClientPremiumTypeOverride
 
 // Module 17328 (OverridePremiumTypeActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import createMessage from "createMessage" /* 10098 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/OverridePremiumTypeActions.tsx");

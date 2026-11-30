@@ -1,7 +1,7 @@
 // Module ID: 9440
 // Function ID: 9441
 // Name: GuildIdentityActionCreators
-// Dependencies: [5, 1071, 572, 1285, 7339, 7343, 2]
+// Dependencies: [5, 1071, 572, 1286, 7340, 7344, 2]
 // Exports: clearErrors, initGuildIdentitySettings, resetAllPending, resetPendingMemberChanges, resetPendingProfileChanges, saveGuildIdentityChanges, setCurrentGuild
 
 // Module 9440 (GuildIdentityActionCreators)

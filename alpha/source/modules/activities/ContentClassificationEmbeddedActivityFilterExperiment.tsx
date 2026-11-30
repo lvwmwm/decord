@@ -1,10 +1,10 @@
-// Module ID: 5670
-// Function ID: 5671
+// Module ID: 5671
+// Function ID: 5672
 // Name: ContentClassificationEmbeddedActivityFilterExperiment
-// Dependencies: [1451, 2]
+// Dependencies: [1452, 2]
 
-// Module 5670 (ContentClassificationEmbeddedActivityFilterExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+// Module 5671 (ContentClassificationEmbeddedActivityFilterExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-06-content-classification-embedded-activity-filter", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

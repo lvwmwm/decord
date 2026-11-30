@@ -1,12 +1,12 @@
 // Module ID: 10755
 // Function ID: 10756
 // Name: showFavoritesGuildAddedToast
-// Dependencies: [5725, 1112, 9769, 2]
+// Dependencies: [5726, 1112, 9769, 2]
 // Exports: default
 
 // Module 10755 (showFavoritesGuildAddedToast)
 import intl2 from "intl" /* 1112 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
 import StarIcon from "StarIcon" /* 9769 */;
 import size from "module_2" /* 2 */;
 

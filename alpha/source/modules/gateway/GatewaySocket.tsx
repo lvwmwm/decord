@@ -1,7 +1,7 @@
 // Module ID: 15113
 // Function ID: 15114
 // Name: GatewaySocket
-// Dependencies: [32, 5, 1361, 1071, 3, 15114, 15116, 1088, 15117, 559, 15118, 15125, 15127, 15146, 10, 9, 5049, 15123, 1379, 1285, 1256, 38, 504, 8313, 8317, 8320, 8318, 500, 15147, 15130, 1353, 5811, 5816, 1242, 572, 2]
+// Dependencies: [32, 5, 1362, 1071, 3, 15114, 15116, 1088, 15117, 559, 15118, 15125, 15127, 15146, 10, 9, 5050, 15123, 1380, 1286, 1257, 38, 504, 8314, 8318, 8321, 8319, 500, 15147, 15130, 1354, 5812, 5817, 1243, 572, 2]
 // Exports: setAccountSwitchUserId
 
 // Module 15113 (GatewaySocket)
@@ -12,12 +12,12 @@ import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import ClientModDetectionUtils from "ClientModDetectionUtils" /* 1353 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5049 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5811 */;
-import MetricEvents from "MetricEvents" /* 5816 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ClientModDetectionUtils from "ClientModDetectionUtils" /* 1354 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5050 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5812 */;
+import MetricEvents from "MetricEvents" /* 5817 */;
 import GatewayEncodingDefault from "GatewayEncoding" /* 15114 */;
 import GatewaySocketOpCodes2 from "GatewaySocketOpCodes" /* 15117 */;
 import GatewaySocketDispatcherDefault from "GatewaySocketDispatcher" /* 15118 */;
@@ -27,7 +27,7 @@ import GatewayCompressionHandler from "GatewayCompressionHandler" /* 15127 */;
 import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15146 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1361 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1362 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -243,7 +243,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
         const str1 = str11.toString();
         ({ compressionHandler: compressionHandler2, _handleClose } = self);
         let closure_1 = _handleClose.bind(self);
-        const f108012 = (byteLength, compressed_byte_size) => {
+        const f108024 = (byteLength, compressed_byte_size) => {
           let compressionHandler;
           let d;
           let num3;
@@ -318,7 +318,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
         let closure_3 = 0;
         compressionHandler2.dataReady((arg0) => {
           try {
-            f108012(arg0, closure_3);
+            f108024(arg0, closure_3);
             closure_3 = 0;
           } catch (tmp5) {
             closure_3 = 0;
@@ -641,7 +641,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
     if (isIOSResult) {
       self.iosGoingAwayEventCount = self.iosGoingAwayEventCount + 1;
       if (3 === self.iosGoingAwayEventCount) {
-        const HTTP = tmp(1285).HTTP;
+        const HTTP = tmp(1286).HTTP;
         const obj2 = { url: constants2.ME, headers: obj3, rejectWithError: false };
         obj3 = { authorization: self.token };
         const value = HTTP.get(obj2);

@@ -1,12 +1,12 @@
 // Module ID: 18846
 // Function ID: 18847
 // Name: useConjurePublishScheduleProposal
-// Dependencies: [5, 32, 19, 6934, 504, 14757, 14758, 1112, 4245, 18558, 2]
+// Dependencies: [5, 32, 19, 6935, 504, 14757, 14758, 1112, 4246, 18558, 2]
 // Exports: default
 
 // Module 18846 (useConjurePublishScheduleProposal)
-import _modDef4245 from "module_4245" /* 4245 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 6934 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 6935 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -126,7 +126,7 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
     let intl = tmp(1112).intl;
     const formatToPlainString = intl.formatToPlainString;
     let obj2 = { time: tmpResult.formatPublishScheduleTime(trigger.next_run_at) };
-    const orZDqY = _modDef4245.orZDqY;
+    const orZDqY = _modDef4246.orZDqY;
     tmpResult = tmp(18558);
     formatToPlainStringResult = formatToPlainString(orZDqY, obj2);
   }

@@ -1,9 +1,9 @@
-// Module ID: 7420
-// Function ID: 7421
+// Module ID: 7421
+// Function ID: 7422
 // Name: FastestListItemType
 // Dependencies: [2]
 
-// Module 7420 (FastestListItemType)
+// Module 7421 (FastestListItemType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/fastest_list/FastestListItemType.tsx");

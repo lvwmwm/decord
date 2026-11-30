@@ -1,7 +1,7 @@
 // Module ID: 12476
 // Function ID: 12477
 // Name: ForumPostListFooter
-// Dependencies: [19, 17, 1071, 21, 5043, 575, 12465, 12472, 12466, 12477, 12467, 11912, 2]
+// Dependencies: [19, 17, 1071, 21, 5044, 575, 12465, 12472, 12466, 12477, 12467, 11912, 2]
 // Exports: default
 
 // Module 12476 (ForumPostListFooter)
@@ -14,7 +14,7 @@ import ForumPostTypingUsersDefault from "ForumPostTypingUsers" /* 12467 */;
 import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12472 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;

@@ -1,35 +1,35 @@
 // Module ID: 13969
 // Function ID: 13970
 // Name: UserSettingsPremiumGuildSubscriptions
-// Dependencies: [19, 17, 1387, 2175, 10366, 2178, 2179, 1071, 1389, 21, 5043, 6868, 5104, 10368, 7614, 5806, 7347, 7351, 5634, 1112, 2188, 13970, 1400, 13984, 13986, 13988, 13992, 9377, 6358, 9375, 13923, 504, 1501, 9363, 1626, 2]
+// Dependencies: [19, 17, 1388, 2176, 10366, 2179, 2180, 1071, 1390, 21, 5044, 6869, 5105, 10368, 7615, 5807, 7348, 7352, 5635, 1112, 2189, 13970, 1401, 13984, 13986, 13988, 13992, 9377, 6359, 9375, 13923, 504, 1502, 9363, 1627, 2]
 // Exports: default
 
 // Module 13969 (UserSettingsPremiumGuildSubscriptions)
 import intl3 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import user from "user" /* 1400 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
-import native from "native" /* 5104 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5806 */;
-import LegacyTokens from "LegacyTokens" /* 6868 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7347 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7351 */;
-import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7614 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import user from "user" /* 1401 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import native from "native" /* 5105 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5807 */;
+import LegacyTokens from "LegacyTokens" /* 6869 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7348 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7352 */;
+import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7615 */;
 import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 10368 */;
 import BoostingUnavailablePillDefault from "BoostingUnavailablePill" /* 13984 */;
 import BoostingCountDownPillDefault from "BoostingCountDownPill" /* 13986 */;
 import GuildBoostingUpsellDefault from "GuildBoostingUpsell" /* 13992 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1387 */;
-import BillingInfoStore from "BillingInfoStore" /* 2175 */;
+import UserStore from "UserStore" /* 1388 */;
+import BillingInfoStore from "BillingInfoStore" /* 2176 */;
 import GuildBoostSlotStore from "GuildBoostSlotStore" /* 10366 */;
-import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2178 */;
-import SubscriptionStore from "SubscriptionStore" /* 2179 */;
+import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2179 */;
+import SubscriptionStore from "SubscriptionStore" /* 2180 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let _require, dependencyMap, navigation;
@@ -126,7 +126,7 @@ class UserSettingsPremiumGuildSubscriptions extends PureComponent {
       const tmp9 = importDefault;
       if (tmp6Result) {
         const obj6 = { style: tmp.externalManagement, variant: "body-sm/medium", color: "text-default", children: externalManagementMessage };
-        tmp6Result = tmp6(tmp7(5634).Text, obj6);
+        tmp6Result = tmp6(tmp7(5635).Text, obj6);
       }
       const obj7 = { children: items2 };
       items1[2] = tmp6Result;
@@ -207,8 +207,8 @@ export default function ConnectedUserSettingsPremiumGuildSubscriptions(route) {
   if (flag == null) {
     flag = true;
   }
-  ({ fractionalState: c2, endsAt } = flag(6358)({ forceFetch: true }));
-  flag(6358)({ forceFetch: true });
+  ({ fractionalState: c2, endsAt } = flag(6359)({ forceFetch: true }));
+  flag(6359)({ forceFetch: true });
   const tmpResult = require("ReverseTrialUtils");
   isInReverseTrial = tmpResult.useIsInReverseTrial();
   const tmp4 = flag(13923);

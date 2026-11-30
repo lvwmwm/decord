@@ -1,17 +1,17 @@
 // Module ID: 10003
 // Function ID: 10004
 // Name: activityLaunchErrorUtils
-// Dependencies: [5, 19, 10004, 5686, 1071, 21, 1112, 7684, 4868, 10005, 6399, 8829, 6839, 2188, 10006, 2]
+// Dependencies: [5, 19, 10004, 5687, 1071, 21, 1112, 7685, 4869, 10005, 6400, 8829, 6840, 2189, 10006, 2]
 // Exports: getActivityLaunchErrorInfo
 
 // Module 10003 (activityLaunchErrorUtils)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl12 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import DeveloperActivityShelfStore2 from "DeveloperActivityShelfStore" /* 5686 */;
-import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6399 */;
-import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7684 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import DeveloperActivityShelfStore2 from "DeveloperActivityShelfStore" /* 5687 */;
+import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6400 */;
+import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7685 */;
 import InteractionUtils from "InteractionUtils" /* 8829 */;
 import fetchDeveloperApplications from "fetchDeveloperApplications" /* 10005 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

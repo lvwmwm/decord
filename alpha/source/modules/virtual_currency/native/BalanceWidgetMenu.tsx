@@ -1,7 +1,7 @@
 // Module ID: 17346
 // Function ID: 17347
 // Name: BalanceWidgetMenu
-// Dependencies: [19, 17, 1071, 1073, 4889, 6871, 21, 6144, 5634, 1112, 11077, 4876, 1256, 9891, 6874, 17347, 11258, 16510, 6380, 5257, 6310, 5075, 17348, 9455, 5654, 2]
+// Dependencies: [19, 17, 1071, 1073, 4890, 6872, 21, 6145, 5635, 1112, 11077, 4877, 1257, 9891, 6875, 17347, 11258, 16510, 6381, 5258, 6311, 5076, 17348, 9455, 5655, 2]
 // Exports: default, useIsOrbWalletEntryRowShown, useOpenOrbWalletFromYouScreen
 
 // Module 17346 (BalanceWidgetMenu)
@@ -9,21 +9,21 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl3 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5075 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import TableRow2 from "TableRow" /* 6144 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
-import QuestConstants from "QuestConstants" /* 6871 */;
-import QuestTypes from "QuestTypes" /* 6874 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5076 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import TableRow2 from "TableRow" /* 6145 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
 import QuestUtils from "QuestUtils" /* 9891 */;
 import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11077 */;
 import _mod11258 from "module_11258" /* 11258 */;
 import useOrbBalanceEntrypoint from "useOrbBalanceEntrypoint" /* 16510 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -179,7 +179,7 @@ export default function BalanceWidgetMenuWrapper(orbWalletEntryRowRef) {
     let result = balance > 0;
     if (!result) {
       const tmpResult = DismissibleContentUnsafeUtils;
-      result = tmpResult.UNSAFE_isDismissibleContentDismissed(tmp(4876).DismissibleContent.VIRTUAL_CURRENCY_MOBILE_ONBOARDING_PILL);
+      result = tmpResult.UNSAFE_isDismissibleContentDismissed(tmp(4877).DismissibleContent.VIRTUAL_CURRENCY_MOBILE_ONBOARDING_PILL);
     }
     if (result) {
       const obj3 = { orbWalletEntryRowRef };
@@ -261,7 +261,7 @@ export function useIsOrbWalletEntryRowShown() {
     let result = balance > 0;
     if (!result) {
       const tmpResult = DismissibleContentUnsafeUtils;
-      result = tmpResult.UNSAFE_isDismissibleContentDismissed(tmp(4876).DismissibleContent.VIRTUAL_CURRENCY_MOBILE_ONBOARDING_PILL);
+      result = tmpResult.UNSAFE_isDismissibleContentDismissed(tmp(4877).DismissibleContent.VIRTUAL_CURRENCY_MOBILE_ONBOARDING_PILL);
     }
     isOrbWalletEntrypointEnabled = result;
   }

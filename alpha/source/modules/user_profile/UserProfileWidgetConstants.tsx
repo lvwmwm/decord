@@ -1,13 +1,13 @@
-// Module ID: 6172
-// Function ID: 6173
+// Module ID: 6173
+// Function ID: 6174
 // Name: UserProfileWidgetConstants
-// Dependencies: [2165, 6170, 1112, 2]
+// Dependencies: [2166, 6171, 1112, 2]
 // Exports: widgetShowsGameDetails, widgetSupportsComment, widgetSupportsTags
 
-// Module 6172 (UserProfileWidgetConstants)
+// Module 6173 (UserProfileWidgetConstants)
 import intl2 from "intl" /* 1112 */;
-import WidgetType from "WidgetType" /* 6170 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
+import WidgetType from "WidgetType" /* 6171 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 import size from "module_2" /* 2 */;
 
 const items = [WidgetType.WidgetType.CLIPS_GALLERY, WidgetType.WidgetType.APPLICATION, WidgetType.WidgetType.FAVORITE_GAMES, WidgetType.WidgetType.PLAYED_GAMES, WidgetType.WidgetType.CURRENT_GAMES, WidgetType.WidgetType.WANT_TO_PLAY_GAMES];

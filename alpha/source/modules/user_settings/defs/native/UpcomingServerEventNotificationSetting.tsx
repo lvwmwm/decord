@@ -1,11 +1,11 @@
 // Module ID: 17155
 // Function ID: 17156
 // Name: UpcomingServerEventNotificationSetting
-// Dependencies: [9556, 17156, 11972, 1112, 4868, 17157, 2]
+// Dependencies: [9556, 17156, 11972, 1112, 4869, 17157, 2]
 
 // Module 17155 (UpcomingServerEventNotificationSetting)
 import intl2 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import UpcomingServerEventExperiment from "UpcomingServerEventExperiment" /* 17156 */;
 import UpcomingServerEventNotificationUtils from "UpcomingServerEventNotificationUtils" /* 17157 */;

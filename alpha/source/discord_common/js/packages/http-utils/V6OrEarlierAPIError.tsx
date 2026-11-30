@@ -1,9 +1,9 @@
-// Module ID: 1341
-// Function ID: 1342
+// Module ID: 1342
+// Function ID: 1343
 // Name: discord_common/V6OrEarlierAPIError
 // Dependencies: [2]
 
-// Module 1341 (discord_common/V6OrEarlierAPIError)
+// Module 1342 (discord_common/V6OrEarlierAPIError)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/http-utils/V6OrEarlierAPIError.tsx");

@@ -1,14 +1,14 @@
 // Module ID: 16656
 // Function ID: 16657
 // Name: OrbsArcadeRewardChain
-// Dependencies: [19, 17, 16643, 21, 575, 5043, 16657, 1654, 5050, 504, 16644, 16645, 16661, 671, 5598, 16662, 5634, 2]
+// Dependencies: [19, 17, 16643, 21, 575, 5044, 16657, 1655, 5051, 504, 16644, 16645, 16661, 671, 5599, 16662, 5635, 2]
 // Exports: default
 
 // Module 16656 (OrbsArcadeRewardChain)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import _modDef1654 from "module_1654" /* 1654 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 16644 */;
 import OrbsArcadeTypes from "OrbsArcadeTypes" /* 16645 */;
 import OrbsArcadeRewardChainCell from "OrbsArcadeRewardChainCell" /* 16657 */;
@@ -16,7 +16,7 @@ import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import OrbsArcadeStore from "OrbsArcadeStore" /* 16643 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const OrbsArcadeRewardChainCellDefault = OrbsArcadeRewardChainCell;
@@ -45,7 +45,7 @@ function OrbsArcadeRewardChainRow(arg0) {
   const orbsArcadeRewardChainRowStyle = obj.useOrbsArcadeRewardChainRowStyle({ isGranted, isFocused, timeline, focusRingAtMs });
   const obj2 = { style: items, children };
   items = [tmp.row, orbsArcadeRewardChainRowStyle];
-  return metroImportDefault(_modDef1654.View, obj2);
+  return metroImportDefault(_modDef1655.View, obj2);
 }
 ({ StyleSheet: closure_4, View: hasOwnProperty } = react_native);
 let Fragment = Fragment_mod;
@@ -90,7 +90,7 @@ export default function OrbsArcadeRewardChain(game) {
   let tmp = closure_12();
   dependencyMap = tmp;
   const tmp3 = dependencyMap;
-  let obj = game(5050);
+  let obj = game(5051);
   const theme = obj.useThemeContext().theme;
   let obj2 = game(504);
   let items = [c6];
@@ -154,7 +154,7 @@ export default function OrbsArcadeRewardChain(game) {
     items[0] = obj2;
     return obj;
   }, items4);
-  const tmp2Result2 = game(5050);
+  const tmp2Result2 = game(5051);
   const isThemeLightResult = tmp2Result2.isThemeLight(theme);
   let tmp17 = closure_5;
   const items5 = [tmp.chainGlowContainer, ];
@@ -169,7 +169,7 @@ export default function OrbsArcadeRewardChain(game) {
   tmp19 = NITRO_GLOW_COLOR;
   if (!isThemeLightResult) {
     let obj7 = { style: memo.absoluteFill, start, end, colors: memo1 };
-    tmp16Result = tmp16(tmp7(5598), obj7);
+    tmp16Result = tmp16(tmp7(5599), obj7);
   }
   items6 = [
     tmp16Result,
@@ -218,7 +218,7 @@ export default function OrbsArcadeRewardChain(game) {
       const obj7 = { variant: "heading-xs/semibold", color: "text-strong", children: reward.name };
       items2[1] = metroImportDefault(Text_Text.Text, obj7);
       const obj8 = { variant: "footnote/medium", color: "text-muted", children: tmp3Result.getOrbsArcadeRewardScoreLabel(reward, hasOwnProperty[index], gameState, stateFromStores) };
-      const Text = tmp3(5634).Text;
+      const Text = tmp3(5635).Text;
       tmp3Result = OrbsArcadeRewardUtils;
       items2[2] = metroImportDefault(Text, obj8);
       items1[1] = metroImportAll(hasOwnProperty, obj5);

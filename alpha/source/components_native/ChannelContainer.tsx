@@ -1,23 +1,23 @@
 // Module ID: 10594
 // Function ID: 10595
 // Name: ChannelContainer
-// Dependencies: [19, 17, 4976, 4892, 4946, 1071, 4889, 21, 5043, 5222, 10595, 504, 10043, 6831, 5075, 4876, 11766, 11767, 10289, 2]
+// Dependencies: [19, 17, 4977, 4893, 4947, 1071, 4890, 21, 5044, 5223, 10595, 504, 10043, 6832, 5076, 4877, 11766, 11767, 10289, 2]
 // Exports: ChannelContainer
 
 // Module 10594 (ChannelContainer)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5075 */;
-import useChatLayoutDefault from "useChatLayout" /* 5222 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5076 */;
+import useChatLayoutDefault from "useChatLayout" /* 5223 */;
 import react_mod from "react" /* 19 */;
-import LurkingStore from "LurkingStore" /* 4976 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
+import LurkingStore from "LurkingStore" /* 4977 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -92,9 +92,9 @@ export function ChannelContainer(children) {
     isPrivateResult = channel.isPrivate();
   }
   dependencyMap = isPrivateResult;
-  const tmp8 = channelId(6831)(isPrivateResult);
+  const tmp8 = channelId(6832)(isPrivateResult);
   react = tmp8;
-  const tmp9 = channelId(6831)(channelId);
+  const tmp9 = channelId(6832)(channelId);
   closure_4 = tmp9;
   const items2 = [channelId, tmp9, isPrivateResult, tmp8];
   const effect = react.useEffect(() => {

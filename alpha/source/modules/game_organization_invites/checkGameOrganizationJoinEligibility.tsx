@@ -1,13 +1,13 @@
 // Module ID: 12334
 // Function ID: 12335
 // Name: checkGameOrganizationJoinEligibility
-// Dependencies: [5, 4946, 12335, 11926, 11927, 12336, 12337, 2]
+// Dependencies: [5, 4947, 12335, 11926, 11927, 12336, 12337, 2]
 // Exports: default
 
 // Module 12334 (checkGameOrganizationJoinEligibility)
 import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending" /* 12336 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12335 */;
 import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11926 */;
 import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11927 */;

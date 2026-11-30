@@ -1,13 +1,13 @@
-// Module ID: 5628
-// Function ID: 5629
+// Module ID: 5629
+// Function ID: 5630
 // Name: LottieAnimationView
-// Dependencies: [109, 19, 17, 21, 1116, 5629, 2]
+// Dependencies: [109, 19, 17, 21, 1116, 5630, 2]
 
-// Module 5628 (LottieAnimationView)
+// Module 5629 (LottieAnimationView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
-import LottieViewDefault from "LottieView" /* 5629 */;
+import LottieViewDefault from "LottieView" /* 5630 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -24,6 +24,17 @@ class LottieAnimationView extends PureComponent {
       applyArgumentsResult.animation = animation;
     };
     return applyArgumentsResult;
+  }
+  componentDidMount() {
+    const self = this;
+    const obj = AssetJsonUtils;
+    this.stopWaiting = obj.waitForLottieJson(this.props.source, () => self.forceUpdate());
+  }
+  componentWillUnmount() {
+    const stopWaiting = this.stopWaiting;
+    if (stopWaiting != null) {
+      stopWaiting();
+    }
   }
   play() {
     if (null != this.animation) {

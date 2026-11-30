@@ -1,12 +1,12 @@
 // Module ID: 12137
 // Function ID: 12138
 // Name: GuildFallbackAbstractUI
-// Dependencies: [19, 21, 12138, 12139, 12140, 7261, 5730, 2]
+// Dependencies: [19, 21, 12138, 12139, 12140, 7262, 5731, 2]
 // Exports: GuildFallbackAbstractUI
 
 // Module 12137 (GuildFallbackAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef12138 from "module_12138" /* 12138 */;
 import _modDef12139 from "module_12139" /* 12139 */;
 import _modDef12140 from "module_12140" /* 12140 */;

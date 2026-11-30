@@ -1,18 +1,18 @@
 // Module ID: 14564
 // Function ID: 14565
 // Name: InAppReportsWidgetPreviewElement
-// Dependencies: [19, 17, 21, 5043, 575, 9488, 6171, 14565, 5634, 1112, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 9488, 6172, 14565, 5635, 1112, 2]
 // Exports: default
 
 // Module 14564 (InAppReportsWidgetPreviewElement)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 6171 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 6172 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9488 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -47,7 +47,7 @@ export default function WidgetPreview(widget) {
   if (null !== tmp5) {
     const obj3 = { style: tmp.container, children: items1 };
     const obj4 = { style: tmp.title, accessibilityRole: "header", variant: "body-sm/medium", children: intl.string(intl2.t.SpsnDY) };
-    const Text = tmp4(5634).Text;
+    const Text = tmp4(5635).Text;
     intl = tmp4(1112).intl;
     items1 = [React3(Text, obj4), tmp5];
     tmp7 = hasOwnProperty(View, obj3);

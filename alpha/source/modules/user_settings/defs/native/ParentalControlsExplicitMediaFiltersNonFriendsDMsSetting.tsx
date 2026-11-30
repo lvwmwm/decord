@@ -1,7 +1,7 @@
 // Module ID: 17617
 // Function ID: 17618
 // Name: ParentalControlsExplicitMediaFiltersNonFriendsDMsSetting
-// Dependencies: [8213, 9556, 16331, 8938, 16335, 1112, 16341, 1195, 11972, 2]
+// Dependencies: [8214, 9556, 16331, 8938, 16335, 1112, 16341, 1196, 11972, 2]
 // Exports: onObscuredContentNonFriendsDmOnPress, useObscuredContentNonFriendsDmSettingValue
 
 // Module 17617 (ParentalControlsExplicitMediaFiltersNonFriendsDMsSetting)
@@ -9,7 +9,7 @@ import intl3 from "intl" /* 1112 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16331 */;
 import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16335 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
@@ -52,7 +52,7 @@ function onObscuredContentNonFriendsDmOnPress() {
     const handleSensitiveMediaFilterPress = selectedTeenId(16341).handleSensitiveMediaFilterPress;
     selectedTeenId(16341);
     intl2 = selectedTeenId(1112).intl;
-    items = [selectedTeenId(1195).ExplicitContentRedaction.SHOW];
+    items = [selectedTeenId(1196).ExplicitContentRedaction.SHOW];
     let result = handleSensitiveMediaFilterPress(obj2);
   }
 }

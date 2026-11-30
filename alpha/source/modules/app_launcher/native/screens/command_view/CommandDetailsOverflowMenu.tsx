@@ -1,14 +1,14 @@
 // Module ID: 13130
 // Function ID: 13131
 // Name: CommandDetailsOverflowMenu
-// Dependencies: [19, 21, 4868, 1112, 7538, 5724, 11083, 9068, 7944, 7746, 2]
+// Dependencies: [19, 21, 4869, 1112, 7539, 5725, 11083, 9068, 7945, 7747, 2]
 // Exports: default
 
 // Module 13130 (CommandDetailsOverflowMenu)
 import Fragment from "Fragment" /* 21 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7746 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7747 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -18,7 +18,7 @@ const result = size.fileFinishedImporting("modules/app_launcher/native/screens/c
 export default function CommandDetailsOverflowMenu(commandId) {
   let intl;
   commandId = commandId.commandId;
-  const DeveloperMode = commandId(4868).DeveloperMode;
+  const DeveloperMode = commandId(4869).DeveloperMode;
   if (null != commandId) {
     if (DeveloperMode.useSetting()) {
       let obj = {

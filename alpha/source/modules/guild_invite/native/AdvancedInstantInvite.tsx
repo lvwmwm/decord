@@ -1,21 +1,21 @@
 // Module ID: 20349
 // Function ID: 20350
 // Name: AdvancedInstantInvite
-// Dependencies: [19, 17, 4985, 1387, 21, 5043, 7096, 5659, 20350, 10434, 20351, 5257, 20352, 2120, 18585, 1112, 7052, 6155, 6115, 575, 6140, 6144, 7549, 1405, 7833, 2]
+// Dependencies: [19, 17, 4986, 1388, 21, 5044, 7097, 5660, 20350, 10434, 20351, 5258, 20352, 2121, 18585, 1112, 7053, 6156, 6116, 575, 6141, 6145, 7550, 1406, 7834, 2]
 // Exports: default
 
 // Module 20349 (AdvancedInstantInvite)
 import react_native from "react-native" /* 17 */;
 import intl13 from "intl" /* 1112 */;
-import FlagUtils from "FlagUtils" /* 1405 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import GuildInviteFlags from "GuildInviteFlags" /* 7833 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import GuildInviteFlags from "GuildInviteFlags" /* 7834 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -69,7 +69,7 @@ export default function AdvancedInstantInvite(maxAge) {
   let tmp29;
   let tmp33Result;
   let tmp33Result5;
-  const f120842 = (value) => value.value === maxUses;
+  const f120854 = (value) => value.value === maxUses;
   ({ channel, guild } = maxAge);
   maxAge = maxAge.maxAge;
   const onChangeMaxAge = maxAge.onChangeMaxAge;
@@ -156,12 +156,12 @@ export default function AdvancedInstantInvite(maxAge) {
     const obj4 = { count: memo };
     formatToPlainStringResult = intl.formatToPlainString(guild(onChangeMaxAge[15]).t["eXU3/V"], obj4);
   }
-  const found = maxAgeOptions.find(f120842);
+  const found = maxAgeOptions.find(f120854);
   let label;
   if (found != null) {
     label = found.label;
   }
-  const found1 = maxUsesOptions.find(f120842);
+  const found1 = maxUsesOptions.find(f120854);
   let label1;
   if (found1 != null) {
     label1 = found1.label;

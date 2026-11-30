@@ -1,17 +1,17 @@
 // Module ID: 20100
 // Function ID: 20101
 // Name: useIntegrationBot
-// Dependencies: [19, 1406, 4955, 4949, 504, 6991, 1083, 7741, 2]
+// Dependencies: [19, 1407, 4956, 4950, 504, 6992, 1083, 7742, 2]
 // Exports: default
 
 // Module 20100 (useIntegrationBot)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6991 */;
-import permissions2 from "permissions" /* 7741 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
+import permissions2 from "permissions" /* 7742 */;
 import react from "react" /* 19 */;
-import UserRecord from "UserRecord" /* 1406 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildRoleStore from "GuildRoleStore" /* 4949 */;
+import UserRecord from "UserRecord" /* 1407 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

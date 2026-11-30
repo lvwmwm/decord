@@ -1,13 +1,13 @@
-// Module ID: 8466
-// Function ID: 8467
+// Module ID: 8467
+// Function ID: 8468
 // Name: GuildScheduledEventUtils
-// Dependencies: [4898, 2169, 11, 2]
+// Dependencies: [4899, 2170, 11, 2]
 // Exports: getNextShownUpcomingEventNoticeType
 
-// Module 8466 (GuildScheduledEventUtils)
+// Module 8467 (GuildScheduledEventUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import _modDef2169 from "module_2169" /* 2169 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 4898 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 4899 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -18,17 +18,17 @@ let hasOwnProperty;
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/GuildScheduledEventUtils.tsx");
 
 export function getNextShownUpcomingEventNoticeType(guildScheduledEvent, arg1, arg2, flag) {
-  const obj = _modDef2169();
+  const obj = _modDef2170();
   const date = new Date(guildScheduledEvent.scheduled_start_time);
   const time = date.getTime();
   const diff = time - React3;
   if (obj.isBetween(diff, time)) {
     if (null != arg1) {
-      const obj4 = _modDef2169(arg1);
+      const obj4 = _modDef2170(arg1);
       const isBetween = obj4.isBetween;
       let EVENT_STARTING_SOON;
       const isBetweenResult = obj4.isBetween(diff, time);
-      const obj5 = _modDef2169(time);
+      const obj5 = _modDef2170(time);
       if (!isBetweenResult) {
         if (!isBetween(obj5.subtract(hasOwnProperty, "days"), time)) {
           EVENT_STARTING_SOON = constants.EVENT_STARTING_SOON;

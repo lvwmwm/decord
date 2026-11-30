@@ -1,16 +1,16 @@
-// Module ID: 7724
-// Function ID: 7725
+// Module ID: 7725
+// Function ID: 7726
 // Name: conjurePreviewConnection
-// Dependencies: [5, 1387, 6934, 7725, 7727, 14753, 14745, 572, 11483, 7676, 7713, 7667, 14674, 7673, 14750, 14754, 14755, 2]
+// Dependencies: [5, 1388, 6935, 7726, 7728, 14753, 14745, 572, 11483, 7677, 7714, 7668, 14674, 7674, 14750, 14754, 14755, 2]
 // Exports: getOverlayBackgroundUrl, getPreviewScreenshotUrl, resetOverlayBackground, sendOverlayBackgroundBlur, uploadOverlayBackground
 
-// Module 7724 (conjurePreviewConnection)
+// Module 7725 (conjurePreviewConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7667 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7673 */;
-import conjureChatConnection from "conjureChatConnection" /* 7713 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7725 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7727 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7668 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7674 */;
+import conjureChatConnection from "conjureChatConnection" /* 7714 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7726 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7728 */;
 import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11483 */;
 import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 14674 */;
 import conjurePreviewControlLease from "conjurePreviewControlLease" /* 14745 */;
@@ -19,8 +19,8 @@ import conjurePreviewClaims from "conjurePreviewClaims" /* 14753 */;
 import conjureWorkerFetch from "conjureWorkerFetch" /* 14754 */;
 import conjurePreviewModeRequests from "conjurePreviewModeRequests" /* 14755 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1387 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+import UserStore from "UserStore" /* 1388 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 import size from "module_2" /* 2 */;
 
 let c0, closure_3, currentUser;
@@ -756,7 +756,7 @@ let obj2 = {
       });
       const tmp4 = require;
       if (true === has_activity.has_activity) {
-        const tmp4Result = tmp4(7676);
+        const tmp4Result = tmp4(7677);
         const result1 = tmp4Result.prefetchConjurePreviewFrame(projectId, { known: true });
       }
     }

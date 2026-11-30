@@ -1,11 +1,11 @@
 // Module ID: 15708
 // Function ID: 15709
 // Name: emitUnicodeLanguageId
-// Dependencies: [1158]
+// Dependencies: [1159]
 // Exports: emitUnicodeLanguageId, emitUnicodeLocaleId
 
 // Module 15708 (emitUnicodeLanguageId)
-import _mod1158 from "module_1158" /* 1158 */;
+import _mod1159 from "module_1159" /* 1159 */;
 
 
 export function emitUnicodeLanguageId(arg0) {
@@ -14,8 +14,8 @@ export function emitUnicodeLanguageId(arg0) {
   if (arg0) {
     const items = [, , ];
     ({ lang: arr[0], script: arr[1], region: arr[2], variants } = arg0);
-    const __spreadArray = _mod1158.__spreadArray;
-    _mod1158;
+    const __spreadArray = _mod1159.__spreadArray;
+    _mod1159;
     if (!variants) {
       variants = [];
     }
@@ -37,8 +37,8 @@ export function emitUnicodeLocaleId(parseUnicodeLocaleIdResult) {
   if (lang) {
     const items = [, , ];
     ({ lang: arr[0], script: arr[1], region: arr[2], variants } = lang);
-    const __spreadArray = _mod1158.__spreadArray;
-    _mod1158;
+    const __spreadArray = _mod1159.__spreadArray;
+    _mod1159;
     if (!variants) {
       variants = [];
     }
@@ -55,9 +55,9 @@ export function emitUnicodeLocaleId(parseUnicodeLocaleIdResult) {
     if ("u" === type) {
       let push2 = items1.push;
       let apply2 = push2.apply;
-      let tmp15 = _mod1158;
+      let tmp15 = _mod1159;
       let __spreadArray4 = tmp15.__spreadArray;
-      let obj3 = _mod1158;
+      let obj3 = _mod1159;
       let keywords = iter.keywords;
       let __spreadArrayResult1 = obj3.__spreadArray([], iter.attributes, false);
       let apply2Result = apply2(items1, __spreadArray4(__spreadArrayResult1, keywords.reduce((arr, item) => arr.concat(item), []), false));
@@ -65,12 +65,12 @@ export function emitUnicodeLocaleId(parseUnicodeLocaleIdResult) {
       let push = items1.push;
       let apply = push.apply;
       let tmp8 = require;
-      let tmp10 = _mod1158;
+      let tmp10 = _mod1159;
       let lang2 = iter.lang;
       let str3 = "";
       let __spreadArray2 = tmp10.__spreadArray;
       if (lang2) {
-        let tmp8Result = tmp8(1158);
+        let tmp8Result = tmp8(1159);
         let items2 = [, , ];
         ({ lang: arr4[0], script: arr4[1], region: arr4[2], variants: variants2 } = lang2);
         let __spreadArray3 = tmp8Result.__spreadArray;

@@ -1,12 +1,12 @@
 // Module ID: 18016
 // Function ID: 18017
 // Name: MiniaturesSpotIllustration
-// Dependencies: [19, 21, 18017, 18018, 18019, 7261, 5730, 2]
+// Dependencies: [19, 21, 18017, 18018, 18019, 7262, 5731, 2]
 // Exports: MiniaturesSpotIllustration
 
 // Module 18016 (MiniaturesSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef18017 from "module_18017" /* 18017 */;
 import _modDef18018 from "module_18018" /* 18018 */;
 import _modDef18019 from "module_18019" /* 18019 */;

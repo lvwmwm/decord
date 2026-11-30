@@ -1,13 +1,13 @@
-// Module ID: 4869
-// Function ID: 4870
+// Module ID: 4870
+// Function ID: 4871
 // Name: UserSettingsOverridesStore
-// Dependencies: [1231, 504, 510, 572, 2]
+// Dependencies: [1232, 504, 510, 572, 2]
 
-// Module 4869 (UserSettingsOverridesStore)
+// Module 4870 (UserSettingsOverridesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import size from "module_2" /* 2 */;
 
 let closure_3;

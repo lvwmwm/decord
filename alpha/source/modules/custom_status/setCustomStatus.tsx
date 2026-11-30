@@ -1,14 +1,14 @@
 // Module ID: 9535
 // Function ID: 9536
 // Name: setCustomStatus
-// Dependencies: [9532, 1071, 4868, 2169, 9536, 1256, 2]
+// Dependencies: [9532, 1071, 4869, 2170, 9536, 1257, 2]
 // Exports: default
 
 // Module 9535 (setCustomStatus)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import _modDef2169 from "module_2169" /* 2169 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import Constants2 from "Constants" /* 9532 */;
 import getClearAfterDurationDefault from "getClearAfterDuration" /* 9536 */;
 import size from "module_2" /* 2 */;
@@ -52,7 +52,7 @@ export default function setCustomStatus(arg0) {
     str2 = "0";
     if (clearAfter !== ClearAfterValues.DONT_CLEAR) {
       const _String = String;
-      const obj2 = _modDef2169();
+      const obj2 = _modDef2170();
       const addResult = obj2.add(getClearAfterDurationDefault(clearAfter), "ms");
       const toDateResult = addResult.toDate();
       str2 = String(toDateResult.getTime());
@@ -71,7 +71,7 @@ export default function setCustomStatus(arg0) {
   }
   _String2 = String;
   if (createdAtMs == null) {
-    const obj5 = _modDef2169();
+    const obj5 = _modDef2170();
     const toDateResult1 = obj5.toDate();
     createdAtMs = toDateResult1.getTime();
   }

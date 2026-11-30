@@ -1,15 +1,15 @@
 // Module ID: 19024
 // Function ID: 19025
 // Name: useSmartSearchRowViewability
-// Dependencies: [19, 2119, 5219, 13415, 1502, 5222, 13325, 13323, 504, 1091, 2]
+// Dependencies: [19, 2120, 5220, 13415, 1503, 5223, 13325, 13323, 504, 1091, 2]
 // Exports: useSmartSearchRowViewability
 
 // Module 19024 (useSmartSearchRowViewability)
-import useChatLayoutDefault from "useChatLayout" /* 5222 */;
+import useChatLayoutDefault from "useChatLayout" /* 5223 */;
 import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13323 */;
 import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13325 */;
 import react from "react" /* 19 */;
-import AppStateStore from "AppStateStore" /* 2119 */;
+import AppStateStore from "AppStateStore" /* 2120 */;
 import size from "module_2" /* 2 */;
 
 let state;
@@ -18,18 +18,18 @@ let result = size.fileFinishedImporting("modules/intelligence_layer/search/nativ
 
 export function useSmartSearchRowViewability() {
   let stateFromStores;
-  let obj = stateFromStores(5219);
+  let obj = stateFromStores(5220);
   const currentNavigationRouteName = obj.useCurrentNavigationRouteName();
   const context = react.useContext(stateFromStores(13415).SwipeForMemberListContext);
-  const obj3 = stateFromStores(1502);
+  const obj3 = stateFromStores(1503);
   const isFocused = obj3.useIsFocused();
   let isChatLockedOpen = useChatLayoutDefault().isChatLockedOpen;
-  const obj4 = stateFromStores(5219);
+  const obj4 = stateFromStores(5220);
   let tmp6 = null != obj4.coerceChannelRoute({ name: currentNavigationRouteName });
   if (!tmp6) {
     if (isChatLockedOpen) {
       const obj5 = { name: currentNavigationRouteName };
-      const tmpResult = stateFromStores(5219);
+      const tmpResult = stateFromStores(5220);
       isChatLockedOpen = null != tmpResult.coerceGuildsRoute(obj5);
     }
     tmp6 = isChatLockedOpen;

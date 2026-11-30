@@ -1,10 +1,10 @@
-// Module ID: 8524
-// Function ID: 8525
+// Module ID: 8525
+// Function ID: 8526
 // Name: AppChannelExperiment
-// Dependencies: [1451, 2]
+// Dependencies: [1452, 2]
 
-// Module 8524 (AppChannelExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+// Module 8525 (AppChannelExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

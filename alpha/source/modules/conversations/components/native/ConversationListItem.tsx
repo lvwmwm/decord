@@ -1,12 +1,12 @@
 // Module ID: 9074
 // Function ID: 9075
 // Name: ConversationListItem
-// Dependencies: [19, 17, 8303, 5667, 1071, 21, 5043, 575, 1501, 504, 9041, 9059, 9044, 6145, 5634, 1112, 7231, 5598, 9075, 9076, 9079, 2]
+// Dependencies: [19, 17, 8304, 5668, 1071, 21, 5044, 575, 1502, 504, 9041, 9059, 9044, 6146, 5635, 1112, 7232, 5599, 9075, 9076, 9079, 2]
 
 // Module 9074 (ConversationListItem)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ConversationConstants from "ConversationConstants" /* 5667 */;
+import ConversationConstants from "ConversationConstants" /* 5668 */;
 import ConversationsActionCreators from "ConversationsActionCreators" /* 9041 */;
 import ConversationsAnalytics2 from "ConversationsAnalytics" /* 9044 */;
 import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 9059 */;
@@ -14,9 +14,9 @@ import ConversationPreviewBlockedMessageDefault from "ConversationPreviewBlocked
 import ConversationPreviewMessageDefault from "ConversationPreviewMessage" /* 9079 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8303 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 8304 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

@@ -1,14 +1,14 @@
 // Module ID: 9653
 // Function ID: 9654
 // Name: PremiumFeatureUpsellUtils
-// Dependencies: [1071, 7089, 9598, 1242, 1091, 2]
+// Dependencies: [1071, 7090, 9598, 1243, 1091, 2]
 // Exports: getAnalyticsPage, getUpsellType, isExpressionPickerUpsellFeature, isSoundboardSectionNitroLocked
 
 // Module 9653 (PremiumFeatureUpsellUtils)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
-import SoundboardTypes from "SoundboardTypes" /* 7089 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import SoundboardTypes from "SoundboardTypes" /* 7090 */;
 import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9598 */;
 import size from "module_2" /* 2 */;
 

@@ -1,7 +1,7 @@
 // Module ID: 14999
 // Function ID: 15000
 // Name: useConjureServerWidgetUpsell
-// Dependencies: [32, 19, 4914, 15000, 510, 15001, 504, 7515, 11563, 14671, 2]
+// Dependencies: [32, 19, 4915, 15000, 510, 15001, 504, 7516, 11563, 14671, 2]
 // Exports: useConjureServerWidgetUpsellDetails, useConjureServerWidgetUpsellOffer
 
 // Module 14999 (useConjureServerWidgetUpsell)
@@ -9,7 +9,7 @@ import Storage3 from "Storage" /* 510 */;
 import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 15001 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15000 */;
 import size from "module_2" /* 2 */;
 

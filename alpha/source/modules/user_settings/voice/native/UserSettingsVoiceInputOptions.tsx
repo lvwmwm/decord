@@ -1,20 +1,20 @@
 // Module ID: 10396
 // Function ID: 10397
 // Name: UserSettingsVoiceInputOptions
-// Dependencies: [19, 17, 2132, 1071, 21, 5043, 7543, 1112, 5996, 504, 10390, 6144, 5634, 7549, 10397, 2]
+// Dependencies: [19, 17, 2133, 1071, 21, 5044, 7544, 1112, 5997, 504, 10390, 6145, 5635, 7550, 10397, 2]
 // Exports: default
 
 // Module 10396 (UserSettingsVoiceInputOptions)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1112 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5996 */;
-import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7543 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5997 */;
+import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7544 */;
 import VoiceSensitivityDefault from "VoiceSensitivity" /* 10397 */;
 import react from "react" /* 19 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -84,10 +84,10 @@ export default function UserSettingsVoiceInputOptions() {
   const UserSettingsTableRowGroup = inputMode(10390).UserSettingsTableRowGroup;
   intl = inputMode(1112).intl;
   const obj3 = { label: intl2.string(inputMode(1112).t["pS+K2L"]), trailing: closure_6(Text, obj4), onPress: handleInputModePress };
-  const TableRow = inputMode(6144).TableRow;
+  const TableRow = inputMode(6145).TableRow;
   intl2 = inputMode(1112).intl;
   obj4 = { style: iter.value, variant: "body-md/medium", color: "text-muted", children: stringResult };
-  Text = inputMode(5634).Text;
+  Text = inputMode(5635).Text;
   const tmp6 = InputModes;
   if (inputMode === InputModes.PUSH_TO_TALK) {
     const intl4 = tmp(1112).intl;
@@ -109,11 +109,11 @@ export default function UserSettingsVoiceInputOptions() {
           return obj.setMode(inputMode, obj2);
         }
     };
-    const TableSwitchRow = tmp(7549).TableSwitchRow;
+    const TableSwitchRow = tmp(7550).TableSwitchRow;
     intl5 = tmp(1112).intl;
     items2 = [closure_6(TableSwitchRow, obj6), ];
     const obj7 = { label: intl6.string(inputMode(1112).t["o+2oMK"]), subLabel: closure_6(View, obj8) };
-    const TableRow2 = tmp(6144).TableRow;
+    const TableRow2 = tmp(6145).TableRow;
     intl6 = tmp(1112).intl;
     obj8 = { style: iter.slider, children: closure_6(VoiceSensitivityDefault, obj9) };
     obj9 = {

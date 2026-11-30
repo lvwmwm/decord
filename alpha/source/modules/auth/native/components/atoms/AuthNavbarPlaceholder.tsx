@@ -1,15 +1,15 @@
-// Module ID: 7333
-// Function ID: 7334
+// Module ID: 7334
+// Function ID: 7335
 // Name: AuthNavbarPlaceholder
-// Dependencies: [19, 21, 5043, 575, 7191, 2]
+// Dependencies: [19, 21, 5044, 575, 7192, 2]
 // Exports: default
 
-// Module 7333 (AuthNavbarPlaceholder)
+// Module 7334 (AuthNavbarPlaceholder)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

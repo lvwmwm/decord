@@ -1,30 +1,30 @@
 // Module ID: 16457
 // Function ID: 16458
 // Name: ConnectedAppsScreen
-// Dependencies: [19, 17, 6389, 502, 7462, 2189, 1071, 21, 5043, 575, 5252, 8277, 504, 15050, 1502, 7532, 5634, 1112, 4695, 6115, 16458, 16459, 6145, 7747, 16467, 5730, 1413, 5050, 5641, 1629, 16468, 1501, 5257, 16469, 2120, 7482, 2]
+// Dependencies: [19, 17, 6390, 502, 7463, 2190, 1071, 21, 5044, 575, 5253, 8278, 504, 15050, 1503, 7533, 5635, 1112, 4696, 6116, 16458, 16459, 6146, 7748, 16467, 5731, 1414, 5051, 5642, 1630, 16468, 1502, 5258, 16469, 2121, 7483, 2]
 // Exports: default
 
 // Module 16457 (ConnectedAppsScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1112 */;
-import AvatarUtils from "AvatarUtils" /* 1413 */;
-import shared from "shared" /* 5050 */;
-import useThemeDefault from "useTheme" /* 5252 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import Card_Card from "Card/Card" /* 6145 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import shared from "shared" /* 5051 */;
+import useThemeDefault from "useTheme" /* 5253 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import Card_Card from "Card/Card" /* 6146 */;
 import useConnectionFilteredAppIdentitiesDefault from "useConnectionFilteredAppIdentities" /* 15050 */;
 import ConnectedApplicationIdentityDefault from "ConnectedApplicationIdentity" /* 16458 */;
 import ConnectedAccountDefault from "ConnectedAccount" /* 16459 */;
 import UserSettingsAuthedApps from "UserSettingsAuthedApps" /* 16468 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 6389 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 6390 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7462 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7463 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -43,7 +43,7 @@ let obj7;
 let size;
 let tmp2;
 let unpackModuleId;
-const _modDef4695 = tmp2(4695);
+const _modDef4696 = tmp2(4696);
 function ConnectionsSection(onAdd) {
   let Button;
   let accounts;
@@ -102,7 +102,7 @@ function ConnectionsSection(onAdd) {
   if (!tmp8) {
     tmp8 = prop.length > 0;
   }
-  const tmp4Result = tmp4(1502);
+  const tmp4Result = tmp4(1503);
   const focusEffect = tmp4Result.useFocusEffect(authorizedApps.useCallback(() => {
     const obj = theme(locale[15]);
     const response = obj.fetch();
@@ -111,23 +111,23 @@ function ConnectionsSection(onAdd) {
   const obj7 = { children: items5 };
   const obj8 = { style: tmp.header, children: items4 };
   const obj9 = { style: tmp.title, variant: "heading-sm/semibold", color: "text-strong", children: intl.string(tmp4(1112).t["3fe7U5"]) };
-  const Heading = tmp4(5634).Heading;
+  const Heading = tmp4(5635).Heading;
   intl = tmp4(1112).intl;
   items4 = [closure_11(Heading, obj9), ];
   const obj10 = { variant: "body-sm/medium", color: "text-link", style: tmp.addAction, accessibilityRole: "button", accessibilityLabel: intl2.string(tmp4(1112).t.Zhcj9X), onPress: onAdd, children: intl3.string(tmp4(1112).t.OYkgVk) };
-  const Text = tmp4(5634).Text;
+  const Text = tmp4(5635).Text;
   intl2 = tmp4(1112).intl;
   intl3 = tmp4(1112).intl;
   items4[1] = closure_11(Text, obj10);
   items5 = [closure_12(closure_5, obj8), ];
-  const obj11 = { variant: "body-sm/normal", color: "text-default", children: intl4.string(_modDef4695["0y44+Q"]) };
-  const Text2 = tmp4(5634).Text;
+  const obj11 = { variant: "body-sm/normal", color: "text-default", children: intl4.string(_modDef4696["0y44+Q"]) };
+  const Text2 = tmp4(5635).Text;
   intl4 = tmp4(1112).intl;
   items5[1] = closure_11(Text2, obj11);
   items6 = [closure_12(closure_5, obj7), ];
   if (tmp8) {
     const obj12 = { spacing: 16, children: items7 };
-    const Stack = tmp4(6115).Stack;
+    const Stack = tmp4(6116).Stack;
     items7 = [
       prop.map((identity) => {
           let closure_0 = identity;
@@ -179,7 +179,7 @@ function ConnectionsSection(onAdd) {
         ];
         const obj14 = { style: tmp.moreButton, children: closure_11(Button, obj15) };
         obj15 = { variant: "secondary", size: "lg", grow: true, text: intl5.string(tmp4(1112).t["UKOtz+"]), onPress: onAdd };
-        Button = tmp4(5641).Button;
+        Button = tmp4(5642).Button;
         intl5 = tmp4(1112).intl;
         items8[1] = closure_11(closure_5, obj14);
         tmp12Result = tmp10(tmp11, obj13);
@@ -215,12 +215,12 @@ export default function ConnectedAppsScreen() {
   let paths;
   let stackNavigation;
   const tmp = closure_14();
-  const bottom = stackNavigation(1629)().bottom;
+  const bottom = stackNavigation(1630)().bottom;
   let obj = apps(16468);
   const authorizedApps = obj.useAuthorizedApps();
   apps = authorizedApps.apps;
   const loading = authorizedApps.loading;
-  const obj2 = apps(1501);
+  const obj2 = apps(1502);
   stackNavigation = obj2.useStackNavigation();
   const items = [stackNavigation];
   const callback = react.useCallback(() => {
@@ -250,7 +250,7 @@ export default function ConnectedAppsScreen() {
   };
   items1 = [tmp.container, ];
   const obj4 = { paddingBottom: bottom + stackNavigation(575).space.PX_24 };
-  const FlashList = apps(7482).FlashList;
+  const FlashList = apps(7483).FlashList;
   items1[1] = obj4;
   obj5 = { children: items2 };
   items2 = [closure_11(ConnectionsSection, { onAdd: callback }), closure_11(apps(16468).AuthorizedAppsHeader, {})];

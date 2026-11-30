@@ -1,15 +1,15 @@
-// Module ID: 8687
-// Function ID: 8688
+// Module ID: 8688
+// Function ID: 8689
 // Name: useSecureFramesPairwiseFingerprint
-// Dependencies: [32, 19, 502, 5851, 504, 38, 8688, 2]
+// Dependencies: [32, 19, 502, 5852, 504, 38, 8689, 2]
 // Exports: useSecureFramesPairwiseFingerprint
 
-// Module 8687 (useSecureFramesPairwiseFingerprint)
-import SecureFramesBoundPairwiseFingerprint from "SecureFramesBoundPairwiseFingerprint" /* 8688 */;
+// Module 8688 (useSecureFramesPairwiseFingerprint)
+import SecureFramesBoundPairwiseFingerprint from "SecureFramesBoundPairwiseFingerprint" /* 8689 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
 import size from "module_2" /* 2 */;
 
 let react = react_mod;

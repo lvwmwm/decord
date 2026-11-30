@@ -1,20 +1,20 @@
 // Module ID: 9820
 // Function ID: 9821
 // Name: useTieredTenureBadgeClickHandler
-// Dependencies: [19, 1387, 1389, 6385, 1071, 7557, 9821, 9822, 6176, 504, 8109, 5257, 9825, 2120, 9825, 1256, 2]
+// Dependencies: [19, 1388, 1390, 6386, 1071, 7558, 9821, 9822, 6177, 504, 8110, 5258, 9825, 2121, 9825, 1257, 2]
 // Exports: useTieredTenureBadgeClickHandler
 
 // Module 9820 (useTieredTenureBadgeClickHandler)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Constants2 from "Constants" /* 6385 */;
-import Constants3 from "Constants" /* 7557 */;
-import openUserSettings from "openUserSettings" /* 8109 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Constants2 from "Constants" /* 6386 */;
+import Constants3 from "Constants" /* 7558 */;
+import openUserSettings from "openUserSettings" /* 8110 */;
 import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 9825 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

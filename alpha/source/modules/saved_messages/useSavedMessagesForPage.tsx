@@ -1,11 +1,11 @@
 // Module ID: 11729
 // Function ID: 11730
 // Name: useSavedMessagesForPage
-// Dependencies: [32, 19, 11728, 11724, 11730, 11732, 504, 1255, 2]
+// Dependencies: [32, 19, 11728, 11724, 11730, 11732, 504, 1256, 2]
 // Exports: default
 
 // Module 11729 (useSavedMessagesForPage)
-import GlobalUtils from "GlobalUtils" /* 1255 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
 import SavedMessagesTypes from "SavedMessagesTypes" /* 11724 */;
 import useRefreshSavedMessagesDefault from "useRefreshSavedMessages" /* 11730 */;
 import useBookmarksPaginationDefault from "useBookmarksPagination" /* 11732 */;
@@ -35,7 +35,7 @@ export default function useSavedMessagesForPage() {
   let closure_3;
   let items1;
   let obj2;
-  const f100961 = (saveData) => saveData.saveData;
+  const f100972 = (saveData) => saveData.saveData;
   let ALL = arg0;
   if (arg0 === undefined) {
     let tmp = ALL;
@@ -55,7 +55,7 @@ export default function useSavedMessagesForPage() {
     } else {
       messageBookmarks = SavedMessagesStore.getSavedMessages();
     }
-    return messageBookmarks.map(f100961);
+    return messageBookmarks.map(f100972);
   }), 2);
   [c1, c2] = tmp3;
   _slicedToArray = react.useRef(SavedMessagesStore.getIsStale());
@@ -80,7 +80,7 @@ export default function useSavedMessagesForPage() {
             } else {
               messageBookmarks = obj.getSavedMessages();
             }
-            tmp2(messageBookmarks.map(f100961));
+            tmp2(messageBookmarks.map(f100972));
           }
         }
         c2((arg0) => {

@@ -1,16 +1,16 @@
 // Module ID: 12034
 // Function ID: 12035
 // Name: handleMessagesTapImage
-// Dependencies: [8302, 4985, 1387, 1071, 8851, 12032, 1094, 8811, 5722, 6405, 8805, 5659, 7096, 2]
+// Dependencies: [8303, 4986, 1388, 1071, 8851, 12032, 1094, 8811, 5723, 6406, 8805, 5660, 7097, 2]
 // Exports: handleMessagesTapImage
 
 // Module 12034 (handleMessagesTapImage)
 import Constants from "Constants" /* 1071 */;
-import LinkingDefault from "Linking" /* 5722 */;
+import LinkingDefault from "Linking" /* 5723 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 8811 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8302 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8303 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -125,12 +125,12 @@ export function handleMessagesTapImage(tapImageData) {
           const openMediaModal = tmp25(8805).openMediaModal;
           tmp25(8805);
           if (showContextName) {
-            const tmp25Result3 = tmp25(5659);
+            const tmp25Result3 = tmp25(5660);
             channelName = tmp25Result3.computeChannelName(messageChannel, UserStore, RelationshipStore, false);
           }
           channelIcon = undefined;
           if (showContextName) {
-            const tmp25Result4 = tmp25(7096);
+            const tmp25Result4 = tmp25(7097);
             channelIcon = tmp25Result4.getChannelIcon(messageChannel);
           }
           openMediaModal(obj3);
@@ -168,7 +168,7 @@ export function handleMessagesTapImage(tapImageData) {
                 const extractMediaSourcesFromComponent = embedId(8811).extractMediaSourcesFromComponent;
                 const guild_id = messageChannel.guild_id;
                 const tmp10Result13 = embedId(8811);
-                const tmp10Result14 = embedId(6405);
+                const tmp10Result14 = embedId(6406);
                 const result2 = extractMediaSourcesFromComponent(tmp7, components, guild_id, tmp10Result14.asComponentId(componentId), componentMediaIndex);
                 if (null != result2) {
                   ({ sources, initialIndex: closure_1 } = result2);

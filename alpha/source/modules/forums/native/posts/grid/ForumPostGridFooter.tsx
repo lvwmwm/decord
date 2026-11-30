@@ -1,7 +1,7 @@
 // Module ID: 12464
 // Function ID: 12465
 // Name: ForumPostGridFooter
-// Dependencies: [19, 17, 1071, 21, 5043, 575, 12465, 12466, 12467, 11912, 2]
+// Dependencies: [19, 17, 1071, 21, 5044, 575, 12465, 12466, 12467, 11912, 2]
 // Exports: default
 
 // Module 12464 (ForumPostGridFooter)
@@ -12,7 +12,7 @@ import useTypingUsersIds from "useTypingUsersIds" /* 12465 */;
 import ForumPostMessageCountDefault from "ForumPostMessageCount" /* 12466 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;

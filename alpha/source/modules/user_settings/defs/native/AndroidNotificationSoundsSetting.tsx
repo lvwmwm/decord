@@ -1,12 +1,12 @@
 // Module ID: 17133
 // Function ID: 17134
 // Name: AndroidNotificationSoundsSetting
-// Dependencies: [17111, 9556, 1379, 17113, 1112, 11972, 15861, 3207, 17117, 2]
+// Dependencies: [17111, 9556, 1380, 17113, 1112, 11972, 15861, 3208, 17117, 2]
 
 // Module 17133 (AndroidNotificationSoundsSetting)
 import intl2 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import _modDef3207 from "module_3207" /* 3207 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import _modDef3208 from "module_3208" /* 3208 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 15861 */;
 import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17113 */;
@@ -63,7 +63,7 @@ const createToggle2 = SettingBuilders.createToggle;
 const obj3 = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3207["8klfHo"]);
+    return intl.string(_modDef3208["8klfHo"]);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {

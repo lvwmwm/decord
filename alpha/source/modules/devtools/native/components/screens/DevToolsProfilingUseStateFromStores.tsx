@@ -1,7 +1,7 @@
 // Module ID: 17301
 // Function ID: 17302
 // Name: DevToolsProfilingUseStateFromStores
-// Dependencies: [32, 19, 21, 17302, 5634, 6140, 7549, 6144, 7281, 12123, 10829, 17303, 5750, 1112, 2]
+// Dependencies: [32, 19, 21, 17302, 5635, 6141, 7550, 6145, 7282, 12123, 10829, 17303, 5751, 1112, 2]
 // Exports: DevToolsProfilingUseStateFromStores
 
 // Module 17301 (DevToolsProfilingUseStateFromStores)

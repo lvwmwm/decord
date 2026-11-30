@@ -1,7 +1,7 @@
 // Module ID: 17319
 // Function ID: 17320
 // Name: ClipboardCopyInput
-// Dependencies: [5, 19, 17, 2119, 1071, 21, 5043, 504, 7328, 7394, 7538, 7274, 2]
+// Dependencies: [5, 19, 17, 2120, 1071, 21, 5044, 504, 7329, 7395, 7539, 7275, 2]
 // Exports: default
 
 // Module 17319 (ClipboardCopyInput)
@@ -10,8 +10,8 @@ import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import AppStateStore from "AppStateStore" /* 2119 */;
-import createStyles from "createStyles" /* 5043 */;
+import AppStateStore from "AppStateStore" /* 2120 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

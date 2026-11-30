@@ -1,12 +1,12 @@
 // Module ID: 9628
 // Function ID: 9629
 // Name: ScheduleMessageSpotIllustration
-// Dependencies: [19, 21, 9629, 9630, 9631, 7261, 5730, 2]
+// Dependencies: [19, 21, 9629, 9630, 9631, 7262, 5731, 2]
 // Exports: ScheduleMessageSpotIllustration
 
 // Module 9628 (ScheduleMessageSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef9629 from "module_9629" /* 9629 */;
 import _modDef9630 from "module_9630" /* 9630 */;
 import _modDef9631 from "module_9631" /* 9631 */;

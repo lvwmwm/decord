@@ -1,11 +1,11 @@
 // Module ID: 15709
 // Function ID: 15710
 // Name: canonicalizeUnicodeLanguageId
-// Dependencies: [1158, 15710, 15708, 15711, 15712]
+// Dependencies: [1159, 15710, 15708, 15711, 15712]
 // Exports: CanonicalizeUnicodeLocaleId
 
 // Module 15709 (canonicalizeUnicodeLanguageId)
-import _mod1158 from "module_1158" /* 1158 */;
+import _mod1159 from "module_1159" /* 1159 */;
 import emitUnicodeLanguageId from "emitUnicodeLanguageId" /* 15708 */;
 import languageAlias from "languageAlias" /* 15710 */;
 import likelySubtags from "likelySubtags" /* 15712 */;
@@ -56,7 +56,7 @@ function canonicalizeUnicodeLanguageId(lang) {
       result = tmp3(15711).parseUnicodeLanguageId(str.split(tmp3(15711).SEPARATOR));
       const variants2 = lang.variants;
       const variants3 = result.variants;
-      const tmp3Result = _mod1158;
+      const tmp3Result = _mod1159;
       __spreadArrayResult = tmp3Result.__spreadArray([], variants2, true);
       for (let num4 = 0; num4 < variants3.length; num4 = num4 + 1) {
         let tmp7 = variants3[num4];

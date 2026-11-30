@@ -1,25 +1,25 @@
 // Module ID: 15045
 // Function ID: 15046
 // Name: UserProfileDismissibleUpsells
-// Dependencies: [19, 17, 1387, 6137, 9127, 4889, 21, 5043, 575, 15046, 6381, 504, 2174, 11077, 4876, 1186, 5634, 1112, 6152, 7247, 5641, 9638, 13111, 2]
+// Dependencies: [19, 17, 1388, 6138, 9127, 4890, 21, 5044, 575, 15046, 6382, 504, 2175, 11077, 4877, 1187, 5635, 1112, 6153, 7248, 5642, 9638, 13111, 2]
 // Exports: default
 
 // Module 15045 (UserProfileDismissibleUpsells)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
-import Constants from "Constants" /* 6137 */;
-import XSmallIcon from "XSmallIcon" /* 7247 */;
+import native from "native" /* 1187 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import Constants from "Constants" /* 6138 */;
+import XSmallIcon from "XSmallIcon" /* 7248 */;
 import ColorConstants from "ColorConstants" /* 9127 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 9638 */;
 import ShopIcon from "ShopIcon" /* 13111 */;
 import react_mod from "react" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -102,7 +102,7 @@ export default function UserProfileDismissibleUpsells(navigateToShop) {
           if (markAsDismissed.visibleContent === dismissible_content.DismissibleContent.USER_PROFILE_PREMIUM_AND_SHOP_ENTRY_POINTS) {
             let stringResult;
             const obj2 = { borderWidth: 2, direction: native.GradientBorder.Direction.VERTICAL, colors, borderRadius: nativeDefault.radii.lg, children: React4(View, obj) };
-            const GradientBorder = tmp(1186).GradientBorder;
+            const GradientBorder = tmp(1187).GradientBorder;
             const obj3 = {};
             const merged = Object.assign(upsellContainer.upsellContainer);
             obj = { style: obj3, children: items1 };
@@ -110,7 +110,7 @@ export default function UserProfileDismissibleUpsells(navigateToShop) {
             const merged1 = Object.assign(tmp4);
             const obj4 = { style: upsellContainer.header, children: items };
             const obj5 = { accessibilityRole: "header", variant: "body-sm/semibold", children: intl.string(intl5.t.EIYbj6) };
-            const Text = tmp(5634).Text;
+            const Text = tmp(5635).Text;
             intl = tmp(1112).intl;
             items = [metroImportAll(Text, obj5), ];
             const obj6 = {
@@ -121,13 +121,13 @@ export default function UserProfileDismissibleUpsells(navigateToShop) {
                 },
               children: metroImportAll(XSmallIcon.XSmallIcon, { size: "sm" })
             };
-            const PressableOpacity = tmp(6152).PressableOpacity;
+            const PressableOpacity = tmp(6153).PressableOpacity;
             intl2 = tmp(1112).intl;
             items[1] = metroImportAll(PressableOpacity, obj6);
             items1 = [React4(View, obj4), ];
             const obj7 = { style: upsellContainer.upsellButtonsContainer, children: items2 };
             const obj8 = { style: upsellContainer.upsellButton, children: metroImportAll(Button, obj9) };
-            Button = tmp(5641).Button;
+            Button = tmp(5642).Button;
             const intl3 = tmp(1112).intl;
             const string = intl3.string;
             const t = tmp(1112).t;
@@ -140,7 +140,7 @@ export default function UserProfileDismissibleUpsells(navigateToShop) {
             items2 = [metroImportAll(View, obj8), ];
             const obj10 = { style: upsellContainer.upsellButton, children: metroImportAll(Button2, obj11) };
             obj11 = { text: intl4.string(intl5.t.pWG4ze), onPress, icon: metroImportAll(ShopIcon.ShopIcon, { size: "sm" }), iconPosition: "start", variant: "secondary" };
-            Button2 = tmp(5641).Button;
+            Button2 = tmp(5642).Button;
             intl4 = tmp(1112).intl;
             items2[1] = metroImportAll(View, obj10);
             items1[1] = React4(View, obj7);

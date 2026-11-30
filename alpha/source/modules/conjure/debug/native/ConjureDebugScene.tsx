@@ -1,26 +1,26 @@
 // Module ID: 18907
 // Function ID: 18908
 // Name: ConjureDebugScene
-// Dependencies: [32, 19, 17, 7693, 7694, 21, 5043, 575, 1112, 4245, 1501, 1629, 18611, 8617, 504, 7716, 18466, 18908, 7538, 18917, 5725, 5743, 18629, 8618, 18918, 18924, 18926, 2]
+// Dependencies: [32, 19, 17, 7694, 7695, 21, 5044, 575, 1112, 4246, 1502, 1630, 18611, 8618, 504, 7717, 18466, 18908, 7539, 18917, 5726, 5744, 18629, 8619, 18918, 18924, 18926, 2]
 // Exports: default
 
 // Module 18907 (ConjureDebugScene)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
-import CopyIcon from "CopyIcon" /* 5743 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7693 */;
-import conjureDebugConnection from "conjureDebugConnection" /* 7716 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
+import CopyIcon from "CopyIcon" /* 5744 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7694 */;
+import conjureDebugConnection from "conjureDebugConnection" /* 7717 */;
 import conjureTraceRequests2 from "conjureTraceRequests" /* 18466 */;
 import ConjureDebugSnapshot from "ConjureDebugSnapshot" /* 18917 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7694 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7695 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -145,7 +145,7 @@ export default function ConjureDebugScene(projectId) {
     ClipboardUtils;
     const obj = ConjureDebugSnapshot;
     copy(obj.conjureDebugSnapshot(projectId));
-    const obj2 = { text: intl.string(_modDef4245.wI6fhl), icon: CopyIcon.CopyIcon };
+    const obj2 = { text: intl.string(_modDef4246.wI6fhl), icon: CopyIcon.CopyIcon };
     const open = ToastActionCreatorsDefault.open;
     ToastActionCreatorsDefault;
     intl = intl4.intl;

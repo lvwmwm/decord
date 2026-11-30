@@ -1,21 +1,21 @@
 // Module ID: 16556
 // Function ID: 16557
 // Name: AdVideoPlayer
-// Dependencies: [32, 19, 17, 2119, 1071, 21, 575, 8882, 5043, 671, 16541, 1654, 5644, 5645, 5253, 5256, 1107, 504, 1379, 1242, 1629, 1112, 6152, 16557, 16559, 16561, 16563, 16564, 10687, 7798, 8858, 16565, 16566, 2]
+// Dependencies: [32, 19, 17, 2120, 1071, 21, 575, 8882, 5044, 671, 16541, 1655, 5645, 5646, 5254, 5257, 1107, 504, 1380, 1243, 1630, 1112, 6153, 16557, 16559, 16561, 16563, 16564, 10687, 7799, 8858, 16565, 16566, 2]
 
 // Module 16556 (AdVideoPlayer)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import media_playback_VideoDefault from "media_playback/Video" /* 8882 */;
 import AdsVideoTypes from "AdsVideoTypes" /* 16541 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AppStateStore from "AppStateStore" /* 2119 */;
+import AppStateStore from "AppStateStore" /* 2120 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import module_671 from "module_671" /* 671 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -722,7 +722,7 @@ const memoResult = react.memo(function AdVideoPlayer(initialProgress) {
     } else {
       const tmp2 = require;
       if (first2 !== AdsVideoTypes.PlayerState.LOADING) {
-        tmp2(1379);
+        tmp2(1380);
       }
       callback17(true);
     }

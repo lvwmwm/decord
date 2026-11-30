@@ -1,15 +1,15 @@
 // Module ID: 17984
 // Function ID: 17985
 // Name: GuildTooltipActionSheets
-// Dependencies: [32, 19, 4889, 21, 17985, 2120, 17987, 17990, 17992, 17993, 4876, 17994, 6921, 17995, 11077, 11078, 1707, 2]
+// Dependencies: [32, 19, 4890, 21, 17985, 2121, 17987, 17990, 17992, 17993, 4877, 17994, 6922, 17995, 11077, 11078, 1708, 2]
 // Exports: default
 
 // Module 17984 (GuildTooltipActionSheets)
 import Fragment from "Fragment" /* 21 */;
-import _mod1707 from "module_1707" /* 1707 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
 import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11077 */;
 import DismissibleActionSheet from "DismissibleActionSheet" /* 11078 */;
 import useIsGuildEligibleForRoleSubscriptionsUpsellDefault from "useIsGuildEligibleForRoleSubscriptionsUpsell" /* 17994 */;
@@ -36,17 +36,17 @@ class GuildTooltipActionSheets {
     const items = [];
     const obj = id(17993);
     if (obj.useCanSeeCreatorMonetizationOnboardingV2Upsell(id)) {
-      items.push(id(4876).DismissibleContent.CREATOR_MONETIZATION_ONBOARDING_V2_UPSELL);
+      items.push(id(4877).DismissibleContent.CREATOR_MONETIZATION_ONBOARDING_V2_UPSELL);
     }
     if (useIsGuildEligibleForRoleSubscriptionsUpsellDefault(id)) {
-      items.push(id(4876).DismissibleContent.GUILD_HEADER_ROLE_SUBSCRIPTION_UPSELL);
+      items.push(id(4877).DismissibleContent.GUILD_HEADER_ROLE_SUBSCRIPTION_UPSELL);
     }
-    const tmpResult = id(6921);
+    const tmpResult = id(6922);
     if (tmpResult.useCanUseRoleSubscriptionIAP(id)) {
-      items.push(id(4876).DismissibleContent.GUILD_ROLE_SUBSCRIPTION_IAP_UPSELL);
+      items.push(id(4877).DismissibleContent.GUILD_ROLE_SUBSCRIPTION_IAP_UPSELL);
     }
     if (useIsEligibleForTierTemplateUpsellDefault(id)) {
-      items.push(id(4876).DismissibleContent.SERVER_SUBSCRIPTION_TIER_TEMPLATE_UPSELL);
+      items.push(id(4877).DismissibleContent.SERVER_SUBSCRIPTION_TIER_TEMPLATE_UPSELL);
     }
     return jsx(SelectedDismissibleContentDefault, {
       contentTypes: items,
@@ -85,9 +85,9 @@ export default function GuildTooltipActionSheetsGuard(arg0) {
     let tmp3;
     let tmp4;
     const items = [closure_13, , ];
-    const scheduleOnUI = _mod1707.scheduleOnUI;
-    _mod1707;
-    items[1] = _mod1707.scheduleOnRN;
+    const scheduleOnUI = _mod1708.scheduleOnUI;
+    _mod1708;
+    items[1] = _mod1708.scheduleOnRN;
     items[2] = require;
     let c0;
     let c1;

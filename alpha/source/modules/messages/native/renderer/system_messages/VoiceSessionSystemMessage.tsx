@@ -1,14 +1,14 @@
 // Module ID: 14444
 // Function ID: 14445
 // Name: VoiceSessionSystemMessage
-// Dependencies: [4892, 10627, 12010, 10624, 1112, 14380, 14381, 2]
+// Dependencies: [4893, 10627, 12010, 10624, 1112, 14380, 14381, 2]
 // Exports: createVoiceSessionSystemMessage
 
 // Module 14444 (VoiceSessionSystemMessage)
 import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 10627 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

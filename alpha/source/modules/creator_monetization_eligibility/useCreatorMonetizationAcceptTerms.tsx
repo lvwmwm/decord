@@ -1,16 +1,16 @@
 // Module ID: 20216
 // Function ID: 20217
 // Name: useCreatorMonetizationAcceptTerms
-// Dependencies: [5, 32, 19, 4910, 4914, 1387, 504, 7618, 20217, 5793, 2]
+// Dependencies: [5, 32, 19, 4911, 4915, 1388, 504, 7619, 20217, 5794, 2]
 // Exports: default
 
 // Module 20216 (useCreatorMonetizationAcceptTerms)
-import GuildRecord from "GuildRecord" /* 4910 */;
+import GuildRecord from "GuildRecord" /* 4911 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import UserStore from "UserStore" /* 1387 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

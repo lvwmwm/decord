@@ -1,12 +1,12 @@
 // Module ID: 19311
 // Function ID: 19312
 // Name: DisplayNameStylesV2AbstractUI
-// Dependencies: [19, 21, 19312, 19313, 19314, 7261, 5730, 2]
+// Dependencies: [19, 21, 19312, 19313, 19314, 7262, 5731, 2]
 // Exports: DisplayNameStylesV2AbstractUI
 
 // Module 19311 (DisplayNameStylesV2AbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef19312 from "module_19312" /* 19312 */;
 import _modDef19313 from "module_19313" /* 19313 */;
 import _modDef19314 from "module_19314" /* 19314 */;

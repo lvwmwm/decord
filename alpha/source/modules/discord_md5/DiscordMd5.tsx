@@ -1,10 +1,10 @@
-// Module ID: 7340
-// Function ID: 7341
+// Module ID: 7341
+// Function ID: 7342
 // Name: DiscordMd5
-// Dependencies: [5, 7341, 2]
+// Dependencies: [5, 7342, 2]
 
-// Module 7340 (DiscordMd5)
-import _modDef7341 from "module_7341" /* 7341 */;
+// Module 7341 (DiscordMd5)
+import _modDef7342 from "module_7342" /* 7342 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -23,7 +23,7 @@ class DiscordMd5 {
     })();
   }
   static fromArrayBuffer(value) {
-    const _ArrayBuffer = _modDef7341.ArrayBuffer;
+    const _ArrayBuffer = _modDef7342.ArrayBuffer;
     return _ArrayBuffer.hash(value);
   }
   static fromDataURI(arg0) {
@@ -58,7 +58,7 @@ class DiscordMd5 {
             length = atobResult.length;
           } while (num < length);
         }
-        const _ArrayBuffer = _modDef7341.ArrayBuffer;
+        const _ArrayBuffer = _modDef7342.ArrayBuffer;
         return _ArrayBuffer.hash(arrayBuffer);
       }
     });

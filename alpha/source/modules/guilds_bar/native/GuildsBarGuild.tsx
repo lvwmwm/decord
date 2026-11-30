@@ -1,26 +1,26 @@
 // Module ID: 18117
 // Function ID: 18118
 // Name: GuildsBarGuild
-// Dependencies: [19, 4910, 6166, 6976, 4914, 5076, 6164, 18089, 18086, 1071, 21, 5043, 575, 5607, 18098, 17765, 17768, 18118, 504, 7052, 18129, 18130, 6046, 1112, 1256, 18051, 18136, 18090, 18137, 1654, 5644, 5730, 18140, 2]
+// Dependencies: [19, 4911, 6167, 6977, 4915, 5077, 6165, 18089, 18086, 1071, 21, 5044, 575, 5608, 18098, 17765, 17768, 18118, 504, 7053, 18129, 18130, 6047, 1112, 1257, 18051, 18136, 18090, 18137, 1655, 5645, 5731, 18140, 2]
 
 // Module 18117 (GuildsBarGuild)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl10 from "intl" /* 1112 */;
-import GuildIcon from "GuildIcon" /* 7052 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
 import GuildsBarConstants from "GuildsBarConstants" /* 18086 */;
 import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18089 */;
 import getGuildsBarGuildMenuItemsDefault from "getGuildsBarGuildMenuItems" /* 18090 */;
 import getGuildsBarGuildAccessibilityActionsDefault from "getGuildsBarGuildAccessibilityActions" /* 18137 */;
 import react_mod from "react" /* 19 */;
-import GuildRecord from "GuildRecord" /* 4910 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6166 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 6976 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
-import SortedGuildStore from "SortedGuildStore" /* 6164 */;
+import GuildRecord from "GuildRecord" /* 4911 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6167 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 6977 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import SortedGuildStore from "SortedGuildStore" /* 6165 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let guildIds, set;

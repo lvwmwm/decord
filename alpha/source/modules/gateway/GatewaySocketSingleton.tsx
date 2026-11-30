@@ -1,21 +1,21 @@
 // Module ID: 15111
 // Function ID: 15112
 // Name: GatewaySocketSingleton
-// Dependencies: [15112, 502, 3, 15113, 15148, 15151, 6962, 1256, 10358, 1379, 4854, 1479, 572, 2]
+// Dependencies: [15112, 502, 3, 15113, 15148, 15151, 6963, 1257, 10358, 1380, 4855, 1480, 572, 2]
 
 // Module 15111 (GatewaySocketSingleton)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DiscordNativeDefault from "DiscordNative" /* 4854 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 6962 */;
+import DiscordNativeDefault from "DiscordNative" /* 4855 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 6963 */;
 import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10358 */;
 import GatewaySocketDefault from "GatewaySocket" /* 15113 */;
 import LocalPresenceStateManagerDefault from "LocalPresenceStateManager" /* 15148 */;
 import LocalVoiceStateManagerDefault from "LocalVoiceStateManager" /* 15151 */;
 import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15112 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import NetworkUtils_mod from "NetworkUtils" /* 1479 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import NetworkUtils_mod from "NetworkUtils" /* 1480 */;
 import size from "module_2" /* 2 */;
 
 let closure_5 = new LoggerDefault("ConnectionStore");
@@ -44,7 +44,7 @@ socket.handleIdentify = () => {
       id = MultiAccountSwitchStore.getTargetUserId();
     }
     obj4 = { client_app_state: state, is_fast_connect: false, gateway_connect_reasons: obj5.describeConnectionReasons() };
-    const tmp12Result = tmp12(1256);
+    const tmp12Result = tmp12(1257);
     const merged = Object.assign(tmp12Result.getSuperProperties());
     obj5 = RequestGatewaySocketAll;
     if (null != installationForTracking) {

@@ -1,12 +1,12 @@
-// Module ID: 5061
-// Function ID: 5062
+// Module ID: 5062
+// Function ID: 5063
 // Name: ThemeContextProvider
-// Dependencies: [19, 21, 5060, 2]
+// Dependencies: [19, 21, 5061, 2]
 // Exports: ThemeContextProvider
 
-// Module 5061 (ThemeContextProvider)
+// Module 5062 (ThemeContextProvider)
 import Fragment from "Fragment" /* 21 */;
-import ThemeContext from "ThemeContext" /* 5060 */;
+import ThemeContext from "ThemeContext" /* 5061 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

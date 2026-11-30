@@ -1,18 +1,18 @@
 // Module ID: 11988
 // Function ID: 11989
 // Name: ApexActionCreators
-// Dependencies: [109, 5, 1246, 1071, 1285, 572, 5771, 1454, 504, 2]
+// Dependencies: [109, 5, 1247, 1071, 1286, 572, 5772, 1455, 504, 2]
 // Exports: fetchApexExperimentsMetadata, fetchInstallationExperiments, fetchUserExperimentAssignments
 
 // Module 11988 (ApexActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1285 */;
-import apex_ApexTypes from "apex/ApexTypes" /* 1454 */;
-import experiment from "experiment" /* 5771 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import apex_ApexTypes from "apex/ApexTypes" /* 1455 */;
+import experiment from "experiment" /* 5772 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1246 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _fetchApexExperimentsMetadata() {
@@ -86,11 +86,11 @@ let obj = function _fetchApexExperimentsMetadata() {
           c6 = 3;
           return { value: "JSON", done: "JSON" };
         }
-      } catch (tmp16) {
-        closure_3 = tmp16;
+      } catch (tmp20) {
+        closure_3 = tmp20;
         if (0 === c4) {
           c6 = 3;
-          throw tmp16;
+          throw tmp20;
         } else {
           c5 = 1;
         }

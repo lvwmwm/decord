@@ -1,14 +1,14 @@
 // Module ID: 14221
 // Function ID: 14222
 // Name: transformNativeMarkupLink
-// Dependencies: [6120, 5788, 7080, 14219, 14222, 7083, 2]
+// Dependencies: [6121, 5789, 7081, 14219, 14222, 7084, 2]
 // Exports: transformNativeLink
 
 // Module 14221 (transformNativeMarkupLink)
-import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5788 */;
-import MarkupTypes from "MarkupTypes" /* 6120 */;
-import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 7080 */;
-import MarkupAttachmentLinkRule from "MarkupAttachmentLinkRule" /* 7083 */;
+import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5789 */;
+import MarkupTypes from "MarkupTypes" /* 6121 */;
+import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 7081 */;
+import MarkupAttachmentLinkRule from "MarkupAttachmentLinkRule" /* 7084 */;
 import transformNativeMarkupMention from "transformNativeMarkupMention" /* 14219 */;
 import ChannelLinkUrls from "ChannelLinkUrls" /* 14222 */;
 import size from "module_2" /* 2 */;

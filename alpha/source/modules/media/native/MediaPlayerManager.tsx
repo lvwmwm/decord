@@ -1,7 +1,7 @@
 // Module ID: 15991
 // Function ID: 15992
 // Name: MediaPlayerManager
-// Dependencies: [17, 4891, 6965, 4892, 6391, 4975, 2119, 1071, 5669, 15992, 1082, 3, 560, 1263, 2122, 5220, 572, 1379, 558, 8245, 6963, 2]
+// Dependencies: [17, 4892, 6966, 4893, 6392, 4976, 2120, 1071, 5670, 15992, 1082, 3, 560, 1264, 2123, 5221, 572, 1380, 558, 8246, 6964, 2]
 // Exports: isPlaybackComplete
 
 // Module 15991 (MediaPlayerManager)
@@ -10,20 +10,20 @@ import shallowEqualDefault from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
-import react_native from "react-native" /* 1263 */;
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5669 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
+import react_native from "react-native" /* 1264 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5670 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
 import react_native2 from "react-native" /* 17 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import VoicePanelStore from "VoicePanelStore" /* 6965 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import AppStateStore from "AppStateStore" /* 2119 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import VoicePanelStore from "VoicePanelStore" /* 6966 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import AppStateStore from "AppStateStore" /* 2120 */;
 import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 15992 */;
 import module_560 from "module_560" /* 560 */;
-import LifecycleManager from "LifecycleManager" /* 2122 */;
+import LifecycleManager from "LifecycleManager" /* 2123 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -35,7 +35,7 @@ let closure_4;
 let map1;
 let tmp;
 let tmp2;
-const PlatformUtils = tmp2(1379);
+const PlatformUtils = tmp2(1380);
 ({ NativeEventEmitter: c3, NativeModules: closure_4 } = react_native2);
 const AppStates = Constants.AppStates;
 const ActivityPanelModes = ActivityPanelConstants.ActivityPanelModes;
@@ -53,13 +53,13 @@ const useMediaPlayerManagerStore = module_560.create((arg0) => {
     wasPipClosedByUser: null,
     progress: null,
     rate: "formatToPlainString",
-    showPip: 272,
+    showPip: "Djibouti",
     closePip() {
       const obj = react_native;
       obj.batchUpdates(() => closure_1_0({ showPip: false }));
     },
     displayedMediaItemIdsPerChannel: {},
-    currentlyDisplayedChannelId: 0.45
+    currentlyDisplayedChannelId: null
   };
   return obj;
 });
@@ -129,7 +129,7 @@ class MediaPlayerManager extends LifecycleManager {
   }
   updateMediaPermissions() {
     const self = this;
-    const obj = self(1263);
+    const obj = self(1264);
     obj.batchUpdates(() => {
       const activeMediaPlayerSource = obj.getState().activeMediaPlayerSource;
       let channelId;
@@ -191,7 +191,7 @@ class MediaPlayerManager extends LifecycleManager {
   }
   pauseAndClosePip() {
     const self = this;
-    const obj = self(1263);
+    const obj = self(1264);
     obj.batchUpdates(() => {
       self.pauseCurrentPlayer();
       obj.setState({ wasPipClosedByUser: true, showPip: false });
@@ -303,7 +303,7 @@ class MediaPlayerManager extends LifecycleManager {
   handleMediaPlayerPlaybackSourceChanged(source) {
     const self = this;
     source = source.source;
-    let obj = source(1263);
+    let obj = source(1264);
     obj.batchUpdates(() => {
       let obj;
       let orFetchMediaSourceMessage;

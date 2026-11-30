@@ -1,15 +1,15 @@
-// Module ID: 6934
-// Function ID: 6935
+// Module ID: 6935
+// Function ID: 6936
 // Name: ConjureProjectStore
-// Dependencies: [32, 1387, 6935, 504, 572, 2]
+// Dependencies: [32, 1388, 6936, 504, 572, 2]
 // Exports: canPublishProject, canRemixProject
 
-// Module 6934 (ConjureProjectStore)
+// Module 6935 (ConjureProjectStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6935 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 function isProjectOwner(project) {

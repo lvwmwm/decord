@@ -1,12 +1,12 @@
 // Module ID: 19007
 // Function ID: 19008
 // Name: SearchMediaImage
-// Dependencies: [32, 19, 17, 4892, 6953, 1071, 21, 5043, 5252, 5050, 8816, 11702, 7147, 5611, 504, 8854, 1494, 12459, 1379, 5730, 1112, 14204, 10682, 1405, 6849, 8811, 9948, 10715, 2]
+// Dependencies: [32, 19, 17, 4893, 6954, 1071, 21, 5044, 5253, 5051, 8816, 11702, 7148, 5612, 504, 8854, 1495, 12459, 1380, 5731, 1112, 14204, 10682, 1406, 6850, 8811, 9948, 10715, 2]
 // Exports: SearchAttachmentMediaImage, SearchComponentMediaImage, SearchEmbedMediaImage, SearchFileMediaImage, SearchSoundMediaImage
 
 // Module 19007 (SearchMediaImage)
 import Constants from "Constants" /* 1071 */;
-import ImageWarningIcon from "ImageWarningIcon" /* 7147 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 7148 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 8811 */;
 import ObscureMediaModels from "ObscureMediaModels" /* 8816 */;
 import CirclePlayIcon from "CirclePlayIcon" /* 9948 */;
@@ -16,10 +16,10 @@ import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12459 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import SearchMessageStore from "SearchMessageStore" /* 6953 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SearchMessageStore from "SearchMessageStore" /* 6954 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -197,14 +197,14 @@ export function SearchAttachmentMediaImage(attachment) {
   let obj = attachment(10682);
   const enabledHarmTypesBitmaskForChannelAndAuthorId = obj.useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, authorId);
   let num = attachment.flags;
-  const hasFlag = attachment(1405).hasFlag;
-  attachment(1405);
+  const hasFlag = attachment(1406).hasFlag;
+  attachment(1406);
   if (num == null) {
     num = 0;
   }
   let hasFlagResult = hasFlag(num, MessageAttachmentFlags.IS_SPOILER);
   if (!hasFlagResult) {
-    const tmp2Result = attachment(6849);
+    const tmp2Result = attachment(6850);
     hasFlagResult = tmp2Result.isChannelSpoilerGated(ChannelStore.getChannel(channelId));
   }
   dependencyMap = hasFlagResult;
@@ -229,7 +229,7 @@ export function SearchEmbedMediaImage(embed) {
   let tmp2 = embed;
   let obj = embed(10682);
   let closure_3 = obj.useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, authorId);
-  const obj2 = embed(6849);
+  const obj2 = embed(6850);
   let closure_4 = obj2.useIsChannelSpoilerGated(ChannelStore.getChannel(channelId));
   const items = [SearchMessageStore];
   let video = embed.thumbnail;

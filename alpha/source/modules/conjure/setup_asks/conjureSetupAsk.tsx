@@ -1,16 +1,16 @@
 // Module ID: 18663
 // Function ID: 18664
 // Name: conjureSetupAsk
-// Dependencies: [32, 19, 7710, 18664, 18530, 7660, 18662, 504, 2]
+// Dependencies: [32, 19, 7711, 18664, 18530, 7661, 18662, 504, 2]
 // Exports: useConjureSetupAskBar
 
 // Module 18663 (conjureSetupAsk)
-import conjureChatTurns from "conjureChatTurns" /* 7660 */;
+import conjureChatTurns from "conjureChatTurns" /* 7661 */;
 import conjureSettingsRequest from "conjureSettingsRequest" /* 18530 */;
 import conjureSettingsAsks from "conjureSettingsAsks" /* 18664 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7710 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7711 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

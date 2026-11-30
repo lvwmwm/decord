@@ -1,21 +1,21 @@
 // Module ID: 14453
 // Function ID: 14454
 // Name: GuildSpaceLeaderboardSystemMessage
-// Dependencies: [4892, 1387, 5043, 575, 4963, 10618, 6807, 12010, 1112, 14380, 8822, 8801, 14381, 2]
+// Dependencies: [4893, 1388, 5044, 575, 4964, 10618, 6808, 12010, 1112, 14380, 8822, 8801, 14381, 2]
 // Exports: createGuildSpaceLeaderboardSystemMessage
 
 // Module 14453 (GuildSpaceLeaderboardSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 4963 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 4964 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8801 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 10618 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
-import createStyles from "createStyles" /* 5043 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj = { iconTintColor: nativeDefault.colors.ICON_MUTED };

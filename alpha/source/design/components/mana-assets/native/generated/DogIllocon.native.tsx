@@ -1,13 +1,13 @@
 // Module ID: 18775
 // Function ID: 18776
 // Name: DogIllocon
-// Dependencies: [19, 21, 18776, 18777, 18778, 7261, 5730, 2]
+// Dependencies: [19, 21, 18776, 18777, 18778, 7262, 5731, 2]
 // Exports: DogIllocon
 
 // Module 18775 (DogIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import react_native from "react-native" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef18776 from "module_18776" /* 18776 */;
 import _modDef18777 from "module_18777" /* 18777 */;
 import _modDef18778 from "module_18778" /* 18778 */;
@@ -43,6 +43,6 @@ export function DogIllocon(size) {
   }, items);
   obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
   FastImageDefault;
-  obj2 = num(7261);
+  obj2 = num(7262);
   return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
 }

@@ -1,7 +1,7 @@
 // Module ID: 16920
 // Function ID: 16921
 // Name: SettingsAppearanceActivityCardsItem
-// Dependencies: [19, 21, 7482, 575, 16921, 2]
+// Dependencies: [19, 21, 7483, 575, 16921, 2]
 // Exports: default
 
 // Module 16920 (SettingsAppearanceActivityCardsItem)
@@ -18,7 +18,7 @@ export default function ActivityCardsItem(animatedStyles) {
   animatedStyles = animatedStyles.animatedStyles;
   const cards = animatedStyles.cards;
   const obj2 = { paddingVertical: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16 };
-  const FlashList = animatedStyles(7482).FlashList;
+  const FlashList = animatedStyles(7483).FlashList;
   return <FlashList contentContainerStyle={obj2} data={cards} renderItem={function renderItem(item) {
     item = item.item;
     SettingsAppearanceActivityCardItemDefault;

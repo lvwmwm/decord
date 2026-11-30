@@ -1,15 +1,15 @@
 // Module ID: 17584
 // Function ID: 17585
 // Name: ContentAndSocialScreen
-// Dependencies: [32, 19, 17, 9556, 1071, 21, 5043, 575, 1112, 2188, 17585, 16329, 13682, 17590, 8210, 11972, 16327, 16198, 17591, 5634, 2]
+// Dependencies: [32, 19, 17, 9556, 1071, 21, 5044, 575, 1112, 2189, 17585, 16329, 13682, 17590, 8211, 11972, 16327, 16198, 17591, 5635, 2]
 // Exports: ConnectedGamesPage, DiscordPermissionsPage, default
 
 // Module 17584 (ContentAndSocialScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl16 from "intl" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import ContactSyncUtils from "ContactSyncUtils" /* 13682 */;
@@ -19,7 +19,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -42,7 +42,7 @@ let closure_12 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/user_settings/content_and_social/native/ContentAndSocialScreen.tsx");
 
 export default function ContentAndSocialSettings(route) {
-  const f113071 = () => {
+  const f113083 = () => {
     let tab;
     if (route != null) {
       const params = route.params;
@@ -62,9 +62,9 @@ export default function ContentAndSocialSettings(route) {
     ({ CONTENT_AND_SOCIAL_DISCORD: arr[0], CONNECTED_GAMES: arr[1] } = MobileUserSettings);
     return items;
   }, []);
-  const defaultIndex = _slicedToArray(react.useState(f113071), 2)[0];
+  const defaultIndex = _slicedToArray(react.useState(f113083), 2)[0];
   let items = [defaultIndex, memo];
-  _slicedToArray(react.useState(f113071), 2);
+  _slicedToArray(react.useState(f113083), 2);
   const node = react.useMemo(() => {
     const obj = SettingBuilders;
     const obj2 = { defaultIndex, settings: memo };

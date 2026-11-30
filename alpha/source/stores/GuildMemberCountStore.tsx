@@ -1,9 +1,9 @@
-// Module ID: 5664
-// Function ID: 5665
+// Module ID: 5665
+// Function ID: 5666
 // Name: GuildMemberCountStore
 // Dependencies: [504, 572, 2]
 
-// Module 5664 (GuildMemberCountStore)
+// Module 5665 (GuildMemberCountStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

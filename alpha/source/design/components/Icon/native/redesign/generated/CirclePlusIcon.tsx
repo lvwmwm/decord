@@ -1,13 +1,13 @@
 // Module ID: 13104
 // Function ID: 13105
 // Name: CirclePlusIcon
-// Dependencies: [19, 17, 21, 575, 5729, 13105, 13106, 2]
+// Dependencies: [19, 17, 21, 575, 5730, 13105, 13106, 2]
 // Exports: CirclePlusIcon
 
 // Module 13104 (CirclePlusIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage3 from "BaseIconImage" /* 5729 */;
+import BaseIconImage3 from "BaseIconImage" /* 5730 */;
 import AssetRegistry from "AssetRegistry" /* 13105 */;
 import AssetRegistry2 from "AssetRegistry" /* 13106 */;
 import react from "react" /* 19 */;

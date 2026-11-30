@@ -1,22 +1,22 @@
 // Module ID: 12359
 // Function ID: 12360
 // Name: GameOrganizationBenefitsCarousel
-// Dependencies: [32, 19, 17, 21, 575, 5043, 6145, 6115, 5634, 9695, 12360, 1112, 12361, 1186, 1495, 2]
+// Dependencies: [32, 19, 17, 21, 575, 5044, 6146, 6116, 5635, 9695, 12360, 1112, 12361, 1187, 1496, 2]
 // Exports: default
 
 // Module 12359 (GameOrganizationBenefitsCarousel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Card_Card from "Card/Card" /* 6145 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Card_Card from "Card/Card" /* 6146 */;
 import GameOrganizationBenefits from "GameOrganizationBenefits" /* 12360 */;
 import GameOrganizationBenefitIllustrations from "GameOrganizationBenefitIllustrations" /* 12361 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -41,7 +41,7 @@ function BenefitCard(isLast) {
   items[1] = cardSpacing;
   const obj = { border: "none", radius: 12, style: items, children: metroImportDefault(Stack, obj2) };
   obj2 = { spacing: nativeDefault.space.PX_24, children: items1 };
-  Stack = tmp3(6115).Stack;
+  Stack = tmp3(6116).Stack;
   items1 = [metroRequire(Illustration, { width: "100%", accessible: false }), metroRequire(Text_Text.Text, { variant: "body-sm/medium", color: "text-subtle", children: text })];
   return metroRequire(Card, obj);
 }
@@ -135,7 +135,7 @@ function BenefitsCarousel(cardWidth) {
       tmp11Result = null;
       if (first > tmp6) {
         const obj3 = { containerStyle: tmp2.pagination, numberOfItems: cardWidth(12360).GAME_ORGANIZATION_BENEFITS.length, currentIndex: tmp4 };
-        const CarouselPagination = tmp14(1186).CarouselPagination;
+        const CarouselPagination = tmp14(1187).CarouselPagination;
         tmp11Result = tmp11(CarouselPagination, obj3);
       }
     }

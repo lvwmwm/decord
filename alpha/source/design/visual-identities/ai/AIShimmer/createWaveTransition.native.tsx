@@ -1,12 +1,12 @@
 // Module ID: 15430
 // Function ID: 15431
 // Name: createWaveTransition
-// Dependencies: [15428, 5253, 1654, 1707, 2]
+// Dependencies: [15428, 5254, 1655, 1708, 2]
 // Exports: createWaveTransition
 
 // Module 15430 (createWaveTransition)
-import _mod1654 from "module_1654" /* 1654 */;
-import timing_timing from "timing/timing" /* 5253 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5254 */;
 import waveTransition from "waveTransition" /* 15428 */;
 import size from "module_2" /* 2 */;
 
@@ -95,7 +95,7 @@ export function createWaveTransition(duration) {
     closure_8 = closure_8 + 1;
     c6 = 0;
     c5 = false;
-    obj = _mod1654;
+    obj = _mod1655;
     obj.cancelAnimation(obj.animationProgress);
     if (c5) {
       const animationProgress = tmp4.animationProgress;
@@ -133,7 +133,7 @@ export function createWaveTransition(duration) {
       closure_8 = closure_8 + 1;
       c6 = 0;
       c5 = false;
-      obj = _mod1654;
+      obj = _mod1655;
       obj.cancelAnimation(obj.animationProgress);
       if (c5) {
         const animationProgress = obj2.animationProgress;
@@ -320,9 +320,9 @@ export function createWaveTransition(duration) {
       closure_8 = closure_8 + 1;
       c6 = 0;
       c5 = false;
-      obj = _mod1654;
+      obj = _mod1655;
       obj.cancelAnimation(obj.animationProgress);
-      const obj2 = _mod1654;
+      const obj2 = _mod1655;
       obj2.cancelAnimation(obj.crossFadeOpacity);
     }
   };

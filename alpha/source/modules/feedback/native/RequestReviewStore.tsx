@@ -1,7 +1,7 @@
 // Module ID: 15196
 // Function ID: 15197
 // Name: RequestReviewStore
-// Dependencies: [5660, 1246, 4946, 1071, 1626, 15197, 5827, 15198, 5220, 5219, 7298, 15200, 1091, 510, 1256, 504, 572, 2]
+// Dependencies: [5661, 1247, 4947, 1071, 1627, 15197, 5828, 15198, 5221, 5220, 7299, 15200, 1091, 510, 1257, 504, 572, 2]
 
 // Module 15196 (RequestReviewStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -9,17 +9,17 @@ import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1626 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5219 */;
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
-import TimeUtils from "TimeUtils" /* 5827 */;
-import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7298 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import TimeUtils from "TimeUtils" /* 5828 */;
+import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7299 */;
 import requestReviewModalDefault from "requestReviewModal" /* 15198 */;
 import InstallTime from "InstallTime" /* 15200 */;
-import ExperimentStore from "ExperimentStore" /* 5660 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1246 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
+import ExperimentStore from "ExperimentStore" /* 5661 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 import size from "module_2" /* 2 */;
 
 function delayShowReviewRequestModal() {
@@ -43,7 +43,7 @@ function delayShowReviewRequestModal() {
     }
     if (tmp6) {
       const _setTimeout = setTimeout;
-      timeout = setTimeout(showReviewRequestModal, tmp4(5827).MS_PER_MINUTE);
+      timeout = setTimeout(showReviewRequestModal, tmp4(5828).MS_PER_MINUTE);
     }
   }
 }

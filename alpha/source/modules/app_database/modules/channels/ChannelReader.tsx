@@ -1,11 +1,11 @@
-// Module ID: 4942
-// Function ID: 4943
+// Module ID: 4943
+// Function ID: 4944
 // Name: ChannelReader
-// Dependencies: [5, 3, 4921, 2]
+// Dependencies: [5, 3, 4922, 2]
 
-// Module 4942 (ChannelReader)
+// Module 4943 (ChannelReader)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 4921 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 4922 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

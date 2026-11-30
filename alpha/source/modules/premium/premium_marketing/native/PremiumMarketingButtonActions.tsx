@@ -1,14 +1,14 @@
 // Module ID: 9407
 // Function ID: 9408
 // Name: PremiumMarketingButtonActions
-// Dependencies: [9163, 1389, 1071, 9172, 9408, 9117, 9114, 9410, 11115, 6380, 6310, 8109, 2]
+// Dependencies: [9163, 1390, 1071, 9172, 9408, 9117, 9114, 9410, 11115, 6381, 6311, 8110, 2]
 // Exports: getButtonActionHandler
 
 // Module 9407 (PremiumMarketingButtonActions)
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6310 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
-import openUserSettings from "openUserSettings" /* 8109 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
+import openUserSettings from "openUserSettings" /* 8110 */;
 import premium_ProductIds from "premium/ProductIds" /* 9114 */;
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 9117 */;
 import cta_button from "cta_button" /* 9172 */;

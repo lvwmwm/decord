@@ -1,10 +1,10 @@
-// Module ID: 7469
-// Function ID: 7470
+// Module ID: 7470
+// Function ID: 7471
 // Name: getFlattedChannelList
 // Dependencies: [12, 2]
 // Exports: default
 
-// Module 7469 (getFlattedChannelList)
+// Module 7470 (getFlattedChannelList)
 import _modDef12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 

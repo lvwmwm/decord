@@ -1,18 +1,18 @@
 // Module ID: 18068
 // Function ID: 18069
 // Name: InterestGameTray
-// Dependencies: [32, 19, 17, 18045, 21, 575, 5043, 1654, 5644, 5645, 5253, 18044, 1112, 2655, 5634, 2]
+// Dependencies: [32, 19, 17, 18045, 21, 575, 5044, 1655, 5645, 5646, 5254, 18044, 1112, 2656, 5635, 2]
 // Exports: default
 
 // Module 18068 (InterestGameTray)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef2655 from "module_2655" /* 2655 */;
+import _modDef2656 from "module_2656" /* 2656 */;
 import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18045 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let max, set, set2, set3;
@@ -299,7 +299,7 @@ export default function InterestGameTray(games) {
     const formatToPlainString = intl.formatToPlainString;
     const _Intl = Intl;
     const obj5 = { games: format(reversed.map((name) => name.name)) };
-    const prop = _modDef2655["V/fzLc"];
+    const prop = _modDef2656["V/fzLc"];
     const self = this;
     const self2 = this;
     const listFormat = new Intl.ListFormat(games(1112).intl.currentLocale, { type: "conjunction" });
@@ -330,8 +330,8 @@ export default function InterestGameTray(games) {
   let tmp15Result = games.length >= 7;
   if (tmp15Result) {
     const obj6 = { pointerEvents: "none", style: tmp2.helper, children: closure_7(Text, obj7) };
-    obj7 = { variant: "body-xs/medium", color: "text-default", accessibilityLabel: intl2.formatToPlainString(_modDef2655.v9v0uY, obj8), children: intl3.format(_modDef2655["8g6QdR"], obj9) };
-    Text = games(5634).Text;
+    obj7 = { variant: "body-xs/medium", color: "text-default", accessibilityLabel: intl2.formatToPlainString(_modDef2656.v9v0uY, obj8), children: intl3.format(_modDef2656["8g6QdR"], obj9) };
+    Text = games(5635).Text;
     intl2 = games(1112).intl;
     obj8 = { count: games.length, max };
     intl3 = games(1112).intl;

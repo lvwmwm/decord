@@ -1,13 +1,13 @@
 // Module ID: 11558
 // Function ID: 11559
 // Name: useAppChannelRunningApp
-// Dependencies: [6936, 1071, 6937, 504, 11559, 1112, 2]
+// Dependencies: [6937, 1071, 6938, 504, 11559, 1112, 2]
 // Exports: default
 
 // Module 11558 (useAppChannelRunningApp)
 import Constants from "Constants" /* 1071 */;
-import FramesStore from "FramesStore" /* 6936 */;
-import FramesConstants from "FramesConstants" /* 6937 */;
+import FramesStore from "FramesStore" /* 6937 */;
+import FramesConstants from "FramesConstants" /* 6938 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

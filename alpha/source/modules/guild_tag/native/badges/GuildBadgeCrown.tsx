@@ -1,11 +1,11 @@
 // Module ID: 15362
 // Function ID: 15363
 // Name: GuildBadgeCrown
-// Dependencies: [19, 21, 15334, 7946, 2]
+// Dependencies: [19, 21, 15334, 7947, 2]
 // Exports: GuildBadgeCrown
 
 // Module 15362 (GuildBadgeCrown)
-import inlineStyles from "inlineStyles" /* 7946 */;
+import inlineStyles from "inlineStyles" /* 7947 */;
 import GuildBadgeUtils from "GuildBadgeUtils" /* 15334 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

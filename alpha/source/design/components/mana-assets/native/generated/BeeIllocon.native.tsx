@@ -1,13 +1,13 @@
 // Module ID: 18783
 // Function ID: 18784
 // Name: BeeIllocon
-// Dependencies: [19, 21, 18784, 18785, 18786, 7261, 5730, 2]
+// Dependencies: [19, 21, 18784, 18785, 18786, 7262, 5731, 2]
 // Exports: BeeIllocon
 
 // Module 18783 (BeeIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import react_native from "react-native" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef18784 from "module_18784" /* 18784 */;
 import _modDef18785 from "module_18785" /* 18785 */;
 import _modDef18786 from "module_18786" /* 18786 */;
@@ -43,6 +43,6 @@ export function BeeIllocon(size) {
   }, items);
   obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
   FastImageDefault;
-  obj2 = num(7261);
+  obj2 = num(7262);
   return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
 }

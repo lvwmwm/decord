@@ -1,26 +1,26 @@
 // Module ID: 16887
 // Function ID: 16888
 // Name: AppearanceSetting
-// Dependencies: [5067, 1194, 1071, 5252, 504, 1239, 9016, 1112, 3111, 11972, 16888, 16890, 2]
+// Dependencies: [5068, 1195, 1071, 5253, 504, 1240, 9016, 1112, 3112, 11972, 16888, 16890, 2]
 // Exports: useAppearanceSettingTrailing
 
 // Module 16887 (AppearanceSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import ThemeConstants from "ThemeConstants" /* 1194 */;
-import ClientThemesUtils from "ClientThemesUtils" /* 1239 */;
-import useThemeDefault from "useTheme" /* 5252 */;
+import ThemeConstants from "ThemeConstants" /* 1195 */;
+import ClientThemesUtils from "ClientThemesUtils" /* 1240 */;
+import useThemeDefault from "useTheme" /* 5253 */;
 import useActiveTheme from "useActiveTheme" /* 9016 */;
 import PaintPaletteIcon from "PaintPaletteIcon" /* 16888 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5067 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5068 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
 let tmp;
-const _modDef3111 = tmp(3111);
+const _modDef3112 = tmp(3112);
 function useAppearanceSettingTrailing() {
   let gradientPreset;
   const items = [ClientThemesBackgroundStore];
@@ -33,7 +33,7 @@ function useAppearanceSettingTrailing() {
   const activeThemeType = obj3.useActiveThemeType();
   if (ActiveThemeType.CUSTOM === activeThemeType) {
     const intl2 = tmp4(1112).intl;
-    return intl2.string(_modDef3111.KSBBpC);
+    return intl2.string(_modDef3112.KSBBpC);
   } else if (ActiveThemeType.CLIENT === activeThemeType) {
     let name;
     if (stateFromStores != null) {

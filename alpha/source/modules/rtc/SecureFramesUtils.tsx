@@ -1,32 +1,32 @@
-// Module ID: 8681
-// Function ID: 8682
+// Module ID: 8682
+// Function ID: 8683
 // Name: SecureFramesUtils
-// Dependencies: [32, 5, 502, 2132, 5851, 8404, 1387, 5861, 8682, 1071, 2188, 8683, 8684, 8666, 8685, 1112, 5099, 2169, 1088, 38, 206, 1285, 1242, 6046, 6807, 2]
+// Dependencies: [32, 5, 502, 2133, 5852, 8405, 1388, 5862, 8683, 1071, 2189, 8684, 8685, 8667, 8686, 1112, 5100, 2170, 1088, 38, 206, 1286, 1243, 6047, 6808, 2]
 // Exports: addVerification, deletePersistentVerification, deleteUserPersistentVerifications, deleteVerification, ensureCurrentUserPublicKey, getSecureFramesHelpdeskArticle, getSecureFramesPersistentCodesHelpdeskArticle, getSecureFramesUserVerifiedTimestamp, getSecureFramesVerifiedDevicesHelpdeskArticle, getUserVerificationDeeplink, getUserVerificationFooterText, getUserVerifyStateText, isCurrentUserPublicKeyMatch, showSecureFramesKeyInconsistentAlert, validateSecureFramesKeyConsistent
 
-// Module 8681 (SecureFramesUtils)
+// Module 8682 (SecureFramesUtils)
 import _modDef38 from "module_38" /* 38 */;
 import byteLengthDefault from "byteLength" /* 206 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl15 from "intl" /* 1112 */;
-import _modDef2169 from "module_2169" /* 2169 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
-import UserUtilsDefault from "UserUtils" /* 5099 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
-import _mod8666 from "module_8666" /* 8666 */;
-import SecureFramesActionCreatorsDefault from "SecureFramesActionCreators" /* 8683 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 8684 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 8685 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+import _mod8667 from "module_8667" /* 8667 */;
+import SecureFramesActionCreatorsDefault from "SecureFramesActionCreators" /* 8684 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 8685 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 8686 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8404 */;
-import UserStore from "UserStore" /* 1387 */;
-import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5861 */;
-import SecureFramesConstants from "SecureFramesConstants" /* 8682 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8405 */;
+import UserStore from "UserStore" /* 1388 */;
+import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5862 */;
+import SecureFramesConstants from "SecureFramesConstants" /* 8683 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -478,8 +478,8 @@ export function deleteVerification(userId, arg1, isOtherUserKeyPersistent) {
     const _Uint8Array = Uint8Array;
     const self = this;
     const self2 = this;
-    const serializeKey = _mod8666.serializeKey;
-    _mod8666;
+    const serializeKey = _mod8667.serializeKey;
+    _mod8667;
     const uint8Array = new Uint8Array(arg1);
     const serializeKeyResult = serializeKey(uint8Array);
     const obj2 = SecureFramesActionCreatorsDefault;
@@ -534,8 +534,8 @@ export function deleteUserPersistentVerifications(userId) {
   let result = openSecureFramesUpdateConfirmation(obj2);
 }
 export function getSecureFramesUserVerifiedTimestamp(timestamp) {
-  const tmp3 = _modDef2169(timestamp);
-  obj = _modDef2169();
+  const tmp3 = _modDef2170(timestamp);
+  obj = _modDef2170();
   const diffResult = obj.diff(tmp3, "s");
   if (diffResult > 12 * DurationsDefault.Seconds.DAYS_30) {
     const _Math6 = Math;

@@ -1,25 +1,25 @@
 // Module ID: 16016
 // Function ID: 16017
 // Name: ReanimatedNativeStackScreen
-// Dependencies: [109, 19, 17, 21, 1654, 6071, 1632, 16017, 16018]
+// Dependencies: [109, 19, 17, 21, 1655, 6072, 1633, 16017, 16018]
 
 // Module 16016 (ReanimatedNativeStackScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _mod1632 from "module_1632" /* 1632 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import InnerScreen from "InnerScreen" /* 6071 */;
+import _mod1633 from "module_1633" /* 1633 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import InnerScreen from "InnerScreen" /* 6072 */;
 import reactDefault from "react" /* 16017 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 
-const module_1654 = _mod1654;
+const module_1655 = _mod1655;
 let children;
 
 let closure_3 = ["children"];
 const Platform = react_native.Platform;
 const jsx = Fragment.jsx;
-let closure_7 = module_1654.createAnimatedComponent(InnerScreen.InnerScreen);
+let closure_7 = module_1655.createAnimatedComponent(InnerScreen.InnerScreen);
 let closure_8 = { code: "(function pnpm_ReanimatedNativeStackScreenTsx1(event){let[progress,closing,goingForward]=this.__closure;progress.value=event.progress;closing.value=event.closing;goingForward.value=event.goingForward;})" };
 let closure_9 = { code: "(function pnpm_ReanimatedNativeStackScreenTsx2(event){let[cachedHeaderHeight,headerHeight]=this.__closure;if(event.headerHeight!==cachedHeaderHeight.current){headerHeight.value=event.headerHeight;cachedHeaderHeight.current=event.headerHeight;}})" };
 const forwardRefResult = react.forwardRef((children, ref) => {
@@ -35,9 +35,9 @@ const forwardRefResult = react.forwardRef((children, ref) => {
   children = children.children;
   const tmp = _objectWithoutProperties(children, closure_3);
   ({ stackPresentation, hasLargeHeader } = tmp);
-  const obj = _mod1632;
+  const obj = _mod1633;
   const safeAreaFrame = obj.useSafeAreaFrame();
-  const obj2 = _mod1632;
+  const obj2 = _mod1633;
   let y = obj2.useSafeAreaInsets().top;
   let flag = tmp.statusBarTranslucent;
   if (flag == null) {
@@ -48,13 +48,13 @@ const forwardRefResult = react.forwardRef((children, ref) => {
   }
   const sum = 56 + y;
   ref = react.useRef(sum);
-  const tmp2Result = _mod1654;
+  const tmp2Result = _mod1655;
   const sharedValue = tmp2Result.useSharedValue(sum);
-  const tmp2Result6 = _mod1654;
+  const tmp2Result6 = _mod1655;
   const sharedValue1 = tmp2Result6.useSharedValue(0);
-  const tmp2Result7 = _mod1654;
+  const tmp2Result7 = _mod1655;
   const sharedValue2 = tmp2Result7.useSharedValue(0);
-  const tmp2Result8 = _mod1654;
+  const tmp2Result8 = _mod1655;
   const sharedValue3 = tmp2Result8.useSharedValue(0);
   const items = [closure_8, sharedValue1, sharedValue2, sharedValue3];
   let c2;
@@ -81,8 +81,8 @@ const forwardRefResult = react.forwardRef((children, ref) => {
   pnpm_ReanimatedNativeStackScreenTsx2.__closure = items3;
   pnpm_ReanimatedNativeStackScreenTsx2.__workletHash = 7813079638875;
   pnpm_ReanimatedNativeStackScreenTsx2.__initData = tmp17;
-  const tmp2Result9 = _mod1654;
-  const tmp2Result10 = _mod1654;
+  const tmp2Result9 = _mod1655;
+  const tmp2Result10 = _mod1655;
   const merged = Object.assign(tmp);
   const Provider = reactDefault.Provider;
   return <closure_7 ref={arg1} onTransitionProgressReanimated={tmp2Result9.useEvent(pnpm_ReanimatedNativeStackScreenTsx1, ["onTransitionProgress"])} onHeaderHeightChangeReanimated={tmp2Result10.useEvent(pnpm_ReanimatedNativeStackScreenTsx2, ["onHeaderHeightChange"])}><Provider value={sharedValue}>{null}</Provider></closure_7>;

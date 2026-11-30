@@ -1,32 +1,32 @@
 // Module ID: 20356
 // Function ID: 20357
 // Name: clips/ClipsManager
-// Dependencies: [32, 5, 5862, 1231, 502, 4892, 2132, 5851, 8404, 1387, 2139, 8131, 1071, 6814, 5855, 20357, 7475, 14365, 5868, 6816, 1256, 4868, 572, 20358, 20359, 14364, 2]
+// Dependencies: [32, 5, 5863, 1232, 502, 4893, 2133, 5852, 8405, 1388, 2140, 8132, 1071, 6815, 5856, 20357, 7476, 14365, 5869, 6817, 1257, 4869, 572, 20358, 20359, 14364, 2]
 
 // Module 20356 (clips/ClipsManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import Constants2 from "Constants" /* 5855 */;
-import SystemAnalyticsStore from "SystemAnalyticsStore" /* 5862 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5868 */;
-import Constants3 from "Constants" /* 6814 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import Constants2 from "Constants" /* 5856 */;
+import SystemAnalyticsStore from "SystemAnalyticsStore" /* 5863 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5869 */;
+import Constants3 from "Constants" /* 6815 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
 import ClipsExperiment from "ClipsExperiment" /* 14365 */;
 import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 20358 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8404 */;
-import UserStore from "UserStore" /* 1387 */;
-import ClipsStore from "ClipsStore" /* 2139 */;
-import ClipsConstants from "ClipsConstants" /* 8131 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8405 */;
+import UserStore from "UserStore" /* 1388 */;
+import ClipsStore from "ClipsStore" /* 2140 */;
+import ClipsConstants from "ClipsConstants" /* 8132 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 const StreamKeyUtilsAll = StreamKeyUtils;

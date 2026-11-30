@@ -1,7 +1,7 @@
 // Module ID: 9163
 // Function ID: 9164
 // Name: PromotionsStore
-// Dependencies: [2189, 1231, 9164, 1387, 1388, 9165, 9212, 2161, 9213, 12, 504, 9166, 9167, 9223, 9224, 572, 2]
+// Dependencies: [2190, 1232, 9164, 1388, 1389, 9165, 9212, 2162, 9213, 12, 504, 9166, 9167, 9223, 9224, 572, 2]
 
 // Module 9163 (PromotionsStore)
 import _modDef12 from "module_12" /* 12 */;
@@ -11,13 +11,13 @@ import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9166 */;
 import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9213 */;
 import selectActiveMarketingComponentDefault from "selectActiveMarketingComponent" /* 9223 */;
 import filterActiveMarketingComponentsUnprioritizedDefault from "filterActiveMarketingComponentsUnprioritized" /* 9224 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import PromotionRecord from "PromotionRecord" /* 9164 */;
-import UserStore from "UserStore" /* 1387 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1388 */;
+import UserStore from "UserStore" /* 1388 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1389 */;
 import MarketingComponentRecord from "MarketingComponentRecord" /* 9165 */;
-import FunctionUtils from "FunctionUtils" /* 2161 */;
+import FunctionUtils from "FunctionUtils" /* 2162 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

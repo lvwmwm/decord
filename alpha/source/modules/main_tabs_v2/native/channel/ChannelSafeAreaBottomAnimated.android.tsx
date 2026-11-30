@@ -1,11 +1,11 @@
 // Module ID: 13652
 // Function ID: 13653
 // Name: ChannelSafeAreaBottomAnimated
-// Dependencies: [19, 17, 21, 11813, 1654, 11823, 11821, 12971, 2]
+// Dependencies: [19, 17, 21, 11813, 1655, 11823, 11821, 12971, 2]
 
 // Module 13652 (ChannelSafeAreaBottomAnimated)
 import Fragment from "Fragment" /* 21 */;
-import _mod1654 from "module_1654" /* 1654 */;
+import _mod1655 from "module_1655" /* 1655 */;
 import useChannelSafeAreaHeightSharedValue from "useChannelSafeAreaHeightSharedValue" /* 11813 */;
 import useIsChannelFullyOpenDefault from "useIsChannelFullyOpen" /* 11821 */;
 import useChannelSafeAreaBottomStylesDefault from "useChannelSafeAreaBottomStyles" /* 11823 */;
@@ -14,7 +14,7 @@ import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1654 = _mod1654;
+const _modDef1655 = _mod1655;
 const useChannelSafeAreaHeightSharedValueDefault = useChannelSafeAreaHeightSharedValue;
 
 let c3;
@@ -23,7 +23,7 @@ function useChannelSafeAreaAnimatedStyles() {
   let tmp2;
   let tmp3;
   const tmp = useChannelSafeAreaHeightSharedValueDefault();
-  let obj = _mod1654;
+  let obj = _mod1655;
   const items = [closure_6, tmp];
   let c0;
   [tmp2, tmp3] = items;
@@ -42,7 +42,7 @@ function useChannelSafeAreaAnimatedStyles() {
 function KeyboardAwareChannelSafeAreaBottom(channelId) {
   const items = [_false.absoluteFill, useChannelSafeAreaBottomStylesDefault(channelId.channelId)];
   const tmp = useChannelSafeAreaBottomStylesDefault(channelId.channelId);
-  const View = _modDef1654.View;
+  const View = _modDef1655.View;
   return <View style={useChannelSafeAreaAnimatedStyles()}>{null}</View>;
 }
 function DockAwareChannelSafeAreaBottom(channelId) {
@@ -55,7 +55,7 @@ function DockAwareChannelSafeAreaBottom(channelId) {
   if (useIsChannelFullyOpenDefault()) {
     const items = [_false.absoluteFill, tmp3];
     const obj2 = { style: tmp4, children: null };
-    const View = _modDef1654.View;
+    const View = _modDef1655.View;
     tmp6Result = tmp6(View, obj2);
   } else {
     const obj4 = { style: obj5, children: null };

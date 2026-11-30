@@ -1,7 +1,7 @@
 // Module ID: 17352
 // Function ID: 17353
 // Name: DevToolsGuildPowerupsModal
-// Dependencies: [19, 21, 9048, 7355, 9005, 11420, 17353, 2]
+// Dependencies: [19, 21, 9048, 7356, 9005, 11420, 17353, 2]
 
 // Module 17352 (DevToolsGuildPowerupsModal)
 import Fragment from "Fragment" /* 21 */;

@@ -1,12 +1,12 @@
 // Module ID: 15509
 // Function ID: 15510
 // Name: supportsWindowsLoopbackCapture
-// Dependencies: [1379, 15510, 4854, 2]
+// Dependencies: [1380, 15510, 4855, 2]
 // Exports: default
 
 // Module 15509 (supportsWindowsLoopbackCapture)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import DiscordNativeDefault from "DiscordNative" /* 4854 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import DiscordNativeDefault from "DiscordNative" /* 4855 */;
 import _modDef15510 from "module_15510" /* 15510 */;
 import size from "module_2" /* 2 */;
 

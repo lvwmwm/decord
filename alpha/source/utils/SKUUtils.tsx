@@ -1,15 +1,15 @@
 // Module ID: 8795
 // Function ID: 8796
 // Name: SKUUtils
-// Dependencies: [32, 1071, 5081, 1112, 5803, 1379, 2169, 2]
+// Dependencies: [32, 1071, 5082, 1112, 5804, 1380, 2170, 2]
 // Exports: canUserInstall, getGenreIdFromURLSlug, getGenreText, getGenreURLSlugFromId, getReadablePreorderReleaseDate, getSKUIdFromURL, isThirdPartySKU
 
 // Module 8795 (SKUUtils)
 import intl71 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import _modDef2169 from "module_2169" /* 2169 */;
-import matchPathCompat from "matchPathCompat" /* 5081 */;
-import StoreUtils from "StoreUtils" /* 5803 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import matchPathCompat from "matchPathCompat" /* 5082 */;
+import StoreUtils from "StoreUtils" /* 5804 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -293,7 +293,7 @@ export function getReadablePreorderReleaseDate(arg0) {
     if (0 < items.length) {
       [tmp3, tmp4] = items[num];
       _slicedToArray(items[num], 2);
-      const obj = _modDef2169(preorderApproximateReleaseDate, tmp3, true);
+      const obj = _modDef2170(preorderApproximateReleaseDate, tmp3, true);
       while (!obj.isValid()) {
         num = num + 1;
       }

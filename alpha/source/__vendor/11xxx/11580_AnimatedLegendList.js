@@ -1,7 +1,7 @@
 // Module ID: 11580
 // Function ID: 11581
 // Name: AnimatedLegendList
-// Dependencies: [32, 109, 19, 17, 1654, 11581]
+// Dependencies: [32, 109, 19, 17, 1655, 11581]
 
 // Module 11580 (AnimatedLegendList)
 import LegendList2 from "LegendList" /* 11581 */;
@@ -9,7 +9,7 @@ import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _objectWithoutProperties_mod from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import module_1654_mod from "module_1654" /* 1654 */;
+import module_1655_mod from "module_1655" /* 1655 */;
 
 const require = globalThis.__r;
 let _require;
@@ -58,14 +58,14 @@ if (!react) {
 } else {
   frozen = react;
 }
-let module_1654 = module_1654_mod;
-if (!module_1654) {
-  let obj2 = { default: module_1654 };
+let module_1655 = module_1655_mod;
+if (!module_1655) {
+  let obj2 = { default: module_1655 };
   tmp7 = obj2;
 } else {
-  tmp7 = module_1654;
+  tmp7 = module_1655;
 }
-module_1654 = tmp7;
+module_1655 = tmp7;
 const POSITION_OUT_OF_VIEW = LegendList2.internal.POSITION_OUT_OF_VIEW;
 const IsNewArchitecture = LegendList2.internal.IsNewArchitecture;
 const getStickyPushLimit = LegendList2.internal.getStickyPushLimit;
@@ -81,7 +81,7 @@ function ReanimatedScrollOffsetTracker(arg0) {
   let animatedScrollRef;
   let scrollOffset;
   ({ animatedScrollRef, scrollOffset } = arg0);
-  const obj = module_1654;
+  const obj = module_1655;
   const scrollViewOffset = obj.useScrollViewOffset(animatedScrollRef, scrollOffset);
   return null;
 }
@@ -91,7 +91,7 @@ let closure_24 = typedMemo(function ReanimatedScrollBridgeComponent(forwardedRef
   ({ scrollOffset, renderScrollComponent } = forwardedRef);
   forwardedRef = forwardedRef.forwardedRef;
   let merged = Object.assign(forwardedRef, Object.assign({ forwardedRef: 0, scrollOffset: 0, renderScrollComponent: 0 }));
-  let obj = module_1654;
+  let obj = module_1655;
   const animatedRef = obj.useAnimatedRef();
   const tmp3 = useCombinedRef(animatedRef, forwardedRef);
   let ScrollView = useStableRenderComponent(renderScrollComponent, (arg0, ref) => {
@@ -100,7 +100,7 @@ let closure_24 = typedMemo(function ReanimatedScrollBridgeComponent(forwardedRef
     return obj;
   });
   if (!renderScrollComponent) {
-    ScrollView = module_1654.default.ScrollView;
+    ScrollView = module_1655.default.ScrollView;
   }
   const Fragment = frozen.Fragment;
   let element = scrollOffset;
@@ -190,7 +190,7 @@ let closure_27 = typedMemo(function ReanimatedPositionViewStickyComponent(arg0) 
     num4 = offset;
   }
   const diff = sum - num4;
-  let obj2 = require("module_1654");
+  let obj2 = require("module_1655");
   const items2 = [closure_26, stickyScrollOffset, diff, first, memo, horizontal];
   let c0;
   let c1;
@@ -227,7 +227,7 @@ let closure_27 = typedMemo(function ReanimatedPositionViewStickyComponent(arg0) 
   const items4 = [horizontal, first, memo, diff];
   animatedStyle = obj2.useAnimatedStyle(pnpm_reanimatedJs1, items4);
   const items5 = [tmp3[4], animatedStyle, style];
-  const View = module_1654.default.View;
+  const View = module_1655.default.View;
   const createElement = obj.createElement;
   const merged = Object.assign(tmp2);
   return <View ref={refView} style={obj.useMemo(() => {
@@ -284,7 +284,7 @@ let closure_28 = typedMemo(function ReanimatedPositionViewComponent(style) {
       return items;
     }, items1);
     const createElement = obj.createElement;
-    const View = module_1654.default.View;
+    const View = module_1655.default.View;
     if (!flag) {
       tmp11 = layoutTransition;
     }

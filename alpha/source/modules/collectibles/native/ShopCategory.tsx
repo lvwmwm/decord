@@ -1,7 +1,7 @@
 // Module ID: 17510
 // Function ID: 17511
 // Name: ShopCategory
-// Dependencies: [19, 17, 1073, 1071, 21, 11213, 5043, 575, 1654, 5253, 1112, 6379, 1501, 16602, 17508, 7482, 17511, 11216, 11267, 5257, 11272, 6310, 6380, 6152, 5730, 7558, 2]
+// Dependencies: [19, 17, 1073, 1071, 21, 11213, 5044, 575, 1655, 5254, 1112, 6380, 1502, 16602, 17508, 7483, 17511, 11216, 11267, 5258, 11272, 6311, 6381, 6153, 5731, 7559, 2]
 // Exports: ShopCategory, ShopCategorySkeleton
 
 // Module 17510 (ShopCategory)
@@ -9,17 +9,17 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import timing_timing from "timing/timing" /* 5253 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6310 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 11213 */;
 import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 11216 */;
 import openProductDetailsActionSheet2 from "openProductDetailsActionSheet" /* 11272 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -73,20 +73,20 @@ export function ShopCategorySkeleton() {
   let tmp7;
   const tmp = closure_9();
   _require = tmp;
-  let obj = require("module_1654");
+  let obj = require("module_1655");
   const sharedValue = obj.useSharedValue(0.3);
   const items = [sharedValue];
   const effect = react.useEffect(() => {
     set = sharedValue.set;
-    const withRepeat = _mod1654.withRepeat;
-    _mod1654;
+    const withRepeat = _mod1655.withRepeat;
+    _mod1655;
     const obj = timing_timing;
     const result = set(withRepeat(obj.withTiming(1, { duration: 650 }), -1, true));
   }, items);
   const items1 = [closure_12, sharedValue];
   let c0;
   [tmp6, tmp7] = items1;
-  const obj2 = require("module_1654");
+  const obj2 = require("module_1655");
   class ShopCategoryTsx1 {
     constructor() {
       const obj = { opacity: _undefined.get() };
@@ -100,7 +100,7 @@ export function ShopCategorySkeleton() {
   const animatedStyle = obj2.useAnimatedStyle(ShopCategoryTsx1);
   const obj3 = { style: items3, accessibilityLabel: intl.string(require("intl").t.ZTNur7), accessibilityState: { busy: true }, accessible: true, children: items4 };
   items3 = [tmp.categoryContainer, animatedStyle];
-  View = sharedValue(1654).View;
+  View = sharedValue(1655).View;
   intl = tmp2(1112).intl;
   items4 = [, ];
   const obj4 = { style: tmp.categoryHeaderSkeleton };
@@ -137,9 +137,9 @@ export function ShopCategory(category) {
   let isInImprovedMobileShopLoading;
   let tmp = analyticsLocations;
   ({ index, isDarkTheme } = category);
-  analyticsLocations = analyticsLocations(6379)().analyticsLocations;
+  analyticsLocations = analyticsLocations(6380)().analyticsLocations;
   const tmp3 = isInImprovedMobileShopLoading();
-  let obj = category(1501);
+  let obj = category(1502);
   dependencyMap = obj.useNavigation();
   const unpublishedAt = category.unpublishedAt;
   const products = category.products;
@@ -153,7 +153,7 @@ export function ShopCategory(category) {
   const initialVariantIndex = collectiblesShopDeepLinkProps.initialVariantIndex;
   const ref = unpublishedAt.useRef(null);
   let items = [category.storeListingId];
-  const obj6 = category(7482);
+  const obj6 = category(7483);
   const recyclingState = obj6.useRecyclingState(null, items, () => {
     const current = ref.current;
     if (current != null) {
@@ -232,7 +232,7 @@ export function ShopCategory(category) {
     },
     children: items4
   };
-  const PressableOpacity = tmp4(6152).PressableOpacity;
+  const PressableOpacity = tmp4(6153).PressableOpacity;
   intl = tmp4(1112).intl;
   obj11 = { category: category.name };
   intl2 = tmp4(1112).intl;
@@ -241,14 +241,14 @@ export function ShopCategory(category) {
   if (tmp16Result) {
     const obj13 = { source: obj14, resizeMode: "cover", style: tmp3.imageBackground };
     obj14 = { uri: mobileBannerUrl };
-    tmp16Result = tmp16(tmp(5730), obj13);
+    tmp16Result = tmp16(tmp(5731), obj13);
   }
   items4 = [tmp16Result, ];
-  const obj15 = { style: tmp3.viewAllIcon, children: ref(category(7558).ChevronSmallRightIcon, { size: "sm", color: "white" }) };
+  const obj15 = { style: tmp3.viewAllIcon, children: ref(category(7559).ChevronSmallRightIcon, { size: "sm", color: "white" }) };
   items4[1] = ref(filteredAndSortedProducts, obj15);
   items5 = [collectiblesAnalyticsContext(PressableOpacity, obj10, category.storeListingId), ];
   const obj16 = { ref, horizontal: true, accessibilityLabel: intl3.formatToPlainString(category(1112).t.FNtLb3, obj17), accessibilityRole: "list", data: filteredAndSortedProducts, renderItem: callback, drawDistance: 150, decelerationRate: "fast", snapToInterval: category(11213).COLLECTIBLES_SHOP_CARD_WIDTH + 12, showsHorizontalScrollIndicator: false, ListHeaderComponent: HeaderAndFooterSpacing, ListFooterComponent: HeaderAndFooterSpacing, ItemSeparatorComponent: Spacing, initialScrollIndex: productIndex };
-  const FlashList = tmp4(7482).FlashList;
+  const FlashList = tmp4(7483).FlashList;
   intl3 = tmp4(1112).intl;
   obj17 = { category: category.name };
   items5[1] = ref(FlashList, obj16);

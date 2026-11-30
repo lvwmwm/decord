@@ -1,14 +1,14 @@
-// Module ID: 4859
-// Function ID: 4860
+// Module ID: 4860
+// Function ID: 4861
 // Name: BraintreeStore
-// Dependencies: [1071, 1379, 1285, 504, 572, 2]
+// Dependencies: [1071, 1380, 1286, 504, 572, 2]
 
-// Module 4859 (BraintreeStore)
+// Module 4860 (BraintreeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1285 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 let state;

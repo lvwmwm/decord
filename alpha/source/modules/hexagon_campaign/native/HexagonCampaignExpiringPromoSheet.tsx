@@ -1,16 +1,16 @@
 // Module ID: 19346
 // Function ID: 19347
 // Name: HexagonCampaignExpiringPromoSheet
-// Dependencies: [19, 5068, 1071, 4889, 21, 16068, 6874, 5604, 8393, 9102, 9696, 16102, 10749, 16638, 1112, 4663, 5634, 9637, 2]
+// Dependencies: [19, 5069, 1071, 4890, 21, 16068, 6875, 5605, 8394, 9102, 9696, 16102, 10749, 16638, 1112, 4664, 5635, 9637, 2]
 // Exports: default
 
 // Module 19346 (HexagonCampaignExpiringPromoSheet)
 import Fragment from "Fragment" /* 21 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5068 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import QuestTypes from "QuestTypes" /* 6874 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5069 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
 import openPremiumModalDefault from "openPremiumModal" /* 9102 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9696 */;
 import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 16068 */;
@@ -87,5 +87,5 @@ export default function HexagonCampaignExpiringPromoSheet(markAsDismissed) {
   ({ text: intl3.string(markAsDismissed(callback[14]).t.hIVbiP), onPress: callback1, shiny: false });
   require("NitroUpsellButton");
   intl3 = markAsDismissed(callback[14]).intl;
-  return <PromoSheet illustration={null} title={intl.string(require("module_4663").sL4EQm)} description={intl2.format(require("module_4663")["8WoUjt"], obj4)} onDismiss={callback2} actions={null} />;
+  return <PromoSheet illustration={null} title={intl.string(require("module_4664").sL4EQm)} description={intl2.format(require("module_4664")["8WoUjt"], obj4)} onDismiss={callback2} actions={null} />;
 };

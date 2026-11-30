@@ -1,16 +1,16 @@
 // Module ID: 17885
 // Function ID: 17886
 // Name: GuildSettingsModalChannelsStore
-// Dependencies: [109, 4896, 4973, 4975, 1071, 4917, 7469, 12, 504, 572, 2]
+// Dependencies: [109, 4897, 4974, 4976, 1071, 4918, 7470, 12, 504, 572, 2]
 
 // Module 17885 (GuildSettingsModalChannelsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getFlattedChannelListDefault from "getFlattedChannelList" /* 7469 */;
+import getFlattedChannelListDefault from "getFlattedChannelList" /* 7470 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 4973 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 4974 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import Constants from "Constants" /* 1071 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
@@ -25,7 +25,7 @@ let map1;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f113725 = (channel) => channel.channel.id;
+const f113737 = (channel) => channel.channel.id;
 function sortCategoryList(channel, channel2) {
   let num;
   channel = channel.channel;
@@ -126,7 +126,7 @@ function buildSortedChannels() {
       }
       return tmp;
     });
-    closure_15 = arr4.map(f113725);
+    closure_15 = arr4.map(f113737);
   }
 }
 let closure_3 = ["lock_permissions", "id"];
@@ -273,7 +273,7 @@ let obj = {
           }
           return tmp;
         });
-        closure_15 = arr.map(f113725);
+        closure_15 = arr.map(f113737);
       }
     }
   },
@@ -290,7 +290,7 @@ let obj = {
         }
         return tmp;
       });
-      closure_15 = arr.map(f113725);
+      closure_15 = arr.map(f113737);
     }
   },
   GUILD_SETTINGS_MODAL_LOCAL_SORT_CHANGE: function handleLocalSortChange(updates) {

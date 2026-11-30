@@ -1,36 +1,36 @@
 // Module ID: 12965
 // Function ID: 12966
 // Name: ChatInput
-// Dependencies: [5, 32, 19, 17, 8183, 12966, 10276, 8343, 12967, 8117, 8344, 4975, 8124, 9091, 12969, 1071, 1500, 4889, 1390, 1625, 21, 5043, 575, 1379, 12970, 4868, 5213, 5607, 12971, 11814, 12972, 504, 7628, 6379, 12240, 1654, 5230, 10110, 12991, 12992, 12994, 12995, 7579, 1107, 1628, 13002, 13003, 8137, 10064, 8127, 1269, 5259, 1256, 1627, 6013, 10048, 13007, 13171, 11089, 5228, 8126, 2018, 13172, 9539, 9070, 13193, 11104, 9641, 13196, 13197, 2186, 13215, 13217, 13218, 13219, 13226, 13227, 1089, 13228, 13229, 13232, 13239, 13243, 13246, 13357, 13359, 13386, 13388, 13389, 13401, 13405, 13410, 13412, 13416, 13417, 13423, 13424, 13425, 2]
+// Dependencies: [5, 32, 19, 17, 8184, 12966, 10276, 8344, 12967, 8118, 8345, 4976, 8125, 9091, 12969, 1071, 1501, 4890, 1391, 1626, 21, 5044, 575, 1380, 12970, 4869, 5214, 5608, 12971, 11814, 12972, 504, 7629, 6380, 12240, 1655, 5231, 10110, 12991, 12992, 12994, 12995, 7580, 1107, 1629, 13002, 13003, 8138, 10064, 8128, 1270, 5260, 1257, 1628, 6014, 10048, 13007, 13171, 11089, 5229, 8127, 2019, 13172, 9539, 9070, 13193, 11104, 9641, 13196, 13197, 2187, 13215, 13217, 13218, 13219, 13226, 13227, 1089, 13228, 13229, 13232, 13239, 13243, 13246, 13357, 13359, 13386, 13388, 13389, 13401, 13405, 13410, 13412, 13416, 13417, 13423, 13424, 13425, 2]
 
 // Module 12965 (ChatInput)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import EmojiConstants from "EmojiConstants" /* 1390 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1500 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 7579 */;
-import ThreadHooks from "ThreadHooks" /* 7628 */;
-import DraftStore2 from "DraftStore" /* 8117 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 7580 */;
+import ThreadHooks from "ThreadHooks" /* 7629 */;
+import DraftStore2 from "DraftStore" /* 8118 */;
 import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 12967 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8183 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8184 */;
 import DiceRollStore_mod from "DiceRollStore" /* 12966 */;
 import NativeMenuStore from "NativeMenuStore" /* 10276 */;
-import PendingReplyStore from "PendingReplyStore" /* 8343 */;
-import EditMessageStore from "EditMessageStore" /* 8344 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8124 */;
+import PendingReplyStore from "PendingReplyStore" /* 8344 */;
+import EditMessageStore from "EditMessageStore" /* 8345 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8125 */;
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9091 */;
 import ChatInputConstants from "ChatInputConstants" /* 12969 */;
 import Constants from "Constants" /* 1071 */;
-import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1625 */;
+import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1626 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const DraftStore = DraftStore2;
@@ -137,17 +137,17 @@ class ChatInput {
     ({ isResourceChannel, setNoExtractUI, secondaryTextFieldRef, ref } = channel);
     let obj = channel(12970);
     const mobileEmojiSuggestionsConfig = obj.useMobileEmojiSuggestionsConfig({ location: "ChatInput" });
-    const InlineEmojiSuggestionsEnabled = channel(4868).InlineEmojiSuggestionsEnabled;
+    const InlineEmojiSuggestionsEnabled = channel(4869).InlineEmojiSuggestionsEnabled;
     let tmp74Result32 = mobileEmojiSuggestionsConfig.enabled && InlineEmojiSuggestionsEnabled.useSetting();
     dependencyMap = tmp74Result32;
-    let tmpResult = tmp(5213);
-    const gradientValue = tmpResult.useGradientValue(tmp(5213).GradientPercentage.END);
+    let tmpResult = tmp(5214);
+    const gradientValue = tmpResult.useGradientValue(tmp(5214).GradientPercentage.END);
     let tmp6 = screenIndex;
-    const tmpResult30 = tmp(5607);
+    const tmpResult30 = tmp(5608);
     const token = tmpResult30.useToken(screenIndex(575).modules.mobile.CHAT_INPUT_ACTION_BUTTON_SIZE);
-    const tmpResult31 = tmp(5607);
+    const tmpResult31 = tmp(5608);
     let result = (tmpResult31.useToken(screenIndex(575).modules.mobile.CHAT_INPUT_SEND_BUTTON_HEIGHT) - token) / 2;
-    const tmpResult32 = tmp(5607);
+    const tmpResult32 = tmp(5608);
     const token1 = tmpResult32.useToken(screenIndex(575).modules.mobile.CHAT_INPUT_FLOATING_SCRIM_GRADIENT_HEIGHT);
     const tmp10 = closure_40(gradientValue, token1);
     const tmpResult33 = tmp(12971);
@@ -155,18 +155,18 @@ class ChatInput {
     const tmpResult34 = tmp(11814);
     const tmp12 = tmpResult34.useChatDockHeight() > 0;
     _slicedToArray = tmp12;
-    const useToken = tmp(5607).useToken;
+    const useToken = tmp(5608).useToken;
     let token2 = gradientValue;
-    tmp(5607);
+    tmp(5608);
     if (gradientValue == null) {
       token2 = useToken(screenIndex(575).colors.BACKGROUND_BASE_LOWER);
     }
-    const tmpResult36 = tmp(5607);
+    const tmpResult36 = tmp(5608);
     const token3 = tmpResult36.useToken(tmp6(575).modules.mobile.CHAT_INPUT_FLOATING_TYPING_GRADIENT_HEIGHT_REDUCED);
-    const tmpResult37 = tmp(5607);
+    const tmpResult37 = tmp(5608);
     const token4 = tmpResult37.useToken(tmp6(575).modules.mobile.CHAT_INPUT_FLOATING_INLINE_FULL_GRADIENT_HEIGHT);
     let obj11 = react;
-    const tmpResult38 = tmp(5607);
+    const tmpResult38 = tmp(5608);
     const token5 = tmpResult38.useToken(tmp6(575).modules.mobile.CHAT_INPUT_FLOATING_SCRIM_GRADIENT_HEIGHT_AT_BOTTOM);
     [floatingInputBoxPressed, c6] = _slicedToArray(react.useState(false), 2);
     const tmp18 = _slicedToArray(react.useState(false), 2);
@@ -323,13 +323,13 @@ class ChatInput {
     }, items9);
     ({ canUpload, editable } = stateFromStoresObject);
     ({ canMentionEveryone, canSendVoiceMessage, canCreateThreads } = stateFromStoresObject);
-    const analyticsLocations = tmp6(6379)().analyticsLocations;
+    const analyticsLocations = tmp6(6380)().analyticsLocations;
     let tmp41 = tmp27 || null != stateFromStores;
     if (!tmp41) {
-      const tmpResult45 = tmp(7628);
+      const tmpResult45 = tmp(7629);
       tmp41 = !tmpResult45.getIsActiveChannelOrUnarchivableThread(channel);
     }
-    const tmpResult46 = tmp(7628);
+    const tmpResult46 = tmp(7629);
     let canStartThread = tmpResult46.useCanStartThread(channel);
     if (canStartThread) {
       const GUILD_THREADS_ONLY = constants.GUILD_THREADS_ONLY;
@@ -340,16 +340,16 @@ class ChatInput {
     }
     const tmpResult47 = tmp(12240);
     const tmp45 = tmpResult47.useCanPostPollsInChannel(channel) && null == threadCreationCallback;
-    const tmpResult48 = tmp(1654);
+    const tmpResult48 = tmp(1655);
     sharedValue = tmpResult48.useSharedValue(token);
-    const tmpResult49 = tmp(1654);
+    const tmpResult49 = tmp(1655);
     sharedValue1 = tmpResult49.useSharedValue(token);
     const items10 = [sharedValue1, token, sharedValue];
     const effect1 = obj11.useEffect(() => {
       const result = sharedValue.set(token);
       const result1 = sharedValue1.set(token);
     }, items10);
-    let tmp49 = tmp6(5230)();
+    let tmp49 = tmp6(5231)();
     const tmp50 = stateFromStores1((startTimeMillis) => null != startTimeMillis.startTimeMillis);
     let result3 = !tmp27;
     let isAppLauncherEnabled = result3;
@@ -366,7 +366,7 @@ class ChatInput {
     let c0;
     [tmp55, tmp56] = items12;
     const tmp54 = tmp6(12991)(obj2);
-    const tmpResult52 = tmp(1654);
+    const tmpResult52 = tmp(1655);
     class ChatInputTsx1 {
       constructor() {
         const obj = { minHeight: _undefined.get() };
@@ -1058,7 +1058,7 @@ class ChatInput {
       }
       result2 = result3;
       if (null == threadCreationCallback) {
-        const tmpResult55 = tmp(2186);
+        const tmpResult55 = tmp(2187);
         result2 = tmpResult55.isPremiumGiftingSupported();
       }
       ({ handlePollsPress: obj31.onPollsPress, handleAttachPress: obj31.onAttachPress } = memo2);
@@ -1066,8 +1066,8 @@ class ChatInput {
     }
     let obj7 = { style: items22, children: items23 };
     items22 = [tmp10.inputDefault, animatedStyle];
-    const View = tmp6(1654).View;
-    let obj8 = { accessibilityLabel, customKeyboard: tmp(13217).PORTAL_KEYBOARD_PLACEHOLDER_INSTANCE, editable, onBeginFocus: null, onEndBlur: null, onChangeContentSize: null, onMaxHeightChanged: null, onSelectionOrTextChange: null, onTextFlushed: null, onPasteImage: null, onPasteCommand: null, onTapAction: null, onRequestSend: null, placeholder, ref: callback3, setNoExtractUI, shouldShowCursor: tmp49 !== tmp(1627).KeyboardTypes.MEDIA, verticalInset: 5 };
+    const View = tmp6(1655).View;
+    let obj8 = { accessibilityLabel, customKeyboard: tmp(13217).PORTAL_KEYBOARD_PLACEHOLDER_INSTANCE, editable, onBeginFocus: null, onEndBlur: null, onChangeContentSize: null, onMaxHeightChanged: null, onSelectionOrTextChange: null, onTextFlushed: null, onPasteImage: null, onPasteCommand: null, onTapAction: null, onRequestSend: null, placeholder, ref: callback3, setNoExtractUI, shouldShowCursor: tmp49 !== tmp(1628).KeyboardTypes.MEDIA, verticalInset: 5 };
     ({ handleFocus: obj34.onBeginFocus, handleBlur: obj34.onEndBlur, handleChangeContentSize: obj34.onChangeContentSize, handleMaxHeightChanged: obj34.onMaxHeightChanged, handleSelectionOrTextChange: obj34.onSelectionOrTextChange, handleTextFlushed: obj34.onTextFlushed, handlePasteImage: obj34.onPasteImage, handlePasteCommand: obj34.onPasteCommand, handleTapAction: obj34.onTapAction, handlePressSend: obj34.onRequestSend } = memo2);
     const tmp6Result7 = tmp6(13215);
     items23 = [closure_37(tmp6Result7, obj8), ];
@@ -1141,7 +1141,7 @@ class ChatInput {
     }
     items26[1] = tmp74Result23;
     let tmp74Result24 = null;
-    const tmpResult57 = tmp(1379);
+    const tmpResult57 = tmp(1380);
     if (tmpResult57.isIOS()) {
       let obj19 = { channelId: channel.id, screenIndex, onJumpToPresent };
       tmp74Result24 = tmp74(tmp6(13232), obj19);
@@ -1163,7 +1163,7 @@ class ChatInput {
     }
     items25[8] = tmp74Result26;
     let tmp74Result27 = null;
-    if (tmp49 !== tmp(1627).KeyboardTypes.EXPRESSION) {
+    if (tmp49 !== tmp(1628).KeyboardTypes.EXPRESSION) {
       let obj22 = { ref: tmp63.chatInputAutocomplete, analyticsLocations, channel, canMentionEveryone, keyboardType: tmp49, onChangeAutoCompleteVisibility: memo2.handleChangeAutoCompleteVisibility, commandsDisabled: tmp41, canOnlyUseTextCommands: null != stateFromStores1, chatInputRef: tmp63.chatInput, screenIndex };
       tmp74Result27 = tmp74(tmp6(13359), obj22);
     }
@@ -1218,7 +1218,7 @@ class ChatInput {
       obj36 = { ref: tmp63.chatInputRightActions, channel, keyboardType: tmp49, shouldShowGiftButton: result3, onPressAction: null, onPressExpression: null, suggestedExpressions: memo3, suggestedExpressionsRef: tmp63.chatInputEmojiSuggestions };
       tmp6Result11 = tmp6(13412);
       if (null == threadCreationCallback) {
-        const tmpResult58 = tmp(2186);
+        const tmpResult58 = tmp(2187);
         result3 = tmpResult58.isPremiumGiftingSupported();
       }
       ({ handlePressAction: obj62.onPressAction, handlePressExpression: obj62.onPressExpression } = memo2);

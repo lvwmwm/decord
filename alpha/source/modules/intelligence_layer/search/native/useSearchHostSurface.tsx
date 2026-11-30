@@ -1,13 +1,13 @@
 // Module ID: 19038
 // Function ID: 19039
 // Name: useSearchHostSurface
-// Dependencies: [18981, 1502, 5607, 575, 2]
+// Dependencies: [18981, 1503, 5608, 575, 2]
 // Exports: useSearchHostSurfaceColor
 
 // Module 19038 (useSearchHostSurface)
 import nativeDefault from "native" /* 575 */;
-import Link from "Link" /* 1502 */;
-import useToken2 from "useToken" /* 5607 */;
+import Link from "Link" /* 1503 */;
+import useToken2 from "useToken" /* 5608 */;
 import SearchNavigatorConstants from "SearchNavigatorConstants" /* 18981 */;
 import size from "module_2" /* 2 */;
 

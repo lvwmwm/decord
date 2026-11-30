@@ -1,13 +1,13 @@
 // Module ID: 14951
 // Function ID: 14952
 // Name: useUserProfileVoiceActivity
-// Dependencies: [6014, 5691, 8401, 11368, 504, 2]
+// Dependencies: [6015, 5692, 8402, 11368, 504, 2]
 // Exports: default, isUserProfileVoiceActivityForChannel
 
 // Module 14951 (useUserProfileVoiceActivity)
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 8401 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 8402 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/hooks/useUserProfileVoiceActivity.tsx");

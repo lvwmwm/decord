@@ -1,16 +1,16 @@
 // Module ID: 14897
 // Function ID: 14898
 // Name: AddOrOpenAppButton
-// Dependencies: [5, 32, 19, 10049, 1071, 1500, 21, 13118, 10113, 5257, 7538, 13101, 5724, 1380, 12485, 11270, 1112, 5641, 575, 6971, 7847, 5228, 1627, 1256, 2]
+// Dependencies: [5, 32, 19, 10049, 1071, 1501, 21, 13118, 10113, 5258, 7539, 13101, 5725, 1381, 12485, 11270, 1112, 5642, 575, 6972, 7848, 5229, 1628, 1257, 2]
 // Exports: default
 
 // Module 14897 (AddOrOpenAppButton)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1500 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
 import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10049 */;
 import ApplicationUtils from "ApplicationUtils" /* 10113 */;
 import getApplicationInstallURL from "getApplicationInstallURL" /* 13101 */;
@@ -40,7 +40,7 @@ function AddAppButton(application) {
   const customInstallUrl = application.customInstallUrl;
   if (null != customInstallUrl) {
     let tmp6;
-    let obj2 = guildId(1380);
+    let obj2 = guildId(1381);
     if (!obj2.isDiscordUrl(customInstallUrl)) {
       let PlusSmallIcon = application(12485).LinkExternalSmallIcon;
       tmp6 = application;
@@ -63,7 +63,7 @@ function AddAppButton(application) {
         obj2.presentLinkCopied();
       }
     }, items1);
-    const Button = tmp6(5641).Button;
+    const Button = tmp6(5642).Button;
     let intl = tmp6(1112).intl;
     ({ size: "sm", color: guildId(575).colors.WHITE });
     return <Button text={intl.string(tmp6(1112).t.NgXl3C)} onPress={callback} onLongPress={tmp2} accessibilityActions={memo} onAccessibilityAction={callback1} icon={null} />;

@@ -1,19 +1,19 @@
 // Module ID: 12181
 // Function ID: 12182
 // Name: RatingSelector
-// Dependencies: [19, 17, 12177, 21, 5043, 12182, 12183, 1112, 12187, 12188, 12192, 12193, 8090, 5730, 6152, 2]
+// Dependencies: [19, 17, 12177, 21, 5044, 12182, 12183, 1112, 12187, 12188, 12192, 12193, 8091, 5731, 6153, 2]
 // Exports: default
 
 // Module 12181 (RatingSelector)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import AssetRegistryDefault from "AssetRegistry" /* 12182 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 12187 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 12192 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 12177 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let rating;

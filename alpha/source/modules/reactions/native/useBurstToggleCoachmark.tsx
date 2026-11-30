@@ -1,7 +1,7 @@
 // Module ID: 9559
 // Function ID: 9560
 // Name: useBurstToggleCoachmark
-// Dependencies: [32, 19, 17, 1387, 4889, 21, 4876, 5043, 575, 9560, 504, 2174, 9562, 1112, 9569, 2]
+// Dependencies: [32, 19, 17, 1388, 4890, 21, 4877, 5044, 575, 9560, 504, 2175, 9562, 1112, 9569, 2]
 // Exports: default
 
 // Module 9559 (useBurstToggleCoachmark)
@@ -9,13 +9,13 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
 import SuperReactionIcon2 from "SuperReactionIcon" /* 9560 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
-import createStyles from "createStyles" /* 5043 */;
+import UserStore from "UserStore" /* 1388 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;
@@ -41,7 +41,7 @@ export default function useBurstToggleCoachmark(targetRef) {
   let obj = first(504);
   const items = [UserStore];
   const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
-  const obj2 = first(2174);
+  const obj2 = first(2175);
   if (obj2.isPremium(stateFromStores)) {
     const items1 = [closure_9];
     items2 = items1;

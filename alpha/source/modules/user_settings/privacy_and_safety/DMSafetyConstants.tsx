@@ -1,10 +1,10 @@
-// Module ID: 4870
-// Function ID: 4871
+// Module ID: 4871
+// Function ID: 4872
 // Name: DMSafetyConstants
-// Dependencies: [1195, 2]
+// Dependencies: [1196, 2]
 
-// Module 4870 (DMSafetyConstants)
-import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
+// Module 4871 (DMSafetyConstants)
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
 import size from "module_2" /* 2 */;
 
 const obj = { DISABLED: 0, [0]: "DISABLED", NON_FRIENDS: 1, [1]: "NON_FRIENDS", FRIENDS_AND_NON_FRIENDS: 2, [2]: "FRIENDS_AND_NON_FRIENDS" };

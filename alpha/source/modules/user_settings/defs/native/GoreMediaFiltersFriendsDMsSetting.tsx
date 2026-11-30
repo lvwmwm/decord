@@ -1,11 +1,11 @@
 // Module ID: 16346
 // Function ID: 16347
 // Name: GoreMediaFiltersFriendsDMsSetting
-// Dependencies: [9556, 16340, 8938, 8210, 16341, 1112, 11972, 16343, 2]
+// Dependencies: [9556, 16340, 8938, 8211, 16341, 1112, 11972, 16343, 2]
 
 // Module 16346 (GoreMediaFiltersFriendsDMsSetting)
 import intl4 from "intl" /* 1112 */;
-import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8210 */;
+import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8211 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8938 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 16340 */;

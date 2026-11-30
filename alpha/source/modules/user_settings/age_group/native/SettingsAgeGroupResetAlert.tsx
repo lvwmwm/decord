@@ -1,7 +1,7 @@
 // Module ID: 16244
 // Function ID: 16245
 // Name: SettingsAgeGroupResetAlert
-// Dependencies: [5, 21, 1501, 6832, 6048, 5724, 1112, 6052, 3499, 6052, 2]
+// Dependencies: [5, 21, 1502, 6833, 6049, 5725, 1112, 6053, 3500, 6053, 2]
 // Exports: default
 
 // Module 16244 (SettingsAgeGroupResetAlert)
@@ -103,7 +103,7 @@ export default function SettingsAgeGroupResetAlert() {
   };
   obj = require("useNavigation");
   _require = obj.useNavigation();
-  let obj2 = { title: intl.string(obj(3499)["bD//cU"]), content: intl2.string(obj(3499).FbTAmI), actions: closure_5(AlertActions, obj3) };
+  let obj2 = { title: intl.string(obj(3500)["bD//cU"]), content: intl2.string(obj(3500).FbTAmI), actions: closure_5(AlertActions, obj3) };
   const AlertModal = require("AlertModal").AlertModal;
   intl = require("intl").intl;
   intl2 = require("intl").intl;
@@ -114,7 +114,7 @@ export default function SettingsAgeGroupResetAlert() {
     onPress: function handleConfirm() {
       return obj(...arguments);
     },
-    text: intl3.string(obj(3499).V822Mp)
+    text: intl3.string(obj(3500).V822Mp)
   };
   const AlertActionButton = require("AlertModal").AlertActionButton;
   intl3 = require("intl").intl;

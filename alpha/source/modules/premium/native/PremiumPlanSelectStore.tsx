@@ -1,7 +1,7 @@
 // Module ID: 14012
 // Function ID: 14013
 // Name: PremiumPlanSelectStore
-// Dependencies: [560, 1263, 2]
+// Dependencies: [560, 1264, 2]
 // Exports: setIsPurchasing
 
 // Module 14012 (PremiumPlanSelectStore)

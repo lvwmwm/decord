@@ -1,10 +1,10 @@
 // Module ID: 19787
 // Function ID: 19788
 // Name: JankNavigationReporter
-// Dependencies: [5220, 17747, 17751, 17752, 5222, 2]
+// Dependencies: [5221, 17747, 17751, 17752, 5223, 2]
 
 // Module 19787 (JankNavigationReporter)
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
 import getJankScreenName from "getJankScreenName" /* 17747 */;
 import react_nativeDefault from "react-native" /* 17751 */;
 import getJankSurfaceName from "getJankSurfaceName" /* 17752 */;
@@ -14,7 +14,7 @@ const getJankScreenNameDefault = getJankScreenName;
 
 class JankNavigationReporter {
   constructor() {
-    return Object.assign({ _isAttached: false, _routeKeyAtDispatch: "fileFinishedImporting", _screensBeforeDispatch: "AnalyticEvents" });
+    return Object.assign({ _isAttached: false, _routeKeyAtDispatch: "fileFinishedImporting", _screensBeforeDispatch: "t" });
   }
   attach() {
     const self = this;
@@ -102,7 +102,7 @@ class JankNavigationReporter {
         }
         let isChatLockedOpen = null != chatScreens && _screensBeforeDispatch.chatScreens === chatScreens2.chatScreens && _screensBeforeDispatch.expectedScreenIds === chatScreens2.expectedScreenIds;
         if (!isChatLockedOpen) {
-          const tmp4Result = tmp4(5222);
+          const tmp4Result = tmp4(5223);
           isChatLockedOpen = tmp4Result.getChatLayout().isChatLockedOpen;
         }
         tmp6 = isChatLockedOpen;
@@ -116,4 +116,4 @@ const prototype = JankNavigationReporter.prototype;
 const prototype2 = JankNavigationReporter.prototype;
 let result = size.fileFinishedImporting("modules/jank_stats/native/JankNavigationReporter.native.tsx");
 
-export default Object.assign({ _isAttached: false, _routeKeyAtDispatch: "fileFinishedImporting", _screensBeforeDispatch: "AnalyticEvents" });
+export default Object.assign({ _isAttached: false, _routeKeyAtDispatch: "fileFinishedImporting", _screensBeforeDispatch: "t" });

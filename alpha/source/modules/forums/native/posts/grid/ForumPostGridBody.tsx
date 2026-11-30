@@ -1,15 +1,15 @@
 // Module ID: 12453
 // Function ID: 12454
 // Name: ForumPostGridBody
-// Dependencies: [32, 19, 17, 21, 5043, 575, 1186, 12454, 12455, 11706, 5634, 11992, 1255, 12456, 10772, 8930, 12460, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 575, 1187, 12454, 12455, 11706, 5635, 11992, 1256, 12456, 10772, 8930, 12460, 2]
 // Exports: default
 
 // Module 12453 (ForumPostGridBody)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import native from "native" /* 1187 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import ForumPostMediaUtils from "ForumPostMediaUtils" /* 8930 */;
 import AssetRegistryDefault from "AssetRegistry" /* 11706 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 12454 */;
@@ -18,7 +18,7 @@ import ForumPostMedia from "ForumPostMedia" /* 12456 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, length;

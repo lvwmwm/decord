@@ -1,12 +1,12 @@
 // Module ID: 19183
 // Function ID: 19184
 // Name: VoiceChannelAppActionSheet
-// Dependencies: [19, 21, 1112, 4343, 19180, 5257, 7546, 7507, 7251, 7253, 19182, 2]
+// Dependencies: [19, 21, 1112, 4344, 19180, 5258, 7547, 7508, 7252, 7254, 19182, 2]
 // Exports: default
 
 // Module 19183 (VoiceChannelAppActionSheet)
-import _modDef4343 from "module_4343" /* 4343 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import _modDef4344 from "module_4344" /* 4344 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import VoiceChannelAppIconDefault from "VoiceChannelAppIcon" /* 19182 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -50,11 +50,11 @@ export default function VoiceChannelAppActionSheet(guildId) {
     obj.hideActionSheet();
   }, items);
   const intl = onChange(1112).intl;
-  const stringResult = intl.string(_modDef4343.AdT7SZ);
-  const obj2 = { header: closure_4(onChange(7507).BottomSheetTitleHeader, { title: stringResult }), children: tmp8(TableRadioGroup, obj3) };
-  const ActionSheet = onChange(7546).ActionSheet;
+  const stringResult = intl.string(_modDef4344.AdT7SZ);
+  const obj2 = { header: closure_4(onChange(7508).BottomSheetTitleHeader, { title: stringResult }), children: tmp8(TableRadioGroup, obj3) };
+  const ActionSheet = onChange(7547).ActionSheet;
   obj3 = { accessibilityLabel: stringResult, value: selectedApplicationId, onChange: callback, helperText: stringResult1, hasIcons: true, children: items1 };
-  TableRadioGroup = onChange(7251).TableRadioGroup;
+  TableRadioGroup = onChange(7252).TableRadioGroup;
   tmp8 = closure_5;
   if (selectedApplicationId == null) {
     selectedApplicationId = none;
@@ -64,10 +64,10 @@ export default function VoiceChannelAppActionSheet(guildId) {
     stringResult1 = intl4.string(tmp(1112).t.ZTNur7);
   } else if ("failed" === listState) {
     const intl3 = tmp(1112).intl;
-    stringResult1 = intl3.string(tmp5(4343).X2xOBn);
+    stringResult1 = intl3.string(tmp5(4344).X2xOBn);
   } else if ("empty" === listState) {
     const intl2 = tmp(1112).intl;
-    stringResult1 = intl2.string(tmp5(4343)["4S6iHa"]);
+    stringResult1 = intl2.string(tmp5(4344)["4S6iHa"]);
   }
   items1 = [
     options.map((iconApplication) => {
@@ -81,8 +81,8 @@ export default function VoiceChannelAppActionSheet(guildId) {
     }),
 
   ];
-  const obj4 = { value: none, label: intl5.string(_modDef4343.KEB4Rm) };
-  let TableRadioRow = tmp(7253).TableRadioRow;
+  const obj4 = { value: none, label: intl5.string(_modDef4344.KEB4Rm) };
+  let TableRadioRow = tmp(7254).TableRadioRow;
   intl5 = tmp(1112).intl;
   items1[1] = closure_4(TableRadioRow, obj4);
   return closure_4(ActionSheet, obj2);

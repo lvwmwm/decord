@@ -1,13 +1,13 @@
 // Module ID: 16835
 // Function ID: 16836
 // Name: UserSettingsGuildRoleSubscriptions
-// Dependencies: [19, 17, 21, 5043, 5634, 1112, 1186, 16836, 16837, 16838, 16841, 16842, 2]
+// Dependencies: [19, 17, 21, 5044, 5635, 1112, 1187, 16836, 16837, 16838, 16841, 16842, 2]
 // Exports: default
 
 // Module 16835 (UserSettingsGuildRoleSubscriptions)
 import intl3 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import useRestorePurchasesDefault from "useRestorePurchases" /* 16836 */;
 import useActiveGuildSubscriptionsDefault from "useActiveGuildSubscriptions" /* 16837 */;
 import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 16838 */;
@@ -15,7 +15,7 @@ import ManageSubscriptionCardDefault from "ManageSubscriptionCard" /* 16842 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3;

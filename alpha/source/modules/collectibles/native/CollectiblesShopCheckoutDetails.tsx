@@ -1,7 +1,7 @@
 // Module ID: 11582
 // Function ID: 11583
 // Name: CollectiblesShopCheckoutDetails
-// Dependencies: [19, 17, 1073, 9468, 21, 5043, 575, 9478, 5730, 11583, 9491, 11171, 9432, 9467, 2110, 9480, 2113, 1074, 11237, 11236, 9418, 1112, 5634, 6322, 11247, 11584, 9416, 2174, 11266, 2]
+// Dependencies: [19, 17, 1073, 9468, 21, 5044, 575, 9478, 5731, 11583, 9491, 11171, 9432, 9467, 2111, 9480, 2114, 1074, 11237, 11236, 9418, 1112, 5635, 6323, 11247, 11584, 9416, 2175, 11266, 2]
 // Exports: default
 
 // Module 11582 (CollectiblesShopCheckoutDetails)
@@ -10,11 +10,11 @@ import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
 import intl8 from "intl" /* 1112 */;
-import utils from "utils" /* 2110 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6322 */;
+import utils from "utils" /* 2111 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6323 */;
 import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9418 */;
 import useShopProductItems from "useShopProductItems" /* 9432 */;
 import BundleSampleV2Default from "BundleSampleV2" /* 9467 */;
@@ -30,7 +30,7 @@ import _modDef11583 from "module_11583" /* 11583 */;
 import react_mod from "react" /* 19 */;
 import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 9468 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let SAMPLE_PROFILE_ASPECT_RATIO;

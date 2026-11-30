@@ -1,22 +1,32 @@
 // Module ID: 5397
 // Function ID: 5398
-// Dependencies: [5374, 5391, 5365]
-// Exports: useFlingGesture
+// Dependencies: [5348]
+// Exports: createLastUpdateEventMap
 
 // Module 5397
-import ComposedGestureName from "ComposedGestureName" /* 5365 */;
-import _mod5374 from "module_5374" /* 5374 */;
-import _mod5391 from "module_5391" /* 5391 */;
+import reanimatedWrapper from "reanimatedWrapper" /* 5348 */;
 
-let closure_2 = {};
+let map;
 
-export function useFlingGesture(gestureHandlerProps) {
-  let tmp = gestureHandlerProps;
-  if (gestureHandlerProps === undefined) {
-    tmp = closure_2;
+
+export function createLastUpdateEventMap() {
+  const Worklets = reanimatedWrapper.Worklets;
+  let createShareable1;
+  if (Worklets != null) {
+    createShareable1 = Worklets.createShareable;
   }
-  const obj = _mod5374;
-  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp);
-  const obj2 = _mod5391;
-  return obj2.useGesture(ComposedGestureName.SingleGestureName.Fling, clonedAndRemappedConfig);
+  if (undefined !== createShareable1) {
+    if (undefined !== reanimatedWrapper.Worklets.UIRuntimeId) {
+      if (undefined !== reanimatedWrapper.Reanimated) {
+        const Worklets2 = tmp(5348).Worklets;
+        const createShareable = Worklets2.createShareable;
+        const _Map = Map;
+        const self = this;
+        const self2 = this;
+        const UIRuntimeId = tmp(5348).Worklets.UIRuntimeId;
+        map = new Map();
+        return createShareable(UIRuntimeId, map);
+      }
+    }
+  }
 }

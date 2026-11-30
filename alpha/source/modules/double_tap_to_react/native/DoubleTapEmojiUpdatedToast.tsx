@@ -1,16 +1,16 @@
 // Module ID: 9557
 // Function ID: 9558
 // Name: DoubleTapEmojiUpdatedToast
-// Dependencies: [5044, 1390, 1413, 5273, 5052, 1112, 5725, 2]
+// Dependencies: [5045, 1391, 1414, 5274, 5053, 1112, 5726, 2]
 // Exports: getToastEmojiEntity, showDoubleTapEmojiUpdatedToast
 
 // Module 9557 (DoubleTapEmojiUpdatedToast)
 import intl3 from "intl" /* 1112 */;
-import EmojiConstants from "EmojiConstants" /* 1390 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5273 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5274 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import size from "module_2" /* 2 */;
 
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;
@@ -49,7 +49,7 @@ export function showDoubleTapEmojiUpdatedToast(emoji) {
   emoji = emoji.emoji;
   const obj = useIsScreenReaderEnabled;
   if (obj.getIsScreenReaderEnabled()) {
-    const AccessibilityAnnouncer = tmp(5052).AccessibilityAnnouncer;
+    const AccessibilityAnnouncer = tmp(5053).AccessibilityAnnouncer;
     const announce = AccessibilityAnnouncer.announce;
     const intl2 = tmp(1112).intl;
     const obj2 = { emojiName: emoji.name };
@@ -64,7 +64,7 @@ export function showDoubleTapEmojiUpdatedToast(emoji) {
       const useReducedMotion = AccessibilityStore.useReducedMotion;
       const obj5 = { id: emoji.id, animated, size: EMOJI_URL_BASE_SIZE };
       animated = !useReducedMotion;
-      const getEmojiURL = tmp3(1413).getEmojiURL;
+      const getEmojiURL = tmp3(1414).getEmojiURL;
       AvatarUtilsDefault;
       if (!useReducedMotion) {
         animated = emoji.animated;

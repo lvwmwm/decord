@@ -1,7 +1,7 @@
 // Module ID: 16509
 // Function ID: 16510
 // Name: useQuestHomeHeader
-// Dependencies: [19, 17, 6871, 1071, 1073, 21, 5043, 575, 14304, 5634, 1112, 9441, 16510, 1256, 6380, 5257, 6310, 9444, 16525, 2120, 6148, 16526, 1501, 5789, 2]
+// Dependencies: [19, 17, 6872, 1071, 1073, 21, 5044, 575, 14304, 5635, 1112, 9441, 16510, 1257, 6381, 5258, 6311, 9444, 16525, 2121, 6149, 16526, 1502, 5790, 2]
 // Exports: default
 
 // Module 16509 (useQuestHomeHeader)
@@ -9,16 +9,16 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl3 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
-import QuestConstants from "QuestConstants" /* 6871 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
 import QuestsIcon from "QuestsIcon" /* 14304 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

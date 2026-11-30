@@ -1,10 +1,10 @@
 // Module ID: 20385
 // Function ID: 20386
 // Name: ErrorDefinitions
-// Dependencies: [6035, 20386, 20388, 20389, 20391, 20392, 20393, 20394, 20395, 20396, 20397, 20398, 20399, 20400, 20401, 20402, 20403, 20404, 2]
+// Dependencies: [6036, 20386, 20388, 20389, 20391, 20392, 20393, 20394, 20395, 20396, 20397, 20398, 20399, 20400, 20401, 20402, 20403, 20404, 2]
 
 // Module 20385 (ErrorDefinitions)
-import AVError from "AVError" /* 6035 */;
+import AVError from "AVError" /* 6036 */;
 import AVErrorNoAudioInputDetected from "AVErrorNoAudioInputDetected" /* 20386 */;
 import AVErrorNoInputDevices from "AVErrorNoInputDevices" /* 20388 */;
 import AVErrorStreamViewLowFPS from "AVErrorStreamViewLowFPS" /* 20389 */;

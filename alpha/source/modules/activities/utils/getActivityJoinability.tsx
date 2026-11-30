@@ -1,13 +1,13 @@
 // Module ID: 14944
 // Function ID: 14945
 // Name: getActivityJoinability
-// Dependencies: [1071, 12296, 12292, 10088, 5687, 10196, 10039, 8402, 14543, 1379, 12289, 12290, 12291, 2]
+// Dependencies: [1071, 12296, 12292, 10088, 5688, 10196, 10039, 8403, 14543, 1380, 12289, 12290, 12291, 2]
 // Exports: default
 
 // Module 14944 (getActivityJoinability)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
-import hasFlagDefault from "hasFlag" /* 8402 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import hasFlagDefault from "hasFlag" /* 8403 */;
 import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 10039 */;
 import getFrameSurfaces from "getFrameSurfaces" /* 10088 */;
 import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 10196 */;
@@ -140,7 +140,7 @@ export default function getActivityJoinability(arg0) {
               return obj.CAN_JOIN;
             }
           }
-          if (tmp43(8402)(activity, tmp44.PARTY_PRIVACY_VOICE_CHANNEL)) {
+          if (tmp43(8403)(activity, tmp44.PARTY_PRIVACY_VOICE_CHANNEL)) {
             const channel1 = ChannelStore.getChannel(SelectedChannelStore.getVoiceChannelId());
             if (null != channel1) {
               if (VoiceStateStore.isInChannel(channel1.id, user.id)) {

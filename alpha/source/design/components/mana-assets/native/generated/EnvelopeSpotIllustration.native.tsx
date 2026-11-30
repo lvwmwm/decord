@@ -1,12 +1,12 @@
 // Module ID: 12608
 // Function ID: 12609
 // Name: EnvelopeSpotIllustration
-// Dependencies: [19, 21, 12609, 12610, 12611, 7261, 5730, 2]
+// Dependencies: [19, 21, 12609, 12610, 12611, 7262, 5731, 2]
 // Exports: EnvelopeSpotIllustration
 
 // Module 12608 (EnvelopeSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef12609 from "module_12609" /* 12609 */;
 import _modDef12610 from "module_12610" /* 12610 */;
 import _modDef12611 from "module_12611" /* 12611 */;

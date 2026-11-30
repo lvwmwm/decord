@@ -1,13 +1,13 @@
 // Module ID: 18779
 // Function ID: 18780
 // Name: SpiderIllocon
-// Dependencies: [19, 21, 18780, 18781, 18782, 7261, 5730, 2]
+// Dependencies: [19, 21, 18780, 18781, 18782, 7262, 5731, 2]
 // Exports: SpiderIllocon
 
 // Module 18779 (SpiderIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import react_native from "react-native" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef18780 from "module_18780" /* 18780 */;
 import _modDef18781 from "module_18781" /* 18781 */;
 import _modDef18782 from "module_18782" /* 18782 */;
@@ -43,6 +43,6 @@ export function SpiderIllocon(size) {
   }, items);
   obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
   FastImageDefault;
-  obj2 = num(7261);
+  obj2 = num(7262);
   return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
 }

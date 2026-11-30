@@ -1,11 +1,11 @@
 // Module ID: 8807
 // Function ID: 8808
 // Name: MediaViewerAnalyticsManager
-// Dependencies: [4892, 1071, 560, 1256, 2]
+// Dependencies: [4893, 1071, 560, 1257, 2]
 
 // Module 8807 (MediaViewerAnalyticsManager)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import Constants from "Constants" /* 1071 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;

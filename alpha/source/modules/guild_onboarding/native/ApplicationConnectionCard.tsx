@@ -1,17 +1,17 @@
-// Module ID: 7511
-// Function ID: 7512
+// Module ID: 7512
+// Function ID: 7513
 // Name: ApplicationConnectionCard
-// Dependencies: [19, 2165, 1071, 21, 504, 6379, 6971, 1112, 7512, 7519, 1256, 6013, 7524, 2]
+// Dependencies: [19, 2166, 1071, 21, 504, 6380, 6972, 1112, 7513, 7520, 1257, 6014, 7525, 2]
 // Exports: default
 
-// Module 7511 (ApplicationConnectionCard)
+// Module 7512 (ApplicationConnectionCard)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6013 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 6971 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 6972 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

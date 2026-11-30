@@ -1,15 +1,15 @@
 // Module ID: 14428
 // Function ID: 14429
 // Name: ChangeLogUtils
-// Dependencies: [2069, 14429, 7079, 7093, 7094, 7067, 2]
+// Dependencies: [2070, 14429, 7080, 7094, 7095, 7068, 2]
 // Exports: renderChangelogMessageMarkup
 
 // Module 14428 (ChangeLogUtils)
-import _modDef2069 from "module_2069" /* 2069 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 7067 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 7079 */;
-import MarkupListRuleDefault from "MarkupListRule" /* 7093 */;
-import MarkupSubtextRuleDefault from "MarkupSubtextRule" /* 7094 */;
+import _modDef2070 from "module_2070" /* 2070 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 7068 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 7080 */;
+import MarkupListRuleDefault from "MarkupListRule" /* 7094 */;
+import MarkupSubtextRuleDefault from "MarkupSubtextRule" /* 7095 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,7 +34,7 @@ const parse = (arg0, arg1, arg2) => {
   if ("=" === arg0[2]) {
     num = 1;
   }
-  obj2 = _modDef2069;
+  obj2 = _modDef2070;
   return obj;
 };
 function defaultRules(arg0) {
@@ -150,13 +150,13 @@ function defaultRules(arg0) {
   const merged17 = Object.assign(paragraph);
   return obj;
 }
-let lheading = _modDef2069.defaultRules.lheading;
-let heading = _modDef2069.defaultRules.heading;
-let link = _modDef2069.defaultRules.link;
-let image = _modDef2069.defaultRules.image;
-let list = _modDef2069.defaultRules.list;
-let blockQuote = _modDef2069.defaultRules.blockQuote;
-let paragraph = _modDef2069.defaultRules.paragraph;
+let lheading = _modDef2070.defaultRules.lheading;
+let heading = _modDef2070.defaultRules.heading;
+let link = _modDef2070.defaultRules.link;
+let image = _modDef2070.defaultRules.image;
+let list = _modDef2070.defaultRules.list;
+let blockQuote = _modDef2070.defaultRules.blockQuote;
+let paragraph = _modDef2070.defaultRules.paragraph;
 const re10 = /\{(.+?)}/;
 const re11 = /^\$(\w+?)\$/;
 let obj = {
@@ -190,7 +190,7 @@ let obj = {
     const obj2 = { newline: obj3, text: MarkupTextRuleDefault, list: MarkupListRuleDefault, subtext: MarkupSubtextRuleDefault };
     const merged = Object.assign(defaultRules(arg0));
     obj3 = {};
-    const merged1 = Object.assign(_modDef2069.defaultRules.newline);
+    const merged1 = Object.assign(_modDef2070.defaultRules.newline);
     const merged2 = Object.assign(obj2);
     return obj;
   }

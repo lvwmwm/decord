@@ -1,22 +1,22 @@
 // Module ID: 14615
 // Function ID: 14616
 // Name: UserProfileWidgetSuggestedGames
-// Dependencies: [19, 17, 502, 6137, 21, 575, 5043, 14592, 1112, 14594, 14581, 6109, 14566, 14578, 5052, 6382, 5634, 7944, 10763, 2]
+// Dependencies: [19, 17, 502, 6138, 21, 575, 5044, 14592, 1112, 14594, 14581, 6110, 14566, 14578, 5053, 6383, 5635, 7945, 10763, 2]
 // Exports: default
 
 // Module 14615 (UserProfileWidgetSuggestedGames)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import react_native from "react-native" /* 6109 */;
-import Constants from "Constants" /* 6137 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6382 */;
+import react_native from "react-native" /* 6110 */;
+import Constants from "Constants" /* 6138 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6383 */;
 import WidgetUtils from "WidgetUtils" /* 14578 */;
 import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14592 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let map, set;
@@ -175,7 +175,7 @@ export default function UserProfileWidgetSuggestedGames(widgetType) {
       } else {
         ref2.current = memo.indexOf(gameId);
       }
-      const AccessibilityAnnouncer = tmp(5052).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = tmp(5053).AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
       const intl = tmp(1112).intl;
       announce(intl.string(intl3.t.q0U3DE), "polite");

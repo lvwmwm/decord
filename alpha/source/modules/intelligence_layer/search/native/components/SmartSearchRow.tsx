@@ -1,7 +1,7 @@
 // Module ID: 19023
 // Function ID: 19024
 // Name: SmartSearchRow
-// Dependencies: [32, 19, 17, 5044, 13299, 21, 5043, 575, 7482, 19024, 13325, 13323, 13300, 19025, 13298, 19037, 19039, 504, 2]
+// Dependencies: [32, 19, 17, 5045, 13299, 21, 5044, 575, 7483, 19024, 13325, 13323, 13300, 19025, 13298, 19037, 19039, 504, 2]
 // Exports: default
 
 // Module 19023 (SmartSearchRow)
@@ -11,10 +11,10 @@ import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager"
 import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13325 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import SmartSearchResultsStore from "SmartSearchResultsStore" /* 13299 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -39,14 +39,14 @@ let closure_11 = react.memo(function SmartSearchRowContainer(smartSearchQuery) {
   ({ hasKeywordResults, entry } = smartSearchQuery);
   let flashListContext;
   const tmp = closure_10();
-  let obj = smartSearchQuery(7482);
+  let obj = smartSearchQuery(7483);
   const items = [smartSearchQuery.requestKey];
   const tmp4 = flashListContext(obj.useRecyclingState(hasKeywordResults, items), 2);
   const isCollapsed = tmp4[0];
   dependencyMap = tmp6;
   let obj2 = smartSearchQuery(19024);
   const smartSearchRowViewability = obj2.useSmartSearchRowViewability();
-  let obj3 = smartSearchQuery(7482);
+  let obj3 = smartSearchQuery(7483);
   flashListContext = obj3.useFlashListContext();
   const items1 = [flashListContext, isCollapsed, tmp4[1], smartSearchQuery];
   const callback = react.useCallback(() => {

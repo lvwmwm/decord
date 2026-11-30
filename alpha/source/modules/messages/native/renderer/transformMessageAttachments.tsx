@@ -1,18 +1,18 @@
 // Module ID: 14484
 // Function ID: 14485
 // Name: transformMessageAttachments
-// Dependencies: [8225, 1071, 1405, 14070, 6403, 8849, 6806, 1379, 8850, 1112, 12092, 8840, 8818, 8134, 8838, 2]
+// Dependencies: [8226, 1071, 1406, 14070, 6404, 8849, 6807, 1380, 8850, 1112, 12092, 8840, 8818, 8135, 8838, 2]
 // Exports: default
 
 // Module 14484 (transformMessageAttachments)
 import Constants from "Constants" /* 1071 */;
 import intl8 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import FlagUtils from "FlagUtils" /* 1405 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6403 */;
-import MediaFormatParamUtils from "MediaFormatParamUtils" /* 6806 */;
-import _modDef8134 from "module_8134" /* 8134 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8225 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6404 */;
+import MediaFormatParamUtils from "MediaFormatParamUtils" /* 6807 */;
+import _modDef8135 from "module_8135" /* 8135 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8226 */;
 import getDisplayFilenameDefault from "getDisplayFilename" /* 8818 */;
 import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8838 */;
 import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8840 */;
@@ -204,7 +204,7 @@ export default function transformMessageAttachments(arg0) {
           const intl3 = tmp(1112).intl;
           stringResult1 = intl3.string(tmp(1112).t["0PQYk3"]);
         }
-        obj13 = _modDef8134;
+        obj13 = _modDef8135;
         const intl4 = tmp(1112).intl;
         str6 = intl4.string(intl8.t.jCV1Tz);
         intl5 = tmp(1112).intl;

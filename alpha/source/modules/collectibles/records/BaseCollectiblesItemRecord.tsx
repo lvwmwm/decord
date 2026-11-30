@@ -1,10 +1,10 @@
-// Module ID: 2112
-// Function ID: 2113
+// Module ID: 2113
+// Function ID: 2114
 // Name: BaseCollectiblesItemRecord
-// Dependencies: [1407, 2]
+// Dependencies: [1408, 2]
 
-// Module 2112 (BaseCollectiblesItemRecord)
-import Record from "Record" /* 1407 */;
+// Module 2113 (BaseCollectiblesItemRecord)
+import Record from "Record" /* 1408 */;
 import size from "module_2" /* 2 */;
 
 let sku_id;

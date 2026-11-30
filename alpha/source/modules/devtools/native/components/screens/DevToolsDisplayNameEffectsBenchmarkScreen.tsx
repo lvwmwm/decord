@@ -1,17 +1,17 @@
 // Module ID: 17382
 // Function ID: 17383
 // Name: DevToolsDisplayNameEffectsBenchmarkScreen
-// Dependencies: [32, 19, 17, 1387, 1396, 21, 1398, 9817, 1112, 9813, 3303, 5043, 575, 6115, 5634, 5641, 9810, 9811, 504, 17383, 6140, 6144, 12483, 6773, 2]
+// Dependencies: [32, 19, 17, 1388, 1397, 21, 1399, 9817, 1112, 9813, 3304, 5044, 575, 6116, 5635, 5642, 9810, 9811, 504, 17383, 6141, 6145, 12483, 6774, 2]
 // Exports: default
 
 // Module 17382 (DevToolsDisplayNameEffectsBenchmarkScreen)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1396 */;
-import DisplayNameEffect from "DisplayNameEffect" /* 1398 */;
-import _modDef3303 from "module_3303" /* 3303 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
+import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1397 */;
+import DisplayNameEffect from "DisplayNameEffect" /* 1399 */;
+import _modDef3304 from "module_3304" /* 3304 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9810 */;
 import types from "types" /* 9811 */;
 import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 9813 */;
@@ -19,9 +19,9 @@ import _mod9817 from "module_9817" /* 9817 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -38,7 +38,7 @@ function effectName(arg0) {
   const string = intl.string;
   let OpWJ3f = useDisplayNameStylesEffectConfigs.DISPLAY_NAME_STYLES_EFFECT_NAMES[arg0];
   if (OpWJ3f == null) {
-    OpWJ3f = _modDef3303.OpWJ3f;
+    OpWJ3f = _modDef3304.OpWJ3f;
   }
   return string(OpWJ3f);
 }

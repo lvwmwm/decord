@@ -1,7 +1,7 @@
 // Module ID: 17536
 // Function ID: 17537
 // Name: FeedProductList
-// Dependencies: [19, 17, 21, 5043, 11213, 17537, 14228, 17538, 2]
+// Dependencies: [19, 17, 21, 5044, 11213, 17537, 14228, 17538, 2]
 // Exports: default
 
 // Module 17536 (FeedProductList)
@@ -11,7 +11,7 @@ import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 11213 */;
 import SkeletonCardDefault from "SkeletonCard" /* 14228 */;
 import CollectiblesShopCardsGridDefault from "CollectiblesShopCardsGrid" /* 17538 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

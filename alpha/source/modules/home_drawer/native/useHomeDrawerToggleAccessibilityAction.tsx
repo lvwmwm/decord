@@ -1,7 +1,7 @@
 // Module ID: 18100
 // Function ID: 18101
 // Name: useHomeDrawerToggleAccessibilityAction
-// Dependencies: [19, 1112, 5219, 5052, 2]
+// Dependencies: [19, 1112, 5220, 5053, 2]
 // Exports: default
 
 // Module 18100 (useHomeDrawerToggleAccessibilityAction)

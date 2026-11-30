@@ -1,7 +1,7 @@
 // Module ID: 16751
 // Function ID: 16752
 // Name: VideoQuestCaptions
-// Dependencies: [19, 17, 21, 5043, 575, 671, 16752, 16754, 5611, 5634, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 671, 16752, 16754, 5612, 5635, 2]
 // Exports: VideoQuestCaptions
 
 // Module 16751 (VideoQuestCaptions)
@@ -10,7 +10,7 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import VideoQuestCaptionsUtils from "VideoQuestCaptionsUtils" /* 16754 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import module_671 from "module_671" /* 671 */;
 import size from "module_2" /* 2 */;
 

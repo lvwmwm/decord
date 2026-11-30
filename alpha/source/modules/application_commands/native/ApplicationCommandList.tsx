@@ -1,7 +1,7 @@
 // Module ID: 13382
 // Function ID: 13383
 // Name: ApplicationCommandList
-// Dependencies: [19, 10792, 21, 10097, 2118, 10055, 5695, 13380, 13381, 7482, 2]
+// Dependencies: [19, 10792, 21, 10097, 2119, 10055, 5696, 13380, 13381, 7483, 2]
 // Exports: default
 
 // Module 13382 (ApplicationCommandList)

@@ -1,7 +1,7 @@
 // Module ID: 17926
 // Function ID: 17927
 // Name: renderRedesignChannelListItem
-// Dependencies: [19, 17, 6812, 4896, 4892, 4973, 5854, 6123, 4899, 8293, 21, 17925, 17927, 17931, 575, 7428, 8287, 17848, 1112, 13251, 17920, 17932, 17871, 5647, 17934, 17936, 17938, 17942, 17944, 17945, 17946, 17947, 17948, 17951, 17953, 17956, 17959, 17856, 17963, 1092, 17976, 17979, 17981, 4917, 17982, 17866, 6855, 17864, 17983, 2]
+// Dependencies: [19, 17, 6813, 4897, 4893, 4974, 5855, 6124, 4900, 8294, 21, 17925, 17927, 17931, 575, 7429, 8288, 17848, 1112, 13251, 17920, 17932, 17871, 5648, 17934, 17936, 17938, 17942, 17944, 17945, 17946, 17947, 17948, 17951, 17953, 17956, 17959, 17856, 17963, 1092, 17976, 17979, 17981, 4918, 17982, 17866, 6856, 17864, 17983, 2]
 // Exports: calculateVoiceSummary, getChannelListItemSize, getChannelListSectionFooterSize, getChannelListSectionHasFooterDivider, getChannelListSectionHeaderSize, getFastListRecyclerKey, isMobileGuildActionRow, renderChannelListItem, renderChannelListSectionFooter, renderChannelListSectionHeader
 
 // Module 17926 (renderRedesignChannelListItem)
@@ -9,11 +9,11 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import intl3 from "intl" /* 1112 */;
-import ChannelConstants from "ChannelConstants" /* 4899 */;
-import FavoritesUtils from "FavoritesUtils" /* 4917 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6855 */;
-import FastList from "FastList" /* 7428 */;
-import ChannelListState from "ChannelListState" /* 8287 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import FavoritesUtils from "FavoritesUtils" /* 4918 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6856 */;
+import FastList from "FastList" /* 7429 */;
+import ChannelListState from "ChannelListState" /* 8288 */;
 import Divider from "Divider" /* 13251 */;
 import CategoryChannel from "CategoryChannel" /* 17848 */;
 import ThreadChannelDefault from "ThreadChannel" /* 17856 */;
@@ -29,13 +29,13 @@ import GuildProgressButton from "GuildProgressButton" /* 17934 */;
 import GuildMFAWarning from "GuildMFAWarning" /* 17936 */;
 import SectionFooterHelpers from "SectionFooterHelpers" /* 17983 */;
 import react from "react" /* 19 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6812 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5854 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6123 */;
-import GuildSidebarConstants from "GuildSidebarConstants" /* 8293 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6813 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6124 */;
+import GuildSidebarConstants from "GuildSidebarConstants" /* 8294 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -324,7 +324,7 @@ export function getChannelListSectionFooterSize(guildChannels, section, result) 
           let sum1 = num;
           if (obj.render) {
             let marginTop;
-            const sum = num + tmp3(5647).SMALL_BUTTON_HEIGHT;
+            const sum = num + tmp3(5648).SMALL_BUTTON_HEIGHT;
             if (tmp6) {
               marginTop = tmp9.showAllVoiceChannelsButtonLastShownChannelActive.marginTop;
             } else {
@@ -367,7 +367,7 @@ export function renderChannelListItem(arg0) {
   let tmp54;
   ({ guildChannels, section, row, selectedChannelId, guild, gameClaimMarkAsDismissed, applicationAccountLinkMarkAsDismissed, startApplicationAccountLinkAuthorization, accountLinkApplication } = arg0);
   let tmp = channel;
-  if (channel(8287).SECTION_INDEX_CHANNEL_NOTICES === section) {
+  if (channel(8288).SECTION_INDEX_CHANNEL_NOTICES === section) {
     const channelNoticeSection = guildChannels.getChannelNoticeSection();
     const row1 = channelNoticeSection.getRow(row);
     let tmp63 = null;
@@ -416,7 +416,7 @@ export function renderChannelListItem(arg0) {
       }
     }
     return tmp63;
-  } else if (tmp(8287).SECTION_INDEX_GUILD_ACTIONS === section) {
+  } else if (tmp(8288).SECTION_INDEX_GUILD_ACTIONS === section) {
     const guildActionSection = guildChannels.getGuildActionSection();
     const row2 = guildActionSection.getRow(row);
     let tmp44Result = null;
@@ -547,7 +547,7 @@ export function renderChannelListItem(arg0) {
               }
               tmp13 = tmp9;
             }
-            const tmpResult = tmp(4917);
+            const tmpResult = tmp(4918);
             if (tmpResult.isFavoritesGuildId(guildChannels.id)) {
               if (set2.has(record.type)) {
                 const obj31 = { channel: record, selected: id === selectedChannelId, muted: null, subtitle: null, isRulesChannel: false };
@@ -725,7 +725,7 @@ export function getChannelListItemSize(liveChannelNoticeHeight) {
         const tmpResult13 = VoiceUserItem;
         const voiceUserHeight = tmpResult13.getVoiceUserHeight(fontScale);
         if (record.type === ChannelTypes.ChannelTypes.GUILD_STAGE_VOICE) {
-          participantCount = StageChannelParticipantStore.getParticipantCount(record.id, tmp(6855).StageChannelParticipantNamedIndex.SPEAKER);
+          participantCount = StageChannelParticipantStore.getParticipantCount(record.id, tmp(6856).StageChannelParticipantNamedIndex.SPEAKER);
         } else {
           participantCount = SortedVoiceStateStore.countVoiceStatesForChannel(record.id);
         }

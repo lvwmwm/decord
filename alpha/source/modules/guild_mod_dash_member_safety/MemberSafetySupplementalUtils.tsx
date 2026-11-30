@@ -1,22 +1,22 @@
-// Module ID: 8276
-// Function ID: 8277
+// Module ID: 8277
+// Function ID: 8278
 // Name: MemberSafetySupplementalUtils
-// Dependencies: [5, 1071, 1112, 6178, 8277, 5252, 5050, 1285, 2]
+// Dependencies: [5, 1071, 1112, 6179, 8278, 5253, 5051, 1286, 2]
 // Exports: fetchMemberSupplemental, getIntegrationLabel, getJoinSourceTypeLabel, registerFetchedSupplementals, useGetIntegrationIconString
 
-// Module 8276 (MemberSafetySupplementalUtils)
+// Module 8277 (MemberSafetySupplementalUtils)
 import Constants from "Constants" /* 1071 */;
 import intl11 from "intl" /* 1112 */;
-import HTTPUtils from "HTTPUtils" /* 1285 */;
-import PlatformsDefault from "Platforms" /* 6178 */;
-import ConnectionsHooks from "ConnectionsHooks" /* 8277 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import PlatformsDefault from "Platforms" /* 6179 */;
+import ConnectionsHooks from "ConnectionsHooks" /* 8278 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7;
 
 let tmp3;
-const shared = tmp3(5050);
+const shared = tmp3(5051);
 function createFetchKeys(arg0, arr) {
   let closure_0 = arg0;
   return arr.map((item) => closure_0 + item);

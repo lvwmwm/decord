@@ -1,14 +1,14 @@
 // Module ID: 12309
 // Function ID: 12310
 // Name: handleUsePrimaryEntryPointAppCommand
-// Dependencies: [5, 4892, 1387, 10119, 5689, 12310, 10048, 2]
+// Dependencies: [5, 4893, 1388, 10119, 5690, 12310, 10048, 2]
 // Exports: default
 
 // Module 12309 (handleUsePrimaryEntryPointAppCommand)
 import getCachedOrFetchActivityApplicationForLaunchDefault from "getCachedOrFetchActivityApplicationForLaunch" /* 10119 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let analyticsLocations, channelId, commandOrigin, componentId, customId, inviterUserId, locationObject, onConfirmActivityLaunchChecksAlertOpen, referrerId, sectionName, source;

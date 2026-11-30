@@ -1,7 +1,7 @@
 // Module ID: 18809
 // Function ID: 18810
 // Name: conjurePlanWidget
-// Dependencies: [32, 19, 2189, 6934, 14619, 18810, 18811, 14658, 18540, 504, 2]
+// Dependencies: [32, 19, 2190, 6935, 14619, 18810, 18811, 14658, 18540, 504, 2]
 // Exports: useConjurePlanWidget
 
 // Module 18809 (conjurePlanWidget)
@@ -10,8 +10,8 @@ import ApplicationAssetType from "ApplicationAssetType" /* 18810 */;
 import ApplicationAssetVisibility from "ApplicationAssetVisibility" /* 18811 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 6934 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 6935 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,9 +1,9 @@
-// Module ID: 5679
-// Function ID: 5680
+// Module ID: 5680
+// Function ID: 5681
 // Name: ContentRatingGOPClassification
 // Dependencies: [2]
 
-// Module 5679 (ContentRatingGOPClassification)
+// Module 5680 (ContentRatingGOPClassification)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set([1]), IS_ADULT: new Set([1]) };

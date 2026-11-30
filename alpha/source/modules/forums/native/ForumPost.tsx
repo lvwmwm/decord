@@ -1,7 +1,7 @@
 // Module ID: 12447
 // Function ID: 12448
 // Name: ForumPost
-// Dependencies: [19, 4892, 4985, 12448, 21, 12449, 12453, 12464, 504, 38, 11715, 9028, 12469, 12470, 8930, 12478, 4902, 2]
+// Dependencies: [19, 4893, 4986, 12448, 21, 12449, 12453, 12464, 504, 38, 11715, 9028, 12469, 12470, 8930, 12478, 4903, 2]
 // Exports: ForumPostListDisabled
 
 // Module 12447 (ForumPost)
@@ -10,8 +10,8 @@ import ForumPostGridHeaderDefault from "ForumPostGridHeader" /* 12449 */;
 import ForumPostGridBodyDefault from "ForumPostGridBody" /* 12453 */;
 import ForumPostGridFooterDefault from "ForumPostGridFooter" /* 12464 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

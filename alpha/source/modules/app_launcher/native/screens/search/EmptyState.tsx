@@ -1,16 +1,16 @@
 // Module ID: 13080
 // Function ID: 13081
 // Name: EmptyState
-// Dependencies: [19, 17, 21, 5043, 13023, 10091, 1112, 5052, 5634, 2]
+// Dependencies: [19, 17, 21, 5044, 13023, 10091, 1112, 5053, 5635, 2]
 // Exports: default
 
 // Module 13080 (EmptyState)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5052 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -41,7 +41,7 @@ export default function EmptyState(showsGenericMessage) {
     const AccessibilityAnnouncer = AccessibilityAnnouncer2.AccessibilityAnnouncer;
     AccessibilityAnnouncer.announce(stringResult, "polite");
   }, items);
-  const Text = flag(5634).Text;
+  const Text = flag(5635).Text;
   let intl = flag(1112).intl;
   let string = intl.string;
   let t = flag(1112).t;

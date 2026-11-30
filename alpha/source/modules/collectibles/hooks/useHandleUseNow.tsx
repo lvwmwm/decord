@@ -1,7 +1,7 @@
 // Module ID: 9431
 // Function ID: 9432
 // Name: hooks/useHandleUseNow
-// Dependencies: [5, 32, 19, 1073, 2113, 1112, 9432, 9433, 9435, 7338, 2]
+// Dependencies: [5, 32, 19, 1073, 2114, 1112, 9432, 9433, 9435, 7339, 2]
 // Exports: useHandleUseNow
 
 // Module 9431 (hooks/useHandleUseNow)

@@ -1,13 +1,13 @@
 // Module ID: 18652
 // Function ID: 18653
 // Name: useConjureIncompleteAppNotice
-// Dependencies: [32, 19, 4914, 11471, 504, 1112, 4245, 2]
+// Dependencies: [32, 19, 4915, 11471, 504, 1112, 4246, 2]
 // Exports: default
 
 // Module 18652 (useConjureIncompleteAppNotice)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -66,9 +66,9 @@ export default function useConjureIncompleteAppNotice(arg0) {
       const intl = tmp5(1112).intl;
       const format = intl.format;
       if ("channel" === missingSurface) {
-        Lm7IRC = tmp(4245)["1cm4fj"];
+        Lm7IRC = tmp(4246)["1cm4fj"];
       } else {
-        Lm7IRC = tmp(4245).Lm7IRC;
+        Lm7IRC = tmp(4246).Lm7IRC;
       }
       let str2 = stateFromStores;
       if (stateFromStores == null) {

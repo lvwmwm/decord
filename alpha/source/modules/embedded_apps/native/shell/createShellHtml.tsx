@@ -1,11 +1,11 @@
 // Module ID: 10244
 // Function ID: 10245
 // Name: createShellHtml
-// Dependencies: [10209, 10245, 10213, 1379, 2]
+// Dependencies: [10209, 10245, 10213, 1380, 2]
 // Exports: createShellHtml
 
 // Module 10244 (createShellHtml)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import _modDef10245 from "module_10245" /* 10245 */;
 import EmbeddedAppConstants from "EmbeddedAppConstants" /* 10209 */;
 import size from "module_2" /* 2 */;

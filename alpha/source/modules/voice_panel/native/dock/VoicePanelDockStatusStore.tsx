@@ -1,13 +1,13 @@
 // Module ID: 18235
 // Function ID: 18236
 // Name: VoicePanelDockStatusStore
-// Dependencies: [1387, 1258, 4958, 12, 2]
+// Dependencies: [1388, 1259, 4959, 12, 2]
 // Exports: initDockStatus, releaseDockStatus, setDockActiveSpeakers, setDockHasStreamers, showVoiceMoment, useDockHasStreamers, useDockSubject, useDockUserPlayingSoundboardId
 
 // Module 18235 (VoicePanelDockStatusStore)
-import _slicedToArray from "_slicedToArray" /* 4958 */;
-import UserStore from "UserStore" /* 1387 */;
-import module_1258 from "module_1258" /* 1258 */;
+import _slicedToArray from "_slicedToArray" /* 4959 */;
+import UserStore from "UserStore" /* 1388 */;
+import module_1259 from "module_1259" /* 1259 */;
 import module_12_mod from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -41,7 +41,7 @@ let closure_3 = { joined: 3000, left: 1500, streaming: 3000 };
 let c4 = null;
 let closure_5 = [];
 let c6 = null;
-let closure_7 = module_1258.createWithEqualityFn(() => {
+let closure_7 = module_1259.createWithEqualityFn(() => {
   const obj = { channelId: null, moment: null, speakerUserId: null, hasStreamers: false, playingSoundboardSounds: new Map() };
   new Map();
   return obj;

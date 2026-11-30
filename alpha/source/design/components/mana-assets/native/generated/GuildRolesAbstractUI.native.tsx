@@ -1,12 +1,12 @@
 // Module ID: 12362
 // Function ID: 12363
 // Name: GuildRolesAbstractUI
-// Dependencies: [19, 21, 12363, 12364, 12365, 7261, 5730, 2]
+// Dependencies: [19, 21, 12363, 12364, 12365, 7262, 5731, 2]
 // Exports: GuildRolesAbstractUI
 
 // Module 12362 (GuildRolesAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef12363 from "module_12363" /* 12363 */;
 import _modDef12364 from "module_12364" /* 12364 */;
 import _modDef12365 from "module_12365" /* 12365 */;

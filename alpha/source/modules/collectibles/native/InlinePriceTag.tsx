@@ -1,7 +1,7 @@
 // Module ID: 11299
 // Function ID: 11300
 // Name: InlinePriceTag
-// Dependencies: [19, 17, 9105, 1071, 21, 5043, 5634, 2113, 6322, 6323, 9466, 1112, 9416, 2174, 11300, 11247, 11257, 504, 11265, 1379, 11079, 9638, 11301, 575, 2]
+// Dependencies: [19, 17, 9105, 1071, 21, 5044, 5635, 2114, 6323, 6324, 9466, 1112, 9416, 2175, 11300, 11247, 11257, 504, 11265, 1380, 11079, 9638, 11301, 575, 2]
 // Exports: default
 
 // Module 11299 (InlinePriceTag)
@@ -10,12 +10,12 @@ import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6322 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 6323 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6323 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 6324 */;
 import useCurrentUser from "useCurrentUser" /* 9416 */;
 import OrbsIcon from "OrbsIcon" /* 9466 */;
 import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 11247 */;
@@ -25,7 +25,7 @@ import useProductDisableState from "useProductDisableState" /* 11300 */;
 import react from "react" /* 19 */;
 import IAPStore from "IAPStore" /* 9105 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -90,7 +90,7 @@ function OrbsPriceTag(arg0) {
     const productDiscount = tmp17Result2.getProductDiscount(product, eligibleForShopDiscount, CurrencyCodes.DISCORD_ORB);
     ({ original, discountPercentage } = productDiscount);
     if (result) {
-      result = discountPercentage >= tmp17(6323).DISCOUNT_DISPLAY_MINIMUM_THRESHOLD;
+      result = discountPercentage >= tmp17(6324).DISCOUNT_DISPLAY_MINIMUM_THRESHOLD;
     }
     const items = [tmp.priceTagRow, ];
     const canAfford = vcData.canAfford;

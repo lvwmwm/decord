@@ -1,10 +1,10 @@
 // Module ID: 17500
 // Function ID: 17501
 // Name: CollectiblesShopOpenTriggerPoint
-// Dependencies: [5661, 9261, 2]
+// Dependencies: [5662, 9261, 2]
 
 // Module 17500 (CollectiblesShopOpenTriggerPoint)
-import ExperimentConstants from "ExperimentConstants" /* 5661 */;
+import ExperimentConstants from "ExperimentConstants" /* 5662 */;
 import Helpers from "Helpers" /* 9261 */;
 import size from "module_2" /* 2 */;
 

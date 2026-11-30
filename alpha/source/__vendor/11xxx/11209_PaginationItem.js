@@ -1,12 +1,12 @@
 // Module ID: 11209
 // Function ID: 11210
 // Name: PaginationItem
-// Dependencies: [19, 17, 21, 1654]
+// Dependencies: [19, 17, 21, 1655]
 // Exports: PaginationItem
 
 // Module 11209 (PaginationItem)
 import Fragment from "Fragment" /* 21 */;
-import _mod1654 from "module_1654" /* 1654 */;
+import _mod1655 from "module_1655" /* 1655 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 
@@ -62,9 +62,9 @@ export const PaginationItem = (arg0) => {
     size = 10;
   }
   let items = [closure_6, horizontal, size, num, index, animValue, count, , ];
-  const useAnimatedStyle = _mod1654.useAnimatedStyle;
-  items[7] = _mod1654.interpolate;
-  items[8] = _mod1654.Extrapolation;
+  const useAnimatedStyle = _mod1655.useAnimatedStyle;
+  items[7] = _mod1655.interpolate;
+  items[8] = _mod1655.Extrapolation;
   let c0;
   let c1;
   let c2;

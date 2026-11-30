@@ -1,17 +1,17 @@
 // Module ID: 13165
 // Function ID: 13166
 // Name: AppLauncherChannelOption
-// Dependencies: [32, 19, 4892, 21, 504, 5659, 13151, 13166, 5257, 13166, 2120, 2]
+// Dependencies: [32, 19, 4893, 21, 504, 5660, 13151, 13166, 5258, 13166, 2121, 2]
 // Exports: default
 
 // Module 13165 (AppLauncherChannelOption)
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import AppLauncherChannelListActionSheet from "AppLauncherChannelListActionSheet" /* 13166 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,23 +1,23 @@
 // Module ID: 12549
 // Function ID: 12550
 // Name: useSafetyHubClassifications
-// Dependencies: [19, 7912, 7886, 504, 11, 7885, 7887, 12550, 2]
+// Dependencies: [19, 7913, 7887, 504, 11, 7886, 7888, 12550, 2]
 // Exports: useActiveSafetyHubClassifications, useExpiredSafetyHubClassifications, useSafetyHubAppealSignal, useSafetyHubClassification, useSafetyHubClassifications
 
 // Module 12549 (useSafetyHubClassifications)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initialized from "get initialized" /* 504 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7886 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7887 */;
 import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12550 */;
 import react from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 7912 */;
+import SafetyHubStore from "SafetyHubStore" /* 7913 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f102972 = () => classifications.getClassifications();
-const f102973 = (id, id2) => {
+const f102983 = () => classifications.getClassifications();
+const f102984 = (id, id2) => {
   const obj = SnowflakeUtilsDefault;
   const extractTimestampResult = obj.extractTimestamp(id2.id);
   const obj2 = SnowflakeUtilsDefault;
@@ -29,8 +29,8 @@ const result = size.fileFinishedImporting("modules/safety_hub/hooks/useSafetyHub
 export function useSafetyHubClassifications() {
   const items = [SafetyHubStore];
   const obj = get_initialized;
-  const stateFromStoresArray = obj.useStateFromStoresArray(items, f102972);
-  return stateFromStoresArray.sort(f102973);
+  const stateFromStoresArray = obj.useStateFromStoresArray(items, f102983);
+  return stateFromStoresArray.sort(f102984);
 }
 export function useSafetyHubClassification(classificationId) {
   let USER;
@@ -56,7 +56,7 @@ export function useSafetyHubClassification(classificationId) {
     if (guild_metadata != null) {
       member_type = guild_metadata.member_type;
     }
-    if (member_type === tmp(7887).MemberType.OWNER) {
+    if (member_type === tmp(7888).MemberType.OWNER) {
       GUILD_MEMBER = ViolationType.GUILD_OWNER;
     } else {
       GUILD_MEMBER = ViolationType.GUILD_MEMBER;
@@ -85,8 +85,8 @@ export function useSafetyHubClassification(classificationId) {
 export function useActiveSafetyHubClassifications() {
   const items = [SafetyHubStore];
   const obj = get_initialized;
-  const stateFromStoresArray = obj.useStateFromStoresArray(items, f102972);
-  const sorted = stateFromStoresArray.sort(f102973);
+  const stateFromStoresArray = obj.useStateFromStoresArray(items, f102983);
+  const sorted = stateFromStoresArray.sort(f102984);
   let date = new Date();
   return sorted.filter((max_expiration_time) => {
     date = new Date(max_expiration_time.max_expiration_time);
@@ -97,8 +97,8 @@ export function useExpiredSafetyHubClassifications() {
   let classifications;
   let obj = get_initialized;
   const items = [SafetyHubStore];
-  const stateFromStoresArray = obj.useStateFromStoresArray(items, f102972);
-  const sorted = stateFromStoresArray.sort(f102973);
+  const stateFromStoresArray = obj.useStateFromStoresArray(items, f102983);
+  const sorted = stateFromStoresArray.sort(f102984);
   let date = new Date();
   return sorted.filter((max_expiration_time) => {
     date = new Date(max_expiration_time.max_expiration_time);

@@ -1,7 +1,7 @@
 // Module ID: 19767
 // Function ID: 19768
 // Name: HolidayEventsManager
-// Dependencies: [1246, 10301, 502, 10302, 7475, 19768, 19770, 19771, 19772, 10303, 2]
+// Dependencies: [1247, 10301, 502, 10302, 7476, 19768, 19770, 19771, 19772, 10303, 2]
 
 // Module 19767 (HolidayEventsManager)
 import Constants from "Constants" /* 10302 */;
@@ -9,10 +9,10 @@ import HolidayEventsConfigDefault from "HolidayEventsConfig" /* 19768 */;
 import HolidayEventsUtilsDefault from "HolidayEventsUtils" /* 19770 */;
 import SoundpackActions from "SoundpackActions" /* 19771 */;
 import react_native from "react-native" /* 19772 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1246 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import SoundpackStore from "SoundpackStore" /* 10301 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 let map;

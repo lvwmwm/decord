@@ -1,7 +1,7 @@
 // Module ID: 9511
 // Function ID: 9512
 // Name: UserProfileBanner
-// Dependencies: [32, 19, 17, 1071, 21, 5043, 4868, 9512, 1413, 9519, 6152, 1112, 9520, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5044, 4869, 9512, 1414, 9519, 6153, 1112, 9520, 2]
 // Exports: default
 
 // Module 9511 (UserProfileBanner)
@@ -11,7 +11,7 @@ import BannerDefault from "Banner" /* 9519 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

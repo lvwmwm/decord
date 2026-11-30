@@ -1,21 +1,21 @@
 // Module ID: 12014
 // Function ID: 12015
 // Name: MessagesRenderer
-// Dependencies: [5, 32, 19, 9091, 4955, 4975, 6932, 8225, 1071, 21, 9, 12015, 9090, 11542, 9088, 8224, 12018, 11978, 12, 11, 12022, 9896, 11990, 12024, 12025, 8245, 12026, 12027, 12028, 12953, 6784, 1242, 12020, 12575, 12962, 11989, 558, 5765, 5774, 11997, 12963, 12572, 12035, 1379, 1627, 6874, 12964, 2]
+// Dependencies: [5, 32, 19, 9091, 4956, 4976, 6933, 8226, 1071, 21, 9, 12015, 9090, 11542, 9088, 8225, 12018, 11978, 12, 11, 12022, 9896, 11990, 12024, 12025, 8246, 12026, 12027, 12028, 12953, 6785, 1243, 12020, 12575, 12962, 11989, 558, 5766, 5775, 11997, 12963, 12572, 12035, 1380, 1628, 6875, 12964, 2]
 
 // Module 12014 (MessagesRenderer)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import CodedLink from "CodedLink" /* 5765 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5774 */;
-import flow_Client from "flow/Client" /* 6784 */;
-import QuestTypes from "QuestTypes" /* 6874 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8225 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import CodedLink from "CodedLink" /* 5766 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5775 */;
+import flow_Client from "flow/Client" /* 6785 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8226 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
 import messages_MessagesUtils from "messages/MessagesUtils" /* 9090 */;
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9091 */;
 import QuestActionCreators from "QuestActionCreators" /* 9896 */;
@@ -33,8 +33,8 @@ import MessagesUtilsDefault from "MessagesUtils" /* 12963 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
@@ -50,7 +50,7 @@ let closure_18;
 let map1;
 let tmp;
 let unpackModuleId;
-const KeyboardTypes = tmp(1627);
+const KeyboardTypes = tmp(1628);
 function handleTapShowAltText(description) {
   openMediaModalOverlayAltTextSheetDefault({ description: description.nativeEvent.description });
 }
@@ -109,7 +109,7 @@ class MessagesRenderer {
     let loadMoreBefore;
     let scrollToTopMessage;
     let updateNativeRows;
-    const f101589 = (id) => id.id;
+    const f101600 = (id) => id.id;
     ref = ref.ref;
     const merged = Object.assign(ref, Object.assign({ ref: 0 }));
     dependencyMap = undefined;
@@ -530,7 +530,7 @@ class MessagesRenderer {
       ({ channelId, messages: messages2 } = messages);
       const recordMessageRender = first(hasJumpedToOriginalPost[10]).recordMessageRender;
       first(hasJumpedToOriginalPost[10]);
-      const mapped = messages2.map(f101589);
+      const mapped = messages2.map(f101600);
       let hasFetched = messages2.hasFetched;
       if (!hasFetched) {
         hasFetched = messages2.ready && !messages2.cached;
@@ -539,7 +539,7 @@ class MessagesRenderer {
       ({ channelId: channelId2, messages: messages3 } = messages);
       const recordMessageRender2 = tmp15(hasJumpedToOriginalPost[10]).recordMessageRender;
       first(hasJumpedToOriginalPost[10]);
-      const mapped1 = messages3.map(f101589);
+      const mapped1 = messages3.map(f101600);
       let hasFetched2 = messages3.hasFetched;
       if (!hasFetched2) {
         hasFetched2 = messages3.ready && !messages3.cached;
@@ -783,7 +783,7 @@ class MessagesRenderer {
                                                                                                                                                       let tmp67 = first;
                                                                                                                                                       const tmp69 = first(hasJumpedToOriginalPost[10]);
                                                                                                                                                       const recordMessageRender = tmp69.recordMessageRender;
-                                                                                                                                                      const mapped = messages.map(f101589);
+                                                                                                                                                      const mapped = messages.map(f101600);
                                                                                                                                                       let hasFetched = messages.hasFetched;
                                                                                                                                                       if (!hasFetched) {
                                                                                                                                                         hasFetched = messages.ready && !messages.cached;
@@ -1188,7 +1188,7 @@ class MessagesRenderer {
             ({ channelId: channelId3, messages: messages3 } = tmp2);
             const tmp101 = first(hasJumpedToOriginalPost[10]);
             const recordMessageRender2 = tmp101.recordMessageRender;
-            const mapped1 = messages3.map(f101589);
+            const mapped1 = messages3.map(f101600);
             let hasFetched2 = messages3.hasFetched;
             if (!hasFetched2) {
               hasFetched2 = messages3.ready && !messages3.cached;

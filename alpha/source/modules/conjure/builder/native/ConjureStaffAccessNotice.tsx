@@ -1,15 +1,15 @@
 // Module ID: 18905
 // Function ID: 18906
 // Name: ConjureStaffAccessNotice
-// Dependencies: [19, 1071, 21, 18906, 1098, 5722, 7941, 1112, 4245, 2]
+// Dependencies: [19, 1071, 21, 18906, 1098, 5723, 7942, 1112, 4246, 2]
 // Exports: default
 
 // Module 18905 (ConjureStaffAccessNotice)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1098 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import LinkingDefault from "Linking" /* 5722 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import LinkingDefault from "Linking" /* 5723 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -24,11 +24,11 @@ export default function ConjureStaffAccessNotice() {
   [][0] = conjureStaffAccessTarget;
   let tmp5 = null;
   if (null != conjureStaffAccessTarget) {
-    const InlineNotice = tmp(7941).InlineNotice;
+    const InlineNotice = tmp(7942).InlineNotice;
     const intl = tmp(1112).intl;
     const format = intl.format;
     const obj3 = { channel: conjureStaffAccessTarget(18906).CONJURE_STAFF_ACCESS_CHANNEL_NAME, onNavigate: tmp4 };
-    const v6anmu1 = _modDef4245["6anmu1"];
+    const v6anmu1 = _modDef4246["6anmu1"];
     tmp5 = <InlineNotice type="info" role="none" message={format(v6anmu1, obj3)} />;
   }
   return tmp5;

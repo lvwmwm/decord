@@ -1,26 +1,26 @@
-// Module ID: 5067
-// Function ID: 5068
+// Module ID: 5068
+// Function ID: 5069
 // Name: ClientThemesBackgroundStore
-// Dependencies: [1192, 1191, 1193, 1231, 4896, 4892, 1387, 1240, 5068, 1194, 5071, 5073, 4868, 5075, 4876, 5099, 2174, 5102, 5103, 504, 1239, 572, 2]
+// Dependencies: [1193, 1192, 1194, 1232, 4897, 4893, 1388, 1241, 5069, 1195, 5072, 5074, 4869, 5076, 4877, 5100, 2175, 5103, 5104, 504, 1240, 572, 2]
 
-// Module 5067 (ClientThemesBackgroundStore)
+// Module 5068 (ClientThemesBackgroundStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ThemeConstants from "ThemeConstants" /* 1194 */;
-import ClientThemesUtils from "ClientThemesUtils" /* 1239 */;
-import ClientThemesConstants from "ClientThemesConstants" /* 1240 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5068 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5075 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5103 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1192 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1193 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
+import ThemeConstants from "ThemeConstants" /* 1195 */;
+import ClientThemesUtils from "ClientThemesUtils" /* 1240 */;
+import ClientThemesConstants from "ClientThemesConstants" /* 1241 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5069 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5076 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5104 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1193 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -77,7 +77,7 @@ function handleUserStoreChange() {
         tmp6 = null == UserStore.getCurrentUser();
       }
       if (!tmp6) {
-        const tmp3Result = tmp3(5073);
+        const tmp3Result = tmp3(5074);
         tmp6 = !tmp3Result.isHexagonCampaignPerkExpiredForCurrentUser(HexagonCampaignPerk.CLIENT_THEME);
       }
       if (!tmp6) {
@@ -234,7 +234,7 @@ class ClientThemesBackgroundStore extends PersistedStore {
             tmp7 = null == UserStore.getCurrentUser();
           }
           if (!tmp7) {
-            const tmp4Result = tmp4(5073);
+            const tmp4Result = tmp4(5074);
             tmp7 = !tmp4Result.isHexagonCampaignPerkExpiredForCurrentUser(HexagonCampaignPerk.CLIENT_THEME);
           }
           if (tmp7) {
@@ -404,7 +404,7 @@ let obj = {
       let result = obj.isHexagonCampaignClientThemePreset(presetId);
       const tmp3 = require;
       if (result) {
-        const tmp3Result = tmp3(5073);
+        const tmp3Result = tmp3(5074);
         result = !tmp3Result.isHexagonCampaignPerkExpiredForCurrentUser(HexagonCampaignPerk.CLIENT_THEME);
       }
       tmp = !result;
@@ -441,7 +441,7 @@ let obj = {
         const obj2 = DismissibleContentUnsafeUtils;
         const tmp6 = require;
         if (!obj2.UNSAFE_isDismissibleContentDismissed(dismissible_content.DismissibleContent.CLIENT_THEMES_COACHMARK)) {
-          const tmp6Result = tmp6(5099);
+          const tmp6Result = tmp6(5100);
           if (tmp6Result.ageEligibleForPremiumUpsell(tmp)) {
             const channel = ChannelStore.getChannel(channelId);
             const tmp4 = null != channel && isGuildTextChannelType(channel.type);

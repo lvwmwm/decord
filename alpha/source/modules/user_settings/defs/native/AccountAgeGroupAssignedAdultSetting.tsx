@@ -1,12 +1,12 @@
 // Module ID: 16239
 // Function ID: 16240
 // Name: AccountAgeGroupAssignedAdultSetting
-// Dependencies: [9556, 1071, 11972, 1112, 3499, 16240, 16235, 2]
+// Dependencies: [9556, 1071, 11972, 1112, 3500, 16240, 16235, 2]
 
 // Module 16239 (AccountAgeGroupAssignedAdultSetting)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import _modDef3499 from "module_3499" /* 3499 */;
+import _modDef3500 from "module_3500" /* 3500 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 16240 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
@@ -26,7 +26,7 @@ const obj = {
     const intl = intl3.intl;
     const stringResult = intl.string(intl3.t.XxRj7f);
     const intl2 = intl3.intl;
-    return "" + stringResult + " \u2022 " + intl2.string(_modDef3499.FTawSP);
+    return "" + stringResult + " \u2022 " + intl2.string(_modDef3500.FTawSP);
   },
   usePredicate: AgeGroupScreenRowProps.useShowAssignedAdultAgeGroupRow,
   screen: {

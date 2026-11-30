@@ -1,16 +1,16 @@
 // Module ID: 13269
 // Function ID: 13270
 // Name: GuildDirectoryMoreMenu
-// Dependencies: [19, 21, 13263, 13270, 6047, 1112, 13272, 1186, 8192, 9625, 5750, 9792, 9068, 7944, 7745, 575, 2]
+// Dependencies: [19, 21, 13263, 13270, 6048, 1112, 13272, 1187, 8193, 9625, 5751, 9792, 9068, 7945, 7746, 575, 2]
 // Exports: default
 
 // Module 13269 (GuildDirectoryMoreMenu)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
-import ReportModals from "ReportModals" /* 8192 */;
+import native from "native" /* 1187 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
+import ReportModals from "ReportModals" /* 8193 */;
 import useCanManageGuildDirectoryEntryDefault from "useCanManageGuildDirectoryEntry" /* 13263 */;
 import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13270 */;
 import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13272 */;
@@ -47,7 +47,7 @@ export default function GuildDirectoryMoreMenu(entry) {
   if (canRemove) {
     let obj2 = {
       label: intl2.string(entry(1112).t.KUxYWH),
-      IconComponent: entry(5750).TrashIcon,
+      IconComponent: entry(5751).TrashIcon,
       variant: "destructive",
       action: function handleRemove() {
           let intl;

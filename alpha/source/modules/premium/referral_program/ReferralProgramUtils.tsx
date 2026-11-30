@@ -1,18 +1,18 @@
 // Module ID: 13924
 // Function ID: 13925
 // Name: ReferralProgramUtils
-// Dependencies: [1231, 9142, 4889, 1088, 1112, 5075, 4876, 11, 4877, 9371, 504, 2]
+// Dependencies: [1232, 9142, 4890, 1088, 1112, 5076, 4877, 11, 4878, 9371, 504, 2]
 // Exports: getReferralTrialOfferExpirationCopy, isReferralProgramBadgeAcknowledged, markReferralProgramBadgeAcknowledged, markReferralProgramEntrypointBadgeAcknowledged, markReferralProgramPopoverSeen, useIsReferralProgramBadgeShowable, useIsReferralProgramEntrypointBadgeAcknowledged, useIsReferralProgramPopoverShowable
 
 // Module 13924 (ReferralProgramUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl4 from "intl" /* 1112 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 4877 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5075 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 4878 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5076 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 9142 */;
 import size from "module_2" /* 2 */;
 

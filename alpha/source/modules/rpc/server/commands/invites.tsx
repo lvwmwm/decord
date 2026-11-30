@@ -1,15 +1,15 @@
 // Module ID: 15905
 // Function ID: 15906
 // Name: invites
-// Dependencies: [5, 4891, 4892, 5797, 1071, 1082, 15881, 5781, 7645, 10108, 15906, 1092, 10048, 2]
+// Dependencies: [5, 4892, 4893, 5798, 1071, 1082, 15881, 5782, 7646, 10108, 15906, 1092, 10048, 2]
 
 // Module 15905 (invites)
 import Constants2 from "Constants" /* 1071 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5781 */;
-import Constants3 from "Constants" /* 5797 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5782 */;
+import Constants3 from "Constants" /* 5798 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import Constants from "Constants" /* 1082 */;
 import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 15881 */;
 import size from "module_2" /* 2 */;

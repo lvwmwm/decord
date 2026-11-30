@@ -1,7 +1,7 @@
 // Module ID: 15073
 // Function ID: 15074
 // Name: AddToWishlistItemCard
-// Dependencies: [5, 32, 19, 17, 1071, 21, 5043, 575, 15071, 11167, 11231, 1256, 11125, 5725, 1112, 11168, 11220, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 5044, 575, 15071, 11167, 11231, 1257, 11125, 5726, 1112, 11168, 11220, 2]
 // Exports: default
 
 // Module 15073 (AddToWishlistItemCard)
@@ -14,7 +14,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c4;

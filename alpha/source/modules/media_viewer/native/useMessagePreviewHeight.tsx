@@ -1,7 +1,7 @@
 // Module ID: 12017
 // Function ID: 12018
 // Name: useMessagePreviewHeight
-// Dependencies: [560, 1263, 2]
+// Dependencies: [560, 1264, 2]
 // Exports: setMesssagePreviewCollapsedHeight, setMesssagePreviewExpandedHeight, setMesssagePreviewHeight, useMessagePreviewCollapsedheight, useMessagePreviewExpandedHeight
 
 // Module 12017 (useMessagePreviewHeight)

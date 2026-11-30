@@ -1,14 +1,14 @@
-// Module ID: 2129
-// Function ID: 2130
+// Module ID: 2130
+// Function ID: 2131
 // Name: ZoomedInAnalyticBuilder
-// Dependencies: [1071, 1373, 2130, 2131, 2]
+// Dependencies: [1071, 1374, 2131, 2132, 2]
 // Exports: buildZoomedInAnalyticsEvent
 
-// Module 2129 (ZoomedInAnalyticBuilder)
+// Module 2130 (ZoomedInAnalyticBuilder)
 import Constants from "Constants" /* 1071 */;
-import ProcessUtilsDefault from "ProcessUtils" /* 1373 */;
-import GatewaySocketOpcode from "GatewaySocketOpcode" /* 2130 */;
-import RTCControlSocket from "RTCControlSocket" /* 2131 */;
+import ProcessUtilsDefault from "ProcessUtils" /* 1374 */;
+import GatewaySocketOpcode from "GatewaySocketOpcode" /* 2131 */;
+import RTCControlSocket from "RTCControlSocket" /* 2132 */;
 import size from "module_2" /* 2 */;
 
 let gesture;

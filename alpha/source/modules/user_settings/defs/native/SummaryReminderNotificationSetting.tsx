@@ -1,11 +1,11 @@
 // Module ID: 17158
 // Function ID: 17159
 // Name: SummaryReminderNotificationSetting
-// Dependencies: [9556, 17159, 11972, 1112, 4868, 17160, 2]
+// Dependencies: [9556, 17159, 11972, 1112, 4869, 17160, 2]
 
 // Module 17158 (SummaryReminderNotificationSetting)
 import intl2 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import SummaryReminderNotificationExperiment from "SummaryReminderNotificationExperiment" /* 17159 */;
 import SummaryReminderNotificationUtils from "SummaryReminderNotificationUtils" /* 17160 */;

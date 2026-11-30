@@ -1,7 +1,7 @@
 // Module ID: 18953
 // Function ID: 18954
 // Name: NavTTISurfaceProvider
-// Dependencies: [109, 19, 17, 5637, 21, 18405, 18403, 18406, 18396, 12575, 504, 12574, 2]
+// Dependencies: [109, 19, 17, 5638, 21, 18405, 18403, 18406, 18396, 12575, 504, 12574, 2]
 // Exports: NavTTISurfaceProvider
 
 // Module 18953 (NavTTISurfaceProvider)
@@ -12,7 +12,7 @@ import NavigationTTIRegionHierarchy from "NavigationTTIRegionHierarchy" /* 18405
 import NavigationTTIRegionDebugOverlay from "NavigationTTIRegionDebugOverlay" /* 18406 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5637 */;
+import DevSettingsStore from "DevSettingsStore" /* 5638 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

@@ -1,7 +1,7 @@
 // Module ID: 13033
 // Function ID: 13034
 // Name: BannerBase
-// Dependencies: [32, 19, 17, 5044, 21, 575, 5043, 13022, 1654, 1495, 5040, 504, 5644, 5598, 5628, 13034, 5634, 2]
+// Dependencies: [32, 19, 17, 5045, 21, 575, 5044, 13022, 1655, 1496, 5041, 504, 5645, 5599, 5629, 13034, 5635, 2]
 // Exports: default
 
 // Module 13033 (BannerBase)
@@ -10,9 +10,9 @@ import nativeDefault from "native" /* 575 */;
 import ApplicationsImage from "ApplicationsImage" /* 13022 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -58,9 +58,9 @@ export default function BannerBase(image) {
   const tmp = closure_10();
   [tmp3, c0] = _slicedToArray(react.useState(0), 2);
   const tmp2 = _slicedToArray(react.useState(0), 2);
-  let obj = require("module_1654");
+  let obj = require("module_1655");
   const sharedValue = obj.useSharedValue(false);
-  const diff = sharedValue(1495)().width - 2 * sharedValue(575).space.PX_16;
+  const diff = sharedValue(1496)().width - 2 * sharedValue(575).space.PX_16;
   const backgroundColor = tmp.bannerGradientColor.backgroundColor;
   let obj2 = require("ColorUtils");
   let items = [obj2.hexOpacityToRgba(backgroundColor, 0.2), ];
@@ -70,9 +70,9 @@ export default function BannerBase(image) {
   const obj4 = require("get initialized");
   const stateFromStores = obj4.useStateFromStores(items1, () => useReducedMotion.useReducedMotion);
   const items2 = [closure_11, sharedValue, , , ];
-  const useAnimatedStyle = require("module_1654").useAnimatedStyle;
-  require("module_1654");
-  items2[2] = require("module_1654").withDelay;
+  const useAnimatedStyle = require("module_1655").useAnimatedStyle;
+  require("module_1655");
+  items2[2] = require("module_1655").withDelay;
   items2[3] = require("spring/spring").withSpring;
   items2[4] = closure_9;
   _require = undefined;
@@ -104,7 +104,7 @@ export default function BannerBase(image) {
   const animatedStyle = useAnimatedStyle(BannerBaseTsx1);
   const items4 = [tmp.banner, , ];
   let num = 0;
-  View = tmp7(1654).View;
+  View = tmp7(1655).View;
   if (tmp3 > 0) {
     num = 1;
   }
@@ -127,12 +127,12 @@ export default function BannerBase(image) {
   items4[2] = animatedStyle;
   const obj6 = { start: { x: 0, y: 0 }, end: { x: 0, y: 1 }, colors: items, style: items5 };
   items5 = [tmp.bannerBackgroundGradient, { height: tmp3, width: diff }];
-  items6 = [closure_7(sharedValue(5598), obj6), , ];
+  items6 = [closure_7(sharedValue(5599), obj6), , ];
   let tmp17Result = null != image;
   if (tmp17Result) {
     const obj7 = { style: tmp.imageContainer, children: items7 };
     const obj8 = { style: tmp.trinketsLottie, source: require("AssetRegistry"), autoPlay: !stateFromStores };
-    const tmp7Result = sharedValue(5628);
+    const tmp7Result = sharedValue(5629);
     items7 = [closure_7(tmp7Result, obj8), image];
     tmp17Result = tmp17(View, obj7);
   }
@@ -142,7 +142,7 @@ export default function BannerBase(image) {
   const obj9 = { style: items8, children: closure_7(Text, { variant: "body-md/semibold", color: "text-overlay-light", style: items9, children: text }) };
   items9 = [tmp.bannerText, ];
   let bannerTextCentered = null == image;
-  Text = tmp4(5634).Text;
+  Text = tmp4(5635).Text;
   const tmp22 = View;
   if (bannerTextCentered) {
     bannerTextCentered = tmp.bannerTextCentered;

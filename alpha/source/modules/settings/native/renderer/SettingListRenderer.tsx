@@ -1,14 +1,14 @@
 // Module ID: 16199
 // Function ID: 16200
 // Name: SettingListRenderer
-// Dependencies: [19, 17, 16200, 16033, 11973, 21, 5043, 575, 6140, 5634, 16201, 1629, 16202, 16207, 7482, 16208, 16211, 16212, 2019, 2]
+// Dependencies: [19, 17, 16200, 16033, 11973, 21, 5044, 575, 6141, 5635, 16201, 1630, 16202, 16207, 7483, 16208, 16211, 16212, 2020, 2]
 
 // Module 16199 (SettingListRenderer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import TableRowGroup from "TableRowGroup" /* 6140 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import TableRowGroup from "TableRowGroup" /* 6141 */;
 import SettingRendererConstants from "SettingRendererConstants" /* 11973 */;
 import SettingRenderer from "SettingRenderer" /* 16201 */;
 import SettingRendererUtils from "SettingRendererUtils" /* 16202 */;
@@ -16,7 +16,7 @@ import SettingsSearchEmptyStateDefault from "SettingsSearchEmptyState" /* 16211 
 import react from "react" /* 19 */;
 import UserSettingSearchStore from "UserSettingSearchStore" /* 16200 */;
 import SettingBlocklistStore from "SettingBlocklistStore" /* 16033 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -110,7 +110,7 @@ const memoResult = react.memo(function SettingsList(node) {
   node = node.node;
   let field;
   const tmp = closure_9();
-  const bottom = field(1629)().bottom;
+  const bottom = field(1630)().bottom;
   field = SettingBlocklistStore.useField("blocklist");
   const items = [field, node];
   const memo = react.useMemo(() => {
@@ -121,7 +121,7 @@ const memoResult = react.memo(function SettingsList(node) {
   let obj = node(16207);
   obj.useAutoScrollToSearchResultSetting(ref, memo, node.scrollTarget);
   const obj4 = { paddingBottom: bottom + field(575).space.PX_16 };
-  const FlashList = node(7482).FlashList;
+  const FlashList = node(7483).FlashList;
   const merged = Object.assign(tmp.contentContainer);
   return <View style={tmp.container}>{null}</View>;
 });

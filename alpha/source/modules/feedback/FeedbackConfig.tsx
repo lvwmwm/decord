@@ -1,11 +1,11 @@
 // Module ID: 19741
 // Function ID: 19742
 // Name: FeedbackConfig
-// Dependencies: [5851, 12177, 7562, 2]
+// Dependencies: [5852, 12177, 7563, 2]
 
 // Module 19741 (FeedbackConfig)
-import HotspotStore from "HotspotStore" /* 7562 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
+import HotspotStore from "HotspotStore" /* 7563 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
 import Constants from "Constants" /* 12177 */;
 import size from "module_2" /* 2 */;
 

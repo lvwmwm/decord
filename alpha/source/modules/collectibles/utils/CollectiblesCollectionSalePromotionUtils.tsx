@@ -1,11 +1,11 @@
 // Module ID: 11283
 // Function ID: 11284
 // Name: CollectiblesCollectionSalePromotionUtils
-// Dependencies: [11129, 7595, 11253, 2]
+// Dependencies: [11129, 7596, 11253, 2]
 // Exports: getCollectionSalePromotionForCollectiblesProduct
 
 // Module 11283 (CollectiblesCollectionSalePromotionUtils)
-import StorefrontTypes from "StorefrontTypes" /* 7595 */;
+import StorefrontTypes from "StorefrontTypes" /* 7596 */;
 import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 11129 */;
 import size from "module_2" /* 2 */;
 

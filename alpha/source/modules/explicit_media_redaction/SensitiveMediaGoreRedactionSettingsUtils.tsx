@@ -1,18 +1,18 @@
-// Module ID: 8210
-// Function ID: 8211
+// Module ID: 8211
+// Function ID: 8212
 // Name: SensitiveMediaGoreRedactionSettingsUtils
-// Dependencies: [19, 1387, 1071, 1195, 5705, 5713, 6825, 4868, 2]
+// Dependencies: [19, 1388, 1071, 1196, 5706, 5714, 6826, 4869, 2]
 // Exports: getGoreContentSettingOrDefault, resolveGoreSettingWithDefaultsForTeen, updateGoreContentSetting, useSensitiveContentFilterHelpArticle
 
-// Module 8210 (SensitiveMediaGoreRedactionSettingsUtils)
+// Module 8211 (SensitiveMediaGoreRedactionSettingsUtils)
 import Constants from "Constants" /* 1071 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5705 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 5713 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6825 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5706 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 5714 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6826 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 function resolveGoreSettingWithDefaults(isFriend) {
@@ -48,10 +48,10 @@ function resolveGoreSettingWithDefaults(isFriend) {
       }
       if (flag2) {
         if (!flag3) {
-          BLUR = tmp4(1195).ExplicitContentRedaction.BLOCK;
+          BLUR = tmp4(1196).ExplicitContentRedaction.BLOCK;
         }
       }
-      BLUR = tmp4(1195).ExplicitContentRedaction.BLUR;
+      BLUR = tmp4(1196).ExplicitContentRedaction.BLUR;
     }
     return BLUR;
   }
@@ -69,11 +69,11 @@ function resolveGoreSettingWithDefaults(isFriend) {
     if (isDm) {
       let BLUR2;
       if (flag) {
-        BLUR2 = tmp4(1195).ExplicitContentRedaction.BLUR;
+        BLUR2 = tmp4(1196).ExplicitContentRedaction.BLUR;
       }
       SHOW = BLUR2;
     }
-    const ExplicitContentRedaction2 = tmp4(1195).ExplicitContentRedaction;
+    const ExplicitContentRedaction2 = tmp4(1196).ExplicitContentRedaction;
     BLUR2 = isDm ? ExplicitContentRedaction2.BLOCK : ExplicitContentRedaction2.BLUR;
   } else {
     let flag4 = isDm;
@@ -86,10 +86,10 @@ function resolveGoreSettingWithDefaults(isFriend) {
     }
     if (flag4) {
       if (flag5) {
-        SHOW = tmp4(1195).ExplicitContentRedaction.SHOW;
+        SHOW = tmp4(1196).ExplicitContentRedaction.SHOW;
       }
     }
-    const ExplicitContentRedaction = tmp4(1195).ExplicitContentRedaction;
+    const ExplicitContentRedaction = tmp4(1196).ExplicitContentRedaction;
     SHOW = flag4 ? ExplicitContentRedaction.BLOCK : ExplicitContentRedaction.SHOW;
   }
   BLUR = SHOW;

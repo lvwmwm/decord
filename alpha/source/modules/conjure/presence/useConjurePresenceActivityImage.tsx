@@ -1,12 +1,12 @@
 // Module ID: 14904
 // Function ID: 14905
 // Name: useConjurePresenceActivityImage
-// Dependencies: [5050, 5252, 14905, 2]
+// Dependencies: [5051, 5253, 14905, 2]
 // Exports: default
 
 // Module 14904 (useConjurePresenceActivityImage)
-import shared from "shared" /* 5050 */;
-import useThemeDefault from "useTheme" /* 5252 */;
+import shared from "shared" /* 5051 */;
+import useThemeDefault from "useTheme" /* 5253 */;
 import conjurePresenceActivityImageDefault from "conjurePresenceActivityImage" /* 14905 */;
 import size from "module_2" /* 2 */;
 

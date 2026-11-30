@@ -1,12 +1,12 @@
 // Module ID: 20045
 // Function ID: 20046
 // Name: SoundboardAudioNative
-// Dependencies: [32, 5, 19, 17, 1379, 5000, 2]
+// Dependencies: [32, 5, 19, 17, 1380, 5001, 2]
 // Exports: loadSoundboardAudioPreview, trimSoundboardAudio, useIsSoundboardSoundCreationSupported
 
 // Module 20045 (SoundboardAudioNative)
 import react_native from "react-native" /* 17 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

@@ -1,11 +1,11 @@
 // Module ID: 17144
 // Function ID: 17145
 // Name: FriendStreamNotificationsSetting
-// Dependencies: [9556, 11972, 1112, 4868, 17145, 2]
+// Dependencies: [9556, 11972, 1112, 4869, 17145, 2]
 
 // Module 17144 (FriendStreamNotificationsSetting)
 import intl2 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import GoLiveNotificationUtils from "GoLiveNotificationUtils" /* 17145 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;

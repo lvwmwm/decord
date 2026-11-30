@@ -1,10 +1,10 @@
 // Module ID: 13362
 // Function ID: 13363
 // Name: GameSearchRowExperiment
-// Dependencies: [1451, 2]
+// Dependencies: [1452, 2]
 
 // Module 13362 (GameSearchRowExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-09-game-search-row", kind: "user", defaultConfig: { extraChromeEnabled: false }, variations: { 0: { extraChromeEnabled: false }, 1: { extraChromeEnabled: true } } };

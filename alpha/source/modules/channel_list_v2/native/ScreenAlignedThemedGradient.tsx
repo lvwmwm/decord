@@ -1,19 +1,19 @@
 // Module ID: 17794
 // Function ID: 17795
 // Name: ScreenAlignedThemedGradient
-// Dependencies: [17, 21, 5043, 11546, 9016, 10593, 17765, 1495, 1654, 2]
+// Dependencies: [17, 21, 5044, 11546, 9016, 10593, 17765, 1496, 1655, 2]
 // Exports: ScreenAlignedThemedGradientSliding, default
 
 // Module 17794 (ScreenAlignedThemedGradient)
 import Fragment from "Fragment" /* 21 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
-import _mod1654 from "module_1654" /* 1654 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
+import _mod1655 from "module_1655" /* 1655 */;
 import useActiveTheme from "useActiveTheme" /* 9016 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10593 */;
 import roundToNearestPixelDefault from "roundToNearestPixel" /* 11546 */;
 import useHomeDrawerGesture from "useHomeDrawerGesture" /* 17765 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj1, obj4;
@@ -61,8 +61,8 @@ export function ScreenAlignedThemedGradientSliding(arg0) {
   const panelTranslateX = obj2.useHomeDrawerState().panelTranslateX;
   const height = useWindowDimensionsDefault({ ignoreKeyboard: true }).height;
   let items = [closure_7, , , , ];
-  const useAnimatedStyle = _mod1654.useAnimatedStyle;
-  _mod1654;
+  const useAnimatedStyle = _mod1655.useAnimatedStyle;
+  _mod1655;
   items[1] = roundToNearestPixelDefault;
   items[2] = offsetX;
   items[3] = panelTranslateX;
@@ -92,6 +92,6 @@ export function ScreenAlignedThemedGradientSliding(arg0) {
   ScreenAlignedThemedGradientTsx1.__initData = tmp5;
   const animatedStyle = useAnimatedStyle(ScreenAlignedThemedGradientTsx1);
   const items2 = [_false.absoluteFill, animatedStyle];
-  const View = tmp3(1654).View;
+  const View = tmp3(1655).View;
   return <View pointerEvents="none" style={items2}>{null}</View>;
 }

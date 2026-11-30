@@ -1,7 +1,7 @@
 // Module ID: 20420
 // Function ID: 20421
 // Name: SafetyFlowsModal
-// Dependencies: [32, 19, 21, 7355, 20417, 20421, 20425, 7191, 20427, 20429, 20430, 20431, 20432, 20440, 20441, 20423, 20422, 12374, 2]
+// Dependencies: [32, 19, 21, 7356, 20417, 20421, 20425, 7192, 20427, 20429, 20430, 20431, 20432, 20440, 20441, 20423, 20422, 12374, 2]
 // Exports: default
 
 // Module 20420 (SafetyFlowsModal)
@@ -20,7 +20,7 @@ export default function SafetyFlowsModal(initialScreen) {
   setTask = undefined;
   initialScreen = initialScreen.initialScreen;
   [task, setTask] = react.useState(initialScreen.task);
-  let obj = task(7355);
+  let obj = task(7356);
   const items = [task];
   const navigatorScreens = obj.useNavigatorScreens(() => {
     let obj2;

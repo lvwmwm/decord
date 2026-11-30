@@ -1,11 +1,11 @@
 // Module ID: 10242
 // Function ID: 10243
 // Name: getNativeShellOriginForEmbeddedApp
-// Dependencies: [5684, 10243, 2]
+// Dependencies: [5685, 10243, 2]
 // Exports: getNativeShellOriginForEmbeddedApp
 
 // Module 10242 (getNativeShellOriginForEmbeddedApp)
-import getURLForApplication from "getURLForApplication" /* 5684 */;
+import getURLForApplication from "getURLForApplication" /* 5685 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

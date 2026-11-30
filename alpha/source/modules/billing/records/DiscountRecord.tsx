@@ -1,11 +1,11 @@
 // Module ID: 9141
 // Function ID: 9142
 // Name: DiscountRecord
-// Dependencies: [1407, 1389, 2]
+// Dependencies: [1408, 1390, 2]
 
 // Module 9141 (DiscountRecord)
-import Record from "Record" /* 1407 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import Record from "Record" /* 1408 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let DiscountUserUsageLimitIntervalTypes;

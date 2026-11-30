@@ -1,15 +1,15 @@
-// Module ID: 7814
-// Function ID: 7815
+// Module ID: 7815
+// Function ID: 7816
 // Name: MaskedLinkStore
-// Dependencies: [7632, 7815, 1380, 510, 504, 572, 2]
+// Dependencies: [7633, 7816, 1381, 510, 504, 572, 2]
 
-// Module 7814 (MaskedLinkStore)
+// Module 7815 (MaskedLinkStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import URLUtilsDefault from "URLUtils" /* 1380 */;
-import SpotifyConstants from "SpotifyConstants" /* 7632 */;
-import MaskedLinkStoreMethodsAdditional from "MaskedLinkStoreMethodsAdditional" /* 7815 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
+import SpotifyConstants from "SpotifyConstants" /* 7633 */;
+import MaskedLinkStoreMethodsAdditional from "MaskedLinkStoreMethodsAdditional" /* 7816 */;
 import size from "module_2" /* 2 */;
 
 const SPOTIFY_HOSTNAMES = SpotifyConstants.SPOTIFY_HOSTNAMES;

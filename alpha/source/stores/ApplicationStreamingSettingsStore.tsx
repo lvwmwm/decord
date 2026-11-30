@@ -1,13 +1,13 @@
-// Module ID: 6029
-// Function ID: 6030
+// Module ID: 6030
+// Function ID: 6031
 // Name: ApplicationStreamingSettingsStore
-// Dependencies: [5943, 5855, 504, 572, 2]
+// Dependencies: [5944, 5856, 504, 572, 2]
 
-// Module 6029 (ApplicationStreamingSettingsStore)
+// Module 6030 (ApplicationStreamingSettingsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Constants from "Constants" /* 5855 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5943 */;
+import Constants from "Constants" /* 5856 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5944 */;
 import size from "module_2" /* 2 */;
 
 let ApplicationStreamFPS;

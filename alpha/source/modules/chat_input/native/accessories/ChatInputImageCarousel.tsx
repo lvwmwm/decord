@@ -1,15 +1,15 @@
 // Module ID: 13196
 // Function ID: 13197
 // Name: ChatInputImageCarousel
-// Dependencies: [19, 8183, 8117, 8124, 9091, 21, 504, 11085, 2]
+// Dependencies: [19, 8184, 8118, 8125, 9091, 21, 504, 11085, 2]
 
 // Module 13196 (ChatInputImageCarousel)
 import Fragment from "Fragment" /* 21 */;
-import DraftStore from "DraftStore" /* 8117 */;
+import DraftStore from "DraftStore" /* 8118 */;
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9091 */;
 import react from "react" /* 19 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8183 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8124 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8184 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8125 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;

@@ -1,7 +1,7 @@
 // Module ID: 13410
 // Function ID: 13411
 // Name: FormatMenuNuxCoachmark
-// Dependencies: [32, 19, 17, 4889, 21, 5043, 575, 1379, 13216, 7298, 9562, 4876, 13411, 1112, 5634, 9569, 2]
+// Dependencies: [32, 19, 17, 4890, 21, 5044, 575, 1380, 13216, 7299, 9562, 4877, 13411, 1112, 5635, 9569, 2]
 // Exports: default
 
 // Module 13410 (FormatMenuNuxCoachmark)
@@ -9,12 +9,12 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
-import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 7298 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 7299 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5043 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,24 +1,24 @@
 // Module ID: 18202
 // Function ID: 18203
 // Name: YouBarFloatingShade
-// Dependencies: [19, 17, 5067, 16698, 18086, 21, 5043, 504, 5607, 575, 16701, 1495, 5222, 17762, 5213, 1089, 5598, 2]
+// Dependencies: [19, 17, 5068, 16698, 18086, 21, 5044, 504, 5608, 575, 16701, 1496, 5223, 17762, 5214, 1089, 5599, 2]
 
 // Module 18202 (YouBarFloatingShade)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5213 */;
-import useChatLayoutDefault from "useChatLayout" /* 5222 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
-import useToken2 from "useToken" /* 5607 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5214 */;
+import useChatLayoutDefault from "useChatLayout" /* 5223 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
+import useToken2 from "useToken" /* 5608 */;
 import YouBarConstants from "YouBarConstants" /* 16698 */;
 import useYouBarTotalHeight from "useYouBarTotalHeight" /* 16701 */;
 import GuildsBarConstants from "GuildsBarConstants" /* 18086 */;
 import react from "react" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5067 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5068 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;
@@ -45,7 +45,7 @@ const memoResult = react.memo(function YouBarFloatingShade() {
     width = tmp7 + GUILD_LIST_WIDTH;
   }
   const tmp2Result = client_themes_ClientThemesUtils;
-  const gradientValue = tmp2Result.useGradientValue(tmp2(5213).GradientPercentage.END);
+  const gradientValue = tmp2Result.useGradientValue(tmp2(5214).GradientPercentage.END);
   const tmp2Result6 = useToken2;
   const token = tmp2Result6.useToken(tmp6(575).colors.BACKGROUND_BASE_LOWER);
   const items = [ClientThemesBackgroundStore];

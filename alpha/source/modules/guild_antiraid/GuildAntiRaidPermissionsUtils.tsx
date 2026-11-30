@@ -1,12 +1,12 @@
 // Module ID: 10632
 // Function ID: 10633
 // Name: GuildAntiRaidPermissionsUtils
-// Dependencies: [4975, 10597, 1071, 504, 10598, 2]
+// Dependencies: [4976, 10597, 1071, 504, 10598, 2]
 // Exports: canEnableRaidAlerts, canReportRaid, useCanEnableRaidAlerts, useCanReportRaid
 
 // Module 10632 (GuildAntiRaidPermissionsUtils)
 import Constants from "Constants" /* 1071 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import GuildIncidentsStore from "GuildIncidentsStore" /* 10597 */;
 import size from "module_2" /* 2 */;
 

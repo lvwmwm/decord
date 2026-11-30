@@ -1,7 +1,7 @@
 // Module ID: 11888
 // Function ID: 11889
 // Name: usePinotMemberNotice
-// Dependencies: [19, 11889, 11887, 8553, 11890, 11891, 504, 11895, 2]
+// Dependencies: [19, 11889, 11887, 8554, 11890, 11891, 504, 11895, 2]
 // Exports: usePinotMemberNotice
 
 // Module 11888 (usePinotMemberNotice)

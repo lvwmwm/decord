@@ -1,16 +1,16 @@
 // Module ID: 16338
 // Function ID: 16339
 // Name: SensitiveContentFiltersNotices
-// Dependencies: [19, 7840, 21, 16329, 8210, 16196, 1112, 5722, 2188, 7870, 6828, 2]
+// Dependencies: [19, 7841, 21, 16329, 8211, 16196, 1112, 5723, 2189, 7871, 6829, 2]
 // Exports: SensitiveContentFiltersAgeVerificationNotice, SensitiveContentFiltersTeenNotice
 
 // Module 16338 (SensitiveContentFiltersNotices)
 import Fragment from "Fragment" /* 21 */;
 import intl from "intl" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
-import LinkingDefault from "Linking" /* 5722 */;
-import Constants from "Constants" /* 7840 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7870 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import LinkingDefault from "Linking" /* 5723 */;
+import Constants from "Constants" /* 7841 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7871 */;
 import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 16196 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

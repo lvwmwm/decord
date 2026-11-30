@@ -1,12 +1,12 @@
 // Module ID: 14013
 // Function ID: 14014
 // Name: TreasureChestBannerSpotIllustration
-// Dependencies: [19, 21, 14014, 14015, 14016, 7261, 5730, 2]
+// Dependencies: [19, 21, 14014, 14015, 14016, 7262, 5731, 2]
 // Exports: TreasureChestBannerSpotIllustration
 
 // Module 14013 (TreasureChestBannerSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef14014 from "module_14014" /* 14014 */;
 import _modDef14015 from "module_14015" /* 14015 */;
 import _modDef14016 from "module_14016" /* 14016 */;

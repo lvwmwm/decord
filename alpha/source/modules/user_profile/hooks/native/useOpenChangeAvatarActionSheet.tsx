@@ -1,17 +1,17 @@
 // Module ID: 16163
 // Function ID: 16164
 // Name: useOpenChangeAvatarActionSheet
-// Dependencies: [19, 2174, 11954, 16059, 5257, 16060, 2120, 16054, 16054, 14463, 6375, 2]
+// Dependencies: [19, 2175, 11954, 16059, 5258, 16060, 2121, 16054, 16054, 14463, 6376, 2]
 // Exports: default
 
 // Module 16163 (useOpenChangeAvatarActionSheet)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
-const ProfileCustomizationUtils = tmp3(6375);
+const ProfileCustomizationUtils = tmp3(6376);
 let react = react_mod;
 let result = size.fileFinishedImporting("modules/user_profile/hooks/native/useOpenChangeAvatarActionSheet.tsx");
 

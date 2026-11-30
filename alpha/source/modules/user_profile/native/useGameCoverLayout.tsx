@@ -1,11 +1,11 @@
 // Module ID: 14583
 // Function ID: 14584
 // Name: useGameCoverLayout
-// Dependencies: [8487, 14566, 2]
+// Dependencies: [8488, 14566, 2]
 // Exports: default
 
 // Module 14583 (useGameCoverLayout)
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8487 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8488 */;
 import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14566 */;
 import size from "module_2" /* 2 */;
 

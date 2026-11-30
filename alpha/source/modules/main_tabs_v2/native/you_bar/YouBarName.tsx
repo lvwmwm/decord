@@ -1,7 +1,7 @@
 // Module ID: 18195
 // Function ID: 18196
 // Name: YouBarName
-// Dependencies: [19, 17, 6813, 4892, 4975, 6014, 4985, 7654, 5691, 21, 5043, 575, 9810, 8723, 9818, 504, 9489, 9529, 6015, 11367, 11368, 18196, 11365, 11383, 5634, 5099, 2]
+// Dependencies: [19, 17, 6814, 4893, 4976, 6015, 4986, 7655, 5692, 21, 5044, 575, 9810, 8723, 9818, 504, 9489, 9529, 6016, 11367, 11368, 18196, 11365, 11383, 5635, 5100, 2]
 
 // Module 18195 (YouBarName)
 import react_native from "react-native" /* 17 */;
@@ -13,15 +13,15 @@ import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" 
 import useUserVoiceActivity from "useUserVoiceActivity" /* 11368 */;
 import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 18196 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7654 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_12;
@@ -101,9 +101,9 @@ const memoResult = react.memo(function YouName(userId) {
     const items3 = [tmp12Result2, ];
     const obj7 = { variant: "body-xs/medium", color: "text-muted", lineClamp: 1, ellipsizeMode: "tail", maxFontSizeMultiplier: 1.75, style: tmp.statusText, children: humanizeStatusResult };
     humanizeStatusResult = gameMentionsAsPlainText;
-    const Text = tmp2(5634).Text;
+    const Text = tmp2(5635).Text;
     if (gameMentionsAsPlainText == null) {
-      const tmp2Result2 = userId(5099);
+      const tmp2Result2 = userId(5100);
       humanizeStatusResult = tmp2Result2.humanizeStatus(stateFromStores);
     }
     const obj8 = { children: items3 };

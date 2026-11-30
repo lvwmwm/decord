@@ -1,7 +1,7 @@
 // Module ID: 13579
 // Function ID: 13580
 // Name: useMaybeGetSortedBoosts
-// Dependencies: [32, 19, 13561, 6856, 4955, 4914, 504, 13580, 10368, 11, 1112, 2]
+// Dependencies: [32, 19, 13561, 6857, 4956, 4915, 504, 13580, 10368, 11, 1112, 2]
 // Exports: default, useGetBoostUserConfig
 
 // Module 13579 (useMaybeGetSortedBoosts)
@@ -11,9 +11,9 @@ import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 1
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13561 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6856 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6857 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

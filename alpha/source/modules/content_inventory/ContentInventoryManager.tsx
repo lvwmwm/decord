@@ -1,7 +1,7 @@
 // Module ID: 20365
 // Function ID: 20366
 // Name: ContentInventoryManager
-// Dependencies: [5, 5849, 7462, 6796, 6957, 12624, 8756, 8762, 1071, 1088, 12, 15032, 572, 15192, 20366, 7475, 2]
+// Dependencies: [5, 5850, 7463, 6797, 6958, 12624, 8756, 8762, 1071, 1088, 12, 15032, 572, 15192, 20366, 7476, 2]
 
 // Module 20365 (ContentInventoryManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -12,14 +12,14 @@ import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 15032 */;
 import ContentInventoryExperiments from "ContentInventoryExperiments" /* 15192 */;
 import ContentInventoryFeature from "ContentInventoryFeature" /* 20366 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7462 */;
-import IdleStore from "IdleStore" /* 6796 */;
-import WindowStore from "WindowStore" /* 6957 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7463 */;
+import IdleStore from "IdleStore" /* 6797 */;
+import WindowStore from "WindowStore" /* 6958 */;
 import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 12624 */;
 import ContentInventoryStore from "ContentInventoryStore" /* 8756 */;
 import module_12 from "module_12" /* 12 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 let refresh_token;

@@ -1,17 +1,17 @@
 // Module ID: 13419
 // Function ID: 13420
 // Name: useVoicePanelDockLevelProps
-// Dependencies: [19, 4892, 2132, 4946, 6852, 13420, 1071, 12971, 504, 10504, 10407, 2]
+// Dependencies: [19, 4893, 2133, 4947, 6853, 13420, 1071, 12971, 504, 10504, 10407, 2]
 // Exports: useVoicePanelDockGlowLevelProps, useVoicePanelDockSpeakerLevelProps
 
 // Module 13419 (useVoicePanelDockLevelProps)
 import Constants from "Constants" /* 1071 */;
-import MediaEngineStore2 from "MediaEngineStore" /* 2132 */;
+import MediaEngineStore2 from "MediaEngineStore" /* 2133 */;
 import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 13420 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import SpeakingStore from "SpeakingStore" /* 6852 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SpeakingStore from "SpeakingStore" /* 6853 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

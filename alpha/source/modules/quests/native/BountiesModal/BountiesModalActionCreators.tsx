@@ -1,11 +1,11 @@
 // Module ID: 16529
 // Function ID: 16530
 // Name: BountiesModalActionCreators
-// Dependencies: [6130, 16530, 2120, 2]
+// Dependencies: [6131, 16530, 2121, 2]
 
 // Module 16529 (BountiesModalActionCreators)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import size from "module_2" /* 2 */;
 
 const BOUNTIES_MODAL = "BOUNTIES_MODAL";

@@ -1,12 +1,12 @@
 // Module ID: 10037
 // Function ID: 10038
 // Name: useIsFiveButtonLayout
-// Dependencies: [4892, 4914, 504, 10014, 10038, 10040, 10042, 2]
+// Dependencies: [4893, 4915, 504, 10014, 10038, 10040, 10042, 2]
 // Exports: useIsFiveButtonLayout
 
 // Module 10037 (useIsFiveButtonLayout)
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

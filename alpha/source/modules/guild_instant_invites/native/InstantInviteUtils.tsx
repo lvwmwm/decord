@@ -1,19 +1,19 @@
 // Module ID: 11439
 // Function ID: 11440
 // Name: guild_instant_invites/InstantInviteUtils
-// Dependencies: [5, 4892, 1387, 1071, 1112, 11432, 11440, 8691, 10441, 7538, 5724, 10430, 7819, 5725, 2]
+// Dependencies: [5, 4893, 1388, 1071, 1112, 11432, 11440, 8692, 10441, 7539, 5725, 10430, 7820, 5726, 2]
 // Exports: useInviteActions
 
 // Module 11439 (guild_instant_invites/InstantInviteUtils)
 import Constants from "Constants" /* 1071 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
 import getInviteURLDefault from "getInviteURL" /* 10441 */;
 import baseRestDefault from "baseRest" /* 11440 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, closure_2, currentUser, dependencyMap;

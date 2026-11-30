@@ -1,11 +1,11 @@
 // Module ID: 11457
 // Function ID: 11458
 // Name: conjureCopyPlan
-// Dependencies: [7693, 11454, 11458, 2]
+// Dependencies: [7694, 11454, 11458, 2]
 // Exports: conjureCopyKeepsUpdates, sendConjureCopyFirstMessage
 
 // Module 11457 (conjureCopyPlan)
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7693 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7694 */;
 import ConjureRemix from "ConjureRemix" /* 11454 */;
 import startConjureScopeMigration from "startConjureScopeMigration" /* 11458 */;
 import size from "module_2" /* 2 */;

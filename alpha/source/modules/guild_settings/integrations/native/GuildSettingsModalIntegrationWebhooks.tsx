@@ -1,20 +1,20 @@
 // Module ID: 20101
 // Function ID: 20102
 // Name: GuildSettingsModalIntegrationWebhooks
-// Dependencies: [19, 4892, 4975, 4985, 1387, 19209, 1071, 21, 20009, 504, 19210, 20102, 6115, 575, 6140, 1112, 5659, 19208, 20014, 20082, 19081, 2]
+// Dependencies: [19, 4893, 4976, 4986, 1388, 19209, 1071, 21, 20009, 504, 19210, 20102, 6116, 575, 6141, 1112, 5660, 19208, 20014, 20082, 19081, 2]
 // Exports: default
 
 // Module 20101 (GuildSettingsModalIntegrationWebhooks)
 import Constants from "Constants" /* 1071 */;
-import useChannelName from "useChannelName" /* 5659 */;
+import useChannelName from "useChannelName" /* 5660 */;
 import IntegrationsSettingsWebhooksOverview from "IntegrationsSettingsWebhooksOverview" /* 19208 */;
 import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19210 */;
 import groupWebhooksByChannelDefault from "groupWebhooksByChannel" /* 20102 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import WebhooksStore from "WebhooksStore" /* 19209 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -106,7 +106,7 @@ export default function GuildSettingsModalIntegrationWebhooks(guild) {
           return closure_1_10(TableRowGroup, obj, channel.id);
         })
     };
-    const Stack = tmp4(6115).Stack;
+    const Stack = tmp4(6116).Stack;
     tmp10Result = closure_10(Stack, obj4);
   } else {
     tmp10Result = null;
@@ -127,7 +127,7 @@ export default function GuildSettingsModalIntegrationWebhooks(guild) {
     }
   }
   const obj6 = { spacing: tmp(575).space.PX_8, children: items8 };
-  const Stack2 = tmp4(6115).Stack;
+  const Stack2 = tmp4(6116).Stack;
   const obj7 = { icon: guild(19081).WebhookIcon, title: intl2.string(guild(1112).t["t9ZX/I"]) };
   const tmpResult2 = tmp(20082);
   intl2 = tmp4(1112).intl;

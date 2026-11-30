@@ -1,15 +1,15 @@
 // Module ID: 20033
 // Function ID: 20034
 // Name: useLoadGuildStickerWithCreator
-// Dependencies: [5, 32, 19, 1387, 6928, 504, 10833, 2]
+// Dependencies: [5, 32, 19, 1388, 6929, 504, 10833, 2]
 // Exports: default
 
 // Module 20033 (useLoadGuildStickerWithCreator)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
-import GuildStickersStore from "GuildStickersStore" /* 6928 */;
+import UserStore from "UserStore" /* 1388 */;
+import GuildStickersStore from "GuildStickersStore" /* 6929 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

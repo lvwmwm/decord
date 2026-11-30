@@ -1,25 +1,25 @@
 // Module ID: 8794
 // Function ID: 8795
 // Name: GameProfileHeader
-// Dependencies: [19, 17, 8792, 21, 5043, 575, 1654, 8795, 8796, 5730, 5598, 8797, 8799, 5634, 8802, 2]
+// Dependencies: [19, 17, 8792, 21, 5044, 575, 1655, 8795, 8796, 5731, 5599, 8797, 8799, 5635, 8802, 2]
 // Exports: default
 
 // Module 8794 (GameProfileHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import useGameProfileHeroBackgroundURLDefault from "useGameProfileHeroBackgroundURL" /* 8796 */;
 import GameCoverArt from "GameCoverArt" /* 8797 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8802 */;
 import react from "react" /* 19 */;
 import GameProfileConstants from "GameProfileConstants" /* 8792 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1654 = _mod1654;
+const _modDef1655 = _mod1655;
 const GameCoverArtDefault = GameCoverArt;
 
 let MOBILE_GAME_PROFILE_MAX_WIDTH;
@@ -70,11 +70,11 @@ export default function GameProfileHeader(arg0) {
   let tmp7;
   ({ game, scrollY, onHeightMeasured } = arg0);
   const tmp = closure_8();
-  let obj = _mod1654;
+  let obj = _mod1655;
   const sharedValue = obj.useSharedValue(0);
   const items = [closure_9, ];
-  const useAnimatedStyle = _mod1654.useAnimatedStyle;
-  _mod1654;
+  const useAnimatedStyle = _mod1655.useAnimatedStyle;
+  _mod1655;
   if (scrollY == null) {
     scrollY = sharedValue;
   }
@@ -110,11 +110,11 @@ export default function GameProfileHeader(arg0) {
     }, items2),
     children: items6
   };
-  View = _modDef1654.View;
+  View = _modDef1655.View;
   if (tmp14) {
     const obj4 = { source: obj5, style: tmp.artHeroImage };
     obj5 = { uri: tmp11 };
-    tmp14 = metroRequire(tmp10(5730), obj4);
+    tmp14 = metroRequire(tmp10(5731), obj4);
   }
   items4 = [tmp14, ];
   const obj6 = { colors: items5, style: tmp.artHeroGradient };
@@ -137,7 +137,7 @@ export default function GameProfileHeader(arg0) {
   items9 = [, ];
   const obj12 = { style: tmp.titleRow, children: items10 };
   ({ textShadow: arr11[0], title: arr11[1] } = tmp);
-  items10 = [metroRequire(tmp2(5634).Text, obj13), ];
+  items10 = [metroRequire(tmp2(5635).Text, obj13), ];
   let tmp16Result3 = game.id === hasOwnProperty;
   if (tmp16Result3) {
     const obj14 = { source: AssetRegistryDefault, style: tmp.wavingWumpus, accessible: false, importantForAccessibility: "no" };
@@ -151,7 +151,7 @@ export default function GameProfileHeader(arg0) {
     tmp16Result4 = null;
     if ("" !== joined) {
       const obj15 = { variant: "body-md/normal", color: "text-overlay-light", lineClamp: 2, style: tmp.textShadow, children: joined };
-      tmp16Result4 = tmp16(tmp2(5634).Text, obj15);
+      tmp16Result4 = tmp16(tmp2(5635).Text, obj15);
     }
   }
   items8[2] = tmp16Result4;

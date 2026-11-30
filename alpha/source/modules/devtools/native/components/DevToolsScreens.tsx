@@ -1,13 +1,13 @@
 // Module ID: 17220
 // Function ID: 17221
 // Name: DevToolsScreens
-// Dependencies: [19, 21, 7002, 17221, 14085, 17222, 17223, 12399, 9045, 17225, 17226, 12418, 17227, 12436, 17253, 16888, 17254, 17255, 17259, 14264, 17262, 5745, 17297, 12123, 17300, 8800, 17305, 11497, 17306, 12606, 17333, 17357, 9625, 17363, 16978, 17365, 12279, 17367, 13111, 17368, 17369, 17371, 17233, 17372, 5739, 17379, 10377, 17380, 17381, 17382, 2]
+// Dependencies: [19, 21, 7003, 17221, 14085, 17222, 17223, 12399, 9045, 17225, 17226, 12418, 17227, 12436, 17253, 16888, 17254, 17255, 17259, 14264, 17262, 5746, 17297, 12123, 17300, 8800, 17305, 11497, 17306, 12606, 17333, 17357, 9625, 17363, 16978, 17365, 12279, 17367, 13111, 17368, 17369, 17371, 17233, 17372, 5740, 17379, 10377, 17380, 17381, 17382, 2]
 
 // Module 17220 (DevToolsScreens)
 import Fragment from "Fragment" /* 21 */;
-import LinkIcon from "LinkIcon" /* 5739 */;
-import DownloadIcon from "DownloadIcon" /* 5745 */;
-import ClipboardListIcon from "ClipboardListIcon" /* 7002 */;
+import LinkIcon from "LinkIcon" /* 5740 */;
+import DownloadIcon from "DownloadIcon" /* 5746 */;
+import ClipboardListIcon from "ClipboardListIcon" /* 7003 */;
 import TrophyIcon from "TrophyIcon" /* 8800 */;
 import PaperIcon from "PaperIcon" /* 9045 */;
 import PencilIcon from "PencilIcon" /* 9625 */;

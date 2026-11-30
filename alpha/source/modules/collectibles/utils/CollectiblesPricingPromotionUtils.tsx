@@ -1,14 +1,14 @@
 // Module ID: 11252
 // Function ID: 11253
 // Name: CollectiblesPricingPromotionUtils
-// Dependencies: [7594, 11128, 1387, 1071, 6322, 11253, 11255, 11254, 504, 2174, 2]
+// Dependencies: [7595, 11128, 1388, 1071, 6323, 11253, 11255, 11254, 504, 2175, 2]
 // Exports: getPricingPromotionForCollectiblesProduct, useCollectiblesPricingPromotionForProduct
 
 // Module 11252 (CollectiblesPricingPromotionUtils)
 import Constants from "Constants" /* 1071 */;
-import SKUPricesStore from "SKUPricesStore" /* 7594 */;
+import SKUPricesStore from "SKUPricesStore" /* 7595 */;
 import StorefrontPromotionStore from "StorefrontPromotionStore" /* 11128 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let closure_6 = Constants.COLLECTIBLES_APPLICATION_ID;

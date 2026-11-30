@@ -1,21 +1,21 @@
 // Module ID: 12037
 // Function ID: 12038
 // Name: openStaticChannelRoute
-// Dependencies: [4955, 4949, 4914, 4899, 1071, 7456, 7452, 6130, 12038, 2120, 7604, 5257, 12052, 12061, 1255, 2]
+// Dependencies: [4956, 4950, 4915, 4900, 1071, 7457, 7453, 6131, 12038, 2121, 7605, 5258, 12052, 12061, 1256, 2]
 // Exports: default
 
 // Module 12037 (openStaticChannelRoute)
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ChannelConstants from "ChannelConstants" /* 4899 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7452 */;
-import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7456 */;
-import safeTransitionToDefault from "safeTransitionTo" /* 7604 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildRoleStore from "GuildRoleStore" /* 4949 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7453 */;
+import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7457 */;
+import safeTransitionToDefault from "safeTransitionTo" /* 7605 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

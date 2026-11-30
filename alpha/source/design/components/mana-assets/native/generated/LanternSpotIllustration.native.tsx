@@ -1,12 +1,12 @@
 // Module ID: 19849
 // Function ID: 19850
 // Name: LanternSpotIllustration
-// Dependencies: [19, 21, 19850, 19851, 19852, 7261, 5730, 2]
+// Dependencies: [19, 21, 19850, 19851, 19852, 7262, 5731, 2]
 // Exports: LanternSpotIllustration
 
 // Module 19849 (LanternSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef19850 from "module_19850" /* 19850 */;
 import _modDef19851 from "module_19851" /* 19851 */;
 import _modDef19852 from "module_19852" /* 19852 */;

@@ -1,12 +1,12 @@
 // Module ID: 19708
 // Function ID: 19709
 // Name: PastVcActivityMessagesExperiment
-// Dependencies: [5661, 6044, 2]
+// Dependencies: [5662, 6045, 2]
 // Exports: isPastVcActivityMessagesEnabled, useIsPastVcActivityMessagesEnabled
 
 // Module 19708 (PastVcActivityMessagesExperiment)
-import ExperimentConstants from "ExperimentConstants" /* 5661 */;
-import createExperiment from "module_6044" /* 6044 */;
+import ExperimentConstants from "ExperimentConstants" /* 5662 */;
+import createExperiment from "module_6045" /* 6045 */;
 import size from "module_2" /* 2 */;
 
 let items;

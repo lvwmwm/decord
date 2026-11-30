@@ -1,18 +1,18 @@
 // Module ID: 17818
 // Function ID: 17819
 // Name: HappeningNowCardActivity
-// Dependencies: [19, 17, 4897, 1387, 16922, 1071, 1082, 21, 17819, 17820, 5043, 575, 6379, 504, 7515, 6015, 1256, 12307, 2120, 6133, 17814, 6807, 17821, 16923, 17815, 1186, 17824, 11379, 17825, 10311, 14908, 8784, 7163, 7756, 1112, 5040, 1379, 10576, 5730, 17816, 17827, 10579, 7651, 17829, 9513, 2]
+// Dependencies: [19, 17, 4898, 1388, 16922, 1071, 1082, 21, 17819, 17820, 5044, 575, 6380, 504, 7516, 6016, 1257, 12307, 2121, 6134, 17814, 6808, 17821, 16923, 17815, 1187, 17824, 11379, 17825, 10311, 14908, 8784, 7164, 7757, 1112, 5041, 1380, 10576, 5731, 17816, 17827, 10579, 7652, 17829, 9513, 2]
 
 // Module 17818 (HappeningNowCardActivity)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
-import native from "native" /* 1186 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import ActivityTypes from "ActivityTypes" /* 6015 */;
+import native from "native" /* 1187 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import ActivityTypes from "ActivityTypes" /* 6016 */;
 import StreamPreviewDefault from "StreamPreview" /* 10576 */;
 import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 10579 */;
 import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 11379 */;
@@ -23,11 +23,11 @@ import AssetRegistryDefault2 from "AssetRegistry" /* 17820 */;
 import HappeningNowAvatarStack2 from "HappeningNowAvatarStack" /* 17827 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import StageInstanceStore from "StageInstanceStore" /* 4897 */;
-import UserStore from "UserStore" /* 1387 */;
+import StageInstanceStore from "StageInstanceStore" /* 4898 */;
+import UserStore from "UserStore" /* 1388 */;
 import HappeningNowConstants from "HappeningNowConstants" /* 16922 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -48,7 +48,7 @@ let obj5;
 let size;
 let tmp;
 let unpackModuleId;
-const ColorUtils = tmp(5040);
+const ColorUtils = tmp(5041);
 function IconOrPreview(arg0) {
   let activity;
   let b;
@@ -370,7 +370,7 @@ const memoResult = react.memo(function ActivityCard(userId) {
       const promise2 = asyncRequire(12307, dependencyMap.paths);
       promise2.then((result) => result.default(channelId.channelId, true));
     } else {
-      const promise = asyncRequire(6133, dependencyMap.paths);
+      const promise = asyncRequire(6134, dependencyMap.paths);
       promise.then((result) => {
         const obj = { userId, localUser, sourceAnalyticsLocations };
         return result.default(obj);

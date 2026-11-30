@@ -1,25 +1,25 @@
 // Module ID: 19855
 // Function ID: 19856
 // Name: NotificationsManager
-// Dependencies: [5, 4977, 502, 4892, 6167, 13390, 1071, 7872, 13391, 5257, 19856, 2120, 1264, 2169, 7879, 13393, 10605, 1256, 1379, 7475, 17112, 1091, 2]
+// Dependencies: [5, 4978, 502, 4893, 6168, 13390, 1071, 7873, 13391, 5258, 19856, 2121, 1265, 2170, 7880, 13393, 10605, 1257, 1380, 7476, 17112, 1091, 2]
 
 // Module 19855 (NotificationsManager)
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1264 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import _modDef2169 from "module_2169" /* 2169 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 7872 */;
-import react_nativeDefault from "react-native" /* 7879 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
+import react_nativeDefault from "react-native" /* 7880 */;
 import PushNotificationPermissionStore2 from "PushNotificationPermissionStore" /* 13390 */;
 import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13393 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 4977 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 4978 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
 import Constants from "Constants" /* 1071 */;
 import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13391 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 const PushNotificationPermissionStore = PushNotificationPermissionStore2;
@@ -36,7 +36,7 @@ function haveNotSeenPromptSince(arg0, arg1) {
   if (!tmp2) {
     let tmp4;
     if (items.includes(arg0)) {
-      obj = _modDef2169();
+      obj = _modDef2170();
       tmp4 = obj.diff(tmp, "days") >= 1;
     }
     tmp2 = tmp4;

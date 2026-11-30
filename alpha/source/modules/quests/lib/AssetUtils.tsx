@@ -1,14 +1,14 @@
 // Module ID: 9905
 // Function ID: 9906
 // Name: AssetUtils
-// Dependencies: [6871, 1071, 9906, 9907, 9908, 9909, 9910, 8372, 9917, 9918, 6879, 1380, 2023, 2]
+// Dependencies: [6872, 1071, 9906, 9907, 9908, 9909, 9910, 8373, 9917, 9918, 6880, 1381, 2024, 2]
 // Exports: buildUrl, getDevicePixelScaledDimensions, getQuestAsset, getScaledFirstFrameImageUrl, getScaledImageUrl, resolveAdCreativeCdnUrl, resolveOptionalAdCreativeCdnUrl
 
 // Module 9905 (AssetUtils)
-import URLUtilsDefault from "URLUtils" /* 1380 */;
-import react_nativeDefault from "react-native" /* 2023 */;
-import FirstPartyQuestTaskTypes2 from "FirstPartyQuestTaskTypes" /* 6879 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 8372 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
+import react_nativeDefault from "react-native" /* 2024 */;
+import FirstPartyQuestTaskTypes2 from "FirstPartyQuestTaskTypes" /* 6880 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 8373 */;
 import _modDef9906 from "module_9906" /* 9906 */;
 import _modDef9907 from "module_9907" /* 9907 */;
 import _modDef9908 from "module_9908" /* 9908 */;
@@ -16,7 +16,7 @@ import _modDef9909 from "module_9909" /* 9909 */;
 import QuestRewardUtils from "QuestRewardUtils" /* 9910 */;
 import _modDef9917 from "module_9917" /* 9917 */;
 import _modDef9918 from "module_9918" /* 9918 */;
-import QuestConstants from "QuestConstants" /* 6871 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 

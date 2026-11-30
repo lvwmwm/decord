@@ -1,11 +1,11 @@
 // Module ID: 10761
 // Function ID: 10762
 // Name: markChannelUnread
-// Dependencies: [6932, 10762, 504, 2]
+// Dependencies: [6933, 10762, 504, 2]
 // Exports: default, useCanMarkChannelUnread
 
 // Module 10761 (markChannelUnread)
-import ReadStateStore2 from "ReadStateStore" /* 6932 */;
+import ReadStateStore2 from "ReadStateStore" /* 6933 */;
 import markUnreadDefault from "markUnread" /* 10762 */;
 import size from "module_2" /* 2 */;
 

@@ -1,20 +1,20 @@
 // Module ID: 13416
 // Function ID: 13417
 // Name: ChatInputCharCounter
-// Dependencies: [32, 19, 1387, 1071, 1389, 21, 5043, 575, 504, 2174, 9641, 9587, 5725, 1112, 6152, 5634, 9638, 2]
+// Dependencies: [32, 19, 1388, 1071, 1390, 21, 5044, 575, 504, 2175, 9641, 9587, 5726, 1112, 6153, 5635, 9638, 2]
 
 // Module 13416 (ChatInputCharCounter)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9587 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -105,10 +105,10 @@ class ChatCounter {
       const tmp19 = closure_10;
       let obj2 = { onPress: callback, style: items2, children: items3 };
       items2 = [tmp.container, style];
-      const PressableOpacity3 = tmp2(6152).PressableOpacity;
+      const PressableOpacity3 = tmp2(6153).PressableOpacity;
       let obj3 = { color: "text-feedback-critical", lineClamp: 1, variant: "footnote/semibold", children: "-" + first };
       const _HermesInternal = HermesInternal;
-      const Text = tmp2(5634).Text;
+      const Text = tmp2(5635).Text;
       items3 = [closure_9(Text, obj3), ];
       let tmp20Result = null;
       const tmp20 = closure_9;
@@ -120,9 +120,9 @@ class ChatCounter {
     } else if (first >= -result) {
       let obj4 = { onPress: callback, style: items4, children: items5 };
       items4 = [tmp.container, style];
-      const PressableOpacity2 = tmp2(6152).PressableOpacity;
+      const PressableOpacity2 = tmp2(6153).PressableOpacity;
       let obj5 = { color: "text-default", lineClamp: 1, variant: "footnote/semibold", children: -first };
-      items5 = [closure_9(tmp2(5634).Text, obj5), ];
+      items5 = [closure_9(tmp2(5635).Text, obj5), ];
       let tmp17Result = null;
       const tmp16 = closure_10;
       const tmp17 = closure_9;
@@ -136,7 +136,7 @@ class ChatCounter {
       if (tmp11) {
         let obj6 = { onPress: callback, style: items6, children: closure_9(tmp2(9638).NitroWheelIcon, { size: "xs", color: "icon-muted" }) };
         items6 = [tmp.container, style];
-        const PressableOpacity = tmp2(6152).PressableOpacity;
+        const PressableOpacity = tmp2(6153).PressableOpacity;
         tmp16Result = closure_9(PressableOpacity, obj6);
       }
     }

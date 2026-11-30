@@ -1,12 +1,12 @@
 // Module ID: 13011
 // Function ID: 13012
 // Name: useActivityShelfItems
-// Dependencies: [19, 5686, 504, 13012, 13013, 13014, 2]
+// Dependencies: [19, 5687, 504, 13012, 13013, 13014, 2]
 // Exports: default
 
 // Module 13011 (useActivityShelfItems)
 import react from "react" /* 19 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5686 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5687 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, set;

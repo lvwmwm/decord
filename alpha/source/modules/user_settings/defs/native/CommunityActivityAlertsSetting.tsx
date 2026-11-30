@@ -1,13 +1,13 @@
 // Module ID: 17135
 // Function ID: 17136
 // Name: CommunityActivityAlertsSetting
-// Dependencies: [10597, 9556, 1071, 504, 1112, 11972, 17136, 3207, 17117, 2]
+// Dependencies: [10597, 9556, 1071, 504, 1112, 11972, 17136, 3208, 17117, 2]
 
 // Module 17135 (CommunityActivityAlertsSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import _modDef3207 from "module_3207" /* 3207 */;
+import _modDef3208 from "module_3208" /* 3208 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import MobileNotifSettings from "MobileNotifSettings" /* 17117 */;
 import GuildIncidentsStore from "GuildIncidentsStore" /* 10597 */;
@@ -48,11 +48,11 @@ const createRoute = SettingBuilders.createRoute;
 const obj2 = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3207.GI8o2C);
+    return intl.string(_modDef3208.GI8o2C);
   },
   useDescription() {
     const intl = intl2.intl;
-    return intl.string(_modDef3207["5g09KR"]);
+    return intl.string(_modDef3208["5g09KR"]);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_SERVERS
 };

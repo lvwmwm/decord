@@ -1,18 +1,18 @@
 // Module ID: 16628
 // Function ID: 16629
 // Name: HexagonCampaignThemeLegal
-// Dependencies: [19, 17, 5068, 21, 5043, 575, 5634, 1112, 4663, 16102, 16629, 2]
+// Dependencies: [19, 17, 5069, 21, 5044, 575, 5635, 1112, 4664, 16102, 16629, 2]
 // Exports: default
 
 // Module 16628 (HexagonCampaignThemeLegal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4663 from "module_4663" /* 4663 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import _modDef4664 from "module_4664" /* 4664 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import react from "react" /* 19 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5068 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5069 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -49,8 +49,8 @@ export default function HexagonCampaignThemeLegal(animatedStyles) {
   let tmp2 = null != animatedStyles;
   dependencyMap = tmp2;
   let tmp5 = dependencyMap;
-  let obj = { animated: tmp2, variant: "body-xs/medium", color: str, style: items, children: intl.format(_modDef4663.y2YmJv, obj2) };
-  let Text = animatedStyles(5634).Text;
+  let obj = { animated: tmp2, variant: "body-xs/medium", color: str, style: items, children: intl.format(_modDef4664.y2YmJv, obj2) };
+  let Text = animatedStyles(5635).Text;
   let headerSecondary;
   if (animatedStyles != null) {
     headerSecondary = animatedStyles.headerSecondary;

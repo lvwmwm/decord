@@ -1,13 +1,13 @@
 // Module ID: 17508
 // Function ID: 17509
 // Name: useCollectiblesShopDeepLinkProps
-// Dependencies: [19, 6311, 6354, 504, 6322, 2]
+// Dependencies: [19, 6312, 6355, 504, 6323, 2]
 // Exports: useCollectiblesShopDeepLinkProps
 
 // Module 17508 (useCollectiblesShopDeepLinkProps)
 import react from "react" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6311 */;
-import CollectiblesShopStore from "CollectiblesShopStore" /* 6354 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6312 */;
+import CollectiblesShopStore from "CollectiblesShopStore" /* 6355 */;
 import size from "module_2" /* 2 */;
 
 const useMemo = react.useMemo;

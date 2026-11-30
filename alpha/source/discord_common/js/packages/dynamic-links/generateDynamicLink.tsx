@@ -1,12 +1,12 @@
 // Module ID: 14717
 // Function ID: 14718
 // Name: generateDynamicLink
-// Dependencies: [109, 32, 1355, 1269, 14718, 2]
+// Dependencies: [109, 32, 1356, 1270, 14718, 2]
 // Exports: default, generateAttemptId, parseDynamicLink
 
 // Module 14717 (generateDynamicLink)
-import v1 from "v1" /* 1269 */;
-import _modDef1355 from "module_1355" /* 1355 */;
+import v1 from "v1" /* 1270 */;
+import _modDef1356 from "module_1356" /* 1356 */;
 import getDescriptionDefault from "getDescription" /* 14718 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -39,7 +39,7 @@ export default function generateDynamicLink(arg0, arg1) {
   const encodeURIComponentResult1 = encodeURIComponent("discord://app/open#" + str.toString());
   const encodeURIComponentResult2 = encodeURIComponent(getDescriptionDefault());
   const regExp = new RegExp("(" + items.join("|") + ")", "ig");
-  const tmp9 = _modDef1355;
+  const tmp9 = _modDef1356;
   let match;
   if (tmp9 != null) {
     if (tmp9.ua != null) {
@@ -47,13 +47,13 @@ export default function generateDynamicLink(arg0, arg1) {
     }
   }
   const tmp12 = null != match;
-  const tmp5Result = _modDef1355;
+  const tmp5Result = _modDef1356;
   let name;
   if (tmp5Result != null) {
     name = tmp5Result.name;
   }
   const tmp15 = "Safari" === name && !tmp12;
-  const tmp5Result2 = _modDef1355;
+  const tmp5Result2 = _modDef1356;
   let family;
   if (tmp5Result2 != null) {
     const os = tmp5Result2.os;

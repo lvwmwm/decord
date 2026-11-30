@@ -1,7 +1,7 @@
 // Module ID: 16655
 // Function ID: 16656
 // Name: OrbsArcadeRewardsSheet
-// Dependencies: [19, 16643, 21, 5043, 575, 504, 7546, 7507, 1112, 6115, 16656, 16663, 16653, 16644, 2]
+// Dependencies: [19, 16643, 21, 5044, 575, 504, 7547, 7508, 1112, 6116, 16656, 16663, 16653, 16644, 2]
 // Exports: default
 
 // Module 16655 (OrbsArcadeRewardsSheet)
@@ -11,7 +11,7 @@ import OrbsArcadeSheetActionsDefault from "OrbsArcadeSheetActions" /* 16663 */;
 import react from "react" /* 19 */;
 import OrbsArcadeStore from "OrbsArcadeStore" /* 16643 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -49,8 +49,8 @@ export default function OrbsArcadeRewardsSheet(gameId) {
   const stateFromStores2 = obj3.useStateFromStores(items4, () => OrbsArcadeStore.getAllTimeHighScore(gameId), items5);
   let tmp8Result = null;
   if (null != stateFromStores) {
-    const ActionSheet = tmp2(7546).ActionSheet;
-    const BottomSheetTitleHeader = tmp2(7507).BottomSheetTitleHeader;
+    const ActionSheet = tmp2(7547).ActionSheet;
+    const BottomSheetTitleHeader = tmp2(7508).BottomSheetTitleHeader;
     const intl = tmp2(1112).intl;
     const formatToPlainString = intl.formatToPlainString;
     let str = stateFromStores.name;
@@ -67,7 +67,7 @@ export default function OrbsArcadeRewardsSheet(gameId) {
       formatToPlainStringResult = intl2.formatToPlainString(tmp2(1112).t.bzMn46, obj6);
     }
     const obj7 = { header: closure_4(BottomSheetTitleHeader, obj4), children: closure_5(Stack, obj10) };
-    Stack = tmp2(6115).Stack;
+    Stack = tmp2(6116).Stack;
     const obj8 = { game: stateFromStores, gameState: stateFromStores1 };
     const items6 = [closure_4(OrbsArcadeRewardChainDefault, obj8), ];
     const obj9 = { game: stateFromStores, sheetKey: "OrbsArcadeRewardsSheet", location: gameId(16653).OrbsArcadeCtaLocation.REWARDS_SHEET, surface, primaryAction: result ? OrbsArcadeSheetPrimaryAction.CLAIM : OrbsArcadeSheetPrimaryAction.PLAY, secondaryAction: result1 ? OrbsArcadeSheetSecondaryAction.CLOSE : OrbsArcadeSheetSecondaryAction.HOW_TO_PLAY, style: tmp.actionsContainer };

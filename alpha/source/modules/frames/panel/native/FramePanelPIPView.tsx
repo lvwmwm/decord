@@ -1,7 +1,7 @@
 // Module ID: 19451
 // Function ID: 19452
 // Name: FramePanelPIPView
-// Dependencies: [19, 6936, 6937, 19279, 21, 504, 19428, 19449, 18638, 15964, 2]
+// Dependencies: [19, 6937, 6938, 19279, 21, 504, 19428, 19449, 18638, 15964, 2]
 
 // Module 19451 (FramePanelPIPView)
 import Fragment from "Fragment" /* 21 */;
@@ -9,8 +9,8 @@ import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19279
 import ActivityPanelPIPView from "ActivityPanelPIPView" /* 19428 */;
 import FramePanelStateContextDefault from "FramePanelStateContext" /* 19449 */;
 import react_mod from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 6936 */;
-import FramesConstants from "FramesConstants" /* 6937 */;
+import FramesStore from "FramesStore" /* 6937 */;
+import FramesConstants from "FramesConstants" /* 6938 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

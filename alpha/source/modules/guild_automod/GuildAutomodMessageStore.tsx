@@ -1,18 +1,18 @@
-// Module ID: 8230
-// Function ID: 8231
+// Module ID: 8231
+// Function ID: 8232
 // Name: GuildAutomodMessageStore
-// Dependencies: [4892, 6391, 1071, 6790, 8231, 6393, 8232, 11, 504, 572, 2]
+// Dependencies: [4893, 6392, 1071, 6791, 8232, 6394, 8233, 11, 504, 572, 2]
 
-// Module 8230 (GuildAutomodMessageStore)
+// Module 8231 (GuildAutomodMessageStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6393 */;
-import MessageQueue from "MessageQueue" /* 6790 */;
-import AutomodErrorUtils from "AutomodErrorUtils" /* 8231 */;
-import AutomodMessageUtils from "AutomodMessageUtils" /* 8232 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MessageStore from "MessageStore" /* 6391 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6394 */;
+import MessageQueue from "MessageQueue" /* 6791 */;
+import AutomodErrorUtils from "AutomodErrorUtils" /* 8232 */;
+import AutomodMessageUtils from "AutomodMessageUtils" /* 8233 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -150,7 +150,7 @@ let obj = {
       let result = obj2.isAutomodMessageRecord(messageRecord);
       const tmp = require;
       if (result) {
-        const tmpResult = tmp(8232);
+        const tmpResult = tmp(8233);
         let flag = tmpResult.isAutomodNotification(messageRecord);
         if (flag) {
           lastIncidentAlertMessage[guildId] = messageRecord.id;

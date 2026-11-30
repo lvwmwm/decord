@@ -1,7 +1,7 @@
 // Module ID: 19241
 // Function ID: 19242
 // Name: MessageRequestsNavigator
-// Dependencies: [19, 21, 9048, 5043, 575, 7355, 8250, 19133, 9005, 1112, 11420, 19242, 19261, 19262, 2]
+// Dependencies: [19, 21, 9048, 5044, 575, 7356, 8251, 19133, 9005, 1112, 11420, 19242, 19261, 19262, 2]
 // Exports: default
 
 // Module 19241 (MessageRequestsNavigator)
@@ -12,7 +12,7 @@ import AppFrameContainerDefault from "AppFrameContainer" /* 19133 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import NativeStackView from "NativeStackView" /* 9048 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

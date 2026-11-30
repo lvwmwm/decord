@@ -1,9 +1,9 @@
-// Module ID: 7685
-// Function ID: 7686
+// Module ID: 7686
+// Function ID: 7687
 // Name: FrameLaunchTimingTypes
 // Dependencies: [2]
 
-// Module 7685 (FrameLaunchTimingTypes)
+// Module 7686 (FrameLaunchTimingTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/timing/FrameLaunchTimingTypes.tsx");

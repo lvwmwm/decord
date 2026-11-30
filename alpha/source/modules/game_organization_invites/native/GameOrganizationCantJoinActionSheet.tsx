@@ -1,23 +1,23 @@
 // Module ID: 12339
 // Function ID: 12340
 // Name: GameOrganizationCantJoinActionSheet
-// Dependencies: [19, 4914, 11927, 21, 5257, 12340, 504, 8601, 2651, 10749, 7507, 1112, 5641, 2]
+// Dependencies: [19, 4915, 11927, 21, 5258, 12340, 504, 8602, 2652, 10749, 7508, 1112, 5642, 2]
 // Exports: default
 
 // Module 12339 (GameOrganizationCantJoinActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import transitionToGuild from "transitionToGuild" /* 8601 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import transitionToGuild from "transitionToGuild" /* 8602 */;
 import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12340 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11927 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
 let metroRequire;
 let tmp;
-const _modDef2651 = tmp(2651);
+const _modDef2652 = tmp(2652);
 function hideSheet() {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet(hasOwnProperty);
@@ -55,23 +55,23 @@ export default function GameOrganizationCantJoinActionSheet(arg0) {
       str = "other";
     }
     if (reason === constants.NO_CHARACTERS) {
-      lXyJMS = _modDef2651.lXyJMS;
+      lXyJMS = _modDef2652.lXyJMS;
     } else {
-      lXyJMS = _modDef2651["IIR/NZ"];
+      lXyJMS = _modDef2652["IIR/NZ"];
     }
     const PromoSheet = tmp5(10749).PromoSheet;
     const intl = tmp5(1112).intl;
     const obj3 = { displayNoun: str };
     const intl2 = tmp5(1112).intl;
     const obj4 = { displayNoun: str, guildName: tmp3.linkedGuild.name };
-    const Button = tmp5(5641).Button;
+    const Button = tmp5(5642).Button;
     if (stateFromStores) {
-      const obj5 = { text: intl4.string(_modDef2651.H1wMHV), size: "lg", onPress: tmp7 };
+      const obj5 = { text: intl4.string(_modDef2652.H1wMHV), size: "lg", onPress: tmp7 };
       intl4 = tmp5(1112).intl;
     } else {
       ({ text: intl3.string(guildId(1112).t.cpT0Cq), variant: "secondary", size: "lg", onPress: hideSheet });
       intl3 = tmp5(1112).intl;
     }
-    return <PromoSheet header={null} title={intl.formatToPlainString(_modDef2651.DinVUQ, obj3)} description={intl2.formatToPlainString(lXyJMS, obj4)} actions={null} />;
+    return <PromoSheet header={null} title={intl.formatToPlainString(_modDef2652.DinVUQ, obj3)} description={intl2.formatToPlainString(lXyJMS, obj4)} actions={null} />;
   }
 };

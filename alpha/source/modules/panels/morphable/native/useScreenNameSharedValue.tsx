@@ -1,7 +1,7 @@
 // Module ID: 19413
 // Function ID: 19414
 // Name: useScreenNameSharedValue
-// Dependencies: [19, 5220, 1654, 2]
+// Dependencies: [19, 5221, 1655, 2]
 // Exports: default
 
 // Module 19413 (useScreenNameSharedValue)
@@ -16,11 +16,11 @@ let result = size.fileFinishedImporting("modules/panels/morphable/native/useScre
 export default function useScreenNameSharedValue() {
   let sharedValue;
   let tmp3;
-  let obj = sharedValue(5220);
+  let obj = sharedValue(5221);
   let rootNavigationRef = obj.getRootNavigationRef();
   let isReadyResult;
-  const useSharedValue = sharedValue(1654).useSharedValue;
-  sharedValue(1654);
+  const useSharedValue = sharedValue(1655).useSharedValue;
+  sharedValue(1655);
   if (rootNavigationRef != null) {
     isReadyResult = rootNavigationRef.isReady();
   }

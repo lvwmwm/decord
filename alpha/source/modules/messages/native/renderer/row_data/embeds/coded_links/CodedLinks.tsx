@@ -1,15 +1,15 @@
 // Module ID: 14500
 // Function ID: 14501
 // Name: CodedLinks
-// Dependencies: [32, 4976, 4914, 1387, 8354, 12943, 5765, 14501, 14506, 14520, 14522, 14514, 14524, 14517, 11985, 12393, 5786, 14525, 14528, 14529, 14531, 14532, 5787, 12100, 14533, 1255, 2]
+// Dependencies: [32, 4977, 4915, 1388, 8355, 12943, 5766, 14501, 14506, 14520, 14522, 14514, 14524, 14517, 11985, 12393, 5787, 14525, 14528, 14529, 14531, 14532, 5788, 12100, 14533, 1256, 2]
 // Exports: createCodedLinkEmbeds
 
 // Module 14500 (CodedLinks)
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import CodedLink from "CodedLink" /* 5765 */;
-import storefrontCodedLink from "storefrontCodedLink" /* 5786 */;
-import conjureProjectLink from "conjureProjectLink" /* 5787 */;
-import ApplicationCodedLink from "ApplicationCodedLink" /* 8354 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import CodedLink from "CodedLink" /* 5766 */;
+import storefrontCodedLink from "storefrontCodedLink" /* 5787 */;
+import conjureProjectLink from "conjureProjectLink" /* 5788 */;
+import ApplicationCodedLink from "ApplicationCodedLink" /* 8355 */;
 import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 11985 */;
 import LinkedGameOrgInvitesExperiment from "LinkedGameOrgInvitesExperiment" /* 12100 */;
 import ExperimentEmbed from "ExperimentEmbed" /* 12393 */;
@@ -28,9 +28,9 @@ import UserProfileEmbed from "UserProfileEmbed" /* 14531 */;
 import createConjureProjectLinkEmbedDefault from "createConjureProjectLinkEmbed" /* 14532 */;
 import GameOrganizationInviteEmbed from "GameOrganizationInviteEmbed" /* 14533 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import LurkingStore from "LurkingStore" /* 4976 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import UserStore from "UserStore" /* 1387 */;
+import LurkingStore from "LurkingStore" /* 4977 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/CodedLinks.tsx");

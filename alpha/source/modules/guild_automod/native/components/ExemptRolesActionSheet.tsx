@@ -1,15 +1,15 @@
 // Module ID: 19981
 // Function ID: 19982
 // Name: ExemptRolesActionSheet
-// Dependencies: [19, 4950, 4949, 21, 12499, 504, 19982, 1112, 2]
+// Dependencies: [19, 4951, 4950, 21, 12499, 504, 19982, 1112, 2]
 // Exports: default
 
 // Module 19981 (ExemptRolesActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 4950 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 4951 */;
 import RoleNameDefault from "RoleName" /* 12499 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 4949 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
 import size from "module_2" /* 2 */;
 
 function renderRoleName(role) {

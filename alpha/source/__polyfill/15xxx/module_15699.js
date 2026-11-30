@@ -1,12 +1,12 @@
 // Module ID: 15699
 // Function ID: 15700
-// Dependencies: [1158]
+// Dependencies: [1159]
 // Exports: isMissingLocaleDataError
 
 // Module 15699
-import module_1158 from "module_1158" /* 1158 */;
+import module_1159 from "module_1159" /* 1159 */;
 
-module_1158.__extends(function MissingLocaleDataError() {
+module_1159.__extends(function MissingLocaleDataError() {
   const self = this;
   let applyResult = null !== Error;
   const obj = Error;

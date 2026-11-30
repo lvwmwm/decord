@@ -1,7 +1,7 @@
 // Module ID: 13239
 // Function ID: 13240
 // Name: ResourceChannelButtons
-// Dependencies: [32, 19, 17, 21, 5043, 575, 1502, 13240, 13241, 5641, 1186, 12070, 13242, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 575, 1503, 13240, 13241, 5642, 1187, 12070, 13242, 2]
 // Exports: default
 
 // Module 13239 (ResourceChannelButtons)
@@ -11,7 +11,7 @@ import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

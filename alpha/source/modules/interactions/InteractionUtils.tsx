@@ -1,20 +1,20 @@
 // Module ID: 8829
 // Function ID: 8830
 // Name: InteractionUtils
-// Dependencies: [5, 502, 8244, 1071, 11, 8114, 8830, 6400, 1285, 2118, 8245, 8831, 572, 6401, 2, 6398]
+// Dependencies: [5, 502, 8245, 1071, 11, 8115, 8830, 6401, 1286, 2119, 8246, 8831, 572, 6402, 2, 6399]
 // Exports: canRetryInteractionData, executeMessageComponentInteraction, getInteractionInitialResponseDeadlineTimestamp, getInteractionStatusViewState, getInteractionTimeoutTimestamp
 
 // Module 8829 (InteractionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Server from "Server" /* 2118 */;
-import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6398 */;
-import InteractionTypes from "InteractionTypes" /* 6400 */;
+import Server from "Server" /* 2119 */;
+import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6399 */;
+import InteractionTypes from "InteractionTypes" /* 6401 */;
 import InteractionActionCreators from "InteractionActionCreators" /* 8830 */;
 import _slicedToArray from "_slicedToArray" /* 8831 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import InteractionStore from "InteractionStore" /* 8244 */;
+import InteractionStore from "InteractionStore" /* 8245 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -378,7 +378,7 @@ export function canRetryInteractionData(interactionData) {
           } else {
             tmp4 = options1;
             items = options1;
-            if (options1[0].type !== tmp7(2118).ApplicationCommandOptionType.SUB_COMMAND) {
+            if (options1[0].type !== tmp7(2119).ApplicationCommandOptionType.SUB_COMMAND) {
               break;
             }
           }

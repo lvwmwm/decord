@@ -1,21 +1,21 @@
 // Module ID: 12005
 // Function ID: 12006
 // Name: conjureProjectLinkCard
-// Dependencies: [109, 5044, 2165, 4892, 1387, 6934, 12004, 12006, 11465, 12007, 12010, 9080, 12011, 2]
+// Dependencies: [109, 5045, 2166, 4893, 1388, 6935, 12004, 12006, 11465, 12007, 12010, 9080, 12011, 2]
 // Exports: conjureProjectLinkCardKey
 
 // Module 12005 (conjureProjectLinkCard)
-import ConjureProjectStore2 from "ConjureProjectStore" /* 6934 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 6935 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 9080 */;
 import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12006 */;
 import conjureSharedProjectCoverTargetDefault from "conjureSharedProjectCoverTarget" /* 12007 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
 import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 12011 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
 import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12004 */;
 import size from "module_2" /* 2 */;
 

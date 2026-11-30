@@ -1,7 +1,7 @@
 // Module ID: 19364
 // Function ID: 19365
 // Name: LaunchPadPullTab
-// Dependencies: [19, 17, 11968, 12969, 21, 5043, 575, 18462, 1654, 13005, 19365, 5644, 1112, 19285, 15092, 2]
+// Dependencies: [19, 17, 11968, 12969, 21, 5044, 575, 18462, 1655, 13005, 19365, 5645, 1112, 19285, 15092, 2]
 
 // Module 19364 (LaunchPadPullTab)
 import react_native from "react-native" /* 17 */;
@@ -12,7 +12,7 @@ import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValu
 import useLaunchPadPullTabMinimizedDefault from "useLaunchPadPullTabMinimized" /* 19365 */;
 import react from "react" /* 19 */;
 import LaunchPadConstants from "LaunchPadConstants" /* 11968 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let LAUNCH_PAD_PULL_TAB_BORDER_RADIUS;
@@ -27,7 +27,7 @@ let obj3;
 let size;
 let tmp2;
 let unpackModuleId;
-const _modDef1654 = tmp2(1654);
+const _modDef1655 = tmp2(1655);
 const useAnimatedKeyboardHeightDefault = tmp2(18462);
 const showLaunchPadDefault = tmp2(19285);
 const Pressable = react_native.Pressable;
@@ -88,18 +88,18 @@ const memoResult = react.memo(function LaunchPadPullTab(gestureState) {
   const backgroundColor2 = tmp.pullTabOpened.backgroundColor;
   const tmp5 = useLaunchPadPullTabMinimizedDefault({ launchPadSharedState, launchPadPullTabState });
   let items = [closure_17, tmp5, gestureState, closure_8, , , , , , , , , , , ];
-  const useAnimatedStyle = updaters(1654).useAnimatedStyle;
-  const tmp7 = updaters(1654);
-  items[4] = updaters(1654).interpolate;
+  const useAnimatedStyle = updaters(1655).useAnimatedStyle;
+  const tmp7 = updaters(1655);
+  items[4] = updaters(1655).interpolate;
   items[5] = launchPadSharedState;
   items[6] = tmp4;
   items[7] = launchPadPullTabState;
   items[8] = LAUNCH_PAD_PULL_TAB_BORDER_RADIUS;
-  items[9] = updaters(1654).interpolateColor;
+  items[9] = updaters(1655).interpolateColor;
   items[10] = closure_4;
   items[11] = backgroundColor;
   items[12] = backgroundColor2;
-  items[13] = updaters(5644).withSpring;
+  items[13] = updaters(5645).withSpring;
   items[14] = closure_11;
   let c0;
   let c1;
@@ -173,12 +173,12 @@ const memoResult = react.memo(function LaunchPadPullTab(gestureState) {
   LaunchPadPullTabTsx3.__initData = tmp9;
   const animatedStyle = useAnimatedStyle(LaunchPadPullTabTsx3);
   const tmp25 = useAnimatedKeyboardHeightDefault();
-  const tmp6Result = updaters(1654);
+  const tmp6Result = updaters(1655);
   const sharedValue = tmp6Result.useSharedValue(undefined);
   let items2 = [closure_15, tmp25];
   c0 = undefined;
   [tmp28, tmp29] = items2;
-  const tmp6Result2 = updaters(1654);
+  const tmp6Result2 = updaters(1655);
   class LaunchPadPullTabTsx1 {
     constructor() {
       return _undefined.get();
@@ -267,7 +267,7 @@ const memoResult = react.memo(function LaunchPadPullTab(gestureState) {
     onPress: showLaunchPadDefault,
     children: null
   };
-  const View = _modDef1654.View;
+  const View = _modDef1655.View;
   intl = tmp6(1112).intl;
   return <View style={items6}>{null}</View>;
 });

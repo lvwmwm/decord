@@ -1,17 +1,17 @@
 // Module ID: 16780
 // Function ID: 16781
 // Name: QuestEmbedPreview
-// Dependencies: [19, 4986, 1387, 1071, 21, 8224, 504, 5765, 9915, 16779, 1112, 9081, 2]
+// Dependencies: [19, 4987, 1388, 1071, 21, 8225, 504, 5766, 9915, 16779, 1112, 9081, 2]
 // Exports: QuestEmbedPreview
 
 // Module 16780 (QuestEmbedPreview)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import CodedLink from "CodedLink" /* 5765 */;
+import CodedLink from "CodedLink" /* 5766 */;
 import QuestCopyUtils from "QuestCopyUtils" /* 9915 */;
 import react from "react" /* 19 */;
-import MessageRecord from "MessageRecord" /* 4986 */;
-import UserStore from "UserStore" /* 1387 */;
+import MessageRecord from "MessageRecord" /* 4987 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const MessageTypes = Constants.MessageTypes;

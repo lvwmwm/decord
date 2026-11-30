@@ -1,13 +1,13 @@
 // Module ID: 18751
 // Function ID: 18752
 // Name: GoatIllocon
-// Dependencies: [19, 21, 18752, 18753, 18754, 7261, 5730, 2]
+// Dependencies: [19, 21, 18752, 18753, 18754, 7262, 5731, 2]
 // Exports: GoatIllocon
 
 // Module 18751 (GoatIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import react_native from "react-native" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef18752 from "module_18752" /* 18752 */;
 import _modDef18753 from "module_18753" /* 18753 */;
 import _modDef18754 from "module_18754" /* 18754 */;
@@ -43,6 +43,6 @@ export function GoatIllocon(size) {
   }, items);
   obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
   FastImageDefault;
-  obj2 = num(7261);
+  obj2 = num(7262);
   return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
 }

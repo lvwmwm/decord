@@ -1,13 +1,13 @@
 // Module ID: 9992
 // Function ID: 9993
 // Name: MobileQuestVideoWatchCtaCopy
-// Dependencies: [6871, 8390, 1112, 9993, 2]
+// Dependencies: [6872, 8391, 1112, 9993, 2]
 // Exports: getBountyWatchCtaText, getVideoQuestWatchCtaAccessibilityLabel, getVideoQuestWatchCtaText
 
 // Module 9992 (MobileQuestVideoWatchCtaCopy)
 import intl5 from "intl" /* 1112 */;
-import QuestConstants from "QuestConstants" /* 6871 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 8390 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 8391 */;
 import VQRemainingTimeTruncationExperimentDefault from "VQRemainingTimeTruncationExperiment" /* 9993 */;
 import size from "module_2" /* 2 */;
 

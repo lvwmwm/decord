@@ -1,13 +1,13 @@
 // Module ID: 9851
 // Function ID: 9852
 // Name: useTenureBadgeRequirementString
-// Dependencies: [1389, 9852, 6176, 1112, 2]
+// Dependencies: [1390, 9852, 6177, 1112, 2]
 // Exports: getTenureBadgeRequirementString, useTenureBadgeRequirementString
 
 // Module 9851 (useTenureBadgeRequirementString)
 import intl3 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 6176 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 6177 */;
 import useTenureBadging from "useTenureBadging" /* 9852 */;
 import size from "module_2" /* 2 */;
 

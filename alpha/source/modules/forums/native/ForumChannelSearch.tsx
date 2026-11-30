@@ -1,17 +1,17 @@
 // Module ID: 14089
 // Function ID: 14090
 // Name: ForumChannelSearch
-// Dependencies: [19, 17, 4892, 8120, 21, 5043, 1502, 11910, 9005, 5641, 1112, 9032, 504, 7406, 8116, 2]
+// Dependencies: [19, 17, 4893, 8121, 21, 5044, 1503, 11910, 9005, 5642, 1112, 9032, 504, 7407, 8117, 2]
 
 // Module 14089 (ForumChannelSearch)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import Tracking from "Tracking" /* 8116 */;
+import Tracking from "Tracking" /* 8117 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9032 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import ForumSearchStore from "ForumSearchStore" /* 8120 */;
-import createStyles from "createStyles" /* 5043 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import ForumSearchStore from "ForumSearchStore" /* 8121 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -114,7 +114,7 @@ const memoResult1 = react.memo(function SearchInput(channelId) {
             },
         grow: false
       };
-      SearchBar = tmp2(7406).SearchBar;
+      SearchBar = tmp2(7407).SearchBar;
       const tmp9 = View;
       if (null == placeholder) {
         const intl = tmp2(1112).intl;

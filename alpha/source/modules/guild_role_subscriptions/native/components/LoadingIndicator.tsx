@@ -1,14 +1,14 @@
 // Module ID: 16841
 // Function ID: 16842
 // Name: LoadingIndicator
-// Dependencies: [19, 17, 21, 5043, 2]
+// Dependencies: [19, 17, 21, 5044, 2]
 // Exports: default
 
 // Module 16841 (LoadingIndicator)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const ActivityIndicator = react_native.ActivityIndicator;

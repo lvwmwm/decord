@@ -1,13 +1,13 @@
 // Module ID: 19970
 // Function ID: 19971
 // Name: KeywordsRow
-// Dependencies: [19, 21, 6144, 5634, 1112, 5257, 19971, 2120, 2]
+// Dependencies: [19, 21, 6145, 5635, 1112, 5258, 19971, 2121, 2]
 // Exports: default
 
 // Module 19970 (KeywordsRow)
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -53,8 +53,8 @@ export default function KeywordsRow(label) {
       openLazy(tmp2, "AutomodKeywords", obj);
     }
   };
-  const TableRow = label(6144).TableRow;
-  Text = label(5634).Text;
+  const TableRow = label(6145).TableRow;
+  Text = label(5635).Text;
   if (keywords.length > 0) {
     const _String = String;
     StringResult = String(keywords.length);

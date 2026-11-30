@@ -1,14 +1,14 @@
 // Module ID: 16788
 // Function ID: 16789
 // Name: QuestDockGestureDetector
-// Dependencies: [19, 6871, 16695, 21, 16729, 16692, 16696, 11818, 16699, 16785, 1654, 16701, 16697, 5303, 16694, 1707, 5259, 2]
+// Dependencies: [19, 6872, 16695, 21, 16729, 16692, 16696, 11818, 16699, 16785, 1655, 16701, 16697, 5304, 16694, 1708, 5260, 2]
 
 // Module 16788 (QuestDockGestureDetector)
 import Fragment from "Fragment" /* 21 */;
-import _mod1707 from "module_1707" /* 1707 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
-import QuestConstants from "QuestConstants" /* 6871 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
 import QuestDockUtils from "QuestDockUtils" /* 16694 */;
 import react from "react" /* 19 */;
 import QuestDockConstants from "QuestDockConstants" /* 16695 */;
@@ -290,7 +290,7 @@ function useQuestDockSwipeGesture() {
     items4[17] = hasOwnProperty;
     items4[18] = gesture;
     items4[19] = questDockOffset;
-    items4[20] = _mod1707.scheduleOnRN;
+    items4[20] = _mod1708.scheduleOnRN;
     items4[21] = HapticUtils.triggerHapticFeedback;
     items4[22] = HapticUtils.HapticFeedbackTypes;
     items4[23] = metroImportDefault;
@@ -515,7 +515,7 @@ function useQuestDockSwipeGesture() {
     const items6 = [constants, authStore2, tmp6, tmp7, tmp4, tmp26, , , ];
     const onEnd = onChange(QuestDockGestureDetectorTsx3).onEnd;
     onChange(QuestDockGestureDetectorTsx3);
-    items6[6] = _mod1707.scheduleOnRN;
+    items6[6] = _mod1708.scheduleOnRN;
     items6[7] = questDockExpandHandler;
     items6[8] = setRestingQuestDockMode;
     c0 = undefined;

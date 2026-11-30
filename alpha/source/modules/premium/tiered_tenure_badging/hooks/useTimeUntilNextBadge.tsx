@@ -1,22 +1,22 @@
 // Module ID: 13882
 // Function ID: 13883
 // Name: useTimeUntilNextBadge
-// Dependencies: [19, 2169, 13883, 9852, 2]
+// Dependencies: [19, 2170, 13883, 9852, 2]
 // Exports: computeDaysUntilNextBadgeDate, useTimeUntilNextBadge
 
 // Module 13882 (useTimeUntilNextBadge)
 import react from "react" /* 19 */;
-import _modDef2169 from "module_2169" /* 2169 */;
+import _modDef2170 from "module_2170" /* 2170 */;
 import size from "module_2" /* 2 */;
 
 const useMemo = react.useMemo;
 const result = size.fileFinishedImporting("modules/premium/tiered_tenure_badging/hooks/useTimeUntilNextBadge.tsx");
 
 export function computeDaysUntilNextBadgeDate(arg0, arg1) {
-  const obj = _modDef2169(arg0);
+  const obj = _modDef2170(arg0);
   const addResult = obj.add(arg1, "months");
   const addResult1 = addResult.add(1, "day");
-  return max(0, addResult1.diff(_modDef2169(), "days"));
+  return max(0, addResult1.diff(_modDef2170(), "days"));
 }
 export function useTimeUntilNextBadge() {
   let nextTenureBadge;
@@ -32,13 +32,13 @@ export function useTimeUntilNextBadge() {
     if (null != nextTenureBadge) {
       if (null != premiumSince) {
         const tenureReqNumMonths = tmp.tenureReqNumMonths;
-        const obj = _modDef2169(premiumSince);
+        const obj = _modDef2170(premiumSince);
         const addResult = obj.add(tenureReqNumMonths, "months");
         const _Math = Math;
-        const obj2 = { days: max(0, addResult3.diff(_modDef2169(), "days")), months: Math.max(0, Math.round(addResult1.diff(_modDef2169(), "months", true))) };
+        const obj2 = { days: max(0, addResult3.diff(_modDef2170(), "days")), months: Math.max(0, Math.round(addResult1.diff(_modDef2170(), "months", true))) };
         max = Math.max;
         addResult1 = addResult.add(1, "day");
-        const obj5 = _modDef2169(premiumSince);
+        const obj5 = _modDef2170(premiumSince);
         const addResult2 = obj5.add(tenureReqNumMonths, "months");
         const _Math2 = Math;
         const _Math3 = Math;

@@ -1,14 +1,14 @@
-// Module ID: 7876
-// Function ID: 7877
+// Module ID: 7877
+// Function ID: 7878
 // Name: NativePermissionStore
-// Dependencies: [7872, 1071, 504, 572, 1256, 2]
+// Dependencies: [7873, 1071, 504, 572, 1257, 2]
 
-// Module 7876 (NativePermissionStore)
+// Module 7877 (NativePermissionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 7872 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
 import size from "module_2" /* 2 */;
 
 let closure_4, permissionStates;

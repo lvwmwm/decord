@@ -1,21 +1,21 @@
 // Module ID: 9658
 // Function ID: 9659
 // Name: PremiumUpsellAlert
-// Dependencies: [32, 19, 17, 1193, 1387, 1389, 1071, 9659, 21, 5043, 575, 5104, 5730, 5634, 9137, 1112, 2174, 9588, 9589, 5252, 5050, 9686, 9687, 9688, 9641, 9689, 9690, 9691, 9692, 504, 7549, 6018, 9587, 1495, 6379, 6380, 5604, 1256, 9693, 5798, 6118, 1186, 9694, 9695, 9591, 2]
+// Dependencies: [32, 19, 17, 1194, 1388, 1390, 1071, 9659, 21, 5044, 575, 5105, 5731, 5635, 9137, 1112, 2175, 9588, 9589, 5253, 5051, 9686, 9687, 9688, 9641, 9689, 9690, 9691, 9692, 504, 7550, 6019, 9587, 1496, 6380, 6381, 5605, 1257, 9693, 5799, 6119, 1187, 9694, 9695, 9591, 2]
 
 // Module 9658 (PremiumUpsellAlert)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import PremiumUtils from "PremiumUtils" /* 2174 */;
-import shared from "shared" /* 5050 */;
-import native from "native" /* 5104 */;
-import useThemeDefault from "useTheme" /* 5252 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 6018 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import PremiumUtils from "PremiumUtils" /* 2175 */;
+import shared from "shared" /* 5051 */;
+import native from "native" /* 5105 */;
+import useThemeDefault from "useTheme" /* 5253 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 6019 */;
 import usePremiumTrialOffer from "usePremiumTrialOffer" /* 9137 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9588 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 9589 */;
@@ -25,12 +25,12 @@ import AssetRegistryDefault3 from "AssetRegistry" /* 9688 */;
 import AssetRegistryDefault4 from "AssetRegistry" /* 9694 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1193 */;
-import UserStore from "UserStore" /* 1387 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
+import UserStore from "UserStore" /* 1388 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -292,7 +292,7 @@ function UploadUpsell(arg0) {
           const result = obj.updatedUnsyncedSettings(obj2);
         }
     };
-    const TableSwitchRow = tmp(7549).TableSwitchRow;
+    const TableSwitchRow = tmp(7550).TableSwitchRow;
     intl = tmp(1112).intl;
     intl2 = tmp(1112).intl;
     tmp7Result = tmp7(TableSwitchRow, obj2);

@@ -1,11 +1,11 @@
 // Module ID: 12112
 // Function ID: 12113
 // Name: GroupDMNitroCapExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1453, 2]
 // Exports: getGroupDMNitroCapConfig
 
 // Module 12112 (GroupDMNitroCapExperiment)
-import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1452 */;
+import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj = { kind: "user", name: "2026-06-nitro-gdm-cap-increase", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

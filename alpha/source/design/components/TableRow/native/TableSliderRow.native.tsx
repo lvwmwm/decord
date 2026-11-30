@@ -1,19 +1,19 @@
 // Module ID: 14953
 // Function ID: 14954
 // Name: TableSliderRow
-// Dependencies: [32, 19, 17, 21, 5043, 6143, 10400, 6145, 5634, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 6144, 10400, 6146, 5635, 2]
 // Exports: TableSliderRow
 
 // Module 14953 (TableSliderRow)
 import react_native from "react-native" /* 17 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import react2 from "react" /* 6143 */;
-import Card_Card from "Card/Card" /* 6145 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import react2 from "react" /* 6144 */;
+import Card_Card from "Card/Card" /* 6146 */;
 import Slider2 from "Slider" /* 10400 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -69,7 +69,7 @@ export function TableSliderRow(end) {
   let tmp11Result = null;
   if (null != formatValue) {
     const obj5 = { variant: "body-md/medium", color: "text-muted", children: formatValue(first) };
-    const Text = tmp3(5634).Text;
+    const Text = tmp3(5635).Text;
     tmp11Result = tmp11(Text, obj5);
   }
   items[1] = tmp11Result;

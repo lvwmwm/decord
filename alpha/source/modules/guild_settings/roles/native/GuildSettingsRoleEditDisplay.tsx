@@ -1,22 +1,22 @@
 // Module ID: 20130
 // Function ID: 20131
 // Name: GuildSettingsRoleEditDisplay
-// Dependencies: [19, 17, 4950, 20115, 20114, 1071, 20117, 21, 5043, 575, 7077, 504, 7537, 7536, 7554, 1186, 20131, 5257, 20132, 2120, 18095, 20129, 20134, 20135, 7274, 1112, 20137, 6140, 6144, 5598, 1255, 1089, 16048, 5747, 5634, 2879, 7549, 2]
+// Dependencies: [19, 17, 4951, 20115, 20114, 1071, 20117, 21, 5044, 575, 7078, 504, 7538, 7537, 7555, 1187, 20131, 5258, 20132, 2121, 18095, 20129, 20134, 20135, 7275, 1112, 20137, 6141, 6145, 5599, 1256, 1089, 16048, 5748, 5635, 2880, 7550, 2]
 // Exports: default
 
 // Module 20130 (GuildSettingsRoleEditDisplay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 4950 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 4951 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20114 */;
 import GuildSettingsRolesStore2 from "GuildSettingsRolesStore" /* 20115 */;
 import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20117 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const GuildSettingsRolesStore = GuildSettingsRolesStore2;

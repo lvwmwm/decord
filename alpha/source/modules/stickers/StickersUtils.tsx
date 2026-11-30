@@ -1,18 +1,18 @@
-// Module ID: 6779
-// Function ID: 6780
+// Module ID: 6780
+// Function ID: 6781
 // Name: StickersUtils
-// Dependencies: [1231, 4914, 4871, 1071, 6780, 1413, 2025, 1379, 1448, 2]
+// Dependencies: [1232, 4915, 4872, 1071, 6781, 1414, 2026, 1380, 1449, 2]
 // Exports: createStickerPackCategory, getFavoriteStickerIds, getFilenameForSticker, getMessageStickers, getStickerAssetUrl, getStickerFormatTypeFromFileType, getStickerPackBannerAssetUrl, getStickerPackPreviewSticker, getStickerTagForEmoji, isAvailableGuildSticker, isFavoriteSticker, isGuildSticker, isStandardSticker, isStickerAssetUrl, isStickerPackAnimated, shouldAnimateSticker
 
-// Module 6779 (StickersUtils)
+// Module 6780 (StickersUtils)
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import AvatarUtils from "AvatarUtils" /* 1413 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1448 */;
-import StickersTypes from "StickersTypes" /* 6780 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import StickersConstants from "StickersConstants" /* 4871 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
+import StickersTypes from "StickersTypes" /* 6781 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import StickersConstants from "StickersConstants" /* 4872 */;
 import size_mod from "module_2" /* 2 */;
 
 let ASSET_ENDPOINT;
@@ -20,11 +20,11 @@ let c10;
 let closure_4;
 let hasOwnProperty;
 let metroRequire;
-const f90330 = (id) => id.id === cover_sticker_id.cover_sticker_id;
+const f90341 = (id) => id.id === cover_sticker_id.cover_sticker_id;
 function getStickerExtensionFromFormatType(PNG) {
   if (StickersTypes.StickerFormat.PNG === PNG) {
-    const SUPPORTS_WEBP = tmp(1413).SUPPORTS_WEBP;
-    const StickerExtensions = tmp(6780).StickerExtensions;
+    const SUPPORTS_WEBP = tmp(1414).SUPPORTS_WEBP;
+    const StickerExtensions = tmp(6781).StickerExtensions;
     return SUPPORTS_WEBP ? StickerExtensions.WEBP : StickerExtensions.PNG;
   } else if (StickersTypes.StickerFormat.APNG === PNG) {
     return StickersTypes.StickerExtensions.APNG;
@@ -59,7 +59,7 @@ export function getStickerPackPreviewSticker(cover_sticker_id) {
   let closure_0 = cover_sticker_id;
   if (null != cover_sticker_id.cover_sticker_id) {
     const stickers = cover_sticker_id.stickers;
-    const found = stickers.find(f90330);
+    const found = stickers.find(f90341);
     if (null != found) {
       return found;
     }
@@ -120,13 +120,13 @@ export const getStickerAssetUrl = (format_type) => {
     let PNG = format_type.format_type;
     const tmp = format_type.format_type === StickersTypes.StickerFormat.GIF && flag;
     if (tmp) {
-      PNG = tmp23(6780).StickerFormat.PNG;
+      PNG = tmp23(6781).StickerFormat.PNG;
     }
     const tmp3 = getStickerExtensionFromFormatType(PNG);
     const STICKER_ASSETResult = Endpoints.STICKER_ASSET(format_type.id, tmp3);
     let flag2 = false;
     try {
-      flag2 = tmp23(2025).getForceSdrEmojisStickersConfig({ location: "sticker_url" }).enabled;
+      flag2 = tmp23(2026).getForceSdrEmojisStickersConfig({ location: "sticker_url" }).enabled;
     } catch (err) {
     }
     let str2 = "";
@@ -203,7 +203,7 @@ export function getStickerPackBannerAssetUrl(stickerPack, size) {
     let sum = combined;
     if (null != size) {
       const _HermesInternal3 = HermesInternal;
-      const tmp15Result = tmp15(1448);
+      const tmp15Result = tmp15(1449);
       sum = combined + "?size=" + tmp15Result.getBestMediaProxySize(size);
     }
     return sum;
@@ -228,7 +228,7 @@ export function createStickerPackCategory(id) {
     first = id.stickers[0];
   } else {
     const stickers = id.stickers;
-    first = stickers.find(f90330);
+    first = stickers.find(f90341);
   }
   return obj;
 }

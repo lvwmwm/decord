@@ -1,18 +1,18 @@
 // Module ID: 11953
 // Function ID: 11954
 // Name: NameplatePreview
-// Dependencies: [19, 17, 5044, 4955, 21, 5043, 575, 2110, 6944, 11954, 504, 5099, 6771, 1186, 9512, 9480, 9810, 9811, 5634, 2]
+// Dependencies: [19, 17, 5045, 4956, 21, 5044, 575, 2111, 6945, 11954, 504, 5100, 6772, 1187, 9512, 9480, 9810, 9811, 5635, 2]
 // Exports: NameplatePreview
 
 // Module 11953 (NameplatePreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
+import native from "native" /* 1187 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;

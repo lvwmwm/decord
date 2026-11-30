@@ -1,33 +1,33 @@
-// Module ID: 5849
-// Function ID: 5850
+// Module ID: 5850
+// Function ID: 5851
 // Name: GatewayConnectionStore
-// Dependencies: [5, 5850, 1231, 6029, 502, 6940, 4892, 2132, 5851, 5942, 4946, 7654, 8404, 1071, 1081, 15111, 15154, 3, 510, 15262, 6797, 1379, 6962, 15146, 12, 6816, 15125, 504, 572, 2]
+// Dependencies: [5, 5851, 1232, 6030, 502, 6941, 4893, 2133, 5852, 5943, 4947, 7655, 8405, 1071, 1081, 15111, 15154, 3, 510, 15262, 6798, 1380, 6963, 15146, 12, 6817, 15125, 504, 572, 2]
 
-// Module 5849 (GatewayConnectionStore)
+// Module 5850 (GatewayConnectionStore)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 6962 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 6963 */;
 import GatewaySocketSingleton from "GatewaySocketSingleton" /* 15111 */;
 import ConnectionStateDefault from "ConnectionState" /* 15125 */;
 import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15146 */;
 import dispatchSocketMessageDefault from "dispatchSocketMessage" /* 15154 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import PassTheControllerStore from "PassTheControllerStore" /* 5850 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 6029 */;
+import PassTheControllerStore from "PassTheControllerStore" /* 5851 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 6030 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 6940 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import RTCRegionStore from "RTCRegionStore" /* 5942 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7654 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8404 */;
+import CallStore from "CallStore" /* 6941 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import RTCRegionStore from "RTCRegionStore" /* 5943 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8405 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,12 @@
 // Module ID: 20229
 // Function ID: 20230
 // Name: AnnouncementMegaphoneSpotIllustration
-// Dependencies: [19, 21, 20230, 20231, 20232, 7261, 5730, 2]
+// Dependencies: [19, 21, 20230, 20231, 20232, 7262, 5731, 2]
 // Exports: AnnouncementMegaphoneSpotIllustration
 
 // Module 20229 (AnnouncementMegaphoneSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef20230 from "module_20230" /* 20230 */;
 import _modDef20231 from "module_20231" /* 20231 */;
 import _modDef20232 from "module_20232" /* 20232 */;

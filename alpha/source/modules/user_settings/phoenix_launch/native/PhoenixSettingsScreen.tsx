@@ -1,24 +1,24 @@
 // Module ID: 17399
 // Function ID: 17400
 // Name: PhoenixSettingsScreen
-// Dependencies: [5, 32, 19, 17, 1387, 1071, 1389, 21, 5043, 575, 9102, 6380, 9696, 1112, 4729, 1379, 5641, 14311, 9639, 1629, 17393, 504, 2109, 17395, 17400, 6115, 5634, 2]
+// Dependencies: [5, 32, 19, 17, 1388, 1071, 1390, 21, 5044, 575, 9102, 6381, 9696, 1112, 4730, 1380, 5642, 14311, 9639, 1630, 17393, 504, 2110, 17395, 17400, 6116, 5635, 2]
 // Exports: default
 
 // Module 17399 (PhoenixSettingsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import openPremiumModalDefault from "openPremiumModal" /* 9102 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9696 */;
 import switchToPhoenix from "switchToPhoenix" /* 17400 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -73,7 +73,7 @@ export default function PhoenixSettingsScreen() {
   const tmp = closure_12();
   _require = tmp;
   const tmp3 = dependencyMap;
-  bottom = bottom(1629)().bottom;
+  bottom = bottom(1630)().bottom;
   let obj = react;
   let items = [tmp.content, bottom];
   const memo = react.useMemo(() => {
@@ -174,7 +174,7 @@ export default function PhoenixSettingsScreen() {
   const callback2 = obj.useCallback(() => callback(switchToPhoenix.cancelSwitchToPhoenix), items3);
   const intl = tmp5(1112).intl;
   const string = intl.string;
-  const tmp2Result = bottom(4729);
+  const tmp2Result = bottom(4730);
   if (tmp11) {
     let obj7;
     obj5.title = string(tmp2Result["zq7l/x"]);
@@ -182,15 +182,15 @@ export default function PhoenixSettingsScreen() {
     const string2 = intl4.string;
     const tmp5Result = require("PlatformUtils");
     const isAndroidResult = tmp5Result.isAndroid();
-    const tmp2Result2 = bottom(4729);
+    const tmp2Result2 = bottom(4730);
     obj5.note = string2(isAndroidResult ? tmp2Result2.IJohaD : tmp2Result2.sDKQNC);
-    const Button2 = tmp5(5641).Button;
+    const Button2 = tmp5(5642).Button;
     if (shouldLaunchPhoenix) {
-      const obj6 = { variant: "secondary", text: intl6.string(bottom(4729).TUZMAM), loading: tmp9, onPress: callback2 };
+      const obj6 = { variant: "secondary", text: intl6.string(bottom(4730).TUZMAM), loading: tmp9, onPress: callback2 };
       intl6 = tmp5(1112).intl;
       obj7 = obj6;
     } else {
-      obj7 = { variant: "primary", icon: tmp20(FireIcon, obj8), text: intl5.string(tmp2(4729).vVxb4Y), loading: tmp9, onPress: callback1 };
+      obj7 = { variant: "primary", icon: tmp20(FireIcon, obj8), text: intl5.string(tmp2(4730).vVxb4Y), loading: tmp9, onPress: callback1 };
       obj8 = { size: "sm", color: bottom(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT };
       FireIcon = tmp5(14311).FireIcon;
       intl5 = tmp5(1112).intl;
@@ -201,10 +201,10 @@ export default function PhoenixSettingsScreen() {
   } else {
     obj5.title = string(tmp2Result.y9iUhJ);
     const intl2 = tmp5(1112).intl;
-    obj5.body = intl2.string(bottom(4729)["4AA4MK"]);
+    obj5.body = intl2.string(bottom(4730)["4AA4MK"]);
     tmp15 = closure_10;
-    const obj9 = { variant: "expressive", icon: bottom(9639), text: intl3.string(bottom(4729).SdwcaZ), onPress: openNitroUpgrade };
-    const Button = tmp5(5641).Button;
+    const obj9 = { variant: "expressive", icon: bottom(9639), text: intl3.string(bottom(4730).SdwcaZ), onPress: openNitroUpgrade };
+    const Button = tmp5(5642).Button;
     intl3 = tmp5(1112).intl;
     obj5.action = closure_10(Button, obj9);
     tmp17 = obj5;
@@ -213,29 +213,29 @@ export default function PhoenixSettingsScreen() {
   const obj10 = { style: tmp.container, contentContainerStyle: memo, children: tmp22(Stack, obj11) };
   ({ title, action } = tmp17);
   obj11 = { spacing: bottom(575).space.PX_16, children: items4 };
-  Stack = tmp5(6115).Stack;
-  items4 = [tmp15(tmp5(5634).Heading, { variant: "heading-md/semibold", children: title }), , ];
+  Stack = tmp5(6116).Stack;
+  items4 = [tmp15(tmp5(5635).Heading, { variant: "heading-md/semibold", children: title }), , ];
   const obj12 = { spacing: bottom(575).space.PX_8, children: items5 };
-  const Stack2 = tmp5(6115).Stack;
-  const obj13 = { variant: "body-md/normal", color: "text-default", children: intl7.string(bottom(4729).yfoIbN) };
-  const Text = tmp5(5634).Text;
+  const Stack2 = tmp5(6116).Stack;
+  const obj13 = { variant: "body-md/normal", color: "text-default", children: intl7.string(bottom(4730).yfoIbN) };
+  const Text = tmp5(5635).Text;
   intl7 = tmp5(1112).intl;
   items5 = [tmp15(Text, obj13), ];
   let tmp15Result = null;
   const tmp21 = ScrollView;
   if (null != body) {
     const obj14 = { variant: "body-md/normal", color: "text-default", children: body };
-    tmp15Result = tmp15(tmp5(5634).Text, obj14);
+    tmp15Result = tmp15(tmp5(5635).Text, obj14);
   }
   items5[1] = tmp15Result;
   items4[1] = closure_11(Stack2, obj12);
   const obj15 = { spacing: bottom(575).space.PX_12, children: items6 };
-  const Stack3 = tmp5(6115).Stack;
+  const Stack3 = tmp5(6116).Stack;
   items6 = [action, ];
   let tmp15Result2 = null;
   if (null != note) {
     const obj16 = { variant: "body-xs/normal", color: "text-muted", children: note };
-    tmp15Result2 = tmp15(tmp5(5634).Text, obj16);
+    tmp15Result2 = tmp15(tmp5(5635).Text, obj16);
   }
   items6[1] = tmp15Result2;
   items4[2] = closure_11(Stack3, obj15);

@@ -1,12 +1,12 @@
 // Module ID: 16430
 // Function ID: 16431
 // Name: WizardHatAndBookSpotIllustration
-// Dependencies: [19, 21, 16431, 16432, 16433, 7261, 5730, 2]
+// Dependencies: [19, 21, 16431, 16432, 16433, 7262, 5731, 2]
 // Exports: WizardHatAndBookSpotIllustration
 
 // Module 16430 (WizardHatAndBookSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef16431 from "module_16431" /* 16431 */;
 import _modDef16432 from "module_16432" /* 16432 */;
 import _modDef16433 from "module_16433" /* 16433 */;

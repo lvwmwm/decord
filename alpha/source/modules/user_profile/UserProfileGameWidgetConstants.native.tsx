@@ -1,12 +1,12 @@
 // Module ID: 14566
 // Function ID: 14567
 // Name: UserProfileGameWidgetConstants
-// Dependencies: [575, 14567, 14569, 9062, 9064, 5728, 2]
+// Dependencies: [575, 14567, 14569, 9062, 9064, 5729, 2]
 // Exports: getWidgetGameTagMetadata
 
 // Module 14566 (UserProfileGameWidgetConstants)
 import nativeDefault from "native" /* 575 */;
-import FriendsIcon from "FriendsIcon" /* 5728 */;
+import FriendsIcon from "FriendsIcon" /* 5729 */;
 import ThumbsUpIcon from "ThumbsUpIcon" /* 9062 */;
 import ThumbsDownIcon from "ThumbsDownIcon" /* 9064 */;
 import RibbonIcon from "RibbonIcon" /* 14569 */;

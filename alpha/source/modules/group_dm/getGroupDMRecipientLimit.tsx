@@ -1,14 +1,14 @@
 // Module ID: 12110
 // Function ID: 12111
 // Name: getGroupDMRecipientLimit
-// Dependencies: [1387, 12111, 1071, 1389, 2109, 12112, 2]
+// Dependencies: [1388, 12111, 1071, 1390, 2110, 12112, 2]
 // Exports: default
 
 // Module 12110 (getGroupDMRecipientLimit)
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2109 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
 import GroupDMConstants from "GroupDMConstants" /* 12111 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

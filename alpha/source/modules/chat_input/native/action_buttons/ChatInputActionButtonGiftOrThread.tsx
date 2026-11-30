@@ -1,18 +1,18 @@
 // Module ID: 13207
 // Function ID: 13208
 // Name: ChatInputActionButtonGiftOrThread
-// Dependencies: [19, 17, 12969, 21, 5043, 13208, 13201, 1112, 13199, 13210, 5607, 575, 5104, 2]
+// Dependencies: [19, 17, 12969, 21, 5044, 13208, 13201, 1112, 13199, 13210, 5608, 575, 5105, 2]
 
 // Module 13207 (ChatInputActionButtonGiftOrThread)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5607 */;
+import useToken from "useToken" /* 5608 */;
 import ChatInputConstants from "ChatInputConstants" /* 12969 */;
 import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13201 */;
 import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13208 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 function renderChatInputActionButtonGiftAndThread(arg0, styleButton, state, cleanup) {

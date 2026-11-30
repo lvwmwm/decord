@@ -1,13 +1,13 @@
 // Module ID: 11261
 // Function ID: 11262
 // Name: useOrderSigning
-// Dependencies: [5, 32, 19, 5760, 5808, 5794, 7600, 11262, 1112, 7601, 2]
+// Dependencies: [5, 32, 19, 5761, 5809, 5795, 7601, 11262, 1112, 7602, 2]
 // Exports: useOrderSigning
 
 // Module 11261 (useOrderSigning)
-import PaymentConstants from "PaymentConstants" /* 5760 */;
-import BillingErrorDefault from "BillingError" /* 5794 */;
-import ClientBillingError2 from "ClientBillingError" /* 5808 */;
+import PaymentConstants from "PaymentConstants" /* 5761 */;
+import BillingErrorDefault from "BillingError" /* 5795 */;
+import ClientBillingError2 from "ClientBillingError" /* 5809 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -67,12 +67,12 @@ export function useOrderSigning(order) {
     if (!(arg0 instanceof BillingErrorDefault)) {
       const self = this;
       const self2 = this;
-      tmp4 = new tmp3(5794)(arg0);
+      tmp4 = new tmp3(5795)(arg0);
     }
     if (null != arg2) {
       const self3 = this;
       const self4 = this;
-      tmp4 = new tmp3(5794)(arg2);
+      tmp4 = new tmp3(5795)(arg2);
     }
     closure_5(tmp4);
     return tmp4;

@@ -1,7 +1,7 @@
 // Module ID: 16070
 // Function ID: 16071
 // Name: BadgeSettingsActionCreators
-// Dependencies: [5, 1071, 1285, 1242, 2]
+// Dependencies: [5, 1071, 1286, 1243, 2]
 // Exports: updateBadgeSettings
 
 // Module 16070 (BadgeSettingsActionCreators)

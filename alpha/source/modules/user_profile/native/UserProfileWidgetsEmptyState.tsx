@@ -1,16 +1,16 @@
 // Module ID: 15010
 // Function ID: 15011
 // Name: UserProfileWidgetsEmptyState
-// Dependencies: [32, 19, 17, 502, 6137, 7557, 21, 575, 5043, 15011, 504, 15004, 15015, 15018, 15020, 15021, 11465, 5634, 1112, 15022, 5641, 6382, 5257, 15024, 2120, 2]
+// Dependencies: [32, 19, 17, 502, 6138, 7558, 21, 575, 5044, 15011, 504, 15004, 15015, 15018, 15020, 15021, 11465, 5635, 1112, 15022, 5642, 6383, 5258, 15024, 2121, 2]
 // Exports: default
 
 // Module 15010 (UserProfileWidgetsEmptyState)
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Constants from "Constants" /* 6137 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6382 */;
-import Constants2 from "Constants" /* 7557 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Constants from "Constants" /* 6138 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6383 */;
+import Constants2 from "Constants" /* 7558 */;
 import useAddableWidgetsDefault from "useAddableWidgets" /* 15004 */;
 import UserProfileWidgetOptionAddButton from "UserProfileWidgetOptionAddButton" /* 15011 */;
 import useApplicationWidgetAffinityDataDefault from "useApplicationWidgetAffinityData" /* 15015 */;
@@ -20,7 +20,7 @@ import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -104,11 +104,11 @@ export default function UserProfileWidgetsEmptyState() {
   let obj3 = { style: tmp.container, onLayout: callback, children: items3 };
   const obj4 = { style: tmp.textContainer, children: items2 };
   const obj5 = { variant: "heading-sm/semibold", color: "text-strong", style: tmp.centeredText, children: intl.string(require("intl").t["oqalC+"]) };
-  const Heading = tmp2(5634).Heading;
+  const Heading = tmp2(5635).Heading;
   intl = tmp2(1112).intl;
   items2 = [closure_10(Heading, obj5), ];
   const obj6 = { variant: "body-sm/normal", color: "text-default", style: tmp.centeredText, children: intl2.string(require("intl").t.O9SQ1c) };
-  const Text = tmp2(5634).Text;
+  const Text = tmp2(5635).Text;
   intl2 = tmp2(1112).intl;
   items2[1] = closure_10(Text, obj6);
   items3 = [closure_11(width, obj4), , ];
@@ -156,7 +156,7 @@ export default function UserProfileWidgetsEmptyState() {
       obj3.openLazy(asyncRequire(15024, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
     }
   };
-  const Button = tmp2(5641).Button;
+  const Button = tmp2(5642).Button;
   intl4 = tmp2(1112).intl;
   items3[2] = closure_10(Button, obj10);
   return closure_11(tmp17, obj3);

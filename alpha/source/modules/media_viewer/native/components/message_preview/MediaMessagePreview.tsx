@@ -1,7 +1,7 @@
 // Module ID: 14146
 // Function ID: 14147
 // Name: MediaMessagePreview
-// Dependencies: [32, 19, 17, 8119, 6953, 4892, 6391, 8937, 1071, 21, 8224, 8839, 5043, 8875, 9081, 1654, 1707, 575, 14147, 504, 11716, 1112, 11, 14148, 12035, 9090, 9092, 12076, 5303, 12572, 12167, 6126, 2]
+// Dependencies: [32, 19, 17, 8120, 6954, 4893, 6392, 8937, 1071, 21, 8225, 8839, 5044, 8875, 9081, 1655, 1708, 575, 14147, 504, 11716, 1112, 11, 14148, 12035, 9090, 9092, 12076, 5304, 12572, 12167, 6127, 2]
 // Exports: default
 
 // Module 14146 (MediaMessagePreview)
@@ -9,9 +9,9 @@ import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
-import RowGeneratorDefault from "RowGenerator" /* 8224 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
+import RowGeneratorDefault from "RowGenerator" /* 8225 */;
 import RowGeneratorTypes from "RowGeneratorTypes" /* 8839 */;
 import messages_MessagesUtils from "messages/MessagesUtils" /* 9090 */;
 import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12035 */;
@@ -20,13 +20,13 @@ import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewAc
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8119 */;
-import SearchMessageStore from "SearchMessageStore" /* 6953 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MessageStore from "MessageStore" /* 6391 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8120 */;
+import SearchMessageStore from "SearchMessageStore" /* 6954 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
 import MessagePreviewStore from "MessagePreviewStore" /* 8937 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let flag, rowGenerator;
@@ -37,7 +37,7 @@ let hasOwnProperty;
 let map1;
 let metroRequire;
 let tmp5;
-const _mod1707 = tmp5(1707);
+const _mod1708 = tmp5(1708);
 function MeasureMessage(message) {
   let closure_4;
   let items1;
@@ -105,7 +105,7 @@ function MeasureMessageAfterEntrance(entranceAnimationDriver) {
   let c0;
   [tmp8, tmp9] = items;
   const tmp2 = _slicedToArray(react.useState(false), 2);
-  const tmp7 = _mod1654;
+  const tmp7 = _mod1655;
   class MediaMessagePreviewTsx1 {
     constructor() {
       return closure_0.get() >= 1;
@@ -117,7 +117,7 @@ function MeasureMessageAfterEntrance(entranceAnimationDriver) {
   MediaMessagePreviewTsx1.__initData = tmp8;
   const items2 = [closure_20, , ];
   const useAnimatedReaction = tmp7.useAnimatedReaction;
-  items2[1] = _mod1707.scheduleOnRN;
+  items2[1] = _mod1708.scheduleOnRN;
   items2[2] = tmp4;
   c0 = undefined;
   let c1;

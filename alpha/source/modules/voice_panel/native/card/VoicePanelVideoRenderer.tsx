@@ -1,7 +1,7 @@
 // Module ID: 19516
 // Function ID: 19517
 // Name: VoicePanelVideoRenderer
-// Dependencies: [32, 19, 17, 11792, 11790, 19410, 11793, 21, 1654, 10153, 5043, 11791, 5644, 9797, 1707, 5259, 5303, 5968, 11801, 10148, 10146, 19474, 11796, 19407, 5952, 5607, 575, 5253, 10150, 2]
+// Dependencies: [32, 19, 17, 11792, 11790, 19410, 11793, 21, 1655, 10153, 5044, 11791, 5645, 9797, 1708, 5260, 5304, 5969, 11801, 10148, 10146, 19474, 11796, 19407, 5953, 5608, 575, 5254, 10150, 2]
 
 // Module 19516 (VoicePanelVideoRenderer)
 import react_native from "react-native" /* 17 */;
@@ -15,8 +15,8 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11792 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1654 from "module_1654" /* 1654 */;
-import createStyles from "createStyles" /* 5043 */;
+import module_1655 from "module_1655" /* 1655 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, diff2, diff3, failResult, set, set2, set2Result, set3, set3Result, timestamp, value1;
@@ -35,7 +35,7 @@ const VoicePanelControlsModes = VoicePanelControlsConstants.VoicePanelControlsMo
 const VoicePanelPIPModes = VoicePanelPIPConstants.VoicePanelPIPModes;
 let SCALE_PHYSICS = MorphablePanelConstants.SCALE_PHYSICS;
 ({ jsx: unpackModuleId, jsxs: closure_12 } = Fragment);
-const DCDVideoRenderer = module_1654.createAnimatedComponent(DCDVideoRendererDefault);
+const DCDVideoRenderer = module_1655.createAnimatedComponent(DCDVideoRendererDefault);
 let items = [{ code: "(function getScaleChangeWithOverscroll_VoicePanelVideoRendererTsx1(currentScale,scaleChange,fitScale){let[MIN_OVERSCROLL,OVERSCOLL_INTENSITY_FACTOR]=this.__closure;if(currentScale>=fitScale){return scaleChange;}const underScale=1-currentScale;const factor=Math.max(MIN_OVERSCROLL,1-underScale*underScale*OVERSCOLL_INTENSITY_FACTOR);return 1+(scaleChange-1)*factor;})" }, 0.1, 5];
 let c1;
 [tmp4, tmp5, tmp6] = items;

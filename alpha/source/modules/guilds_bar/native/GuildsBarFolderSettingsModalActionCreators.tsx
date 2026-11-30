@@ -1,12 +1,12 @@
 // Module ID: 18092
 // Function ID: 18093
 // Name: GuildsBarFolderSettingsModalActionCreators
-// Dependencies: [6130, 18093, 2120, 2]
+// Dependencies: [6131, 18093, 2121, 2]
 // Exports: hideGuildsBarFolderModal, showGuildsBarFolderModal
 
 // Module 18092 (GuildsBarFolderSettingsModalActionCreators)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import size from "module_2" /* 2 */;
 
 const GUILD_FOLDER_SETTINGS_MODAL_KEY = "GUILD_FOLDER_SETTINGS_MODAL_KEY";

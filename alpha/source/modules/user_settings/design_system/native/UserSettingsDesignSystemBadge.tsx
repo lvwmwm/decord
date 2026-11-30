@@ -1,24 +1,24 @@
 // Module ID: 17474
 // Function ID: 17475
 // Name: UserSettingsDesignSystemBadge
-// Dependencies: [32, 19, 17, 21, 5043, 575, 7161, 11079, 9882, 9884, 9886, 9888, 9769, 6115, 5634, 6159, 7251, 7253, 7274, 7549, 6145, 1186, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 575, 7162, 11079, 9882, 9884, 9886, 9888, 9769, 6116, 5635, 6160, 7252, 7254, 7275, 7550, 6146, 1187, 2]
 // Exports: default
 
 // Module 17474 (UserSettingsDesignSystemBadge)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
-import Card_Card from "Card/Card" /* 6145 */;
-import Badge_Badge from "Badge/Badge" /* 6159 */;
-import TableSwitchRow from "TableSwitchRow" /* 7549 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
+import Card_Card from "Card/Card" /* 6146 */;
+import Badge_Badge from "Badge/Badge" /* 6160 */;
+import TableSwitchRow from "TableSwitchRow" /* 7550 */;
 import StarIcon3 from "StarIcon" /* 9769 */;
 import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 9886 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -71,7 +71,7 @@ function Playground() {
   if (first3) {
     let StarIcon;
     if ("premium" === first) {
-      StarIcon = tmp14(7161).LockIcon;
+      StarIcon = tmp14(7162).LockIcon;
     } else if ("inverted" === first) {
       StarIcon = tmp14(11079).TagIcon;
     } else if ("rarity-common" === first) {
@@ -98,7 +98,7 @@ function Playground() {
       return closure_1_7(require("TableRadioRow").TableRadioRow, obj, label);
     })
   };
-  const TableRadioGroup = tmp14(7251).TableRadioGroup;
+  const TableRadioGroup = tmp14(7252).TableRadioGroup;
   items[2] = metroImportDefault(TableRadioGroup, obj5);
   const obj6 = {
     title: "Type",
@@ -110,12 +110,12 @@ function Playground() {
       return closure_1_7(require("TableRadioRow").TableRadioRow, obj, label.value);
     })
   };
-  const TableRadioGroup2 = tmp14(7251).TableRadioGroup;
+  const TableRadioGroup2 = tmp14(7252).TableRadioGroup;
   items[3] = metroImportDefault(TableRadioGroup2, obj6);
   let tmp16Result = null;
   if ("custom" === first1) {
     const obj7 = { label: "Custom text", value: first2, onChange: tmp9 };
-    tmp16Result = tmp16(tmp14(7274).TextInput, obj7);
+    tmp16Result = tmp16(tmp14(7275).TextInput, obj7);
   }
   items[4] = tmp16Result;
   items[5] = metroImportDefault(TableSwitchRow.TableSwitchRow, { label: "Leading icon", value: first3, onValueChange: tmp12, start: true, end: true });
@@ -154,7 +154,7 @@ function VariantMatrix() {
       const Badge = Badge_Badge.Badge;
       const tmp5 = metroRequire;
       if ("premium" === variant) {
-        StarIcon = tmp2(7161).LockIcon;
+        StarIcon = tmp2(7162).LockIcon;
       } else if ("inverted" === variant) {
         StarIcon = tmp2(11079).TagIcon;
       } else if ("rarity-common" === variant) {
@@ -170,9 +170,9 @@ function VariantMatrix() {
       }
       items1[3] = metroImportDefault(Badge, obj7);
       const obj8 = { type: { text: "Custom" }, variant, icon: StarIcon2 };
-      const Badge2 = tmp2(6159).Badge;
+      const Badge2 = tmp2(6160).Badge;
       if ("premium" === variant) {
-        StarIcon2 = tmp2(7161).LockIcon;
+        StarIcon2 = tmp2(7162).LockIcon;
       } else if ("inverted" === variant) {
         StarIcon2 = tmp2(11079).TagIcon;
       } else if ("rarity-common" === variant) {

@@ -1,7 +1,7 @@
 // Module ID: 10512
 // Function ID: 10513
 // Name: beginConsoleTransfer
-// Dependencies: [5, 1071, 10513, 10515, 5257, 10522, 2120, 1264, 10526, 2]
+// Dependencies: [5, 1071, 10513, 10515, 5258, 10522, 2121, 1265, 10526, 2]
 // Exports: beginConsoleTransfer
 
 // Module 10512 (beginConsoleTransfer)

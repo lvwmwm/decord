@@ -1,15 +1,15 @@
 // Module ID: 19111
 // Function ID: 19112
 // Name: NewGroupDMScreen
-// Dependencies: [32, 5, 19, 17, 4892, 15253, 5851, 1387, 8945, 1071, 21, 5043, 575, 7847, 8450, 7849, 12307, 5257, 504, 12110, 12112, 12109, 1256, 5725, 1112, 19110, 9005, 12113, 5724, 9015, 10458, 7819, 10441, 1186, 11351, 19047, 2]
+// Dependencies: [32, 5, 19, 17, 4893, 15253, 5852, 1388, 8945, 1071, 21, 5044, 575, 7848, 8451, 7850, 12307, 5258, 504, 12110, 12112, 12109, 1257, 5726, 1112, 19110, 9005, 12113, 5725, 9015, 10458, 7820, 10441, 1187, 11351, 19047, 2]
 // Exports: default
 
 // Module 19111 (NewGroupDMScreen)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7847 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
 import UserRowConstants from "UserRowConstants" /* 8945 */;
 import HeaderShared from "HeaderShared" /* 9005 */;
 import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12113 */;
@@ -18,13 +18,13 @@ import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import PrivateChannelRecipientsInviteStore from "PrivateChannelRecipientsInviteStore" /* 15253 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import UserStore from "UserStore" /* 1387 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,17 +1,17 @@
 // Module ID: 18372
 // Function ID: 18373
 // Name: ContentInventoryEntryContainer
-// Dependencies: [19, 17, 1387, 21, 18318, 575, 1379, 8924, 6133, 504, 6152, 18357, 1186, 2]
+// Dependencies: [19, 17, 1388, 21, 18318, 575, 1380, 8924, 6134, 504, 6153, 18357, 1187, 2]
 // Exports: default
 
 // Module 18372 (ContentInventoryEntryContainer)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6133 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8924 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
 import createICYMIStyles from "createICYMIStyles" /* 18318 */;
 import size from "module_2" /* 2 */;

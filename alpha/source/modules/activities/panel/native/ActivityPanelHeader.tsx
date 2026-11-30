@@ -1,17 +1,17 @@
 // Module ID: 19434
 // Function ID: 19435
 // Name: ActivityPanelHeader
-// Dependencies: [32, 19, 17, 4891, 5669, 1082, 21, 5043, 575, 1629, 1707, 19431, 5104, 5303, 19435, 504, 7515, 19436, 19440, 19441, 19281, 19426, 2]
+// Dependencies: [32, 19, 17, 4892, 5670, 1082, 21, 5044, 575, 1630, 1708, 19431, 5105, 5304, 19435, 504, 7516, 19436, 19440, 19441, 19281, 19426, 2]
 // Exports: useBaseActivityPanelHeader
 
 // Module 19434 (ActivityPanelHeader)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import native from "native" /* 5104 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7515 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import native from "native" /* 5105 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7516 */;
 import LeaveActivityButtonDefault from "LeaveActivityButton" /* 19281 */;
 import BlurVisualEffectViewDefault from "BlurVisualEffectView" /* 19435 */;
 import InviteActivityButtonDefault from "InviteActivityButton" /* 19436 */;
@@ -19,10 +19,10 @@ import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 19440 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5669 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5670 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -100,7 +100,7 @@ function useBaseActivityPanelHeaderContent(landscape) {
     return items;
   }, items1);
   const useCallback = react.useCallback;
-  items2[1] = landscape(1707).scheduleOnRN;
+  items2[1] = landscape(1708).scheduleOnRN;
   items2[2] = setMode;
   items2[3] = closure_10;
   let c0;

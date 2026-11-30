@@ -1,7 +1,7 @@
 // Module ID: 10638
 // Function ID: 10639
 // Name: MessagePreviewText
-// Dependencies: [19, 17, 4892, 10629, 1082, 21, 5043, 1359, 575, 10639, 10640, 10628, 5634, 5730, 1089, 10660, 6770, 10665, 10666, 1093, 5657, 1112, 5704, 2]
+// Dependencies: [19, 17, 4893, 10629, 1082, 21, 5044, 1360, 575, 10639, 10640, 10628, 5635, 5731, 1089, 10660, 6771, 10665, 10666, 1093, 5658, 1112, 5705, 2]
 // Exports: default
 
 // Module 10638 (MessagePreviewText)
@@ -10,11 +10,11 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import isForwardMessageDefault from "isForwardMessage" /* 5657 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5704 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import useMessageAuthor from "useMessageAuthor" /* 6770 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import isForwardMessageDefault from "isForwardMessage" /* 5658 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5705 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import useMessageAuthor from "useMessageAuthor" /* 6771 */;
 import InAppNotificationUtils from "InAppNotificationUtils" /* 10628 */;
 import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 10639 */;
 import ChannelRowPreview2 from "ChannelRowPreview" /* 10640 */;
@@ -22,11 +22,11 @@ import usePreviewableMedia from "usePreviewableMedia" /* 10660 */;
 import usePreviewableMediaText from "usePreviewableMediaText" /* 10665 */;
 import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 10666 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import InAppNotificationConstants from "InAppNotificationConstants" /* 10629 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
-import PlatformUtils from "utils/PlatformUtils" /* 1359 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import PlatformUtils from "utils/PlatformUtils" /* 1360 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;
@@ -271,7 +271,7 @@ export default function MessagePreviewText(message) {
         const tmp18 = metroImportAll;
         if (tmp18Result) {
           const obj12 = { variant: "heading-sm/medium", color: "text-link", lineClamp: metroImportDefault, children: secondaryText };
-          tmp18Result = tmp18(tmp(5634).Text, obj12);
+          tmp18Result = tmp18(tmp(5635).Text, obj12);
         }
         const obj13 = { children: items2 };
         items2[1] = tmp18Result;

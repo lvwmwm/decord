@@ -1,18 +1,18 @@
 // Module ID: 16738
 // Function ID: 16739
 // Name: VideoQuestModalContentInProgress
-// Dependencies: [32, 19, 17, 6871, 1082, 21, 671, 575, 16739, 5043, 1379, 9905, 1654, 5253, 1629, 7480, 5104, 16740, 16755, 16756, 16735, 16757, 6115, 6152, 5634, 16758, 5730, 5641, 9915, 7944, 1112, 8597, 11431, 9894, 9991, 16696, 8620, 5598, 16759, 11430, 16561, 16557, 16559, 12880, 7745, 16734, 16760, 5257, 16762, 2120, 9930, 8388, 9859, 9863, 6878, 8393, 6874, 8691, 16763, 9891, 16764, 6879, 2]
+// Dependencies: [32, 19, 17, 6872, 1082, 21, 671, 575, 16739, 5044, 1380, 9905, 1655, 5254, 1630, 7481, 5105, 16740, 16755, 16756, 16735, 16757, 6116, 6153, 5635, 16758, 5731, 5642, 9915, 7945, 1112, 8598, 11431, 9894, 9991, 16696, 8621, 5599, 16759, 11430, 16561, 16557, 16559, 12880, 7746, 16734, 16760, 5258, 16762, 2121, 9930, 8389, 9859, 9863, 6879, 8394, 6875, 8692, 16763, 9891, 16764, 6880, 2]
 
 // Module 16738 (VideoQuestModalContentInProgress)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Pressables from "Pressables" /* 6152 */;
-import QuestTypes from "QuestTypes" /* 6874 */;
-import AdCreativeType from "AdCreativeType" /* 6878 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
-import showShareActionSheet2 from "showShareActionSheet" /* 8691 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Pressables from "Pressables" /* 6153 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
+import AdCreativeType from "AdCreativeType" /* 6879 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
+import showShareActionSheet2 from "showShareActionSheet" /* 8692 */;
 import captureAdUserAction2 from "captureAdUserAction" /* 9859 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
 import QuestUtils from "QuestUtils" /* 9891 */;
@@ -21,10 +21,10 @@ import QuestCopyUtils from "QuestCopyUtils" /* 9915 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import QuestConstants from "QuestConstants" /* 6871 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
 import Fragment from "Fragment" /* 21 */;
 import module_671_mod from "module_671" /* 671 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let duration;

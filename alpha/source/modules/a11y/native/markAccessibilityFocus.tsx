@@ -1,11 +1,11 @@
-// Module ID: 6051
-// Function ID: 6052
+// Module ID: 6052
+// Function ID: 6053
 // Name: react-native
-// Dependencies: [6050, 2]
+// Dependencies: [6051, 2]
 // Exports: default
 
-// Module 6051 (react-native)
-import react_nativeDefault from "react-native" /* 6050 */;
+// Module 6052 (react-native)
+import react_nativeDefault from "react-native" /* 6051 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/a11y/native/markAccessibilityFocus.tsx");

@@ -1,12 +1,12 @@
 // Module ID: 16680
 // Function ID: 16681
 // Name: ChestLogoSpotIllustration
-// Dependencies: [19, 21, 16681, 16682, 16683, 7261, 5730, 2]
+// Dependencies: [19, 21, 16681, 16682, 16683, 7262, 5731, 2]
 // Exports: ChestLogoSpotIllustration
 
 // Module 16680 (ChestLogoSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef16681 from "module_16681" /* 16681 */;
 import _modDef16682 from "module_16682" /* 16682 */;
 import _modDef16683 from "module_16683" /* 16683 */;

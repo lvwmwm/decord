@@ -1,24 +1,24 @@
 // Module ID: 18484
 // Function ID: 18485
 // Name: ConjurePublishSheet
-// Dependencies: [5, 19, 17, 6934, 21, 5043, 575, 5257, 18483, 11471, 504, 8487, 18485, 6110, 5602, 5725, 1112, 4245, 18497, 7546, 7480, 5641, 18498, 7052, 1186, 5634, 2]
+// Dependencies: [5, 19, 17, 6935, 21, 5044, 575, 5258, 18483, 11471, 504, 8488, 18485, 6111, 5603, 5726, 1112, 4246, 18497, 7547, 7481, 5642, 18498, 7053, 1187, 5635, 2]
 // Exports: default
 
 // Module 18484 (ConjurePublishSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import GuildIcon from "GuildIcon" /* 7052 */;
+import native from "native" /* 1187 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
 import useConjurePublishActionDefault from "useConjurePublishAction" /* 11471 */;
 import showConjurePublishSheet from "showConjurePublishSheet" /* 18483 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -371,7 +371,7 @@ function PublishDestination(destination) {
     name = destination.guild.name;
   } else {
     const intl = intl3.intl;
-    name = intl.string(_modDef4245["11Xr/r"]);
+    name = intl.string(_modDef4246["11Xr/r"]);
   }
   const obj = { style: tmp.destination, accessible: true, children: items };
   if ("server" === destination.type) {
@@ -389,10 +389,10 @@ function PublishDestination(destination) {
   }
   items = [tmp11, ];
   const obj4 = { style: tmp.destinationText, children: items1 };
-  const obj5 = { variant: "body-xs/normal", color: "text-subtle", children: intl2.string(_modDef4245.XHjO6t) };
-  const Text = tmp8(5634).Text;
+  const obj5 = { variant: "body-xs/normal", color: "text-subtle", children: intl2.string(_modDef4246.XHjO6t) };
+  const Text = tmp8(5635).Text;
   intl2 = tmp8(1112).intl;
-  items1 = [tmp10(Text, obj5), tmp10(tmp8(5634).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
+  items1 = [tmp10(Text, obj5), tmp10(tmp8(5635).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
   items[1] = metroImportAll(View, obj4);
   return metroImportAll(View, obj);
 }

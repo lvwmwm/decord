@@ -1,11 +1,11 @@
 // Module ID: 10156
 // Function ID: 10157
 // Name: useStreamError
-// Dependencies: [10139, 6035, 504, 2]
+// Dependencies: [10139, 6036, 504, 2]
 // Exports: default
 
 // Module 10156 (useStreamError)
-import AVError from "AVError" /* 6035 */;
+import AVError from "AVError" /* 6036 */;
 import AVErrorStore from "AVErrorStore" /* 10139 */;
 import size from "module_2" /* 2 */;
 

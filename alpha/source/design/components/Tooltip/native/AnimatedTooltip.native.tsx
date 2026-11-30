@@ -1,14 +1,14 @@
 // Module ID: 9571
 // Function ID: 9572
 // Name: AnimatedTooltip
-// Dependencies: [32, 19, 17, 21, 1654, 9572, 5057, 9574, 9575, 2]
+// Dependencies: [32, 19, 17, 21, 1655, 9572, 5058, 9574, 9575, 2]
 // Exports: AnimatedTooltip
 
 // Module 9571 (AnimatedTooltip)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _modDef1654 from "module_1654" /* 1654 */;
-import react2 from "react" /* 5057 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import react2 from "react" /* 5058 */;
 import Tooltip2 from "Tooltip" /* 9572 */;
 import TooltipConstants from "TooltipConstants" /* 9574 */;
 import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 9575 */;
@@ -21,7 +21,7 @@ const jsx = Fragment.jsx;
 function renderTooltipItem(arg0, arg1) {
   const items = [arg1, StyleSheet.absoluteFill];
   let tmpResult = null;
-  const View = _modDef1654.View;
+  const View = _modDef1655.View;
   if (null != arg0) {
     const obj2 = {};
     const Tooltip = Tooltip2.Tooltip;

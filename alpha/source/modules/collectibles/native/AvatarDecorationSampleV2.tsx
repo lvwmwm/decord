@@ -1,19 +1,19 @@
 // Module ID: 9418
 // Function ID: 9419
 // Name: AvatarDecorationSampleV2
-// Dependencies: [19, 17, 21, 5043, 575, 38, 2113, 5730, 9419, 9420, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 38, 2114, 5731, 9419, 9420, 2]
 // Exports: default
 
 // Module 9418 (AvatarDecorationSampleV2)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 9420 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

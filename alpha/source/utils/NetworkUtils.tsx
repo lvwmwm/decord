@@ -1,10 +1,10 @@
-// Module ID: 1479
-// Function ID: 1480
+// Module ID: 1480
+// Function ID: 1481
 // Name: NetworkUtils
-// Dependencies: [1480, 2]
+// Dependencies: [1481, 2]
 
-// Module 1479 (NetworkUtils)
-import utils_NetworkUtils from "utils/NetworkUtils" /* 1480 */;
+// Module 1480 (NetworkUtils)
+import utils_NetworkUtils from "utils/NetworkUtils" /* 1481 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = [];

@@ -1,20 +1,20 @@
 // Module ID: 10216
 // Function ID: 10217
 // Name: PostMessageTransport
-// Dependencies: [5, 32, 4891, 6936, 5797, 1071, 6937, 1088, 10217, 568, 1107, 1256, 4964, 7644, 7687, 7685, 6938, 10218, 7688, 6939, 7640, 2120, 10220, 10221, 2]
+// Dependencies: [5, 32, 4892, 6937, 5798, 1071, 6938, 1088, 10217, 568, 1107, 1257, 4965, 7645, 7688, 7686, 6939, 10218, 7689, 6940, 7641, 2121, 10220, 10221, 2]
 
 // Module 10216 (PostMessageTransport)
 import _mod568 from "module_568" /* 568 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import FramesConstants from "FramesConstants" /* 6937 */;
-import RPCErrorDefault from "RPCError" /* 7644 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7687 */;
+import FramesConstants from "FramesConstants" /* 6938 */;
+import RPCErrorDefault from "RPCError" /* 7645 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7688 */;
 import RPCOpcodesDefault from "RPCOpcodes" /* 10217 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import FramesStore from "FramesStore" /* 6936 */;
-import Constants_mod from "Constants" /* 5797 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import FramesStore from "FramesStore" /* 6937 */;
+import Constants_mod from "Constants" /* 5798 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -506,7 +506,7 @@ class PostMessageTransport extends EventEmitter {
         const tmp31 = require;
         if (frameLaunchTimingForIframe != null) {
           const event = frameLaunchTimingForIframe.event;
-          const obj2 = { step: tmp31(7685).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
+          const obj2 = { step: tmp31(7686).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
           event(obj2);
         }
         if (null != value) {

@@ -1,16 +1,16 @@
 // Module ID: 18212
 // Function ID: 18213
 // Name: useVoicePanelDockContextMenuItems
-// Dependencies: [19, 1071, 11791, 18213, 10346, 18214, 18215, 18216, 10043, 6811, 1107, 18218, 1112, 5733, 18219, 18221, 3431, 14959, 10641, 18223, 7137, 10456, 18225, 2]
+// Dependencies: [19, 1071, 11791, 18213, 10346, 18214, 18215, 18216, 10043, 6812, 1107, 18218, 1112, 5734, 18219, 18221, 3432, 14959, 10641, 18223, 7138, 10456, 18225, 2]
 // Exports: default
 
 // Module 18212 (useVoicePanelDockContextMenuItems)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import intl6 from "intl" /* 1112 */;
-import _modDef3431 from "module_3431" /* 3431 */;
-import UserPlusIcon from "UserPlusIcon" /* 5733 */;
-import ChatIcon from "ChatIcon" /* 7137 */;
+import _modDef3432 from "module_3432" /* 3432 */;
+import UserPlusIcon from "UserPlusIcon" /* 5734 */;
+import ChatIcon from "ChatIcon" /* 7138 */;
 import SettingsIcon from "SettingsIcon" /* 10456 */;
 import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18218 */;
 import ActivitiesIcon from "ActivitiesIcon" /* 18223 */;
@@ -108,7 +108,7 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
       const isVideoEnabled = closure_7.isVideoEnabled;
       const intl2 = intl6.intl;
       const string = intl2.string;
-      const tmp26 = _modDef3431;
+      const tmp26 = _modDef3432;
       if (isVideoEnabled) {
         stringResult = string(tmp26.q0eP6a);
       } else {

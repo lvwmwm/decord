@@ -1,25 +1,25 @@
 // Module ID: 19384
 // Function ID: 19385
 // Name: VoiceOrStageChannel
-// Dependencies: [5, 19, 17, 6812, 4897, 2189, 6167, 5854, 1071, 1190, 4899, 21, 1112, 8450, 2120, 7081, 7125, 7031, 1098, 8601, 11514, 11408, 5043, 5252, 9015, 5050, 19000, 10014, 18143, 504, 6861, 6855, 13031, 18999, 5659, 19379, 5649, 10650, 19375, 6152, 19381, 19377, 17974, 13247, 19385, 17980, 2]
+// Dependencies: [5, 19, 17, 6813, 4898, 2190, 6168, 5855, 1071, 1191, 4900, 21, 1112, 8451, 2121, 7082, 7126, 7032, 1098, 8602, 11514, 11408, 5044, 5253, 9015, 5051, 19000, 10014, 18143, 504, 6862, 6856, 13031, 18999, 5660, 19379, 5650, 10650, 19375, 6153, 19381, 19377, 17974, 13247, 19385, 17980, 2]
 
 // Module 19384 (VoiceOrStageChannel)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import FormConstants from "FormConstants" /* 1190 */;
-import ChannelConstants from "ChannelConstants" /* 4899 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6855 */;
+import FormConstants from "FormConstants" /* 1191 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6856 */;
 import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10650 */;
 import useStageChannelSpeakerVoiceStates from "useStageChannelSpeakerVoiceStates" /* 17980 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6812 */;
-import StageInstanceStore from "StageInstanceStore" /* 4897 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5854 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6813 */;
+import StageInstanceStore from "StageInstanceStore" /* 4898 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -120,9 +120,9 @@ let closure_20 = react.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
   const tmp = subtitle;
   let tmp2 = dependencyMap;
   ({ id, guild_id } = channel);
-  const tmp3 = subtitle(5252)();
+  const tmp3 = subtitle(5253)();
   const tmp4 = subtitle(9015)();
-  obj = channel(5050);
+  obj = channel(5051);
   const tmp6 = closure_18(tmp4, obj.isThemeLight(tmp3));
   const tmp7 = subtitle(19000)();
   const obj2 = channel(10014);
@@ -133,8 +133,8 @@ let closure_20 = react.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
   let obj4 = channel(504);
   const items = [UserGuildSettingsStore];
   const stateFromStores = obj4.useStateFromStores(items, () => UserGuildSettingsStore.resolveUnreadSetting(channel));
-  const obj5 = channel(6861);
-  const stageParticipantsCount = obj5.useStageParticipantsCount(channel.id, channel(6855).StageChannelParticipantNamedIndex.AUDIENCE);
+  const obj5 = channel(6862);
+  const stageParticipantsCount = obj5.useStageParticipantsCount(channel.id, channel(6856).StageChannelParticipantNamedIndex.AUDIENCE);
   const sum = stageParticipantsCount + voiceStates.length;
   const useCallback = react.useCallback;
   let closure_0 = _asyncToGenerator(async (arg0) => {
@@ -238,21 +238,21 @@ let closure_20 = react.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
   if (stateFromStores1 != null) {
     topic = stateFromStores1.topic;
   }
-  const tmp17 = tmp(5659)(channel, false);
+  const tmp17 = tmp(5660)(channel, false);
   let arr8 = voiceStates;
   if (channel.isGuildStageVoice()) {
     arr8 = speakerVoiceStates;
   }
   const mapped = arr8.map((user) => user.user);
   const tmp19 = tmp(19379)();
-  const tmp5Result = channel(5649);
+  const tmp5Result = channel(5650);
   const fontScale = tmp5Result.useFontScale();
   const items5 = [LocaleStore];
   const tmp5Result3 = channel(504);
   const stateFromStores2 = tmp5Result3.useStateFromStores(items5, () => locale.locale);
   const items6 = [isConnectedToVoiceChannel, subtitle];
-  ({ isSubscriptionGated, needSubscriptionToAccess } = tmp(7081)(channel.id));
-  tmp(7081)(channel.id);
+  ({ isSubscriptionGated, needSubscriptionToAccess } = tmp(7082)(channel.id));
+  tmp(7082)(channel.id);
   const effect = obj6.useEffect(() => {
     const tmp2 = null != subtitle && typeof tmp !== "string" && "voice" === tmp.type;
     if (tmp2) {
@@ -263,7 +263,7 @@ let closure_20 = react.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
   const items7 = [tmp6.pressable, ];
   let num = 0;
   const tmpResult = tmp(19375);
-  const PressableHighlight = tmp5(6152).PressableHighlight;
+  const PressableHighlight = tmp5(6153).PressableHighlight;
   const tmp25 = closure_15;
   if (voiceStates.length > 0) {
     num = 6;

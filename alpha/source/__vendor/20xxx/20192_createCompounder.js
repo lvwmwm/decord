@@ -1,10 +1,10 @@
 // Module ID: 20192
 // Function ID: 20193
 // Name: createCompounder
-// Dependencies: [5936, 20193, 20197]
+// Dependencies: [5937, 20193, 20197]
 
 // Module 20192 (createCompounder)
-import arrayReduce from "arrayReduce" /* 5936 */;
+import arrayReduce from "arrayReduce" /* 5937 */;
 import words from "words" /* 20193 */;
 import deburr from "deburr" /* 20197 */;
 

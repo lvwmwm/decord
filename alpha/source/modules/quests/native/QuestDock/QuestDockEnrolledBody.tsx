@@ -1,24 +1,24 @@
 // Module ID: 16805
 // Function ID: 16806
 // Name: QuestDockEnrolledBody
-// Dependencies: [5, 19, 17, 8375, 16693, 6871, 16695, 21, 5043, 575, 16699, 16696, 8620, 16689, 16732, 6874, 16728, 16727, 16730, 16729, 1629, 8390, 2]
+// Dependencies: [5, 19, 17, 8376, 16693, 6872, 16695, 21, 5044, 575, 16699, 16696, 8621, 16689, 16732, 6875, 16728, 16727, 16730, 16729, 1630, 8391, 2]
 
 // Module 16805 (QuestDockEnrolledBody)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import QuestTypes from "QuestTypes" /* 6874 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
 import QuestBottomSheet from "QuestBottomSheet" /* 16727 */;
 import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 16728 */;
 import QuestBottomSheetFooterDefault from "QuestBottomSheetFooter" /* 16730 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import QuestStore from "QuestStore" /* 8375 */;
+import QuestStore from "QuestStore" /* 8376 */;
 import QuestDockStore from "QuestDockStore" /* 16693 */;
-import QuestConstants from "QuestConstants" /* 6871 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
 import QuestDockConstants from "QuestDockConstants" /* 16695 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -232,7 +232,7 @@ const memoResult = react.memo(function QuestDockEnrolledBody() {
   const obj2 = { style: items2, onLayout: callback, children: tmp5Result };
   items2 = [tmp2.wrapper, { paddingBottom: Math.max(bottom, QUEST_DOCK_EXPANDED_PADDING_BOTTOM) }];
   ({ paddingBottom: Math.max(bottom, QUEST_DOCK_EXPANDED_PADDING_BOTTOM) });
-  const obj4 = minExpandedContentHeight(8390);
+  const obj4 = minExpandedContentHeight(8391);
   const tmp6 = View;
   if (obj4.hasWatchVideoTasks(questDockQuest)) {
     const obj5 = { quest: questDockQuest };

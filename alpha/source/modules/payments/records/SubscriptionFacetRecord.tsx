@@ -1,10 +1,10 @@
 // Module ID: 9122
 // Function ID: 9123
 // Name: SubscriptionFacetRecord
-// Dependencies: [1407, 2]
+// Dependencies: [1408, 2]
 
 // Module 9122 (SubscriptionFacetRecord)
-import Record from "Record" /* 1407 */;
+import Record from "Record" /* 1408 */;
 import size from "module_2" /* 2 */;
 
 let subscription_id;

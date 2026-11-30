@@ -1,11 +1,11 @@
-// Module ID: 8064
-// Function ID: 8065
+// Module ID: 8065
+// Function ID: 8066
 // Name: PlayAgeSignals
-// Dependencies: [5, 8065, 8066, 2]
+// Dependencies: [5, 8066, 8067, 2]
 // Exports: getAgeSignals
 
-// Module 8064 (PlayAgeSignals)
-import react_nativeDefault from "react-native" /* 8065 */;
+// Module 8065 (PlayAgeSignals)
+import react_nativeDefault from "react-native" /* 8066 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

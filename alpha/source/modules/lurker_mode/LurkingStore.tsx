@@ -1,15 +1,15 @@
-// Module ID: 4976
-// Function ID: 4977
+// Module ID: 4977
+// Function ID: 4978
 // Name: LurkingStore
-// Dependencies: [4910, 4955, 4914, 1387, 1071, 504, 572, 2]
+// Dependencies: [4911, 4956, 4915, 1388, 1071, 504, 572, 2]
 
-// Module 4976 (LurkingStore)
+// Module 4977 (LurkingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildRecord from "GuildRecord" /* 4910 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import UserStore from "UserStore" /* 1387 */;
+import GuildRecord from "GuildRecord" /* 4911 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

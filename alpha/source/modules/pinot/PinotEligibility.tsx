@@ -1,15 +1,15 @@
-// Module ID: 8551
-// Function ID: 8552
+// Module ID: 8552
+// Function ID: 8553
 // Name: PinotEligibility
-// Dependencies: [8532, 1071, 8552, 1092, 4980, 2]
+// Dependencies: [8533, 1071, 8553, 1092, 4981, 2]
 // Exports: everyoneHasAccess, getPinotIneligibleReason, isChannelPinotPromotable, isPinotFeatureEnabled
 
-// Module 8551 (PinotEligibility)
+// Module 8552 (PinotEligibility)
 import Constants from "Constants" /* 1071 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4980 */;
-import PinotTypes from "PinotTypes" /* 8552 */;
-import PinotConstants from "PinotConstants" /* 8532 */;
+import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
+import PinotTypes from "PinotTypes" /* 8553 */;
+import PinotConstants from "PinotConstants" /* 8533 */;
 import size from "module_2" /* 2 */;
 
 let PinotChannelFlags;
@@ -29,7 +29,7 @@ function isChannelPinotPromotableForFeature(id, guild_id, guildFeature) {
           const tmp5 = importAll;
           const tmp7 = Permissions;
           if (canEveryoneRoleResult) {
-            const tmp5Result = tmp5(4980);
+            const tmp5Result = tmp5(4981);
             canEveryoneRoleResult = tmp5Result.canEveryoneRole(tmp7.READ_MESSAGE_HISTORY, guild_id);
           }
           let tmp9 = "not_public";
@@ -74,7 +74,7 @@ export function getPinotIneligibleReason(type) {
       const tmp = importAll;
       const tmp3 = Permissions;
       if (canEveryoneRoleResult) {
-        const tmpResult = tmp(4980);
+        const tmpResult = tmp(4981);
         canEveryoneRoleResult = tmpResult.canEveryoneRole(tmp3.READ_MESSAGE_HISTORY, type);
       }
       let tmp5 = "not_public";

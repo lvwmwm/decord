@@ -1,11 +1,11 @@
 // Module ID: 13956
 // Function ID: 13957
 // Name: usePremiumGroupPrimaryName
-// Dependencies: [13957, 13961, 5099, 2]
+// Dependencies: [13957, 13961, 5100, 2]
 // Exports: default
 
 // Module 13956 (usePremiumGroupPrimaryName)
-import UserUtils from "UserUtils" /* 5099 */;
+import UserUtils from "UserUtils" /* 5100 */;
 import usePremiumGroupMembershipDefault from "usePremiumGroupMembership" /* 13957 */;
 import usePremiumGroupMembersDefault from "usePremiumGroupMembers" /* 13961 */;
 import size from "module_2" /* 2 */;

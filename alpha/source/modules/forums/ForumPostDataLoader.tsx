@@ -1,7 +1,7 @@
 // Module ID: 11715
 // Function ID: 11716
 // Name: ForumPostDataLoader
-// Dependencies: [5, 4892, 9029, 8119, 10739, 1071, 12, 11, 504, 1285, 572, 2]
+// Dependencies: [5, 4893, 9029, 8120, 10739, 1071, 12, 11, 504, 1286, 572, 2]
 // Exports: preloadForumThreads, useFirstForumPostMessage, useMostRecentForumMessage
 
 // Module 11715 (ForumPostDataLoader)
@@ -10,8 +10,8 @@ import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
 import ForumActivePostStore from "ForumActivePostStore" /* 9029 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8119 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8120 */;
 import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 10739 */;
 import size from "module_2" /* 2 */;
 

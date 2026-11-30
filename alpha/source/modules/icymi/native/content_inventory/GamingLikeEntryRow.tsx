@@ -1,20 +1,20 @@
 // Module ID: 18367
 // Function ID: 18368
 // Name: GamingLikeEntryRow
-// Dependencies: [19, 17, 1387, 21, 14914, 8589, 14919, 18318, 575, 504, 6771, 8714, 7515, 8843, 8746, 8755, 8591, 18368, 2120, 8924, 8942, 18370, 1112, 18372, 5634, 5099, 6950, 11, 671, 6152, 5730, 18373, 2]
+// Dependencies: [19, 17, 1388, 21, 14914, 8590, 14919, 18318, 575, 504, 6772, 8715, 7516, 8843, 8746, 8755, 8592, 18368, 2121, 8924, 8942, 18370, 1112, 18372, 5635, 5100, 6951, 11, 671, 6153, 5731, 18373, 2]
 // Exports: default
 
 // Module 18367 (GamingLikeEntryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import utils from "utils" /* 8589 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8591 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import utils from "utils" /* 8590 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8592 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8924 */;
 import BadgesAll from "Badges" /* 14914 */;
 import TrendingType from "TrendingType" /* 14919 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
 import createICYMIStyles from "createICYMIStyles" /* 18318 */;
 import size_mod from "module_2" /* 2 */;

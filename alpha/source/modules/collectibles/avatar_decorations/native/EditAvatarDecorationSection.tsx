@@ -1,20 +1,20 @@
 // Module ID: 14473
 // Function ID: 14474
 // Name: EditAvatarDecorationSection
-// Dependencies: [19, 17, 6316, 1414, 21, 5043, 14474, 14468, 14475, 6380, 9420, 2]
+// Dependencies: [19, 17, 6317, 1415, 21, 5044, 14474, 14468, 14475, 6381, 9420, 2]
 
 // Module 14473 (EditAvatarDecorationSection)
 import react_native from "react-native" /* 17 */;
-import AvatarDecorationConstants from "AvatarDecorationConstants" /* 1414 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 6316 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import AvatarDecorationConstants from "AvatarDecorationConstants" /* 1415 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 6317 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 9420 */;
 import useAvatarDecorationSections from "useAvatarDecorationSections" /* 14468 */;
 import useCollectibleListLayout from "useCollectibleListLayout" /* 14474 */;
 import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 14475 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let avatarDecoration;

@@ -1,7 +1,7 @@
 // Module ID: 19041
 // Function ID: 19042
 // Name: PeopleScreen
-// Dependencies: [5, 32, 19, 13330, 13309, 9020, 9019, 21, 13302, 504, 18984, 18980, 7847, 13322, 19042, 18975, 18988, 2]
+// Dependencies: [5, 32, 19, 13330, 13309, 9020, 9019, 21, 13302, 504, 18984, 18980, 7848, 13322, 19042, 18975, 18988, 2]
 
 // Module 19041 (PeopleScreen)
 import Fragment from "Fragment" /* 21 */;

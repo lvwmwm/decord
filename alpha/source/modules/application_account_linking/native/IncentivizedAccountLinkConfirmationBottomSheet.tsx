@@ -1,7 +1,7 @@
 // Module ID: 19335
 // Function ID: 19336
 // Name: IncentivizedAccountLinkConfirmationBottomSheet
-// Dependencies: [19, 1071, 21, 19336, 1112, 3757, 5641, 14111, 575, 5257, 5722, 2188, 2]
+// Dependencies: [19, 1071, 21, 19336, 1112, 3758, 5642, 14111, 575, 5258, 5723, 2189, 2]
 // Exports: default
 
 // Module 19335 (IncentivizedAccountLinkConfirmationBottomSheet)
@@ -9,11 +9,11 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
-import _modDef3757 from "module_3757" /* 3757 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import LinkingDefault from "Linking" /* 5722 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import _modDef3758 from "module_3758" /* 3758 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import LinkingDefault from "Linking" /* 5723 */;
 import WindowLaunchIcon2 from "WindowLaunchIcon" /* 14111 */;
 import IncentivizedAccountLinkConfirmationPromoSheetDefault from "IncentivizedAccountLinkConfirmationPromoSheet" /* 19336 */;
 import react from "react" /* 19 */;
@@ -47,5 +47,5 @@ export default function IncentivizedAccountLinkConfirmationBottomSheet(orbCount)
   intl3 = intl4.intl;
   ({ size: "sm", color: nativeDefault.colors.WHITE });
   const WindowLaunchIcon = WindowLaunchIcon2.WindowLaunchIcon;
-  return <tmp title={intl.formatToPlainString(_modDef3757.g56Cg0, { orbCount })} description={intl2.string(_modDef3757["Mh/Ooc"])} actions={null} />;
+  return <tmp title={intl.formatToPlainString(_modDef3758.g56Cg0, { orbCount })} description={intl2.string(_modDef3758["Mh/Ooc"])} actions={null} />;
 };

@@ -1,20 +1,20 @@
 // Module ID: 18098
 // Function ID: 18099
 // Name: GuildsBarAnimatedItemWrapper
-// Dependencies: [19, 5651, 18086, 21, 5043, 575, 5607, 5104, 1654, 5644, 1707, 18099, 17765, 17768, 1112, 5052, 18100, 7055, 9421, 2]
+// Dependencies: [19, 5652, 18086, 21, 5044, 575, 5608, 5105, 1655, 5645, 1708, 18099, 17765, 17768, 1112, 5053, 18100, 7056, 9421, 2]
 // Exports: default, useGuildsBarAnimatedWrapperStyles
 
 // Module 18098 (GuildsBarAnimatedItemWrapper)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5052 */;
-import native from "native" /* 5104 */;
-import useToken from "useToken" /* 5607 */;
-import react_native from "react-native" /* 5651 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
+import native from "native" /* 5105 */;
+import useToken from "useToken" /* 5608 */;
+import react_native from "react-native" /* 5652 */;
 import react from "react" /* 19 */;
 import GuildsBarConstants from "GuildsBarConstants" /* 18086 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

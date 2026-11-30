@@ -1,12 +1,12 @@
 // Module ID: 17846
 // Function ID: 17847
 // Name: RedesignChannelList
-// Dependencies: [32, 19, 17, 5044, 8285, 17759, 4914, 4946, 5854, 1071, 8293, 21, 1504, 5219, 12157, 17847, 17848, 17873, 17916, 17917, 16699, 17765, 17918, 17874, 17920, 8295, 504, 6975, 17921, 17925, 8287, 17926, 11546, 17743, 16701, 12013, 5621, 17793, 17984, 17996, 17999, 18001, 18003, 17757, 18004, 11465, 18006, 18010, 18023, 18070, 4917, 18075, 9586, 18084, 12580, 2]
+// Dependencies: [32, 19, 17, 5045, 8286, 17759, 4915, 4947, 5855, 1071, 8294, 21, 1505, 5220, 12157, 17847, 17848, 17873, 17916, 17917, 16699, 17765, 17918, 17874, 17920, 8296, 504, 6976, 17921, 17925, 8288, 17926, 11546, 17743, 16701, 12013, 5622, 17793, 17984, 17996, 17999, 18001, 18003, 17757, 18004, 11465, 18006, 18010, 18023, 18070, 4918, 18075, 9586, 18084, 12580, 2]
 
 // Module 17846 (RedesignChannelList)
 import react_native from "react-native" /* 17 */;
-import ChannelListState from "ChannelListState" /* 8287 */;
-import GuildSidebarConstants from "GuildSidebarConstants" /* 8293 */;
+import ChannelListState from "ChannelListState" /* 8288 */;
+import GuildSidebarConstants from "GuildSidebarConstants" /* 8294 */;
 import roundToNearestPixelDefault from "roundToNearestPixel" /* 11546 */;
 import GuildsRenderExperiment2 from "GuildsRenderExperiment" /* 17757 */;
 import useHomeDrawerGesture from "useHomeDrawerGesture" /* 17765 */;
@@ -21,12 +21,12 @@ import GuildsEmptyDefault from "GuildsEmpty" /* 18070 */;
 import NsfwGateGuildSidebarDefault from "NsfwGateGuildSidebar" /* 18084 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import ChannelListStore from "ChannelListStore" /* 8285 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import ChannelListStore from "ChannelListStore" /* 8286 */;
 import HomeDrawerStore from "HomeDrawerStore" /* 17759 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5854 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -114,7 +114,7 @@ function ChannelsWrapper(selectedGuildId) {
   } else {
     if (null != stateFromStores) {
       if (selectedGuildId !== closure_12) {
-        const tmp2Result = selectedGuildId(4917);
+        const tmp2Result = selectedGuildId(4918);
         if (tmp2Result.isFavoritesGuildId(selectedGuildId)) {
           const obj5 = { guild: stateFromStores, selectedChannelId, selectedVoiceChannelId: stateFromStores1 };
           const _default = selectedGuildId(18075).default;

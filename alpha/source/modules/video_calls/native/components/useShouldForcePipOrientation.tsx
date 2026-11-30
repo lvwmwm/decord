@@ -1,16 +1,16 @@
 // Module ID: 10027
 // Function ID: 10028
 // Name: useShouldForcePipOrientation
-// Dependencies: [4891, 6933, 502, 5693, 10028, 504, 6942, 2146, 8911, 2]
+// Dependencies: [4892, 6934, 502, 5694, 10028, 504, 6943, 2147, 8911, 2]
 // Exports: useShouldForcePipOrientation
 
 // Module 10027 (useShouldForcePipOrientation)
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 6942 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 6943 */;
 import usePipVideoOrStreamDefault from "usePipVideoOrStream" /* 10028 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallConstants from "CallConstants" /* 5693 */;
+import CallConstants from "CallConstants" /* 5694 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -94,11 +94,11 @@ export function useShouldForcePipOrientation(channel) {
       return LANDSCAPE;
     }
   }
-  if (activityLockOrientation === channel(2146).EmbeddedActivityOrientationLockState.LANDSCAPE) {
+  if (activityLockOrientation === channel(2147).EmbeddedActivityOrientationLockState.LANDSCAPE) {
     LANDSCAPE1 = tmp3(8911).OrientationType.LANDSCAPE;
   } else {
     LANDSCAPE1 = null;
-    if (activityLockOrientation === channel(2146).EmbeddedActivityOrientationLockState.PORTRAIT) {
+    if (activityLockOrientation === channel(2147).EmbeddedActivityOrientationLockState.PORTRAIT) {
       LANDSCAPE1 = tmp3(8911).OrientationType.PORTRAIT;
     }
   }

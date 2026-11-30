@@ -1,13 +1,13 @@
-// Module ID: 8078
-// Function ID: 8079
+// Module ID: 8079
+// Function ID: 8080
 // Name: AppStoreAgeSignalReportedEvent
-// Dependencies: [1071, 1256, 1379, 2]
+// Dependencies: [1071, 1257, 1380, 2]
 // Exports: trackAgeSignalReported
 
-// Module 8078 (AppStoreAgeSignalReportedEvent)
+// Module 8079 (AppStoreAgeSignalReportedEvent)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

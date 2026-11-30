@@ -1,7 +1,7 @@
 // Module ID: 9657
 // Function ID: 9658
 // Name: BetaTag
-// Dependencies: [19, 17, 9127, 21, 5043, 575, 5598, 1091, 5634, 1112, 2]
+// Dependencies: [19, 17, 9127, 21, 5044, 575, 5599, 1091, 5635, 1112, 2]
 // Exports: default
 
 // Module 9657 (BetaTag)
@@ -10,11 +10,11 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl3 from "intl" /* 1112 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import ColorConstants from "ColorConstants" /* 9127 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;

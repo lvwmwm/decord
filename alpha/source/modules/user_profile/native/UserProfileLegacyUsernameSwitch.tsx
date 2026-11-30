@@ -1,12 +1,12 @@
 // Module ID: 16136
 // Function ID: 16137
 // Name: UserProfileLegacyUsernameSwitch
-// Dependencies: [19, 21, 4868, 16097, 1112, 7338, 11956, 2]
+// Dependencies: [19, 21, 4869, 16097, 1112, 7339, 11956, 2]
 // Exports: default
 
 // Module 16136 (UserProfileLegacyUsernameSwitch)
 import Fragment from "Fragment" /* 21 */;
-import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7338 */;
+import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7339 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 11956 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -21,7 +21,7 @@ export default function UserProfileLegacyUsernameSwitch(pendingLegacyUsernameDis
   pendingLegacyUsernameDisabled = pendingLegacyUsernameDisabled.pendingLegacyUsernameDisabled;
   let setting;
   const legacyUsername = pendingLegacyUsernameDisabled.legacyUsername;
-  const LegacyUsernameDisabled = setting(4868).LegacyUsernameDisabled;
+  const LegacyUsernameDisabled = setting(4869).LegacyUsernameDisabled;
   setting = LegacyUsernameDisabled.useSetting();
   let tmp4 = setting;
   if (undefined !== pendingLegacyUsernameDisabled) {

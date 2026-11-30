@@ -1,7 +1,7 @@
 // Module ID: 13277
 // Function ID: 13278
 // Name: directory_channels/GuildDirectoryUtils
-// Dependencies: [5, 19, 21, 13272, 6047, 13278, 2120, 2]
+// Dependencies: [5, 19, 21, 13272, 6048, 13278, 2121, 2]
 // Exports: onAddDirectoryGuildEntry
 
 // Module 13277 (directory_channels/GuildDirectoryUtils)

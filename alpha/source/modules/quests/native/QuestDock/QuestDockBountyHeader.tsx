@@ -1,19 +1,19 @@
 // Module ID: 16819
 // Function ID: 16820
 // Name: QuestDockBountyHeader
-// Dependencies: [19, 17, 6871, 16695, 21, 575, 5043, 16729, 16696, 1654, 5644, 8620, 16814, 16692, 16714, 6874, 8393, 16801, 16796, 1379, 5730, 5634, 6152, 1112, 2]
+// Dependencies: [19, 17, 6872, 16695, 21, 575, 5044, 16729, 16696, 1655, 5645, 8621, 16814, 16692, 16714, 6875, 8394, 16801, 16796, 1380, 5731, 5635, 6153, 1112, 2]
 
 // Module 16819 (QuestDockBountyHeader)
 import nativeDefault from "native" /* 575 */;
-import QuestConstants from "QuestConstants" /* 6871 */;
-import QuestTypes from "QuestTypes" /* 6874 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
 import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 16714 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import QuestDockConstants from "QuestDockConstants" /* 16695 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT;

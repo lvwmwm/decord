@@ -1,23 +1,23 @@
 // Module ID: 10130
 // Function ID: 10131
 // Name: PopoutMenu
-// Dependencies: [32, 19, 17, 21, 5043, 575, 7495, 1186, 8088, 1495, 1629, 12, 1654, 5253, 1707, 5261, 5303, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 575, 7496, 1187, 8089, 1496, 1630, 12, 1655, 5254, 1708, 5262, 5304, 2]
 // Exports: default
 
 // Module 10130 (PopoutMenu)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import _mod1707 from "module_1707" /* 1707 */;
-import Patterns from "Patterns" /* 5261 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
-import FormRowDefault from "FormRow" /* 7495 */;
-import _mod8088 from "module_8088" /* 8088 */;
+import native from "native" /* 1187 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import Patterns from "Patterns" /* 5262 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
+import FormRowDefault from "FormRow" /* 7496 */;
+import _mod8089 from "module_8089" /* 8089 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -48,7 +48,7 @@ function PopoutMenuRow(onClose) {
     const obj = { source: icon };
     tmp3Result = tmp3(native.Icon, obj);
   }
-  const obj2 = { leading: tmp3Result, label: tmp3(_mod8088.FormLabel, obj3), style: tmp.popoutMenuRow, onPress: callback };
+  const obj2 = { leading: tmp3Result, label: tmp3(_mod8089.FormLabel, obj3), style: tmp.popoutMenuRow, onPress: callback };
   obj3 = { style: tmp.popoutMenuRowLabel, text };
   return tmp3(tmp5, obj2);
 }

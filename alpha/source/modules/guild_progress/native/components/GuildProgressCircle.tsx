@@ -1,7 +1,7 @@
 // Module ID: 13592
 // Function ID: 13593
 // Name: GuildProgressCircle
-// Dependencies: [19, 17, 21, 5043, 575, 13593, 13467, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 13593, 13467, 2]
 // Exports: default
 
 // Module 13592 (GuildProgressCircle)
@@ -11,7 +11,7 @@ import GuildProgressUtils from "GuildProgressUtils" /* 13467 */;
 import ProgressCircleDefault from "ProgressCircle" /* 13593 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

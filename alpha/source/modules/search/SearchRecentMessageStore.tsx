@@ -1,7 +1,7 @@
 // Module ID: 13304
 // Function ID: 13305
 // Name: SearchRecentMessageStore
-// Dependencies: [6393, 504, 572, 2]
+// Dependencies: [6394, 504, 572, 2]
 
 // Module 13304 (SearchRecentMessageStore)
 import get_initializedDefault from "get initialized" /* 504 */;

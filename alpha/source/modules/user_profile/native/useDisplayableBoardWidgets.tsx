@@ -1,7 +1,7 @@
 // Module ID: 14684
 // Function ID: 14685
 // Name: useDisplayableBoardWidgets
-// Dependencies: [19, 14685, 6171, 2]
+// Dependencies: [19, 14685, 6172, 2]
 // Exports: useDisplayableBoardWidgets
 
 // Module 14684 (useDisplayableBoardWidgets)

@@ -1,7 +1,7 @@
 // Module ID: 16976
 // Function ID: 16977
 // Name: DisplayNameStylesCustomColorButton
-// Dependencies: [19, 17, 21, 5043, 575, 1089, 16977, 1112, 16096, 16978, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 1089, 16977, 1112, 16096, 16978, 2]
 // Exports: default
 
 // Module 16976 (DisplayNameStylesCustomColorButton)
@@ -13,7 +13,7 @@ import EyeDropperIcon2 from "EyeDropperIcon" /* 16978 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;

@@ -1,18 +1,18 @@
 // Module ID: 18521
 // Function ID: 18522
 // Name: ConjureDownstreamUpdatesSwitch
-// Dependencies: [32, 19, 17, 21, 5043, 575, 18488, 7722, 6140, 7549, 1112, 4245, 5634, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 575, 18488, 7723, 6141, 7550, 1112, 4246, 5635, 2]
 // Exports: default
 
 // Module 18521 (ConjureDownstreamUpdatesSwitch)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7722 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7723 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -50,9 +50,9 @@ export default function ConjureDownstreamUpdatesSwitch(projectId) {
     let tmp11Result;
     const obj2 = { style: tmp.container, children: items };
     const obj3 = { hasIcons: false, children: closure_6(TableSwitchRow, obj5) };
-    const TableRowGroup = tmp2(6140).TableRowGroup;
-    obj5 = { label: intl.string(_modDef4245["Nf+zrD"]), subLabel: intl2.string(_modDef4245.heoCNf), value: null, disabled: null, onValueChange: tmp7 };
-    TableSwitchRow = tmp2(7549).TableSwitchRow;
+    const TableRowGroup = tmp2(6141).TableRowGroup;
+    obj5 = { label: intl.string(_modDef4246["Nf+zrD"]), subLabel: intl2.string(_modDef4246.heoCNf), value: null, disabled: null, onValueChange: tmp7 };
+    TableSwitchRow = tmp2(7550).TableSwitchRow;
     intl = tmp2(1112).intl;
     intl2 = tmp2(1112).intl;
     ({ enabled: obj4.value, pending: obj4.disabled } = conjureDownstreamUpdates);
@@ -61,8 +61,8 @@ export default function ConjureDownstreamUpdatesSwitch(projectId) {
     const tmp9 = closure_7;
     if (first) {
       const obj6 = { accessibilityRole: "alert", children: closure_6(Text, obj11) };
-      obj11 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl3.string(tmp12(4245)["UU+oef"]) };
-      Text = tmp2(5634).Text;
+      obj11 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl3.string(tmp12(4246)["UU+oef"]) };
+      Text = tmp2(5635).Text;
       intl3 = tmp2(1112).intl;
       tmp11Result = tmp11(tmp10, obj6);
     } else {

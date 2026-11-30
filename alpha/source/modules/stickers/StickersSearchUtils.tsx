@@ -1,11 +1,11 @@
 // Module ID: 10840
 // Function ID: 10841
 // Name: StickersSearchUtils
-// Dependencies: [6869, 10834, 2]
+// Dependencies: [6870, 10834, 2]
 // Exports: searchAllStickers, searchSendableStickers, searchUnsendableStickers
 
 // Module 10840 (StickersSearchUtils)
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6869 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6870 */;
 import StickerSendability from "StickerSendability" /* 10834 */;
 import size from "module_2" /* 2 */;
 

@@ -1,24 +1,24 @@
 // Module ID: 9234
 // Function ID: 9235
 // Name: PremiumActivatedAlert
-// Dependencies: [19, 17, 1071, 21, 5043, 6868, 2174, 9235, 9236, 9237, 9238, 9239, 9148, 9149, 9240, 9241, 9242, 9243, 9244, 9245, 9246, 5050, 9247, 9248, 9249, 9250, 9251, 9252, 9253, 9254, 9255, 1112, 5252, 6118, 5730, 9256, 9257, 1186, 2]
+// Dependencies: [19, 17, 1071, 21, 5044, 6869, 2175, 9235, 9236, 9237, 9238, 9239, 9148, 9149, 9240, 9241, 9242, 9243, 9244, 9245, 9246, 5051, 9247, 9248, 9249, 9250, 9251, 9252, 9253, 9254, 9255, 1112, 5253, 6119, 5731, 9256, 9257, 1187, 2]
 // Exports: default
 
 // Module 9234 (PremiumActivatedAlert)
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1112 */;
-import PremiumUtils from "PremiumUtils" /* 2174 */;
-import shared from "shared" /* 5050 */;
-import useThemeDefault from "useTheme" /* 5252 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import AlertDefault from "Alert" /* 6118 */;
-import LegacyTokens from "LegacyTokens" /* 6868 */;
+import PremiumUtils from "PremiumUtils" /* 2175 */;
+import shared from "shared" /* 5051 */;
+import useThemeDefault from "useTheme" /* 5253 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import AlertDefault from "Alert" /* 6119 */;
+import LegacyTokens from "LegacyTokens" /* 6869 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9256 */;
 import ShineAnimationDefault from "ShineAnimation" /* 9257 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -225,7 +225,7 @@ export default function PremiumActivatedAlert(subscription) {
   const obj13 = { source: tmp4Result26, style: tmp11.animation };
   items3[0] = hasOwnProperty(tmp4Result21, obj13);
   const obj14 = { style: tmp.description, children: null };
-  const LegacyText = tmp7(1186).LegacyText;
+  const LegacyText = tmp7(1187).LegacyText;
   if (PremiumUtils.Branding.TIER_0 !== premiumBranding) {
     let stringResult;
     if (PremiumUtils.Branding.TIER_1 !== premiumBranding) {

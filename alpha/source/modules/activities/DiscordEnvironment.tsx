@@ -1,14 +1,14 @@
 // Module ID: 10204
 // Function ID: 10205
 // Name: DiscordEnvironment
-// Dependencies: [5044, 1191, 5100, 10205, 4868, 2]
+// Dependencies: [5045, 1192, 5101, 10205, 4869, 2]
 // Exports: getDiscordBaseTheme, getDiscordEnvQueryParams, getDiscordEnvironment, getDiscordFontScale, getDiscordUIDensity
 
 // Module 10204 (DiscordEnvironment)
-import UserSettings from "UserSettings" /* 4868 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
-import StreamerModeStore from "StreamerModeStore" /* 5100 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
+import StreamerModeStore from "StreamerModeStore" /* 5101 */;
 import UIDensityConstants from "UIDensityConstants" /* 10205 */;
 import size from "module_2" /* 2 */;
 

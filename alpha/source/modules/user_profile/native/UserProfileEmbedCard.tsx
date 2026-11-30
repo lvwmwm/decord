@@ -1,16 +1,16 @@
 // Module ID: 11983
 // Function ID: 11984
 // Name: UserProfileEmbedCard
-// Dependencies: [4985, 1387, 6163, 4868, 6162, 6807, 8822, 2]
+// Dependencies: [4986, 1388, 6164, 4869, 6163, 6808, 8822, 2]
 // Exports: userProfileEmbedCardKey
 
 // Module 11983 (UserProfileEmbedCard)
-import useDisplayProfile from "useDisplayProfile" /* 6162 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
+import useDisplayProfile from "useDisplayProfile" /* 6163 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
-import UserProfileStore from "UserProfileStore" /* 6163 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
+import UserProfileStore from "UserProfileStore" /* 6164 */;
 import size from "module_2" /* 2 */;
 
 function readUserProfileEmbedCard(code, guild_id, id) {
@@ -44,7 +44,7 @@ function readUserProfileEmbedCard(code, guild_id, id) {
         }
         tmp8 = str;
       } else {
-        const IgnoreProfileSpeedbumpDisabled = tmp12(4868).IgnoreProfileSpeedbumpDisabled;
+        const IgnoreProfileSpeedbumpDisabled = tmp12(4869).IgnoreProfileSpeedbumpDisabled;
         tmp8 = null;
       }
     } else {

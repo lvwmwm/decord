@@ -1,18 +1,18 @@
 // Module ID: 15076
 // Function ID: 15077
 // Name: UserProfileMutuals
-// Dependencies: [19, 17, 6137, 7557, 21, 5043, 6381, 13608, 14894, 5257, 13614, 2120, 6133, 8601, 6152, 14938, 1186, 5634, 13615, 13625, 7052, 13609, 2]
+// Dependencies: [19, 17, 6138, 7558, 21, 5044, 6382, 13608, 14894, 5258, 13614, 2121, 6134, 8602, 6153, 14938, 1187, 5635, 13615, 13625, 7053, 13609, 2]
 // Exports: default
 
 // Module 15076 (UserProfileMutuals)
 import react_native from "react-native" /* 17 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Constants from "Constants" /* 6137 */;
-import Constants2 from "Constants" /* 7557 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Constants from "Constants" /* 6138 */;
+import Constants2 from "Constants" /* 7558 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -58,7 +58,7 @@ export default function UserProfileMutuals(user) {
   c3 = undefined;
   let tmp = closure_10();
   let tmp2 = user;
-  let obj = user(6381);
+  let obj = user(6382);
   const userProfileAnalyticsContext = obj.useUserProfileAnalyticsContext();
   ({ context: c2, trackUserProfileAction: c3 } = userProfileAnalyticsContext);
   ({ mutualFriends, mutualGuilds } = guildId(13608)(user));
@@ -87,9 +87,9 @@ export default function UserProfileMutuals(user) {
             },
         children: items
       };
-      const PressableOpacity = tmp2(6152).PressableOpacity;
+      const PressableOpacity = tmp2(6153).PressableOpacity;
       const obj4 = {
-        size: tmp2(1186).AvatarSizes.SIZE_16,
+        size: tmp2(1187).AvatarSizes.SIZE_16,
         totalCount: mapped.length,
         names: mapped.map((username) => username.username),
         children: mapped.map((user) => {
@@ -101,7 +101,7 @@ export default function UserProfileMutuals(user) {
       const AvatarPile = tmp2(14938).AvatarPile;
       items = [closure_6(AvatarPile, obj4), ];
       const obj5 = { variant, color, children: guildId(13615)(mutualFriends.length) };
-      const Text = tmp2(5634).Text;
+      const Text = tmp2(5635).Text;
       items[1] = closure_6(Text, obj5);
       tmp9Result = tmp9(PressableOpacity, obj3);
     }
@@ -109,7 +109,7 @@ export default function UserProfileMutuals(user) {
     let tmp15 = tmp7 && tmp8;
     if (tmp15) {
       const obj6 = { variant, color, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: DIVIDER_DOT };
-      tmp15 = closure_6(tmp2(5634).Text, obj6);
+      tmp15 = closure_6(tmp2(5635).Text, obj6);
     }
     items1[1] = tmp15;
     let tmp9Result2 = null;
@@ -129,10 +129,10 @@ export default function UserProfileMutuals(user) {
             },
         children: items2
       };
-      const PressableOpacity2 = tmp2(6152).PressableOpacity;
+      const PressableOpacity2 = tmp2(6153).PressableOpacity;
       if (!(null != mutualFriends && mutualFriends.length > 0)) {
         const obj8 = {
-          size: tmp2(7052).GuildIconSizes.XXSMALL,
+          size: tmp2(7053).GuildIconSizes.XXSMALL,
           totalCount: mapped1.length,
           names: mapped1.map((name) => name.name),
           children: mapped1.map((guild) => {
@@ -146,7 +146,7 @@ export default function UserProfileMutuals(user) {
       }
       items2 = [tmp21, ];
       const obj9 = { variant, color, children: guildId(13609)(mutualGuilds.length) };
-      const Text2 = tmp2(5634).Text;
+      const Text2 = tmp2(5635).Text;
       items2[1] = closure_6(Text2, obj9);
       tmp9Result2 = tmp9(PressableOpacity2, obj7);
     }

@@ -1,30 +1,30 @@
 // Module ID: 16327
 // Function ID: 16328
 // Name: SettingsScreenNotices
-// Dependencies: [19, 17, 1387, 21, 5043, 575, 8219, 16328, 16329, 5705, 6830, 6825, 16337, 16338, 2]
+// Dependencies: [19, 17, 1388, 21, 5044, 575, 8220, 16328, 16329, 5706, 6831, 6826, 16337, 16338, 2]
 // Exports: default
 
 // Module 16327 (SettingsScreenNotices)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5705 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 6830 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8219 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5706 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 6831 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8220 */;
 import FamilyCenterSettingsNoticeDefault from "FamilyCenterSettingsNotice" /* 16328 */;
 import AgeNoticeSettingsNoticesLazy from "AgeNoticeSettingsNoticesLazy" /* 16329 */;
 import AgeConfirmationNoticeDefault from "AgeConfirmationNotice" /* 16337 */;
 import SensitiveContentFiltersNotices from "SensitiveContentFiltersNotices" /* 16338 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import UserStore from "UserStore" /* 1388 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let items;
 let items1;
 let items2;
 let tmp;
-const AgeVerificationUtils = tmp(6825);
+const AgeVerificationUtils = tmp(6826);
 function predicate() {
   const obj = RegionalFeatureConfigUtils;
   let isFeatureAgeGatedResult = obj.isFeatureAgeGated(AgeGatedFeature.AgeGatedFeature.REACTIVE_CHECK);

@@ -1,26 +1,26 @@
 // Module ID: 19102
 // Function ID: 19103
 // Name: FriendsScreen
-// Dependencies: [19, 17, 8322, 4985, 21, 5043, 575, 1501, 6379, 6380, 1629, 504, 19103, 2019, 6133, 19104, 19107, 18306, 5741, 1112, 6144, 11547, 16717, 5641, 11351, 12580, 2]
+// Dependencies: [19, 17, 8323, 4986, 21, 5044, 575, 1502, 6380, 6381, 1630, 504, 19103, 2020, 6134, 19104, 19107, 18306, 5742, 1112, 6145, 11547, 16717, 5642, 11351, 12580, 2]
 // Exports: default
 
 // Module 19102 (FriendsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1112 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2019 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import SendMessageIcon from "SendMessageIcon" /* 5741 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6133 */;
-import TableRow2 from "TableRow" /* 6144 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import SendMessageIcon from "SendMessageIcon" /* 5742 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
+import TableRow2 from "TableRow" /* 6145 */;
 import NoResultsDefault from "NoResults" /* 11547 */;
 import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 16717 */;
 import AssetRegistryDefault from "AssetRegistry" /* 18306 */;
 import react from "react" /* 19 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 8322 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 8323 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

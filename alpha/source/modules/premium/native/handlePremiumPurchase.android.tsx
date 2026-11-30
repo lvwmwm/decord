@@ -1,7 +1,7 @@
 // Module ID: 9154
 // Function ID: 9155
 // Name: handlePremiumPurchase
-// Dependencies: [109, 5, 19, 9155, 502, 2179, 9105, 1071, 1082, 1285, 9156, 5792, 9157, 1112, 5794, 6046, 9114, 504, 9137, 9159, 9162, 9230, 9231, 6326, 4856, 9232, 1256, 2]
+// Dependencies: [109, 5, 19, 9155, 502, 2180, 9105, 1071, 1082, 1286, 9156, 5793, 9157, 1112, 5795, 6047, 9114, 504, 9137, 9159, 9162, 9230, 9231, 6327, 4857, 9232, 1257, 2]
 // Exports: useHandlePremiumPurchase
 
 // Module 9154 (handlePremiumPurchase)
@@ -11,7 +11,7 @@ import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SubscriptionStore from "SubscriptionStore" /* 2179 */;
+import SubscriptionStore from "SubscriptionStore" /* 2180 */;
 import IAPStore from "IAPStore" /* 9105 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

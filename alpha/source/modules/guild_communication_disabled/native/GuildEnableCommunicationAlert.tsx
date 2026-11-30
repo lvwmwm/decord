@@ -1,21 +1,21 @@
 // Module ID: 12505
 // Function ID: 12506
 // Name: GuildEnableCommunicationAlert
-// Dependencies: [5, 32, 19, 17, 1387, 4957, 1071, 21, 5043, 8828, 5604, 1256, 12504, 5725, 1112, 6118, 5634, 6807, 11425, 2]
+// Dependencies: [5, 32, 19, 17, 1388, 4958, 1071, 21, 5044, 8828, 5605, 1257, 12504, 5726, 1112, 6119, 5635, 6808, 11425, 2]
 // Exports: default
 
 // Module 12505 (GuildEnableCommunicationAlert)
 import react_native from "react-native" /* 17 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import CountDownDefault from "CountDown" /* 11425 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 4957 */;
+import UserStore from "UserStore" /* 1388 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 4958 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, dependencyMap;
@@ -117,7 +117,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
   dependencyMap = tmp2;
   const tmp3 = userId;
   let closure_3 = obj(userId(8828)(userId, guildId), 1)[0];
-  userId(5604)(() => {
+  userId(5605)(() => {
     obj = AnalyticsUtilsDefault;
     const obj2 = { type: metroImportDefault, guild_id: guildId, other_user_id: userId };
     obj.track(constants.OPEN_MODAL, obj2);
@@ -134,7 +134,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
     },
     children: tmp11(tmp12, obj2)
   };
-  const tmp7 = userId(6118);
+  const tmp7 = userId(6119);
   const merged1 = Object.assign(merged);
   intl = guildId(1112).intl;
   intl2 = guildId(1112).intl;
@@ -145,12 +145,12 @@ export default function GuildEnableCommunicationAlert(guildId) {
   intl3 = tmp9(1112).intl;
   obj2 = { style: tmp2.body, children: items };
   let obj3 = { style: tmp2.description, variant: "body-sm/medium", children: format(prop, obj4) };
-  const Text = tmp9(5634).Text;
+  const Text = tmp9(5635).Text;
   const intl4 = tmp9(1112).intl;
   format = intl4.format;
   prop = tmp9(1112).t["t+abNU"];
   const user = UserStore.getUser(userId);
-  const tmp3Result = tmp3(6807);
+  const tmp3Result = tmp3(6808);
   let str = tmp3Result.getName(guildId, null, user);
   tmp11 = closure_11;
   tmp12 = View;
@@ -175,7 +175,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
   let obj5 = { style: items1, variant: "body-sm/medium", children: intl5.format(tmp9(1112).t.KtENkK, obj6) };
   items1 = [, ];
   ({ cta: arr2[0], description: arr2[1] } = tmp2);
-  const Text2 = tmp9(5634).Text;
+  const Text2 = tmp9(5635).Text;
   intl5 = tmp9(1112).intl;
   obj6 = { link };
   items[1] = closure_10(Text2, obj5);

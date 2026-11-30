@@ -1,11 +1,11 @@
 // Module ID: 9826
 // Function ID: 9827
 // Name: useMobileTenureBadgeImages
-// Dependencies: [1389, 9827, 9828, 9829, 9830, 9831, 9832, 9833, 9834, 9835, 9836, 9837, 9838, 9839, 9840, 9841, 9842, 9843, 9844, 9845, 9846, 9847, 9848, 9849, 9850, 2]
+// Dependencies: [1390, 9827, 9828, 9829, 9830, 9831, 9832, 9833, 9834, 9835, 9836, 9837, 9838, 9839, 9840, 9841, 9842, 9843, 9844, 9845, 9846, 9847, 9848, 9849, 9850, 2]
 // Exports: getMobileTenureBadgeImages, useMobileTenureBadgeImages
 
 // Module 9826 (useMobileTenureBadgeImages)
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9827 */;
 import _modDef9828 from "module_9828" /* 9828 */;
 import _modDef9829 from "module_9829" /* 9829 */;

@@ -1,20 +1,20 @@
 // Module ID: 13161
 // Function ID: 13162
 // Name: PrivateChannelUserList
-// Dependencies: [32, 19, 17, 4892, 4985, 1387, 1071, 21, 6379, 504, 12, 1255, 12097, 12110, 12109, 5607, 575, 13162, 1112, 9638, 13163, 6133, 11356, 2]
+// Dependencies: [32, 19, 17, 4893, 4986, 1388, 1071, 21, 6380, 504, 12, 1256, 12097, 12110, 12109, 5608, 575, 13162, 1112, 9638, 13163, 6134, 11356, 2]
 
 // Module 13161 (PrivateChannelUserList)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6133 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
 import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 13163 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

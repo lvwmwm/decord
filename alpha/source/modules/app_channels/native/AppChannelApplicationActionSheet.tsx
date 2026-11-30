@@ -1,13 +1,13 @@
-// Module ID: 8539
-// Function ID: 8540
+// Module ID: 8540
+// Function ID: 8541
 // Name: AppChannelApplicationActionSheet
-// Dependencies: [19, 21, 8536, 5257, 7546, 7507, 1112, 7251, 7253, 8540, 8538, 2]
+// Dependencies: [19, 21, 8537, 5258, 7547, 7508, 1112, 7252, 7254, 8541, 8539, 2]
 // Exports: default
 
-// Module 8539 (AppChannelApplicationActionSheet)
+// Module 8540 (AppChannelApplicationActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import getAppChannelApplicationUnsupportedTextDefault from "getAppChannelApplicationUnsupportedText" /* 8540 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import getAppChannelApplicationUnsupportedTextDefault from "getAppChannelApplicationUnsupportedText" /* 8541 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -23,7 +23,7 @@ export default function AppChannelApplicationActionSheet(arg0) {
   let selectedApplicationId;
   ({ selectedApplicationId, onChange } = arg0);
   ({ guildId, channelId } = arg0);
-  let obj = onChange(8536);
+  let obj = onChange(8537);
   const options = obj.useAppChannelApplicationOptions(guildId, channelId, selectedApplicationId).options;
   const items = [onChange];
   const callback = react.useCallback((arg0) => {
@@ -31,9 +31,9 @@ export default function AppChannelApplicationActionSheet(arg0) {
     const obj = ActionSheetActionCreatorsDefault;
     obj.hideActionSheet();
   }, items);
-  const ActionSheet = onChange(7546).ActionSheet;
+  const ActionSheet = onChange(7547).ActionSheet;
   ({ title: intl.string(onChange(1112).t.F2FMFR) });
-  const BottomSheetTitleHeader = onChange(7507).BottomSheetTitleHeader;
+  const BottomSheetTitleHeader = onChange(7508).BottomSheetTitleHeader;
   intl = onChange(1112).intl;
   ({
     accessibilityLabel: intl2.string(onChange(1112).t.F2FMFR),
@@ -48,7 +48,7 @@ export default function AppChannelApplicationActionSheet(arg0) {
       return <TableRadioRow key={application.id} value={application.id} label={application.name} subLabel={getAppChannelApplicationUnsupportedTextDefault(status)} disabled={!status.supported} icon={null} />;
     })
   });
-  const TableRadioGroup = onChange(7251).TableRadioGroup;
+  const TableRadioGroup = onChange(7252).TableRadioGroup;
   intl2 = onChange(1112).intl;
   if (selectedApplicationId == null) {
     selectedApplicationId = "";

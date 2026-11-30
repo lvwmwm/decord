@@ -1,12 +1,12 @@
 // Module ID: 18955
 // Function ID: 18956
 // Name: useSearchSuggestionsGesture
-// Dependencies: [19, 1654, 13295, 5303, 2]
+// Dependencies: [19, 1655, 13295, 5304, 2]
 // Exports: useSearchSuggestionsContext, useSearchSuggestionsGesture
 
 // Module 18955 (useSearchSuggestionsGesture)
-import _mod1654 from "module_1654" /* 1654 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
 import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13295 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
@@ -53,13 +53,13 @@ export function useSearchSuggestionsContext() {
 export function useSearchSuggestionsGesture(channelDetailsSearchContext) {
   let sharedValue1;
   _require = channelDetailsSearchContext;
-  let obj = require("module_1654");
+  let obj = require("module_1655");
   const sharedValue = obj.useSharedValue(false);
-  const obj2 = require("module_1654");
+  const obj2 = require("module_1655");
   sharedValue1 = obj2.useSharedValue(false);
-  const obj3 = require("module_1654");
+  const obj3 = require("module_1655");
   const animatedRef = obj3.useAnimatedRef();
-  const obj4 = require("module_1654");
+  const obj4 = require("module_1655");
   const animatedRef1 = obj4.useAnimatedRef();
   let items = [sharedValue];
   const callback = animatedRef.useCallback((arg0, arg1) => {
@@ -87,7 +87,7 @@ export function useSearchSuggestionsGesture(channelDetailsSearchContext) {
     const items = [closure_7, sharedValue1, , , , , , ];
     const onTouchesDown = ManualResult.manualActivation(true).onTouchesDown;
     ManualResult.manualActivation(true);
-    items[2] = _mod1654.measure;
+    items[2] = _mod1655.measure;
     items[3] = animatedRef1;
     items[4] = animatedRef;
     items[5] = measureRelativeTo;

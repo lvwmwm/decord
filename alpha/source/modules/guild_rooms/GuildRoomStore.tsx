@@ -1,16 +1,16 @@
-// Module ID: 8425
-// Function ID: 8426
+// Module ID: 8426
+// Function ID: 8427
 // Name: GuildRoomStore
-// Dependencies: [109, 502, 5851, 4946, 8426, 504, 572, 2]
+// Dependencies: [109, 502, 5852, 4947, 8427, 504, 572, 2]
 
-// Module 8425 (GuildRoomStore)
+// Module 8426 (GuildRoomStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildRoomTypes from "GuildRoomTypes" /* 8426 */;
+import GuildRoomTypes from "GuildRoomTypes" /* 8427 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 import size from "module_2" /* 2 */;
 
 let set;

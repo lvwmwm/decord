@@ -1,12 +1,12 @@
 // Module ID: 20176
 // Function ID: 20177
 // Name: useEnableCommunityModalIcons
-// Dependencies: [32, 19, 1082, 5050, 20177, 20178, 20179, 20183, 20184, 7752, 5252, 2]
+// Dependencies: [32, 19, 1082, 5051, 20177, 20178, 20179, 20183, 20184, 7753, 5253, 2]
 // Exports: default
 
 // Module 20176 (useEnableCommunityModalIcons)
 import Constants from "Constants" /* 1082 */;
-import useThemeDefault from "useTheme" /* 5252 */;
+import useThemeDefault from "useTheme" /* 5253 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

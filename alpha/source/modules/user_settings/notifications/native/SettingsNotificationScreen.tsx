@@ -1,7 +1,7 @@
 // Module ID: 17110
 // Function ID: 17111
 // Name: SettingsNotificationScreen
-// Dependencies: [19, 17, 17111, 9556, 21, 5043, 575, 13392, 17112, 17113, 5634, 1112, 6145, 7278, 11972, 17114, 17115, 16198, 2]
+// Dependencies: [19, 17, 17111, 9556, 21, 5044, 575, 13392, 17112, 17113, 5635, 1112, 6146, 7279, 11972, 17114, 17115, 16198, 2]
 
 // Module 17110 (SettingsNotificationScreen)
 import react_native from "react-native" /* 17 */;
@@ -17,7 +17,7 @@ import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17113 */;
 import NotificationPermissionSettingsHeaderDefault from "NotificationPermissionSettingsHeader" /* 17114 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -43,7 +43,7 @@ function SystemNotificationsSubLabel() {
   const tmp8 = React4;
   if (result) {
     const obj4 = { variant: "body-xs/normal", color: "text-muted", children: intl.string(intl7.t["/TZX1J"]) };
-    const Text = tmp2(5634).Text;
+    const Text = tmp2(5635).Text;
     intl = tmp2(1112).intl;
     result = metroImportDefault(Text, obj4);
   }
@@ -55,13 +55,13 @@ function SystemNotificationsSubLabel() {
     const obj5 = { style: tmp.card, children: metroImportDefault(Card, obj6) };
     obj6 = { border: "none", shadow: "none", children: metroImportAll(View, obj7) };
     obj7 = { style: tmp.cardContent, children: items1 };
-    Card = tmp2(6145).Card;
+    Card = tmp2(6146).Card;
     const obj8 = { color: nativeDefault.unsafe_rawColors.YELLOW_300 };
-    const CircleErrorIcon = tmp2(7278).CircleErrorIcon;
+    const CircleErrorIcon = tmp2(7279).CircleErrorIcon;
     items1 = [metroImportDefault(CircleErrorIcon, obj8), ];
     const obj9 = { style: tmp.text, children: metroImportDefault(Text2, obj10) };
     obj10 = { color: "text-default", variant: "body-sm/medium", children: intl2.string(intl7.t.TAuasM) };
-    Text2 = tmp2(5634).Text;
+    Text2 = tmp2(5635).Text;
     intl2 = tmp2(1112).intl;
     items1[1] = metroImportDefault(View, obj9);
     showReactivationPrompt = metroImportDefault(View, obj5);

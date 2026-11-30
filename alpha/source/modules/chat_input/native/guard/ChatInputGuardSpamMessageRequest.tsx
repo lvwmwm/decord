@@ -1,12 +1,12 @@
 // Module ID: 13441
 // Function ID: 13442
 // Name: ChatInputGuardSpamMessageRequest
-// Dependencies: [19, 1387, 21, 1501, 504, 13442, 13434, 5725, 1112, 13440, 6126, 2]
+// Dependencies: [19, 1388, 21, 1502, 504, 13442, 13434, 5726, 1112, 13440, 6127, 2]
 
 // Module 13441 (ChatInputGuardSpamMessageRequest)
 import Fragment from "Fragment" /* 21 */;
 import react_mod from "react" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, navigation;
@@ -30,7 +30,7 @@ const memoResult = react.memo(function ChatInputGuardSpamMessageRequest(channel)
   react = undefined;
   c4 = undefined;
   const tmp = channel;
-  let obj = channel(1501);
+  let obj = channel(1502);
   navigation = obj.useNavigation();
   const items = [c4];
   const obj2 = channel(504);

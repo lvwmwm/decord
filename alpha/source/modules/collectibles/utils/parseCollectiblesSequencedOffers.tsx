@@ -1,10 +1,10 @@
-// Module ID: 6368
-// Function ID: 6369
+// Module ID: 6369
+// Function ID: 6370
 // Name: parseCollectiblesSequencedOffers
 // Dependencies: [2]
 // Exports: default
 
-// Module 6368 (parseCollectiblesSequencedOffers)
+// Module 6369 (parseCollectiblesSequencedOffers)
 import size from "module_2" /* 2 */;
 
 function parseSequencedOffer(assets) {

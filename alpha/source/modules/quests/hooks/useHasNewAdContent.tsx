@@ -1,15 +1,15 @@
 // Module ID: 14270
 // Function ID: 14271
 // Name: useHasNewAdContent
-// Dependencies: [32, 14271, 8375, 1088, 504, 8381, 6878, 9562, 4876, 2]
+// Dependencies: [32, 14271, 8376, 1088, 504, 8382, 6879, 9562, 4877, 2]
 // Exports: default
 
 // Module 14270 (useHasNewAdContent)
 import DurationsDefault from "Durations" /* 1088 */;
-import AdCreativeType from "AdCreativeType" /* 6878 */;
+import AdCreativeType from "AdCreativeType" /* 6879 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AdContentSeenStore from "AdContentSeenStore" /* 14271 */;
-import QuestStore from "QuestStore" /* 8375 */;
+import QuestStore from "QuestStore" /* 8376 */;
 import size from "module_2" /* 2 */;
 
 let quests;
@@ -51,7 +51,7 @@ export default function useHasNewAdContent() {
   const useSelectedTimeRecurringDismissibleContent = stateFromStoresArray(9562).useSelectedTimeRecurringDismissibleContent;
   stateFromStoresArray(9562);
   if (stateFromStores) {
-    prop = tmp(4876).DismissibleContent.QUEST_HOME_NEW_QUEST_BADGE;
+    prop = tmp(4877).DismissibleContent.QUEST_HOME_NEW_QUEST_BADGE;
   }
   const obj3 = { cooldownDurationMs: DAY };
   const tmp7 = _slicedToArray(useSelectedTimeRecurringDismissibleContent(prop, obj3, undefined, true), 2);

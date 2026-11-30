@@ -1,12 +1,12 @@
 // Module ID: 15332
 // Function ID: 15333
 // Name: badges/GuildBadge
-// Dependencies: [19, 8580, 21, 15333, 15336, 15337, 15338, 15339, 15340, 15341, 15342, 15343, 15344, 15345, 15346, 15347, 15348, 15349, 15350, 15351, 15352, 15353, 15354, 15355, 15356, 15357, 15358, 15359, 15360, 15361, 15362, 15363, 15364, 15365, 15366, 15367, 15368, 15369, 15370, 15371, 15372, 15373, 15374, 15375, 2]
+// Dependencies: [19, 8581, 21, 15333, 15336, 15337, 15338, 15339, 15340, 15341, 15342, 15343, 15344, 15345, 15346, 15347, 15348, 15349, 15350, 15351, 15352, 15353, 15354, 15355, 15356, 15357, 15358, 15359, 15360, 15361, 15362, 15363, 15364, 15365, 15366, 15367, 15368, 15369, 15370, 15371, 15372, 15373, 15374, 15375, 2]
 // Exports: GuildBadge
 
 // Module 15332 (badges/GuildBadge)
 import Fragment from "Fragment" /* 21 */;
-import GuildTagConstants from "GuildTagConstants" /* 8580 */;
+import GuildTagConstants from "GuildTagConstants" /* 8581 */;
 import GuildBadgeSword2 from "GuildBadgeSword" /* 15333 */;
 import GuildBadgeWaterDrop2 from "GuildBadgeWaterDrop" /* 15336 */;
 import GuildBadgeSkull2 from "GuildBadgeSkull" /* 15337 */;

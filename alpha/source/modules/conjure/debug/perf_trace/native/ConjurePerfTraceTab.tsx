@@ -1,18 +1,18 @@
 // Module ID: 18908
 // Function ID: 18909
 // Name: ConjurePerfTraceTab
-// Dependencies: [32, 5, 19, 17, 7694, 21, 5043, 575, 6130, 18909, 2120, 6145, 18915, 7717, 5634, 18911, 1269, 9495, 18916, 10704, 1629, 504, 18913, 7482, 7406, 18629, 5745, 18910, 2]
+// Dependencies: [32, 5, 19, 17, 7695, 21, 5044, 575, 6131, 18909, 2121, 6146, 18915, 7718, 5635, 18911, 1270, 9495, 18916, 10704, 1630, 504, 18913, 7483, 7407, 18629, 5746, 18910, 2]
 // Exports: default, openPerfTrace
 
 // Module 18908 (ConjurePerfTraceTab)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import v1 from "v1" /* 1269 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import Card_Card from "Card/Card" /* 6145 */;
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7717 */;
+import v1 from "v1" /* 1270 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import Card_Card from "Card/Card" /* 6146 */;
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7718 */;
 import FileManagerUtils from "FileManagerUtils" /* 9495 */;
 import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 18911 */;
 import ConjurePerfTraceStats from "ConjurePerfTraceStats" /* 18913 */;
@@ -20,9 +20,9 @@ import ConjurePerfTraceList from "ConjurePerfTraceList" /* 18916 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7694 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7695 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;

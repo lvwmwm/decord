@@ -1,18 +1,18 @@
 // Module ID: 19014
 // Function ID: 19015
 // Name: FormRowPlaceholder
-// Dependencies: [19, 17, 9020, 21, 5043, 575, 18984, 1654, 2]
+// Dependencies: [19, 17, 9020, 21, 5044, 575, 18984, 1655, 2]
 // Exports: default
 
 // Module 19014 (FormRowPlaceholder)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef1654 from "module_1654" /* 1654 */;
+import _modDef1655 from "module_1655" /* 1655 */;
 import SearchConstants from "SearchConstants" /* 9020 */;
 import usePlaceholderStyles from "usePlaceholderStyles" /* 18984 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -44,7 +44,7 @@ export default function FormRowPlaceholderItem(style) {
   const obj2 = { style: items, pointerEvents: "none", children: items1 };
   items = [placeholderAnimatedStyle, tmp.itemContainer, style];
   const obj3 = { style: tmp.avatar };
-  View = _modDef1654.View;
+  View = _modDef1655.View;
   items1 = [React3(View, obj3), ];
   const obj4 = { style: tmp.innerContainer, children: items2 };
   items2 = [, ];

@@ -1,12 +1,12 @@
 // Module ID: 13605
 // Function ID: 13606
 // Name: useOwnedConjureProject
-// Dependencies: [6934, 13597, 504, 2]
+// Dependencies: [6935, 13597, 504, 2]
 // Exports: default
 
 // Module 13605 (useOwnedConjureProject)
 import useIsOwnedConjureApplicationDefault from "useIsOwnedConjureApplication" /* 13597 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

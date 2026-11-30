@@ -1,13 +1,13 @@
 // Module ID: 18604
 // Function ID: 18605
 // Name: useConjurePublishHistory
-// Dependencies: [32, 19, 1112, 4245, 2169, 18605, 18599, 2]
+// Dependencies: [32, 19, 1112, 4246, 2170, 18605, 18599, 2]
 // Exports: publishHistoryTitle, useConjurePublishHistory, useConjurePublishHistoryNotes
 
 // Module 18604 (useConjurePublishHistory)
 import intl2 from "intl" /* 1112 */;
-import _modDef2169 from "module_2169" /* 2169 */;
-import _modDef4245 from "module_4245" /* 4245 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import _modDef4246 from "module_4246" /* 4246 */;
 import conjurePublishHistoryRequests from "conjurePublishHistoryRequests" /* 18605 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -23,8 +23,8 @@ export function publishHistoryTitle(publishedAt) {
   const intl = intl2.intl;
   const formatToPlainString = intl.formatToPlainString;
   const obj = { date: obj2.format("LLL") };
-  const prop = _modDef4245["/spQzC"];
-  obj2 = _modDef2169(publishedAt);
+  const prop = _modDef4246["/spQzC"];
+  obj2 = _modDef2170(publishedAt);
   return formatToPlainString(prop, obj);
 }
 export function useConjurePublishHistory(projectId) {

@@ -1,18 +1,18 @@
 // Module ID: 13697
 // Function ID: 13698
 // Name: ContactSyncError
-// Dependencies: [19, 21, 5043, 1654, 5253, 5634, 2]
+// Dependencies: [19, 21, 5044, 1655, 5254, 5635, 2]
 // Exports: default
 
 // Module 13697 (ContactSyncError)
 import Fragment from "Fragment" /* 21 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import timing_timing from "timing/timing" /* 5253 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5254 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1654 = _mod1654;
+const _modDef1655 = _mod1655;
 let num, obj;
 
 const jsx = Fragment.jsx;
@@ -29,8 +29,8 @@ export default function ContactSyncError(error) {
   const style = error.style;
   let tmp = closure_4();
   const items = [closure_5, , , ];
-  const useAnimatedStyle = _mod1654.useAnimatedStyle;
-  _mod1654;
+  const useAnimatedStyle = _mod1655.useAnimatedStyle;
+  _mod1655;
   items[1] = timing_timing.withTiming;
   let tmp5 = null != error;
   if (tmp5) {
@@ -56,6 +56,6 @@ export default function ContactSyncError(error) {
   ContactSyncErrorTsx1.__initData = tmp6;
   const animatedStyle = useAnimatedStyle(ContactSyncErrorTsx1);
   const items2 = [tmp.container, style, animatedStyle];
-  const View = _modDef1654.View;
+  const View = _modDef1655.View;
   return <View style={items2}>{null}</View>;
 };

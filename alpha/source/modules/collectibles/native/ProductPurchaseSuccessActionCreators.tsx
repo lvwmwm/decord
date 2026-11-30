@@ -1,10 +1,10 @@
 // Module ID: 9411
 // Function ID: 9412
 // Name: ProductPurchaseSuccessActionCreators
-// Dependencies: [5, 6130, 9412, 2120, 2]
+// Dependencies: [5, 6131, 9412, 2121, 2]
 
 // Module 9411 (ProductPurchaseSuccessActionCreators)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

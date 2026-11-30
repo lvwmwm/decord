@@ -1,7 +1,7 @@
 // Module ID: 13076
 // Function ID: 13077
 // Name: CommandRowButton
-// Dependencies: [5, 32, 19, 21, 12479, 10089, 12444, 5695, 6156, 5641, 1112, 5741, 575, 2]
+// Dependencies: [5, 32, 19, 21, 12479, 10089, 12444, 5696, 6157, 5642, 1112, 5742, 575, 2]
 // Exports: default, useCommandRowSend
 
 // Module 13076 (CommandRowButton)
@@ -23,13 +23,13 @@ export default function CommandRowIcon(hasOptions) {
   let intl;
   let tmp3Result;
   if (hasOptions.hasOptions) {
-    tmp3Result = tmp3(tmp4(6156).TableRowArrow, {});
+    tmp3Result = tmp3(tmp4(6157).TableRowArrow, {});
   } else {
     const obj = { size: "sm", text: intl.string(intl2.t.TXNS7S), onPress: tmp2, icon: null, iconPosition: "end", grow: false, variant: "tertiary", disabled: tmp };
-    const Button = tmp4(5641).Button;
+    const Button = tmp4(5642).Button;
     intl = tmp4(1112).intl;
     ({ size: "sm", color: nativeDefault.colors.REDESIGN_BUTTON_TERTIARY_TEXT });
-    const SendMessageIcon = tmp4(5741).SendMessageIcon;
+    const SendMessageIcon = tmp4(5742).SendMessageIcon;
     tmp3Result = tmp3(Button, obj);
   }
   return tmp3Result;

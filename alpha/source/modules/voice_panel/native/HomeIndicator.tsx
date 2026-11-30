@@ -1,7 +1,7 @@
 // Module ID: 10022
 // Function ID: 10023
 // Name: HomeIndicator
-// Dependencies: [19, 17, 560, 1263, 1379, 1641, 2]
+// Dependencies: [19, 17, 560, 1264, 1380, 1642, 2]
 
 // Module 10022 (HomeIndicator)
 import react_native from "react-native" /* 17 */;

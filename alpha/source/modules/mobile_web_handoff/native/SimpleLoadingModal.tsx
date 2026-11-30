@@ -1,11 +1,11 @@
 // Module ID: 11642
 // Function ID: 11643
 // Name: SimpleLoadingModal
-// Dependencies: [6130, 11643, 2120, 2]
+// Dependencies: [6131, 11643, 2121, 2]
 // Exports: showSimpleLoadingModal
 
 // Module 11642 (SimpleLoadingModal)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

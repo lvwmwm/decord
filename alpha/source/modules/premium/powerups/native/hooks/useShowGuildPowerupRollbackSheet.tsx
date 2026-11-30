@@ -1,11 +1,11 @@
 // Module ID: 13507
 // Function ID: 13508
 // Name: useShowGuildPowerupRollbackSheet
-// Dependencies: [32, 19, 4889, 13508, 9562, 13510, 5257, 2]
+// Dependencies: [32, 19, 4890, 13508, 9562, 13510, 5258, 2]
 // Exports: default
 
 // Module 13507 (useShowGuildPowerupRollbackSheet)
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
 import openGuildPowerupRollbackSheetDefault from "openGuildPowerupRollbackSheet" /* 13510 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

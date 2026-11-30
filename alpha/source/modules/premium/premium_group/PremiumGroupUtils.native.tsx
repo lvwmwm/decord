@@ -1,16 +1,16 @@
 // Module ID: 9700
 // Function ID: 9701
 // Name: PremiumGroupUtils
-// Dependencies: [1387, 2187, 5099, 1112, 3691, 2, 9701]
+// Dependencies: [1388, 2188, 5100, 1112, 3692, 2, 9701]
 // Exports: getPremiumGroupInviteEmbedText, useCheckoutInstancePremiumGroupPurchaseEligibility, useIsEligibleForPremiumGroupMarketingMaterials, useIsEligibleForPremiumGroupNitroTabMarketingMaterials, useIsEligibleForPremiumGroupPurchase
 
 // Module 9700 (PremiumGroupUtils)
 import intl7 from "intl" /* 1112 */;
-import _modDef3691 from "module_3691" /* 3691 */;
-import UserUtils from "UserUtils" /* 5099 */;
+import _modDef3692 from "module_3692" /* 3692 */;
+import UserUtils from "UserUtils" /* 5100 */;
 import _mod9701 from "module_9701" /* 9701 */;
-import UserStore from "UserStore" /* 1387 */;
-import PremiumGroupConstants from "PremiumGroupConstants" /* 2187 */;
+import UserStore from "UserStore" /* 1388 */;
+import PremiumGroupConstants from "PremiumGroupConstants" /* 2188 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -56,7 +56,7 @@ export function getPremiumGroupInviteEmbedText(isSender) {
     }
     let tmp15 = null;
     if (null != tmp8) {
-      const obj2 = { message: intl4.format(_modDef3691.MkcFjx, obj3), header: intl5.formatToPlainString(_modDef3691["5uwv8J"], obj4), body: intl6.formatToPlainString(_modDef3691["AmE0B/"], obj6) };
+      const obj2 = { message: intl4.format(_modDef3692.MkcFjx, obj3), header: intl5.formatToPlainString(_modDef3692["5uwv8J"], obj4), body: intl6.formatToPlainString(_modDef3692["AmE0B/"], obj6) };
       intl4 = intl7.intl;
       obj3 = { receiverName: tmp8, premiumGroupProductName: tmp };
       intl5 = intl7.intl;
@@ -69,7 +69,7 @@ export function getPremiumGroupInviteEmbedText(isSender) {
   } else {
     const obj = UserUtils;
     const nameFromUserResult1 = obj.nameFromUser(sender);
-    const obj7 = { message: intl.format(_modDef3691["51Kv/4"], obj8), header: intl2.string(_modDef3691.ssge1y), body: intl3.formatToPlainString(_modDef3691.tej76V, obj9) };
+    const obj7 = { message: intl.format(_modDef3692["51Kv/4"], obj8), header: intl2.string(_modDef3692.ssge1y), body: intl3.formatToPlainString(_modDef3692.tej76V, obj9) };
     intl = intl7.intl;
     obj8 = { senderName: nameFromUserResult1, premiumGroupProductName: tmp, helpCenterLink: hasOwnProperty };
     intl2 = intl7.intl;

@@ -1,22 +1,22 @@
 // Module ID: 14227
 // Function ID: 14228
 // Name: GameProfileShopCarousel
-// Dependencies: [19, 17, 21, 5043, 575, 11213, 14195, 14202, 14228, 14229, 8755, 6310, 6380, 1112, 7482, 14175, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 11213, 14195, 14202, 14228, 14229, 8755, 6311, 6381, 1112, 7483, 14175, 2]
 // Exports: default
 
 // Module 14227 (GameProfileShopCarousel)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6310 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 11213 */;
 import GameProfileSection from "GameProfileSection" /* 14195 */;
 import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 14202 */;
 import SkeletonCardDefault from "SkeletonCard" /* 14228 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -80,7 +80,7 @@ function GameProfileShopCarouselContent(trackAction) {
         decelerationRate: "fast",
         snapToInterval: closeModal(11213).COLLECTIBLES_SHOP_CARD_WIDTH + closeModal(11213).COLLECTIBLES_SHOP_CARD_GAP
       });
-      const FlashList = tmp2(7482).FlashList;
+      const FlashList = tmp2(7483).FlashList;
       tmp6 = <tmp11 style={null} headerStyle={null} title={intl.string(tmp2(1112).t["5DYPT8"])} onPressViewAll={tmp5}>{null}</tmp11>;
     }
   }

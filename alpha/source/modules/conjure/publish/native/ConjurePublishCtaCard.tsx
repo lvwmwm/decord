@@ -1,12 +1,12 @@
 // Module ID: 18841
 // Function ID: 18842
 // Name: ConjurePublishCtaCard
-// Dependencies: [19, 21, 18478, 6115, 5641, 11471, 18655, 18842, 5634, 2]
+// Dependencies: [19, 21, 18478, 6116, 5642, 11471, 18655, 18842, 5635, 2]
 // Exports: default
 
 // Module 18841 (ConjurePublishCtaCard)
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
 import useConjurePublishActionDefault from "useConjurePublishAction" /* 11471 */;
 import useConjureStartPublishDefault from "useConjureStartPublish" /* 18478 */;
 import conjurePublishCard from "conjurePublishCard" /* 18655 */;
@@ -55,13 +55,13 @@ export default function ConjurePublishCtaCard(projectId) {
     if (obj.isConjurePublishCtaVisible(tmp3, cta)) {
       const obj2 = { projectId, publish: tmp3 };
       const tmpResult = ConjureTipInlineCalloutDefault;
-      const Stack = tmp5(6115).Stack;
+      const Stack = tmp5(6116).Stack;
       const items = [_false(PublishCta, obj2), ];
       let tmp6Result = null;
       const tmp8 = React3;
       if (null != tmp3.failure) {
         const obj3 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: tmp3.failure };
-        tmp6Result = tmp6(tmp5(5634).Text, obj3);
+        tmp6Result = tmp6(tmp5(5635).Text, obj3);
       }
       const obj4 = { children: tmp8(Stack, obj5) };
       obj5 = { spacing: 12, children: items };

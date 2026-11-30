@@ -1,29 +1,29 @@
 // Module ID: 14952
 // Function ID: 14953
 // Name: UserProfileVoiceSettings
-// Dependencies: [19, 17, 6923, 6813, 2132, 4975, 5851, 1071, 1082, 5855, 21, 5043, 6381, 504, 6803, 8708, 10536, 5868, 10393, 5996, 10399, 6140, 14953, 1112, 6004, 14954, 14956, 7556, 8658, 10506, 14957, 13524, 1256, 14959, 10641, 7278, 5634, 13626, 14325, 8088, 5257, 8685, 8681, 2]
+// Dependencies: [19, 17, 6924, 6814, 2133, 4976, 5852, 1071, 1082, 5856, 21, 5044, 6382, 504, 6804, 8709, 10536, 5869, 10393, 5997, 10399, 6141, 14953, 1112, 6005, 14954, 14956, 7557, 8659, 10506, 14957, 13524, 1257, 14959, 10641, 7279, 5635, 13626, 14325, 8089, 5258, 8686, 8682, 2]
 // Exports: default
 
 // Module 14952 (UserProfileVoiceSettings)
 import react_native from "react-native" /* 17 */;
 import Constants2 from "Constants" /* 1082 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Constants3 from "Constants" /* 5855 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5996 */;
-import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 6004 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 8685 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Constants3 from "Constants" /* 5856 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5997 */;
+import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 6005 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 8686 */;
 import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13626 */;
 import completeStreamVolumeMovedTutorialDefault from "completeStreamVolumeMovedTutorial" /* 14956 */;
 import react from "react" /* 19 */;
-import SoundboardStore from "SoundboardStore" /* 6923 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
+import SoundboardStore from "SoundboardStore" /* 6924 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -337,7 +337,7 @@ function CurrentUserVoiceSettings(channel) {
   channel = channel.channel;
   ({ user, style } = channel);
   let tmp = closure_15();
-  let obj = channel(6381);
+  let obj = channel(6382);
   const trackUserProfileAction = obj.useUserProfileAnalyticsContext().trackUserProfileAction;
   const items = [MediaEngineStore];
   const obj2 = channel(504);
@@ -359,10 +359,10 @@ function CurrentUserVoiceSettings(channel) {
       let stringResult;
       const obj4 = { style: items2, title: intl.string(channel(1112).t.NiTd0e), titleStyle: tmp.cardTitle, children: closure_13(UserProfileCardRows, obj6) };
       items2 = [tmp.card, style];
-      const tmp6Result = tmp6(7556);
+      const tmp6Result = tmp6(7557);
       intl = tmp2(1112).intl;
-      UserProfileCardRows = tmp2(7556).UserProfileCardRows;
-      const UserProfileFormRow = tmp2(7556).UserProfileFormRow;
+      UserProfileCardRows = tmp2(7557).UserProfileCardRows;
+      const UserProfileFormRow = tmp2(7557).UserProfileFormRow;
       const intl2 = tmp2(1112).intl;
       const string = intl2.string;
       const t = tmp2(1112).t;
@@ -381,7 +381,7 @@ function CurrentUserVoiceSettings(channel) {
             }
       };
       if (stateFromStores) {
-        MicrophoneIcon = tmp2(8658).MicrophoneSlashIcon;
+        MicrophoneIcon = tmp2(8659).MicrophoneSlashIcon;
       } else {
         MicrophoneIcon = tmp2(10506).MicrophoneIcon;
       }

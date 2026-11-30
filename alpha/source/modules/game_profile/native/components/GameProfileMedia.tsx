@@ -1,7 +1,7 @@
 // Module ID: 8803
 // Function ID: 8804
 // Name: GameProfileMedia
-// Dependencies: [32, 19, 17, 5044, 1082, 21, 575, 8804, 5043, 8755, 8805, 5730, 8881, 1112, 9948, 8790, 504, 8487, 14174, 8806, 7482, 14175, 2]
+// Dependencies: [32, 19, 17, 5045, 1082, 21, 575, 8804, 5044, 8755, 8805, 5731, 8881, 1112, 9948, 8790, 504, 8488, 14174, 8806, 7483, 14175, 2]
 // Exports: default
 
 // Module 8803 (GameProfileMedia)
@@ -15,9 +15,9 @@ import useMediaViewerSources from "useMediaViewerSources" /* 8806 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let nativeEvent;

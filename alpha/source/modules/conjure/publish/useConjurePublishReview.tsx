@@ -1,13 +1,13 @@
 // Module ID: 18485
 // Function ID: 18486
 // Name: useConjurePublishReview
-// Dependencies: [5, 32, 19, 4914, 4975, 1387, 6934, 7706, 1071, 6935, 18486, 18488, 18489, 18490, 504, 18495, 18479, 18496, 18480, 8527, 7667, 2]
+// Dependencies: [5, 32, 19, 4915, 4976, 1388, 6935, 7707, 1071, 6936, 18486, 18488, 18489, 18490, 504, 18495, 18479, 18496, 18480, 8528, 7668, 2]
 // Exports: default
 
 // Module 18485 (useConjurePublishReview)
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6935 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 8527 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 8528 */;
 import conjurePublishReview from "conjurePublishReview" /* 18479 */;
 import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 18486 */;
 import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 18489 */;
@@ -15,10 +15,10 @@ import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 18490 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import UserStore from "UserStore" /* 1387 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7706 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7707 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

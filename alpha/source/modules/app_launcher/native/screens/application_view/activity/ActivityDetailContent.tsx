@@ -1,17 +1,17 @@
 // Module ID: 13113
 // Function ID: 13114
 // Name: ActivityDetailContent
-// Dependencies: [5, 32, 19, 17, 5686, 2143, 1071, 21, 575, 5043, 5634, 12154, 13114, 13029, 13023, 5695, 10089, 1112, 1256, 10091, 5641, 12300, 10111, 6379, 6380, 11546, 10044, 504, 6141, 7549, 12310, 7274, 7515, 13115, 13116, 13117, 7941, 13055, 13119, 7155, 13121, 2]
+// Dependencies: [5, 32, 19, 17, 5687, 2144, 1071, 21, 575, 5044, 5635, 12154, 13114, 13029, 13023, 5696, 10089, 1112, 1257, 10091, 5642, 12300, 10111, 6380, 6381, 11546, 10044, 504, 6142, 7550, 12310, 7275, 7516, 13115, 13116, 13117, 7942, 13055, 13119, 7156, 13121, 2]
 // Exports: default
 
 // Module 13113 (ActivityDetailContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6379 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 10089 */;
 import AppLauncherTypes from "AppLauncherTypes" /* 10091 */;
 import roundToNearestPixelDefault from "roundToNearestPixel" /* 11546 */;
@@ -26,10 +26,10 @@ import getItemSubtitleForMaxPlayersDefault from "getItemSubtitleForMaxPlayers" /
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5686 */;
-import ApplicationRecord from "ApplicationRecord" /* 2143 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5687 */;
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, dependencyMap, importDefault;
@@ -214,7 +214,7 @@ function TryItOutButton(applicationId) {
     str = "secondary";
   }
   let obj = { size: "lg", loading: first, variant: str, text: intl.string(applicationId(1112).t.AUM8hY), onPress: callback };
-  const Button = applicationId(5641).Button;
+  const Button = applicationId(5642).Button;
   intl = applicationId(1112).intl;
   return closure_11(Button, obj);
 }
@@ -313,23 +313,23 @@ export default function ActivityDetailContent(application) {
         num2 = -PX_12;
       }
       const obj5 = { style: obj4, children: items1 };
-      items1 = [closure_11(application(6141).TableRowDivider, {}), , ];
+      items1 = [closure_11(application(6142).TableRowDivider, {}), , ];
       const obj6 = { label: intl.string(application(1112).t["3TSGuD"]), value: useActivityUrlOverride, onValueChange: DeveloperActivityShelfActionCreatorsAll.toggleUseActivityUrlOverride, end: true };
-      const TableSwitchRow = tmp2(7549).TableSwitchRow;
+      const TableSwitchRow = tmp2(7550).TableSwitchRow;
       intl = tmp2(1112).intl;
       items1[1] = closure_11(TableSwitchRow, obj6);
       let tmp20Result = null;
       const tmp21 = importAll;
       if (useActivityUrlOverride) {
         const obj7 = { style: tmp.activityUrlOverrideInputContainer, children: closure_11(TextInput, obj8) };
-        TextInput = tmp2(7274).TextInput;
+        TextInput = tmp2(7275).TextInput;
         obj8 = { placeholder: "e.g. http://192.168.1.1:3000", value: activityUrlOverride, onChange: tmp21(12310).setActivityUrlOverride };
         tmp20Result = tmp20(tmp19, obj7);
       }
       items1[2] = tmp20Result;
       tmp18Result = tmp18(tmp19, obj5);
     }
-    const tmp2Result8 = application(7515);
+    const tmp2Result8 = application(7516);
     const getOrFetchApplication = tmp2Result8.useGetOrFetchApplication(application.id);
     let bot;
     if (getOrFetchApplication != null) {
@@ -373,7 +373,7 @@ export default function ActivityDetailContent(application) {
       const tmp43 = View;
       if (tmp37Result2) {
         const obj17 = { variant: "body-sm/normal", style: tmp.primaryEntryPointButtonDisabledCTA, children: reason };
-        tmp37Result2 = tmp37(tmp2(5634).Text, obj17);
+        tmp37Result2 = tmp37(tmp2(5635).Text, obj17);
       }
       items3[1] = tmp37Result2;
       tmp35Result = closure_12(tmp43, obj16);
@@ -388,7 +388,7 @@ export default function ActivityDetailContent(application) {
       if (isDeveloperOfThisApp) {
         const obj18 = { style: tmp.buttonContainer, children: closure_11(InlineNotice, obj19) };
         obj19 = { type: "warning", message: intl2.format(application(1112).t["s/3hjE"], {}), role: "none" };
-        InlineNotice = tmp2(7941).InlineNotice;
+        InlineNotice = tmp2(7942).InlineNotice;
         intl2 = tmp2(1112).intl;
         tmp31 = closure_11(View, obj18);
       }
@@ -397,7 +397,7 @@ export default function ActivityDetailContent(application) {
     obj21 = { style: tmp.container, children: closure_11(View, obj22) };
     let activityHeroDetailsLandscape = detailsContainerLandscape;
     obj22 = { style: tmp.cardContainer, children: closure_12(View, obj23) };
-    const AnalyticsLocationProvider = tmp2(6379).AnalyticsLocationProvider;
+    const AnalyticsLocationProvider = tmp2(6380).AnalyticsLocationProvider;
     if (detailsContainerLandscape) {
       activityHeroDetailsLandscape = tmp.activityHeroDetailsLandscape;
     }
@@ -420,7 +420,7 @@ export default function ActivityDetailContent(application) {
     const obj27 = { application };
     items6 = [closure_11(DetailsHeaderDefault, obj27), , , , ];
     const obj28 = { style: tmp.tagList, children: items7 };
-    const obj29 = { icon: closure_11(application(7155).GroupIcon, obj30), tagName: getItemSubtitleForMaxPlayersShort(num5), accessibilityLabel: tmp5Result4(num) };
+    const obj29 = { icon: closure_11(application(7156).GroupIcon, obj30), tagName: getItemSubtitleForMaxPlayersShort(num5), accessibilityLabel: tmp5Result4(num) };
     num5 = num;
     obj30 = { style: tmp.tagIcon, size: "xs" };
     getItemSubtitleForMaxPlayersShort = application(13121).getItemSubtitleForMaxPlayersShort;

@@ -1,22 +1,22 @@
-// Module ID: 6006
-// Function ID: 6007
+// Module ID: 6007
+// Function ID: 6008
 // Name: applyBackgroundOption
-// Dependencies: [5, 1387, 6007, 6008, 1071, 6009, 5868, 6019, 1413, 6024, 6012, 6011, 6025, 2]
+// Dependencies: [5, 1388, 6008, 6009, 1071, 6010, 5869, 6020, 1414, 6025, 6013, 6012, 6026, 2]
 // Exports: applyBackgroundOptionPreview, applyInitialVideoBackgroundOption
 
-// Module 6006 (applyBackgroundOption)
+// Module 6007 (applyBackgroundOption)
 import Constants from "Constants" /* 1071 */;
-import AvatarUtils from "AvatarUtils" /* 1413 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5868 */;
-import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 6009 */;
-import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 6011 */;
-import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 6019 */;
-import getFilterImageDefault from "getFilterImage" /* 6024 */;
-import isVideoBackgroundEnabledDefault from "isVideoBackgroundEnabled" /* 6025 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5869 */;
+import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 6010 */;
+import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 6012 */;
+import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 6020 */;
+import getFilterImageDefault from "getFilterImage" /* 6025 */;
+import isVideoBackgroundEnabledDefault from "isVideoBackgroundEnabled" /* 6026 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1387 */;
-import VideoBackgroundStore from "VideoBackgroundStore" /* 6007 */;
-import VideoBackgroundConstants from "VideoBackgroundConstants" /* 6008 */;
+import UserStore from "UserStore" /* 1388 */;
+import VideoBackgroundStore from "VideoBackgroundStore" /* 6008 */;
+import VideoBackgroundConstants from "VideoBackgroundConstants" /* 6009 */;
 import size from "module_2" /* 2 */;
 
 let c8, c9;

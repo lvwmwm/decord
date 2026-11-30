@@ -1,14 +1,14 @@
 // Module ID: 13392
 // Function ID: 13393
 // Name: NotificationPermissionUtil
-// Dependencies: [32, 5, 19, 17, 502, 13390, 13391, 1071, 7872, 7879, 1256, 1242, 10283, 13393, 13398, 13399, 504, 2]
+// Dependencies: [32, 5, 19, 17, 502, 13390, 13391, 1071, 7873, 7880, 1257, 1243, 10283, 13393, 13398, 13399, 504, 2]
 // Exports: enableProvisionalPushNotification, requestAndroidNotificationPermission, requestPushNotificationPermission, useCanSeePushNotificationNudge, useShouldShowPushNotificationNudgeByPromptType, useShowReactivationPrompt
 
 // Module 13392 (NotificationPermissionUtil)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 7872 */;
-import react_nativeDefault from "react-native" /* 7879 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
+import react_nativeDefault from "react-native" /* 7880 */;
 import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13391 */;
 import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13393 */;
 import RegionalTeenUtils from "RegionalTeenUtils" /* 13399 */;
@@ -24,7 +24,7 @@ let c1, c2, c4, closure_3, closure_4;
 
 let metroImportDefault;
 let metroRequire;
-const f104523 = () => state.authorizationStatus;
+const f104534 = () => state.authorizationStatus;
 let obj = function _requestAndroidNotificationPermission() {
   let Version;
   let token;
@@ -388,7 +388,7 @@ export function useCanSeePushNotificationNudge() {
   const isTeenInStrictCountry = obj.useIsTeenInStrictCountry();
   const items = [PushNotificationPermissionStore];
   const obj2 = get_initialized;
-  const stateFromStores = obj2.useStateFromStores(items, f104523);
+  const stateFromStores = obj2.useStateFromStores(items, f104534);
   [tmp4, require] = react.useState(false);
   _slicedToArray(react.useState(false), 2);
   const effect = react.useEffect(() => {
@@ -423,7 +423,7 @@ export function useShouldShowPushNotificationNudgeByPromptType(CHANNEL_BANNER) {
   const isTeenInStrictCountry = obj.useIsTeenInStrictCountry();
   const items = [PushNotificationPermissionStore];
   const obj2 = get_initialized;
-  const stateFromStores = obj2.useStateFromStores(items, f104523);
+  const stateFromStores = obj2.useStateFromStores(items, f104534);
   [tmp7, require] = react.useState(false);
   _slicedToArray(react.useState(false), 2);
   const effect = react.useEffect(() => {

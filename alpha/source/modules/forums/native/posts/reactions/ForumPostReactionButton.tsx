@@ -1,7 +1,7 @@
 // Module ID: 10737
 // Function ID: 10738
 // Name: ForumPostReactionButton
-// Dependencies: [19, 17, 21, 5043, 575, 10738, 6152, 1112, 5634, 5625, 9093, 11716, 4868, 11718, 1089, 1413, 4987, 7488, 11720, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 10738, 6153, 1112, 5635, 5626, 9093, 11716, 4869, 11718, 1089, 1414, 4988, 7489, 11720, 2]
 // Exports: AddReactionButton, AdditionalReactionCount, ForumPostReactionButton
 
 // Module 10737 (ForumPostReactionButton)
@@ -9,20 +9,20 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import intl2 from "intl" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import ReactionUtils from "ReactionUtils" /* 4987 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 5625 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Pressables from "Pressables" /* 6152 */;
-import EmojiDefault from "Emoji" /* 7488 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import ReactionUtils from "ReactionUtils" /* 4988 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 5626 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Pressables from "Pressables" /* 6153 */;
+import EmojiDefault from "Emoji" /* 7489 */;
 import reactions_ReactionUtils from "reactions/ReactionUtils" /* 9093 */;
 import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 10738 */;
 import useReactionPermissionsDefault from "useReactionPermissions" /* 11716 */;
 import useEmojiColorPalette from "useEmojiColorPalette" /* 11718 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

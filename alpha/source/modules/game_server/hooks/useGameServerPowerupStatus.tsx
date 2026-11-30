@@ -1,12 +1,12 @@
 // Module ID: 13574
 // Function ID: 13575
 // Name: useGameServerPowerupStatus
-// Dependencies: [19, 10372, 504, 13558, 1112, 2879, 2]
+// Dependencies: [19, 10372, 504, 13558, 1112, 2880, 2]
 // Exports: default
 
 // Module 13574 (useGameServerPowerupStatus)
 import intl2 from "intl" /* 1112 */;
-import _modDef2879 from "module_2879" /* 2879 */;
+import _modDef2880 from "module_2880" /* 2880 */;
 import react from "react" /* 19 */;
 import GameServerStore from "GameServerStore" /* 10372 */;
 import size from "module_2" /* 2 */;
@@ -47,7 +47,7 @@ export default function useGameServerPowerupStatus(arg0) {
         obj3 = { type: "expiring", expiringAt: tmp[0].ends_at };
         const obj2 = { type: "expiring", expiringAt: tmp[0].ends_at };
       } else {
-        obj3 = { type: "active", statusText: intl.string(_modDef2879.FFLkmx) };
+        obj3 = { type: "active", statusText: intl.string(_modDef2880.FFLkmx) };
         intl = intl2.intl;
       }
       return obj3;

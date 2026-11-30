@@ -1,18 +1,18 @@
 // Module ID: 9017
 // Function ID: 9018
 // Name: ChannelActions
-// Dependencies: [19, 17, 6951, 4896, 4892, 5691, 9018, 1071, 9019, 21, 5043, 9021, 7137, 9022, 1112, 9023, 575, 9025, 7167, 9027, 9028, 9036, 504, 7628, 9037, 9038, 12472, 14071, 14074, 8450, 14087, 7407, 13256, 9032, 1379, 5228, 13255, 13322, 11970, 1107, 5220, 12211, 7139, 11511, 14088, 14075, 6833, 14089, 14090, 2]
+// Dependencies: [19, 17, 6952, 4897, 4893, 5692, 9018, 1071, 9019, 21, 5044, 9021, 7138, 9022, 1112, 9023, 575, 9025, 7168, 9027, 9028, 9036, 504, 7629, 9037, 9038, 12472, 14071, 14074, 8451, 14087, 7408, 13256, 9032, 1380, 5229, 13255, 13322, 11970, 1107, 5221, 12211, 7140, 11511, 14088, 14075, 6834, 14089, 14090, 2]
 // Exports: default
 
 // Module 9017 (ChannelActions)
 import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
-import ChatInputUtils from "ChatInputUtils" /* 5228 */;
-import VoiceNormalIcon2 from "VoiceNormalIcon" /* 7167 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8450 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import ChatInputUtils from "ChatInputUtils" /* 5229 */;
+import VoiceNormalIcon2 from "VoiceNormalIcon" /* 7168 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8451 */;
 import ChannelDetailsStore from "ChannelDetailsStore" /* 9018 */;
 import TrackingConstants from "TrackingConstants" /* 9019 */;
 import PhoneCallIcon2 from "PhoneCallIcon" /* 9023 */;
@@ -26,13 +26,13 @@ import TrackingDefault from "Tracking" /* 13322 */;
 import IconActionButtonDefault from "IconActionButton" /* 14075 */;
 import ConversationCoachmark from "ConversationCoachmark" /* 14088 */;
 import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 14090 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6951 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6952 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -370,7 +370,7 @@ function WrappedChannelNavButtons(channelId) {
   const items = [ChannelStore];
   const obj = channelId(504);
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId));
-  channelId(6833);
+  channelId(6834);
   let tmp4 = null;
   if (null != stateFromStores) {
     tmp4 = null;

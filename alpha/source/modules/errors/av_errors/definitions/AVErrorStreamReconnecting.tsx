@@ -1,12 +1,12 @@
 // Module ID: 20397
 // Function ID: 20398
 // Name: AVErrorStreamReconnecting
-// Dependencies: [1071, 6035, 20387, 6816, 2]
+// Dependencies: [1071, 6036, 20387, 6817, 2]
 
 // Module 20397 (AVErrorStreamReconnecting)
 import Constants from "Constants" /* 1071 */;
-import AVError from "AVError" /* 6035 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
+import AVError from "AVError" /* 6036 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
 import AVErrorContext from "AVErrorContext" /* 20387 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
 // Module ID: 11524
 // Function ID: 11525
 // Name: useSafetyAlertsSettingOrDefault
-// Dependencies: [1231, 1387, 504, 8211, 11525, 2]
+// Dependencies: [1232, 1388, 504, 8212, 11525, 2]
 // Exports: useSafetyAlertsSettingOrDefault
 
 // Module 11524 (useSafetyAlertsSettingOrDefault)
 import get_initialized from "get initialized" /* 504 */;
-import useUserIsTeen from "useUserIsTeen" /* 8211 */;
+import useUserIsTeen from "useUserIsTeen" /* 8212 */;
 import InappropriateConversationsDefaultOn from "InappropriateConversationsDefaultOn" /* 11525 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/self_mod/inappropriate_conversation/hooks/useSafetyAlertsSettingOrDefault.tsx");

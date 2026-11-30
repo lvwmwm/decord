@@ -1,13 +1,13 @@
 // Module ID: 10073
 // Function ID: 10074
 // Name: openForumExplicitMediaWarning
-// Dependencies: [21, 6047, 10074, 2120, 2]
+// Dependencies: [21, 6048, 10074, 2121, 2]
 // Exports: default
 
 // Module 10073 (openForumExplicitMediaWarning)
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;

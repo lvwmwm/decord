@@ -1,20 +1,20 @@
 // Module ID: 17951
 // Function ID: 17952
 // Name: GuildMemberDashChannelRow
-// Dependencies: [19, 1071, 4899, 6123, 21, 5043, 575, 17952, 7005, 5079, 1098, 13352, 1112, 7155, 1186, 2]
+// Dependencies: [19, 1071, 4900, 6124, 21, 5044, 575, 17952, 7006, 5080, 1098, 13352, 1112, 7156, 1187, 2]
 // Exports: default
 
 // Module 17951 (GuildMemberDashChannelRow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1098 */;
-import ChannelConstants from "ChannelConstants" /* 4899 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5079 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6123 */;
-import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 7005 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5080 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6124 */;
+import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 7006 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -72,13 +72,13 @@ export default function GuildMemberDashChannelRow(arg0) {
   ({ name: intl2.string(id(1112).t["9Oq93m"]), mode: tmp7 });
   const BaseChannelName = tmp2(13352).BaseChannelName;
   intl2 = tmp2(1112).intl;
-  ({ mode: tmp7, IconComponent: id(7155).GroupIcon });
+  ({ mode: tmp7, IconComponent: id(7156).GroupIcon });
   const BaseChannelIcon = tmp2(13352).BaseChannelIcon;
   let tmp8Result = null;
   if (num > 0) {
     const obj9 = { style: null, textStyle: null, value: num };
     ({ badge: obj5.style, badgeText: obj5.textStyle } = tmp);
-    tmp8Result = tmp8(tmp2(1186).Badge, obj9);
+    tmp8Result = tmp8(tmp2(1187).Badge, obj9);
   }
   return <tmp9 onPress={callback} style={tmp.container} accessible accessibilityLabel={intl.string(id(1112).t["9Oq93m"])} accessibilityState={{ selected }} mode={tmp7} name={null} icon={null} channelInfo={tmp8Result} />;
 };

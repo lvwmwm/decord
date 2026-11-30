@@ -1,7 +1,7 @@
 // Module ID: 17395
 // Function ID: 17396
 // Name: PhoenixLaunchState
-// Dependencies: [5, 19, 3, 1258, 17396, 1263, 17397, 2]
+// Dependencies: [5, 19, 3, 1259, 17396, 1264, 17397, 2]
 // Exports: setShouldLaunchPhoenix, useIsPhoenixInstalled, useShouldLaunchPhoenix
 
 // Module 17395 (PhoenixLaunchState)
@@ -10,7 +10,7 @@ import react_nativeDefault from "react-native" /* 17396 */;
 import LaunchClient2 from "LaunchClient" /* 17397 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import module_1258 from "module_1258" /* 1258 */;
+import module_1259 from "module_1259" /* 1259 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_7;
@@ -251,7 +251,7 @@ obj = function _setShouldLaunchPhoenix() {
 };
 let closure_5 = new LoggerDefault("PhoenixLaunchState");
 const tmp2 = new LoggerDefault("PhoenixLaunchState");
-let closure_6 = module_1258.createWithEqualityFn(() => ({ hasPhoenix: false, shouldLaunchPhoenix: false }));
+let closure_6 = module_1259.createWithEqualityFn(() => ({ hasPhoenix: false, shouldLaunchPhoenix: false }));
 let c7 = null;
 const result = size.fileFinishedImporting("modules/user_settings/phoenix_launch/native/PhoenixLaunchState.tsx");
 

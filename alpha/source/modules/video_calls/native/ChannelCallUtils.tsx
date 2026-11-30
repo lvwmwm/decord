@@ -1,25 +1,25 @@
 // Module ID: 19621
 // Function ID: 19622
 // Name: ChannelCallUtils
-// Dependencies: [19, 8404, 1071, 21, 1112, 19622, 8109, 5257, 6129, 6047, 19619, 2120, 19623, 6816, 19624, 10430, 12108, 10502, 8190, 7, 5725, 8691, 2]
+// Dependencies: [19, 8405, 1071, 21, 1112, 19622, 8110, 5258, 6130, 6048, 19619, 2121, 19623, 6817, 19624, 10430, 12108, 10502, 8191, 7, 5726, 8692, 2]
 // Exports: invite, openHideSelfStreamAndVideoConfirmDialog, reportStreamIssue, rtcDebugPanel, selfVideoHidden, shareActivityLogs, videoParticipantsHidden, voiceSettings
 
 // Module 19621 (ChannelCallUtils)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6129 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8190 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6130 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8191 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 10502 */;
 import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12108 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 19622 */;
 import AssetRegistryDefault4 from "AssetRegistry" /* 19623 */;
 import react from "react" /* 19 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8404 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8405 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const asyncRequire = tmp(2120);
+const asyncRequire = tmp(2121);
 ({ UserSettingsSections: closure_4, AnalyticsPages: hasOwnProperty, InstantInviteSources: metroRequire, RPC_APPLICATION_LOGGING_CATEGORY: metroImportDefault } = Constants);
 const jsx = Fragment.jsx;
 let result = size.fileFinishedImporting("modules/video_calls/native/ChannelCallUtils.tsx");

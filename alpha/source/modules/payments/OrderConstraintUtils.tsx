@@ -1,13 +1,13 @@
-// Module ID: 7598
-// Function ID: 7599
+// Module ID: 7599
+// Function ID: 7600
 // Name: OrderConstraintUtils
-// Dependencies: [7599, 5760, 1112, 2]
+// Dependencies: [7600, 5761, 1112, 2]
 // Exports: getBlockingConstraintReasonCode, getOrderConstraintMessage
 
-// Module 7598 (OrderConstraintUtils)
+// Module 7599 (OrderConstraintUtils)
 import intl5 from "intl" /* 1112 */;
-import PaymentConstants from "PaymentConstants" /* 5760 */;
-import OrderConstants from "OrderConstants" /* 7599 */;
+import PaymentConstants from "PaymentConstants" /* 5761 */;
+import OrderConstants from "OrderConstants" /* 7600 */;
 import size from "module_2" /* 2 */;
 
 function isSpendingLimitReasonCode(reason_code) {

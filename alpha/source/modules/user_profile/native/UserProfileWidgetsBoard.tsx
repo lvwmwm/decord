@@ -1,15 +1,15 @@
 // Module ID: 14565
 // Function ID: 14566
 // Name: UserProfileWidgetsBoard
-// Dependencies: [19, 17, 6137, 6172, 21, 5043, 575, 14566, 6381, 7944, 11270, 1112, 14571, 14583, 14578, 14584, 6109, 14586, 14607, 14608, 6170, 14609, 14591, 14611, 14593, 14612, 14615, 6174, 14616, 14684, 2]
+// Dependencies: [19, 17, 6138, 6173, 21, 5044, 575, 14566, 6382, 7945, 11270, 1112, 14571, 14583, 14578, 14584, 6110, 14586, 14607, 14608, 6171, 14609, 14591, 14611, 14593, 14612, 14615, 6175, 14616, 14684, 2]
 // Exports: default
 
 // Module 14565 (UserProfileWidgetsBoard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import react_native2 from "react-native" /* 6109 */;
-import Constants from "Constants" /* 6137 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 6174 */;
+import react_native2 from "react-native" /* 6110 */;
+import Constants from "Constants" /* 6138 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 6175 */;
 import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14566 */;
 import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 14571 */;
 import WidgetUtils from "WidgetUtils" /* 14578 */;
@@ -17,9 +17,9 @@ import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 1459
 import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 14593 */;
 import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 14616 */;
 import react from "react" /* 19 */;
-import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 6172 */;
+import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 6173 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -50,7 +50,7 @@ function AddGameButton(ref) {
       return openUserProfileAddGameActionSheetDefault(obj);
     }
   };
-  const IconButton = ref(7944).IconButton;
+  const IconButton = ref(7945).IconButton;
   obj2 = { size: "sm", color: widgetType(575).colors.ICON_DEFAULT };
   PlusSmallIcon = ref(11270).PlusSmallIcon;
   intl = ref(1112).intl;

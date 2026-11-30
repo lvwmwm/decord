@@ -1,18 +1,18 @@
 // Module ID: 13139
 // Function ID: 13140
 // Name: AppLauncherChoicesOption
-// Dependencies: [32, 19, 21, 5043, 575, 2019, 5257, 13140, 2120, 13144, 8088, 5634, 6156, 2]
+// Dependencies: [32, 19, 21, 5044, 575, 2020, 5258, 13140, 2121, 13144, 8089, 5635, 6157, 2]
 // Exports: default
 
 // Module 13139 (AppLauncherChoicesOption)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2019 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

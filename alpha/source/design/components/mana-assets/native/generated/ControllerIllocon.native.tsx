@@ -1,13 +1,13 @@
 // Module ID: 13718
 // Function ID: 13719
 // Name: ControllerIllocon
-// Dependencies: [19, 21, 13719, 13720, 13721, 7261, 5730, 2]
+// Dependencies: [19, 21, 13719, 13720, 13721, 7262, 5731, 2]
 // Exports: ControllerIllocon
 
 // Module 13718 (ControllerIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import react_native from "react-native" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef13719 from "module_13719" /* 13719 */;
 import _modDef13720 from "module_13720" /* 13720 */;
 import _modDef13721 from "module_13721" /* 13721 */;
@@ -43,6 +43,6 @@ export function ControllerIllocon(size) {
   }, items);
   obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
   FastImageDefault;
-  obj2 = num(7261);
+  obj2 = num(7262);
   return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
 }

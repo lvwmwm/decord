@@ -1,7 +1,7 @@
 // Module ID: 11879
 // Function ID: 11880
 // Name: SafetyToolsSafetyTipsActionSheet
-// Dependencies: [19, 17, 11829, 21, 5043, 575, 11870, 1112, 11842, 5634, 2]
+// Dependencies: [19, 17, 11829, 21, 5044, 575, 11870, 1112, 11842, 5635, 2]
 // Exports: default
 
 // Module 11879 (SafetyToolsSafetyTipsActionSheet)
@@ -9,12 +9,12 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import Constants from "Constants" /* 11829 */;
 import SafetyTipsSectionDefault from "SafetyTipsSection" /* 11842 */;
 import SafetyToolsActionSheetWrapperDefault from "SafetyToolsActionSheetWrapper" /* 11870 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

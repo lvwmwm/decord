@@ -1,9 +1,9 @@
-// Module ID: 7702
-// Function ID: 7703
+// Module ID: 7703
+// Function ID: 7704
 // Name: ConjureManagedCopyStore
 // Dependencies: [504, 572, 2]
 
-// Module 7702 (ConjureManagedCopyStore)
+// Module 7703 (ConjureManagedCopyStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

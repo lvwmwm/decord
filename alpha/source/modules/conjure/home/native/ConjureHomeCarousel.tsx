@@ -1,16 +1,16 @@
 // Module ID: 18870
 // Function ID: 18871
 // Name: ConjureHomeCarousel
-// Dependencies: [19, 17, 5044, 2119, 1071, 21, 575, 7756, 7172, 18871, 13365, 10080, 12279, 5043, 1654, 18873, 5730, 1413, 5634, 16522, 18874, 18882, 504, 1502, 8487, 1112, 4245, 2]
+// Dependencies: [19, 17, 5045, 2120, 1071, 21, 575, 7757, 7173, 18871, 13365, 10080, 12279, 5044, 1655, 18873, 5731, 1414, 5635, 16522, 18874, 18882, 504, 1503, 8488, 1112, 4246, 2]
 
 // Module 18870 (ConjureHomeCarousel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import AppsIcon from "AppsIcon" /* 7172 */;
-import GameControllerIcon from "GameControllerIcon" /* 7756 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import AppsIcon from "AppsIcon" /* 7173 */;
+import GameControllerIcon from "GameControllerIcon" /* 7757 */;
 import ShieldIcon from "ShieldIcon" /* 10080 */;
 import RobotIcon from "RobotIcon" /* 12279 */;
 import ScreenIcon from "ScreenIcon" /* 13365 */;
@@ -19,13 +19,13 @@ import WidgetsIcon from "WidgetsIcon" /* 18871 */;
 import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 18873 */;
 import conjureHomeInspirationArtDefault from "conjureHomeInspirationArt" /* 18874 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import AppStateStore from "AppStateStore" /* 2119 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AppStateStore from "AppStateStore" /* 2120 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1654 = _mod1654;
+const _modDef1655 = _mod1655;
 let obj1;
 
 let c9;
@@ -40,8 +40,8 @@ let rect;
 let size;
 let size1;
 let tmp3;
-const AvatarUtils = tmp3(1413);
-const Text_Text = tmp3(5634);
+const AvatarUtils = tmp3(1414);
+const Text_Text = tmp3(5635);
 const conjureHomeInspirationEntries = tmp3(18882);
 let View = react_native.View;
 const AppStates = Constants.AppStates;
@@ -97,8 +97,8 @@ let closure_14 = react.memo(function ConjureHomeCarouselItem(inspiration) {
   let tmp3 = require;
   let tmp2 = obj[inspiration.category];
   let items = [closure_13, , , , , , , , ];
-  const useAnimatedStyle = _mod1654.useAnimatedStyle;
-  _mod1654;
+  const useAnimatedStyle = _mod1655.useAnimatedStyle;
+  _mod1655;
   items[1] = conjureHomeCarouselFan.wrapConjureHomeCarouselDistance;
   items[2] = index;
   items[3] = closure_10;
@@ -140,7 +140,7 @@ let closure_14 = react.memo(function ConjureHomeCarouselItem(inspiration) {
   obj = { style: items2, children: items4 };
   items2 = [tmp.item, animatedStyle];
   let obj2 = { style: tmp.promptRow, children: items3 };
-  View = _modDef1654.View;
+  View = _modDef1655.View;
   const obj3 = { style: tmp.avatar, source: makeSource(tmp3Result3.getDefaultAvatarURL(undefined, inspiration.authorAvatarSeed)) };
   const tmp16 = FastImageDefault;
   makeSource = AvatarUtils.makeSource;

@@ -1,22 +1,22 @@
 // Module ID: 19003
 // Function ID: 19004
 // Name: renderChannelContent
-// Dependencies: [19, 17, 6123, 6168, 21, 5043, 1379, 19000, 7128, 19004, 5634, 7161, 7942, 17861, 2]
+// Dependencies: [19, 17, 6124, 6169, 21, 5044, 1380, 19000, 7129, 19004, 5635, 7162, 7943, 17861, 2]
 // Exports: default
 
 // Module 19003 (renderChannelContent)
 import react_native from "react-native" /* 17 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6123 */;
-import ReadStateConstants from "ReadStateConstants" /* 6168 */;
-import LockIcon from "LockIcon" /* 7161 */;
-import WarningIcon from "WarningIcon" /* 7942 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6124 */;
+import ReadStateConstants from "ReadStateConstants" /* 6169 */;
+import LockIcon from "LockIcon" /* 7162 */;
+import WarningIcon from "WarningIcon" /* 7943 */;
 import getLayoutStylesDefault from "getLayoutStyles" /* 19000 */;
 import ChannelTitleDefault from "ChannelTitle" /* 19004 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1379 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -53,7 +53,7 @@ function ChannelContent(arg0) {
   const tmp4 = getLayoutStylesDefault();
   if (tmp9Result5) {
     if (!locked) {
-      locked = tmp2(7128)(channel);
+      locked = tmp2(7129)(channel);
     }
     tmp9Result5 = locked;
   }

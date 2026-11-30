@@ -1,7 +1,7 @@
 // Module ID: 9942
 // Function ID: 9943
 // Name: AppStoreOverlayStarRating
-// Dependencies: [19, 17, 21, 5043, 575, 9767, 9769, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 9767, 9769, 2]
 // Exports: default
 
 // Module 9942 (AppStoreOverlayStarRating)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import StarOutlineIcon2 from "StarOutlineIcon" /* 9767 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

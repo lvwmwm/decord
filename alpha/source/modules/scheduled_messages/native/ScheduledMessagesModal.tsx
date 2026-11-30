@@ -1,7 +1,7 @@
 // Module ID: 9612
 // Function ID: 9613
 // Name: ScheduledMessagesModal
-// Dependencies: [32, 19, 17, 9613, 1071, 1389, 9597, 21, 6380, 5043, 575, 1629, 1112, 1654, 5644, 5645, 7198, 9005, 1379, 7191, 6130, 9614, 504, 9615, 9610, 7047, 9627, 7482, 6379, 9587, 1091, 9634, 2174, 9635, 2]
+// Dependencies: [32, 19, 17, 9613, 1071, 1390, 9597, 21, 6381, 5044, 575, 1630, 1112, 1655, 5645, 5646, 7199, 9005, 1380, 7192, 6131, 9614, 504, 9615, 9610, 7048, 9627, 7483, 6380, 9587, 1091, 9634, 2175, 9635, 2]
 // Exports: default
 
 // Module 9612 (ScheduledMessagesModal)
@@ -10,12 +10,12 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl2 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import PremiumUtils from "PremiumUtils" /* 2174 */;
-import spring_spring from "spring/spring" /* 5644 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6379 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import PremiumUtils from "PremiumUtils" /* 2175 */;
+import spring_spring from "spring/spring" /* 5645 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import HeaderShared from "HeaderShared" /* 9005 */;
 import PremiumUpsellUtils from "PremiumUpsellUtils" /* 9587 */;
 import ScheduledMessagesConstants from "ScheduledMessagesConstants" /* 9597 */;
@@ -27,7 +27,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ScheduledMessageStore from "ScheduledMessageStore" /* 9613 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let _require, item, set;
@@ -41,10 +41,10 @@ let size;
 let tmp2;
 let tmp4;
 let unpackModuleId;
-const PlatformUtils = tmp4(1379);
-const springPresets = tmp2(5645);
-const NavigatorHeader = tmp4(7191);
-const _mod7198 = tmp4(7198);
+const PlatformUtils = tmp4(1380);
+const springPresets = tmp2(5646);
+const NavigatorHeader = tmp4(7192);
+const _mod7199 = tmp4(7199);
 function keyExtractor(scheduledMessageId) {
   return scheduledMessageId.scheduledMessageId;
 }
@@ -189,11 +189,11 @@ export default function ScheduledMessagesModal() {
   let tmp9;
   const tmp = closure_14();
   let tmp2 = sharedValue;
-  const top = sharedValue(1629)().top;
+  const top = sharedValue(1630)().top;
   const intl = intl2.intl;
   const stringResult = intl.string(intl2.t.SZVs3K);
   const require = stringResult;
-  let obj = _mod1654;
+  let obj = _mod1655;
   sharedValue = obj.useSharedValue(0);
   items = [sharedValue];
   const callback = react.useCallback((nativeEvent) => {
@@ -209,7 +209,7 @@ export default function ScheduledMessagesModal() {
   const items1 = [closure_15, sharedValue];
   let c0;
   [tmp8, tmp9] = items1;
-  const obj2 = _mod1654;
+  const obj2 = _mod1655;
   class ScheduledMessagesModalTsx1 {
     constructor() {
       const obj = { opacity: _undefined.get() };
@@ -230,11 +230,11 @@ export default function ScheduledMessagesModal() {
     },
     headerTitleAlign: "center",
     headerStatusBarHeight: num + tmp2(575).space.PX_8,
-    headerLeft: tmp4Result2.getHeaderCloseButton(tmp2(6130).pop),
+    headerLeft: tmp4Result2.getHeaderCloseButton(tmp2(6131).pop),
     headerLeftContainerStyle: null,
     headerRightContainerStyle: null
   };
-  const Header = _mod7198.Header;
+  const Header = _mod7199.Header;
   num = 0;
   const tmp11 = closure_11;
   const tmp12 = View;
@@ -247,7 +247,7 @@ export default function ScheduledMessagesModal() {
   items3 = [closure_10(Header, obj5), , ];
   const obj6 = { style: items4 };
   items4 = [tmp.headerBorder, animatedStyle];
-  items3[1] = closure_10(tmp2(1654).View, obj6);
+  items3[1] = closure_10(tmp2(1655).View, obj6);
   items3[2] = closure_10(ScheduledMessagesPage, { handleScroll: callback });
   return tmp11(tmp12, obj3);
 };

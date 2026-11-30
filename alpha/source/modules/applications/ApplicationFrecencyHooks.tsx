@@ -1,7 +1,7 @@
 // Module ID: 13090
 // Function ID: 13091
 // Name: ApplicationFrecencyHooks
-// Dependencies: [19, 10050, 1081, 4873, 504, 11, 8184, 2]
+// Dependencies: [19, 10050, 1081, 4874, 504, 11, 8185, 2]
 // Exports: useSortApplicationsViaFrecency
 
 // Module 13090 (ApplicationFrecencyHooks)

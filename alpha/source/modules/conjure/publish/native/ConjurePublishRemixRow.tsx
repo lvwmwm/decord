@@ -1,16 +1,16 @@
 // Module ID: 18510
 // Function ID: 18511
 // Name: ConjurePublishRemixRow
-// Dependencies: [19, 17, 21, 5043, 575, 1112, 4245, 7186, 5634, 9068, 5641, 14802, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 1112, 4246, 7187, 5635, 9068, 5642, 14802, 2]
 // Exports: default
 
 // Module 18510 (ConjurePublishRemixRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -47,7 +47,7 @@ export default function ConjurePublishRemixRow(remix) {
   const canChange = iter.canChange;
   let tmp2 = options;
   const intl = options(setValue[5]).intl;
-  const stringResult = intl.string(require("module_4245")["Z/NFcQ"]);
+  const stringResult = intl.string(require("module_4246")["Z/NFcQ"]);
   let c4 = stringResult;
   const items = [options, value, setValue];
   const memo = canChange.useMemo(() => options.map((label) => {

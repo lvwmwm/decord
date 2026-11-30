@@ -1,7 +1,7 @@
 // Module ID: 17537
 // Function ID: 17538
 // Name: useCardLayout
-// Dependencies: [32, 19, 11213, 1495, 2]
+// Dependencies: [32, 19, 11213, 1496, 2]
 // Exports: useCardLayout
 
 // Module 17537 (useCardLayout)
@@ -18,7 +18,7 @@ export function useCardLayout() {
   let ref;
   let result4;
   let tmp3;
-  const f112981 = () => {
+  const f112993 = () => {
     const obj = ref(dependencyMap[3]);
     return obj.getWindowDimensions().width;
   };
@@ -34,8 +34,8 @@ export function useCardLayout() {
     }
     tmp.current = nativeScrollRef;
   }, []);
-  [tmp3, dependencyMap] = _slicedToArray(react.useState(f112981), 2);
-  const tmp2 = _slicedToArray(react.useState(f112981), 2);
+  [tmp3, dependencyMap] = _slicedToArray(react.useState(f112993), 2);
+  const tmp2 = _slicedToArray(react.useState(f112993), 2);
   const layoutEffect = react.useLayoutEffect(() => {
     const current = ref.current;
     if (current != null) {

@@ -1,7 +1,7 @@
 // Module ID: 20267
 // Function ID: 20268
 // Name: useCreatorMonetizationEligibility
-// Dependencies: [5, 32, 19, 20214, 20217, 5793, 2]
+// Dependencies: [5, 32, 19, 20214, 20217, 5794, 2]
 // Exports: default
 
 // Module 20267 (useCreatorMonetizationEligibility)

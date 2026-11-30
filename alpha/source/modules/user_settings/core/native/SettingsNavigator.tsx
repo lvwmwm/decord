@@ -1,25 +1,25 @@
 // Module ID: 19271
 // Function ID: 19272
 // Name: SettingsNavigator
-// Dependencies: [19, 17, 2189, 16200, 1071, 21, 9048, 5043, 575, 19272, 1186, 5634, 1502, 13911, 19273, 7351, 563, 6379, 6380, 16202, 8250, 16203, 7355, 15484, 5607, 16076, 19274, 16032, 1112, 19275, 38, 2]
+// Dependencies: [19, 17, 2190, 16200, 1071, 21, 9048, 5044, 575, 19272, 1187, 5635, 1503, 13911, 19273, 7352, 563, 6380, 6381, 16202, 8251, 16203, 7356, 15484, 5608, 16076, 19274, 16032, 1112, 19275, 38, 2]
 
 // Module 19271 (SettingsNavigator)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7351 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7352 */;
 import SettingRendererUtils from "SettingRendererUtils" /* 16202 */;
 import SettingRendererTypes from "SettingRendererTypes" /* 19272 */;
 import react_mod from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 import UserSettingSearchStore from "UserSettingSearchStore" /* 16200 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import NativeStackView from "NativeStackView" /* 9048 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_5, component, state;
@@ -34,7 +34,7 @@ let obj4;
 function SettingHeaderBadge(badge) {
   if (badge.badge.badgeType === SettingRendererTypes.SettingsBadgeType.BETA) {
     const obj = { size: native.BetaSizes.SMALL };
-    const BetaTag = tmp(1186).BetaTag;
+    const BetaTag = tmp(1187).BetaTag;
     return React4(BetaTag, obj);
   }
 }

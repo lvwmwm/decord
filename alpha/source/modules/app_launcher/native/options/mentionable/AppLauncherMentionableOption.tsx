@@ -1,7 +1,7 @@
 // Module ID: 13153
 // Function ID: 13154
 // Name: AppLauncherMentionableOption
-// Dependencies: [32, 19, 5044, 4949, 1387, 1082, 21, 5043, 575, 504, 13154, 11412, 13155, 1186, 13156, 13157, 13151, 5257, 13155, 2120, 2]
+// Dependencies: [32, 19, 5045, 4950, 1388, 1082, 21, 5044, 575, 504, 13154, 11412, 13155, 1187, 13156, 13157, 13151, 5258, 13155, 2121, 2]
 // Exports: default
 
 // Module 13153 (AppLauncherMentionableOption)
@@ -9,19 +9,19 @@ import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import native from "native" /* 1186 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import native from "native" /* 1187 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13154 */;
 import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13155 */;
 import AppLauncherRoleListActionSheet from "AppLauncherRoleListActionSheet" /* 13156 */;
 import UsernameTextDefault from "UsernameText" /* 13157 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import GuildRoleStore from "GuildRoleStore" /* 4949 */;
-import UserStore from "UserStore" /* 1387 */;
-import createStyles from "createStyles" /* 5043 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
+import UserStore from "UserStore" /* 1388 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -40,7 +40,7 @@ function MentionableIcon(mentionable) {
   } else {
     const type = mentionable.type;
     if (AppLauncherMentionableListActionSheet.MentionableItemTypes.USER === type) {
-      const Avatar = tmp2(1186).Avatar;
+      const Avatar = tmp2(1187).Avatar;
       return <Avatar user={mentionable.result.user} guildId={guildId} animate={!stateFromStores} size={native.AvatarSizes.REFRESH_MEDIUM_32} />;
     } else if (AppLauncherMentionableListActionSheet.MentionableItemTypes.ROLE === type) {
       return jsx(AppLauncherRoleListActionSheet.RoleIcon, { role: mentionable.result });

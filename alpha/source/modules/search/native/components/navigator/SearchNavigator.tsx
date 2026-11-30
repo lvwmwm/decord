@@ -1,11 +1,11 @@
 // Module ID: 19232
 // Function ID: 19233
 // Name: SearchNavigator
-// Dependencies: [19, 9019, 18981, 1071, 21, 9048, 7355, 13322, 19133, 19233, 9005, 19227, 19228, 9059, 9060, 1359, 9085, 2]
+// Dependencies: [19, 9019, 18981, 1071, 21, 9048, 7356, 13322, 19133, 19233, 9005, 19227, 19228, 9059, 9060, 1360, 9085, 2]
 
 // Module 19232 (SearchNavigator)
 import Constants from "Constants" /* 1071 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1359 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
 import TrackingConstants from "TrackingConstants" /* 9019 */;
 import ConversationNavigatorHeader from "ConversationNavigatorHeader" /* 9060 */;
 import TrackingDefault from "Tracking" /* 13322 */;
@@ -32,7 +32,7 @@ const memoResult = react.memo(function SearchNavigator(route) {
   let obj3;
   let obj4;
   const searchContext = route.route.params.searchContext;
-  let obj = searchContext(7355);
+  let obj = searchContext(7356);
   const accessibilityNativeStackOptions = obj.useAccessibilityNativeStackOptions();
   const items = [searchContext];
   const effect = react.useEffect(() => {

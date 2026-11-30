@@ -1,11 +1,11 @@
-// Module ID: 6769
-// Function ID: 6770
+// Module ID: 6770
+// Function ID: 6771
 // Name: CheckpointExperiments
-// Dependencies: [1451, 2]
+// Dependencies: [1452, 2]
 // Exports: getIsCheckpointCardEnabled, getIsCheckpointEnabled, isCheckpointCharacterSaveEnabled, useCheckpointQAMode, useIsCheckpointCardEnabled, useIsCheckpointEnabled, useIsCheckpointIntroEnabled
 
-// Module 6769 (CheckpointExperiments)
-import ApexExperiment_mod from "ApexExperiment" /* 1451 */;
+// Module 6770 (CheckpointExperiments)
+import ApexExperiment_mod from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let ApexExperiment = ApexExperiment_mod;

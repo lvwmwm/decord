@@ -1,12 +1,12 @@
 // Module ID: 11750
 // Function ID: 11751
 // Name: ReminderWatchSpotIllustration
-// Dependencies: [19, 21, 11751, 11752, 11753, 7261, 5730, 2]
+// Dependencies: [19, 21, 11751, 11752, 11753, 7262, 5731, 2]
 // Exports: ReminderWatchSpotIllustration
 
 // Module 11750 (ReminderWatchSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef11751 from "module_11751" /* 11751 */;
 import _modDef11752 from "module_11752" /* 11752 */;
 import _modDef11753 from "module_11753" /* 11753 */;

@@ -1,11 +1,11 @@
 // Module ID: 8968
 // Function ID: 8969
 // Name: getNitroMessagePrefetchKey
-// Dependencies: [1379, 8969, 2]
+// Dependencies: [1380, 8969, 2]
 // Exports: getNitroMessagePrefetchKey
 
 // Module 8968 (getNitroMessagePrefetchKey)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

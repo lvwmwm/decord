@@ -1,7 +1,7 @@
 // Module ID: 18477
 // Function ID: 18478
 // Name: useConjurePublishButton
-// Dependencies: [19, 11471, 1112, 4245, 2]
+// Dependencies: [19, 11471, 1112, 4246, 2]
 // Exports: default
 
 // Module 18477 (useConjurePublishButton)
@@ -38,7 +38,7 @@ export default function useConjurePublishButton(arg0, arg1, arg2, arg3) {
   }
   if ("up_to_date" === str || "auto_synced" === str) {
     const intl2 = intl4.intl;
-    stringResult = intl2.string(tmp2(4245).kAfbEN);
+    stringResult = intl2.string(tmp2(4246).kAfbEN);
   } else {
     stringResult = undefined;
     if (tmp4 != null) {
@@ -46,7 +46,7 @@ export default function useConjurePublishButton(arg0, arg1, arg2, arg3) {
     }
     if (stringResult == null) {
       const intl = intl4.intl;
-      stringResult = intl.string(tmp2(4245)["120EFN"]);
+      stringResult = intl.string(tmp2(4246)["120EFN"]);
     }
   }
   str4 = "publishing";
@@ -60,7 +60,7 @@ export default function useConjurePublishButton(arg0, arg1, arg2, arg3) {
   stringResult1 = null;
   if ("auto_synced" === str) {
     const intl3 = intl4.intl;
-    stringResult1 = intl3.string(tmp2(4245).W4LzCY);
+    stringResult1 = intl3.string(tmp2(4246).W4LzCY);
   }
   tmp11 = null != tmp4;
   if (tmp11) {

@@ -1,12 +1,12 @@
 // Module ID: 15935
 // Function ID: 15936
 // Name: userSettings
-// Dependencies: [2189, 1071, 15881, 5781, 2]
+// Dependencies: [2190, 1071, 15881, 5782, 2]
 
 // Module 15935 (userSettings)
 import Constants from "Constants" /* 1071 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5781 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5782 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 15881 */;
 import size from "module_2" /* 2 */;
 

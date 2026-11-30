@@ -1,13 +1,13 @@
-// Module ID: 8604
-// Function ID: 8605
+// Module ID: 8605
+// Function ID: 8606
 // Name: useGuildScheduledEventUserCount
-// Dependencies: [19, 5775, 504, 8605, 2]
+// Dependencies: [19, 5776, 504, 8606, 2]
 // Exports: default
 
-// Module 8604 (useGuildScheduledEventUserCount)
+// Module 8605 (useGuildScheduledEventUserCount)
 import react from "react" /* 19 */;
-import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 8605 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5775 */;
+import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 8606 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5776 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

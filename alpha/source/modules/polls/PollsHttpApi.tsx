@@ -1,7 +1,7 @@
 // Module ID: 12262
 // Function ID: 12263
 // Name: PollsHttpApi
-// Dependencies: [5, 1071, 1285, 5792, 2]
+// Dependencies: [5, 1071, 1286, 5793, 2]
 // Exports: endPollEarly, submitPollVote
 
 // Module 12262 (PollsHttpApi)

@@ -1,21 +1,21 @@
 // Module ID: 19942
 // Function ID: 19943
 // Name: AssetChooser
-// Dependencies: [5, 19, 17, 1071, 21, 5043, 575, 5104, 8137, 6152, 1112, 5730, 19943, 19944, 1186, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5044, 575, 5105, 8138, 6153, 1112, 5731, 19943, 19944, 1187, 2]
 
 // Module 19942 (AssetChooser)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import native from "native" /* 5104 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import Pressables from "Pressables" /* 6152 */;
+import native from "native" /* 5105 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import Pressables from "Pressables" /* 6153 */;
 import AssetRegistryDefault from "AssetRegistry" /* 19944 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, c3;
@@ -181,7 +181,7 @@ class AssetChooser extends PureComponent {
       if (!disabled) {
         const obj6 = { accessibilityRole: "button", onPress: this.handleRemoveAsset, children: metroImportDefault(LegacyText, obj7) };
         obj7 = { style: tmp.remove, children: intl2.string(intl3.t.N86XcP) };
-        LegacyText = tmp6(1186).LegacyText;
+        LegacyText = tmp6(1187).LegacyText;
         intl2 = tmp6(1112).intl;
         tmp5Result2 = tmp5(hasOwnProperty, obj6);
       }

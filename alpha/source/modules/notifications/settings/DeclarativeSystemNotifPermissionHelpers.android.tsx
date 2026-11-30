@@ -1,14 +1,14 @@
 // Module ID: 17644
 // Function ID: 17645
 // Name: DeclarativeSystemNotifPermissionHelpers
-// Dependencies: [17, 15857, 15858, 15864, 15861, 5000, 1378, 7307, 2]
+// Dependencies: [17, 15857, 15858, 15864, 15861, 5001, 1379, 7308, 2]
 // Exports: openSystemNotifSettings, refreshSystemNotifPermissions
 
 // Module 17644 (DeclarativeSystemNotifPermissionHelpers)
 import react_native from "react-native" /* 17 */;
-import react_nativeAll from "react-native" /* 1378 */;
-import DeviceUtils from "DeviceUtils" /* 5000 */;
-import react_nativeDefault from "react-native" /* 7307 */;
+import react_nativeAll from "react-native" /* 1379 */;
+import DeviceUtils from "DeviceUtils" /* 5001 */;
+import react_nativeDefault from "react-native" /* 7308 */;
 import NotificationSettingsConstants from "NotificationSettingsConstants" /* 15857 */;
 import NotifSettings from "NotifSettings" /* 15858 */;
 import size from "module_2" /* 2 */;

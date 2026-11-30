@@ -1,11 +1,11 @@
 // Module ID: 11603
 // Function ID: 11604
 // Name: GiftingBadgeConstants
-// Dependencies: [6383, 2]
+// Dependencies: [6384, 2]
 // Exports: getNextTierForProgress, getRemainingGiftsToNextTier, getTierForProgress
 
 // Module 11603 (GiftingBadgeConstants)
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6383 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6384 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = BadgeDirectoryStore.getSingleRequirementThreshold;

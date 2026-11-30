@@ -1,17 +1,17 @@
 // Module ID: 13361
 // Function ID: 13362
 // Name: ChannelAutocompleteEmojiUpsell
-// Dependencies: [19, 17, 1390, 21, 5043, 575, 5730, 1413, 5634, 1112, 2]
+// Dependencies: [19, 17, 1391, 21, 5044, 575, 5731, 1414, 5635, 1112, 2]
 // Exports: default
 
 // Module 13361 (ChannelAutocompleteEmojiUpsell)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import EmojiConstants from "EmojiConstants" /* 1390 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,7 +21,7 @@ let hasOwnProperty;
 let metroRequire;
 let size;
 let tmp3;
-const AvatarUtilsDefault = tmp3(1413);
+const AvatarUtilsDefault = tmp3(1414);
 const View = react_native.View;
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);

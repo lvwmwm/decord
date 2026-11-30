@@ -1,12 +1,12 @@
 // Module ID: 11512
 // Function ID: 11513
 // Name: ChannelCollapseActionCreators
-// Dependencies: [6167, 572, 7473, 2]
+// Dependencies: [6168, 572, 7474, 2]
 
 // Module 11512 (ChannelCollapseActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7473 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
+import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7474 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

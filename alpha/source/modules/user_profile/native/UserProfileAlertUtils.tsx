@@ -1,12 +1,12 @@
 // Module ID: 13626
 // Function ID: 13627
 // Name: UserProfileAlertUtils
-// Dependencies: [19, 21, 6048, 13627, 13628, 13629, 13630, 13631, 13632, 13633, 2]
+// Dependencies: [19, 21, 6049, 13627, 13628, 13629, 13630, 13631, 13632, 13633, 2]
 // Exports: alertUserReported, confirmCancelFriendRequest, confirmRemoveFriend, confirmRemoveGameFriend, confirmRemoveWidget, confirmThreadRemove, confirmVideoUnstableConnection
 
 // Module 13626 (UserProfileAlertUtils)
 import Fragment from "Fragment" /* 21 */;
-import useAlertStore from "useAlertStore" /* 6048 */;
+import useAlertStore from "useAlertStore" /* 6049 */;
 import UserProfileConfirmCancelFriendRequestDefault from "UserProfileConfirmCancelFriendRequest" /* 13627 */;
 import UserProfileConfirmRemoveFriendDefault from "UserProfileConfirmRemoveFriend" /* 13628 */;
 import UserProfileConfirmRemoveGameFriendDefault from "UserProfileConfirmRemoveGameFriend" /* 13629 */;

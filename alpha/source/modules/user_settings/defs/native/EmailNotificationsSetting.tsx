@@ -1,12 +1,12 @@
 // Module ID: 17123
 // Function ID: 17124
 // Name: EmailNotificationsSetting
-// Dependencies: [9556, 1071, 1112, 17124, 11972, 15861, 3207, 17117, 2]
+// Dependencies: [9556, 1071, 1112, 17124, 11972, 15861, 3208, 17117, 2]
 
 // Module 17123 (EmailNotificationsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import _modDef3207 from "module_3207" /* 3207 */;
+import _modDef3208 from "module_3208" /* 3208 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 15861 */;
 import MobileNotifSettings from "MobileNotifSettings" /* 17117 */;
@@ -50,7 +50,7 @@ const createRoute2 = SettingBuilders.createRoute;
 const obj4 = {
   useDescription() {
     const intl = intl2.intl;
-    return intl.string(_modDef3207.k3h440);
+    return intl.string(_modDef3208.k3h440);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {

@@ -1,14 +1,14 @@
 // Module ID: 14368
 // Function ID: 14369
 // Name: PoggermodeActionCreators
-// Dependencies: [502, 8341, 14369, 572, 14371, 2]
+// Dependencies: [502, 8342, 14369, 572, 14371, 2]
 // Exports: clearMessageCombo, updateCombo, updateComboOnMessageSend, updatePoggermodeSettings
 
 // Module 14368 (PoggermodeActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import trackPoggermodeSettingsUpdatedDefault from "trackPoggermodeSettingsUpdated" /* 14371 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 8341 */;
+import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 8342 */;
 import PoggermodeStore from "PoggermodeStore" /* 14369 */;
 import size from "module_2" /* 2 */;
 

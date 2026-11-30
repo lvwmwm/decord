@@ -1,11 +1,11 @@
 // Module ID: 11203
 // Function ID: 11204
 // Name: ItemRenderer
-// Dependencies: [32, 19, 21, 11204, 1654, 11181, 11205]
+// Dependencies: [32, 19, 21, 11204, 1655, 11181, 11205]
 // Exports: ItemRenderer
 
 // Module 11203 (ItemRenderer)
-import _mod1654 from "module_1654" /* 1654 */;
+import _mod1655 from "module_1655" /* 1655 */;
 import convertToSharedIndex from "convertToSharedIndex" /* 11181 */;
 import useVisibleRanges from "useVisibleRanges" /* 11204 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -54,9 +54,9 @@ export const ItemRenderer = (arg0) => {
   pnpm_ItemRendererTsx1.__workletHash = 4233123637993;
   pnpm_ItemRendererTsx1.__initData = tmp8;
   const items2 = [visibleRanges, , ];
-  const useAnimatedReaction = _mod1654.useAnimatedReaction;
-  _mod1654;
-  items2[1] = _mod1654.runOnJS;
+  const useAnimatedReaction = _mod1655.useAnimatedReaction;
+  _mod1655;
+  items2[1] = _mod1655.runOnJS;
   items2[2] = tmp6;
   let c0;
   let c1;

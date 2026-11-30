@@ -1,12 +1,12 @@
 // Module ID: 17049
 // Function ID: 17050
 // Name: AnimateStickersSetting
-// Dependencies: [19, 9556, 4871, 4868, 1112, 11972, 2]
+// Dependencies: [19, 9556, 4872, 4869, 1112, 11972, 2]
 
 // Module 17049 (AnimateStickersSetting)
 import intl4 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import StickersConstants from "StickersConstants" /* 4871 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import StickersConstants from "StickersConstants" /* 4872 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import react from "react" /* 19 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;

@@ -1,12 +1,12 @@
 // Module ID: 14761
 // Function ID: 14762
 // Name: conjureSmartContextConnection
-// Dependencies: [572, 11483, 7673, 2]
+// Dependencies: [572, 11483, 7674, 2]
 // Exports: sendSmartContext, undoContextSwitch
 
 // Module 14761 (conjureSmartContextConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7673 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7674 */;
 import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11483 */;
 import size from "module_2" /* 2 */;
 

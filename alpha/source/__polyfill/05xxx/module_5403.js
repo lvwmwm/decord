@@ -1,22 +1,22 @@
 // Module ID: 5403
 // Function ID: 5404
-// Dependencies: [5374, 5391, 5365]
-// Exports: useNativeGesture
+// Dependencies: [5375, 5392, 5366]
+// Exports: useManualGesture
 
 // Module 5403
-import ComposedGestureName from "ComposedGestureName" /* 5365 */;
-import _mod5374 from "module_5374" /* 5374 */;
-import _mod5391 from "module_5391" /* 5391 */;
+import ComposedGestureName from "ComposedGestureName" /* 5366 */;
+import _mod5375 from "module_5375" /* 5375 */;
+import _mod5392 from "module_5392" /* 5392 */;
 
 let closure_2 = {};
 
-export function useNativeGesture(gestureHandlerProps) {
+export function useManualGesture(gestureHandlerProps) {
   let tmp = gestureHandlerProps;
   if (gestureHandlerProps === undefined) {
     tmp = closure_2;
   }
-  const obj = _mod5374;
+  const obj = _mod5375;
   const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp);
-  const obj2 = _mod5391;
-  return obj2.useGesture(ComposedGestureName.SingleGestureName.Native, clonedAndRemappedConfig);
+  const obj2 = _mod5392;
+  return obj2.useGesture(ComposedGestureName.SingleGestureName.Manual, clonedAndRemappedConfig);
 }

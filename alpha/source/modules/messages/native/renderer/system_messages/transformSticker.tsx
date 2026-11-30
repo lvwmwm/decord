@@ -1,12 +1,12 @@
 // Module ID: 14392
 // Function ID: 14393
 // Name: transformSticker
-// Dependencies: [4871, 6779, 10684, 8847, 1112, 4868, 2]
+// Dependencies: [4872, 6780, 10684, 8847, 1112, 4869, 2]
 // Exports: transformSticker
 
 // Module 14392 (transformSticker)
 import intl3 from "intl" /* 1112 */;
-import StickersConstants from "StickersConstants" /* 4871 */;
+import StickersConstants from "StickersConstants" /* 4872 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

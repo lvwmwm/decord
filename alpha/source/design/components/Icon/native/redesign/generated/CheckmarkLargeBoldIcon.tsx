@@ -1,14 +1,14 @@
-// Module ID: 8709
-// Function ID: 8710
+// Module ID: 8710
+// Function ID: 8711
 // Name: CheckmarkLargeBoldIcon
-// Dependencies: [19, 21, 575, 5729, 8710, 2]
+// Dependencies: [19, 21, 575, 5730, 8711, 2]
 // Exports: CheckmarkLargeBoldIcon
 
-// Module 8709 (CheckmarkLargeBoldIcon)
+// Module 8710 (CheckmarkLargeBoldIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5729 */;
-import AssetRegistry from "AssetRegistry" /* 8710 */;
+import BaseIconImage2 from "BaseIconImage" /* 5730 */;
+import AssetRegistry from "AssetRegistry" /* 8711 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

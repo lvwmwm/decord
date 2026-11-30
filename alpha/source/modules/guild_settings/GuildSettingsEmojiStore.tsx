@@ -1,15 +1,15 @@
 // Module ID: 20019
 // Function ID: 20020
 // Name: GuildSettingsEmojiStore
-// Dependencies: [20020, 5076, 1455, 1088, 504, 572, 2]
+// Dependencies: [20020, 5077, 1456, 1088, 504, 572, 2]
 
 // Module 20019 (GuildSettingsEmojiStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import EmojiRecord from "EmojiRecord" /* 20020 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
-import LRUCache from "LRUCache" /* 1455 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import LRUCache from "LRUCache" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const React2 = {};

@@ -1,7 +1,7 @@
 // Module ID: 19262
 // Function ID: 19263
 // Name: MessageRequestsPreviewScreen
-// Dependencies: [19, 6932, 1071, 21, 13433, 8967, 10594, 19263, 11783, 2]
+// Dependencies: [19, 6933, 1071, 21, 13433, 8967, 10594, 19263, 11783, 2]
 // Exports: default
 
 // Module 19262 (MessageRequestsPreviewScreen)
@@ -9,7 +9,7 @@ import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import MessageManagerDefault from "MessageManager" /* 8967 */;
 import react from "react" /* 19 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
 import size from "module_2" /* 2 */;
 
 const ME = Constants.ME;

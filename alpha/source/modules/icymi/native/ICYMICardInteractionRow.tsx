@@ -1,18 +1,18 @@
 // Module ID: 18365
 // Function ID: 18366
 // Name: ICYMICardInteractionRow
-// Dependencies: [32, 19, 17, 8123, 4892, 6799, 4975, 1071, 1390, 21, 4987, 9092, 5043, 575, 1379, 5040, 504, 7847, 8245, 9538, 6152, 1112, 9705, 5634, 11718, 1089, 4868, 1413, 9090, 5730, 11383, 11720, 9001, 12269, 18357, 7137, 5625, 9553, 12216, 8924, 8940, 12224, 5607, 5598, 671, 7558, 2]
+// Dependencies: [32, 19, 17, 8124, 4893, 6800, 4976, 1071, 1391, 21, 4988, 9092, 5044, 575, 1380, 5041, 504, 7848, 8246, 9538, 6153, 1112, 9705, 5635, 11718, 1089, 4869, 1414, 9090, 5731, 11383, 11720, 9001, 12269, 18357, 7138, 5626, 9553, 12216, 8924, 8940, 12224, 5608, 5599, 671, 7559, 2]
 // Exports: default, onAddReaction, useThread
 
 // Module 18365 (ICYMICardInteractionRow)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import EmojiConstants from "EmojiConstants" /* 1390 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import ReactionUtils from "ReactionUtils" /* 4987 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 5625 */;
-import Pressables from "Pressables" /* 6152 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import ReactionUtils from "ReactionUtils" /* 4988 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 5626 */;
+import Pressables from "Pressables" /* 6153 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8924 */;
 import ForwardModalUtils from "ForwardModalUtils" /* 8940 */;
 import ForwardingIconDefault from "ForwardingIcon" /* 9001 */;
@@ -26,13 +26,13 @@ import ICYMIShared from "ICYMIShared" /* 18357 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8123 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6799 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8124 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6800 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -47,7 +47,7 @@ let map1;
 let metroRequire;
 let tmp4;
 let unpackModuleId;
-const ColorUtils = tmp4(5040);
+const ColorUtils = tmp4(5041);
 function AddEmojiButton(channel) {
   let disabled;
   let handleItemInteracted;

@@ -1,14 +1,14 @@
 // Module ID: 17116
 // Function ID: 17117
 // Name: InAppNotificationsSetting
-// Dependencies: [9556, 1071, 4868, 10619, 1112, 3207, 1256, 11972, 15861, 17117, 2]
+// Dependencies: [9556, 1071, 4869, 10619, 1112, 3208, 1257, 11972, 15861, 17117, 2]
 
 // Module 17116 (InAppNotificationsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import _modDef3207 from "module_3207" /* 3207 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import _modDef3208 from "module_3208" /* 3208 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import FocusModeUtils from "FocusModeUtils" /* 10619 */;
 import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 15861 */;
@@ -64,7 +64,7 @@ const createToggle2 = SettingBuilders.createToggle;
 const obj3 = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3207.sH5mu9);
+    return intl.string(_modDef3208.sH5mu9);
   },
   useDescription: function useRedesignInAppNotificationsDescription() {
     let stringResult;
@@ -72,7 +72,7 @@ const obj3 = {
     const focusModeEnabled = obj.useFocusModeEnabled();
     const intl = intl2.intl;
     const string = intl.string;
-    const tmp2 = _modDef3207;
+    const tmp2 = _modDef3208;
     if (focusModeEnabled) {
       stringResult = string(tmp2.Zt0MV8);
     } else {

@@ -1,7 +1,7 @@
 // Module ID: 17502
 // Function ID: 17503
 // Name: useHasExpiredShopBlocks
-// Dependencies: [32, 19, 1071, 5701, 2]
+// Dependencies: [32, 19, 1071, 5702, 2]
 // Exports: useHasExpiredShopBlocks
 
 // Module 17502 (useHasExpiredShopBlocks)

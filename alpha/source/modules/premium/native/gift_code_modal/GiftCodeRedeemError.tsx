@@ -1,21 +1,21 @@
 // Module ID: 11962
 // Function ID: 11963
 // Name: GiftCodeRedeemError
-// Dependencies: [19, 17, 21, 5043, 575, 1502, 7480, 5730, 11963, 11964, 5634, 1112, 5641, 6130, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 1503, 7481, 5731, 11963, 11964, 5635, 1112, 5642, 6131, 2]
 // Exports: default
 
 // Module 11962 (GiftCodeRedeemError)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import Link from "Link" /* 1502 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7480 */;
+import Link from "Link" /* 1503 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -54,7 +54,7 @@ export default function GiftCodeRedeemError(message) {
   }
   items = [hasOwnProperty(tmp9, { source: tmp8Result }), , ];
   const obj4 = { variant: "heading-xl/semibold", style: tmp.header, children: intl.formatToMarkdownString(intl3.t.JUvC0s, {}) };
-  const Text = tmp2(5634).Text;
+  const Text = tmp2(5635).Text;
   intl = tmp2(1112).intl;
   items[1] = hasOwnProperty(Text, obj4);
   const obj5 = { variant: "body-lg/medium", style: tmp.message, children: message };
@@ -69,7 +69,7 @@ export default function GiftCodeRedeemError(message) {
       return arr.pop();
     }
   };
-  Button = tmp2(5641).Button;
+  Button = tmp2(5642).Button;
   intl2 = tmp2(1112).intl;
   items1[1] = hasOwnProperty(_false, obj6);
   return metroRequire(SafeAreaPaddingView, obj2);

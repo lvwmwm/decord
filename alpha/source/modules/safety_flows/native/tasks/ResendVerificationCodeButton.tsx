@@ -1,7 +1,7 @@
 // Module ID: 20428
 // Function ID: 20429
 // Name: ResendVerificationCodeButton
-// Dependencies: [5, 32, 19, 17, 21, 20419, 5724, 5725, 1112, 3175, 5634, 2]
+// Dependencies: [5, 32, 19, 17, 21, 20419, 5725, 5726, 1112, 3176, 5635, 2]
 // Exports: default
 
 // Module 20428 (ResendVerificationCodeButton)

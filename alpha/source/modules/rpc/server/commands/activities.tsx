@@ -1,7 +1,7 @@
 // Module ID: 15941
 // Function ID: 15942
 // Name: activities
-// Dependencies: [5, 1071, 15881, 15880, 10223, 2151, 7644, 7638, 6939, 6938, 7688, 2]
+// Dependencies: [5, 1071, 15881, 15880, 10223, 2152, 7645, 7639, 6940, 6939, 7689, 2]
 
 // Module 15941 (activities)
 import RPCHelpers from "RPCHelpers" /* 10223 */;

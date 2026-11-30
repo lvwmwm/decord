@@ -1,17 +1,17 @@
 // Module ID: 14233
 // Function ID: 14234
 // Name: GameProfileDetails
-// Dependencies: [19, 17, 8762, 21, 8759, 13365, 7324, 8784, 14234, 14236, 8774, 5043, 575, 5722, 14238, 14239, 8795, 1112, 2118, 4865, 14240, 5634, 2]
+// Dependencies: [19, 17, 8762, 21, 8759, 13365, 7325, 8784, 14234, 14236, 8774, 5044, 575, 5723, 14238, 14239, 8795, 1112, 2119, 4866, 14240, 5635, 2]
 // Exports: default
 
 // Module 14233 (GameProfileDetails)
 import nativeDefault from "native" /* 575 */;
 import intl13 from "intl" /* 1112 */;
-import Server from "Server" /* 2118 */;
-import DateUtilsAll from "DateUtils" /* 4865 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import LinkingDefault from "Linking" /* 5722 */;
-import MobilePhoneIcon from "MobilePhoneIcon" /* 7324 */;
+import Server from "Server" /* 2119 */;
+import DateUtilsAll from "DateUtils" /* 4866 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import LinkingDefault from "Linking" /* 5723 */;
+import MobilePhoneIcon from "MobilePhoneIcon" /* 7325 */;
 import PlatformType from "PlatformType" /* 8759 */;
 import ContentInventoryConstants from "ContentInventoryConstants" /* 8762 */;
 import RobloxNeutralIcon from "RobloxNeutralIcon" /* 8774 */;
@@ -23,7 +23,7 @@ import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 14236 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c9;

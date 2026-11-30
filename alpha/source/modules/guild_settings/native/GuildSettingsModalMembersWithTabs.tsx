@@ -1,24 +1,24 @@
 // Module ID: 18442
 // Function ID: 18443
 // Name: GuildSettingsModalMembersWithTabs
-// Dependencies: [19, 17, 4914, 4975, 1387, 21, 5043, 575, 8487, 17952, 504, 7622, 1112, 18443, 18444, 18451, 5079, 1501, 9068, 18446, 7751, 8626, 8617, 13620, 13623, 2]
+// Dependencies: [19, 17, 4915, 4976, 1388, 21, 5044, 575, 8488, 17952, 504, 7623, 1112, 18443, 18444, 18451, 5080, 1502, 9068, 18446, 7752, 8627, 8618, 13620, 13623, 2]
 
 // Module 18442 (GuildSettingsModalMembersWithTabs)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5079 */;
-import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7622 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5080 */;
+import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7623 */;
 import ContextMenu2 from "ContextMenu" /* 9068 */;
 import MemberSafetyPageTypes from "MemberSafetyPageTypes" /* 18443 */;
 import GuildSettingsModalMembersDefault from "GuildSettingsModalMembers" /* 18444 */;
 import GuildSettingsModalMemberApplicationsDefault from "GuildSettingsModalMemberApplications" /* 18451 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import UserStore from "UserStore" /* 1387 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

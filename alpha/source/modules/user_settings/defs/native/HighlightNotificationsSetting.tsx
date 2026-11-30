@@ -1,17 +1,17 @@
 // Module ID: 17137
 // Function ID: 17138
 // Name: HighlightNotificationsSetting
-// Dependencies: [4914, 9556, 1071, 504, 11972, 1112, 17138, 3207, 17117, 2]
+// Dependencies: [4915, 9556, 1071, 504, 11972, 1112, 17138, 3208, 17117, 2]
 // Exports: useHighlightNotifications
 
 // Module 17137 (HighlightNotificationsSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import _modDef3207 from "module_3207" /* 3207 */;
+import _modDef3208 from "module_3208" /* 3208 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import MobileNotifSettings from "MobileNotifSettings" /* 17117 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import SettingBuilders_mod from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
@@ -50,11 +50,11 @@ const createRoute = SettingBuilders.createRoute;
 const obj2 = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3207["Sq+zmG"]);
+    return intl.string(_modDef3208["Sq+zmG"]);
   },
   useDescription() {
     const intl = intl2.intl;
-    return intl.string(_modDef3207.yHrluZ);
+    return intl.string(_modDef3208.yHrluZ);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_DISCOVERY_HIGHLIGHTS
 };

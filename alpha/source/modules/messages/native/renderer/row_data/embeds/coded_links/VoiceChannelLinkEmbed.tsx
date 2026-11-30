@@ -1,26 +1,26 @@
 // Module ID: 14524
 // Function ID: 14525
 // Name: VoiceChannelLinkEmbed
-// Dependencies: [32, 17, 4910, 4892, 4914, 4975, 4985, 1387, 1071, 5776, 12394, 1413, 1379, 1112, 7096, 5659, 2]
+// Dependencies: [32, 17, 4911, 4893, 4915, 4976, 4986, 1388, 1071, 5777, 12394, 1414, 1380, 1112, 7097, 5660, 2]
 // Exports: createVoiceChannelLinkEmbed
 
 // Module 14524 (VoiceChannelLinkEmbed)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import GuildRecord from "GuildRecord" /* 4910 */;
-import useChannelName from "useChannelName" /* 5659 */;
-import Constants2 from "Constants" /* 5776 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7096 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import GuildRecord from "GuildRecord" /* 4911 */;
+import useChannelName from "useChannelName" /* 5660 */;
+import Constants2 from "Constants" /* 5777 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 7097 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;
@@ -60,7 +60,7 @@ export function createVoiceChannelLinkEmbed(code, arg1) {
             }
             if (null != icon) {
               let id;
-              const getGuildIconURL = tmp5(1413).getGuildIconURL;
+              const getGuildIconURL = tmp5(1414).getGuildIconURL;
               AvatarUtilsDefault;
               if (guild != null) {
                 id = guild.id;

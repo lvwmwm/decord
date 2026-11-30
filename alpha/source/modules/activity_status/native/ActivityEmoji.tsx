@@ -1,15 +1,15 @@
 // Module ID: 11383
 // Function ID: 11384
 // Name: ActivityEmoji
-// Dependencies: [19, 21, 5043, 4868, 1413, 9705, 7488, 2]
+// Dependencies: [19, 21, 5044, 4869, 1414, 9705, 7489, 2]
 // Exports: default
 
 // Module 11383 (ActivityEmoji)
 import Fragment from "Fragment" /* 21 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import EmojiDefault from "Emoji" /* 7488 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import EmojiDefault from "Emoji" /* 7489 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -33,7 +33,7 @@ export default function ActivityEmoji(emoji) {
   }
   importDefault = undefined;
   const tmp = closure_5();
-  const AnimateEmoji = emoji(4868).AnimateEmoji;
+  const AnimateEmoji = emoji(4869).AnimateEmoji;
   let animated;
   const setting = AnimateEmoji.useSetting();
   const _Boolean = Boolean;

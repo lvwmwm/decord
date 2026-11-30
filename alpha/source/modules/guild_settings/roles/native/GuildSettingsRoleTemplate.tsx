@@ -1,28 +1,28 @@
 // Module ID: 20118
 // Function ID: 20119
 // Name: GuildSettingsRoleTemplate
-// Dependencies: [32, 19, 17, 5044, 4914, 20114, 1071, 21, 5043, 575, 7309, 1495, 5273, 1654, 1256, 6013, 8860, 6152, 5634, 11178, 1186, 12054, 5641, 1112, 2]
+// Dependencies: [32, 19, 17, 5045, 4915, 20114, 1071, 21, 5044, 575, 7310, 1496, 5274, 1655, 1257, 6014, 8860, 6153, 5635, 11178, 1187, 12054, 5642, 1112, 2]
 // Exports: default
 
 // Module 20118 (GuildSettingsRoleTemplate)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5273 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6013 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7309 */;
+import native from "native" /* 1187 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5274 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7310 */;
 import AssetRegistryDefault from "AssetRegistry" /* 12054 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20114 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let title;
@@ -41,7 +41,7 @@ let obj3;
 let tmp11;
 let tmp2;
 let unpackModuleId;
-const _mod1654 = tmp11(1654);
+const _mod1655 = tmp11(1655);
 const _modDef8860 = tmp2(8860);
 const PaginationDefault = tmp2(11178);
 let _slicedToArray = _slicedToArray_mod;
@@ -128,10 +128,10 @@ export default function GuildSettingsRoleTemplate(arg0) {
   }, items);
   let items1 = [closure_18, , , , , ];
   const useCallback = obj.useCallback;
-  items1[1] = _mod1654.interpolate;
+  items1[1] = _mod1655.interpolate;
   items1[2] = tmp10;
   items1[3] = bound;
-  items1[4] = _mod1654.Extrapolation;
+  items1[4] = _mod1655.Extrapolation;
   items1[5] = num;
   let c0;
   let c1;

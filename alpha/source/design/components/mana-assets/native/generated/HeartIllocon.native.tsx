@@ -1,13 +1,13 @@
 // Module ID: 13722
 // Function ID: 13723
 // Name: HeartIllocon
-// Dependencies: [19, 21, 13723, 13724, 13725, 7261, 5730, 2]
+// Dependencies: [19, 21, 13723, 13724, 13725, 7262, 5731, 2]
 // Exports: HeartIllocon
 
 // Module 13722 (HeartIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import react_native from "react-native" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef13723 from "module_13723" /* 13723 */;
 import _modDef13724 from "module_13724" /* 13724 */;
 import _modDef13725 from "module_13725" /* 13725 */;
@@ -43,6 +43,6 @@ export function HeartIllocon(size) {
   }, items);
   obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
   FastImageDefault;
-  obj2 = num(7261);
+  obj2 = num(7262);
   return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
 }

@@ -1,12 +1,12 @@
 // Module ID: 20030
 // Function ID: 20031
 // Name: GuildSettingsModalStickers
-// Dependencies: [19, 17, 4914, 4975, 1387, 1071, 4871, 21, 1112, 10365, 20031, 9366, 13994, 5043, 575, 1629, 504, 8472, 20033, 7395, 5634, 5798, 5641, 20034, 8088, 20040, 6144, 10683, 1186, 6807, 6156, 20041, 2]
+// Dependencies: [19, 17, 4915, 4976, 1388, 1071, 4872, 21, 1112, 10365, 20031, 9366, 13994, 5044, 575, 1630, 504, 8473, 20033, 7396, 5635, 5799, 5642, 20034, 8089, 20040, 6145, 10683, 1187, 6808, 6157, 20041, 2]
 
 // Module 20030 (GuildSettingsModalStickers)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import StickersConstants from "StickersConstants" /* 4871 */;
+import StickersConstants from "StickersConstants" /* 4872 */;
 import BoostGemIcon from "BoostGemIcon" /* 9366 */;
 import BoostTier3Icon from "BoostTier3Icon" /* 13994 */;
 import BoostGemOutlineIcon from "BoostGemOutlineIcon" /* 20031 */;
@@ -14,13 +14,13 @@ import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsSticker
 import showGuildSettingsModalStickerInfoActionSheet from "showGuildSettingsModalStickerInfoActionSheet" /* 20041 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import UserStore from "UserStore" /* 1387 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import GuildBoostingUtils_mod from "GuildBoostingUtils" /* 10365 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

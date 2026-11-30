@@ -1,14 +1,14 @@
 // Module ID: 17392
 // Function ID: 17393
 // Name: PhoenixSetting
-// Dependencies: [1071, 21, 17393, 6159, 9638, 17394, 11972, 1112, 4729, 14311, 17399, 2]
+// Dependencies: [1071, 21, 17393, 6160, 9638, 17394, 11972, 1112, 4730, 14311, 17399, 2]
 
 // Module 17392 (PhoenixSetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import _modDef4729 from "module_4729" /* 4729 */;
-import Badge_Badge from "Badge/Badge" /* 6159 */;
+import _modDef4730 from "module_4730" /* 4730 */;
+import Badge_Badge from "Badge/Badge" /* 6160 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 9638 */;
 import FireIcon from "FireIcon" /* 14311 */;
 import PhoenixSwitchEntrypointExperimentDefault from "PhoenixSwitchEntrypointExperiment" /* 17393 */;
@@ -23,7 +23,7 @@ const jsx = Fragment.jsx;
 let obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef4729["3uRAgZ"]);
+    return intl.string(_modDef4730["3uRAgZ"]);
   },
   useSearchTerms() {
     const intl = intl2.intl;

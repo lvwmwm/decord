@@ -1,12 +1,12 @@
 // Module ID: 13817
 // Function ID: 13818
 // Name: CreateGameInvitePostModalActionCreators
-// Dependencies: [6130, 13818, 2120, 2]
+// Dependencies: [6131, 13818, 2121, 2]
 // Exports: closeCreateGameInvitePostModal, openCreateGameInvitePostModal
 
 // Module 13817 (CreateGameInvitePostModalActionCreators)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "create-game-invite-post";

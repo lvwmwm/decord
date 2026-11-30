@@ -1,13 +1,13 @@
-// Module ID: 7417
-// Function ID: 7418
+// Module ID: 7418
+// Function ID: 7419
 // Name: useFastestListPropsPlaceholder
-// Dependencies: [19, 17, 7418, 5040, 2]
+// Dependencies: [19, 17, 7419, 5041, 2]
 // Exports: default
 
-// Module 7417 (useFastestListPropsPlaceholder)
+// Module 7418 (useFastestListPropsPlaceholder)
 import react_native from "react-native" /* 17 */;
-import ColorUtils from "ColorUtils" /* 5040 */;
-import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7418 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
+import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7419 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -24,7 +24,7 @@ function createNativePlaceholderConfig(listFooter) {
   if (type == null) {
     NONE = FastestListPropsPlaceholder.FastestListPropsPlaceholderType.NONE;
   }
-  size = { borderRadius: "t", borderTopLeftRadius: "disabled", borderTopRightRadius: "useMemo", borderBottomLeftRadius: "PX_16", borderBottomRightRadius: "section", divider: "HTTP", dividerColor: "AnalyticEvents", dividerPaddingLeft: "AnalyticEvents", dividerPaddingRight: "setTimeout", placeholderShape: "HTTP", placeholderShapeColor: "AnalyticEvents", placeholderShapeCount: "AnalyticEvents", placeholderShapeGap: "size", placeholderShapePaddingHorizontal: "HTTP", placeholderShapePaddingVertical: "AnalyticEvents", placeholderFeedBackgroundColor: "AnalyticEvents", placeholderFeedColor: "skuId", placeholderFeedLabelPadding: "HTTP", placeholderFeedLabelPaddingInnerRatio: "AnalyticEvents", placeholderFeedLabelSize: "AnalyticEvents", placeholderFeedLabelSecondarySize: "slice", placeholderFeedPadding: "HTTP", placeholderFeedShape: "AnalyticEvents", placeholderFeedShapeSize: "AnalyticEvents", placeholderType: NONE, width: "wideBannerUrl", height: "AnalyticEvents", verticalAlignment: "ThreadChannelRecord", horizontalAlignment: "AnalyticEvents" };
+  size = { borderRadius: "t", borderTopLeftRadius: "disabled", borderTopRightRadius: "useMemo", borderBottomLeftRadius: "PX_16", borderBottomRightRadius: "section", divider: "HTTP", dividerColor: "AnalyticEvents", dividerPaddingLeft: "AnalyticEvents", dividerPaddingRight: "setTimeout", placeholderShape: "HTTP", placeholderShapeColor: "AnalyticEvents", placeholderShapeCount: "AnalyticEvents", placeholderShapeGap: "size", placeholderShapePaddingHorizontal: "HTTP", placeholderShapePaddingVertical: "AnalyticEvents", placeholderFeedBackgroundColor: "AnalyticEvents", placeholderFeedColor: "skuId", placeholderFeedLabelPadding: "HTTP", placeholderFeedLabelPaddingInnerRatio: "AnalyticEvents", placeholderFeedLabelSize: "AnalyticEvents", placeholderFeedLabelSecondarySize: "slice", placeholderFeedPadding: "HTTP", placeholderFeedShape: "AnalyticEvents", placeholderFeedShapeSize: "AnalyticEvents", placeholderType: NONE, width: "u8", height: "AnalyticEvents", verticalAlignment: "tlds", horizontalAlignment: "AnalyticEvents" };
   if (null == listFooter) {
     return size;
   } else {

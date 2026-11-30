@@ -1,14 +1,14 @@
 // Module ID: 19763
 // Function ID: 19764
 // Name: GuildRoomManager
-// Dependencies: [502, 8425, 7475, 8448, 8423, 2]
+// Dependencies: [502, 8426, 7476, 8449, 8424, 2]
 
 // Module 19763 (GuildRoomManager)
-import GuildRoomActionCreators from "GuildRoomActionCreators" /* 8423 */;
-import GuildRoomsExperiment from "GuildRoomsExperiment" /* 8448 */;
+import GuildRoomActionCreators from "GuildRoomActionCreators" /* 8424 */;
+import GuildRoomsExperiment from "GuildRoomsExperiment" /* 8449 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildRoomStore from "GuildRoomStore" /* 8425 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import GuildRoomStore from "GuildRoomStore" /* 8426 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 const channelId = null;

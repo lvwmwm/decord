@@ -1,11 +1,11 @@
 // Module ID: 12677
 // Function ID: 12678
 // Name: CheckpointCharacterStageLayer
-// Dependencies: [32, 19, 17, 12640, 21, 6831, 12678, 12680, 2]
+// Dependencies: [32, 19, 17, 12640, 21, 6832, 12678, 12680, 2]
 // Exports: default
 
 // Module 12677 (CheckpointCharacterStageLayer)
-import usePrevious from "usePrevious" /* 6831 */;
+import usePrevious from "usePrevious" /* 6832 */;
 import CheckpointFadeLayerDefault from "CheckpointFadeLayer" /* 12678 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

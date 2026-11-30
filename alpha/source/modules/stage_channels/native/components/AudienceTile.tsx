@@ -1,18 +1,18 @@
 // Module ID: 10587
 // Function ID: 10588
 // Name: AudienceTile
-// Dependencies: [19, 17, 4955, 21, 5043, 575, 6803, 1186, 10341, 1495, 504, 6855, 6807, 5303, 1112, 7834, 10567, 5050, 10588, 2]
+// Dependencies: [19, 17, 4956, 21, 5044, 575, 6804, 1187, 10341, 1496, 504, 6856, 6808, 5304, 1112, 7835, 10567, 5051, 10588, 2]
 // Exports: getTileWidthStyle
 
 // Module 10587 (AudienceTile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6803 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7834 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6804 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7835 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -21,7 +21,7 @@ let obj2;
 let obj3;
 let size;
 let tmp2;
-const native = tmp2(1186);
+const native = tmp2(1187);
 function RaisedHandIcon(rtsState) {
   let Icon;
   let PRIMARY_800;

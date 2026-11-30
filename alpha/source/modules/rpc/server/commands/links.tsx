@@ -1,14 +1,14 @@
 // Module ID: 15907
 // Function ID: 15908
 // Name: links
-// Dependencies: [5, 4891, 2165, 5797, 1071, 2145, 15897, 1256, 4964, 1379, 15908, 15874, 15909, 5049, 15910, 5718, 7812, 15911, 7644, 15881, 10223, 10220, 8109, 2151, 15912, 15915, 2]
+// Dependencies: [5, 4892, 2166, 5798, 1071, 2146, 15897, 1257, 4965, 1380, 15908, 15874, 15909, 5050, 15910, 5719, 7813, 15911, 7645, 15881, 10223, 10220, 8110, 2152, 15912, 15915, 2]
 
 // Module 15907 (links)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4964 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5049 */;
-import RPCErrorDefault from "RPCError" /* 7644 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4965 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5050 */;
+import RPCErrorDefault from "RPCError" /* 7645 */;
 import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 10220 */;
 import RPCHelpers from "RPCHelpers" /* 10223 */;
 import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 15874 */;
@@ -19,11 +19,11 @@ import fetchIsLinkTrusted2 from "fetchIsLinkTrusted" /* 15910 */;
 import openActivityShareLinkModal2 from "openActivityShareLinkModal" /* 15912 */;
 import getFrameChannelIdDefault from "getFrameChannelId" /* 15915 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import Constants_mod from "Constants" /* 5797 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import Constants_mod from "Constants" /* 5798 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import Constants_mod3 from "Constants" /* 2145 */;
+import Constants_mod3 from "Constants" /* 2146 */;
 import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15881 */;
 import size from "module_2" /* 2 */;
 
@@ -40,7 +40,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const openUserSettings = tmp(8109);
+const openUserSettings = tmp(8110);
 function trackExternalLink(application, arg1, arg2) {
   const str = new URL(arg1);
   const tmp = "client.vibeyard.tools" === str.hostname && "/link" === str.pathname;
@@ -357,7 +357,7 @@ let obj4 = {
       const tmp16 = new RPCErrorDefault(obj3, "No application.");
       throw tmp16;
     } else {
-      const tmpResult = tmp(2151);
+      const tmpResult = tmp(2152);
       if (tmpResult.isEmbeddedApplication(socket.application)) {
         const self3 = this;
         const self4 = this;

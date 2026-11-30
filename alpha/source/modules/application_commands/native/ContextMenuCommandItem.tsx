@@ -1,7 +1,7 @@
 // Module ID: 19237
 // Function ID: 19238
 // Name: ContextMenuCommandItem
-// Dependencies: [19, 17, 21, 5043, 575, 6144, 12, 1112, 13193, 5730, 2118, 5741, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 6145, 12, 1112, 13193, 5731, 2119, 5742, 2]
 // Exports: ContextMenuCommandAppItem, ContextMenuCommandEmptyItem, ContextMenuCommandLoadingItem, default
 
 // Module 19237 (ContextMenuCommandItem)
@@ -10,11 +10,11 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import TableRow2 from "TableRow" /* 6144 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import TableRow2 from "TableRow" /* 6145 */;
 import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13193 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;
@@ -64,10 +64,10 @@ export default function ContextMenuCommandItem(item) {
   let obj = item(13193);
   const applicationCommandsIconSource = obj.getApplicationCommandsIconSource(section);
   let tmp8Result = null != applicationCommandsIconSource;
-  const TableRow = item(6144).TableRow;
+  const TableRow = item(6145).TableRow;
   if (tmp8Result) {
     const obj3 = { style: tmp.commandIcon, source: applicationCommandsIconSource };
-    tmp8Result = tmp8(section(5730), obj3);
+    tmp8Result = tmp8(section(5731), obj3);
   }
   return <TableRow accessibilityLabel={memo} onPress={onPress} label={item.displayName} icon={tmp8Result} trailing={null} start={start} end={end} />;
 };

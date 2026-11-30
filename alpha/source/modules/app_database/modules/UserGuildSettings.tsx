@@ -1,14 +1,14 @@
-// Module ID: 8266
-// Function ID: 8267
+// Module ID: 8267
+// Function ID: 8268
 // Name: UserGuildSettings
-// Dependencies: [5, 6167, 3, 4921, 12, 2]
+// Dependencies: [5, 6168, 3, 4922, 12, 2]
 
-// Module 8266 (UserGuildSettings)
+// Module 8267 (UserGuildSettings)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 4921 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 4922 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
 import size from "module_2" /* 2 */;
 
 let c2;

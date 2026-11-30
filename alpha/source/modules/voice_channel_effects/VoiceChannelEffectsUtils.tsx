@@ -1,14 +1,14 @@
 // Module ID: 10161
 // Function ID: 10162
 // Name: VoiceChannelEffectsUtils
-// Dependencies: [1387, 10162, 10163, 10164, 10165, 10166, 10167, 10168, 10169, 10170, 10171, 10172, 10173, 10174, 10175, 10176, 10177, 10178, 10179, 10180, 10181, 10182, 10183, 10184, 12, 1448, 1413, 4989, 4993, 1112, 2]
+// Dependencies: [1388, 10162, 10163, 10164, 10165, 10166, 10167, 10168, 10169, 10170, 10171, 10172, 10173, 10174, 10175, 10176, 10177, 10178, 10179, 10180, 10181, 10182, 10183, 10184, 12, 1449, 1414, 4990, 4994, 1112, 2]
 // Exports: getEffectAnnouncement, getEffectUrl, sampleAnimationId
 
 // Module 10161 (VoiceChannelEffectsUtils)
 import intl4 from "intl" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1448 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 4989 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 4990 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10163 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 10164 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 10165 */;
@@ -31,7 +31,7 @@ import AssetRegistryDefault19 from "AssetRegistry" /* 10181 */;
 import AssetRegistryDefault20 from "AssetRegistry" /* 10182 */;
 import AssetRegistryDefault21 from "AssetRegistry" /* 10183 */;
 import AssetRegistryDefault22 from "AssetRegistry" /* 10184 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 10162 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
@@ -111,7 +111,7 @@ export function getEffectUrl(emoji) {
     let str = "";
     const tmp2 = importDefault;
     if (null != byName) {
-      const tmp2Result = tmp2(4993);
+      const tmp2Result = tmp2(4994);
       str = tmp2Result.getURL(byName.surrogates);
     }
     return str;
@@ -120,28 +120,28 @@ export function getEffectUrl(emoji) {
 export function getEffectAnnouncement(items) {
   let username2;
   let username4;
-  const f97468 = (item) => {
+  const f97479 = (item) => {
     let tmp = item[emojiName];
     if (tmp == null) {
       tmp = null;
     }
     return tmp;
   };
-  const f97469 = (item) => null != item;
+  const f97480 = (item) => null != item;
   if (items.length < 1) {
     return "";
   } else {
     let joined;
     const userId = "userId";
     const arr = module_12(items);
-    const mapped = arr.map(f97468);
-    const found = mapped.filter(f97469);
+    const mapped = arr.map(f97479);
+    const found = mapped.filter(f97480);
     const iter = found.uniq();
     const valueResult = iter.value();
     const emojiName = "emojiName";
     const arr4 = module_12(items);
-    const mapped1 = arr4.map(f97468);
-    const found1 = mapped1.filter(f97469);
+    const mapped1 = arr4.map(f97479);
+    const found1 = mapped1.filter(f97480);
     const iter2 = found1.uniq();
     const valueResult2 = iter2.value();
     if (valueResult2.length < 2) {

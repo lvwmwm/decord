@@ -1,19 +1,19 @@
 // Module ID: 11117
 // Function ID: 11118
 // Name: useWishlistHooks
-// Dependencies: [32, 19, 6163, 502, 1387, 11118, 11119, 11124, 504, 11125, 12, 11126, 6309, 11137, 11142, 2]
+// Dependencies: [32, 19, 6164, 502, 1388, 11118, 11119, 11124, 504, 11125, 12, 11126, 6310, 11137, 11142, 2]
 // Exports: useCurrentUserWishlist, useFetchWishlistAndProfileInfoForUser, useFetchWishlists, useIsSkuInWishlist, useShouldShowWishlistInDMGifting
 
 // Module 11117 (useWishlistHooks)
 import _mod12 from "module_12" /* 12 */;
 import react2 from "react" /* 19 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6309 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6310 */;
 import WishlistRecord from "WishlistRecord" /* 11119 */;
 import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 11125 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserProfileStore from "UserProfileStore" /* 6163 */;
+import UserProfileStore from "UserProfileStore" /* 6164 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import WishlistStore from "WishlistStore" /* 11118 */;
 import size from "module_2" /* 2 */;
 

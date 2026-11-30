@@ -1,7 +1,7 @@
 // Module ID: 14544
 // Function ID: 14545
 // Name: getCanSendInvite
-// Dependencies: [1071, 12287, 8402, 12289, 12290, 12291, 2]
+// Dependencies: [1071, 12287, 8403, 12289, 12290, 12291, 2]
 // Exports: getCanSendInvite
 
 // Module 14544 (getCanSendInvite)
@@ -29,7 +29,7 @@ export function getCanSendInvite(applicationActivity, author, application1, id3)
       }
       if (type !== constants2.JOIN_REQUEST) {
         return false;
-      } else if (tmp11(8402)(applicationActivity, constants.JOIN)) {
+      } else if (tmp11(8403)(applicationActivity, constants.JOIN)) {
         const obj = _slicedToArray;
         const partySize = obj.getPartySize(applicationActivity);
         const obj2 = hasPartySize;

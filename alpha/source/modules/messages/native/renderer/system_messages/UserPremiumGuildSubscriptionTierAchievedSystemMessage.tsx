@@ -1,7 +1,7 @@
 // Module ID: 14395
 // Function ID: 14396
 // Name: UserPremiumGuildSubscriptionTierAchievedSystemMessage
-// Dependencies: [4892, 4914, 14393, 14394, 12010, 14380, 1112, 10365, 14381, 2]
+// Dependencies: [4893, 4915, 14393, 14394, 12010, 14380, 1112, 10365, 14381, 2]
 // Exports: createUserPremiumGuildSubscriptionTierAchievedSystemMessage
 
 // Module 14395 (UserPremiumGuildSubscriptionTierAchievedSystemMessage)
@@ -10,8 +10,8 @@ import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 *
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
 import UserPremiumGuildSubscriptionSystemMessage from "UserPremiumGuildSubscriptionSystemMessage" /* 14393 */;
 import getNumSubscriptionsPurchasedFromSystemMessageDefault from "getNumSubscriptionsPurchasedFromSystemMessage" /* 14394 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/UserPremiumGuildSubscriptionTierAchievedSystemMessage.tsx");

@@ -1,15 +1,15 @@
 // Module ID: 11898
 // Function ID: 11899
 // Name: useAttachPinotMemberCoachmark
-// Dependencies: [19, 1071, 4889, 21, 11899, 575, 11891, 11901, 1112, 3563, 5634, 8109, 5722, 2188, 9569, 2]
+// Dependencies: [19, 1071, 4890, 21, 11899, 575, 11891, 11901, 1112, 3564, 5635, 8110, 5723, 2189, 9569, 2]
 // Exports: useAttachPinotMemberCoachmark
 
 // Module 11898 (useAttachPinotMemberCoachmark)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import _modDef3563 from "module_3563" /* 3563 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import _modDef3564 from "module_3564" /* 3564 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import ExperimentalWebIcon2 from "ExperimentalWebIcon" /* 11899 */;
 import PinotAnalytics from "PinotAnalytics" /* 11901 */;
 import react from "react" /* 19 */;
@@ -64,7 +64,7 @@ export function useAttachPinotMemberCoachmark(ref1, channel, bottom) {
     let items;
     let obj2;
     let obj = {
-      title: intl.string(_modDef3563.MrT2mn),
+      title: intl.string(_modDef3564.MrT2mn),
       description: React4(metroImportAll, obj2),
       renderImgComponent: renderWebIcon,
       visible,
@@ -91,7 +91,7 @@ export function useAttachPinotMemberCoachmark(ref1, channel, bottom) {
     intl = intl5.intl;
     obj2 = { children: items };
     const intl2 = intl5.intl;
-    items = [intl2.string(_modDef3563.x9NGts), "\n", ];
+    items = [intl2.string(_modDef3564.x9NGts), "\n", ];
     let obj3 = {
       variant: "body-sm/medium",
       color: "text-link",
@@ -104,7 +104,7 @@ export function useAttachPinotMemberCoachmark(ref1, channel, bottom) {
         const obj4 = { screen: constants2.DATA_AND_PRIVACY };
         obj3.openUserSettings(obj4);
       },
-      children: intl3.string(_modDef3563.eJZ8MS)
+      children: intl3.string(_modDef3564.eJZ8MS)
     };
     const Text = Text_Text.Text;
     intl3 = intl5.intl;

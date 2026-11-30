@@ -1,30 +1,30 @@
 // Module ID: 20156
 // Function ID: 20157
 // Name: GuildSettingsModalTemplate
-// Dependencies: [5, 32, 19, 17, 21, 5043, 575, 20157, 8088, 5634, 1112, 7395, 1501, 6052, 12312, 5792, 7191, 7751, 6115, 7274, 7440, 5641, 5617, 6145, 7525, 7284, 20158, 7538, 5724, 7275, 8490, 5743, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5044, 575, 20157, 8089, 5635, 1112, 7396, 1502, 6053, 12312, 5793, 7192, 7752, 6116, 7275, 7441, 5642, 5618, 6146, 7526, 7285, 20158, 7539, 5725, 7276, 8491, 5744, 2]
 // Exports: default
 
 // Module 20156 (GuildSettingsModalTemplate)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import CopyIcon2 from "CopyIcon" /* 5743 */;
-import AlertModal from "AlertModal" /* 6052 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
-import Card_Card from "Card/Card" /* 6145 */;
-import Input2 from "Input" /* 7275 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7751 */;
-import native from "native" /* 8490 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import CopyIcon2 from "CopyIcon" /* 5744 */;
+import AlertModal from "AlertModal" /* 6053 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
+import Card_Card from "Card/Card" /* 6146 */;
+import Input2 from "Input" /* 7276 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7752 */;
+import native from "native" /* 8491 */;
 import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12312 */;
 import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 20157 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2, navigation;
@@ -458,10 +458,10 @@ function CopyRow(copies) {
   const label = copies.label;
   const tmp = closure_10();
   if (copies) {
-    CircleXIcon = tmp2(7525).CircleCheckIcon;
+    CircleXIcon = tmp2(7526).CircleCheckIcon;
     tmp4 = tmp2;
   } else {
-    CircleXIcon = tmp2(7284).CircleXIcon;
+    CircleXIcon = tmp2(7285).CircleXIcon;
     tmp4 = tmp2;
   }
   const obj = { style: tmp.copyRow, children: items };
@@ -478,7 +478,7 @@ function CopyRow(copies) {
   items = [, ];
   const obj2 = { size: "sm", color: ICON_FEEDBACK_CRITICAL, secondaryColor: tmp10(575).colors.WHITE };
   items[0] = metroImportDefault(CircleXIcon, obj2);
-  items[1] = metroImportDefault(tmp4(5634).Text, { variant: "body-sm/normal", children: label });
+  items[1] = metroImportDefault(tmp4(5635).Text, { variant: "body-sm/normal", children: label });
   return tmp6(tmp7, obj);
 }
 let _slicedToArray = _slicedToArray_mod;
@@ -754,7 +754,7 @@ let closure_14 = react.memo(function TemplateControls(arg0) {
   if (isDirty) {
     let obj4 = { children: items1 };
     let obj5 = { variant: "body-sm/normal", color: "text-feedback-warning", children: intl4.string(tmp6(1112).t.aWsjtD) };
-    const Text = tmp6(5634).Text;
+    const Text = tmp6(5635).Text;
     intl4 = tmp6(1112).intl;
     items1 = [tmp7(Text, obj5), ];
     const obj6 = {
@@ -765,7 +765,7 @@ let closure_14 = react.memo(function TemplateControls(arg0) {
           return obj(...arguments);
         }
     };
-    const Button = tmp6(5641).Button;
+    const Button = tmp6(5642).Button;
     intl5 = tmp6(1112).intl;
     items1[1] = handleDelete(Button, obj6);
     isDirty = tmp5(closure_9, obj4);
@@ -787,7 +787,7 @@ let closure_14 = react.memo(function TemplateControls(arg0) {
       showConfirmModal(obj);
     }
   };
-  const Button2 = tmp6(5641).Button;
+  const Button2 = tmp6(5642).Button;
   intl6 = tmp6(1112).intl;
   items[2] = handleDelete(Button2, obj7);
   const obj8 = {
@@ -798,13 +798,13 @@ let closure_14 = react.memo(function TemplateControls(arg0) {
       return obj.showModal(guildTemplate.code, false);
     }
   };
-  const Button3 = tmp6(5641).Button;
+  const Button3 = tmp6(5642).Button;
   intl7 = tmp6(1112).intl;
   items[3] = handleDelete(Button3, obj8);
   let isDirty2 = guildTemplate.isDirty;
   if (isDirty2) {
     const obj9 = { variant: "body-sm/normal", color: "text-muted", children: format(v0AVum, obj10) };
-    const Text2 = tmp6(5634).Text;
+    const Text2 = tmp6(5635).Text;
     const intl8 = tmp6(1112).intl;
     format = intl8.format;
     const _Date = Date;
@@ -847,11 +847,11 @@ export default function GuildSettingsModalTemplate(arg0) {
     if (null != loadError) {
       const obj2 = { style: tmp.container, contentContainerStyle: items, children: metroImportDefault(Text_Text.Text, obj3) };
       items = [tmp.containerContent, contentContainerStyle];
-      const Form2 = tmp2(8088).Form;
+      const Form2 = tmp2(8089).Form;
       obj3 = { variant: "body-sm/normal", color: "text-feedback-critical", children: loadError.message };
       tmp12Result = metroImportDefault(Form2, obj2);
     } else if (tmp8) {
-      tmp12Result = tmp12(tmp2(7395).SceneLoadingIndicator, {});
+      tmp12Result = tmp12(tmp2(7396).SceneLoadingIndicator, {});
     } else {
       const obj4 = { guildId, guildTemplate: tmp9, contentContainerStyle };
       tmp12Result = tmp12(TemplateForm, obj4);
@@ -860,9 +860,9 @@ export default function GuildSettingsModalTemplate(arg0) {
   } else {
     const obj5 = { style: tmp.container, contentContainerStyle: items1, children: metroImportDefault(Text, obj6) };
     items1 = [tmp.containerContent, contentContainerStyle];
-    const Form = tmp2(8088).Form;
+    const Form = tmp2(8089).Form;
     obj6 = { variant: "body-sm/normal", color: "text-muted", children: intl.string(intl9.t.f0IPAG) };
-    Text = tmp2(5634).Text;
+    Text = tmp2(5635).Text;
     intl = tmp2(1112).intl;
     tmp11 = metroImportDefault(Form, obj5);
   }

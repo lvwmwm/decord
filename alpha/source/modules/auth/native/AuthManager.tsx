@@ -1,14 +1,14 @@
 // Module ID: 17725
 // Function ID: 17726
 // Name: AuthManager
-// Dependencies: [5, 17, 13390, 1071, 7872, 13708, 2122, 572, 4888, 7879, 17726, 1379, 13393, 10430, 13793, 17732, 13707, 8601, 14367, 2]
+// Dependencies: [5, 17, 13390, 1071, 7873, 13708, 2123, 572, 4889, 7880, 17726, 1380, 13393, 10430, 13793, 17732, 13707, 8602, 14367, 2]
 
 // Module 17725 (AuthManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 7872 */;
-import transitionToGuild from "transitionToGuild" /* 8601 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
+import transitionToGuild from "transitionToGuild" /* 8602 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
 import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13390 */;
 import NUFActionCreators from "NUFActionCreators" /* 13707 */;
@@ -18,7 +18,7 @@ import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 1436
 import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 17732 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
-import LifecycleManager from "LifecycleManager" /* 2122 */;
+import LifecycleManager from "LifecycleManager" /* 2123 */;
 import size from "module_2" /* 2 */;
 
 let DCDShortcutManager, LOGIN, c2;

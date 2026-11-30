@@ -1,12 +1,12 @@
 // Module ID: 16943
 // Function ID: 16944
 // Name: DmsMessagePreviewsSetting
-// Dependencies: [19, 9556, 16944, 4868, 1112, 5704, 11972, 2]
+// Dependencies: [19, 9556, 16944, 4869, 1112, 5705, 11972, 2]
 
 // Module 16943 (DmsMessagePreviewsSetting)
 import intl4 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5704 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5705 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import useMessagePreviews from "useMessagePreviews" /* 16944 */;
 import react from "react" /* 19 */;

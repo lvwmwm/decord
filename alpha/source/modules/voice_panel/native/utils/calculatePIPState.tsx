@@ -1,14 +1,14 @@
 // Module ID: 19480
 // Function ID: 19481
 // Name: calculatePIPState
-// Dependencies: [6933, 11792, 5693, 19409, 2]
+// Dependencies: [6934, 11792, 5694, 19409, 2]
 // Exports: default
 
 // Module 19480 (calculatePIPState)
-import CallConstants from "CallConstants" /* 5693 */;
+import CallConstants from "CallConstants" /* 5694 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11792 */;
 import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 19409 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
 import size from "module_2" /* 2 */;
 
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;

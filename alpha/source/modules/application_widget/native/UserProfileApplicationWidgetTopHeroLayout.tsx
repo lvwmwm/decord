@@ -1,13 +1,13 @@
 // Module ID: 14618
 // Function ID: 14619
 // Name: UserProfileApplicationWidgetTopHeroLayout
-// Dependencies: [32, 19, 17, 7557, 21, 5043, 575, 14619, 9488, 14662, 14663, 14666, 2]
+// Dependencies: [32, 19, 17, 7558, 21, 5044, 575, 14619, 9488, 14662, 14663, 14666, 2]
 // Exports: default
 
 // Module 14618 (UserProfileApplicationWidgetTopHeroLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Constants from "Constants" /* 7557 */;
+import Constants from "Constants" /* 7558 */;
 import UserProfileSharedStyles from "UserProfileSharedStyles" /* 9488 */;
 import _mod14619 from "module_14619" /* 14619 */;
 import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 14662 */;
@@ -15,7 +15,7 @@ import UserProfileApplicationWidgetHeroImageDefault from "UserProfileApplication
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;

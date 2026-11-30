@@ -1,23 +1,23 @@
 // Module ID: 15472
 // Function ID: 15473
 // Name: ContextMenuPopout
-// Dependencies: [32, 19, 17, 21, 5043, 575, 9069, 5104, 5618, 1495, 1379, 7050, 7049, 5253, 1654, 5644, 1707, 9070, 5303, 6110, 5634, 15470, 5273, 5609, 1112, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 575, 9069, 5105, 5619, 1496, 1380, 7051, 7050, 5254, 1655, 5645, 1708, 9070, 5304, 6111, 5635, 15470, 5274, 5610, 1112, 2]
 // Exports: ContextMenuPopout
 
 // Module 15472 (ContextMenuPopout)
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import _modDef1654 from "module_1654" /* 1654 */;
-import _mod1707 from "module_1707" /* 1707 */;
-import native from "native" /* 5104 */;
-import spring_spring from "spring/spring" /* 5644 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import native from "native" /* 5105 */;
+import spring_spring from "spring/spring" /* 5645 */;
 import ContextMenuConstants from "ContextMenuConstants" /* 9069 */;
 import ContextMenuState from "ContextMenuState" /* 9070 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj1;
@@ -74,9 +74,9 @@ function ContextMenuBackdrop(hasEntered) {
   const items2 = [hasEntered];
   const callback = useCallback(ContextMenuPopoutNativeTsx8, items2);
   let obj = { style: StyleSheet.absoluteFill, pointerEvents: "box-none", entering: backdropEnteringAnimation, exiting: callback, children: metroImportDefault(Backdrop, obj2) };
-  const View = _modDef1654.View;
+  const View = _modDef1655.View;
   obj2 = { blur: "none", accessibleDismissStyle: tmp.accessibleDismiss, onDismiss: onPress, accessibilityLabel: stringResult };
-  Backdrop = tmp3(5609).Backdrop;
+  Backdrop = tmp3(5610).Backdrop;
   const tmp3Result = PlatformUtils;
   const isAndroidResult = tmp3Result.isAndroid();
   const intl = tmp3(1112).intl;
@@ -419,14 +419,14 @@ export function ContextMenuPopout(cleanUp) {
     update.__closure = items1;
     update.__workletHash = 13202368878205;
     update.__initData = tmp4;
-    const Gesture = tmp(5303).Gesture;
+    const Gesture = tmp(5304).Gesture;
     const PanResult = Gesture.Pan();
     const enabledResult = PanResult.enabled(!first);
     const onStartResult = enabledResult.onStart(update);
     const items2 = [closure_16, state, , ];
     const onEnd = onStartResult.onUpdate(update).onEnd;
     onStartResult.onUpdate(update);
-    items2[2] = _mod1707.scheduleOnRN;
+    items2[2] = _mod1708.scheduleOnRN;
     items2[3] = requestClose;
     let c0;
     let c1;

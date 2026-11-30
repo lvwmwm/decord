@@ -1,12 +1,12 @@
 // Module ID: 19120
 // Function ID: 19121
 // Name: CompassSpotIllustration
-// Dependencies: [19, 21, 19121, 19122, 19123, 7261, 5730, 2]
+// Dependencies: [19, 21, 19121, 19122, 19123, 7262, 5731, 2]
 // Exports: CompassSpotIllustration
 
 // Module 19120 (CompassSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef19121 from "module_19121" /* 19121 */;
 import _modDef19122 from "module_19122" /* 19122 */;
 import _modDef19123 from "module_19123" /* 19123 */;

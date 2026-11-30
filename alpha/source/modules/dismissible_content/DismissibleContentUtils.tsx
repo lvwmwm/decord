@@ -1,28 +1,28 @@
-// Module ID: 4877
-// Function ID: 4878
+// Module ID: 4878
+// Function ID: 4879
 // Name: DismissibleContentUtils
-// Dependencies: [32, 5, 1231, 4878, 4879, 4884, 4889, 1071, 4883, 4890, 11, 4873, 5097, 504, 4876, 572, 5702, 1256, 4880, 5703, 2]
+// Dependencies: [32, 5, 1232, 4879, 4880, 4885, 4890, 1071, 4884, 4891, 11, 4874, 5098, 504, 4877, 572, 5703, 1257, 4881, 5704, 2]
 // Exports: UNSAFE_addGuildDismissedContent, UNSAFE_addSnowflakeBoundGuildDismissedContent, UNSAFE_addTimeRecurringGuildDismissedContent, UNSAFE_isSingleUseGuildDismissibleContentDismissed, UNSAFE_isSnowflakeBoundGuildDismissibleContentDismissed, UNSAFE_isTimeRecurringGuildDismissibleContentDismissed, UNSAFE_removeGuildDismissedContent, UNSAFE_removeSnowflakeBoundGuildDismissedContent, UNSAFE_removeTimeRecurringGuildDismissedContent, getDismissedRecurringDismissibleContentState, getGuildNextNumTimesDismissed, isDismissibleContentBlockedByOverlay, isTimeRecurringDismissibleContentDismissed, isTimeRecurringSnowflakeBoundDismissibleContentDismissed, isVersionedDismissibleContentDismissed, markLatestVersionDismissibleContentAsDismissed, markSnowflakeBoundDismissibleContentAsDismissed, markTimeRecurringDismissibleContentAsDismissed, requestMarkDismissibleContentAsShown, useIsSingleUseGuildDismissibleContentDismissed
 
-// Module 4877 (DismissibleContentUtils)
+// Module 4878 (DismissibleContentUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4873 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import DCFEventStore from "DCFEventStore" /* 4878 */;
-import DismissibleContentTypes from "DismissibleContentTypes" /* 4883 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
-import VersionedDismissibleContentUtils from "VersionedDismissibleContentUtils" /* 4890 */;
-import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5097 */;
-import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 5702 */;
-import trackDismissibleContentActioned from "trackDismissibleContentActioned" /* 5703 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4874 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import DCFEventStore from "DCFEventStore" /* 4879 */;
+import DismissibleContentTypes from "DismissibleContentTypes" /* 4884 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import VersionedDismissibleContentUtils from "VersionedDismissibleContentUtils" /* 4891 */;
+import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5098 */;
+import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 5703 */;
+import trackDismissibleContentActioned from "trackDismissibleContentActioned" /* 5704 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 4879 */;
-import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 4884 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 4880 */;
+import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 4885 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ let c9;
 let metroImportAll;
 let tmp7;
 let unpackModuleId;
-const DismissibleContentFatigueConfig = tmp7(4880);
+const DismissibleContentFatigueConfig = tmp7(4881);
 function addVersionedDismissedContent(GUILD_POWERUP_NOTIFICATION, versionedDismissibleContentCurrentVersion, nextNumTimesDismissed) {
   let str;
   obj = { lastDismissedVersion: versionedDismissibleContentCurrentVersion, lastDismissedAtMs: str.toString(), lastDismissedObjectId: "0", numTimesDismissed: nextNumTimesDismissed };

@@ -1,12 +1,12 @@
 // Module ID: 20123
 // Function ID: 20124
 // Name: MemberRolesAbstractUI
-// Dependencies: [19, 21, 20124, 20125, 20126, 7261, 5730, 2]
+// Dependencies: [19, 21, 20124, 20125, 20126, 7262, 5731, 2]
 // Exports: MemberRolesAbstractUI
 
 // Module 20123 (MemberRolesAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef20124 from "module_20124" /* 20124 */;
 import _modDef20125 from "module_20125" /* 20125 */;
 import _modDef20126 from "module_20126" /* 20126 */;

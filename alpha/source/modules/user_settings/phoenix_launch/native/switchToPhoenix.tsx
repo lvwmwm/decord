@@ -1,7 +1,7 @@
 // Module ID: 17400
 // Function ID: 17401
 // Name: switchToPhoenix
-// Dependencies: [5, 17, 3, 17395, 5725, 1112, 17397, 1379, 6046, 4729, 2]
+// Dependencies: [5, 17, 3, 17395, 5726, 1112, 17397, 1380, 6047, 4730, 2]
 // Exports: cancelSwitchToPhoenix, default
 
 // Module 17400 (switchToPhoenix)

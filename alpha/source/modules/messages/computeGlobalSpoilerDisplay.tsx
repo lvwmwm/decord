@@ -1,11 +1,11 @@
 // Module ID: 8854
 // Function ID: 8855
 // Name: computeGlobalSpoilerDisplay
-// Dependencies: [4975, 1071, 563, 4868, 2]
+// Dependencies: [4976, 1071, 563, 4869, 2]
 // Exports: default, useShouldDisplaySpoilerObscurity
 
 // Module 8854 (computeGlobalSpoilerDisplay)
-import PermissionStore from "PermissionStore" /* 4975 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

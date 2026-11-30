@@ -1,10 +1,10 @@
 // Module ID: 19452
 // Function ID: 19453
 // Name: FramePanelFocusedView
-// Dependencies: [19, 6936, 6937, 5669, 21, 504, 19433, 19449, 19453, 19454, 19456, 9998, 18945, 18638, 15964, 19458, 19459, 2]
+// Dependencies: [19, 6937, 6938, 5670, 21, 504, 19433, 19449, 19453, 19454, 19456, 9998, 18945, 18638, 15964, 19458, 19459, 2]
 
 // Module 19452 (FramePanelFocusedView)
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5669 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5670 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9998 */;
 import FrameRenderTargetDefault from "FrameRenderTarget" /* 18638 */;
 import ConjureFrameUpdateBarDefault from "ConjureFrameUpdateBar" /* 18945 */;
@@ -15,8 +15,8 @@ import FramePanelHeaderDefault from "FramePanelHeader" /* 19456 */;
 import PlayableFrameImpressionTrackerDefault from "PlayableFrameImpressionTracker" /* 19458 */;
 import PlayableFrameBannerDefault from "PlayableFrameBanner" /* 19459 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 6936 */;
-import FramesConstants from "FramesConstants" /* 6937 */;
+import FramesStore from "FramesStore" /* 6937 */;
+import FramesConstants from "FramesConstants" /* 6938 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
 // Module ID: 14131
 // Function ID: 14132
 // Name: MediaModalOverlay
-// Dependencies: [32, 19, 17, 21, 5043, 575, 7480, 12548, 1112, 14132, 10530, 14133, 14134, 14135, 8809, 9946, 1379, 5611, 14136, 8875, 14138, 1654, 14142, 8808, 14143, 14144, 14137, 8806, 8811, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 575, 7481, 12548, 1112, 14132, 10530, 14133, 14134, 14135, 8809, 9946, 1380, 5612, 14136, 8875, 14138, 1655, 14142, 8808, 14143, 14144, 14137, 8806, 8811, 2]
 // Exports: default
 
 // Module 14131 (MediaModalOverlay)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import _modDef1654 from "module_1654" /* 1654 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5611 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7480 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5612 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
 import useMediaViewerSources from "useMediaViewerSources" /* 8806 */;
 import useVideoControls from "useVideoControls" /* 8808 */;
 import MediaPlayerMuteManager from "MediaPlayerMuteManager" /* 8809 */;
@@ -25,7 +25,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -148,7 +148,7 @@ let closure_13 = react.memo(function MediaModalOverlayMemo(arg0) {
   const mediaModalFooterActionStore = obj4.useMediaModalFooterActionStore((footerAction) => footerAction.footerAction);
   if (null != slider) {
     const rect = { bottom: true, left: true, right: true, style: { paddingTop: 8 }, children: items };
-    const SafeAreaPaddingView = tmp2(7480).SafeAreaPaddingView;
+    const SafeAreaPaddingView = tmp2(7481).SafeAreaPaddingView;
     const tmp2Result = PlatformUtils;
     let isIOSResult = tmp2Result.isIOS();
     const tmp12 = metroImportAll;
@@ -175,7 +175,7 @@ let closure_13 = react.memo(function MediaModalOverlayMemo(arg0) {
   const obj8 = { style: items2, children: items3 };
   items2 = [tmp.portraitFooterButtons, footerLayoutAnimation];
   let tmp22Result = !tmp7;
-  View = _modDef1654.View;
+  View = _modDef1655.View;
   const tmp21 = React4;
   if (!tmp7) {
     const obj9 = { description: source.description };
@@ -207,7 +207,7 @@ let closure_13 = react.memo(function MediaModalOverlayMemo(arg0) {
     tmp22Result5 = tmp22(tmp2(14143).MediaModalOverlayFooterAction, obj13);
   } else if (disableMediaOverlayFooter) {
     const obj14 = { bottom: true, style: tmp.invisibleFooter };
-    tmp22Result5 = tmp22(tmp2(7480).SafeAreaPaddingView, obj14);
+    tmp22Result5 = tmp22(tmp2(7481).SafeAreaPaddingView, obj14);
   } else if (height >= 600) {
     const obj15 = { sliderElement: slider, syncer, guildId: null, channelId: null, messageId: null, onClose, onFullViewToggled: tmp8, overlayEnabled, entranceAnimationDriver };
     ({ guildId: obj16.guildId, channelId: obj16.channelId, messageId: obj16.messageId } = source);

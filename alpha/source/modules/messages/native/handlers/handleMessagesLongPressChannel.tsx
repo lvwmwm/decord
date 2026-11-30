@@ -1,11 +1,11 @@
 // Module ID: 12075
 // Function ID: 12076
 // Name: handleMessagesLongPressChannel
-// Dependencies: [6801, 12076, 2]
+// Dependencies: [6802, 12076, 2]
 // Exports: handleMessagesLongPressChannel
 
 // Module 12075 (handleMessagesLongPressChannel)
-import ChannelUtils from "ChannelUtils" /* 6801 */;
+import ChannelUtils from "ChannelUtils" /* 6802 */;
 import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12076 */;
 import size from "module_2" /* 2 */;
 

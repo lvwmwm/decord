@@ -1,12 +1,12 @@
 // Module ID: 14218
 // Function ID: 14219
 // Name: transformNativeMarkupTimestamp
-// Dependencies: [7091, 6120, 2]
+// Dependencies: [7092, 6121, 2]
 // Exports: transformNativeTimestamp
 
 // Module 14218 (transformNativeMarkupTimestamp)
-import MarkupTypes from "MarkupTypes" /* 6120 */;
-import TimestampUtils from "TimestampUtils" /* 7091 */;
+import MarkupTypes from "MarkupTypes" /* 6121 */;
+import TimestampUtils from "TimestampUtils" /* 7092 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupTimestamp.tsx");

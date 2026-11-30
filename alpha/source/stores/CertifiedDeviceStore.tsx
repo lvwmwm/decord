@@ -1,17 +1,17 @@
-// Module ID: 6000
-// Function ID: 6001
+// Module ID: 6001
+// Function ID: 6002
 // Name: CertifiedDeviceStore
-// Dependencies: [5855, 510, 504, 12, 572, 2]
+// Dependencies: [5856, 510, 504, 12, 572, 2]
 
-// Module 6000 (CertifiedDeviceStore)
+// Module 6001 (CertifiedDeviceStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Constants from "Constants" /* 5855 */;
+import Constants from "Constants" /* 5856 */;
 import size from "module_2" /* 2 */;
 
-const f89633 = (id) => {
+const f89644 = (id) => {
   closure_1_6[id.id] = id;
   return id;
 };
@@ -43,7 +43,7 @@ class CertifiedDeviceStore extends Store {
           });
         }
         tmp2[arg1] = arr;
-        const item2 = arr.forEach(f89633);
+        const item2 = arr.forEach(f89644);
       });
     }
   }
@@ -127,7 +127,7 @@ const obj = {
       });
     }
     closure_5[applicationId] = devices;
-    const item1 = devices.forEach(f89633);
+    const item1 = devices.forEach(f89644);
     const Storage = Storage2.Storage;
     const result = Storage.set(CertifiedDeviceStore_str, tmp);
     closure_7 = closure_7 + 1;

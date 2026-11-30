@@ -1,7 +1,7 @@
 // Module ID: 11762
 // Function ID: 11763
 // Name: MessageRequestNotification
-// Dependencies: [19, 21, 1112, 10630, 5220, 10677, 1186, 10638, 2]
+// Dependencies: [19, 21, 1112, 10630, 5221, 10677, 1187, 10638, 2]
 // Exports: default
 
 // Module 11762 (MessageRequestNotification)
@@ -35,8 +35,8 @@ export default function MessageRequestInAppNotification(notification) {
     }
   }, []);
   const NotificationPressable = author(10677).NotificationPressable;
-  let obj2 = { user: author, size: author(1186).AvatarSizes.NORMAL, guildId: "t" };
-  const Avatar = author(1186).Avatar;
+  let obj2 = { user: author, size: author(1187).AvatarSizes.NORMAL, guildId: "t" };
+  const Avatar = author(1187).Avatar;
   ({ text: intl.string(author(1112).t["Bx4/Lf"]) });
   const SystemMessageText = author(10638).SystemMessageText;
   intl = author(1112).intl;

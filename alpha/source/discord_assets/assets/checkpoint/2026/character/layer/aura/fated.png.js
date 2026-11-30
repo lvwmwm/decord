@@ -1,8 +1,8 @@
-// Module ID: 6744
-// Function ID: 6745
+// Module ID: 6745
+// Function ID: 6746
 // Dependencies: [2]
 
-// Module 6744
+// Module 6745
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/aura/fated.png.js");

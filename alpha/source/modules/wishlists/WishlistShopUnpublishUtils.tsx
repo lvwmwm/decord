@@ -1,13 +1,13 @@
 // Module ID: 11169
 // Function ID: 11170
 // Name: WishlistShopUnpublishUtils
-// Dependencies: [1071, 6323, 1112, 2]
+// Dependencies: [1071, 6324, 1112, 2]
 // Exports: canRenderWishlistShopUnpublishCountdown, formatWishlistShopUnpublishLabel, getNextFutureShopUnpublishedAt, getShopUnpublishCountdown
 
 // Module 11169 (WishlistShopUnpublishUtils)
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1112 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 6323 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 6324 */;
 import size from "module_2" /* 2 */;
 
 const SKUProductLines = Constants.SKUProductLines;

@@ -1,18 +1,18 @@
 // Module ID: 14903
 // Function ID: 14904
 // Name: ContentInventoryActivityStore
-// Dependencies: [6014, 8756, 8591, 8589, 8929, 6015, 8758, 8757, 12, 504, 572, 2]
+// Dependencies: [6015, 8756, 8592, 8590, 8929, 6016, 8758, 8757, 12, 504, 572, 2]
 
 // Module 14903 (ContentInventoryActivityStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ActivityTypes from "ActivityTypes" /* 6015 */;
-import utils from "utils" /* 8589 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8591 */;
+import ActivityTypes from "ActivityTypes" /* 6016 */;
+import utils from "utils" /* 8590 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8592 */;
 import matchUtils from "matchUtils" /* 8757 */;
 import ContentInventoryTypes from "ContentInventoryTypes" /* 8758 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
 import ContentInventoryStore from "ContentInventoryStore" /* 8756 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ function getMatchingActivity(author_type) {
   let tmp3 = null;
   const obj = require("utils");
   if (!obj.isEntryExpired(author_type)) {
-    let tmpResult = tmp(8589);
+    let tmpResult = tmp(8590);
     let found;
     if (tmpResult.isEntryActive(author_type)) {
       if (author_type.author_type === tmp(8929).ContentInventoryAuthorType.USER) {
@@ -43,7 +43,7 @@ function getMatchingActivity(author_type) {
             }
             return result;
           }
-          let tmp4 = type.type !== tmp(6015).ActivityTypes.LISTENING;
+          let tmp4 = type.type !== tmp(6016).ActivityTypes.LISTENING;
           if (!tmp4) {
             const tmpResult5 = ContentInventoryTypes;
             tmp4 = !tmpResult5.isListenedSessionEntry(author_type);

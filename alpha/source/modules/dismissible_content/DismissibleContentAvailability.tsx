@@ -1,14 +1,14 @@
 // Module ID: 9566
 // Function ID: 9567
 // Name: DismissibleContentAvailability
-// Dependencies: [4875, 11, 9565, 5097, 4877, 2]
+// Dependencies: [4876, 11, 9565, 5098, 4878, 2]
 // Exports: canShowScopedDismissibleContent
 
 // Module 9566 (DismissibleContentAvailability)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import Uint8ArrayUtils from "Uint8ArrayUtils" /* 4875 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 4877 */;
-import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5097 */;
+import Uint8ArrayUtils from "Uint8ArrayUtils" /* 4876 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 4878 */;
+import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5098 */;
 import DismissibleContentScope from "DismissibleContentScope" /* 9565 */;
 import size from "module_2" /* 2 */;
 

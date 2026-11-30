@@ -1,19 +1,19 @@
-// Module ID: 2067
-// Function ID: 2068
+// Module ID: 2068
+// Function ID: 2069
 // Name: parse
-// Dependencies: [32, 2068, 2030, 2069, 2070, 2071, 2]
+// Dependencies: [32, 2069, 2031, 2070, 2071, 2072, 2]
 // Exports: getMessage, setUpdateRules
 
-// Module 2067 (parse)
-import _modDef2030 from "module_2030" /* 2030 */;
-import _modDef2069 from "module_2069" /* 2069 */;
-import markdownRules from "markdownRules" /* 2070 */;
-import updateRules from "updateRules" /* 2071 */;
+// Module 2068 (parse)
+import _modDef2031 from "module_2031" /* 2031 */;
+import _modDef2070 from "module_2070" /* 2070 */;
+import markdownRules from "markdownRules" /* 2071 */;
+import updateRules from "updateRules" /* 2072 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import Constants from "Constants" /* 2068 */;
+import Constants from "Constants" /* 2069 */;
 import size from "module_2" /* 2 */;
 
-let f123351, f123352;
+let f123365, f123366;
 
 let c9;
 let metroImportAll;
@@ -30,8 +30,8 @@ class FormattedMessage {
     const obj = Object.create(prototype);
     obj.message = replaced;
     obj.hasMarkdown = hasMarkdown;
-    obj.intlMessage = new _modDef2030(obj.message, arg1);
-    new _modDef2030(obj.message, arg1);
+    obj.intlMessage = new _modDef2031(obj.message, arg1);
+    new _modDef2031(obj.message, arg1);
     return obj;
   }
   format(_2d) {
@@ -42,7 +42,7 @@ class FormattedMessage {
       [first, tmp4] = self.getContext(_2d);
       const intlMessage2 = self.intlMessage;
       const formatResult = intlMessage2.format(first);
-      if (typeof f123351 === "function") {
+      if (typeof f123365 === "function") {
         const hasItem = formatResult.includes("\n\n");
         let text = formatResult;
         const tmp7 = !hasItem;
@@ -65,7 +65,7 @@ class FormattedMessage {
     let first;
     let tmp3;
     [first, tmp3] = this.getContext(_2d);
-    if (typeof f123352 === "function") {
+    if (typeof f123366 === "function") {
       const obj = { inline: false, context: first, unsafeContext: tmp3 };
       return closure_132_0(tmp4 + "\n\n", obj);
     } else {
@@ -110,13 +110,13 @@ const result = size.fileFinishedImporting("../discord_common/js/packages/i18n/pa
 export { FormattedMessage };
 export function setUpdateRules(fn) {
   const rules = markdownRules.rules;
-  const obj = _modDef2069;
+  const obj = _modDef2070;
   obj.parserFor(fn(rules));
-  const reactFor = _modDef2069.reactFor;
-  _modDef2069;
-  const obj2 = _modDef2069;
+  const reactFor = _modDef2070.reactFor;
+  _modDef2070;
+  const obj2 = _modDef2070;
   let closure_1 = reactFor(obj2.ruleOutput(rules, "react"));
-  f123351 = (arr, context, unsafeContext) => {
+  f123365 = (arr, context, unsafeContext) => {
     const hasItem = arr.includes("\n\n");
     let text = arr;
     const tmp2 = !hasItem;
@@ -129,9 +129,9 @@ export function setUpdateRules(fn) {
     return closure_1(closure_0(text, obj));
   };
   const rules2 = markdownRules.rules;
-  const obj3 = _modDef2069;
+  const obj3 = _modDef2070;
   let closure_0 = obj3.parserFor(rules2);
-  f123352 = (arg0, context, unsafeContext) => {
+  f123366 = (arg0, context, unsafeContext) => {
     const obj = { inline: false, context, unsafeContext };
     return closure_0(arg0 + "\n\n", obj);
   };
@@ -141,16 +141,16 @@ export function getMessage(str, arg1) {
     return "";
   } else {
     let tmp5;
-    if (null == f123351) {
+    if (null == f123365) {
       const _default = updateRules.default;
       const rules = markdownRules.rules;
-      let obj = _modDef2069;
+      let obj = _modDef2070;
       obj.parserFor(_default(rules));
-      const reactFor = _modDef2069.reactFor;
-      _modDef2069;
-      const obj2 = _modDef2069;
+      const reactFor = _modDef2070.reactFor;
+      _modDef2070;
+      const obj2 = _modDef2070;
       let closure_1 = reactFor(obj2.ruleOutput(rules, "react"));
-      f123351 = (arr, context, unsafeContext) => {
+      f123365 = (arr, context, unsafeContext) => {
         const hasItem = arr.includes("\n\n");
         let text = arr;
         const tmp2 = !hasItem;
@@ -163,9 +163,9 @@ export function getMessage(str, arg1) {
         return closure_1(closure_0(text, obj));
       };
       const rules2 = markdownRules.rules;
-      const obj3 = _modDef2069;
+      const obj3 = _modDef2070;
       let closure_0 = obj3.parserFor(rules2);
-      f123352 = (arg0, context, unsafeContext) => {
+      f123366 = (arg0, context, unsafeContext) => {
         const obj = { inline: false, context, unsafeContext };
         return closure_0(arg0 + "\n\n", obj);
       };
@@ -186,9 +186,9 @@ export function getMessage(str, arg1) {
         obj4.hasMarkdown = isMatch1;
         const self2 = this;
         const self3 = this;
-        obj4.intlMessage = new _modDef2030(obj4.message, arg1);
+        obj4.intlMessage = new _modDef2031(obj4.message, arg1);
         tmp5 = obj4;
-        const tmp12 = new _modDef2030(obj4.message, arg1);
+        const tmp12 = new _modDef2031(obj4.message, arg1);
       } else {
         throw new TypeError("Trying to call a non-function");
       }

@@ -1,7 +1,7 @@
 // Module ID: 19676
 // Function ID: 19677
 // Name: DateOfBirthGateModal
-// Dependencies: [19, 1096, 19673, 21, 1379, 5725, 1112, 6838, 8215, 19674, 1264, 7191, 19677, 19679, 17714, 7568, 7355, 2]
+// Dependencies: [19, 1096, 19673, 21, 1380, 5726, 1112, 6839, 8216, 19674, 1265, 7192, 19677, 19679, 17714, 7569, 7356, 2]
 // Exports: default
 
 // Module 19676 (DateOfBirthGateModal)
@@ -13,8 +13,8 @@ import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const discord_common_AnalyticsUtils = tmp(1264);
-const NavigatorHeader = tmp(7191);
+const discord_common_AnalyticsUtils = tmp(1265);
+const NavigatorHeader = tmp(7192);
 const AgeGateSource = AgeGateConstants.AgeGateSource;
 let AgeGate = ExistingUserAgeGateConstants.ExistingUserAgeGateScreens;
 const jsx = Fragment.jsx;
@@ -23,7 +23,7 @@ let result = size.fileFinishedImporting("modules/age_gate/native/components/Date
 export default function DateOfBirthGateModal(source) {
   source = source.source;
   const items = [source];
-  const Navigator = source(7355).Navigator;
+  const Navigator = source(7356).Navigator;
   let intl = source(1112).intl;
   return <Navigator screens={react.useMemo(() => {
     let tmpResult;

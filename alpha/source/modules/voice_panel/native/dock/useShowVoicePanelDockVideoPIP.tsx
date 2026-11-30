@@ -1,12 +1,12 @@
 // Module ID: 19565
 // Function ID: 19566
 // Name: useShowVoicePanelDockVideoPIP
-// Dependencies: [6933, 2132, 19564, 504, 10158, 2]
+// Dependencies: [6934, 2133, 19564, 504, 10158, 2]
 // Exports: default
 
 // Module 19565 (useShowVoicePanelDockVideoPIP)
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
 import VoicePanelDockPIPWatchPromptStore from "VoicePanelDockPIPWatchPromptStore" /* 19564 */;
 import size from "module_2" /* 2 */;
 

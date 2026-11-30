@@ -1,17 +1,17 @@
 // Module ID: 9823
 // Function ID: 9824
 // Name: PremiumPerkGates
-// Dependencies: [1389, 8129, 5798, 9824, 1400, 2109, 1393, 2]
+// Dependencies: [1390, 8130, 5799, 9824, 1401, 2110, 1394, 2]
 // Exports: canEditDiscriminator, canInstallPremiumApplications, canRedeemPremiumPerks, canStreamQuality, canUploadLargeFiles, canUseAnimatedAvatar, canUseAnimatedEmojis, canUseBadges, canUseClientThemes, canUseCollectibles, canUseCustomBackgrounds, canUseCustomCallSounds, canUseCustomStickersEverywhere, canUseEmojisEverywhere, canUseHighVideoUploadQuality, canUseIncreasedGuildCap, canUseIncreasedMessageLength, canUseMonthlyOrbs, canUseMoreQuestOrbs, canUsePremiumAppIcons, canUsePremiumGuildMemberProfile, canUsePremiumProfileCustomization, canUseQuestOrbMultiplier, canUseShopDiscounts, canUseSoundboardEverywhere, canUseTenureBadge, getMaxFileSizeForPremiumType, hasBoostDiscount, hasFreeBoosts
 
 // Module 9823 (PremiumPerkGates)
-import PerksStateUtils from "PerksStateUtils" /* 1393 */;
-import user2 from "user" /* 1400 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2109 */;
-import FileSizeUtils from "FileSizeUtils" /* 5798 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8129 */;
+import PerksStateUtils from "PerksStateUtils" /* 1394 */;
+import user2 from "user" /* 1401 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
+import FileSizeUtils from "FileSizeUtils" /* 5799 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8130 */;
 import ProductCatalog from "ProductCatalog" /* 9824 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -128,7 +128,7 @@ export function canStreamQuality(MID, currentUser) {
     }
     if (isPremiumAtLeastResult) {
       const tmp5Result = ProductCatalog;
-      isPremiumAtLeastResult = tmp5Result.canUserUse(tmp5(1400).Perk.STREAM_HIGH_QUALITY, currentUser);
+      isPremiumAtLeastResult = tmp5Result.canUserUse(tmp5(1401).Perk.STREAM_HIGH_QUALITY, currentUser);
     }
     isPremiumAtLeast2Result = isPremiumAtLeastResult;
   } else {
@@ -148,7 +148,7 @@ export function canStreamQuality(MID, currentUser) {
     }
     if (isPremiumAtLeast2Result) {
       const tmp13Result = ProductCatalog;
-      isPremiumAtLeast2Result = tmp13Result.canUserUse(tmp13(1400).Perk.STREAM_MID_QUALITY, currentUser);
+      isPremiumAtLeast2Result = tmp13Result.canUserUse(tmp13(1401).Perk.STREAM_MID_QUALITY, currentUser);
     }
   }
   return isPremiumAtLeast2Result;
@@ -197,10 +197,10 @@ export function canUseShopDiscounts(currentUser) {
   if (currentUser != null) {
     perks = currentUser.perks;
   }
-  let hasPerkResult = hasPerk(perks, tmp(1400).Perk.SHOP_DISCOUNTS);
+  let hasPerkResult = hasPerk(perks, tmp(1401).Perk.SHOP_DISCOUNTS);
   if (!hasPerkResult) {
     const tmpResult = ProductCatalog;
-    hasPerkResult = tmpResult.canUserUse(tmp(1400).Perk.PREMIUM_COLLECTIBLES, currentUser);
+    hasPerkResult = tmpResult.canUserUse(tmp(1401).Perk.PREMIUM_COLLECTIBLES, currentUser);
   }
   return hasPerkResult;
 }
@@ -211,7 +211,7 @@ export function canUseMoreQuestOrbs(perks) {
   if (perks != null) {
     perks = perks.perks;
   }
-  let hasPerkResult = hasPerk(perks, tmp(1400).Perk.MORE_QUEST_ORBS);
+  let hasPerkResult = hasPerk(perks, tmp(1401).Perk.MORE_QUEST_ORBS);
   if (!hasPerkResult) {
     let isPremiumExactlyResult = null != perks && !perks.isFractionalPremiumWithNoStandardSub();
     if (isPremiumExactlyResult) {

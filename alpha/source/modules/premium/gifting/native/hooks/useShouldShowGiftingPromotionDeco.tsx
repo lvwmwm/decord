@@ -1,11 +1,11 @@
 // Module ID: 11163
 // Function ID: 11164
 // Name: useShouldShowGiftingPromotionDeco
-// Dependencies: [1389, 11144, 2]
+// Dependencies: [1390, 11144, 2]
 // Exports: default
 
 // Module 11163 (useShouldShowGiftingPromotionDeco)
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import NativeGiftContext from "NativeGiftContext" /* 11144 */;
 import size from "module_2" /* 2 */;
 

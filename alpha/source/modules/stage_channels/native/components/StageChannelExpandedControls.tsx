@@ -1,7 +1,7 @@
 // Module ID: 10532
 // Function ID: 10533
 // Name: StageChannelExpandedControls
-// Dependencies: [19, 17, 6813, 502, 4914, 21, 5043, 5040, 575, 10043, 10014, 504, 6811, 8640, 10533, 2]
+// Dependencies: [19, 17, 6814, 502, 4915, 21, 5044, 5041, 575, 10043, 10014, 504, 6812, 8641, 10533, 2]
 
 // Module 10532 (StageChannelExpandedControls)
 import react_native from "react-native" /* 17 */;
@@ -9,11 +9,11 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 10043 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import createStyles_mod from "createStyles" /* 5043 */;
-import ColorUtils_mod from "ColorUtils" /* 5040 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import ColorUtils_mod from "ColorUtils" /* 5041 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -21,7 +21,7 @@ let importDefault;
 let ColorUtils;
 let obj2;
 let tmp2;
-const useChannelVideoLimitDefault = tmp2(8640);
+const useChannelVideoLimitDefault = tmp2(8641);
 const View = react_native.View;
 const jsx = Fragment.jsx;
 let createStyles = createStyles_mod;
@@ -57,7 +57,7 @@ const memoResult = react.memo(function StageChannelExpandedControls(channel) {
   if (num == null) {
     num = 0;
   }
-  const tmp5Result = channel(6811);
+  const tmp5Result = channel(6812);
   const stageHasMedia = tmp5Result.useStageHasMedia(channel.id);
   const items5 = [];
   const reachedLimit = useChannelVideoLimitDefault(channel).reachedLimit;

@@ -1,20 +1,20 @@
 // Module ID: 9479
 // Function ID: 9480
 // Name: NameplateDummyUserPreview
-// Dependencies: [19, 17, 1191, 21, 1186, 575, 5043, 504, 5065, 9480, 9482, 9483, 2]
+// Dependencies: [19, 17, 1192, 21, 1187, 575, 5044, 504, 5066, 9480, 9482, 9483, 2]
 // Exports: NameplateDummyUserPreview
 
 // Module 9479 (NameplateDummyUserPreview)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import themes from "themes" /* 5065 */;
+import native from "native" /* 1187 */;
+import themes from "themes" /* 5066 */;
 import NameplateDefault from "Nameplate" /* 9480 */;
 import react from "react" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

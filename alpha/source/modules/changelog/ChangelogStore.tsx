@@ -1,16 +1,16 @@
-// Module ID: 7848
-// Function ID: 7849
+// Module ID: 7849
+// Function ID: 7850
 // Name: ChangelogStore
-// Dependencies: [2189, 1231, 4945, 510, 4868, 504, 572, 2]
+// Dependencies: [2190, 1232, 4946, 510, 4869, 504, 572, 2]
 
-// Module 7848 (ChangelogStore)
+// Module 7849 (ChangelogStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
-import ChangelogConstants from "ChangelogConstants" /* 4945 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import ChangelogConstants from "ChangelogConstants" /* 4946 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

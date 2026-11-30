@@ -1,14 +1,14 @@
 // Module ID: 16778
 // Function ID: 16779
 // Name: QuestCardPreview
-// Dependencies: [21, 13850, 6874, 16779, 1112, 16688, 575, 2]
+// Dependencies: [21, 13850, 6875, 16779, 1112, 16688, 575, 2]
 // Exports: QuestCardPreview
 
 // Module 16778 (QuestCardPreview)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import QuestTypes from "QuestTypes" /* 6874 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
 import QuestCard2 from "QuestCard" /* 16688 */;
 import MobileQuestPreviewContainerDefault from "MobileQuestPreviewContainer" /* 16779 */;
 import size from "module_2" /* 2 */;
@@ -19,7 +19,7 @@ const result = size.fileFinishedImporting("modules/user_settings/quests/native/Q
 export function QuestCardPreview(quest) {
   quest = quest.quest;
   const QuestContentImpressionTrackerNative = quest(13850).QuestContentImpressionTrackerNative;
-  return <QuestContentImpressionTrackerNative questOrQuests={quest} questContent={quest(6874).QuestContent.INTERNAL_PREVIEW_TOOL} sourceQuestContent={quest(6874).QuestContent.INTERNAL_PREVIEW_TOOL} trackGuildAndChannelMetadata={false}>{function children() {
+  return <QuestContentImpressionTrackerNative questOrQuests={quest} questContent={quest(6875).QuestContent.INTERNAL_PREVIEW_TOOL} sourceQuestContent={quest(6875).QuestContent.INTERNAL_PREVIEW_TOOL} trackGuildAndChannelMetadata={false}>{function children() {
     MobileQuestPreviewContainerDefault;
     const intl = intl2.intl;
     ({ quest, containerPadding: nativeDefault.space.PX_16, sourceQuestContent: QuestTypes.QuestContent.INTERNAL_PREVIEW_TOOL });

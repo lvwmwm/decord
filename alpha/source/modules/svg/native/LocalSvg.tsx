@@ -1,7 +1,7 @@
 // Module ID: 16522
 // Function ID: 16523
 // Name: LocalSvg
-// Dependencies: [5, 32, 19, 17, 21, 1148, 7946, 2]
+// Dependencies: [5, 32, 19, 17, 21, 1148, 7947, 2]
 // Exports: default
 
 // Module 16522 (LocalSvg)
@@ -95,7 +95,7 @@ export default function LocalSvg(asset) {
       c0 = true;
     };
   }, items);
-  const SvgXml = asset(7946).SvgXml;
+  const SvgXml = asset(7947).SvgXml;
   const merged1 = Object.assign(merged);
   return <SvgXml xml={first} />;
 };

@@ -1,10 +1,10 @@
-// Module ID: 7529
-// Function ID: 7530
+// Module ID: 7530
+// Function ID: 7531
 // Name: getDefaultProviderDescription
 // Dependencies: [1071, 1112, 2]
 // Exports: default
 
-// Module 7529 (getDefaultProviderDescription)
+// Module 7530 (getDefaultProviderDescription)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
 import size from "module_2" /* 2 */;

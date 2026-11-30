@@ -1,20 +1,20 @@
 // Module ID: 10683
 // Function ID: 10684
 // Name: Sticker
-// Dependencies: [19, 17, 1191, 21, 6780, 6779, 1112, 10684, 5730, 5050, 7489, 7490, 2]
+// Dependencies: [19, 17, 1192, 21, 6781, 6780, 1112, 10684, 5731, 5051, 7490, 7491, 2]
 // Exports: default, getStickerAssetUrl
 
 // Module 10683 (Sticker)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
-import shared from "shared" /* 5050 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import StickersUtils from "StickersUtils" /* 6779 */;
-import StickersTypes from "StickersTypes" /* 6780 */;
+import shared from "shared" /* 5051 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import StickersUtils from "StickersUtils" /* 6780 */;
+import StickersTypes from "StickersTypes" /* 6781 */;
 import NativeLottieViewDefault from "NativeLottieView" /* 10684 */;
 import react from "react" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 import size from "module_2" /* 2 */;
 
 const PixelRatio = react_native.PixelRatio;
@@ -79,9 +79,9 @@ export default function Sticker(opaque) {
     const tmp11 = jsx;
     const tmpResult6 = shared;
     if (tmpResult6.isThemeDark(ThemeStore.theme)) {
-      tmp12Result = tmp12(7489);
-    } else {
       tmp12Result = tmp12(7490);
+    } else {
+      tmp12Result = tmp12(7491);
     }
     obj5 = { uri: str };
     tmp11Result = tmp11(tmp13, obj4);

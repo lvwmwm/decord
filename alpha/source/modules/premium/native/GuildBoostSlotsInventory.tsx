@@ -1,7 +1,7 @@
 // Module ID: 13970
 // Function ID: 13971
 // Name: GuildBoostSlotsInventory
-// Dependencies: [19, 17, 1191, 4914, 10366, 2179, 1071, 21, 5043, 575, 6822, 9134, 5634, 1112, 11, 6152, 6864, 7052, 5730, 13971, 504, 1413, 13972, 13976, 5806, 10368, 12, 2]
+// Dependencies: [19, 17, 1192, 4915, 10366, 2180, 1071, 21, 5044, 575, 6823, 9134, 5635, 1112, 11, 6153, 6865, 7053, 5731, 13971, 504, 1414, 13972, 13976, 5807, 10368, 12, 2]
 // Exports: default
 
 // Module 13970 (GuildBoostSlotsInventory)
@@ -12,22 +12,22 @@ import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import actions_BillingActionCreatorsAll from "actions/BillingActionCreators" /* 5806 */;
-import BoostingActionCreators from "BoostingActionCreators" /* 6864 */;
-import GuildIcon from "GuildIcon" /* 7052 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import actions_BillingActionCreatorsAll from "actions/BillingActionCreators" /* 5807 */;
+import BoostingActionCreators from "BoostingActionCreators" /* 6865 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
 import useCountdownDefault from "useCountdown" /* 9134 */;
 import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 10368 */;
 import AssetRegistryDefault from "AssetRegistry" /* 13971 */;
 import react from "react" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import GuildBoostSlotStore from "GuildBoostSlotStore" /* 10366 */;
-import SubscriptionStore from "SubscriptionStore" /* 2179 */;
+import SubscriptionStore from "SubscriptionStore" /* 2180 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
-import TextStyles from "TextStyles" /* 6822 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import TextStyles from "TextStyles" /* 6823 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -152,9 +152,9 @@ function GuildBoostSlot(guildBoostSlot) {
             },
         children: closure_10(Text, obj6)
       };
-      const PressableOpacity = guildBoostSlot(6152).PressableOpacity;
+      const PressableOpacity = guildBoostSlot(6153).PressableOpacity;
       obj6 = { variant: "body-md/medium", color: "control-brand-foreground", children: intl2.string(guildBoostSlot(1112).t.jqqLb6) };
-      Text = guildBoostSlot(5634).Text;
+      Text = guildBoostSlot(5635).Text;
       intl2 = guildBoostSlot(1112).intl;
       tmp6Result2 = tmp6(PressableOpacity, obj5);
     }
@@ -216,9 +216,9 @@ function UnusedGuildBoostSlots(unusedSlots) {
         },
       children: closure_10(Text, obj5)
     };
-    PressableOpacity = found(6152).PressableOpacity;
+    PressableOpacity = found(6153).PressableOpacity;
     obj5 = { variant: "body-md/medium", color: "text-link", children: intl2.string(found(1112).t["7KyPor"]) };
-    Text = found(5634).Text;
+    Text = found(5635).Text;
     intl2 = found(1112).intl;
     tmp4 = closure_10(GuildBoostSlotsInventoryRow, obj2);
   }
@@ -295,7 +295,7 @@ function BoostedGuild(arg0) {
   if (null != stateFromStores) {
     guildBannerSource = null;
     if (null != stateFromStores.banner) {
-      const obj3 = guildBoostSlots(1413);
+      const obj3 = guildBoostSlots(1414);
       guildBannerSource = obj3.getGuildBannerSource(stateFromStores);
     }
   }
@@ -311,7 +311,7 @@ function BoostedGuild(arg0) {
   const obj5 = { style: tmp.subscriptionBody, children: items4 };
   const obj6 = { style: tmp.subscriptionImageView, children: items3 };
   const tmp12 = guildBoostSlots;
-  const tmp13 = guildBoostSlots(5730);
+  const tmp13 = guildBoostSlots(5731);
   if (null == guildBannerSource) {
     prop = tmp.subscriptionImageFallback;
   }
@@ -407,7 +407,7 @@ export default function GuildBoostSlotsInventory() {
       if (found.length > 0) {
         const obj6 = { children: items3 };
         const obj7 = { style: tmp.header, variant: "body-sm/medium", color: "text-default", children: intl.string(intl3.t.gB9oQ7) };
-        const Text = tmp3(5634).Text;
+        const Text = tmp3(5635).Text;
         intl = tmp3(1112).intl;
         items3 = [
           closure_10(Text, obj7),

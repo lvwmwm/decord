@@ -1,20 +1,20 @@
 // Module ID: 16413
 // Function ID: 16414
 // Name: FamilyCenterTopServersBottomSheet
-// Dependencies: [8213, 21, 5043, 575, 504, 8219, 6144, 7052, 7546, 5634, 1112, 2847, 6140, 2]
+// Dependencies: [8214, 21, 5044, 575, 504, 8220, 6145, 7053, 7547, 5635, 1112, 2848, 6141, 2]
 // Exports: default
 
 // Module 16413 (FamilyCenterTopServersBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import _modDef2847 from "module_2847" /* 2847 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import TableRowGroup2 from "TableRowGroup" /* 6140 */;
-import GuildIconDefault from "GuildIcon" /* 7052 */;
-import ActionSheet2 from "ActionSheet" /* 7546 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
+import _modDef2848 from "module_2848" /* 2848 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import TableRowGroup2 from "TableRowGroup" /* 6141 */;
+import GuildIconDefault from "GuildIcon" /* 7053 */;
+import ActionSheet2 from "ActionSheet" /* 7547 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -30,10 +30,10 @@ function GuildRow(guildActivity) {
   if (null == stateFromStores) {
     return null;
   } else {
-    const tmp2Result = guildActivity(8219);
+    const tmp2Result = guildActivity(8220);
     const topUserOrGuildDescription = tmp2Result.getTopUserOrGuildDescription(guildActivity.messages_sent, guildActivity.call_count);
     const obj2 = { label: stateFromStores.name, subLabel: topUserOrGuildDescription, icon: closure_4(GuildIconDefault, obj3) };
-    const TableRow = tmp2(6144).TableRow;
+    const TableRow = tmp2(6145).TableRow;
     obj3 = { guild: stateFromStores, style: tmp.guildIcon };
     return closure_4(TableRow, obj2);
   }
@@ -51,7 +51,7 @@ export default function FamilyCenterTopGuildsBottomSheet(topGuildActivities) {
   let obj = { children: items };
   const tmp = closure_6();
   const ActionSheet = ActionSheet2.ActionSheet;
-  const obj2 = { variant: "body-md/semibold", style: tmp.header, children: intl.string(_modDef2847.Lq9Set) };
+  const obj2 = { variant: "body-md/semibold", style: tmp.header, children: intl.string(_modDef2848.Lq9Set) };
   const Text = Text_Text.Text;
   intl = intl2.intl;
   items = [React3(Text, obj2), ];

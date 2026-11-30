@@ -1,12 +1,12 @@
 // Module ID: 11249
 // Function ID: 11250
 // Name: useTargetedOfferPromotion
-// Dependencies: [1071, 11250, 7595, 11251, 11252, 2]
+// Dependencies: [1071, 11250, 7596, 11251, 11252, 2]
 // Exports: useEligibleCollectiblesTargetedOfferPromotion, useIsFiatExclusiveTargetedOfferPromotion, useTargetedOfferPromotionForCollectiblesProduct
 
 // Module 11249 (useTargetedOfferPromotion)
 import Constants from "Constants" /* 1071 */;
-import StorefrontTypes from "StorefrontTypes" /* 7595 */;
+import StorefrontTypes from "StorefrontTypes" /* 7596 */;
 import usePromotionForApplicationDefault from "usePromotionForApplication" /* 11250 */;
 import CollectiblesPricingPromotionUtils from "CollectiblesPricingPromotionUtils" /* 11252 */;
 import size from "module_2" /* 2 */;

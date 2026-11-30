@@ -1,28 +1,28 @@
 // Module ID: 19318
 // Function ID: 19319
 // Name: CollectiblesMobileAnnouncementActionSheet
-// Dependencies: [19, 17, 1073, 5272, 4889, 21, 5043, 575, 1495, 5275, 1629, 1654, 5730, 19319, 5634, 6310, 6380, 5271, 19320, 1112, 13734, 13722, 19321, 5641, 2]
+// Dependencies: [19, 17, 1073, 5273, 4890, 21, 5044, 575, 1496, 5276, 1630, 1655, 5731, 19319, 5635, 6311, 6381, 5272, 19320, 1112, 13734, 13722, 19321, 5642, 2]
 // Exports: default
 
 // Module 19318 (CollectiblesMobileAnnouncementActionSheet)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 5272 */;
-import BottomSheetModal from "BottomSheetModal" /* 5275 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6310 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 5273 */;
+import BottomSheetModal from "BottomSheetModal" /* 5276 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import _modDef19319 from "module_19319" /* 19319 */;
 import _modDef19320 from "module_19320" /* 19320 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault, obj1;
@@ -55,7 +55,7 @@ function CatEarsBackdrop() {
   const bound = Math.min(width, ACTION_SHEET_MAX_WIDTH);
   const result = (width - bound) / 2;
   const result1 = bound / 1200;
-  const obj2 = _mod1654;
+  const obj2 = _mod1655;
   let items = [closure_11, animatedPosition, top, 60];
   let c0;
   let c1;
@@ -83,7 +83,7 @@ function CatEarsBackdrop() {
   items3 = [tmp.mascotLayer, ];
   const rect = { top: -138 * result1, left: -result2, right: -result2 };
   items3[1] = rect;
-  const View = tmp2(1654).View;
+  const View = tmp2(1655).View;
   obj5 = { source: obj6, style: tmp.mascotImage, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
   obj6 = { uri: _modDef19319 };
   tmp2Result = FastImageDefault;
@@ -166,13 +166,13 @@ export default function CollectiblesMobileAnnouncementActionSheet(markAsDismisse
   const memo = react.useMemo(() => closure_1_8(CatEarsBackdrop, {}), []);
   let obj = { onDismiss: callback1, backdropChildren: memo, children: closure_9(closure_4, obj2) };
   obj2 = { style: tmp.container, children: items3 };
-  const BottomSheet = markAsDismissed(5271).BottomSheet;
+  const BottomSheet = markAsDismissed(5272).BottomSheet;
   const obj3 = { source: obj4, style: tmp.framePreviewImage, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
   obj4 = { uri: _modDef19320 };
   const tmp7 = FastImageDefault;
   items3 = [closure_8(tmp7, obj3), , , ];
   const obj5 = { variant: "heading-xl/semibold", color: "text-strong", accessibilityRole: "header", style: tmp.headerText, children: intl.string(markAsDismissed(1112).t.vRCvqo) };
-  const Text = markAsDismissed(5634).Text;
+  const Text = markAsDismissed(5635).Text;
   intl = markAsDismissed(1112).intl;
   items3[1] = closure_8(Text, obj5);
   const obj6 = { style: tmp.featureRows, children: items4 };
@@ -187,7 +187,7 @@ export default function CollectiblesMobileAnnouncementActionSheet(markAsDismisse
   items4[2] = closure_8(FeatureRow, obj9);
   items3[2] = closure_9(closure_4, obj6);
   const obj10 = { size: "lg", text: intl5.string(markAsDismissed(1112).t.S9hXPI), onPress: callback };
-  const Button = markAsDismissed(5641).Button;
+  const Button = markAsDismissed(5642).Button;
   intl5 = markAsDismissed(1112).intl;
   items3[3] = closure_8(Button, obj10);
   return closure_8(BottomSheet, obj);

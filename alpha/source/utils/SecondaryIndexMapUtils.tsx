@@ -1,11 +1,11 @@
-// Module ID: 6862
-// Function ID: 6863
+// Module ID: 6863
+// Function ID: 6864
 // Name: SecondaryIndexMapUtils
-// Dependencies: [1344, 2]
+// Dependencies: [1345, 2]
 // Exports: isVersionEqual
 
-// Module 6862 (SecondaryIndexMapUtils)
-import _modDef1344 from "module_1344" /* 1344 */;
+// Module 6863 (SecondaryIndexMapUtils)
+import _modDef1345 from "module_1345" /* 1345 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/SecondaryIndexMapUtils.tsx");
@@ -17,6 +17,6 @@ export function isVersionEqual(arg0, arg1) {
   let tmp4;
   [tmp, tmp2] = arg0;
   [tmp3, tmp4] = arg1;
-  const tmp5 = tmp2 === tmp4 && _modDef1344(tmp, tmp3);
+  const tmp5 = tmp2 === tmp4 && _modDef1345(tmp, tmp3);
   return tmp5;
 }

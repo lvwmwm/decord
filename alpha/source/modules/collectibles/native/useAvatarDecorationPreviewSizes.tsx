@@ -1,11 +1,11 @@
 // Module ID: 9417
 // Function ID: 9418
 // Name: useAvatarDecorationPreviewSizes
-// Dependencies: [1495, 9418, 2]
+// Dependencies: [1496, 9418, 2]
 // Exports: useAvatarDecorationPreviewSizes
 
 // Module 9417 (useAvatarDecorationPreviewSizes)
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
 import AvatarDecorationSampleV2 from "AvatarDecorationSampleV2" /* 9418 */;
 import size_mod from "module_2" /* 2 */;
 

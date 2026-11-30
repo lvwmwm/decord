@@ -1,7 +1,7 @@
 // Module ID: 18111
 // Function ID: 18112
 // Name: GuildsBarPendingGuildFolder
-// Dependencies: [19, 5076, 1071, 21, 18098, 12379, 504, 18091, 1654, 5259, 6991, 1112, 18097, 14682, 2]
+// Dependencies: [19, 5077, 1071, 21, 18098, 12379, 504, 18091, 1655, 5260, 6992, 1112, 18097, 14682, 2]
 
 // Module 18111 (GuildsBarPendingGuildFolder)
 import Fragment from "Fragment" /* 21 */;
@@ -10,7 +10,7 @@ import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12379 
 import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 18091 */;
 import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18098 */;
 import react from "react" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, includes;
@@ -58,7 +58,7 @@ const memoResult = react.memo(function GuildsBarPendingGuildFolder(id) {
   }, items1);
   ({ accessibilityActions, onAccessibilityAction } = memo);
   const items2 = [id];
-  const obj3 = id(1654);
+  const obj3 = id(1655);
   const sharedValue = obj3.useSharedValue("" + id);
   const memo1 = react.useMemo(() => {
     let obj = {
@@ -79,7 +79,7 @@ const memoResult = react.memo(function GuildsBarPendingGuildFolder(id) {
     const obj5 = { folderId: id, totalItems: childNodes.length };
     tmp8Result = tmp8(tmp(18097).GuildsBarGuildFolderBG, obj5);
   }
-  return <tmp9 id={"" + id} accessibilityActions={accessibilityActions} onAccessibilityAction={onAccessibilityAction} selected={stateFromStores} unread={false} circle={false} styles={guildsBarAnimatedWrapperStyles} label={intl.string(id(1112).t["scsU+l"])} sharedId={sharedValue} cutouts="JSON" overState="Array" preventClipping config={memo1} externalChildren={tmp8Result}>{267}</tmp9>;
+  return <tmp9 id={"" + id} accessibilityActions={accessibilityActions} onAccessibilityAction={onAccessibilityAction} selected={stateFromStores} unread={false} circle={false} styles={guildsBarAnimatedWrapperStyles} label={intl.string(id(1112).t["scsU+l"])} sharedId={sharedValue} cutouts="JSON" overState="Array" preventClipping config={memo1} externalChildren={tmp8Result}>{255}</tmp9>;
 });
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarPendingGuildFolder.tsx");
 

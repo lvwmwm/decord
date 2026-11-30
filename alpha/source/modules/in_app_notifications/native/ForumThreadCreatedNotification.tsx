@@ -1,14 +1,14 @@
 // Module ID: 10689
 // Function ID: 10690
 // Name: ForumThreadCreatedNotification
-// Dependencies: [19, 10629, 21, 5659, 1112, 6770, 6126, 6130, 10668, 2120, 10677, 1186, 5634, 2]
+// Dependencies: [19, 10629, 21, 5660, 1112, 6771, 6127, 6131, 10668, 2121, 10677, 1187, 5635, 2]
 // Exports: default
 
 // Module 10689 (ForumThreadCreatedNotification)
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import InAppNotificationConstants from "InAppNotificationConstants" /* 10629 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

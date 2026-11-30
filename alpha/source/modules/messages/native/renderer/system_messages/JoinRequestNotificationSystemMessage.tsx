@@ -1,17 +1,17 @@
 // Module ID: 14435
 // Function ID: 14436
 // Name: JoinRequestNotificationSystemMessage
-// Dependencies: [7006, 5077, 4914, 1387, 1071, 1112, 11, 14381, 2]
+// Dependencies: [7007, 5078, 4915, 1388, 1071, 1112, 11, 14381, 2]
 // Exports: createJoinRequestNotificationSystemMessage
 
 // Module 14435 (JoinRequestNotificationSystemMessage)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1112 */;
-import GuildJoinRequestStore from "GuildJoinRequestStore" /* 7006 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5077 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import UserStore from "UserStore" /* 1387 */;
+import GuildJoinRequestStore from "GuildJoinRequestStore" /* 7007 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5078 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

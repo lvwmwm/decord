@@ -1,15 +1,15 @@
 // Module ID: 17369
 // Function ID: 17370
 // Name: CollectiblesTool
-// Dependencies: [32, 19, 17, 11145, 1387, 6311, 6329, 9493, 1071, 1389, 21, 5043, 575, 11213, 5634, 5642, 11940, 563, 11151, 17370, 1186, 9411, 2]
+// Dependencies: [32, 19, 17, 11145, 1388, 6312, 6330, 9493, 1071, 1390, 21, 5044, 575, 11213, 5635, 5643, 11940, 563, 11151, 17370, 1187, 9411, 2]
 // Exports: default
 
 // Module 17369 (CollectiblesTool)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import BaseTextButton from "BaseTextButton" /* 5642 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import BaseTextButton from "BaseTextButton" /* 5643 */;
 import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 9411 */;
 import FramePreviewOverrideStore from "FramePreviewOverrideStore" /* 9493 */;
 import CollectiblesShopCardV2Default from "CollectiblesShopCardV2" /* 11213 */;
@@ -18,11 +18,11 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GiftCodeRecord from "GiftCodeRecord" /* 11145 */;
-import UserStore from "UserStore" /* 1387 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6311 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6329 */;
+import UserStore from "UserStore" /* 1388 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6312 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6330 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

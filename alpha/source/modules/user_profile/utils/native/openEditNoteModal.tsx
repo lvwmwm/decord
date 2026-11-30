@@ -1,12 +1,12 @@
 // Module ID: 14967
 // Function ID: 14968
 // Name: openEditNoteModal
-// Dependencies: [6130, 14968, 2120, 2]
+// Dependencies: [6131, 14968, 2121, 2]
 // Exports: default
 
 // Module 14967 (openEditNoteModal)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/utils/native/openEditNoteModal.tsx");

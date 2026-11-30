@@ -1,14 +1,14 @@
 // Module ID: 20017
 // Function ID: 20018
 // Name: ConjureServerAppsSection
-// Dependencies: [19, 21, 20015, 1112, 4245, 11566, 575, 2]
+// Dependencies: [19, 21, 20015, 1112, 4246, 11566, 575, 2]
 // Exports: default
 
 // Module 20017 (ConjureServerAppsSection)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
+import _modDef4246 from "module_4246" /* 4246 */;
 import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 11566 */;
 import GuildSettingsModalIntegrationsAppsDefault from "GuildSettingsModalIntegrationsApps" /* 20015 */;
 import react from "react" /* 19 */;
@@ -20,7 +20,7 @@ const result = size.fileFinishedImporting("modules/conjure/server_apps/native/Co
 export default function ConjureServerAppsSection(arg0) {
   const merged = Object.assign(arg0);
   const intl = intl2.intl;
-  return <tmp title={intl.string(_modDef4245.EPSYTs)} renderIcon={function renderIcon(application) {
+  return <tmp title={intl.string(_modDef4246.EPSYTs)} renderIcon={function renderIcon(application) {
     ConjureAppSheetIconDefault;
     return <tmp application={arg0} size={32} radius={nativeDefault.radii.sm} />;
   }} />;

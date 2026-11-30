@@ -1,28 +1,28 @@
 // Module ID: 13145
 // Function ID: 13146
 // Name: AppLauncherAutocompleteOption
-// Dependencies: [32, 19, 17, 1190, 21, 5043, 7294, 5607, 575, 2019, 5257, 13146, 2120, 13144, 6152, 5634, 2]
+// Dependencies: [32, 19, 17, 1191, 21, 5044, 7295, 5608, 575, 2020, 5258, 13146, 2121, 13144, 6153, 5635, 2]
 // Exports: default
 
 // Module 13145 (AppLauncherAutocompleteOption)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import FormConstants from "FormConstants" /* 1190 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2019 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import useToken from "useToken" /* 5607 */;
-import Pressables from "Pressables" /* 6152 */;
-import InputFieldContainer2 from "InputFieldContainer" /* 7294 */;
+import FormConstants from "FormConstants" /* 1191 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import useToken from "useToken" /* 5608 */;
+import Pressables from "Pressables" /* 6153 */;
+import InputFieldContainer2 from "InputFieldContainer" /* 7295 */;
 import useAnimationDelayedAutoFocus from "useAnimationDelayedAutoFocus" /* 13144 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
-const Text_Text = tmp4(5634);
+const Text_Text = tmp4(5635);
 const View = react_native.View;
 const ANDROID_FOREGROUND_RIPPLE = FormConstants.ANDROID_FOREGROUND_RIPPLE;
 const jsx = Fragment.jsx;

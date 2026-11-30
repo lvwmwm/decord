@@ -1,16 +1,16 @@
 // Module ID: 19049
 // Function ID: 19050
 // Name: ChannelsScreen
-// Dependencies: [19, 5854, 13328, 13309, 9020, 9019, 21, 13302, 504, 17980, 18980, 1112, 5052, 18984, 13322, 19042, 18975, 18988, 2]
+// Dependencies: [19, 5855, 13328, 13309, 9020, 9019, 21, 13302, 504, 17980, 18980, 1112, 5053, 18984, 13322, 19042, 18975, 18988, 2]
 
 // Module 19049 (ChannelsScreen)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1112 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5052 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
 import TrackingConstants from "TrackingConstants" /* 9019 */;
 import TrackingDefault from "Tracking" /* 13322 */;
 import react from "react" /* 19 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5854 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
 import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13328 */;
 import SearchQueryStore from "SearchQueryStore" /* 13309 */;
 import SearchConstants from "SearchConstants" /* 9020 */;

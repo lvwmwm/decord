@@ -1,20 +1,20 @@
 // Module ID: 13062
 // Function ID: 13063
 // Name: RecommendationsBannerCard
-// Dependencies: [19, 17, 1071, 21, 5043, 575, 10089, 6309, 1413, 13054, 6152, 13063, 2118, 13057, 5634, 1112, 13028, 6156, 2]
+// Dependencies: [19, 17, 1071, 21, 5044, 575, 10089, 6310, 1414, 13054, 6153, 13063, 2119, 13057, 5635, 1112, 13028, 6157, 2]
 // Exports: default
 
 // Module 13062 (RecommendationsBannerCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6309 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6310 */;
 import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 13057 */;
 import RecommendationsBannerDefault from "RecommendationsBanner" /* 13063 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -100,7 +100,7 @@ export default function RecommendationsBannerCard(application) {
     const items1 = [tmp.container, , ];
     let num = 8;
     let num2 = 8;
-    const PressableOpacity = tmp4(6152).PressableOpacity;
+    const PressableOpacity = tmp4(6153).PressableOpacity;
     if (isFirst) {
       num2 = 0;
     }
@@ -124,7 +124,7 @@ export default function RecommendationsBannerCard(application) {
       if (showsPromoted) {
         const obj13 = { style: tmp.promotedLabelWrapper, children: closure_6(Text, obj14) };
         obj14 = { variant: "footnote/medium", color: "mobile-text-heading-primary", children: intl.string(application(1112).t["/eVltv"]) };
-        Text = tmp4(5634).Text;
+        Text = tmp4(5635).Text;
         intl = tmp4(1112).intl;
         showsPromoted = tmp14(tmp13, obj13);
       }
@@ -144,11 +144,11 @@ export default function RecommendationsBannerCard(application) {
     items5 = [tmp14Result, , ];
     const obj17 = { style: tmp.appDetails, children: items6 };
     const obj18 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: application.name };
-    items6 = [closure_6(application(5634).Text, obj18), ];
+    items6 = [closure_6(application(5635).Text, obj18), ];
     const obj19 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, children: application.description };
-    items6[1] = closure_6(application(5634).Text, obj19);
+    items6[1] = closure_6(application(5635).Text, obj19);
     items5[1] = closure_7(View, obj17);
-    items5[2] = closure_6(application(6156).TableRowArrow, {});
+    items5[2] = closure_6(application(6157).TableRowArrow, {});
     items4[1] = closure_7(View, obj15);
     tmp12Result2 = tmp12(PressableOpacity, obj7);
   }

@@ -1,21 +1,21 @@
 // Module ID: 8791
 // Function ID: 8792
 // Name: GameProfileView
-// Dependencies: [19, 17, 8792, 21, 5043, 575, 6379, 6380, 8793, 8794, 8803, 14176, 14177, 14191, 14194, 14198, 14201, 14227, 14230, 14233, 14253, 14254, 2]
+// Dependencies: [19, 17, 8792, 21, 5044, 575, 6380, 6381, 8793, 8794, 8803, 14176, 14177, 14191, 14194, 14198, 14201, 14227, 14230, 14233, 14253, 14254, 2]
 // Exports: default
 
 // Module 8791 (GameProfileView)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 6379 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 6380 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import GameProfileConstants from "GameProfileConstants" /* 8792 */;
 import useGameProfileInvite from "useGameProfileInvite" /* 8793 */;
 import GameProfileHeaderDefault from "GameProfileHeader" /* 8794 */;
 import GameProfileMediaDefault from "GameProfileMedia" /* 8803 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;

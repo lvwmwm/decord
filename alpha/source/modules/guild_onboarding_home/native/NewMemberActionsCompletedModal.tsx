@@ -1,16 +1,16 @@
 // Module ID: 19760
 // Function ID: 19761
 // Name: NewMemberActionsCompletedModal
-// Dependencies: [19, 17, 21, 5043, 575, 1654, 5253, 6130, 7582, 5634, 1112, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 1655, 5254, 6131, 7583, 5635, 1112, 2]
 // Exports: default
 
 // Module 19760 (NewMemberActionsCompletedModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef1654 from "module_1654" /* 1654 */;
+import _modDef1655 from "module_1655" /* 1655 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -43,17 +43,17 @@ export default function NewMemberActionsCompleted(arg0) {
   let sharedValue;
   ({ initialPercent, numActions } = arg0);
   const tmp = closure_7();
-  let obj = sharedValue(1654);
+  let obj = sharedValue(1655);
   sharedValue = obj.useSharedValue(initialPercent);
   const items = [sharedValue];
   const effect = react.useEffect(() => {
     const result = sharedValue.set(1);
   }, items);
   const items1 = [closure_8, , , ];
-  const useAnimatedStyle = sharedValue(1654).useAnimatedStyle;
-  sharedValue(1654);
-  items1[1] = sharedValue(1654).withDelay;
-  items1[2] = sharedValue(5253).withTiming;
+  const useAnimatedStyle = sharedValue(1655).useAnimatedStyle;
+  sharedValue(1655);
+  items1[1] = sharedValue(1655).withDelay;
+  items1[2] = sharedValue(5254).withTiming;
   items1[3] = sharedValue;
   let c0;
   let c1;
@@ -79,10 +79,10 @@ export default function NewMemberActionsCompleted(arg0) {
   }, []);
   const obj3 = { style: tmp.screen, children: items3 };
   const obj4 = { style: tmp.text, variant: "heading-xl/semibold", color: "text-overlay-light", children: intl.format(sharedValue(1112).t.pGj5u2, { count: numActions }) };
-  const Text = tmp2(5634).Text;
+  const Text = tmp2(5635).Text;
   intl = tmp2(1112).intl;
   items3 = [closure_5(Text, obj4), ];
-  const obj5 = { style: tmp.progressBackground, children: closure_5(_modDef1654.View, obj6) };
+  const obj5 = { style: tmp.progressBackground, children: closure_5(_modDef1655.View, obj6) };
   obj6 = { style: items4 };
   items4 = [tmp.progressForeground, animatedStyle];
   items3[1] = closure_5(View, obj5);

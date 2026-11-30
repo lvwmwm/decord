@@ -1,12 +1,12 @@
 // Module ID: 18071
 // Function ID: 18072
 // Name: CheersSpotIllustration
-// Dependencies: [19, 21, 18072, 18073, 18074, 7261, 5730, 2]
+// Dependencies: [19, 21, 18072, 18073, 18074, 7262, 5731, 2]
 // Exports: CheersSpotIllustration
 
 // Module 18071 (CheersSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef18072 from "module_18072" /* 18072 */;
 import _modDef18073 from "module_18073" /* 18073 */;
 import _modDef18074 from "module_18074" /* 18074 */;

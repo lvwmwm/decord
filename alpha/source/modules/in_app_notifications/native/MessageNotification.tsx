@@ -1,21 +1,21 @@
 // Module ID: 10637
 // Function ID: 10638
 // Name: MessageNotification
-// Dependencies: [19, 5044, 10629, 21, 5043, 10638, 504, 1186, 1112, 6770, 10667, 8345, 5052, 6130, 6126, 10668, 2120, 10677, 10681, 2]
+// Dependencies: [19, 5045, 10629, 21, 5044, 10638, 504, 1187, 1112, 6771, 10667, 8346, 5053, 6131, 6127, 10668, 2121, 10677, 10681, 2]
 
 // Module 10637 (MessageNotification)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5052 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import MessageParserDefault from "MessageParser" /* 8345 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import MessageParserDefault from "MessageParser" /* 8346 */;
 import MessagePreviewTextDefault from "MessagePreviewText" /* 10638 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import InAppNotificationConstants from "InAppNotificationConstants" /* 10629 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

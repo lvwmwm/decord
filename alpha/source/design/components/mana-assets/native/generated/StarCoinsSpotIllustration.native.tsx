@@ -1,12 +1,12 @@
 // Module ID: 20258
 // Function ID: 20259
 // Name: StarCoinsSpotIllustration
-// Dependencies: [19, 21, 20259, 20260, 20261, 7261, 5730, 2]
+// Dependencies: [19, 21, 20259, 20260, 20261, 7262, 5731, 2]
 // Exports: StarCoinsSpotIllustration
 
 // Module 20258 (StarCoinsSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef20259 from "module_20259" /* 20259 */;
 import _modDef20260 from "module_20260" /* 20260 */;
 import _modDef20261 from "module_20261" /* 20261 */;

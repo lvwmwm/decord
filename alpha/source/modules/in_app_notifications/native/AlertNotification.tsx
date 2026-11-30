@@ -1,19 +1,19 @@
 // Module ID: 10735
 // Function ID: 10736
 // Name: AlertNotification
-// Dependencies: [19, 17, 21, 7052, 9421, 575, 5043, 10631, 1112, 6126, 10677, 7942, 10638, 2]
+// Dependencies: [19, 17, 21, 7053, 9421, 575, 5044, 10631, 1112, 6127, 10677, 7943, 10638, 2]
 // Exports: default
 
 // Module 10735 (AlertNotification)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
-import GuildIcon from "GuildIcon" /* 7052 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
 import ClipView from "ClipView" /* 9421 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -73,13 +73,13 @@ export default function AlertNotification(notification) {
   const obj2 = { icon: closure_7(closure_6, obj3), header: memo, children: closure_5(channel(10638).SystemMessageText, { text: stringResult }), onPress: callback, notification };
   obj3 = { children: items3 };
   const NotificationPressable = tmp2(10677).NotificationPressable;
-  const obj4 = { cutouts: items2, children: closure_5(guild(7052), { guild, selected: false }) };
+  const obj4 = { cutouts: items2, children: closure_5(guild(7053), { guild, selected: false }) };
   items2 = [size];
   const tmp8 = guild(9421);
   items3 = [closure_5(tmp8, obj4), ];
   const obj5 = { style: tmp.warningBadge, children: closure_5(WarningIcon, obj6) };
   obj6 = { style: tmp.warningIcon, color: guild(575).colors.ICON_FEEDBACK_WARNING };
-  WarningIcon = tmp2(7942).WarningIcon;
+  WarningIcon = tmp2(7943).WarningIcon;
   items3[1] = closure_5(View, obj5);
   return closure_5(NotificationPressable, obj2);
 };

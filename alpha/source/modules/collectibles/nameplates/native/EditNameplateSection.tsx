@@ -1,19 +1,19 @@
 // Module ID: 16131
 // Function ID: 16132
 // Name: EditNameplateSection
-// Dependencies: [19, 17, 2111, 21, 5043, 14474, 16130, 14475, 6380, 2110, 9480, 2]
+// Dependencies: [19, 17, 2112, 21, 5044, 14474, 16130, 14475, 6381, 2111, 9480, 2]
 
 // Module 16131 (EditNameplateSection)
 import react_native from "react-native" /* 17 */;
-import utils from "utils" /* 2110 */;
-import NameplateRecord from "NameplateRecord" /* 2111 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import utils from "utils" /* 2111 */;
+import NameplateRecord from "NameplateRecord" /* 2112 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import useCollectibleListLayout from "useCollectibleListLayout" /* 14474 */;
 import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 14475 */;
 import useNameplateSections from "useNameplateSections" /* 16130 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let nameplate;

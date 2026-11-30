@@ -1,20 +1,20 @@
 // Module ID: 9513
 // Function ID: 9514
 // Name: VideoBackground
-// Dependencies: [32, 19, 17, 1071, 21, 5043, 12, 9514, 9515, 5040, 575, 2024, 9516, 1186, 5598, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5044, 12, 9514, 9515, 5041, 575, 2025, 9516, 1187, 5599, 2]
 // Exports: useDominantColorFromImage
 
 // Module 9513 (VideoBackground)
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 1186 */;
-import react_nativeDefault from "react-native" /* 2024 */;
+import native from "native" /* 1187 */;
+import react_nativeDefault from "react-native" /* 2025 */;
 import VideoBackgroundManagerDefault from "VideoBackgroundManager" /* 9515 */;
 import useProfileTileGradientDefault from "useProfileTileGradient" /* 9516 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroRequire;
 let tmp6;
-const LinearGradientDefault = tmp6(5598);
+const LinearGradientDefault = tmp6(5599);
 function useDominantRGBFromImage(arg0, arg1) {
   let closure_0;
   let closure_2;

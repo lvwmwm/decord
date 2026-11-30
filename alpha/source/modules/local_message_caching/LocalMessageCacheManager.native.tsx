@@ -1,28 +1,28 @@
 // Module ID: 16006
 // Function ID: 16007
 // Name: LocalMessageCacheManager
-// Dependencies: [5, 32, 4986, 502, 4892, 6391, 12223, 1071, 16007, 3, 1088, 510, 2169, 4865, 10098, 8245, 12282, 12231, 2120, 2122, 572, 6782, 8967, 2]
+// Dependencies: [5, 32, 4987, 502, 4893, 6392, 12223, 1071, 16007, 3, 1088, 510, 2170, 4866, 10098, 8246, 12282, 12231, 2121, 2123, 572, 6783, 8967, 2]
 
 // Module 16006 (LocalMessageCacheManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import _modDef2169 from "module_2169" /* 2169 */;
-import DateUtils from "DateUtils" /* 4865 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import DateUtils from "DateUtils" /* 4866 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
 import createMessageDefault from "createMessage" /* 10098 */;
 import UploadActionCreatorsDefault from "UploadActionCreators" /* 12282 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import MessageRecord from "MessageRecord" /* 4986 */;
+import MessageRecord from "MessageRecord" /* 4987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MessageStore from "MessageStore" /* 6391 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
 import SendMessageOptionsStore from "SendMessageOptionsStore" /* 12223 */;
 import Constants from "Constants" /* 1071 */;
 import MutexUtils from "MutexUtils" /* 16007 */;
-import LifecycleManager from "LifecycleManager" /* 2122 */;
+import LifecycleManager from "LifecycleManager" /* 2123 */;
 import size from "module_2" /* 2 */;
 
 let _self, channel, closure_8, set;
@@ -55,8 +55,8 @@ function getAllCachedMessages() {
 }
 function messageTimestampIsInInterval(arg0, arg1) {
   if (null != arg0) {
-    const tmp4 = _modDef2169();
-    const tmp5 = _modDef2169(arg0);
+    const tmp4 = _modDef2170();
+    const tmp5 = _modDef2170(arg0);
     obj = DateUtils;
     return obj.isWithinInterval(tmp4, tmp5, arg1);
   } else {

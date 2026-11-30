@@ -1,16 +1,16 @@
 // Module ID: 20323
 // Function ID: 20324
 // Name: FormRoleColorPicker
-// Dependencies: [19, 1071, 21, 5043, 5257, 18095, 2120, 15312, 16048, 1089, 2]
+// Dependencies: [19, 1071, 21, 5044, 5258, 18095, 2121, 15312, 16048, 1089, 2]
 // Exports: default
 
 // Module 20323 (FormRoleColorPicker)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const DEFAULT_ROLE_COLOR = Constants.DEFAULT_ROLE_COLOR;

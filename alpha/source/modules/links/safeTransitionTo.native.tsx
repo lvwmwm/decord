@@ -1,17 +1,17 @@
-// Module ID: 7604
-// Function ID: 7605
+// Module ID: 7605
+// Function ID: 7606
 // Name: safeTransitionTo
-// Dependencies: [5, 4914, 1071, 5666, 7605, 1098, 7606, 6047, 1112, 10773, 3013, 13758, 5845, 2]
+// Dependencies: [5, 4915, 1071, 5667, 7606, 1098, 7607, 6048, 1112, 10773, 3014, 13758, 5846, 2]
 // Exports: default
 
-// Module 7604 (safeTransitionTo)
+// Module 7605 (safeTransitionTo)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1098 */;
-import LinkUtils from "LinkUtils" /* 5666 */;
-import DiceRollActionCreators from "DiceRollActionCreators" /* 7605 */;
-import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7606 */;
+import LinkUtils from "LinkUtils" /* 5667 */;
+import DiceRollActionCreators from "DiceRollActionCreators" /* 7606 */;
+import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7607 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6;

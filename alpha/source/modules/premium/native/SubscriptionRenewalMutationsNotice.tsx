@@ -1,20 +1,20 @@
 // Module ID: 9358
 // Function ID: 9359
 // Name: SubscriptionRenewalMutationsNotice
-// Dependencies: [19, 17, 2171, 21, 5043, 575, 6868, 1186, 1112, 2174, 2]
+// Dependencies: [19, 17, 2172, 21, 5044, 575, 6869, 1187, 1112, 2175, 2]
 // Exports: default
 
 // Module 9358 (SubscriptionRenewalMutationsNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2171 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
-import LegacyTokens from "LegacyTokens" /* 6868 */;
+import native from "native" /* 1187 */;
+import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2172 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
+import LegacyTokens from "LegacyTokens" /* 6869 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -23,7 +23,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp5;
-const PremiumUtils = tmp5(2174);
+const PremiumUtils = tmp5(2175);
 const View = react_native.View;
 const isNoneSubscription = SubscriptionPlanRecord.isNoneSubscription;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);

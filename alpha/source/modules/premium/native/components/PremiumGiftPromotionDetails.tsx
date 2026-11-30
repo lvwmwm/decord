@@ -1,21 +1,21 @@
 // Module ID: 11166
 // Function ID: 11167
 // Name: PremiumGiftPromotionDetails
-// Dependencies: [19, 17, 5044, 21, 575, 5043, 5634, 504, 5730, 2113, 11167, 2]
+// Dependencies: [19, 17, 5045, 21, 575, 5044, 5635, 504, 5731, 2114, 11167, 2]
 // Exports: PremiumGiftPromotionCollectibleRewardDetails, default
 
 // Module 11166 (PremiumGiftPromotionDetails)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import SKUPreview from "SKUPreview" /* 11167 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -154,7 +154,7 @@ export function PremiumGiftPromotionCollectibleRewardDetails(product) {
       rounded = Math.floor(1.2 * tmp10);
     } else {
       rounded = tmp10;
-      if (memo.item.type === tmp8(2113).CollectiblesItemType.AVATAR_DECORATION) {
+      if (memo.item.type === tmp8(2114).CollectiblesItemType.AVATAR_DECORATION) {
         const _Math = Math;
         rounded = Math.floor(1.5 * tmp10);
       }

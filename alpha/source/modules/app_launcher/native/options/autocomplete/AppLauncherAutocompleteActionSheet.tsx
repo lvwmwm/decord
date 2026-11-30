@@ -1,7 +1,7 @@
 // Module ID: 13146
 // Function ID: 13147
 // Name: AppLauncherAutocompleteActionSheet
-// Dependencies: [32, 19, 17, 8182, 4914, 1071, 7073, 21, 12, 10092, 5043, 575, 563, 5257, 13141, 13142, 1112, 38, 6144, 5836, 5634, 1186, 13143, 2]
+// Dependencies: [32, 19, 17, 8183, 4915, 1071, 7074, 21, 12, 10092, 5044, 575, 563, 5258, 13141, 13142, 1112, 38, 6145, 5837, 5635, 1187, 13143, 2]
 // Exports: default
 
 // Module 13146 (AppLauncherAutocompleteActionSheet)
@@ -10,21 +10,21 @@ import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import merged5 from "merged5" /* 5836 */;
-import TableRow from "TableRow" /* 6144 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7073 */;
+import native from "native" /* 1187 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import merged5 from "merged5" /* 5837 */;
+import TableRow from "TableRow" /* 6145 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7074 */;
 import executeCommandDefault from "executeCommand" /* 10092 */;
 import AssetRegistryDefault from "AssetRegistry" /* 13143 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8182 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8183 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import Fragment from "Fragment" /* 21 */;
 import module_12 from "module_12" /* 12 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c10;

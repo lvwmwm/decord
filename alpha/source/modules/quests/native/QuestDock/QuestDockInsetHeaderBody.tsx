@@ -1,14 +1,14 @@
 // Module ID: 16808
 // Function ID: 16809
 // Name: QuestDockInsetHeaderBody
-// Dependencies: [19, 17, 16695, 21, 575, 5043, 13844, 13843, 16692, 1629, 16770, 16767, 5634, 5641, 1186, 2]
+// Dependencies: [19, 17, 16695, 21, 575, 5044, 13844, 13843, 16692, 1630, 16770, 16767, 5635, 5642, 1187, 2]
 // Exports: QuestDockBodyQuestRewardTile, QuestDockBodyRewardTile
 
 // Module 16808 (QuestDockInsetHeaderBody)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import QuestRewardTileDefault from "QuestRewardTile" /* 13843 */;
 import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 13844 */;
 import QuestDockHooks from "QuestDockHooks" /* 16692 */;
@@ -17,7 +17,7 @@ import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 16770 */;
 import react from "react" /* 19 */;
 import QuestDockConstants from "QuestDockConstants" /* 16695 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -123,14 +123,14 @@ const memoResult = react.memo(function QuestDockInsetHeaderBody(showBonusOrbsGra
   if ("primary" === ctaButtonVariant) {
     const obj14 = { variant: "primary", grow: true, onPress: onCtaPress, loading: ctaLoading, icon: renderCtaIconResult, text: ctaText };
     renderCtaIconResult = undefined;
-    const Button = tmp2(5641).Button;
+    const Button = tmp2(5642).Button;
     if (renderCtaIcon != null) {
       renderCtaIconResult = renderCtaIcon();
     }
     tmp8Result4 = tmp8(Button, obj14);
   } else {
     const obj15 = { style: tmp.questDockCta, onPress: onCtaPress, loading: ctaLoading, renderIcon: renderCtaIcon, text: ctaText, shineDisabled: !isQuestDockExpanded };
-    tmp8Result4 = tmp8(tmp2(1186).ShinyButton, obj15);
+    tmp8Result4 = tmp8(tmp2(1187).ShinyButton, obj15);
   }
   items7[1] = tmp8Result4;
   items6[1] = metroRequire(View, obj13);

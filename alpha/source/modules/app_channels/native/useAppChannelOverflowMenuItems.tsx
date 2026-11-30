@@ -1,15 +1,15 @@
 // Module ID: 14076
 // Function ID: 14077
 // Name: useAppChannelOverflowMenuItems
-// Dependencies: [19, 6937, 5687, 14072, 7603, 14077, 14078, 14079, 11517, 14080, 6133, 14083, 1112, 14085, 10315, 4245, 10080, 5747, 9792, 2]
+// Dependencies: [19, 6938, 5688, 14072, 7604, 14077, 14078, 14079, 11517, 14080, 6134, 14083, 1112, 14085, 10315, 4246, 10080, 5748, 9792, 2]
 // Exports: default
 
 // Module 14076 (useAppChannelOverflowMenuItems)
 import intl6 from "intl" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5747 */;
-import FramesConstants from "FramesConstants" /* 6937 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5748 */;
+import FramesConstants from "FramesConstants" /* 6938 */;
 import FlagIcon from "FlagIcon" /* 9792 */;
 import ShieldIcon from "ShieldIcon" /* 10080 */;
 import DoorExitIcon from "DoorExitIcon" /* 10315 */;
@@ -145,7 +145,7 @@ export default function useAppChannelOverflowMenuItems(channel) {
       const items1 = [];
       if (null != devicePermissions) {
         const push2 = items1.push;
-        const obj3 = { label: intl2.string(_modDef4245.wum6n2), IconComponent: ShieldIcon.ShieldIcon, action: tmp10 };
+        const obj3 = { label: intl2.string(_modDef4246.wum6n2), IconComponent: ShieldIcon.ShieldIcon, action: tmp10 };
         intl2 = intl6.intl;
         push2(obj3);
       }

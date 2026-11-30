@@ -1,25 +1,25 @@
 // Module ID: 18216
 // Function ID: 18217
 // Name: useVoicePanelVideoToggle
-// Dependencies: [19, 10024, 4892, 4914, 2132, 4975, 5855, 21, 504, 6823, 14091, 6048, 14094, 1112, 18217, 8637, 10046, 2]
+// Dependencies: [19, 10024, 4893, 4915, 2133, 4976, 5856, 21, 504, 6824, 14091, 6049, 14094, 1112, 18217, 8638, 10046, 2]
 // Exports: default
 
 // Module 18216 (useVoicePanelVideoToggle)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
-import Constants from "Constants" /* 5855 */;
-import useAlertStore from "useAlertStore" /* 6048 */;
-import StreamPermissionUtils from "StreamPermissionUtils" /* 6823 */;
-import CallsUtils from "CallsUtils" /* 8637 */;
+import Constants from "Constants" /* 5856 */;
+import useAlertStore from "useAlertStore" /* 6049 */;
+import StreamPermissionUtils from "StreamPermissionUtils" /* 6824 */;
+import CallsUtils from "CallsUtils" /* 8638 */;
 import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 10046 */;
 import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 14094 */;
 import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 18217 */;
 import react from "react" /* 19 */;
 import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10024 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

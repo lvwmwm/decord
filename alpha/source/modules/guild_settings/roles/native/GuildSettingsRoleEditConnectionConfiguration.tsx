@@ -1,7 +1,7 @@
 // Module ID: 20143
 // Function ID: 20144
 // Name: GuildSettingsRoleEditConnectionConfiguration
-// Dependencies: [32, 19, 17, 1071, 6371, 21, 5043, 575, 5252, 12053, 1186, 1413, 5050, 6144, 1112, 6152, 7247, 7549, 20144, 1379, 5634, 6178, 6140, 2]
+// Dependencies: [32, 19, 17, 1071, 6372, 21, 5044, 575, 5253, 12053, 1187, 1414, 5051, 6145, 1112, 6153, 7248, 7550, 20144, 1380, 5635, 6179, 6141, 2]
 // Exports: default
 
 // Module 20143 (GuildSettingsRoleEditConnectionConfiguration)
@@ -9,21 +9,21 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import AvatarUtils from "AvatarUtils" /* 1413 */;
-import shared from "shared" /* 5050 */;
-import useThemeDefault from "useTheme" /* 5252 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import TableRowGroup3 from "TableRowGroup" /* 6140 */;
-import PlatformsDefault from "Platforms" /* 6178 */;
-import XSmallIcon from "XSmallIcon" /* 7247 */;
+import native from "native" /* 1187 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import shared from "shared" /* 5051 */;
+import useThemeDefault from "useTheme" /* 5253 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import TableRowGroup3 from "TableRowGroup" /* 6141 */;
+import PlatformsDefault from "Platforms" /* 6179 */;
+import XSmallIcon from "XSmallIcon" /* 7248 */;
 import useGetOrFetchApplicationBatched2 from "useGetOrFetchApplicationBatched" /* 12053 */;
 import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 20144 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 6371 */;
+import Constants from "Constants" /* 6372 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, map;
@@ -78,7 +78,7 @@ function Header(arg0) {
   }
   if (null != application2) {
     const obj = { size: native.AvatarSizes.XSMALL, user: bot, guildId: "t" };
-    const Avatar2 = tmp3(1186).Avatar;
+    const Avatar2 = tmp3(1187).Avatar;
     bot = undefined;
     const tmp16 = authStore2;
     if (integration != null) {
@@ -100,7 +100,7 @@ function Header(arg0) {
       let tmp13;
       if (null != bot1) {
         const obj2 = { size: native.AvatarSizes.XSMALL, user: getOrFetchApplicationBatched.bot, guildId: "t" };
-        const Avatar = tmp3(1186).Avatar;
+        const Avatar = tmp3(1187).Avatar;
         tmp13 = authStore2(Avatar, obj2);
       }
       let name1;
@@ -111,7 +111,7 @@ function Header(arg0) {
       tmp9Result = tmp13;
     }
   } else if (null != platform) {
-    const Icon = tmp3(1186).Icon;
+    const Icon = tmp3(1187).Icon;
     const makeSource = AvatarUtils.makeSource;
     AvatarUtils;
     const icon = platform.icon;
@@ -120,7 +120,7 @@ function Header(arg0) {
     tmp9Result = authStore2(Icon, obj3);
   }
   const obj4 = { icon: tmp9Result, label: format(Nj0a3j, { platformName: name2 }), trailing: authStore2(PressableOpacity, obj5) };
-  const TableRow = tmp3(6144).TableRow;
+  const TableRow = tmp3(6145).TableRow;
   const intl = tmp3(1112).intl;
   format = intl.format;
   name2 = undefined;
@@ -132,7 +132,7 @@ function Header(arg0) {
     name2 = name;
   }
   obj5 = { "aria-label": intl2.string(intl3.t.N86XcP), onPress: onRemove, disabled: locked, children: authStore2(XSmallIcon.XSmallIcon, {}) };
-  PressableOpacity = tmp3(6152).PressableOpacity;
+  PressableOpacity = tmp3(6153).PressableOpacity;
   intl2 = tmp3(1112).intl;
   return authStore2(TableRow, obj4);
 }
@@ -181,7 +181,7 @@ function BooleanConfigRule(metadataField) {
     }
   };
   value = undefined;
-  const TableSwitchRow = metadataField(7549).TableSwitchRow;
+  const TableSwitchRow = metadataField(7550).TableSwitchRow;
   const tmp2 = closure_12;
   if (existingPendingConfiguration != null) {
     value = existingPendingConfiguration.configuration.value;
@@ -269,7 +269,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
   }
   closure_11 = tmp15;
   if (undefined !== fieldTextHook) {
-    const tmp2Result2 = tmp2(1379);
+    const tmp2Result2 = tmp2(1380);
     closure_13 = tmp2Result2.isIOS() ? tmp.numericalInputContainerIOSInline : tmp.numericalInputContainerAndroidInline;
     const intl = tmp2(1112).intl;
     let obj2 = {
@@ -310,7 +310,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
     let items = [tmp.appNumericalInput, ];
     let numericalInputDisabled = tmp15;
     const obj4 = { style: tmp.appNumericalInputContainer, children: items1 };
-    let TextInput = tmp2(1186).TextInput;
+    let TextInput = tmp2(1187).TextInput;
     const tmp19 = closure_13;
     if (locked || null == configuration) {
       numericalInputDisabled = tmp.numericalInputDisabled;
@@ -320,7 +320,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
     items[1] = numericalInputDisabled;
     items1 = [onInputValueChange(closure_5, obj5, "_numericalInputContainer"), ];
     const obj7 = { variant: "body-md/semibold", style: tmp.appNumericalInputText, children: fieldText };
-    items1[1] = onInputValueChange(tmp2(5634).Text, obj7);
+    items1[1] = onInputValueChange(tmp2(5635).Text, obj7);
     tmp19Result = tmp19(tmp20, obj4);
   }
   const obj8 = {
@@ -358,7 +358,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
       tmp10(tmp3, num);
     }
   };
-  return onInputValueChange(tmp2(7549).TableSwitchRow, obj8, metadataField);
+  return onInputValueChange(tmp2(7550).TableSwitchRow, obj8, metadataField);
 }
 function BlueskyMetadataRules(arg0) {
   let configMetadataMap;

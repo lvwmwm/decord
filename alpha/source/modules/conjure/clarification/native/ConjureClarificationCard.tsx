@@ -1,7 +1,7 @@
 // Module ID: 18828
 // Function ID: 18829
 // Name: ConjureClarificationCard
-// Dependencies: [32, 19, 17, 21, 5043, 575, 1112, 4245, 18829, 18830, 18831, 18658, 7274, 18525, 5634, 7944, 7247, 18832, 6140, 7181, 6145, 18835, 18838, 5641, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 575, 1112, 4246, 18829, 18830, 18831, 18658, 7275, 18525, 5635, 7945, 7248, 18832, 6141, 7182, 6146, 18835, 18838, 5642, 2]
 // Exports: default
 
 // Module 18828 (ConjureClarificationCard)
@@ -12,7 +12,7 @@ import ConjureImageOptions from "ConjureImageOptions" /* 18830 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -78,7 +78,7 @@ export default function ConjureClarificationCard(projectId) {
   let tmp69;
   let tmp70;
   let tmp8;
-  const f116546 = () => {
+  const f116558 = () => {
     const questions = clarification.questions;
     return Object.fromEntries(questions.flatMap((default_entities) => {
       let items2;
@@ -121,8 +121,8 @@ export default function ConjureClarificationCard(projectId) {
   [tmp6, c7] = tmp5;
   let tmp7 = _slicedToArray(react.useState({}), 2);
   [tmp8, c8] = tmp7;
-  [tmp10, c9] = _slicedToArray(react.useState(f116546), 2);
-  const tmp9 = _slicedToArray(react.useState(f116546), 2);
+  [tmp10, c9] = _slicedToArray(react.useState(f116558), 2);
+  const tmp9 = _slicedToArray(react.useState(f116558), 2);
   [first1, closure_10] = react.useState({});
   const tmp15 = clarification(onSubmit[8])(projectId, clarification, tmp10);
   const builds = tmp15.builds;

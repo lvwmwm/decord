@@ -1,17 +1,17 @@
 // Module ID: 10541
 // Function ID: 10542
 // Name: ChannelCallSingleController
-// Dependencies: [19, 6813, 502, 1071, 5693, 21, 1256, 6013, 504, 10542, 10544, 10545, 2]
+// Dependencies: [19, 6814, 502, 1071, 5694, 21, 1257, 6014, 504, 10542, 10544, 10545, 2]
 // Exports: ChannelCallSingleController
 
 // Module 10541 (ChannelCallSingleController)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import CallConstants from "CallConstants" /* 5693 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6013 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import CallConstants from "CallConstants" /* 5694 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

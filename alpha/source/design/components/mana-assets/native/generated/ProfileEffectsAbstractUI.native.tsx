@@ -1,12 +1,12 @@
 // Module ID: 9649
 // Function ID: 9650
 // Name: ProfileEffectsAbstractUI
-// Dependencies: [19, 21, 9650, 9651, 9652, 7261, 5730, 2]
+// Dependencies: [19, 21, 9650, 9651, 9652, 7262, 5731, 2]
 // Exports: ProfileEffectsAbstractUI
 
 // Module 9649 (ProfileEffectsAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef9650 from "module_9650" /* 9650 */;
 import _modDef9651 from "module_9651" /* 9651 */;
 import _modDef9652 from "module_9652" /* 9652 */;

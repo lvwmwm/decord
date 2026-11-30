@@ -1,17 +1,17 @@
 // Module ID: 11997
 // Function ID: 11998
 // Name: useSocialLayerStorefrontEmbedData
-// Dependencies: [32, 5, 19, 6360, 7590, 11998, 5765, 5786, 12000, 12001, 504, 1255, 558, 6971, 12002, 11999, 2]
+// Dependencies: [32, 5, 19, 6361, 7591, 11998, 5766, 5787, 12000, 12001, 504, 1256, 558, 6972, 12002, 11999, 2]
 // Exports: collectSocialLayerStorefrontEmbedLinks, shouldRefreshSocialLayerStorefrontEmbed, useSocialLayerStorefrontEmbedData
 
 // Module 11997 (useSocialLayerStorefrontEmbedData)
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import CodedLink from "CodedLink" /* 5765 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import CodedLink from "CodedLink" /* 5766 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import SKUStore from "SKUStore" /* 6360 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7590 */;
+import SKUStore from "SKUStore" /* 6361 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7591 */;
 import SocialLayerStorefrontEmbedStore from "SocialLayerStorefrontEmbedStore" /* 11998 */;
 import size from "module_2" /* 2 */;
 
@@ -255,11 +255,11 @@ export function useSocialLayerStorefrontEmbedData(stateFromStores) {
   const items7 = [tmp14];
   const tmp9Result = tmp9(tmp10[10]);
   const stateFromStoresArray = tmp9Result.useStateFromStoresArray(items6, () => {
-    const f128872 = (applicationId) => applicationId.applicationId;
+    const f128886 = (applicationId) => applicationId.applicationId;
     const mapped = closure_7.map((item) => stateFromStoresObject1.get(item));
     const found = mapped.filter(GlobalUtils.isNotNullish);
-    const items = [...new Set(found.map(f128872))];
-    new Set(found.map(f128872));
+    const items = [...new Set(found.map(f128886))];
+    new Set(found.map(f128886));
     return items;
   }, items7);
   const items8 = [stateFromStoresArray, stateFromStoresObject, stateFromStoresObject1];

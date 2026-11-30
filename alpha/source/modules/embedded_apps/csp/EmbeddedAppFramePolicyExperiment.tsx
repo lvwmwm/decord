@@ -1,11 +1,11 @@
-// Module ID: 7682
-// Function ID: 7683
+// Module ID: 7683
+// Function ID: 7684
 // Name: EmbeddedAppFramePolicyExperiment
-// Dependencies: [1451, 2]
+// Dependencies: [1452, 2]
 // Exports: getIsEmbeddedAppFramePolicyEnabled, useIsEmbeddedAppFramePolicyEnabled
 
-// Module 7682 (EmbeddedAppFramePolicyExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+// Module 7683 (EmbeddedAppFramePolicyExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

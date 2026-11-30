@@ -1,7 +1,7 @@
 // Module ID: 19229
 // Function ID: 19230
 // Name: PinsScreen
-// Dependencies: [19, 17, 4892, 9020, 21, 5043, 575, 1504, 504, 13255, 19070, 2]
+// Dependencies: [19, 17, 4893, 9020, 21, 5044, 575, 1505, 504, 13255, 19070, 2]
 
 // Module 19229 (PinsScreen)
 import react_native from "react-native" /* 17 */;
@@ -9,8 +9,8 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import SearchConstants from "SearchConstants" /* 9020 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import createStyles from "createStyles" /* 5043 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -22,7 +22,7 @@ obj2 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 let closure_7 = createStyles.createStyles(obj);
 const memoResult = react.memo(function PinsScreen() {
   let channelId;
-  const obj = channelId(1504);
+  const obj = channelId(1505);
   channelId = obj.useRoute().params.channelId;
   const items = [ChannelStore];
   const obj2 = channelId(504);

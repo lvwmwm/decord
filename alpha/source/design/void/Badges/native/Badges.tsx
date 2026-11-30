@@ -1,7 +1,7 @@
 // Module ID: 15623
 // Function ID: 15624
 // Name: Badges/Badges
-// Dependencies: [19, 17, 21, 5043, 575, 5634, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 5635, 2]
 // Exports: TextBadge
 
 // Module 15623 (Badges/Badges)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

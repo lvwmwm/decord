@@ -1,17 +1,17 @@
 // Module ID: 9869
 // Function ID: 9870
 // Name: openBadgeDirectoryScreen
-// Dependencies: [1379, 7309, 6130, 9870, 2120, 2]
+// Dependencies: [1380, 7310, 6131, 9870, 2121, 2]
 // Exports: closeBadgeDirectoryScreen, isBadgeDirectoryIOSPageSheet, openBadgeDirectoryScreen
 
 // Module 9869 (openBadgeDirectoryScreen)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const useIsWindowLarge = tmp(7309);
+const useIsWindowLarge = tmp(7310);
 let c3 = "badge-directory";
 const result = size.fileFinishedImporting("modules/badges/native/openBadgeDirectoryScreen.tsx");
 

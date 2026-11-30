@@ -1,20 +1,20 @@
 // Module ID: 18869
 // Function ID: 18870
 // Name: ConjureHomeLanding
-// Dependencies: [5, 32, 19, 17, 7659, 7693, 21, 575, 5043, 18870, 1501, 1629, 18462, 1654, 18883, 18575, 18866, 18884, 18885, 18834, 7667, 1502, 18467, 1112, 4245, 7671, 5725, 18887, 6159, 5634, 18888, 18864, 18890, 2]
+// Dependencies: [5, 32, 19, 17, 7660, 7694, 21, 575, 5044, 18870, 1502, 1630, 18462, 1655, 18883, 18575, 18866, 18884, 18885, 18834, 7668, 1503, 18467, 1112, 4246, 7672, 5726, 18887, 6160, 5635, 18888, 18864, 18890, 2]
 // Exports: default
 
 // Module 18869 (ConjureHomeLanding)
 import nativeDefault from "native" /* 575 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7693 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7694 */;
 import ConjureHomeCarousel from "ConjureHomeCarousel" /* 18870 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConjureChatStore from "ConjureChatStore" /* 7659 */;
+import ConjureChatStore from "ConjureChatStore" /* 7660 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let _require, closure_0, closure_4, navigation;
@@ -180,12 +180,12 @@ export default function ConjureHomeLanding(focusRequest) {
     function whenFirstPromptShown(value) {
       closure_0 = value;
       const promise = new Promise((fn) => {
-        const f143618 = (role) => "user" === role.role;
+        const f143633 = (role) => "user" === role.role;
         closure_0 = fn;
         function check() {
           const messages = ref.getMessages(closure_0);
           const obj = ref;
-          if (messages.some(f143618)) {
+          if (messages.some(f143633)) {
             obj.removeChangeListener(check);
             const _clearTimeout = clearTimeout;
             clearTimeout(timerId);
@@ -200,7 +200,7 @@ export default function ConjureHomeLanding(focusRequest) {
         let obj = closure_1_8;
         closure_1_8.addChangeListener(check);
         let messages = closure_1_8.getMessages(closure_0);
-        if (messages.some(f143618)) {
+        if (messages.some(f143633)) {
           obj.removeChangeListener(check);
           let _clearTimeout = clearTimeout;
           clearTimeout(timerId);

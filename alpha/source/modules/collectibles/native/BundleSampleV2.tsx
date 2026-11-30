@@ -1,15 +1,15 @@
 // Module ID: 9467
 // Function ID: 9468
 // Name: BundleSampleV2
-// Dependencies: [19, 17, 9468, 21, 5730, 5043, 575, 38, 2113, 2110, 9469, 9418, 9479, 1186, 2]
+// Dependencies: [19, 17, 9468, 21, 5731, 5044, 575, 38, 2114, 2111, 9469, 9418, 9479, 1187, 2]
 // Exports: default
 
 // Module 9467 (BundleSampleV2)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import utils from "utils" /* 2110 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import utils from "utils" /* 2111 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9418 */;
 import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 9468 */;
 import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 9469 */;
@@ -17,7 +17,7 @@ import NameplateDummyUserPreview2 from "NameplateDummyUserPreview" /* 9479 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -161,9 +161,9 @@ function BundleSampleV2Composed(arg0) {
     obj8 = { width: BUNDLE_PREVIEW_CONFIG[size].nameplatePreviewWidth, avatarSize: XSMALL_20, nameplate: nameplateData };
     NameplateDummyUserPreview = NameplateDummyUserPreview2.NameplateDummyUserPreview;
     if ("large" === size) {
-      XSMALL_20 = tmp22(1186).AvatarSizes.NORMAL;
+      XSMALL_20 = tmp22(1187).AvatarSizes.NORMAL;
     } else {
-      XSMALL_20 = tmp22(1186).AvatarSizes.XSMALL_20;
+      XSMALL_20 = tmp22(1187).AvatarSizes.XSMALL_20;
     }
     tmp21Result = tmp21(tmp11, obj7);
   }

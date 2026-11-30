@@ -1,13 +1,13 @@
 // Module ID: 8776
 // Function ID: 8777
 // Name: BattlenetNeutralIcon
-// Dependencies: [19, 21, 575, 5729, 8777, 2]
+// Dependencies: [19, 21, 575, 5730, 8777, 2]
 // Exports: BattlenetNeutralIcon
 
 // Module 8776 (BattlenetNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5729 */;
+import BaseIconImage2 from "BaseIconImage" /* 5730 */;
 import AssetRegistry from "AssetRegistry" /* 8777 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

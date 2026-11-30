@@ -1,7 +1,7 @@
 // Module ID: 14240
 // Function ID: 14241
 // Name: getGameProfileWebsiteData
-// Dependencies: [19, 21, 8765, 8547, 8755, 1112, 14241, 13320, 13318, 13316, 14243, 14245, 14247, 14249, 14251, 7929, 14178, 8774, 2]
+// Dependencies: [19, 21, 8765, 8548, 8755, 1112, 14241, 13320, 13318, 13316, 14243, 14245, 14247, 14249, 14251, 7930, 14178, 8774, 2]
 // Exports: default
 
 // Module 14240 (getGameProfileWebsiteData)

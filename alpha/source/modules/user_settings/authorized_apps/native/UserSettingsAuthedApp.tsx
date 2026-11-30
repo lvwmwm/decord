@@ -1,38 +1,38 @@
 // Module ID: 16466
 // Function ID: 16467
 // Name: UserSettingsAuthedApp
-// Dependencies: [19, 17, 4891, 6389, 4892, 4985, 6167, 2189, 1071, 11411, 11853, 21, 5043, 575, 5747, 5634, 1501, 1502, 1112, 7517, 10002, 7737, 504, 13603, 1413, 6048, 13601, 5257, 11854, 2120, 1264, 7850, 7845, 7347, 7351, 7812, 5220, 7476, 7471, 11, 13028, 13120, 6140, 7549, 2324, 6144, 2]
+// Dependencies: [19, 17, 4892, 6390, 4893, 4986, 6168, 2190, 1071, 11411, 11853, 21, 5044, 575, 5748, 5635, 1502, 1503, 1112, 7518, 10002, 7738, 504, 13603, 1414, 6049, 13601, 5258, 11854, 2121, 1265, 7851, 7846, 7348, 7352, 7813, 5221, 7477, 7472, 11, 13028, 13120, 6141, 7550, 2325, 6145, 2]
 // Exports: default, handleDeleteApp
 
 // Module 16466 (UserSettingsAuthedApp)
 import nativeDefault from "native" /* 575 */;
 import intl14 from "intl" /* 1112 */;
-import Link from "Link" /* 1502 */;
-import RootNavigationRef from "RootNavigationRef" /* 5220 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import CircleInformationIcon2 from "CircleInformationIcon" /* 5747 */;
-import useAlertStore from "useAlertStore" /* 6048 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7347 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7351 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7471 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7476 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7517 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7812 */;
+import Link from "Link" /* 1503 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import CircleInformationIcon2 from "CircleInformationIcon" /* 5748 */;
+import useAlertStore from "useAlertStore" /* 6049 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7348 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7352 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7472 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7477 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7518 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7813 */;
 import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10002 */;
 import ChannelDetailsConstants from "ChannelDetailsConstants" /* 11411 */;
 import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11853 */;
 import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 13601 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 6389 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 6390 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let navigation;
@@ -61,7 +61,7 @@ function AuthorizedAppTwoWay(application) {
   let obj3;
   navigation = undefined;
   application = application.application;
-  const obj = navigation(1501);
+  const obj = navigation(1502);
   navigation = obj.useNavigation();
   const items = [navigation];
   const obj2 = { text: intl.format(navigation(1112).t.jUhnwb, obj3) };

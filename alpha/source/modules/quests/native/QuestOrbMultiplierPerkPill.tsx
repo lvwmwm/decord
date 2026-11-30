@@ -1,24 +1,24 @@
 // Module ID: 16771
 // Function ID: 16772
 // Name: QuestOrbMultiplierPerkPill
-// Dependencies: [19, 17, 1071, 21, 5043, 575, 5252, 5065, 5607, 5040, 9894, 9913, 1112, 9638, 5634, 6152, 16772, 5598, 2]
+// Dependencies: [19, 17, 1071, 21, 5044, 575, 5253, 5066, 5608, 5041, 9894, 9913, 1112, 9638, 5635, 6153, 16772, 5599, 2]
 // Exports: QuestOrbMultiplierPerkPill
 
 // Module 16771 (QuestOrbMultiplierPerkPill)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ColorUtils from "ColorUtils" /* 5040 */;
-import themes from "themes" /* 5065 */;
-import useTheme from "useTheme" /* 5252 */;
-import useToken from "useToken" /* 5607 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
+import themes from "themes" /* 5066 */;
+import useTheme from "useTheme" /* 5253 */;
+import useToken from "useToken" /* 5608 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import hooks_QuestHooks from "hooks/QuestHooks" /* 9894 */;
 import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9913 */;
 import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 16772 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -127,10 +127,10 @@ export function QuestOrbMultiplierPerkPill(questId) {
     const obj17 = { backgroundColor: tmp14 };
     items3[1] = obj17;
     const tmp16Result = closure_8(tmp17, obj13);
-    const PressableOpacity = tmp2(6152).PressableOpacity;
+    const PressableOpacity = tmp2(6153).PressableOpacity;
     if (!tmp13) {
       const obj18 = { style: tmp.fullGradient, colors: items, start, end };
-      tmp21Result = tmp21(tmp6(5598), obj18);
+      tmp21Result = tmp21(tmp6(5599), obj18);
     }
     items4 = [tmp21Result, ];
     const obj19 = { style: tmp.fullGradientContent, children: tmp16Result };

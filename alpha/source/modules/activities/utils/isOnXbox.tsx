@@ -1,12 +1,12 @@
 // Module ID: 14908
 // Function ID: 14909
 // Name: isOnXbox
-// Dependencies: [2145, 7768, 2]
+// Dependencies: [2146, 7769, 2]
 // Exports: default
 
 // Module 14908 (isOnXbox)
-import Constants from "Constants" /* 2145 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7768 */;
+import Constants from "Constants" /* 2146 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7769 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = Constants.XBOX_ACTIVITY_APPLICATION_ID;

@@ -1,11 +1,11 @@
 // Module ID: 12959
 // Function ID: 12960
 // Name: PrivateChannelRecipientActionCreators
-// Dependencies: [1071, 1285, 2]
+// Dependencies: [1071, 1286, 2]
 
 // Module 12959 (PrivateChannelRecipientActionCreators)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1285 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

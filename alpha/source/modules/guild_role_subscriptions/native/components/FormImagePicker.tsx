@@ -1,19 +1,19 @@
 // Module ID: 20288
 // Function ID: 20289
 // Name: FormImagePicker
-// Dependencies: [5, 19, 17, 21, 5043, 575, 8137, 1448, 12548, 1112, 5730, 18507, 9625, 5634, 5641, 2]
+// Dependencies: [5, 19, 17, 21, 5044, 575, 8138, 1449, 12548, 1112, 5731, 18507, 9625, 5635, 5642, 2]
 // Exports: default
 
 // Module 20288 (FormImagePicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1448 */;
-import utils_UploadUtilsDefault from "utils/UploadUtils" /* 8137 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
+import utils_UploadUtilsDefault from "utils/UploadUtils" /* 8138 */;
 import TouchableHitBoxDefault from "TouchableHitBox" /* 12548 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_2;
@@ -26,7 +26,7 @@ let obj4;
 let obj5;
 let size;
 let tmp6;
-const FastImageDefault = tmp6(5730);
+const FastImageDefault = tmp6(5731);
 function pickImage() {
   return obj(...arguments);
 }
@@ -227,7 +227,7 @@ export default function FormImagePicker(imageUploadSize) {
   items = [, ];
   obj = { style: tmp2.imageSelectionRow, children: items1 };
   const obj3 = { style: tmp2.imageDescription, variant: "body-sm/medium", color: "text-default", children: description };
-  items[0] = closure_6(tmp6(5634).Text, obj3);
+  items[0] = closure_6(tmp6(5635).Text, obj3);
   const obj4 = {
     text: stringResult,
     variant: "secondary",
@@ -237,7 +237,7 @@ export default function FormImagePicker(imageUploadSize) {
     size: "md",
     disabled
   };
-  items[1] = closure_6(tmp6(5641).Button, obj4);
+  items[1] = closure_6(tmp6(5642).Button, obj4);
   items1 = [closure_7(View, obj2), ];
   const obj5 = { disabled, imageUploadSize, image, setImage };
   const merged1 = Object.assign(merged);

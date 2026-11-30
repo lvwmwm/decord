@@ -1,11 +1,11 @@
 // Module ID: 9804
 // Function ID: 9805
 // Name: UserProfileMobileSavePromptExperiment
-// Dependencies: [1451, 2]
+// Dependencies: [1452, 2]
 // Exports: getIsUserProfileMobileSavePromptEnabled
 
 // Module 9804 (UserProfileMobileSavePromptExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

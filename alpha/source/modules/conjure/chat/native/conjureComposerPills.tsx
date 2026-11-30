@@ -1,18 +1,18 @@
 // Module ID: 18865
 // Function ID: 18866
 // Name: conjureComposerPills
-// Dependencies: [32, 17, 1387, 18539, 10664, 5099, 18709, 1112, 4245, 12443, 2]
+// Dependencies: [32, 17, 1388, 18539, 10664, 5100, 18709, 1112, 4246, 12443, 2]
 // Exports: conjureFilePillIcon, conjurePillNodes, conjurePillText, conjureUserPillLabel, decodeConjurePills, encodeConjurePills
 
 // Module 18865 (conjureComposerPills)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import UserUtils from "UserUtils" /* 5099 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import UserUtils from "UserUtils" /* 5100 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10664 */;
 import ChatInputParser from "ChatInputParser" /* 12443 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 18539 */;
 import size from "module_2" /* 2 */;
 
@@ -87,7 +87,7 @@ export function decodeConjurePills(draft) {
         }
         if (combined == null) {
           const intl = intl2.intl;
-          combined = intl.string(_modDef4245.ff9Q4C);
+          combined = intl.string(_modDef4246.ff9Q4C);
         }
       }
       const combined1 = "\u2060" + combined;

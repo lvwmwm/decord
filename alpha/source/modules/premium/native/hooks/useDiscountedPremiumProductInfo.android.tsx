@@ -1,7 +1,7 @@
 // Module ID: 9258
 // Function ID: 9259
 // Name: useDiscountedPremiumProductInfo
-// Dependencies: [19, 1082, 9259, 9114, 6325, 2]
+// Dependencies: [19, 1082, 9259, 9114, 6326, 2]
 // Exports: useDiscountedPremiumProductInfo
 
 // Module 9258 (useDiscountedPremiumProductInfo)
@@ -54,7 +54,7 @@ export function useDiscountedPremiumProductInfo(premiumDiscountOffer, items3) {
                 if (null != found.pricingPhases) {
                   if (found.pricingPhases.length > 0) {
                     const result = found.pricingPhases[0].price / 100;
-                    const tmp6Result = tmp6(6325);
+                    const tmp6Result = tmp6(6326);
                     return tmp6Result.formatPrice(result, USD, { convertToMajorUnits: false });
                   }
                 }

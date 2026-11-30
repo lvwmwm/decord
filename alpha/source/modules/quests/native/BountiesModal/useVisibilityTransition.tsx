@@ -1,13 +1,13 @@
 // Module ID: 16536
 // Function ID: 16537
 // Name: useVisibilityTransition
-// Dependencies: [32, 19, 1654, 5253, 1707, 2]
+// Dependencies: [32, 19, 1655, 5254, 1708, 2]
 // Exports: useVisibilityTransition
 
 // Module 16536 (useVisibilityTransition)
-import _mod1654 from "module_1654" /* 1654 */;
-import _mod1707 from "module_1707" /* 1707 */;
-import timing_timing from "timing/timing" /* 5253 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import timing_timing from "timing/timing" /* 5254 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -50,15 +50,15 @@ export function useVisibilityTransition(visible) {
     num = 1;
   }
   let items = [closure_5, , , , , , , , ];
-  const useAnimatedStyle = _mod1654.useAnimatedStyle;
-  _mod1654;
+  const useAnimatedStyle = _mod1655.useAnimatedStyle;
+  _mod1655;
   items[1] = timing_timing.withTiming;
   items[2] = num;
   items[3] = visible;
   items[4] = entranceTiming;
   items[5] = exitTiming;
   items[6] = closure_4;
-  items[7] = _mod1707.scheduleOnRN;
+  items[7] = _mod1708.scheduleOnRN;
   items[8] = callback;
   let c0;
   let c1;

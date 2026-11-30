@@ -1,14 +1,14 @@
 // Module ID: 13891
 // Function ID: 13892
 // Name: useReferralIncentiveEligibility
-// Dependencies: [2179, 9371, 13888, 504, 2]
+// Dependencies: [2180, 9371, 13888, 504, 2]
 // Exports: useReferralIncentiveEligibility
 
 // Module 13891 (useReferralIncentiveEligibility)
 import get_initialized from "get initialized" /* 504 */;
 import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferralProgram" /* 9371 */;
 import PremiumReferralIncentivesExperiment from "PremiumReferralIncentivesExperiment" /* 13888 */;
-import SubscriptionStore from "SubscriptionStore" /* 2179 */;
+import SubscriptionStore from "SubscriptionStore" /* 2180 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/referral_program/hooks/useReferralIncentiveEligibility.tsx");

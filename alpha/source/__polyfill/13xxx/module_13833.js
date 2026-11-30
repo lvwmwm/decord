@@ -1,6 +1,6 @@
 // Module ID: 13833
 // Function ID: 13834
-// Dependencies: [109, 41, 42, 93, 95, 98, 19, 17, 21, 5087, 5084]
+// Dependencies: [109, 41, 42, 93, 95, 98, 19, 17, 21, 5088, 5085]
 
 // Module 13833
 import react_native from "react-native" /* 17 */;
@@ -12,13 +12,13 @@ import hasOwnProperty from "_possibleConstructorReturn" /* 93 */;
 import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
 import _inherits from "_inherits" /* 98 */;
 import react from "react" /* 19 */;
-import module_5084_mod from "module_5084" /* 5084 */;
+import module_5085_mod from "module_5085" /* 5085 */;
 
 const require = globalThis.__r;
 let _require;
 
 let items1;
-let module_5084;
+let module_5085;
 let oneOfType;
 function _isNativeReflectConstruct() {
   try {
@@ -98,10 +98,10 @@ const entry = {
 let items = [entry];
 const importDefaultResultResult = _createClass(Link, items);
 importDefaultResultResult.defaultProps = { component: TouchableHighlight, replace: false };
-let obj = { onPress: module_5084.func, component: module_5084.elementType, replace: module_5084.bool, to: oneOfType(items1) };
-module_5084 = module_5084_mod;
-oneOfType = module_5084.oneOfType;
-items1 = [module_5084.string, module_5084.object];
+let obj = { onPress: module_5085.func, component: module_5085.elementType, replace: module_5085.bool, to: oneOfType(items1) };
+module_5085 = module_5085_mod;
+oneOfType = module_5085.oneOfType;
+items1 = [module_5085.string, module_5085.object];
 importDefaultResultResult.propTypes = obj;
 
 export default importDefaultResultResult;

@@ -1,7 +1,7 @@
 // Module ID: 13821
 // Function ID: 13822
 // Name: ChannelNavbar
-// Dependencies: [19, 17, 5849, 4896, 4892, 4914, 6014, 4985, 1387, 1071, 4899, 4889, 21, 5043, 6822, 575, 504, 1112, 7096, 5659, 11365, 13822, 13823, 1186, 13824, 13825, 5730, 13826, 9586, 6152, 5634, 5099, 9524, 12548, 5075, 4876, 11077, 13827, 2]
+// Dependencies: [19, 17, 5850, 4897, 4893, 4915, 6015, 4986, 1388, 1071, 4900, 4890, 21, 5044, 6823, 575, 504, 1112, 7097, 5660, 11365, 13822, 13823, 1187, 13824, 13825, 5731, 13826, 9586, 6153, 5635, 5100, 9524, 12548, 5076, 4877, 11077, 13827, 2]
 // Exports: ChannelButtons, ChannelTitleWithoutRoute
 
 // Module 13821 (ChannelNavbar)
@@ -9,30 +9,30 @@ import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
-import ChannelConstants from "ChannelConstants" /* 4899 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5075 */;
-import UserUtilsDefault from "UserUtils" /* 5099 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useChannelName from "useChannelName" /* 5659 */;
-import Pressables from "Pressables" /* 6152 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7096 */;
+import native from "native" /* 1187 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5076 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useChannelName from "useChannelName" /* 5660 */;
+import Pressables from "Pressables" /* 6153 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 7097 */;
 import isStreamingDefault from "isStreaming" /* 9524 */;
 import ActivityStatusDefault from "ActivityStatus" /* 11365 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
-import TextStyles from "TextStyles" /* 6822 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import TextStyles from "TextStyles" /* 6823 */;
 import size_mod from "module_2" /* 2 */;
 
 let onPress;
@@ -121,7 +121,7 @@ function DMChannelName(userId) {
     return str;
   }, items1);
   const obj2 = { numberOfLines: 1, style, accessibilityLabel: intl.formatToPlainString(userId(1112).t.fYqXVY, { channelName: stateFromStores }), maxFontSizeMultiplier: 1, accessibilityRole: "header", children: stateFromStores };
-  const LegacyText = userId(1186).LegacyText;
+  const LegacyText = userId(1187).LegacyText;
   intl = userId(1112).intl;
   return closure_16(LegacyText, obj2);
 }
@@ -141,8 +141,8 @@ function ConnectedStatus(userId) {
     return obj;
   });
   ({ status, isMobileOnline, isVROnline, streaming } = stateFromStoresObject);
-  const obj2 = { isMobileOnline, isVROnline, status, streaming, size: userId(1186).StatusSizes.SMALL, style };
-  const Status = userId(1186).Status;
+  const obj2 = { isMobileOnline, isVROnline, status, streaming, size: userId(1187).StatusSizes.SMALL, style };
+  const Status = userId(1187).Status;
   return closure_16(Status, obj2);
 }
 const View = react_native.View;

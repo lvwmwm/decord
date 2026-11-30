@@ -1,9 +1,9 @@
-// Module ID: 6387
-// Function ID: 6388
+// Module ID: 6388
+// Function ID: 6389
 // Name: types
 // Dependencies: [2]
 
-// Module 6387 (types)
+// Module 6388 (types)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/virtual_currency/types.tsx");

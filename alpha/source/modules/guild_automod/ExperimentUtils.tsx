@@ -1,11 +1,11 @@
 // Module ID: 19952
 // Function ID: 19953
 // Name: guild_automod/ExperimentUtils
-// Dependencies: [19953, 6969, 2]
+// Dependencies: [19953, 6970, 2]
 // Exports: useIsApplicationRuleEnabled
 
 // Module 19952 (guild_automod/ExperimentUtils)
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 6969 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 6970 */;
 import AutomodExperiment from "AutomodExperiment" /* 19953 */;
 import size from "module_2" /* 2 */;
 

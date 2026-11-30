@@ -1,13 +1,13 @@
 // Module ID: 19476
 // Function ID: 19477
 // Name: usePIPAvoidanceSpecs
-// Dependencies: [11792, 11790, 11793, 1654, 18462, 19413, 5607, 575, 9797, 19284, 19414, 11797, 11796, 2]
+// Dependencies: [11792, 11790, 11793, 1655, 18462, 19413, 5608, 575, 9797, 19284, 19414, 11797, 11796, 2]
 // Exports: default
 
 // Module 19476 (usePIPAvoidanceSpecs)
 import nativeDefault from "native" /* 575 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import useToken from "useToken" /* 5607 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import useToken from "useToken" /* 5608 */;
 import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11790 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11792 */;
 import MorphablePanelConstants from "MorphablePanelConstants" /* 11793 */;
@@ -56,7 +56,7 @@ export default function usePIPAvoidanceSpecs(arg0) {
   let tmp2 = dependencyMap;
   ({ mode, controlsSpecs, safeArea, dockHeight } = arg0);
   let tmp = require;
-  let obj = _mod1654;
+  let obj = _mod1655;
   const sharedValue = obj.useSharedValue({ top: 0, bottom: 0 });
   const tmp4 = importDefault;
   const tmp5 = useAnimatedKeyboardHeightDefault();
@@ -74,7 +74,7 @@ export default function usePIPAvoidanceSpecs(arg0) {
   usePIPAvoidanceSpecsTsx1.__workletHash = 12057246335004;
   usePIPAvoidanceSpecsTsx1.__initData = tmp9;
   const items2 = [closure_7, , , , , , , , , , , ];
-  const useAnimatedReaction = _mod1654.useAnimatedReaction;
+  const useAnimatedReaction = _mod1655.useAnimatedReaction;
   items2[1] = cheapWorkletShallowEqual.cheapWorkletShallowEqual;
   items2[2] = VoicePanelModes;
   items2[3] = VoicePanelControlsModes;

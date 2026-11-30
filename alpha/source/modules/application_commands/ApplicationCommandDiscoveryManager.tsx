@@ -1,7 +1,7 @@
 // Module ID: 13378
 // Function ID: 13379
 // Name: ApplicationCommandDiscoveryManager
-// Dependencies: [560, 1263, 2]
+// Dependencies: [560, 1264, 2]
 // Exports: updateInitialSectionId
 
 // Module 13378 (ApplicationCommandDiscoveryManager)

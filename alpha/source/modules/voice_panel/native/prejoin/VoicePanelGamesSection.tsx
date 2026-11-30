@@ -1,12 +1,12 @@
 // Module ID: 19547
 // Function ID: 19548
 // Name: VoicePanelGamesSection
-// Dependencies: [19, 21, 8720, 8746, 8755, 1112, 8722, 6144, 19548, 8648, 2]
+// Dependencies: [19, 21, 8720, 8746, 8755, 1112, 8722, 6145, 19548, 8649, 2]
 
 // Module 19547 (VoicePanelGamesSection)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1112 */;
-import FormComponents from "FormComponents" /* 8648 */;
+import FormComponents from "FormComponents" /* 8649 */;
 import useGame from "useGame" /* 8720 */;
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 8746 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
@@ -38,7 +38,7 @@ function GameRow(gameId) {
       name = intl.string(tmp(1112).t.GIWFlF);
     }
     const tmp7 = jsx(GameActivityIconDefault, { game: data, size: 32, fallback: "placeholder" });
-    const TableRow = tmp(6144).TableRow;
+    const TableRow = tmp(6145).TableRow;
     const tmp6 = jsx;
     if (null == tmp4Result) {
       obj5 = { icon: tmp7, label: name, disabled: true };

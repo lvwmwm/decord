@@ -1,7 +1,7 @@
 // Module ID: 14668
 // Function ID: 14669
 // Name: UserProfileApplicationWidgetBottomStatsLayout
-// Dependencies: [19, 17, 21, 5043, 575, 14662, 14619, 5634, 14663, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 14662, 14619, 5635, 14663, 2]
 // Exports: default
 
 // Module 14668 (UserProfileApplicationWidgetBottomStatsLayout)
@@ -11,7 +11,7 @@ import _mod14619 from "module_14619" /* 14619 */;
 import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 14662 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -55,7 +55,7 @@ export default function UserProfileApplicationWidgetBottomStatsLayout(arg0) {
         const tmp3 = View;
         if ("value" === value.label.status) {
           const obj3 = { variant: "body-xs/normal", color: "text-muted", style, children: value.label.text };
-          tmp5Result = tmp5(tmp6(5634).Text, obj3);
+          tmp5Result = tmp5(tmp6(5635).Text, obj3);
         } else {
           tmp5Result = null;
           if ("skeleton" === value.label.status) {

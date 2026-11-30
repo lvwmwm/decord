@@ -1,14 +1,14 @@
 // Module ID: 15566
 // Function ID: 15567
 // Name: queryAudioEffects
-// Dependencies: [5, 1071, 4, 1359, 15510, 4854, 572, 1256, 2]
+// Dependencies: [5, 1071, 4, 1360, 15510, 4855, 572, 1257, 2]
 // Exports: default
 
 // Module 15566 (queryAudioEffects)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Constants from "Constants" /* 1071 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1359 */;
-import DiscordNativeDefault from "DiscordNative" /* 4854 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
+import DiscordNativeDefault from "DiscordNative" /* 4855 */;
 import _modDef15510 from "module_15510" /* 15510 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

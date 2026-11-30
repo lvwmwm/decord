@@ -1,13 +1,13 @@
 // Module ID: 18446
 // Function ID: 18447
 // Name: showMembersManagementActionSheet
-// Dependencies: [1387, 1112, 5257, 18447, 2120, 7622, 18448, 7543, 2]
+// Dependencies: [1388, 1112, 5258, 18447, 2121, 7623, 18448, 7544, 2]
 // Exports: default, getMembersManagementActions
 
 // Module 18446 (showMembersManagementActionSheet)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import UserStore from "UserStore" /* 1387 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/guild_settings/native/showMembersManagementActionSheet.tsx");
@@ -31,7 +31,7 @@ export default function showMembersManagementActionSheet(guild) {
   intl = guild(1112).intl;
   const items = [obj];
   if (canPrune == null) {
-    const tmpResult = guild(7622);
+    const tmpResult = guild(7623);
     canPrune = tmpResult.canPruneGuildMembers(guild, UserStore.getCurrentUser());
   }
   if (canPrune) {
@@ -48,7 +48,7 @@ export default function showMembersManagementActionSheet(guild) {
     intl2 = tmp(1112).intl;
     push(obj2);
   }
-  const tmpResult2 = guild(7543);
+  const tmpResult2 = guild(7544);
   const result = tmpResult2.showSimpleActionSheet({ key: "GuildSettingsMembersMore", options: items, hasIcons: false });
 };
 export function getMembersManagementActions(guild) {
@@ -70,7 +70,7 @@ export function getMembersManagementActions(guild) {
   intl = guild(1112).intl;
   const items = [obj];
   if (canPrune == null) {
-    const tmpResult = guild(7622);
+    const tmpResult = guild(7623);
     canPrune = tmpResult.canPruneGuildMembers(guild, UserStore.getCurrentUser());
   }
   if (canPrune) {

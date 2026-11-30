@@ -1,13 +1,13 @@
 // Module ID: 10813
 // Function ID: 10814
 // Name: gif_picker/GIFPickerUtils
-// Dependencies: [19, 1071, 1380, 8998, 10814, 1112, 2]
+// Dependencies: [19, 1071, 1381, 8998, 10814, 1112, 2]
 // Exports: useFavoriteGIFsMobile
 
 // Module 10813 (gif_picker/GIFPickerUtils)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import URLUtilsDefault from "URLUtils" /* 1380 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
 import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 8998 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

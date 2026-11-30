@@ -1,27 +1,27 @@
 // Module ID: 17784
 // Function ID: 17785
 // Name: MessagesItemSuggestedFriend
-// Dependencies: [32, 19, 17, 4985, 1071, 21, 5043, 575, 6124, 6133, 2120, 563, 1112, 5099, 17785, 17786, 1256, 6152, 1186, 5634, 5641, 5741, 7482, 11581, 2]
+// Dependencies: [32, 19, 17, 4986, 1071, 21, 5044, 575, 6125, 6134, 2121, 563, 1112, 5100, 17785, 17786, 1257, 6153, 1187, 5635, 5642, 5742, 7483, 11581, 2]
 // Exports: getMessagesItemSuggestedFriendHeight
 
 // Module 17784 (MessagesItemSuggestedFriend)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import UserUtilsDefault from "UserUtils" /* 5099 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6124 */;
-import defaultMVCPConfig from "defaultMVCPConfig" /* 7482 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6125 */;
+import defaultMVCPConfig from "defaultMVCPConfig" /* 7483 */;
 import LegendList from "LegendList" /* 11581 */;
 import FriendSuggestionUtils from "FriendSuggestionUtils" /* 17785 */;
 import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 17786 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -69,7 +69,7 @@ let closure_12 = react.memo(function MessagesItemSuggestedFriendView(height) {
     return items;
   }, items);
   const callback = react.useCallback(() => {
-    const promise = asyncRequire(6133, dependencyMap.paths);
+    const promise = asyncRequire(6134, dependencyMap.paths);
     promise.then((result) => {
       const obj = { userId: suggestedFriend.user.id, localUser: suggestedFriend.user, location: "Messages Tab User Profile" };
       return result.default(obj);

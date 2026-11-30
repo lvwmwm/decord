@@ -1,8 +1,8 @@
-// Module ID: 6629
-// Function ID: 6630
+// Module ID: 6630
+// Function ID: 6631
 // Dependencies: [2]
 
-// Module 6629
+// Module 6630
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/mech_sandstorm.png.js");

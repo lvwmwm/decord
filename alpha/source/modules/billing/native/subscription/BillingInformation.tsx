@@ -1,7 +1,7 @@
 // Module ID: 9362
 // Function ID: 9363
 // Name: BillingInformation
-// Dependencies: [5, 1071, 9354, 2174, 1359, 1112, 9280, 2]
+// Dependencies: [5, 1071, 9354, 2175, 1360, 1112, 9280, 2]
 // Exports: useBillingInformationNative
 
 // Module 9362 (BillingInformation)
@@ -36,10 +36,10 @@ export function useBillingInformationNative(subscription, subscriptionPeriodStar
   if (null == subscriptionPeriodStart) {
     return null;
   } else {
-    const tmp2Result = tmp2(2174);
+    const tmp2Result = tmp2(2175);
     const billingInformationString = tmp2Result.getBillingInformationString(subscription, subscriptionPeriodStart, tmp, flag, fractionalPremiumInfo);
     let formatResult = billingInformationString;
-    const tmp2Result2 = tmp2(1359);
+    const tmp2Result2 = tmp2(1360);
     if (tmp2Result2.isIOS()) {
       formatResult = billingInformationString;
       if (subscription.isPurchasedViaApple) {

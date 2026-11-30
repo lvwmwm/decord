@@ -1,17 +1,17 @@
 // Module ID: 10208
 // Function ID: 10209
 // Name: createWebViewController
-// Dependencies: [5, 10209, 1071, 5797, 7896, 10210, 1242, 10211, 10214, 1107, 2]
+// Dependencies: [5, 10209, 1071, 5798, 7897, 10210, 1243, 10211, 10214, 1107, 2]
 // Exports: default
 
 // Module 10208 (createWebViewController)
 import Constants2 from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import EmbeddedAppConstants from "EmbeddedAppConstants" /* 10209 */;
 import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 10214 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import Constants from "Constants" /* 5797 */;
+import Constants from "Constants" /* 5798 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

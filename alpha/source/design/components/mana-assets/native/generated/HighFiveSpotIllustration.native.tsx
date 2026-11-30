@@ -1,12 +1,12 @@
 // Module ID: 12351
 // Function ID: 12352
 // Name: HighFiveSpotIllustration
-// Dependencies: [19, 21, 12352, 12353, 12354, 7261, 5730, 2]
+// Dependencies: [19, 21, 12352, 12353, 12354, 7262, 5731, 2]
 // Exports: HighFiveSpotIllustration
 
 // Module 12351 (HighFiveSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef12352 from "module_12352" /* 12352 */;
 import _modDef12353 from "module_12353" /* 12353 */;
 import _modDef12354 from "module_12354" /* 12354 */;

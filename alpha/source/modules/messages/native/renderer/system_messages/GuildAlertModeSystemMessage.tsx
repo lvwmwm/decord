@@ -1,21 +1,21 @@
 // Module ID: 14419
 // Function ID: 14420
 // Name: GuildAlertModeSystemMessage
-// Dependencies: [4892, 5043, 575, 14376, 12010, 14380, 1112, 14420, 14381, 1416, 1413, 2]
+// Dependencies: [4893, 5044, 575, 14376, 12010, 14380, 1112, 14420, 14381, 1417, 1414, 2]
 // Exports: createGuildAlertModeDisabledSystemMessage, createGuildAlertModeEnabledSystemMessage
 
 // Module 14419 (GuildAlertModeSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import AvatarUtils from "AvatarUtils" /* 1413 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1416 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
 import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 14376 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
 import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
 import getTagPropertiesDefault from "getTagProperties" /* 14420 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import createStyles from "createStyles" /* 5043 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj = { automodUsernameColor: nativeDefault.colors.TEXT_BRAND };

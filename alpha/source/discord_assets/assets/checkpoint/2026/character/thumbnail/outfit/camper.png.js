@@ -1,8 +1,8 @@
-// Module ID: 6513
-// Function ID: 6514
+// Module ID: 6514
+// Function ID: 6515
 // Dependencies: [2]
 
-// Module 6513
+// Module 6514
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/camper.png.js");

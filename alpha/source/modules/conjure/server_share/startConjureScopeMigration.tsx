@@ -1,19 +1,19 @@
 // Module ID: 11458
 // Function ID: 11459
 // Name: startConjureScopeMigration
-// Dependencies: [5, 7706, 4, 4245, 1112, 11459, 10072, 11460, 5827, 7674, 11462, 11463, 2]
+// Dependencies: [5, 7707, 4, 4246, 1112, 11459, 10072, 11460, 5828, 7675, 11462, 11463, 2]
 // Exports: conjureScopeMigrationMessage, conjureScopeMigrationRequestMaxLength, default
 
 // Module 11458 (startConjureScopeMigration)
 import logger_Logger from "logger/Logger" /* 4 */;
 import intl2 from "intl" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
+import _modDef4246 from "module_4246" /* 4246 */;
 import createNonce from "createNonce" /* 10072 */;
 import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11459 */;
 import conjureSendToProject from "conjureSendToProject" /* 11460 */;
 import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11463 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7706 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7707 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, closure_4, err;
@@ -191,8 +191,8 @@ function sendConjureScopeMigration(id, removed) {
   tmp9Result.watchConjureMoveTurn(id.id, sendConjureScopeMigrationMessage(id.id, stringResult1));
 }
 const logger = new logger_Logger.Logger("startConjureScopeMigration");
-obj = { added: _modDef4245.YXmrDJ, removed: _modDef4245.OYaecm, moved: _modDef4245.EmQX8f };
-const obj2 = { added: _modDef4245.QxOTur, removed: _modDef4245.vmlwZE, moved: _modDef4245.Ot15Gc };
+obj = { added: _modDef4246.YXmrDJ, removed: _modDef4246.OYaecm, moved: _modDef4246.EmQX8f };
+const obj2 = { added: _modDef4246.QxOTur, removed: _modDef4246.vmlwZE, moved: _modDef4246.Ot15Gc };
 const result = size.fileFinishedImporting("modules/conjure/server_share/startConjureScopeMigration.tsx");
 
 export default function startConjureScopeMigration(id, removed) {

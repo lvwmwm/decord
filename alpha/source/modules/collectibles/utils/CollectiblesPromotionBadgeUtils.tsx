@@ -1,11 +1,11 @@
 // Module ID: 11284
 // Function ID: 11285
 // Name: CollectiblesPromotionBadgeUtils
-// Dependencies: [11130, 7595, 2]
+// Dependencies: [11130, 7596, 2]
 // Exports: shouldShowPromotionBadge
 
 // Module 11284 (CollectiblesPromotionBadgeUtils)
-import StorefrontTypes from "StorefrontTypes" /* 7595 */;
+import StorefrontTypes from "StorefrontTypes" /* 7596 */;
 import StorefrontCollectiblesTypes from "StorefrontCollectiblesTypes" /* 11130 */;
 import size from "module_2" /* 2 */;
 

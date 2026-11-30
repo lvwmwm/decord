@@ -1,34 +1,34 @@
 // Module ID: 18357
 // Function ID: 18358
 // Name: ICYMIShared
-// Dependencies: [19, 17, 8123, 4892, 4955, 4975, 1387, 1071, 21, 8918, 14311, 7153, 9948, 9780, 7467, 7604, 7394, 8245, 6784, 18318, 1379, 575, 1186, 9421, 7052, 5649, 6152, 5634, 6950, 18358, 7745, 504, 6807, 8924, 6133, 7160, 8923, 12473, 8609, 1112, 18319, 5252, 5607, 5040, 1654, 5253, 7847, 7137, 7558, 7067, 2]
+// Dependencies: [19, 17, 8124, 4893, 4956, 4976, 1388, 1071, 21, 8918, 14311, 7154, 9948, 9780, 7468, 7605, 7395, 8246, 6785, 18318, 1380, 575, 1187, 9421, 7053, 5650, 6153, 5635, 6951, 18358, 7746, 504, 6808, 8924, 6134, 7161, 8923, 12473, 8610, 1112, 18319, 5253, 5608, 5041, 1655, 5254, 7848, 7138, 7559, 7068, 2]
 // Exports: AnnouncementContentPost, GuildEventPost, MessageContentPost, SimplePost, ThreadAsComments, navigateToPost, truncateUsername
 
 // Module 18357 (ICYMIShared)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import timing_timing from "timing/timing" /* 5253 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6133 */;
-import flow_Client from "flow/Client" /* 6784 */;
-import GuildIcon from "GuildIcon" /* 7052 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 7067 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7467 */;
-import safeTransitionToDefault from "safeTransitionTo" /* 7604 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7847 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
+import native from "native" /* 1187 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
+import flow_Client from "flow/Client" /* 6785 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 7068 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7468 */;
+import safeTransitionToDefault from "safeTransitionTo" /* 7605 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
 import ICYMIUtils from "ICYMIUtils" /* 8923 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8924 */;
 import ClipView from "ClipView" /* 9421 */;
 import openDetailsActionSheet2 from "openDetailsActionSheet" /* 18358 */;
 import react from "react" /* 19 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8123 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import UserStore from "UserStore" /* 1387 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8124 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createICYMIStyles from "createICYMIStyles" /* 18318 */;
@@ -115,7 +115,7 @@ class GuildContentPost {
     ({ channel: importDefault, hideTimestamp, id: dependencyMap, type: react } = guild);
     ({ timestamp, children, avatar, title, subtitle, onHeaderPress, onHeaderLongPress, disableInteractions } = guild);
     const tmp = closure_21();
-    let obj = guild(5649);
+    let obj = guild(5650);
     const fontScale = obj.useFontScale();
     const obj2 = { onPress: onHeaderPress, onLongPress: onHeaderLongPress, style: tmp.content, children: closure_18(View, obj3) };
     obj3 = { style: fontScale > 1.8 ? tmp.channelNameAndAccessoryLarge : tmp.channelNameAndAccessory, children: closure_19(View, obj4) };
@@ -126,12 +126,12 @@ class GuildContentPost {
     let tmp7Result = !hideTimestamp;
     const obj5 = { style: tmp.headerInfo, children: items3 };
     const obj6 = { style: tmp.title, children: items2 };
-    const PressableHighlight = guild(6152).PressableHighlight;
+    const PressableHighlight = guild(6153).PressableHighlight;
     const tmp6 = closure_20;
     if (!hideTimestamp) {
       const obj8 = { lineClamp: 1, variant: "body-xs/normal", color: "text-muted", children: tmp2Result.getRelativeTimestamp(timestamp) };
-      const Text = tmp2(5634).Text;
-      tmp2Result = guild(6950);
+      const Text = tmp2(5635).Text;
+      tmp2Result = guild(6951);
       tmp7Result = tmp7(Text, obj8);
     }
     items1[1] = tmp7Result;
@@ -155,9 +155,9 @@ class GuildContentPost {
           hitSlop: 8,
           children: closure_18(MoreHorizontalIcon, obj10)
         };
-        const PressableOpacity = tmp2(6152).PressableOpacity;
+        const PressableOpacity = tmp2(6153).PressableOpacity;
         obj10 = { color: nativeDefault.colors.ICON_MUTED, size: "sm" };
-        MoreHorizontalIcon = tmp2(7745).MoreHorizontalIcon;
+        MoreHorizontalIcon = tmp2(7746).MoreHorizontalIcon;
         tmp7Result2 = tmp7(PressableOpacity, obj9);
       }
     }
@@ -534,18 +534,18 @@ export function SimplePost(arg0) {
   }
   let sharedValue;
   let tmp = closure_21();
-  const tmp4 = sharedValue(5252)();
-  let obj = highlight(5607);
+  const tmp4 = sharedValue(5253)();
+  let obj = highlight(5608);
   const token = obj.useToken(sharedValue(575).colors.MESSAGE_HIGHLIGHT_BACKGROUND_DEFAULT, tmp4);
-  let obj2 = highlight(5040);
+  let obj2 = highlight(5041);
   const hexWithOpacityResult = obj2.hexWithOpacity(sharedValue(575).unsafe_rawColors.BRAND_360, 0.25);
-  const obj3 = highlight(1654);
+  const obj3 = highlight(1655);
   const tmp2 = sharedValue;
   sharedValue = obj3.useSharedValue(0);
   let items = [closure_26, , , , ];
-  const useAnimatedStyle = highlight(1654).useAnimatedStyle;
-  highlight(1654);
-  items[1] = highlight(1654).interpolateColor;
+  const useAnimatedStyle = highlight(1655).useAnimatedStyle;
+  highlight(1655);
+  items[1] = highlight(1655).interpolateColor;
   items[2] = sharedValue;
   items[3] = token;
   items[4] = hexWithOpacityResult;
@@ -572,12 +572,12 @@ export function SimplePost(arg0) {
     const tmp = highlight;
     if (tmp) {
       set = sharedValue.set;
-      const withSequence = _mod1654.withSequence;
-      _mod1654;
+      const withSequence = _mod1655.withSequence;
+      _mod1655;
       const obj = timing_timing;
       const withTimingResult = obj.withTiming(1, { duration: 500 });
-      const withDelay = _mod1654.withDelay;
-      _mod1654;
+      const withDelay = _mod1655.withDelay;
+      _mod1655;
       const obj2 = timing_timing;
       const result = set(withSequence(withTimingResult, withDelay(500, obj2.withTiming(0, { duration: 350 }))));
     }
@@ -588,7 +588,7 @@ export function SimplePost(arg0) {
   if (highlight) {
     const obj5 = { style: items3, children };
     items3 = [tmp.simplePostContent, animatedStyle];
-    const items4 = [closure_18(tmp2(1654).View, obj5), ];
+    const items4 = [closure_18(tmp2(1655).View, obj5), ];
     let tmp18Result = null;
     if (!hideDivider) {
       tmp18Result = tmp18(Separator, {});
@@ -675,17 +675,17 @@ export function ThreadAsComments(arg0) {
         }
         let obj3 = { style: items3, onPress, children: items4 };
         items3 = [tmp.comments, style];
-        const PressableHighlight = tmp2(6152).PressableHighlight;
+        const PressableHighlight = tmp2(6153).PressableHighlight;
         let author;
-        const Avatar = tmp2(1186).Avatar;
+        const Avatar = tmp2(1187).Avatar;
         if (mostRecentMessage != null) {
           author = mostRecentMessage.author;
         }
-        const obj4 = { user: author, guildId: thread.guild_id, size: tmp2(1186).AvatarSizes.XSMALL };
+        const obj4 = { user: author, guildId: thread.guild_id, size: tmp2(1187).AvatarSizes.XSMALL };
         items4 = [tmp7(Avatar, obj4), , ];
         let num = 0;
         const obj5 = { variant: "body-sm/semibold", lineClamp: 1, style: tmp.recentCommentText, children: parseInlineReplyResult };
-        const Text = tmp2(5634).Text;
+        const Text = tmp2(5635).Text;
         if (mostRecentMessage.content.length > 0) {
           const obj6 = MarkupUtilsDefault;
           parseInlineReplyResult = obj6.parseInlineReply(mostRecentMessage.content, true);
@@ -696,27 +696,27 @@ export function ThreadAsComments(arg0) {
         items4[1] = closure_18(Text, obj5);
         const obj7 = { style: tmp.commentCount, children: items5 };
         const obj8 = { style: tmp.commentsIcon };
-        items5 = [tmp7(tmp2(7137).ChatIcon, obj8), , ];
+        items5 = [tmp7(tmp2(7138).ChatIcon, obj8), , ];
         const obj9 = { variant: "body-sm/semibold", color: "interactive-text-default", children: str };
-        items5[1] = closure_18(tmp2(5634).Text, obj9);
+        items5[1] = closure_18(tmp2(5635).Text, obj9);
         const obj10 = { style: tmp.chevron, size: "xxs" };
-        items5[2] = closure_18(tmp2(7558).ChevronSmallRightIcon, obj10);
+        items5[2] = closure_18(tmp2(7559).ChevronSmallRightIcon, obj10);
         items4[2] = closure_19(View, obj7);
         return closure_19(PressableHighlight, obj3);
       }
     }
     const obj11 = { style: items6, onPress, children: items7 };
     items6 = [tmp.comments, style];
-    const PressableHighlight2 = tmp2(6152).PressableHighlight;
+    const PressableHighlight2 = tmp2(6153).PressableHighlight;
     const obj12 = { variant: "body-md/semibold", color: "text-muted", lineClamp: 1, style: tmp.recentCommentText, children: intl2.string(tmp2(1112).t.VMWjXW) };
-    const Text2 = tmp2(5634).Text;
+    const Text2 = tmp2(5635).Text;
     intl2 = tmp2(1112).intl;
     items7 = [closure_18(Text2, obj12), ];
     const obj13 = { style: tmp.commentCount, children: items8 };
     const obj14 = { style: tmp.commentsIcon };
-    items8 = [closure_18(tmp2(7137).ChatIcon, obj14), ];
+    items8 = [closure_18(tmp2(7138).ChatIcon, obj14), ];
     const obj15 = { style: tmp.chevron, size: "xxs" };
-    items8[1] = closure_18(tmp2(7558).ChevronSmallRightIcon, obj15);
+    items8[1] = closure_18(tmp2(7559).ChevronSmallRightIcon, obj15);
     items7[1] = closure_19(View, obj13);
     return closure_19(PressableHighlight2, obj11);
   } else {

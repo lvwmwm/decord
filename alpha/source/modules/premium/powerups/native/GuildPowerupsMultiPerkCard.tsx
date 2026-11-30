@@ -1,14 +1,14 @@
 // Module ID: 13571
 // Function ID: 13572
 // Name: GuildPowerupsMultiPerkCard
-// Dependencies: [19, 5044, 21, 13548, 504, 13572, 13545, 13570, 2]
+// Dependencies: [19, 5045, 21, 13548, 504, 13572, 13545, 13570, 2]
 // Exports: default
 
 // Module 13571 (GuildPowerupsMultiPerkCard)
 import Fragment from "Fragment" /* 21 */;
 import openGuildPowerupsMultiPerkBottomSheetDefault from "openGuildPowerupsMultiPerkBottomSheet" /* 13545 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

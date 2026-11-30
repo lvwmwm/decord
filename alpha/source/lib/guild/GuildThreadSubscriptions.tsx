@@ -1,10 +1,10 @@
 // Module ID: 14776
 // Function ID: 14777
 // Name: GuildThreadSubscriptions
-// Dependencies: [1455, 2]
+// Dependencies: [1456, 2]
 
 // Module 14776 (GuildThreadSubscriptions)
-import LRUCacheDefault from "LRUCache" /* 1455 */;
+import LRUCacheDefault from "LRUCache" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let set;

@@ -1,17 +1,17 @@
 // Module ID: 19150
 // Function ID: 19151
 // Name: DisplayNameStylesFlywheelProfileCoachmark
-// Dependencies: [19, 17, 1387, 4889, 21, 5043, 504, 2174, 1112, 3303, 9569, 19151, 2]
+// Dependencies: [19, 17, 1388, 4890, 21, 5044, 504, 2175, 1112, 3304, 9569, 19151, 2]
 // Exports: default
 
 // Module 19150 (DisplayNameStylesFlywheelProfileCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
 import DisplayNameLockeAbstractUI from "DisplayNameLockeAbstractUI" /* 19151 */;
 import react_mod from "react" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
-import createStyles from "createStyles" /* 5043 */;
+import UserStore from "UserStore" /* 1388 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -41,11 +41,11 @@ export default function DisplayNameStylesFlywheelProfileCoachmark(visible) {
   const items = [UserStore];
   const obj = visible(504);
   const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
-  const obj2 = markAsDismissed(2174);
+  const obj2 = markAsDismissed(2175);
   const result = obj2.canUsePremiumProfileCustomization(stateFromStores);
   const intl = visible(1112).intl;
   const string = intl.string;
-  const tmp6 = markAsDismissed(3303);
+  const tmp6 = markAsDismissed(3304);
   const tmp4 = markAsDismissed;
   if (result) {
     stringResult = string(tmp6.h6sykk);
@@ -55,7 +55,7 @@ export default function DisplayNameStylesFlywheelProfileCoachmark(visible) {
   dependencyMap = stringResult;
   const intl2 = tmp(1112).intl;
   const string2 = intl2.string;
-  const tmp4Result = tmp4(3303);
+  const tmp4Result = tmp4(3304);
   if (result) {
     string2Result = string2(tmp4Result.TyUdka);
   } else {

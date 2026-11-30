@@ -1,13 +1,13 @@
 // Module ID: 10815
 // Function ID: 10816
 // Name: FrecencyUserSettingsHooks
-// Dependencies: [19, 1231, 4873, 504, 2]
+// Dependencies: [19, 1232, 4874, 504, 2]
 // Exports: useFrecencySettings
 
 // Module 10815 (FrecencyUserSettingsHooks)
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4873 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4874 */;
 import react from "react" /* 19 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/FrecencyUserSettingsHooks.tsx");

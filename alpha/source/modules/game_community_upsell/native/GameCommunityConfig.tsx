@@ -1,11 +1,11 @@
 // Module ID: 17261
 // Function ID: 17262
 // Name: GameCommunityConfig
-// Dependencies: [15213, 1255, 2]
+// Dependencies: [15213, 1256, 2]
 // Exports: getGameIdsForDetectedGames
 
 // Module 17261 (GameCommunityConfig)
-import GlobalUtils from "GlobalUtils" /* 1255 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
 import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15213 */;
 import size from "module_2" /* 2 */;
 

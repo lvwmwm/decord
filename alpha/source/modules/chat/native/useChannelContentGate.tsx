@@ -1,13 +1,13 @@
 // Module ID: 11784
 // Function ID: 11785
 // Name: useChannelContentGate
-// Dependencies: [19, 21, 6833, 6849, 9586, 11785, 11787, 11789, 2]
+// Dependencies: [19, 21, 6834, 6850, 9586, 11785, 11787, 11789, 2]
 // Exports: renderChannelContentGate, useChannelContentGate
 
 // Module 11784 (useChannelContentGate)
 import Fragment from "Fragment" /* 21 */;
-import AgeGateUtils from "AgeGateUtils" /* 6833 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6849 */;
+import AgeGateUtils from "AgeGateUtils" /* 6834 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6850 */;
 import NsfwGateChatDefault from "NsfwGateChat" /* 11785 */;
 import GuildNSFWDefault from "GuildNSFW" /* 11787 */;
 import ChannelSpoilerDefault from "ChannelSpoiler" /* 11789 */;

@@ -1,14 +1,14 @@
-// Module ID: 7927
-// Function ID: 7928
+// Module ID: 7928
+// Function ID: 7929
 // Name: GoogleNeutralIcon
-// Dependencies: [19, 21, 575, 5729, 7928, 2]
+// Dependencies: [19, 21, 575, 5730, 7929, 2]
 // Exports: GoogleNeutralIcon
 
-// Module 7927 (GoogleNeutralIcon)
+// Module 7928 (GoogleNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5729 */;
-import AssetRegistry from "AssetRegistry" /* 7928 */;
+import BaseIconImage2 from "BaseIconImage" /* 5730 */;
+import AssetRegistry from "AssetRegistry" /* 7929 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

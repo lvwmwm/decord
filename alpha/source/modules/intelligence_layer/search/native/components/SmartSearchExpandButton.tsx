@@ -1,16 +1,16 @@
 // Module ID: 19039
 // Function ID: 19040
 // Name: SmartSearchExpandButton
-// Dependencies: [19, 17, 21, 575, 5043, 19038, 9818, 14063, 5259, 1112, 4469, 2]
+// Dependencies: [19, 17, 21, 575, 5044, 19038, 9818, 14063, 5260, 1112, 4470, 2]
 
 // Module 19039 (SmartSearchExpandButton)
 import nativeDefault from "native" /* 575 */;
-import _modDef4469 from "module_4469" /* 4469 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
+import _modDef4470 from "module_4470" /* 4470 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -59,7 +59,7 @@ const memoResult = react.memo(function SmartSearchExpandButton(arg0) {
   }, items);
   const intl = tmp(1112).intl;
   string = intl.string;
-  const tmp10 = _modDef4469;
+  const tmp10 = _modDef4470;
   tmp7 = closure_8;
   tmp8 = closure_4;
   if (isCollapsed) {

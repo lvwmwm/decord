@@ -1,10 +1,10 @@
 // Module ID: 9146
 // Function ID: 9147
 // Name: UserDiscountOfferRecord
-// Dependencies: [1407, 9141, 2]
+// Dependencies: [1408, 9141, 2]
 
 // Module 9146 (UserDiscountOfferRecord)
-import Record from "Record" /* 1407 */;
+import Record from "Record" /* 1408 */;
 import DiscountRecord from "DiscountRecord" /* 9141 */;
 import size from "module_2" /* 2 */;
 

@@ -1,7 +1,7 @@
 // Module ID: 8947
 // Function ID: 8948
 // Name: QuickSwitcherStore
-// Dependencies: [7174, 6931, 1191, 502, 6952, 4892, 8117, 4973, 4955, 4914, 4975, 6932, 4946, 5076, 6167, 1071, 8948, 12, 8960, 6869, 1112, 8961, 1255, 6954, 510, 504, 572, 2]
+// Dependencies: [7175, 6932, 1192, 502, 6953, 4893, 8118, 4974, 4956, 4915, 4976, 6933, 4947, 5077, 6168, 1071, 8948, 12, 8960, 6870, 1112, 8961, 1256, 6955, 510, 504, 572, 2]
 
 // Module 8947 (QuickSwitcherStore)
 import _modDef12 from "module_12" /* 12 */;
@@ -9,25 +9,25 @@ import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl8 from "intl" /* 1112 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 4973 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 6954 */;
-import DraftStore2 from "DraftStore" /* 8117 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 4974 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 6955 */;
+import DraftStore2 from "DraftStore" /* 8118 */;
 import _mod8948 from "module_8948" /* 8948 */;
 import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 8960 */;
 import ReadStateUtils from "ReadStateUtils" /* 8961 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 7174 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6931 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 7175 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6932 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 6952 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 6953 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -712,7 +712,7 @@ let obj = {
       if (sidebarState != null) {
         type = sidebarState.type;
       }
-      if (type === obj2(6954).SidebarType.VIEW_CHANNEL) {
+      if (type === obj2(6955).SidebarType.VIEW_CHANNEL) {
         if (sidebarState.channelId !== channelId) {
           if (null != ChannelSectionStore.getCurrentSidebarChannelId(channelId)) {
             if (null == ChannelSectionStore.getGuildSidebarState(tmp)) {

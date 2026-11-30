@@ -1,21 +1,21 @@
 // Module ID: 18132
 // Function ID: 18133
 // Name: GuildsBarActivityIndicator
-// Dependencies: [19, 21, 5043, 575, 5607, 7055, 1186, 8609, 8607, 7163, 8107, 13365, 18133, 10641, 18134, 7167, 18135, 7172, 7101, 18131, 2]
+// Dependencies: [19, 21, 5044, 575, 5608, 7056, 1187, 8610, 8608, 7164, 8108, 13365, 18133, 10641, 18134, 7168, 18135, 7173, 7102, 18131, 2]
 // Exports: useActivityIndicatorState
 
 // Module 18132 (GuildsBarActivityIndicator)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5607 */;
-import NativeViewDefault from "NativeView" /* 7055 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7101 */;
-import StageIcon from "StageIcon" /* 7163 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 7167 */;
-import AppsIcon from "AppsIcon" /* 7172 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8107 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 8607 */;
-import CalendarIcon from "CalendarIcon" /* 8609 */;
+import useToken from "useToken" /* 5608 */;
+import NativeViewDefault from "NativeView" /* 7056 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7102 */;
+import StageIcon from "StageIcon" /* 7164 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 7168 */;
+import AppsIcon from "AppsIcon" /* 7173 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8108 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 8608 */;
+import CalendarIcon from "CalendarIcon" /* 8610 */;
 import VideoIcon from "VideoIcon" /* 10641 */;
 import ScreenIcon from "ScreenIcon" /* 13365 */;
 import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 18131 */;
@@ -23,7 +23,7 @@ import AssetRegistryDefault4 from "AssetRegistry" /* 18133 */;
 import AssetRegistryDefault5 from "AssetRegistry" /* 18134 */;
 import AssetRegistryDefault6 from "AssetRegistry" /* 18135 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;
@@ -31,7 +31,7 @@ let size;
 let size1;
 let size2;
 let tmp2;
-const native = tmp2(1186);
+const native = tmp2(1187);
 function getMediaIcon(activeEvent) {
   let tmp6;
   if (activeEvent.activeEvent) {

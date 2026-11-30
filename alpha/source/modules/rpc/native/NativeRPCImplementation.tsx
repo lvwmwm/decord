@@ -1,10 +1,10 @@
 // Module ID: 15886
 // Function ID: 15887
 // Name: NativeRPCImplementation
-// Dependencies: [5044, 5067, 1238, 1191, 1231, 5100, 15887, 15945, 15946, 15947, 15949, 15950, 15951, 15953, 15954, 15966, 15967, 15968, 15970, 15972, 15973, 15974, 15975, 7639, 10214, 2]
+// Dependencies: [5045, 5068, 1239, 1192, 1232, 5101, 15887, 15945, 15946, 15947, 15949, 15950, 15951, 15953, 15954, 15966, 15967, 15968, 15970, 15972, 15973, 15974, 15975, 7640, 10214, 2]
 
 // Module 15886 (NativeRPCImplementation)
-import NativeRPCServerDefault from "NativeRPCServer" /* 7639 */;
+import NativeRPCServerDefault from "NativeRPCServer" /* 7640 */;
 import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 10214 */;
 import crossPlatformRPCCommands from "crossPlatformRPCCommands" /* 15887 */;
 import commands_activitiesDefault from "commands/activities" /* 15945 */;
@@ -22,12 +22,12 @@ import crossPlatformRPCEventHandlersDefault from "crossPlatformRPCEventHandlers"
 import getNativeDiscordCustomThemeDefault from "getNativeDiscordCustomTheme" /* 15973 */;
 import screenCaptureEvents from "screenCaptureEvents" /* 15974 */;
 import voiceSettingsEventHandlers from "voiceSettingsEventHandlers" /* 15975 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5067 */;
-import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1238 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
-import StreamerModeStore from "StreamerModeStore" /* 5100 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5068 */;
+import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1239 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import StreamerModeStore from "StreamerModeStore" /* 5101 */;
 import discordEnvironmentEvents from "discordEnvironmentEvents" /* 15972 */;
 import size from "module_2" /* 2 */;
 

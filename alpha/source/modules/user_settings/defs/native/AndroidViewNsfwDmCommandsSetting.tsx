@@ -1,17 +1,17 @@
 // Module ID: 16355
 // Function ID: 16356
 // Name: AndroidViewNsfwDmCommandsSetting
-// Dependencies: [9556, 7570, 6833, 7571, 6825, 1379, 7870, 6828, 4868, 11972, 1112, 2]
+// Dependencies: [9556, 7571, 6834, 7572, 6826, 1380, 7871, 6829, 4869, 11972, 1112, 2]
 
 // Module 16355 (AndroidViewNsfwDmCommandsSetting)
 import intl2 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6825 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6828 */;
-import AgeGateUtils from "AgeGateUtils" /* 6833 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7570 */;
-import useNSFWAllowed from "useNSFWAllowed" /* 7571 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7870 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6826 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6829 */;
+import AgeGateUtils from "AgeGateUtils" /* 6834 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7571 */;
+import useNSFWAllowed from "useNSFWAllowed" /* 7572 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7871 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
@@ -41,7 +41,7 @@ let obj = {
         const result = showAgeVerificationGetStartedModal(obj2);
       }
     }
-    const ViewNsfwCommands = tmp(4868).ViewNsfwCommands;
+    const ViewNsfwCommands = tmp(4869).ViewNsfwCommands;
     ViewNsfwCommands.updateSetting(arg0);
   },
   usePredicate() {

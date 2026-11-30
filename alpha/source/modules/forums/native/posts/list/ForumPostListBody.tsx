@@ -1,12 +1,12 @@
 // Module ID: 12471
 // Function ID: 12472
 // Name: ForumPostListBody
-// Dependencies: [19, 17, 8169, 21, 5043, 12472, 12462, 12452, 12461, 12463, 12474, 12456, 2]
+// Dependencies: [19, 17, 8170, 21, 5044, 12472, 12462, 12452, 12461, 12463, 12474, 12456, 2]
 // Exports: default
 
 // Module 12471 (ForumPostListBody)
 import react_native from "react-native" /* 17 */;
-import ForumConstants from "ForumConstants" /* 8169 */;
+import ForumConstants from "ForumConstants" /* 8170 */;
 import ForumPostUsername from "ForumPostUsername" /* 12452 */;
 import ForumPostTimestampDefault from "ForumPostTimestamp" /* 12461 */;
 import ForumPostNewTagDefault from "ForumPostNewTag" /* 12462 */;
@@ -14,7 +14,7 @@ import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12472 */;
 import ForumPostMessageContentDefault from "ForumPostMessageContent" /* 12474 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

@@ -1,13 +1,13 @@
 // Module ID: 16629
 // Function ID: 16630
 // Name: HexagonCampaignLegalLogoImage
-// Dependencies: [19, 21, 16630, 16631, 5730, 7261, 2]
+// Dependencies: [19, 21, 16630, 16631, 5731, 7262, 2]
 // Exports: HexagonCampaignLegalLogoImage
 
 // Module 16629 (HexagonCampaignLegalLogoImage)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import react_native from "react-native" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef16630 from "module_16630" /* 16630 */;
 import _modDef16631 from "module_16631" /* 16631 */;
 import react from "react" /* 19 */;

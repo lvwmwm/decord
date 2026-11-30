@@ -1,17 +1,17 @@
 // Module ID: 18705
 // Function ID: 18706
 // Name: ConjureTipSwap
-// Dependencies: [19, 21, 1654, 5253, 2]
+// Dependencies: [19, 21, 1655, 5254, 2]
 // Exports: default
 
 // Module 18705 (ConjureTipSwap)
 import Fragment from "Fragment" /* 21 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import timing_timing from "timing/timing" /* 5253 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5254 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1654 = _mod1654;
+const _modDef1655 = _mod1655;
 let set;
 
 function TipFade(children) {
@@ -19,16 +19,16 @@ function TipFade(children) {
   let tmp5;
   let sharedValue;
   children = children.children;
-  let obj = sharedValue(1654);
+  let obj = sharedValue(1655);
   sharedValue = obj.useSharedValue(0);
   const items = [sharedValue];
   const effect = react.useEffect(() => {
     let Easing;
     set = sharedValue.set;
-    let obj = { duration: 260, easing: Easing.out(_mod1654.Easing.ease) };
+    let obj = { duration: 260, easing: Easing.out(_mod1655.Easing.ease) };
     const withTiming = timing_timing.withTiming;
     timing_timing;
-    Easing = _mod1654.Easing;
+    Easing = _mod1655.Easing;
     const result = set(withTiming(1, obj));
     return () => {
       const obj = sharedValue(dependencyMap[2]);
@@ -38,7 +38,7 @@ function TipFade(children) {
   const items1 = [closure_5, sharedValue];
   let c0;
   [tmp4, tmp5] = items1;
-  const obj2 = sharedValue(1654);
+  const obj2 = sharedValue(1655);
   class ConjureTipSwapTsx1 {
     constructor() {
       const obj = { opacity: _undefined.get() };
@@ -50,7 +50,7 @@ function TipFade(children) {
   ConjureTipSwapTsx1.__workletHash = 17472917410134;
   ConjureTipSwapTsx1.__initData = tmp4;
   const style = obj2.useAnimatedStyle(ConjureTipSwapTsx1);
-  return jsx(_modDef1654.View, { style, children });
+  return jsx(_modDef1655.View, { style, children });
 }
 const jsx = Fragment.jsx;
 let closure_5 = { code: "(function ConjureTipSwapTsx1(){let[opacity]=this.__closure;return{opacity:opacity.get()};})" };

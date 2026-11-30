@@ -1,7 +1,7 @@
 // Module ID: 14388
 // Function ID: 14389
 // Name: ChangeChannelIconSystemMessage
-// Dependencies: [4892, 14376, 12010, 14380, 14381, 1112, 12616, 2]
+// Dependencies: [4893, 14376, 12010, 14380, 14381, 1112, 12616, 2]
 // Exports: createChangeChannelIconSystemMessage
 
 // Module 14388 (ChangeChannelIconSystemMessage)
@@ -10,7 +10,7 @@ import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 *
 import MessageAccessibilityActions from "MessageAccessibilityActions" /* 12616 */;
 import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 14376 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;

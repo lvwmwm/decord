@@ -1,7 +1,7 @@
 // Module ID: 17769
 // Function ID: 17770
 // Name: useMessagesSpecs
-// Dependencies: [109, 19, 1071, 5649, 1629, 17770, 17773, 17784, 575, 2]
+// Dependencies: [109, 19, 1071, 5650, 1630, 17770, 17773, 17784, 575, 2]
 // Exports: default
 
 // Module 17769 (useMessagesSpecs)
@@ -21,9 +21,9 @@ const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/mess
 export default function useMessagesSpecs() {
   let fontScale;
   let top;
-  let obj = fontScale(5649);
+  let obj = fontScale(5650);
   fontScale = obj.useFontScale();
-  top = top(1629)().top;
+  top = top(1630)().top;
   const items = [fontScale, top];
   return react.useMemo(() => {
     let obj4;

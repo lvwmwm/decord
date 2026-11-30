@@ -1,11 +1,11 @@
 // Module ID: 8814
 // Function ID: 8815
 // Name: SensitiveContentSelfHarmExperiment
-// Dependencies: [1451, 2]
+// Dependencies: [1452, 2]
 // Exports: isSensitiveContentSelfHarmEnabled, useIsSensitiveContentSelfHarmEnabled
 
 // Module 8814 (SensitiveContentSelfHarmExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,7 +1,7 @@
 // Module ID: 10821
 // Function ID: 10822
 // Name: GIFPickerNoResults
-// Dependencies: [19, 17, 1071, 21, 5043, 575, 10806, 9741, 1112, 9745, 5275, 1186, 2]
+// Dependencies: [19, 17, 1071, 21, 5044, 575, 10806, 9741, 1112, 9745, 5276, 1187, 2]
 
 // Module 10821 (GIFPickerNoResults)
 import react_native from "react-native" /* 17 */;
@@ -12,7 +12,7 @@ import SearchEmpty from "SearchEmpty" /* 9741 */;
 import useModalDismissGuardRefreshControl from "useModalDismissGuardRefreshControl" /* 9745 */;
 import useExpressionPickerInsetsDefault from "useExpressionPickerInsets" /* 10806 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -45,7 +45,7 @@ const memoResult = react.memo(function GIFPickerNoResults(inActionSheet) {
   const tmp4Result = useModalDismissGuardRefreshControl;
   const modalDismissGuardRefreshControl = tmp4Result.useModalDismissGuardRefreshControl();
   if (inActionSheet) {
-    let BottomSheetScrollView = tmp4(5275).BottomSheetScrollView;
+    let BottomSheetScrollView = tmp4(5276).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = ScrollView;
   }

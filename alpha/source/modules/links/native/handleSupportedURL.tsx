@@ -1,30 +1,30 @@
-// Module ID: 5846
-// Function ID: 5847
+// Module ID: 5847
+// Function ID: 5848
 // Name: handleSupportedURL
-// Dependencies: [109, 5, 5847, 5775, 9116, 9369, 502, 5076, 1071, 4899, 6814, 7872, 10114, 8214, 5760, 15263, 9556, 13678, 6130, 5220, 15264, 6133, 8109, 9868, 9869, 14200, 12312, 2019, 11938, 1256, 11940, 7605, 12077, 11655, 9409, 15270, 6360, 6380, 12597, 15271, 13711, 7730, 2120, 10115, 10113, 15273, 15275, 1626, 7873, 15284, 5722, 15286, 4914, 8601, 8479, 8614, 11641, 8449, 10513, 5219, 5782, 1098, 572, 7532, 1380, 8574, 15289, 15304, 1379, 6047, 15313, 10430, 12592, 15321, 5806, 15322, 6310, 8685, 15409, 8383, 6876, 9891, 13842, 6877, 11115, 15410, 6864, 9999, 15411, 8755, 8750, 11464, 12382, 15489, 5754, 2]
+// Dependencies: [109, 5, 5848, 5776, 9116, 9369, 502, 5077, 1071, 4900, 6815, 7873, 10114, 8215, 5761, 15263, 9556, 13678, 6131, 5221, 15264, 6134, 8110, 9868, 9869, 14200, 12312, 2020, 11938, 1257, 11940, 7606, 12077, 11655, 9409, 15270, 6361, 6381, 12597, 15271, 13711, 7731, 2121, 10115, 10113, 15273, 15275, 1627, 7874, 15284, 5723, 15286, 4915, 8602, 8480, 8615, 11641, 8450, 10513, 5220, 5783, 1098, 572, 7533, 1381, 8575, 15289, 15304, 1380, 6048, 15313, 10430, 12592, 15321, 5807, 15322, 6311, 8686, 15409, 8384, 6877, 9891, 13842, 6878, 11115, 15410, 6865, 9999, 15411, 8755, 8750, 11464, 12382, 15489, 5755, 2]
 // Exports: default
 
-// Module 5846 (handleSupportedURL)
+// Module 5847 (handleSupportedURL)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2019 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ChannelConstants from "ChannelConstants" /* 4899 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5219 */;
-import PaymentConstants from "PaymentConstants" /* 5760 */;
-import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5847 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6310 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
-import Constants2 from "Constants" /* 6814 */;
-import BoostingActionCreators from "BoostingActionCreators" /* 6864 */;
-import QuestContent from "QuestContent" /* 6876 */;
-import AdPlacement from "AdPlacement" /* 6877 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 7872 */;
-import openUserSettings from "openUserSettings" /* 8109 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8214 */;
-import AnalyticsActions from "AnalyticsActions" /* 8383 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8574 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 8685 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
+import PaymentConstants from "PaymentConstants" /* 5761 */;
+import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5848 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
+import Constants2 from "Constants" /* 6815 */;
+import BoostingActionCreators from "BoostingActionCreators" /* 6865 */;
+import QuestContent from "QuestContent" /* 6877 */;
+import AdPlacement from "AdPlacement" /* 6878 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
+import openUserSettings from "openUserSettings" /* 8110 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8215 */;
+import AnalyticsActions from "AnalyticsActions" /* 8384 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8575 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 8686 */;
 import GameProfileActionCreators from "GameProfileActionCreators" /* 8750 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 9116 */;
@@ -43,10 +43,10 @@ import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators
 import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15409 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5775 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5776 */;
 import PremiumNitroNavigationStore from "PremiumNitroNavigationStore" /* 9369 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

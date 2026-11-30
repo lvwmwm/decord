@@ -1,7 +1,7 @@
 // Module ID: 13058
 // Function ID: 13059
 // Name: useViewableAppLauncherHomeItems
-// Dependencies: [19, 10090, 1654, 13059, 6116, 1264, 2]
+// Dependencies: [19, 10090, 1655, 13059, 6117, 1265, 2]
 // Exports: useViewableAppLauncherHomeItems
 
 // Module 13058 (useViewableAppLauncherHomeItems)

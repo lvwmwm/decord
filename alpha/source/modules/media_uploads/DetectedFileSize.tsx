@@ -1,10 +1,10 @@
-// Module ID: 8162
-// Function ID: 8163
+// Module ID: 8163
+// Function ID: 8164
 // Name: _asyncToGenerator
 // Dependencies: [5, 2]
 // Exports: getDetectedFileSize
 
-// Module 8162 (_asyncToGenerator)
+// Module 8163 (_asyncToGenerator)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

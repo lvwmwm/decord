@@ -1,7 +1,7 @@
 // Module ID: 9155
 // Function ID: 9156
 // Name: GPlayAnalyticsStore
-// Dependencies: [560, 1263, 2]
+// Dependencies: [560, 1264, 2]
 // Exports: deleteGPlayAnalytics, setGPlayAnalytics
 
 // Module 9155 (GPlayAnalyticsStore)

@@ -1,14 +1,14 @@
 // Module ID: 13531
 // Function ID: 13532
 // Name: useGuildPowerupCardFooterConfig
-// Dependencies: [4914, 8298, 1071, 13498, 504, 8301, 13492, 2]
+// Dependencies: [4915, 8299, 1071, 13498, 504, 8302, 13492, 2]
 // Exports: default
 
 // Module 13531 (useGuildPowerupCardFooterConfig)
 import Constants from "Constants" /* 1071 */;
 import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13498 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8298 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8299 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

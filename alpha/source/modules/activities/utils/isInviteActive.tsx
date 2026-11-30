@@ -1,14 +1,14 @@
 // Module ID: 12287
 // Function ID: 12288
 // Name: isInviteActive
-// Dependencies: [4892, 1088, 11, 12288, 2]
+// Dependencies: [4893, 1088, 11, 12288, 2]
 // Exports: default
 
 // Module 12287 (isInviteActive)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import RequestToStreamNonGamesExperimentDefault from "RequestToStreamNonGamesExperiment" /* 12288 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import size from "module_2" /* 2 */;
 
 const result = 2 * DurationsDefault.Millis.HOUR;

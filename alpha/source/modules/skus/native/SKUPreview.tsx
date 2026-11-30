@@ -1,7 +1,7 @@
 // Module ID: 11167
 // Function ID: 11168
 // Name: SKUPreview
-// Dependencies: [19, 17, 6315, 1071, 21, 5043, 11168, 575, 9432, 9467, 2113, 9418, 9469, 11171, 11173, 11174, 5607, 5204, 1255, 2]
+// Dependencies: [19, 17, 6316, 1071, 21, 5044, 11168, 575, 9432, 9467, 2114, 9418, 9469, 11171, 11173, 11174, 5608, 5205, 1256, 2]
 // Exports: default
 
 // Module 11167 (SKUPreview)
@@ -9,16 +9,16 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import useToken from "useToken" /* 5607 */;
-import CollectiblesItemRecord from "CollectiblesItemRecord" /* 6315 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import useToken from "useToken" /* 5608 */;
+import CollectiblesItemRecord from "CollectiblesItemRecord" /* 6316 */;
 import useShopProductItems from "useShopProductItems" /* 9432 */;
 import WishlistItemCardBase from "WishlistItemCardBase" /* 11168 */;
 import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 11171 */;
 import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 11174 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 class CollectiblesPreview {

@@ -1,13 +1,13 @@
 // Module ID: 13805
 // Function ID: 13806
 // Name: VoicePanelDockScrim
-// Dependencies: [19, 17, 11815, 21, 575, 11814, 5607, 5213, 13227, 2]
+// Dependencies: [19, 17, 11815, 21, 575, 11814, 5608, 5214, 13227, 2]
 
 // Module 13805 (VoicePanelDockScrim)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5213 */;
-import useToken from "useToken" /* 5607 */;
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5214 */;
+import useToken from "useToken" /* 5608 */;
 import VoicePanelDockLayout from "VoicePanelDockLayout" /* 11814 */;
 import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11815 */;
 import react from "react" /* 19 */;

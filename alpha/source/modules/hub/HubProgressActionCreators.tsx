@@ -1,27 +1,27 @@
 // Module ID: 10442
 // Function ID: 10443
 // Name: HubProgressActionCreators
-// Dependencies: [4914, 10443, 1071, 4873, 1405, 2]
+// Dependencies: [4915, 10443, 1071, 4874, 1406, 2]
 // Exports: setHubProgressActionComplete, skipHubProgress
 
 // Module 10442 (HubProgressActionCreators)
 import Constants from "Constants" /* 1071 */;
-import FlagUtils from "FlagUtils" /* 1405 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
 import HubProgressBarConstants from "HubProgressBarConstants" /* 10443 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f97928 = (hubProgress) => {
+const f97939 = (hubProgress) => {
   let flag = false;
   for (const item10008 of HUB_PROGRESS_STEP_ORDER) {
     let tmp = item10008;
     let tmp2 = require;
     let obj = FlagUtils;
     if (!obj.hasFlag(hubProgress.hubProgress, item10008)) {
-      let tmp2Result = tmp2(1405);
+      let tmp2Result = tmp2(1406);
       hubProgress.hubProgress = tmp2Result.addFlag(hubProgress.hubProgress, tmp);
       flag = true;
     }
@@ -43,13 +43,13 @@ export function setHubProgressActionComplete(guildId, JOIN_GUILD) {
     }
     if (hasItem) {
       const items = [JOIN_GUILD];
-      const obj = items(4873);
-      const result = obj.updateUserGuildSettings(guildId, f97928, items(4873).UserSettingsDelay.INFREQUENT_USER_ACTION);
+      const obj = items(4874);
+      const result = obj.updateUserGuildSettings(guildId, f97939, items(4874).UserSettingsDelay.INFREQUENT_USER_ACTION);
     }
   }
 }
 export function skipHubProgress(id) {
   _require = HUB_PROGRESS_STEP_ORDER;
   let obj = require("UserSettingsProtoActionCreators");
-  const result = obj.updateUserGuildSettings(id, f97928, require("UserSettingsProtoActionCreators").UserSettingsDelay.INFREQUENT_USER_ACTION);
+  const result = obj.updateUserGuildSettings(id, f97939, require("UserSettingsProtoActionCreators").UserSettingsDelay.INFREQUENT_USER_ACTION);
 }

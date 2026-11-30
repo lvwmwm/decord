@@ -1,12 +1,12 @@
 // Module ID: 16295
 // Function ID: 16296
 // Name: AuthSessionsUtils
-// Dependencies: [19, 502, 16296, 504, 1112, 2169, 2]
+// Dependencies: [19, 502, 16296, 504, 1112, 2170, 2]
 // Exports: formatDate, useAuthSessions
 
 // Module 16295 (AuthSessionsUtils)
 import intl2 from "intl" /* 1112 */;
-import _modDef2169 from "module_2169" /* 2169 */;
+import _modDef2170 from "module_2170" /* 2170 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AuthSessionsStore from "AuthSessionsStore" /* 16296 */;
@@ -50,7 +50,7 @@ export function formatDate(arg0) {
     const intl = intl2.intl;
     stringResult = intl.string(intl2.t.TXCmfL);
   } else {
-    const obj = _modDef2169(arg0);
+    const obj = _modDef2170(arg0);
     stringResult = obj.fromNow();
   }
   return stringResult;

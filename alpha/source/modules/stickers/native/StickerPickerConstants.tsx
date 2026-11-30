@@ -1,11 +1,11 @@
 // Module ID: 10802
 // Function ID: 10803
 // Name: StickerPickerConstants
-// Dependencies: [1227, 6780, 2]
+// Dependencies: [1228, 6781, 2]
 
 // Module 10802 (StickerPickerConstants)
-import StickersTypes from "StickersTypes" /* 6780 */;
-import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1227 */;
+import StickersTypes from "StickersTypes" /* 6781 */;
+import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1228 */;
 import size from "module_2" /* 2 */;
 
 let MIN_MARGIN;

@@ -1,15 +1,15 @@
 // Module ID: 10561
 // Function ID: 10562
 // Name: StageChannelCallList
-// Dependencies: [32, 19, 10562, 6800, 21, 1186, 10563, 6855, 5604, 6861, 38, 10570, 1112, 10571, 10572, 10585, 7428, 10326, 1495, 10044, 2]
+// Dependencies: [32, 19, 10562, 6801, 21, 1187, 10563, 6856, 5605, 6862, 38, 10570, 1112, 10571, 10572, 10585, 7429, 10326, 1496, 10044, 2]
 // Exports: default
 
 // Module 10561 (StageChannelCallList)
 import _modDef38 from "module_38" /* 38 */;
 import intl3 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6800 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6855 */;
+import native from "native" /* 1187 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6801 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6856 */;
 import SpeakerTile from "SpeakerTile" /* 10563 */;
 import StageSectionHeaderDefault from "StageSectionHeader" /* 10570 */;
 import StageGridRowDefault from "StageGridRow" /* 10572 */;
@@ -188,7 +188,7 @@ let closure_12 = react.memo(function StageChannelCallListRenderer(channel) {
         const tmp22 = importDefault;
         const tmp25 = require;
         if (first1) {
-          cutout = { users: mapped, max: 10, avatarSize: tmp25(1186).AvatarSizes.XSMALL_20, cutout };
+          cutout = { users: mapped, max: 10, avatarSize: tmp25(1187).AvatarSizes.XSMALL_20, cutout };
           const tmp22Result = tmp22(10571);
           tmp21Result = tmp21(tmp22Result, cutout);
         }
@@ -316,7 +316,7 @@ export default function StageChannelCallList(channel) {
   let isScreenLandscape;
   let obj = width(10326);
   const throttleDurationForChannel = obj.useThrottleDurationForChannel(channel.id);
-  width = isScreenLandscape(1495)().width;
+  width = isScreenLandscape(1496)().width;
   const obj2 = width(10044);
   isScreenLandscape = obj2.useIsScreenLandscape();
   const items = [width, isScreenLandscape];

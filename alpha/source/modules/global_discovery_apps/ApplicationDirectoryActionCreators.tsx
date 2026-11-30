@@ -1,15 +1,15 @@
 // Module ID: 13042
 // Function ID: 13043
 // Name: ApplicationDirectoryActionCreators
-// Dependencies: [5, 5637, 2189, 1361, 6972, 13043, 13044, 13039, 13045, 13046, 1071, 572, 559, 1285, 13040, 1379, 13047, 13048, 13049, 2]
+// Dependencies: [5, 5638, 2190, 1362, 6973, 13043, 13044, 13039, 13045, 13046, 1071, 572, 559, 1286, 13040, 1380, 13047, 13048, 13049, 2]
 // Exports: fetchCollections, fetchIntegrationApplicationIdsForMyGuilds, getApplication, getCategories, getEmbedApplication, getSimilarApplications, search
 
 // Module 13042 (ApplicationDirectoryActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1285 */;
-import ApplicationDirectoryApplicationsStore2 from "ApplicationDirectoryApplicationsStore" /* 6972 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import ApplicationDirectoryApplicationsStore2 from "ApplicationDirectoryApplicationsStore" /* 6973 */;
 import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 13039 */;
 import ApplicationDirectoryCollectionsStore2 from "ApplicationDirectoryCollectionsStore" /* 13044 */;
 import ApplicationDirectorySimilarApplicationsStore2 from "ApplicationDirectorySimilarApplicationsStore" /* 13045 */;
@@ -17,9 +17,9 @@ import MyGuildApplicationsStore2 from "MyGuildApplicationsStore" /* 13046 */;
 import ApplicationCollectionSurface from "ApplicationCollectionSurface" /* 13048 */;
 import ApplicationCollectionActiveState from "ApplicationCollectionActiveState" /* 13049 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DevSettingsStore from "DevSettingsStore" /* 5637 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1361 */;
+import DevSettingsStore from "DevSettingsStore" /* 5638 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1362 */;
 import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 13043 */;
 import size from "module_2" /* 2 */;
 

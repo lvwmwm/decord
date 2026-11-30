@@ -1,12 +1,12 @@
 // Module ID: 17600
 // Function ID: 17601
 // Name: GuildSettingActivityJoining
-// Dependencies: [17586, 9556, 4868, 7351, 11972, 1112, 2]
+// Dependencies: [17586, 9556, 4869, 7352, 11972, 1112, 2]
 
 // Module 17600 (GuildSettingActivityJoining)
 import intl2 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7351 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7352 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17586 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;

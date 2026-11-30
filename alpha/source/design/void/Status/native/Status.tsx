@@ -1,17 +1,17 @@
 // Module ID: 15601
 // Function ID: 15602
 // Name: Status
-// Dependencies: [32, 19, 17, 1187, 1071, 14940, 21, 5043, 15599, 575, 15602, 15603, 15604, 15605, 15606, 15607, 15608, 15600, 5730, 15609, 1654, 5644, 15587, 2]
+// Dependencies: [32, 19, 17, 1188, 1071, 14940, 21, 5044, 15599, 575, 15602, 15603, 15604, 15605, 15606, 15607, 15608, 15600, 5731, 15609, 1655, 5645, 15587, 2]
 // Exports: StatusWithTyping, default
 
 // Module 15601 (Status)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import StatusConstants from "StatusConstants" /* 1187 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import spring_spring from "spring/spring" /* 5644 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import StatusConstants from "StatusConstants" /* 1188 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import spring_spring from "spring/spring" /* 5645 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import EllipsisDefault from "Ellipsis" /* 15587 */;
 import Status_StatusUtils from "Status/StatusUtils" /* 15599 */;
 import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 15600 */;
@@ -20,7 +20,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelAnimationConstants from "ChannelAnimationConstants" /* 14940 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj1, str;
@@ -196,8 +196,8 @@ export function StatusWithTyping(isMobileOnline) {
     num = tmp5Result.getAnimatedTypingTranslateX(size2.width);
   }
   let items = [closure_14, tmp8, , , , , , , ];
-  const useAnimatedStyle = _mod1654.useAnimatedStyle;
-  _mod1654;
+  const useAnimatedStyle = _mod1655.useAnimatedStyle;
+  _mod1655;
   items[2] = spring_spring.withSpring;
   items[3] = width;
   items[4] = React4;
@@ -239,8 +239,8 @@ export function StatusWithTyping(isMobileOnline) {
     num2 = 0;
   }
   const items2 = [closure_15, , , ];
-  const useAnimatedStyle2 = _mod1654.useAnimatedStyle;
-  _mod1654;
+  const useAnimatedStyle2 = _mod1655.useAnimatedStyle;
+  _mod1655;
   items2[1] = spring_spring.withSpring;
   items2[2] = num2;
   items2[3] = tmp14;
@@ -261,19 +261,19 @@ export function StatusWithTyping(isMobileOnline) {
   const animatedStyle2 = useAnimatedStyle2(StatusTsx2);
   let obj = { style: items4, collapsable: false, children: items5 };
   items4 = [size2, animatedStyle, style];
-  View = tmp3(1654).View;
+  View = tmp3(1655).View;
   const tmp31 = unpackModuleId;
   if (typing) {
     const obj2 = { collapsable: false, entering: metroImportDefault, exiting: metroImportAll, style: rect, children: authStore(EllipsisDefault, obj3) };
     rect = { position: "absolute", left: STATUS_PADDING, top: STATUS_PADDING };
-    const View2 = tmp3(1654).View;
+    const View2 = tmp3(1655).View;
     obj3 = { style: null, dotStyle: null, disableScale: true };
     ({ ellipsis: obj5.style, ellipsisDot: obj5.dotStyle } = tmp2);
     typing = authStore(View2, obj2);
   }
   items5 = [typing, ];
   const obj4 = { style: animatedStyle2, children: authStore(tmp3Result, obj6) };
-  const View3 = tmp3(1654).View;
+  const View3 = tmp3(1655).View;
   obj6 = { style: tmp.statusIcon, source: tmp3Result2, resizeMode: "stretch" };
   tmp3Result = FastImageDefault;
   if (streaming) {

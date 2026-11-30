@@ -1,15 +1,15 @@
 // Module ID: 17927
 // Function ID: 17928
 // Name: GameClaimCoachmark
-// Dependencies: [5, 19, 17, 1071, 4889, 21, 575, 17928, 6124, 5647, 5043, 17929, 14592, 1112, 6145, 6152, 7247, 5634, 5641, 12485, 11641, 11645, 2]
+// Dependencies: [5, 19, 17, 1071, 4890, 21, 575, 17928, 6125, 5648, 5044, 17929, 14592, 1112, 6146, 6153, 7248, 5635, 5642, 12485, 11641, 11645, 2]
 // Exports: getScaledGameClaimNoticeHeight
 
 // Module 17927 (GameClaimCoachmark)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
-import ButtonConstants from "ButtonConstants" /* 5647 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6124 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import ButtonConstants from "ButtonConstants" /* 5648 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6125 */;
 import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14592 */;
 import GameClaimCardStack from "GameClaimCardStack" /* 17928 */;
 import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 17929 */;
@@ -17,7 +17,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,11 +34,11 @@ let size;
 let tmp2;
 let tmp5;
 const intl5 = tmp2(1112);
-const Text_Text = tmp2(5634);
-const components_Button_Button = tmp2(5641);
-const Card_Card = tmp2(6145);
-const Pressables = tmp2(6152);
-const XSmallIcon = tmp2(7247);
+const Text_Text = tmp2(5635);
+const components_Button_Button = tmp2(5642);
+const Card_Card = tmp2(6146);
+const Pressables = tmp2(6153);
+const XSmallIcon = tmp2(7248);
 const LinkExternalSmallIcon = tmp2(12485);
 const GameClaimCardStackDefault = tmp5(17928);
 const View = react_native.View;

@@ -1,12 +1,12 @@
 // Module ID: 19326
 // Function ID: 19327
 // Name: FileUploadSpotIllustration
-// Dependencies: [19, 21, 19327, 19328, 19329, 7261, 5730, 2]
+// Dependencies: [19, 21, 19327, 19328, 19329, 7262, 5731, 2]
 // Exports: FileUploadSpotIllustration
 
 // Module 19326 (FileUploadSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef19327 from "module_19327" /* 19327 */;
 import _modDef19328 from "module_19328" /* 19328 */;
 import _modDef19329 from "module_19329" /* 19329 */;

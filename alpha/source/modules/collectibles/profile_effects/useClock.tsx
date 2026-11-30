@@ -1,7 +1,7 @@
 // Module ID: 9476
 // Function ID: 9477
 // Name: useClock
-// Dependencies: [19, 38, 5604, 2]
+// Dependencies: [19, 38, 5605, 2]
 // Exports: default
 
 // Module 9476 (useClock)

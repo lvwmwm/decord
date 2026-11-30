@@ -1,12 +1,12 @@
-// Module ID: 5672
-// Function ID: 5673
+// Module ID: 5673
+// Function ID: 5674
 // Name: utils
-// Dependencies: [5673, 5675, 2]
+// Dependencies: [5674, 5676, 2]
 // Exports: isAgeRestrictedContentClassification
 
-// Module 5672 (utils)
-import ContentClassificationToAgeRestriction from "ContentClassificationToAgeRestriction" /* 5673 */;
-import AgeRestrictionStatus from "AgeRestrictionStatus" /* 5675 */;
+// Module 5673 (utils)
+import ContentClassificationToAgeRestriction from "ContentClassificationToAgeRestriction" /* 5674 */;
+import AgeRestrictionStatus from "AgeRestrictionStatus" /* 5676 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/content_classification/utils.tsx");

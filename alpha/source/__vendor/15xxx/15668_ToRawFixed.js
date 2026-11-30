@@ -1,17 +1,17 @@
 // Module ID: 15668
 // Function ID: 15669
 // Name: ToRawFixed
-// Dependencies: [1158, 15648, 15661, 15649]
+// Dependencies: [1159, 15648, 15661, 15649]
 // Exports: ToRawFixed
 
 // Module 15668 (ToRawFixed)
 import _mod15648 from "module_15648" /* 15648 */;
 import ApplyUnsignedRoundingMode from "ApplyUnsignedRoundingMode" /* 15661 */;
-import module_1158 from "module_1158" /* 1158 */;
+import module_1159 from "module_1159" /* 1159 */;
 
 let tmp3;
 const UNICODE_EXTENSION_SEQUENCE_REGEX = tmp3(15649);
-const module_15648 = module_1158.__importDefault(_mod15648);
+const module_15648 = module_1159.__importDefault(_mod15648);
 let _default = module_15648.default;
 let result = _default.set({ toExpPos: 100 });
 

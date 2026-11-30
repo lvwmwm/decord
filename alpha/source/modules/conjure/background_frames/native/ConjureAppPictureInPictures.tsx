@@ -1,7 +1,7 @@
 // Module ID: 19411
 // Function ID: 19412
 // Name: ConjureAppPictureInPictures
-// Dependencies: [19, 17, 6936, 6937, 21, 5043, 1495, 1629, 19412, 7298, 1654, 19415, 504, 15960, 19416, 19418, 19419, 2]
+// Dependencies: [19, 17, 6937, 6938, 21, 5044, 1496, 1630, 19412, 7299, 1655, 19415, 504, 15960, 19416, 19418, 19419, 2]
 // Exports: default
 
 // Module 19411 (ConjureAppPictureInPictures)
@@ -10,10 +10,10 @@ import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" 
 import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 19415 */;
 import useFloatConjureAppsOffScreenDefault from "useFloatConjureAppsOffScreen" /* 19419 */;
 import react_mod from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 6936 */;
-import FramesConstants from "FramesConstants" /* 6937 */;
+import FramesStore from "FramesStore" /* 6937 */;
+import FramesConstants from "FramesConstants" /* 6938 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;

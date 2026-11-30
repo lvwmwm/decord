@@ -1,17 +1,17 @@
 // Module ID: 9469
 // Function ID: 9470
 // Name: ProfileEffectSampleV2
-// Dependencies: [17, 9468, 21, 5043, 575, 5730, 9470, 9471, 2]
+// Dependencies: [17, 9468, 21, 5044, 575, 5731, 9470, 9471, 2]
 // Exports: default
 
 // Module 9469 (ProfileEffectSampleV2)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 9468 */;
 import _modDef9470 from "module_9470" /* 9470 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;

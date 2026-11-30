@@ -1,15 +1,15 @@
 // Module ID: 15706
 // Function ID: 15707
 // Name: ToIntlMathematicalValue
-// Dependencies: [1158, 15648, 15647]
+// Dependencies: [1159, 15648, 15647]
 // Exports: ToIntlMathematicalValue
 
 // Module 15706 (ToIntlMathematicalValue)
 import ToString from "ToString" /* 15647 */;
 import _mod15648 from "module_15648" /* 15648 */;
-import module_1158 from "module_1158" /* 1158 */;
+import module_1159 from "module_1159" /* 1159 */;
 
-const module_15648 = module_1158.__importDefault(_mod15648);
+const module_15648 = module_1159.__importDefault(_mod15648);
 
 export function ToIntlMathematicalValue(isFinite) {
   const ToPrimitiveResult = ToString.ToPrimitive(isFinite, "number");

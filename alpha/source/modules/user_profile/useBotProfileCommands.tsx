@@ -1,7 +1,7 @@
 // Module ID: 13877
 // Function ID: 13878
 // Name: useBotProfileCommands
-// Dependencies: [19, 10097, 2118, 2]
+// Dependencies: [19, 10097, 2119, 2]
 // Exports: default
 
 // Module 13877 (useBotProfileCommands)

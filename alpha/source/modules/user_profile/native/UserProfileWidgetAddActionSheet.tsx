@@ -1,18 +1,18 @@
 // Module ID: 15024
 // Function ID: 15025
 // Name: UserProfileWidgetAddActionSheet
-// Dependencies: [32, 19, 17, 21, 5043, 575, 5634, 1112, 1629, 5275, 15020, 15011, 15021, 11465, 15022, 5257, 7515, 6144, 13104, 4245, 15007, 6140, 15025, 15026, 15001, 8617, 7546, 7507, 13620, 13623, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 575, 5635, 1112, 1630, 5276, 15020, 15011, 15021, 11465, 15022, 5258, 7516, 6145, 13104, 4246, 15007, 6141, 15025, 15026, 15001, 8618, 7547, 7508, 13620, 13623, 2]
 // Exports: default
 
 // Module 15024 (UserProfileWidgetAddActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import BottomSheetModal from "BottomSheetModal" /* 5275 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import BottomSheetModal from "BottomSheetModal" /* 5276 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import ConjureMobileExperiment from "ConjureMobileExperiment" /* 11465 */;
 import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 15001 */;
 import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 15007 */;
@@ -25,7 +25,7 @@ import UserProfileAddableWidgetCategories from "UserProfileAddableWidgetCategori
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -123,7 +123,7 @@ function ServerWidgetOptionRow(widget) {
   let intl;
   let obj3;
   widget = widget.widget;
-  const obj = widget(7515);
+  const obj = widget(7516);
   const getOrFetchApplication = obj.useGetOrFetchApplication(widget.applicationId);
   let str;
   if (getOrFetchApplication != null) {
@@ -135,14 +135,14 @@ function ServerWidgetOptionRow(widget) {
   const obj2 = {
     icon: closure_6(Icon, obj3),
     label: str,
-    subLabel: intl.formatToPlainString(_modDef4245.ZZywee, { applicationName: str }),
+    subLabel: intl.formatToPlainString(_modDef4246.ZZywee, { applicationName: str }),
     onPress() {
       return turnOnConjureServerWidgetDefault(widget.applicationId, hideSheet);
     }
   };
-  const TableRow = tmp(6144).TableRow;
+  const TableRow = tmp(6145).TableRow;
   obj3 = { IconComponent: widget(13104).CirclePlusIcon };
-  Icon = tmp(6144).TableRow.Icon;
+  Icon = tmp(6145).TableRow.Icon;
   intl = tmp(1112).intl;
   return closure_6(TableRow, obj2);
 }
@@ -226,7 +226,7 @@ export default function UserProfileWidgetAddActionSheet() {
   const intl2 = require("intl").intl;
   const stringResult1 = intl2.string(require("intl").t.EKR8Ps);
   const intl3 = require("intl").intl;
-  const stringResult2 = intl3.string(_modDef4245.OUrOHL);
+  const stringResult2 = intl3.string(_modDef4246.OUrOHL);
   const obj2 = { pageWidth: first, items: items1 };
   const useSegmentedControlState = require("SegmentedControlState").useSegmentedControlState;
   const tmp18 = require("SegmentedControlState");
@@ -248,9 +248,9 @@ export default function UserProfileWidgetAddActionSheet() {
     closure_0(nativeEvent.nativeEvent.layout.width);
   }, []);
   const obj7 = { header: closure_6(BottomSheetTitleHeader, obj8), scrollable: true, startExpanded: true, children: closure_7(View, obj9) };
-  const ActionSheet = tmp14(7546).ActionSheet;
+  const ActionSheet = tmp14(7547).ActionSheet;
   obj8 = { title: intl4.string(require("intl").t["grUgR+"]) };
-  BottomSheetTitleHeader = tmp14(7507).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = tmp14(7508).BottomSheetTitleHeader;
   intl4 = tmp14(1112).intl;
   obj9 = { style: tmp2.container, onLayout: callback, children: items4 };
   items4 = [, ];

@@ -1,12 +1,12 @@
 // Module ID: 14988
 // Function ID: 14989
 // Name: GameDiversityTier10LargeBadge
-// Dependencies: [19, 21, 14989, 14990, 14991, 7261, 5730, 2]
+// Dependencies: [19, 21, 14989, 14990, 14991, 7262, 5731, 2]
 // Exports: GameDiversityTier10LargeBadge
 
 // Module 14988 (GameDiversityTier10LargeBadge)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef14989 from "module_14989" /* 14989 */;
 import _modDef14990 from "module_14990" /* 14990 */;
 import _modDef14991 from "module_14991" /* 14991 */;

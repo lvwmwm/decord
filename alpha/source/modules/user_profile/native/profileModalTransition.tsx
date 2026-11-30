@@ -1,7 +1,7 @@
 // Module ID: 19136
 // Function ID: 19137
 // Name: profileModalTransition
-// Dependencies: [19, 1501, 2]
+// Dependencies: [19, 1502, 2]
 // Exports: useIsProfileModalTransitioning, useReportProfileModalTransition
 
 // Module 19136 (profileModalTransition)
@@ -15,11 +15,11 @@ const set = new Set();
 const result = size.fileFinishedImporting("modules/user_profile/native/profileModalTransition.tsx");
 
 export function useReportProfileModalTransition() {
-  const obj = navigation(1501);
+  const obj = navigation(1502);
   navigation = obj.useNavigation();
   let items = [navigation];
   const effect = react.useEffect(() => {
-    const f117519 = (fn) => fn();
+    const f117531 = (fn) => fn();
     function leave() {
       const tmp = c0;
       if (tmp) {
@@ -27,7 +27,7 @@ export function useReportProfileModalTransition() {
         const _Math = Math;
         bound = Math.max(0, bound - 1);
         if (bound !== bound) {
-          const item = closure_2_4.forEach(f117519);
+          const item = closure_2_4.forEach(f117531);
         }
       }
     }
@@ -40,7 +40,7 @@ export function useReportProfileModalTransition() {
           const _Math = Math;
           bound = Math.max(0, bound + 1);
           if (bound !== bound) {
-            const item = closure_2_4.forEach(f117519);
+            const item = closure_2_4.forEach(f117531);
           }
         }
       }),
@@ -55,7 +55,7 @@ export function useReportProfileModalTransition() {
         const _Math = Math;
         bound = Math.max(0, bound - 1);
         if (bound !== bound) {
-          const item1 = closure_2_4.forEach(f117519);
+          const item1 = closure_2_4.forEach(f117531);
         }
       }
     };

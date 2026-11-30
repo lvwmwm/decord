@@ -1,14 +1,14 @@
 // Module ID: 16932
 // Function ID: 16933
 // Name: useSyncedModeThemeName
-// Dependencies: [1191, 1240, 504, 1239, 1112, 3111, 2]
+// Dependencies: [1192, 1241, 504, 1240, 1112, 3112, 2]
 // Exports: useSyncedModeThemeName
 
 // Module 16932 (useSyncedModeThemeName)
-import ClientThemesUtils from "ClientThemesUtils" /* 1239 */;
-import ClientThemesConstants from "ClientThemesConstants" /* 1240 */;
-import _modDef3111 from "module_3111" /* 3111 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import ClientThemesUtils from "ClientThemesUtils" /* 1240 */;
+import ClientThemesConstants from "ClientThemesConstants" /* 1241 */;
+import _modDef3112 from "module_3112" /* 3112 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,7 +34,7 @@ export function useSyncedModeThemeName(DARK) {
     }
     if (null != prop) {
       const intl = intl2.intl;
-      stringResult = intl.string(_modDef3111.yl1iMm);
+      stringResult = intl.string(_modDef3112.yl1iMm);
     } else {
       let prop1;
       if (syncedClientTheme != null) {

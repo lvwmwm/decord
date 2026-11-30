@@ -1,7 +1,7 @@
 // Module ID: 19839
 // Function ID: 19840
 // Name: RedesignAddAvatarModal
-// Dependencies: [5, 32, 19, 17, 6376, 1071, 21, 5043, 575, 1629, 504, 16042, 19820, 9503, 9513, 8137, 11956, 6375, 5634, 1112, 19829, 5641, 19817, 2]
+// Dependencies: [5, 32, 19, 17, 6377, 1071, 21, 5044, 575, 1630, 504, 16042, 19820, 9503, 9513, 8138, 11956, 6376, 5635, 1112, 19829, 5642, 19817, 2]
 // Exports: default
 
 // Module 19839 (RedesignAddAvatarModal)
@@ -12,9 +12,9 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6376 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

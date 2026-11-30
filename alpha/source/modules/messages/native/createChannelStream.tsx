@@ -1,7 +1,7 @@
 // Module ID: 12954
 // Function ID: 12955
 // Name: createChannelStream
-// Dependencies: [11936, 8344, 11965, 8225, 1071, 11, 12955, 12956, 12957, 1112, 4865, 12215, 12281, 7628, 12960, 2]
+// Dependencies: [11936, 8345, 11965, 8226, 1071, 11, 12955, 12956, 12957, 1112, 4866, 12215, 12281, 7629, 12960, 2]
 // Exports: default
 
 // Module 12954 (createChannelStream)
@@ -11,9 +11,9 @@ import UnlinkedGamePlayerPlaceholders from "UnlinkedGamePlayerPlaceholders" /* 1
 import isNewMessageGroupDefault from "isNewMessageGroup" /* 12956 */;
 import tryInjectMessage from "tryInjectMessage" /* 12957 */;
 import PushFeedbackStore_mod from "PushFeedbackStore" /* 11936 */;
-import EditMessageStore from "EditMessageStore" /* 8344 */;
+import EditMessageStore from "EditMessageStore" /* 8345 */;
 import UploadStore from "UploadStore" /* 11965 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8225 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8226 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -189,7 +189,7 @@ export default function createChannelStream(roleStyle) {
     let tmp88;
     let tmp9;
     let tmp99;
-    const f129459 = (message) => {
+    const f129472 = (message) => {
       obj = { message, updateMessageIds, forceRender };
       return chatManager.determineChangeType(obj, false) !== constants.NOOP;
     };
@@ -345,8 +345,8 @@ export default function createChannelStream(roleStyle) {
         obj17.changeType = determineChangeType(message);
         let tmp148 = obj17.changeType === constants.NOOP;
         if (tmp148) {
-          tmp148 = null != length && tmp149 !== message.length || items.some(f129459);
-          null != length && tmp149 !== message.length || items.some(f129459);
+          tmp148 = null != length && tmp149 !== message.length || items.some(f129472);
+          null != length && tmp149 !== message.length || items.some(f129472);
         }
         if (tmp148) {
           obj17.changeType = constants.UPDATE;

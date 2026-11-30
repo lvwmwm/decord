@@ -1,7 +1,7 @@
 // Module ID: 12885
 // Function ID: 12886
 // Name: CheckpointStatsIntroScreen
-// Dependencies: [19, 17, 21, 5043, 575, 12869, 12859, 12861, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 12869, 12859, 12861, 2]
 // Exports: default
 
 // Module 12885 (CheckpointStatsIntroScreen)
@@ -12,7 +12,7 @@ import CheckpointTextDefault from "CheckpointText" /* 12861 */;
 import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12869 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3;

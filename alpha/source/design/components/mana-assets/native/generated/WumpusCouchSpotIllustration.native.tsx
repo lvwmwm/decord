@@ -1,12 +1,12 @@
 // Module ID: 16717
 // Function ID: 16718
 // Name: WumpusCouchSpotIllustration
-// Dependencies: [19, 21, 16718, 16719, 16720, 7261, 5730, 2]
+// Dependencies: [19, 21, 16718, 16719, 16720, 7262, 5731, 2]
 // Exports: WumpusCouchSpotIllustration
 
 // Module 16717 (WumpusCouchSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef16718 from "module_16718" /* 16718 */;
 import _modDef16719 from "module_16719" /* 16719 */;
 import _modDef16720 from "module_16720" /* 16720 */;

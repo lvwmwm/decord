@@ -1,12 +1,12 @@
 // Module ID: 15280
 // Function ID: 15281
 // Name: QrSuccessSpotIllustration
-// Dependencies: [19, 21, 15281, 15282, 15283, 7261, 5730, 2]
+// Dependencies: [19, 21, 15281, 15282, 15283, 7262, 5731, 2]
 // Exports: QrSuccessSpotIllustration
 
 // Module 15280 (QrSuccessSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef15281 from "module_15281" /* 15281 */;
 import _modDef15282 from "module_15282" /* 15282 */;
 import _modDef15283 from "module_15283" /* 15283 */;

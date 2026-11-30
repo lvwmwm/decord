@@ -1,24 +1,24 @@
 // Module ID: 19188
 // Function ID: 19189
 // Name: ChannelSettingsInstantInvites
-// Dependencies: [32, 19, 17, 8113, 4892, 1071, 21, 5043, 575, 1629, 504, 8112, 11427, 1186, 11445, 11446, 1112, 7395, 19189, 7411, 2]
+// Dependencies: [32, 19, 17, 8114, 4893, 1071, 21, 5044, 575, 1630, 504, 8113, 11427, 1187, 11445, 11446, 1112, 7396, 19189, 7412, 2]
 // Exports: default
 
 // Module 19188 (ChannelSettingsInstantInvites)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import FastestListDefault from "FastestList" /* 7411 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import FastestListDefault from "FastestList" /* 7412 */;
 import InstantInvite from "InstantInvite" /* 11427 */;
 import AssetRegistryDefault from "AssetRegistry" /* 11445 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 11446 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8113 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8114 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -129,7 +129,7 @@ export default function ConnectedChannelSettingsInstantInvites() {
   if (!loading) {
     if (0 === memo1.length) {
       const obj4 = { lightSource: AssetRegistryDefault, darkSource: AssetRegistryDefault2, title: intl.string(require("intl").t["+nLJkZ"]), body: intl2.string(require("intl").t.F53CAc) };
-      const EmptyState = tmp7(1186).EmptyState;
+      const EmptyState = tmp7(1187).EmptyState;
       intl = tmp7(1112).intl;
       intl2 = tmp7(1112).intl;
       tmp21 = closure_9(EmptyState, obj4);
@@ -146,7 +146,7 @@ export default function ConnectedChannelSettingsInstantInvites() {
     tmp21 = tmp17Result;
   }
   const obj7 = { style: tmp.content, children: items8 };
-  items8 = [closure_9(tmp7(7395).SceneLoadingIndicator, {}), ];
+  items8 = [closure_9(tmp7(7396).SceneLoadingIndicator, {}), ];
   let tmp19Result = null;
   const tmp17 = closure_10;
   const tmp18 = stateFromStoresArray;

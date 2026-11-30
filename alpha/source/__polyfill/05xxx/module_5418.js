@@ -1,17 +1,13 @@
 // Module ID: 5418
 // Function ID: 5419
-// Dependencies: [5419, 5365]
-// Exports: useCompetingGestures
+// Dependencies: [5419, 5421, 5422]
 
 // Module 5418
-import ComposedGestureName from "ComposedGestureName" /* 5365 */;
 import _mod5419 from "module_5419" /* 5419 */;
+import _mod5421 from "module_5421" /* 5421 */;
+import _mod5422 from "module_5422" /* 5422 */;
 
 
-export function useCompetingGestures() {
-  const items = [...arguments];
-  const useComposedGesture = _mod5419.useComposedGesture;
-  _mod5419;
-  const items1 = [ComposedGestureName.ComposedGestureName.Race, ...items];
-  return useComposedGesture.apply(items1);
-}
+export const useCompetingGestures = _mod5419.useCompetingGestures;
+export const useExclusiveGestures = _mod5421.useExclusiveGestures;
+export const useSimultaneousGestures = _mod5422.useSimultaneousGestures;

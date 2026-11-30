@@ -1,12 +1,12 @@
 // Module ID: 16595
 // Function ID: 16596
 // Name: BountiesPosterSpotIllustration
-// Dependencies: [19, 21, 16596, 16597, 16598, 7261, 5730, 2]
+// Dependencies: [19, 21, 16596, 16597, 16598, 7262, 5731, 2]
 // Exports: BountiesPosterSpotIllustration
 
 // Module 16595 (BountiesPosterSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef16596 from "module_16596" /* 16596 */;
 import _modDef16597 from "module_16597" /* 16597 */;
 import _modDef16598 from "module_16598" /* 16598 */;

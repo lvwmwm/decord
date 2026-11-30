@@ -1,11 +1,11 @@
 // Module ID: 17952
 // Function ID: 17953
 // Name: useSubmittedGuildJoinRequestTotal
-// Dependencies: [7006, 504, 2]
+// Dependencies: [7007, 504, 2]
 // Exports: useSubmittedGuildJoinRequestTotal
 
 // Module 17952 (useSubmittedGuildJoinRequestTotal)
-import GuildJoinRequestStore from "GuildJoinRequestStore" /* 7006 */;
+import GuildJoinRequestStore from "GuildJoinRequestStore" /* 7007 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_member_verification/hooks/useSubmittedGuildJoinRequestTotal.tsx");

@@ -1,12 +1,12 @@
 // Module ID: 16518
 // Function ID: 16519
 // Name: OrbChallengeListItem
-// Dependencies: [5, 32, 19, 17, 21, 5043, 575, 15239, 1112, 2387, 13844, 9917, 5641, 7558, 5634, 9466, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5044, 575, 15239, 1112, 2388, 13844, 9917, 5642, 7559, 5635, 9466, 2]
 // Exports: OrbChallengeListItem
 
 // Module 16518 (OrbChallengeListItem)
 import nativeDefault from "native" /* 575 */;
-import _modDef2387 from "module_2387" /* 2387 */;
+import _modDef2388 from "module_2388" /* 2388 */;
 import OrbsIcon2 from "OrbsIcon" /* 9466 */;
 import _modDef9917 from "module_9917" /* 9917 */;
 import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 13844 */;
@@ -16,7 +16,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let c1, c4, closure_2;
@@ -48,7 +48,7 @@ function OrbChallengeAsset(achievementStatus) {
     }
     return tmp8;
   }
-  const obj = { style: tmp.completedRing, accessible: true, accessibilityLabel: intl.string(_modDef2387.k6h2J3), children: metroImportAll(tmp9, size1) };
+  const obj = { style: tmp.completedRing, accessible: true, accessibilityLabel: intl.string(_modDef2388.k6h2J3), children: metroImportAll(tmp9, size1) };
   intl = tmp2(1112).intl;
   size1 = { assetUrl: _modDef9917, isAnimatedAsset, height: 32, width: 32, style: tmp.completedTile };
   tmp9 = QuestDockRewardTileDefault;
@@ -175,14 +175,14 @@ export function OrbChallengeListItem(achievementIdentifier) {
         tmp6 = null;
         if (tmp3) {
           const obj = { size: "md", color: nativeDefault.colors.ICON_SUBTLE, accessible: false };
-          const ChevronSmallRightIcon = tmp4(7558).ChevronSmallRightIcon;
+          const ChevronSmallRightIcon = tmp4(7559).ChevronSmallRightIcon;
           tmp6 = metroImportAll(ChevronSmallRightIcon, obj);
         }
       }
       return tmp6;
     }
-    const obj2 = { variant: "primary", size: "sm", text: intl.string(_modDef2387.WmfVjs), loading, onPress: tmp2 };
-    const Button = tmp4(5641).Button;
+    const obj2 = { variant: "primary", size: "sm", text: intl.string(_modDef2388.WmfVjs), loading, onPress: tmp2 };
+    const Button = tmp4(5642).Button;
     intl = tmp4(1112).intl;
     tmp6 = metroImportAll(Button, obj2);
   }, items1);

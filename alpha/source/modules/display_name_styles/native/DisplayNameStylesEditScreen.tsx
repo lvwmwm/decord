@@ -1,31 +1,31 @@
 // Module ID: 16961
 // Function ID: 16962
 // Name: DisplayNameStylesEditScreen
-// Dependencies: [32, 19, 17, 5044, 1387, 1396, 1071, 1625, 21, 1398, 5043, 575, 1502, 6116, 1264, 16962, 504, 16104, 6375, 6771, 5252, 1397, 1395, 9813, 9814, 558, 5725, 1112, 16963, 16964, 16091, 1256, 5259, 9435, 11956, 5257, 16965, 2120, 16969, 16970, 16980, 16982, 16094, 5104, 6773, 16627, 3303, 5634, 1186, 7558, 1089, 16095, 5641, 11227, 9077, 1629, 1654, 5644, 2]
+// Dependencies: [32, 19, 17, 5045, 1388, 1397, 1071, 1626, 21, 1399, 5044, 575, 1503, 6117, 1265, 16962, 504, 16104, 6376, 6772, 5253, 1398, 1396, 9813, 9814, 558, 5726, 1112, 16963, 16964, 16091, 1257, 5260, 9435, 11956, 5258, 16965, 2121, 16969, 16970, 16980, 16982, 16094, 5105, 6774, 16627, 3304, 5635, 1187, 7559, 1089, 16095, 5642, 11227, 9077, 1630, 1655, 5645, 2]
 // Exports: default
 
 // Module 16961 (DisplayNameStylesEditScreen)
 import shallowEqual from "shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1395 */;
-import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1396 */;
-import DisplayNameEffect from "DisplayNameEffect" /* 1398 */;
-import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1625 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1396 */;
+import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1397 */;
+import DisplayNameEffect from "DisplayNameEffect" /* 1399 */;
+import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1626 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
 import UserProfileActionCreators from "UserProfileActionCreators" /* 9435 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 11956 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import UserStore from "UserStore" /* 1387 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -69,7 +69,7 @@ function ApplyButton(onPress) {
   const items1 = [closure_18, visible];
   let c0;
   [tmp5, tmp6] = items1;
-  const obj2 = onPress(1654);
+  const obj2 = onPress(1655);
   class DisplayNameStylesEditScreenTsx1 {
     constructor() {
       let pointerEvents = "none";
@@ -85,11 +85,11 @@ function ApplyButton(onPress) {
   DisplayNameStylesEditScreenTsx1.__initData = tmp5;
   const animatedProps = obj2.useAnimatedProps(DisplayNameStylesEditScreenTsx1);
   const items3 = [closure_19, visible, , , , ];
-  const useAnimatedStyle = tmp(1654).useAnimatedStyle;
-  onPress(1654);
+  const useAnimatedStyle = tmp(1655).useAnimatedStyle;
+  onPress(1655);
   items3[2] = nativeDefault;
   items3[3] = stateFromStores;
-  items3[4] = onPress(5644).withSpring;
+  items3[4] = onPress(5645).withSpring;
   items3[5] = closure_12;
   c0 = undefined;
   let c1;
@@ -142,11 +142,11 @@ function ApplyButton(onPress) {
     onPress();
   }, items5);
   const obj3 = { style: animatedStyle, children: closure_13(View2, obj4) };
-  const View = tmp4(1654).View;
+  const View = tmp4(1655).View;
   obj4 = { style: { marginBottom: bottom }, animatedProps, children: closure_13(Button, obj5) };
-  View2 = tmp4(1654).View;
+  View2 = tmp4(1655).View;
   obj5 = { variant: "primary", onPress: callback, size: "lg", text: intl.string(onPress(1112).t["1Qm822"]), loading };
-  Button = tmp(5641).Button;
+  Button = tmp(5642).Button;
   intl = tmp(1112).intl;
   return closure_13(View, obj3);
 }

@@ -1,12 +1,12 @@
 // Module ID: 9108
 // Function ID: 9109
 // Name: ProductIds
-// Dependencies: [1389, 9109, 2]
+// Dependencies: [1390, 9109, 2]
 // Exports: getPlanIdForGift, getProductIdForGift
 
 // Module 9108 (ProductIds)
 import AppleProductIds from "AppleProductIds" /* 9109 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let PREMIUM_TIER_0_LIKELIHOOD_TRIAL_ID;

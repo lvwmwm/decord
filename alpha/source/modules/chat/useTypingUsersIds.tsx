@@ -1,13 +1,13 @@
 // Module ID: 12465
 // Function ID: 12466
 // Name: useTypingUsersIds
-// Dependencies: [4985, 11541, 1387, 504, 2]
+// Dependencies: [4986, 11541, 1388, 504, 2]
 // Exports: useTypingUserIds
 
 // Module 12465 (useTypingUsersIds)
-import RelationshipStore from "RelationshipStore" /* 4985 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 import TypingStore from "TypingStore" /* 11541 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

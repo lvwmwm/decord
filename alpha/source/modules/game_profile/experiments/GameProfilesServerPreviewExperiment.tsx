@@ -1,11 +1,11 @@
 // Module ID: 15402
 // Function ID: 15403
 // Name: GameProfilesServerPreviewExperiment
-// Dependencies: [1451, 2]
+// Dependencies: [1452, 2]
 // Exports: useIsGameProfilesServerPreviewEnabled
 
 // Module 15402 (GameProfilesServerPreviewExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj = { enabled: false };

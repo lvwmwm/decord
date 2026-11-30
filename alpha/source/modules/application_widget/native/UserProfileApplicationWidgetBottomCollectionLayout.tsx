@@ -1,18 +1,18 @@
 // Module ID: 14670
 // Function ID: 14671
 // Name: UserProfileApplicationWidgetBottomCollectionLayout
-// Dependencies: [19, 17, 21, 5043, 575, 14662, 14619, 5730, 14663, 5634, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 14662, 14619, 5731, 14663, 5635, 2]
 // Exports: default
 
 // Module 14670 (UserProfileApplicationWidgetBottomCollectionLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import _mod14619 from "module_14619" /* 14619 */;
 import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 14662 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -62,14 +62,14 @@ function CollectionItem(arg0) {
   const obj7 = { style: tmp.itemContent, children: items2 };
   if ("value" === singleStringOrSkeleton.status) {
     const obj8 = { variant: "body-xs/medium", lineClamp: 2, style: emojiOverflowStyle, children: singleStringOrSkeleton.text };
-    tmp14Result = tmp14(tmp2(5634).Text, obj8);
+    tmp14Result = tmp14(tmp2(5635).Text, obj8);
   } else {
     tmp14Result = tmp14(tmp2(14663).TextSkeleton, { variant: "body-xs/medium", widthChars: 6 });
   }
   items2 = [tmp14Result, ];
   if ("value" === singleStringOrSkeleton1.status) {
     const obj9 = { variant: "footnote/medium", color: "text-subtle", lineClamp: 2, style: emojiOverflowStyle1, children: singleStringOrSkeleton1.text };
-    tmp14Result2 = tmp14(tmp2(5634).Text, obj9);
+    tmp14Result2 = tmp14(tmp2(5635).Text, obj9);
   } else {
     tmp14Result2 = tmp14(tmp2(14663).TextSkeleton, { variant: "footnote/medium", widthChars: 10 });
   }

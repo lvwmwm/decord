@@ -1,14 +1,14 @@
 // Module ID: 9878
 // Function ID: 9879
 // Name: useShowBadgeProgress
-// Dependencies: [6841, 1071, 504, 9872, 2]
+// Dependencies: [6842, 1071, 504, 9872, 2]
 // Exports: default
 
 // Module 9878 (useShowBadgeProgress)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import BadgeUtils from "BadgeUtils" /* 9872 */;
-import ConsentStore from "ConsentStore" /* 6841 */;
+import ConsentStore from "ConsentStore" /* 6842 */;
 import size from "module_2" /* 2 */;
 
 const Consents = Constants.Consents;

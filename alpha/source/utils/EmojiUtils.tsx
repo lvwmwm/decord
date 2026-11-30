@@ -1,26 +1,26 @@
-// Module ID: 4993
-// Function ID: 4994
+// Module ID: 4994
+// Function ID: 4995
 // Name: EmojiUtils
-// Dependencies: [5, 4994, 4896, 4975, 1387, 1071, 1390, 1389, 4992, 2109, 2174, 4997, 4967, 4999, 1492, 1413, 2]
+// Dependencies: [5, 4995, 4897, 4976, 1388, 1071, 1391, 1390, 4993, 2110, 2175, 4998, 4968, 5000, 1493, 1414, 2]
 // Exports: countEmoji, getAllEmojiNamesString, getEmojiColors, getEmojiUrl
 
-// Module 4993 (EmojiUtils)
+// Module 4994 (EmojiUtils)
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import ImageUtils from "ImageUtils" /* 1492 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2109 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
-import CreatorMonetizationRestrictionsUtils from "CreatorMonetizationRestrictionsUtils" /* 4967 */;
-import EmojiTypes from "EmojiTypes" /* 4992 */;
-import RoleSubscriptionEmojiUtils from "RoleSubscriptionEmojiUtils" /* 4997 */;
-import EmojiUtilsPlatformedDefault from "EmojiUtilsPlatformed" /* 4999 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import ImageUtils from "ImageUtils" /* 1493 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
+import CreatorMonetizationRestrictionsUtils from "CreatorMonetizationRestrictionsUtils" /* 4968 */;
+import EmojiTypes from "EmojiTypes" /* 4993 */;
+import RoleSubscriptionEmojiUtils from "RoleSubscriptionEmojiUtils" /* 4998 */;
+import EmojiUtilsPlatformedDefault from "EmojiUtilsPlatformed" /* 5000 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmojiPackStore from "EmojiPackStore" /* 4994 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import UserStore from "UserStore" /* 1387 */;
-import EmojiConstants from "EmojiConstants" /* 1390 */;
+import EmojiPackStore from "EmojiPackStore" /* 4995 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 let animated, c1, c2, closure_1, closure_2, closure_3, closure_4, closure_5, closure_6, customExternal, dependencyMap, importDefault, managed, managedExternal;
@@ -288,7 +288,7 @@ obj = {
       const tmp2 = require;
       if (EmojiTypes.EmojiTypes.GUILD !== type) {
         flag = true;
-        if (tmp2(4992).EmojiTypes.PACK !== type) {
+        if (tmp2(4993).EmojiTypes.PACK !== type) {
           flag = null != type.guildId;
         }
       }
@@ -428,7 +428,7 @@ export function countEmoji(arr, arg1) {
         } else {
           closure_3 = closure_3 + 1;
         }
-      } else if (tmp2(4992).EmojiTypes.PACK === type) {
+      } else if (tmp2(4993).EmojiTypes.PACK === type) {
         closure_3 = closure_3 + 1;
       }
       if (id.animated) {

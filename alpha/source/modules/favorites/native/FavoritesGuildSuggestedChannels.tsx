@@ -1,7 +1,7 @@
 // Module ID: 17938
 // Function ID: 17939
 // Name: FavoritesGuildSuggestedChannels
-// Dependencies: [19, 17, 17939, 1071, 6123, 21, 575, 5043, 17849, 1112, 3857, 7247, 7405, 17940, 17941, 5641, 8946, 2]
+// Dependencies: [19, 17, 17939, 1071, 6124, 21, 575, 5044, 17849, 1112, 3858, 7248, 7406, 17940, 17941, 5642, 8946, 2]
 // Exports: default, getFavoritesSuggestionsNoticeHeight
 
 // Module 17938 (FavoritesGuildSuggestedChannels)
@@ -9,16 +9,16 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6123 */;
-import XSmallIcon from "XSmallIcon" /* 7247 */;
-import useScaledRowHeightDefault from "useScaledRowHeight" /* 7405 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6124 */;
+import XSmallIcon from "XSmallIcon" /* 7248 */;
+import useScaledRowHeightDefault from "useScaledRowHeight" /* 7406 */;
 import SearchableDestinationListRowDefault from "SearchableDestinationListRow" /* 17940 */;
 import handleFavoritesGuildAddSuggestedChannelDefault from "handleFavoritesGuildAddSuggestedChannel" /* 17941 */;
 import react_mod from "react" /* 19 */;
 import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 17939 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -28,7 +28,7 @@ let c9;
 let hasOwnProperty;
 let metroRequire;
 let tmp7;
-const _modDef3857 = tmp7(3857);
+const _modDef3858 = tmp7(3858);
 let react = react_mod;
 const View = react_native.View;
 ({ useFavoritesGuildSuggestions: hasOwnProperty, useFavoritesGuildSuggestionsDismissal: metroRequire } = FavoritesGuildSuggestionsStore);
@@ -58,7 +58,7 @@ export default function FavoritesGuildSuggestedChannels() {
   const items = [tmp5];
   const memo = react.useMemo(() => {
     let intl;
-    const obj = { label: intl.string(_modDef3857.F3dWTe), perform, Icon: XSmallIcon.XSmallIcon };
+    const obj = { label: intl.string(_modDef3858.F3dWTe), perform, Icon: XSmallIcon.XSmallIcon };
     intl = intl2.intl;
     return obj;
   }, items);
@@ -69,7 +69,7 @@ export default function FavoritesGuildSuggestedChannels() {
   let tmp9 = null;
   if (0 !== arr.length) {
     let obj2 = { style: tmp.container, children: items2 };
-    let obj3 = { name: intl.string(_modDef3857.oHWnLy), withMarginTop: false, styles: categoryStyles, trailingAction: memo };
+    let obj3 = { name: intl.string(_modDef3858.oHWnLy), withMarginTop: false, styles: categoryStyles, trailingAction: memo };
     const renderCategoryItem = arr(17849).renderCategoryItem;
     arr(17849);
     intl = tmp2(1112).intl;

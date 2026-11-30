@@ -1,7 +1,7 @@
 // Module ID: 15563
 // Function ID: 15564
 // Name: KeyboardLayoutMapUtils
-// Dependencies: [32, 5, 1361, 8278, 3, 1379, 15562, 510, 2]
+// Dependencies: [32, 5, 1362, 8279, 3, 1380, 15562, 510, 2]
 // Exports: __DEV_overrideLayoutMapKey, getKeyboardEventShapeFromAny, getKeyboardEventShapeFromKey, getKeyboardEventShapeFromKeycode, getLayoutMap, initializeKeyboardMapper, resetKeyboardMapper
 
 // Module 15563 (KeyboardLayoutMapUtils)
@@ -10,9 +10,9 @@ import Storage2 from "Storage" /* 510 */;
 import keyCodeDefault from "keyCode" /* 15562 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1361 */;
-import KeyboardConstants from "KeyboardConstants" /* 8278 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1362 */;
+import KeyboardConstants from "KeyboardConstants" /* 8279 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c4, c5;
@@ -23,7 +23,7 @@ let WindowsKeyToCode;
 function createKeyboardMapper() {
   return obj(...arguments);
 }
-const f108932 = (item) => {
+const f108944 = (item) => {
   let tmp;
   [tmp, obj] = item;
   const items = [tmp, ];
@@ -389,8 +389,8 @@ class DiscordKeyboardLayoutMap {
     }
     obj = Object.create(new.target.prototype);
     const entries = Object.entries(tmp);
-    obj.map = new Map(entries.map(f108932));
-    new Map(entries.map(f108932));
+    obj.map = new Map(entries.map(f108944));
+    new Map(entries.map(f108944));
     return obj;
   }
   get(arg0) {
@@ -430,7 +430,7 @@ Object.defineProperty(DiscordKeyboardLayoutMap.prototype, "size", {
 });
 obj = Object.create(DiscordKeyboardLayoutMap.prototype);
 let entries = Object.entries(frozen);
-let map = new Map(entries.map(f108932));
+let map = new Map(entries.map(f108944));
 obj.map = map;
 let c15 = "keyboard-layout-map";
 class BaseKeyboardMapper {

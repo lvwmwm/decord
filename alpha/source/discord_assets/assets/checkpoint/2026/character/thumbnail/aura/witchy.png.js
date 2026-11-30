@@ -1,8 +1,8 @@
-// Module ID: 6763
-// Function ID: 6764
+// Module ID: 6764
+// Function ID: 6765
 // Dependencies: [2]
 
-// Module 6763
+// Module 6764
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/aura/witchy.png.js");

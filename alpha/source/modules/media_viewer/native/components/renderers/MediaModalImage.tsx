@@ -1,11 +1,11 @@
 // Module ID: 14161
 // Function ID: 14162
 // Name: MediaModalImage
-// Dependencies: [19, 21, 1379, 14158, 14159, 5730, 14160, 2]
+// Dependencies: [19, 21, 1380, 14158, 14159, 5731, 14160, 2]
 
 // Module 14161 (MediaModalImage)
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import useMediaLoadingDefault from "useMediaLoading" /* 14158 */;
 import MediaModalSpoilerOverlayDefault from "MediaModalSpoilerOverlay" /* 14160 */;
 import react from "react" /* 19 */;

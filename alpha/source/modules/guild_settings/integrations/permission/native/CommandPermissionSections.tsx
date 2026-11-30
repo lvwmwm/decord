@@ -1,23 +1,23 @@
 // Module ID: 20083
 // Function ID: 20084
 // Name: CommandPermissionSections
-// Dependencies: [19, 4914, 21, 4980, 5043, 20084, 6144, 6115, 575, 7944, 5750, 1112, 19201, 20085, 5695, 6140, 6152, 5634, 20014, 504, 20087, 20089, 5257, 20090, 2120, 7941, 6145, 5747, 5641, 20095, 20091, 2]
+// Dependencies: [19, 4915, 21, 4981, 5044, 20084, 6145, 6116, 575, 7945, 5751, 1112, 19201, 20085, 5696, 6141, 6153, 5635, 20014, 504, 20087, 20089, 5258, 20090, 2121, 7942, 6146, 5748, 5642, 20095, 20091, 2]
 // Exports: default
 
 // Module 20083 (CommandPermissionSections)
 import nativeDefault from "native" /* 575 */;
 import intl12 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import PermissionUtils from "PermissionUtils" /* 4980 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import PermissionUtils from "PermissionUtils" /* 4981 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
 import useCommandPermissionListDefault from "useCommandPermissionList" /* 20084 */;
 import useCommandPermissionEntryDisplay from "useCommandPermissionEntryDisplay" /* 20085 */;
 import useAddCommandPermissions from "useAddCommandPermissions" /* 20091 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -57,7 +57,7 @@ function PermissionRow(display) {
   const isRemovable = commandPermissionEntryRestrictions.isRemovable;
   const obj3 = { icon, label, subLabel: tmp5, trailing: tmp7(Stack, obj4) };
   tmp5 = subLabel;
-  const TableRow = overwrite(6144).TableRow;
+  const TableRow = overwrite(6145).TableRow;
   if (isUpdateRestricted) {
     tmp5 = subLabel;
     if (null != lockReason) {
@@ -65,12 +65,12 @@ function PermissionRow(display) {
     }
   }
   obj4 = { direction: "horizontal", align: "center", spacing: nativeDefault.space.PX_8, children: items };
-  Stack = tmp(6115).Stack;
+  Stack = tmp(6116).Stack;
   let tmp4Result = null;
   tmp7 = closure_5;
   if (isRemovable) {
     const obj5 = {
-      icon: closure_4(tmp(5750).TrashIcon, { size: "sm" }),
+      icon: closure_4(tmp(5751).TrashIcon, { size: "sm" }),
       size: "sm",
       accessibilityLabel: intl.string(tmp(1112).t.mT0CQM),
       variant: "icon-only",
@@ -78,7 +78,7 @@ function PermissionRow(display) {
           return dependencyMap(overwrite);
         }
     };
-    const IconButton = tmp(7944).IconButton;
+    const IconButton = tmp(7945).IconButton;
     intl = tmp(1112).intl;
     tmp4Result = tmp4(IconButton, obj5);
   }
@@ -97,7 +97,7 @@ function PermissionRow(display) {
   };
   permission = overwrite.permission;
   const tmp8Result = ChannelSettingsPermissionsOverrideCheckboxDefault;
-  tmpResult = tmp(4980);
+  tmpResult = tmp(4981);
   items[1] = closure_4(tmp8Result, obj6);
   return closure_4(TableRow, obj3);
 }
@@ -178,16 +178,16 @@ function Section(guild) {
   ({ sortedOverwrites, onRemove: c3, onChange: c4 } = useCommandPermissionListDefault(guild.id, overwrites, editPermissions));
   let obj = { spacing: nativeDefault.space.PX_8, children: items1 };
   useCommandPermissionListDefault(guild.id, overwrites, editPermissions);
-  const Stack = guild(6115).Stack;
+  const Stack = guild(6116).Stack;
   const obj2 = { direction: "horizontal", align: "center", justify: "space-between", spacing: nativeDefault.space.PX_8, children: items };
-  const Stack2 = guild(6115).Stack;
+  const Stack2 = guild(6116).Stack;
   items = [, ];
   const obj3 = { title, style: tmp.sectionTitle };
-  items[0] = c4(guild(6140).TableRowGroupTitle, obj3);
+  items[0] = c4(guild(6141).TableRowGroupTitle, obj3);
   const obj4 = { accessibilityRole: "button", accessibilityState: { disabled: null != addDisabledReason }, disabled: null != addDisabledReason, onPress: onAdd, children: c4(Text, { variant: "body-sm/medium", color: str, children: addText }) };
-  const PressableOpacity = guild(6152).PressableOpacity;
+  const PressableOpacity = guild(6153).PressableOpacity;
   str = "text-brand";
-  Text = guild(5634).Text;
+  Text = guild(5635).Text;
   if (null != addDisabledReason) {
     str = "text-muted";
   }
@@ -201,7 +201,7 @@ function Section(guild) {
           return React3(EntryRow, obj, overwrite.id);
         })
     };
-    const TableRowGroup = tmp7(6140).TableRowGroup;
+    const TableRowGroup = tmp7(6141).TableRowGroup;
     tmp8Result = tmp8(TableRowGroup, obj5);
   } else {
     const obj6 = { text: noneSelectedText };
@@ -211,7 +211,7 @@ function Section(guild) {
   let tmp8Result2 = null;
   if (null != addDisabledReason) {
     const obj7 = { variant: "body-sm/normal", color: "text-muted", children: addDisabledReason };
-    tmp8Result2 = tmp8(tmp7(5634).Text, obj7);
+    tmp8Result2 = tmp8(tmp7(5635).Text, obj7);
   }
   items1[2] = tmp8Result2;
   return closure_5(Stack, obj);

@@ -1,7 +1,7 @@
 // Module ID: 19089
 // Function ID: 19090
 // Name: ChannelDetailsTopicGradient
-// Dependencies: [19, 5607, 575, 671, 2]
+// Dependencies: [19, 5608, 575, 671, 2]
 // Exports: useChannelTopicGradientBackground
 
 // Module 19089 (ChannelDetailsTopicGradient)
@@ -14,7 +14,7 @@ const result = size.fileFinishedImporting("modules/main_tabs_v2/native/sidebar/d
 
 export function useChannelTopicGradientBackground() {
   let token;
-  let obj = token(5607);
+  let obj = token(5608);
   token = obj.useToken(nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND);
   let items = [token];
   return react.useMemo(() => {

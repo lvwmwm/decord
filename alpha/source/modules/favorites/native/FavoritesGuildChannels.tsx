@@ -1,12 +1,12 @@
 // Module ID: 18075
 // Function ID: 18076
 // Name: FavoritesGuildChannels
-// Dependencies: [19, 17939, 21, 7405, 5649, 18076, 18077, 18003, 18078, 17793, 17876, 17938, 18083, 17846, 2]
+// Dependencies: [19, 17939, 21, 7406, 5650, 18076, 18077, 18003, 18078, 17793, 17876, 17938, 18083, 17846, 2]
 // Exports: default
 
 // Module 18075 (FavoritesGuildChannels)
-import useFontScale from "useFontScale" /* 5649 */;
-import useScaledRowHeightDefault from "useScaledRowHeight" /* 7405 */;
+import useFontScale from "useFontScale" /* 5650 */;
+import useScaledRowHeightDefault from "useScaledRowHeight" /* 7406 */;
 import ChannelListPanelBackdropDefault from "ChannelListPanelBackdrop" /* 17793 */;
 import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 17876 */;
 import FavoritesGuildSuggestedChannels from "FavoritesGuildSuggestedChannels" /* 17938 */;

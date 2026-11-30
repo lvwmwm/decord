@@ -1,18 +1,18 @@
 // Module ID: 15029
 // Function ID: 15030
 // Name: UserProfileActivityTab
-// Dependencies: [19, 17, 1071, 21, 5043, 575, 5634, 1112, 7812, 2188, 15030, 15033, 14898, 15034, 2]
+// Dependencies: [19, 17, 1071, 21, 5044, 575, 5635, 1112, 7813, 2189, 15030, 15033, 14898, 15034, 2]
 // Exports: default
 
 // Module 15029 (UserProfileActivityTab)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import UserProfileRecentActivityCardDefault from "UserProfileRecentActivityCard" /* 15034 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

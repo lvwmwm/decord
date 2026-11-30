@@ -1,11 +1,11 @@
 // Module ID: 11188
 // Function ID: 11189
-// Dependencies: [19, 21, 1654]
+// Dependencies: [19, 21, 1655]
 // Exports: GlobalStateProvider, useGlobalState
 
 // Module 11188
 import Fragment from "Fragment" /* 21 */;
-import _mod1654 from "module_1654" /* 1654 */;
+import _mod1655 from "module_1655" /* 1655 */;
 import react from "react" /* 19 */;
 
 const jsx = Fragment.jsx;
@@ -21,9 +21,9 @@ export const GlobalStateProvider = (value) => {
   let tmp6;
   value = value.value;
   const children = value.children;
-  let obj = _mod1654;
+  let obj = _mod1655;
   const sharedValue = obj.useSharedValue({ width: 0, height: 0 });
-  const obj2 = _mod1654;
+  const obj2 = _mod1655;
   const sharedValue1 = obj2.useSharedValue({});
   const items = [closure_5, sharedValue1];
   [tmp3, tmp4] = items;

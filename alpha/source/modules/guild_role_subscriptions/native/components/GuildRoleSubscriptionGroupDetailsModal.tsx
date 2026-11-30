@@ -1,7 +1,7 @@
 // Module ID: 20285
 // Function ID: 20286
 // Name: GuildRoleSubscriptionGroupDetailsModal
-// Dependencies: [32, 19, 17, 20286, 16831, 1071, 21, 5043, 575, 20287, 20282, 6140, 1112, 20288, 5634, 16843, 7440, 20289, 2]
+// Dependencies: [32, 19, 17, 20286, 16831, 1071, 21, 5044, 575, 20287, 20282, 6141, 1112, 20288, 5635, 16843, 7441, 20289, 2]
 // Exports: default
 
 // Module 20285 (GuildRoleSubscriptionGroupDetailsModal)
@@ -9,9 +9,9 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import TableRowGroup from "TableRowGroup" /* 6140 */;
-import TextArea2 from "TextArea" /* 7440 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import TableRowGroup from "TableRowGroup" /* 6141 */;
+import TextArea2 from "TextArea" /* 7441 */;
 import FormSeparatorDefault from "FormSeparator" /* 16843 */;
 import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20282 */;
 import FormStylesDefault from "FormStyles" /* 20287 */;
@@ -22,7 +22,7 @@ import react from "react" /* 19 */;
 import RoleTierEditStore from "RoleTierEditStore" /* 20286 */;
 import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 16831 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c10;

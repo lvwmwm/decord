@@ -1,7 +1,7 @@
 // Module ID: 10030
 // Function ID: 10031
 // Name: usePipDimensions
-// Dependencies: [19, 10031, 1495, 8911, 2]
+// Dependencies: [19, 10031, 1496, 8911, 2]
 // Exports: default
 
 // Module 10030 (usePipDimensions)

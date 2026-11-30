@@ -1,7 +1,7 @@
 // Module ID: 11634
 // Function ID: 11635
 // Name: useHandleClaim
-// Dependencies: [5, 19, 6310, 5257, 9411, 5725, 1112, 2]
+// Dependencies: [5, 19, 6311, 5258, 9411, 5726, 1112, 2]
 // Exports: useHandleClaim
 
 // Module 11634 (useHandleClaim)

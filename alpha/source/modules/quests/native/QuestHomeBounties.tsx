@@ -1,20 +1,20 @@
 // Module ID: 16592
 // Function ID: 16593
 // Name: QuestHomeBounties
-// Dependencies: [32, 19, 17, 8374, 4889, 21, 575, 5043, 4876, 9562, 16593, 572, 16599, 9894, 504, 16606, 16612, 2]
+// Dependencies: [32, 19, 17, 8375, 4890, 21, 575, 5044, 4877, 9562, 16593, 572, 16599, 9894, 504, 16606, 16612, 2]
 
 // Module 16592 (QuestHomeBounties)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
 import BountiesCtaHeaderDefault from "BountiesCtaHeader" /* 16606 */;
 import QuestHomeOrbShopCarouselDefault from "QuestHomeOrbShopCarousel" /* 16612 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import BountyStore from "BountyStore" /* 8374 */;
+import BountyStore from "BountyStore" /* 8375 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -56,7 +56,7 @@ const memoResult = react.memo(function QuestHomeBounties(shopCarouselConfig) {
   let closure_1;
   let closure_2;
   if (questHomeBounties.length > 0) {
-    const items = [tmp(4876).DismissibleContent.BOUNTIES_NUX_PROMO_SHEET];
+    const items = [tmp(4877).DismissibleContent.BOUNTIES_NUX_PROMO_SHEET];
     items1 = items;
   } else {
     items1 = [];

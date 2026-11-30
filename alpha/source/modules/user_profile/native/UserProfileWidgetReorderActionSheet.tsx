@@ -1,16 +1,16 @@
 // Module ID: 16179
 // Function ID: 16180
 // Name: UserProfileWidgetReorderActionSheet
-// Dependencies: [19, 17, 502, 6172, 21, 5043, 575, 14578, 14608, 14591, 14611, 14593, 14583, 14590, 7515, 14681, 6171, 504, 14685, 14604, 1112, 2]
+// Dependencies: [19, 17, 502, 6173, 21, 5044, 575, 14578, 14608, 14591, 14611, 14593, 14583, 14590, 7516, 14681, 6172, 504, 14685, 14604, 1112, 2]
 // Exports: default
 
 // Module 16179 (UserProfileWidgetReorderActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 6171 */;
-import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 6172 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7515 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 6172 */;
+import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 6173 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7516 */;
 import WidgetUtils from "WidgetUtils" /* 14578 */;
 import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14583 */;
 import UserProfileWidgetDraggableCardDefault from "UserProfileWidgetDraggableCard" /* 14590 */;
@@ -18,7 +18,7 @@ import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 14
 import UserProfileReorderActionSheetDefault from "UserProfileReorderActionSheet" /* 14604 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

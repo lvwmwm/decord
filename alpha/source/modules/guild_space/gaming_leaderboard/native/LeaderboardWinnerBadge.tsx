@@ -1,17 +1,17 @@
 // Module ID: 11389
 // Function ID: 11390
 // Name: LeaderboardWinnerBadge
-// Dependencies: [19, 17, 4914, 21, 5043, 504, 7585, 11390, 11391, 11393, 11397, 11401, 2]
+// Dependencies: [19, 17, 4915, 21, 5044, 504, 7586, 11390, 11391, 11393, 11397, 11401, 2]
 // Exports: default
 
 // Module 11389 (LeaderboardWinnerBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import canUseGuildSpace from "canUseGuildSpace" /* 7585 */;
+import canUseGuildSpace from "canUseGuildSpace" /* 7586 */;
 import useActiveLeaderboardWinnerDataDefault from "useActiveLeaderboardWinnerData" /* 11390 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import createStyles from "createStyles" /* 5043 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

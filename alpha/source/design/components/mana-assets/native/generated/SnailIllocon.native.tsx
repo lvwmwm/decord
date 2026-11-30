@@ -1,13 +1,13 @@
 // Module ID: 18747
 // Function ID: 18748
 // Name: SnailIllocon
-// Dependencies: [19, 21, 18748, 18749, 18750, 7261, 5730, 2]
+// Dependencies: [19, 21, 18748, 18749, 18750, 7262, 5731, 2]
 // Exports: SnailIllocon
 
 // Module 18747 (SnailIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import react_native from "react-native" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef18748 from "module_18748" /* 18748 */;
 import _modDef18749 from "module_18749" /* 18749 */;
 import _modDef18750 from "module_18750" /* 18750 */;
@@ -43,6 +43,6 @@ export function SnailIllocon(size) {
   }, items);
   obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
   FastImageDefault;
-  obj2 = num(7261);
+  obj2 = num(7262);
   return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
 }

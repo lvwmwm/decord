@@ -1,19 +1,19 @@
 // Module ID: 11688
 // Function ID: 11689
 // Name: PremiumGiftSuccess
-// Dependencies: [19, 17, 9163, 4889, 21, 5043, 575, 1629, 11144, 38, 11689, 11163, 11151, 504, 4877, 4876, 11690, 11691, 11692, 2]
+// Dependencies: [19, 17, 9163, 4890, 21, 5044, 575, 1630, 11144, 38, 11689, 11163, 11151, 504, 4878, 4877, 11690, 11691, 11692, 2]
 // Exports: default
 
 // Module 11688 (PremiumGiftSuccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 4877 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 4878 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
 import react from "react" /* 19 */;
 import PromotionsStore from "PromotionsStore" /* 9163 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

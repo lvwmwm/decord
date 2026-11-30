@@ -1,19 +1,19 @@
 // Module ID: 11996
 // Function ID: 11997
 // Name: useLoadMessageContentEntries
-// Dependencies: [32, 5, 19, 2165, 2145, 5163, 6134, 6971, 6369, 38, 7651, 2118, 8842, 5657, 2]
+// Dependencies: [32, 5, 19, 2166, 2146, 5164, 6135, 6972, 6370, 38, 7652, 2119, 8842, 5658, 2]
 // Exports: default
 
 // Module 11996 (useLoadMessageContentEntries)
 import _modDef38 from "module_38" /* 38 */;
-import Server from "Server" /* 2118 */;
-import Constants from "Constants" /* 2145 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5163 */;
-import useAvatarColor from "useAvatarColor" /* 6369 */;
+import Server from "Server" /* 2119 */;
+import Constants from "Constants" /* 2146 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5164 */;
+import useAvatarColor from "useAvatarColor" /* 6370 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

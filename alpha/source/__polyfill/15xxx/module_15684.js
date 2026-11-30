@@ -1,10 +1,10 @@
 // Module ID: 15684
 // Function ID: 15685
-// Dependencies: [15685, 1158, 15686]
+// Dependencies: [15685, 1159, 15686]
 // Exports: findBestMatch, invariant
 
 // Module 15684
-import _mod1158 from "module_1158" /* 1158 */;
+import _mod1159 from "module_1159" /* 1159 */;
 import data from "data" /* 15685 */;
 import regions from "regions" /* 15686 */;
 
@@ -35,9 +35,9 @@ function isMatched(region, str, arg2) {
         return tmp;
       });
       const reduced = mapped.reduce((acc, item) => {
-        const __spreadArray = _mod1158.__spreadArray;
-        _mod1158;
-        const obj = _mod1158;
+        const __spreadArray = _mod1159.__spreadArray;
+        _mod1159;
+        const obj = _mod1159;
         return __spreadArray(obj.__spreadArray([], acc, true), item, true);
       }, []);
       let str4 = region.region;
@@ -164,9 +164,9 @@ function findMatchingDistance(arg0, matchedSupportedLocale) {
           return str.toString();
         }), true)
     };
-    __spreadArray = _mod1158.__spreadArray;
-    _mod1158;
-    const tmp4Result2 = _mod1158;
+    __spreadArray = _mod1159.__spreadArray;
+    _mod1159;
+    const tmp4Result2 = _mod1159;
     tmp3 = obj3;
     __spreadArrayResult = tmp4Result2.__spreadArray([], parts, true);
   }

@@ -1,7 +1,7 @@
 // Module ID: 10515
 // Function ID: 10516
 // Name: game_console/GameConsoleActionCreators
-// Dependencies: [5, 10516, 6046, 1112, 2]
+// Dependencies: [5, 10516, 6047, 1112, 2]
 // Exports: transferToPlaystationWithAlert
 
 // Module 10515 (game_console/GameConsoleActionCreators)

@@ -1,10 +1,10 @@
-// Module ID: 5946
-// Function ID: 5947
+// Module ID: 5947
+// Function ID: 5948
 // Name: DaveJoinTimer
-// Dependencies: [5827, 2]
+// Dependencies: [5828, 2]
 
-// Module 5946 (DaveJoinTimer)
-import TimeUtils from "TimeUtils" /* 5827 */;
+// Module 5947 (DaveJoinTimer)
+import TimeUtils from "TimeUtils" /* 5828 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rtc/DaveJoinTimer.tsx");

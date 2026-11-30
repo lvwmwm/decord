@@ -1,7 +1,7 @@
 // Module ID: 18979
 // Function ID: 18980
 // Name: SearchHistoryStore
-// Dependencies: [9020, 4904, 12, 504, 572, 2]
+// Dependencies: [9020, 4905, 12, 504, 572, 2]
 
 // Module 18979 (SearchHistoryStore)
 import _mod12 from "module_12" /* 12 */;

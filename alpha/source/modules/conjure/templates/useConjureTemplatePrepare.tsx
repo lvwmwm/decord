@@ -1,11 +1,11 @@
 // Module ID: 18903
 // Function ID: 18904
 // Name: useConjureTemplatePrepare
-// Dependencies: [19, 7693, 2]
+// Dependencies: [19, 7694, 2]
 // Exports: default
 
 // Module 18903 (useConjureTemplatePrepare)
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7693 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7694 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

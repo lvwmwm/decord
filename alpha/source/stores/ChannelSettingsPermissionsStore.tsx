@@ -1,19 +1,19 @@
 // Module ID: 19191
 // Function ID: 19192
 // Name: ChannelSettingsPermissionsStore
-// Dependencies: [2165, 8113, 4892, 1071, 7842, 510, 4980, 12128, 12, 504, 572, 2]
+// Dependencies: [2166, 8114, 4893, 1071, 7843, 510, 4981, 12128, 12, 504, 572, 2]
 
 // Module 19191 (ChannelSettingsPermissionsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4980 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7842 */;
+import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7843 */;
 import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12128 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8113 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8114 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

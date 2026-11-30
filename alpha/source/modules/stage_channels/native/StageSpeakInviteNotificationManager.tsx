@@ -1,26 +1,26 @@
 // Module ID: 19898
 // Function ID: 19899
 // Name: StageSpeakInviteNotificationManager
-// Dependencies: [6965, 502, 4892, 4914, 4985, 4946, 1387, 4897, 1071, 10279, 1112, 5659, 10605, 10630, 10628, 7475, 6803, 10273, 2]
+// Dependencies: [6966, 502, 4893, 4915, 4986, 4947, 1388, 4898, 1071, 10279, 1112, 5660, 10605, 10630, 10628, 7476, 6804, 10273, 2]
 
 // Module 19898 (StageSpeakInviteNotificationManager)
 import Constants from "Constants" /* 1071 */;
-import useChannelName from "useChannelName" /* 5659 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6803 */;
+import useChannelName from "useChannelName" /* 5660 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6804 */;
 import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 10273 */;
 import PushNotificationDefault from "PushNotification" /* 10279 */;
 import NotificationTextUtils from "NotificationTextUtils" /* 10605 */;
 import InAppNotificationUtils from "InAppNotificationUtils" /* 10628 */;
 import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10630 */;
-import VoicePanelStore from "VoicePanelStore" /* 6965 */;
+import VoicePanelStore from "VoicePanelStore" /* 6966 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import UserStore from "UserStore" /* 1387 */;
-import StageInstanceStore from "StageInstanceStore" /* 4897 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import UserStore from "UserStore" /* 1388 */;
+import StageInstanceStore from "StageInstanceStore" /* 4898 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 const InAppNotificationTypes = Constants.InAppNotificationTypes;

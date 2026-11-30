@@ -1,11 +1,11 @@
-// Module ID: 4936
-// Function ID: 4937
+// Module ID: 4937
+// Function ID: 4938
 // Name: MessageDao
-// Dependencies: [4926, 4928, 2]
+// Dependencies: [4927, 4929, 2]
 
-// Module 4936 (MessageDao)
-import Table from "Table" /* 4926 */;
-import TableId from "TableId" /* 4928 */;
+// Module 4937 (MessageDao)
+import Table from "Table" /* 4927 */;
+import TableId from "TableId" /* 4929 */;
 import size from "module_2" /* 2 */;
 
 class MessageDao {

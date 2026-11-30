@@ -1,16 +1,16 @@
 // Module ID: 11783
 // Function ID: 11784
 // Name: ChatView
-// Dependencies: [19, 17, 5849, 4896, 4892, 6391, 1071, 21, 5043, 575, 5228, 504, 1112, 11784, 5622, 11802, 11803, 8250, 10757, 11805, 7467, 11810, 11828, 11923, 12965, 13461, 1379, 13645, 13646, 13232, 13650, 13653, 12013, 13656, 10593, 9, 1186, 13670, 13808, 2]
+// Dependencies: [19, 17, 5850, 4897, 4893, 6392, 1071, 21, 5044, 575, 5229, 504, 1112, 11784, 5623, 11802, 11803, 8251, 10757, 11805, 7468, 11810, 11828, 11923, 12965, 13461, 1380, 13645, 13646, 13232, 13650, 13653, 12013, 13656, 10593, 9, 1187, 13670, 13808, 2]
 
 // Module 11783 (ChatView)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
-import ChatInputUtils from "ChatInputUtils" /* 5228 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import ChatInputUtils from "ChatInputUtils" /* 5229 */;
 import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10757 */;
 import SummaryActionCreators from "SummaryActionCreators" /* 11805 */;
 import ChatViewWrapperDefault from "ChatViewWrapper" /* 11810 */;
@@ -21,11 +21,11 @@ import ChatBeginningRowDefault from "ChatBeginningRow" /* 13461 */;
 import ChannelSafeAreaBottomDefault from "ChannelSafeAreaBottom" /* 13650 */;
 import VoiceMessageOverlayDefault from "VoiceMessageOverlay" /* 13653 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MessageStore from "MessageStore" /* 6391 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -119,7 +119,7 @@ const memoResult = react.memo(function ChatView(alwaysRespectKeyboard) {
   closure_11 = obj.useRef(channelId);
   obj.useRef(null);
   ref = obj.useRef(null);
-  visibleMessagesWindowHandler = channelId(5622)(() => {
+  visibleMessagesWindowHandler = channelId(5623)(() => {
     const tmp = new channelId(dependencyMap[15])();
     return tmp;
   });
@@ -253,7 +253,7 @@ const memoResult = react.memo(function ChatView(alwaysRespectKeyboard) {
     }
     if (channelIsLoading) {
       let obj4 = { style: tmp.empty, title: intl.string(tmp3(1112).t.ai6Lbr), body: intl2.string(tmp3(1112).t["LTr+x9"]) };
-      const EmptyState = tmp3(1186).EmptyState;
+      const EmptyState = tmp3(1187).EmptyState;
       intl = tmp3(1112).intl;
       intl2 = tmp3(1112).intl;
       tmp19Result2 = tmp19(EmptyState, obj4);

@@ -1,7 +1,7 @@
 // Module ID: 11196
 // Function ID: 11197
 // Name: useCarouselController
-// Dependencies: [19, 11188, 1654, 11197, 11181, 11182, 11198, 11184]
+// Dependencies: [19, 11188, 1655, 11197, 11181, 11182, 11198, 11184]
 // Exports: useCarouselController
 
 // Module 11196 (useCarouselController)
@@ -78,7 +78,7 @@ export function useCarouselController(size) {
   const overscrollEnabled = globalState.props.overscrollEnabled;
   const containerSize = globalState.layout.containerSize;
   const memo = loop.useMemo(() => ({ length: dataLength, disable: !dataLength, originalLength: dataLength }), items);
-  let obj3 = require("module_1654");
+  let obj3 = require("module_1655");
   const sharedValue = obj3.useSharedValue(num);
   let tmp5 = dataLength(num);
   ref = tmp5;
@@ -108,8 +108,8 @@ export function useCarouselController(size) {
     }
   }, items1);
   const items2 = [handlerOffset, handlerOffset, , , , , , ];
-  const useAnimatedReaction = require("module_1654").useAnimatedReaction;
-  const tmp8 = require("module_1654");
+  const useAnimatedReaction = require("module_1655").useAnimatedReaction;
+  const tmp8 = require("module_1655");
   items2[2] = require("log").round;
   items2[3] = size;
   items2[4] = memo;

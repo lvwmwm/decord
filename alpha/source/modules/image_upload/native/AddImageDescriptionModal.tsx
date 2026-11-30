@@ -1,21 +1,21 @@
 // Module ID: 11700
 // Function ID: 11701
 // Name: AddImageDescriptionModal
-// Dependencies: [32, 19, 17, 8117, 8124, 11701, 21, 5043, 575, 504, 1495, 1501, 5618, 9801, 9005, 1112, 10064, 11699, 7440, 11419, 2]
+// Dependencies: [32, 19, 17, 8118, 8125, 11701, 21, 5044, 575, 504, 1496, 1502, 5619, 9801, 9005, 1112, 10064, 11699, 7441, 11419, 2]
 // Exports: default
 
 // Module 11700 (AddImageDescriptionModal)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import DraftStore from "DraftStore" /* 8117 */;
+import DraftStore from "DraftStore" /* 8118 */;
 import ModalStackNavigatorDefault from "ModalStackNavigator" /* 11419 */;
 import AttachmentConstants from "AttachmentConstants" /* 11701 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8124 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8125 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let ChannelMessage, navigation;

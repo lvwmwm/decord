@@ -1,7 +1,7 @@
 // Module ID: 11912
 // Function ID: 11913
 // Name: ForumPostReactions
-// Dependencies: [19, 17, 21, 5043, 575, 11716, 9028, 10737, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 11716, 9028, 10737, 2]
 // Exports: ForumPostActionBarReactions, MaxForumPostReactions, MostCommonForumPostReaction
 
 // Module 11912 (ForumPostReactions)
@@ -11,7 +11,7 @@ import ForumHooks from "ForumHooks" /* 9028 */;
 import useReactionPermissionsDefault from "useReactionPermissions" /* 11716 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;

@@ -1,16 +1,16 @@
 // Module ID: 19374
 // Function ID: 19375
 // Name: LaunchPadSearchResults
-// Dependencies: [19, 17, 2189, 6976, 4914, 6168, 21, 5043, 575, 19000, 8601, 504, 5649, 19375, 6152, 19001, 19376, 7052, 19003, 19377, 8948, 19378, 19383, 19384, 19386, 17849, 5634, 1112, 1495, 19002, 7428, 2]
+// Dependencies: [19, 17, 2190, 6977, 4915, 6169, 21, 5044, 575, 19000, 8602, 504, 5650, 19375, 6153, 19001, 19376, 7053, 19003, 19377, 8948, 19378, 19383, 19384, 19386, 17849, 5635, 1112, 1496, 19002, 7429, 2]
 
 // Module 19374 (LaunchPadSearchResults)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ReadStateConstants from "ReadStateConstants" /* 6168 */;
-import GuildIconDefault from "GuildIcon" /* 7052 */;
-import transitionToGuild from "transitionToGuild" /* 8601 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ReadStateConstants from "ReadStateConstants" /* 6169 */;
+import GuildIconDefault from "GuildIcon" /* 7053 */;
+import transitionToGuild from "transitionToGuild" /* 8602 */;
 import _mod8948 from "module_8948" /* 8948 */;
 import RedesignCategory from "RedesignCategory" /* 17849 */;
 import getLayoutStylesDefault from "getLayoutStyles" /* 19000 */;
@@ -25,11 +25,11 @@ import shared_DMChannelDefault from "shared/DMChannel" /* 19383 */;
 import VoiceOrStageChannelDefault from "VoiceOrStageChannel" /* 19384 */;
 import LaunchPadSearchResultUserDefault from "LaunchPadSearchResultUser" /* 19386 */;
 import react_mod from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 6976 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 6977 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -113,7 +113,7 @@ let closure_14 = react.memo(function Guild(guild) {
     return obj;
   });
   ({ unread, mentionCount, isMentionLowImportance } = stateFromStoresObject);
-  const obj2 = guild(5649);
+  const obj2 = guild(5650);
   const fontScale = obj2.useFontScale();
   const items2 = [LocaleStore];
   const obj3 = guild(504);
@@ -121,7 +121,7 @@ let closure_14 = react.memo(function Guild(guild) {
   const obj4 = { onPress: callback, underlayColor: tmp.pressableUnderlayColor.backgroundColor, style: items3, children: tmp8(closure_11(closure_10, obj5), { fontScale }) };
   items3 = [tmp.pressable, { borderRadius: tmp2.container.borderRadius }];
   const tmp7 = renderChannelPressableWrapperDefault;
-  const PressableHighlight = guild(6152).PressableHighlight;
+  const PressableHighlight = guild(6153).PressableHighlight;
   obj5 = { children: items4 };
   items4 = [, , ];
   const obj6 = { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES };

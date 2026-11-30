@@ -1,13 +1,13 @@
-// Module ID: 7910
-// Function ID: 7911
+// Module ID: 7911
+// Function ID: 7912
 // Name: ManualReviewFallbackGate
-// Dependencies: [5, 7911, 7885, 7917, 572, 7918, 2]
+// Dependencies: [5, 7912, 7886, 7918, 572, 7919, 2]
 // Exports: shouldShowManualReviewFallback
 
-// Module 7910 (ManualReviewFallbackGate)
-import SafetyHubUtils from "SafetyHubUtils" /* 7885 */;
-import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 7911 */;
-import AgeVerificationMethodsV2 from "AgeVerificationMethodsV2" /* 7917 */;
+// Module 7911 (ManualReviewFallbackGate)
+import SafetyHubUtils from "SafetyHubUtils" /* 7886 */;
+import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 7912 */;
+import AgeVerificationMethodsV2 from "AgeVerificationMethodsV2" /* 7918 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

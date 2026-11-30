@@ -1,18 +1,18 @@
 // Module ID: 19891
 // Function ID: 19892
 // Name: SharedSpacesWarningManager
-// Dependencies: [4892, 5851, 4985, 15232, 15230, 19892, 1091, 15233, 7475, 2]
+// Dependencies: [4893, 5852, 4986, 15232, 15230, 19892, 1091, 15233, 7476, 2]
 
 // Module 19891 (SharedSpacesWarningManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import showVoiceChannelBlockedUserWarning2 from "showVoiceChannelBlockedUserWarning" /* 15233 */;
 import showGdmBlockedUserModal from "showGdmBlockedUserModal" /* 19892 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 import SharedSpacesWarningStore from "SharedSpacesWarningStore" /* 15232 */;
 import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 15230 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 let set;

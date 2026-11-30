@@ -1,18 +1,18 @@
 // Module ID: 11121
 // Function ID: 11122
 // Name: CollectiblesWishlistItemRecord
-// Dependencies: [6316, 6315, 2111, 6317, 6318, 2167, 11120, 1071, 2113, 2]
+// Dependencies: [6317, 6316, 2112, 6318, 6319, 2168, 11120, 1071, 2114, 2]
 // Exports: isCollectiblesWishlistItemRecord
 
 // Module 11121 (CollectiblesWishlistItemRecord)
 import Constants from "Constants" /* 1071 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import CollectiblesItemRecord from "CollectiblesItemRecord" /* 6315 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 6316 */;
-import NameplateRecord from "NameplateRecord" /* 2111 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 6317 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 6318 */;
-import SKURecord from "SKURecord" /* 2167 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import CollectiblesItemRecord from "CollectiblesItemRecord" /* 6316 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 6317 */;
+import NameplateRecord from "NameplateRecord" /* 2112 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 6318 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 6319 */;
+import SKURecord from "SKURecord" /* 2168 */;
 import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 11120 */;
 import size from "module_2" /* 2 */;
 

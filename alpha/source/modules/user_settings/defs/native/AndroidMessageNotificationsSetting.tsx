@@ -1,13 +1,13 @@
 // Module ID: 17130
 // Function ID: 17131
 // Name: AndroidMessageNotificationsSetting
-// Dependencies: [17111, 9556, 1379, 11972, 1112, 15861, 3207, 17117, 2]
+// Dependencies: [17111, 9556, 1380, 11972, 1112, 15861, 3208, 17117, 2]
 // Exports: useAndroidMessageNotificationsSettingValue, useHasAndroidMessageNotificationsSetting
 
 // Module 17130 (AndroidMessageNotificationsSetting)
 import intl2 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import _modDef3207 from "module_3207" /* 3207 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import _modDef3208 from "module_3208" /* 3208 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import MobileNotifSettings from "MobileNotifSettings" /* 17117 */;
 import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17111 */;
@@ -57,11 +57,11 @@ const createToggle2 = SettingBuilders.createToggle;
 const obj3 = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3207.odJXYJ);
+    return intl.string(_modDef3208.odJXYJ);
   },
   useDescription() {
     const intl = intl2.intl;
-    return intl.string(_modDef3207.Pe0mBc);
+    return intl.string(_modDef3208.Pe0mBc);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {

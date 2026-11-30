@@ -1,14 +1,14 @@
 // Module ID: 20335
 // Function ID: 20336
 // Name: GuildSettingsRoleSubscriptionTierTemplateSelection
-// Dependencies: [32, 19, 17, 16858, 20286, 1071, 21, 575, 5043, 5634, 7482, 20336, 563, 16838, 16839, 13178, 20342, 1629, 1501, 1256, 6013, 20295, 9625, 1112, 7191, 6116, 1264, 20282, 1186, 2]
+// Dependencies: [32, 19, 17, 16858, 20286, 1071, 21, 575, 5044, 5635, 7483, 20336, 563, 16838, 16839, 13178, 20342, 1630, 1502, 1257, 6014, 20295, 9625, 1112, 7192, 6117, 1265, 20282, 1187, 2]
 // Exports: default
 
 // Module 20335 (GuildSettingsRoleSubscriptionTierTemplateSelection)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6013 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
 import GroupListingsFetchContext from "GroupListingsFetchContext" /* 16839 */;
 import RoleTierEditStore from "RoleTierEditStore" /* 20286 */;
 import GuildRoleSubscriptionsActionCreatorExtrasAll from "GuildRoleSubscriptionsActionCreatorExtras" /* 20295 */;
@@ -19,7 +19,7 @@ import react_native from "react-native" /* 17 */;
 import GuildRoleSubscriptionTierTemplatesStore from "GuildRoleSubscriptionTierTemplatesStore" /* 16858 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -55,7 +55,7 @@ function TierTemplatesRenderer(groupListingId) {
   } else if (null != error) {
     let obj = { variant: "body-xs/normal", color: "text-feedback-critical", children: items };
     items = ["Error: ", error.message];
-    tmp3 = closure_14(guildId(5634).Text, obj);
+    tmp3 = closure_14(guildId(5635).Text, obj);
   } else {
     tmp3 = null;
     if (null != templates) {
@@ -81,7 +81,7 @@ function TierTemplatesRenderer(groupListingId) {
                 }
         };
         obj4 = { paddingLeft: PX_16, paddingRight: PX_16 };
-        const FlashList = guildId(7482).FlashList;
+        const FlashList = guildId(7483).FlashList;
         tmp3 = closure_13(FlashList, obj3);
       }
     }

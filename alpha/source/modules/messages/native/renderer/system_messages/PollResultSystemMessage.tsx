@@ -1,13 +1,13 @@
 // Module ID: 14424
 // Function ID: 14425
 // Name: PollResultSystemMessage
-// Dependencies: [1390, 12010, 14380, 12239, 1112, 1413, 4989, 14425, 14432, 14381, 2]
+// Dependencies: [1391, 12010, 14380, 12239, 1112, 1414, 4990, 14425, 14432, 14381, 2]
 // Exports: createPollResultSystemMessage
 
 // Module 14424 (PollResultSystemMessage)
-import EmojiConstants from "EmojiConstants" /* 1390 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 4989 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 4990 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
 import PollTextUtils from "PollTextUtils" /* 12239 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;

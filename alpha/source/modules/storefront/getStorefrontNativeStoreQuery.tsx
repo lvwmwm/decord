@@ -1,13 +1,13 @@
 // Module ID: 11612
 // Function ID: 11613
 // Name: getStorefrontNativeStoreQuery
-// Dependencies: [11611, 1071, 1379, 504, 2]
+// Dependencies: [11611, 1071, 1380, 504, 2]
 // Exports: getStorefrontNativeStoreQuery, getStorefrontPricingKey, useStorefrontPricingKey
 
 // Module 11612 (getStorefrontNativeStoreQuery)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import StorefrontProductStore from "StorefrontProductStore" /* 11611 */;
 import size from "module_2" /* 2 */;
 

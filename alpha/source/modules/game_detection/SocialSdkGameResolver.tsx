@@ -1,11 +1,11 @@
 // Module ID: 14771
 // Function ID: 14772
 // Name: SocialSdkGameResolver
-// Dependencies: [2159, 2]
+// Dependencies: [2160, 2]
 // Exports: withProcessIdentity
 
 // Module 14771 (SocialSdkGameResolver)
-import DetectableGameStore from "DetectableGameStore" /* 2159 */;
+import DetectableGameStore from "DetectableGameStore" /* 2160 */;
 import size from "module_2" /* 2 */;
 
 let map;

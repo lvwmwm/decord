@@ -1,16 +1,16 @@
 // Module ID: 15157
 // Function ID: 15158
 // Name: NotifSettingsProtoStore
-// Dependencies: [1231, 502, 15158, 15160, 1233, 504, 572, 2]
+// Dependencies: [1232, 502, 15158, 15160, 1234, 504, 572, 2]
 // Exports: createPendingEdit
 
 // Module 15157 (NotifSettingsProtoStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1233 */;
+import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1234 */;
 import notification_settings from "notification_settings" /* 15158 */;
 import EffectiveNotifSettings from "EffectiveNotifSettings" /* 15160 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

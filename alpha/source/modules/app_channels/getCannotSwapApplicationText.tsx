@@ -1,12 +1,12 @@
 // Module ID: 19177
 // Function ID: 19178
 // Name: getCannotSwapApplicationText
-// Dependencies: [2189, 4975, 4982, 1112, 7741, 2]
+// Dependencies: [2190, 4976, 4983, 1112, 7742, 2]
 // Exports: default
 
 // Module 19177 (getCannotSwapApplicationText)
-import LocaleStore from "LocaleStore" /* 2189 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,19 +1,19 @@
 // Module ID: 10533
 // Function ID: 10534
 // Name: FocusedExpandedControls
-// Dependencies: [19, 17, 6813, 502, 5855, 21, 5043, 575, 1186, 5730, 10534, 10535, 8088, 504, 10536, 1112, 10399, 8637, 8644, 10356, 10537, 10504, 10538, 10539, 2]
+// Dependencies: [19, 17, 6814, 502, 5856, 21, 5044, 575, 1187, 5731, 10534, 10535, 8089, 504, 10536, 1112, 10399, 8638, 8645, 10356, 10537, 10504, 10538, 10539, 2]
 // Exports: AudioRouteButton, DeafenButton, ScreenshareButton, StreamVolumeItem
 
 // Module 10533 (FocusedExpandedControls)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import Constants from "Constants" /* 5855 */;
-import _mod8088 from "module_8088" /* 8088 */;
-import CallsUtils from "CallsUtils" /* 8637 */;
-import showAudioOutputSelector from "showAudioOutputSelector" /* 8644 */;
+import native from "native" /* 1187 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import Constants from "Constants" /* 5856 */;
+import _mod8089 from "module_8089" /* 8089 */;
+import CallsUtils from "CallsUtils" /* 8638 */;
+import showAudioOutputSelector from "showAudioOutputSelector" /* 8645 */;
 import useScreenshareUtilsDefault from "useScreenshareUtils" /* 10356 */;
 import VoiceActionUtils from "VoiceActionUtils" /* 10504 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10534 */;
@@ -21,10 +21,10 @@ import AssetRegistryDefault2 from "AssetRegistry" /* 10535 */;
 import useMuteAwareLocalVolumeDefault from "useMuteAwareLocalVolume" /* 10536 */;
 import useDeafStatesDefault from "useDeafStates" /* 10537 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let lastActiveStream;
@@ -87,11 +87,11 @@ function ExpandedControlItem(iconSource) {
   }
   if (tmp2) {
     const obj = { tintColor: nativeDefault.unsafe_rawColors.BRAND_500, renderIosBackground: true, value: switchValue, disabled, onValueChange: onSwitchValueChange };
-    const FormSwitch = _mod8088.FormSwitch;
+    const FormSwitch = _mod8089.FormSwitch;
     trailing = metroImportDefault(FormSwitch, obj);
   }
-  const obj2 = { disabled, leading: metroImportDefault(ExpandedControlItemIcon, { iconSource, showIconSparkle }), label: metroImportDefault(_mod8088.FormLabel, obj3), onPress, trailing };
-  const FormRow = _mod8088.FormRow;
+  const obj2 = { disabled, leading: metroImportDefault(ExpandedControlItemIcon, { iconSource, showIconSparkle }), label: metroImportDefault(_mod8089.FormLabel, obj3), onPress, trailing };
+  const FormRow = _mod8089.FormRow;
   obj3 = { text: label, style: tmp.formColor };
   return metroImportDefault(FormRow, obj2);
 }
@@ -136,7 +136,7 @@ export function StreamVolumeItem() {
   ({ effectiveVolume, handleVolumeChange } = tmp6(ownerId, MediaEngineContextTypes.STREAM));
   const obj2 = { text: intl.string(intl3.t.pEAl4b), style: items1 };
   tmp6(ownerId, MediaEngineContextTypes.STREAM);
-  const FormLabel = _mod8088.FormLabel;
+  const FormLabel = _mod8089.FormLabel;
   intl = intl3.intl;
   items1 = [tmp.formColor, { marginBottom: 16 }];
   const items2 = [metroImportDefault(FormLabel, obj2), ];
@@ -149,7 +149,7 @@ export function StreamVolumeItem() {
   const tmp9 = metroImportDefault;
   if (null != stateFromStores) {
     const obj4 = { label: tmp11 };
-    tmp9Result = tmp9(_mod8088.FormRow, obj4);
+    tmp9Result = tmp9(_mod8089.FormRow, obj4);
   }
   return tmp9Result;
 }

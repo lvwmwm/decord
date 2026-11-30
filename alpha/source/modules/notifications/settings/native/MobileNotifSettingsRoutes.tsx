@@ -1,12 +1,12 @@
 // Module ID: 17638
 // Function ID: 17639
 // Name: MobileNotifSettingsRoutes
-// Dependencies: [11972, 1112, 8598, 15861, 17639, 17640, 3207, 17117, 17649, 17650, 17651, 17652, 17653, 15156, 15858, 17654, 2]
+// Dependencies: [11972, 1112, 8599, 15861, 17639, 17640, 3208, 17117, 17649, 17650, 17651, 17652, 17653, 15156, 15858, 17654, 2]
 
 // Module 17638 (MobileNotifSettingsRoutes)
 import intl4 from "intl" /* 1112 */;
-import _modDef3207 from "module_3207" /* 3207 */;
-import BellIcon from "BellIcon" /* 8598 */;
+import _modDef3208 from "module_3208" /* 3208 */;
+import BellIcon from "BellIcon" /* 8599 */;
 import settings_NotifSettingsUtils from "settings/NotifSettingsUtils" /* 15156 */;
 import NotifSettings from "NotifSettings" /* 15858 */;
 import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 15861 */;
@@ -60,11 +60,11 @@ const createRoute2 = SettingBuilders.createRoute;
 const obj3 = {
   useTitle() {
     const intl = intl4.intl;
-    return intl.string(_modDef3207.gbaIfD);
+    return intl.string(_modDef3208.gbaIfD);
   },
   useDescription() {
     const intl = intl4.intl;
-    return intl.string(_modDef3207.EDuIWR);
+    return intl.string(_modDef3208.EDuIWR);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {
@@ -80,11 +80,11 @@ const createRoute3 = SettingBuilders.createRoute;
 const obj5 = {
   useTitle() {
     const intl = intl4.intl;
-    return intl.string(_modDef3207["ZwNQS+"]);
+    return intl.string(_modDef3208["ZwNQS+"]);
   },
   useDescription() {
     const intl = intl4.intl;
-    return intl.string(_modDef3207["/8n8hE"]);
+    return intl.string(_modDef3208["/8n8hE"]);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {
@@ -100,11 +100,11 @@ const createRoute4 = SettingBuilders.createRoute;
 const obj7 = {
   useTitle() {
     const intl = intl4.intl;
-    return intl.string(_modDef3207.BBcVf5);
+    return intl.string(_modDef3208.BBcVf5);
   },
   useDescription() {
     const intl = intl4.intl;
-    return intl.string(_modDef3207.F8hJUK);
+    return intl.string(_modDef3208.F8hJUK);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {
@@ -120,7 +120,7 @@ const createRoute5 = SettingBuilders.createRoute;
 const obj9 = {
   useTitle() {
     const intl = intl4.intl;
-    return intl.string(_modDef3207.vcrTV5);
+    return intl.string(_modDef3208.vcrTV5);
   },
   unsearchable: true,
   parent: MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_FRIENDS_ACTIVITY,
@@ -137,11 +137,11 @@ const createRoute6 = SettingBuilders.createRoute;
 const obj11 = {
   useTitle() {
     const intl = intl4.intl;
-    return intl.string(_modDef3207.qxdDqr);
+    return intl.string(_modDef3208.qxdDqr);
   },
   useDescription() {
     const intl = intl4.intl;
-    return intl.string(_modDef3207.fEt8MH);
+    return intl.string(_modDef3208.fEt8MH);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {
@@ -157,20 +157,20 @@ const createRoute7 = SettingBuilders.createRoute;
 const obj13 = {
   useTitle() {
     const intl = intl4.intl;
-    return intl.string(_modDef3207.sMUINc);
+    return intl.string(_modDef3208.sMUINc);
   },
   useTrailing() {
     const obj = settings_NotifSettingsUtils;
     const notifSettingRadioValue = obj.useNotifSettingRadioValue(NotifSettings.NotifSettings.REACTIONS_CHOICE);
     if (2 === notifSettingRadioValue) {
       const intl3 = tmp(1112).intl;
-      return intl3.string(_modDef3207.Lq41PP);
+      return intl3.string(_modDef3208.Lq41PP);
     } else if (1 === notifSettingRadioValue) {
       const intl2 = tmp(1112).intl;
-      return intl2.string(_modDef3207.RoC4aT);
+      return intl2.string(_modDef3208.RoC4aT);
     } else if (0 === notifSettingRadioValue) {
       const intl = tmp(1112).intl;
-      return intl.string(_modDef3207.kKc6Gs);
+      return intl.string(_modDef3208.kKc6Gs);
     } else {
       return null;
     }

@@ -1,9 +1,9 @@
-// Module ID: 6120
-// Function ID: 6121
+// Module ID: 6121
+// Function ID: 6122
 // Name: MarkupTypes
 // Dependencies: [2]
 
-// Module 6120 (MarkupTypes)
+// Module 6121 (MarkupTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup/MarkupTypes.tsx");

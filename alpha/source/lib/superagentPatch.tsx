@@ -1,24 +1,24 @@
 // Module ID: 19642
 // Function ID: 19643
 // Name: superagentPatch
-// Dependencies: [5, 5660, 1071, 1286, 19643, 1380, 1451, 572, 1285, 502, 1361, 2189, 1387, 1256, 1379, 19644, 1113, 19645, 19646, 7, 1242, 19649, 2120, 5809, 17307, 7853, 6993, 19660, 6819, 19661, 1479, 2]
+// Dependencies: [5, 5661, 1071, 1287, 19643, 1381, 1452, 572, 1286, 502, 1362, 2190, 1388, 1257, 1380, 19644, 1113, 19645, 19646, 7, 1243, 19649, 2121, 5810, 17307, 7854, 6994, 19660, 6820, 19661, 1480, 2]
 
 // Module 19642 (superagentPatch)
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import Constants from "Constants" /* 1071 */;
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
-import RequestDefault from "Request" /* 1286 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7853 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import RequestDefault from "Request" /* 1287 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7854 */;
 import IdGenerator from "IdGenerator" /* 19643 */;
 import getTimeZoneDefault from "getTimeZone" /* 19645 */;
 import trackHttpRequestDefault from "trackHttpRequest" /* 19646 */;
 import GuildLimitedAccessUtils from "GuildLimitedAccessUtils" /* 19660 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ExperimentStore from "ExperimentStore" /* 5660 */;
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ExperimentStore from "ExperimentStore" /* 5661 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import Dispatcher from "Dispatcher" /* 572 */;
-import HTTPUtils_mod from "HTTPUtils" /* 1285 */;
+import HTTPUtils_mod from "HTTPUtils" /* 1286 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -296,7 +296,7 @@ let obj3 = {
         captcha_key = body.captcha_key;
       }
       if (captcha_key) {
-        const items = [asyncRequire(19649, dependencyMap.paths), asyncRequire(5809, dependencyMap.paths)];
+        const items = [asyncRequire(19649, dependencyMap.paths), asyncRequire(5810, dependencyMap.paths)];
         const allResult = all(items);
         const nextPromise = allResult.then((result) => {
           const iter = result[Symbol.iterator]();
@@ -369,7 +369,7 @@ let obj3 = {
       code1 = body4.code;
     }
     if (isLimitedAccessErrorCode(statusCode, code1)) {
-      const promise3 = asyncRequire(6993, dependencyMap.paths);
+      const promise3 = asyncRequire(6994, dependencyMap.paths);
       promise3.then((result) => {
         result.default();
       });
@@ -384,7 +384,7 @@ let obj3 = {
         code2 = body5.code;
       }
       if (isLimitedAccessErrorCode2(statusCode2, code2)) {
-        const promise2 = asyncRequire(6819, dependencyMap.paths);
+        const promise2 = asyncRequire(6820, dependencyMap.paths);
         promise2.then((result) => {
           const body = closure_0.body;
           let guild_id;

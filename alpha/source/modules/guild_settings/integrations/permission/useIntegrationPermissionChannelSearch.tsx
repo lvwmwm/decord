@@ -1,20 +1,20 @@
 // Module ID: 20092
 // Function ID: 20093
 // Name: useIntegrationPermissionChannelSearch
-// Dependencies: [32, 19, 4973, 4975, 4985, 1387, 1071, 5659, 8184, 1112, 20093, 2]
+// Dependencies: [32, 19, 4974, 4976, 4986, 1388, 1071, 5660, 8185, 1112, 20093, 2]
 // Exports: useIntegrationPermissionChannelSearch
 
 // Module 20092 (useIntegrationPermissionChannelSearch)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8184 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8185 */;
 import fuzzysearch from "fuzzysearch" /* 20093 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 4973 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 4974 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let channel;

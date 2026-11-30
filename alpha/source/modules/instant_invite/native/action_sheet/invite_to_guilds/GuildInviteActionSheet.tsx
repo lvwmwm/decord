@@ -1,18 +1,18 @@
 // Module ID: 14870
 // Function ID: 14871
 // Name: GuildInviteActionSheet
-// Dependencies: [32, 19, 17, 21, 5043, 575, 1186, 1112, 14871, 14872, 14868, 5634, 5618, 9808, 14873, 7507, 5271, 7406, 10432, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 575, 1187, 1112, 14871, 14872, 14868, 5635, 5619, 9808, 14873, 7508, 5272, 7407, 10432, 2]
 // Exports: default
 
 // Module 14870 (GuildInviteActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5271 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import SearchBar2 from "SearchBar" /* 7406 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7507 */;
+import native from "native" /* 1187 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5272 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import SearchBar2 from "SearchBar" /* 7407 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7508 */;
 import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10432 */;
 import AssetRegistryDefault from "AssetRegistry" /* 14871 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 14872 */;
@@ -20,7 +20,7 @@ import GuildInviteRowDefault from "GuildInviteRow" /* 14873 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -63,7 +63,7 @@ function GuildList(recipientId) {
       items = [];
     }
     let tmp5 = 0 === arr.length;
-    const insets = source(5618)().insets;
+    const insets = source(5619)().insets;
     const tmp4 = source;
     if (!tmp5) {
       tmp5 = 0 === arr2.length;

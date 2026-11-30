@@ -1,16 +1,16 @@
 // Module ID: 19634
 // Function ID: 19635
 // Name: Marquee
-// Dependencies: [32, 19, 17, 21, 1654]
+// Dependencies: [32, 19, 17, 21, 1655]
 
 // Module 19634 (Marquee)
 import react_native from "react-native" /* 17 */;
-import _mod1654 from "module_1654" /* 1654 */;
+import _mod1655 from "module_1655" /* 1655 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 
-const _modDef1654 = _mod1654;
+const _modDef1655 = _mod1655;
 
 let metroImportDefault;
 let metroRequire;
@@ -31,7 +31,7 @@ function AnimatedChild(arg0) {
   let tmp6;
   ({ index, textWidth, spacing } = arg0);
   ({ children, anim } = arg0);
-  let obj = _mod1654;
+  let obj = _mod1655;
   let items = [closure_8, index, textWidth, spacing, anim];
   let c0;
   let c1;
@@ -52,7 +52,7 @@ function AnimatedChild(arg0) {
   pnpm_indexTsx1.__initData = tmp2;
   const items2 = [index, spacing, textWidth];
   const style = obj.useAnimatedStyle(pnpm_indexTsx1, items2);
-  return metroRequire(_modDef1654.View, { style, children });
+  return metroRequire(_modDef1655.View, { style, children });
 }
 let closure_10 = { code: "(function pnpm_indexTsx2(){let[anim,speed]=this.__closure;anim.value+=speed;})" };
 let closure_11 = { code: "(function pnpm_indexTsx3(){let[textWidth,parentWidth]=this.__closure;if(textWidth.value===0||parentWidth.value===0){return 0;}return Math.round(parentWidth.value/textWidth.value)+1;})" };

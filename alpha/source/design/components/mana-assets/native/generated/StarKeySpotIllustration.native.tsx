@@ -1,12 +1,12 @@
 // Module ID: 20254
 // Function ID: 20255
 // Name: StarKeySpotIllustration
-// Dependencies: [19, 21, 20255, 20256, 20257, 7261, 5730, 2]
+// Dependencies: [19, 21, 20255, 20256, 20257, 7262, 5731, 2]
 // Exports: StarKeySpotIllustration
 
 // Module 20254 (StarKeySpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef20255 from "module_20255" /* 20255 */;
 import _modDef20256 from "module_20256" /* 20256 */;
 import _modDef20257 from "module_20257" /* 20257 */;

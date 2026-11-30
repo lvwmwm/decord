@@ -1,15 +1,15 @@
 // Module ID: 16983
 // Function ID: 16984
 // Name: TypingIndicatorSetting
-// Dependencies: [19, 1071, 21, 16984, 16234, 4876, 16233, 4873, 11972, 1112, 4247, 16985, 12973, 16987, 2]
+// Dependencies: [19, 1071, 21, 16984, 16234, 4877, 16233, 4874, 11972, 1112, 4248, 16985, 12973, 16987, 2]
 
 // Module 16983 (TypingIndicatorSetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import _modDef4247 from "module_4247" /* 4247 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4873 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
+import _modDef4248 from "module_4248" /* 4248 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4874 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
 import CustomTypingIndicatorExperiment from "CustomTypingIndicatorExperiment" /* 12973 */;
 import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16233 */;
 import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 16984 */;
@@ -38,7 +38,7 @@ let closure_7 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(
 let obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef4247["pT+BVM"]);
+    return intl.string(_modDef4248["pT+BVM"]);
   },
   parent: null,
   IconComponent: ChatDotsIcon.ChatDotsIcon,

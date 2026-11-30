@@ -1,7 +1,7 @@
 // Module ID: 10018
 // Function ID: 10019
 // Name: RevealProvider
-// Dependencies: [19, 5258, 5852, 10010, 21, 504, 10012, 10019, 1379, 5252, 5050, 10020, 10022, 2]
+// Dependencies: [19, 5259, 5853, 10010, 21, 504, 10012, 10019, 1380, 5253, 5051, 10020, 10022, 2]
 // Exports: default
 
 // Module 10018 (RevealProvider)
@@ -10,8 +10,8 @@ import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10019 */;
 import StatusBarDefault from "StatusBar" /* 10020 */;
 import HomeIndicatorDefault from "HomeIndicator" /* 10022 */;
 import react from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5258 */;
-import GameConsoleStore from "GameConsoleStore" /* 5852 */;
+import ActionSheetStore from "ActionSheetStore" /* 5259 */;
+import GameConsoleStore from "GameConsoleStore" /* 5853 */;
 import ChannelCallStore from "ChannelCallStore" /* 10010 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -57,7 +57,7 @@ function useRevealProviderValue(arg0, channel) {
     tmp = stateFromStores1;
   }
   stateFromStores1 = tmp;
-  const tmp2Result = tmp2(1379);
+  const tmp2Result = tmp2(1380);
   const tmp10 = tmp2Result.isIOS() && tmp8;
   importDefault = tmp10;
   const items2 = [tmp, tmp10];

@@ -1,7 +1,7 @@
 // Module ID: 10736
 // Function ID: 10737
 // Name: ReactionNotification
-// Dependencies: [19, 17, 5044, 10629, 1071, 1082, 21, 5043, 1359, 575, 4868, 10660, 5634, 1413, 10737, 7488, 1112, 5657, 10628, 10639, 10640, 10666, 9617, 1186, 7052, 12, 6770, 504, 6130, 6126, 10630, 10668, 2120, 10677, 10681, 2]
+// Dependencies: [19, 17, 5045, 10629, 1071, 1082, 21, 5044, 1360, 575, 4869, 10660, 5635, 1414, 10737, 7489, 1112, 5658, 10628, 10639, 10640, 10666, 9617, 1187, 7053, 12, 6771, 504, 6131, 6127, 10630, 10668, 2121, 10677, 10681, 2]
 // Exports: default
 
 // Module 10736 (ReactionNotification)
@@ -10,15 +10,15 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
 import intl13 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import isForwardMessageDefault from "isForwardMessage" /* 5657 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import GuildIcon from "GuildIcon" /* 7052 */;
-import EmojiDefault from "Emoji" /* 7488 */;
+import native from "native" /* 1187 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import isForwardMessageDefault from "isForwardMessage" /* 5658 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
+import EmojiDefault from "Emoji" /* 7489 */;
 import GroupDMAvatarDefault from "GroupDMAvatar" /* 9617 */;
 import InAppNotificationUtils from "InAppNotificationUtils" /* 10628 */;
 import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10630 */;
@@ -26,12 +26,12 @@ import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 10
 import usePreviewableMedia from "usePreviewableMedia" /* 10660 */;
 import ForumPostReactionButton from "ForumPostReactionButton" /* 10737 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import InAppNotificationConstants from "InAppNotificationConstants" /* 10629 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
-import PlatformUtils_mod from "utils/PlatformUtils" /* 1359 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import PlatformUtils_mod from "utils/PlatformUtils" /* 1360 */;
 import size from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -69,7 +69,7 @@ function ReactionNotificationBody(arg0) {
   const tmp7 = unpackModuleId;
   if (null != secondaryText) {
     const obj3 = { variant: "heading-sm/medium", color: "text-link", lineClamp: metroImportDefault, children: secondaryText };
-    tmp8Result = tmp8(tmp2(5634).Text, obj3);
+    tmp8Result = tmp8(tmp2(5635).Text, obj3);
   }
   children[1] = tmp8Result;
   let tmp8Result2 = null;
@@ -112,7 +112,7 @@ function ReactionNotificationBodyWrapper(arg0) {
   dependencyMap = tmp3;
   const tmp4 = closure_13();
   react = tmp4;
-  const AnimateEmoji = message(4868).AnimateEmoji;
+  const AnimateEmoji = message(4869).AnimateEmoji;
   const setting = AnimateEmoji.useSetting();
   let obj = message(10660);
   const previewableMedia = obj.usePreviewableMedia(message);
@@ -293,7 +293,7 @@ function ReactorNotificationIcon(isMilestone) {
     return tmp8Result;
   }
   if (null != user) {
-    const obj3 = { user, guildId: id, size: tmp9(1186).AvatarSizes.NORMAL };
+    const obj3 = { user, guildId: id, size: tmp9(1187).AvatarSizes.NORMAL };
     id = undefined;
     const Avatar = native.Avatar;
     const tmp8 = authStore;

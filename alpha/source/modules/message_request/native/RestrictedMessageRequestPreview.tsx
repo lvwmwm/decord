@@ -1,7 +1,7 @@
 // Module ID: 19263
 // Function ID: 19264
 // Name: RestrictedMessageRequestPreview
-// Dependencies: [32, 19, 17, 4892, 6391, 1387, 21, 5043, 575, 1629, 504, 13606, 19264, 19266, 13638, 13432, 2]
+// Dependencies: [32, 19, 17, 4893, 6392, 1388, 21, 5044, 575, 1630, 504, 13606, 19264, 19266, 13638, 13432, 2]
 // Exports: default
 
 // Module 19263 (RestrictedMessageRequestPreview)
@@ -10,11 +10,11 @@ import useIsEmptyMessageRequestChat from "useIsEmptyMessageRequestChat" /* 13606
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -57,7 +57,7 @@ export default function RestrictedMessageRequestPreview(channelId) {
   let first1;
   const tmp = closure_12();
   let obj = react;
-  const bottom = ref(1629)().bottom;
+  const bottom = ref(1630)().bottom;
   ref = react.useRef(null);
   dependencyMap = react.useRef(false);
   const tmp5 = first(react.useState(false), 2);

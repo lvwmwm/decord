@@ -1,12 +1,12 @@
 // Module ID: 10750
 // Function ID: 10751
 // Name: FavoritesSpotIllustration
-// Dependencies: [19, 21, 10751, 10752, 10753, 7261, 5730, 2]
+// Dependencies: [19, 21, 10751, 10752, 10753, 7262, 5731, 2]
 // Exports: FavoritesSpotIllustration
 
 // Module 10750 (FavoritesSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef10751 from "module_10751" /* 10751 */;
 import _modDef10752 from "module_10752" /* 10752 */;
 import _modDef10753 from "module_10753" /* 10753 */;

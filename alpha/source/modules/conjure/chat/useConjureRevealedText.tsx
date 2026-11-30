@@ -1,7 +1,7 @@
 // Module ID: 18608
 // Function ID: 18609
 // Name: useConjureRevealedText
-// Dependencies: [32, 19, 5044, 504, 18609, 18610, 2]
+// Dependencies: [32, 19, 5045, 504, 18609, 18610, 2]
 // Exports: useConjureRevealedText
 
 // Module 18608 (useConjureRevealedText)
@@ -9,7 +9,7 @@ import ConjureStreamReveal from "ConjureStreamReveal" /* 18609 */;
 import conjurePageVisibility from "conjurePageVisibility" /* 18610 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

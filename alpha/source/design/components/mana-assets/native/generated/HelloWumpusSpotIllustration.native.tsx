@@ -1,12 +1,12 @@
 // Module ID: 13752
 // Function ID: 13753
 // Name: HelloWumpusSpotIllustration
-// Dependencies: [19, 21, 13753, 13754, 13755, 7261, 5730, 2]
+// Dependencies: [19, 21, 13753, 13754, 13755, 7262, 5731, 2]
 // Exports: HelloWumpusSpotIllustration
 
 // Module 13752 (HelloWumpusSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef13753 from "module_13753" /* 13753 */;
 import _modDef13754 from "module_13754" /* 13754 */;
 import _modDef13755 from "module_13755" /* 13755 */;

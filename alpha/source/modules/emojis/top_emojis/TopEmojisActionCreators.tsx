@@ -1,7 +1,7 @@
 // Module ID: 9545
 // Function ID: 9546
 // Name: TopEmojisActionCreators
-// Dependencies: [1071, 5094, 572, 1285, 2]
+// Dependencies: [1071, 5095, 572, 1286, 2]
 // Exports: fetchTopEmojis, updateNewlyAddedEmojiSeenAcknowledged, updateNewlyAddedLastSeen
 
 // Module 9545 (TopEmojisActionCreators)
@@ -23,7 +23,7 @@ export function fetchTopEmojis(guildId) {
     let obj2 = DispatcherDefault;
     const obj3 = { type: "TOP_EMOJIS_FETCH", guildId };
     obj2.dispatch(obj3);
-    const HTTP = tmp(1285).HTTP;
+    const HTTP = tmp(1286).HTTP;
     const get = HTTP.get;
     const obj4 = { url: Endpoints.TOP_EMOJIS_FOR_GUILD(guildId), oldFormErrors: true, rejectWithError: true };
     const value = get(obj4);

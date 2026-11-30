@@ -1,6 +1,6 @@
 // Module ID: 17295
 // Function ID: 17296
-// Dependencies: [1116, 17264, 17265, 17266, 17267, 17268, 17269, 17270, 17271, 17272, 17273, 17274, 17275, 17276, 17277, 17278, 17279, 17280, 17281, 17282, 17283, 17284, 17285, 17286, 17287, 17288, 17289, 17290, 17291, 17292, 17293, 17296, 1151, 2]
+// Dependencies: [1116, 17264, 17265, 17266, 17267, 17268, 17269, 17270, 17271, 17272, 17273, 17274, 17275, 17276, 17277, 17278, 17279, 17280, 17281, 17282, 17283, 17284, 17285, 17286, 17287, 17288, 17289, 17290, 17291, 17292, 17293, 17296, 1152, 2]
 
 // Module 17295
 import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
@@ -35,7 +35,7 @@ import AssetRegistry28 from "AssetRegistry" /* 17291 */;
 import AssetRegistry29 from "AssetRegistry" /* 17292 */;
 import AssetRegistry30 from "AssetRegistry" /* 17293 */;
 import AssetRegistry31 from "AssetRegistry" /* 17296 */;
-import module_1151_mod from "module_1151" /* 1151 */;
+import module_1152_mod from "module_1152" /* 1152 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
@@ -195,10 +195,10 @@ let obj = {
     return jsonAsset.then((result) => ({ default: result }));
   }
 };
-let module_1151 = module_1151_mod;
-const loader = module_1151.createLoader(obj, "en-US");
-module_1151 = module_1151_mod;
-const messagesProxy = module_1151.makeMessagesProxy(loader);
+let module_1152 = module_1152_mod;
+const loader = module_1152.createLoader(obj, "en-US");
+module_1152 = module_1152_mod;
+const messagesProxy = module_1152.makeMessagesProxy(loader);
 const result = size.fileFinishedImporting("modules/intl/messages/SecondTest.messages.js");
 
 export default messagesProxy;

@@ -1,15 +1,15 @@
 // Module ID: 13586
 // Function ID: 13587
 // Name: GuildPowerupsBoostButton
-// Dependencies: [19, 4914, 1387, 10366, 1071, 21, 504, 6358, 1400, 6864, 13587, 2]
+// Dependencies: [19, 4915, 1388, 10366, 1071, 21, 504, 6359, 1401, 6865, 13587, 2]
 // Exports: GuildPowerupsBoostButton
 
 // Module 13586 (GuildPowerupsBoostButton)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import UserStore from "UserStore" /* 1387 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import UserStore from "UserStore" /* 1388 */;
 import GuildBoostSlotStore from "GuildBoostSlotStore" /* 10366 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ export function GuildPowerupsBoostButton(guildId) {
   const items1 = [GuildBoostSlotStore];
   const stateFromStores1 = obj2.useStateFromStores(items1, () => boostSlots.boostSlots);
   const items2 = [UserStore];
-  const tmp6 = stateFromStores1(6358)({ forceFetch: true });
+  const tmp6 = stateFromStores1(6359)({ forceFetch: true });
   const obj3 = guildId(504);
   const stateFromStores2 = obj3.useStateFromStores(items2, () => currentUser.getCurrentUser());
   const tmp = guildId;
@@ -37,7 +37,7 @@ export function GuildPowerupsBoostButton(guildId) {
   if (null != stateFromStores2) {
     UNSPECIFIED = stateFromStores2.premiumGroupRole;
   } else {
-    UNSPECIFIED = tmp(1400).PremiumSubscriptionGroupRole.UNSPECIFIED;
+    UNSPECIFIED = tmp(1401).PremiumSubscriptionGroupRole.UNSPECIFIED;
   }
   const items3 = [stateFromStores1];
   const memo = react.useMemo(() => {

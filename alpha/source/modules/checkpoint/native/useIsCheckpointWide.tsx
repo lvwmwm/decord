@@ -1,11 +1,11 @@
 // Module ID: 12869
 // Function ID: 12870
 // Name: useIsCheckpointWide
-// Dependencies: [1495, 2]
+// Dependencies: [1496, 2]
 // Exports: default
 
 // Module 12869 (useIsCheckpointWide)
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
 import size_mod from "module_2" /* 2 */;
 
 let size = size_mod;

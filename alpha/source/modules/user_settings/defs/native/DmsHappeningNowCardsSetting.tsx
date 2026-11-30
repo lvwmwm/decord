@@ -1,11 +1,11 @@
 // Module ID: 16948
 // Function ID: 16949
 // Name: DmsHappeningNowCardsSetting
-// Dependencies: [9556, 11972, 1112, 4868, 2]
+// Dependencies: [9556, 11972, 1112, 4869, 2]
 
 // Module 16948 (DmsHappeningNowCardsSetting)
 import intl2 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;

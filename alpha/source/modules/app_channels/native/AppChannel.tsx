@@ -1,20 +1,20 @@
 // Module ID: 18940
 // Function ID: 18941
 // Name: AppChannel
-// Dependencies: [19, 17, 18941, 21, 5043, 575, 2022, 5618, 18634, 18942, 15955, 18633, 18635, 7602, 6126, 18638, 15964, 18945, 7725, 18946, 18949, 1112, 6971, 5730, 1413, 11567, 5641, 5687, 18950, 9022, 6968, 18951, 11784, 2]
+// Dependencies: [19, 17, 18941, 21, 5044, 575, 2023, 5619, 18634, 18942, 15955, 18633, 18635, 7603, 6127, 18638, 15964, 18945, 7726, 18946, 18949, 1112, 6972, 5731, 1414, 11567, 5642, 5688, 18950, 9022, 6969, 18951, 11784, 2]
 // Exports: default
 
 // Module 18940 (AppChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
-import conjureDMAppChannel from "conjureDMAppChannel" /* 6968 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 6971 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7725 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
+import conjureDMAppChannel from "conjureDMAppChannel" /* 6969 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 6972 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7726 */;
 import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9022 */;
 import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11567 */;
 import useChannelContentGate from "useChannelContentGate" /* 11784 */;
@@ -25,7 +25,7 @@ import useAppChannelClosedDefault from "useAppChannelClosed" /* 18950 */;
 import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 18951 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -183,7 +183,7 @@ function ClosedAppChannel(arg0) {
     name = data.name;
   }
   obj15 = { text: intl.string(intl6.t.PPYvuv), onPress: onLaunch };
-  Button = tmp2(5641).Button;
+  Button = tmp2(5642).Button;
   intl = tmp2(1112).intl;
   return metroRequire(FrameSurfaceExplanation, obj14);
 }

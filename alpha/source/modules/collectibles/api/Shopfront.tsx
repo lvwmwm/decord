@@ -1,7 +1,7 @@
 // Module ID: 16600
 // Function ID: 16601
 // Name: Shopfront
-// Dependencies: [5, 1071, 1285, 1338, 6365, 2]
+// Dependencies: [5, 1071, 1286, 1339, 6366, 2]
 // Exports: search
 
 // Module 16600 (Shopfront)

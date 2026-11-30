@@ -1,11 +1,11 @@
 // Module ID: 11183
 // Function ID: 11184
 // Name: useCommonVariables
-// Dependencies: [1654, 11184, 11185, 11186]
+// Dependencies: [1655, 11184, 11185, 11186]
 // Exports: useCommonVariables
 
 // Module 11183 (useCommonVariables)
-import _mod1654 from "module_1654" /* 1654 */;
+import _mod1655 from "module_1655" /* 1655 */;
 
 let tmp2;
 const handlerOffsetDirection = tmp2(11184);
@@ -43,13 +43,13 @@ export function useCommonVariables(initProps) {
   }
   const tmp2 = require;
   let tmp = -Math.abs(defaultIndex * width);
-  let obj = _mod1654;
+  let obj = _mod1655;
   if (defaultScrollOffsetValue == null) {
     defaultScrollOffsetValue = obj.useSharedValue(tmp);
   }
-  const tmp2Result = _mod1654;
+  const tmp2Result = _mod1655;
   const sharedValue = tmp2Result.useSharedValue(dataLength);
-  const tmp2Result4 = _mod1654;
+  const tmp2Result4 = _mod1655;
   const sharedValue1 = tmp2Result4.useSharedValue(width);
   const items = [closure_2, sharedValue, dataLength, loop];
   [tmp7, tmp8, tmp9, tmp10] = items;
@@ -71,8 +71,8 @@ export function useCommonVariables(initProps) {
   pnpm_useCommonVariablesTs1.__workletHash = 8550051637635;
   pnpm_useCommonVariablesTs1.__initData = tmp7;
   const items2 = [closure_3, , , , ];
-  const useAnimatedReaction = _mod1654.useAnimatedReaction;
-  _mod1654;
+  const useAnimatedReaction = _mod1655.useAnimatedReaction;
+  _mod1655;
   items2[1] = handlerOffsetDirection.handlerOffsetDirection;
   items2[2] = defaultScrollOffsetValue;
   items2[3] = omitZero.computeOffsetIfDataChanged;
@@ -108,8 +108,8 @@ export function useCommonVariables(initProps) {
   pnpm_useCommonVariablesTs3.__workletHash = 3117565906094;
   pnpm_useCommonVariablesTs3.__initData = tmp18;
   const items7 = [closure_5, defaultScrollOffsetValue, ];
-  const useAnimatedReaction2 = _mod1654.useAnimatedReaction;
-  _mod1654;
+  const useAnimatedReaction2 = _mod1655.useAnimatedReaction;
+  _mod1655;
   items7[2] = computeOffsetIfSizeChanged.computeOffsetIfSizeChanged;
   let c0;
   let c1;

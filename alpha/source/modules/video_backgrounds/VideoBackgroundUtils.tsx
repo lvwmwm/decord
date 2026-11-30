@@ -1,17 +1,17 @@
-// Module ID: 6012
-// Function ID: 6013
+// Module ID: 6013
+// Function ID: 6014
 // Name: VideoBackgroundUtils
-// Dependencies: [4892, 5851, 6008, 1071, 1413, 6013, 1256, 2]
+// Dependencies: [4893, 5852, 6009, 1071, 1414, 6014, 1257, 2]
 // Exports: getEffectAnalyticsType, getVideoBackgroundOptionFromProto, getVideoBackgroundProtoFromOption, isCustomBackgroundOption, isDefaultBackgroundOption, trackBackgroundOptionAdded, trackBackgroundOptionDeleted, trackBackgroundOptionUpdated
 
-// Module 6012 (VideoBackgroundUtils)
+// Module 6013 (VideoBackgroundUtils)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import AvatarUtils from "AvatarUtils" /* 1413 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6013 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
-import VideoBackgroundConstants from "VideoBackgroundConstants" /* 6008 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import VideoBackgroundConstants from "VideoBackgroundConstants" /* 6009 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -41,7 +41,7 @@ function isAnimatedBackgroundOption(type) {
       let isAnimatedIconHashResult = obj.isAnimatedIconHash(type.asset);
       const tmp6 = require;
       if (!isAnimatedIconHashResult) {
-        const tmp6Result = tmp6(1413);
+        const tmp6Result = tmp6(1414);
         isAnimatedIconHashResult = tmp6Result.isVideoAssetHash(type.asset);
       }
       hasItem = isAnimatedIconHashResult;

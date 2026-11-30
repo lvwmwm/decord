@@ -1,14 +1,14 @@
 // Module ID: 14402
 // Function ID: 14403
 // Name: ThreadStarterSystemMessage
-// Dependencies: [8302, 1071, 38, 1112, 14381, 2]
+// Dependencies: [8303, 1071, 38, 1112, 14381, 2]
 // Exports: createThreadStarterSystemMessage
 
 // Module 14402 (ThreadStarterSystemMessage)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8302 */;
+import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8303 */;
 import size from "module_2" /* 2 */;
 
 const ReferencedMessageStore = ReferencedMessageStore2;

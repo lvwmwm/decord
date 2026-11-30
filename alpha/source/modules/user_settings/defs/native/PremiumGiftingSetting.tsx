@@ -1,14 +1,14 @@
 // Module ID: 16506
 // Function ID: 16507
 // Name: PremiumGiftingSetting
-// Dependencies: [19, 1071, 21, 9110, 9305, 14030, 1186, 11972, 1112, 11309, 2186, 14027, 2]
+// Dependencies: [19, 1071, 21, 9110, 9305, 14030, 1187, 11972, 1112, 11309, 2187, 14027, 2]
 
 // Module 16506 (PremiumGiftingSetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import BillingPlatformUtils from "BillingPlatformUtils" /* 2186 */;
+import native from "native" /* 1187 */;
+import BillingPlatformUtils from "BillingPlatformUtils" /* 2187 */;
 import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 9110 */;
 import GiftIcon from "GiftIcon" /* 11309 */;
 import PromotionsHooks from "PromotionsHooks" /* 14030 */;

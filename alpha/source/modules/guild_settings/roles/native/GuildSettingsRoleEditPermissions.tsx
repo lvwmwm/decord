@@ -1,25 +1,25 @@
 // Module ID: 20139
 // Function ID: 20140
 // Name: GuildSettingsRoleEditPermissions
-// Dependencies: [32, 19, 17, 4910, 4975, 1387, 1071, 21, 5043, 575, 4980, 38, 5634, 1112, 5257, 20140, 2120, 18817, 20137, 7406, 1256, 1083, 18821, 7549, 6140, 1186, 8566, 2]
+// Dependencies: [32, 19, 17, 4911, 4976, 1388, 1071, 21, 5044, 575, 4981, 38, 5635, 1112, 5258, 20140, 2121, 18817, 20137, 7407, 1257, 1083, 18821, 7550, 6141, 1187, 8567, 2]
 // Exports: default
 
 // Module 20139 (GuildSettingsRoleEditPermissions)
 import nativeDefault from "native" /* 575 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import GuildRecord from "GuildRecord" /* 4910 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4980 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import GuildRecord from "GuildRecord" /* 4911 */;
+import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import UserStore_mod from "UserStore" /* 1387 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore_mod from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let permissions;
@@ -109,7 +109,7 @@ export default function GuildSettingsRoleEditPermission(guild) {
   }
   if (tmp19Result) {
     let obj3 = { variant: "body-sm/medium", color: "text-muted", children: intl.format(guild(1112).t.ZhSOBy, obj4) };
-    let Text = guild(5634).Text;
+    let Text = guild(5635).Text;
     intl = guild(1112).intl;
     obj4 = { onTemplateOpen: obj5 };
     obj5 = {
@@ -147,7 +147,7 @@ export default function GuildSettingsRoleEditPermission(guild) {
   const children = [, , , ];
   const tmp25 = mapped1.length > 0;
   children[0] = closure_14(role(20137), { role });
-  let obj6 = { children: tmp19(guild(7406).SearchBar, obj7) };
+  let obj6 = { children: tmp19(guild(7407).SearchBar, obj7) };
   obj7 = {
     size: "md",
     onChange: function handleSearchQuery(str) {
@@ -256,8 +256,8 @@ export default function GuildSettingsRoleEditPermission(guild) {
     };
     tmp19Result4 = tmp19(closure_8, obj8);
   } else {
-    const obj9 = { Illustration: guild(8566).NoResultsAlt, style: null, bodyStyle: null, body: intl2.format(guild(1112).t.Psh5OO, obj11) };
-    const EmptyState = tmp28(1186).EmptyState;
+    const obj9 = { Illustration: guild(8567).NoResultsAlt, style: null, bodyStyle: null, body: intl2.format(guild(1112).t.Psh5OO, obj11) };
+    const EmptyState = tmp28(1187).EmptyState;
     ({ emptyState: obj10.style, emptyStateText: obj10.bodyStyle } = tmp);
     intl2 = tmp28(1112).intl;
     obj11 = { query };

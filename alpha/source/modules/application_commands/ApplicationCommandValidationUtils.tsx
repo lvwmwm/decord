@@ -1,13 +1,13 @@
 // Module ID: 13131
 // Function ID: 13132
 // Name: ApplicationCommandValidationUtils
-// Dependencies: [7073, 5695, 10093, 1112, 13132, 2]
+// Dependencies: [7074, 5696, 10093, 1112, 13132, 2]
 // Exports: getValidationResults
 
 // Module 13131 (ApplicationCommandValidationUtils)
 import intl3 from "intl" /* 1112 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7073 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7074 */;
 import ApplicationCommandOptionUtils from "ApplicationCommandOptionUtils" /* 10093 */;
 import ApplicationCommandValidatorsDefault from "ApplicationCommandValidators" /* 13132 */;
 import size from "module_2" /* 2 */;

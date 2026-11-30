@@ -1,7 +1,7 @@
 // Module ID: 9749
 // Function ID: 9750
 // Name: EmojiPickerListComponent
-// Dependencies: [19, 9541, 21, 9725, 9738, 9750, 9746, 7482, 2]
+// Dependencies: [19, 9541, 21, 9725, 9738, 9750, 9746, 7483, 2]
 // Exports: default
 
 // Module 9749 (EmojiPickerListComponent)

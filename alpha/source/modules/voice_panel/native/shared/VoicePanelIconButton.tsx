@@ -1,12 +1,12 @@
 // Module ID: 19445
 // Function ID: 19446
 // Name: VoicePanelIconButton
-// Dependencies: [19, 21, 1654, 7944, 2]
+// Dependencies: [19, 21, 1655, 7945, 2]
 
 // Module 19445 (VoicePanelIconButton)
 import Fragment from "Fragment" /* 21 */;
-import _modDef1654 from "module_1654" /* 1654 */;
-import IconButton2 from "IconButton" /* 7944 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import IconButton2 from "IconButton" /* 7945 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -18,7 +18,7 @@ const memoResult = react.memo(function VoicePanelIconButton(overrideVariant) {
   let str = overrideVariant.overrideVariant;
   ({ style, layout, ref } = overrideVariant);
   const merged = Object.assign(overrideVariant, Object.assign({ style: 0, overrideVariant: 0, layout: 0, ref: 0 }));
-  const View = _modDef1654.View;
+  const View = _modDef1655.View;
   const IconButton = IconButton2.IconButton;
   const merged1 = Object.assign(merged);
   if (str == null) {

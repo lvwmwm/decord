@@ -1,7 +1,7 @@
 // Module ID: 16213
 // Function ID: 16214
 // Name: SettingSegmentedControlRenderer
-// Dependencies: [32, 19, 17, 16200, 11973, 21, 5043, 575, 8487, 16203, 16034, 38, 16202, 8617, 8618, 13623, 2]
+// Dependencies: [32, 19, 17, 16200, 11973, 21, 5044, 575, 8488, 16203, 16034, 38, 16202, 8618, 8619, 13623, 2]
 // Exports: default
 
 // Module 16213 (SettingSegmentedControlRenderer)
@@ -13,7 +13,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserSettingSearchStore from "UserSettingSearchStore" /* 16200 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -43,7 +43,7 @@ export default function SettingSegmentedControl(node) {
   ({ defaultIndex: c0, settings } = node.node);
   let tmp = closure_11();
   let tmp2 = dependencyMap;
-  const tmp3 = settings(8487)();
+  const tmp3 = settings(8488)();
   const width = tmp3.width;
   let num = 0;
   ({ ref, onLayout } = tmp3);

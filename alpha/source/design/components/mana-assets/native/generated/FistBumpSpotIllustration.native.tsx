@@ -1,12 +1,12 @@
 // Module ID: 13897
 // Function ID: 13898
 // Name: FistBumpSpotIllustration
-// Dependencies: [19, 21, 13898, 13899, 13900, 7261, 5730, 2]
+// Dependencies: [19, 21, 13898, 13899, 13900, 7262, 5731, 2]
 // Exports: FistBumpSpotIllustration
 
 // Module 13897 (FistBumpSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef13898 from "module_13898" /* 13898 */;
 import _modDef13899 from "module_13899" /* 13899 */;
 import _modDef13900 from "module_13900" /* 13900 */;

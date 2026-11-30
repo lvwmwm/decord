@@ -1,9 +1,9 @@
-// Module ID: 5879
-// Function ID: 5880
+// Module ID: 5880
+// Function ID: 5881
 // Name: Stats
 // Dependencies: [2]
 
-// Module 5879 (Stats)
+// Module 5880 (Stats)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/media-engine/Stats.tsx");

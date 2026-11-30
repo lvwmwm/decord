@@ -1,12 +1,12 @@
 // Module ID: 11242
 // Function ID: 11243
 // Name: NitroCoinStackSpotIllustration
-// Dependencies: [19, 21, 11243, 11244, 11245, 7261, 5730, 2]
+// Dependencies: [19, 21, 11243, 11244, 11245, 7262, 5731, 2]
 // Exports: NitroCoinStackSpotIllustration
 
 // Module 11242 (NitroCoinStackSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef11243 from "module_11243" /* 11243 */;
 import _modDef11244 from "module_11244" /* 11244 */;
 import _modDef11245 from "module_11245" /* 11245 */;

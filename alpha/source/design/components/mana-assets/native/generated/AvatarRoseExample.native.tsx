@@ -1,12 +1,12 @@
 // Module ID: 20238
 // Function ID: 20239
 // Name: AvatarRoseExample
-// Dependencies: [19, 21, 20239, 20240, 20241, 7261, 5730, 2]
+// Dependencies: [19, 21, 20239, 20240, 20241, 7262, 5731, 2]
 // Exports: AvatarRoseExample
 
 // Module 20238 (AvatarRoseExample)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef20239 from "module_20239" /* 20239 */;
 import _modDef20240 from "module_20240" /* 20240 */;
 import _modDef20241 from "module_20241" /* 20241 */;

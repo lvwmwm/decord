@@ -1,41 +1,41 @@
-// Module ID: 3015
-// Function ID: 3016
-// Dependencies: [1116, 3016, 3017, 3018, 3019, 3020, 3021, 3022, 3023, 3024, 3025, 3026, 3027, 3028, 3029, 3030, 3031, 3032, 3033, 3034, 3035, 3036, 3037, 3038, 3039, 3040, 3041, 3042, 3043, 3044, 3045, 3046, 1151, 2]
+// Module ID: 3016
+// Function ID: 3017
+// Dependencies: [1116, 3017, 3018, 3019, 3020, 3021, 3022, 3023, 3024, 3025, 3026, 3027, 3028, 3029, 3030, 3031, 3032, 3033, 3034, 3035, 3036, 3037, 3038, 3039, 3040, 3041, 3042, 3043, 3044, 3045, 3046, 3047, 1152, 2]
 
-// Module 3015
+// Module 3016
 import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
-import AssetRegistry from "AssetRegistry" /* 3016 */;
-import AssetRegistry2 from "AssetRegistry" /* 3017 */;
-import AssetRegistry3 from "AssetRegistry" /* 3018 */;
-import AssetRegistry4 from "AssetRegistry" /* 3019 */;
-import AssetRegistry5 from "AssetRegistry" /* 3020 */;
-import AssetRegistry6 from "AssetRegistry" /* 3021 */;
-import AssetRegistry7 from "AssetRegistry" /* 3022 */;
-import AssetRegistry8 from "AssetRegistry" /* 3023 */;
-import AssetRegistry9 from "AssetRegistry" /* 3024 */;
-import AssetRegistry10 from "AssetRegistry" /* 3025 */;
-import AssetRegistry11 from "AssetRegistry" /* 3026 */;
-import AssetRegistry12 from "AssetRegistry" /* 3027 */;
-import AssetRegistry13 from "AssetRegistry" /* 3028 */;
-import AssetRegistry14 from "AssetRegistry" /* 3029 */;
-import AssetRegistry15 from "AssetRegistry" /* 3030 */;
-import AssetRegistry16 from "AssetRegistry" /* 3031 */;
-import AssetRegistry17 from "AssetRegistry" /* 3032 */;
-import AssetRegistry18 from "AssetRegistry" /* 3033 */;
-import AssetRegistry19 from "AssetRegistry" /* 3034 */;
-import AssetRegistry20 from "AssetRegistry" /* 3035 */;
-import AssetRegistry21 from "AssetRegistry" /* 3036 */;
-import AssetRegistry22 from "AssetRegistry" /* 3037 */;
-import AssetRegistry23 from "AssetRegistry" /* 3038 */;
-import AssetRegistry24 from "AssetRegistry" /* 3039 */;
-import AssetRegistry25 from "AssetRegistry" /* 3040 */;
-import AssetRegistry26 from "AssetRegistry" /* 3041 */;
-import AssetRegistry27 from "AssetRegistry" /* 3042 */;
-import AssetRegistry28 from "AssetRegistry" /* 3043 */;
-import AssetRegistry29 from "AssetRegistry" /* 3044 */;
-import AssetRegistry30 from "AssetRegistry" /* 3045 */;
-import AssetRegistry31 from "AssetRegistry" /* 3046 */;
-import module_1151_mod from "module_1151" /* 1151 */;
+import AssetRegistry from "AssetRegistry" /* 3017 */;
+import AssetRegistry2 from "AssetRegistry" /* 3018 */;
+import AssetRegistry3 from "AssetRegistry" /* 3019 */;
+import AssetRegistry4 from "AssetRegistry" /* 3020 */;
+import AssetRegistry5 from "AssetRegistry" /* 3021 */;
+import AssetRegistry6 from "AssetRegistry" /* 3022 */;
+import AssetRegistry7 from "AssetRegistry" /* 3023 */;
+import AssetRegistry8 from "AssetRegistry" /* 3024 */;
+import AssetRegistry9 from "AssetRegistry" /* 3025 */;
+import AssetRegistry10 from "AssetRegistry" /* 3026 */;
+import AssetRegistry11 from "AssetRegistry" /* 3027 */;
+import AssetRegistry12 from "AssetRegistry" /* 3028 */;
+import AssetRegistry13 from "AssetRegistry" /* 3029 */;
+import AssetRegistry14 from "AssetRegistry" /* 3030 */;
+import AssetRegistry15 from "AssetRegistry" /* 3031 */;
+import AssetRegistry16 from "AssetRegistry" /* 3032 */;
+import AssetRegistry17 from "AssetRegistry" /* 3033 */;
+import AssetRegistry18 from "AssetRegistry" /* 3034 */;
+import AssetRegistry19 from "AssetRegistry" /* 3035 */;
+import AssetRegistry20 from "AssetRegistry" /* 3036 */;
+import AssetRegistry21 from "AssetRegistry" /* 3037 */;
+import AssetRegistry22 from "AssetRegistry" /* 3038 */;
+import AssetRegistry23 from "AssetRegistry" /* 3039 */;
+import AssetRegistry24 from "AssetRegistry" /* 3040 */;
+import AssetRegistry25 from "AssetRegistry" /* 3041 */;
+import AssetRegistry26 from "AssetRegistry" /* 3042 */;
+import AssetRegistry27 from "AssetRegistry" /* 3043 */;
+import AssetRegistry28 from "AssetRegistry" /* 3044 */;
+import AssetRegistry29 from "AssetRegistry" /* 3045 */;
+import AssetRegistry30 from "AssetRegistry" /* 3046 */;
+import AssetRegistry31 from "AssetRegistry" /* 3047 */;
+import module_1152_mod from "module_1152" /* 1152 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
@@ -195,10 +195,10 @@ let obj = {
     return jsonAsset.then((result) => ({ default: result }));
   }
 };
-let module_1151 = module_1151_mod;
-const loader = module_1151.createLoader(obj, "en-US");
-module_1151 = module_1151_mod;
-const messagesProxy = module_1151.makeMessagesProxy(loader);
+let module_1152 = module_1152_mod;
+const loader = module_1152.createLoader(obj, "en-US");
+module_1152 = module_1152_mod;
+const messagesProxy = module_1152.makeMessagesProxy(loader);
 const result = size.fileFinishedImporting("modules/overlay/web/v3/OverlayWidgets.messages.js");
 
 export default messagesProxy;

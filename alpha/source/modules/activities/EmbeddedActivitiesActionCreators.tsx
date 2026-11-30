@@ -1,33 +1,33 @@
 // Module ID: 10048
 // Function ID: 10049
 // Name: EmbeddedActivitiesActionCreators
-// Dependencies: [32, 5, 10049, 2165, 6933, 8421, 502, 4892, 4914, 4975, 1387, 5691, 4891, 2145, 1071, 1364, 4889, 10087, 10072, 9998, 10102, 10103, 10107, 10108, 572, 7688, 7680, 10109, 7684, 5793, 6399, 2151, 5687, 10110, 10111, 2118, 10112, 10118, 10092, 1256, 10119, 10127, 6833, 10128, 6046, 1112, 5690, 10129, 1264, 6135, 4964, 6942, 6129, 1285, 7819, 5777, 8245, 7847, 8345, 4877, 4876, 2]
+// Dependencies: [32, 5, 10049, 2166, 6934, 8422, 502, 4893, 4915, 4976, 1388, 5692, 4892, 2146, 1071, 1365, 4890, 10087, 10072, 9998, 10102, 10103, 10107, 10108, 572, 7689, 7681, 10109, 7685, 5794, 6400, 2152, 5688, 10110, 10111, 2119, 10112, 10118, 10092, 1257, 10119, 10127, 6834, 10128, 6047, 1112, 5691, 10129, 1265, 6136, 4965, 6943, 6130, 1286, 7820, 5778, 8246, 7848, 8346, 4878, 4877, 2]
 // Exports: consumeRequestToReactToSeriousThermalState, dismissNewActivityIndicator, disregardSeriousThermalState, maybeDisconnectFromCurrentActivity, refreshProxyTicket, requestRespondToSeriousThermalState, runPrimaryAppCommandOrJoinEmbeddedActivity, sendEmbeddedActivityInvite, sendEmbeddedActivityInviteUser, updateActivityPanelMode, updateActivityPopoutWindowLayout, updateFocusedActivityLayout, uploadImageAttachment, validateTestMode
 
 // Module 10048 (EmbeddedActivitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1285 */;
-import ApplicationConstants from "ApplicationConstants" /* 1364 */;
-import Constants2 from "Constants" /* 2145 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 4877 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4964 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 6942 */;
-import createProxyTicket2 from "createProxyTicket" /* 7688 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import ApplicationConstants from "ApplicationConstants" /* 1365 */;
+import Constants2 from "Constants" /* 2146 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 4878 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4965 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 6943 */;
+import createProxyTicket2 from "createProxyTicket" /* 7689 */;
 import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10049 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 8421 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 8422 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import UserStore from "UserStore" /* 1387 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -39,7 +39,7 @@ let closure_19;
 let closure_20;
 let closure_21;
 let tmp2;
-const ChannelRTCActionCreatorsDefault = tmp2(6129);
+const ChannelRTCActionCreatorsDefault = tmp2(6130);
 let obj = function _runPrimaryAppCommandOrJoinEmbeddedActivity() {
   obj = _asyncToGenerator(async (channelId) => {
     let closure_8;
@@ -1080,7 +1080,7 @@ function stopEmbeddedActivity(showFeedback) {
         if ("" !== id) {
           const obj4 = { applicationId, instanceId: compositeInstanceId };
           compositeInstanceId = undefined;
-          const getEmbeddedActivityParticipantId = tmp7(6942).getEmbeddedActivityParticipantId;
+          const getEmbeddedActivityParticipantId = tmp7(6943).getEmbeddedActivityParticipantId;
           ChannelRTCParticipants;
           if (found != null) {
             compositeInstanceId = found.compositeInstanceId;

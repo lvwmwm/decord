@@ -1,25 +1,25 @@
 // Module ID: 18130
 // Function ID: 18131
 // Name: useGuildsBarBadges
-// Dependencies: [109, 19, 10597, 5077, 4955, 4914, 4975, 1387, 1071, 21, 5043, 504, 5078, 18131, 5607, 575, 1186, 18132, 18102, 18101, 2]
+// Dependencies: [109, 19, 10597, 5078, 4956, 4915, 4976, 1388, 1071, 21, 5044, 504, 5079, 18131, 5608, 575, 1187, 18132, 18102, 18101, 2]
 // Exports: default
 
 // Module 18130 (useGuildsBarBadges)
 import Fragment from "Fragment" /* 21 */;
-import native from "native" /* 1186 */;
-import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5078 */;
+import native from "native" /* 1187 */;
+import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5079 */;
 import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18102 */;
 import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18132 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import GuildIncidentsStore from "GuildIncidentsStore" /* 10597 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5077 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5078 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

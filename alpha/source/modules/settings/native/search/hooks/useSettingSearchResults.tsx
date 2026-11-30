@@ -1,7 +1,7 @@
 // Module ID: 16208
 // Function ID: 16209
 // Name: useSettingSearchResults
-// Dependencies: [32, 19, 2189, 16200, 16033, 16203, 16034, 504, 16209, 16202, 551, 2]
+// Dependencies: [32, 19, 2190, 16200, 16033, 16203, 16034, 504, 16209, 16202, 551, 2]
 // Exports: useSettingSearchResults
 
 // Module 16208 (useSettingSearchResults)
@@ -10,7 +10,7 @@ import SettingRendererUtils from "SettingRendererUtils" /* 16202 */;
 import UserSettingSearchManagerDefault from "UserSettingSearchManager" /* 16209 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 import UserSettingSearchStore from "UserSettingSearchStore" /* 16200 */;
 import SettingBlocklistStore from "SettingBlocklistStore" /* 16033 */;
 import size from "module_2" /* 2 */;

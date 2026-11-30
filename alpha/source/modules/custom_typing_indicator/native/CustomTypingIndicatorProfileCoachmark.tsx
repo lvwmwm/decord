@@ -1,7 +1,7 @@
 // Module ID: 19146
 // Function ID: 19147
 // Name: CustomTypingIndicatorProfileCoachmark
-// Dependencies: [19, 17, 1071, 4889, 21, 5043, 575, 1112, 4247, 6379, 6380, 8109, 9569, 12978, 1400, 12981, 12982, 2]
+// Dependencies: [19, 17, 1071, 4890, 21, 5044, 575, 1112, 4248, 6380, 6381, 8110, 9569, 12978, 1401, 12981, 12982, 2]
 // Exports: default
 
 // Module 19146 (CustomTypingIndicatorProfileCoachmark)
@@ -10,14 +10,14 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import user from "user" /* 1400 */;
-import _modDef4247 from "module_4247" /* 4247 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
+import user from "user" /* 1401 */;
+import _modDef4248 from "module_4248" /* 4248 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
 import CustomTypingIndicatorDynamicAssetDefault from "CustomTypingIndicatorDynamicAsset" /* 12978 */;
 import _modDef12981 from "module_12981" /* 12981 */;
 import _modDef12982 from "module_12982" /* 12982 */;
 import react_mod from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -73,7 +73,7 @@ export default function CustomTypingIndicatorProfileCoachmark(visible) {
       renderImgComponent() {
         return closure_1_7(closure_1_9, {});
       },
-      buttonLabel: intl.string(_modDef4247["6NP6ic"]),
+      buttonLabel: intl.string(_modDef4248["6NP6ic"]),
       buttonVariant: "primary",
       onButtonPress() {
         let obj3;

@@ -1,21 +1,21 @@
 // Module ID: 12003
 // Function ID: 12004
 // Name: useConjureProjectLinkEmbeds
-// Dependencies: [19, 5044, 2165, 4892, 4955, 4914, 4975, 1387, 6934, 12004, 5765, 5787, 504, 1451, 12005, 12012, 11563, 12008, 2]
+// Dependencies: [19, 5045, 2166, 4893, 4956, 4915, 4976, 1388, 6935, 12004, 5766, 5788, 504, 1452, 12005, 12012, 11563, 12008, 2]
 // Exports: default
 
 // Module 12003 (useConjureProjectLinkEmbeds)
-import ChannelStore2 from "ChannelStore" /* 4892 */;
+import ChannelStore2 from "ChannelStore" /* 4893 */;
 import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12005 */;
 import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12012 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import UserStore from "UserStore" /* 1387 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12004 */;
 import size from "module_2" /* 2 */;
 

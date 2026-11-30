@@ -1,13 +1,13 @@
 // Module ID: 9495
 // Function ID: 9496
 // Name: FileManagerUtils
-// Dependencies: [5, 3, 1148, 1379, 2]
+// Dependencies: [5, 3, 1148, 1380, 2]
 // Exports: clearFolder, moveFile, readFile, removeFile, writeFile
 
 // Module 9495 (FileManagerUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import react_nativeDefault from "react-native" /* 1148 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

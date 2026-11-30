@@ -1,7 +1,7 @@
 // Module ID: 13218
 // Function ID: 13219
 // Name: ChatInputCover
-// Dependencies: [19, 17, 21, 5273, 1627, 2]
+// Dependencies: [19, 17, 21, 5274, 1628, 2]
 
 // Module 13218 (ChatInputCover)
 import Fragment from "Fragment" /* 21 */;

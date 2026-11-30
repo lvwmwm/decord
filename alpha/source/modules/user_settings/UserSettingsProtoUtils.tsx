@@ -1,11 +1,11 @@
-// Module ID: 4874
-// Function ID: 4875
+// Module ID: 4875
+// Function ID: 4876
 // Name: UserSettingsProtoUtils
-// Dependencies: [1234, 2]
+// Dependencies: [1235, 2]
 // Exports: createModifiedProto, getProtoFieldClass
 
-// Module 4874 (UserSettingsProtoUtils)
-import ProtoUtils from "ProtoUtils" /* 1234 */;
+// Module 4875 (UserSettingsProtoUtils)
+import ProtoUtils from "ProtoUtils" /* 1235 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/UserSettingsProtoUtils.tsx");

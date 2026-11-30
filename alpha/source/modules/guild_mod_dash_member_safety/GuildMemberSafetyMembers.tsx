@@ -1,18 +1,18 @@
-// Module ID: 8271
-// Function ID: 8272
+// Module ID: 8272
+// Function ID: 8273
 // Name: GuildMemberSafetyMembers
-// Dependencies: [1387, 4970, 8272, 8273, 8274, 8275, 8281, 5933, 2]
+// Dependencies: [1388, 4971, 8273, 8274, 8275, 8276, 8282, 5934, 2]
 // Exports: hasUnusualDmActivity
 
-// Module 8271 (GuildMemberSafetyMembers)
-import SecondaryIndexMap from "SecondaryIndexMap" /* 4970 */;
-import isEqualDefault from "isEqual" /* 5933 */;
-import MemberSafetyElasticSearchQueryTypes from "MemberSafetyElasticSearchQueryTypes" /* 8272 */;
-import guild_mod_dash_member_safety_DateUtils from "guild_mod_dash_member_safety/DateUtils" /* 8273 */;
-import SortUtils from "SortUtils" /* 8274 */;
-import MemberSafetyStoreSupplemental from "MemberSafetyStoreSupplemental" /* 8275 */;
-import isSpam from "isSpam" /* 8281 */;
-import UserStore from "UserStore" /* 1387 */;
+// Module 8272 (GuildMemberSafetyMembers)
+import SecondaryIndexMap from "SecondaryIndexMap" /* 4971 */;
+import isEqualDefault from "isEqual" /* 5934 */;
+import MemberSafetyElasticSearchQueryTypes from "MemberSafetyElasticSearchQueryTypes" /* 8273 */;
+import guild_mod_dash_member_safety_DateUtils from "guild_mod_dash_member_safety/DateUtils" /* 8274 */;
+import SortUtils from "SortUtils" /* 8275 */;
+import MemberSafetyStoreSupplemental from "MemberSafetyStoreSupplemental" /* 8276 */;
+import isSpam from "isSpam" /* 8282 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 function getGuildMemberSecondaryIndexes(isCurrentGuildMemberByTimestamp) {
@@ -133,7 +133,7 @@ class GuildMemberSafetyMembers {
       const self2 = this;
       const date = new Date(unusualDMActivityUntil);
       const time = date.getTime();
-      tmp9 = time >= closure_4 - tmp(8272).UNUSUAL_DM_COMPARISON_DELTA;
+      tmp9 = time >= closure_4 - tmp(8273).UNUSUAL_DM_COMPARISON_DELTA;
     }
     tmpResult = isSpam;
     return obj3;

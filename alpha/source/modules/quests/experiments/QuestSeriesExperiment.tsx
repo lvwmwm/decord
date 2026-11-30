@@ -1,10 +1,10 @@
 // Module ID: 9924
 // Function ID: 9925
 // Name: QuestSeriesExperiment
-// Dependencies: [1451, 2]
+// Dependencies: [1452, 2]
 
 // Module 9924 (QuestSeriesExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

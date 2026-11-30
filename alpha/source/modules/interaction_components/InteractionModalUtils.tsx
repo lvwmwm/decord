@@ -1,7 +1,7 @@
 // Module ID: 12429
 // Function ID: 12430
 // Name: InteractionModalUtils
-// Dependencies: [5, 32, 19, 502, 4892, 8117, 4955, 5076, 8124, 12430, 8826, 1071, 8825, 2118, 1413, 5684, 7611, 504, 5622, 11, 572, 10064, 1112, 38, 6395, 10099, 8830, 6400, 8128, 1285, 1088, 2]
+// Dependencies: [5, 32, 19, 502, 4893, 8118, 4956, 5077, 8125, 12430, 8826, 1071, 8825, 2119, 1414, 5685, 7612, 504, 5623, 11, 572, 10064, 1112, 38, 6396, 10099, 8830, 6401, 8129, 1286, 1088, 2]
 // Exports: useIframeModalState, useIsFirstTextInputInModal, useModalState
 
 // Module 12429 (InteractionModalUtils)
@@ -9,9 +9,9 @@ import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import Server from "Server" /* 2118 */;
-import DraftStore from "DraftStore" /* 8117 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import Server from "Server" /* 2119 */;
+import DraftStore from "DraftStore" /* 8118 */;
 import ComponentStateContext from "ComponentStateContext" /* 8825 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10064 */;
 import InteractionModalStore2 from "InteractionModalStore" /* 12430 */;
@@ -19,10 +19,10 @@ import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8124 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8125 */;
 import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8826 */;
 import size from "module_2" /* 2 */;
 
@@ -31,9 +31,9 @@ const InteractionModalStore = InteractionModalStore2;
 let _require, c0, c1, c5, c6, importDefault, set;
 
 let tmp5;
-const getURLForApplicationDefault = tmp5(5684);
+const getURLForApplicationDefault = tmp5(5685);
 function getData(arg0, arr, arg2) {
-  const f102629 = (type) => {
+  const f102640 = (type) => {
     let components;
     let items;
     let mapped;
@@ -45,7 +45,7 @@ function getData(arg0, arr, arg2) {
     let values2;
     type = type.type;
     if (Server.ComponentType.ACTION_ROW === type) {
-      const obj4 = { type: type.type, components: components.map(f102629) };
+      const obj4 = { type: type.type, components: components.map(f102640) };
       components = type.components;
       return obj4;
     } else if (Server.ComponentType.TEXT_INPUT === type) {
@@ -106,7 +106,7 @@ function getData(arg0, arr, arg2) {
               if (Server.ComponentType.TEXT_DISPLAY === type) {
                 return { type: type.type };
               } else if (Server.ComponentType.LABEL === type) {
-                const obj21 = { type: type.type, component: items.map(f102629)[0] };
+                const obj21 = { type: type.type, component: items.map(f102640)[0] };
                 items = [type.component];
                 return obj21;
               } else if (Server.ComponentType.RADIO_GROUP === type) {
@@ -168,7 +168,7 @@ function getData(arg0, arr, arg2) {
   };
   let closure_0 = arg0;
   let closure_1 = arg2;
-  return arr.map(f102629);
+  return arr.map(f102640);
 }
 function getUploadsForModal(id, arg1) {
   let closure_0 = arg1;
@@ -328,7 +328,7 @@ export function useIsFirstTextInputInModal(id) {
   if (first != null) {
     type = first.type;
   }
-  let tmp6 = type === tmp(2118).ComponentType.ACTION_ROW;
+  let tmp6 = type === tmp(2119).ComponentType.ACTION_ROW;
   if (tmp6) {
     const first1 = first.components[0];
     id = undefined;

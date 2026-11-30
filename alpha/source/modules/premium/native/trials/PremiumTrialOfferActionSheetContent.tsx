@@ -1,24 +1,24 @@
 // Module ID: 17335
 // Function ID: 17336
 // Name: PremiumTrialOfferActionSheetContent
-// Dependencies: [19, 17, 1389, 21, 5043, 12418, 1112, 14731, 7140, 8129, 2174, 17336, 5634, 17340, 5641, 9638, 575, 2]
+// Dependencies: [19, 17, 1390, 21, 5044, 12418, 1112, 14731, 7141, 8130, 2175, 17336, 5635, 17340, 5642, 9638, 575, 2]
 
 // Module 17335 (PremiumTrialOfferActionSheetContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import PremiumUtils from "PremiumUtils" /* 2174 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FolderIcon from "FolderIcon" /* 7140 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8129 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumUtils from "PremiumUtils" /* 2175 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FolderIcon from "FolderIcon" /* 7141 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8130 */;
 import UserIcon from "UserIcon" /* 12418 */;
 import ChatSmileIcon from "ChatSmileIcon" /* 14731 */;
 import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 17336 */;
 import PremiumPerksListDefault from "PremiumPerksList" /* 17340 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -106,7 +106,7 @@ const memoResult = react.memo(function PremiumTrialOfferActionSheetContent(onCon
   items1[2] = hasOwnProperty(PremiumPerksListDefault, { perks: items });
   const obj10 = { style: tmp.buttonContainer, children: hasOwnProperty(Button, obj11) };
   obj11 = { size: "lg", text: intl9.formatToPlainString(intl10.t.xASjq5, { duration: intervalDuration }), onPress: onConfirm, grow: true, icon: hasOwnProperty(NitroWheelIcon, obj12) };
-  Button = tmp3(5641).Button;
+  Button = tmp3(5642).Button;
   intl9 = tmp3(1112).intl;
   obj12 = { size: "md", color: nativeDefault.unsafe_rawColors.WHITE };
   NitroWheelIcon = tmp3(9638).NitroWheelIcon;

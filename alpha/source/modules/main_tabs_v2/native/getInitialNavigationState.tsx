@@ -1,20 +1,20 @@
-// Module ID: 5221
-// Function ID: 5222
+// Module ID: 5222
+// Function ID: 5223
 // Name: getInitialNavigationState
-// Dependencies: [32, 502, 5080, 4946, 1071, 3, 5222, 1098, 5081, 5094, 5225, 2]
+// Dependencies: [32, 502, 5081, 4947, 1071, 3, 5223, 1098, 5082, 5095, 5226, 2]
 // Exports: computeInitialNavigationState, default, getInitialAuthState, wrapRouteForRootNavigator
 
-// Module 5221 (getInitialNavigationState)
+// Module 5222 (getInitialNavigationState)
 import LoggerDefault from "Logger" /* 3 */;
 import router_utils from "router_utils" /* 1098 */;
-import matchPathCompat from "matchPathCompat" /* 5081 */;
-import RouteUtils from "RouteUtils" /* 5094 */;
-import useChatLayout from "useChatLayout" /* 5222 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 5225 */;
+import matchPathCompat from "matchPathCompat" /* 5082 */;
+import RouteUtils from "RouteUtils" /* 5095 */;
+import useChatLayout from "useChatLayout" /* 5223 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 5226 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5080 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5081 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -116,9 +116,9 @@ function computeInitialNavigationStateWithoutLogging() {
       const lastNonVoiceRoute = DefaultRouteStore.lastNonVoiceRoute;
       CHANNEL2 = tmp4.CHANNEL;
       matchPathCompat;
-      const RouteParam3 = tmp(5094).RouteParam;
+      const RouteParam3 = tmp(5095).RouteParam;
       guildIdResult1 = RouteParam3.guildId();
-      RouteParam4 = tmp(5094).RouteParam;
+      RouteParam4 = tmp(5095).RouteParam;
       matchPath2Result = matchPath2(lastNonVoiceRoute, obj4);
       flag = false;
     } else {

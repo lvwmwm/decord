@@ -1,15 +1,15 @@
-// Module ID: 5207
-// Function ID: 5208
+// Module ID: 5208
+// Function ID: 5209
 // Name: SemanticColorContext
-// Dependencies: [1089, 671, 5208, 5212, 5213, 2]
+// Dependencies: [1089, 671, 5209, 5213, 5214, 2]
 // Exports: getSemanticColorContextFromThemeContext
 
-// Module 5207 (SemanticColorContext)
+// Module 5208 (SemanticColorContext)
 import _modDef671 from "module_671" /* 671 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import native from "native" /* 5208 */;
-import getGradientThemeFromFlags from "getGradientThemeFromFlags" /* 5212 */;
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5213 */;
+import native from "native" /* 5209 */;
+import getGradientThemeFromFlags from "getGradientThemeFromFlags" /* 5213 */;
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5214 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/tokens/native/SemanticColorContext.native.tsx");

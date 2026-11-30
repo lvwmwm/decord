@@ -1,12 +1,12 @@
 // Module ID: 9803
 // Function ID: 9804
 // Name: maybeShowUnsavedChangesAlert
-// Dependencies: [5, 32, 19, 21, 6048, 6052, 1112, 5228, 9804, 5257, 6047, 2]
+// Dependencies: [5, 32, 19, 21, 6049, 6053, 1112, 5229, 9804, 5258, 6048, 2]
 // Exports: default
 
 // Module 9803 (maybeShowUnsavedChangesAlert)
 import intl5 from "intl" /* 1112 */;
-import AlertModal2 from "AlertModal" /* 6052 */;
+import AlertModal2 from "AlertModal" /* 6053 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -154,16 +154,16 @@ export default function maybeShowUnsavedChangesAlert(onReset) {
   onReset = onReset.onReset;
   const onContinue = onReset.onContinue;
   if (onReset.hasUnsavedChanges) {
-    let obj = onReset(5228);
+    let obj = onReset(5229);
     obj.dismissKeyboard();
     const obj2 = onReset(9804);
     if (obj2.getIsUserProfileMobileSavePromptEnabled(tmp)) {
-      const tmp7Result = onContinue(5257);
+      const tmp7Result = onContinue(5258);
       tmp7Result.hideActionSheet();
-      const tmp7Result3 = onContinue(6047);
+      const tmp7Result3 = onContinue(6048);
       tmp7Result3.close();
       const obj3 = { onReset, onContinue, onSave: tmp2 };
-      const tmp4Result = onReset(6048);
+      const tmp4Result = onReset(6049);
       tmp4Result.openAlert(c9, closure_6(UnsavedChangesSavePromptAlert, obj3), undefined, { dismissable: true });
     } else {
       const obj4 = {
@@ -181,8 +181,8 @@ export default function maybeShowUnsavedChangesAlert(onReset) {
             },
         isDismissable: false
       };
-      const show = onContinue(6047).show;
-      onContinue(6047);
+      const show = onContinue(6048).show;
+      onContinue(6048);
       intl = tmp4(1112).intl;
       intl2 = tmp4(1112).intl;
       intl3 = tmp4(1112).intl;

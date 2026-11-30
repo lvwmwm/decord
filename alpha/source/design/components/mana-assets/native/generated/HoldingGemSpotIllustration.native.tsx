@@ -1,12 +1,12 @@
 // Module ID: 14838
 // Function ID: 14839
 // Name: HoldingGemSpotIllustration
-// Dependencies: [19, 21, 14839, 14840, 14841, 7261, 5730, 2]
+// Dependencies: [19, 21, 14839, 14840, 14841, 7262, 5731, 2]
 // Exports: HoldingGemSpotIllustration
 
 // Module 14838 (HoldingGemSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef14839 from "module_14839" /* 14839 */;
 import _modDef14840 from "module_14840" /* 14840 */;
 import _modDef14841 from "module_14841" /* 14841 */;

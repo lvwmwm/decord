@@ -1,7 +1,7 @@
 // Module ID: 19612
 // Function ID: 19613
 // Name: JankVoicePanelTabReporter
-// Dependencies: [19, 11792, 11790, 17752, 1654, 1707, 2]
+// Dependencies: [19, 11792, 11790, 17752, 1655, 1708, 2]
 // Exports: reportJankVoicePanelTabRequest
 
 // Module 19612 (JankVoicePanelTabReporter)

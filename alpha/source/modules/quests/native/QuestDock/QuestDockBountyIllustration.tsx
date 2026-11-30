@@ -1,23 +1,23 @@
 // Module ID: 16796
 // Function ID: 16797
 // Name: QuestDockBountyIllustration
-// Dependencies: [19, 17, 5044, 6871, 16695, 21, 5043, 16797, 16692, 504, 5730, 16798, 5104, 9900, 2]
+// Dependencies: [19, 17, 5045, 6872, 16695, 21, 5044, 16797, 16692, 504, 5731, 16798, 5105, 9900, 2]
 
 // Module 16796 (QuestDockBountyIllustration)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import native from "native" /* 5104 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import QuestConstants from "QuestConstants" /* 6871 */;
+import native from "native" /* 5105 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
 import BountiesMobileQuestBarExperiment2 from "BountiesMobileQuestBarExperiment" /* 9900 */;
 import QuestDockHooks from "QuestDockHooks" /* 16692 */;
 import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 16797 */;
 import _modDef16798 from "module_16798" /* 16798 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import QuestDockConstants from "QuestDockConstants" /* 16695 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let current;

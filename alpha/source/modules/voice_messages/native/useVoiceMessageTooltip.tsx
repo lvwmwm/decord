@@ -1,7 +1,7 @@
 // Module ID: 13223
 // Function ID: 13224
 // Name: useVoiceMessageTooltip
-// Dependencies: [19, 12967, 13224, 6831, 1112, 9570, 2]
+// Dependencies: [19, 12967, 13224, 6832, 1112, 9570, 2]
 // Exports: default
 
 // Module 13223 (useVoiceMessageTooltip)
@@ -24,7 +24,7 @@ export default function useVoiceMessageTooltip() {
   let obj = react;
   const ref = react.useRef(null);
   targetBottomInset = targetBottomInset(13224)().targetBottomInset;
-  let tmp3 = targetBottomInset(6831)(targetBottomInset);
+  let tmp3 = targetBottomInset(6832)(targetBottomInset);
   if (tmp3 == null) {
     tmp3 = targetBottomInset;
   }

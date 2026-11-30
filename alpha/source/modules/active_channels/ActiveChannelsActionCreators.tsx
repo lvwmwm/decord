@@ -1,7 +1,7 @@
 // Module ID: 17806
 // Function ID: 17807
 // Name: ActiveChannelsActionCreators
-// Dependencies: [5, 1071, 572, 1285, 5793, 2]
+// Dependencies: [5, 1071, 572, 1286, 5794, 2]
 // Exports: fetchActiveChannels
 
 // Module 17806 (ActiveChannelsActionCreators)

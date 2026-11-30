@@ -1,13 +1,13 @@
 // Module ID: 13538
 // Function ID: 13539
 // Name: useGuildPowerupOnShowDeactivate
-// Dependencies: [19, 21, 13539, 2120, 6048, 2]
+// Dependencies: [19, 21, 13539, 2121, 6049, 2]
 // Exports: default
 
 // Module 13538 (useGuildPowerupOnShowDeactivate)
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import useAlertStore from "useAlertStore" /* 6048 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import useAlertStore from "useAlertStore" /* 6049 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,12 @@
 // Module ID: 11843
 // Function ID: 11844
 // Name: SafetyBookletSpotIllustration
-// Dependencies: [19, 21, 11844, 11845, 11846, 7261, 5730, 2]
+// Dependencies: [19, 21, 11844, 11845, 11846, 7262, 5731, 2]
 // Exports: SafetyBookletSpotIllustration
 
 // Module 11843 (SafetyBookletSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef11844 from "module_11844" /* 11844 */;
 import _modDef11845 from "module_11845" /* 11845 */;
 import _modDef11846 from "module_11846" /* 11846 */;

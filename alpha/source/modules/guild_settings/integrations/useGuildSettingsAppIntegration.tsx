@@ -1,11 +1,11 @@
 // Module ID: 20074
 // Function ID: 20075
 // Name: useGuildSettingsAppIntegration
-// Dependencies: [8575, 504, 2]
+// Dependencies: [8576, 504, 2]
 // Exports: default
 
 // Module 20074 (useGuildSettingsAppIntegration)
-import GuildSettingsStore from "GuildSettingsStore" /* 8575 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 8576 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,7 +1,7 @@
 // Module ID: 12145
 // Function ID: 12146
 // Name: useGameOrganizationInvitePicker
-// Dependencies: [19, 1387, 504, 12102, 12146, 12135, 12147, 12150, 2]
+// Dependencies: [19, 1388, 504, 12102, 12146, 12135, 12147, 12150, 2]
 // Exports: default
 
 // Module 12145 (useGameOrganizationInvitePicker)
@@ -10,7 +10,7 @@ import groupInvitableGameOrganizationsByApplicationDefault from "groupInvitableG
 import sendGameOrganizationInviteDefault from "sendGameOrganizationInvite" /* 12147 */;
 import showGameOrganizationInviteErrorToastDefault from "showGameOrganizationInviteErrorToast" /* 12150 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

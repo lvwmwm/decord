@@ -1,7 +1,7 @@
 // Module ID: 8763
 // Function ID: 8764
 // Name: useInAppBrowserReturn
-// Dependencies: [19, 8752, 1359, 5754, 8750, 8755, 2]
+// Dependencies: [19, 8752, 1360, 5755, 8750, 8755, 2]
 // Exports: default
 
 // Module 8763 (useInAppBrowserReturn)

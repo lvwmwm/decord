@@ -1,11 +1,11 @@
 // Module ID: 9110
 // Function ID: 9111
 // Name: BlockedPaymentsCountryExperiment
-// Dependencies: [1451, 9111, 2]
+// Dependencies: [1452, 9111, 2]
 // Exports: getIsPaymentsBlocked, useBlockedPaymentsConfig, useIsPaymentsBlocked
 
 // Module 9110 (BlockedPaymentsCountryExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

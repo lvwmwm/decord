@@ -1,14 +1,14 @@
 // Module ID: 18856
 // Function ID: 18857
 // Name: ConjureNativeStatusStrip
-// Dependencies: [32, 19, 17, 7706, 15423, 21, 5043, 575, 18680, 15422, 15426, 504, 1112, 5257, 18857, 18858, 6152, 4245, 18859, 5634, 5747, 2]
+// Dependencies: [32, 19, 17, 7707, 15423, 21, 5044, 575, 18680, 15422, 15426, 504, 1112, 5258, 18857, 18858, 6153, 4246, 18859, 5635, 5748, 2]
 // Exports: default
 
 // Module 18856 (ConjureNativeStatusStrip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5257 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5258 */;
 import AILoaderConstants from "AILoaderConstants" /* 15423 */;
 import ConjureStatusLabels from "ConjureStatusLabels" /* 18680 */;
 import ConjureUsageSheet from "ConjureUsageSheet" /* 18857 */;
@@ -16,9 +16,9 @@ import ConjureQueuedSheet from "ConjureQueuedSheet" /* 18858 */;
 import ConjureNativeTurnTimerDefault from "ConjureNativeTurnTimer" /* 18859 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7706 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7707 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const ConjureUsageSheetDefault = ConjureUsageSheet;
@@ -264,7 +264,7 @@ export default function ConjureNativeStatusStrip(projectId) {
       let tmp19Result4 = null;
       if (null != connLabel) {
         let str3 = "text-muted";
-        const Text = tmp2(5634).Text;
+        const Text = tmp2(5635).Text;
         if (connFailed) {
           str3 = "text-feedback-critical";
         }
@@ -275,9 +275,9 @@ export default function ConjureNativeStatusStrip(projectId) {
       let tmp19Result5 = null;
       if (queuedCount > 0) {
         const obj8 = { accessibilityRole: "button", hitSlop: 8, style: tmp.chip, onPress: tmp16, children: closure_8(Text2, obj9) };
-        const PressableOpacity2 = tmp2(6152).PressableOpacity;
-        obj9 = { variant: "body-xs/medium", color: "text-muted", children: intl3.formatToPlainString(_modDef4245.REnNUn, obj10) };
-        Text2 = tmp2(5634).Text;
+        const PressableOpacity2 = tmp2(6153).PressableOpacity;
+        obj9 = { variant: "body-xs/medium", color: "text-muted", children: intl3.formatToPlainString(_modDef4246.REnNUn, obj10) };
+        Text2 = tmp2(5635).Text;
         intl3 = tmp2(1112).intl;
         obj10 = { count: queuedCount };
         tmp19Result5 = tmp19(PressableOpacity2, obj8);
@@ -286,11 +286,11 @@ export default function ConjureNativeStatusStrip(projectId) {
       let tmp17Result = null;
       if (null != runesUsedLabelsResult) {
         const obj11 = { accessibilityRole: "button", accessibilityLabel: runesUsedLabelsResult.aria, hitSlop: 8, style: tmp.chip, onPress: callback, children: items5 };
-        const PressableOpacity3 = tmp2(6152).PressableOpacity;
+        const PressableOpacity3 = tmp2(6153).PressableOpacity;
         const obj12 = { variant: "body-xs/medium", color: "text-muted", children: runesUsedLabelsResult.text };
-        items5 = [closure_8(projectId(5634).Text, obj12), ];
+        items5 = [closure_8(projectId(5635).Text, obj12), ];
         const obj13 = { size: "xxs", color: nativeDefault.colors.TEXT_MUTED };
-        const CircleInformationIcon = tmp2(5747).CircleInformationIcon;
+        const CircleInformationIcon = tmp2(5748).CircleInformationIcon;
         items5[1] = closure_8(CircleInformationIcon, obj13);
         tmp17Result = tmp17(PressableOpacity3, obj11);
       }
@@ -300,7 +300,7 @@ export default function ConjureNativeStatusStrip(projectId) {
     }
   }
   let tmp22 = thinking;
-  const PressableOpacity = tmp2(6152).PressableOpacity;
+  const PressableOpacity = tmp2(6153).PressableOpacity;
   if (!thinking) {
     tmp22 = tmp21;
   }
@@ -320,7 +320,7 @@ export default function ConjureNativeStatusStrip(projectId) {
   stringResult1 = undefined;
   if (thinking) {
     const intl2 = tmp2(1112).intl;
-    stringResult1 = intl2.string(_modDef4245["0Kemnh"]);
+    stringResult1 = intl2.string(_modDef4246["0Kemnh"]);
   }
   tmp19Result6 = tmp19(PressableOpacity, obj14);
 };

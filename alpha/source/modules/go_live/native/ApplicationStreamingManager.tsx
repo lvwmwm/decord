@@ -1,17 +1,17 @@
 // Module ID: 20406
 // Function ID: 20407
 // Name: ApplicationStreamingManager
-// Dependencies: [19, 6029, 5943, 5855, 21, 3, 20407, 6047, 20408, 2120, 10376, 5996, 2]
+// Dependencies: [19, 6030, 5944, 5856, 21, 3, 20407, 6048, 20408, 2121, 10376, 5997, 2]
 
 // Module 20406 (ApplicationStreamingManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
-import Constants from "Constants" /* 5855 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5943 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
+import Constants from "Constants" /* 5856 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5944 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
 import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 10376 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 6029 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 6030 */;
 import ApplicationStreamingManager2 from "go_live/ApplicationStreamingManager" /* 20407 */;
 import size from "module_2" /* 2 */;
 
@@ -63,7 +63,7 @@ class ApplicationStreamingManager extends ApplicationStreamingManager2 {
       const obj2 = { desktopSettings: obj3, qualityOptions: obj4, context: MediaEngineContextTypes.STREAM };
       obj3 = { sourceId, sound: soundshareEnabled };
       obj4 = { preset, resolution, frameRate: fps };
-      const tmp4Result = tmp4(5996);
+      const tmp4Result = tmp4(5997);
       tmp4Result.setGoLiveSource(obj2);
     } else {
       const _HermesInternal = HermesInternal;

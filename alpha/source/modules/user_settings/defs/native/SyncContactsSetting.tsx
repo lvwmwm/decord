@@ -1,7 +1,7 @@
 // Module ID: 16358
 // Function ID: 16359
 // Name: SyncContactsSetting
-// Dependencies: [7462, 1387, 9556, 1071, 13682, 16359, 11972, 1112, 2]
+// Dependencies: [7463, 1388, 9556, 1071, 13682, 16359, 11972, 1112, 2]
 
 // Module 16358 (SyncContactsSetting)
 import Constants from "Constants" /* 1071 */;
@@ -9,8 +9,8 @@ import intl2 from "intl" /* 1112 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import ContactSyncUtils from "ContactSyncUtils" /* 13682 */;
 import ContactSyncSettings from "ContactSyncSettings" /* 16359 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7462 */;
-import UserStore from "UserStore" /* 1387 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7463 */;
+import UserStore from "UserStore" /* 1388 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

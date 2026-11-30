@@ -1,12 +1,12 @@
 // Module ID: 16812
 // Function ID: 16813
 // Name: useIsQuestDockModeActiveOrExiting
-// Dependencies: [19, 16695, 16696, 1654, 5644, 8620, 2]
+// Dependencies: [19, 16695, 16696, 1655, 5645, 8621, 2]
 // Exports: default
 
 // Module 16812 (useIsQuestDockModeActiveOrExiting)
-import _mod1654 from "module_1654" /* 1654 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8620 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8621 */;
 import QuestDockConstants from "QuestDockConstants" /* 16695 */;
 import QuestDockGestureContext from "QuestDockGestureContext" /* 16696 */;
 import react from "react" /* 19 */;
@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 let _undefined, _undefined2, _undefined3;
 
 let tmp;
-const spring_spring = tmp(5644);
+const spring_spring = tmp(5645);
 let closure_4 = QuestDockConstants.QUEST_DOCK_MODE_CHANGE_PHYSICS;
 let closure_5 = { code: "(function useIsQuestDockModeActiveOrExitingTsx1(){let[activeQuestDockMode,mode]=this.__closure;return activeQuestDockMode.get()===mode;})" };
 let closure_6 = { code: "(function useIsQuestDockModeActiveOrExitingTsx2(finished){let[activeQuestDockMode,mode,isActiveOrExiting]=this.__closure;if(finished===true&&activeQuestDockMode.get()!==mode){isActiveOrExiting.set(false);}})" };
@@ -37,11 +37,11 @@ export default function useIsQuestDockModeActiveOrExiting(arg0) {
   let tmp2 = dependencyMap;
   let tmp = require;
   const activeQuestDockMode = react.useContext(QuestDockGestureContext.QuestDockGestureContext).activeQuestDockMode;
-  const obj = _mod1654;
+  const obj = _mod1655;
   const sharedValue = obj.useSharedValue(activeQuestDockMode.get() === arg0);
-  const obj2 = _mod1654;
+  const obj2 = _mod1655;
   const sharedValue1 = obj2.useSharedValue(0);
-  const tmp5 = _mod1654;
+  const tmp5 = _mod1655;
   let items = [closure_5, activeQuestDockMode, arg0];
   [tmp6, tmp7, tmp8] = items;
   function useIsQuestDockModeActiveOrExitingTsx1() {

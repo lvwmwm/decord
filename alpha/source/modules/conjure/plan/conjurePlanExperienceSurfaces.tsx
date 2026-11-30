@@ -1,13 +1,13 @@
 // Module ID: 18799
 // Function ID: 18800
 // Name: conjurePlanExperienceSurfaces
-// Dependencies: [1112, 4245, 6935, 18471, 18800, 2]
+// Dependencies: [1112, 4246, 6936, 18471, 18800, 2]
 // Exports: conjurePlanDesignExperienceId, conjurePlanExperiencePlacement
 
 // Module 18799 (conjurePlanExperienceSurfaces)
 import intl2 from "intl" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6935 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
 import conjurePlanDesign from "conjurePlanDesign" /* 18800 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ export function conjurePlanExperiencePlacement(proposal, experience) {
     return null;
   } else {
     const intl = intl2.intl;
-    let closure_0 = intl.string(_modDef4245["6/3tGY"]);
+    let closure_0 = intl.string(_modDef4246["6/3tGY"]);
     let items = [];
     const surfaces3 = experience.surfaces;
     const tmp6 = importDefault;

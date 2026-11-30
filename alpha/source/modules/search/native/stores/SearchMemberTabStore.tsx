@@ -1,15 +1,15 @@
 // Module ID: 13329
 // Function ID: 13330
 // Name: SearchMemberTabStore
-// Dependencies: [4892, 1071, 8948, 4980, 6990, 504, 572, 2]
+// Dependencies: [4893, 1071, 8948, 4981, 6991, 504, 572, 2]
 
 // Module 13329 (SearchMemberTabStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import GuildUtilsDefault from "GuildUtils" /* 6990 */;
+import GuildUtilsDefault from "GuildUtils" /* 6991 */;
 import _modDef8948 from "module_8948" /* 8948 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import size from "module_2" /* 2 */;
 
 let results;

@@ -1,11 +1,11 @@
 // Module ID: 12018
 // Function ID: 12019
 // Name: NativeChatUtils
-// Dependencies: [17, 1379, 12019, 1242, 12020, 12021, 2]
+// Dependencies: [17, 1380, 12019, 1243, 12020, 12021, 2]
 
 // Module 12018 (NativeChatUtils)
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import ChatNativeComponent from "ChatNativeComponent" /* 12019 */;
 import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 12020 */;
 import react_nativeDefault from "react-native" /* 12021 */;

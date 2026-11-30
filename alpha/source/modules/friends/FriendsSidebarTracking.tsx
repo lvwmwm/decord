@@ -1,12 +1,12 @@
-// Module ID: 6956
-// Function ID: 6957
+// Module ID: 6957
+// Function ID: 6958
 // Name: FriendsSidebarTracking
-// Dependencies: [1071, 1256, 2]
+// Dependencies: [1071, 1257, 2]
 // Exports: trackFriendsSidebarGroupingModeChanged, trackFriendsSidebarHeaderButtonClicked, trackFriendsSidebarToggled, trackFriendsSidebarVoiceGroupingToggled
 
-// Module 6956 (FriendsSidebarTracking)
+// Module 6957 (FriendsSidebarTracking)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

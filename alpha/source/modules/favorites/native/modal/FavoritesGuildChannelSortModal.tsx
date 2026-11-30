@@ -1,15 +1,15 @@
 // Module ID: 17884
 // Function ID: 17885
 // Name: FavoritesGuildChannelSortModal
-// Dependencies: [19, 17885, 4896, 1071, 21, 17886, 1629, 1112, 17887, 17883, 7355, 2]
+// Dependencies: [19, 17885, 4897, 1071, 21, 17886, 1630, 1112, 17887, 17883, 7356, 2]
 // Exports: default
 
 // Module 17884 (FavoritesGuildChannelSortModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
 import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 17886 */;
 import GuildSettingsModalChannelsDefault from "GuildSettingsModalChannels" /* 17887 */;
 import react from "react" /* 19 */;
@@ -53,5 +53,5 @@ export default function FavoritesGuildChannelSortModal() {
     intl = intl2.intl;
     return obj;
   }, items);
-  return jsx(bottom(7355).Navigator, { screens, initialRouteName: "FAVORITES_GUILD_CHANNEL_SORT" });
+  return jsx(bottom(7356).Navigator, { screens, initialRouteName: "FAVORITES_GUILD_CHANNEL_SORT" });
 };

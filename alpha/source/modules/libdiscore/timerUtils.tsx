@@ -1,15 +1,15 @@
 // Module ID: 20483
 // Function ID: 20484
 // Name: timerUtils
-// Dependencies: [1071, 3, 1256, 551, 1370, 2]
+// Dependencies: [1071, 3, 1257, 551, 1371, 2]
 // Exports: setupLibdiscoreTimersMonitor
 
 // Module 20483 (timerUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import debounceDefault from "debounce" /* 551 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import timersAll from "timers" /* 1370 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import timersAll from "timers" /* 1371 */;
 import size from "module_2" /* 2 */;
 
 function onTimersDelayCallback(timerId, expectedDelay, actualDelay, executionTime) {

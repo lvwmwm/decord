@@ -1,28 +1,28 @@
 // Module ID: 14554
 // Function ID: 14555
 // Name: createMediaPostPreviewEmbedContent
-// Dependencies: [17, 5637, 4892, 4914, 5076, 1387, 11931, 6804, 5666, 1112, 12010, 14380, 575, 6403, 6806, 14555, 8938, 6825, 6805, 2]
+// Dependencies: [17, 5638, 4893, 4915, 5077, 1388, 11931, 6805, 5667, 1112, 12010, 14380, 575, 6404, 6807, 14555, 8938, 6826, 6806, 2]
 // Exports: default
 
 // Module 14554 (createMediaPostPreviewEmbedContent)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1112 */;
-import LinkUtils from "LinkUtils" /* 5666 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6403 */;
-import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 6804 */;
-import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 6805 */;
-import MediaFormatParamUtils from "MediaFormatParamUtils" /* 6806 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6825 */;
+import LinkUtils from "LinkUtils" /* 5667 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6404 */;
+import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 6805 */;
+import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 6806 */;
+import MediaFormatParamUtils from "MediaFormatParamUtils" /* 6807 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6826 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8938 */;
 import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 11931 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
 import react_native from "react-native" /* 17 */;
-import DevSettingsStore from "DevSettingsStore" /* 5637 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
-import UserStore from "UserStore" /* 1387 */;
+import DevSettingsStore from "DevSettingsStore" /* 5638 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const MediaPostEmbedStore = MediaPostEmbedStore2;

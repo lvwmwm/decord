@@ -1,7 +1,7 @@
 // Module ID: 17541
 // Function ID: 17542
 // Name: FeedBlock
-// Dependencies: [19, 17, 5044, 1191, 1073, 1071, 21, 5043, 575, 504, 5050, 11267, 17523, 17504, 11610, 17524, 6310, 11247, 9270, 16602, 6380, 6379, 11216, 1112, 5634, 6152, 5257, 17542, 2120, 5747, 5641, 1256, 17536, 5730, 17543, 17544, 17545, 17546, 2]
+// Dependencies: [19, 17, 5045, 1192, 1073, 1071, 21, 5044, 575, 504, 5051, 11267, 17523, 17504, 11610, 17524, 6311, 11247, 9270, 16602, 6381, 6380, 11216, 1112, 5635, 6153, 5258, 17542, 2121, 5748, 5642, 1257, 17536, 5731, 17543, 17544, 17545, 17546, 2]
 // Exports: default
 
 // Module 17541 (FeedBlock)
@@ -10,16 +10,16 @@ import get_initializedDefault from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6310 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 11247 */;
 import uniqByDefault from "uniqBy" /* 17524 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -156,8 +156,8 @@ export default function _default(screen) {
   const items5 = [collectiblesShopProducts];
   const tmp2Result5 = screen(504);
   const stateFromStores1 = tmp2Result5.useStateFromStores(items5, () => collectiblesShopProducts.useReducedMotion);
-  const tmp6Result4 = isInImprovedMobileShopLoading(6379);
-  analyticsLocations = tmp6Result4(tmp6(6380).COLLECTIBLES_SHOP_POPULAR_PICKS).analyticsLocations;
+  const tmp6Result4 = isInImprovedMobileShopLoading(6380);
+  analyticsLocations = tmp6Result4(tmp6(6381).COLLECTIBLES_SHOP_POPULAR_PICKS).analyticsLocations;
   const tmp2Result6 = screen(11216);
   closure_9 = tmp2Result6.useCollectiblesAnalyticsContext();
   const intl = tmp2(1112).intl;
@@ -172,8 +172,8 @@ export default function _default(screen) {
   obj5 = { style: tmp.feedContainer, children: items8 };
   const obj6 = { style: tmp.feedHeader, children: items7 };
   const obj7 = { style: tmp.feedTitle, children: items6 };
-  const AnalyticsLocationProvider = tmp2(6379).AnalyticsLocationProvider;
-  items6 = [closure_9(tmp2(5634).Heading, { variant: "heading-lg/semibold", children: stringResult }), ];
+  const AnalyticsLocationProvider = tmp2(6380).AnalyticsLocationProvider;
+  items6 = [closure_9(tmp2(5635).Heading, { variant: "heading-lg/semibold", children: stringResult }), ];
   if (isPersonalized) {
     const obj8 = {
       onPress() {
@@ -182,9 +182,9 @@ export default function _default(screen) {
         },
       hitSlop: 14,
       "aria-label": intl2.string(screen(1112).t.hvVgAZ),
-      children: closure_9(screen(5747).CircleInformationIcon, { size: "xs" })
+      children: closure_9(screen(5748).CircleInformationIcon, { size: "xs" })
     };
-    const PressableOpacity = tmp2(6152).PressableOpacity;
+    const PressableOpacity = tmp2(6153).PressableOpacity;
     intl2 = tmp2(1112).intl;
     isPersonalized = tmp19(PressableOpacity, obj8);
   }
@@ -225,7 +225,7 @@ export default function _default(screen) {
       variant: "primary",
       size: "sm"
     };
-    const Button = tmp2(5641).Button;
+    const Button = tmp2(5642).Button;
     intl3 = tmp2(1112).intl;
     tmp19Result = tmp19(Button, obj9);
   }
@@ -236,7 +236,7 @@ export default function _default(screen) {
   items8[1] = closure_9(tmp6Result5, obj10);
   const obj11 = { style: tmp.feedFooter, children: items9 };
   const obj12 = { variant: "heading-lg/semibold", accessibilityRole: "header", children: intl4.string(screen(1112).t.Yr70c4) };
-  const Text = tmp2(5634).Text;
+  const Text = tmp2(5635).Text;
   intl4 = tmp2(1112).intl;
   items9 = [closure_9(Text, obj12), , ];
   const obj13 = {
@@ -272,10 +272,10 @@ export default function _default(screen) {
     variant: "primary",
     size: "md"
   };
-  const Button2 = tmp2(5641).Button;
+  const Button2 = tmp2(5642).Button;
   intl5 = tmp2(1112).intl;
   items9[1] = closure_9(Button2, obj13);
-  const tmp6Result6 = isInImprovedMobileShopLoading(5730);
+  const tmp6Result6 = isInImprovedMobileShopLoading(5731);
   if (screen === ORBS) {
     const obj14 = { source: obj15, enableAnimation: !stateFromStores1, resizeMode: "contain", style: tmp.feedFooterOrbImage, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
     tmp26 = obj14;

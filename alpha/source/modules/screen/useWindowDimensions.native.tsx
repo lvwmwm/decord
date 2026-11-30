@@ -1,13 +1,13 @@
-// Module ID: 1495
-// Function ID: 1496
+// Module ID: 1496
+// Function ID: 1497
 // Name: useWindowDimensions
-// Dependencies: [19, 1496, 1498, 2]
+// Dependencies: [19, 1497, 1499, 2]
 // Exports: default, getWindowDimensions
 
-// Module 1495 (useWindowDimensions)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1498 */;
+// Module 1496 (useWindowDimensions)
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1499 */;
 import react from "react" /* 19 */;
-import DimensionsStore from "DimensionsStore" /* 1496 */;
+import DimensionsStore from "DimensionsStore" /* 1497 */;
 import size from "module_2" /* 2 */;
 
 let closure_4 = { ignoreKeyboard: false };

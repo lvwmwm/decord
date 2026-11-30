@@ -1,18 +1,18 @@
 // Module ID: 11990
 // Function ID: 11991
 // Name: MessageImpressionAnalyticsHelpers
-// Dependencies: [19, 5762, 5854, 1071, 8353, 5776, 11991, 7626, 5765, 5774, 5763, 2]
+// Dependencies: [19, 5763, 5855, 1071, 8354, 5777, 11991, 7627, 5766, 5775, 5764, 2]
 // Exports: handleAnnouncementMessageViewTracking, handleOfficialMessageViewTracking, handleRichPresenceInviteEmbedViewTracking, handleVoiceInviteEmbedViewTracking, useShouldTrackAnnouncementMessageViews, useShouldTrackOfficialMessageViews, useShouldTrackRichPresenceInviteEmbedViews, useShouldTrackVoiceInviteEmbedViews
 
 // Module 11990 (MessageImpressionAnalyticsHelpers)
-import CodedLink from "CodedLink" /* 5765 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5774 */;
-import Constants2 from "Constants" /* 5776 */;
-import MessageEmbedConstants from "MessageEmbedConstants" /* 8353 */;
+import CodedLink from "CodedLink" /* 5766 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5775 */;
+import Constants2 from "Constants" /* 5777 */;
+import MessageEmbedConstants from "MessageEmbedConstants" /* 8354 */;
 import MessageViewTrackingManager from "MessageViewTrackingManager" /* 11991 */;
 import react from "react" /* 19 */;
-import InviteStore from "InviteStore" /* 5762 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5854 */;
+import InviteStore from "InviteStore" /* 5763 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -284,7 +284,7 @@ export function handleVoiceInviteEmbedViewTracking(arr, shouldTrackVoiceInviteEm
                 let obj = { type: tmp7(11991).MessageViewTrackingType.VOICE_INVITE_EMBED, messageId: message.id, channelId: channel.id, guildId, inviteCode: tmp6.code, inviteGuildId: tmp14, inviteChannelId: tmp11, inviteInstanceId, hasActiveStream: tmp21 };
                 tmp21 = someResult;
                 let push = items.push;
-                let tmp7Result = tmp7(5763);
+                let tmp7Result = tmp7(5764);
                 inviteInstanceId = tmp7Result.getInviteInstanceId(tmp6.code, message.id);
                 if (inviteInstanceId == null) {
                   inviteInstanceId = null;

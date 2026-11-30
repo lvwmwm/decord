@@ -1,7 +1,7 @@
 // Module ID: 10823
 // Function ID: 10824
 // Name: GIFPickerItemView
-// Dependencies: [19, 17, 21, 5043, 10813, 575, 2019, 5257, 10824, 2120, 1112, 6152, 5730, 2]
+// Dependencies: [19, 17, 21, 5044, 10813, 575, 2020, 5258, 10824, 2121, 1112, 6153, 5731, 2]
 // Exports: default
 
 // Module 10823 (GIFPickerItemView)
@@ -9,12 +9,12 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2019 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 10813 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const View = react_native.View;

@@ -1,9 +1,9 @@
-// Module ID: 6925
-// Function ID: 6926
+// Module ID: 6926
+// Function ID: 6927
 // Name: SoundboardConstants
 // Dependencies: [2]
 
-// Module 6925 (SoundboardConstants)
+// Module 6926 (SoundboardConstants)
 import size from "module_2" /* 2 */;
 
 const obj = { SUCCESS: 0, [0]: "SUCCESS", INTERRUPTED: 1, [1]: "INTERRUPTED" };

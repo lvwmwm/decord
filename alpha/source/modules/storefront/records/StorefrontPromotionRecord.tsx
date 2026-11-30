@@ -1,7 +1,7 @@
 // Module ID: 11129
 // Function ID: 11130
 // Name: StorefrontPromotionRecord
-// Dependencies: [1407, 11130, 11132, 11133, 11131, 11134, 11135, 11136, 2]
+// Dependencies: [1408, 11130, 11132, 11133, 11131, 11134, 11135, 11136, 2]
 // Exports: doesStorefrontPromotionCoverSku, getCollectiblesCollectAndClaim, getCollectiblesCollectionSale, getCollectiblesCollectionSequencedOffer, getCollectiblesTargetedOffer
 
 // Module 11129 (StorefrontPromotionRecord)
@@ -10,7 +10,7 @@ import CollectiblesPromotionIcon from "CollectiblesPromotionIcon" /* 11131 */;
 import CollectiblesPromotionBlockTarget from "CollectiblesPromotionBlockTarget" /* 11132 */;
 import CollectiblesPromotionBlockStyle from "CollectiblesPromotionBlockStyle" /* 11133 */;
 import CollectiblesPromotionCountdownUnit from "CollectiblesPromotionCountdownUnit" /* 11134 */;
-import Record from "Record" /* 1407 */;
+import Record from "Record" /* 1408 */;
 import size from "module_2" /* 2 */;
 
 let display_name;
@@ -212,7 +212,7 @@ class StorefrontPromotionRecord extends Record {
         return tmp48;
       }
     }
-    const f99693 = (heroUrl) => ({ heroUrl: heroUrl.hero_url });
+    const f99704 = (heroUrl) => ({ heroUrl: heroUrl.hero_url });
     ({ id, application_id, name } = display_name);
     if (name == null) {
       name = null;
@@ -311,7 +311,7 @@ class StorefrontPromotionRecord extends Record {
             const reward_states = collectibles.shop_home.reward_states;
             obj7 = { title: collectibles.shop_home.title, description: collectibles.shop_home.description, rewardStates: obj9, style: tmp34 };
             obj9 = { inProgress: obj10, earned: obj11, consumed: obj12 };
-            obj10 = { progressSteps: progress_steps.map(f99693) };
+            obj10 = { progressSteps: progress_steps.map(f99704) };
             progress_steps = reward_states.in_progress.progress_steps;
             tmp34 = undefined;
             obj11 = { heroUrl: reward_states.earned.hero_url };
@@ -323,7 +323,7 @@ class StorefrontPromotionRecord extends Record {
             const reward_states2 = collectibles.index_page.reward_states;
             obj14 = { description: collectibles.index_page.description, rewardStates: obj15, style: tmp35 };
             obj15 = { inProgress: obj16, earned: obj17, consumed: type };
-            obj16 = { progressSteps: progress_steps1.map(f99693) };
+            obj16 = { progressSteps: progress_steps1.map(f99704) };
             progress_steps1 = reward_states2.in_progress.progress_steps;
             type = { heroUrl: hero_url };
             hero_url = reward_states2.consumed.hero_url;

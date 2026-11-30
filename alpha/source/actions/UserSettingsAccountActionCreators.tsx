@@ -1,19 +1,19 @@
-// Module ID: 7338
-// Function ID: 7339
+// Module ID: 7339
+// Function ID: 7340
 // Name: UserSettingsAccountActionCreators
-// Dependencies: [5, 1071, 6842, 572, 1285, 6839, 1098, 1409, 510, 7339, 7343, 7345, 7347, 2]
+// Dependencies: [5, 1071, 6843, 572, 1286, 6840, 1098, 1410, 510, 7340, 7344, 7346, 7348, 2]
 // Exports: accountDetailsClose, accountDetailsInit, clearErrors, disableAccount, getHarvestStatus, requestHarvest, resetAccount, resetAllPending, resetAllTryItOut, resetAndCloseUserProfileForm, resetPendingAccountChanges, resetPendingLegacyUsernameDisabled, resetPendingPrimaryGuildChanges, saveAccountChanges, saveProfileAndAccountChanges, updateAccount
 
-// Module 7338 (UserSettingsAccountActionCreators)
+// Module 7339 (UserSettingsAccountActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1098 */;
-import HTTPUtils from "HTTPUtils" /* 1285 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6839 */;
-import trackUserAvatarUpdated from "trackUserAvatarUpdated" /* 7345 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7347 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6840 */;
+import trackUserAvatarUpdated from "trackUserAvatarUpdated" /* 7346 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7348 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
-import PushNotificationConstants from "PushNotificationConstants" /* 6842 */;
+import PushNotificationConstants from "PushNotificationConstants" /* 6843 */;
 import size from "module_2" /* 2 */;
 
 let closure_3;
@@ -224,7 +224,7 @@ export function saveProfileAndAccountChanges(avatar) {
   if (undefined !== typingIndicatorStyle) {
     let result = null;
     if (null != typingIndicatorStyle) {
-      const obj3 = avatar(1409);
+      const obj3 = avatar(1410);
       result = obj3.serializeTypingIndicatorStyle(typingIndicatorStyle);
     }
     user.typing_indicator_style = result;
@@ -248,8 +248,8 @@ export function saveProfileAndAccountChanges(avatar) {
     user.push_voip_provider = tmp15;
     user.push_voip_token = value2;
   }
-  const obj4 = { headers: tmpResult.buildHeadersForMd5({ [avatar(7343).SafetyScannedUploadSurface.USER_DEFAULT_PROFILE_AVATAR]: avatarOriginalMd5 }) };
-  tmpResult = tmp(7339);
+  const obj4 = { headers: tmpResult.buildHeadersForMd5({ [avatar(7344).SafetyScannedUploadSurface.USER_DEFAULT_PROFILE_AVATAR]: avatarOriginalMd5 }) };
+  tmpResult = tmp(7340);
   const promise = saveProfileAndAccountRequest(user, obj4);
   return promise.then((result) => {
     const obj = DispatcherDefault;

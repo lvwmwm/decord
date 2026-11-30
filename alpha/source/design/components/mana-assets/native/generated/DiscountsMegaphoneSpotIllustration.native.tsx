@@ -1,12 +1,12 @@
 // Module ID: 11303
 // Function ID: 11304
 // Name: DiscountsMegaphoneSpotIllustration
-// Dependencies: [19, 21, 11304, 11305, 11306, 7261, 5730, 2]
+// Dependencies: [19, 21, 11304, 11305, 11306, 7262, 5731, 2]
 // Exports: DiscountsMegaphoneSpotIllustration
 
 // Module 11303 (DiscountsMegaphoneSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef11304 from "module_11304" /* 11304 */;
 import _modDef11305 from "module_11305" /* 11305 */;
 import _modDef11306 from "module_11306" /* 11306 */;

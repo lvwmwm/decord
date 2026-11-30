@@ -1,19 +1,19 @@
 // Module ID: 19448
 // Function ID: 19449
 // Name: FramePanelController
-// Dependencies: [19, 2165, 6936, 6937, 5669, 21, 504, 15955, 9998, 19422, 19449, 2]
+// Dependencies: [19, 2166, 6937, 6938, 5670, 21, 504, 15955, 9998, 19422, 19449, 2]
 // Exports: default
 
 // Module 19448 (FramePanelController)
 import Fragment from "Fragment" /* 21 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5669 */;
-import FramesConstants from "FramesConstants" /* 6937 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5670 */;
+import FramesConstants from "FramesConstants" /* 6938 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9998 */;
 import conjureBackgroundFrames from "conjureBackgroundFrames" /* 15955 */;
 import FramePanelStateContextDefault from "FramePanelStateContext" /* 19449 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import FramesStore from "FramesStore" /* 6937 */;
 import size from "module_2" /* 2 */;
 
 const asLaunched = FramesConstants.asLaunched;

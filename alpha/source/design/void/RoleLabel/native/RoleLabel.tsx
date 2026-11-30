@@ -1,17 +1,17 @@
 // Module ID: 10799
 // Function ID: 10800
 // Name: RoleLabel
-// Dependencies: [19, 17, 5044, 21, 5043, 504, 1186, 8088, 2]
+// Dependencies: [19, 17, 5045, 21, 5044, 504, 1187, 8089, 2]
 // Exports: RoleLabel
 
 // Module 10799 (RoleLabel)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
-import _mod8088 from "module_8088" /* 8088 */;
+import _mod8089 from "module_8089" /* 8089 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -42,8 +42,8 @@ export function RoleLabel(color) {
   }
   if (tmp10) {
     const obj4 = { color, colors, containerStyles: tmp.roleDot };
-    tmp10 = React3(tmp2(1186).RoleDot, obj4);
+    tmp10 = React3(tmp2(1187).RoleDot, obj4);
   }
-  items1 = [tmp10, React3(_mod8088.FormLabel, { style: {}, text: name })];
+  items1 = [tmp10, React3(_mod8089.FormLabel, { style: {}, text: name })];
   return tmp8(tmp9, obj3);
 }

@@ -1,11 +1,11 @@
 // Module ID: 12664
 // Function ID: 12665
 // Name: CheckpointSounds
-// Dependencies: [12665, 12666, 12667, 12668, 12669, 12670, 6767, 2]
+// Dependencies: [12665, 12666, 12667, 12668, 12669, 12670, 6768, 2]
 // Exports: getCheckpointRouteSounds, scheduleCheckpointRouteSounds
 
 // Module 12664 (CheckpointSounds)
-import CheckpointNavigation from "CheckpointNavigation" /* 6767 */;
+import CheckpointNavigation from "CheckpointNavigation" /* 6768 */;
 import _modDef12665 from "module_12665" /* 12665 */;
 import _modDef12666 from "module_12666" /* 12666 */;
 import _modDef12667 from "module_12667" /* 12667 */;
@@ -45,7 +45,7 @@ export function getCheckpointRouteSounds(arg0) {
     const obj3 = { source: _modDef12666, delayMs: 2800 };
     push4(obj3);
   } else {
-    let tmp4 = previousRoute !== tmp(6767).CheckpointRoute.HOME;
+    let tmp4 = previousRoute !== tmp(6768).CheckpointRoute.HOME;
     if (tmp4) {
       const tmpResult = CheckpointNavigation;
       tmp4 = null == tmpResult.getCheckpointRoutePresentation(previousRoute).statsScreen;
@@ -61,7 +61,7 @@ export function getCheckpointRouteSounds(arg0) {
     const tmpResult5 = CheckpointNavigation;
     let tmp7 = null != tmpResult5.getCheckpointRoutePresentation(previousRoute).statsScreen;
     if (tmp7) {
-      let tmp8 = route !== tmp(6767).CheckpointRoute.HOME;
+      let tmp8 = route !== tmp(6768).CheckpointRoute.HOME;
       if (tmp8) {
         const tmpResult6 = CheckpointNavigation;
         tmp8 = null == tmpResult6.getCheckpointRoutePresentation(route).statsScreen;

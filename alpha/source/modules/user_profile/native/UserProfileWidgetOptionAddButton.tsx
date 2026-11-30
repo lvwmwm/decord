@@ -1,7 +1,7 @@
 // Module ID: 15011
 // Function ID: 15012
 // Name: UserProfileWidgetOptionAddButton
-// Dependencies: [19, 17, 21, 575, 5043, 14592, 5730, 15012, 15014, 13104, 5634, 2]
+// Dependencies: [19, 17, 21, 575, 5044, 14592, 5731, 15012, 15014, 13104, 5635, 2]
 // Exports: default
 
 // Module 15011 (UserProfileWidgetOptionAddButton)
@@ -12,7 +12,7 @@ import UserProfileApplicationWidgetPreviewDefault from "UserProfileApplicationWi
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -26,7 +26,7 @@ let obj5;
 let obj6;
 let obj7;
 let tmp2;
-const FastImageDefault = tmp2(5730);
+const FastImageDefault = tmp2(5731);
 function PlaceholderCover(arg0) {
   let gameId;
   let items;
@@ -185,7 +185,7 @@ export default function UserProfileWidgetOptionAddButton(onPress) {
   const CirclePlusIcon = tmp4(13104).CirclePlusIcon;
   items1 = [hasOwnProperty(CirclePlusIcon, obj8), ];
   const obj9 = { variant: "body-md/medium", color: "text-strong", children: tmp4Result.getAddWidgetTitle(widget) };
-  const Text = tmp4(5634).Text;
+  const Text = tmp4(5635).Text;
   tmp4Result = AddWidgetButtonConfig;
   items1[1] = hasOwnProperty(Text, obj9);
   items[1] = metroRequire(React3, obj7);

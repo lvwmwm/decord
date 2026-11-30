@@ -1,15 +1,15 @@
 // Module ID: 16107
 // Function ID: 16108
 // Name: useHexagonCampaignDaysLeft
-// Dependencies: [19, 1387, 5068, 1088, 504, 5071, 9134, 2]
+// Dependencies: [19, 1388, 5069, 1088, 504, 5072, 9134, 2]
 // Exports: useHexagonCampaignDaysLeft
 
 // Module 16107 (useHexagonCampaignDaysLeft)
 import DurationsDefault from "Durations" /* 1088 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5068 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5071 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5069 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5072 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

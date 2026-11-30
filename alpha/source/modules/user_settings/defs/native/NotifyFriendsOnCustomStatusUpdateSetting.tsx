@@ -1,12 +1,12 @@
 // Module ID: 17629
 // Function ID: 17630
 // Name: NotifyFriendsOnCustomStatusUpdateSetting
-// Dependencies: [9556, 11972, 1112, 3047, 4868, 17630, 17631, 2]
+// Dependencies: [9556, 11972, 1112, 3048, 4869, 17630, 17631, 2]
 
 // Module 17629 (NotifyFriendsOnCustomStatusUpdateSetting)
 import intl2 from "intl" /* 1112 */;
-import _modDef3047 from "module_3047" /* 3047 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import _modDef3048 from "module_3048" /* 3048 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import NotifyFriendsOnCustomStatusUpdateUtils from "NotifyFriendsOnCustomStatusUpdateUtils" /* 17630 */;
 import NotifyFriendsOnCustomStatusUpdateExperiment from "NotifyFriendsOnCustomStatusUpdateExperiment" /* 17631 */;
@@ -17,11 +17,11 @@ const MobileUserSettings = SettingsConstants.MobileUserSettings;
 let obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3047.AOUyrx);
+    return intl.string(_modDef3048.AOUyrx);
   },
   useDescription() {
     const intl = intl2.intl;
-    return intl.string(_modDef3047.bZ094C);
+    return intl.string(_modDef3048.bZ094C);
   },
   parent: MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue: UserSettings.NotifyFriendsOnCustomStatusUpdate.useSetting,

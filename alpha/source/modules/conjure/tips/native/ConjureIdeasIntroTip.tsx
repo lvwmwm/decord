@@ -1,12 +1,12 @@
 // Module ID: 18702
 // Function ID: 18703
 // Name: ConjureIdeasIntroTip
-// Dependencies: [19, 21, 18703, 18704, 9780, 1112, 4245, 5641, 2]
+// Dependencies: [19, 21, 18703, 18704, 9780, 1112, 4246, 5642, 2]
 
 // Module 18702 (ConjureIdeasIntroTip)
 import intl4 from "intl" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
 import LightbulbIcon from "LightbulbIcon" /* 9780 */;
 import conjureIdeasIntroTip from "conjureIdeasIntroTip" /* 18703 */;
 import ConjureTipCallout from "ConjureTipCallout" /* 18704 */;
@@ -31,11 +31,11 @@ let obj = {
     const dismiss = context.dismiss;
     const obj = { icon: LightbulbIcon.LightbulbIcon, onDismiss: dismiss, children: items };
     const tmp = ConjureTipCalloutDefault;
-    const obj2 = { children: intl.string(_modDef4245.OJlbhX) };
+    const obj2 = { children: intl.string(_modDef4246.OJlbhX) };
     const ConjureTipTitle = ConjureTipCallout.ConjureTipTitle;
     intl = intl4.intl;
     items = [_false(ConjureTipTitle, obj2), , ];
-    const obj3 = { children: intl2.string(_modDef4245["3vJBni"]) };
+    const obj3 = { children: intl2.string(_modDef4246["3vJBni"]) };
     const ConjureTipBody = ConjureTipCallout.ConjureTipBody;
     intl2 = intl4.intl;
     items[1] = _false(ConjureTipBody, obj3);
@@ -44,7 +44,7 @@ let obj = {
     obj5 = {
       variant: "primary",
       size: "sm",
-      text: intl3.string(_modDef4245["U/bLzU"]),
+      text: intl3.string(_modDef4246["U/bLzU"]),
       disabled: null == onAskForIdeas,
       onPress() {
         if (dismiss != null) {

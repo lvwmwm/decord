@@ -1,19 +1,19 @@
 // Module ID: 13142
 // Function ID: 13143
 // Name: AppLauncherList
-// Dependencies: [19, 17, 21, 5043, 1629, 13073, 5210, 1186, 13143, 1112, 7406, 2]
+// Dependencies: [19, 17, 21, 5044, 1630, 13073, 5211, 1187, 13143, 1112, 7407, 2]
 // Exports: AppLauncherList, AppLauncherListEmptyState, AppLauncherListSearchBar
 
 // Module 13142 (AppLauncherList)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import mergeProps from "mergeProps" /* 5210 */;
-import SearchBar2 from "SearchBar" /* 7406 */;
+import native from "native" /* 1187 */;
+import mergeProps from "mergeProps" /* 5211 */;
+import SearchBar2 from "SearchBar" /* 7407 */;
 import AssetRegistryDefault from "AssetRegistry" /* 13143 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -25,7 +25,7 @@ export function AppLauncherList(ref) {
   ref = ref.ref;
   const merged = Object.assign(ref, Object.assign({ ref: 0 }));
   let appLauncherFlashListProps;
-  const bottom = appLauncherFlashListProps(1629)().bottom;
+  const bottom = appLauncherFlashListProps(1630)().bottom;
   let obj = ref(13073);
   appLauncherFlashListProps = obj.useAppLauncherFlashListProps();
   const items = [appLauncherFlashListProps.scrollerRef, ref];

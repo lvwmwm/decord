@@ -1,8 +1,8 @@
-// Module ID: 6736
-// Function ID: 6737
+// Module ID: 6737
+// Function ID: 6738
 // Dependencies: [2]
 
-// Module 6736
+// Module 6737
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/aura/blaze.png.js");

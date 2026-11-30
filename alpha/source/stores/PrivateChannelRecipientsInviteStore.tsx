@@ -1,24 +1,24 @@
 // Module ID: 15253
 // Function ID: 15254
 // Name: PrivateChannelRecipientsInviteStore
-// Dependencies: [5660, 8323, 4896, 4892, 6841, 6985, 4955, 4914, 4985, 1387, 1071, 2153, 5099, 8951, 504, 572, 2]
+// Dependencies: [5661, 8324, 4897, 4893, 6842, 6986, 4956, 4915, 4986, 1388, 1071, 2154, 5100, 8951, 504, 572, 2]
 
 // Module 15253 (PrivateChannelRecipientsInviteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import StringUtils from "StringUtils" /* 2153 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
-import UserUtilsDefault from "UserUtils" /* 5099 */;
+import StringUtils from "StringUtils" /* 2154 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
 import UserSearchManagerDefault from "UserSearchManager" /* 8951 */;
-import ExperimentStore from "ExperimentStore" /* 5660 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8323 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import ConsentStore from "ConsentStore" /* 6841 */;
-import FrecencyStore from "FrecencyStore" /* 6985 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import ExperimentStore from "ExperimentStore" /* 5661 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8324 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import ConsentStore from "ConsentStore" /* 6842 */;
+import FrecencyStore from "FrecencyStore" /* 6986 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

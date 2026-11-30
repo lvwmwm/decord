@@ -1,12 +1,12 @@
 // Module ID: 14537
 // Function ID: 14538
 // Name: ActivityRichPresenceInviteEmbed
-// Dependencies: [2165, 7631, 14538, 1406, 502, 4892, 14539, 7655, 6391, 6014, 7654, 1387, 11966, 1071, 7632, 6971, 6015, 14540, 1112, 12945, 14541, 12288, 12287, 12293, 7651, 14542, 12289, 14543, 12296, 12292, 14544, 10088, 12286, 8589, 12948, 14545, 14546, 12297, 12298, 14547, 14548, 5040, 575, 14551, 3399, 2]
+// Dependencies: [2166, 7632, 14538, 1407, 502, 4893, 14539, 7656, 6392, 6015, 7655, 1388, 11966, 1071, 7633, 6972, 6016, 14540, 1112, 12945, 14541, 12288, 12287, 12293, 7652, 14542, 12289, 14543, 12296, 12292, 14544, 10088, 12286, 8590, 12948, 14545, 14546, 12297, 12298, 14547, 14548, 5041, 575, 14551, 3400, 2]
 // Exports: createActivityRichPresenceInviteEmbed
 
 // Module 14537 (ActivityRichPresenceInviteEmbed)
 import nativeDefault from "native" /* 575 */;
-import ColorUtils from "ColorUtils" /* 5040 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
 import isInviteActiveDefault from "isInviteActive" /* 12287 */;
 import RequestToStreamNonGamesExperimentDefault from "RequestToStreamNonGamesExperiment" /* 12288 */;
 import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12296 */;
@@ -15,20 +15,20 @@ import SpotifyApplicationRecord from "SpotifyApplicationRecord" /* 14538 */;
 import InviteEmbedTextUtils from "InviteEmbedTextUtils" /* 14542 */;
 import getCoverImageFromActivityDefault from "getCoverImageFromActivity" /* 14545 */;
 import getRequestToStreamCTAAndIsDisabledDefault from "getRequestToStreamCTAAndIsDisabled" /* 14551 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import SpotifyStore from "SpotifyStore" /* 7631 */;
-import UserRecord from "UserRecord" /* 1406 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import SpotifyStore from "SpotifyStore" /* 7632 */;
+import UserRecord from "UserRecord" /* 1407 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import GamePartyStore from "GamePartyStore" /* 14539 */;
-import LocalActivityStore from "LocalActivityStore" /* 7655 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7654 */;
-import UserStore from "UserStore" /* 1387 */;
+import LocalActivityStore from "LocalActivityStore" /* 7656 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
+import UserStore from "UserStore" /* 1388 */;
 import ActivityLauncherStore from "ActivityLauncherStore" /* 11966 */;
 import Constants from "Constants" /* 1071 */;
-import SpotifyConstants from "SpotifyConstants" /* 7632 */;
+import SpotifyConstants from "SpotifyConstants" /* 7633 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -120,7 +120,7 @@ function createActivityStreamRequestInviteEmbed(application, guildId, forcedThem
   stringResult = undefined;
   if (!enabled) {
     const intl = tmp8(1112).intl;
-    stringResult = intl.string(tmp(3399).nAyuPp);
+    stringResult = intl.string(tmp(3400).nAyuPp);
   }
   name = undefined;
   if (application1 != null) {
@@ -181,7 +181,7 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
           }
           const tmp16 = null == application1 && null != id1 && false === ApplicationStore.isFetchingApplication(id1);
           if (tmp16) {
-            const tmp4Result22 = tmp4(6971);
+            const tmp4Result22 = tmp4(6972);
             const application3 = tmp4Result22.fetchApplication(id1, false);
           }
           if (application1 == null) {
@@ -259,7 +259,7 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
             }
             let assetImage = null;
             if (null != icon_override) {
-              const tmp4Result24 = tmp4(7651);
+              const tmp4Result24 = tmp4(7652);
               assetImage = tmp4Result24.getAssetImage(application1.id, message.activity.icon_override);
             }
             const activity6 = message.activity;
@@ -357,7 +357,7 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
               if (null != start) {
                 const _Date = Date;
                 const obj6 = { start, end };
-                const tmp4Result32 = tmp4(8589);
+                const tmp4Result32 = tmp4(8590);
                 str2 = tmp4Result32.formatActiveTimestamp(obj6, Date.now());
               }
               if (assetImage == null) {
@@ -643,7 +643,7 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
               return null;
             }
           }
-          obj = { displayType: obj.BLOCKED, headerText: intl.string(tmp4(1112).t.pkq6Vq), subtitle: stringResult5, ctaButtonEnabled: false, ctaButtonText: "formatToPlainString", ctaButtonIsLoading: "t", footerLabel: "String", gradientColors: [], iconSrc: null, isPlatformSupported: "t", isSpotifyParty: "body", maxPartySize: "opacity", partyMemberAvatarURIs: "Math", partySizeText: null, platformIconKeys: [], coverImageUrl: -0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000033619003926678805, detailsText: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000009775796452109087, title: 0.0051269576831749495 };
+          obj = { displayType: obj.BLOCKED, headerText: intl.string(tmp4(1112).t.pkq6Vq), subtitle: stringResult5, ctaButtonEnabled: false, ctaButtonText: "formatToPlainString", ctaButtonIsLoading: "t", footerLabel: "String", gradientColors: [], iconSrc: null, isPlatformSupported: "t", isSpotifyParty: "fill", maxPartySize: "PX_12", partyMemberAvatarURIs: "AnalyticEvents", partySizeText: false, platformIconKeys: [], coverImageUrl: false, detailsText: false, title: false };
           intl = tmp4(1112).intl;
           if (contentClassificationVisibility === tmp4(12945).ContentClassificationVisibility.BLOCK_UNDERAGE) {
             const intl3 = tmp4(1112).intl;

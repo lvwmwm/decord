@@ -1,15 +1,15 @@
 // Module ID: 13663
 // Function ID: 13664
 // Name: useWelcomeScreenEnabled
-// Dependencies: [4896, 4892, 4914, 4946, 1071, 504, 2]
+// Dependencies: [4897, 4893, 4915, 4947, 1071, 504, 2]
 // Exports: default
 
 // Module 13663 (useWelcomeScreenEnabled)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

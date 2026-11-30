@@ -1,21 +1,21 @@
 // Module ID: 14606
 // Function ID: 14607
 // Name: UserProfileWidgetGameReorderGrid
-// Dependencies: [32, 19, 17, 21, 5043, 14592, 1654, 5253, 5256, 1707, 5259, 5303, 1112, 5052, 7328, 11546, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 14592, 1655, 5254, 5257, 1708, 5260, 5304, 1112, 5053, 7329, 11546, 2]
 // Exports: default
 
 // Module 14606 (UserProfileWidgetGameReorderGrid)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1112 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import _mod1707 from "module_1707" /* 1707 */;
-import timing_timing from "timing/timing" /* 5253 */;
-import timingPresets from "timingPresets" /* 5256 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import timingPresets from "timingPresets" /* 5257 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let set, set2, set3;
@@ -398,14 +398,14 @@ let closure_25 = react.memo(function ReorderableGameTile(gameId) {
       items[7] = sharedValue6;
       items[8] = sharedValue4;
       items[9] = sharedValue5;
-      items[10] = _mod1654.measure;
+      items[10] = _mod1655.measure;
       items[11] = scrollRef;
       items[12] = sharedValue2;
       items[13] = sharedValue7;
       items[14] = timing_timing.withTiming;
       items[15] = 1.03;
       items[16] = timingPresets.timingStandard;
-      items[17] = _mod1707.scheduleOnRN;
+      items[17] = _mod1708.scheduleOnRN;
       items[18] = HapticUtils.triggerHapticFeedback;
       items[19] = HapticUtils.HapticFeedbackTypes;
       [tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32] = items;
@@ -439,7 +439,7 @@ let closure_25 = react.memo(function ReorderableGameTile(gameId) {
       handleStart.__workletHash = 4403812282933;
       handleStart.__initData = tmp13;
       const items2 = [closure_16, tmp3, tmp7, tmp8, callback, tmp11, 80, autoScrollSpeed, ];
-      items2[8] = _mod1654.clamp;
+      items2[8] = _mod1655.clamp;
       [tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42] = items2;
       function handleChange(arg0, changeX) {
         if (_undefined.get() === arg0) {
@@ -464,7 +464,7 @@ let closure_25 = react.memo(function ReorderableGameTile(gameId) {
       handleChange.__closure = items3;
       handleChange.__workletHash = 11898298585101;
       handleChange.__initData = tmp34;
-      const items4 = [closure_17, tmp3, autoScrollSpeed, tmp11, orderShared, gameId, getSlotOffset, columns, itemWidth, itemHeight, gap, tmp7, tmp9(5253).withTiming, tmp9(5256).timingStandard, tmp8, sharedValue7, sharedValue, isDragActive, tmp9(1707).scheduleOnRN, tmp9(5259).triggerHapticFeedback, tmp9(5259).HapticFeedbackTypes, sharedValue3, onCommitOrder];
+      const items4 = [closure_17, tmp3, autoScrollSpeed, tmp11, orderShared, gameId, getSlotOffset, columns, itemWidth, itemHeight, gap, tmp7, tmp9(5254).withTiming, tmp9(5257).timingStandard, tmp8, sharedValue7, sharedValue, isDragActive, tmp9(1708).scheduleOnRN, tmp9(5260).triggerHapticFeedback, tmp9(5260).HapticFeedbackTypes, sharedValue3, onCommitOrder];
       let c1;
       let c2;
       let c3;
@@ -518,7 +518,7 @@ let closure_25 = react.memo(function ReorderableGameTile(gameId) {
       handleFinalize.__closure = items5;
       handleFinalize.__workletHash = 8128370352400;
       handleFinalize.__initData = tmp43;
-      const Gesture = tmp9(5303).Gesture;
+      const Gesture = tmp9(5304).Gesture;
       const items6 = [closure_18, handleStart];
       let c0;
       [tmp67, tmp68] = items6;
@@ -561,7 +561,7 @@ let closure_25 = react.memo(function ReorderableGameTile(gameId) {
       UserProfileWidgetGameReorderGridTsx13.__workletHash = 10286079723219;
       UserProfileWidgetGameReorderGridTsx13.__initData = tmp71;
       const onFinalizeResult = onChangeResult.onFinalize(UserProfileWidgetGameReorderGridTsx13);
-      const Gesture2 = tmp9(5303).Gesture;
+      const Gesture2 = tmp9(5304).Gesture;
       const PanResult1 = Gesture2.Pan();
       let result = PanResult1.activateAfterLongPress(100);
       let result1 = result.requireExternalGestureToFail(tmp66);
@@ -690,8 +690,8 @@ let closure_25 = react.memo(function ReorderableGameTile(gameId) {
             const value = orderShared.get();
             const index = value.indexOf(gameId);
             let num2 = 1;
-            const clamp = _mod1654.clamp;
-            _mod1654;
+            const clamp = _mod1655.clamp;
+            _mod1655;
             const obj = orderShared;
             if ("moveup" === actionName) {
               num2 = -1;
@@ -717,7 +717,7 @@ let closure_25 = react.memo(function ReorderableGameTile(gameId) {
                   }
                   const result = obj.set(tmp10);
                   onCommitOrder(tmp10);
-                  const AccessibilityAnnouncer = tmp5(5052).AccessibilityAnnouncer;
+                  const AccessibilityAnnouncer = tmp5(5053).AccessibilityAnnouncer;
                   const announce = AccessibilityAnnouncer.announce;
                   const intl = tmp5(1112).intl;
                   const obj2 = { from: index + 1, to: clampResult + 1 };
@@ -784,26 +784,26 @@ export default function UserProfileWidgetGameReorderGrid(gameIds) {
   let frameCallback;
   let onCommitOrder = gameIds.onCommitOrder;
   let tmp = sharedValue();
-  let obj = gameIds(1654);
+  let obj = gameIds(1655);
   sharedValue = obj.useSharedValue(gameIds);
-  const obj2 = gameIds(1654);
+  const obj2 = gameIds(1655);
   const sharedValue1 = obj2.useSharedValue(false);
-  onCommitOrder = columns(7328)(onCommitOrder);
+  onCommitOrder = columns(7329)(onCommitOrder);
   const items = [gameIds, sharedValue1, sharedValue];
   const effect = gap.useEffect(() => {
     if (!sharedValue1.get()) {
       const result = sharedValue.set(gameIds);
     }
   }, items);
-  const obj4 = gameIds(1654);
+  const obj4 = gameIds(1655);
   const scrollOffset = obj4.useScrollOffset(scrollRef);
-  const obj5 = gameIds(1654);
+  const obj5 = gameIds(1655);
   const sharedValue2 = obj5.useSharedValue(0);
-  const obj6 = gameIds(1654);
+  const obj6 = gameIds(1655);
   const sharedValue3 = obj6.useSharedValue(0);
   const items1 = [closure_26, sharedValue2, sharedValue3, 16.666666666666668, 700, , , , ];
-  const useFrameCallback = gameIds(1654).useFrameCallback;
-  items1[5] = gameIds(1654).scrollTo;
+  const useFrameCallback = gameIds(1655).useFrameCallback;
+  items1[5] = gameIds(1655).scrollTo;
   items1[6] = scrollRef;
   items1[7] = columns(11546);
   items1[8] = scrollOffset;
@@ -849,7 +849,7 @@ export default function UserProfileWidgetGameReorderGrid(gameIds) {
   const items4 = [closure_27, sharedValue2];
   c0 = undefined;
   [tmp23, tmp24] = items4;
-  const tmp2Result = gameIds(1654);
+  const tmp2Result = gameIds(1655);
   class UserProfileWidgetGameReorderGridTsx19 {
     constructor() {
       return 0 !== _undefined.get();
@@ -861,7 +861,7 @@ export default function UserProfileWidgetGameReorderGrid(gameIds) {
   UserProfileWidgetGameReorderGridTsx19.__initData = tmp23;
   const items6 = [closure_28, sharedValue3, , ];
   const useAnimatedReaction = tmp2Result.useAnimatedReaction;
-  items6[2] = gameIds(1707).scheduleOnRN;
+  items6[2] = gameIds(1708).scheduleOnRN;
   items6[3] = callback;
   c0 = undefined;
   c1 = undefined;

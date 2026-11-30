@@ -1,12 +1,12 @@
 // Module ID: 14189
 // Function ID: 14190
 // Name: OpenCriticRatingCircle
-// Dependencies: [21, 7946, 2]
+// Dependencies: [21, 7947, 2]
 // Exports: default
 
 // Module 14189 (OpenCriticRatingCircle)
 import Fragment from "Fragment" /* 21 */;
-import inlineStyles from "inlineStyles" /* 7946 */;
+import inlineStyles from "inlineStyles" /* 7947 */;
 import size_mod from "module_2" /* 2 */;
 
 const inlineStylesDefault = inlineStyles;

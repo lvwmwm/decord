@@ -1,14 +1,14 @@
 // Module ID: 16642
 // Function ID: 16643
 // Name: OrbsArcadeQuestHomeSection
-// Dependencies: [19, 16643, 16647, 21, 5043, 575, 16648, 504, 6115, 7756, 5634, 1112, 16651, 16653, 14228, 2]
+// Dependencies: [19, 16643, 16647, 21, 5044, 575, 16648, 504, 6116, 7757, 5635, 1112, 16651, 16653, 14228, 2]
 // Exports: default
 
 // Module 16642 (OrbsArcadeQuestHomeSection)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import GameControllerIcon from "GameControllerIcon" /* 7756 */;
+import GameControllerIcon from "GameControllerIcon" /* 7757 */;
 import useFetchOrbsArcadeGamesDefault from "useFetchOrbsArcadeGames" /* 16648 */;
 import OrbsArcadeGameTileDefault from "OrbsArcadeGameTile" /* 16651 */;
 import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 16653 */;
@@ -16,7 +16,7 @@ import react from "react" /* 19 */;
 import OrbsArcadeStore from "OrbsArcadeStore" /* 16643 */;
 import OrbsArcadeNativeConstants from "OrbsArcadeNativeConstants" /* 16647 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let ORBS_ARCADE_GAME_TILE_MAX_WIDTH;
@@ -59,20 +59,20 @@ export default function OrbsArcadeQuestHomeSection(arg0) {
   if (!stateFromStores1) {
     let mapped;
     const obj3 = { spacing: nativeDefault.space.PX_8, style: tmp.section, onLayout, children: items4 };
-    const Stack = tmp5(6115).Stack;
+    const Stack = tmp5(6116).Stack;
     const obj4 = { style: tmp.sectionHeader, children: items3 };
-    const Stack2 = tmp5(6115).Stack;
+    const Stack2 = tmp5(6116).Stack;
     const obj5 = { direction: "horizontal", spacing: nativeDefault.space.PX_8, children: items2 };
-    const Stack3 = tmp5(6115).Stack;
+    const Stack3 = tmp5(6116).Stack;
     const obj6 = { size: "custom", style: tmp.sectionIcon };
     items2 = [React3(GameControllerIcon.GameControllerIcon, obj6), ];
     const obj7 = { variant: "body-lg/semibold", color: "text-strong", children: intl.string(intl3.t["2L068F"]) };
-    const Heading = tmp5(5634).Heading;
+    const Heading = tmp5(5635).Heading;
     intl = tmp5(1112).intl;
     items2[1] = React3(Heading, obj7);
     items3 = [hasOwnProperty(Stack3, obj5), ];
     const obj8 = { variant: "heading-xs/medium", color: "text-subtle", children: intl2.string(intl3.t.kMY21I) };
-    const Text = tmp5(5634).Text;
+    const Text = tmp5(5635).Text;
     intl2 = tmp5(1112).intl;
     items3[1] = React3(Text, obj8);
     items4 = [hasOwnProperty(Stack2, obj4), ];

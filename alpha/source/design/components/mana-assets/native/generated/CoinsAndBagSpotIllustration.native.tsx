@@ -1,12 +1,12 @@
 // Module ID: 20233
 // Function ID: 20234
 // Name: CoinsAndBagSpotIllustration
-// Dependencies: [19, 21, 20234, 20235, 20236, 7261, 5730, 2]
+// Dependencies: [19, 21, 20234, 20235, 20236, 7262, 5731, 2]
 // Exports: CoinsAndBagSpotIllustration
 
 // Module 20233 (CoinsAndBagSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef20234 from "module_20234" /* 20234 */;
 import _modDef20235 from "module_20235" /* 20235 */;
 import _modDef20236 from "module_20236" /* 20236 */;

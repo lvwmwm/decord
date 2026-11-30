@@ -1,17 +1,17 @@
 // Module ID: 19696
 // Function ID: 19697
 // Name: CacheManager
-// Dependencies: [5849, 8251, 3, 1088, 7475, 8318, 17212, 1379, 1091, 2]
+// Dependencies: [5850, 8252, 3, 1088, 7476, 8319, 17212, 1380, 1091, 2]
 
 // Module 19696 (CacheManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import KvCacheVersionDefault from "KvCacheVersion" /* 8318 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
-import CacheStore from "CacheStore" /* 8251 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import KvCacheVersionDefault from "KvCacheVersion" /* 8319 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
+import CacheStore from "CacheStore" /* 8252 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

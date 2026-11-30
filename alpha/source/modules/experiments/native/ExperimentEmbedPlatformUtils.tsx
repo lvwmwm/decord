@@ -1,14 +1,14 @@
 // Module ID: 12392
 // Function ID: 12393
 // Name: ExperimentEmbedPlatformUtils
-// Dependencies: [5257, 12393, 2120, 11986, 11987, 5767, 5768, 2]
+// Dependencies: [5258, 12393, 2121, 11986, 11987, 5768, 5769, 2]
 // Exports: handleCodedLinkExperimentEmbedTap
 
 // Module 12392 (ExperimentEmbedPlatformUtils)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5767 */;
-import ExperimentManager from "ExperimentManager" /* 5768 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5768 */;
+import ExperimentManager from "ExperimentManager" /* 5769 */;
 import useLegacyExperiments from "useLegacyExperiments" /* 11986 */;
 import useApexExperiments from "useApexExperiments" /* 11987 */;
 import size from "module_2" /* 2 */;

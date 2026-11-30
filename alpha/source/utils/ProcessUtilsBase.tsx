@@ -1,9 +1,9 @@
-// Module ID: 1374
-// Function ID: 1375
+// Module ID: 1375
+// Function ID: 1376
 // Name: ProcessUtilsBase
 // Dependencies: [2]
 
-// Module 1374 (ProcessUtilsBase)
+// Module 1375 (ProcessUtilsBase)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/ProcessUtilsBase.tsx");

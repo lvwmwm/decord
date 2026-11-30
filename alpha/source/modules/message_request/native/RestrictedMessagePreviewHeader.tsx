@@ -1,21 +1,21 @@
 // Module ID: 19264
 // Function ID: 19265
 // Name: RestrictedMessagePreviewHeader
-// Dependencies: [19, 17, 13435, 21, 5043, 575, 6379, 5099, 6133, 7538, 5724, 5257, 13607, 2120, 6382, 8601, 6130, 6152, 1112, 1186, 5634, 19247, 7052, 19265, 2]
+// Dependencies: [19, 17, 13435, 21, 5044, 575, 6380, 5100, 6134, 7539, 5725, 5258, 13607, 2121, 6383, 8602, 6131, 6153, 1112, 1187, 5635, 19247, 7053, 19265, 2]
 // Exports: default
 
 // Module 19264 (RestrictedMessagePreviewHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6133 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
 import MessageRequestConstants from "MessageRequestConstants" /* 13435 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

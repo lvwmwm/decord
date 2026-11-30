@@ -1,11 +1,11 @@
 // Module ID: 18695
 // Function ID: 18696
 // Name: ConjureBotPermissionsTip
-// Dependencies: [5, 19, 21, 11471, 18696, 10080, 1112, 4245, 18700, 2]
+// Dependencies: [5, 19, 21, 11471, 18696, 10080, 1112, 4246, 18700, 2]
 
 // Module 18695 (ConjureBotPermissionsTip)
 import Fragment from "Fragment" /* 21 */;
-import _modDef4245 from "module_4245" /* 4245 */;
+import _modDef4246 from "module_4246" /* 4246 */;
 import ConjureTipHintDefault from "ConjureTipHint" /* 18696 */;
 import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 18700 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -27,7 +27,7 @@ function BotPermissionsHint(projectId) {
       return closure_1(...arguments);
     }
   };
-  const v0S9HY8 = _modDef4245["0S9HY8"];
+  const v0S9HY8 = _modDef4246["0S9HY8"];
   importDefault = _asyncToGenerator(async (arg0, value) => {
     let v3;
     if (projectId === 2) {

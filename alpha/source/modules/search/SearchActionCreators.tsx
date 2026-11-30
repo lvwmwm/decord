@@ -1,11 +1,11 @@
 // Module ID: 13335
 // Function ID: 13336
 // Name: SearchActionCreators
-// Dependencies: [13302, 13336, 572, 12, 8189, 13339, 4873, 2]
+// Dependencies: [13302, 13336, 572, 12, 8190, 13339, 4874, 2]
 
 // Module 13335 (SearchActionCreators)
 import _modDef12 from "module_12" /* 12 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4873 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4874 */;
 import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 13336 */;
 import size from "module_2" /* 2 */;
 

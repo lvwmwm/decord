@@ -1,7 +1,7 @@
 // Module ID: 19167
 // Function ID: 19168
 // Name: ChannelSettingsModal
-// Dependencies: [19, 17, 1071, 9020, 21, 5043, 575, 19168, 1112, 10669, 19070, 19187, 19188, 19190, 19197, 19198, 19205, 19208, 19217, 19219, 19220, 19221, 19222, 19223, 2]
+// Dependencies: [19, 17, 1071, 9020, 21, 5044, 575, 19168, 1112, 10669, 19070, 19187, 19188, 19190, 19197, 19198, 19205, 19208, 19217, 19219, 19220, 19221, 19222, 19223, 2]
 // Exports: getChannelSettingsScreens
 
 // Module 19167 (ChannelSettingsModal)
@@ -23,7 +23,7 @@ import ChannelSettingsEditForumTagDefault from "ChannelSettingsEditForumTag" /* 
 import ChannelSettingsChangeDefaultForumLayoutDefault from "ChannelSettingsChangeDefaultForumLayout" /* 19223 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

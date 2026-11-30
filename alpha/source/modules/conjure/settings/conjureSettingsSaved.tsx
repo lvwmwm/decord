@@ -1,15 +1,15 @@
 // Module ID: 18533
 // Function ID: 18534
 // Name: conjureSettingsSaved
-// Dependencies: [7659, 7693, 1112, 4245, 14759, 2]
+// Dependencies: [7660, 7694, 1112, 4246, 14759, 2]
 // Exports: settleProjectSettingsSave
 
 // Module 18533 (conjureSettingsSaved)
 import intl2 from "intl" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7693 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7694 */;
 import conjureSettingsConnection from "conjureSettingsConnection" /* 14759 */;
-import ConjureChatStore from "ConjureChatStore" /* 7659 */;
+import ConjureChatStore from "ConjureChatStore" /* 7660 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;
@@ -33,6 +33,6 @@ export function settleProjectSettingsSave(arg0, incomplete) {
   }
   if (!flag) {
     const intl = intl2.intl;
-    sendUserMessage(arg0, intl.string(_modDef4245["08bsJL"]));
+    sendUserMessage(arg0, intl.string(_modDef4246["08bsJL"]));
   }
 }

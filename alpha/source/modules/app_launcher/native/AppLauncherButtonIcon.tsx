@@ -1,14 +1,14 @@
 // Module ID: 13206
 // Function ID: 13207
 // Name: AppLauncherButtonIcon
-// Dependencies: [19, 17, 21, 5230, 1627, 9632, 7172, 2]
+// Dependencies: [19, 17, 21, 5231, 1628, 9632, 7173, 2]
 // Exports: AppLauncherButtonIcon
 
 // Module 13206 (AppLauncherButtonIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import KeyboardTypes from "KeyboardTypes" /* 1627 */;
-import useKeyboardTypeDefault from "useKeyboardType" /* 5230 */;
+import KeyboardTypes from "KeyboardTypes" /* 1628 */;
+import useKeyboardTypeDefault from "useKeyboardType" /* 5231 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ export function AppLauncherButtonIcon(style) {
     tmp4Result = tmp4(PlusLargeIcon, obj2);
   } else {
     const obj4 = { style };
-    const AppsIcon = tmp6(7172).AppsIcon;
+    const AppsIcon = tmp6(7173).AppsIcon;
     const merged2 = Object.assign(merged);
     tmp4Result = tmp4(AppsIcon, obj4);
   }

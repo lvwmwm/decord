@@ -1,12 +1,12 @@
 // Module ID: 14889
 // Function ID: 14890
 // Name: BumpingFistsSpotIllustration
-// Dependencies: [19, 21, 14890, 14891, 14892, 7261, 5730, 2]
+// Dependencies: [19, 21, 14890, 14891, 14892, 7262, 5731, 2]
 // Exports: BumpingFistsSpotIllustration
 
 // Module 14889 (BumpingFistsSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef14890 from "module_14890" /* 14890 */;
 import _modDef14891 from "module_14891" /* 14891 */;
 import _modDef14892 from "module_14892" /* 14892 */;

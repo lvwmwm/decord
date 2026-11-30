@@ -1,13 +1,13 @@
 // Module ID: 9152
 // Function ID: 9153
 // Name: PremiumBundledPlansUtils
-// Dependencies: [32, 1389, 9114, 2174, 2]
+// Dependencies: [32, 1390, 9114, 2175, 2]
 // Exports: excludeNitroOnlyPlansForActiveTrial, getModifySubscriptionItemsForProduct, getPremiumBundleWithPredicate, getPremiumBundlesWithPredicate, getProductIdFromSubscription, getProductIdsForBothIntervals, getToggledIntervalProduct, makeExternalPaymentGatewayPlanIdOrThrow, productsHaveSamePerks, shouldAlwaysExcludeFromPlanSelect
 
 // Module 9152 (PremiumBundledPlansUtils)
 import premium_ProductIds from "premium/ProductIds" /* 9114 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let map, set;
@@ -16,7 +16,7 @@ let c3;
 let closure_4;
 let hasOwnProperty;
 let metroRequire;
-const f95573 = (numPremiumGuild) => numPremiumGuild.numPremiumGuild === numPremiumGuild.numPremiumGuild && numPremiumGuild.premiumTier === numPremiumGuild.premiumTier && numPremiumGuild.interval !== numPremiumGuild.interval && !numPremiumGuild.isDeprecated;
+const f95584 = (numPremiumGuild) => numPremiumGuild.numPremiumGuild === numPremiumGuild.numPremiumGuild && numPremiumGuild.premiumTier === numPremiumGuild.premiumTier && numPremiumGuild.interval !== numPremiumGuild.interval && !numPremiumGuild.isDeprecated;
 function getPremiumBundledItemsFromProductId(toggledIntervalProduct) {
   if (toggledIntervalProduct in premium_ProductIds.AppStorePremiumProductIdsToPremiumBundledItems) {
     return premium_ProductIds.AppStorePremiumProductIdsToPremiumBundledItems[toggledIntervalProduct];
@@ -124,7 +124,7 @@ export function getToggledIntervalProduct(productId) {
     if (tmp6.premiumTier !== React3.TIER_1) {
       const _Object = Object;
       const values = Object.values(tmp(9114).AppStorePremiumProductIdsToPremiumBundledItems);
-      const found = values.find(f95573);
+      const found = values.find(f95584);
       productId = undefined;
       if (found != null) {
         productId = found.productId;
@@ -153,7 +153,7 @@ export function getProductIdsForBothIntervals(monthly) {
       if (tmp10.premiumTier !== React3.TIER_1) {
         const _Object = Object;
         const values = Object.values(tmp(9114).AppStorePremiumProductIdsToPremiumBundledItems);
-        const found = values.find(f95573);
+        const found = values.find(f95584);
         let productId;
         if (found != null) {
           productId = found.productId;
@@ -252,9 +252,9 @@ export function getModifySubscriptionItemsForProduct(productId, subscription) {
   if (productId in found(9114).AppStorePremiumProductIdsToPremiumBundledItems) {
     const tmp6 = tmp(9114).AppStorePremiumProductIdsToPremiumBundledItems[productId];
     if (null != tmp6.premiumTier) {
-      const tmpResult = tmp(2174);
+      const tmpResult = tmp(2175);
       if (tmpResult.isBoostOnlySubscription(subscription)) {
-        const tmpResult2 = tmp(2174);
+        const tmpResult2 = tmp(2175);
         const itemsWithUpsertedPremiumPlanId = tmpResult2.getItemsWithUpsertedPremiumPlanId(subscription, tmp6.basePlanId);
         const reversed = itemsWithUpsertedPremiumPlanId.reverse();
         const additionalPlans = tmp6.additionalPlans;

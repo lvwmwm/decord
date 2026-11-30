@@ -1,7 +1,7 @@
 // Module ID: 18112
 // Function ID: 18113
 // Name: GuildsBarMessages
-// Dependencies: [19, 8914, 5076, 1071, 21, 18051, 18098, 504, 18101, 575, 1112, 18113, 7137, 2]
+// Dependencies: [19, 8914, 5077, 1071, 21, 18051, 18098, 504, 18101, 575, 1112, 18113, 7138, 2]
 
 // Module 18112 (GuildsBarMessages)
 import Fragment from "Fragment" /* 21 */;
@@ -14,7 +14,7 @@ import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18098
 import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /* 18101 */;
 import react from "react" /* 19 */;
 import ICYMIStore from "ICYMIStore" /* 8914 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
 import size from "module_2" /* 2 */;
 
 const GuildsBarAnimatedItemWrapperDefault = GuildsBarAnimatedItemWrapper;

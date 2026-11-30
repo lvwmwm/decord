@@ -1,26 +1,26 @@
 // Module ID: 13204
 // Function ID: 13205
 // Name: AppLauncherOnboardingChatInputButtonAnimation
-// Dependencies: [19, 17, 5044, 21, 5043, 5647, 575, 5253, 5256, 504, 9014, 13009, 1654, 5628, 13205, 13034, 2]
+// Dependencies: [19, 17, 5045, 21, 5044, 5648, 575, 5254, 5257, 504, 9014, 13009, 1655, 5629, 13205, 13034, 2]
 // Exports: AppLauncherOnboardingChatInputButtonAnimation
 
 // Module 13204 (AppLauncherOnboardingChatInputButtonAnimation)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef1654 from "module_1654" /* 1654 */;
-import timing_timing from "timing/timing" /* 5253 */;
-import timingPresets from "timingPresets" /* 5256 */;
-import LottieAnimationViewDefault from "LottieAnimationView" /* 5628 */;
-import ButtonConstants from "ButtonConstants" /* 5647 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import timingPresets from "timingPresets" /* 5257 */;
+import LottieAnimationViewDefault from "LottieAnimationView" /* 5629 */;
+import ButtonConstants from "ButtonConstants" /* 5648 */;
 import ClientThemesOverrides from "ClientThemesOverrides" /* 9014 */;
 import useAppLauncherOnboardingContentDefault from "useAppLauncherOnboardingContent" /* 13009 */;
 import AssetRegistry from "AssetRegistry" /* 13034 */;
 import AssetRegistry2 from "AssetRegistry" /* 13205 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;
@@ -95,7 +95,7 @@ export function AppLauncherOnboardingChatInputButtonAnimation(channelId) {
   const obj4 = { entering: EnteringAnimation, exiting: ExitingAnimation, style: items1, collapsable: false, children: items2 };
   items1 = [absoluteFill.absoluteFill, tmp.glowAnimation];
   const obj3 = { children: items4 };
-  const View = _modDef1654.View;
+  const View = _modDef1655.View;
   const obj5 = { collapsable: false, style: tmp.glowLottie, source: AssetRegistry2, autoPlay: !stateFromStores };
   const tmp5 = LottieAnimationViewDefault;
   items2 = [metroRequire(tmp5, obj5), , ];

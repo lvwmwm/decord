@@ -1,12 +1,12 @@
 // Module ID: 16917
 // Function ID: 16918
 // Name: SettingsAppearanceChannelList
-// Dependencies: [19, 17, 21, 5043, 575, 16918, 16919, 16920, 1654, 1112, 16926, 7482, 16929, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 16918, 16919, 16920, 1655, 1112, 16926, 7483, 16929, 2]
 // Exports: default
 
 // Module 16917 (SettingsAppearanceChannelList)
 import nativeDefault from "native" /* 575 */;
-import _modDef1654 from "module_1654" /* 1654 */;
+import _modDef1655 from "module_1655" /* 1655 */;
 import SettingsAppearanceChannelRowItemDefault from "SettingsAppearanceChannelRowItem" /* 16918 */;
 import SettingsAppearanceMessagesHeaderItemDefault from "SettingsAppearanceMessagesHeaderItem" /* 16919 */;
 import SettingsAppearanceActivityCardsItemDefault from "SettingsAppearanceActivityCardsItem" /* 16920 */;
@@ -15,7 +15,7 @@ import SettingsAppearanceChannelListPreviewNitroUpsellDefault from "SettingsAppe
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let item;
@@ -79,7 +79,7 @@ export default function ChannelListPreview(useGradientBackground) {
   }, items);
   const items1 = [tmp.channelPreviewCardContainer, animatedStyles.borderNormal, ];
   let bgSurfaceHigh = !useGradientBackground;
-  const View = _modDef1654.View;
+  const View = _modDef1655.View;
   const tmp3 = closure_6;
   if (!useGradientBackground) {
     bgSurfaceHigh = animatedStyles.bgSurfaceHigh;
@@ -107,7 +107,7 @@ export default function ChannelListPreview(useGradientBackground) {
     importantForAccessibility: "no-hide-descendants"
   };
   obj5 = { paddingVertical: nativeDefault.space.PX_16 };
-  const FlashList = tmp6(7482).FlashList;
+  const FlashList = tmp6(7483).FlashList;
   items2[1] = closure_5(FlashList, obj4);
   const obj6 = { visible: isNitroLocked, theme: themes[themeIndex] };
   items2[2] = closure_5(SettingsAppearanceChannelListPreviewNitroUpsellDefault, obj6);

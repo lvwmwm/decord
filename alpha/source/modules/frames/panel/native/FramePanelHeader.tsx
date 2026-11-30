@@ -1,13 +1,13 @@
 // Module ID: 19456
 // Function ID: 19457
 // Name: FramePanelHeader
-// Dependencies: [32, 19, 17, 6936, 6937, 21, 7515, 19434, 19436, 19440, 19441, 19457, 504, 19449, 2]
+// Dependencies: [32, 19, 17, 6937, 6938, 21, 7516, 19434, 19436, 19440, 19441, 19457, 504, 19449, 2]
 
 // Module 19456 (FramePanelHeader)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
-import FramesConstants from "FramesConstants" /* 6937 */;
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7515 */;
+import FramesConstants from "FramesConstants" /* 6938 */;
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7516 */;
 import ActivityPanelHeader from "ActivityPanelHeader" /* 19434 */;
 import InviteActivityButtonDefault from "InviteActivityButton" /* 19436 */;
 import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 19440 */;
@@ -16,7 +16,7 @@ import FramePanelStateContextDefault from "FramePanelStateContext" /* 19449 */;
 import panel_LeaveActivityButtonDefault from "panel/LeaveActivityButton" /* 19457 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import FramesStore from "FramesStore" /* 6937 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

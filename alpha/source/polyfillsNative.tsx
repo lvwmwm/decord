@@ -1,11 +1,11 @@
 // Module ID: 15736
 // Function ID: 15737
 // Name: polyfillsNative
-// Dependencies: [3, 15737, 15807, 15825, 15828, 15831, 1267, 1248, 2]
+// Dependencies: [3, 15737, 15807, 15825, 15828, 15831, 1268, 1249, 2]
 
 // Module 15736 (polyfillsNative)
-import _mod1248 from "module_1248" /* 1248 */;
-import Buffer from "Buffer" /* 1267 */;
+import _mod1249 from "module_1249" /* 1249 */;
+import Buffer from "Buffer" /* 1268 */;
 import _mod15831 from "module_15831" /* 15831 */;
 import Logger from "Logger" /* 3 */;
 import module_15737 from "module_15737" /* 15737 */;
@@ -49,6 +49,6 @@ if (tmp7) {
   tmp7 = null != window.TextDecoder;
 }
 if (!tmp7) {
-  const _module6 = _mod1248;
+  const _module6 = _mod1249;
 }
 const result = size.fileFinishedImporting("polyfillsNative.tsx");

@@ -1,7 +1,7 @@
 // Module ID: 17887
 // Function ID: 17888
 // Name: GuildSettingsModalChannels
-// Dependencies: [19, 17, 4892, 4914, 4975, 4985, 1387, 17885, 1071, 21, 5043, 6822, 575, 4917, 5104, 1112, 5050, 1089, 8088, 1186, 17888, 504, 7096, 5659, 6152, 1629, 5641, 7543, 8530, 11270, 7751, 4980, 11555, 17889, 5617, 8112, 17890, 17886, 12324, 16925, 10743, 12128, 6991, 6046, 1501, 38, 5649, 2]
+// Dependencies: [19, 17, 4893, 4915, 4976, 4986, 1388, 17885, 1071, 21, 5044, 6823, 575, 4918, 5105, 1112, 5051, 1089, 8089, 1187, 17888, 504, 7097, 5660, 6153, 1630, 5642, 7544, 8531, 11270, 7752, 4981, 11555, 17889, 5618, 8113, 17890, 17886, 12324, 16925, 10743, 12128, 6992, 6047, 1502, 38, 5650, 2]
 // Exports: default
 
 // Module 17887 (GuildSettingsModalChannels)
@@ -9,20 +9,20 @@ import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import intl5 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import useNavigation from "useNavigation" /* 1501 */;
-import FavoritesUtils from "FavoritesUtils" /* 4917 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4980 */;
-import shared from "shared" /* 5050 */;
-import native2 from "native" /* 5104 */;
-import useFontScale from "useFontScale" /* 5649 */;
-import useChannelName from "useChannelName" /* 5659 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6046 */;
-import Pressables from "Pressables" /* 6152 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6991 */;
-import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7543 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7751 */;
-import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8112 */;
+import native from "native" /* 1187 */;
+import useNavigation from "useNavigation" /* 1502 */;
+import FavoritesUtils from "FavoritesUtils" /* 4918 */;
+import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
+import shared from "shared" /* 5051 */;
+import native2 from "native" /* 5105 */;
+import useFontScale from "useFontScale" /* 5650 */;
+import useChannelName from "useChannelName" /* 5660 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
+import Pressables from "Pressables" /* 6153 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
+import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7544 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7752 */;
+import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8113 */;
 import FavoritesActionCreators from "FavoritesActionCreators" /* 10743 */;
 import ChannelSortingUtils from "ChannelSortingUtils" /* 11555 */;
 import AssetRegistryDefault from "AssetRegistry" /* 12324 */;
@@ -31,16 +31,16 @@ import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalC
 import AssetRegistryDefault3 from "AssetRegistry" /* 17890 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 17885 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
-import TextStyles_mod from "TextStyles" /* 6822 */;
+import createStyles from "createStyles" /* 5044 */;
+import TextStyles_mod from "TextStyles" /* 6823 */;
 import size from "module_2" /* 2 */;
 
 let _require, currentUser, dependencyMap, navigation;
@@ -82,9 +82,9 @@ function ChannelItem(isFavoritesGuild) {
   ({ sortingEnabled, onPress: importAll, sortHandlers } = isFavoritesGuild);
   let tmp = channel;
   ({ style, actionIconStyle } = isFavoritesGuild);
-  let obj = channel(5043);
+  let obj = channel(5044);
   const legacyClassComponentStyles = obj.useLegacyClassComponentStyles(closure_18);
-  let obj2 = channel(5050);
+  let obj2 = channel(5051);
   const theme = obj2.useThemeContext().theme;
   const items = [PermissionStore];
   const items1 = [channel, isFavoritesGuild];
@@ -104,11 +104,11 @@ function ChannelItem(isFavoritesGuild) {
     }
     return tmp;
   }, items1);
-  const tmpResult = tmp(7096);
+  const tmpResult = tmp(7097);
   const channelIcon = tmpResult.getChannelIcon(channel);
-  const tmpResult5 = tmp(7096);
+  const tmpResult5 = tmp(7097);
   const channelIconComponent = tmpResult5.getChannelIconComponent(channel);
-  const tmpResult6 = tmp(5050);
+  const tmpResult6 = tmp(5051);
   const isThemeDarkResult = tmpResult6.isThemeDark(theme);
   const hex2rgb = tmp(1089).hex2rgb;
   tmp(1089);
@@ -132,18 +132,18 @@ function ChannelItem(isFavoritesGuild) {
     }
   }
   obj6 = { style: obj5, children: closure_16(FormRow, obj9) };
-  FormRow = tmp(8088).FormRow;
+  FormRow = tmp(8089).FormRow;
   if (null != channelIconComponent) {
     const obj7 = { style: channelIconStyle, size: "sm" };
     tmp7Result = tmp7(channelIconComponent, obj7);
   } else {
-    const obj8 = { size: tmp(1186).Icon.Sizes.SMALL_20, source: channelIcon, style: channelIconStyle };
-    const Icon = tmp(8088).FormRow.Icon;
+    const obj8 = { size: tmp(1187).Icon.Sizes.SMALL_20, source: channelIcon, style: channelIconStyle };
+    const Icon = tmp(8089).FormRow.Icon;
     tmp7Result = tmp7(Icon, obj8);
   }
   obj9 = { leading: tmp7Result, style: legacyClassComponentStyles.formRowStyle, label: tmpResult8.computeChannelName(channel, UserStore, RelationshipStore), onPress: fn, trailing: tmp7Result2, numberOfLines: num3 };
   fn = undefined;
-  tmpResult8 = tmp(5659);
+  tmpResult8 = tmp(5660);
   if (!sortingEnabled) {
     fn = () => importAll(channel.id);
   }
@@ -152,7 +152,7 @@ function ChannelItem(isFavoritesGuild) {
     tmp7Result2 = null;
     if (sortingEnabled) {
       const obj10 = { source: tmp13(17888), style: actionIconStyle };
-      const Icon2 = tmp(8088).FormRow.Icon;
+      const Icon2 = tmp(8089).FormRow.Icon;
       tmp7Result2 = tmp7(Icon2, obj10);
     }
   }
@@ -170,9 +170,9 @@ function CreateButton(guild) {
   guild = guild.guild;
   let bottom;
   const tmp = guild;
-  let obj = guild(5043);
+  let obj = guild(5044);
   const legacyClassComponentStyles = obj.useLegacyClassComponentStyles(closure_18);
-  bottom = bottom(1629)().bottom;
+  bottom = bottom(1630)().bottom;
   let items = [bottom];
   const memo = react.useMemo(() => ({ bottom: 16 + bottom }), items);
   let tmp5 = null;
@@ -215,7 +215,7 @@ function CreateButton(guild) {
         },
       icon: closure_16(tmp(11270).PlusSmallIcon, { color: "white" })
     };
-    Button = tmp(5641).Button;
+    Button = tmp(5642).Button;
     intl = tmp(1112).intl;
     tmp5 = closure_16(closure_5, obj2);
   }
@@ -300,7 +300,7 @@ class Category extends PureComponent {
     const obj4 = { title: category.name, numberOfLines: 1, textStyle: tmp.categoryText, viewStyle: items1, icon: tmp3Result };
     items1 = [tmp.categoryView, ];
     let sortingCategoryView = null;
-    const FormTitle = tmp5(8088).FormTitle;
+    const FormTitle = tmp5(8089).FormTitle;
     tmp13 = hasOwnProperty;
     if (sortingEnabled) {
       sortingCategoryView = tmp.sortingCategoryView;
@@ -318,7 +318,7 @@ class Category extends PureComponent {
       tmp3Result = null;
       if (null != sortHandlers) {
         const obj6 = { source: tmp11(17888), style: actionIconStyle };
-        const Icon = tmp5(1186).Icon;
+        const Icon = tmp5(1187).Icon;
         tmp3Result = tmp3(Icon, obj6);
       }
     }
@@ -378,7 +378,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
             let tmp12 = null != dropData;
             const tmp4 = require;
             if (tmp12) {
-              const tmp4Result = tmp4(4917);
+              const tmp4Result = tmp4(4918);
               let isFavoritesGuildIdResult = tmp4Result.isFavoritesGuildId(guild.id);
               if (!isFavoritesGuildIdResult) {
                 let canResult;
@@ -846,7 +846,7 @@ export default function GuildSettingsModalChannelsConnected(onDone) {
   const items5 = [GuildSettingsModalChannelsStore];
   const obj7 = get_initialized;
   const stateFromStores5 = obj7.useStateFromStores(items5, () => GuildSettingsModalChannelsStore.sortingType);
-  const tmp8 = contentContainerStyle(1629)();
+  const tmp8 = contentContainerStyle(1630)();
   dependencyMap = tmp8;
   const items6 = [contentContainerStyle, tmp8.bottom, stateFromStores5];
   const memo = react.useMemo(() => {

@@ -1,12 +1,12 @@
 // Module ID: 20146
 // Function ID: 20147
 // Name: GuildConfigGates
-// Dependencies: [5, 20147, 1071, 504, 1285, 572, 2]
+// Dependencies: [5, 20147, 1071, 504, 1286, 572, 2]
 // Exports: useApplicationIdentityLinkedRolesEnabled, useGuildVerificationRoleEnabled
 
 // Module 20146 (GuildConfigGates)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1285 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildConfigGatesStore from "GuildConfigGatesStore" /* 20147 */;
 import get_initialized from "get initialized" /* 504 */;

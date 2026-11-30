@@ -1,14 +1,14 @@
 // Module ID: 17616
 // Function ID: 17617
 // Name: ParentalControlsExplicitMediaFiltersFriendsDMsSetting
-// Dependencies: [8213, 9556, 16331, 8938, 16335, 1112, 16341, 1195, 11972, 2]
+// Dependencies: [8214, 9556, 16331, 8938, 16335, 1112, 16341, 1196, 11972, 2]
 
 // Module 17616 (ParentalControlsExplicitMediaFiltersFriendsDMsSetting)
 import intl3 from "intl" /* 1112 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16331 */;
 import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16335 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
@@ -58,7 +58,7 @@ let obj = {
       const handleSensitiveMediaFilterPress = selectedTeenId(16341).handleSensitiveMediaFilterPress;
       selectedTeenId(16341);
       intl2 = selectedTeenId(1112).intl;
-      items = [selectedTeenId(1195).ExplicitContentRedaction.SHOW];
+      items = [selectedTeenId(1196).ExplicitContentRedaction.SHOW];
       const result = handleSensitiveMediaFilterPress(obj2);
     }
   },

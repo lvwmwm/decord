@@ -1,11 +1,11 @@
 // Module ID: 17047
 // Function ID: 17048
 // Name: AutoplayGifSetting
-// Dependencies: [9556, 11972, 1112, 4868, 2]
+// Dependencies: [9556, 11972, 1112, 4869, 2]
 
 // Module 17047 (AutoplayGifSetting)
 import intl2 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;

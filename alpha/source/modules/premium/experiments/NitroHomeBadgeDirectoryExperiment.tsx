@@ -1,11 +1,11 @@
 // Module ID: 13881
 // Function ID: 13882
 // Name: NitroHomeBadgeDirectoryExperiment
-// Dependencies: [1451, 2]
+// Dependencies: [1452, 2]
 // Exports: useIsNitroHomeBadgeDirectoryEnabled
 
 // Module 13881 (NitroHomeBadgeDirectoryExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-10-nitro-home-badge-directory", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

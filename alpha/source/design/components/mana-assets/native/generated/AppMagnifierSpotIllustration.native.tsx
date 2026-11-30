@@ -1,12 +1,12 @@
 // Module ID: 20010
 // Function ID: 20011
 // Name: AppMagnifierSpotIllustration
-// Dependencies: [19, 21, 20011, 20012, 20013, 7261, 5730, 2]
+// Dependencies: [19, 21, 20011, 20012, 20013, 7262, 5731, 2]
 // Exports: AppMagnifierSpotIllustration
 
 // Module 20010 (AppMagnifierSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef20011 from "module_20011" /* 20011 */;
 import _modDef20012 from "module_20012" /* 20012 */;
 import _modDef20013 from "module_20013" /* 20013 */;

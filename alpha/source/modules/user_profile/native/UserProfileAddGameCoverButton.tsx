@@ -1,7 +1,7 @@
 // Module ID: 14607
 // Function ID: 14608
 // Name: UserProfileAddGameCoverButton
-// Dependencies: [19, 21, 5043, 14566, 575, 6152, 14571, 1112, 9632, 2]
+// Dependencies: [19, 21, 5044, 14566, 575, 6153, 14571, 1112, 9632, 2]
 // Exports: default
 
 // Module 14607 (UserProfileAddGameCoverButton)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14566 */;
 import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 14571 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -25,7 +25,7 @@ export default function UserProfileAddGameCoverButton(ref) {
   const widgetType = ref.widgetType;
   const coverWidth = ref.coverWidth;
   const tmp = closure_4();
-  const PressableOpacity = ref(6152).PressableOpacity;
+  const PressableOpacity = ref(6153).PressableOpacity;
   const intl = ref(1112).intl;
   const items = [tmp.button, { width: coverWidth }];
   ({ size: "md", color: widgetType(575).colors.ICON_MUTED });

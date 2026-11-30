@@ -1,10 +1,10 @@
 // Module ID: 13485
 // Function ID: 13486
 // Name: GuildPowerupMocks
-// Dependencies: [8298, 2]
+// Dependencies: [8299, 2]
 
 // Module 13485 (GuildPowerupMocks)
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8298 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8299 */;
 import size from "module_2" /* 2 */;
 
 const GuildPowerupType = GuildPowerupsConstants.GuildPowerupType;

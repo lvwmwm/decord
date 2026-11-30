@@ -1,17 +1,17 @@
 // Module ID: 17683
 // Function ID: 17684
 // Name: register
-// Dependencies: [5, 17684, 502, 1071, 1096, 2169, 1256, 6135, 1264, 5793, 5809, 572, 17685, 17686, 17687, 2]
+// Dependencies: [5, 17684, 502, 1071, 1096, 2170, 1257, 6136, 1265, 5794, 5810, 572, 17685, 17686, 17687, 2]
 // Exports: default, registerPhone, scorePassword
 
 // Module 17683 (register)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1264 */;
-import _modDef2169 from "module_2169" /* 2169 */;
-import APIErrorDefault from "APIError" /* 5793 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5809 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6135 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import APIErrorDefault from "APIError" /* 5794 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5810 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6136 */;
 import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 17685 */;
 import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 17687 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -245,7 +245,7 @@ function registerFull(giftCodeSKUId) {
     let obj2 = { source: constants5.REGISTER, action: constants4.AGE_GATE_SUBMITTED };
     const tmp4Result = AnalyticsUtilsDefault;
     tmp4Result.track(metroRequire.AGE_GATE_ACTION, obj2);
-    const obj10 = _modDef2169();
+    const obj10 = _modDef2170();
     const diffResult = obj10.diff(birthday, "years");
     const tmp15 = metroRequire;
     if (diffResult >= 13) {

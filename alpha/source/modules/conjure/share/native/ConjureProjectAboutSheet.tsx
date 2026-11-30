@@ -1,15 +1,15 @@
 // Module ID: 12383
 // Function ID: 12384
 // Name: ConjureProjectAboutSheet
-// Dependencies: [5, 19, 17, 21, 5043, 575, 12384, 8487, 11465, 12385, 5257, 12382, 1112, 4245, 7546, 7507, 7480, 12388, 5634, 11566, 12006, 6115, 12389, 11572, 12391, 5641, 2]
+// Dependencies: [5, 19, 17, 21, 5044, 575, 12384, 8488, 11465, 12385, 5258, 12382, 1112, 4246, 7547, 7508, 7481, 12388, 5635, 11566, 12006, 6116, 12389, 11572, 12391, 5642, 2]
 // Exports: default
 
 // Module 12383 (ConjureProjectAboutSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8487 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8488 */;
 import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 11566 */;
 import ConjureCreatorBylineDefault from "ConjureCreatorByline" /* 11572 */;
 import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12006 */;
@@ -21,7 +21,7 @@ import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectR
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -43,13 +43,13 @@ function Surfaces(project) {
   let tmp4 = null;
   if (0 !== result.length) {
     const obj = { spacing: nativeDefault.space.PX_4, children: items };
-    const Stack = tmp(6115).Stack;
-    const obj2 = { variant: "body-xs/semibold", color: "text-muted", children: intl.string(_modDef4245["cF++B3"]) };
-    const Text = tmp(5634).Text;
+    const Stack = tmp(6116).Stack;
+    const obj2 = { variant: "body-xs/semibold", color: "text-muted", children: intl.string(_modDef4246["cF++B3"]) };
+    const Text = tmp(5635).Text;
     intl = tmp(1112).intl;
     items = [metroRequire(Text, obj2), ];
     const obj3 = { variant: "body-sm/normal", color: "text-default", children: result.join(" \u00B7 ") };
-    const Text2 = tmp(5634).Text;
+    const Text2 = tmp(5635).Text;
     items[1] = metroRequire(Text2, obj3);
     tmp4 = metroImportDefault(Stack, obj);
   }
@@ -223,20 +223,20 @@ export default function ConjureProjectAboutSheet(arg0) {
     const intl = tmp8(1112).intl;
     const string = intl.string;
     if ("expired" === tmp3.type) {
-      mQma36 = tmp(4245).wahvH2;
+      mQma36 = tmp(4246).wahvH2;
     } else {
-      mQma36 = tmp(4245).mQma36;
+      mQma36 = tmp(4246).mQma36;
     }
     name = string(mQma36);
   }
-  let obj2 = { header: closure_6(run(7507).BottomSheetTitleHeader, { title: name }), footer: tmp14Result, children: closure_7(View, obj6) };
-  const ActionSheet = tmp8(7546).ActionSheet;
+  let obj2 = { header: closure_6(run(7508).BottomSheetTitleHeader, { title: name }), footer: tmp14Result, children: closure_7(View, obj6) };
+  const ActionSheet = tmp8(7547).ActionSheet;
   tmp14Result = undefined;
   if (null != tmp9) {
     let obj3 = { style: tmp5Result.footer, ref, onLayout, children: closure_6(SafeAreaPaddingView, obj4) };
     obj4 = { bottom: true, children: closure_6(RemixActions, obj5) };
     obj5 = { project: tmp9, guildId: source.guildId, ticket };
-    SafeAreaPaddingView = tmp8(7480).SafeAreaPaddingView;
+    SafeAreaPaddingView = tmp8(7481).SafeAreaPaddingView;
     tmp14Result = tmp14(View, obj3);
   }
   let tmp18Result = null;
@@ -247,8 +247,8 @@ export default function ConjureProjectAboutSheet(arg0) {
     let tmp14Result4 = null;
     const tmp21 = closure_8;
     if (launchFailed) {
-      const obj8 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl3.string(_modDef4245.hh2nuX) };
-      const Text = tmp8(5634).Text;
+      const obj8 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl3.string(_modDef4246.hh2nuX) };
+      const Text = tmp8(5635).Text;
       intl3 = tmp8(1112).intl;
       tmp14Result4 = tmp14(Text, obj8);
     }
@@ -259,7 +259,7 @@ export default function ConjureProjectAboutSheet(arg0) {
     items2 = [closure_6(tmpResult, obj10), ];
     const obj11 = { style: tmp5Result.details, children: items3 };
     const obj12 = { variant: "body-md/semibold", color: "text-strong", lineClamp: 1, children: application.name };
-    items3 = [closure_6(run(5634).Text, obj12), ];
+    items3 = [closure_6(run(5635).Text, obj12), ];
     let tmp14Result5 = null;
     if (null != application.description) {
       tmp14Result5 = null;
@@ -267,7 +267,7 @@ export default function ConjureProjectAboutSheet(arg0) {
       if ("" !== str3.trim()) {
         const obj13 = { variant: "body-sm/normal", color: "text-default", children: str5.trim() };
         str5 = application.description;
-        const Text2 = tmp8(5634).Text;
+        const Text2 = tmp8(5635).Text;
         tmp14Result5 = tmp14(Text2, obj13);
       }
     }
@@ -290,8 +290,8 @@ export default function ConjureProjectAboutSheet(arg0) {
   items4[1] = tmp18Result2;
   let tmp14Result6 = null;
   if ("info_only" === tmp3.type) {
-    const obj18 = { variant: "body-sm/normal", color: "text-muted", children: intl4.string(_modDef4245["2DSRxV"]) };
-    const Text3 = tmp8(5634).Text;
+    const obj18 = { variant: "body-sm/normal", color: "text-muted", children: intl4.string(_modDef4246["2DSRxV"]) };
+    const Text3 = tmp8(5635).Text;
     intl4 = tmp8(1112).intl;
     tmp14Result6 = tmp14(Text3, obj18);
   }

@@ -1,12 +1,12 @@
-// Module ID: 8264
-// Function ID: 8265
+// Module ID: 8265
+// Function ID: 8266
 // Name: UserSettingsProto
-// Dependencies: [5, 1231, 502, 3, 4921, 4938, 12, 2]
+// Dependencies: [5, 1232, 502, 3, 4922, 4939, 12, 2]
 
-// Module 8264 (UserSettingsProto)
+// Module 8265 (UserSettingsProto)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;

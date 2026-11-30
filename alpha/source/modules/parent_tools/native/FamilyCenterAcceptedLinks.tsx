@@ -1,25 +1,25 @@
 // Module ID: 16434
 // Function ID: 16435
 // Name: FamilyCenterAcceptedLinks
-// Dependencies: [19, 17, 8214, 21, 5043, 575, 8217, 8212, 12603, 1112, 2847, 5634, 16435, 16436, 6152, 6130, 16439, 2120, 1186, 16441, 2]
+// Dependencies: [19, 17, 8215, 21, 5044, 575, 8218, 8213, 12603, 1112, 2848, 5635, 16435, 16436, 6153, 6131, 16439, 2121, 1187, 16441, 2]
 // Exports: default
 
 // Module 16434 (FamilyCenterAcceptedLinks)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import _modDef2847 from "module_2847" /* 2847 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import useUserLinks from "useUserLinks" /* 8212 */;
-import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8217 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import _modDef2848 from "module_2848" /* 2848 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import useUserLinks from "useUserLinks" /* 8213 */;
+import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8218 */;
 import useAgeSpecificText2 from "useAgeSpecificText" /* 12603 */;
 import FamilyCenterEmptyDefault from "FamilyCenterEmpty" /* 16435 */;
 import FamilyCenterLinkRowDefault from "FamilyCenterLinkRow" /* 16436 */;
 import react from "react" /* 19 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8214 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8215 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -40,11 +40,11 @@ function FamilyCenterAcceptedLinkRow(otherUser) {
   if (undefined !== str) {
     let obj2 = { otherUser: str, status: constants.ACTIVE, actions: closure_7(PressableOpacity, obj) };
     const tmp7 = FamilyCenterLinkRowDefault;
-    PressableOpacity = str(6152).PressableOpacity;
+    PressableOpacity = str(6153).PressableOpacity;
     const intl = str(1112).intl;
     const formatToPlainString = intl.formatToPlainString;
     let str1;
-    const T7DUoU = _modDef2847.T7DUoU;
+    const T7DUoU = _modDef2848.T7DUoU;
     const tmp5 = importDefault;
     if (str != null) {
       str1 = str.toString();
@@ -61,8 +61,8 @@ function FamilyCenterAcceptedLinkRow(otherUser) {
       children: closure_7(Icon, obj4)
     };
     obj3 = { name: str1 };
-    obj4 = { size: str(1186).Icon.Sizes.SMALL, disableColor: true, source: tmp5(16441) };
-    Icon = tmp9(1186).Icon;
+    obj4 = { size: str(1187).Icon.Sizes.SMALL, disableColor: true, source: tmp5(16441) };
+    Icon = tmp9(1187).Icon;
     tmp4Result = tmp4(tmp7, obj2);
   }
   return tmp4Result;
@@ -95,10 +95,10 @@ export default function FamilyCenterAcceptedLinks() {
   const useAgeSpecificText = useAgeSpecificText2.useAgeSpecificText;
   useAgeSpecificText2;
   const intl = tmp5(1112).intl;
-  const formatToPlainStringResult = intl.formatToPlainString(_modDef2847["+tnO34"], obj2);
+  const formatToPlainStringResult = intl.formatToPlainString(_modDef2848["+tnO34"], obj2);
   const intl2 = tmp5(1112).intl;
   const obj3 = { style: tmp.container, children: items };
-  const ageSpecificText = useAgeSpecificText(formatToPlainStringResult, intl2.formatToPlainString(tmp2(2847)["pu6/U0"], obj2));
+  const ageSpecificText = useAgeSpecificText(formatToPlainStringResult, intl2.formatToPlainString(tmp2(2848)["pu6/U0"], obj2));
   items = [, ];
   const obj4 = { style: tmp.header, variant: "body-sm/medium", color: "text-default", children: ageSpecificText };
   items[0] = metroImportDefault(Text_Text.Text, obj4);
@@ -106,7 +106,7 @@ export default function FamilyCenterAcceptedLinks() {
   const tmp9 = metroImportAll;
   if (0 === activeLinkUsers.length) {
     const obj6 = { style: tmp.empty, children: metroImportDefault(tmp2Result, obj7) };
-    obj7 = { text: intl3.string(_modDef2847.C4ScLD) };
+    obj7 = { text: intl3.string(_modDef2848.C4ScLD) };
     tmp2Result = FamilyCenterEmptyDefault;
     intl3 = tmp5(1112).intl;
     mapped = tmp11(tmp10, obj6);

@@ -1,7 +1,7 @@
 // Module ID: 10191
 // Function ID: 10192
 // Name: AnimatedEffectEmoji
-// Dependencies: [19, 17, 5044, 21, 1088, 5043, 575, 5730, 1186, 504, 1654, 5253, 10161, 2]
+// Dependencies: [19, 17, 5045, 21, 1088, 5044, 575, 5731, 1187, 504, 1655, 5254, 10161, 2]
 // Exports: default
 
 // Module 10191 (AnimatedEffectEmoji)
@@ -9,11 +9,11 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import native from "native" /* 1186 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import native from "native" /* 1187 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import createStyles from "createStyles" /* 5043 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let rect;
@@ -92,8 +92,8 @@ export default function AnimatedEffectEmoji(userId) {
       }
     };
   }, items1);
-  const tmp6 = onComplete(1654);
-  const items2 = [closure_11, onComplete(1654).withSequence, onComplete(5253).withTiming, -120, onComplete(1654).withDelay, stateFromStores, onComplete(1186).STANDARD_EASING];
+  const tmp6 = onComplete(1655);
+  const items2 = [closure_11, onComplete(1655).withSequence, onComplete(5254).withTiming, -120, onComplete(1655).withDelay, stateFromStores, onComplete(1187).STANDARD_EASING];
   let c0;
   let c1;
   let c2;
@@ -129,9 +129,9 @@ export default function AnimatedEffectEmoji(userId) {
   let tmp16Result = null;
   if (null != emoji) {
     const items4 = [tmp.voiceChannelEffectEmojiContainer, , , ];
-    View = sentAt(1654).View;
-    let tmp2Result = tmp2(1186);
-    items4[1] = tmp2Result.generateBoxShadowStyle(tmp2(1186).EIGHT_DP_ELEVATION_SHADOW_PARAMS);
+    View = sentAt(1655).View;
+    let tmp2Result = tmp2(1187);
+    items4[1] = tmp2Result.generateBoxShadowStyle(tmp2(1187).EIGHT_DP_ELEVATION_SHADOW_PARAMS);
     items4[2] = tmp14;
     if (hasNotch) {
       hasNotch = tmp.voiceChannelEffectEmojiContainerTileNotch;

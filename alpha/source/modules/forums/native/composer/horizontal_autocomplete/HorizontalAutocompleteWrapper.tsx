@@ -1,7 +1,7 @@
 // Module ID: 10869
 // Function ID: 10870
 // Name: HorizontalAutocompleteWrapper
-// Dependencies: [19, 1071, 21, 10870, 11073, 11076, 1654, 5253, 7482, 2]
+// Dependencies: [19, 1071, 21, 10870, 11073, 11076, 1655, 5254, 7483, 2]
 // Exports: default
 
 // Module 10869 (HorizontalAutocompleteWrapper)

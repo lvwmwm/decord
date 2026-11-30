@@ -1,11 +1,11 @@
 // Module ID: 19389
 // Function ID: 19390
 // Name: useLaunchPadState
-// Dependencies: [19, 11968, 19363, 1654, 13005, 11818, 11796, 1707, 2]
+// Dependencies: [19, 11968, 19363, 1655, 13005, 11818, 11796, 1708, 2]
 // Exports: default
 
 // Module 19389 (useLaunchPadState)
-import _mod1707 from "module_1707" /* 1707 */;
+import _mod1708 from "module_1708" /* 1708 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11796 */;
 import useSafeAreaInsetsSharedValue from "useSafeAreaInsetsSharedValue" /* 11818 */;
 import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 13005 */;
@@ -102,7 +102,7 @@ export default function useLaunchPadState() {
       items4[4] = useSafeAreaInsetsSharedValue.getSafeAreaInsetsWorklet;
       items4[5] = hasOwnProperty;
       items4[6] = updateSharedValueIfChangedDefault;
-      items4[7] = _mod1707.scheduleOnRN;
+      items4[7] = _mod1708.scheduleOnRN;
       items4[8] = LaunchPadPullTabCache.persistLaunchPadPullTabPosition;
       let c2;
       let c3;

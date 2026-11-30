@@ -1,7 +1,7 @@
 // Module ID: 18595
 // Function ID: 18596
 // Name: conjureHistoryRestore
-// Dependencies: [5, 18596, 18592, 1112, 4245, 2]
+// Dependencies: [5, 18596, 18592, 1112, 4246, 2]
 // Exports: rewindDataAfterVersionRestore
 
 // Module 18595 (conjureHistoryRestore)

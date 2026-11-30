@@ -1,41 +1,13 @@
 // Module ID: 5534
 // Function ID: 5535
-// Dependencies: [5516, 19, 5535]
-// Exports: useLayoutState
+// Dependencies: [5532]
+// Exports: getInvertedTransformStyle
 
 // Module 5534
-import react2 from "react" /* 5535 */;
-import _slicedToArray from "_slicedToArray" /* 5516 */;
-import react from "react" /* 19 */;
+import PlatformConfig2 from "PlatformConfig" /* 5532 */;
 
-let c3;
-let closure_4;
-({ useState: c3, useCallback: closure_4 } = react);
 
-export function useLayoutState(arg0) {
-  let closure_0;
-  let first;
-  [first, closure_0] = _false(arg0);
-  let obj = react2;
-  const recyclerViewContext = obj.useRecyclerViewContext();
-  const items = [first, ];
-  const items1 = [recyclerViewContext];
-  items[1] = React3((arg0, arg1) => {
-    closure_0 = arg0;
-    const tmp = closure_0((arg0) => {
-      let tmpResult = closure_0;
-      if (typeof closure_0 === "function") {
-        tmpResult = tmp(arg0);
-      }
-      return tmpResult;
-    });
-    const tmp2 = arg1;
-    if (!tmp2) {
-      const obj = recyclerViewContext;
-      if (recyclerViewContext != null) {
-        obj.layout();
-      }
-    }
-  }, items1);
-  return items;
+export function getInvertedTransformStyle(horizontal) {
+  const PlatformConfig = PlatformConfig2.PlatformConfig;
+  return horizontal ? PlatformConfig.invertedTransformStyleHorizontal : PlatformConfig.invertedTransformStyle;
 }

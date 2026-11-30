@@ -1,12 +1,12 @@
-// Module ID: 6316
-// Function ID: 6317
+// Module ID: 6317
+// Function ID: 6318
 // Name: AvatarDecorationRecord
-// Dependencies: [2112, 2113, 2]
+// Dependencies: [2113, 2114, 2]
 // Exports: isAvatarDecorationRecord
 
-// Module 6316 (AvatarDecorationRecord)
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2112 */;
+// Module 6317 (AvatarDecorationRecord)
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2113 */;
 import size from "module_2" /* 2 */;
 
 class AvatarDecorationRecord extends BaseCollectiblesItemRecord {

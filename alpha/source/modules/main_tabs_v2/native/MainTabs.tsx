@@ -1,13 +1,13 @@
 // Module ID: 17735
 // Function ID: 17736
 // Name: MainTabs
-// Dependencies: [19, 17, 21, 5043, 575, 5215, 9016, 17736, 5607, 5104, 10593, 17737, 19093, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 5216, 9016, 17736, 5608, 5105, 10593, 17737, 19093, 2]
 
 // Module 17735 (MainTabs)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5104 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5215 */;
-import useToken from "useToken" /* 5607 */;
+import native from "native" /* 5105 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5216 */;
+import useToken from "useToken" /* 5608 */;
 import useActiveTheme from "useActiveTheme" /* 9016 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10593 */;
 import useAppFrameDefault from "useAppFrame" /* 17736 */;
@@ -15,7 +15,7 @@ import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 17737 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3;

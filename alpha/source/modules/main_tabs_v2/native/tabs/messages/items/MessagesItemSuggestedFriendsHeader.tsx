@@ -1,17 +1,17 @@
 // Module ID: 17841
 // Function ID: 17842
 // Name: MessagesItemSuggestedFriendsHeader
-// Dependencies: [19, 17, 21, 5634, 575, 5043, 1654, 8620, 10593, 1112, 2]
+// Dependencies: [19, 17, 21, 5635, 575, 5044, 1655, 8621, 10593, 1112, 2]
 
 // Module 17841 (MessagesItemSuggestedFriendsHeader)
 import nativeDefault from "native" /* 575 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8620 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8621 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
@@ -56,7 +56,7 @@ const memoResult = react.memo(function MessagesItemSuggestedFriendsHeader(sticky
   let c0;
   let c1;
   [tmp4, tmp5, tmp6] = items;
-  const obj = _mod1654;
+  const obj = _mod1655;
   class MessagesItemSuggestedFriendsHeaderTsx1 {
     constructor() {
       tmp2 = null != closure_0;

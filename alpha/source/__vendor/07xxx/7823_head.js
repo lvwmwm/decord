@@ -1,16 +1,10 @@
 // Module ID: 7823
 // Function ID: 7824
 // Name: head
-// Dependencies: []
+// Dependencies: [7824]
 
 // Module 7823 (head)
+import head from "head" /* 7824 */;
 
-export default function head(arg0) {
-  let first;
-  if (arg0) {
-    if (arg0.length) {
-      first = arg0[0];
-    }
-  }
-  return first;
-};
+
+export default head;

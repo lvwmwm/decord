@@ -1,20 +1,20 @@
 // Module ID: 13347
 // Function ID: 13348
 // Name: useEventsButtonProps
-// Dependencies: [19, 6932, 6167, 6168, 504, 8464, 7125, 7031, 8474, 5257, 13348, 2120, 1112, 13352, 2]
+// Dependencies: [19, 6933, 6168, 6169, 504, 8465, 7126, 7032, 8475, 5258, 13348, 2121, 1112, 13352, 2]
 // Exports: default
 
 // Module 13347 (useEventsButtonProps)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import ReadStateConstants from "ReadStateConstants" /* 6168 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 7031 */;
-import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 7125 */;
-import useGuildScheduledEventsDefault from "useGuildScheduledEvents" /* 8464 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 8474 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ReadStateConstants from "ReadStateConstants" /* 6169 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 7032 */;
+import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 7126 */;
+import useGuildScheduledEventsDefault from "useGuildScheduledEvents" /* 8465 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 8475 */;
 import react from "react" /* 19 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

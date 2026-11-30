@@ -1,27 +1,27 @@
 // Module ID: 17262
 // Function ID: 17263
 // Name: IntlTestingSettingsPage
-// Dependencies: [32, 5, 19, 17, 2190, 2189, 21, 5043, 575, 7251, 1112, 6018, 7253, 504, 2169, 6140, 6144, 1151, 6115, 5634, 17263, 17295, 2]
+// Dependencies: [32, 5, 19, 17, 2191, 2190, 21, 5044, 575, 7252, 1112, 6019, 7254, 504, 2170, 6141, 6145, 1152, 6116, 5635, 17263, 17295, 2]
 // Exports: default
 
 // Module 17262 (IntlTestingSettingsPage)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1112 */;
-import _mod1151 from "module_1151" /* 1151 */;
-import _modDef2169 from "module_2169" /* 2169 */;
-import IntlLoaderStore from "IntlLoaderStore" /* 2190 */;
-import TableRowGroup2 from "TableRowGroup" /* 6140 */;
-import TableRow6 from "TableRow" /* 6144 */;
+import _mod1152 from "module_1152" /* 1152 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import IntlLoaderStore from "IntlLoaderStore" /* 2191 */;
+import TableRowGroup2 from "TableRowGroup" /* 6141 */;
+import TableRow6 from "TableRow" /* 6145 */;
 import _modDef17263 from "module_17263" /* 17263 */;
 import _modDef17295 from "module_17295" /* 17295 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -115,16 +115,16 @@ function LocaleInfo() {
     ({ locale: arr[0], systemLocale: arr[1] } = LocaleStore);
     return items;
   });
-  [tmp5, require] = react.useState(_modDef2169.locale);
+  [tmp5, require] = react.useState(_modDef2170.locale);
   const items1 = [first];
-  _slicedToArray(react.useState(_modDef2169.locale), 2);
+  _slicedToArray(react.useState(_modDef2170.locale), 2);
   const effect = react.useEffect(() => {
     const timerId = setTimeout(() => {
-      const obj = _modDef2169;
+      const obj = _modDef2170;
       closure_1_0(obj.locale());
     }, 0);
   }, items1);
-  const obj2 = _modDef2169;
+  const obj2 = _modDef2170;
   const _abbr = obj2.localeData()._abbr;
   const TableRowGroup = TableRowGroup2.TableRowGroup;
   const obj3 = { label: "Active System", trailing: closure_10(TableRow6.TableRow.TrailingText, { text: "@discord/intl" }) };
@@ -178,7 +178,7 @@ export default function IntlTestingSettingsPage() {
   const syncExternalStore = react.useSyncExternalStore(require("intl").intl.onLocaleChange, () => closure_0(dependencyMap[10]).intl.currentLocale);
   _require = _slicedToArray(react.useState({}), 2)[1];
   const effect = react.useEffect(() => {
-    const obj = _mod1151;
+    const obj = _mod1152;
     const result = obj.waitForAllDefaultIntlMessagesLoaded();
     result.then(() => {
       closure_1_0({});

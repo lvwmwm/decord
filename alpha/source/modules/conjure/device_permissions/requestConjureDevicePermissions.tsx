@@ -1,16 +1,16 @@
 // Module ID: 11474
 // Function ID: 11475
 // Name: requestConjureDevicePermissions
-// Dependencies: [5, 2165, 6936, 11475, 6937, 1088, 11476, 5827, 11477, 572, 2]
+// Dependencies: [5, 2166, 6937, 11475, 6938, 1088, 11476, 5828, 11477, 572, 2]
 // Exports: default, getConjureDevicePermissionStatus
 
 // Module 11474 (requestConjureDevicePermissions)
 import DurationsDefault from "Durations" /* 1088 */;
-import FramesConstants from "FramesConstants" /* 6937 */;
+import FramesConstants from "FramesConstants" /* 6938 */;
 import conjureDevicePermissions from "conjureDevicePermissions" /* 11476 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import FramesStore from "FramesStore" /* 6937 */;
 import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 11475 */;
 import size from "module_2" /* 2 */;
 

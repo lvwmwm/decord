@@ -1,17 +1,17 @@
 // Module ID: 17447
 // Function ID: 17448
 // Name: UserSettingsDesignSystemContextMenu
-// Dependencies: [19, 17, 21, 13820, 7449, 9626, 12059, 5753, 17448, 17449, 12054, 5043, 575, 12, 9068, 5641, 6145, 5634, 2]
+// Dependencies: [19, 17, 21, 13820, 7450, 9626, 12059, 5754, 17448, 17449, 12054, 5044, 575, 12, 9068, 5642, 6146, 5635, 2]
 // Exports: default
 
 // Module 17447 (UserSettingsDesignSystemContextMenu)
 import _mod12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import AssetRegistryDefault from "AssetRegistry" /* 5753 */;
-import Card_Card from "Card/Card" /* 6145 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 7449 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import AssetRegistryDefault from "AssetRegistry" /* 5754 */;
+import Card_Card from "Card/Card" /* 6146 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 7450 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 9626 */;
 import AssetRegistryDefault4 from "AssetRegistry" /* 12054 */;
 import AssetRegistryDefault5 from "AssetRegistry" /* 12059 */;
@@ -21,7 +21,7 @@ import AssetRegistryDefault8 from "AssetRegistry" /* 17449 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

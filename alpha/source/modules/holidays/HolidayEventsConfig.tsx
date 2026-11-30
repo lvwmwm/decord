@@ -1,11 +1,11 @@
 // Module ID: 19768
 // Function ID: 19769
 // Name: HolidayEventsConfig
-// Dependencies: [10302, 19769, 1112, 4876, 2]
+// Dependencies: [10302, 19769, 1112, 4877, 2]
 
 // Module 19768 (HolidayEventsConfig)
 import intl from "intl" /* 1112 */;
-import dismissible_content from "dismissible_content" /* 4876 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
 import Constants from "Constants" /* 10302 */;
 import HolidayRingtoneExperimentDefault from "HolidayRingtoneExperiment" /* 19769 */;
 import size from "module_2" /* 2 */;

@@ -1,22 +1,22 @@
 // Module ID: 11880
 // Function ID: 11881
 // Name: SafetyToolsAboutActionSheet
-// Dependencies: [32, 19, 17, 11829, 1071, 21, 5043, 575, 11865, 5257, 11836, 11837, 11881, 1112, 5724, 11870, 5634, 2188, 5641, 2]
+// Dependencies: [32, 19, 17, 11829, 1071, 21, 5044, 575, 11865, 5258, 11836, 11837, 11881, 1112, 5725, 11870, 5635, 2189, 5642, 2]
 // Exports: default
 
 // Module 11880 (SafetyToolsAboutActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import Constants2 from "Constants" /* 11829 */;
 import SafetyWarningUtils from "SafetyWarningUtils" /* 11836 */;
 import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 11837 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c9;

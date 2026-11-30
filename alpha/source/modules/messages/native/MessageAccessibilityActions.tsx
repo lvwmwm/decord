@@ -1,12 +1,12 @@
 // Module ID: 12616
 // Function ID: 12617
 // Name: MessageAccessibilityActions
-// Dependencies: [4868, 9550, 1112, 9553, 12215, 2]
+// Dependencies: [4869, 9550, 1112, 9553, 12215, 2]
 // Exports: createMessageAccessibilityActions, getMessageAccessibilityActionFromLabel
 
 // Module 12616 (MessageAccessibilityActions)
 import intl10 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 9550 */;
 import canAddNewReactionsDefault from "canAddNewReactions" /* 9553 */;
 import canReplyToMessage from "canReplyToMessage" /* 12215 */;
@@ -75,7 +75,7 @@ export function createMessageAccessibilityActions(message, channel) {
       const push = items.push;
       intl = tmp10(1112).intl;
       push(obj);
-      const DoubleTapReactionEmoji = tmp10(4868).DoubleTapReactionEmoji;
+      const DoubleTapReactionEmoji = tmp10(4869).DoubleTapReactionEmoji;
       const setting = DoubleTapReactionEmoji.getSetting();
       let disableDoubleTap;
       if (setting != null) {

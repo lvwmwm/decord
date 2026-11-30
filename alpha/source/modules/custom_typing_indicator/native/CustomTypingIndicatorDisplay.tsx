@@ -1,7 +1,7 @@
 // Module ID: 12986
 // Function ID: 12987
 // Name: CustomTypingIndicatorDisplay
-// Dependencies: [19, 21, 5043, 1112, 12974, 6115, 12987, 5634, 6152, 575, 2]
+// Dependencies: [19, 21, 5044, 1112, 12974, 6116, 12987, 5635, 6153, 575, 2]
 // Exports: default
 
 // Module 12986 (CustomTypingIndicatorDisplay)
@@ -11,15 +11,15 @@ import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 12974 */;
 import CustomTypingIndicatorGlyphDefault from "CustomTypingIndicatorGlyph" /* 12987 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3;
 let closure_4;
 let tmp3;
-const Text_Text = tmp3(5634);
-const Stack_Stack = tmp3(6115);
-const Pressables = tmp3(6152);
+const Text_Text = tmp3(5635);
+const Stack_Stack = tmp3(6116);
+const Pressables = tmp3(6153);
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
 let closure_5 = createStyles.createStyles(() => ({ text: { flexShrink: 1 }, pressable: { flex: 1 } }));
 const result = size.fileFinishedImporting("modules/custom_typing_indicator/native/CustomTypingIndicatorDisplay.tsx");

@@ -1,7 +1,7 @@
 // Module ID: 18027
 // Function ID: 18028
 // Name: useWaterwheelsDiscoverFeed
-// Dependencies: [19, 1246, 8914, 502, 1387, 8925, 8924, 504, 8921, 18028, 18033, 2]
+// Dependencies: [19, 1247, 8914, 502, 1388, 8925, 8924, 504, 8921, 18028, 18033, 2]
 // Exports: default, useWaterwheelsDiscoverInitialRequest
 
 // Module 18027 (useWaterwheelsDiscoverFeed)
@@ -9,10 +9,10 @@ import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8924 */;
 import useWaterwheelsCardEligibilityDefault from "useWaterwheelsCardEligibility" /* 18028 */;
 import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18033 */;
 import react_mod from "react" /* 19 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1246 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import ICYMIStore from "ICYMIStore" /* 8914 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8925 */;
 import size from "module_2" /* 2 */;
 

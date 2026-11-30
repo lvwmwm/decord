@@ -1,11 +1,11 @@
 // Module ID: 18706
 // Function ID: 18707
 // Name: ConjureMessageRow
-// Dependencies: [19, 17, 1387, 21, 5043, 18698, 18707, 18708, 575, 18661, 7660, 18678, 18620, 18709, 18536, 504, 18717, 18718, 18719, 18712, 18656, 18598, 18466, 18710, 5634, 1112, 18716, 18720, 18721, 18722, 18723, 18724, 18734, 4245, 18741, 18743, 18744, 18606, 18745, 18794, 18525, 18795, 18660, 18797, 18828, 18839, 18729, 18841, 18843, 18844, 18845, 18847, 18670, 2]
+// Dependencies: [19, 17, 1388, 21, 5044, 18698, 18707, 18708, 575, 18661, 7661, 18678, 18620, 18709, 18536, 504, 18717, 18718, 18719, 18712, 18656, 18598, 18466, 18710, 5635, 1112, 18716, 18720, 18721, 18722, 18723, 18724, 18734, 4246, 18741, 18743, 18744, 18606, 18745, 18794, 18525, 18795, 18660, 18797, 18828, 18839, 18729, 18841, 18843, 18844, 18845, 18847, 18670, 2]
 
 // Module 18706 (ConjureMessageRow)
 import nativeDefault from "native" /* 575 */;
-import conjureChatTurns from "conjureChatTurns" /* 7660 */;
+import conjureChatTurns from "conjureChatTurns" /* 7661 */;
 import ConjureVersionRestoreConfirm from "ConjureVersionRestoreConfirm" /* 18598 */;
 import ConjureNativeMarkdown from "ConjureNativeMarkdown" /* 18606 */;
 import ConjureDesignFeedback from "ConjureDesignFeedback" /* 18620 */;
@@ -21,9 +21,9 @@ import ConjureChatRestore from "ConjureChatRestore" /* 18717 */;
 import ConjureActivityBox from "ConjureActivityBox" /* 18745 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const ConjureActivityBoxDefault = ConjureActivityBox;

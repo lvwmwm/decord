@@ -1,12 +1,12 @@
 // Module ID: 20116
 // Function ID: 20117
 // Name: GuildRoleConnectionsConfigurationStore
-// Dependencies: [4914, 504, 572, 2]
+// Dependencies: [4915, 504, 572, 2]
 
 // Module 20116 (GuildRoleConnectionsConfigurationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import size from "module_2" /* 2 */;
 
 const map = new Map();

@@ -1,7 +1,7 @@
 // Module ID: 20324
 // Function ID: 20325
 // Name: GuildRoleSubscriptionTierDetailsModal
-// Dependencies: [32, 19, 17, 16831, 1071, 21, 20287, 20297, 16851, 16838, 20282, 6140, 1112, 20288, 7274, 7440, 20325, 20289, 2]
+// Dependencies: [32, 19, 17, 16831, 1071, 21, 20287, 20297, 16851, 16838, 20282, 6141, 1112, 20288, 7275, 7441, 20325, 20289, 2]
 // Exports: default
 
 // Module 20324 (GuildRoleSubscriptionTierDetailsModal)
@@ -83,7 +83,7 @@ function Content() {
   const obj7 = { style: tmp3.container, children: items1 };
   const obj8 = { children: items };
   const obj9 = { title: intl.string(intl8.t["6XpbbR"]) };
-  const TableRowGroupTitle = tmp4(6140).TableRowGroupTitle;
+  const TableRowGroupTitle = tmp4(6141).TableRowGroupTitle;
   intl = tmp4(1112).intl;
   items = [authStore(TableRowGroupTitle, obj9), ];
   const obj10 = {
@@ -101,17 +101,17 @@ function Content() {
   items[1] = authStore(tmpResult, obj10);
   items1 = [unpackModuleId(View, obj8), , , ];
   const obj11 = { label: intl3.string(intl8.t.rJ6Oad), maxLength: metroImportAll, value: tmp7, placeholder: intl4.string(intl8.t["i4/g+E"]), onChange: tmp8, returnKeyType: "done", clearable: true, disabled: roleSubscriptionSettingsDisabled };
-  const TextInput = tmp4(7274).TextInput;
+  const TextInput = tmp4(7275).TextInput;
   intl3 = tmp4(1112).intl;
   intl4 = tmp4(1112).intl;
   items1[1] = authStore(TextInput, obj11);
   const obj12 = { label: intl5.string(intl8.t["74JctW"]), maxLength: metroImportDefault, value: tmp15, placeholder: intl6.string(intl8.t["3YHwoG"]), onChange: tmp16, disabled: roleSubscriptionSettingsDisabled };
-  const TextArea = tmp4(7440).TextArea;
+  const TextArea = tmp4(7441).TextArea;
   intl5 = tmp4(1112).intl;
   intl6 = tmp4(1112).intl;
   items1[2] = authStore(TextArea, obj12);
   const obj13 = { title: intl7.string(intl8.t.CrRVAx), hasIcons: false, children: authStore(tmpResult2, obj14) };
-  const TableRowGroup = tmp4(6140).TableRowGroup;
+  const TableRowGroup = tmp4(6141).TableRowGroup;
   intl7 = tmp4(1112).intl;
   const tmp22 = unpackModuleId;
   const tmp23 = View;

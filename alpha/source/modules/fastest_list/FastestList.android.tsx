@@ -1,15 +1,15 @@
-// Module ID: 7411
-// Function ID: 7412
+// Module ID: 7412
+// Function ID: 7413
 // Name: FastestList
-// Dependencies: [19, 21, 1654, 7412, 5275, 7413, 7414, 7416, 7417, 7419, 7422, 7423, 7427, 2]
+// Dependencies: [19, 21, 1655, 7413, 5276, 7414, 7415, 7417, 7418, 7420, 7423, 7424, 7428, 2]
 // Exports: default
 
-// Module 7411 (FastestList)
-import FastestListNativeComponentDefault from "FastestListNativeComponent" /* 7412 */;
+// Module 7412 (FastestList)
+import FastestListNativeComponentDefault from "FastestListNativeComponent" /* 7413 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1654_mod from "module_1654" /* 1654 */;
-import BottomSheetModal from "BottomSheetModal" /* 5275 */;
+import module_1655_mod from "module_1655" /* 1655 */;
+import BottomSheetModal from "BottomSheetModal" /* 5276 */;
 import size from "module_2" /* 2 */;
 
 let keyExtractor;
@@ -18,10 +18,10 @@ let closure_4;
 let hasOwnProperty;
 let metroRequire;
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: metroRequire } = Fragment);
-let module_1654 = module_1654_mod;
-module_1654.createAnimatedComponent(FastestListNativeComponentDefault);
-module_1654 = module_1654_mod;
-const FastestListNativeComponent = module_1654.createAnimatedComponent(FastestListNativeComponentDefault);
+let module_1655 = module_1655_mod;
+module_1655.createAnimatedComponent(FastestListNativeComponentDefault);
+module_1655 = module_1655_mod;
+const FastestListNativeComponent = module_1655.createAnimatedComponent(FastestListNativeComponentDefault);
 let closure_8 = BottomSheetModal.createBottomSheetScrollableComponent(BottomSheetModal.SCROLLABLE_TYPE.SCROLLVIEW, FastestListNativeComponent);
 let closure_9 = 0;
 const result = size.fileFinishedImporting("modules/fastest_list/FastestList.android.tsx");

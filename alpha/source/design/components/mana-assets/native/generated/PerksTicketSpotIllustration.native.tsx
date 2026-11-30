@@ -1,12 +1,12 @@
 // Module ID: 20225
 // Function ID: 20226
 // Name: PerksTicketSpotIllustration
-// Dependencies: [19, 21, 20226, 20227, 20228, 7261, 5730, 2]
+// Dependencies: [19, 21, 20226, 20227, 20228, 7262, 5731, 2]
 // Exports: PerksTicketSpotIllustration
 
 // Module 20225 (PerksTicketSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef20226 from "module_20226" /* 20226 */;
 import _modDef20227 from "module_20227" /* 20227 */;
 import _modDef20228 from "module_20228" /* 20228 */;

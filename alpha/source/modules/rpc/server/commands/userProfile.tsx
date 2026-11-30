@@ -1,11 +1,11 @@
 // Module ID: 15931
 // Function ID: 15932
 // Name: commands/userProfile
-// Dependencies: [5, 5797, 1071, 15897, 15874, 15932, 15933, 15881, 2]
+// Dependencies: [5, 5798, 1071, 15897, 15874, 15932, 15933, 15881, 2]
 
 // Module 15931 (commands/userProfile)
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 5797 */;
+import Constants2 from "Constants" /* 5798 */;
 import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 15874 */;
 import _asyncToGeneratorDefault from "_asyncToGenerator" /* 15897 */;
 import getFrameProfileContextDefault from "getFrameProfileContext" /* 15932 */;

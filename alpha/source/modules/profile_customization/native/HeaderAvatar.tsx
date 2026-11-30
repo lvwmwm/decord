@@ -1,7 +1,7 @@
 // Module ID: 9522
 // Function ID: 9523
 // Name: HeaderAvatar
-// Dependencies: [19, 17, 5044, 4955, 6014, 21, 5043, 575, 1186, 504, 6015, 9523, 6375, 9524, 9512, 6152, 2]
+// Dependencies: [19, 17, 5045, 4956, 6015, 21, 5044, 575, 1187, 504, 6016, 9523, 6376, 9524, 9512, 6153, 2]
 // Exports: default
 
 // Module 9522 (HeaderAvatar)
@@ -9,10 +9,10 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import createStyles from "createStyles" /* 5043 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;
@@ -53,7 +53,7 @@ export default function HeaderAvatar(animate) {
   ({ disableStatus, pendingAvatarDecoration, statusStyle } = animate);
   if (size === undefined) {
     const tmp = guildId;
-    size = guildId(1186).AvatarSizes.XXLARGE;
+    size = guildId(1187).AvatarSizes.XXLARGE;
   }
   let flag = animate.animate;
   if (flag === undefined) {
@@ -85,8 +85,8 @@ export default function HeaderAvatar(animate) {
   const obj4 = { pendingValue: pendingAvatarDecoration, userValue: avatarDecoration, guildValue: avatarDecoration1, guildId };
   avatarDecoration = undefined;
   const tmp11 = id(9523);
-  const getProfilePreviewValue = guildId(6375).getProfilePreviewValue;
-  guildId(6375);
+  const getProfilePreviewValue = guildId(6376).getProfilePreviewValue;
+  guildId(6376);
   const tmp10 = id;
   if (user != null) {
     avatarDecoration = user.avatarDecoration;
@@ -107,9 +107,9 @@ export default function HeaderAvatar(animate) {
   }
   if (null != onPress) {
     const obj6 = { ref: animate.ref, onPress, onLongPress: onPress, style, activeOpacity: 0.8, accessibilityRole: "imagebutton", children: <Avatar {...obj8} /> };
-    const PressableOpacity = tmp5(6152).PressableOpacity;
+    const PressableOpacity = tmp5(6153).PressableOpacity;
     const merged1 = Object.assign(merged);
-    const Avatar = tmp5(1186).Avatar;
+    const Avatar = tmp5(1187).Avatar;
     if (undefined !== pendingAvatarSrc) {
       const obj7 = { source: tmp5Result.getAvatarSource(user, guildId, pendingAvatarSrc, stateFromStores) };
       tmp5Result = guildId(9512);
@@ -123,7 +123,7 @@ export default function HeaderAvatar(animate) {
   } else {
     const obj9 = { ref: animate.ref, style, accessibilityRole: "image", accessible: true, children: <Avatar2 {...obj11} /> };
     const merged4 = Object.assign(merged);
-    const Avatar2 = tmp5(1186).Avatar;
+    const Avatar2 = tmp5(1187).Avatar;
     const tmp45 = View;
     if (undefined !== pendingAvatarSrc) {
       const obj10 = { source: tmp5Result2.getAvatarSource(user, guildId, pendingAvatarSrc, stateFromStores) };

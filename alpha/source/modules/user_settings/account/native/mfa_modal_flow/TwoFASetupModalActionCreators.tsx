@@ -1,11 +1,11 @@
 // Module ID: 16266
 // Function ID: 16267
 // Name: TwoFASetupModalActionCreators
-// Dependencies: [6130, 16267, 2120, 2]
+// Dependencies: [6131, 16267, 2121, 2]
 
 // Module 16266 (TwoFASetupModalActionCreators)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import size from "module_2" /* 2 */;
 
 const TWO_FA_SETUP_MODAL_KEY = "TWO_FA_SETUP_MODAL_KEY";

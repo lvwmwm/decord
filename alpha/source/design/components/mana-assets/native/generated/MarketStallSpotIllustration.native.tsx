@@ -1,12 +1,12 @@
 // Module ID: 20272
 // Function ID: 20273
 // Name: MarketStallSpotIllustration
-// Dependencies: [19, 21, 20273, 20274, 20275, 7261, 5730, 2]
+// Dependencies: [19, 21, 20273, 20274, 20275, 7262, 5731, 2]
 // Exports: MarketStallSpotIllustration
 
 // Module 20272 (MarketStallSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef20273 from "module_20273" /* 20273 */;
 import _modDef20274 from "module_20274" /* 20274 */;
 import _modDef20275 from "module_20275" /* 20275 */;

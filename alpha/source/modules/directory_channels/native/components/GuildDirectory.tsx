@@ -1,19 +1,19 @@
 // Module ID: 13670
 // Function ID: 13671
 // Name: GuildDirectory
-// Dependencies: [19, 17, 4914, 6932, 13268, 13261, 13266, 1071, 21, 5043, 575, 13671, 13672, 13291, 13292, 5634, 5730, 13673, 1112, 5641, 7407, 12580, 13674, 13263, 6152, 13264, 13800, 504, 1629, 11814, 8250, 9, 7467, 5087, 13272, 1256, 13801, 13805, 13256, 13806, 2]
+// Dependencies: [19, 17, 4915, 6933, 13268, 13261, 13266, 1071, 21, 5044, 575, 13671, 13672, 13291, 13292, 5635, 5731, 13673, 1112, 5642, 7408, 12580, 13674, 13263, 6153, 13264, 13800, 504, 1630, 11814, 8251, 9, 7468, 5088, 13272, 1257, 13801, 13805, 13256, 13806, 2]
 // Exports: default
 
 // Module 13670 (GuildDirectory)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import MagnifyingGlassIcon from "MagnifyingGlassIcon" /* 7407 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 8250 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import MagnifyingGlassIcon from "MagnifyingGlassIcon" /* 7408 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 8251 */;
 import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12580 */;
 import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13256 */;
 import GuildDirectoryConstants2 from "GuildDirectoryConstants" /* 13261 */;
@@ -28,13 +28,13 @@ import PlusMediumIcon from "PlusMediumIcon" /* 13800 */;
 import GuildDirectoryCategorySelectorDefault from "GuildDirectoryCategorySelector" /* 13806 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
 import GuildDirectoryStore from "GuildDirectoryStore" /* 13268 */;
 import GuildDirectoryConstants from "directory_channels/GuildDirectoryConstants" /* 13266 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -162,13 +162,13 @@ function GuildDirectoryFooter(hideFooter) {
             },
         children: closure_19(closure_5, obj3)
       };
-      const PressableOpacity = tmp2(6152).PressableOpacity;
+      const PressableOpacity = tmp2(6153).PressableOpacity;
       intl = tmp2(1112).intl;
       obj3 = { style: tmp.footer, children: items };
       const obj4 = { style: tmp.addIcon, children: closure_18(PlusMediumIcon.PlusMediumIcon, {}) };
       items = [closure_18(closure_5, obj4), ];
       const obj5 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl2.string(intl4.t.H9jxS1) };
-      const Text = tmp2(5634).Text;
+      const Text = tmp2(5635).Text;
       intl2 = tmp2(1112).intl;
       items[1] = closure_18(Text, obj5);
       tmp4 = closure_18(PressableOpacity, obj2);
@@ -231,7 +231,7 @@ export default function GuildDirectory(channel) {
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guildId));
   let obj2 = react;
   dependencyMap = react.useRef(null);
-  const bottom = guildId(1629)().bottom;
+  const bottom = guildId(1630)().bottom;
   const obj3 = channel(11814);
   const bound = Math.max(bottom, obj3.useChatDockHeight());
   const obj4 = channel(13671);
@@ -312,9 +312,9 @@ export default function GuildDirectory(channel) {
   }, items4);
   ref = obj2.useRef(null);
   ref2 = obj2.useRef(0);
-  const tmp2Result3 = tmp2(5087);
+  const tmp2Result3 = tmp2(5088);
   _location = tmp2Result3.useLocation();
-  const tmp2Result4 = tmp2(5087);
+  const tmp2Result4 = tmp2(5088);
   history = tmp2Result4.useHistory();
   const items5 = [_location, history];
   const effect2 = obj2.useEffect(() => {

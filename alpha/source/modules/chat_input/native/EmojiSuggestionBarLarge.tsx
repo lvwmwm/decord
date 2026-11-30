@@ -1,26 +1,26 @@
 // Module ID: 13405
 // Function ID: 13406
 // Name: EmojiSuggestionBarLarge
-// Dependencies: [19, 17, 9541, 21, 5043, 575, 8487, 13406, 1654, 9733, 9755, 5104, 2]
+// Dependencies: [19, 17, 9541, 21, 5044, 575, 8488, 13406, 1655, 9733, 9755, 5105, 2]
 // Exports: EmojiSuggestionBarLarge
 
 // Module 13405 (EmojiSuggestionBarLarge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5104 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8487 */;
+import native from "native" /* 5105 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8488 */;
 import EmojiPickerListConstants from "EmojiPickerListConstants" /* 9541 */;
 import EmojiPickerListRow from "EmojiPickerListRow" /* 9733 */;
 import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13406 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let tmp;
 let tmp8;
-const _mod1654 = tmp8(1654);
-const _modDef1654 = tmp(1654);
+const _mod1655 = tmp8(1655);
+const _modDef1655 = tmp(1655);
 function EmojiSuggestionBarLargeAnimated(arg0) {
   let _undefined;
   let cleanUp;
@@ -64,7 +64,7 @@ function EmojiSuggestionBarLargeAnimated(arg0) {
   const items = [closure_8, suggestionBarHeight];
   let c0;
   [tmp10, tmp11] = items;
-  const tmp8Result2 = _mod1654;
+  const tmp8Result2 = _mod1655;
   class EmojiSuggestionBarLargeTsx1 {
     constructor() {
       const obj = { height: _undefined.get() };
@@ -110,7 +110,7 @@ function EmojiSuggestionBarLargeAnimated(arg0) {
       }
     })
   };
-  View = _modDef1654.View;
+  View = _modDef1655.View;
   return <View style={items2}>{null}</View>;
 }
 function renderEmojiSuggestionBarLargeItem(arg0, arg1, transitionState, cleanUp) {

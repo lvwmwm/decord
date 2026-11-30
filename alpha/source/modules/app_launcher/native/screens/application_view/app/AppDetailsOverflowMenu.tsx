@@ -1,13 +1,13 @@
 // Module ID: 13102
 // Function ID: 13103
 // Name: AppDetailsOverflowMenu
-// Dependencies: [19, 21, 10089, 13103, 1112, 13104, 4868, 7538, 5724, 11083, 9068, 7944, 7746, 2]
+// Dependencies: [19, 21, 10089, 13103, 1112, 13104, 4869, 7539, 5725, 11083, 9068, 7945, 7747, 2]
 // Exports: default
 
 // Module 13102 (AppDetailsOverflowMenu)
 import Fragment from "Fragment" /* 21 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -41,7 +41,7 @@ export default function AppDetailsOverflowMenu(application) {
     intl = tmp(1112).intl;
     push(obj3);
   }
-  const DeveloperMode = tmp(4868).DeveloperMode;
+  const DeveloperMode = tmp(4869).DeveloperMode;
   if (DeveloperMode.getSetting()) {
     const push2 = items.push;
     const obj4 = {

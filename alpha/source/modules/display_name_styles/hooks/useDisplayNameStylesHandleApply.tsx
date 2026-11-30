@@ -1,7 +1,7 @@
 // Module ID: 16962
 // Function ID: 16963
 // Name: useDisplayNameStylesHandleApply
-// Dependencies: [5, 32, 19, 1387, 1071, 5068, 1395, 16067, 5071, 7338, 16068, 6874, 9435, 11956, 1256, 1397, 1398, 2]
+// Dependencies: [5, 32, 19, 1388, 1071, 5069, 1396, 16067, 5072, 7339, 16068, 6875, 9435, 11956, 1257, 1398, 1399, 2]
 // Exports: useDisplayNameStylesHandleApply
 
 // Module 16962 (useDisplayNameStylesHandleApply)
@@ -9,8 +9,8 @@ import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5068 */;
+import UserStore from "UserStore" /* 1388 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5069 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, c5, closure_0, colors, displayNameStyles;

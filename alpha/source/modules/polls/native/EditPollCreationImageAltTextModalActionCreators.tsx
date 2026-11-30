@@ -1,12 +1,12 @@
 // Module ID: 13189
 // Function ID: 13190
 // Name: EditPollCreationImageAltTextModalActionCreators
-// Dependencies: [6130, 13190, 2120, 2]
+// Dependencies: [6131, 13190, 2121, 2]
 // Exports: closeEditPollCreationImageAltTextModal, openEditPollCreationImageAltTextModal
 
 // Module 13189 (EditPollCreationImageAltTextModalActionCreators)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "edit-poll-creation-image-alt-text-modal";

@@ -1,19 +1,19 @@
 // Module ID: 18563
 // Function ID: 18564
 // Name: ConjureLinkedAppConnector
-// Dependencies: [19, 17, 5044, 21, 575, 5043, 504, 1654, 5253, 5256, 18564, 7558, 2]
+// Dependencies: [19, 17, 5045, 21, 575, 5044, 504, 1655, 5254, 5257, 18564, 7559, 2]
 // Exports: default
 
 // Module 18563 (ConjureLinkedAppConnector)
 import nativeDefault from "native" /* 575 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import timing_timing from "timing/timing" /* 5253 */;
-import timingPresets from "timingPresets" /* 5256 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import timingPresets from "timingPresets" /* 5257 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let set;
@@ -80,15 +80,15 @@ export default function ConjureLinkedAppConnector(flow) {
       const result = sharedValue.set(0);
       set = sharedValue.set;
       if ("both" === tmp) {
-        const withSequence = _mod1654.withSequence;
-        _mod1654;
+        const withSequence = _mod1655.withSequence;
+        _mod1655;
         const obj = timing_timing;
         const withTimingResult = obj.withTiming(1, timingPresets.timingSlow);
         const obj2 = timing_timing;
         withSequenceResult = withSequence(withTimingResult, obj2.withTiming(0, timingPresets.timingSlow));
       } else {
-        const withSequence2 = _mod1654.withSequence;
-        _mod1654;
+        const withSequence2 = _mod1655.withSequence;
+        _mod1655;
         const obj3 = timing_timing;
         const withTimingResult1 = obj3.withTiming(1, timingPresets.timingSlow);
         const obj4 = timing_timing;

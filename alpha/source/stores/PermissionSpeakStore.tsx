@@ -1,14 +1,14 @@
 // Module ID: 15251
 // Function ID: 15252
 // Name: PermissionSpeakStore
-// Dependencies: [4892, 4914, 510, 504, 572, 2]
+// Dependencies: [4893, 4915, 510, 504, 572, 2]
 
 // Module 15251 (PermissionSpeakStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, channelId, suppress;

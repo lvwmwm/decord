@@ -1,12 +1,12 @@
 // Module ID: 17409
 // Function ID: 17410
 // Name: InternalBuildUpdateSetting
-// Dependencies: [15837, 21, 15321, 504, 2169, 16357, 5745, 14085, 11972, 2]
+// Dependencies: [15837, 21, 15321, 504, 2170, 16357, 5746, 14085, 11972, 2]
 
 // Module 17409 (InternalBuildUpdateSetting)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import _modDef2169 from "module_2169" /* 2169 */;
+import _modDef2170 from "module_2170" /* 2170 */;
 import MobileNativeUpdateUtilsAll from "MobileNativeUpdateUtils" /* 15321 */;
 import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16357 */;
 import MobileNativeUpdateStore from "MobileNativeUpdateStore" /* 15837 */;
@@ -25,7 +25,7 @@ let obj = {
     const obj = get_initialized;
     const tmp3 = jsx;
     if (obj.useStateFromStores(items, () => null !== MobileNativeUpdateStore.latestFetchedBuild().newBuild)) {
-      RefreshIcon = tmp(5745).DownloadIcon;
+      RefreshIcon = tmp(5746).DownloadIcon;
     } else {
       RefreshIcon = tmp(14085).RefreshIcon;
     }
@@ -53,7 +53,7 @@ let obj = {
       str = "Never refreshed";
       if (null != stateFromStores1) {
         const _HermesInternal = HermesInternal;
-        const obj3 = _modDef2169(stateFromStores1);
+        const obj3 = _modDef2170(stateFromStores1);
         str = "Last refreshed " + obj3.fromNow();
       }
     }

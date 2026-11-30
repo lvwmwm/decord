@@ -1,15 +1,15 @@
 // Module ID: 17665
 // Function ID: 17666
 // Name: MainNavigator
-// Dependencies: [32, 19, 17, 502, 17666, 1071, 21, 5043, 1379, 5000, 15485, 17667, 17668, 17735, 19094, 19101, 19134, 19166, 9047, 19231, 19232, 19235, 19239, 19241, 19270, 19276, 19277, 5228, 1499, 1627, 19278, 6013, 9005, 19282, 19356, 563, 10022, 5222, 7355, 12013, 19147, 19359, 19390, 10275, 19392, 11420, 2]
+// Dependencies: [32, 19, 17, 502, 17666, 1071, 21, 5044, 1380, 5001, 15485, 17667, 17668, 17735, 19094, 19101, 19134, 19166, 9047, 19231, 19232, 19235, 19239, 19241, 19270, 19276, 19277, 5229, 1500, 1628, 19278, 6014, 9005, 19282, 19356, 563, 10022, 5223, 7356, 12013, 19147, 19359, 19390, 10275, 19392, 11420, 2]
 // Exports: getChannelScreen
 
 // Module 17665 (MainNavigator)
 import react_native from "react-native" /* 17 */;
-import KeyboardUIStore from "KeyboardUIStore" /* 1499 */;
-import KeyboardTypes from "KeyboardTypes" /* 1627 */;
-import DeviceUtils from "DeviceUtils" /* 5000 */;
-import ChatInputUtils from "ChatInputUtils" /* 5228 */;
+import KeyboardUIStore from "KeyboardUIStore" /* 1500 */;
+import KeyboardTypes from "KeyboardTypes" /* 1628 */;
+import DeviceUtils from "DeviceUtils" /* 5001 */;
+import ChatInputUtils from "ChatInputUtils" /* 5229 */;
 import GlobalStatusIndicatorDefault from "GlobalStatusIndicator" /* 10275 */;
 import StartupProfiler from "StartupProfiler" /* 12013 */;
 import createAccessibleNativeStackNavigatorDefault from "createAccessibleNativeStackNavigator" /* 15485 */;
@@ -24,8 +24,8 @@ import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1379 */;
+import createStyles from "createStyles" /* 5044 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

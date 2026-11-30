@@ -1,7 +1,7 @@
 // Module ID: 15030
 // Function ID: 15031
 // Name: useUserProfileActivityTabContent
-// Dependencies: [19, 11139, 6014, 7654, 5691, 6163, 1071, 3, 15031, 14949, 14951, 8758, 504, 2]
+// Dependencies: [19, 11139, 6015, 7655, 5692, 6164, 1071, 3, 15031, 14949, 14951, 8758, 504, 2]
 // Exports: default
 
 // Module 15030 (useUserProfileActivityTabContent)
@@ -11,10 +11,10 @@ import ContentInventoryTypes from "ContentInventoryTypes" /* 8758 */;
 import maybeFetchContentInventoryOutboxDefault from "maybeFetchContentInventoryOutbox" /* 15031 */;
 import react from "react" /* 19 */;
 import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 11139 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7654 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
-import UserProfileStore from "UserProfileStore" /* 6163 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import UserProfileStore from "UserProfileStore" /* 6164 */;
 import size from "module_2" /* 2 */;
 
 const StatusTypes = Constants.StatusTypes;

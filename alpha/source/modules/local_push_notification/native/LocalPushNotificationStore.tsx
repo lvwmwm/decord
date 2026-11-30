@@ -1,18 +1,18 @@
 // Module ID: 15215
 // Function ID: 15216
 // Name: LocalPushNotificationStore
-// Dependencies: [4914, 6799, 7728, 1071, 10279, 2169, 1112, 504, 572, 2]
+// Dependencies: [4915, 6800, 7729, 1071, 10279, 2170, 1112, 504, 572, 2]
 
 // Module 15215 (LocalPushNotificationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import _modDef2169 from "module_2169" /* 2169 */;
+import _modDef2170 from "module_2170" /* 2170 */;
 import PushNotificationDefault from "PushNotification" /* 10279 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6799 */;
-import Constants from "Constants" /* 7728 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6800 */;
+import Constants from "Constants" /* 7729 */;
 import size from "module_2" /* 2 */;
 
 let userInfo;
@@ -70,12 +70,12 @@ let obj = {
           let obj;
           const verificationLevel = guild.verificationLevel;
           if (VerificationLevels.MEDIUM === verificationLevel) {
-            obj = _modDef2169(check.accountDeadline);
+            obj = _modDef2170(check.accountDeadline);
           } else if (VerificationLevels.HIGH === verificationLevel) {
-            obj = _modDef2169(check.memberDeadline);
+            obj = _modDef2170(check.memberDeadline);
           }
           if (null != obj) {
-            if (!obj.isSameOrBefore(_modDef2169(), "minute")) {
+            if (!obj.isSameOrBefore(_modDef2170(), "minute")) {
               const obj2 = { type: hasOwnProperty.GUILD_VERIFICATION, guildId: guild.id };
               set.add(obj2);
               const obj3 = { userInfo: obj2, fireDate: obj.format(metroRequire), alertTitle: guild.name, alertBody: intl.string(intl2.t["hrDBa+"]), category: "local" };

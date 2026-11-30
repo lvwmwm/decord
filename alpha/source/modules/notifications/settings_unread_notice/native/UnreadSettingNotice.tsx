@@ -1,7 +1,7 @@
 // Module ID: 11915
 // Function ID: 11916
 // Name: UnreadSettingNotice
-// Dependencies: [19, 17, 1081, 21, 5043, 575, 11916, 5634, 1112, 6152, 11917, 2]
+// Dependencies: [19, 17, 1081, 21, 5044, 575, 11916, 5635, 1112, 6153, 11917, 2]
 // Exports: default
 
 // Module 11915 (UnreadSettingNotice)
@@ -12,7 +12,7 @@ import UnreadSettingNoticeImpressionTrackingDefault from "UnreadSettingNoticeImp
 import updateChannelUnreadSettingsDefault from "updateChannelUnreadSettings" /* 11917 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

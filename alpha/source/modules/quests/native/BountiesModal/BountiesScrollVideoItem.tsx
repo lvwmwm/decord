@@ -1,21 +1,21 @@
 // Module ID: 16540
 // Function ID: 16541
 // Name: BountiesScrollVideoItem
-// Dependencies: [5, 32, 19, 17, 9442, 8374, 6871, 21, 16541, 504, 16542, 13842, 16547, 16549, 16550, 16545, 16553, 13850, 6878, 6876, 16575, 2]
+// Dependencies: [5, 32, 19, 17, 9442, 8375, 6872, 21, 16541, 504, 16542, 13842, 16547, 16549, 16550, 16545, 16553, 13850, 6879, 6877, 16575, 2]
 // Exports: BountiesScrollVideoItem
 
 // Module 16540 (BountiesScrollVideoItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import QuestConstants from "QuestConstants" /* 6871 */;
-import QuestContent from "QuestContent" /* 6876 */;
-import AdCreativeType from "AdCreativeType" /* 6878 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
+import QuestContent from "QuestContent" /* 6877 */;
+import AdCreativeType from "AdCreativeType" /* 6879 */;
 import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 13850 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import VirtualCurrencyStore_mod from "VirtualCurrencyStore" /* 9442 */;
-import BountyStore from "BountyStore" /* 8374 */;
+import BountyStore from "BountyStore" /* 8375 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5;
@@ -58,7 +58,7 @@ function BountiesScrollVideoItemInner(bounty) {
   let tmp23;
   let tmp7;
   let tmp8;
-  const f110754 = () => {
+  const f110766 = () => {
     let currentBalance = null;
     if (isActive) {
       currentBalance = VirtualCurrencyStore.getCurrentBalance();
@@ -136,9 +136,9 @@ function BountiesScrollVideoItemInner(bounty) {
   }, items2);
   [tmp19, tmp20] = isActive(obj.useState(isActive), 2);
   isActive(obj.useState(isActive), 2);
-  [tmp22, tmp23] = isActive(obj.useState(f110754), 2);
+  [tmp22, tmp23] = isActive(obj.useState(f110766), 2);
   VirtualCurrencyStore = tmp23;
-  isActive(obj.useState(f110754), 2);
+  isActive(obj.useState(f110766), 2);
   const first = tmp5(obj.useState(0), 2)[0];
   isActive(obj.useState(0), 2);
   const tmp12 = flushProgress;
@@ -359,8 +359,8 @@ export function BountiesScrollVideoItem(bounty) {
   }
   const obj = {
     adContentId: bounty.id,
-    adCreativeType: bounty(6878).AdCreativeType.BOUNTY,
-    questContent: bounty(6876).QuestContent.VIDEO_MODAL_MOBILE,
+    adCreativeType: bounty(6879).AdCreativeType.BOUNTY,
+    questContent: bounty(6877).QuestContent.VIDEO_MODAL_MOBILE,
     sourceQuestContent,
     overrideVisibility: isActive,
     children() {

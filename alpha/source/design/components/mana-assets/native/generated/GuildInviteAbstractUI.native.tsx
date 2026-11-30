@@ -1,12 +1,12 @@
 // Module ID: 12370
 // Function ID: 12371
 // Name: GuildInviteAbstractUI
-// Dependencies: [19, 21, 12371, 12372, 12373, 7261, 5730, 2]
+// Dependencies: [19, 21, 12371, 12372, 12373, 7262, 5731, 2]
 // Exports: GuildInviteAbstractUI
 
 // Module 12370 (GuildInviteAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef12371 from "module_12371" /* 12371 */;
 import _modDef12372 from "module_12372" /* 12372 */;
 import _modDef12373 from "module_12373" /* 12373 */;

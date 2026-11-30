@@ -1,17 +1,17 @@
 // Module ID: 19563
 // Function ID: 19564
 // Name: useVoicePanelDockPIPStream
-// Dependencies: [6933, 6813, 502, 4892, 19564, 1071, 5693, 504, 6816, 2]
+// Dependencies: [6934, 6814, 502, 4893, 19564, 1071, 5694, 504, 6817, 2]
 // Exports: default
 
 // Module 19563 (useVoicePanelDockPIPStream)
 import Constants from "Constants" /* 1071 */;
-import CallConstants from "CallConstants" /* 5693 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
+import CallConstants from "CallConstants" /* 5694 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import VoicePanelDockPIPWatchPromptStore from "VoicePanelDockPIPWatchPromptStore" /* 19564 */;
 import size from "module_2" /* 2 */;
 

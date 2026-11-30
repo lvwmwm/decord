@@ -1,7 +1,7 @@
 // Module ID: 17987
 // Function ID: 17988
 // Name: IAPUpsellActionSheet
-// Dependencies: [19, 1071, 4899, 4889, 21, 17988, 17989, 1112, 1098, 2]
+// Dependencies: [19, 1071, 4900, 4890, 21, 17988, 17989, 1112, 1098, 2]
 // Exports: default
 
 // Module 17987 (IAPUpsellActionSheet)
@@ -9,8 +9,8 @@ import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1098 */;
 import intl4 from "intl" /* 1112 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
-import ChannelConstants from "ChannelConstants" /* 4899 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

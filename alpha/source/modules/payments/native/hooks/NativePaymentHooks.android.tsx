@@ -1,7 +1,7 @@
 // Module ID: 9270
 // Function ID: 9271
 // Name: NativePaymentHooks
-// Dependencies: [5, 32, 19, 502, 9105, 3, 504, 12, 9232, 2186, 2]
+// Dependencies: [5, 32, 19, 502, 9105, 3, 504, 12, 9232, 2187, 2]
 // Exports: useCancelSubscription, useCreateSubscription, useGoogleSkuIds, useLoadedGoogleSkuIds, useMobileStoreFront, useNativeIAPPayments, useResubscribeSubscription
 
 // Module 9270 (NativePaymentHooks)

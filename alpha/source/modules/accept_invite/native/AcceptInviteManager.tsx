@@ -1,25 +1,25 @@
 // Module ID: 19668
 // Function ID: 19669
 // Name: AcceptInviteManager
-// Dependencies: [502, 4892, 4955, 4914, 5762, 4975, 8334, 1071, 5774, 1098, 5257, 6130, 19669, 2120, 7475, 19670, 14200, 2]
+// Dependencies: [502, 4893, 4956, 4915, 5763, 4976, 8335, 1071, 5775, 1098, 5258, 6131, 19669, 2121, 7476, 19670, 14200, 2]
 
 // Module 19668 (AcceptInviteManager)
 import router_utils from "router_utils" /* 1098 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5774 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import AcceptInviteConstants from "AcceptInviteConstants" /* 8334 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5775 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import AcceptInviteConstants from "AcceptInviteConstants" /* 8335 */;
 import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 14200 */;
 import FriendInviteUtils from "FriendInviteUtils" /* 19670 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import InviteStore from "InviteStore" /* 5762 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import InviteStore from "InviteStore" /* 5763 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 let c10;

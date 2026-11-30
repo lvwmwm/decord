@@ -1,16 +1,16 @@
 // Module ID: 10686
 // Function ID: 10687
 // Name: MessageFailedToSendNotification
-// Dependencies: [19, 17, 21, 5043, 575, 1112, 6126, 6784, 10677, 10687, 10638, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 1112, 6127, 6785, 10677, 10687, 10638, 2]
 
 // Module 10686 (MessageFailedToSendNotification)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
-import flow_Client from "flow/Client" /* 6784 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
+import flow_Client from "flow/Client" /* 6785 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;

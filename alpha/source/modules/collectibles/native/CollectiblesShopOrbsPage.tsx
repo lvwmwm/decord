@@ -1,19 +1,19 @@
 // Module ID: 17552
 // Function ID: 17553
 // Name: CollectiblesShopOrbsPage
-// Dependencies: [19, 17, 6311, 1073, 21, 5043, 6379, 11216, 17508, 5257, 11272, 17513, 1186, 11606, 1112, 17551, 2]
+// Dependencies: [19, 17, 6312, 1073, 21, 5044, 6380, 11216, 17508, 5258, 11272, 17513, 1187, 11606, 1112, 17551, 2]
 // Exports: default
 
 // Module 17552 (CollectiblesShopOrbsPage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import openProductDetailsActionSheet2 from "openProductDetailsActionSheet" /* 11272 */;
 import ShopBlockItemDefault from "ShopBlockItem" /* 17513 */;
 import react from "react" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6311 */;
-import createStyles from "createStyles" /* 5043 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6312 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

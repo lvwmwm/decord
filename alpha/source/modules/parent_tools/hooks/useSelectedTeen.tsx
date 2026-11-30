@@ -1,13 +1,13 @@
-// Module ID: 8218
-// Function ID: 8219
+// Module ID: 8219
+// Function ID: 8220
 // Name: useSelectedTeen
-// Dependencies: [1387, 8213, 563, 2]
+// Dependencies: [1388, 8214, 563, 2]
 // Exports: useSelectedTeen, useSelectedTeenId
 
-// Module 8218 (useSelectedTeen)
+// Module 8219 (useSelectedTeen)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import UserStore from "UserStore" /* 1387 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8213 */;
+import UserStore from "UserStore" /* 1388 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

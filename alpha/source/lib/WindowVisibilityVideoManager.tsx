@@ -1,16 +1,16 @@
-// Module ID: 5951
-// Function ID: 5952
+// Module ID: 5952
+// Function ID: 5953
 // Name: WindowVisibilityVideoManager
-// Dependencies: [5871, 4887, 3, 1088, 572, 5952, 5955, 5956, 2]
+// Dependencies: [5872, 4888, 3, 1088, 572, 5953, 5956, 5957, 2]
 
-// Module 5951 (WindowVisibilityVideoManager)
+// Module 5952 (WindowVisibilityVideoManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ExternalPipDefault from "ExternalPip" /* 5952 */;
-import WindowVisibilityUtilsDefault from "WindowVisibilityUtils" /* 5955 */;
-import DesktopGamePerfExperiment from "DesktopGamePerfExperiment" /* 5956 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5871 */;
+import ExternalPipDefault from "ExternalPip" /* 5953 */;
+import WindowVisibilityUtilsDefault from "WindowVisibilityUtils" /* 5956 */;
+import DesktopGamePerfExperiment from "DesktopGamePerfExperiment" /* 5957 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5872 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

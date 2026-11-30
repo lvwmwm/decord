@@ -1,13 +1,13 @@
 // Module ID: 16510
 // Function ID: 16511
 // Name: useOrbBalanceEntrypoint
-// Dependencies: [5, 19, 16511, 16512, 6380, 5257, 16513, 2120, 9459, 5789, 16524, 16515, 2]
+// Dependencies: [5, 19, 16511, 16512, 6381, 5258, 16513, 2121, 9459, 5790, 16524, 16515, 2]
 // Exports: openBalanceWidgetActionSheet, useIsOrbWalletEntrypointEnabled, useOrbBalanceEntrypoint
 
 // Module 16510 (useOrbBalanceEntrypoint)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 5789 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 5790 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import OrbWalletConstants from "OrbWalletConstants" /* 16511 */;
 import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 16512 */;
 import OrbchievementsExperiment from "OrbchievementsExperiment" /* 16524 */;

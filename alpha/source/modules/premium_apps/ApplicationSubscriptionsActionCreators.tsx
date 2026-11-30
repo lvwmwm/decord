@@ -1,7 +1,7 @@
 // Module ID: 15923
 // Function ID: 15924
 // Name: ApplicationSubscriptionsActionCreators
-// Dependencies: [5, 1071, 572, 10121, 7614, 2]
+// Dependencies: [5, 1071, 572, 10121, 7615, 2]
 // Exports: dismissApplicationSubscriptionExpirationNotice, fetchAllSubscriptionListingsDataForApplication, fetchEntitlementsForGuild
 
 // Module 15923 (ApplicationSubscriptionsActionCreators)

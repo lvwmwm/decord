@@ -1,10 +1,10 @@
 // Module ID: 17527
 // Function ID: 17528
 // Name: baseIndexOf
-// Dependencies: [17528, 5834, 17529]
+// Dependencies: [17528, 5835, 17529]
 
 // Module 17527 (baseIndexOf)
-import baseFindIndex from "baseFindIndex" /* 5834 */;
+import baseFindIndex from "baseFindIndex" /* 5835 */;
 import strictIndexOf from "strictIndexOf" /* 17528 */;
 import baseIsNaN from "baseIsNaN" /* 17529 */;
 

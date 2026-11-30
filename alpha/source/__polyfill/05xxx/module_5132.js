@@ -1,7 +1,15 @@
 // Module ID: 5132
 // Function ID: 5133
 // Dependencies: []
+// Exports: callback
 
 // Module 5132
 
-export default { uiViewClassName: "RiveView", supportsRawText: false, bubblingEventTypes: {}, directEventTypes: {}, validAttributes: { artboardName: true, stateMachineName: true, autoPlay: true, file: true, alignment: true, fit: true, layoutScaleFactor: true, dataBind: true, onError: true, hybridRef: true } };
+export function callback(f) {
+  let tmp = f;
+  if (typeof f === "function") {
+    tmp = { f };
+    const obj = { f };
+  }
+  return tmp;
+}

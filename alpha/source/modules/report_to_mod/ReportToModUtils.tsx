@@ -1,25 +1,25 @@
 // Module ID: 10773
 // Function ID: 10774
 // Name: ReportToModUtils
-// Dependencies: [8119, 4892, 4914, 6391, 1387, 10774, 10775, 7624, 8294, 7622, 1083, 4980, 8939, 8812, 8815, 10776, 2]
+// Dependencies: [8120, 4893, 4915, 6392, 1388, 10774, 10775, 7625, 8295, 7623, 1083, 4981, 8939, 8812, 8815, 10776, 2]
 // Exports: canAccessReportsChannel, canReportMessageToMods, getReportToModChannelId, isModeratorReportChannel, isModeratorReportChannelId, isModeratorReportMessage, isModeratorReportOrPostChannel, isModeratorReportOrPostChannelId, isModeratorReportPostChannel, isModeratorReportPostChannelId, isModeratorReportThreadStarterMessage, isSafeToTransitionToReportForCurrentUser, isUserAuthorOfReportedMessage, sortedModeratorReportTags
 
 // Module 10773 (ReportToModUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4980 */;
-import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7622 */;
-import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7624 */;
-import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 8294 */;
+import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
+import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7623 */;
+import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7625 */;
+import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 8295 */;
 import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8812 */;
 import SelfModUtils from "SelfModUtils" /* 8939 */;
 import ReportToModConstants from "ReportToModConstants" /* 10774 */;
 import ReportUtils from "ReportUtils" /* 10775 */;
 import ForumChannelTypes from "ForumChannelTypes" /* 10776 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8119 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import UserStore from "UserStore" /* 1387 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8120 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const ReportToModPermissions = ReportToModConstants.ReportToModPermissions;

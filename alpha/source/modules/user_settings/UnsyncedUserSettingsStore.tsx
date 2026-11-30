@@ -1,19 +1,19 @@
-// Module ID: 1193
-// Function ID: 1194
+// Module ID: 1194
+// Function ID: 1195
 // Name: UnsyncedUserSettingsStore
-// Dependencies: [109, 1194, 1081, 1071, 1227, 1228, 1229, 1230, 504, 510, 12, 572, 2]
+// Dependencies: [109, 1195, 1081, 1071, 1228, 1229, 1230, 1231, 504, 510, 12, 572, 2]
 
-// Module 1193 (UnsyncedUserSettingsStore)
+// Module 1194 (UnsyncedUserSettingsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import ThemeConstants from "ThemeConstants" /* 1194 */;
-import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1227 */;
-import expression_picker_refresh_ExpressionPickerConstants from "expression_picker_refresh/ExpressionPickerConstants" /* 1228 */;
-import StageAudienceSidebarConstants from "StageAudienceSidebarConstants" /* 1229 */;
-import getSystemThemeDefault from "getSystemTheme" /* 1230 */;
+import ThemeConstants from "ThemeConstants" /* 1195 */;
+import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1228 */;
+import expression_picker_refresh_ExpressionPickerConstants from "expression_picker_refresh/ExpressionPickerConstants" /* 1229 */;
+import StageAudienceSidebarConstants from "StageAudienceSidebarConstants" /* 1230 */;
+import getSystemThemeDefault from "getSystemTheme" /* 1231 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

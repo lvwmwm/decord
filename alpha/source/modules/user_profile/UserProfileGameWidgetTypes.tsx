@@ -1,13 +1,13 @@
-// Module ID: 6171
-// Function ID: 6172
+// Module ID: 6172
+// Function ID: 6173
 // Name: UserProfileGameWidgetTypes
-// Dependencies: [6172, 6170, 6173, 2]
+// Dependencies: [6173, 6171, 6174, 2]
 // Exports: isGameWidget, isGameWidgetType
 
-// Module 6171 (UserProfileGameWidgetTypes)
-import WidgetType from "WidgetType" /* 6170 */;
-import GameWidgetLimits from "GameWidgetLimits" /* 6173 */;
-import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 6172 */;
+// Module 6172 (UserProfileGameWidgetTypes)
+import WidgetType from "WidgetType" /* 6171 */;
+import GameWidgetLimits from "GameWidgetLimits" /* 6174 */;
+import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 6173 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -51,7 +51,7 @@ class BaseGameWidget {
     return tmp;
   }
   isEqual(type) {
-    const f124964 = (gameId, index) => {
+    const f124978 = (gameId, index) => {
       let c0;
       let flag = false;
       if (gameId.gameId === games1[index].gameId) {
@@ -128,8 +128,8 @@ class BaseGameWidget {
         const games = self.games;
         const games1 = type.games;
         type = self.type;
-        tmp2 = games.length === games1.length && games.every(f124964);
-        const tmp3 = games.length === games1.length && games.every(f124964);
+        tmp2 = games.length === games1.length && games.every(f124978);
+        const tmp3 = games.length === games1.length && games.every(f124978);
       }
       tmp = tmp2;
     }

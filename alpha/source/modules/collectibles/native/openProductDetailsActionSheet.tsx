@@ -1,14 +1,14 @@
 // Module ID: 11272
 // Function ID: 11273
 // Name: openProductDetailsActionSheet
-// Dependencies: [6322, 6310, 5257, 11273, 2120, 2]
+// Dependencies: [6323, 6311, 5258, 11273, 2121, 2]
 // Exports: openProductDetailsActionSheet, openProductDetailsActionSheetForSku
 
 // Module 11272 (openProductDetailsActionSheet)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6310 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6322 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6323 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "Shop Product Preview";

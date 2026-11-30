@@ -1,7 +1,7 @@
 // Module ID: 13188
 // Function ID: 13189
 // Name: ImageInputActionSheet
-// Dependencies: [19, 17, 12242, 21, 5043, 575, 13187, 5228, 5257, 7546, 5634, 1186, 7548, 1112, 13189, 2]
+// Dependencies: [19, 17, 12242, 21, 5044, 575, 13187, 5229, 5258, 7547, 5635, 1187, 7549, 1112, 13189, 2]
 // Exports: default
 
 // Module 13188 (ImageInputActionSheet)
@@ -11,7 +11,7 @@ import PollsConstants from "PollsConstants" /* 12242 */;
 import EditPollCreationImageAltTextModalActionCreators from "EditPollCreationImageAltTextModalActionCreators" /* 13189 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

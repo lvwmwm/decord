@@ -1,25 +1,25 @@
 // Module ID: 18142
 // Function ID: 18143
 // Name: HomeDrawerDM
-// Dependencies: [19, 17, 4896, 4985, 6167, 1387, 1082, 21, 5043, 504, 5659, 18143, 16944, 11746, 11507, 5634, 10640, 5704, 18110, 5225, 5222, 2]
+// Dependencies: [19, 17, 4897, 4986, 6168, 1388, 1082, 21, 5044, 504, 5660, 18143, 16944, 11746, 11507, 5635, 10640, 5705, 18110, 5226, 5223, 2]
 // Exports: default
 
 // Module 18142 (HomeDrawerDM)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1082 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 5225 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useChannelName from "useChannelName" /* 5659 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5704 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 5226 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useChannelName from "useChannelName" /* 5660 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5705 */;
 import ChannelRowPreview2 from "ChannelRowPreview" /* 10640 */;
 import useMessagePreviewsDefault from "useMessagePreviews" /* 16944 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
-import UserStore from "UserStore" /* 1387 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;

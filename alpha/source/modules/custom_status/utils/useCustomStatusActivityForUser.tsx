@@ -1,12 +1,12 @@
 // Module ID: 9807
 // Function ID: 9808
 // Name: useCustomStatusActivityForUser
-// Dependencies: [502, 6014, 504, 9489, 6015, 2]
+// Dependencies: [502, 6015, 504, 9489, 6016, 2]
 // Exports: default
 
 // Module 9807 (useCustomStatusActivityForUser)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

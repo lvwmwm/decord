@@ -1,17 +1,17 @@
 // Module ID: 18815
 // Function ID: 18816
 // Name: ConjurePlanExperiences
-// Dependencies: [19, 17, 21, 7756, 18501, 11412, 12279, 10080, 5043, 575, 5634, 7172, 18799, 1112, 4245, 18816, 18822, 18807, 2]
+// Dependencies: [19, 17, 21, 7757, 18501, 11412, 12279, 10080, 5044, 575, 5635, 7173, 18799, 1112, 4246, 18816, 18822, 18807, 2]
 // Exports: default
 
 // Module 18815 (ConjurePlanExperiences)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import AppsIcon2 from "AppsIcon" /* 7172 */;
-import GameControllerIcon from "GameControllerIcon" /* 7756 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import AppsIcon2 from "AppsIcon" /* 7173 */;
+import GameControllerIcon from "GameControllerIcon" /* 7757 */;
 import ShieldIcon from "ShieldIcon" /* 10080 */;
 import UserCircleIcon from "UserCircleIcon" /* 11412 */;
 import RobotIcon from "RobotIcon" /* 12279 */;
@@ -22,7 +22,7 @@ import conjurePlanExperienceSections from "conjurePlanExperienceSections" /* 188
 import ConjurePlanCommandText from "ConjurePlanCommandText" /* 18822 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -150,7 +150,7 @@ function ExperienceBlocks(arg0) {
     } else {
       const items1 = [];
       if (result.channels.length > 0) {
-        let obj2 = { channels: true, caption: intl2.formatToPlainString(_modDef4245.w8F5sy, obj4), children: hasOwnProperty(View, obj5) };
+        let obj2 = { channels: true, caption: intl2.formatToPlainString(_modDef4246.w8F5sy, obj4), children: hasOwnProperty(View, obj5) };
         const push = items1.push;
         intl2 = tmp4(1112).intl;
         obj4 = { count: result.channels.length };
@@ -170,7 +170,7 @@ function ExperienceBlocks(arg0) {
       items = items1;
       if (result1.length > 0) {
         const push2 = items1.push;
-        const obj6 = { caption: intl3.string(_modDef4245.MY6UGJ), children: hasOwnProperty(Chips, obj7) };
+        const obj6 = { caption: intl3.string(_modDef4246.MY6UGJ), children: hasOwnProperty(Chips, obj7) };
         intl3 = tmp4(1112).intl;
         obj7 = { labels: result1 };
         push2(hasOwnProperty(InfoBlock, obj6, "features"));
@@ -258,7 +258,7 @@ function ComponentSection(arg0) {
   const tmp = closure_8();
   obj = conjurePlanExperienceSections;
   if (obj.conjurePlanExperienceIsApp(experience)) {
-    AppsIcon = tmp2(7172).AppsIcon;
+    AppsIcon = tmp2(7173).AppsIcon;
   } else {
     AppsIcon = obj[experience.kind];
   }
@@ -270,7 +270,7 @@ function ComponentSection(arg0) {
   obj5 = { size: "xs", color: nativeDefault.colors.ICON_STRONG };
   items = [hasOwnProperty(View, obj4), ];
   const obj6 = { variant: "body-md/medium", color: "text-strong", accessibilityRole: "header", children: tmp2Result2.conjurePlanExperienceKindLabel(experience, inServer) };
-  const Text = tmp2(5634).Text;
+  const Text = tmp2(5635).Text;
   tmp2Result2 = conjurePlanExperienceSections;
   items[1] = hasOwnProperty(Text, obj6);
   const items1 = [metroRequire(View, obj3), , , , ];
@@ -278,7 +278,7 @@ function ComponentSection(arg0) {
   const tmp6 = metroRequire;
   if (null != result) {
     const obj7 = { variant: "body-sm/normal", color: "text-muted", children: result };
-    tmp8Result = tmp8(tmp2(5634).Text, obj7);
+    tmp8Result = tmp8(tmp2(5635).Text, obj7);
   }
   items1[1] = tmp8Result;
   let tmp8Result3 = null;
@@ -290,7 +290,7 @@ function ComponentSection(arg0) {
   if ("automod" === experience.kind) {
     if (1 === bullets.length) {
       const obj9 = { variant: "body-md/normal", color: "text-default", children: hasOwnProperty(ConjurePlanCommandText.ConjurePlanCommandText, obj10) };
-      const Text2 = tmp2(5634).Text;
+      const Text2 = tmp2(5635).Text;
       obj10 = { text: bullets[0], commandNames, size: "body-md" };
       tmp8Result4 = tmp8(Text2, obj9);
     }

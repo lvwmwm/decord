@@ -1,7 +1,7 @@
 // Module ID: 8878
 // Function ID: 8879
 // Name: MediaModalTiktok
-// Dependencies: [32, 19, 21, 8879, 6831, 8807, 8808, 8809, 2]
+// Dependencies: [32, 19, 21, 8879, 6832, 8807, 8808, 8809, 2]
 // Exports: createTiktokVideoControls
 
 // Module 8878 (MediaModalTiktok)

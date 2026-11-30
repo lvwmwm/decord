@@ -1,21 +1,21 @@
 // Module ID: 10155
 // Function ID: 10156
 // Name: StreamQualityLiveIndicator
-// Dependencies: [19, 17, 1071, 1389, 5855, 21, 5043, 575, 10018, 9754, 6379, 1654, 5253, 1186, 6028, 10156, 1256, 9102, 9696, 2174, 6152, 5730, 9694, 2]
+// Dependencies: [19, 17, 1071, 1390, 5856, 21, 5044, 575, 10018, 9754, 6380, 1655, 5254, 1187, 6029, 10156, 1257, 9102, 9696, 2175, 6153, 5731, 9694, 2]
 // Exports: default
 
 // Module 10155 (StreamQualityLiveIndicator)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import Constants2 from "Constants" /* 5855 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import Constants2 from "Constants" /* 5856 */;
 import openPremiumModalDefault from "openPremiumModal" /* 9102 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9696 */;
 import react from "react" /* 19 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -101,8 +101,8 @@ export default function StreamQualityLiveIndicator(arg0) {
   analyticsLocations = require("useAnalyticsLocations")().analyticsLocations;
   const ref = analyticsLocations.useRef(false);
   let items = [closure_12, , , ];
-  const useAnimatedStyle = require("module_1654").useAnimatedStyle;
-  const tmp5 = require("module_1654");
+  const useAnimatedStyle = require("module_1655").useAnimatedStyle;
+  const tmp5 = require("module_1655");
   items[1] = require("timing/timing").withTiming;
   items[2] = reveal;
   items[3] = require("native").STANDARD_EASING;

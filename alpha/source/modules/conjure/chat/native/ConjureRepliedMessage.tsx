@@ -1,18 +1,18 @@
 // Module ID: 18708
 // Function ID: 18709
 // Name: ConjureRepliedMessage
-// Dependencies: [19, 17, 21, 18698, 5043, 575, 11563, 5099, 18620, 18709, 1112, 4245, 18710, 1186, 5634, 18716, 2]
+// Dependencies: [19, 17, 21, 18698, 5044, 575, 11563, 5100, 18620, 18709, 1112, 4246, 18710, 1187, 5635, 18716, 2]
 // Exports: default
 
 // Module 18708 (ConjureRepliedMessage)
 import nativeDefault from "native" /* 575 */;
-import _modDef4245 from "module_4245" /* 4245 */;
+import _modDef4246 from "module_4246" /* 4246 */;
 import ConjureDesignFeedback from "ConjureDesignFeedback" /* 18620 */;
 import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 18698 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -46,7 +46,7 @@ export default function ConjureRepliedMessage(replied) {
   const tmp = closure_8();
   let obj = replied(11563);
   const messageAuthorUser = obj.useMessageAuthorUser(replied.userId);
-  const obj2 = replied(5099);
+  const obj2 = replied(5100);
   let str = obj2.useName(messageAuthorUser);
   if (str == null) {
     str = "";
@@ -67,7 +67,7 @@ export default function ConjureRepliedMessage(replied) {
   }
   const str2 = body.replace(/\s+/g, " ");
   const conjureMentionNames = useConjureMentionNames(str2.trim());
-  const obj3 = { style: tmp.root, onPress: onJump, disabled: null == onJump, accessibilityRole: "button", accessibilityLabel: intl.formatToPlainString(_modDef4245.K0046m, { name: str, content: conjureMentionNames }), children: items1 };
+  const obj3 = { style: tmp.root, onPress: onJump, disabled: null == onJump, accessibilityRole: "button", accessibilityLabel: intl.formatToPlainString(_modDef4246.K0046m, { name: str, content: conjureMentionNames }), children: items1 };
   intl = tmp2(1112).intl;
   items1 = [, , , ];
   const obj4 = { style: tmp.spine };
@@ -77,16 +77,16 @@ export default function ConjureRepliedMessage(replied) {
   const tmp13 = closure_5;
   if (null != messageAuthorUser) {
     const obj5 = { style: tmp.avatar, children: closure_6(ConjureUserAvatar, obj6) };
-    obj6 = { userId: replied.userId, size: replied(1186).AvatarSizes.SIZE_16 };
+    obj6 = { userId: replied.userId, size: replied(1187).AvatarSizes.SIZE_16 };
     ConjureUserAvatar = tmp2(18710).ConjureUserAvatar;
     tmp12Result = tmp12(tmp13, obj5);
   }
   items1[1] = tmp12Result;
   const obj7 = { variant: "body-xs/semibold", color: "text-default", style: tmp.name, lineClamp: 1, children: str };
-  items1[2] = closure_6(replied(5634).Text, obj7);
+  items1[2] = closure_6(replied(5635).Text, obj7);
   let tmp12Result2 = null;
   const obj8 = { variant: "body-xs/medium", color: "interactive-text-default", style: tmp.content, lineClamp: 1, children: items2 };
-  const Text = tmp2(5634).Text;
+  const Text = tmp2(5635).Text;
   if (null != memo) {
     const obj9 = { label: memo.label, variant: "body-xs/medium" };
     tmp12Result2 = tmp12(ConjureSelectedMentionDefault, obj9);

@@ -1,7 +1,7 @@
 // Module ID: 11561
 // Function ID: 11562
 // Name: useConjureAppCreator
-// Dependencies: [5, 32, 19, 1387, 11562, 11563, 504, 11564, 2]
+// Dependencies: [5, 32, 19, 1388, 11562, 11563, 504, 11564, 2]
 // Exports: default
 
 // Module 11561 (useConjureAppCreator)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 11564 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

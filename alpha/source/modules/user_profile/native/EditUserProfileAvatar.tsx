@@ -1,24 +1,24 @@
 // Module ID: 16058
 // Function ID: 16059
 // Name: EditUserProfileAvatar
-// Dependencies: [19, 17, 5044, 4955, 21, 5043, 6379, 6380, 2174, 11954, 9503, 504, 16059, 5257, 16060, 2120, 16054, 16054, 14463, 6375, 4868, 9522, 16061, 16056, 1112, 6152, 16062, 1186, 2]
+// Dependencies: [19, 17, 5045, 4956, 21, 5044, 6380, 6381, 2175, 11954, 9503, 504, 16059, 5258, 16060, 2121, 16054, 16054, 14463, 6376, 4869, 9522, 16061, 16056, 1112, 6153, 16062, 1187, 2]
 // Exports: default
 
 // Module 16058 (EditUserProfileAvatar)
 import react_native from "react-native" /* 17 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
 let metroImportDefault;
 let tmp3;
-const ProfileCustomizationUtils = tmp3(6375);
+const ProfileCustomizationUtils = tmp3(6376);
 const View = react_native.View;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let closure_9 = createStyles.createStyles({ editIcon: { position: "absolute", right: -3 }, editButton: { position: "absolute", top: -8, right: -8 } });

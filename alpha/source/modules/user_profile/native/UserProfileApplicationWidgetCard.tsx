@@ -1,7 +1,7 @@
 // Module ID: 14616
 // Function ID: 14617
 // Name: UserProfileApplicationWidgetCard
-// Dependencies: [19, 17, 2189, 502, 21, 5043, 575, 14617, 14618, 14667, 14668, 14669, 14670, 5649, 504, 14619, 7515, 8720, 8746, 8755, 14671, 7512, 6379, 6380, 6381, 13597, 14677, 14658, 14681, 5781, 7559, 14586, 7556, 5634, 1112, 5641, 14682, 6152, 10687, 2]
+// Dependencies: [19, 17, 2190, 502, 21, 5044, 575, 14617, 14618, 14667, 14668, 14669, 14670, 5650, 504, 14619, 7516, 8720, 8746, 8755, 14671, 7513, 6380, 6381, 6382, 13597, 14677, 14658, 14681, 5782, 7560, 14586, 7557, 5635, 1112, 5642, 14682, 6153, 10687, 2]
 // Exports: default
 
 // Module 14616 (UserProfileApplicationWidgetCard)
@@ -9,10 +9,10 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod14619 from "module_14619" /* 14619 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;

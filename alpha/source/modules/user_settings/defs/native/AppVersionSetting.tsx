@@ -1,14 +1,14 @@
 // Module ID: 17194
 // Function ID: 17195
 // Name: AppVersionSetting
-// Dependencies: [1378, 1112, 17195, 11972, 11664, 4868, 2]
+// Dependencies: [1379, 1112, 17195, 11972, 11664, 4869, 2]
 
 // Module 17194 (AppVersionSetting)
 import intl2 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import ClydeIcon from "ClydeIcon" /* 11664 */;
 import CopyClientInfoSetting from "CopyClientInfoSetting" /* 17195 */;
-import react_native from "react-native" /* 1378 */;
+import react_native from "react-native" /* 1379 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

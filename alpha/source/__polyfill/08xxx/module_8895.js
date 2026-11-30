@@ -1,10 +1,10 @@
 // Module ID: 8895
 // Function ID: 8896
-// Dependencies: [5084]
+// Dependencies: [5085]
 
 // Module 8895
-import module_5084 from "module_5084" /* 5084 */;
+import module_5085 from "module_5085" /* 5085 */;
 
-const rect = { top: module_5084.number, left: module_5084.number, bottom: module_5084.number, right: module_5084.number };
+const rect = { top: module_5085.number, left: module_5085.number, bottom: module_5085.number, right: module_5085.number };
 
-export default module_5084.shape(rect);
+export default module_5085.shape(rect);

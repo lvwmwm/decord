@@ -1,8 +1,8 @@
-// Module ID: 6496
-// Function ID: 6497
+// Module ID: 6497
+// Function ID: 6498
 // Dependencies: [2]
 
-// Module 6496
+// Module 6497
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/shoes/snow_shoes.png.js");

@@ -1,10 +1,10 @@
-// Module ID: 4964
-// Function ID: 4965
+// Module ID: 4965
+// Function ID: 4966
 // Name: embeddedActivityLocationUtils
 // Dependencies: [2]
 // Exports: getEmbeddedActivityLocationChannelId, getEmbeddedActivityLocationGuildId
 
-// Module 4964 (embeddedActivityLocationUtils)
+// Module 4965 (embeddedActivityLocationUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/embeddedActivityLocationUtils.tsx");

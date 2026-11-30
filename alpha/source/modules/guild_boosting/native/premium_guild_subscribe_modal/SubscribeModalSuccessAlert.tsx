@@ -1,7 +1,7 @@
 // Module ID: 14833
 // Function ID: 14834
 // Name: SubscribeModalSuccessAlert
-// Dependencies: [32, 19, 17, 4914, 9127, 21, 5043, 575, 14834, 14835, 504, 5252, 6118, 1112, 6047, 6864, 5598, 1091, 5730, 5050, 14836, 14837, 5634, 2]
+// Dependencies: [32, 19, 17, 4915, 9127, 21, 5044, 575, 14834, 14835, 504, 5253, 6119, 1112, 6048, 6865, 5599, 1091, 5731, 5051, 14836, 14837, 5635, 2]
 // Exports: default
 
 // Module 14833 (SubscribeModalSuccessAlert)
@@ -10,19 +10,19 @@ import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl4 from "intl" /* 1112 */;
-import shared from "shared" /* 5050 */;
-import useThemeDefault from "useTheme" /* 5252 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import AlertDefault from "Alert" /* 6118 */;
+import shared from "shared" /* 5051 */;
+import useThemeDefault from "useTheme" /* 5253 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import AlertDefault from "Alert" /* 6119 */;
 import ColorConstants from "ColorConstants" /* 9127 */;
 import SequencedLottieAnimationViewDefault from "SequencedLottieAnimationView" /* 14834 */;
 import AssetRegistry from "AssetRegistry" /* 14835 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -134,7 +134,7 @@ export default function SubscribeModalSuccessAlert(arg0) {
   const items2 = [closure_8(tmp16, obj4), ];
   const obj7 = { style: tmp.successInfo, children: items3 };
   const obj8 = { style: tmp.text, variant: "body-sm/medium", children: stringResult };
-  const Text = tmp2(5634).Text;
+  const Text = tmp2(5635).Text;
   const intl2 = tmp2(1112).intl;
   const string = intl2.string;
   const t = tmp2(1112).t;
@@ -146,7 +146,7 @@ export default function SubscribeModalSuccessAlert(arg0) {
   const obj9 = { children: items2 };
   items3 = [closure_8(Text, obj8), ];
   const obj10 = { style: tmp.text, variant: "body-sm/medium", children: intl3.format(intl4.t.r0IGsP, obj11) };
-  const Text2 = tmp2(5634).Text;
+  const Text2 = tmp2(5635).Text;
   intl3 = tmp2(1112).intl;
   obj11 = { guildName: stateFromStores.name, guildSubscriptionQuantity: num };
   items3[1] = closure_8(Text2, obj10);

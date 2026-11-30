@@ -1,23 +1,23 @@
 // Module ID: 17821
 // Function ID: 17822
 // Name: HappeningNowCustomStatus
-// Dependencies: [5, 32, 19, 17, 6014, 16922, 1082, 21, 5043, 575, 563, 6771, 8714, 17822, 17823, 9529, 8588, 16923, 1379, 5730, 11383, 1186, 5634, 2]
+// Dependencies: [5, 32, 19, 17, 6015, 16922, 1082, 21, 5044, 575, 563, 6772, 8715, 17822, 17823, 9529, 8589, 16923, 1380, 5731, 11383, 1187, 5635, 2]
 // Exports: CustomStatusActivityCard
 
 // Module 17821 (HappeningNowCustomStatus)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import ActivityEmojiDefault from "ActivityEmoji" /* 11383 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
 import HappeningNowConstants from "HappeningNowConstants" /* 16922 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, closure_2, dependencyMap;
@@ -127,8 +127,8 @@ export function CustomStatusActivityCard(user) {
   });
   ({ status, isMobileOnline, isVROnline } = stateFromStoresObject);
   let obj2 = { userId: user.id, guildId };
-  let tmp10 = activity(6771)(obj2);
-  let obj3 = user(8714);
+  let tmp10 = activity(6772)(obj2);
+  let obj3 = user(8715);
   const displayNameStylesFont = obj3.useDisplayNameStylesFont({ displayNameStyles: tmp10 });
   items1 = [activity.emoji];
   const effect = react.useEffect(() => {
@@ -230,7 +230,7 @@ export function CustomStatusActivityCard(user) {
   const tmp6Result = user(9529);
   const gameMentionsAsPlainText = tmp6Result.useGameMentionsAsPlainText(activity.state);
   const items2 = [userTitle, , ];
-  const tmp6Result3 = user(8588);
+  const tmp6Result3 = user(8589);
   items2[1] = tmp6Result3.getStatusLabel(status);
   items2[2] = gameMentionsAsPlainText;
   const joined = items2.join(", ");
@@ -248,12 +248,12 @@ export function CustomStatusActivityCard(user) {
     let obj7 = { backgroundColor: tmp3 };
     items3[1] = obj7;
     const tmp19 = closure_13;
-    const tmp6Result4 = user(1379);
+    const tmp6Result4 = user(1380);
     if (tmp6Result4.isAndroid()) {
       let tmp15Result = null != source;
       if (tmp15Result) {
         let obj8 = { source, style: tmp.largeEmoji };
-        tmp15Result = tmp15(tmp9(5730), obj8);
+        tmp15Result = tmp15(tmp9(5731), obj8);
       }
       tmp15Result3 = tmp15Result;
     } else {
@@ -282,8 +282,8 @@ export function CustomStatusActivityCard(user) {
     });
     const items5 = [tmp18(tmp17, obj6), ];
     const obj10 = { style: tmp.customStatusContextContainer, children: items6 };
-    const obj11 = { user, avatarDecoration: user.avatarDecoration, size: user(1186).AvatarSizes.XSMALL, guildId, status, isMobileOnline, isVROnline, style: tmp.statusAvatar, autoStatusCutout: STATUS_CUTOUT_SMALL };
-    const Avatar = tmp6(1186).Avatar;
+    const obj11 = { user, avatarDecoration: user.avatarDecoration, size: user(1187).AvatarSizes.XSMALL, guildId, status, isMobileOnline, isVROnline, style: tmp.statusAvatar, autoStatusCutout: STATUS_CUTOUT_SMALL };
+    const Avatar = tmp6(1187).Avatar;
     items6 = [tmp15(Avatar, obj11), , ];
     const obj12 = { noMargin: true, displayNameFont: displayNameStylesFont, children: userTitle };
     items6[1] = closure_11(user(16923).HappeningNowCardHeader, obj12);
@@ -298,7 +298,7 @@ export function CustomStatusActivityCard(user) {
     let tmp15Result4 = num2 > 0;
     if (tmp15Result4) {
       const obj13 = { ellipsizeMode: "tail", variant: "body-xs/medium", color: "text-default", lineClamp: num, maxFontSizeMultiplier: 2, children: gameMentionsAsPlainText };
-      tmp15Result4 = tmp15(tmp6(5634).Text, obj13);
+      tmp15Result4 = tmp15(tmp6(5635).Text, obj13);
     }
     const obj14 = { children: items5 };
     items6[2] = tmp15Result4;
@@ -307,14 +307,14 @@ export function CustomStatusActivityCard(user) {
   } else {
     const tmp27 = closure_12;
     const obj15 = { children: items7 };
-    const obj16 = { user, avatarDecoration: user.avatarDecoration, size: user(1186).AvatarSizes.LARGE, guildId, status, isMobileOnline, isVROnline, autoStatusCutout: true };
-    const Avatar2 = tmp6(1186).Avatar;
+    const obj16 = { user, avatarDecoration: user.avatarDecoration, size: user(1187).AvatarSizes.LARGE, guildId, status, isMobileOnline, isVROnline, autoStatusCutout: true };
+    const Avatar2 = tmp6(1187).Avatar;
     items7 = [tmp15(Avatar2, obj16), ];
     const obj17 = { style: tmp.customStatusContextContainer, children: items8 };
     const obj18 = { noMargin: true, displayNameFont: displayNameStylesFont, children: userTitle };
     items8 = [tmp15(tmp6(16923).HappeningNowCardHeader, obj18), ];
     const obj19 = { ellipsizeMode: "tail", variant: "body-xs/medium", color: "text-default", lineClamp: num, maxFontSizeMultiplier: 2, children: gameMentionsAsPlainText };
-    items8[1] = closure_11(user(5634).Text, obj19);
+    items8[1] = closure_11(user(5635).Text, obj19);
     items7[1] = closure_12(View, obj17);
     tmp18Result = closure_12(closure_13, obj15);
   }

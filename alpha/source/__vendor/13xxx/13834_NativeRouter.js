@@ -1,13 +1,13 @@
 // Module ID: 13834
 // Function ID: 13835
 // Name: NativeRouter
-// Dependencies: [19, 17, 21, 5087, 5084]
+// Dependencies: [19, 17, 21, 5088, 5085]
 
 // Module 13834 (NativeRouter)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _modDef5084 from "module_5084" /* 5084 */;
-import MemoryRouter2 from "MemoryRouter" /* 5087 */;
+import _modDef5085 from "module_5085" /* 5085 */;
+import MemoryRouter2 from "MemoryRouter" /* 5088 */;
 import react from "react" /* 19 */;
 
 class NativeRouter {
@@ -39,7 +39,7 @@ NativeRouter.defaultProps = {
     Alert.alert("Confirm", arg0, items);
   }
 };
-let obj = { initialEntries: _modDef5084.array, initialIndex: _modDef5084.number, getUserConfirmation: _modDef5084.func, keyLength: _modDef5084.number, children: _modDef5084.node };
+let obj = { initialEntries: _modDef5085.array, initialIndex: _modDef5085.number, getUserConfirmation: _modDef5085.func, keyLength: _modDef5085.number, children: _modDef5085.node };
 NativeRouter.propTypes = obj;
 
 export default NativeRouter;

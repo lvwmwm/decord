@@ -1,12 +1,12 @@
-// Module ID: 7567
-// Function ID: 7568
+// Module ID: 7568
+// Function ID: 7569
 // Name: showNSFWGuildJoinGate
-// Dependencies: [6130, 7568, 2120, 2]
+// Dependencies: [6131, 7569, 2121, 2]
 // Exports: showNSFWGuildJoinGate
 
-// Module 7567 (showNSFWGuildJoinGate)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
+// Module 7568 (showNSFWGuildJoinGate)
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/age_gate/showNSFWGuildJoinGate.native.tsx");
@@ -14,5 +14,5 @@ const result = size.fileFinishedImporting("modules/age_gate/showNSFWGuildJoinGat
 export function showNSFWGuildJoinGate(id) {
   const obj = ModalActionCreatorsDefault;
   const obj2 = { guildId: id };
-  obj.pushLazy(asyncRequire(7568, dependencyMap.paths), obj2);
+  obj.pushLazy(asyncRequire(7569, dependencyMap.paths), obj2);
 }

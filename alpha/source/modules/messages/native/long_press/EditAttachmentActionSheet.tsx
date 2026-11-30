@@ -1,19 +1,19 @@
 // Module ID: 12234
 // Function ID: 12235
 // Name: EditAttachmentActionSheet
-// Dependencies: [5, 32, 19, 6391, 5048, 1071, 11701, 21, 8725, 8818, 1405, 1112, 5052, 8245, 7546, 7507, 6115, 575, 5634, 7440, 7181, 5641, 2]
+// Dependencies: [5, 32, 19, 6392, 5049, 1071, 11701, 21, 8725, 8818, 1406, 1112, 5053, 8246, 7547, 7508, 6116, 575, 5635, 7441, 7182, 5642, 2]
 // Exports: default
 
 // Module 12234 (EditAttachmentActionSheet)
 import Constants from "Constants" /* 1071 */;
-import MessageConstants from "MessageConstants" /* 5048 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5052 */;
+import MessageConstants from "MessageConstants" /* 5049 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
 import react2 from "react" /* 8725 */;
 import AttachmentConstants from "AttachmentConstants" /* 11701 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MessageStore from "MessageStore" /* 6391 */;
+import MessageStore from "MessageStore" /* 6392 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -23,14 +23,14 @@ let c10;
 let tmp;
 let unpackModuleId;
 const intl7 = tmp(1112);
-const FlagUtils = tmp(1405);
-const Text_Text = tmp(5634);
-const components_Button_Button = tmp(5641);
-const Stack_Stack = tmp(6115);
-const TableCheckboxRow2 = tmp(7181);
-const TextArea2 = tmp(7440);
-const BottomSheetTitleHeader = tmp(7507);
-const ActionSheet2 = tmp(7546);
+const FlagUtils = tmp(1406);
+const Text_Text = tmp(5635);
+const components_Button_Button = tmp(5642);
+const Stack_Stack = tmp(6116);
+const TableCheckboxRow2 = tmp(7182);
+const TextArea2 = tmp(7441);
+const BottomSheetTitleHeader = tmp(7508);
+const ActionSheet2 = tmp(7547);
 let closure_7 = MessageConstants.LEGACY_SPOILER_ATTACHMENT_PREFIX;
 const MessageAttachmentFlags = Constants.MessageAttachmentFlags;
 let closure_9 = AttachmentConstants.MAX_ATTACHMENT_DESCRIPTION_LENGTH;

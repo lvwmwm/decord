@@ -1,35 +1,35 @@
 // Module ID: 11308
 // Function ID: 11309
 // Name: ProductDetailsActionSheetPurchaseSection
-// Dependencies: [32, 19, 17, 6329, 1073, 1071, 9430, 1389, 21, 5043, 575, 7944, 11309, 5257, 11311, 1112, 11257, 11300, 11233, 5648, 1501, 6379, 6130, 11618, 2120, 6310, 11629, 1074, 11630, 9411, 9466, 5634, 5642, 2113, 9416, 504, 9821, 2174, 6323, 6322, 11258, 9270, 11632, 11633, 11249, 9429, 11634, 11635, 1629, 5641, 11636, 1242, 1379, 5812, 6047, 2]
+// Dependencies: [32, 19, 17, 6330, 1073, 1071, 9430, 1390, 21, 5044, 575, 7945, 11309, 5258, 11311, 1112, 11257, 11300, 11233, 5649, 1502, 6380, 6131, 11618, 2121, 6311, 11629, 1074, 11630, 9411, 9466, 5635, 5643, 2114, 9416, 504, 9821, 2175, 6324, 6323, 11258, 9270, 11632, 11633, 11249, 9429, 11634, 11635, 1630, 5642, 11636, 1243, 1380, 5813, 6048, 2]
 // Exports: default
 
 // Module 11308 (ProductDetailsActionSheetPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1112 */;
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ReleaseChannelUtils from "ReleaseChannelUtils" /* 5812 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6379 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ReleaseChannelUtils from "ReleaseChannelUtils" /* 5813 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
 import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 9411 */;
 import MainTabsConstants from "MainTabsConstants" /* 9430 */;
 import OrbsIcon from "OrbsIcon" /* 9466 */;
 import openGiftModal from "openGiftModal" /* 11311 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6329 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6330 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, navigation;
@@ -129,9 +129,9 @@ function VCButton(balance) {
   } else {
     str = "primary";
   }
-  const tmp2Result = tmp2(5648);
+  const tmp2Result = tmp2(5649);
   color = tmp2Result.useButtonTextColorStyles(str);
-  const tmp2Result2 = tmp2(1501);
+  const tmp2Result2 = tmp2(1502);
   navigation = tmp2Result2.useNavigation();
   analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   let items = [navigation, product, balance, analyticsLocations, stageCollectibleChangeForEditProfile];
@@ -236,7 +236,7 @@ function VCButton(balance) {
     };
     intl = tmp2(1112).intl;
     obj6 = { orbPrice: price.amount };
-    const obj7 = { style: tmp.buttonContainer, children: closure_13(tmp2(5642).BaseTextButton, obj8) };
+    const obj7 = { style: tmp.buttonContainer, children: closure_13(tmp2(5643).BaseTextButton, obj8) };
     obj8 = {
       loading: false,
       textElement: closure_13(color, obj5),

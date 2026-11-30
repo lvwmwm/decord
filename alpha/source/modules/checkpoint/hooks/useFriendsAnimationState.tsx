@@ -1,7 +1,7 @@
 // Module ID: 12914
 // Function ID: 12915
 // Name: useFriendsAnimationState
-// Dependencies: [32, 19, 6767, 2]
+// Dependencies: [32, 19, 6768, 2]
 // Exports: useFriendsAnimationState
 
 // Module 12914 (useFriendsAnimationState)

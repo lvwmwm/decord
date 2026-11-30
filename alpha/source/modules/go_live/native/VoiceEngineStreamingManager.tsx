@@ -1,30 +1,30 @@
-// Module ID: 8418
-// Function ID: 8419
+// Module ID: 8419
+// Function ID: 8420
 // Name: VoiceEngineStreamingManager
-// Dependencies: [5, 17, 6813, 4892, 4946, 1071, 2145, 3, 4887, 4868, 572, 1285, 8419, 2122, 2134, 38, 8420, 6129, 6816, 1495, 1379, 10356, 10279, 1112, 2]
+// Dependencies: [5, 17, 6814, 4893, 4947, 1071, 2146, 3, 4888, 4869, 572, 1286, 8420, 2123, 2135, 38, 8421, 6130, 6817, 1496, 1380, 10356, 10279, 1112, 2]
 
-// Module 8418 (VoiceEngineStreamingManager)
+// Module 8419 (VoiceEngineStreamingManager)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import useWindowDimensions from "useWindowDimensions" /* 1495 */;
-import inject from "inject" /* 2134 */;
-import Constants2 from "Constants" /* 2145 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import Timers from "Timers" /* 4887 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
-import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 8419 */;
-import StreamActionCreators from "StreamActionCreators" /* 8420 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import useWindowDimensions from "useWindowDimensions" /* 1496 */;
+import inject from "inject" /* 2135 */;
+import Constants2 from "Constants" /* 2146 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import Timers from "Timers" /* 4888 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
+import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 8420 */;
+import StreamActionCreators from "StreamActionCreators" /* 8421 */;
 import PushNotificationDefault from "PushNotification" /* 10279 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 import Constants from "Constants" /* 1071 */;
-import LifecycleManager from "LifecycleManager" /* 2122 */;
+import LifecycleManager from "LifecycleManager" /* 2123 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,14 +1,14 @@
-// Module ID: 5774
-// Function ID: 5775
+// Module ID: 5775
+// Function ID: 5776
 // Name: InviteTypeUtils
-// Dependencies: [5775, 4896, 5776, 5777, 5778, 2]
+// Dependencies: [5776, 4897, 5777, 5778, 5779, 2]
 // Exports: getGuildInviteExtendedType, getInviteType, isEmbeddedApplicationInvite, isFriendInvite, isGroupDMInvite, isGuildScheduledEventInviteEmbed, isRoleSubscriptionInvite, isStreamInvite, isVoiceChannelInvite
 
-// Module 5774 (InviteTypeUtils)
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5775 */;
-import Constants from "Constants" /* 5776 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5777 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
+// Module 5775 (InviteTypeUtils)
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5776 */;
+import Constants from "Constants" /* 5777 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5778 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -88,7 +88,7 @@ export function getGuildInviteExtendedType(invite) {
     if (invite.target_type === InviteTargetTypes.InviteTargetTypes.EMBEDDED_APPLICATION) {
       PROFILE = obj.APPLICATION;
     } else {
-      const tmp3Result = tmp3(5778);
+      const tmp3Result = tmp3(5779);
       if (tmp3Result.guildInviteCanEmbedProfile(invite)) {
         PROFILE = obj.PROFILE;
       } else {

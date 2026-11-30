@@ -1,21 +1,21 @@
 // Module ID: 13187
 // Function ID: 13188
 // Name: useRenderPollAnswerImage
-// Dependencies: [32, 19, 17, 8117, 8124, 1390, 21, 504, 13181, 5730, 7488, 4992, 1413, 2]
+// Dependencies: [32, 19, 17, 8118, 8125, 1391, 21, 504, 13181, 5731, 7489, 4993, 1414, 2]
 // Exports: default
 
 // Module 13187 (useRenderPollAnswerImage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import EmojiConstants from "EmojiConstants" /* 1390 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import EmojiTypes from "EmojiTypes" /* 4992 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import EmojiDefault from "Emoji" /* 7488 */;
-import DraftStore from "DraftStore" /* 8117 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import EmojiTypes from "EmojiTypes" /* 4993 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import EmojiDefault from "Emoji" /* 7489 */;
+import DraftStore from "DraftStore" /* 8118 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8124 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8125 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

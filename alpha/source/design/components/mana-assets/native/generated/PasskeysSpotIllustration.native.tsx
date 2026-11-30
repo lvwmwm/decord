@@ -1,12 +1,12 @@
 // Module ID: 16289
 // Function ID: 16290
 // Name: PasskeysSpotIllustration
-// Dependencies: [19, 21, 16290, 16291, 16292, 7261, 5730, 2]
+// Dependencies: [19, 21, 16290, 16291, 16292, 7262, 5731, 2]
 // Exports: PasskeysSpotIllustration
 
 // Module 16289 (PasskeysSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef16290 from "module_16290" /* 16290 */;
 import _modDef16291 from "module_16291" /* 16291 */;
 import _modDef16292 from "module_16292" /* 16292 */;

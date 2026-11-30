@@ -1,12 +1,12 @@
 // Module ID: 17375
 // Function ID: 17376
 // Name: SafetyChatSpotIllustration
-// Dependencies: [19, 21, 17376, 17377, 17378, 7261, 5730, 2]
+// Dependencies: [19, 21, 17376, 17377, 17378, 7262, 5731, 2]
 // Exports: SafetyChatSpotIllustration
 
 // Module 17375 (SafetyChatSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef17376 from "module_17376" /* 17376 */;
 import _modDef17377 from "module_17377" /* 17377 */;
 import _modDef17378 from "module_17378" /* 17378 */;

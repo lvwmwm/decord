@@ -1,8 +1,8 @@
-// Module ID: 7789
-// Function ID: 7790
+// Module ID: 7790
+// Function ID: 7791
 // Dependencies: [2]
 
-// Module 7789
+// Module 7790
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/connections/ps_discord_link.png.js");

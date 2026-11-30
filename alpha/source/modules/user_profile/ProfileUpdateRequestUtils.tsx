@@ -1,12 +1,12 @@
 // Module ID: 9433
 // Function ID: 9434
 // Name: ProfileUpdateRequestUtils
-// Dependencies: [7346, 9434, 2113, 2]
+// Dependencies: [7347, 9434, 2114, 2]
 // Exports: getAccountUpdateForUpdateRequest, getGuildMemberChangesForUpdateRequest, getPrimaryGuildChangesForUpdateRequest, getProfileChangesForUpdateRequest
 
 // Module 9433 (ProfileUpdateRequestUtils)
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7346 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7347 */;
 import getCurrentUserProfileDefault from "getCurrentUserProfile" /* 9434 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
 // Module ID: 18020
 // Function ID: 18021
 // Name: MobileGameCommunitiesActionCreators
-// Dependencies: [5, 15212, 17260, 1071, 15213, 17261, 1285, 1489, 572, 504, 1088, 2]
+// Dependencies: [5, 15212, 17260, 1071, 15213, 17261, 1286, 1490, 572, 504, 1088, 2]
 // Exports: dismissGuild
 
 // Module 18020 (MobileGameCommunitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import HTTPUtils from "HTTPUtils" /* 1285 */;
-import _modDef1489 from "module_1489" /* 1489 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import _modDef1490 from "module_1490" /* 1490 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15212 */;
 import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17260 */;
@@ -68,7 +68,7 @@ let obj = function _fetchDetectedGameCommunities() {
             const get = HTTP.get;
             obj4 = { game_ids: tmp17, limit: 20, ignored_guild_ids: Array.from(dismissedGuildIds.getDismissedGuildIds()) };
             const _Array = Array;
-            stringify = _modDef1489.stringify;
+            stringify = _modDef1490.stringify;
             c2 = 1;
             c3 = 1;
             const obj5 = { value: get(request), done: false };

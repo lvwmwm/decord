@@ -1,22 +1,22 @@
 // Module ID: 12304
 // Function ID: 12305
 // Name: tryJoinAsFrame
-// Dependencies: [5, 4891, 6933, 4892, 6014, 1071, 6937, 8402, 10088, 12301, 10198, 4964, 12305, 2151, 5687, 10103, 10102, 9998, 6942, 12308, 12309, 7847, 2]
+// Dependencies: [5, 4892, 6934, 4893, 6015, 1071, 6938, 8403, 10088, 12301, 10198, 4965, 12305, 2152, 5688, 10103, 10102, 9998, 6943, 12308, 12309, 7848, 2]
 // Exports: tryJoinAsFrame, tryStartAsEmbeddedApp
 
 // Module 12304 (tryJoinAsFrame)
 import Constants from "Constants" /* 1071 */;
-import FramesConstants from "FramesConstants" /* 6937 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7847 */;
+import FramesConstants from "FramesConstants" /* 6938 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
 import getFrameSurfaces from "getFrameSurfaces" /* 10088 */;
 import handleJoinEmbeddedActivityDefault from "handleJoinEmbeddedActivity" /* 10198 */;
 import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12301 */;
 import handleUsePrimaryEntryPointAppCommandDefault from "handleUsePrimaryEntryPointAppCommand" /* 12309 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6933 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
 import size from "module_2" /* 2 */;
 
 let application, c8, c9, channelId2, customId, embeddedActivitiesForChannel, inviterUserId, referrerId, source, user;

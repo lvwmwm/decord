@@ -1,19 +1,19 @@
 // Module ID: 14314
 // Function ID: 14315
 // Name: GuildProfileGamesActionSheet
-// Dependencies: [19, 17, 21, 8746, 8755, 6144, 14309, 5043, 14313, 8725, 1112, 5257, 8724, 2120, 5271, 5275, 6140, 2]
+// Dependencies: [19, 17, 21, 8746, 8755, 6145, 14309, 5044, 14313, 8725, 1112, 5258, 8724, 2121, 5272, 5276, 6141, 2]
 // Exports: default
 
 // Module 14314 (GuildProfileGamesActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import TableRow2 from "TableRow" /* 6144 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import TableRow2 from "TableRow" /* 6145 */;
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 8746 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 function GuildProfileGameRow(game) {
@@ -59,9 +59,9 @@ export default function GuildProfileGamesActionSheet(profile) {
     const tmp2 = asyncRequire(8724, dependencyMap.paths);
     openLazy(tmp2, "GuildProfileActionSheet:" + id, obj);
   }, items);
-  const BottomSheet = id(5271).BottomSheet;
-  const BottomSheetScrollView = id(5275).BottomSheetScrollView;
+  const BottomSheet = id(5272).BottomSheet;
+  const BottomSheetScrollView = id(5276).BottomSheetScrollView;
   ({ title: str1, hasIcons: true, children: allGuildProfileGames.map((game) => <GuildProfileGameRow key={arg0.id} game={arg0} activityLevel={gameActivity[arg0.id]} />) });
-  const TableRowGroup = id(6140).TableRowGroup;
+  const TableRowGroup = id(6141).TableRowGroup;
   return <BottomSheet ref={bottomSheetRef} scrollable onDismiss={callback} startHeight={300}>{null}</BottomSheet>;
 };

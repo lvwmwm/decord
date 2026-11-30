@@ -1,25 +1,25 @@
 // Module ID: 14493
 // Function ID: 14494
 // Name: ExecutedCommand
-// Dependencies: [17, 1406, 4892, 1387, 1071, 1416, 1413, 6770, 12170, 575, 8184, 6400, 9080, 12011, 10110, 1112, 10089, 2]
+// Dependencies: [17, 1407, 4893, 1388, 1071, 1417, 1414, 6771, 12170, 575, 8185, 6401, 9080, 12011, 10110, 1112, 10089, 2]
 // Exports: createExecutedCommand
 
 // Module 14493 (ExecutedCommand)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import InteractionTypes from "InteractionTypes" /* 6400 */;
-import useMessageAuthor from "useMessageAuthor" /* 6770 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8184 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import InteractionTypes from "InteractionTypes" /* 6401 */;
+import useMessageAuthor from "useMessageAuthor" /* 6771 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8185 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 9080 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 10089 */;
 import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 10110 */;
 import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 12011 */;
 import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 12170 */;
-import UserRecord from "UserRecord" /* 1406 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserRecord from "UserRecord" /* 1407 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const processColor = react_native.processColor;
@@ -64,7 +64,7 @@ export function createExecutedCommand(message, channel, roleStyle, forcedTheme, 
       if (channel != null) {
         guildId = channel.getGuildId();
       }
-      tmp7(1416);
+      tmp7(1417);
       if (null != guildMemberAvatar) {
         let guildMemberAvatarSource;
         if (null != guildId) {

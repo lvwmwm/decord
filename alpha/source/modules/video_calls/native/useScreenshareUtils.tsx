@@ -1,28 +1,28 @@
 // Module ID: 10356
 // Function ID: 10357
 // Name: useScreenshareUtils
-// Dependencies: [19, 17, 6813, 2132, 1071, 5855, 5000, 10357, 2134, 8637, 8420, 6816, 5996, 6035, 10360, 10352, 1626, 10381, 10382, 10383, 10384, 504, 10376, 6379, 1112, 2]
+// Dependencies: [19, 17, 6814, 2133, 1071, 5856, 5001, 10357, 2135, 8638, 8421, 6817, 5997, 6036, 10360, 10352, 1627, 10381, 10382, 10383, 10384, 504, 10376, 6380, 1112, 2]
 // Exports: default, getOSRequirement, getStreamPressHandler, handleCloseScreenshare, tryStartScreenShare
 
 // Module 10356 (useScreenshareUtils)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1626 */;
-import inject from "inject" /* 2134 */;
-import Constants2 from "Constants" /* 5855 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5996 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6379 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6816 */;
-import StreamActionCreators from "StreamActionCreators" /* 8420 */;
-import CallsUtils from "CallsUtils" /* 8637 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+import inject from "inject" /* 2135 */;
+import Constants2 from "Constants" /* 5856 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5997 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
+import StreamActionCreators from "StreamActionCreators" /* 8421 */;
+import CallsUtils from "CallsUtils" /* 8638 */;
 import useHasVideoPermission from "useHasVideoPermission" /* 10352 */;
 import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10357 */;
 import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 10376 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import DeviceUtils from "DeviceUtils" /* 5000 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import DeviceUtils from "DeviceUtils" /* 5001 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -36,7 +36,7 @@ function l() {
   const obj3 = closure_2_0(closure_2_2[9]);
   const result = obj3.showMinOSScreenshareRequirementAlert();
 }
-const f127808 = (arg0) => {
+const f127822 = (arg0) => {
   const tmp3 = arg0;
   if (tmp3) {
     const tmpResult = require("inject");
@@ -65,7 +65,7 @@ function startStream() {
   const obj = inject;
   if ("android" === obj.getVoiceEngine().platform) {
     const obj2 = ForegroundServiceManagerDefault;
-    const result = obj2.isForegroundServiceRunning(f127808);
+    const result = obj2.isForegroundServiceRunning(f127822);
   } else {
     BroadcastUploadManager.showPicker();
   }
@@ -214,7 +214,7 @@ export function tryStartScreenShare(channel) {
     const obj2 = inject;
     if ("android" === obj2.getVoiceEngine().platform) {
       const obj3 = ForegroundServiceManagerDefault;
-      let result = obj3.isForegroundServiceRunning(f127808);
+      let result = obj3.isForegroundServiceRunning(f127822);
     } else {
       BroadcastUploadManager.showPicker();
     }

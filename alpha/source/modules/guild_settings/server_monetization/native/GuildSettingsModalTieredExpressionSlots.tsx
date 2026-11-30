@@ -1,7 +1,7 @@
 // Module ID: 20040
 // Function ID: 20041
 // Name: GuildSettingsModalTieredExpressionSlots
-// Dependencies: [19, 1071, 21, 6115, 575, 12, 6140, 6144, 1112, 7161, 2]
+// Dependencies: [19, 1071, 21, 6116, 575, 12, 6141, 6145, 1112, 7162, 2]
 // Exports: default
 
 // Module 20040 (GuildSettingsModalTieredExpressionSlots)

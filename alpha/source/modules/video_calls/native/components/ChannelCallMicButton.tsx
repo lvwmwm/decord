@@ -1,7 +1,7 @@
 // Module ID: 10503
 // Function ID: 10504
 // Name: ChannelCallMicButton
-// Dependencies: [19, 5852, 21, 10407, 504, 10504, 10505, 10034, 1112, 10508, 10509, 575, 2]
+// Dependencies: [19, 5853, 21, 10407, 504, 10504, 10505, 10034, 1112, 10508, 10509, 575, 2]
 // Exports: ChannelCallMicButton
 
 // Module 10503 (ChannelCallMicButton)
@@ -10,7 +10,7 @@ import CallBarActionAll from "CallBarAction" /* 10034 */;
 import useMuteStatesDefault from "useMuteStates" /* 10407 */;
 import VoicePanelRiveMicButton from "VoicePanelRiveMicButton" /* 10505 */;
 import react from "react" /* 19 */;
-import GameConsoleStore from "GameConsoleStore" /* 5852 */;
+import GameConsoleStore from "GameConsoleStore" /* 5853 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

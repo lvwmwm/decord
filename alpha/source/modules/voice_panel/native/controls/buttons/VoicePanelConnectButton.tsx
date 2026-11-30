@@ -1,23 +1,23 @@
 // Module ID: 19591
 // Function ID: 19592
 // Name: VoicePanelConnectButton
-// Dependencies: [19, 4892, 21, 5043, 575, 11791, 19507, 504, 1112, 6833, 6849, 7834, 6797, 6048, 19592, 19595, 19596, 14713, 19590, 5634, 2]
+// Dependencies: [19, 4893, 21, 5044, 575, 11791, 19507, 504, 1112, 6834, 6850, 7835, 6798, 6049, 19592, 19595, 19596, 14713, 19590, 5635, 2]
 // Exports: default
 
 // Module 19591 (VoicePanelConnectButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useAlertStore from "useAlertStore" /* 6048 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6797 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7834 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useAlertStore from "useAlertStore" /* 6049 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6798 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7835 */;
 import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 14713 */;
 import VoicePanelNoJoinPermissionsAlert from "VoicePanelNoJoinPermissionsAlert" /* 19592 */;
 import VoicePanelMaxCapacityAlert from "VoicePanelMaxCapacityAlert" /* 19595 */;
 import VoicePanelNsfwAlert from "VoicePanelNsfwAlert" /* 19596 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import createStyles from "createStyles" /* 5043 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

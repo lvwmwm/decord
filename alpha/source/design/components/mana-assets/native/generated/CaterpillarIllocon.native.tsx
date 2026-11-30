@@ -1,13 +1,13 @@
 // Module ID: 18767
 // Function ID: 18768
 // Name: CaterpillarIllocon
-// Dependencies: [19, 21, 18768, 18769, 18770, 7261, 5730, 2]
+// Dependencies: [19, 21, 18768, 18769, 18770, 7262, 5731, 2]
 // Exports: CaterpillarIllocon
 
 // Module 18767 (CaterpillarIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import react_native from "react-native" /* 7261 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef18768 from "module_18768" /* 18768 */;
 import _modDef18769 from "module_18769" /* 18769 */;
 import _modDef18770 from "module_18770" /* 18770 */;
@@ -43,6 +43,6 @@ export function CaterpillarIllocon(size) {
   }, items);
   obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
   FastImageDefault;
-  obj2 = num(7261);
+  obj2 = num(7262);
   return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
 }

@@ -1,13 +1,13 @@
-// Module ID: 7271
-// Function ID: 7272
+// Module ID: 7272
+// Function ID: 7273
 // Name: ConfirmEmailChangeCode
-// Dependencies: [5, 19, 7190, 21, 1501, 1091, 7272, 7269, 1112, 2]
+// Dependencies: [5, 19, 7191, 21, 1502, 1091, 7273, 7270, 1112, 2]
 // Exports: default
 
-// Module 7271 (ConfirmEmailChangeCode)
+// Module 7272 (ConfirmEmailChangeCode)
 import Fragment from "Fragment" /* 21 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import ChangeEmailStore from "ChangeEmailStore" /* 7190 */;
+import ChangeEmailStore from "ChangeEmailStore" /* 7191 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ const result = size.fileFinishedImporting("modules/verification/native/component
 
 export default function ConfirmEmailChangeCode(isChangeEmail) {
   isChangeEmail = isChangeEmail.isChangeEmail;
-  let obj = isChangeEmail(1501);
+  let obj = isChangeEmail(1502);
   navigation = obj.useNavigation();
   const items = [isChangeEmail, navigation];
   const callback = react.useCallback((arg0) => {
@@ -38,7 +38,7 @@ export default function ConfirmEmailChangeCode(isChangeEmail) {
       push(VerificationModalScenes.ENTER_EMAIL);
     }
   }, items);
-  navigation(7272);
+  navigation(7273);
   isChangeEmail = _asyncToGenerator(async (arg0) => {
     let c1;
     closure_0 = arg0;

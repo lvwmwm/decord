@@ -1,13 +1,13 @@
 // Module ID: 16363
 // Function ID: 16364
 // Name: DiscoveryByEmailSetting
-// Dependencies: [9556, 1071, 1112, 4868, 1405, 13686, 11972, 2]
+// Dependencies: [9556, 1071, 1112, 4869, 1406, 13686, 11972, 2]
 
 // Module 16363 (DiscoveryByEmailSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import FlagUtils from "FlagUtils" /* 1405 */;
-import UserSettings from "UserSettings" /* 4868 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13686 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;

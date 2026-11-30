@@ -1,15 +1,15 @@
 // Module ID: 18935
 // Function ID: 18936
 // Name: ConjureDebugGit
-// Dependencies: [32, 19, 7694, 18921, 504, 7716, 572, 2]
+// Dependencies: [32, 19, 7695, 18921, 504, 7717, 572, 2]
 // Exports: gitInfoRows, gitInfoStatus, restartAgentStatusLine, useConjureDebugGitInfo, useConjureRestartAgent
 
 // Module 18935 (ConjureDebugGit)
-import conjureDebugConnection from "conjureDebugConnection" /* 7716 */;
+import conjureDebugConnection from "conjureDebugConnection" /* 7717 */;
 import ConjureDebugFormat from "ConjureDebugFormat" /* 18921 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7694 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7695 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -9,7 +9,7 @@ import intl3 from "intl" /* 1112 */;
 import OrbsArcadeTypes from "OrbsArcadeTypes" /* 16645 */;
 import size from "module_2" /* 2 */;
 
-const f111000 = (pendingAt) => null != pendingAt.pendingAt && null == pendingAt.claimedAt;
+const f111012 = (pendingAt) => null != pendingAt.pendingAt && null == pendingAt.claimedAt;
 function getOrbsArcadeRewardStatus(reward, gameState, ownedRewardSkuIds) {
   let tmp;
   if (gameState != null) {
@@ -93,7 +93,7 @@ export function hasOrbsArcadeUnclaimedRewards(gameState) {
     rewardGrants = {};
   }
   const values2 = values(rewardGrants);
-  return values2.some(f111000);
+  return values2.some(f111012);
 }
 export function isOrbsArcadeEnrollmentOver(gameStateForGame) {
   let tmp = null != gameStateForGame.expiresAt;
@@ -113,7 +113,7 @@ export function isOrbsArcadeEnrollmentOver(gameStateForGame) {
       rewardGrants = {};
     }
     const values2 = values(rewardGrants);
-    tmp = !values2.some(f111000);
+    tmp = !values2.some(f111012);
   }
   return tmp;
 }
@@ -135,7 +135,7 @@ export function mustClaimOrbsArcadeRewardsToPlay(gameStateForGame) {
       rewardGrants = {};
     }
     const values2 = values(rewardGrants);
-    someResult = values2.some(f111000);
+    someResult = values2.some(f111012);
   }
   return someResult;
 }

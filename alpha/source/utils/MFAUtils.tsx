@@ -1,13 +1,13 @@
-// Module ID: 7315
-// Function ID: 7316
+// Module ID: 7316
+// Function ID: 7317
 // Name: MFAUtils
-// Dependencies: [1626, 7316, 1242, 2]
+// Dependencies: [1627, 7317, 1243, 2]
 // Exports: captureWebAuthnException, encodeTotpSecret, encodeTotpSecretAsUrl, generateTotpSecret
 
-// Module 7315 (MFAUtils)
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
-import encodeDefault from "encode" /* 7316 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1626 */;
+// Module 7316 (MFAUtils)
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import encodeDefault from "encode" /* 7317 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
 import size from "module_2" /* 2 */;
 
 let _crypto;

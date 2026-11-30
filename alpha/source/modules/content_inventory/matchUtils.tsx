@@ -1,12 +1,12 @@
 // Module ID: 8757
 // Function ID: 8758
 // Name: matchUtils
-// Dependencies: [7802, 7632, 8758, 8760, 8761, 8589, 6015, 2]
+// Dependencies: [7803, 7633, 8758, 8760, 8761, 8590, 6016, 2]
 // Exports: findMatchingEntry, isCrunchyrollEntry, isMatchingApplicationActivity, isMatchingWatchActivity, isSpotifyEntry
 
 // Module 8757 (matchUtils)
-import SpotifyConstants from "SpotifyConstants" /* 7632 */;
-import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 7802 */;
+import SpotifyConstants from "SpotifyConstants" /* 7633 */;
+import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 7803 */;
 import ContentInventoryTypes from "ContentInventoryTypes" /* 8758 */;
 import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8761 */;
 import size from "module_2" /* 2 */;
@@ -126,10 +126,10 @@ export function findMatchingEntry(entries, activity) {
       }
       return tmp2;
     });
-  } else if (activity.type === tmp(6015).ActivityTypes.LISTENING) {
+  } else if (activity.type === tmp(6016).ActivityTypes.LISTENING) {
     const found3 = found.filter(tmp(8758).isListenedSessionEntry);
     found2 = found3.find((item) => isMatchingListeningActivity(item, activity));
-  } else if (activity.type === tmp(6015).ActivityTypes.WATCHING) {
+  } else if (activity.type === tmp(6016).ActivityTypes.WATCHING) {
     const found4 = entries.filter(tmp(8758).isWatchedMediaEntry);
     found2 = found4.find((extra) => {
       const tmp3 = isCrunchyrollActivityDefault(activity);

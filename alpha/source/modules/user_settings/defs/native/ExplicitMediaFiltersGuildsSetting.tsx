@@ -1,13 +1,13 @@
 // Module ID: 16345
 // Function ID: 16346
 // Name: ExplicitMediaFiltersGuildsSetting
-// Dependencies: [9556, 8211, 16331, 16340, 8938, 8207, 1112, 16341, 1195, 11972, 2]
+// Dependencies: [9556, 8212, 16331, 16340, 8938, 8208, 1112, 16341, 1196, 11972, 2]
 
 // Module 16345 (ExplicitMediaFiltersGuildsSetting)
 import intl4 from "intl" /* 1112 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
-import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8207 */;
-import useUserIsTeen from "useUserIsTeen" /* 8211 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8208 */;
+import useUserIsTeen from "useUserIsTeen" /* 8212 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8938 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16331 */;

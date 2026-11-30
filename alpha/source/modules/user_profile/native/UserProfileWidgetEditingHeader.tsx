@@ -1,20 +1,20 @@
 // Module ID: 16178
 // Function ID: 16179
 // Name: UserProfileWidgetEditingHeader
-// Dependencies: [19, 17, 502, 6137, 21, 5043, 575, 504, 14685, 5634, 1112, 5641, 11270, 6382, 5257, 15024, 2120, 7944, 13126, 16179, 2]
+// Dependencies: [19, 17, 502, 6138, 21, 5044, 575, 504, 14685, 5635, 1112, 5642, 11270, 6383, 5258, 15024, 2121, 7945, 13126, 16179, 2]
 // Exports: default
 
 // Module 16178 (UserProfileWidgetEditingHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Constants from "Constants" /* 6137 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6382 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Constants from "Constants" /* 6138 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6383 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -48,7 +48,7 @@ export default function UserProfileWidgetEditingHeader() {
   const ref = react.useRef(null);
   let obj3 = { style: tmp.header, children: items1 };
   const obj4 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.heading, children: intl.string(stateFromStores(1112).t.OYlggR) };
-  const Heading = stateFromStores(5634).Heading;
+  const Heading = stateFromStores(5635).Heading;
   intl = stateFromStores(1112).intl;
   items1 = [closure_7(Heading, obj4), , ];
   const obj5 = {
@@ -64,7 +64,7 @@ export default function UserProfileWidgetEditingHeader() {
       obj3.openLazy(asyncRequire(15024, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
     }
   };
-  const Button = stateFromStores(5641).Button;
+  const Button = stateFromStores(5642).Button;
   obj6 = { size: "xs", color: ref(575).colors.ICON_DEFAULT };
   PlusSmallIcon = stateFromStores(11270).PlusSmallIcon;
   intl2 = stateFromStores(1112).intl;
@@ -82,7 +82,7 @@ export default function UserProfileWidgetEditingHeader() {
       return obj.openLazy(asyncRequire(16179, dependencyMap.paths), "UserProfileWidgetReorderActionSheet", obj2);
     }
   };
-  const IconButton = stateFromStores(7944).IconButton;
+  const IconButton = stateFromStores(7945).IconButton;
   obj8 = { size: "sm", color: ref(575).colors.ICON_DEFAULT };
   ArrowsUpDownIcon = stateFromStores(13126).ArrowsUpDownIcon;
   intl3 = stateFromStores(1112).intl;

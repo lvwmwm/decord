@@ -1,12 +1,12 @@
 // Module ID: 13691
 // Function ID: 13692
 // Name: FindFriendsSpotIllustration
-// Dependencies: [19, 21, 13692, 13693, 13694, 7261, 5730, 2]
+// Dependencies: [19, 21, 13692, 13693, 13694, 7262, 5731, 2]
 // Exports: FindFriendsSpotIllustration
 
 // Module 13691 (FindFriendsSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef13692 from "module_13692" /* 13692 */;
 import _modDef13693 from "module_13693" /* 13693 */;
 import _modDef13694 from "module_13694" /* 13694 */;

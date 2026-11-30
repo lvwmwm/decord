@@ -1,13 +1,13 @@
 // Module ID: 14591
 // Function ID: 14592
 // Name: UserProfileGameDetailsRow
-// Dependencies: [19, 17, 21, 5043, 14566, 575, 5649, 14592, 5634, 14593, 14597, 2153, 14599, 14601, 14596, 2]
+// Dependencies: [19, 17, 21, 5044, 14566, 575, 5650, 14592, 5635, 14593, 14597, 2154, 14599, 14601, 14596, 2]
 
 // Module 14591 (UserProfileGameDetailsRow)
 import nativeDefault from "native" /* 575 */;
-import StringUtils from "StringUtils" /* 2153 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useFontScale from "useFontScale" /* 5649 */;
+import StringUtils from "StringUtils" /* 2154 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useFontScale from "useFontScale" /* 5650 */;
 import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14566 */;
 import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14592 */;
 import useWidgetGamePressDefault from "useWidgetGamePress" /* 14596 */;
@@ -15,7 +15,7 @@ import UserProfileWidgetGameTagsDefault from "UserProfileWidgetGameTags" /* 1460
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -79,7 +79,7 @@ let closure_8 = react.memo(function UserProfileGameDetailsRowContent(coverWidth)
     num = num3;
   }
   let num4 = 2;
-  const Text = tmp6(5634).Text;
+  const Text = tmp6(5635).Text;
   if (compact) {
     num4 = 1;
   }

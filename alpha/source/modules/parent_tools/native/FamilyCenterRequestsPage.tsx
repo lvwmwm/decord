@@ -1,16 +1,16 @@
 // Module ID: 16428
 // Function ID: 16429
 // Name: FamilyCenterRequestsPage
-// Dependencies: [19, 17, 8214, 11829, 21, 5043, 575, 8212, 8217, 12603, 1112, 2847, 5634, 11864, 7480, 16388, 16429, 16434, 16442, 2]
+// Dependencies: [19, 17, 8215, 11829, 21, 5044, 575, 8213, 8218, 12603, 1112, 2848, 5635, 11864, 7481, 16388, 16429, 16434, 16442, 2]
 // Exports: default
 
 // Module 16428 (FamilyCenterRequestsPage)
 import nativeDefault from "native" /* 575 */;
-import _modDef2847 from "module_2847" /* 2847 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7480 */;
-import useUserLinks from "useUserLinks" /* 8212 */;
-import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8217 */;
+import _modDef2848 from "module_2848" /* 2848 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
+import useUserLinks from "useUserLinks" /* 8213 */;
+import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8218 */;
 import Constants from "Constants" /* 11829 */;
 import useHelpLineVisibility from "useHelpLineVisibility" /* 11864 */;
 import useAgeSpecificText from "useAgeSpecificText" /* 12603 */;
@@ -20,9 +20,9 @@ import FamilyCenterAcceptedLinksDefault from "FamilyCenterAcceptedLinks" /* 1643
 import FamilyCenterPendingLinksDefault from "FamilyCenterPendingLinks" /* 16442 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8214 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8215 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -42,7 +42,7 @@ function FamilyCenterMaxConnectionsBlurb() {
   const tmp6 = useIsInAdultAgeGroupDefault() ? hasOwnProperty : metroRequire;
   useAgeSpecificText;
   const intl = tmp2(1112).intl;
-  intl.formatToPlainString(_modDef2847["1/PzIj"], { maxConnections: tmp6 });
+  intl.formatToPlainString(_modDef2848["1/PzIj"], { maxConnections: tmp6 });
   const intl2 = tmp2(1112).intl;
   let tmp10 = null;
   if (hasMaxConnections) {
@@ -62,20 +62,20 @@ function FamilyCenterHelpLineInfo() {
   useHelpLineVisibility;
   if (shouldShowHelplineLink) {
     const intl2 = tmp2(1112).intl;
-    formatResult = intl2.format(_modDef2847["KOwsf/"], { helpLink: "https://support.discord.com/hc/articles/7925648993943-Crisis-Text-Line" });
+    formatResult = intl2.format(_modDef2848["KOwsf/"], { helpLink: "https://support.discord.com/hc/articles/7925648993943-Crisis-Text-Line" });
   } else {
     formatResult = null;
     if (tmp6) {
       const intl = tmp2(1112).intl;
       const obj2 = { helpLink: THROUGHLINE_URL };
-      formatResult = intl.format(_modDef2847["6tsC8u"], obj2);
+      formatResult = intl.format(_modDef2848["6tsC8u"], obj2);
     }
   }
   let tmp11 = null;
   if (null != formatResult) {
     const obj3 = { style: tmp.container, children: items };
-    const obj4 = { style: tmp.supportHeader, variant: "heading-xs/semibold", children: intl3.string(_modDef2847["7/tVhv"]) };
-    const Text = tmp2(5634).Text;
+    const obj4 = { style: tmp.supportHeader, variant: "heading-xs/semibold", children: intl3.string(_modDef2848["7/tVhv"]) };
+    const Text = tmp2(5635).Text;
     intl3 = tmp2(1112).intl;
     items = [metroImportAll(Text, obj4), ];
     const obj5 = { variant: "body-xs/medium", color: "text-muted", children: formatResult };

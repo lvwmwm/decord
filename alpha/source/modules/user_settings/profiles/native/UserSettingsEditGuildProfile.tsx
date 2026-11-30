@@ -1,20 +1,20 @@
 // Module ID: 16182
 // Function ID: 16183
 // Name: UserSettingsEditGuildProfile
-// Dependencies: [19, 17, 6376, 1387, 21, 5043, 575, 6379, 6380, 504, 16071, 9440, 6309, 16183, 6144, 7052, 9803, 5257, 16185, 2120, 16186, 2]
+// Dependencies: [19, 17, 6377, 1388, 21, 5044, 575, 6380, 6381, 504, 16071, 9440, 6310, 16183, 6145, 7053, 9803, 5258, 16185, 2121, 16186, 2]
 // Exports: default
 
 // Module 16182 (UserSettingsEditGuildProfile)
 import nativeDefault from "native" /* 575 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6309 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6310 */;
 import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 9440 */;
 import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 9803 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6376 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -62,8 +62,8 @@ export default function UserSettingsEditGuildProfile(arg0) {
   }
   let tmp2 = guild;
   let tmp = closure_10();
-  const tmp4 = guild(6379);
-  const analyticsLocations = tmp4(guild(6380).USER_SETTINGS_GUILD_PROFILE).analyticsLocations;
+  const tmp4 = guild(6380);
+  const analyticsLocations = tmp4(guild(6381).USER_SETTINGS_GUILD_PROFILE).analyticsLocations;
   let obj = stateFromStores(504);
   const items = [UserStore];
   stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
@@ -115,12 +115,12 @@ export default function UserSettingsEditGuildProfile(arg0) {
               let tmp = maybeShowUnsavedChangesAlertDefault(obj);
             }
       };
-      TableRow = tmp5(6144).TableRow;
-      obj5 = { guild, size: stateFromStores(7052).GuildIconSizes.XSMALL };
+      TableRow = tmp5(6145).TableRow;
+      obj5 = { guild, size: stateFromStores(7053).GuildIconSizes.XSMALL };
       const obj6 = { value: analyticsLocations, children: items3 };
-      tmp2Result = tmp2(7052);
+      tmp2Result = tmp2(7053);
       const tmp14 = closure_7(hasUnsavedChanges, obj3);
-      const AnalyticsLocationProvider = tmp5(6379).AnalyticsLocationProvider;
+      const AnalyticsLocationProvider = tmp5(6380).AnalyticsLocationProvider;
       const tmp11 = closure_7;
       const tmp15 = closure_9;
       if (showGuildSelector) {

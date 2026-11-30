@@ -1,23 +1,23 @@
 // Module ID: 17333
 // Function ID: 17334
 // Name: DevToolsRevenuePlaygroundScreen
-// Dependencies: [5, 32, 19, 17, 12029, 8323, 1231, 4892, 4946, 1387, 5637, 1389, 21, 572, 563, 1285, 5725, 6144, 6156, 6140, 7544, 8245, 1186, 575, 11154, 5043, 9137, 5257, 17334, 2120, 7549, 17341, 9280, 12328, 6130, 17342, 9117, 6380, 17345, 17350, 17352, 17355, 2]
+// Dependencies: [5, 32, 19, 17, 12029, 8324, 1232, 4893, 4947, 1388, 5638, 1390, 21, 572, 563, 1286, 5726, 6145, 6157, 6141, 7545, 8246, 1187, 575, 11154, 5044, 9137, 5258, 17334, 2121, 7550, 17341, 9280, 12328, 6131, 17342, 9117, 6381, 17345, 17350, 17352, 17355, 2]
 // Exports: default
 
 // Module 17333 (DevToolsRevenuePlaygroundScreen)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import DevSettingsStore2 from "DevSettingsStore" /* 5637 */;
-import TableRowGroup4 from "TableRowGroup" /* 6140 */;
-import TableRow6 from "TableRow" /* 6144 */;
-import TableRowArrow from "TableRowArrow" /* 6156 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7544 */;
-import TableSwitchRow2 from "TableSwitchRow" /* 7549 */;
+import native from "native" /* 1187 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import DevSettingsStore2 from "DevSettingsStore" /* 5638 */;
+import TableRowGroup4 from "TableRowGroup" /* 6141 */;
+import TableRow6 from "TableRow" /* 6145 */;
+import TableRowArrow from "TableRowArrow" /* 6157 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7545 */;
+import TableSwitchRow2 from "TableSwitchRow" /* 7550 */;
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 9117 */;
 import IAPUtils from "IAPUtils" /* 9280 */;
 import BundleUpdaterDefault from "BundleUpdater" /* 12328 */;
@@ -26,14 +26,14 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 12029 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8323 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import UserStore from "UserStore" /* 1387 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8324 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import UserStore from "UserStore" /* 1388 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const DevSettingsStore = DevSettingsStore2;
@@ -691,8 +691,8 @@ function TrialOfferSheetExample() {
   const tmp2 = dependencyMap;
   let obj = premiumTrialOffer(9137);
   premiumTrialOffer = obj.usePremiumTrialOffer();
-  const TableRowGroup = premiumTrialOffer(6140).TableRowGroup;
-  const TableRow = premiumTrialOffer(6144).TableRow;
+  const TableRowGroup = premiumTrialOffer(6141).TableRowGroup;
+  const TableRow = premiumTrialOffer(6145).TableRow;
   let obj2 = {
     label: "Trial Offer Nitro Basic",
     subLabel: str2,
@@ -706,7 +706,7 @@ function TrialOfferSheetExample() {
     }
   };
   items = [closure_17(TableRow, obj2), ];
-  const TableRow2 = tmp(6144).TableRow;
+  const TableRow2 = tmp(6145).TableRow;
   const obj3 = { title: "Trial Offers", hasIcons: false, children: items };
   const obj4 = {
     label: "Trial Offer Nitro",

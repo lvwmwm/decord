@@ -1,19 +1,19 @@
 // Module ID: 16936
 // Function ID: 16937
 // Name: SyncThemeSetting
-// Dependencies: [5067, 1192, 1191, 1231, 9556, 1071, 504, 1112, 16937, 6018, 11972, 2]
+// Dependencies: [5068, 1193, 1192, 1232, 9556, 1071, 504, 1112, 16937, 6019, 11972, 2]
 
 // Module 16936 (SyncThemeSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 6018 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 6019 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import actions_AnalyticsTrackingActionCreators from "actions/AnalyticsTrackingActionCreators" /* 16937 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5067 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1192 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5068 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1193 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

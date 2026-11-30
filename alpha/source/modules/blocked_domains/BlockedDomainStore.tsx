@@ -1,12 +1,12 @@
-// Module ID: 7813
-// Function ID: 7814
+// Module ID: 7814
+// Function ID: 7815
 // Name: BlockedDomainStore
-// Dependencies: [1071, 1365, 1256, 2]
+// Dependencies: [1071, 1366, 1257, 2]
 
-// Module 7813 (BlockedDomainStore)
+// Module 7814 (BlockedDomainStore)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import shim from "shim" /* 1365 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import shim from "shim" /* 1366 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

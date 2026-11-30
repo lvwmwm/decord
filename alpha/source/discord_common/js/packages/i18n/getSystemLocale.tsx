@@ -1,10 +1,10 @@
-// Module ID: 1350
-// Function ID: 1351
+// Module ID: 1351
+// Function ID: 1352
 // Name: react-native
 // Dependencies: [1113, 2]
 // Exports: getSystemLocale
 
-// Module 1350 (react-native)
+// Module 1351 (react-native)
 import react_native from "react-native" /* 1113 */;
 import size from "module_2" /* 2 */;
 

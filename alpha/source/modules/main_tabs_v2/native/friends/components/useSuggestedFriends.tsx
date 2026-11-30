@@ -1,7 +1,7 @@
 // Module ID: 17788
 // Function ID: 17789
 // Name: useSuggestedFriends
-// Dependencies: [32, 19, 8326, 13702, 563, 12, 5099, 2]
+// Dependencies: [32, 19, 8327, 13702, 563, 12, 5100, 2]
 // Exports: default
 
 // Module 17788 (useSuggestedFriends)
@@ -9,7 +9,7 @@ import _modDef12 from "module_12" /* 12 */;
 import FriendsScreenConstants from "FriendsScreenConstants" /* 13702 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 8326 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 8327 */;
 import size from "module_2" /* 2 */;
 
 const SuggestedFriendSource = FriendsScreenConstants.SuggestedFriendSource;

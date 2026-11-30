@@ -1,22 +1,22 @@
 // Module ID: 13520
 // Function ID: 13521
 // Name: GuildPowerupsCardFooter
-// Dependencies: [17, 21, 5043, 7525, 575, 5634, 7278, 1112, 2879, 13521, 13496, 9366, 2]
+// Dependencies: [17, 21, 5044, 7526, 575, 5635, 7279, 1112, 2880, 13521, 13496, 9366, 2]
 // Exports: GuildPowerupsCardFooter
 
 // Module 13520 (GuildPowerupsCardFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import _modDef2879 from "module_2879" /* 2879 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import CircleErrorIcon2 from "CircleErrorIcon" /* 7278 */;
-import CircleCheckIcon2 from "CircleCheckIcon" /* 7525 */;
+import _modDef2880 from "module_2880" /* 2880 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import CircleErrorIcon2 from "CircleErrorIcon" /* 7279 */;
+import CircleCheckIcon2 from "CircleCheckIcon" /* 7526 */;
 import BoostGemIcon2 from "BoostGemIcon" /* 9366 */;
 import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13496 */;
 import entitlementExpirationDateToStringDefault from "entitlementExpirationDateToString" /* 13521 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -48,7 +48,7 @@ class GuildPowerupCardFooterExpiring {
     const intl = intl2.intl;
     formatToMarkdownString = intl.formatToMarkdownString;
     obj4 = { dateString: entitlementExpirationDateToStringDefault(dateString) };
-    prop = _modDef2879["ol/ao/"];
+    prop = _modDef2880["ol/ao/"];
     items[1] = React3(Text, obj3);
     return hasOwnProperty(View, obj);
   }
@@ -69,7 +69,7 @@ class GuildPowerupCardFooterRemoving {
     const intl = intl2.intl;
     formatToPlainString = intl.formatToPlainString;
     obj4 = { dateString: getGuildPowerupFormattedDateStringDefault(removingAt) };
-    v6e2ry1 = _modDef2879["6e2ry1"];
+    v6e2ry1 = _modDef2880["6e2ry1"];
     items[1] = React3(Text, obj3);
     return hasOwnProperty(View, obj);
   }

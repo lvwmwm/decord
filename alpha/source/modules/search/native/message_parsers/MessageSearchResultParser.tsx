@@ -1,13 +1,13 @@
 // Module ID: 19030
 // Function ID: 19031
 // Name: MessageSearchResultParser
-// Dependencies: [4986, 9020, 19031, 13302, 19032, 12, 2]
+// Dependencies: [4987, 9020, 19031, 13302, 19032, 12, 2]
 
 // Module 19030 (MessageSearchResultParser)
 import _mod12 from "module_12" /* 12 */;
 import SearchConstants from "SearchConstants" /* 9020 */;
 import CachedSearchResultParser2 from "CachedSearchResultParser" /* 19031 */;
-import MessageRecord from "MessageRecord" /* 4986 */;
+import MessageRecord from "MessageRecord" /* 4987 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

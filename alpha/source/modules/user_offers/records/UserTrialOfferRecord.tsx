@@ -1,11 +1,11 @@
 // Module ID: 9144
 // Function ID: 9145
 // Name: UserTrialOfferRecord
-// Dependencies: [1407, 9145, 1389, 2]
+// Dependencies: [1408, 9145, 1390, 2]
 
 // Module 9144 (UserTrialOfferRecord)
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import Record from "Record" /* 1407 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import Record from "Record" /* 1408 */;
 import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 9145 */;
 import size from "module_2" /* 2 */;
 

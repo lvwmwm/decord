@@ -1,27 +1,27 @@
 // Module ID: 16617
 // Function ID: 16618
 // Name: HexagonCampaignSheet
-// Dependencies: [5, 32, 19, 17, 1192, 1387, 15838, 5068, 5272, 1240, 1082, 21, 1397, 1398, 8714, 5043, 575, 5073, 8715, 504, 6379, 6380, 13909, 5071, 8487, 1629, 2174, 5069, 16068, 6874, 16618, 5725, 1112, 5257, 16616, 4663, 5604, 10593, 5634, 16626, 5271, 7507, 16106, 5641, 16627, 6140, 7549, 16628, 2]
+// Dependencies: [5, 32, 19, 17, 1193, 1388, 15838, 5069, 5273, 1241, 1082, 21, 1398, 1399, 8715, 5044, 575, 5074, 8716, 504, 6380, 6381, 13909, 5072, 8488, 1630, 2175, 5070, 16068, 6875, 16618, 5726, 1112, 5258, 16616, 4664, 5605, 10593, 5635, 16626, 5272, 7508, 16106, 5642, 16627, 6141, 7550, 16628, 2]
 // Exports: default
 
 // Module 16617 (HexagonCampaignSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import ClientThemesConstants from "ClientThemesConstants" /* 1240 */;
-import DisplayNameFont from "DisplayNameFont" /* 1397 */;
-import DisplayNameEffect from "DisplayNameEffect" /* 1398 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 5272 */;
-import useDisplayNameStylesFont from "useDisplayNameStylesFont" /* 8714 */;
+import ClientThemesConstants from "ClientThemesConstants" /* 1241 */;
+import DisplayNameFont from "DisplayNameFont" /* 1398 */;
+import DisplayNameEffect from "DisplayNameEffect" /* 1399 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 5273 */;
+import useDisplayNameStylesFont from "useDisplayNameStylesFont" /* 8715 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1192 */;
-import UserStore from "UserStore" /* 1387 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1193 */;
+import UserStore from "UserStore" /* 1388 */;
 import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 15838 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5068 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5069 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -476,7 +476,7 @@ export default function HexagonCampaignSheet() {
   if (null == stateFromStores) {
     return null;
   } else {
-    const obj14 = { perk: result2.CLIENT_THEME, label: intl5.string(require("module_4663").TTUKuI), icon: closure_15(first1, obj15) };
+    const obj14 = { perk: result2.CLIENT_THEME, label: intl5.string(require("module_4664").TTUKuI), icon: closure_15(first1, obj15) };
     intl5 = tmp2(tmp3[32]).intl;
     let tmp42 = closure_15;
     obj15 = { style: tmp.rowIcon, children: closure_15(tmp2(tmp3[37]).Gradient, obj16) };
@@ -503,7 +503,7 @@ export default function HexagonCampaignSheet() {
     const obj22 = { header: closure_16(first1, obj23), footer: tmp42(first1, obj26), startExpanded: true, children: tmp36(first1, obj29) };
     obj23 = { children: items7 };
     const BottomSheet = tmp2(tmp3[40]).BottomSheet;
-    const obj24 = { title: intl2.string(require("module_4663").rZmLDm) };
+    const obj24 = { title: intl2.string(require("module_4664").rZmLDm) };
     const BottomSheetTitleHeader = tmp2(tmp3[41]).BottomSheetTitleHeader;
     intl2 = tmp2(tmp3[32]).intl;
     items7 = [tmp42(BottomSheetTitleHeader, obj24), ];
@@ -545,7 +545,7 @@ export default function HexagonCampaignSheet() {
     const obj36 = { style: tmp.previewArea, children: tmp42(tmp39, obj38) };
     obj38 = { overlay: tmp42(require("AppIcon"), obj39), children: tmp42(tmp6Result4, obj40) };
     obj39 = { id: HEXAGON, size, style: tmp.previewAppIcon };
-    obj40 = { user: stateFromStores, displayName: username, selectedFontId: null, selectedEffectId: null, selectedColors: null, hideNameplate: true, hideBadges: true, hidePronouns: true, hideGuildTag: true, tilted: true, chatMessage: intl4.string(require("module_4663")["U/irIt"]) };
+    obj40 = { user: stateFromStores, displayName: username, selectedFontId: null, selectedEffectId: null, selectedColors: null, hideNameplate: true, hideBadges: true, hidePronouns: true, hideGuildTag: true, tilted: true, chatMessage: intl4.string(require("module_4664")["U/irIt"]) };
     username = stateFromStores.globalName;
     tmp39 = ScaledPreview;
     tmp6Result4 = require("DisplayNameStylesEditPreview");

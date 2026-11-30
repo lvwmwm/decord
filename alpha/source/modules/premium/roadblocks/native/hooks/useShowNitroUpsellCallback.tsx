@@ -1,18 +1,18 @@
 // Module ID: 9739
 // Function ID: 9740
 // Name: useShowNitroUpsellCallback
-// Dependencies: [19, 1654, 2]
+// Dependencies: [19, 1655, 2]
 // Exports: default
 
 // Module 9739 (useShowNitroUpsellCallback)
-import _mod1654 from "module_1654" /* 1654 */;
+import _mod1655 from "module_1655" /* 1655 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/premium/roadblocks/native/hooks/useShowNitroUpsellCallback.tsx");
 
 export default function useShowNitroUpsellCallback() {
-  const obj = _mod1654;
+  const obj = _mod1655;
   const sharedValue = obj.useSharedValue(false);
   const items = [sharedValue];
   const obj2 = {

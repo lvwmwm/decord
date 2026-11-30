@@ -1,15 +1,15 @@
-// Module ID: 7432
-// Function ID: 7433
+// Module ID: 7433
+// Function ID: 7434
 // Name: SMSBackupWarningAlert
-// Dependencies: [19, 21, 5043, 6118, 1112, 6047, 5634, 2]
+// Dependencies: [19, 21, 5044, 6119, 1112, 6048, 5635, 2]
 // Exports: default
 
-// Module 7432 (SMSBackupWarningAlert)
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
-import AlertDefault from "Alert" /* 6118 */;
+// Module 7433 (SMSBackupWarningAlert)
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
+import AlertDefault from "Alert" /* 6119 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -44,11 +44,11 @@ export default function SMSBackupWarningAlert(onConfirm) {
   intl = onConfirm(1112).intl;
   intl2 = onConfirm(1112).intl;
   const obj2 = { style: tmp.title, accessibilityRole: "header", variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl3.string(onConfirm(1112).t.Ed4XQB) };
-  const Text = onConfirm(5634).Text;
+  const Text = onConfirm(5635).Text;
   intl3 = onConfirm(1112).intl;
   items = [closure_3(Text, obj2), ];
   const obj3 = { style: tmp.body, variant: "body-sm/medium", color: "text-default", children: intl4.string(onConfirm(1112).t.EDU2Eg) };
-  const Text2 = onConfirm(5634).Text;
+  const Text2 = onConfirm(5635).Text;
   intl4 = onConfirm(1112).intl;
   items[1] = closure_3(Text2, obj3);
   return closure_4(tmp2, obj);

@@ -1,25 +1,25 @@
 // Module ID: 12943
 // Function ID: 12944
 // Name: createAppMessageEmbed
-// Dependencies: [32, 1387, 7652, 2165, 1500, 12944, 6971, 12945, 12394, 1112, 12946, 10089, 7651, 10088, 12947, 12948, 1413, 1380, 8355, 12300, 6380, 5695, 5228, 1627, 10113, 7538, 5724, 1255, 2]
+// Dependencies: [32, 1388, 7653, 2166, 1501, 12944, 6972, 12945, 12394, 1112, 12946, 10089, 7652, 10088, 12947, 12948, 1414, 1381, 8356, 12300, 6381, 5696, 5229, 1628, 10113, 7539, 5725, 1256, 2]
 // Exports: createAppMessageEmbed, getAppLinkGateResult, handleTapAppMessageEmbed
 
 // Module 12943 (createAppMessageEmbed)
 import intl7 from "intl" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import URLUtilsDefault from "URLUtils" /* 1380 */;
-import AvatarUtils from "AvatarUtils" /* 1413 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1500 */;
-import KeyboardTypes from "KeyboardTypes" /* 1627 */;
-import ChatInputUtils from "ChatInputUtils" /* 5228 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5695 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 6971 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7651 */;
-import ApplicationAssetsStore2 from "ApplicationAssetsStore" /* 7652 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 8355 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;
+import KeyboardTypes from "KeyboardTypes" /* 1628 */;
+import ChatInputUtils from "ChatInputUtils" /* 5229 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 6972 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7652 */;
+import ApplicationAssetsStore2 from "ApplicationAssetsStore" /* 7653 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 8356 */;
 import getFrameSurfaces from "getFrameSurfaces" /* 10088 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 10089 */;
 import ApplicationUtils from "ApplicationUtils" /* 10113 */;
@@ -31,8 +31,8 @@ import CodedLinksTypes from "CodedLinksTypes" /* 12946 */;
 import getPlayInContext from "getPlayInContext" /* 12947 */;
 import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 12948 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserStore from "UserStore" /* 1387 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
+import UserStore from "UserStore" /* 1388 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 import size from "module_2" /* 2 */;
 
 const ApplicationAssetsStore = ApplicationAssetsStore2;

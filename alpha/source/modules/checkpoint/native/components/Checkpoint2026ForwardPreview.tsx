@@ -1,17 +1,17 @@
 // Module ID: 14125
 // Function ID: 14126
 // Name: Checkpoint2026ForwardPreview
-// Dependencies: [17, 21, 5043, 6769, 6422, 12648, 12650, 1654, 12645, 14126, 575, 2]
+// Dependencies: [17, 21, 5044, 6770, 6423, 12648, 12650, 1655, 12645, 14126, 575, 2]
 // Exports: default
 
 // Module 14125 (Checkpoint2026ForwardPreview)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import CheckpointCardColors from "CheckpointCardColors" /* 6422 */;
-import CheckpointExperiments from "CheckpointExperiments" /* 6769 */;
+import CheckpointCardColors from "CheckpointCardColors" /* 6423 */;
+import CheckpointExperiments from "CheckpointExperiments" /* 6770 */;
 import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 12648 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -50,7 +50,7 @@ export default function Checkpoint2026ForwardPreview(checkpointData) {
     if (null != character) {
       const obj5 = { style: items1, children: null };
       items1 = [absoluteFill.absoluteFill, tmp.layer, tmp7];
-      const View = tmp5(1654).View;
+      const View = tmp5(1655).View;
       tmp9Result = tmp9(View, obj5);
     } else {
       const obj7 = { color: nativeDefault.colors.BLACK };

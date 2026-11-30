@@ -1,19 +1,19 @@
 // Module ID: 19417
 // Function ID: 19418
 // Name: conjureAppPictureInPictureActions
-// Dependencies: [6936, 6934, 6937, 7677, 15955, 11463, 1112, 4245, 14111, 11516, 10315, 11517, 7544, 10236, 2]
+// Dependencies: [6937, 6935, 6938, 7678, 15955, 11463, 1112, 4246, 14111, 11516, 10315, 11517, 7545, 10236, 2]
 // Exports: openConjureAppPictureInPictureFrame, showConjureAppPictureInPictureActions
 
 // Module 19417 (conjureAppPictureInPictureActions)
-import _modDef4245 from "module_4245" /* 4245 */;
-import FramesConstants from "FramesConstants" /* 6937 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7544 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7677 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import FramesConstants from "FramesConstants" /* 6938 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7545 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7678 */;
 import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 10236 */;
 import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11463 */;
 import closeFrameDefault from "closeFrame" /* 11517 */;
-import FramesStore from "FramesStore" /* 6936 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6934 */;
+import FramesStore from "FramesStore" /* 6937 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -29,7 +29,7 @@ function getConjureAppPictureInPictureActions(id, appName, arg2) {
   let obj2;
   _require = id;
   let obj = {
-    label: intl.formatToPlainString(_modDef4245.dPf03z, obj2),
+    label: intl.formatToPlainString(_modDef4246.dPf03z, obj2),
     IconComponent: require("WindowLaunchIcon").WindowLaunchIcon,
     onPress() {
       const obj = conjurePreviewSurface;

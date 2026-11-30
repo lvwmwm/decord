@@ -1,14 +1,14 @@
-// Module ID: 1389
-// Function ID: 1390
+// Module ID: 1390
+// Function ID: 1391
 // Name: PremiumConstants
-// Dependencies: [1071, 1390, 1112, 1391, 1074, 2, 1392]
+// Dependencies: [1071, 1391, 1112, 1392, 1074, 2, 1393]
 
-// Module 1389 (PremiumConstants)
+// Module 1390 (PremiumConstants)
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
 import intl from "intl" /* 1112 */;
-import EmojiConstants from "EmojiConstants" /* 1390 */;
-import BadgeRarity from "BadgeRarity" /* 1391 */;
-import gift_intent_type from "gift_intent_type" /* 1392 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
+import BadgeRarity from "BadgeRarity" /* 1392 */;
+import gift_intent_type from "gift_intent_type" /* 1393 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1118 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/emoji_terms", scales: [1], hash: "5ca759f603ad116bc02adb2afa2aa1d0", name: "emoji-terms-ro", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/emoji_terms", scales: [1], hash: "b2533035ce5b0efebceb57429f96f23e", name: "emoji-terms-pt-BR", type: "jsona" });

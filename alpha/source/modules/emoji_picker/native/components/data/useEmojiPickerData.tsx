@@ -1,12 +1,12 @@
 // Module ID: 9725
 // Function ID: 9726
 // Name: useEmojiPickerData
-// Dependencies: [19, 6883, 6886, 9541, 504, 9726, 9727, 9728, 9730, 2]
+// Dependencies: [19, 6884, 6887, 9541, 504, 9726, 9727, 9728, 9730, 2]
 // Exports: default
 
 // Module 9725 (useEmojiPickerData)
-import EmojiStore2 from "EmojiStore" /* 6883 */;
-import EmojiPickerConstants from "EmojiPickerConstants" /* 6886 */;
+import EmojiStore2 from "EmojiStore" /* 6884 */;
+import EmojiPickerConstants from "EmojiPickerConstants" /* 6887 */;
 import EmojiPickerListConstants from "EmojiPickerListConstants" /* 9541 */;
 import getEmojiPickerDataRowItemNativeSectionDefault from "getEmojiPickerDataRowItemNativeSection" /* 9726 */;
 import getEmojiPickerDataRowPremiumInlineRoadblockDefault from "getEmojiPickerDataRowPremiumInlineRoadblock" /* 9727 */;

@@ -1,22 +1,22 @@
 // Module ID: 13885
 // Function ID: 13886
 // Name: ReferralProgramPerkCard
-// Dependencies: [19, 17, 9142, 13886, 1071, 1073, 21, 5043, 575, 1186, 5634, 13887, 13888, 1112, 2188, 13889, 13890, 9143, 504, 6379, 6380, 13891, 1256, 5257, 13892, 2120, 6310, 13903, 13904, 13907, 5641, 2]
+// Dependencies: [19, 17, 9142, 13886, 1071, 1073, 21, 5044, 575, 1187, 5635, 13887, 13888, 1112, 2189, 13889, 13890, 9143, 504, 6380, 6381, 13891, 1257, 5258, 13892, 2121, 6311, 13903, 13904, 13907, 5642, 2]
 // Exports: ReferralProgramPerkCard
 
 // Module 13885 (ReferralProgramPerkCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import native from "native" /* 1186 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2188 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6310 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6379 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import native from "native" /* 1187 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import useReferralProgramBannerDetails from "useReferralProgramBannerDetails" /* 13887 */;
 import ProgressWheelDefault from "ProgressWheel" /* 13904 */;
 import react from "react" /* 19 */;
@@ -24,7 +24,7 @@ import ReferralTrialStore from "ReferralTrialStore" /* 9142 */;
 import Constants_mod from "Constants" /* 13886 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let _require, closure_0, closure_1, dependencyMap, importDefault;
@@ -162,8 +162,8 @@ export function ReferralProgramPerkCard() {
   let tmp15 = isEligibleForIncentive;
   const obj6 = { style: tmp.container, children: items4 };
   if (tmp15) {
-    const obj7 = { text: intl.string(tmp2(1112).t.oW0eUd), color: tmp2(1186).BadgeColors.BRAND, style: tmp.betaBadge };
-    const TextBadge = tmp2(1186).TextBadge;
+    const obj7 = { text: intl.string(tmp2(1112).t.oW0eUd), color: tmp2(1187).BadgeColors.BRAND, style: tmp.betaBadge };
+    const TextBadge = tmp2(1187).TextBadge;
     intl = tmp2(1112).intl;
     tmp15 = closure_11(TextBadge, obj7);
   }
@@ -184,7 +184,7 @@ export function ReferralProgramPerkCard() {
   items4[2] = closure_11(ProgressIndicator, { referralSentUsers });
   const obj10 = { variant: "heading-lg/semibold", color: "text-strong", style: tmp.heading, children: stringResult };
   const obj9 = { style: tmp.contentContainer, children: items5 };
-  const Text = tmp2(5634).Text;
+  const Text = tmp2(5635).Text;
   if (tmp11 === tmp2(13888).ReferralRewardType.ORBS) {
     const intl4 = tmp2(1112).intl;
     stringResult = intl4.string(tmp2(1112).t.tAlkl4);
@@ -198,7 +198,7 @@ export function ReferralProgramPerkCard() {
   }
   items5 = [closure_11(Text, obj10), , ];
   let str = "body-md/medium";
-  const Text2 = tmp2(5634).Text;
+  const Text2 = tmp2(5635).Text;
   if (isEligibleForIncentive) {
     str = "body-sm/medium";
   }
@@ -284,7 +284,7 @@ export function ReferralProgramPerkCard() {
   items4[3] = closure_12(View, obj9);
   let tmp33 = shouldShowSpendOrbsCta;
   const obj25 = { style: tmp.buttonContainer, children: closure_11(Button, obj26) };
-  Button = tmp2(5641).Button;
+  Button = tmp2(5642).Button;
   if (!shouldShowSpendOrbsCta) {
     if (tmp23) {
       tmp23 = obj5.numSent !== tmp2(13887).MAX_REFERRALS_SENT;

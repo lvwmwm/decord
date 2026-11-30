@@ -1,12 +1,12 @@
-// Module ID: 2182
-// Function ID: 2183
+// Module ID: 2183
+// Function ID: 2184
 // Name: InvoiceRecord
-// Dependencies: [1407, 1071, 2183, 2]
+// Dependencies: [1408, 1071, 2184, 2]
 
-// Module 2182 (InvoiceRecord)
+// Module 2183 (InvoiceRecord)
 import Constants from "Constants" /* 1071 */;
-import PremiumSubscriptionInvoiceItem from "PremiumSubscriptionInvoiceItem" /* 2183 */;
-import Record from "Record" /* 1407 */;
+import PremiumSubscriptionInvoiceItem from "PremiumSubscriptionInvoiceItem" /* 2184 */;
+import Record from "Record" /* 1408 */;
 import size from "module_2" /* 2 */;
 
 let billing_facet, order_line_items;

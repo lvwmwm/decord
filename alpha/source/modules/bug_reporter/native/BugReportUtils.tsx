@@ -1,7 +1,7 @@
 // Module ID: 10693
 // Function ID: 10694
 // Name: BugReportUtils
-// Dependencies: [5, 3, 1269, 8137, 1242, 2]
+// Dependencies: [5, 3, 1270, 8138, 1243, 2]
 // Exports: getAttachments
 
 // Module 10693 (BugReportUtils)

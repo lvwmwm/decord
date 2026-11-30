@@ -1,7 +1,7 @@
 // Module ID: 18034
 // Function ID: 18035
 // Name: useWaterwheelsDiscoverAnalytics
-// Dependencies: [32, 19, 17, 502, 5076, 1071, 18033, 1502, 18035, 18036, 8933, 18025, 572, 2]
+// Dependencies: [32, 19, 17, 502, 5077, 1071, 18033, 1503, 18035, 18036, 8933, 18025, 572, 2]
 // Exports: default
 
 // Module 18034 (useWaterwheelsDiscoverAnalytics)
@@ -15,7 +15,7 @@ import WaterwheelsDiscoverAnalytics from "WaterwheelsDiscoverAnalytics" /* 18036
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

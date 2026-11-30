@@ -1,16 +1,16 @@
 // Module ID: 10772
 // Function ID: 10773
 // Name: ForumTagHooks
-// Dependencies: [19, 4892, 4975, 1082, 504, 1255, 10773, 2]
+// Dependencies: [19, 4893, 4976, 1082, 504, 1256, 10773, 2]
 // Exports: useAppliedTags, useAvailableTags, useSomeAppliedTags, useVisibleAppliedForumTags, useVisibleForumTags
 
 // Module 10772 (ForumTagHooks)
 import Constants from "Constants" /* 1082 */;
-import GlobalUtils from "GlobalUtils" /* 1255 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
 import ReportToModUtils from "ReportToModUtils" /* 10773 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

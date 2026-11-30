@@ -1,11 +1,11 @@
 // Module ID: 11257
 // Function ID: 11258
 // Name: useVirtualCurrencyData
-// Dependencies: [19, 6322, 11258, 2]
+// Dependencies: [19, 6323, 11258, 2]
 // Exports: useVirtualCurrencyData
 
 // Module 11257 (useVirtualCurrencyData)
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6322 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6323 */;
 import _mod11258 from "module_11258" /* 11258 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

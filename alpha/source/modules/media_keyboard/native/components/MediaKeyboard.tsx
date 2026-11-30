@@ -1,18 +1,18 @@
 // Module ID: 18644
 // Function ID: 18645
 // Name: MediaKeyboard
-// Dependencies: [19, 8117, 8124, 1625, 1071, 1500, 13008, 21, 1256, 1654, 5230, 1627, 18645, 5607, 575, 10110, 18646, 12438, 11089, 8137, 5228, 8126, 1379, 8125, 11087, 13172, 1112, 7172, 7139, 11092, 9619, 7153, 11094, 18647, 18648, 11096, 18649, 11097, 2]
+// Dependencies: [19, 8118, 8125, 1626, 1071, 1501, 13008, 21, 1257, 1655, 5231, 1628, 18645, 5608, 575, 10110, 18646, 12438, 11089, 8138, 5229, 8127, 1380, 8126, 11087, 13172, 1112, 7173, 7140, 11092, 9619, 7154, 11094, 18647, 18648, 11096, 18649, 11097, 2]
 
 // Module 18644 (MediaKeyboard)
 import intl6 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1500 */;
-import ChatInputUtils from "ChatInputUtils" /* 5228 */;
-import ThreadIcon from "ThreadIcon" /* 7139 */;
-import ImageIcon from "ImageIcon" /* 7153 */;
-import AppsIcon from "AppsIcon" /* 7172 */;
-import DraftStore from "DraftStore" /* 8117 */;
-import Upload from "Upload" /* 8126 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;
+import ChatInputUtils from "ChatInputUtils" /* 5229 */;
+import ThreadIcon from "ThreadIcon" /* 7140 */;
+import ImageIcon from "ImageIcon" /* 7154 */;
+import AppsIcon from "AppsIcon" /* 7173 */;
+import DraftStore from "DraftStore" /* 8118 */;
+import Upload from "Upload" /* 8127 */;
 import AttachmentIcon from "AttachmentIcon" /* 9619 */;
 import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11089 */;
 import PollsIcon from "PollsIcon" /* 11092 */;
@@ -23,8 +23,8 @@ import PollCreationModalActionCreators from "PollCreationModalActionCreators" /*
 import MediaKeyboardAccessoriesContainerDefault from "MediaKeyboardAccessoriesContainer" /* 18647 */;
 import MediaKeyboardFloatingSendDefault from "MediaKeyboardFloatingSend" /* 18648 */;
 import react from "react" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8124 */;
-import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1625 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8125 */;
+import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1626 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

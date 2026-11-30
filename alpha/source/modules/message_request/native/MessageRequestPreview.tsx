@@ -1,18 +1,18 @@
 // Module ID: 19246
 // Function ID: 19247
 // Name: MessageRequestPreview
-// Dependencies: [19, 17, 4985, 1071, 21, 5043, 6822, 575, 13598, 504, 1256, 1112, 8819, 6779, 1186, 2]
+// Dependencies: [19, 17, 4986, 1071, 21, 5044, 6823, 575, 13598, 504, 1257, 1112, 8819, 6780, 1187, 2]
 
 // Module 19246 (MessageRequestPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 5043 */;
-import TextStyles_mod from "TextStyles" /* 6822 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import TextStyles_mod from "TextStyles" /* 6823 */;
 import size from "module_2" /* 2 */;
 
 let Fonts;
@@ -102,7 +102,7 @@ const memoResult = react.memo(function MessageRequestPreview(channel) {
         }
       }
       if (null != message) {
-        const tmp2Result = channel(6779);
+        const tmp2Result = channel(6780);
         if (tmp2Result.getMessageStickers(message).length > 0) {
           const intl5 = tmp2(1112).intl;
           let stringResult1 = intl5.string(tmp2(1112).t["zuI+by"]);

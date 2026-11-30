@@ -1,15 +1,15 @@
 // Module ID: 19037
 // Function ID: 19038
 // Name: SmartSearchBottomFade
-// Dependencies: [19, 1071, 21, 5043, 19038, 671, 5598, 2]
+// Dependencies: [19, 1071, 21, 5044, 19038, 671, 5599, 2]
 
 // Module 19037 (SmartSearchBottomFade)
 import Fragment from "Fragment" /* 21 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const VerticalGradient = Constants.VerticalGradient;

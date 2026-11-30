@@ -1,17 +1,17 @@
 // Module ID: 14317
 // Function ID: 14318
 // Name: GuildProfileCreateTagUpsell
-// Dependencies: [19, 17, 21, 5043, 14318, 14320, 5257, 14321, 6380, 5634, 1112, 2]
+// Dependencies: [19, 17, 21, 5044, 14318, 14320, 5258, 14321, 6381, 5635, 1112, 2]
 // Exports: default
 
 // Module 14317 (GuildProfileCreateTagUpsell)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14321 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const Pressable = react_native.Pressable;
@@ -31,7 +31,7 @@ export default function GuildProfileCreateTagUpsell(guildId) {
   let tmp5 = null;
   if (guildTagCreationUpsell.isUpsellVisible) {
     ({ variant: "body-md/medium", color: "text-muted", children: intl.string(tmp2(1112).t.J0YWRq) });
-    const Text = tmp2(5634).Text;
+    const Text = tmp2(5635).Text;
     intl = tmp2(1112).intl;
     tmp5 = <Pressable style={tmp.upsell} role="button" onPress={function handlePress() {
       const obj = ActionSheetActionCreatorsDefault;

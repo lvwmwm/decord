@@ -1,7 +1,7 @@
 // Module ID: 20441
 // Function ID: 20442
 // Name: ErrorScreen
-// Dependencies: [5, 32, 19, 17, 21, 5043, 575, 1501, 20419, 20423, 5634, 1112, 6115, 5641, 6839, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5044, 575, 1502, 20419, 20423, 5635, 1112, 6116, 5642, 6840, 2]
 // Exports: default
 
 // Module 20441 (ErrorScreen)
@@ -11,7 +11,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

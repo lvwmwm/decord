@@ -1,13 +1,13 @@
 // Module ID: 14120
 // Function ID: 14121
 // Name: MosaicMediaType
-// Dependencies: [1071, 6403, 1405, 12092, 2]
+// Dependencies: [1071, 6404, 1406, 12092, 2]
 // Exports: getMosaicMediaTypeForAttachment, getMosaicMediaTypeForUnfurledMediaItem, isVisualMedia
 
 // Module 14120 (MosaicMediaType)
 import Constants from "Constants" /* 1071 */;
-import FlagUtils from "FlagUtils" /* 1405 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6403 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6404 */;
 import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12092 */;
 import size from "module_2" /* 2 */;
 
@@ -88,7 +88,7 @@ export function getMosaicMediaTypeForUnfurledMediaItem(arg0) {
           if (obj.isImageContentType(contentType)) {
             return "IMAGE";
           } else {
-            const tmpResult = tmp(6403);
+            const tmpResult = tmp(6404);
             if (tmpResult.isVideoContentType(contentType)) {
               return "VIDEO";
             }

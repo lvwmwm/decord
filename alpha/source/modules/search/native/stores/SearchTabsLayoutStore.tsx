@@ -1,7 +1,7 @@
 // Module ID: 13327
 // Function ID: 13328
 // Name: SearchTabsLayoutStore
-// Dependencies: [13299, 4892, 6953, 13328, 13329, 13330, 13309, 9020, 558, 13302, 13298, 13300, 504, 572, 2]
+// Dependencies: [13299, 4893, 6954, 13328, 13329, 13330, 13309, 9020, 558, 13302, 13298, 13300, 504, 572, 2]
 
 // Module 13327 (SearchTabsLayoutStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -9,8 +9,8 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import SmartSearchUtils from "SmartSearchUtils" /* 13298 */;
 import SearchUtils from "SearchUtils" /* 13302 */;
 import SmartSearchResultsStore from "SmartSearchResultsStore" /* 13299 */;
-import ChannelStore_mod from "ChannelStore" /* 4892 */;
-import SearchMessageStore from "SearchMessageStore" /* 6953 */;
+import ChannelStore_mod from "ChannelStore" /* 4893 */;
+import SearchMessageStore from "SearchMessageStore" /* 6954 */;
 import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13328 */;
 import SearchMemberTabStore from "SearchMemberTabStore" /* 13329 */;
 import SearchPeopleTabStore from "SearchPeopleTabStore" /* 13330 */;

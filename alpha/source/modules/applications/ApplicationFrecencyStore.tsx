@@ -1,18 +1,18 @@
 // Module ID: 10050
 // Function ID: 10051
 // Name: ApplicationFrecencyStore
-// Dependencies: [4891, 1231, 1364, 1081, 2118, 5859, 12, 504, 572, 2]
+// Dependencies: [4892, 1232, 1365, 1081, 2119, 5860, 12, 504, 572, 2]
 
 // Module 10050 (ApplicationFrecencyStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import ApplicationConstants from "ApplicationConstants" /* 1364 */;
-import Server from "Server" /* 2118 */;
-import FrecencyDefault from "Frecency" /* 5859 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
+import ApplicationConstants from "ApplicationConstants" /* 1365 */;
+import Server from "Server" /* 2119 */;
+import FrecencyDefault from "Frecency" /* 5860 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import size from "module_2" /* 2 */;
 
 let closure_6, recentUses;

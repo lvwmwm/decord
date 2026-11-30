@@ -1,14 +1,14 @@
 // Module ID: 16490
 // Function ID: 16491
 // Name: FriendRequestsMutualFriendsSetting
-// Dependencies: [19, 9556, 1071, 16331, 4868, 7351, 1405, 11972, 1112, 2]
+// Dependencies: [19, 9556, 1071, 16331, 4869, 7352, 1406, 11972, 1112, 2]
 
 // Module 16490 (FriendRequestsMutualFriendsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import FlagUtilsAll from "FlagUtils" /* 1405 */;
-import UserSettings from "UserSettings" /* 4868 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7351 */;
+import FlagUtilsAll from "FlagUtils" /* 1406 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7352 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16331 */;
 import react from "react" /* 19 */;
@@ -25,7 +25,7 @@ let obj = {
   parent: MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue: function useFriendRequestsMutualFriendsSettingValue() {
     let setting;
-    const FriendSourceFlagsSetting = setting(4868).FriendSourceFlagsSetting;
+    const FriendSourceFlagsSetting = setting(4869).FriendSourceFlagsSetting;
     setting = FriendSourceFlagsSetting.useSetting();
     const items = [setting];
     return react.useMemo(() => {

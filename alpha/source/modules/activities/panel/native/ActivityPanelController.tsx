@@ -1,27 +1,27 @@
 // Module ID: 19422
 // Function ID: 19423
 // Name: ActivityPanelController
-// Dependencies: [32, 19, 2165, 8872, 10259, 4892, 4891, 2145, 5669, 21, 2161, 2146, 19421, 1654, 1707, 8911, 19423, 1629, 1495, 19412, 19424, 10015, 10200, 10272, 19425, 7197, 10203, 5228, 504, 4964, 5690, 6797, 6126, 19426, 10048, 2]
+// Dependencies: [32, 19, 2166, 8872, 10259, 4893, 4892, 2146, 5670, 21, 2162, 2147, 19421, 1655, 1708, 8911, 19423, 1630, 1496, 19412, 19424, 10015, 10200, 10272, 19425, 7198, 10203, 5229, 504, 4965, 5691, 6798, 6127, 19426, 10048, 2]
 // Exports: default
 
 // Module 19422 (ActivityPanelController)
 import Fragment from "Fragment" /* 21 */;
-import Constants from "Constants" /* 2145 */;
-import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2146 */;
-import ChatInputUtils from "ChatInputUtils" /* 5228 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5669 */;
-import transitionToChannel from "transitionToChannel" /* 6126 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6797 */;
+import Constants from "Constants" /* 2146 */;
+import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2147 */;
+import ChatInputUtils from "ChatInputUtils" /* 5229 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5670 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6798 */;
 import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 10048 */;
 import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 10203 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 import AppFreezeStore from "AppFreezeStore" /* 8872 */;
 import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 10259 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4891 */;
-import FunctionUtils from "FunctionUtils" /* 2161 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import FunctionUtils from "FunctionUtils" /* 2162 */;
 import size_mod from "module_2" /* 2 */;
 
 let application;
@@ -261,7 +261,7 @@ let closure_15 = FunctionUtils.cachedFunction((arg0, arg1, arg2, arg3) => {
     const _Math = Math;
     const _Math2 = Math;
   } else {
-    const UNLOCKED = tmp2(2146).EmbeddedActivityOrientationLockState.UNLOCKED;
+    const UNLOCKED = tmp2(2147).EmbeddedActivityOrientationLockState.UNLOCKED;
     const size4 = { width, height: diff, isLandscape: width > height, isWindowLandscape: width > height };
     diff = height;
     if (width <= height) {

@@ -1,7 +1,7 @@
 // Module ID: 14372
 // Function ID: 14373
 // Name: uploadMessageAttachments
-// Dependencies: [5, 11965, 10778, 6393, 572, 2]
+// Dependencies: [5, 11965, 10778, 6394, 572, 2]
 // Exports: uploadMessageAttachments
 
 // Module 14372 (uploadMessageAttachments)

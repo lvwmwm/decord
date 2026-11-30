@@ -1,6 +1,6 @@
 // Module ID: 15707
 // Function ID: 15708
-// Dependencies: [15708, 15709, 15711, 1158, 15713, 15712]
+// Dependencies: [15708, 15709, 15711, 1159, 15713, 15712]
 // Exports: getCanonicalLocales
 
 // Module 15707
@@ -8,16 +8,16 @@ import emitUnicodeLanguageId from "emitUnicodeLanguageId" /* 15708 */;
 import canonicalizeUnicodeLanguageId from "canonicalizeUnicodeLanguageId" /* 15709 */;
 import likelySubtags from "likelySubtags" /* 15712 */;
 import _mod15713 from "module_15713" /* 15713 */;
-import module_1158_mod from "module_1158" /* 1158 */;
+import module_1159_mod from "module_1159" /* 1159 */;
 
 const require = globalThis.__r;
 
-let module_1158 = module_1158_mod;
-module_1158.__exportStar(emitUnicodeLanguageId, exports);
-module_1158 = module_1158_mod;
-module_1158.__exportStar(_mod15713, exports);
-module_1158 = module_1158_mod;
-module_1158.__exportStar(likelySubtags, exports);
+let module_1159 = module_1159_mod;
+module_1159.__exportStar(emitUnicodeLanguageId, exports);
+module_1159 = module_1159_mod;
+module_1159.__exportStar(_mod15713, exports);
+module_1159 = module_1159_mod;
+module_1159.__exportStar(likelySubtags, exports);
 
 export function getCanonicalLocales(items) {
   if (undefined === items) {

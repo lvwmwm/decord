@@ -1,13 +1,13 @@
 // Module ID: 14230
 // Function ID: 14231
 // Name: GameProfileSimilarGames
-// Dependencies: [19, 17, 8792, 21, 575, 5043, 8747, 8755, 8750, 1112, 8797, 14196, 14195, 14202, 14231, 1495, 7482, 14175, 2]
+// Dependencies: [19, 17, 8792, 21, 575, 5044, 8747, 8755, 8750, 1112, 8797, 14196, 14195, 14202, 14231, 1496, 7483, 14175, 2]
 // Exports: default
 
 // Module 14230 (GameProfileSimilarGames)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8750 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import GameProfileConstants from "GameProfileConstants" /* 8792 */;
@@ -18,7 +18,7 @@ import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 14
 import useSimilarGamesDefault from "useSimilarGames" /* 14231 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let importDefault;
@@ -149,7 +149,7 @@ export default function GameProfileSimilarGames(trackAction) {
         decelerationRate: "fast",
         snapToInterval: result + tmp5
       });
-      const FlashList = trackAction(7482).FlashList;
+      const FlashList = trackAction(7483).FlashList;
       tmp7 = <tmp2Result style={null} headerStyle={null} title={intl.string(trackAction(1112).t["6rLyQB"])}>{null}</tmp2Result>;
     }
   }

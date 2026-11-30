@@ -1,13 +1,13 @@
 // Module ID: 14834
 // Function ID: 14835
 // Name: SequencedLottieAnimationView
-// Dependencies: [109, 19, 17, 21, 1116, 5629, 2]
+// Dependencies: [109, 19, 17, 21, 1116, 5630, 2]
 
 // Module 14834 (SequencedLottieAnimationView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
-import LottieViewDefault from "LottieView" /* 5629 */;
+import LottieViewDefault from "LottieView" /* 5630 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -34,7 +34,18 @@ class SequencedLottieAnimationView extends PureComponent {
     return applyArgumentsResult;
   }
   componentDidMount() {
-    this.playScene(this.props.nextScene);
+    const self = this;
+    const props = this.props;
+    const source = props.source;
+    this.playScene(props.nextScene);
+    const obj = AssetJsonUtils;
+    this.stopWaiting = obj.waitForLottieJson(source, () => self.forceUpdate(() => self.playScene(self.currentScene)));
+  }
+  componentWillUnmount() {
+    const stopWaiting = this.stopWaiting;
+    if (stopWaiting != null) {
+      stopWaiting();
+    }
   }
   componentDidUpdate() {
     const self = this;

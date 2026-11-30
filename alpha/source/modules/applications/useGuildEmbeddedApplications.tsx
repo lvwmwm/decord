@@ -1,16 +1,16 @@
-// Module ID: 8537
-// Function ID: 8538
+// Module ID: 8538
+// Function ID: 8539
 // Name: useGuildEmbeddedApplications
-// Dependencies: [5, 19, 2165, 1071, 504, 1088, 1255, 6971, 2]
+// Dependencies: [5, 19, 2166, 1071, 504, 1088, 1256, 6972, 2]
 // Exports: useGuildEmbeddedApplications
 
-// Module 8537 (useGuildEmbeddedApplications)
+// Module 8538 (useGuildEmbeddedApplications)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 6971 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 6972 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 

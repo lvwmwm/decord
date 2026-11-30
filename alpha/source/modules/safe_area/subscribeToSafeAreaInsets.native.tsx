@@ -1,12 +1,12 @@
 // Module ID: 10235
 // Function ID: 10236
 // Name: subscribeToSafeAreaInsets
-// Dependencies: [1498, 1630, 2]
+// Dependencies: [1499, 1631, 2]
 // Exports: default
 
 // Module 10235 (subscribeToSafeAreaInsets)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1498 */;
-import SafeAreaStoreDefault from "SafeAreaStore" /* 1630 */;
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1499 */;
+import SafeAreaStoreDefault from "SafeAreaStore" /* 1631 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/safe_area/subscribeToSafeAreaInsets.native.tsx");

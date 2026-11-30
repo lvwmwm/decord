@@ -1,17 +1,17 @@
 // Module ID: 19026
 // Function ID: 19027
 // Name: SmartSearchSkeleton
-// Dependencies: [19, 17, 15423, 21, 4469, 5043, 575, 5057, 1112, 15422, 15426, 19014, 2]
+// Dependencies: [19, 17, 15423, 21, 4470, 5044, 575, 5058, 1112, 15422, 15426, 19014, 2]
 
 // Module 19026 (SmartSearchSkeleton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4469 from "module_4469" /* 4469 */;
+import _modDef4470 from "module_4470" /* 4470 */;
 import FormRowPlaceholderDefault from "FormRowPlaceholder" /* 19014 */;
 import react from "react" /* 19 */;
 import AILoaderConstants from "AILoaderConstants" /* 15423 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -21,7 +21,7 @@ let metroRequire;
 const View = react_native.View;
 ({ AI_LOADER_CYCLE_MS: hasOwnProperty, AI_LOADER_REDUCED_MOTION_CYCLE_MS: metroRequire } = AILoaderConstants);
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
-let items = [_modDef4469.Sb2fo2, _modDef4469.rXNe0Z, _modDef4469["22g6Ju"], _modDef4469.IogGZY, _modDef4469.UEnMJF, _modDef4469.kk7BVL, _modDef4469.UVa49v];
+let items = [_modDef4470.Sb2fo2, _modDef4470.rXNe0Z, _modDef4470["22g6Ju"], _modDef4470.IogGZY, _modDef4470.UEnMJF, _modDef4470.kk7BVL, _modDef4470.UVa49v];
 let closure_10 = createStyles.createStyles((arg0) => {
   let num2;
   let num3;
@@ -49,10 +49,10 @@ const memoResult = react.memo(function SmartSearchSkeleton(isCollapsed) {
   isCollapsed = isCollapsed.isCollapsed;
   let reducedMotion;
   let tmp = closure_10(isCollapsed);
-  reducedMotion = react.useContext(reducedMotion(5057).AccessibilityPreferencesContext).reducedMotion;
+  reducedMotion = react.useContext(reducedMotion(5058).AccessibilityPreferencesContext).reducedMotion;
   items = [reducedMotion.enabled];
   const memo = react.useMemo(() => {
-    items = [_modDef4469.ffCCEe, ...closure_1_9.sort(() => Math.random() - 0.5)];
+    items = [_modDef4470.ffCCEe, ...closure_1_9.sort(() => Math.random() - 0.5)];
     return items.map((item) => {
       const intl = reducedMotion(closure_1_2[8]).intl;
       return intl.string(item);

@@ -1,13 +1,13 @@
-// Module ID: 8128
-// Function ID: 8129
+// Module ID: 8129
+// Function ID: 8130
 // Name: UploadUtils
-// Dependencies: [8129, 8130, 8127, 2]
+// Dependencies: [8130, 8131, 8128, 2]
 // Exports: getAttachmentPayload, getFile, getFileContentLength, getFileData, getMaxTotalAttachmentSize
 
-// Module 8128 (UploadUtils)
-import UploadPlatform from "UploadPlatform" /* 8127 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8129 */;
-import clipPayloadUtils from "clipPayloadUtils" /* 8130 */;
+// Module 8129 (UploadUtils)
+import UploadPlatform from "UploadPlatform" /* 8128 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8130 */;
+import clipPayloadUtils from "clipPayloadUtils" /* 8131 */;
 import size from "module_2" /* 2 */;
 
 let reName;

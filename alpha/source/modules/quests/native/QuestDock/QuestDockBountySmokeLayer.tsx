@@ -1,13 +1,13 @@
 // Module ID: 16814
 // Function ID: 16815
 // Name: QuestDockBountySmokeLayer
-// Dependencies: [32, 19, 17, 5044, 21, 1379, 16815, 16816, 1495, 1629, 16694, 5730, 504, 16797, 8881, 16817, 16785, 16818, 2]
+// Dependencies: [32, 19, 17, 5045, 21, 1380, 16815, 16816, 1496, 1630, 16694, 5731, 504, 16797, 8881, 16817, 16785, 16818, 2]
 // Exports: getQuestDockBountySmokeCollapsedPlaceholderUrl, useSmokeArtSize
 
 // Module 16814 (QuestDockBountySmokeLayer)
 import react_native from "react-native" /* 17 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import QuestDockUtils from "QuestDockUtils" /* 16694 */;
 import reactDefault from "react" /* 16785 */;
 import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 16797 */;
@@ -15,7 +15,7 @@ import _modDef16815 from "module_16815" /* 16815 */;
 import _modDef16816 from "module_16816" /* 16816 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
 

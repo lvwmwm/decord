@@ -1,12 +1,12 @@
 // Module ID: 10598
 // Function ID: 10599
 // Name: GuildAntiRaidUtils
-// Dependencies: [10599, 2169, 10600, 1112, 2]
+// Dependencies: [10599, 2170, 10600, 1112, 2]
 // Exports: getDisabledInterventions, getEnabledInterventions, getIncidentAlertType, getSecurityActionDetailsString, hasDMsDisabled, hasDetectedActivity, hasDetectedDMRaid, hasDetectedRaid, hasInvitesDisabled, initialLockdownDurationHours, isUnderLockdown
 
 // Module 10598 (GuildAntiRaidUtils)
 import intl4 from "intl" /* 1112 */;
-import _modDef2169 from "module_2169" /* 2169 */;
+import _modDef2170 from "module_2170" /* 2170 */;
 import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 10600 */;
 import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 10599 */;
 import size from "module_2" /* 2 */;
@@ -22,16 +22,16 @@ export const DATE_CONFIG = date;
 export function hasDetectedActivity(incidentsData) {
   let tmp = null != incidentsData.dmSpamDetectedAt;
   if (tmp) {
-    const obj = _modDef2169(incidentsData.dmSpamDetectedAt);
+    const obj = _modDef2170(incidentsData.dmSpamDetectedAt);
     const addResult = obj.add(_false, "hours");
-    tmp = addResult > _modDef2169();
+    tmp = addResult > _modDef2170();
   }
   if (!tmp) {
     let tmp6 = null != incidentsData.raidDetectedAt;
     if (tmp6) {
-      const obj2 = _modDef2169(incidentsData.raidDetectedAt);
+      const obj2 = _modDef2170(incidentsData.raidDetectedAt);
       const addResult1 = obj2.add(_false, "hours");
-      tmp6 = addResult1 > _modDef2169();
+      tmp6 = addResult1 > _modDef2170();
     }
     tmp = tmp6;
   }
@@ -40,18 +40,18 @@ export function hasDetectedActivity(incidentsData) {
 export function hasDetectedRaid(raidDetectedAt) {
   let tmp = null != raidDetectedAt.raidDetectedAt;
   if (tmp) {
-    const obj = _modDef2169(raidDetectedAt.raidDetectedAt);
+    const obj = _modDef2170(raidDetectedAt.raidDetectedAt);
     const addResult = obj.add(_false, "hours");
-    tmp = addResult > _modDef2169();
+    tmp = addResult > _modDef2170();
   }
   return tmp;
 }
 export function hasDetectedDMRaid(dmSpamDetectedAt) {
   let tmp = null != dmSpamDetectedAt.dmSpamDetectedAt;
   if (tmp) {
-    const obj = _modDef2169(dmSpamDetectedAt.dmSpamDetectedAt);
+    const obj = _modDef2170(dmSpamDetectedAt.dmSpamDetectedAt);
     const addResult = obj.add(_false, "hours");
-    tmp = addResult > _modDef2169();
+    tmp = addResult > _modDef2170();
   }
   return tmp;
 }
@@ -60,9 +60,9 @@ export function getIncidentAlertType(guildIncident) {
   if (null != guildIncident) {
     let tmp2 = null != guildIncident.raidDetectedAt;
     if (tmp2) {
-      const obj = _modDef2169(guildIncident.raidDetectedAt);
+      const obj = _modDef2170(guildIncident.raidDetectedAt);
       const addResult = obj.add(_false, "hours");
-      tmp2 = addResult > _modDef2169();
+      tmp2 = addResult > _modDef2170();
     }
     const GuildIncidentAlertTypes = GuildAntiRaidTypes.GuildIncidentAlertTypes;
     tmp = tmp2 ? GuildIncidentAlertTypes.JOIN_RAID : GuildIncidentAlertTypes.DM_RAID;

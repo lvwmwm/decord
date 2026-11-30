@@ -1,27 +1,27 @@
 // Module ID: 16580
 // Function ID: 16581
 // Name: BountiesScrollRecapPage
-// Dependencies: [19, 17, 5044, 21, 575, 5043, 1379, 5730, 16581, 8881, 16582, 1629, 504, 16583, 5634, 1112, 9466, 5641, 2]
+// Dependencies: [19, 17, 5045, 21, 575, 5044, 1380, 5731, 16581, 8881, 16582, 1630, 504, 16583, 5635, 1112, 9466, 5642, 2]
 // Exports: BountiesScrollRecapPage
 
 // Module 16580 (BountiesScrollRecapPage)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import OrbsIcon from "OrbsIcon" /* 9466 */;
 import _modDef16581 from "module_16581" /* 16581 */;
 import _modDef16582 from "module_16582" /* 16582 */;
 import _modDef16583 from "module_16583" /* 16583 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3;

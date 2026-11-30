@@ -1,7 +1,7 @@
 // Module ID: 19143
 // Function ID: 19144
 // Name: useReferralProgramCoachmark
-// Dependencies: [32, 19, 17, 1071, 4889, 21, 5043, 5730, 19144, 5075, 4876, 9371, 9562, 1112, 575, 8109, 2]
+// Dependencies: [32, 19, 17, 1071, 4890, 21, 5044, 5731, 19144, 5076, 4877, 9371, 9562, 1112, 575, 8110, 2]
 // Exports: useReferralProgramCoachmark
 
 // Module 19143 (useReferralProgramCoachmark)
@@ -10,12 +10,12 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4889 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import AssetRegistryDefault from "AssetRegistry" /* 19144 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -52,7 +52,7 @@ export function useReferralProgramCoachmark(disabled) {
   if (isEligibleSenderForReferralProgram) {
     let items;
     if (!disabled) {
-      items = [tmp(4876).DismissibleContent.REFERRAL_TRIAL_MOBILE_SENDER_COACHMARK];
+      items = [tmp(4877).DismissibleContent.REFERRAL_TRIAL_MOBILE_SENDER_COACHMARK];
     }
     const tmp9 = _slicedToArray(tmp7(items), 2);
     _require = tmp10;

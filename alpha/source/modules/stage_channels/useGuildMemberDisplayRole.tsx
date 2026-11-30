@@ -1,13 +1,13 @@
-// Module ID: 6859
-// Function ID: 6860
+// Module ID: 6860
+// Function ID: 6861
 // Name: useGuildMemberDisplayRole
-// Dependencies: [4955, 4914, 4980, 504, 2]
+// Dependencies: [4956, 4915, 4981, 504, 2]
 // Exports: default
 
-// Module 6859 (useGuildMemberDisplayRole)
-import PermissionUtilsAll from "PermissionUtils" /* 4980 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import GuildStore from "GuildStore" /* 4914 */;
+// Module 6860 (useGuildMemberDisplayRole)
+import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

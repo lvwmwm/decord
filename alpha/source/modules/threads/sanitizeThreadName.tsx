@@ -1,10 +1,10 @@
-// Module ID: 8534
-// Function ID: 8535
+// Module ID: 8535
+// Function ID: 8536
 // Name: sanitizeThreadName
 // Dependencies: [2]
 // Exports: default
 
-// Module 8534 (sanitizeThreadName)
+// Module 8535 (sanitizeThreadName)
 import size from "module_2" /* 2 */;
 
 const re0 = /\r\n|[\r\n]/g;

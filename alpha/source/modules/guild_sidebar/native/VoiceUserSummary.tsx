@@ -1,15 +1,15 @@
 // Module ID: 17871
 // Function ID: 17872
 // Name: VoiceUserSummary
-// Dependencies: [19, 17, 21, 1186, 5043, 9015, 9014, 7163, 7167, 2]
+// Dependencies: [19, 17, 21, 1187, 5044, 9015, 9014, 7164, 7168, 2]
 
 // Module 17871 (VoiceUserSummary)
 import react_native from "react-native" /* 17 */;
-import native from "native" /* 1186 */;
+import native from "native" /* 1187 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9015 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -41,7 +41,7 @@ const memoResult = react.memo(function UserSummaryItem(guildId) {
   if (renderIcon) {
     let VoiceNormalIcon;
     if (stageIcon) {
-      VoiceNormalIcon = tmp4(7163).StageIcon;
+      VoiceNormalIcon = tmp4(7164).StageIcon;
     }
     const obj3 = { size: "sm", color: "channel-icon", style: tmp.redesignChannelIcon };
     const items1 = [closure_4(VoiceNormalIcon, obj3), ];
@@ -49,7 +49,7 @@ const memoResult = react.memo(function UserSummaryItem(guildId) {
       offsetAmount: -6,
       style: tmp.iconContainer,
       overflowStyle: items2,
-      overflowComponent: guildId(1186).OverflowTextSmall,
+      overflowComponent: guildId(1187).OverflowTextSmall,
       items: users,
       max,
       renderItem(user, arg1) {
@@ -65,12 +65,12 @@ const memoResult = react.memo(function UserSummaryItem(guildId) {
         }
     };
     items2 = [tmp.overflow, transparentBorder];
-    const SummarizedIconRow = tmp4(1186).SummarizedIconRow;
+    const SummarizedIconRow = tmp4(1187).SummarizedIconRow;
     items1[1] = closure_4(SummarizedIconRow, obj4);
     obj2.children = items1;
     return tmp5(tmp6, obj2);
   }
-  VoiceNormalIcon = tmp4(7167).VoiceNormalIcon;
+  VoiceNormalIcon = tmp4(7168).VoiceNormalIcon;
 });
 const result = size.fileFinishedImporting("modules/guild_sidebar/native/VoiceUserSummary.tsx");
 

@@ -1,13 +1,13 @@
 // Module ID: 9711
 // Function ID: 9712
 // Name: PremiumFeaturesLogo
-// Dependencies: [19, 1389, 21, 9712, 9132, 5730, 2174, 2]
+// Dependencies: [19, 1390, 21, 9712, 9132, 5731, 2175, 2]
 // Exports: default
 
 // Module 9711 (PremiumFeaturesLogo)
 import Fragment from "Fragment" /* 21 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
-import PremiumUtils from "PremiumUtils" /* 2174 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumUtils from "PremiumUtils" /* 2175 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9132 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 9712 */;
 import react from "react" /* 19 */;
@@ -29,7 +29,7 @@ export default function PremiumFeaturesLogo(premiumType) {
     tmp = importDefault;
     tmp3 = AssetRegistryDefault;
   }
-  tmp(5730);
+  tmp(5731);
   const obj2 = PremiumUtils;
   return <tmpResult accessible accessibilityLabel={obj2.getPremiumTypeDisplayName(premiumType)} accessibilityRole="header" style={style} resizeMode="contain" source={tmp3} />;
 };

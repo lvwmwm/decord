@@ -1,7 +1,7 @@
 // Module ID: 11806
 // Function ID: 11807
 // Name: SummaryStore
-// Dependencies: [32, 5660, 8947, 4892, 4914, 6932, 4946, 6167, 1387, 11807, 8948, 504, 11, 1088, 11808, 572, 11809, 12, 2]
+// Dependencies: [32, 5661, 8947, 4893, 4915, 6933, 4947, 6168, 1388, 11807, 8948, 504, 11, 1088, 11808, 572, 11809, 12, 2]
 
 // Module 11806 (SummaryStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -14,14 +14,14 @@ import SummaryConstants from "SummaryConstants" /* 11807 */;
 import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11808 */;
 import Summary from "Summary" /* 11809 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5660 */;
+import ExperimentStore from "ExperimentStore" /* 5661 */;
 import QuickSwitcherStore from "QuickSwitcherStore" /* 8947 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

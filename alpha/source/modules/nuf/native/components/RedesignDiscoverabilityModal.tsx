@@ -1,7 +1,7 @@
 // Module ID: 19847
 // Function ID: 19848
 // Name: RedesignDiscoverabilityModal
-// Dependencies: [19, 17, 13679, 1387, 1071, 21, 5043, 575, 5597, 1501, 504, 13686, 1091, 19848, 13707, 13700, 1264, 13699, 7355, 1112, 2]
+// Dependencies: [19, 17, 13679, 1388, 1071, 21, 5044, 575, 5598, 1502, 504, 13686, 1091, 19848, 13707, 13700, 1265, 13699, 7356, 1112, 2]
 
 // Module 19847 (RedesignDiscoverabilityModal)
 import react_native from "react-native" /* 17 */;
@@ -9,14 +9,14 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1264 */;
-import NavigatorConstants from "NavigatorConstants" /* 5597 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import NavigatorConstants from "NavigatorConstants" /* 5598 */;
 import ContactSyncModalStore from "ContactSyncModalStore" /* 13679 */;
 import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13686 */;
 import NUFActionCreators from "NUFActionCreators" /* 13707 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import UserStore from "UserStore" /* 1388 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -98,7 +98,7 @@ class RedesignDiscoverabilityModal {
     const onComplete = route.route.params.onComplete;
     let tmp = closure_8();
     const items = [onComplete];
-    const Navigator = onComplete(7355).Navigator;
+    const Navigator = onComplete(7356).Navigator;
     const intl = onComplete(1112).intl;
     return <Navigator headerStyle={tmp.header} screens={react.useMemo(() => {
       if (null == onComplete) {

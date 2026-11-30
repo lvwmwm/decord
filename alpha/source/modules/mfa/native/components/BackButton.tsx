@@ -1,7 +1,7 @@
 // Module ID: 17315
 // Function ID: 17316
 // Name: BackButton
-// Dependencies: [21, 1501, 17316, 1112, 17310, 2]
+// Dependencies: [21, 1502, 17316, 1112, 17310, 2]
 // Exports: default
 
 // Module 17315 (BackButton)
@@ -18,7 +18,7 @@ const result = size.fileFinishedImporting("modules/mfa/native/components/BackBut
 export default function BackButton(props) {
   let closure_1;
   props = props.props;
-  const obj = props(1501);
+  const obj = props(1502);
   importDefault = obj.useNavigation();
   buttonDefault;
   const intl = props(1112).intl;

@@ -1,7 +1,7 @@
 // Module ID: 14593
 // Function ID: 14594
 // Name: UserProfileWidgetGameCover
-// Dependencies: [19, 17, 21, 5043, 575, 14592, 1112, 14594, 14595, 14596, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 14592, 1112, 14594, 14595, 14596, 2]
 
 // Module 14593 (UserProfileWidgetGameCover)
 import nativeDefault from "native" /* 575 */;
@@ -13,7 +13,7 @@ import useWidgetGamePressDefault from "useWidgetGamePress" /* 14596 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

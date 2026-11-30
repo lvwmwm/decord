@@ -1,9 +1,9 @@
-// Module ID: 4915
-// Function ID: 4916
+// Module ID: 4916
+// Function ID: 4917
 // Name: LibdiscoreStore
-// Dependencies: [3, 504, 572, 4916, 2]
+// Dependencies: [3, 504, 572, 4917, 2]
 
-// Module 4915 (LibdiscoreStore)
+// Module 4916 (LibdiscoreStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initialized from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

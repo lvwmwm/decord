@@ -1,11 +1,11 @@
 // Module ID: 15649
 // Function ID: 15650
 // Name: UNICODE_EXTENSION_SEQUENCE_REGEX
-// Dependencies: [15650, 1158]
+// Dependencies: [15650, 1159]
 // Exports: createDataProperty, defineProperty, getInternalSlot, invariant, isLiteralPart, repeat, setInternalSlot, setMultiInternalSlots
 
 // Module 15649 (UNICODE_EXTENSION_SEQUENCE_REGEX)
-import _mod1158 from "module_1158" /* 1158 */;
+import _mod1159 from "module_1159" /* 1159 */;
 import strategies from "strategies" /* 15650 */;
 
 function getMultiInternalSlots(get, arg1) {
@@ -130,7 +130,7 @@ export const createMemoizedNumberFormat = memoize(function() {
   const bind = NumberFormat.bind;
   const apply = bind.apply;
   const items1 = [undefined];
-  const obj = _mod1158;
+  const obj = _mod1159;
   const tmp = new apply(NumberFormat, obj.__spreadArray(items1, items, false))();
   return tmp;
 }, obj);
@@ -148,7 +148,7 @@ export const createMemoizedDateTimeFormat = memoize2(function() {
   const bind = DateTimeFormat.bind;
   const apply = bind.apply;
   const items1 = [undefined];
-  const obj = _mod1158;
+  const obj = _mod1159;
   const tmp = new apply(DateTimeFormat, obj.__spreadArray(items1, items, false))();
   return tmp;
 }, obj2);
@@ -166,7 +166,7 @@ export const createMemoizedPluralRules = memoize3(function() {
   const bind = PluralRules.bind;
   const apply = bind.apply;
   const items1 = [undefined];
-  const obj = _mod1158;
+  const obj = _mod1159;
   const tmp = new apply(PluralRules, obj.__spreadArray(items1, items, false))();
   return tmp;
 }, obj3);
@@ -184,7 +184,7 @@ export const createMemoizedLocale = memoize4(function() {
   const bind = Locale.bind;
   const apply = bind.apply;
   const items1 = [undefined];
-  const obj = _mod1158;
+  const obj = _mod1159;
   const tmp = new apply(Locale, obj.__spreadArray(items1, items, false))();
   return tmp;
 }, obj4);
@@ -202,7 +202,7 @@ export const createMemoizedListFormat = memoize5(function() {
   const bind = ListFormat.bind;
   const apply = bind.apply;
   const items1 = [undefined];
-  const obj = _mod1158;
+  const obj = _mod1159;
   const tmp = new apply(ListFormat, obj.__spreadArray(items1, items, false))();
   return tmp;
 }, obj5);

@@ -1,19 +1,19 @@
 // Module ID: 16890
 // Function ID: 16891
 // Name: SettingsAppearanceScreen
-// Dependencies: [19, 5067, 1192, 1191, 16891, 9556, 1071, 21, 1501, 1379, 9005, 1112, 6125, 1263, 3857, 2188, 5604, 16892, 563, 11972, 16198, 2]
+// Dependencies: [19, 5068, 1193, 1192, 16891, 9556, 1071, 21, 1502, 1380, 9005, 1112, 6126, 1264, 3858, 2189, 5605, 16892, 563, 11972, 16198, 2]
 
 // Module 16890 (SettingsAppearanceScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import HeaderShared from "HeaderShared" /* 9005 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import react from "react" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5067 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1192 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5068 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1193 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 import FontScaleStore from "FontScaleStore" /* 16891 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ const memoResult = react.memo(function SettingsAppearanceScreen() {
   let gradientPresetId;
   let nativeStackNavigation;
   let theme;
-  const tmp = nativeStackNavigation(5604)(() => {
+  const tmp = nativeStackNavigation(5605)(() => {
     if (SelectivelySyncedUserSettingsStore.shouldSync("appearance")) {
       const obj = closure_0(dependencyMap[17]);
       const userCustomThemes = obj.fetchUserCustomThemes();

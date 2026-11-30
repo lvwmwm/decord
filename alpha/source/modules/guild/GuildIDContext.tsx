@@ -1,9 +1,9 @@
-// Module ID: 6774
-// Function ID: 6775
+// Module ID: 6775
+// Function ID: 6776
 // Name: react
 // Dependencies: [19, 2]
 
-// Module 6774 (react)
+// Module 6775 (react)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

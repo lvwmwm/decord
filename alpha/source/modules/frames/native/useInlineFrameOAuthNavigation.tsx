@@ -1,18 +1,18 @@
 // Module ID: 18635
 // Function ID: 18636
 // Name: useInlineFrameOAuthNavigation
-// Dependencies: [5, 19, 6936, 6937, 1071, 10114, 6130, 7730, 2120, 1107, 2]
+// Dependencies: [5, 19, 6937, 6938, 1071, 10114, 6131, 7731, 2121, 1107, 2]
 // Exports: default
 
 // Module 18635 (useInlineFrameOAuthNavigation)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import FramesConstants from "FramesConstants" /* 6937 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import FramesConstants from "FramesConstants" /* 6938 */;
 import Constants2 from "Constants" /* 10114 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 6936 */;
+import FramesStore from "FramesStore" /* 6937 */;
 import size from "module_2" /* 2 */;
 
 let c0, closure_1;

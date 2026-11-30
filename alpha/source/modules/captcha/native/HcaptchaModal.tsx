@@ -1,18 +1,18 @@
 // Module ID: 19659
 // Function ID: 19660
 // Name: HcaptchaModal
-// Dependencies: [109, 19, 17, 2189, 1387, 1071, 21, 5043, 504, 1501, 2118, 1629, 1112, 5809, 6110, 6115, 575, 5634, 1379, 19657, 6152, 10763, 2]
+// Dependencies: [109, 19, 17, 2190, 1388, 1071, 21, 5044, 504, 1502, 2119, 1630, 1112, 5810, 6111, 6116, 575, 5635, 1380, 19657, 6153, 10763, 2]
 
 // Module 19659 (HcaptchaModal)
 import Constants from "Constants" /* 1071 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5809 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5810 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
-import UserStore from "UserStore" /* 1387 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -42,7 +42,7 @@ class HcaptchaModal {
     let obj = onMessage(504);
     const items = [UserStore];
     const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
-    let obj2 = onMessage(1501);
+    let obj2 = onMessage(1502);
     navigation = obj2.useNavigation();
     const routes = navigation.getState().routes;
     let tmp6 = routes.length > 0 && "auth" === routes[0].name;
@@ -51,9 +51,9 @@ class HcaptchaModal {
       if (stateFromStores != null) {
         prop = stateFromStores.ageVerificationStatus;
       }
-      tmp6 = prop === tmp3(2118).AgeVerificationStatusUkAndAusOnly.CLIENT_ONLY_PENDING;
+      tmp6 = prop === tmp3(2119).AgeVerificationStatusUkAndAusOnly.CLIENT_ONLY_PENDING;
     }
-    const rect = onPress(1629)();
+    const rect = onPress(1630)();
     const intl = tmp3(1112).intl;
     const items1 = [onMessage];
     const stringResult = intl.string(onMessage(1112).t.wsoPhr);
@@ -65,7 +65,7 @@ class HcaptchaModal {
         tmp(obj);
       }
     }, items1);
-    onPress(6110)(() => {
+    onPress(6111)(() => {
       callback();
       return true;
     });
@@ -73,13 +73,13 @@ class HcaptchaModal {
     const obj3 = { style: tmp2.container, children: items3 };
     if (tmp13Result) {
       const obj4 = { spacing: onPress(575).space.PX_16, align: "center", children: items2 };
-      const Stack = tmp3(6115).Stack;
+      const Stack = tmp3(6116).Stack;
       const obj5 = { accessibilityRole: "header", variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp2.title, children: stringResult };
-      items2 = [closure_11(tmp3(5634).Text, obj5), ];
+      items2 = [closure_11(tmp3(5635).Text, obj5), ];
       let WHITE;
       const tmp16 = closure_11;
       const tmp17 = closure_6;
-      const tmp3Result = onMessage(1379);
+      const tmp3Result = onMessage(1380);
       if (tmp3Result.isAndroid()) {
         WHITE = tmp9(575).unsafe_rawColors.WHITE;
       }
@@ -97,7 +97,7 @@ class HcaptchaModal {
     items4 = [tmp2.closeButtonContainer, { paddingTop: rect.top + onPress(575).space.PX_8, paddingLeft: rect.left + onPress(575).space.PX_16 }];
     obj11 = { accessibilityRole: "button", accessibilityLabel: intl2.string(onMessage(1112).t.cpT0Cq), onPress, style: tmp2.closeButtonHitArea, children: closure_11(XLargeIcon, obj12) };
     ({ paddingTop: rect.top + onPress(575).space.PX_8, paddingLeft: rect.left + onPress(575).space.PX_16 });
-    PressableOpacity = tmp3(6152).PressableOpacity;
+    PressableOpacity = tmp3(6153).PressableOpacity;
     intl2 = tmp3(1112).intl;
     obj12 = { color: onPress(575).colors.INTERACTIVE_ICON_DEFAULT };
     XLargeIcon = tmp3(10763).XLargeIcon;

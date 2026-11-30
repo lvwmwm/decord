@@ -1,11 +1,11 @@
-// Module ID: 7718
-// Function ID: 7719
+// Module ID: 7719
+// Function ID: 7720
 // Name: ConjurePerfTraceFrameLaunch
-// Dependencies: [7685, 5687, 2]
+// Dependencies: [7686, 5688, 2]
 // Exports: frameLaunchPerfTrace
 
-// Module 7718 (ConjurePerfTraceFrameLaunch)
-import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7685 */;
+// Module 7719 (ConjurePerfTraceFrameLaunch)
+import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7686 */;
 import size from "module_2" /* 2 */;
 
 function frameLaunchTraceId(launchId) {

@@ -1,20 +1,20 @@
 // Module ID: 13232
 // Function ID: 13233
 // Name: JumpToPresentButton
-// Dependencies: [19, 17, 9091, 5849, 6391, 21, 5043, 575, 1379, 5607, 504, 10272, 1112, 13233, 13234, 13235, 2]
+// Dependencies: [19, 17, 9091, 5850, 6392, 21, 5044, 575, 1380, 5608, 504, 10272, 1112, 13233, 13234, 13235, 2]
 // Exports: default
 
 // Module 13232 (JumpToPresentButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5607 */;
+import useToken from "useToken" /* 5608 */;
 import react from "react" /* 19 */;
 import useChatBottomManagerUIStore_mod from "useChatBottomManagerUIStore" /* 9091 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import createStyles from "createStyles" /* 5043 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import createStyles from "createStyles" /* 5044 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, showingAutoComplete;
@@ -86,7 +86,7 @@ export default function JumpToPresentButton(channelId) {
     return null;
   }
   let tmp10 = tmp2;
-  const tmp3Result = tmp3(1379);
+  const tmp3Result = tmp3(1380);
   if (tmp3Result.isIOS()) {
     const items2 = [tmp.containerIOS, tmp2];
     tmp10 = items2;

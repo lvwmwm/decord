@@ -1,7 +1,7 @@
 // Module ID: 19607
 // Function ID: 19608
 // Name: VoicePanelRaiseHandButton
-// Dependencies: [19, 4892, 21, 19589, 10336, 10342, 10344, 19590, 1112, 11791, 504, 2]
+// Dependencies: [19, 4893, 21, 19589, 10336, 10342, 10344, 19590, 1112, 11791, 504, 2]
 // Exports: default
 
 // Module 19607 (VoicePanelRaiseHandButton)
@@ -10,7 +10,7 @@ import useRaiseHandControlDefault from "useRaiseHandControl" /* 10336 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
 import VoicePanelStyles from "VoicePanelStyles" /* 19589 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;

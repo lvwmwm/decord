@@ -1,27 +1,27 @@
 // Module ID: 11918
 // Function ID: 11919
 // Name: ChatBanner
-// Dependencies: [19, 17, 5849, 6932, 11919, 1071, 21, 5043, 575, 11920, 11921, 504, 11, 1256, 6013, 7470, 5634, 1112, 5641, 7628, 8114, 6152, 7467, 11922, 2]
+// Dependencies: [19, 17, 5850, 6933, 11919, 1071, 21, 5044, 575, 11920, 11921, 504, 11, 1257, 6014, 7471, 5635, 1112, 5642, 7629, 8115, 6153, 7468, 11922, 2]
 // Exports: default
 
 // Module 11918 (ChatBanner)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6013 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7467 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7470 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7468 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7471 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8115 */;
 import ChatOverlayConstants from "ChatOverlayConstants" /* 11919 */;
 import useShowChannelOptInNoticeDefault from "useShowChannelOptInNotice" /* 11920 */;
 import useAllowedChatOverlaysDefault from "useAllowedChatOverlays" /* 11921 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5849 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -83,12 +83,12 @@ class OptInChannelBanner {
     let obj = { style: items2, children: items3 };
     items2[1] = topBorder1;
     let obj2 = { lineClamp: 2, style: tmp.optInChannelBannerText, variant: "body-sm/semibold", children: intl.string(channel(1112).t.iOWmmB) };
-    const Text = channel(5634).Text;
+    const Text = channel(5635).Text;
     intl = channel(1112).intl;
     items3 = [closure_12(Text, obj2), ];
     let obj3 = { style: tmp.optInChannelBannerButtonContainer, children: closure_12(Button, obj4) };
     obj4 = { onPress: callback, size: "sm", text: intl2.string(channel(1112).t["TD/+zP"]) };
-    Button = channel(5641).Button;
+    Button = channel(5642).Button;
     let merged = Object.assign(ctaProps);
     intl2 = channel(1112).intl;
     items3[1] = closure_12(closure_4, obj3);
@@ -115,11 +115,11 @@ function ArchivedLockedThreadChatBanner(channel) {
     const merged1 = Object.assign(obj3.collectChannelAnalyticsMetadata(channel));
     track(CHANNEL_BANNER_VIEWED, obj);
   }, items);
-  let obj = channel(7628);
+  let obj = channel(7629);
   let canUnarchiveThread = obj.useCanUnarchiveThread(channel);
   let obj2 = { style: tmp.threadBannerContainer, children: items1 };
   let obj3 = { lineClamp: 4, style: tmp.threadBannerTitle, variant: "body-sm/medium", color: "text-default", children: stringResult };
-  const Text = channel(5634).Text;
+  const Text = channel(5635).Text;
   const isForumPostResult = channel.isForumPost();
   const intl = channel(1112).intl;
   const string = intl.string;
@@ -151,7 +151,7 @@ function ArchivedLockedThreadChatBanner(channel) {
           obj4.unarchiveThread(channel, false);
         }
     };
-    Button = tmp3(5641).Button;
+    Button = tmp3(5642).Button;
     intl2 = tmp3(1112).intl;
     canUnarchiveThread = tmp8(tmp7, obj4);
   }
@@ -178,11 +178,11 @@ function LockedThreadChatBanner(channel) {
     const merged1 = Object.assign(obj3.collectChannelAnalyticsMetadata(channel));
     track(CHANNEL_BANNER_VIEWED, obj);
   }, items);
-  let obj = channel(7628);
+  let obj = channel(7629);
   let isThreadModerator = obj.useIsThreadModerator(channel);
   let obj2 = { style: tmp.threadBannerContainer, children: items1 };
   let obj3 = { lineClamp: 4, style: tmp.threadBannerTitle, variant: "body-sm/medium", color: "text-default", children: stringResult };
-  const Text = channel(5634).Text;
+  const Text = channel(5635).Text;
   const isForumPostResult = channel.isForumPost();
   const intl = channel(1112).intl;
   const string = intl.string;
@@ -214,7 +214,7 @@ function LockedThreadChatBanner(channel) {
           obj4.unlockThread(channel);
         }
     };
-    Button = tmp3(5641).Button;
+    Button = tmp3(5642).Button;
     intl2 = tmp3(1112).intl;
     isThreadModerator = tmp8(tmp7, obj4);
   }
@@ -248,9 +248,9 @@ function NewMessagesChatBar(channel) {
       let obj2 = { style: tmp.newMessageBar, children: items1 };
       const obj3 = { accessibilityRole: "button", style: tmp.newMessageBarTextContainer, onPress: handleScrollToNewMessages, children: closure_12(Text, obj4) };
       const tmp8 = isEstimatedResult ? t.wvtbbG : t["BctFH/"];
-      const PressableOpacity = tmp2(6152).PressableOpacity;
+      const PressableOpacity = tmp2(6153).PressableOpacity;
       obj4 = { variant: "body-sm/semibold", color: "text-overlay-light", children: intl.format(tmp8, obj5) };
-      Text = tmp2(5634).Text;
+      Text = tmp2(5635).Text;
       intl = tmp2(1112).intl;
       obj5 = { count: unreadCount, timestamp: oldestUnreadTimestamp };
       items1 = [closure_12(PressableOpacity, obj3), ];
@@ -265,7 +265,7 @@ function NewMessagesChatBar(channel) {
             },
         children: closure_12(XSmallBoldIcon, obj7)
       };
-      const PressableOpacity2 = tmp2(6152).PressableOpacity;
+      const PressableOpacity2 = tmp2(6153).PressableOpacity;
       intl2 = tmp2(1112).intl;
       obj7 = { size: "sm", color: nativeDefault.colors.WHITE };
       XSmallBoldIcon = tmp2(11922).XSmallBoldIcon;

@@ -1,7 +1,7 @@
 // Module ID: 8855
 // Function ID: 8856
 // Name: MediaSlider
-// Dependencies: [32, 19, 17, 21, 5043, 1379, 8856, 5622, 12, 671, 8155, 1112, 8857, 6152, 7798, 8858, 5634, 8860, 8869, 575, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 1380, 8856, 5623, 12, 671, 8156, 1112, 8857, 6153, 7799, 8858, 5635, 8860, 8869, 575, 2]
 // Exports: default
 
 // Module 8855 (MediaSlider)
@@ -10,8 +10,8 @@ import react_native from "react-native" /* 17 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1379 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

@@ -1,11 +1,11 @@
 // Module ID: 19954
 // Function ID: 19955
 // Name: AutomodActionUtils
-// Dependencies: [12531, 19951, 1255, 2]
+// Dependencies: [12531, 19951, 1256, 2]
 // Exports: getDefaultActions, getRuleActionsInOrder, getRuleDefaultActionsFromConfig, isActionBlockMessage, isActionFlagToChannel, isActionQuarantineUser, isActionUserCommunicationDisabled, setRuleAction
 
 // Module 19954 (AutomodActionUtils)
-import GlobalUtils from "GlobalUtils" /* 1255 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
 import Constants from "Constants" /* 12531 */;
 import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 19951 */;
 import size from "module_2" /* 2 */;

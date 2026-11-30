@@ -1,25 +1,25 @@
 // Module ID: 10318
 // Function ID: 10319
 // Name: RequestToSpeakActionSheet
-// Dependencies: [32, 19, 17, 502, 4892, 6800, 21, 5043, 575, 504, 6803, 1112, 10319, 10321, 6144, 6854, 7870, 6828, 5257, 7839, 1186, 10323, 5607, 6379, 6380, 6861, 6855, 5271, 5275, 6115, 6140, 10324, 5634, 10329, 2]
+// Dependencies: [32, 19, 17, 502, 4893, 6801, 21, 5044, 575, 504, 6804, 1112, 10319, 10321, 6145, 6855, 7871, 6829, 5258, 7840, 1187, 10323, 5608, 6380, 6381, 6862, 6856, 5272, 5276, 6116, 6141, 10324, 5635, 10329, 2]
 // Exports: default
 
 // Module 10318 (RequestToSpeakActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6800 */;
-import useAudienceRequestToSpeakStateDefault from "useAudienceRequestToSpeakState" /* 6803 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6828 */;
-import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6854 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 7839 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7870 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6801 */;
+import useAudienceRequestToSpeakStateDefault from "useAudienceRequestToSpeakState" /* 6804 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6829 */;
+import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6855 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 7840 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7871 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -47,7 +47,7 @@ function ManageSelfSpeakerRow(channel) {
     id = channel.id;
   }
   const tmp5Result = tmp5(stateFromStores, id);
-  const tmp8 = tmp5Result === tmp(6803).RequestToSpeakStates.ON_STAGE;
+  const tmp8 = tmp5Result === tmp(6804).RequestToSpeakStates.ON_STAGE;
   importDefault = tmp8;
   const intl = tmp(1112).intl;
   const string = intl.string;
@@ -84,9 +84,9 @@ function ManageSelfSpeakerRow(channel) {
     label: stringResult,
     trailing: closure_9(Icon, obj3)
   };
-  const TableRow = tmp(6144).TableRow;
+  const TableRow = tmp(6145).TableRow;
   obj3 = { source: AssetRegistryDefault };
-  Icon = tmp(1186).Icon;
+  Icon = tmp(1187).Icon;
   return closure_9(TableRow, obj2);
 }
 let react = react_mod;
@@ -121,19 +121,19 @@ export default function RequestToSpeakActionSheet(channelId) {
   let first1;
   react = undefined;
   const analyticsLocations = channelId.analyticsLocations;
-  const obj = channelId(5607);
+  const obj = channelId(5608);
   const token = obj.useToken(first(575).modules.mobile.TABLE_ROW_PADDING);
   const items = [];
   const tmp6 = closure_11();
-  const tmp7 = first(6379);
+  const tmp7 = first(6380);
   const arraySpreadResult = HermesBuiltin.arraySpread(items, analyticsLocations, 0);
-  items[arraySpreadResult] = first(6380).REQUEST_TO_SPEAK;
+  items[arraySpreadResult] = first(6381).REQUEST_TO_SPEAK;
   const analyticsLocations2 = tmp7(items).analyticsLocations;
   const items1 = [ChannelStore];
   const obj2 = channelId(504);
   const stateFromStores = obj2.useStateFromStores(items1, () => ChannelStore.getChannel(channelId));
-  const obj3 = channelId(6861);
-  const stageParticipantsCount = obj3.useStageParticipantsCount(channelId, channelId(6855).StageChannelParticipantNamedIndex.ALL_REQUESTED_TO_SPEAK);
+  const obj3 = channelId(6862);
+  const stageParticipantsCount = obj3.useStageParticipantsCount(channelId, channelId(6856).StageChannelParticipantNamedIndex.ALL_REQUESTED_TO_SPEAK);
   const tmp11 = first1(react.useState(0), 2);
   const tmp4 = first;
   first = tmp11[0];
@@ -144,9 +144,9 @@ export default function RequestToSpeakActionSheet(channelId) {
   let tmp15 = null;
   if (null != stateFromStores) {
     const obj4 = { value: analyticsLocations2, children: closure_9(BottomSheet, obj5) };
-    const AnalyticsLocationProvider = tmp2(6379).AnalyticsLocationProvider;
+    const AnalyticsLocationProvider = tmp2(6380).AnalyticsLocationProvider;
     obj5 = { scrollable: true, startExpanded: stageParticipantsCount >= 5, children: closure_9(BottomSheetScrollView, obj6) };
-    BottomSheet = tmp2(5271).BottomSheet;
+    BottomSheet = tmp2(5272).BottomSheet;
     obj6 = {
       style: tmp6.container,
       onLayout: function handleScrollLayout(nativeEvent) {
@@ -158,9 +158,9 @@ export default function RequestToSpeakActionSheet(channelId) {
         },
       children: closure_10(Stack, obj7)
     };
-    BottomSheetScrollView = tmp2(5275).BottomSheetScrollView;
+    BottomSheetScrollView = tmp2(5276).BottomSheetScrollView;
     obj7 = { spacing: 8, children: items4 };
-    Stack = tmp2(6115).Stack;
+    Stack = tmp2(6116).Stack;
     const obj8 = {
       spacing: 8,
       onLayout: function handleHeaderLayout(nativeEvent) {
@@ -172,9 +172,9 @@ export default function RequestToSpeakActionSheet(channelId) {
         },
       children: items3
     };
-    const Stack2 = tmp2(6115).Stack;
+    const Stack2 = tmp2(6116).Stack;
     const obj9 = { hasIcons: true, children: items2 };
-    const TableRowGroup = tmp2(6140).TableRowGroup;
+    const TableRowGroup = tmp2(6141).TableRowGroup;
     const obj10 = { channel: stateFromStores };
     items2 = [closure_9(tmp2(10324).RequestToSpeakSwitchRow, obj10), ];
     const obj11 = { channel: stateFromStores };
@@ -183,7 +183,7 @@ export default function RequestToSpeakActionSheet(channelId) {
     const obj12 = { style: obj13, children: closure_9(Text, obj14) };
     obj13 = { paddingHorizontal: token };
     obj14 = { accessibilityRole: "header", variant: "body-sm/medium", color: "text-default", children: format(v5z7q5a, obj15) };
-    Text = tmp2(5634).Text;
+    Text = tmp2(5635).Text;
     const intl = tmp2(1112).intl;
     format = intl.format;
     const _HermesInternal = HermesInternal;

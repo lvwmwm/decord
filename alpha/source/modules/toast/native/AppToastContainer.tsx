@@ -1,12 +1,12 @@
 // Module ID: 19355
 // Function ID: 19356
 // Name: AppToastContainer
-// Dependencies: [19, 21, 1629, 15478, 16689, 16701, 2]
+// Dependencies: [19, 21, 1630, 15478, 16689, 16701, 2]
 // Exports: default
 
 // Module 19355 (AppToastContainer)
 import Fragment from "Fragment" /* 21 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
 import ToastContainer from "ToastContainer" /* 15478 */;
 import QuestHooks from "QuestHooks" /* 16689 */;
 import useYouBarTotalHeight from "useYouBarTotalHeight" /* 16701 */;

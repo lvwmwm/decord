@@ -1,7 +1,7 @@
 // Module ID: 9363
 // Function ID: 9364
 // Name: PremiumManagementUtils
-// Dependencies: [1071, 1082, 21, 3, 6047, 1112, 1379, 1626, 9262, 9364, 2]
+// Dependencies: [1071, 1082, 21, 3, 6048, 1112, 1380, 1627, 9262, 9364, 2]
 // Exports: getExternalManagementMessage, getPremiumManagementMethod
 
 // Module 9363 (PremiumManagementUtils)
@@ -10,7 +10,7 @@ import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import intl5 from "intl" /* 1112 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6047 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
 import BillingStandaloneNativeUtils from "BillingStandaloneNativeUtils" /* 9262 */;
 import size from "module_2" /* 2 */;
 

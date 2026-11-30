@@ -1,7 +1,7 @@
 // Module ID: 10078
 // Function ID: 10079
 // Name: useExplicitMediaActions
-// Dependencies: [5, 32, 19, 5792, 2]
+// Dependencies: [5, 32, 19, 5793, 2]
 // Exports: useExplicitMediaActions
 
 // Module 10078 (useExplicitMediaActions)

@@ -1,23 +1,23 @@
 // Module ID: 9809
 // Function ID: 9810
 // Name: UserProfilePrimaryInfo
-// Dependencies: [32, 19, 17, 6383, 1387, 6137, 7557, 1071, 8580, 6385, 21, 575, 5043, 1379, 9810, 9811, 8633, 6152, 9818, 5634, 9820, 5220, 9854, 1112, 9856, 6138, 5730, 9857, 8109, 5725, 9504, 9859, 9863, 6874, 9421, 9864, 9865, 504, 9867, 6381, 9868, 9869, 9872, 13870, 1495, 9457, 13800, 8579, 8723, 5099, 2]
+// Dependencies: [32, 19, 17, 6384, 1388, 6138, 7558, 1071, 8581, 6386, 21, 575, 5044, 1380, 9810, 9811, 8634, 6153, 9818, 5635, 9820, 5221, 9854, 1112, 9856, 6139, 5731, 9857, 8110, 5726, 9504, 9859, 9863, 6875, 9421, 9864, 9865, 504, 9867, 6382, 9868, 9869, 9872, 13870, 1496, 9457, 13800, 8580, 8723, 5100, 2]
 // Exports: default
 
 // Module 9809 (UserProfilePrimaryInfo)
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
-import UserUtilsDefault from "UserUtils" /* 5099 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
-import Constants3 from "Constants" /* 6137 */;
-import BadgeId from "BadgeId" /* 6138 */;
-import Constants4 from "Constants" /* 6385 */;
-import QuestTypes from "QuestTypes" /* 6874 */;
-import openUserSettings from "openUserSettings" /* 8109 */;
-import GuildTagUtils from "GuildTagUtils" /* 8579 */;
-import GuildTagConstants from "GuildTagConstants" /* 8580 */;
-import BotTagDefault from "BotTag" /* 8633 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
+import Constants3 from "Constants" /* 6138 */;
+import BadgeId from "BadgeId" /* 6139 */;
+import Constants4 from "Constants" /* 6386 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
+import openUserSettings from "openUserSettings" /* 8110 */;
+import GuildTagUtils from "GuildTagUtils" /* 8580 */;
+import GuildTagConstants from "GuildTagConstants" /* 8581 */;
+import BotTagDefault from "BotTag" /* 8634 */;
 import GuildTagDefault from "GuildTag" /* 8723 */;
 import ClipView from "ClipView" /* 9421 */;
 import useBadges from "useBadges" /* 9504 */;
@@ -30,11 +30,11 @@ import BadgeUtils from "BadgeUtils" /* 9872 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6383 */;
-import UserStore from "UserStore" /* 1387 */;
-import Constants from "Constants" /* 7557 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6384 */;
+import UserStore from "UserStore" /* 1388 */;
+import Constants from "Constants" /* 7558 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -53,7 +53,7 @@ let obj4;
 let obj5;
 let tmp4;
 let unpackModuleId;
-const PlatformUtils = tmp4(1379);
+const PlatformUtils = tmp4(1380);
 class DisplayName {
   constructor(user) {
     let closure_1;
@@ -111,7 +111,7 @@ class DisplayName {
     } else {
       let tmp12 = closure_16;
       const obj7 = { onPress, accessibilityRole: "button", accessibilityLabel: name, accessibilityHint, style: tmp.displayName, children: items1 };
-      const PressableOpacity = user(6152).PressableOpacity;
+      const PressableOpacity = user(6153).PressableOpacity;
       const obj8 = { userId: user.id, guildId, userName: name, variant: headingVariant, effectDisplayType: user(9811).EffectDisplayType.STATIC, lineClamp: 2, pendingDisplayNameStyles, defaultColor: "mobile-text-heading-primary", accessibilityRole: displayNameAccessibilityRole, style: null, containerStyle: null };
       ({ displayNameText: obj4.style, displayNameText: obj4.containerStyle } = tmp);
       const tmp17 = UsernameWithEffectsDefault;
@@ -174,7 +174,7 @@ class UserTagAndPronouns {
           const tmp6 = require;
           if (null != onPressUserTag) {
             const obj3 = { onPress: tmp11, accessibilityRole: "button", accessibilityLabel: userTag, accessibilityHint: userTagAccessibilityHint, children: tmp10 };
-            tmp5Result = tmp5(tmp6(6152).PressableOpacity, obj3);
+            tmp5Result = tmp5(tmp6(6153).PressableOpacity, obj3);
           } else {
             const obj = { children: tmp10 };
             tmp5Result = tmp5(metroRequire, obj);

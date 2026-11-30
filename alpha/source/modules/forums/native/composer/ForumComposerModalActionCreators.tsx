@@ -1,13 +1,13 @@
 // Module ID: 10767
 // Function ID: 10768
 // Name: ForumComposerModalActionCreators
-// Dependencies: [8116, 6130, 10768, 2120, 2]
+// Dependencies: [8117, 6131, 10768, 2121, 2]
 // Exports: closeCreateForumPostModal, openCreateForumPostModal
 
 // Module 10767 (ForumComposerModalActionCreators)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import Tracking from "Tracking" /* 8116 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import Tracking from "Tracking" /* 8117 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "create-forum-post";

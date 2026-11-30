@@ -1,11 +1,11 @@
-// Module ID: 7579
-// Function ID: 7580
+// Module ID: 7580
+// Function ID: 7581
 // Name: FakePlaceholderPrivateChannel
-// Dependencies: [4896, 1071, 2]
+// Dependencies: [4897, 1071, 2]
 
-// Module 7579 (FakePlaceholderPrivateChannel)
+// Module 7580 (FakePlaceholderPrivateChannel)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
 import size from "module_2" /* 2 */;
 
 const obj = { id: "131", type: Constants.ChannelTypes.DM, name: "Placeholder Channel" };

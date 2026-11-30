@@ -1,20 +1,20 @@
 // Module ID: 16127
 // Function ID: 16128
 // Name: UserProfileNameplateEditButton
-// Dependencies: [19, 17, 4955, 7557, 1082, 21, 5043, 575, 504, 6375, 16128, 5257, 16129, 2120, 16097, 1112, 9480, 1186, 14476, 2]
+// Dependencies: [19, 17, 4956, 7558, 1082, 21, 5044, 575, 504, 6376, 16128, 5258, 16129, 2121, 16097, 1112, 9480, 1187, 14476, 2]
 // Exports: default
 
 // Module 16127 (UserProfileNameplateEditButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import Constants2 from "Constants" /* 7557 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Constants2 from "Constants" /* 7558 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -65,8 +65,8 @@ export default function UserProfileNameplateEditButton(user) {
   let obj2 = { pendingValue: pendingNameplate, userValue: nameplate1, guildValue: nameplate2, guildId };
   const collectibles = user.collectibles;
   nameplate1 = undefined;
-  const getProfilePreviewValue = user(6375).getProfilePreviewValue;
-  user(6375);
+  const getProfilePreviewValue = user(6376).getProfilePreviewValue;
+  user(6376);
   if (collectibles != null) {
     nameplate1 = collectibles.nameplate;
   }
@@ -144,7 +144,7 @@ export default function UserProfileNameplateEditButton(user) {
       }
     }
     const obj9 = { source: guildId(14476), style: tmp.noneIcon };
-    const Icon = tmp3(1186).Icon;
+    const Icon = tmp3(1187).Icon;
     tmp17Result = tmp17(Icon, obj9);
   }
 };

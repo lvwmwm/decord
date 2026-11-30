@@ -1,7 +1,7 @@
 // Module ID: 15861
 // Function ID: 15862
 // Name: notifications/NotificationSettingsUtils
-// Dependencies: [32, 19, 15857, 15862, 15171, 504, 1451, 2]
+// Dependencies: [32, 19, 15857, 15862, 15171, 504, 1452, 2]
 // Exports: getAssignedNotifSettingsAndMappings, useIsDeclarativeSettingsUIAvailable, useNotifCategoryVisibility, useNotifSettingVisibility
 
 // Module 15861 (notifications/NotificationSettingsUtils)

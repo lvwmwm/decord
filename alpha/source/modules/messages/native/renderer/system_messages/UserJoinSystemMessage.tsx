@@ -1,7 +1,7 @@
 // Module ID: 14390
 // Function ID: 14391
 // Name: UserJoinSystemMessage
-// Dependencies: [4892, 4914, 1071, 12010, 14380, 1112, 14381, 10608, 14391, 14392, 12487, 2]
+// Dependencies: [4893, 4915, 1071, 12010, 14380, 1112, 14381, 10608, 14391, 14392, 12487, 2]
 // Exports: createUserJoinSystemMessage
 
 // Module 14390 (UserJoinSystemMessage)
@@ -13,8 +13,8 @@ import WelcomeCTAUtils from "WelcomeCTAUtils" /* 12487 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
 import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 14391 */;
 import transformSticker2 from "transformSticker" /* 14392 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import size from "module_2" /* 2 */;
 
 const SystemChannelFlags = Constants.SystemChannelFlags;

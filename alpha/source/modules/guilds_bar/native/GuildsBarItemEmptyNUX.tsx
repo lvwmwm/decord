@@ -1,24 +1,24 @@
 // Module ID: 18152
 // Function ID: 18153
 // Name: GuildsBarItemEmptyNUX
-// Dependencies: [19, 17, 5076, 18086, 1071, 9430, 21, 5043, 575, 8601, 5607, 504, 1654, 5644, 17765, 18099, 1112, 5730, 8802, 18098, 7055, 18110, 5634, 2]
+// Dependencies: [19, 17, 5077, 18086, 1071, 9430, 21, 5044, 575, 8602, 5608, 504, 1655, 5645, 17765, 18099, 1112, 5731, 8802, 18098, 7056, 18110, 5635, 2]
 
 // Module 18152 (GuildsBarItemEmptyNUX)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import _modDef1654 from "module_1654" /* 1654 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import NativeViewDefault from "NativeView" /* 7055 */;
-import transitionToGuild from "transitionToGuild" /* 8601 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import NativeViewDefault from "NativeView" /* 7056 */;
+import transitionToGuild from "transitionToGuild" /* 8602 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8802 */;
 import MainTabsConstants from "MainTabsConstants" /* 9430 */;
 import usePressabilityDefault from "usePressability" /* 18099 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
 import GuildsBarConstants from "GuildsBarConstants" /* 18086 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_12;
@@ -67,13 +67,13 @@ const memoResult = react.memo(function GuildsBarEmptyNUX() {
   let tmp16;
   let tmp17;
   let tmp18;
-  let obj = sharedValue(5607);
+  let obj = sharedValue(5608);
   const token = obj.useToken(nativeDefault.modules.mobile.GUILD_BAR_ITEM_SIZE);
   const tmp5 = closure_13(token, closure_8());
   const items = [SelectedGuildStore];
   const obj2 = sharedValue(504);
   const stateFromStores = obj2.useStateFromStores(items, () => guildId.getGuildId() === EMPTY_NUX_SERVER);
-  const obj3 = sharedValue(1654);
+  const obj3 = sharedValue(1655);
   sharedValue = obj3.useSharedValue(false);
   const items1 = [sharedValue];
   const items2 = [sharedValue];
@@ -83,14 +83,14 @@ const memoResult = react.memo(function GuildsBarEmptyNUX() {
   const callback1 = react.useCallback(() => {
     const result = sharedValue.set(false);
   }, items2);
-  const obj5 = sharedValue(5607);
+  const obj5 = sharedValue(5608);
   const token1 = obj5.useToken(nativeDefault.colors.BACKGROUND_SURFACE_HIGH);
-  const obj6 = sharedValue(5607);
+  const obj6 = sharedValue(5608);
   const token2 = obj6.useToken(nativeDefault.colors.BACKGROUND_BRAND);
   const items3 = [closure_15, , , , , ];
-  const useAnimatedStyle = sharedValue(1654).useAnimatedStyle;
-  sharedValue(1654);
-  items3[1] = sharedValue(5644).withSpring;
+  const useAnimatedStyle = sharedValue(1655).useAnimatedStyle;
+  sharedValue(1655);
+  items3[1] = sharedValue(5645).withSpring;
   items3[2] = stateFromStores;
   items3[3] = token2;
   items3[4] = token1;
@@ -120,7 +120,7 @@ const memoResult = react.memo(function GuildsBarEmptyNUX() {
   intl = tmp(1112).intl;
   const obj9 = { style: items5 };
   items5 = [tmp5.backdrop, animatedStyle];
-  items6 = [closure_11(_modDef1654.View, obj9), , ];
+  items6 = [closure_11(_modDef1655.View, obj9), , ];
   const obj10 = { style: tmp5.icon, source: AssetRegistryDefault, resizeMode: "contain" };
   const tmp3Result = FastImageDefault;
   items6[1] = closure_11(tmp3Result, obj10);
@@ -140,7 +140,7 @@ const memoResult = react.memo(function GuildsBarEmptyNUX() {
     obj15 = { title: closure_11(Text, obj16) };
     HomeDrawerSharedItem = tmp(18110).HomeDrawerSharedItem;
     obj16 = { variant: "body-md/medium", color: "text-default", lineClamp: 1, children: intl2.string(sharedValue(1112).t["3S2xmm"]) };
-    Text = tmp(5634).Text;
+    Text = tmp(5635).Text;
     intl2 = tmp(1112).intl;
     tmp22Result = tmp22(tmp3Result4, obj14);
   }

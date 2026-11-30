@@ -1,7 +1,7 @@
 // Module ID: 19966
 // Function ID: 19967
 // Name: TriggerFields
-// Dependencies: [19, 21, 19950, 5634, 1112, 19967, 19968, 19972, 19976, 2]
+// Dependencies: [19, 21, 19950, 5635, 1112, 19967, 19968, 19972, 19976, 2]
 // Exports: default
 
 // Module 19966 (TriggerFields)
@@ -26,7 +26,7 @@ export default function TriggerFields(onValidityChange) {
   onValidityChange = onValidityChange.onValidityChange;
   const obj = AutomodRuleUtils;
   if (obj.isRuleMLSpamFilter(rule)) {
-    const Text = tmp(5634).Text;
+    const Text = tmp(5635).Text;
     const intl = tmp(1112).intl;
     tmp3 = <Text variant="body-md/normal" color="text-default">{intl.string(intl2.t["1YgPj/"])}</Text>;
   } else {

@@ -1,7 +1,7 @@
 // Module ID: 9085
 // Function ID: 9086
 // Name: ConversationFocusScreen
-// Dependencies: [19, 9042, 21, 1504, 504, 9086, 2]
+// Dependencies: [19, 9042, 21, 1505, 504, 9086, 2]
 // Exports: default
 
 // Module 9085 (ConversationFocusScreen)
@@ -21,7 +21,7 @@ export default function ConversationFocusScreen() {
   let isFullFetchPending;
   let messageId;
   let startMessageId;
-  let obj = channelId(1504);
+  let obj = channelId(1505);
   const params = obj.useRoute().params;
   channelId = params.channelId;
   ({ conversationId, messageId } = params);

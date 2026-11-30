@@ -1,14 +1,14 @@
 // Module ID: 12642
 // Function ID: 12643
 // Name: CheckpointShareCard
-// Dependencies: [19, 17, 21, 12643, 575, 12646, 5043, 6421, 12648, 12650, 6422, 12651, 12653, 12654, 12652, 1654, 2]
+// Dependencies: [19, 17, 21, 12643, 575, 12646, 5044, 6422, 12648, 12650, 6423, 12651, 12653, 12654, 12652, 1655, 2]
 // Exports: default, getCheckpointShareCardSize
 
 // Module 12642 (CheckpointShareCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import CheckpointCardTypes from "CheckpointCardTypes" /* 6421 */;
-import CheckpointCardColors from "CheckpointCardColors" /* 6422 */;
+import CheckpointCardTypes from "CheckpointCardTypes" /* 6422 */;
+import CheckpointCardColors from "CheckpointCardColors" /* 6423 */;
 import CheckpointCardFrame from "CheckpointCardFrame" /* 12643 */;
 import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12646 */;
 import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 12648 */;
@@ -17,7 +17,7 @@ import CheckpointShareCardYear from "CheckpointShareCardYear" /* 12651 */;
 import CheckpointShareCardFooterDefault from "CheckpointShareCardFooter" /* 12654 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const CheckpointCardFrameDefault = CheckpointCardFrame;
@@ -129,7 +129,7 @@ export default function CheckpointShareCard(arg0) {
   const obj14 = { value: cardColors, children: React3(View, obj15) };
   const Provider = tmp2(12652).CheckpointShareCardColorsContext.Provider;
   const items3 = [tmp.card, tmp7, ];
-  View = tmp5(1654).View;
+  View = tmp5(1655).View;
   obj15 = { style: items3, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: tmp29Result };
   items3[2] = cardType === CheckpointCardTypes.CheckpointCardTypes.DEFAULT ? tmp.characterAndStatsCard : tmp.portraitCard;
   return React3(Provider, obj14);

@@ -1,7 +1,7 @@
 // Module ID: 10870
 // Function ID: 10871
 // Name: useHorizontalAutocompleteResults
-// Dependencies: [32, 19, 1071, 10871, 8346, 504, 2]
+// Dependencies: [32, 19, 1071, 10871, 8347, 504, 2]
 // Exports: useHorizontalAutocompleteResults
 
 // Module 10870 (useHorizontalAutocompleteResults)

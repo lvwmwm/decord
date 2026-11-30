@@ -1,7 +1,7 @@
 // Module ID: 15863
 // Function ID: 15864
 // Name: NotifSettingsUtils
-// Dependencies: [15857, 1112, 15861, 15864, 1242, 2]
+// Dependencies: [15857, 1112, 15861, 15864, 1243, 2]
 
 // Module 15863 (NotifSettingsUtils)
 import intl2 from "intl" /* 1112 */;
@@ -15,7 +15,7 @@ let c3;
 let closure_4;
 let hasOwnProperty;
 let tmp2;
-const SentryUtilsDefault = tmp2(1242);
+const SentryUtilsDefault = tmp2(1243);
 function inferImportanceFromBehavior(visibility) {
   if (!("ringtone" in visibility)) {
     let HIGH;

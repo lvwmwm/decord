@@ -1,7 +1,7 @@
 // Module ID: 17727
 // Function ID: 17728
 // Name: RedesignNotificationModal
-// Dependencies: [19, 17, 13390, 13391, 1071, 21, 5043, 575, 13392, 1256, 13393, 13690, 17728, 1112, 2]
+// Dependencies: [19, 17, 13390, 13391, 1071, 21, 5044, 575, 13392, 1257, 13393, 13690, 17728, 1112, 2]
 // Exports: RedesignNotificationScreen
 
 // Module 17727 (RedesignNotificationModal)
@@ -9,14 +9,14 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13390 */;
 import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13392 */;
 import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13393 */;
 import NewUserPermissionsOnboardingDefault from "NewUserPermissionsOnboarding" /* 13690 */;
 import react from "react" /* 19 */;
 import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13391 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

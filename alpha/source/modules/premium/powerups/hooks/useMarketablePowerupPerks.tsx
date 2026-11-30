@@ -1,14 +1,14 @@
 // Module ID: 14786
 // Function ID: 14787
 // Name: useMarketablePowerupPerks
-// Dependencies: [19, 8297, 8298, 8301, 504, 13575, 13493, 2]
+// Dependencies: [19, 8298, 8299, 8302, 504, 13575, 13493, 2]
 // Exports: default
 
 // Module 14786 (useMarketablePowerupPerks)
-import Powerups from "Powerups" /* 8301 */;
+import Powerups from "Powerups" /* 8302 */;
 import react from "react" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8297 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8298 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8298 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8299 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

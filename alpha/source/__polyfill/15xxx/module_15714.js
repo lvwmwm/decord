@@ -1,10 +1,10 @@
 // Module ID: 15714
 // Function ID: 15715
-// Dependencies: [15715, 15716, 1158, 15717, 15718]
+// Dependencies: [15715, 15716, 1159, 15717, 15718]
 // Exports: getCalendarPreferenceDataForRegion, getHourCyclesPreferenceDataForLocaleOrRegion, getTimeZonePreferenceForRegion, getWeekDataForRegion
 
 // Module 15714
-import _mod1158 from "module_1158" /* 1158 */;
+import _mod1159 from "module_1159" /* 1159 */;
 import calendars2 from "calendars" /* 15715 */;
 import hourCycles from "hourCycles" /* 15716 */;
 import timezones from "timezones" /* 15717 */;
@@ -47,14 +47,14 @@ export function getHourCyclesPreferenceDataForLocaleOrRegion(locale, region) {
   if (!v001) {
     v001 = tmp2(15716).hourCycles["001"];
   }
-  const tmp2Result = _mod1158;
+  const tmp2Result = _mod1159;
   return tmp2Result.__spreadArray([], v001, true);
 }
 export function getTimeZonePreferenceForRegion(region) {
   const formatted = region.toLowerCase();
   const items = [];
   if (timezones.timezones[formatted]) {
-    const tmp2Result = _mod1158;
+    const tmp2Result = _mod1159;
     return tmp2Result.__spreadArray(items, timezones.timezones[formatted], true);
   } else {
     return items;

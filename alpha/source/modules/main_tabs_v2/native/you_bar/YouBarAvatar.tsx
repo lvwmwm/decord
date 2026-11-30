@@ -1,26 +1,26 @@
 // Module ID: 18194
 // Function ID: 18195
 // Name: YouBarAvatar
-// Dependencies: [5, 32, 19, 17, 5044, 7654, 1387, 16698, 1071, 21, 5043, 575, 504, 1186, 5104, 1654, 6944, 9421, 5644, 1707, 5607, 9420, 14463, 5259, 8109, 2120, 5303, 2]
+// Dependencies: [5, 32, 19, 17, 5045, 7655, 1388, 16698, 1071, 21, 5044, 575, 504, 1187, 5105, 1655, 6945, 9421, 5645, 1708, 5608, 9420, 14463, 5260, 8110, 2121, 5304, 2]
 
 // Module 18194 (YouBarAvatar)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 1186 */;
-import _mod1707 from "module_1707" /* 1707 */;
-import native2 from "native" /* 5104 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
+import native from "native" /* 1187 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import native2 from "native" /* 5105 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
 import ClipView from "ClipView" /* 9421 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7654 */;
-import UserStore from "UserStore" /* 1387 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
+import UserStore from "UserStore" /* 1388 */;
 import YouBarConstants from "YouBarConstants" /* 16698 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let _undefined4, dependencyMap, set, set2, set3, set4, size2;
@@ -87,34 +87,34 @@ function YouBarAvatarLarge(transitionState) {
   const obj2 = transitionState(504);
   const stateFromStores = obj2.useStateFromStores(items1, () => currentUser.getCurrentUser());
   const tmp5 = YOU_BAR_AVATAR_LARGE_PX;
-  let result = transitionState(1186).AVATAR_SIZE_MAP[closure_13] / YOU_BAR_AVATAR_LARGE_PX;
+  let result = transitionState(1187).AVATAR_SIZE_MAP[closure_13] / YOU_BAR_AVATAR_LARGE_PX;
   dependencyMap = result;
-  const result1 = (YOU_BAR_AVATAR_LARGE_PX - transitionState(1186).AVATAR_SIZE_MAP[closure_13]) / 2;
-  let tmp8 = transitionState === transitionState(5104).TransitionStates.MOUNTED;
+  const result1 = (YOU_BAR_AVATAR_LARGE_PX - transitionState(1187).AVATAR_SIZE_MAP[closure_13]) / 2;
+  let tmp8 = transitionState === transitionState(5105).TransitionStates.MOUNTED;
   let num = 0;
-  const useSharedValue = transitionState(1654).useSharedValue;
-  const tmp9 = transitionState(1654);
+  const useSharedValue = transitionState(1655).useSharedValue;
+  const tmp9 = transitionState(1655);
   if (tmp8) {
     num = 1;
   }
   sharedValue = useSharedValue(num);
   let num2 = 1;
-  const useSharedValue2 = tmp2(1654).useSharedValue;
-  tmp2(1654);
+  const useSharedValue2 = tmp2(1655).useSharedValue;
+  tmp2(1655);
   if (!tmp8) {
     num2 = result;
   }
   sharedValue2 = useSharedValue2(num2);
-  const useSharedValue3 = tmp2(1654).useSharedValue;
-  tmp2(1654);
+  const useSharedValue3 = tmp2(1655).useSharedValue;
+  tmp2(1655);
   if (tmp8) {
     tmp14 = -YOU_BAR_PADDING;
   } else {
     tmp14 = -result1;
   }
   sharedValue3 = useSharedValue3(tmp14);
-  const useSharedValue4 = tmp2(1654).useSharedValue;
-  tmp2(1654);
+  const useSharedValue4 = tmp2(1655).useSharedValue;
+  tmp2(1655);
   if (tmp8) {
     diff = -YOU_BAR_PADDING - (tmp5 - YOU_BAR_HEIGHT) / 2;
   } else {
@@ -153,7 +153,7 @@ function YouBarAvatarLarge(transitionState) {
     }
     set4(diff);
   }, items2);
-  const tmp2Result15 = tmp2(6944);
+  const tmp2Result15 = tmp2(6945);
   const avatarDecoration = tmp2Result15.useAvatarDecoration(stateFromStores);
   const items3 = [AccessibilityStore];
   const items4 = [OFFLINE];
@@ -175,9 +175,9 @@ function YouBarAvatarLarge(transitionState) {
     }
   }, items4);
   const items5 = [closure_26, , , , , , , , , , , ];
-  const useAnimatedStyle = tmp2(1654).useAnimatedStyle;
-  tmp2(1654);
-  items5[1] = tmp2(5644).withSpring;
+  const useAnimatedStyle = tmp2(1655).useAnimatedStyle;
+  tmp2(1655);
+  items5[1] = tmp2(5645).withSpring;
   items5[2] = sharedValue2;
   items5[3] = closure_18;
   items5[4] = sharedValue3;
@@ -185,8 +185,8 @@ function YouBarAvatarLarge(transitionState) {
   items5[6] = sharedValue;
   items5[7] = closure_25;
   items5[8] = transitionState;
-  items5[9] = tmp2(5104).TransitionStates;
-  items5[10] = tmp2(1707).scheduleOnRN;
+  items5[9] = tmp2(5105).TransitionStates;
+  items5[10] = tmp2(1708).scheduleOnRN;
   items5[11] = cleanup;
   let c0;
   let c1;
@@ -252,9 +252,9 @@ function YouBarAvatarLarge(transitionState) {
   YouBarAvatarTsx2.__workletHash = 7492548934333;
   YouBarAvatarTsx2.__initData = tmp27;
   const animatedStyle = useAnimatedStyle(YouBarAvatarTsx2);
-  const tmp2Result18 = tmp2(5607);
+  const tmp2Result18 = tmp2(5608);
   const token = tmp2Result18.useToken(OFFLINE(575).colors.MOBILE_FLOATINGBAR_BACKGROUND);
-  tmp2(5607);
+  tmp2(5608);
   let tmp45Result = null;
   if (null != stateFromStores) {
     const obj3 = { style: items7, children: items8 };
@@ -262,7 +262,7 @@ function YouBarAvatarLarge(transitionState) {
     size = { position: "absolute", width: tmp5, height: tmp5 };
     items7[1] = size;
     items7[2] = animatedStyle;
-    const View = tmp40(1654).View;
+    const View = tmp40(1655).View;
     let nativeCutouts;
     const tmp40Result = OFFLINE(9421);
     const tmp45 = closure_23;
@@ -275,7 +275,7 @@ function YouBarAvatarLarge(transitionState) {
     size2 = { width: tmp5, height: tmp5, borderRadius: tmp5 / 2, backgroundColor: token };
     items8 = [closure_22(tmp40Result, obj4), , , ];
     const obj6 = { user: stateFromStores, guildId: "t", size, animate: true, needsOffscreenAlphaCompositing: null, status: OFFLINE, statusSizeOverride, cutout: memo, statusStyle: rect };
-    const Avatar = tmp2(1186).Avatar;
+    const Avatar = tmp2(1187).Avatar;
     const tmp49 = sharedValue3;
     if (OFFLINE === StatusTypes.UNKNOWN) {
       OFFLINE = StatusTypes.OFFLINE;
@@ -342,25 +342,25 @@ function YouBarAvatar(transitionState) {
   let items1 = [UserStore];
   const obj2 = transitionState(504);
   const stateFromStores = obj2.useStateFromStores(items1, () => currentUser.getCurrentUser());
-  const obj3 = transitionState(6944);
+  const obj3 = transitionState(6945);
   const avatarDecoration = obj3.useAvatarDecoration(stateFromStores);
-  const tmp5 = transitionState(1654);
+  const tmp5 = transitionState(1655);
   const useSharedValue = tmp5.useSharedValue;
   let num = 0;
-  if (transitionState === transitionState(5104).TransitionStates.MOUNTED) {
+  if (transitionState === transitionState(5105).TransitionStates.MOUNTED) {
     num = 1;
   }
   sharedValue = useSharedValue(num);
   const items2 = [closure_29, , , , , , , , ];
-  const useAnimatedStyle = tmp(1654).useAnimatedStyle;
-  tmp(1654);
-  items2[1] = tmp(5644).withSpring;
+  const useAnimatedStyle = tmp(1655).useAnimatedStyle;
+  tmp(1655);
+  items2[1] = tmp(5645).withSpring;
   items2[2] = sharedValue;
   items2[3] = closure_18;
   items2[4] = closure_28;
   items2[5] = transitionState;
-  items2[6] = tmp(5104).TransitionStates;
-  items2[7] = tmp(1707).scheduleOnRN;
+  items2[6] = tmp(5105).TransitionStates;
+  items2[7] = tmp(1708).scheduleOnRN;
   items2[8] = cleanup;
   let c0;
   let c1;
@@ -429,13 +429,13 @@ function YouBarAvatar(transitionState) {
   if (null == stateFromStores) {
     return null;
   } else {
-    let result = (tmp(1186).AVATAR_SIZE_MAP[size2] - tmp(1186).AVATAR_SIZE_MAP[closure_12]) / 2;
+    let result = (tmp(1187).AVATAR_SIZE_MAP[size2] - tmp(1187).AVATAR_SIZE_MAP[closure_12]) / 2;
     const rect = { position: "absolute", top: -result, left: -result };
     const obj4 = { style: items5, children: closure_22(Avatar, obj5) };
     items5 = [rect, animatedStyle];
-    const View = sharedValue(1654).View;
+    const View = sharedValue(1655).View;
     obj5 = { user: stateFromStores, guildId: "t", size: size2, animate: true, needsOffscreenAlphaCompositing: null, avatarDecoration, status: OFFLINE, autoStatusCutout: "/assets/.cache/intl/bW9kdWxlcy91c2VyX3NldHRpbmdzL2Rldl90b29scw==" };
-    Avatar = tmp(1186).Avatar;
+    Avatar = tmp(1187).Avatar;
     if (OFFLINE === StatusTypes.UNKNOWN) {
       OFFLINE = StatusTypes.OFFLINE;
     }
@@ -492,10 +492,10 @@ const memoResult = react.memo(function YouBarAvatarAnimated(isLargeAvatar) {
   const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
   const tmp5 = _slicedToArray(react.useState(false), 2);
   [tmp6, c2] = tmp5;
-  const tmp7 = isLargeAvatar(1654);
+  const tmp7 = isLargeAvatar(1655);
   let items1 = [closure_31, , , ];
   const useAnimatedStyle = tmp7.useAnimatedStyle;
-  items1[1] = isLargeAvatar(5644).withSpring;
+  items1[1] = isLargeAvatar(5645).withSpring;
   items1[2] = tmp6;
   items1[3] = closure_18;
   let c0;
@@ -596,7 +596,7 @@ const memoResult = react.memo(function YouBarAvatarAnimated(isLargeAvatar) {
     const result = LongPressResult.shouldCancelWhenOutside(false);
     const items = [closure_32, , ];
     const onBegin = result.onBegin;
-    items[1] = _mod1707.scheduleOnRN;
+    items[1] = _mod1708.scheduleOnRN;
     items[2] = c2;
     let c0;
     let c1;
@@ -614,7 +614,7 @@ const memoResult = react.memo(function YouBarAvatarAnimated(isLargeAvatar) {
     const items2 = [closure_33, , ];
     const onStart = onBegin(YouBarAvatarTsx6).onStart;
     onBegin(YouBarAvatarTsx6);
-    items2[1] = _mod1707.scheduleOnRN;
+    items2[1] = _mod1708.scheduleOnRN;
     items2[2] = callback1;
     c0 = undefined;
     c1 = undefined;
@@ -633,7 +633,7 @@ const memoResult = react.memo(function YouBarAvatarAnimated(isLargeAvatar) {
     const items4 = [closure_34, , ];
     const onFinalize = onStart(YouBarAvatarTsx7).onFinalize;
     onStart(YouBarAvatarTsx7);
-    items4[1] = _mod1707.scheduleOnRN;
+    items4[1] = _mod1708.scheduleOnRN;
     items4[2] = tmp4;
     c0 = undefined;
     c1 = undefined;
@@ -669,10 +669,10 @@ const memoResult = react.memo(function YouBarAvatarAnimated(isLargeAvatar) {
       android_ripple: { color: "transparent" },
       children: tmp21(View, obj5)
     };
-    const GestureDetector = tmp2(5303).GestureDetector;
+    const GestureDetector = tmp2(5304).GestureDetector;
     obj5 = { style: items5, children: items6 };
-    size = { height: tmp2(1186).AVATAR_SIZE_MAP[closure_12], width: tmp2(1186).AVATAR_SIZE_MAP[closure_12], position: "relative" };
-    View = onPress(1654).View;
+    size = { height: tmp2(1187).AVATAR_SIZE_MAP[closure_12], width: tmp2(1187).AVATAR_SIZE_MAP[closure_12], position: "relative" };
+    View = onPress(1655).View;
     items5 = [size, animatedStyle];
     const obj6 = {
       items: tmp17,
@@ -681,7 +681,7 @@ const memoResult = react.memo(function YouBarAvatarAnimated(isLargeAvatar) {
         },
       renderItem: callback2
     };
-    items6 = [closure_22(tmp2(5104).TransitionGroup, obj6), ];
+    items6 = [closure_22(tmp2(5105).TransitionGroup, obj6), ];
     let tmp19Result = null;
     tmp20 = closure_7;
     tmp21 = closure_23;

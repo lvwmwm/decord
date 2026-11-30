@@ -1,13 +1,13 @@
 // Module ID: 9425
 // Function ID: 9426
 // Name: useFetchCollectiblesProductCategory
-// Dependencies: [32, 6311, 9426, 563, 2]
+// Dependencies: [32, 6312, 9426, 563, 2]
 // Exports: useFetchCollectiblesProductCategory
 
 // Module 9425 (useFetchCollectiblesProductCategory)
 import useMaybeFetchCollectiblesCategoriesDefault from "useMaybeFetchCollectiblesCategories" /* 9426 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6311 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6312 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,12 +1,12 @@
 // Module ID: 14531
 // Function ID: 14532
 // Name: UserProfileEmbed
-// Dependencies: [5776, 12394, 1112, 11984, 11983, 2]
+// Dependencies: [5777, 12394, 1112, 11984, 11983, 2]
 // Exports: createUserProfileEmbed
 
 // Module 14531 (UserProfileEmbed)
 import intl9 from "intl" /* 1112 */;
-import Constants from "Constants" /* 5776 */;
+import Constants from "Constants" /* 5777 */;
 import UserProfileEmbedCard from "UserProfileEmbedCard" /* 11983 */;
 import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11984 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;

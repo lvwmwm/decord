@@ -1,7 +1,7 @@
 // Module ID: 14032
 // Function ID: 14033
 // Name: useGiftInventorySubscriptionsLoaded
-// Dependencies: [5, 32, 19, 5806, 2]
+// Dependencies: [5, 32, 19, 5807, 2]
 // Exports: default
 
 // Module 14032 (useGiftInventorySubscriptionsLoaded)

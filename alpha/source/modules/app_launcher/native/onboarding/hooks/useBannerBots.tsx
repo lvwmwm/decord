@@ -1,12 +1,12 @@
 // Module ID: 13037
 // Function ID: 13038
 // Name: useBannerBots
-// Dependencies: [19, 4914, 13017, 504, 10056, 13038, 13010, 2]
+// Dependencies: [19, 4915, 13017, 504, 10056, 13038, 13010, 2]
 // Exports: useBannerBots
 
 // Module 13037 (useBannerBots)
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 13017 */;
 import size from "module_2" /* 2 */;
 

@@ -1,7 +1,7 @@
 // Module ID: 19576
 // Function ID: 19577
 // Name: useDrawerToggle
-// Dependencies: [19, 11790, 11791, 1654, 8620, 18218, 1112, 2]
+// Dependencies: [19, 11790, 11791, 1655, 8621, 18218, 1112, 2]
 // Exports: default
 
 // Module 19576 (useDrawerToggle)
@@ -44,7 +44,7 @@ export default function useDrawerToggle(arg0) {
   useDrawerToggleTsx1.__closure = items1;
   useDrawerToggleTsx1.__workletHash = 13427978758146;
   useDrawerToggleTsx1.__initData = tmp5;
-  const obj2 = require("module_1654");
+  const obj2 = require("module_1655");
   const derivedValue = obj2.useDerivedValue(useDrawerToggleTsx1);
   const tmp9 = controlsSpecs(connected[4])(derivedValue);
   const items2 = [arg0, dismissPanel, connected, controlsSpecs];

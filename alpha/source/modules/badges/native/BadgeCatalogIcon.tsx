@@ -1,7 +1,7 @@
 // Module ID: 9857
 // Function ID: 9858
 // Name: BadgeCatalogIcon
-// Dependencies: [32, 19, 17, 21, 5730, 9858, 2]
+// Dependencies: [32, 19, 17, 21, 5731, 9858, 2]
 // Exports: default
 
 // Module 9857 (BadgeCatalogIcon)

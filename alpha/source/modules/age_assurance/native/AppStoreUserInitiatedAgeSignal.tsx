@@ -1,13 +1,13 @@
-// Module ID: 8079
-// Function ID: 8080
+// Module ID: 8080
+// Function ID: 8081
 // Name: AppStoreUserInitiatedAgeSignal
-// Dependencies: [32, 5, 8074, 8063, 7919, 8075, 8068, 8078, 2]
+// Dependencies: [32, 5, 8075, 8064, 7920, 8076, 8069, 8079, 2]
 // Exports: submitUserInitiatedAgeSignal
 
-// Module 8079 (AppStoreUserInitiatedAgeSignal)
-import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 7919 */;
-import AppStoreAgeAssuranceDefault from "AppStoreAgeAssurance" /* 8063 */;
-import AppStoreAgeSignalAttestation from "AppStoreAgeSignalAttestation" /* 8074 */;
+// Module 8080 (AppStoreUserInitiatedAgeSignal)
+import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 7920 */;
+import AppStoreAgeAssuranceDefault from "AppStoreAgeAssurance" /* 8064 */;
+import AppStoreAgeSignalAttestation from "AppStoreAgeSignalAttestation" /* 8075 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

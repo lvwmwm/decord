@@ -1,12 +1,12 @@
 // Module ID: 11122
 // Function ID: 11123
 // Name: PremiumWishlistItemRecord
-// Dependencies: [2167, 11120, 1071, 2]
+// Dependencies: [2168, 11120, 1071, 2]
 // Exports: isPremiumWishlistItemRecord
 
 // Module 11122 (PremiumWishlistItemRecord)
 import Constants from "Constants" /* 1071 */;
-import SKURecord from "SKURecord" /* 2167 */;
+import SKURecord from "SKURecord" /* 2168 */;
 import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 11120 */;
 import size from "module_2" /* 2 */;
 

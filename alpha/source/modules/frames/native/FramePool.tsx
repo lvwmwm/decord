@@ -1,23 +1,23 @@
 // Module ID: 19393
 // Function ID: 19394
 // Name: FramePool
-// Dependencies: [32, 19, 17, 6936, 6937, 21, 5043, 1495, 504, 15962, 10233, 10207, 9998, 19394, 2]
+// Dependencies: [32, 19, 17, 6937, 6938, 21, 5044, 1496, 504, 15962, 10233, 10207, 9998, 19394, 2]
 // Exports: default
 
 // Module 19393 (FramePool)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9998 */;
 import makeIframeIdDefault from "makeIframeId" /* 10207 */;
 import WebViewContext from "WebViewContext" /* 10233 */;
 import FramePoolManagerDefault from "FramePoolManager" /* 15962 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 6936 */;
-import FramesConstants from "FramesConstants" /* 6937 */;
-import createStyles from "createStyles" /* 5043 */;
+import FramesStore from "FramesStore" /* 6937 */;
+import FramesConstants from "FramesConstants" /* 6938 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -29,7 +29,7 @@ function PooledFrame(frame) {
   let _undefined;
   let tmp2;
   let tmp3;
-  const f118290 = () => {
+  const f118302 = () => {
     const obj = { iframeId: makeIframeIdDefault(), proxyTicket };
     return obj;
   };
@@ -38,9 +38,9 @@ function PooledFrame(frame) {
   const id = frame.id;
   const proxyTicket = frame.data.proxyTicket;
   let obj = react;
-  [tmp2, tmp3] = iframeId(react.useState(f118290), 2);
+  [tmp2, tmp3] = iframeId(react.useState(f118302), 2);
   dependencyMap = tmp3;
-  const tmp = iframeId(react.useState(f118290), 2);
+  const tmp = iframeId(react.useState(f118302), 2);
   if (tmp2.proxyTicket !== proxyTicket) {
     let obj2 = { iframeId: proxyTicket(10207)(), proxyTicket };
     tmp3(obj2);

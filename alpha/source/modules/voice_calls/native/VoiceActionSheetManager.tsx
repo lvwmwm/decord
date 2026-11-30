@@ -1,13 +1,13 @@
-// Module ID: 8452
-// Function ID: 8453
+// Module ID: 8453
+// Function ID: 8454
 // Name: VoiceActionSheetManager
-// Dependencies: [2132, 5691, 2122, 572, 8450, 2]
+// Dependencies: [2133, 5692, 2123, 572, 8451, 2]
 
-// Module 8452 (VoiceActionSheetManager)
+// Module 8453 (VoiceActionSheetManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MediaEngineStore from "MediaEngineStore" /* 2132 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
-import LifecycleManager from "LifecycleManager" /* 2122 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import LifecycleManager from "LifecycleManager" /* 2123 */;
 import size from "module_2" /* 2 */;
 
 class VoiceActionSheetManager extends LifecycleManager {

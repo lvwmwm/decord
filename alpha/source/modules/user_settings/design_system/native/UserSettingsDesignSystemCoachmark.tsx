@@ -1,18 +1,18 @@
 // Module ID: 17457
 // Function ID: 17458
 // Name: UserSettingsDesignSystemCoachmark
-// Dependencies: [32, 19, 17, 21, 5043, 17455, 17458, 9569, 5641, 5598, 6140, 7549, 7251, 7253, 7480, 5621, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 17455, 17458, 9569, 5642, 5599, 6141, 7550, 7252, 7254, 7481, 5622, 2]
 // Exports: default
 
 // Module 17457 (UserSettingsDesignSystemCoachmark)
-import LayerScope2 from "LayerScope" /* 5621 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7480 */;
+import LayerScope2 from "LayerScope" /* 5622 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
 import _modDef17458 from "module_17458" /* 17458 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

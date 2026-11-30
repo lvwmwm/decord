@@ -1,12 +1,12 @@
 // Module ID: 18682
 // Function ID: 18683
 // Name: ConjureDither
-// Dependencies: [19, 17, 21, 18683, 7946, 1654, 2]
+// Dependencies: [19, 17, 21, 18683, 7947, 1655, 2]
 // Exports: default
 
 // Module 18682 (ConjureDither)
-import _modDef1654 from "module_1654" /* 1654 */;
-import inlineStyles from "inlineStyles" /* 7946 */;
+import _modDef1655 from "module_1655" /* 1655 */;
+import inlineStyles from "inlineStyles" /* 7947 */;
 import _mod18683 from "module_18683" /* 18683 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -257,7 +257,7 @@ export default function ConjureDither(width) {
             items[1] = 0 === state ? metroRequire : closure_7;
             const obj = { style: items, renderToHardwareTextureAndroid: true, children: metroRequire(BandPicture, size) };
             size = { band, state, width, height: importDefault, fill: react, fillOpacity };
-            const View = _modDef1654.View;
+            const View = _modDef1655.View;
             return metroRequire(View, obj, "" + band + "-" + state);
           });
         })

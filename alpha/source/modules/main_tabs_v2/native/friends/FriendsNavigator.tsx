@@ -1,23 +1,23 @@
 // Module ID: 19101
 // Function ID: 19102
 // Name: FriendsNavigator
-// Dependencies: [19, 21, 9048, 5043, 575, 9008, 9005, 13600, 1112, 8250, 7355, 19102, 19108, 19111, 19112, 19113, 19124, 19125, 19126, 19128, 19131, 19132, 5215, 7309, 5000, 5104, 19133, 2]
+// Dependencies: [19, 21, 9048, 5044, 575, 9008, 9005, 13600, 1112, 8251, 7356, 19102, 19108, 19111, 19112, 19113, 19124, 19125, 19126, 19128, 19131, 19132, 5216, 7310, 5001, 5105, 19133, 2]
 // Exports: default
 
 // Module 19101 (FriendsNavigator)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1112 */;
-import DeviceUtils from "DeviceUtils" /* 5000 */;
-import native from "native" /* 5104 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5215 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7309 */;
+import DeviceUtils from "DeviceUtils" /* 5001 */;
+import native from "native" /* 5105 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5216 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7310 */;
 import HeaderShared from "HeaderShared" /* 9005 */;
 import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9008 */;
 import AssetRegistryDefault from "AssetRegistry" /* 13600 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import NativeStackView from "NativeStackView" /* 9048 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

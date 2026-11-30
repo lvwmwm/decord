@@ -1,18 +1,18 @@
 // Module ID: 18238
 // Function ID: 18239
 // Name: VoicePanelDockBadgedIcon
-// Dependencies: [19, 17, 11815, 21, 1186, 18132, 5043, 5104, 5253, 1707, 1654, 9421, 2]
+// Dependencies: [19, 17, 11815, 21, 1187, 18132, 5044, 5105, 5254, 1708, 1655, 9421, 2]
 // Exports: default
 
 // Module 18238 (VoicePanelDockBadgedIcon)
 import react_native from "react-native" /* 17 */;
-import native from "native" /* 1186 */;
-import native2 from "native" /* 5104 */;
+import native from "native" /* 1187 */;
+import native2 from "native" /* 5105 */;
 import react from "react" /* 19 */;
 import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11815 */;
 import Fragment from "Fragment" /* 21 */;
 import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18132 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let set, set2, tmp2;
@@ -25,8 +25,8 @@ let metroRequire;
 let obj2;
 let size;
 let tmp;
-const _mod1707 = tmp(1707);
-const timing_timing = tmp(5253);
+const _mod1708 = tmp(1708);
+const timing_timing = tmp(5254);
 function StreamBadge(progress) {
   let items1;
   let tmp3Result;
@@ -46,7 +46,7 @@ function StreamBadge(progress) {
       const items = [closure_14, , ];
       const withTiming = timing_timing.withTiming;
       const tmpResult = timing_timing;
-      items[1] = _mod1707.scheduleOnRN;
+      items[1] = _mod1708.scheduleOnRN;
       items[2] = cleanUp;
       let c0;
       let c1;
@@ -134,19 +134,19 @@ export default function VoicePanelDockBadgedIcon(streaming) {
   const children = streaming.children;
   const tmp = closure_13();
   let num = 0;
-  const useSharedValue = sharedValue(1654).useSharedValue;
-  const tmp4 = sharedValue(1654);
+  const useSharedValue = sharedValue(1655).useSharedValue;
+  const tmp4 = sharedValue(1655);
   if (streaming) {
     num = 1;
   }
   sharedValue = useSharedValue(num);
   let items = [closure_16, , , , , ];
-  const useAnimatedStyle = tmp2(1654).useAnimatedStyle;
-  sharedValue(1654);
-  items[1] = sharedValue(1654).interpolate;
+  const useAnimatedStyle = tmp2(1655).useAnimatedStyle;
+  sharedValue(1655);
+  items[1] = sharedValue(1655).interpolate;
   items[2] = sharedValue;
   items[3] = 0.7;
-  items[4] = sharedValue(1654).Extrapolation;
+  items[4] = sharedValue(1655).Extrapolation;
   items[5] = 0.8;
   let c0;
   let c1;
@@ -173,11 +173,11 @@ export default function VoicePanelDockBadgedIcon(streaming) {
   VoicePanelDockBadgedIconTsx2.__initData = tmp7;
   animatedStyle = useAnimatedStyle(VoicePanelDockBadgedIconTsx2);
   const items2 = [closure_17, sharedValue, , , , , , , , , ];
-  const useAnimatedProps = tmp2(1654).useAnimatedProps;
-  sharedValue(1654);
-  items2[2] = sharedValue(1654).interpolate;
+  const useAnimatedProps = tmp2(1655).useAnimatedProps;
+  sharedValue(1655);
+  items2[2] = sharedValue(1655).interpolate;
   items2[3] = 0.7;
-  items2[4] = sharedValue(1654).Extrapolation;
+  items2[4] = sharedValue(1655).Extrapolation;
   items2[5] = 0.8;
   items2[6] = sum2;
   items2[7] = sharedValue(9421).CutoutShape;
@@ -226,7 +226,7 @@ export default function VoicePanelDockBadgedIcon(streaming) {
   }, items4);
   let obj = { style: tmp.clip, animatedProps, children };
   const items5 = [closure_5(tmp2(9421).ClipViewAnimated, obj), ];
-  const TransitionItem = tmp2(5104).TransitionItem;
+  const TransitionItem = tmp2(5105).TransitionItem;
   let obj2 = { children: items5 };
   items5[1] = closure_5(TransitionItem, { item: streaming, renderItem: callback });
   return closure_7(RoundedRect, obj2);

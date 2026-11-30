@@ -1,11 +1,11 @@
 // Module ID: 8840
 // Function ID: 8841
 // Name: SuspiciousDownloadUtils
-// Dependencies: [8841, 1380, 2]
+// Dependencies: [8841, 1381, 2]
 // Exports: isSuspiciousDownload
 
 // Module 8840 (SuspiciousDownloadUtils)
-import URLUtilsDefault from "URLUtils" /* 1380 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
 import _modDef8841 from "module_8841" /* 8841 */;
 import size from "module_2" /* 2 */;
 

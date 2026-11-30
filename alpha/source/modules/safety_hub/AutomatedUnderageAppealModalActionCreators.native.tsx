@@ -1,16 +1,16 @@
 // Module ID: 12553
 // Function ID: 12554
 // Name: AutomatedUnderageAppealModalActionCreators
-// Dependencies: [5, 7886, 6827, 21, 12550, 572, 5257, 12554, 2120, 7885, 12552, 6828, 7910, 7870, 6130, 7922, 12555, 2]
+// Dependencies: [5, 7887, 6828, 21, 12550, 572, 5258, 12554, 2121, 7886, 12552, 6829, 7911, 7871, 6131, 7923, 12555, 2]
 
 // Module 12553 (AutomatedUnderageAppealModalActionCreators)
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 6827 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 6828 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7886 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7887 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -19,7 +19,7 @@ let _require, c3, dependencyMap, importDefault, paths;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const ModalActionCreatorsDefault = tmp(6130);
+const ModalActionCreatorsDefault = tmp(6131);
 ({ AGE_APPEAL_ACTION_SHEET_NAME: closure_4, AGE_CHECK_POLL_DELAY_MS: hasOwnProperty } = SafetyHubConstants);
 let closure_6 = AgeVerificationConstants.AGE_VERIFICATION_GET_STARTED_MODAL_KEY;
 const jsx = Fragment.jsx;
@@ -42,7 +42,7 @@ let obj = {
     let obj2 = require("SafetyHubUtils");
     if (obj2.isCurrentUserSuspended()) {
       const tmp4Result = tmp4(12552);
-      if (tmp4Result.isExpressiveModalV2Enabled(tmp4(6828).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS)) {
+      if (tmp4Result.isExpressiveModalV2Enabled(tmp4(6829).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS)) {
         let tmp6 = globalThis;
         const _Math = Math;
         const _Date = Date;

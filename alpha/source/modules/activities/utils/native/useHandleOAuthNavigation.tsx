@@ -1,7 +1,7 @@
 // Module ID: 19425
 // Function ID: 19426
 // Name: useHandleOAuthNavigation
-// Dependencies: [19, 1071, 10114, 6130, 7730, 2120, 1107, 2]
+// Dependencies: [19, 1071, 10114, 6131, 7731, 2121, 1107, 2]
 // Exports: default
 
 // Module 19425 (useHandleOAuthNavigation)

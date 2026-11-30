@@ -1,16 +1,16 @@
 // Module ID: 14384
 // Function ID: 14385
 // Name: AddRecipientSystemMessage
-// Dependencies: [4896, 4892, 1387, 12010, 14380, 1112, 14381, 2]
+// Dependencies: [4897, 4893, 1388, 12010, 14380, 1112, 14381, 2]
 // Exports: createAddRecipientSystemMessage
 
 // Module 14384 (AddRecipientSystemMessage)
 import intl2 from "intl" /* 1112 */;
-import ChannelRecord from "ChannelRecord" /* 4896 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import UserStore from "UserStore" /* 1387 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let tmp9;

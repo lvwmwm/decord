@@ -1,7 +1,7 @@
 // Module ID: 11636
 // Function ID: 11637
 // Name: UnlockWithNitroButton
-// Dependencies: [19, 9105, 6329, 1073, 21, 504, 9114, 11637, 1112, 5642, 5634, 9638, 2]
+// Dependencies: [19, 9105, 6330, 1073, 21, 504, 9114, 11637, 1112, 5643, 5635, 9638, 2]
 // Exports: UnlockWithNitroButton
 
 // Module 11636 (UnlockWithNitroButton)
@@ -12,15 +12,15 @@ import premium_ProductIds from "premium/ProductIds" /* 9114 */;
 import useOpenNitroSubscribeActionSheetDefault from "useOpenNitroSubscribeActionSheet" /* 11637 */;
 import react from "react" /* 19 */;
 import IAPStore from "IAPStore" /* 9105 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6329 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6330 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
 
 let tmp;
 const intl2 = tmp(1112);
-const Text_Text = tmp(5634);
-const BaseTextButton2 = tmp(5642);
+const Text_Text = tmp(5635);
+const BaseTextButton2 = tmp(5643);
 const NitroWheelIcon = tmp(9638);
 const ShopCtaEnum = CollectiblesShopConstants.ShopCtaEnum;
 const jsx = Fragment.jsx;

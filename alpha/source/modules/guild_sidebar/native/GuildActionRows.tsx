@@ -1,23 +1,23 @@
 // Module ID: 17945
 // Function ID: 17946
 // Name: GuildActionRows
-// Dependencies: [19, 17, 8291, 6932, 6123, 7452, 6168, 21, 5043, 575, 12039, 5075, 4876, 563, 8287, 6130, 12038, 2120, 13352, 13247, 1112, 15092, 2]
+// Dependencies: [19, 17, 8292, 6933, 6124, 7453, 6169, 21, 5044, 575, 12039, 5076, 4877, 563, 8288, 6131, 12038, 2121, 13352, 13247, 1112, 15092, 2]
 // Exports: GuildRolesAndChannelsRow
 
 // Module 17945 (GuildActionRows)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6123 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6130 */;
-import ReadStateConstants from "ReadStateConstants" /* 6168 */;
-import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7452 */;
-import ChannelListState from "ChannelListState" /* 8287 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6124 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import ReadStateConstants from "ReadStateConstants" /* 6169 */;
+import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7453 */;
+import ChannelListState from "ChannelListState" /* 8288 */;
 import react from "react" /* 19 */;
-import NewChannelsStore from "NewChannelsStore" /* 8291 */;
-import ReadStateStore from "ReadStateStore" /* 6932 */;
-import createStyles from "createStyles" /* 5043 */;
+import NewChannelsStore from "NewChannelsStore" /* 8292 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -40,8 +40,8 @@ export function GuildRolesAndChannelsRow(guild) {
   const tmp4 = id(12039)(guild);
   const tmp2 = id;
   id = guild.id;
-  let obj = guild(5075);
-  const result = obj.useIsDismissibleContentDismissed_UNSAFE(guild(4876).DismissibleContent.CHANNEL_BROWSER_NEW_BADGE_NUX);
+  let obj = guild(5076);
+  const result = obj.useIsDismissibleContentDismissed_UNSAFE(guild(4877).DismissibleContent.CHANNEL_BROWSER_NEW_BADGE_NUX);
   let obj2 = guild(563);
   const items = [ReadStateStore];
   const stateFromStores = obj2.useStateFromStores(items, () => ReadStateStore.hasUnread(guild.id, ReadStateTypes.GUILD_ONBOARDING_QUESTION));

@@ -1,27 +1,27 @@
 // Module ID: 16627
 // Function ID: 16628
 // Name: DisplayNameStylesEditPreview
-// Dependencies: [19, 17, 5044, 6376, 21, 5043, 575, 6375, 2110, 504, 9503, 9485, 1112, 3303, 11953, 16626, 6944, 11954, 4865, 1186, 9512, 9810, 9811, 5634, 2]
+// Dependencies: [19, 17, 5045, 6377, 21, 5044, 575, 6376, 2111, 504, 9503, 9485, 1112, 3304, 11953, 16626, 6945, 11954, 4866, 1187, 9512, 9810, 9811, 5635, 2]
 // Exports: default
 
 // Module 16627 (DisplayNameStylesEditPreview)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import DateUtils from "DateUtils" /* 4865 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 6944 */;
+import native from "native" /* 1187 */;
+import DateUtils from "DateUtils" /* 4866 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 6945 */;
 import RecentAvatarUtils from "RecentAvatarUtils" /* 9503 */;
 import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9512 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9810 */;
 import types from "types" /* 9811 */;
 import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 11954 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6376 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let items;
@@ -70,7 +70,7 @@ function ChatPreview(chatMessage) {
     tmp8 = pendingAvatarDecoration;
   }
   const obj3 = { style: tmp.chatContainer, pointerEvents: "none", children: items1 };
-  const Avatar = tmp2(1186).Avatar;
+  const Avatar = tmp2(1187).Avatar;
   if (undefined !== avatarSrcOverride) {
     const obj4 = { source: tmp2Result.getAvatarSource(user, guildId, avatarSrcOverride, stateFromStores), size: native.AvatarSizes.NORMAL, avatarDecoration: tmp8 };
     obj5 = obj4;
@@ -88,10 +88,10 @@ function ChatPreview(chatMessage) {
   items2[1] = metroImportDefault(Text_Text.Text, obj9);
   items3 = [metroImportAll(View, obj7), ];
   const obj10 = { variant: "body-md/normal", color: "text-default", style: tmp.chatMessageText, children: chatMessage };
-  const Text = tmp2(5634).Text;
+  const Text = tmp2(5635).Text;
   if (chatMessage == null) {
     const intl = tmp2(1112).intl;
-    chatMessage = intl.string(tmp5(3303).h5Cuej);
+    chatMessage = intl.string(tmp5(3304).h5Cuej);
   }
   items3[1] = metroImportDefault(Text, obj10);
   items1[1] = metroImportAll(View, obj6);

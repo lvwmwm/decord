@@ -1,11 +1,11 @@
-// Module ID: 5989
-// Function ID: 5990
+// Module ID: 5990
+// Function ID: 5991
 // Name: ScreenShareDtxExperiment
-// Dependencies: [1451, 2]
+// Dependencies: [1452, 2]
 // Exports: getIsScreenShareDtxEnabled
 
-// Module 5989 (ScreenShareDtxExperiment)
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+// Module 5990 (ScreenShareDtxExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-11-screen-share-dtx", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

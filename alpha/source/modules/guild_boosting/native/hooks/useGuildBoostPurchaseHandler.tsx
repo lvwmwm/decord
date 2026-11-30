@@ -1,7 +1,7 @@
 // Module ID: 13536
 // Function ID: 13537
 // Name: useGuildBoostPurchaseHandler
-// Dependencies: [5, 19, 1071, 3, 5838, 9230, 9262, 1256, 6047, 1112, 6864, 2]
+// Dependencies: [5, 19, 1071, 3, 5839, 9230, 9262, 1257, 6048, 1112, 6865, 2]
 // Exports: default
 
 // Module 13536 (useGuildBoostPurchaseHandler)

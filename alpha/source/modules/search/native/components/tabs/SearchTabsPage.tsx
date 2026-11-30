@@ -1,7 +1,7 @@
 // Module ID: 18977
 // Function ID: 18978
 // Name: SearchTabsPage
-// Dependencies: [32, 19, 17, 4892, 9020, 1071, 21, 5043, 504, 6849, 6833, 11787, 11789, 18978, 19041, 19043, 19049, 19050, 19058, 19060, 19061, 19067, 19070, 38, 8620, 2]
+// Dependencies: [32, 19, 17, 4893, 9020, 1071, 21, 5044, 504, 6850, 6834, 11787, 11789, 18978, 19041, 19043, 19049, 19050, 19058, 19060, 19061, 19067, 19070, 38, 8621, 2]
 // Exports: default
 
 // Module 18977 (SearchTabsPage)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8620 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8621 */;
 import SearchConstants from "SearchConstants" /* 9020 */;
 import GuildNSFWDefault from "GuildNSFW" /* 11787 */;
 import ChannelSpoilerDefault from "ChannelSpoiler" /* 11789 */;
@@ -24,8 +24,8 @@ import MessagesScreenDefault from "MessagesScreen" /* 19067 */;
 import messages_PinsScreenDefault from "messages/PinsScreen" /* 19070 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import createStyles from "createStyles" /* 5043 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -58,9 +58,9 @@ function SearchTabsPage(selectMediaTab) {
     }
     return getChannel(channelId);
   });
-  const obj2 = searchContext(6849);
+  const obj2 = searchContext(6850);
   const isChannelSpoilerGated = obj2.useIsChannelSpoilerGated(stateFromStores);
-  searchContext(6833);
+  searchContext(6834);
   const tmp4 = searchContext;
   if (tmp2) {
     if (tab !== SearchTabs.MEMBERS) {

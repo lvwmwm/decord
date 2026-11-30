@@ -1,15 +1,15 @@
 // Module ID: 12027
 // Function ID: 12028
 // Name: useRelativeTimestampUpdates
-// Dependencies: [19, 8225, 6120, 7328, 7091, 10658, 1088, 2]
+// Dependencies: [19, 8226, 6121, 7329, 7092, 10658, 1088, 2]
 // Exports: default
 
 // Module 12027 (useRelativeTimestampUpdates)
 import DurationsDefault from "Durations" /* 1088 */;
-import MarkupTypes from "MarkupTypes" /* 6120 */;
-import TimestampUtils from "TimestampUtils" /* 7091 */;
+import MarkupTypes from "MarkupTypes" /* 6121 */;
+import TimestampUtils from "TimestampUtils" /* 7092 */;
 import react_mod from "react" /* 19 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8225 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8226 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -87,7 +87,7 @@ export default function useRelativeTimestampUpdates(isActive) {
   dependencyMap = react.useRef({ first: -1, last: -1 });
   react = react.useRef(null);
   const ref3 = react.useRef(undefined);
-  const tmp = chatManager(7328)(onRefresh);
+  const tmp = chatManager(7329)(onRefresh);
   let closure_5 = tmp;
   function update() {
     let first;

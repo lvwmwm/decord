@@ -1,12 +1,12 @@
 // Module ID: 19151
 // Function ID: 19152
 // Name: DisplayNameLockeAbstractUI
-// Dependencies: [19, 21, 19152, 19153, 19154, 7261, 5730, 2]
+// Dependencies: [19, 21, 19152, 19153, 19154, 7262, 5731, 2]
 // Exports: DisplayNameLockeAbstractUI
 
 // Module 19151 (DisplayNameLockeAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef19152 from "module_19152" /* 19152 */;
 import _modDef19153 from "module_19153" /* 19153 */;
 import _modDef19154 from "module_19154" /* 19154 */;

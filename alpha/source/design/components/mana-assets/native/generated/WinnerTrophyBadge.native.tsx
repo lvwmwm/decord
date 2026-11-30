@@ -1,12 +1,12 @@
 // Module ID: 11401
 // Function ID: 11402
 // Name: WinnerTrophyBadge
-// Dependencies: [19, 21, 11402, 11403, 11404, 7261, 5730, 2]
+// Dependencies: [19, 21, 11402, 11403, 11404, 7262, 5731, 2]
 // Exports: WinnerTrophyBadge
 
 // Module 11401 (WinnerTrophyBadge)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef11402 from "module_11402" /* 11402 */;
 import _modDef11403 from "module_11403" /* 11403 */;
 import _modDef11404 from "module_11404" /* 11404 */;

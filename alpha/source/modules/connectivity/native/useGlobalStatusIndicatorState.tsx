@@ -1,7 +1,7 @@
 // Module ID: 10269
 // Function ID: 10270
 // Name: useGlobalStatusIndicatorState
-// Dependencies: [4892, 5851, 10270, 1071, 10028, 10271, 504, 10268, 10266, 5219, 8450, 10272, 10274, 2]
+// Dependencies: [4893, 5852, 10270, 1071, 10028, 10271, 504, 10268, 10266, 5220, 8451, 10272, 10274, 2]
 // Exports: useGlobalStatusIndicatorState
 
 // Module 10269 (useGlobalStatusIndicatorState)
@@ -9,8 +9,8 @@ import Constants from "Constants" /* 1071 */;
 import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 10268 */;
 import ConnectivityConstants from "ConnectivityConstants" /* 10270 */;
 import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession" /* 10271 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5851 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -52,12 +52,12 @@ export function useGlobalStatusIndicatorState(flag) {
   }, items2);
   const obj4 = stateFromStores(10266);
   let num = obj4.useGetStageRTCPanelHeight(stateFromStores);
-  stateFromStores(5219);
+  stateFromStores(5220);
   let tmp12 = null != tmp5;
   if (tmp12) {
     let channelId = tmp5.channelId;
-    const getVoiceChannelKey = stateFromStores(8450).getVoiceChannelKey;
-    stateFromStores(8450);
+    const getVoiceChannelKey = stateFromStores(8451).getVoiceChannelKey;
+    stateFromStores(8451);
     if (channelId == null) {
       channelId = EMPTY_STRING_SNOWFLAKE_ID;
     }

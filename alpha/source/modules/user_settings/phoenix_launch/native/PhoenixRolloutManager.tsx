@@ -1,14 +1,14 @@
 // Module ID: 19873
 // Function ID: 19874
 // Name: PhoenixRolloutManager
-// Dependencies: [5, 502, 3, 17396, 17398, 17397, 17395, 7475, 2]
+// Dependencies: [5, 502, 3, 17396, 17398, 17397, 17395, 7476, 2]
 
 // Module 19873 (PhoenixRolloutManager)
 import LoggerDefault from "Logger" /* 3 */;
 import react_nativeDefault from "react-native" /* 17396 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7475 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 let c2, c4, c5, closure_2, id;

@@ -1,12 +1,12 @@
 // Module ID: 14198
 // Function ID: 14199
 // Name: GameProfileCommunity
-// Dependencies: [19, 21, 14196, 14195, 14199, 8793, 8755, 8601, 14200, 1112, 4906, 2]
+// Dependencies: [19, 21, 14196, 14195, 14199, 8793, 8755, 8602, 14200, 1112, 4907, 2]
 // Exports: default
 
 // Module 14198 (GameProfileCommunity)
 import Fragment from "Fragment" /* 21 */;
-import transitionToGuild from "transitionToGuild" /* 8601 */;
+import transitionToGuild from "transitionToGuild" /* 8602 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import GameProfileSection from "GameProfileSection" /* 14195 */;
 import GameProfileSkeleton from "GameProfileSkeleton" /* 14196 */;

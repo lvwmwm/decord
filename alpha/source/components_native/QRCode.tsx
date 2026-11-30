@@ -1,19 +1,19 @@
 // Module ID: 10467
 // Function ID: 10468
 // Name: components_native/QRCode
-// Dependencies: [109, 19, 17, 21, 5043, 575, 5104, 10468, 5611, 5730, 10482, 10483, 2]
+// Dependencies: [109, 19, 17, 21, 5044, 575, 5105, 10468, 5612, 5731, 10482, 10483, 2]
 
 // Module 10467 (components_native/QRCode)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5104 */;
-import FastImageDefault from "FastImage" /* 5730 */;
+import native from "native" /* 5105 */;
+import FastImageDefault from "FastImage" /* 5731 */;
 import QRCodeDefault from "QRCode" /* 10468 */;
 import AssetRegistry from "AssetRegistry" /* 10482 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -23,7 +23,7 @@ let metroRequire;
 let obj2;
 let tmp10;
 let tmp7;
-const VisualEffectViewDefault = tmp7(5611);
+const VisualEffectViewDefault = tmp7(5612);
 const VisualEffectViewThemedDefault = tmp10(10483);
 let closure_3 = ["style", "text", "blur", "accessibilityLabel"];
 ({ View: hasOwnProperty, StyleSheet: metroRequire } = react_native);

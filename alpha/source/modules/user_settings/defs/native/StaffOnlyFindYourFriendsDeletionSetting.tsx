@@ -1,23 +1,23 @@
 // Module ID: 16356
 // Function ID: 16357
 // Name: StaffOnlyFindYourFriendsDeletionSetting
-// Dependencies: [5, 17, 9556, 21, 1258, 1263, 4958, 13682, 1338, 5725, 11972, 16357, 2]
+// Dependencies: [5, 17, 9556, 21, 1259, 1264, 4959, 13682, 1339, 5726, 11972, 16357, 2]
 
 // Module 16356 (StaffOnlyFindYourFriendsDeletionSetting)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _slicedToArray from "_slicedToArray" /* 4958 */;
+import _slicedToArray from "_slicedToArray" /* 4959 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16357 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_1258 from "module_1258" /* 1258 */;
+import module_1259 from "module_1259" /* 1259 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, c4, c5, closure_2;
 
-const f110363 = (isLoading) => isLoading.isLoading;
+const f110375 = (isLoading) => isLoading.isLoading;
 function setFindYourFriendsDeletionIsLoading(isLoading) {
   let state;
   _require = isLoading;
@@ -124,14 +124,14 @@ let obj = function _onFindYourFriendsDeletionPress() {
 const ActivityIndicator = react_native.ActivityIndicator;
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
 const jsx = Fragment.jsx;
-let closure_6 = module_1258.createWithEqualityFn(() => ({ isLoading: false }));
+let closure_6 = module_1259.createWithEqualityFn(() => ({ isLoading: false }));
 obj = {
   useTitle() {
     return "STAFF ONLY - Find your friends deletion";
   },
   parent: MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useIsDisabled: function useIsFindYourFriendsDeletionDisabled() {
-    return closure_6(f110363, _slicedToArray.shallow);
+    return closure_6(f110375, _slicedToArray.shallow);
   },
   onPress: function onFindYourFriendsDeletionPress() {
     return obj(...arguments);
@@ -139,7 +139,7 @@ obj = {
   usePredicate: useIsStaffOrDeveloperSettingPredicate.useStaffOrDeveloperSettingPredicate,
   useTrailing: function useIsFindYourFriendsDeletionTrailing() {
     let tmp = null;
-    if (closure_6(f110363, _slicedToArray.shallow)) {
+    if (closure_6(f110375, _slicedToArray.shallow)) {
       tmp = <ActivityIndicator />;
     }
     return tmp;

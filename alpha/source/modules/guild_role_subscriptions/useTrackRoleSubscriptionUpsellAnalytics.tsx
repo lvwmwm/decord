@@ -1,15 +1,15 @@
 // Module ID: 18410
 // Function ID: 18411
 // Name: useTrackRoleSubscriptionUpsellAnalytics
-// Dependencies: [19, 4968, 1071, 16839, 18411, 504, 6379, 1098, 1256, 6013, 2]
+// Dependencies: [19, 4969, 1071, 16839, 18411, 504, 6380, 1098, 1257, 6014, 2]
 // Exports: default
 
 // Module 18410 (useTrackRoleSubscriptionUpsellAnalytics)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6013 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
 import react from "react" /* 19 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 4968 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 4969 */;
 import size from "module_2" /* 2 */;
 
 let subscriptionListing;

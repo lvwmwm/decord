@@ -1,15 +1,15 @@
 // Module ID: 16379
 // Function ID: 16380
 // Name: FamilyCenterSetting
-// Dependencies: [19, 1071, 21, 16380, 16381, 7942, 575, 1112, 2847, 11972, 7155, 16384, 2]
+// Dependencies: [19, 1071, 21, 16380, 16381, 7943, 575, 1112, 2848, 11972, 7156, 16384, 2]
 
 // Module 16379 (FamilyCenterSetting)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import _modDef2847 from "module_2847" /* 2847 */;
-import GroupIcon from "GroupIcon" /* 7155 */;
+import _modDef2848 from "module_2848" /* 2848 */;
+import GroupIcon from "GroupIcon" /* 7156 */;
 import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 16380 */;
 import useParentalConsentWarning from "useParentalConsentWarning" /* 16381 */;
 import react from "react" /* 19 */;
@@ -23,7 +23,7 @@ const jsx = Fragment.jsx;
 let obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef2847.RZqaJn);
+    return intl.string(_modDef2848.RZqaJn);
   },
   parent: null,
   IconComponent: GroupIcon.GroupIcon,
@@ -45,9 +45,9 @@ let obj = {
       if (null != daysRemaining) {
         tmp6 = null;
         if (daysRemaining >= 0) {
-          const WarningIcon = tmp(7942).WarningIcon;
+          const WarningIcon = tmp(7943).WarningIcon;
           const intl = tmp(1112).intl;
-          tmp6 = <WarningIcon size="sm" color={nativeDefault.colors.ICON_FEEDBACK_WARNING} accessible accessibilityLabel={intl.string(_modDef2847.wucWfE)} />;
+          tmp6 = <WarningIcon size="sm" color={nativeDefault.colors.ICON_FEEDBACK_WARNING} accessible accessibilityLabel={intl.string(_modDef2848.wucWfE)} />;
         }
       }
     }

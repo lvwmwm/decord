@@ -1,19 +1,19 @@
 // Module ID: 16692
 // Function ID: 16693
 // Name: QuestDockHooks
-// Dependencies: [32, 19, 16693, 6871, 16695, 504, 16696, 16699, 11818, 16697, 16701, 1654, 9797, 1707, 16694, 1088, 9930, 9859, 9863, 16703, 8393, 6874, 5257, 16704, 2120, 1495, 9905, 9014, 5607, 575, 2]
+// Dependencies: [32, 19, 16693, 6872, 16695, 504, 16696, 16699, 11818, 16697, 16701, 1655, 9797, 1708, 16694, 1088, 9930, 9859, 9863, 16703, 8394, 6875, 5258, 16704, 2121, 1496, 9905, 9014, 5608, 575, 2]
 // Exports: useActionSheetPressHandler, useBountyPreviewImageUrl, useIsQuestDockExpanded, useQuestDockAppThemedBackgroundColor, useQuestDockDismissalReset, useQuestDockExpandHandler, useQuestDockExternalOffset, useQuestDockModeAnimatedReaction
 
 // Module 16692 (QuestDockHooks)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import useToken from "useToken" /* 5607 */;
-import QuestTypes from "QuestTypes" /* 6874 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8393 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import useToken from "useToken" /* 5608 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
 import ClientThemesOverrides from "ClientThemesOverrides" /* 9014 */;
 import captureAdUserAction2 from "captureAdUserAction" /* 9859 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
@@ -27,7 +27,7 @@ import AdCreativeUtils from "AdCreativeUtils" /* 16703 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import QuestDockStore from "QuestDockStore" /* 16693 */;
-import QuestConstants from "QuestConstants" /* 6871 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
 import QuestDockConstants from "QuestDockConstants" /* 16695 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -43,7 +43,7 @@ let metroImportDefault;
 let metroRequire;
 let tmp;
 let unpackModuleId;
-const _mod1707 = tmp(1707);
+const _mod1708 = tmp(1708);
 const cheapWorkletShallowEqual = tmp(9797);
 const QuestDockUtils = tmp(16694);
 ({ DEFAULT_PORTRAIT_ASPECT_RATIO: metroRequire, QuestDockMode: metroImportDefault } = QuestConstants);
@@ -105,7 +105,7 @@ export function useQuestDockModeAnimatedReaction() {
   let c3;
   let c4;
   [tmp9, tmp10, tmp11, tmp12, tmp13, tmp14] = items;
-  const tmp8 = _mod1654;
+  const tmp8 = _mod1655;
   class QuestDockHooksTsx1 {
     constructor() {
       obj = { restingQuestDockMode: closure_0.get(), minExpandedContentHeight: closure_1.get(), windowWidth: closure_2.get().width, windowHeight: closure_2.get().height, safeArea: closure_3.get(), youBarHorizontalMargin: closure_4 };
@@ -120,7 +120,7 @@ export function useQuestDockModeAnimatedReaction() {
   const useAnimatedReaction = tmp8.useAnimatedReaction;
   items2[1] = cheapWorkletShallowEqual.cheapWorkletShallowEqual;
   items2[2] = metroImportDefault;
-  items2[3] = _mod1707.scheduleOnRN;
+  items2[3] = _mod1708.scheduleOnRN;
   items2[4] = setRestingQuestDockMode;
   items2[5] = questDockWrapperSpecs;
   items2[6] = QuestDockUtils.getQuestDockCollapsedWidth;

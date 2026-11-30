@@ -1,7 +1,7 @@
 // Module ID: 18638
 // Function ID: 18639
 // Name: FrameRenderTarget
-// Dependencies: [19, 17, 21, 5043, 18639, 15962, 7896, 2]
+// Dependencies: [19, 17, 21, 5044, 18639, 15962, 7897, 2]
 // Exports: default
 
 // Module 18638 (FrameRenderTarget)
@@ -9,7 +9,7 @@ import FramePoolManagerDefault from "FramePoolManager" /* 15962 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -52,7 +52,7 @@ export default function FrameRenderTarget(frameId) {
     return null;
   } else {
     const obj2 = { webViewKey, temporaryParentNodeTag, style: tmp.target };
-    const tmp13 = closure_6(frameId(7896).WebViewTarget, obj2);
+    const tmp13 = closure_6(frameId(7897).WebViewTarget, obj2);
     let tmp6Result = tmp13;
     if (spinnerWhileLoading) {
       let obj = { style: tmp.target, children: items1 };

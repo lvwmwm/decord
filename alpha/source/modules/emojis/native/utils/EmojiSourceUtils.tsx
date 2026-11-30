@@ -1,7 +1,7 @@
 // Module ID: 17822
 // Function ID: 17823
 // Name: EmojiSourceUtils
-// Dependencies: [5, 4993, 1413, 2024, 2]
+// Dependencies: [5, 4994, 1414, 2025, 2]
 // Exports: getEmojiSource
 
 // Module 17822 (EmojiSourceUtils)

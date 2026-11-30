@@ -1,7 +1,7 @@
 // Module ID: 9457
 // Function ID: 9458
 // Name: IndicatorDot
-// Dependencies: [17, 21, 575, 5043, 9458, 2]
+// Dependencies: [17, 21, 575, 5044, 9458, 2]
 // Exports: IndicatorDot
 
 // Module 9457 (IndicatorDot)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import IndicatorDotShared from "IndicatorDotShared" /* 9458 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const View = react_native.View;

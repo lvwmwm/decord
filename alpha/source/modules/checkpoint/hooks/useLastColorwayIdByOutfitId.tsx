@@ -1,12 +1,12 @@
 // Module ID: 12936
 // Function ID: 12937
 // Name: useLastColorwayIdByOutfitId
-// Dependencies: [32, 19, 12629, 504, 6443, 6442, 2]
+// Dependencies: [32, 19, 12629, 504, 6444, 6443, 2]
 // Exports: default
 
 // Module 12936 (useLastColorwayIdByOutfitId)
 import get_initialized from "get initialized" /* 504 */;
-import CheckpointTrait from "CheckpointTrait" /* 6443 */;
+import CheckpointTrait from "CheckpointTrait" /* 6444 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import CheckpointStore from "CheckpointStore" /* 12629 */;
@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 let map, map1;
 
 let tmp;
-const CheckpointCharacterTraits = tmp(6442);
+const CheckpointCharacterTraits = tmp(6443);
 const result = size.fileFinishedImporting("modules/checkpoint/hooks/useLastColorwayIdByOutfitId.tsx");
 
 export default function useLastColorwayIdByOutfitId() {

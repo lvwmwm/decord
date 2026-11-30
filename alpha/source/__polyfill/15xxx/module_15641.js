@@ -1,12 +1,12 @@
 // Module ID: 15641
 // Function ID: 15642
-// Dependencies: [1158, 15642, 15643, 15707, 15714, 15719, 15734, 15735]
+// Dependencies: [1159, 15642, 15643, 15707, 15714, 15719, 15734, 15735]
 
 // Module 15641
 import getInternalSlots2 from "getInternalSlots" /* 15642 */;
 import _mod15643 from "module_15643" /* 15643 */;
 import _mod15707 from "module_15707" /* 15707 */;
-import module_1158 from "module_1158" /* 1158 */;
+import module_1159 from "module_1159" /* 1159 */;
 
 let collation, found, num, obj1, supportedValuesOfResult;
 
@@ -36,12 +36,12 @@ function addLikelySubtags(locale) {
         if (result) {
           ({ lang: obj14.lang, script: obj14.script, region: obj14.region } = result);
           const obj2 = { lang: null, script: null, region: null, variants: __spreadArray4(tmpResult8.__spreadArray([], variants, true), result.variants, true) };
-          __spreadArray4 = module_1158.__spreadArray;
-          module_1158;
+          __spreadArray4 = module_1159.__spreadArray;
+          module_1159;
           obj3 = obj2;
-          tmpResult8 = module_1158;
+          tmpResult8 = module_1159;
         } else {
-          obj3 = { lang: "und", script: "t", region: "round", variants };
+          obj3 = { lang: "und", script: "t", region: "assign", variants };
         }
         parseUnicodeLocaleIdResult.lang = obj3;
         return _mod15707.emitUnicodeLocaleId(parseUnicodeLocaleIdResult);
@@ -64,10 +64,10 @@ function addLikelySubtags(locale) {
         if (!region) {
           region = result1.region;
         }
-        __spreadArray3 = module_1158.__spreadArray;
-        module_1158;
+        __spreadArray3 = module_1159.__spreadArray;
+        module_1159;
         obj6 = obj5;
-        tmpResult10 = module_1158;
+        tmpResult10 = module_1159;
       } else {
         obj6 = { lang: "und", script: "isArray", region, variants: items };
       }
@@ -90,10 +90,10 @@ function addLikelySubtags(locale) {
         if (!script) {
           script = result2.script;
         }
-        __spreadArray2 = module_1158.__spreadArray;
-        module_1158;
+        __spreadArray2 = module_1159.__spreadArray;
+        module_1159;
         obj9 = obj8;
-        tmpResult12 = module_1158;
+        tmpResult12 = module_1159;
       } else {
         obj9 = { lang: "und", script, region: "t", variants: items1 };
       }
@@ -118,9 +118,9 @@ function addLikelySubtags(locale) {
       obj12.lang = result3.lang;
       obj12.script = script || result3.script;
       obj12.region = region || result3.region;
-      const __spreadArray = module_1158.__spreadArray;
-      module_1158;
-      const tmpResult14 = module_1158;
+      const __spreadArray = module_1159.__spreadArray;
+      module_1159;
+      const tmpResult14 = module_1159;
       obj12.variants = __spreadArray(tmpResult14.__spreadArray([], items2, true), result3.variants, true);
       tmp12 = obj12;
     } else {
@@ -140,7 +140,7 @@ function addLikelySubtags(locale) {
     throw error;
   }
 }
-const getInternalSlots = module_1158.__importDefault(getInternalSlots2);
+const getInternalSlots = module_1159.__importDefault(getInternalSlots2);
 const re3 = /^[a-z0-9]{3,8}$/i;
 const relevantExtensionKeys = ["ca", "co", "hc", "kf", "kn", "nu", "fw"];
 const re5 = /^[a-z0-9]{3,8}(-[a-z0-9]{3,8})*$/i;
@@ -222,11 +222,11 @@ let tmp2 = (() => {
               }
               const _Intl = Intl;
               const emitUnicodeLocaleId = _mod15707.emitUnicodeLocaleId;
-              const __assign = module_1158.__assign;
-              module_1158;
+              const __assign = module_1159.__assign;
+              module_1159;
               const _Object = Object;
               const obj2 = { lang: result1 };
-              const obj = module_1158;
+              const obj = module_1159;
               const first = getCanonicalLocales(emitUnicodeLocaleId(__assign(obj.__assign({}, _mod15707.parseUnicodeLocaleId(locale)), obj2)))[0];
               const obj3 = Object.create(null);
               const GetOptionResult3 = _mod15643.GetOption(result, "calendar", "string", undefined, undefined);
@@ -434,7 +434,7 @@ let tmp2 = (() => {
                 lang = "und";
               }
               const obj4 = { lang: obj5 };
-              obj5 = { lang, script: "t", region: "round", variants };
+              obj5 = { lang, script: "t", region: "assign", variants };
               emitUnicodeLocaleId3Result = emitUnicodeLocaleId3(__assign4(__assignResult, obj4));
             } else {
               if (region) {

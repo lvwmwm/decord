@@ -1,11 +1,11 @@
 // Module ID: 11195
 // Function ID: 11196
 // Name: useOnProgressChange
-// Dependencies: [1654, 11181]
+// Dependencies: [1655, 11181]
 // Exports: useOnProgressChange
 
 // Module 11195 (useOnProgressChange)
-import _mod1654 from "module_1654" /* 1654 */;
+import _mod1655 from "module_1655" /* 1655 */;
 
 let tmp;
 const convertToSharedIndex = tmp(11181);
@@ -32,7 +32,7 @@ export function useOnProgressChange(offsetX) {
   const tmp = require;
   const tmp2 = dependencyMap;
   offsetX = offsetX.offsetX;
-  let tmp3 = _mod1654;
+  let tmp3 = _mod1655;
   const items = [closure_2, offsetX];
   [tmp4, tmp5] = items;
   function pnpm_useOnProgressChangeTs1() {
@@ -52,7 +52,7 @@ export function useOnProgressChange(offsetX) {
   items2[5] = loop;
   items2[6] = onProgressChange;
   items2[7] = tmp6;
-  items2[8] = _mod1654.runOnJS;
+  items2[8] = _mod1655.runOnJS;
   let c0;
   let c1;
   let c2;

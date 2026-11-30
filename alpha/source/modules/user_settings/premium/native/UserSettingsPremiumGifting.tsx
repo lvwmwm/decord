@@ -1,17 +1,17 @@
 // Module ID: 14027
 // Function ID: 14028
 // Name: UserSettingsPremiumGifting
-// Dependencies: [32, 19, 17, 6383, 2179, 6359, 1071, 1389, 21, 5043, 575, 6140, 9107, 1501, 1629, 504, 14028, 12, 5790, 9110, 14030, 6138, 14031, 14032, 9377, 6363, 9112, 6388, 7347, 7351, 9696, 5730, 14033, 5634, 1112, 14034, 14040, 2911, 14044, 14056, 14059, 14061, 9264, 7353, 2943, 14062, 7047, 2]
+// Dependencies: [32, 19, 17, 6384, 2180, 6360, 1071, 1390, 21, 5044, 575, 6141, 9107, 1502, 1630, 504, 14028, 12, 5791, 9110, 14030, 6139, 14031, 14032, 9377, 6364, 9112, 6389, 7348, 7352, 9696, 5731, 14033, 5635, 1112, 14034, 14040, 2912, 14044, 14056, 14059, 14061, 9264, 7354, 2944, 14062, 7048, 2]
 // Exports: default
 
 // Module 14027 (UserSettingsPremiumGifting)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 5790 */;
-import TableRowGroup from "TableRowGroup" /* 6140 */;
-import EntitlementActionCreators from "EntitlementActionCreators" /* 6363 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7347 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7351 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 5791 */;
+import TableRowGroup from "TableRowGroup" /* 6141 */;
+import EntitlementActionCreators from "EntitlementActionCreators" /* 6364 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7348 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7352 */;
 import BillingActionCreatorsDefault from "BillingActionCreators" /* 9112 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9696 */;
 import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14028 */;
@@ -20,13 +20,13 @@ import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14044 
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6383 */;
-import SubscriptionStore from "SubscriptionStore" /* 2179 */;
-import EntitlementStore from "EntitlementStore" /* 6359 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6384 */;
+import SubscriptionStore from "SubscriptionStore" /* 2180 */;
+import EntitlementStore from "EntitlementStore" /* 6360 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,13 +1,13 @@
 // Module ID: 15934
 // Function ID: 15935
 // Name: users
-// Dependencies: [1387, 5797, 1071, 15881, 7642, 2]
+// Dependencies: [1388, 5798, 1071, 15881, 7643, 2]
 
 // Module 15934 (users)
 import Constants2 from "Constants" /* 1071 */;
-import transformUserDefault from "transformUser" /* 7642 */;
-import UserStore from "UserStore" /* 1387 */;
-import Constants from "Constants" /* 5797 */;
+import transformUserDefault from "transformUser" /* 7643 */;
+import UserStore from "UserStore" /* 1388 */;
+import Constants from "Constants" /* 5798 */;
 import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15881 */;
 import size from "module_2" /* 2 */;
 

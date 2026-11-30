@@ -1,64 +1,15 @@
 // Module ID: 1970
 // Function ID: 1971
-// Dependencies: [19, 17, 1971]
-// Exports: useAnimatedValue, useEventHandlerRegistration
+// Dependencies: [1708]
 
 // Module 1970
-import react_native from "react-native" /* 17 */;
-import react from "react" /* 19 */;
-import react_native2 from "react-native" /* 1971 */;
+import _mod1708 from "module_1708" /* 1708 */;
 
-const useRef = react.useRef;
-const Animated = react_native.Animated;
 
-export function useEventHandlerRegistration(arg0) {
-  const ref = arg0;
-  return (workletEventHandler) => {
-    if (workletEventHandler.current) {
-      let obj = ref(dependencyMap[2]);
-      let findNodeHandleResult = obj.findNodeHandle(tmp.current);
-      if (findNodeHandleResult) {
-        if ("workletEventHandler" in workletEventHandler) {
-          workletEventHandler = workletEventHandler.workletEventHandler;
-          workletEventHandler.registerForEvents(findNodeHandleResult);
-        } else {
-          workletEventHandler.registerForEvents(findNodeHandleResult);
-        }
-      }
-    } else {
-      const _queueMicrotask = queueMicrotask;
-      queueMicrotask(function attachWorkletHandlers() {
-        const obj = react_native2;
-        const findNodeHandleResult = obj.findNodeHandle(workletEventHandler.current);
-        if (findNodeHandleResult) {
-          if ("workletEventHandler" in workletEventHandler) {
-            workletEventHandler.workletEventHandler.registerForEvents(findNodeHandleResult);
-          } else {
-            workletEventHandler.registerForEvents(findNodeHandleResult);
-          }
-        }
-      });
-    }
-    return () => {
-      const obj = react_native2;
-      const findNodeHandleResult = obj.findNodeHandle(workletEventHandler.current);
-      if (findNodeHandleResult) {
-        if ("workletEventHandler" in workletEventHandler) {
-          workletEventHandler.workletEventHandler.unregisterFromEvents(findNodeHandleResult);
-        } else {
-          workletEventHandler.unregisterFromEvents(findNodeHandleResult);
-        }
-      }
-    };
-  };
-}
-export function useAnimatedValue(arg0, arg1) {
-  const tmp = useRef(null);
-  if (null === tmp.current) {
-    const self = this;
-    const self2 = this;
-    const value = new Animated.Value(arg0, arg1);
-    tmp.current = value;
-  }
-  return tmp.current;
-}
+export const makeShareableCloneRecursive = _mod1708.createSerializable;
+export const createWorkletRuntime = _mod1708.createWorkletRuntime;
+export const executeOnUIRuntimeSync = _mod1708.executeOnUIRuntimeSync;
+export const runOnJS = _mod1708.runOnJS;
+export const runOnUI = _mod1708.runOnUI;
+export const runOnRuntime = _mod1708.runOnRuntime;
+export const isWorkletFunction = _mod1708.isWorkletFunction;

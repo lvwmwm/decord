@@ -1,12 +1,12 @@
 // Module ID: 9372
 // Function ID: 9373
 // Name: useMaybeFetchReferralsRemaining
-// Dependencies: [19, 1387, 9142, 504, 9373, 9374, 2]
+// Dependencies: [19, 1388, 9142, 504, 9373, 9374, 2]
 // Exports: useMaybeFetchReferralsRemaining
 
 // Module 9372 (useMaybeFetchReferralsRemaining)
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 9142 */;
 import size from "module_2" /* 2 */;
 

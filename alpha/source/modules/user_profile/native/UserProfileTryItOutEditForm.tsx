@@ -1,18 +1,18 @@
 // Module ID: 16169
 // Function ID: 16170
 // Name: UserProfileTryItOutEditForm
-// Dependencies: [19, 17, 6376, 7557, 21, 6379, 6380, 16039, 16055, 1112, 9488, 16057, 9153, 16138, 1629, 16170, 504, 6162, 9489, 9503, 9504, 9486, 9490, 575, 5104, 9526, 16058, 9528, 9809, 5641, 11227, 16161, 10591, 16171, 2]
+// Dependencies: [19, 17, 6377, 7558, 21, 6380, 6381, 16039, 16055, 1112, 9488, 16057, 9153, 16138, 1630, 16170, 504, 6163, 9489, 9503, 9504, 9486, 9490, 575, 5105, 9526, 16058, 9528, 9809, 5642, 11227, 16161, 10591, 16171, 2]
 // Exports: default
 
 // Module 16169 (UserProfileTryItOutEditForm)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
-import useDisplayProfileDefault from "useDisplayProfile" /* 6162 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 6379 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6380 */;
-import Constants from "Constants" /* 7557 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import useDisplayProfileDefault from "useDisplayProfile" /* 6163 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 6380 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
+import Constants from "Constants" /* 7558 */;
 import UserProfilePremiumTryItOutMobileRefreshExperiment from "UserProfilePremiumTryItOutMobileRefreshExperiment" /* 9153 */;
 import useProfileThemeDefault from "useProfileTheme" /* 9486 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9488 */;
@@ -33,7 +33,7 @@ import UserProfileFloatingUpsell from "UserProfileFloatingUpsell" /* 16170 */;
 import UserProfileTryItOutGetPremiumUpsellDefault from "UserProfileTryItOutGetPremiumUpsell" /* 16171 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6376 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -149,7 +149,7 @@ export default function UserProfileTryItOutEditForm(currentUser) {
   obj7 = { style: items1, children: items10 };
   items1 = [tmp4.container, { backgroundColor: gradientSecondaryBackground }];
   const obj8 = { style: tmp4.bounceOffset };
-  const ThemeContextProvider = tmp5(5104).ThemeContextProvider;
+  const ThemeContextProvider = tmp5(5105).ThemeContextProvider;
   const items2 = [metroImportDefault(React3, obj8), ];
   const obj9 = { fallbackBackground: gradientFallbackBackground, primaryColor, secondaryColor, containerStyle: { backgroundColor: gradientSecondaryBackground }, children: items3 };
   items3 = [, ];
@@ -176,7 +176,7 @@ export default function UserProfileTryItOutEditForm(currentUser) {
   const tmp22 = _false;
   if (tmp19Result) {
     const obj14 = { icon: metroImportDefault(DiceIcon, obj15), text: intl.string(intl2.t.VzqqFC), variant: "secondary", onPress: tmp6 };
-    const Button = tmp5(5641).Button;
+    const Button = tmp5(5642).Button;
     obj15 = { size: "sm", color: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT };
     DiceIcon = tmp5(11227).DiceIcon;
     intl = tmp5(1112).intl;

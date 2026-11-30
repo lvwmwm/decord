@@ -1,19 +1,19 @@
 // Module ID: 18552
 // Function ID: 18553
 // Name: ConjureSecretKeysPanel
-// Dependencies: [19, 17, 21, 5043, 575, 7161, 5634, 1112, 4245, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 7162, 5635, 1112, 4246, 2]
 // Exports: default
 
 // Module 18552 (ConjureSecretKeysPanel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import _modDef4245 from "module_4245" /* 4245 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import LockIcon2 from "LockIcon" /* 7161 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import LockIcon2 from "LockIcon" /* 7162 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -54,7 +54,7 @@ export default function ConjureSecretKeysPanel(arg0) {
   items = [React3(View, obj3), ];
   const obj5 = { style: tmp.titles, children: items1 };
   items1 = [React3(Text_Text.Heading, { variant: "heading-sm/semibold", children: title }), ];
-  const obj6 = { variant: "body-xs/normal", color: "text-muted", children: intl.string(_modDef4245.jgDBJZ) };
+  const obj6 = { variant: "body-xs/normal", color: "text-muted", children: intl.string(_modDef4246.jgDBJZ) };
   const Text = Text_Text.Text;
   intl = intl2.intl;
   items1[1] = React3(Text, obj6);

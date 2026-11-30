@@ -1,16 +1,16 @@
 // Module ID: 15561
 // Function ID: 15562
 // Name: KeyboardUtils
-// Dependencies: [32, 8278, 1379, 12, 15562, 15563, 15564, 1255, 2]
+// Dependencies: [32, 8279, 1380, 12, 15562, 15563, 15564, 1256, 2]
 // Exports: areKeyCombosEqual, codeToKey, getEnv, getRawCodeFromKey, isKeyboardActivatedMouseEvent, toBrowserEvents, toCombo, toKeyNames, toString
 
 // Module 15561 (KeyboardUtils)
-import GlobalUtils from "GlobalUtils" /* 1255 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
 import keyCodeDefault from "keyCode" /* 15562 */;
 import KeyboardLayoutMapUtils from "KeyboardLayoutMapUtils" /* 15563 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import KeyboardConstants from "KeyboardConstants" /* 8278 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1379 */;
+import KeyboardConstants from "KeyboardConstants" /* 8279 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
 import module_12_mod from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -43,7 +43,7 @@ function _codeToKey(items1) {
   }
   return tmp14;
 }
-const f108923 = (item) => {
+const f108935 = (item) => {
   let combined;
   let items1;
   let tmp;
@@ -353,7 +353,7 @@ function codeToKey(items1) {
   }
 }
 function toKeyNames(arr) {
-  const mapped = arr.map(f108923);
+  const mapped = arr.map(f108935);
   return mapped.filter(GlobalUtils.isNotNullish);
 }
 const frozen2 = Object.freeze(invertResult2);
@@ -454,18 +454,18 @@ export function toCombo(shortcut) {
     let MACOS;
     let tmp2 = KEYBOARD_KEY;
     let tmp3 = dependencyMap;
-    let obj = KEYBOARD_KEY(1379);
+    let obj = KEYBOARD_KEY(1380);
     if (obj.isLinux()) {
       let tmp6 = KeyboardEnvs;
       MACOS = KeyboardEnvs.LINUX;
     } else {
-      const tmp2Result = tmp2(1379);
+      const tmp2Result = tmp2(1380);
       if (tmp2Result.isMac()) {
         const tmp5 = KeyboardEnvs;
         MACOS = KeyboardEnvs.MACOS;
       } else {
         let tmp4 = KeyboardEnvs;
-        const tmp2Result2 = tmp2(1379);
+        const tmp2Result2 = tmp2(1380);
         MACOS = tmp2Result2.isWindows() ? tmp4.WINDOWS : tmp4.BROWSER;
       }
     }
@@ -518,7 +518,7 @@ export function toString(arr) {
   if (arg1 === undefined) {
     flag = false;
   }
-  const mapped = arr.map(f108923);
+  const mapped = arr.map(f108935);
   const found = mapped.filter(GlobalUtils.isNotNullish);
   if (flag) {
     const tmp2 = global;

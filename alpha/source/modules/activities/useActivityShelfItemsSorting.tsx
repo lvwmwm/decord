@@ -1,7 +1,7 @@
 // Module ID: 13013
 // Function ID: 13014
 // Name: useActivityShelfItemsSorting
-// Dependencies: [19, 4873, 5694, 1379, 2118, 2]
+// Dependencies: [19, 4874, 5695, 1380, 2119, 2]
 // Exports: default
 
 // Module 13013 (useActivityShelfItemsSorting)

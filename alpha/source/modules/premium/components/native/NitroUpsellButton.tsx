@@ -1,16 +1,16 @@
 // Module ID: 9637
 // Function ID: 9638
 // Name: NitroUpsellButton
-// Dependencies: [19, 5044, 21, 504, 5641, 9638, 575, 2]
+// Dependencies: [19, 5045, 21, 504, 5642, 9638, 575, 2]
 
 // Module 9637 (NitroUpsellButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import components_Button_Button from "components/Button/Button" /* 5641 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
 import NitroWheelIcon2 from "NitroWheelIcon" /* 9638 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

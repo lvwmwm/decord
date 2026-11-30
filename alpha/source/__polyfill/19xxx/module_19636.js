@@ -1,9 +1,9 @@
 // Module ID: 19636
 // Function ID: 19637
-// Dependencies: [41, 42, 93, 95, 98, 19, 17, 21, 7946, 10478]
+// Dependencies: [41, 42, 93, 95, 98, 19, 17, 21, 7947, 10478]
 
 // Module 19636
-import inlineStyles from "inlineStyles" /* 7946 */;
+import inlineStyles from "inlineStyles" /* 7947 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
 import c3 from "_possibleConstructorReturn" /* 93 */;
@@ -172,7 +172,7 @@ let items = [
       G = inlineStyles.G;
       if (backgroundColor) {
         const obj4 = { d: circlePathResult, stroke: backgroundColor, strokeWidth: backgroundWidth, strokeLinecap: lineCap, strokeDasharray: mapped1, fill: "transparent" };
-        const Path = tmp24(7946).Path;
+        const Path = tmp24(7947).Path;
         if (!backgroundWidth) {
           backgroundWidth = width;
         }
@@ -182,7 +182,7 @@ let items = [
       let tmp23Result3 = fill > 0;
       if (tmp23Result3) {
         const obj5 = { d: circlePathResult1, stroke: tintColor, strokeWidth: width, strokeLinecap: fillLineCap, strokeDasharray: mapped, fill: "transparent" };
-        tmp23Result3 = tmp23(tmp24(7946).Path, obj5);
+        tmp23Result3 = tmp23(tmp24(7947).Path, obj5);
       }
       items[1] = tmp23Result3;
       items[2] = renderCapResult;

@@ -1,16 +1,16 @@
 // Module ID: 11285
 // Function ID: 11286
 // Name: ProductDetailsActionSheetPreview
-// Dependencies: [17, 21, 5043, 575, 8487, 2113, 11286, 11288, 2]
+// Dependencies: [17, 21, 5044, 575, 8488, 2114, 11286, 11288, 2]
 // Exports: default
 
 // Module 11285 (ProductDetailsActionSheetPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2113 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8487 */;
-import createStyles from "createStyles" /* 5043 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8488 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,13 +1,13 @@
 // Module ID: 13136
 // Function ID: 13137
 // Name: useOptionAnimations
-// Dependencies: [32, 19, 5253, 1654, 1707, 2]
+// Dependencies: [32, 19, 5254, 1655, 1708, 2]
 // Exports: useOptionEnteringAnimation
 
 // Module 13136 (useOptionAnimations)
-import _mod1654 from "module_1654" /* 1654 */;
-import _mod1707 from "module_1707" /* 1707 */;
-import timing_timing from "timing/timing" /* 5253 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import timing_timing from "timing/timing" /* 5254 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -64,7 +64,7 @@ export function useOptionEnteringAnimation() {
   let closure_1;
   let closure_2;
   let sharedValue;
-  let obj = sharedValue(1654);
+  let obj = sharedValue(1655);
   sharedValue = obj.useSharedValue(false);
   dependencyMap = react.useRef([]);
   let items = [sharedValue];
@@ -84,7 +84,7 @@ export function useOptionEnteringAnimation() {
       let tmp5;
       let tmp6;
       let tmp7;
-      let items = [closure_5, timing_timing.withTiming, _mod1654.Easing, c4, _mod1654.withDelay, _mod1707.scheduleOnRN, closure_2];
+      let items = [closure_5, timing_timing.withTiming, _mod1655.Easing, c4, _mod1655.withDelay, _mod1708.scheduleOnRN, closure_2];
       let c0;
       let c1;
       let c2;

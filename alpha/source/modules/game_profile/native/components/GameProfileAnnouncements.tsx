@@ -1,16 +1,16 @@
 // Module ID: 14201
 // Function ID: 14202
 // Name: GameProfileAnnouncements
-// Dependencies: [19, 17, 8792, 21, 1112, 5043, 575, 14196, 7309, 14195, 14202, 14203, 5634, 5730, 14204, 14206, 4865, 9705, 6379, 14223, 8755, 8750, 14226, 14175, 2]
+// Dependencies: [19, 17, 8792, 21, 1112, 5044, 575, 14196, 7310, 14195, 14202, 14203, 5635, 5731, 14204, 14206, 4866, 9705, 6380, 14223, 8755, 8750, 14226, 14175, 2]
 // Exports: default
 
 // Module 14201 (GameProfileAnnouncements)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import DateUtils from "DateUtils" /* 4865 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7309 */;
+import DateUtils from "DateUtils" /* 4866 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7310 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8750 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import GameProfileConstants from "GameProfileConstants" /* 8792 */;
@@ -23,7 +23,7 @@ import navigateToGameAnnouncementDefault from "navigateToGameAnnouncement" /* 14
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -191,7 +191,7 @@ function EmbedAnnouncementCard(message) {
       const ReactionIcon = tmp35(9705).ReactionIcon;
       items6 = [metroImportDefault(ReactionIcon, obj22), ];
       let tmp45 = null != obj15;
-      const Text4 = tmp35(5634).Text;
+      const Text4 = tmp35(5635).Text;
       const reactionCount = message.reactionCount;
       if (tmp45) {
         tmp45 = obj15.locale === tmp35(1112).intl.currentLocale;
@@ -314,7 +314,7 @@ function MessageAnnouncementCard(message) {
     const ReactionIcon = tmp30(9705).ReactionIcon;
     items3 = [metroImportDefault(ReactionIcon, obj14), ];
     let tmp37 = null != obj15;
-    const Text5 = tmp30(5634).Text;
+    const Text5 = tmp30(5635).Text;
     const reactionCount = message.reactionCount;
     if (tmp37) {
       tmp37 = obj15.locale === tmp30(1112).intl.currentLocale;
@@ -372,7 +372,7 @@ function PollAnnouncementCard(message) {
     };
     obj3 = { style: tmp.cardBody, children: items };
     const obj4 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: poll.question.text };
-    items = [closure_7(message(5634).Text, obj4), , ];
+    items = [closure_7(message(5635).Text, obj4), , ];
     const obj5 = { style: tmp.pollAnswers, children: items1 };
     items1 = [
       substr.map((poll_media) => {
@@ -393,7 +393,7 @@ function PollAnnouncementCard(message) {
     const tmp8 = closure_5;
     if (tmp7Result) {
       let obj = { variant: "body-xs/medium", color: "text-muted", style: tmp.pollMoreOptions, children: intl.format(message(1112).t["mv/nIa"], obj6) };
-      let Text = tmp11(5634).Text;
+      let Text = tmp11(5635).Text;
       intl = tmp11(1112).intl;
       obj6 = { count: diff };
       tmp7Result = tmp7(Text, obj);
@@ -402,7 +402,7 @@ function PollAnnouncementCard(message) {
     items[1] = closure_8(closure_4, obj5);
     const obj7 = { style: tmp.metadataRow, children: closure_7(Text2, obj8) };
     obj8 = { variant: "body-xs/medium", color: "text-muted", children: format(t0FTsH, obj9) };
-    Text2 = tmp11(5634).Text;
+    Text2 = tmp11(5635).Text;
     const intl2 = tmp11(1112).intl;
     format = intl2.format;
     const _Date = Date;

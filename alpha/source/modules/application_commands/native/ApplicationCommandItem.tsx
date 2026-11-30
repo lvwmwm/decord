@@ -1,7 +1,7 @@
 // Module ID: 13381
 // Function ID: 13382
 // Name: ApplicationCommandItem
-// Dependencies: [19, 17, 4955, 10792, 21, 5043, 575, 5649, 504, 13193, 6152, 1112, 5730, 5634, 2]
+// Dependencies: [19, 17, 4956, 10792, 21, 5044, 575, 5650, 504, 13193, 6153, 1112, 5731, 5635, 2]
 // Exports: default
 
 // Module 13381 (ApplicationCommandItem)
@@ -10,9 +10,9 @@ import nativeDefault from "native" /* 575 */;
 import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 10792 */;
 import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13193 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

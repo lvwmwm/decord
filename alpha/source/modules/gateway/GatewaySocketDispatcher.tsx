@@ -1,11 +1,11 @@
 // Module ID: 15118
 // Function ID: 15119
 // Name: GatewaySocketDispatcher
-// Dependencies: [32, 15119, 3, 15120, 15123, 5827, 15124, 15122, 15125, 504, 15126, 2]
+// Dependencies: [32, 15119, 3, 15120, 15123, 5828, 15124, 15122, 15125, 504, 15126, 2]
 
 // Module 15118 (GatewaySocketDispatcher)
 import LoggerDefault from "Logger" /* 3 */;
-import TimeUtils from "TimeUtils" /* 5827 */;
+import TimeUtils from "TimeUtils" /* 5828 */;
 import DispatcherWorkConstants from "DispatcherWorkConstants" /* 15119 */;
 import WorkSchedulerTelemetry from "WorkSchedulerTelemetry" /* 15122 */;
 import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 15123 */;

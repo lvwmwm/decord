@@ -1,26 +1,26 @@
 // Module ID: 18438
 // Function ID: 18439
 // Name: GuildHomeResources
-// Dependencies: [19, 17, 4892, 4973, 6391, 4975, 1071, 21, 5043, 575, 504, 8930, 12456, 18439, 8245, 13241, 1413, 6152, 5634, 7067, 5730, 18432, 1098, 1112, 18440, 5641, 2]
+// Dependencies: [19, 17, 4893, 4974, 6392, 4976, 1071, 21, 5044, 575, 504, 8930, 12456, 18439, 8246, 13241, 1414, 6153, 5635, 7068, 5731, 18432, 1098, 1112, 18440, 5642, 2]
 // Exports: default
 
 // Module 18438 (GuildHomeResources)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1098 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8245 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
 import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13241 */;
 import useResourceChannelsDefault from "useResourceChannels" /* 18432 */;
 import AssetRegistryDefault from "AssetRegistry" /* 18440 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import MessageStore from "MessageStore" /* 6391 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -88,31 +88,31 @@ function ResourceChannelRow(channelId) {
   if (null != stateFromStores) {
     if (stateFromStores1) {
       const obj4 = { channelId: stateFromStores.id, icon };
-      const tmp10Result = stateFromStores(1413);
+      const tmp10Result = stateFromStores(1414);
       const resourceChannelIconURL = tmp10Result.getResourceChannelIconURL(obj4);
       const obj7 = { onPress: tmp14, style: tmp.channelContainer, children: items5 };
       const obj8 = { style: tmp.textContent, children: items4 };
-      const PressableOpacity = tmp2(6152).PressableOpacity;
+      const PressableOpacity = tmp2(6153).PressableOpacity;
       const obj9 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: title };
-      items4 = [closure_11(tmp2(5634).Text, obj9), , ];
+      items4 = [closure_11(tmp2(5635).Text, obj9), , ];
       let tmp19Result = tmp16 && null != tmp11;
       const tmp18 = View;
       if (tmp19Result) {
         const obj10 = { variant: "body-sm/normal", color: "text-default", style: tmp.messageContent, lineClamp: 3, ellipsizeMode: "tail", children: tmp10Result3.parse(tmp11, true, obj11) };
-        const Text = tmp2(5634).Text;
+        const Text = tmp2(5635).Text;
         obj11 = { guildId: null, channelId: null };
         ({ guild_id: obj15.guildId, id: obj15.channelId } = stateFromStores);
-        tmp10Result3 = stateFromStores(7067);
+        tmp10Result3 = stateFromStores(7068);
         tmp19Result = tmp19(Text, obj10);
       }
       items4[1] = tmp19Result;
       let tmp19Result4 = !tmp16;
       if (tmp19Result4) {
         const obj12 = { variant: "body-sm/normal", color: "text-default", style: tmp.messageContent, lineClamp: 3, ellipsizeMode: "tail", children: tmp10Result4.parse(description, true, obj13) };
-        const Text2 = tmp2(5634).Text;
+        const Text2 = tmp2(5635).Text;
         obj13 = { guildId: null, channelId: null };
         ({ guild_id: obj18.guildId, id: obj18.channelId } = stateFromStores);
-        tmp10Result4 = stateFromStores(7067);
+        tmp10Result4 = stateFromStores(7068);
         tmp19Result4 = tmp19(Text2, obj12);
       }
       items4[2] = tmp19Result4;
@@ -123,7 +123,7 @@ function ResourceChannelRow(channelId) {
         if (null != resourceChannelIconURL) {
           const obj14 = { source: obj16, style: tmp.icon };
           obj16 = { uri: resourceChannelIconURL };
-          tmp19Result5 = tmp19(tmp10(5730), obj14);
+          tmp19Result5 = tmp19(tmp10(5731), obj14);
         }
       }
       items5[1] = tmp19Result5;
@@ -180,7 +180,7 @@ export default function GuildHomeResources(guildId) {
   if (0 === arr.length) {
     const obj2 = { style: tmp.emptyStateContainer, children: items };
     const obj3 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(guildId(1112).t.owvC9U) };
-    const Text = guildId(5634).Text;
+    const Text = guildId(5635).Text;
     intl = guildId(1112).intl;
     items = [closure_11(Text, obj3), , ];
     const obj4 = { style: tmp.emptyStateImage, source: AssetRegistryDefault };
@@ -197,7 +197,7 @@ export default function GuildHomeResources(guildId) {
         },
       text: intl2.string(guildId(1112).t["3iCBUn"])
     };
-    const Button = guildId(5641).Button;
+    const Button = guildId(5642).Button;
     intl2 = guildId(1112).intl;
     items[2] = closure_11(Button, obj5);
     tmp6 = closure_12(View, obj2);

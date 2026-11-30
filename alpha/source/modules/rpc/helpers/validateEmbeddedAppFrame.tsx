@@ -1,17 +1,17 @@
 // Module ID: 15874
 // Function ID: 15875
 // Name: validateEmbeddedAppFrame
-// Dependencies: [14748, 1071, 7637, 5687, 7677, 10223, 2151, 7644, 7638, 2]
+// Dependencies: [14748, 1071, 7638, 5688, 7678, 10223, 2152, 7645, 7639, 2]
 // Exports: tryValidateEmbeddedAppFrame, validateEmbeddedAppFrameOnAnySurface
 
 // Module 15874 (validateEmbeddedAppFrame)
 import Constants from "Constants" /* 1071 */;
-import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2151 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
-import getSocketFrameDefault from "getSocketFrame" /* 7637 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7638 */;
-import RPCErrorDefault from "RPCError" /* 7644 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7677 */;
+import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2152 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import getSocketFrameDefault from "getSocketFrame" /* 7638 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7639 */;
+import RPCErrorDefault from "RPCError" /* 7645 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7678 */;
 import RPCHelpers from "RPCHelpers" /* 10223 */;
 import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14748 */;
 import size from "module_2" /* 2 */;

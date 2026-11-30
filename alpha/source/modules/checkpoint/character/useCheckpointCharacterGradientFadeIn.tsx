@@ -1,15 +1,15 @@
 // Module ID: 12855
 // Function ID: 12856
 // Name: useCheckpointCharacterGradientFadeIn
-// Dependencies: [32, 19, 5044, 6396, 504, 6767, 12856, 2]
+// Dependencies: [32, 19, 5045, 6397, 504, 6768, 12856, 2]
 // Exports: useCheckpointCharacterGradientFadeIn
 
 // Module 12855 (useCheckpointCharacterGradientFadeIn)
 import _mod12856 from "module_12856" /* 12856 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import CheckpointConstants from "CheckpointConstants" /* 6396 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import CheckpointConstants from "CheckpointConstants" /* 6397 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, dependencyMap;
@@ -30,7 +30,7 @@ export function useCheckpointCharacterGradientFadeIn(dataBinding) {
   let obj = dataBinding(504);
   const items = [AccessibilityStore];
   const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  const tmp2 = stage === dataBinding(6767).CheckpointCharacterStage.INTRODUCTION && !stateFromStores;
+  const tmp2 = stage === dataBinding(6768).CheckpointCharacterStage.INTRODUCTION && !stateFromStores;
   dependencyMap = tmp2;
   let num = 1;
   let num2 = 1;

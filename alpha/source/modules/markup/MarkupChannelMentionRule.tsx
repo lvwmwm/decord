@@ -1,26 +1,26 @@
-// Module ID: 7080
-// Function ID: 7081
+// Module ID: 7081
+// Function ID: 7082
 // Name: MarkupChannelMentionRule
-// Dependencies: [4947, 4892, 4914, 4975, 4985, 1387, 1071, 2153, 1413, 1112, 7081, 6801, 5659, 7082, 5666, 7079, 2069, 2]
+// Dependencies: [4948, 4893, 4915, 4976, 4986, 1388, 1071, 2154, 1414, 1112, 7082, 6802, 5660, 7083, 5667, 7080, 2070, 2]
 // Exports: getGuildIdFromChannelId
 
-// Module 7080 (MarkupChannelMentionRule)
+// Module 7081 (MarkupChannelMentionRule)
 import intl3 from "intl" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1413 */;
-import _modDef2069 from "module_2069" /* 2069 */;
-import StringUtils from "StringUtils" /* 2153 */;
-import useChannelName from "useChannelName" /* 5659 */;
-import LinkUtils from "LinkUtils" /* 5666 */;
-import ChannelUtils from "ChannelUtils" /* 6801 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 7079 */;
-import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 7081 */;
-import markup_ChannelUtils from "markup/ChannelUtils" /* 7082 */;
-import GatedChannelStore from "GatedChannelStore" /* 4947 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import GuildStore from "GuildStore" /* 4914 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import _modDef2070 from "module_2070" /* 2070 */;
+import StringUtils from "StringUtils" /* 2154 */;
+import useChannelName from "useChannelName" /* 5660 */;
+import LinkUtils from "LinkUtils" /* 5667 */;
+import ChannelUtils from "ChannelUtils" /* 6802 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 7080 */;
+import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 7082 */;
+import markup_ChannelUtils from "markup/ChannelUtils" /* 7083 */;
+import GatedChannelStore from "GatedChannelStore" /* 4948 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -313,7 +313,7 @@ obj2 = {
   }
 };
 obj3 = {
-  order: _modDef2069.defaultRules.url.order - 0.5,
+  order: _modDef2070.defaultRules.url.order - 0.5,
   requiredFirstCharacters: ["h"],
   match(arg0) {
     const CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE = LinkUtils.CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE;
@@ -377,7 +377,7 @@ obj3 = {
   }
 };
 obj4 = {
-  order: _modDef2069.defaultRules.url.order - 0.5,
+  order: _modDef2070.defaultRules.url.order - 0.5,
   requiredFirstCharacters: ["h"],
   match(arg0) {
     const MEDIA_POST_URL_RE = LinkUtils.MEDIA_POST_URL_RE;

@@ -1,22 +1,22 @@
 // Module ID: 11749
 // Function ID: 11750
 // Name: ForLaterIntro
-// Dependencies: [17, 5272, 21, 5043, 575, 11724, 11750, 11754, 5634, 1112, 5730, 11758, 11736, 5752, 7558, 2]
+// Dependencies: [17, 5273, 21, 5044, 575, 11724, 11750, 11754, 5635, 1112, 5731, 11758, 11736, 5753, 7559, 2]
 // Exports: default
 
 // Module 11749 (ForLaterIntro)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1112 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 5272 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import ClockIcon from "ClockIcon" /* 5752 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 5273 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import ClockIcon from "ClockIcon" /* 5753 */;
 import SavedMessagesTypes from "SavedMessagesTypes" /* 11724 */;
 import BookmarkIcon from "BookmarkIcon" /* 11736 */;
 import _modDef11758 from "module_11758" /* 11758 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;
@@ -35,7 +35,7 @@ let obj9;
 let size;
 let size1;
 let tmp8;
-const ChevronSmallRightIcon2 = tmp8(7558);
+const ChevronSmallRightIcon2 = tmp8(7559);
 function IntroDemo(isReminder) {
   let intl;
   let intl2;
@@ -169,13 +169,13 @@ export default function ForLaterIntro(type) {
   items[0] = hasOwnProperty(React3, obj3);
   const obj4 = { style: tmp.textContainer, children: items1 };
   const obj5 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp.text, children: string(tmp4 ? t["5Iw19e"] : t["93WOd1"]) };
-  const Heading = tmp2(5634).Heading;
+  const Heading = tmp2(5635).Heading;
   const intl = tmp2(1112).intl;
   string = intl.string;
   t = tmp2(1112).t;
   items1 = [hasOwnProperty(Heading, obj5), ];
   const obj6 = { variant: "body-sm/medium", color: "text-default", style: tmp.text, includeFontPadding: true, children: format(tmp9, obj7) };
-  const Text = tmp2(5634).Text;
+  const Text = tmp2(5635).Text;
   const intl2 = tmp2(1112).intl;
   format = intl2.format;
   const t2 = tmp2(1112).t;

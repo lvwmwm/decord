@@ -1,17 +1,17 @@
 // Module ID: 11565
 // Function ID: 11566
 // Name: ConjureAppChannelSheetHeader
-// Dependencies: [19, 21, 5043, 6115, 575, 11566, 5634, 11572, 2]
+// Dependencies: [19, 21, 5044, 6116, 575, 11566, 5635, 11572, 2]
 // Exports: default
 
 // Module 11565 (ConjureAppChannelSheetHeader)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Stack_Stack from "Stack/Stack" /* 6115 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
 import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 11566 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3;

@@ -1,17 +1,17 @@
 // Module ID: 8871
 // Function ID: 8872
 // Name: MediaModal
-// Dependencies: [19, 17, 8872, 2119, 1071, 21, 8806, 8873, 8808, 504, 1379, 8811, 8851, 8878, 8880, 8881, 2019, 8911, 5259, 5260, 5257, 8913, 2120, 14131, 8809, 14150, 14152, 14157, 14161, 14162, 2]
+// Dependencies: [19, 17, 8872, 2120, 1071, 21, 8806, 8873, 8808, 504, 1380, 8811, 8851, 8878, 8880, 8881, 2020, 8911, 5260, 5261, 5258, 8913, 2121, 14131, 8809, 14150, 14152, 14157, 14161, 14162, 2]
 // Exports: default
 
 // Module 8871 (MediaModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
-import HapticUtils from "HapticUtils" /* 5259 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5260 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5261 */;
 import useVideoControls from "useVideoControls" /* 8808 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 8811 */;
 import MediaModalPortal from "MediaModalPortal" /* 8851 */;
@@ -26,7 +26,7 @@ import MediaModalImageDefault from "MediaModalImage" /* 14161 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AppFreezeStore from "AppFreezeStore" /* 8872 */;
-import AppStateStore from "AppStateStore" /* 2119 */;
+import AppStateStore from "AppStateStore" /* 2120 */;
 import size_mod from "module_2" /* 2 */;
 
 const MediaModalPortalDefault = MediaModalPortal;

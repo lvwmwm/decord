@@ -1,11 +1,11 @@
 // Module ID: 18511
 // Function ID: 18512
 // Name: useIsConjureProjectLive
-// Dependencies: [7706, 504, 11487, 2]
+// Dependencies: [7707, 504, 11487, 2]
 // Exports: default
 
 // Module 18511 (useIsConjureProjectLive)
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7706 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7707 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/useIsConjureProjectLive.tsx");

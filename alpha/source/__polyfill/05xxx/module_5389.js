@@ -1,25 +1,60 @@
 // Module ID: 5389
 // Function ID: 5390
-// Dependencies: [5390, 5397, 5398, 5399, 5400, 5401, 5402, 5403, 5404]
+// Dependencies: [19, 5308, 5352]
+// Exports: Wrap
 
 // Module 5389
-import _mod5390 from "module_5390" /* 5390 */;
-import _mod5397 from "module_5397" /* 5397 */;
-import _mod5398 from "module_5398" /* 5398 */;
-import _mod5399 from "module_5399" /* 5399 */;
-import _mod5400 from "module_5400" /* 5400 */;
-import _mod5401 from "module_5401" /* 5401 */;
-import _mod5402 from "module_5402" /* 5402 */;
-import _mod5403 from "module_5403" /* 5403 */;
-import _mod5404 from "module_5404" /* 5404 */;
+import react2 from "react" /* 19 */;
+import assignRef2 from "assignRef" /* 5352 */;
 
+const react = react2;
 
-export const useTapGesture = _mod5390.useTapGesture;
-export const useFlingGesture = _mod5397.useFlingGesture;
-export const useLongPressGesture = _mod5398.useLongPressGesture;
-export const usePinchGesture = _mod5399.usePinchGesture;
-export const useRotationGesture = _mod5400.useRotationGesture;
-export const useHoverGesture = _mod5401.useHoverGesture;
-export const useManualGesture = _mod5402.useManualGesture;
-export const useNativeGesture = _mod5403.useNativeGesture;
-export const usePanGesture = _mod5404.usePanGesture;
+const useCallback = react2.useCallback;
+
+export const Wrap = function(ref) {
+  ref = ref.ref;
+  let ref2;
+  try {
+    let obj = react;
+    const Children = react.Children;
+    const onlyResult = Children.only(tmp);
+    const tmp3 = onlyResult;
+    ref2 = onlyResult.props.ref;
+    const items = [ref2, ref];
+    let obj2 = {
+      collapsable: false,
+      ref: useCallback((__internalInstanceHandle) => {
+          let assignRefResult1;
+          let obj = ref(ref2[2]);
+          let assignRefResult = obj.assignRef(assignRefResult1, __internalInstanceHandle);
+          ref = assignRefResult;
+          const assignRef = ref(ref2[2]).assignRef;
+          ref(ref2[2]);
+          let obj2 = ref(ref2[2]);
+          assignRefResult1 = assignRef(ref, obj2.preferHostInstance(__internalInstanceHandle));
+          return () => {
+            if (typeof assignRefResult === "function") {
+              tmp();
+            } else {
+              const obj = assignRef2;
+              assignRefResult = obj.assignRef(ref2, null);
+            }
+            if (typeof assignRefResult1 === "function") {
+              tmp3();
+            } else {
+              const obj2 = assignRef2;
+              assignRefResult1 = obj2.assignRef(ref, null);
+            }
+          };
+        }, items)
+    };
+    return obj.cloneElement(onlyResult, obj2, onlyResult.props.children);
+  } catch (err) {
+    const _Error = Error;
+    const self = this;
+    const self2 = this;
+    const obj3 = ref(ref2[1]);
+    const error = new Error(obj3.tagMessage("VirtualGestureDetector expects exactly one React element as its child. To use a gesture with multiple views, wrap them in a single parent view and attach the gesture to that."));
+    throw error;
+  }
+};

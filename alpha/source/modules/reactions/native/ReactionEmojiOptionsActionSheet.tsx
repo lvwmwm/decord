@@ -1,7 +1,7 @@
 // Module ID: 12254
 // Function ID: 12255
 // Name: ReactionEmojiOptionsActionSheet
-// Dependencies: [19, 17, 5044, 6883, 7053, 5076, 1071, 21, 5043, 575, 9764, 4868, 504, 9542, 1413, 5257, 9763, 5725, 1112, 9767, 9769, 7538, 5724, 9092, 7546, 7488, 5634, 4501, 2188, 6140, 6144, 2]
+// Dependencies: [19, 17, 5045, 6884, 7054, 5077, 1071, 21, 5044, 575, 9764, 4869, 504, 9542, 1414, 5258, 9763, 5726, 1112, 9767, 9769, 7539, 5725, 9092, 7547, 7489, 5635, 4502, 2189, 6141, 6145, 2]
 // Exports: default
 
 // Module 12254 (ReactionEmojiOptionsActionSheet)
@@ -9,20 +9,20 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1112 */;
-import ToastUtils from "ToastUtils" /* 5724 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5725 */;
-import ExpressionSourceRecord from "ExpressionSourceRecord" /* 7053 */;
-import ClipboardUtils from "ClipboardUtils" /* 7538 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
+import ExpressionSourceRecord from "ExpressionSourceRecord" /* 7054 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
 import ReactionActionCreatorsAll from "ReactionActionCreators" /* 9092 */;
 import EmojiActionCreators from "EmojiActionCreators" /* 9763 */;
 import StarOutlineIcon from "StarOutlineIcon" /* 9767 */;
 import StarIcon from "StarIcon" /* 9769 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import EmojiStore from "EmojiStore" /* 6883 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5076 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import EmojiStore from "EmojiStore" /* 6884 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_12;

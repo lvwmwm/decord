@@ -1,17 +1,17 @@
 // Module ID: 17741
 // Function ID: 17742
 // Name: useMainTabsPanelsGesture
-// Dependencies: [19, 11968, 1379, 17742, 11969, 1629, 1495, 1654, 1707, 5253, 5256, 5644, 17743, 5303, 2]
+// Dependencies: [19, 11968, 1380, 17742, 11969, 1630, 1496, 1655, 1708, 5254, 5257, 5645, 17743, 5304, 2]
 // Exports: default
 
 // Module 17741 (useMainTabsPanelsGesture)
-import _mod1707 from "module_1707" /* 1707 */;
-import timing_timing from "timing/timing" /* 5253 */;
-import timingPresets from "timingPresets" /* 5256 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5303 */;
+import _mod1708 from "module_1708" /* 1708 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import timingPresets from "timingPresets" /* 5257 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
 import LaunchPadConstants from "LaunchPadConstants" /* 11968 */;
 import react from "react" /* 19 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1379 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
 import PanelsConfig from "PanelsConfig" /* 17742 */;
 import size from "module_2" /* 2 */;
 
@@ -117,7 +117,7 @@ export default function useMainTabsPanelsGesture(canDrag) {
     let tmp9;
     ref.current = foldSeam;
     const current = ref.current;
-    const tmp = _mod1707;
+    const tmp = _mod1708;
     const items = [closure_7, sharedValue1, sharedValue, PlatformUtils, , , , ];
     const scheduleOnUI = tmp.scheduleOnUI;
     items[4] = timing_timing.withTiming;
@@ -403,7 +403,7 @@ export default function useMainTabsPanelsGesture(canDrag) {
     const onStart = onTouchesMove(useMainTabsPanelsGestureTsx7).onStart;
     const tmp28 = sharedValue1;
     onTouchesMove(useMainTabsPanelsGestureTsx7);
-    items4[2] = _mod1707.scheduleOnRN;
+    items4[2] = _mod1708.scheduleOnRN;
     items4[3] = callback;
     items4[4] = onDragStart;
     [tmp30, tmp31, tmp32, tmp33, tmp34] = items4;
@@ -444,7 +444,7 @@ export default function useMainTabsPanelsGesture(canDrag) {
     const items8 = [closure_16, tmp28, tmp13, sharedValue4, , , , , , ];
     const onFinalize = onStartResult.onChange(useMainTabsPanelsGestureTsx9).onFinalize;
     onStartResult.onChange(useMainTabsPanelsGestureTsx9);
-    items8[4] = _mod1707.scheduleOnRN;
+    items8[4] = _mod1708.scheduleOnRN;
     items8[5] = callback;
     items8[6] = closure_6;
     items8[7] = callback1;

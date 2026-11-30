@@ -1,7 +1,7 @@
 // Module ID: 14914
 // Function ID: 14915
 // Name: Badges
-// Dependencies: [19, 17, 2189, 21, 575, 5043, 14912, 8589, 5634, 504, 7756, 12123, 14915, 1112, 14917, 14919, 14311, 10687, 8800, 1088, 2]
+// Dependencies: [19, 17, 2190, 21, 575, 5044, 14912, 8590, 5635, 504, 7757, 12123, 14915, 1112, 14917, 14919, 14311, 10687, 8800, 1088, 2]
 // Exports: BadgesContainer, CustomStatusTimestampBadge, GameTimestampBadge, MarathonBadge, NewGameBadge, ResurrectedBadge, StreakBadge, TopGameBadge, TrendingBadge
 
 // Module 14914 (Badges)
@@ -10,8 +10,8 @@ import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl3 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import utils from "utils" /* 8589 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import utils from "utils" /* 8590 */;
 import TrophyIcon from "TrophyIcon" /* 8800 */;
 import RetryIcon from "RetryIcon" /* 10687 */;
 import TimerIcon2 from "TimerIcon" /* 12123 */;
@@ -20,9 +20,9 @@ import NewUserIcon from "NewUserIcon" /* 14915 */;
 import FlashIcon from "FlashIcon" /* 14917 */;
 import TrendingType from "TrendingType" /* 14919 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -31,7 +31,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp3;
-const GameControllerIcon = tmp3(7756);
+const GameControllerIcon = tmp3(7757);
 class ActiveTimestamp {
   constructor(entry) {
     entry = entry.entry;
@@ -43,7 +43,7 @@ class ActiveTimestamp {
       obj = utils;
       return obj.formatActiveTimestamp(entry, now);
     }, items);
-    return closure_6(entry(5634).Text, { style, variant: "body-sm/medium", tabularNumbers: true, color: "text-feedback-positive", children });
+    return closure_6(entry(5635).Text, { style, variant: "body-sm/medium", tabularNumbers: true, color: "text-feedback-positive", children });
   }
 }
 function ContentTimestamp(entry) {
@@ -61,7 +61,7 @@ function ContentTimestamp(entry) {
     tmp7Result = tmp7(ActiveTimestamp, obj2);
   } else {
     const obj3 = { variant: "body-sm/medium", color: tmp.text, children: tmp2Result.formatEndedTimestamp(entry, tmp6) };
-    const Text = tmp2(5634).Text;
+    const Text = tmp2(5635).Text;
     tmp2Result = utils;
     tmp7Result = tmp7(Text, obj3);
   }

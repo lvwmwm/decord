@@ -1,7 +1,7 @@
 // Module ID: 15306
 // Function ID: 15307
 // Name: GuildSettingsPickerFeatures
-// Dependencies: [32, 19, 4975, 15307, 15308, 1112, 504, 2]
+// Dependencies: [32, 19, 4976, 15307, 15308, 1112, 504, 2]
 // Exports: useGuildSettingsPickerFeature
 
 // Module 15306 (GuildSettingsPickerFeatures)
@@ -11,7 +11,7 @@ import RoleSubscriptionsOnboardingGuildPickerFeatureSpecDefault from "RoleSubscr
 import RoleSubscriptionsCreateTierFromTemplatePickerFeatureSpecDefault from "RoleSubscriptionsCreateTierFromTemplatePickerFeatureSpec" /* 15308 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import size from "module_2" /* 2 */;
 
 let obj = { "server-subscriptions-onboarding": RoleSubscriptionsOnboardingGuildPickerFeatureSpecDefault, "server-subscriptions-create-tier-from-template": RoleSubscriptionsCreateTierFromTemplatePickerFeatureSpecDefault };

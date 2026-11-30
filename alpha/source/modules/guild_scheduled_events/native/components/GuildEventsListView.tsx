@@ -1,7 +1,7 @@
 // Module ID: 14330
 // Function ID: 14331
 // Name: GuildEventsListView
-// Dependencies: [19, 17, 21, 575, 1629, 5275, 14331, 7482, 14332, 11, 2]
+// Dependencies: [19, 17, 21, 575, 1630, 5276, 14331, 7483, 14332, 11, 2]
 // Exports: default
 
 // Module 14330 (GuildEventsListView)

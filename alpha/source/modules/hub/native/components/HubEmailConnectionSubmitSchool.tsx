@@ -1,18 +1,18 @@
 // Module ID: 13783
 // Function ID: 13784
 // Name: HubEmailConnectionSubmitSchool
-// Dependencies: [5, 32, 19, 17, 13762, 1071, 21, 5043, 575, 1501, 5618, 13776, 5792, 13770, 1186, 1112, 5634, 7273, 5641, 2]
+// Dependencies: [5, 32, 19, 17, 13762, 1071, 21, 5044, 575, 1502, 5619, 13776, 5793, 13770, 1187, 1112, 5635, 7274, 5642, 2]
 // Exports: default
 
 // Module 13783 (HubEmailConnectionSubmitSchool)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import useNavigation from "useNavigation" /* 1501 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5618 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FreeFormInputGroupDefault from "FreeFormInputGroup" /* 7273 */;
+import native from "native" /* 1187 */;
+import useNavigation from "useNavigation" /* 1502 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5619 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FreeFormInputGroupDefault from "FreeFormInputGroup" /* 7274 */;
 import HubConstants from "HubConstants" /* 13762 */;
 import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13770 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -20,7 +20,7 @@ import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c5, closure_2, dependencyMap;
@@ -233,7 +233,7 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
       return obj(...arguments);
     }
   };
-  Button = tmp2(5641).Button;
+  Button = tmp2(5642).Button;
   intl5 = tmp2(1112).intl;
   items2[2] = closure_9(first1, obj12);
   return closure_9(HubEmailConnectionScreen, obj10);

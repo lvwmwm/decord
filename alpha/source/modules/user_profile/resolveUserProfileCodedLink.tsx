@@ -1,12 +1,12 @@
 // Module ID: 19803
 // Function ID: 19804
 // Name: resolveUserProfileCodedLink
-// Dependencies: [5, 4892, 11984, 19804, 19796, 6309, 2]
+// Dependencies: [5, 4893, 11984, 19804, 19796, 6310, 2]
 // Exports: default
 
 // Module 19803 (resolveUserProfileCodedLink)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

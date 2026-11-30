@@ -1,23 +1,23 @@
 // Module ID: 18029
 // Function ID: 18030
 // Name: WaterwheelsCard
-// Dependencies: [19, 17, 7462, 13390, 1071, 7872, 21, 5043, 575, 8933, 504, 18030, 5730, 5634, 18031, 5641, 7056, 1112, 7558, 2]
+// Dependencies: [19, 17, 7463, 13390, 1071, 7873, 21, 5044, 575, 8933, 504, 18030, 5731, 5635, 18031, 5642, 7057, 1112, 7559, 2]
 // Exports: WaterwheelsCard, useWaterwheelsCardEligible
 
 // Module 18029 (WaterwheelsCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import FastImageDefault from "FastImage" /* 5730 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 7872 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8933 */;
 import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18030 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7462 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7463 */;
 import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -108,14 +108,14 @@ function WaterwheelsCardContent(card) {
       if (null != layout.header.iconUrl) {
         let obj6 = { style: tmp.icon, source: obj7 };
         obj7 = { uri: layout.header.iconUrl };
-        tmp15 = closure_10(onAction(5730), obj6);
+        tmp15 = closure_10(onAction(5731), obj6);
       }
       items1 = [tmp15, ];
       const obj8 = { children: items2 };
       const obj9 = { variant: "heading-xs/semibold", children: layout.header.title };
-      items2 = [closure_10(tmp2(5634).Heading, obj9), ];
+      items2 = [closure_10(tmp2(5635).Heading, obj9), ];
       const obj10 = { variant: "body-sm/normal", children: layout.header.subtitle };
-      items2[1] = closure_10(tmp2(5634).Text, obj10);
+      items2[1] = closure_10(tmp2(5635).Text, obj10);
       items1[1] = closure_11(closure_5, obj8);
       items3 = [closure_11(closure_5, obj5), ];
       const obj11 = {
@@ -168,16 +168,16 @@ function WaterwheelsCardContent(card) {
       } else {
         const obj14 = { style: tmp.card, children: items5 };
         const obj15 = { variant: "heading-sm/semibold", children: layout.title };
-        items5 = [closure_10(tmp2(5634).Heading, obj15), , , ];
+        items5 = [closure_10(tmp2(5635).Heading, obj15), , , ];
         const obj16 = { variant: "body-md/normal", children: layout.body };
-        items5[1] = closure_10(tmp2(5634).Text, obj16);
+        items5[1] = closure_10(tmp2(5635).Text, obj16);
         let tmp27Result = null;
         const tmp25 = closure_11;
         const tmp26 = closure_5;
         if (null != layout.imageUrl) {
           const obj17 = { style: tmp.media, source: obj18 };
           obj18 = { uri: layout.imageUrl };
-          tmp27Result = tmp27(onAction(5730), obj17);
+          tmp27Result = tmp27(onAction(5731), obj17);
         }
         items5[2] = tmp27Result;
         let tmp27Result2 = null;
@@ -190,7 +190,7 @@ function WaterwheelsCardContent(card) {
                           onAction(first, card);
                         }
             };
-            tmp27Result2 = tmp27(tmp2(5641).Button, obj19);
+            tmp27Result2 = tmp27(tmp2(5642).Button, obj19);
           }
         }
         items5[3] = tmp27Result2;

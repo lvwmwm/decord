@@ -1,21 +1,21 @@
 // Module ID: 15955
 // Function ID: 15956
 // Name: conjureBackgroundFrames
-// Dependencies: [19, 6936, 4892, 6937, 15956, 15958, 9998, 15873, 5687, 7691, 7677, 6939, 2]
+// Dependencies: [19, 6937, 4893, 6938, 15956, 15958, 9998, 15873, 5688, 7692, 7678, 6940, 2]
 // Exports: default, returnToConjureFrameSurface
 
 // Module 15955 (conjureBackgroundFrames)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5687 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 6939 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7677 */;
-import leaveFrame from "leaveFrame" /* 7691 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 6940 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7678 */;
+import leaveFrame from "leaveFrame" /* 7692 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9998 */;
 import validateConjureAppFrame from "validateConjureAppFrame" /* 15873 */;
 import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 15958 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 6936 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import FramesConstants from "FramesConstants" /* 6937 */;
+import FramesStore from "FramesStore" /* 6937 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import FramesConstants from "FramesConstants" /* 6938 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

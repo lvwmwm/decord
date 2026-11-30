@@ -1,21 +1,21 @@
-// Module ID: 1191
-// Function ID: 1192
+// Module ID: 1192
+// Function ID: 1193
 // Name: ThemeStore
-// Dependencies: [1192, 1193, 1231, 1194, 1081, 1071, 582, 1230, 1237, 15580, 504, 4873, 572, 2]
+// Dependencies: [1193, 1194, 1232, 1195, 1081, 1071, 582, 1231, 1238, 15580, 504, 4874, 572, 2]
 
-// Module 1191 (ThemeStore)
+// Module 1192 (ThemeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import mapValuesDefault from "mapValues" /* 582 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import getSystemThemeDefault from "getSystemTheme" /* 1230 */;
-import resolveThemeDefault from "resolveTheme" /* 1237 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4873 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1192 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1193 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1231 */;
-import ThemeConstants from "ThemeConstants" /* 1194 */;
+import getSystemThemeDefault from "getSystemTheme" /* 1231 */;
+import resolveThemeDefault from "resolveTheme" /* 1238 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4874 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1193 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import ThemeConstants from "ThemeConstants" /* 1195 */;
 import size from "module_2" /* 2 */;
 
 let syncedClientThemes, syncedThemesEnabled;

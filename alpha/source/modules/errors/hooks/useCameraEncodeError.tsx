@@ -1,11 +1,11 @@
 // Module ID: 19523
 // Function ID: 19524
 // Name: useCameraEncodeError
-// Dependencies: [502, 10139, 504, 6035, 2]
+// Dependencies: [502, 10139, 504, 6036, 2]
 // Exports: default
 
 // Module 19523 (useCameraEncodeError)
-import AVError from "AVError" /* 6035 */;
+import AVError from "AVError" /* 6036 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AVErrorStore from "AVErrorStore" /* 10139 */;
 import size from "module_2" /* 2 */;

@@ -1,11 +1,11 @@
 // Module ID: 15990
 // Function ID: 15991
 // Name: isPostMessageDisconnect
-// Dependencies: [5797, 2]
+// Dependencies: [5798, 2]
 // Exports: default
 
 // Module 15990 (isPostMessageDisconnect)
-import Constants from "Constants" /* 5797 */;
+import Constants from "Constants" /* 5798 */;
 import size from "module_2" /* 2 */;
 
 const TransportTypes = Constants.TransportTypes;

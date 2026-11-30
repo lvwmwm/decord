@@ -1,12 +1,12 @@
 // Module ID: 18534
 // Function ID: 18535
 // Name: ConjureNativeLinkedText
-// Dependencies: [19, 21, 18535, 18544, 18545, 5634, 2]
+// Dependencies: [19, 21, 18535, 18544, 18545, 5635, 2]
 // Exports: conjureLinkedNodes, default
 
 // Module 18534 (ConjureNativeLinkedText)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5634 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import conjureMarkup from "conjureMarkup" /* 18535 */;
 import conjureLinkifyBareDomains from "conjureLinkifyBareDomains" /* 18544 */;
 import react from "react" /* 19 */;

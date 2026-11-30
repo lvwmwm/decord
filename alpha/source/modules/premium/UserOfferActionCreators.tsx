@@ -1,14 +1,14 @@
 // Module ID: 9316
 // Function ID: 9317
 // Name: UserOfferActionCreators
-// Dependencies: [5, 9146, 9144, 9140, 1389, 1071, 1379, 572, 1256, 1285, 9317, 1242, 5075, 4876, 4873, 2]
+// Dependencies: [5, 9146, 9144, 9140, 1390, 1071, 1380, 572, 1257, 1286, 9317, 1243, 5076, 4877, 4874, 2]
 // Exports: acknowledgeUserOffer, fetchChurnDiscountOffer, fetchExistingChurnDiscountOffer, fetchUserOffer, triggerUserOffer
 
 // Module 9316 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1285 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import PremiumConstants from "PremiumConstants" /* 1389 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 9146 */;
 import UserTrialOfferRecord from "UserTrialOfferRecord" /* 9144 */;
@@ -90,7 +90,7 @@ let obj = function _fetchUserOffer() {
               }
               obj6 = closure_2;
               if (closure_2 === undefined) {
-                obj6 = { offerId: "t", paymentGatewayOverride: "formatToPlainString" };
+                obj6 = { offerId: "find", paymentGatewayOverride: "AnalyticEvents" };
               }
               offerId = undefined;
               paymentGatewayOverride = undefined;
@@ -422,7 +422,7 @@ export function triggerUserOffer(triggerType, trigger_location_stack, fn) {
     }
     const _JSON = JSON;
     const obj5 = { payment_gateway: GOOGLE, trigger_type: triggerType, trigger_location_stack, trigger_metadata: JSON.stringify(tmp6), trigger_uptime_app: obj.getUptimeForTrigger() };
-    const HTTP = tmp7(1285).HTTP;
+    const HTTP = tmp7(1286).HTTP;
     const request = { url: constants.USER_OFFER_TRIGGER, body: obj5, rejectWithError: true };
     const postResult = HTTP.post(request);
     postResult.then((body) => {

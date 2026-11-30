@@ -1,7 +1,7 @@
 // Module ID: 19501
 // Function ID: 19502
 // Name: ConsoleVoiceUpsellStore
-// Dependencies: [560, 1263, 2]
+// Dependencies: [560, 1264, 2]
 // Exports: setShowConsoleVoiceSparkles, setVoiceUpsellDismissed
 
 // Module 19501 (ConsoleVoiceUpsellStore)

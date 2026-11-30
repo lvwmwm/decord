@@ -1,11 +1,11 @@
 // Module ID: 9164
 // Function ID: 9165
 // Name: PromotionRecord
-// Dependencies: [1407, 9165, 9212, 1405, 2]
+// Dependencies: [1408, 9165, 9212, 1406, 2]
 
 // Module 9164 (PromotionRecord)
-import FlagUtils from "FlagUtils" /* 1405 */;
-import Record from "Record" /* 1407 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import Record from "Record" /* 1408 */;
 import MarketingComponentRecord from "MarketingComponentRecord" /* 9165 */;
 import size from "module_2" /* 2 */;
 

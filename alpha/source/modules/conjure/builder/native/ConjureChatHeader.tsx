@@ -1,18 +1,18 @@
 // Module ID: 18627
 // Function ID: 18628
 // Name: ConjureChatHeader
-// Dependencies: [19, 17, 9006, 21, 5043, 575, 1629, 9014, 9007, 2]
+// Dependencies: [19, 17, 9006, 21, 5044, 575, 1630, 9014, 9007, 2]
 // Exports: default
 
 // Module 18627 (ConjureChatHeader)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1629 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
 import react_native from "react-native" /* 9006 */;
 import ClientThemesOverrides from "ClientThemesOverrides" /* 9014 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3;

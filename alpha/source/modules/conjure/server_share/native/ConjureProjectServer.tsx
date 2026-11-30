@@ -1,15 +1,15 @@
 // Module ID: 18522
 // Function ID: 18523
 // Name: ConjureProjectServer
-// Dependencies: [19, 4914, 6934, 21, 504, 7575, 6140, 1112, 4245, 6144, 18523, 2]
+// Dependencies: [19, 4915, 6935, 21, 504, 7576, 6141, 1112, 4246, 6145, 18523, 2]
 // Exports: default
 
 // Module 18522 (ConjureProjectServer)
 import Fragment from "Fragment" /* 21 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 6934 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 6935 */;
 import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 18523 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import size from "module_2" /* 2 */;
 
 const ConjureProjectStore = ConjureProjectStore2;
@@ -31,7 +31,7 @@ export default function ConjureProjectServer(projectId) {
   const items1 = [projectId];
   const obj = projectId(504);
   const stateFromStores = obj.useStateFromStores(items, () => ConjureProjectStore.getProject(projectId), items1);
-  const obj2 = projectId(7575);
+  const obj2 = projectId(7576);
   const result = obj2.conjureServerProjectGuildId(stateFromStores);
   dependencyMap = result;
   const items2 = [GuildStore];
@@ -51,26 +51,26 @@ export default function ConjureProjectServer(projectId) {
     if (isProjectOwner(stateFromStores)) {
       tmp9Result = null;
       if ("guild" === stateFromStores.install_scope) {
-        const obj4 = { title: intl3.string(stateFromStores(4245).n431L5), description: formatToPlainString(prop, obj5), hasIcons: false, children: null };
-        const TableRowGroup = tmp(6140).TableRowGroup;
+        const obj4 = { title: intl3.string(stateFromStores(4246).n431L5), description: formatToPlainString(prop, obj5), hasIcons: false, children: null };
+        const TableRowGroup = tmp(6141).TableRowGroup;
         intl3 = tmp(1112).intl;
         const intl4 = tmp(1112).intl;
         formatToPlainString = intl4.formatToPlainString;
         let stringResult = stateFromStores1;
-        prop = stateFromStores(4245)["KWBh/Q"];
+        prop = stateFromStores(4246)["KWBh/Q"];
         if (stateFromStores1 == null) {
           const intl = tmp(1112).intl;
-          stringResult = intl.string(tmp10(4245)["6bhivN"]);
+          stringResult = intl.string(tmp10(4246)["6bhivN"]);
         }
         obj5 = { server: stringResult };
         ({
-          label: intl2.string(stateFromStores(4245).mS61Dm),
+          label: intl2.string(stateFromStores(4246).mS61Dm),
           variant: "danger",
           onPress() {
                   return openConjureUnpublishUserAppAlertDefault(stateFromStores);
                 }
         });
-        const TableRow = tmp(6144).TableRow;
+        const TableRow = tmp(6145).TableRow;
         intl2 = tmp(1112).intl;
         tmp9Result = tmp9(TableRowGroup, obj4);
       }

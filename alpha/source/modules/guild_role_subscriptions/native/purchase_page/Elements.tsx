@@ -1,16 +1,16 @@
 // Module ID: 18415
 // Function ID: 18416
 // Name: Elements
-// Dependencies: [32, 19, 17, 2178, 1071, 21, 5043, 575, 5634, 1112, 6152, 1186, 18416, 9270, 16851, 563, 9699, 6325, 2]
+// Dependencies: [32, 19, 17, 2179, 1071, 21, 5044, 575, 5635, 1112, 6153, 1187, 18416, 9270, 16851, 563, 9699, 6326, 2]
 // Exports: ArrowButton, TruncatedText, useFormattedSubscriptionPlan
 
 // Module 18415 (Elements)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import Pressables from "Pressables" /* 6152 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Pressables from "Pressables" /* 6153 */;
 import NativePaymentHooksDefault from "NativePaymentHooks" /* 9270 */;
 import useStoreFrontPriceDefault from "useStoreFrontPrice" /* 9699 */;
 import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 16851 */;
@@ -18,9 +18,9 @@ import AssetRegistryDefault from "AssetRegistry" /* 18416 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2178 */;
+import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2179 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -151,7 +151,7 @@ export function useFormattedSubscriptionPlan(listingId) {
   const tmp3 = _require;
   if (null != price) {
     const _HermesInternal = HermesInternal;
-    const tmp3Result = tmp3(6325);
+    const tmp3Result = tmp3(6326);
     str = "" + tmp3Result.formatPrice(price.amount, price.currency) + "/mo.";
   }
   return str;

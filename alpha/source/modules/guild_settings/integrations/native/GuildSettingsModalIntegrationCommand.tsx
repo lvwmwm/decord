@@ -1,20 +1,20 @@
 // Module ID: 20105
 // Function ID: 20106
 // Name: GuildSettingsModalIntegrationCommand
-// Dependencies: [5, 32, 19, 4955, 20077, 21, 5043, 575, 1501, 504, 20078, 20080, 20079, 5793, 7191, 20081, 7751, 1112, 8088, 6115, 5730, 1413, 2118, 5634, 8185, 7941, 20083, 5617, 20074, 2]
+// Dependencies: [5, 32, 19, 4956, 20077, 21, 5044, 575, 1502, 504, 20078, 20080, 20079, 5794, 7192, 20081, 7752, 1112, 8089, 6116, 5731, 1414, 2119, 5635, 8186, 7942, 20083, 5618, 20074, 2]
 // Exports: default
 
 // Module 20105 (GuildSettingsModalIntegrationCommand)
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 7191 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
 import useGuildSettingsAppIntegrationDefault from "useGuildSettingsAppIntegration" /* 20074 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
 import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20077 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5, navigation;

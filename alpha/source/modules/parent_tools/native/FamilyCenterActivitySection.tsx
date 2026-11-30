@@ -1,21 +1,21 @@
 // Module ID: 16414
 // Function ID: 16415
 // Name: FamilyCenterActivitySection
-// Dependencies: [32, 19, 17, 8214, 21, 5043, 575, 8217, 8219, 16409, 5634, 5724, 1112, 2847, 12600, 16415, 6152, 2]
+// Dependencies: [32, 19, 17, 8215, 21, 5044, 575, 8218, 8220, 16409, 5635, 5725, 1112, 2848, 12600, 16415, 6153, 2]
 // Exports: default
 
 // Module 16414 (FamilyCenterActivitySection)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8217 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8219 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8218 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8220 */;
 import useFamilyCenterActivities from "useFamilyCenterActivities" /* 16409 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8214 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8215 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -70,7 +70,7 @@ function FamilyCenterActivitySectionHeader(displayType) {
     const tmp16 = React4;
     if (null !== tmp12) {
       const obj3 = { variant: "body-sm/medium", color: "text-muted", style: tmp.description, children: tmp12 };
-      tmp16Result = tmp16(tmp3(5634).Text, obj3);
+      tmp16Result = tmp16(tmp3(5635).Text, obj3);
     }
     const obj6 = { children: items };
     items[1] = tmp16Result;
@@ -127,7 +127,7 @@ export default function FamilyCenterActivitySection(displayType) {
     const formatToPlainString = intl.formatToPlainString;
     const _Math = Math;
     const obj4 = { pageSize: Math.min(actionTotalsForDisplayType - substr.length, tmp7) };
-    const v7dMmJY = loadMore(2847)["7dMmJY"];
+    const v7dMmJY = loadMore(2848)["7dMmJY"];
     const formatToPlainStringResult = formatToPlainString(v7dMmJY, obj4);
     const obj5 = { style: tmp.container, children: items1 };
     const obj6 = { displayType };
@@ -148,8 +148,8 @@ export default function FamilyCenterActivitySection(displayType) {
         obj9 = { style: tmp.loadMoreButton, animating: true, color: "#fff", size: "small" };
         tmp20Result = tmp20(tmp19, obj8);
       } else {
-        const obj10 = { style: tmp.loadMore, accessibilityLabel: formatToPlainStringResult, accessibilityRole: "button", onPress: tmp9, children: closure_9(displayType(5634).Text, obj11) };
-        const PressableOpacity = tmp2(6152).PressableOpacity;
+        const obj10 = { style: tmp.loadMore, accessibilityLabel: formatToPlainStringResult, accessibilityRole: "button", onPress: tmp9, children: closure_9(displayType(5635).Text, obj11) };
+        const PressableOpacity = tmp2(6153).PressableOpacity;
         obj11 = { style: tmp.loadMoreButton, variant: "body-xs/semibold", color: "text-overlay-light", children: formatToPlainStringResult };
         tmp20Result = tmp20(PressableOpacity, obj10);
       }

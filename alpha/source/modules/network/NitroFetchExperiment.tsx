@@ -1,13 +1,13 @@
 // Module ID: 8969
 // Function ID: 8970
 // Name: NitroFetchExperiment
-// Dependencies: [502, 1451, 8970, 2]
+// Dependencies: [502, 1452, 8970, 2]
 // Exports: getMessagePrefetchKey, initializeNitroFetchExperiment
 
 // Module 8969 (NitroFetchExperiment)
 import _mod8970 from "module_8970" /* 8970 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ApexExperiment from "ApexExperiment" /* 1451 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 function synchronizeNetworkLayer() {

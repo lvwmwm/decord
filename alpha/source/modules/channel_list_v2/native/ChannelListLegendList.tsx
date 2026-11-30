@@ -1,10 +1,10 @@
 // Module ID: 17999
 // Function ID: 18000
 // Name: ChannelListLegendList
-// Dependencies: [19, 21, 18000, 1654, 1707, 7428, 11580, 2]
+// Dependencies: [19, 21, 18000, 1655, 1708, 7429, 11580, 2]
 
 // Module 17999 (ChannelListLegendList)
-import FastList from "FastList" /* 7428 */;
+import FastList from "FastList" /* 7429 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -96,7 +96,7 @@ const memoResult = react.memo(function ChannelListLegendList(listViewportHeight)
       return Math.max(0, Math.min(diff, contentSize + insetEnd - listViewportHeight));
     }
   }, []);
-  let obj2 = require("module_1654");
+  let obj2 = require("module_1655");
   const sharedValue = obj2.useSharedValue(memo);
   const ref2 = listViewportHeight.useRef(tmp3);
   ref2.current = tmp3;
@@ -302,10 +302,10 @@ const memoResult = react.memo(function ChannelListLegendList(listViewportHeight)
   }, items);
   const items1 = [memo1];
   const imperativeHandle = listViewportHeight.useImperativeHandle(ref, () => memo1, items1);
-  const tmp11 = require("module_1654");
+  const tmp11 = require("module_1655");
   const items2 = [getIndex, sharedValue, onScrollWorklet, onScroll, ];
   const useAnimatedScrollHandler = tmp11.useAnimatedScrollHandler;
-  items2[4] = require("module_1707").scheduleOnRN;
+  items2[4] = require("module_1708").scheduleOnRN;
   let c0;
   let c1;
   let c2;

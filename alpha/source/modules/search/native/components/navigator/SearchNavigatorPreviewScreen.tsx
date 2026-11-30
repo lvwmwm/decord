@@ -1,7 +1,7 @@
 // Module ID: 19228
 // Function ID: 19229
 // Name: SearchNavigatorPreviewScreen
-// Dependencies: [19, 17, 1071, 21, 5043, 1501, 1504, 13322, 19187, 2]
+// Dependencies: [19, 17, 1071, 21, 5044, 1502, 1505, 13322, 19187, 2]
 // Exports: default
 
 // Module 19228 (SearchNavigatorPreviewScreen)
@@ -10,7 +10,7 @@ import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import TrackingDefault from "Tracking" /* 13322 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

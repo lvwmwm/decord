@@ -1,15 +1,15 @@
 // Module ID: 19080
 // Function ID: 19081
 // Name: AutocompleteScreenUtils
-// Dependencies: [4955, 4985, 1387, 13309, 9020, 1071, 1112, 9001, 5739, 14739, 11092, 9619, 10641, 7153, 13524, 10643, 12418, 12279, 19081, 13302, 5099, 2]
+// Dependencies: [4956, 4986, 1388, 13309, 9020, 1071, 1112, 9001, 5740, 14739, 11092, 9619, 10641, 7154, 13524, 10643, 12418, 12279, 19081, 13302, 5100, 2]
 // Exports: getSearchFilterAuthorTypeIcon, getSearchFilterHasIcon, getSearchQueryChannelIds, getSearchQueryUserIds, toSearchListChannelItem, toSearchListUserItem
 
 // Module 19080 (AutocompleteScreenUtils)
 import Constants from "Constants" /* 1071 */;
 import intl10 from "intl" /* 1112 */;
-import UserUtilsDefault from "UserUtils" /* 5099 */;
-import LinkIcon from "LinkIcon" /* 5739 */;
-import ImageIcon from "ImageIcon" /* 7153 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import LinkIcon from "LinkIcon" /* 5740 */;
+import ImageIcon from "ImageIcon" /* 7154 */;
 import ForwardingIconDefault from "ForwardingIcon" /* 9001 */;
 import SearchConstants from "SearchConstants" /* 9020 */;
 import AttachmentIcon from "AttachmentIcon" /* 9619 */;
@@ -22,9 +22,9 @@ import SearchUtils from "SearchUtils" /* 13302 */;
 import SoundboardIcon from "SoundboardIcon" /* 13524 */;
 import EmbedIcon from "EmbedIcon" /* 14739 */;
 import WebhookIcon from "WebhookIcon" /* 19081 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserStore from "UserStore" /* 1387 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import SearchQueryStore from "SearchQueryStore" /* 13309 */;
 import size from "module_2" /* 2 */;
 

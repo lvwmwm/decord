@@ -1,13 +1,13 @@
-// Module ID: 8714
-// Function ID: 8715
+// Module ID: 8715
+// Function ID: 8716
 // Name: useDisplayNameStylesFont
-// Dependencies: [1397, 6772, 8715, 2]
+// Dependencies: [1398, 6773, 8716, 2]
 // Exports: useDisplayNameStylesFont
 
-// Module 8714 (useDisplayNameStylesFont)
-import DisplayNameFont from "DisplayNameFont" /* 1397 */;
-import useDisplayNameStylesEnabled from "useDisplayNameStylesEnabled" /* 6772 */;
-import useDisplayNameFontsAvailable from "useDisplayNameFontsAvailable" /* 8715 */;
+// Module 8715 (useDisplayNameStylesFont)
+import DisplayNameFont from "DisplayNameFont" /* 1398 */;
+import useDisplayNameStylesEnabled from "useDisplayNameStylesEnabled" /* 6773 */;
+import useDisplayNameFontsAvailable from "useDisplayNameFontsAvailable" /* 8716 */;
 import size from "module_2" /* 2 */;
 
 const DISPLAY_NAME_STYLES_FONT_FAMILY_MAP = { [DisplayNameFont.DisplayNameFont.CHERRY_BOMB]: "Sakura-Normal", [DisplayNameFont.DisplayNameFont.CHICLE]: "Jellybean-Normal", [DisplayNameFont.DisplayNameFont.MUSEO_MODERNO]: "Modern-Medium", [DisplayNameFont.DisplayNameFont.NEO_CASTEL]: "Medieval-Normal", [DisplayNameFont.DisplayNameFont.PIXELIFY]: "8Bit-Normal", [DisplayNameFont.DisplayNameFont.SINISTRE]: "Vampyre-Normal", [DisplayNameFont.DisplayNameFont.ZILLA_SLAB]: "Tempo-SemiBold", [DisplayNameFont.DisplayNameFont.PLAYPEN_SANS]: "MonkeyBars-Bold", [DisplayNameFont.DisplayNameFont.ORBITRON]: "Mainframe-Bold", [DisplayNameFont.DisplayNameFont.NEW_ROCKER]: "Headbang-Normal", [DisplayNameFont.DisplayNameFont.KALAM]: "Journal-Bold", [DisplayNameFont.DisplayNameFont.HEXAGON]: "Pricedown-Bold" };

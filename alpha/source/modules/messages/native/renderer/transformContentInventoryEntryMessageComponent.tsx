@@ -1,28 +1,28 @@
 // Module ID: 8842
 // Function ID: 8843
 // Name: transformContentInventoryEntryMessageComponent
-// Dependencies: [17, 2165, 2189, 1387, 2145, 8591, 6807, 1416, 8059, 6369, 8843, 5040, 8589, 1088, 1112, 8801, 7757, 7101, 7651, 8845, 8846, 8590, 2]
+// Dependencies: [17, 2166, 2190, 1388, 2146, 8592, 6808, 1417, 8060, 6370, 8843, 5041, 8590, 1088, 1112, 8801, 7758, 7102, 7652, 8845, 8846, 8591, 2]
 // Exports: transformToRowGeneratedContentInventoryEntryComponent
 
 // Module 8842 (transformContentInventoryEntryMessageComponent)
 import react_native from "react-native" /* 17 */;
 import intl5 from "intl" /* 1112 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1416 */;
-import Constants from "Constants" /* 2145 */;
-import ColorUtils from "ColorUtils" /* 5040 */;
-import useAvatarColor from "useAvatarColor" /* 6369 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6807 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7651 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7757 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8059 */;
-import utils from "utils" /* 8589 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8591 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
+import Constants from "Constants" /* 2146 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
+import useAvatarColor from "useAvatarColor" /* 6370 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7652 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7758 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8060 */;
+import utils from "utils" /* 8590 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8592 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 8801 */;
 import useHeroColors from "useHeroColors" /* 8843 */;
 import AssetRegistryDefault4 from "AssetRegistry" /* 8846 */;
-import ApplicationStore from "ApplicationStore" /* 2165 */;
-import LocaleStore from "LocaleStore" /* 2189 */;
-import UserStore from "UserStore" /* 1387 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;
@@ -135,7 +135,7 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
             const tmpResult36 = ColorUtils;
             items3[1] = tmpResult36.hexToRgba(secondaryColor3);
             const tmpResult37 = utils;
-            const trait = tmpResult37.getTrait(contentInventoryEntry, tmp(8590).ContentInventoryTraitType.AGGREGATE_COUNT);
+            const trait = tmpResult37.getTrait(contentInventoryEntry, tmp(8591).ContentInventoryTraitType.AGGREGATE_COUNT);
             let count;
             if (trait != null) {
               count = trait.count;
@@ -216,7 +216,7 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
             const items8 = [];
             const push = items8.push;
             const timestamp = message.timestamp;
-            const obj10 = { badgeUrl: obj.resolveAssetSource(tmp6(7101)).uri };
+            const obj10 = { badgeUrl: obj.resolveAssetSource(tmp6(7102)).uri };
             const time = timestamp.getTime();
             const obj11 = { text: tmpResult46.formatEntryTimestamp(contentInventoryEntry, LocaleStore.locale, time), ariaDescription: formatEntryTimestamp(contentInventoryEntry, locale, time, obj12) };
             const merged = Object.assign(obj10);

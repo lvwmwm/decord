@@ -1,22 +1,22 @@
 // Module ID: 17864
 // Function ID: 17865
 // Name: VoiceUsers
-// Dependencies: [19, 17, 4955, 21, 5043, 575, 10645, 9015, 8651, 504, 17865, 6124, 1112, 13526, 5634, 17869, 12473, 17870, 2]
+// Dependencies: [19, 17, 4956, 21, 5044, 575, 10645, 9015, 8652, 504, 17865, 6125, 1112, 13526, 5635, 17869, 12473, 17870, 2]
 // Exports: default, getAudienceItemHeight
 
 // Module 17864 (VoiceUsers)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5634 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6124 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6125 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9015 */;
 import ChannelListLayout from "ChannelListLayout" /* 10645 */;
 import HeadphonesIcon from "HeadphonesIcon" /* 13526 */;
 import react_mod from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4955 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -83,9 +83,9 @@ let closure_12 = react.memo(function VoiceStateUserItem(voiceState) {
   const voiceState2 = voiceState.voiceState;
   const isFirst = voiceState.isFirst;
   const tmp3 = closure_11(channel(9015)());
-  const withLocalSelfMuteDeaf = user(8651).withLocalSelfMuteDeaf;
-  user(8651);
-  let obj = user(8651);
+  const withLocalSelfMuteDeaf = user(8652).withLocalSelfMuteDeaf;
+  user(8652);
+  let obj = user(8652);
   const result = withLocalSelfMuteDeaf(voiceState2, obj.useLocalSelfMuteDeaf());
   const items = [GuildMemberStore];
   const items1 = [channel.guild_id, user.id];

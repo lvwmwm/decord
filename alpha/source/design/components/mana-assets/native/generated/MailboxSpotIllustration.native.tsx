@@ -1,12 +1,12 @@
 // Module ID: 18311
 // Function ID: 18312
 // Name: MailboxSpotIllustration
-// Dependencies: [19, 21, 18312, 18313, 18314, 7261, 5730, 2]
+// Dependencies: [19, 21, 18312, 18313, 18314, 7262, 5731, 2]
 // Exports: MailboxSpotIllustration
 
 // Module 18311 (MailboxSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef18312 from "module_18312" /* 18312 */;
 import _modDef18313 from "module_18313" /* 18313 */;
 import _modDef18314 from "module_18314" /* 18314 */;

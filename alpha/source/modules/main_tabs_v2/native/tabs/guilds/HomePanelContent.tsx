@@ -1,14 +1,14 @@
 // Module ID: 18085
 // Function ID: 18086
 // Name: HomePanelContent
-// Dependencies: [19, 17, 17759, 1071, 18086, 21, 5043, 17765, 18087, 1495, 1654, 11546, 10593, 17768, 9016, 5607, 575, 1359, 6109, 18163, 2]
+// Dependencies: [19, 17, 17759, 1071, 18086, 21, 5044, 17765, 18087, 1496, 1655, 11546, 10593, 17768, 9016, 5608, 575, 1360, 6110, 18163, 2]
 
 // Module 18085 (HomePanelContent)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1359 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1495 */;
-import _mod1654 from "module_1654" /* 1654 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
+import _mod1655 from "module_1655" /* 1655 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10593 */;
 import roundToNearestPixelDefault from "roundToNearestPixel" /* 11546 */;
 import useHomeDrawerGesture from "useHomeDrawerGesture" /* 17765 */;
@@ -18,7 +18,7 @@ import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import HomeDrawerStore from "HomeDrawerStore" /* 17759 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, obj1;
@@ -28,7 +28,7 @@ let c9;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const react_native = tmp(6109);
+const react_native = tmp(6110);
 function ContentMaskGradient(offsetX) {
   let items2;
   let obj3;
@@ -42,8 +42,8 @@ function ContentMaskGradient(offsetX) {
   const guildsBarPullX = obj.useHomeDrawerState().guildsBarPullX;
   const height = useWindowDimensionsDefault({ ignoreKeyboard: true }).height;
   let items = [closure_12, , , ];
-  const useAnimatedStyle = _mod1654.useAnimatedStyle;
-  _mod1654;
+  const useAnimatedStyle = _mod1655.useAnimatedStyle;
+  _mod1655;
   items[1] = roundToNearestPixelDefault;
   items[2] = offsetX;
   items[3] = guildsBarPullX;
@@ -70,7 +70,7 @@ function ContentMaskGradient(offsetX) {
   const animatedStyle = useAnimatedStyle(HomePanelContentTsx1);
   let obj2 = { pointerEvents: "none", style: items2, children: React4(ThemedGradientDefault, obj3) };
   items2 = [absoluteFill.absoluteFill, animatedStyle];
-  const View = tmp2(1654).View;
+  const View = tmp2(1655).View;
   obj3 = { absolute: true, tall: true, wide: true, mix: true, componentStyles: { height } };
   return React4(View, obj2);
 }
@@ -117,14 +117,14 @@ function HomeDrawerPanelContent() {
   const tmp9 = HomeDrawerStore((maxX) => maxX.maxX);
   const obj5 = ref(9016);
   const isClientThemeOrCustomThemeActive = obj5.useIsClientThemeOrCustomThemeActive();
-  const obj6 = ref(5607);
+  const obj6 = ref(5608);
   const token = obj6.useToken(nativeDefault.colors.BACKGROUND_BASE_LOWEST);
-  const obj7 = ref(5607);
+  const obj7 = ref(5608);
   const token1 = obj7.useToken(nativeDefault.colors.PANEL_BG);
   let items = [closure_14, isClientThemeOrCustomThemeActive, tmp9, , , , ];
-  const useAnimatedStyle = ref(1654).useAnimatedStyle;
-  ref(1654);
-  items[3] = ref(1654).interpolateColor;
+  const useAnimatedStyle = ref(1655).useAnimatedStyle;
+  ref(1655);
+  items[3] = ref(1655).interpolateColor;
   items[4] = panelTranslateX;
   items[5] = token;
   items[6] = token1;
@@ -172,14 +172,14 @@ function HomeDrawerPanelContent() {
     }
   }, items2);
   const items3 = [closure_15, , , , , , , , , ];
-  const useAnimatedStyle2 = tmp3(1654).useAnimatedStyle;
-  tmp3(1654);
-  items3[1] = tmp3(1654).interpolate;
+  const useAnimatedStyle2 = tmp3(1655).useAnimatedStyle;
+  tmp3(1655);
+  items3[1] = tmp3(1655).interpolate;
   items3[2] = panelTranslateX;
   items3[3] = tmp3(17765).INITIAL_OPEN_WIDTH;
-  items3[4] = tmp3(1654).Extrapolation;
+  items3[4] = tmp3(1655).Extrapolation;
   items3[5] = isClientThemeOrCustomThemeActive;
-  items3[6] = tmp3(1654).interpolateColor;
+  items3[6] = tmp3(1655).interpolateColor;
   items3[7] = tmp9;
   items3[8] = token;
   items3[9] = token1;
@@ -220,15 +220,15 @@ function HomeDrawerPanelContent() {
   const animatedStyle2 = useAnimatedStyle2(HomePanelContentTsx3);
   const obj8 = { style: items5, children: tmp37(View2, obj9) };
   items5 = [tmp2.container, animatedStyle];
-  const View = tmp11(1654).View;
+  const View = tmp11(1655).View;
   obj9 = { ref, style: items6, children: items7 };
   items6 = [drawerOpen ? tmp2.guildsListContainerGestured : tmp2.guildLisetContainerDefault, guildsBarDrawerStyle];
-  View2 = tmp11(1654).View;
+  View2 = tmp11(1655).View;
   items7 = [closure_9(GuildsBarDefault, { enableHome: true }), , ];
   const obj10 = { style: items8, pointerEvents: "none", collapsable: false, children: tmp36Result };
   items8 = [tmp2.contentMask, { left: tmp }, animatedStyle2];
   tmp36Result = null;
-  const View3 = tmp11(1654).View;
+  const View3 = tmp11(1655).View;
   tmp37 = closure_10;
   if (isClientThemeOrCustomThemeActive) {
     const obj11 = { offsetX: tmp };

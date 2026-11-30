@@ -1,12 +1,12 @@
 // Module ID: 11397
 // Function ID: 11398
 // Name: StreakTrophyBadge
-// Dependencies: [19, 21, 11398, 11399, 11400, 7261, 5730, 2]
+// Dependencies: [19, 21, 11398, 11399, 11400, 7262, 5731, 2]
 // Exports: StreakTrophyBadge
 
 // Module 11397 (StreakTrophyBadge)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7261 */;
+import react_native from "react-native" /* 7262 */;
 import _modDef11398 from "module_11398" /* 11398 */;
 import _modDef11399 from "module_11399" /* 11399 */;
 import _modDef11400 from "module_11400" /* 11400 */;

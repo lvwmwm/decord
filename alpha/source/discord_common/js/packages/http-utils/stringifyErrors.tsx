@@ -1,13 +1,13 @@
-// Module ID: 1340
-// Function ID: 1341
+// Module ID: 1341
+// Function ID: 1342
 // Name: stringifyErrors
 // Dependencies: [2]
 
-// Module 1340 (stringifyErrors)
+// Module 1341 (stringifyErrors)
 import size from "module_2" /* 2 */;
 
 function stringifyErrors(body) {
-  const f81711 = (acc, message) => {
+  const f81721 = (acc, message) => {
     let tmp;
     if (typeof message === "function") {
       let tmp2 = message;
@@ -26,13 +26,13 @@ function stringifyErrors(body) {
           let tmp5 = globalThis;
           let _Array = Array;
           if (Array.isArray(message)) {
-            let reduced = message.reduce(f81711, []);
+            let reduced = message.reduce(f81721, []);
             let str3 = ", ";
             str = reduced.join(", ");
           } else if (typeof message === "object") {
             let _Object = Object;
             let keys = Object.keys(message);
-            let reduced1 = keys.reduce(f81712, []);
+            let reduced1 = keys.reduce(f81722, []);
             let str5 = ", ";
             str = reduced1.join(", ");
           }
@@ -45,7 +45,7 @@ function stringifyErrors(body) {
       throw new TypeError("Trying to call a non-function");
     }
   };
-  const f81712 = (arr, item) => {
+  const f81722 = (arr, item) => {
     arr = message[item];
     if (typeof closure_2_0 === "function") {
       let tmp = null;
@@ -64,7 +64,7 @@ function stringifyErrors(body) {
           let tmp3 = globalThis;
           let _Array = Array;
           if (Array.isArray(arr)) {
-            let reduced = arr.reduce(f81711, []);
+            let reduced = arr.reduce(f81721, []);
             let str4 = ", ";
             str3 = reduced.join(", ");
           } else {
@@ -72,7 +72,7 @@ function stringifyErrors(body) {
             if (typeof arr === "object") {
               let _Object = Object;
               let keys = Object.keys(arr);
-              let reduced1 = keys.reduce(f81712, []);
+              let reduced1 = keys.reduce(f81722, []);
               let str9 = ", ";
               str3 = reduced1.join(", ");
             }
@@ -112,12 +112,12 @@ function stringifyErrors(body) {
       }
       const _Array = Array;
       if (Array.isArray(body)) {
-        const reduced = body.reduce(f81711, []);
+        const reduced = body.reduce(f81721, []);
         str = reduced.join(", ");
       } else if (typeof body === "object") {
         const _Object = Object;
         const keys = Object.keys(body);
-        const reduced1 = keys.reduce(f81712, []);
+        const reduced1 = keys.reduce(f81722, []);
         str = reduced1.join(", ");
       }
     }

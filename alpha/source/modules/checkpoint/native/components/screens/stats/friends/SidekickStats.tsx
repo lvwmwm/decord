@@ -1,21 +1,21 @@
 // Module ID: 12920
 // Function ID: 12921
 // Name: SidekickStats
-// Dependencies: [17, 6396, 21, 5043, 575, 12891, 1112, 3495, 7137, 12860, 10506, 2]
+// Dependencies: [17, 6397, 21, 5044, 575, 12891, 1112, 3496, 7138, 12860, 10506, 2]
 // Exports: default
 
 // Module 12920 (SidekickStats)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import _modDef3495 from "module_3495" /* 3495 */;
-import CheckpointConstants from "CheckpointConstants" /* 6396 */;
-import ChatIcon from "ChatIcon" /* 7137 */;
+import _modDef3496 from "module_3496" /* 3496 */;
+import CheckpointConstants from "CheckpointConstants" /* 6397 */;
+import ChatIcon from "ChatIcon" /* 7138 */;
 import MicrophoneIcon from "MicrophoneIcon" /* 10506 */;
 import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12860 */;
 import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12891 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -49,8 +49,8 @@ export default function SidekickStats(sidekick) {
   const result1 = obj2.formatCheckpointStatNumber(rounded1);
   const intl = intl3.intl;
   const formatToPlainString = intl.formatToPlainString;
-  const obj3 = { duration: intl2.formatToPlainString(_modDef3495.x7PkHm, { minutes: rounded1 }) };
-  const lw35aH = _modDef3495.lw35aH;
+  const obj3 = { duration: intl2.formatToPlainString(_modDef3496.x7PkHm, { minutes: rounded1 }) };
+  const lw35aH = _modDef3496.lw35aH;
   intl2 = intl3.intl;
   const obj4 = { style: tmp.stats, children: items1 };
   const obj5 = { accessible: true, accessibilityLabel: obj6.formatCheckpointStatAccessibilityLabel("messages", rounded), style: tmp.stat, children: items };

@@ -1,8 +1,8 @@
-// Module ID: 6547
-// Function ID: 6548
+// Module ID: 6548
+// Function ID: 6549
 // Dependencies: [2]
 
-// Module 6547
+// Module 6548
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/traveler_chrono.png.js");

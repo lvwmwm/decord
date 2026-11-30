@@ -1,7 +1,7 @@
 // Module ID: 9035
 // Function ID: 9036
 // Name: AnalyticsFeedItemSeenManager
-// Dependencies: [5, 38, 572, 5827, 2]
+// Dependencies: [5, 38, 572, 5828, 2]
 
 // Module 9035 (AnalyticsFeedItemSeenManager)
 import _modDef38 from "module_38" /* 38 */;

@@ -1,7 +1,7 @@
 // Module ID: 14099
 // Function ID: 14100
 // Name: useActivityStatusLabel
-// Dependencies: [6813, 4892, 4975, 6014, 4985, 5691, 504, 6015, 9529, 11367, 11368, 11374, 1112, 11376, 11381, 2]
+// Dependencies: [6814, 4893, 4976, 6015, 4986, 5692, 504, 6016, 9529, 11367, 11368, 11374, 1112, 11376, 11381, 2]
 // Exports: default
 
 // Module 14099 (useActivityStatusLabel)
@@ -10,12 +10,12 @@ import useUserVoiceActivity from "useUserVoiceActivity" /* 11368 */;
 import isGameActivityDefault from "isGameActivity" /* 11374 */;
 import getActivityStatusTextDefault from "getActivityStatusText" /* 11376 */;
 import VoiceActivityStatus from "VoiceActivityStatus" /* 11381 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6813 */;
-import ChannelStore from "ChannelStore" /* 4892 */;
-import PermissionStore from "PermissionStore" /* 4975 */;
-import PresenceStore from "PresenceStore" /* 6014 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 import size from "module_2" /* 2 */;
 
 let type;

@@ -1,19 +1,19 @@
 // Module ID: 16112
 // Function ID: 16113
 // Name: UserProfileUpsellCard
-// Dependencies: [19, 17, 7557, 9127, 21, 5043, 575, 1186, 9638, 5634, 5598, 1091, 2]
+// Dependencies: [19, 17, 7558, 9127, 21, 5044, 575, 1187, 9638, 5635, 5599, 1091, 2]
 // Exports: default
 
 // Module 16112 (UserProfileUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import LinearGradientDefault from "LinearGradient" /* 5598 */;
-import Constants from "Constants" /* 7557 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
+import Constants from "Constants" /* 7558 */;
 import ColorConstants from "ColorConstants" /* 9127 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -91,7 +91,7 @@ export default function UserProfileUpsellCard(headerText) {
     renderLinearGradient: fn
   };
   items5 = [tmp.upsellButton, ctaStyle];
-  const ShinyButton = tmp3(1186).ShinyButton;
+  const ShinyButton = tmp3(1187).ShinyButton;
   fn = undefined;
   if (showLinearGradient) {
     fn = () => {

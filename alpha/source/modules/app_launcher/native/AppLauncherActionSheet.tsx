@@ -1,15 +1,15 @@
 // Module ID: 18645
 // Function ID: 18646
 // Name: AppLauncherActionSheet
-// Dependencies: [32, 19, 1500, 21, 1654, 12154, 10091, 12155, 5271, 13053, 13171, 5602, 2]
+// Dependencies: [32, 19, 1501, 21, 1655, 12154, 10091, 12155, 5272, 13053, 13171, 5603, 2]
 // Exports: useAppLauncherActionSheet
 
 // Module 18645 (AppLauncherActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1500 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5271 */;
-import reactDefault from "react" /* 5602 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5272 */;
+import reactDefault from "react" /* 5603 */;
 import AppLauncherTypes from "AppLauncherTypes" /* 10091 */;
 import AppLauncherContext from "AppLauncherContext" /* 12154 */;
 import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12155 */;
@@ -25,9 +25,9 @@ function AppLauncherActionSheet(arg0) {
   let name;
   ({ chatInputRef: closure_129_0, channel } = arg0);
   const ref = react.useRef(null);
-  const obj = _mod1654;
+  const obj = _mod1655;
   const sharedValue = obj.useSharedValue(-1);
-  const obj2 = _mod1654;
+  const obj2 = _mod1655;
   const sharedValue1 = obj2.useSharedValue(0);
   const ref1 = react.useRef(undefined);
   const ref2 = react.useRef(AppLauncherContext.AppLauncherKeyboardCloseReason.DISMISSED);

@@ -1,10 +1,10 @@
-// Module ID: 1454
-// Function ID: 1455
+// Module ID: 1455
+// Function ID: 1456
 // Name: apex/ApexTypes
-// Dependencies: [2, 1249]
+// Dependencies: [2, 1250]
 
-// Module 1454 (apex/ApexTypes)
-import ApexTypes from "ApexTypes" /* 1249 */;
+// Module 1455 (apex/ApexTypes)
+import ApexTypes from "ApexTypes" /* 1250 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/experiments/apex/ApexTypes.tsx");

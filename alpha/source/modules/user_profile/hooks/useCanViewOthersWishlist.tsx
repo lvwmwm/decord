@@ -1,15 +1,15 @@
 // Module ID: 15037
 // Function ID: 15038
 // Name: useCanViewOthersWishlist
-// Dependencies: [11118, 4985, 6163, 12917, 504, 15038, 2]
+// Dependencies: [11118, 4986, 6164, 12917, 504, 15038, 2]
 // Exports: default
 
 // Module 15037 (useCanViewOthersWishlist)
 import useCanDMDefault from "useCanDM" /* 12917 */;
 import WishlistVisibility from "WishlistVisibility" /* 15038 */;
 import WishlistStore from "WishlistStore" /* 11118 */;
-import RelationshipStore from "RelationshipStore" /* 4985 */;
-import UserProfileStore from "UserProfileStore" /* 6163 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserProfileStore from "UserProfileStore" /* 6164 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

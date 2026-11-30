@@ -1,17 +1,17 @@
 // Module ID: 13661
 // Function ID: 13662
 // Name: WelcomeScreenUtils
-// Dependencies: [19, 13662, 4973, 4914, 5087, 13663, 504, 13664, 5257, 13665, 2120, 2]
+// Dependencies: [19, 13662, 4974, 4915, 5088, 13663, 504, 13664, 5258, 13665, 2121, 2]
 // Exports: openWelcomeActionSheet, useShowWelcomeModal
 
 // Module 13661 (WelcomeScreenUtils)
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import WelcomeScreenStore2 from "WelcomeScreenStore" /* 13662 */;
 import WelcomeScreenActionCreators from "WelcomeScreenActionCreators" /* 13664 */;
 import react_mod from "react" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 4973 */;
-import GuildStore from "GuildStore" /* 4914 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

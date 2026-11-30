@@ -1,13 +1,13 @@
 // Module ID: 12085
 // Function ID: 12086
 // Name: PlaintextFileMarkdownParser
-// Dependencies: [12086, 12091, 5788, 7075, 5761, 2]
+// Dependencies: [12086, 12091, 5789, 7076, 5762, 2]
 // Exports: parseMarkdownPreview
 
 // Module 12085 (PlaintextFileMarkdownParser)
-import findCodedLinks from "findCodedLinks" /* 5761 */;
-import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5788 */;
-import MarkupLinkRule from "MarkupLinkRule" /* 7075 */;
+import findCodedLinks from "findCodedLinks" /* 5762 */;
+import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5789 */;
+import MarkupLinkRule from "MarkupLinkRule" /* 7076 */;
 import _modDef12086 from "module_12086" /* 12086 */;
 import dollarmathPlugin from "dollarmathPlugin" /* 12091 */;
 import size from "module_2" /* 2 */;

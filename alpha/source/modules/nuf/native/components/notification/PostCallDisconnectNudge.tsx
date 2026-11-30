@@ -1,21 +1,21 @@
 // Module ID: 18391
 // Function ID: 18392
 // Name: PostCallDisconnectNudge
-// Dependencies: [32, 19, 4946, 5691, 13390, 13391, 21, 18390, 1112, 17112, 13392, 504, 9562, 4876, 13393, 5257, 18391, 2120, 2]
+// Dependencies: [32, 19, 4947, 5692, 13390, 13391, 21, 18390, 1112, 17112, 13392, 504, 9562, 4877, 13393, 5258, 18391, 2121, 2]
 // Exports: default, usePostCallDisconnectNudge
 
 // Module 18391 (PostCallDisconnectNudge)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2120 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13390 */;
 import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13393 */;
 import NotificationNudgeBottomSheetDefault from "NotificationNudgeBottomSheet" /* 18390 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4946 */;
-import VoiceStateStore from "VoiceStateStore" /* 5691 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13391 */;
 import size from "module_2" /* 2 */;
 
@@ -87,7 +87,7 @@ export function usePostCallDisconnectNudge() {
     if (!inHoldout) {
       prop = null;
       if (canSeePushNotificationNudge) {
-        prop = tmp2(4876).DismissibleContent.NOTIFICATION_NUDGE_POST_CALL_DISCONNECT;
+        prop = tmp2(4877).DismissibleContent.NOTIFICATION_NUDGE_POST_CALL_DISCONNECT;
       }
     }
   }

@@ -1,11 +1,11 @@
 // Module ID: 14879
 // Function ID: 14880
 // Name: ShopThisLookUtils
-// Dependencies: [1242, 14880, 2]
+// Dependencies: [1243, 14880, 2]
 // Exports: isShoppableCollectibleSku
 
 // Module 14879 (ShopThisLookUtils)
-import SentryUtilsDefault from "SentryUtils" /* 1242 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import CollectiblesSKUSourceType from "CollectiblesSKUSourceType" /* 14880 */;
 import size from "module_2" /* 2 */;
 

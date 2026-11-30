@@ -1,7 +1,7 @@
 // Module ID: 15025
 // Function ID: 15026
 // Name: useStableAddableWidgets
-// Dependencies: [32, 19, 15004, 6174, 2]
+// Dependencies: [32, 19, 15004, 6175, 2]
 // Exports: default
 
 // Module 15025 (useStableAddableWidgets)

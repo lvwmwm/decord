@@ -1,27 +1,27 @@
 // Module ID: 16811
 // Function ID: 16812
 // Name: QuestDockVideoBackground
-// Dependencies: [32, 19, 17, 5044, 6871, 16695, 1071, 21, 5043, 16696, 1654, 5644, 16699, 16785, 8620, 1495, 1629, 504, 16694, 671, 16812, 1379, 9891, 16813, 2024, 8881, 5730, 5598, 2]
+// Dependencies: [32, 19, 17, 5045, 6872, 16695, 1071, 21, 5044, 16696, 1655, 5645, 16699, 16785, 8621, 1496, 1630, 504, 16694, 671, 16812, 1380, 9891, 16813, 2025, 8881, 5731, 5599, 2]
 
 // Module 16811 (QuestDockVideoBackground)
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
-import _mod1654 from "module_1654" /* 1654 */;
-import react_nativeDefault from "react-native" /* 2024 */;
-import spring_spring from "spring/spring" /* 5644 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import react_nativeDefault from "react-native" /* 2025 */;
+import spring_spring from "spring/spring" /* 5645 */;
 import QuestDockUtils from "QuestDockUtils" /* 16694 */;
 import QuestDockGestureContext from "QuestDockGestureContext" /* 16696 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5044 */;
-import QuestConstants from "QuestConstants" /* 6871 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
 import QuestDockConstants from "QuestDockConstants" /* 16695 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5043 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1654 = _mod1654;
+const _modDef1655 = _mod1655;
 let constants;
 
 let StyleSheet;
@@ -54,8 +54,8 @@ function QuestDockBackgroundMediaFade(arg0) {
   let tmp = closure_19();
   const activeQuestDockMode = react.useContext(QuestDockGestureContext.QuestDockGestureContext).activeQuestDockMode;
   const items = [closure_20, , , , ];
-  const useAnimatedStyle = _mod1654.useAnimatedStyle;
-  _mod1654;
+  const useAnimatedStyle = _mod1655.useAnimatedStyle;
+  _mod1655;
   items[1] = spring_spring.withSpring;
   items[2] = activeQuestDockMode;
   items[3] = React4;
@@ -83,7 +83,7 @@ function QuestDockBackgroundMediaFade(arg0) {
   const animatedStyle = useAnimatedStyle(QuestDockVideoBackgroundTsx1);
   let obj = { style: items2, children };
   items2 = [tmp.media, style, animatedStyle];
-  return gesture(_modDef1654.View, obj);
+  return gesture(_modDef1655.View, obj);
 }
 let _slicedToArray = _slicedToArray_mod;
 ({ AppState: hasOwnProperty, Pressable: metroRequire, StyleSheet, View: metroImportDefault } = react_native);

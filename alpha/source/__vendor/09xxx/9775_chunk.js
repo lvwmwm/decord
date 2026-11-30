@@ -1,11 +1,11 @@
 // Module ID: 9775
 // Function ID: 9776
 // Name: chunk
-// Dependencies: [7827, 5832, 9776]
+// Dependencies: [7828, 5833, 9776]
 
 // Module 9775 (chunk)
-import toInteger from "toInteger" /* 5832 */;
-import isIterateeCall from "isIterateeCall" /* 7827 */;
+import toInteger from "toInteger" /* 5833 */;
+import isIterateeCall from "isIterateeCall" /* 7828 */;
 import baseSlice from "baseSlice" /* 9776 */;
 
 

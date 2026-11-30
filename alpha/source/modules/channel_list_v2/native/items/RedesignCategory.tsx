@@ -1,28 +1,28 @@
 // Module ID: 17849
 // Function ID: 17850
 // Name: RedesignCategory
-// Dependencies: [19, 17, 8290, 7474, 6167, 6123, 21, 5043, 1379, 575, 5634, 13800, 6152, 9818, 12048, 11408, 504, 5659, 11529, 17850, 17851, 7470, 1112, 7544, 12049, 7284, 2]
+// Dependencies: [19, 17, 8291, 7475, 6168, 6124, 21, 5044, 1380, 575, 5635, 13800, 6153, 9818, 12048, 11408, 504, 5660, 11529, 17850, 17851, 7471, 1112, 7545, 12049, 7285, 2]
 // Exports: CategoryChannel, RecentlyActiveCategory, SuggestedCategory, useCategoryPressEvents
 
 // Module 17849 (RedesignCategory)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1379 */;
-import useChannelNameDefault from "useChannelName" /* 5659 */;
-import CircleXIcon from "CircleXIcon" /* 7284 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7470 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7544 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import useChannelNameDefault from "useChannelName" /* 5660 */;
+import CircleXIcon from "CircleXIcon" /* 7285 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7471 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7545 */;
 import useFavoritesGuildCategoryAddActionDefault from "useFavoritesGuildCategoryAddAction" /* 11529 */;
 import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 17850 */;
 import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 17851 */;
 import react from "react" /* 19 */;
-import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 8290 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7474 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6123 */;
+import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 8291 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7475 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6124 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5043 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -74,7 +74,7 @@ function renderCategoryItem(muted) {
   let tmp32Result = name;
   if (typeof name === "string") {
     let str = "text-subtle";
-    const Text = trailingAction(5634).Text;
+    const Text = trailingAction(5635).Text;
     const tmp32 = closure_12;
     if (flag) {
       str = "text-muted";
@@ -98,7 +98,7 @@ function renderCategoryItem(muted) {
   if (null != trailingAction) {
     const obj4 = { style: styles.endAlignedWrapper, children: closure_12(PressableOpacity, obj5) };
     obj5 = { accessible: !tmp, accessibilityRole: "button", accessibilityLabel: label, onPress: trailingAction.perform, hitSlop, androidRippleConfig, children: closure_12(Icon, obj6) };
-    PressableOpacity = trailingAction(6152).PressableOpacity;
+    PressableOpacity = trailingAction(6153).PressableOpacity;
     label = undefined;
     const tmp11 = View;
     if (!tmp) {
@@ -132,7 +132,7 @@ function renderCategoryItem(muted) {
   if (tmp) {
     const obj10 = { accessibilityRole: "header", accessibilityState, accessibilityActions: tmp31, onAccessibilityAction: handleAccessibilityAction, onPress, onLongPress, style: items, children: tmp18Result };
     tmp31 = undefined;
-    const PressableHighlight = trailingAction(6152).PressableHighlight;
+    const PressableHighlight = trailingAction(6153).PressableHighlight;
     if (items2.length > 0) {
       tmp31 = items2;
     }
@@ -260,7 +260,7 @@ export function CategoryChannel(channel) {
   if (null != tmp10) {
     const obj4 = { variant: "body-xs/medium", color: "text-muted", accessibilityLabel: null, children: null };
     ({ tooltip: obj3.accessibilityLabel, label: obj3.children } = tmp10);
-    tmp13 = closure_12(tmp2(5634).Text, obj4);
+    tmp13 = closure_12(tmp2(5635).Text, obj4);
   }
   const collapsed2 = obj2.collapsed;
   const merged = Object.assign(obj2, Object.assign({ collapsed: 0 }));

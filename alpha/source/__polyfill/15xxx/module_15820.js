@@ -1,9 +1,9 @@
 // Module ID: 15820
 // Function ID: 15821
-// Dependencies: [32, 1267, 15819]
+// Dependencies: [32, 1268, 15819]
 
 // Module 15820
-import Buffer from "Buffer" /* 1267 */;
+import Buffer from "Buffer" /* 1268 */;
 import _mod15819 from "module_15819" /* 15819 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 
@@ -196,7 +196,7 @@ let obj = {
       if (0 !== tmp7) {
         str2 = `${str2}&`;
       }
-      let _Buffer2 = tmp10(1267).Buffer;
+      let _Buffer2 = tmp10(1268).Buffer;
       let tmp9Result = tmp9(_Buffer2.from(name));
       let _HermesInternal = HermesInternal;
       str2 = str2 + "" + tmp12 + "=" + tmp9Result;

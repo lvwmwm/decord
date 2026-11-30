@@ -1,16 +1,16 @@
 // Module ID: 15004
 // Function ID: 15005
 // Name: useAddableWidgets
-// Dependencies: [19, 11485, 1387, 6172, 14658, 4868, 563, 14574, 14365, 15005, 6380, 11484, 6174, 15006, 6170, 1255, 6175, 6171, 2]
+// Dependencies: [19, 11485, 1388, 6173, 14658, 4869, 563, 14574, 14365, 15005, 6381, 11484, 6175, 15006, 6171, 1256, 6176, 6172, 2]
 // Exports: default
 
 // Module 15004 (useAddableWidgets)
-import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 6172 */;
+import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 6173 */;
 import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 11484 */;
 import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 14658 */;
 import react from "react" /* 19 */;
 import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 11485 */;
-import UserStore from "UserStore" /* 1387 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
