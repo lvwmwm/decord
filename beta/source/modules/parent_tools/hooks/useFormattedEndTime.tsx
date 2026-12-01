@@ -1,13 +1,13 @@
-// Module ID: 19435
-// Function ID: 19436
+// Module ID: 19663
+// Function ID: 19664
 // Name: useFormattedEndTime
-// Dependencies: [1386, 1112, 504, 2]
+// Dependencies: [1388, 1112, 504, 2]
 // Exports: default
 
-// Module 19435 (useFormattedEndTime)
+// Module 19663 (useFormattedEndTime)
 import get_initialized from "get initialized" /* 504 */;
 import intl from "intl" /* 1112 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;

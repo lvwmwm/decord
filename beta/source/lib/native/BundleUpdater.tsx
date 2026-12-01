@@ -1,15 +1,15 @@
-// Module ID: 12225
-// Function ID: 12226
+// Module ID: 12328
+// Function ID: 12329
 // Name: BundleUpdater
-// Dependencies: [5, 17, 1071, 3, 1378, 81, 2119, 6382, 1255, 6365, 2]
+// Dependencies: [5, 17, 1071, 3, 1380, 81, 2121, 5837, 1257, 5812, 2]
 
-// Module 12225 (BundleUpdater)
+// Module 12328 (BundleUpdater)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 6365 */;
-import merged5 from "merged5" /* 6382 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5812 */;
+import merged5 from "merged5" /* 5837 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
@@ -68,7 +68,7 @@ class BundleUpdater {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -123,7 +123,7 @@ class BundleUpdater {
             });
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp15) {
           c3 = 3;
           throw tmp15;

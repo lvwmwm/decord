@@ -1,10 +1,10 @@
-// Module ID: 1254
-// Function ID: 1255
+// Module ID: 1256
+// Function ID: 1257
 // Name: GlobalUtils
 // Dependencies: [2]
 // Exports: assertNever, getDevTunnelHostname, isDiscordBackendDevelopment, isDiscordFrontendDevelopment, isIn, isInSet, isNotNullish, isObjectEntryNotNullish
 
-// Module 1254 (GlobalUtils)
+// Module 1256 (GlobalUtils)
 import size from "module_2" /* 2 */;
 
 let closure_0 = "development" === window.GLOBAL_ENV.PROJECT_ENV;

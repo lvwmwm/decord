@@ -1,31 +1,31 @@
-// Module ID: 7002
-// Function ID: 7003
+// Module ID: 7732
+// Function ID: 7733
 // Name: useOAuth2AuthorizeForm
-// Dependencies: [5, 32, 19, 17, 4860, 4914, 2142, 6689, 1386, 7003, 1071, 21, 4913, 4850, 504, 5143, 1653, 5123, 6659, 7004, 7005, 1083, 7006, 1284, 1268, 7007, 7009, 7011, 5528, 7012, 1241, 7013, 7014, 5650, 7015, 5924, 7016, 5511, 1112, 7020, 6691, 7021, 14726, 6913, 7010, 14727, 14731, 14730, 14732, 14733, 14734, 14736, 14739, 7496, 2]
+// Dependencies: [5, 32, 19, 17, 4991, 5045, 2144, 7463, 1388, 7733, 1071, 21, 5044, 4981, 504, 5274, 1655, 5254, 6972, 5780, 5781, 1083, 7734, 1286, 1270, 7735, 7737, 7739, 5659, 7518, 1243, 7740, 7741, 6014, 7742, 6111, 7743, 5642, 1112, 7048, 6179, 7745, 14729, 5782, 7738, 14730, 14734, 14733, 14735, 14736, 14737, 14738, 14741, 7489, 2]
 // Exports: default
 
-// Module 7002 (useOAuth2AuthorizeForm)
+// Module 7732 (useOAuth2AuthorizeForm)
 import react_native from "react-native" /* 17 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4850 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 5528 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5650 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 6659 */;
-import Authorize from "Authorize" /* 7004 */;
-import react_nativeDefault from "react-native" /* 7006 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 7020 */;
+import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 5659 */;
+import Authorize from "Authorize" /* 5780 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 6972 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 7048 */;
+import react_nativeDefault from "react-native" /* 7734 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import module_4860 from "module_4860" /* 4860 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
-import ApplicationRecord from "ApplicationRecord" /* 2142 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 6689 */;
-import UserStore from "UserStore" /* 1386 */;
-import Constants_mod from "Constants" /* 7003 */;
+import module_4991 from "module_4991" /* 4991 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7463 */;
+import UserStore from "UserStore" /* 1388 */;
+import Constants_mod from "Constants" /* 7733 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let _require, c5, c6, isAuthorized;
@@ -38,7 +38,7 @@ let closure_18;
 let closure_19;
 let map1;
 let tmp4;
-const scopes2 = tmp4(7005);
+const scopes2 = tmp4(5781);
 let View = react_native.View;
 let Constants = Constants_mod2;
 ({ EMOJI_POINTING_DOWN_CODE_POINT: map1, OAuth2Steps: closure_14 } = Constants);
@@ -456,7 +456,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c3;
@@ -530,7 +530,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
               c3 = 0;
               closure_1_48.current = false;
               c5 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp42) {
             body = tmp42;
@@ -724,10 +724,10 @@ export default function useOAuth2AuthorizeForm(clientId) {
       codeChallengeMethod = 0;
       closure_1_24(false);
     }
-    yield "HermesInternal";
+    yield "JSON";
     responseType = tmp4;
     ({ isAuthorized: c0, overrideSuccessCallback: c1, canceled: c2 } = clientId);
-    return "Path";
+    return "formatToPlainString";
   });
   const items15 = [first7, callbackWithoutPost, clientId, requestedScopes, responseType, redirectUri, codeChallenge, codeChallengeMethod, tmp59, nonce, memo4, first6, first4, first5, first12, dismissOAuthModal, callback, flag5, , , ];
   let application;
@@ -819,7 +819,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -909,7 +909,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
           closure_130_56.current = false;
         }
         c6 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp57) {
         body = tmp57;
         if (0 === c4) {
@@ -1033,7 +1033,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
             const error1 = new Error("Invalid scope: " + found[0]);
             closure_23(error1);
           } else {
-            const tmp27Result = tmp27(7015);
+            const tmp27Result = tmp27(7742);
             if (tmp27Result.containsDisallowedPermission(memo4)) {
               const _Error = Error;
               const self = this;

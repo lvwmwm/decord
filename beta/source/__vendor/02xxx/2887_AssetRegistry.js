@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1118 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/powerups", scales: [1], hash: "f127493b1bddfb34c8d1ec13605a4f53", name: "GuildPowerups.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3Bvd2VydXBz", scales: [1], hash: "94783cf5c408cf555c7bf806489757c1", name: "es-419.messages.94783cf5c408cf555c7bf806489757c1.compiled.messages", type: "jsona" });

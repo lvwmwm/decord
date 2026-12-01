@@ -1,17 +1,17 @@
-// Module ID: 8687
-// Function ID: 8688
+// Module ID: 10615
+// Function ID: 10616
 // Name: GuildSpaceSystemMessageUtils
-// Dependencies: [4856, 1386, 8688, 8689, 5943, 1112, 4833, 8690, 2]
+// Dependencies: [4987, 1388, 10616, 10617, 6808, 1112, 4964, 10618, 2]
 // Exports: stringifyGuildSpaceSystemMessage
 
-// Module 8687 (GuildSpaceSystemMessageUtils)
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 4833 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5943 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8688 */;
-import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8689 */;
-import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8690 */;
-import MessageRecord from "MessageRecord" /* 4856 */;
-import UserStore from "UserStore" /* 1386 */;
+// Module 10615 (GuildSpaceSystemMessageUtils)
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 4964 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 10616 */;
+import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 10617 */;
+import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 10618 */;
+import MessageRecord from "MessageRecord" /* 4987 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/guild_space/GuildSpaceSystemMessageUtils.tsx");
@@ -110,7 +110,7 @@ export function stringifyGuildSpaceSystemMessage(message5, channel) {
       obj6 = NicknameUtilsDefault;
       const tmp31 = importDefault;
       if (guildSpaceLeaderboardMessage.data.event === GuildLeaderboardTypes.GuildSpaceLeaderboardEvent.LEADER_CHANGED) {
-        const tmp31Result = tmp31(5943);
+        const tmp31Result = tmp31(6808);
         str = tmp31Result.getName(guildId, channel_id, guildSpaceLeaderboardMessage.previousLeader);
       }
       const leaderboardSystemMessage = getLeaderboardSystemMessage(data, obj2);

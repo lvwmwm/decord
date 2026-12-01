@@ -1,11 +1,11 @@
-// Module ID: 15303
-// Function ID: 15304
+// Module ID: 15493
+// Function ID: 15494
 // Name: PathUtils
-// Dependencies: [1378, 2]
+// Dependencies: [1380, 2]
 // Exports: pathBasename, pathFilenameWithoutExt, pathJoin
 
-// Module 15303 (PathUtils)
-import PlatformUtils from "PlatformUtils" /* 1378 */;
+// Module 15493 (PathUtils)
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/PathUtils.tsx");

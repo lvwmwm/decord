@@ -1,21 +1,21 @@
-// Module ID: 9873
-// Function ID: 9874
+// Module ID: 14194
+// Function ID: 14195
 // Name: GameProfileLinkAccount
-// Dependencies: [19, 17, 2164, 1386, 21, 4913, 575, 7373, 9874, 9875, 7521, 504, 9774, 1112, 5600, 1186, 5504, 5511, 9877, 2]
+// Dependencies: [19, 17, 2166, 1388, 21, 5044, 575, 7310, 14195, 14196, 7513, 504, 8755, 1112, 5731, 1187, 5635, 5642, 11673, 2]
 // Exports: default
 
-// Module 9873 (GameProfileLinkAccount)
+// Module 14194 (GameProfileLinkAccount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7373 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9774 */;
-import GameProfileSection from "GameProfileSection" /* 9874 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9875 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7310 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
+import GameProfileSection from "GameProfileSection" /* 14195 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 14196 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2164 */;
-import UserStore from "UserStore" /* 1386 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const GameProfileSkeletonDefault = GameProfileSkeleton;
@@ -105,7 +105,7 @@ let closure_11 = react.memo(function GameProfileLinkAccountSkeleton() {
   let tmp5Result = !tmp4;
   if (tmp5Result) {
     const obj13 = { style: tmp.skeletonCardContentBodySecondary };
-    tmp5Result = tmp5(tmp2(9875), obj13);
+    tmp5Result = tmp5(tmp2(14196), obj13);
   }
   items4[2] = tmp5Result;
   const obj14 = { showViewAllSkeleton: false, skeletonTitleWidth: 90, children: metroImportDefault(View, obj) };
@@ -180,7 +180,7 @@ export default function GameProfileLinkAccount(analyticsLocations) {
                   const obj10 = { style: tmp.ellipse };
                   items5[2] = closure_7(View, obj10);
                   items4[1] = closure_8(View, obj7);
-                  const obj11 = { size: trackAction(startAuthorization[15]).AvatarSizes.LARGE_48, user: stateFromStores, guildId: "Array", style: tmp.userAvatar };
+                  const obj11 = { size: trackAction(startAuthorization[15]).AvatarSizes.LARGE_48, user: stateFromStores, guildId: "t", style: tmp.userAvatar };
                   const Avatar = tmp5(tmp3[15]).Avatar;
                   items4[2] = closure_7(Avatar, obj11);
                   tmp16Result = tmp16(tmp17, obj5);

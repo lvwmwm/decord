@@ -1,19 +1,19 @@
-// Module ID: 7402
-// Function ID: 7403
+// Module ID: 7339
+// Function ID: 7340
 // Name: UserSettingsAccountActionCreators
-// Dependencies: [5, 1071, 6428, 572, 1284, 6425, 1098, 1408, 510, 7403, 7407, 7409, 7411, 2]
+// Dependencies: [5, 1071, 6843, 572, 1286, 6840, 1098, 1410, 510, 7340, 7344, 7346, 7348, 2]
 // Exports: accountDetailsClose, accountDetailsInit, clearErrors, disableAccount, getHarvestStatus, requestHarvest, resetAccount, resetAllPending, resetAllTryItOut, resetAndCloseUserProfileForm, resetPendingAccountChanges, resetPendingLegacyUsernameDisabled, resetPendingPrimaryGuildChanges, saveAccountChanges, saveProfileAndAccountChanges, updateAccount
 
-// Module 7402 (UserSettingsAccountActionCreators)
+// Module 7339 (UserSettingsAccountActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1098 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6425 */;
-import trackUserAvatarUpdated from "trackUserAvatarUpdated" /* 7409 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7411 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6840 */;
+import trackUserAvatarUpdated from "trackUserAvatarUpdated" /* 7346 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7348 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
-import PushNotificationConstants from "PushNotificationConstants" /* 6428 */;
+import PushNotificationConstants from "PushNotificationConstants" /* 6843 */;
 import size from "module_2" /* 2 */;
 
 let closure_3;
@@ -43,7 +43,7 @@ let body = function _saveProfileAndAccountRequest() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -69,7 +69,7 @@ let body = function _saveProfileAndAccountRequest() {
               token = undefined;
               c4 = 1;
               c5 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c4) {
             if (arg0 === 1) {
@@ -224,7 +224,7 @@ export function saveProfileAndAccountChanges(avatar) {
   if (undefined !== typingIndicatorStyle) {
     let result = null;
     if (null != typingIndicatorStyle) {
-      const obj3 = avatar(1408);
+      const obj3 = avatar(1410);
       result = obj3.serializeTypingIndicatorStyle(typingIndicatorStyle);
     }
     user.typing_indicator_style = result;
@@ -248,8 +248,8 @@ export function saveProfileAndAccountChanges(avatar) {
     user.push_voip_provider = tmp15;
     user.push_voip_token = value2;
   }
-  const obj4 = { headers: tmpResult.buildHeadersForMd5({ [avatar(7407).SafetyScannedUploadSurface.USER_DEFAULT_PROFILE_AVATAR]: avatarOriginalMd5 }) };
-  tmpResult = tmp(7403);
+  const obj4 = { headers: tmpResult.buildHeadersForMd5({ [avatar(7344).SafetyScannedUploadSurface.USER_DEFAULT_PROFILE_AVATAR]: avatarOriginalMd5 }) };
+  tmpResult = tmp(7340);
   const promise = saveProfileAndAccountRequest(user, obj4);
   return promise.then((result) => {
     const obj = DispatcherDefault;

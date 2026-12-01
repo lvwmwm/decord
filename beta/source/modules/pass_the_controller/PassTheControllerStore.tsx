@@ -1,23 +1,23 @@
-// Module ID: 6395
-// Function ID: 6396
+// Module ID: 5851
+// Function ID: 5852
 // Name: PassTheControllerStore
-// Dependencies: [2139, 502, 5654, 6396, 14892, 1071, 6397, 5658, 6401, 1404, 5679, 14893, 14900, 572, 14901, 14904, 504, 2]
+// Dependencies: [2141, 502, 5852, 8405, 15098, 1071, 6815, 5856, 6817, 1406, 5869, 15099, 15106, 572, 15107, 15110, 504, 2]
 
-// Module 6395 (PassTheControllerStore)
+// Module 5851 (PassTheControllerStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Constants2 from "Constants" /* 5658 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5679 */;
-import Constants3 from "Constants" /* 6397 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6401 */;
-import Constants4 from "Constants" /* 14892 */;
-import InputEvent from "InputEvent" /* 14900 */;
-import InputHostDefault from "InputHost" /* 14901 */;
-import InputGuestDefault from "InputGuest" /* 14904 */;
-import RunningGameStore from "RunningGameStore" /* 2139 */;
+import Constants2 from "Constants" /* 5856 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5869 */;
+import Constants3 from "Constants" /* 6815 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
+import Constants4 from "Constants" /* 15098 */;
+import InputEvent from "InputEvent" /* 15106 */;
+import InputHostDefault from "InputHost" /* 15107 */;
+import InputGuestDefault from "InputGuest" /* 15110 */;
+import RunningGameStore from "RunningGameStore" /* 2141 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5654 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 6396 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8405 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let c10;
 let c9;
 let metroImportAll;
 let tmp;
-const FlagUtils = tmp(1404);
+const FlagUtils = tmp(1406);
 function handleControllerGrab(arg0) {
   if (arg0 !== c17) {
     c17 = arg0;
@@ -237,9 +237,9 @@ let obj = {
                 if (null != rTCConnection) {
                   const self5 = this;
                   const self6 = this;
-                  const inputConnection = new inputConnection1(14893).InputConnection(rTCConnection, AuthenticationStore.getId());
+                  const inputConnection = new inputConnection1(15099).InputConnection(rTCConnection, AuthenticationStore.getId());
                   h = h2;
-                  inputConnection.on(inputConnection1(14900).InputEvent.Disconnect, h);
+                  inputConnection.on(inputConnection1(15106).InputEvent.Disconnect, h);
                   inputConnection.connect();
                   inputConnection1 = inputConnection;
                   tmp44 = inputConnection;
@@ -258,7 +258,7 @@ let obj = {
                 }
                 obj = { streamKey, inputHost: tmp502 };
                 const tmp50 = InputHostDefault;
-                const obj8 = inputConnection1(6401);
+                const obj8 = inputConnection1(6817);
                 let guildId = obj8.decodeStreamKey(streamKey).guildId;
                 if (guildId == null) {
                   guildId = null;
@@ -293,9 +293,9 @@ let obj = {
           if (null != rTCConnection2) {
             const self = this;
             const self2 = this;
-            inputConnection1 = new inputConnection1(14893).InputConnection(rTCConnection2, AuthenticationStore.getId());
+            inputConnection1 = new inputConnection1(15099).InputConnection(rTCConnection2, AuthenticationStore.getId());
             h = h2;
-            inputConnection1.on(inputConnection1(14900).InputEvent.Disconnect, h);
+            inputConnection1.on(inputConnection1(15106).InputEvent.Disconnect, h);
             inputConnection1.connect();
             tmp13 = inputConnection1;
           }
@@ -418,7 +418,7 @@ let obj = {
         const inputHost = _null2.inputHost;
         inputHost.takeBackController();
       }
-      const encodeStreamKey = tmp(6401).encodeStreamKey;
+      const encodeStreamKey = tmp(6817).encodeStreamKey;
       StreamKeyUtils;
       if (null != guildId) {
         CALL = StreamTypes.GUILD;

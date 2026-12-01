@@ -1,13 +1,13 @@
-// Module ID: 18054
-// Function ID: 18055
+// Module ID: 18266
+// Function ID: 18267
 // Name: useVoicePanelDockMicLive
-// Dependencies: [19, 4762, 504, 11014, 10990, 1653, 5123, 2]
+// Dependencies: [19, 4893, 504, 10504, 10407, 1655, 5254, 2]
 // Exports: default
 
-// Module 18054 (useVoicePanelDockMicLive)
-import timing_timing from "timing/timing" /* 5123 */;
+// Module 18266 (useVoicePanelDockMicLive)
+import timing_timing from "timing/timing" /* 5254 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,7 +25,7 @@ export default function useVoicePanelDockMicLive(arg0) {
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(closure_0));
   const obj2 = require("VoiceActionUtils");
   mute = obj2.createMuteHandler(mute(sharedValue[4])(stateFromStores)).mute;
-  const tmp2 = require("module_1653");
+  const tmp2 = require("module_1655");
   let num = 1;
   const useSharedValue = tmp2.useSharedValue;
   if (mute) {

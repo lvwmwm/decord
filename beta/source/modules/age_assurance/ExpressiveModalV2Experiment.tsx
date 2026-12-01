@@ -1,14 +1,14 @@
-// Module ID: 12424
-// Function ID: 12425
+// Module ID: 12552
+// Function ID: 12553
 // Name: ExpressiveModalV2Experiment
-// Dependencies: [7835, 1450, 7808, 504, 2]
+// Dependencies: [7913, 1452, 7886, 504, 2]
 // Exports: isExpressiveModalV2Enabled, useIsExpressiveModalV2Enabled
 
-// Module 12424 (ExpressiveModalV2Experiment)
+// Module 12552 (ExpressiveModalV2Experiment)
 import get_initialized from "get initialized" /* 504 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 7808 */;
-import SafetyHubStore from "SafetyHubStore" /* 7835 */;
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 7886 */;
+import SafetyHubStore from "SafetyHubStore" /* 7913 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

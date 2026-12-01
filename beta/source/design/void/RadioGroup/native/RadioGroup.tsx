@@ -1,17 +1,17 @@
-// Module ID: 15401
-// Function ID: 15402
+// Module ID: 15591
+// Function ID: 15592
 // Name: RadioGroup
-// Dependencies: [19, 17, 1082, 21, 4913, 575, 4975, 7503, 15402, 2]
+// Dependencies: [19, 17, 1082, 21, 5044, 575, 5106, 7496, 15592, 2]
 
-// Module 15401 (RadioGroup)
+// Module 15591 (RadioGroup)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import react_native2 from "react-native" /* 4975 */;
-import FormRowDefault from "FormRow" /* 7503 */;
+import react_native2 from "react-native" /* 5106 */;
+import FormRowDefault from "FormRow" /* 7496 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;

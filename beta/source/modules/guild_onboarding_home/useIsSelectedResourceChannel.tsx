@@ -1,17 +1,17 @@
-// Module ID: 11766
-// Function ID: 11767
+// Module ID: 11803
+// Function ID: 11804
 // Name: useIsSelectedResourceChannel
-// Dependencies: [6640, 4762, 4816, 1071, 4769, 563, 1404, 11767, 6683, 2]
+// Dependencies: [6953, 4893, 4947, 1071, 4900, 563, 1406, 11804, 7581, 2]
 // Exports: default
 
-// Module 11766 (useIsSelectedResourceChannel)
+// Module 11803 (useIsSelectedResourceChannel)
 import Constants from "Constants" /* 1071 */;
-import FlagUtils from "FlagUtils" /* 1404 */;
-import ChannelConstants from "ChannelConstants" /* 4769 */;
-import isSelectedFromHomeChannelDefault from "isSelectedFromHomeChannel" /* 11767 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 6640 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import isSelectedFromHomeChannelDefault from "isSelectedFromHomeChannel" /* 11804 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 6953 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

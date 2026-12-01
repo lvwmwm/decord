@@ -1,22 +1,22 @@
-// Module ID: 5819
-// Function ID: 5820
+// Module ID: 6007
+// Function ID: 6008
 // Name: applyBackgroundOption
-// Dependencies: [5, 1386, 5820, 5821, 1071, 5822, 5679, 5827, 1412, 5832, 5825, 5824, 5833, 2]
+// Dependencies: [5, 1388, 6008, 6009, 1071, 6010, 5869, 6020, 1414, 6025, 6013, 6012, 6026, 2]
 // Exports: applyBackgroundOptionPreview, applyInitialVideoBackgroundOption
 
-// Module 5819 (applyBackgroundOption)
+// Module 6007 (applyBackgroundOption)
 import Constants from "Constants" /* 1071 */;
-import AvatarUtils from "AvatarUtils" /* 1412 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5679 */;
-import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5822 */;
-import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 5824 */;
-import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5827 */;
-import getFilterImageDefault from "getFilterImage" /* 5832 */;
-import isVideoBackgroundEnabledDefault from "isVideoBackgroundEnabled" /* 5833 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5869 */;
+import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 6010 */;
+import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 6012 */;
+import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 6020 */;
+import getFilterImageDefault from "getFilterImage" /* 6025 */;
+import isVideoBackgroundEnabledDefault from "isVideoBackgroundEnabled" /* 6026 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1386 */;
-import VideoBackgroundStore from "VideoBackgroundStore" /* 5820 */;
-import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5821 */;
+import UserStore from "UserStore" /* 1388 */;
+import VideoBackgroundStore from "VideoBackgroundStore" /* 6008 */;
+import VideoBackgroundConstants from "VideoBackgroundConstants" /* 6009 */;
 import size from "module_2" /* 2 */;
 
 let c8, c9;
@@ -71,7 +71,7 @@ obj = function _applyBackgroundOption() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c7;
@@ -95,11 +95,11 @@ obj = function _applyBackgroundOption() {
             if (null == closure_2) {
               applyBackgroundMediaFilterSettings(closure_0, closure_1, BaseConnectionEvent.FilterSettingsGraph.NONE);
               c9 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             } else if (closure_2 === metroImportDefault) {
               applyBackgroundMediaFilterSettings(closure_0, closure_1, BaseConnectionEvent.FilterSettingsGraph.BACKGROUND_BLUR);
               c9 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             } else {
               if (typeof closure_2 !== "string") {
                 let isAnimatedIconHashResult;
@@ -184,7 +184,7 @@ obj = function _applyBackgroundOption() {
           }
         }
         c9 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp47) {
         let closure_6 = tmp47;
         if (0 === c7) {
@@ -220,14 +220,14 @@ obj = function _applyBackgroundOptionLive() {
         obj = closure_131_0(closure_131_2[10]);
         const result = obj.trackBackgroundOptionUpdated(closure_0, location, "Enabled");
       }
-      await "HermesInternal";
+      await "JSON";
       flag = track.track;
       const tmp22 = track;
       if (flag === undefined) {
         flag = true;
       }
       location = tmp22.location;
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -255,14 +255,14 @@ obj = function _applyBackgroundOptionPreview() {
         obj = closure_132_0(closure_132_2[10]);
         const result1 = obj.trackBackgroundOptionUpdated(closure_0, location, "Preview");
       }
-      await "HermesInternal";
+      await "JSON";
       flag = track.track;
       const tmp15 = track;
       if (flag === undefined) {
         flag = true;
       }
       location = tmp15.location;
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;

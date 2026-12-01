@@ -1,23 +1,23 @@
-// Module ID: 18871
-// Function ID: 18872
+// Module ID: 19101
+// Function ID: 19102
 // Name: FriendsNavigator
-// Dependencies: [19, 21, 8638, 4913, 575, 8564, 8561, 13496, 1112, 8268, 7092, 18872, 18878, 18881, 18882, 18883, 18894, 18895, 18896, 18898, 18901, 18902, 5085, 7373, 4870, 4974, 18903, 2]
+// Dependencies: [19, 21, 9048, 5044, 575, 9008, 9005, 13600, 1112, 8251, 7356, 19102, 19108, 19111, 19112, 19113, 19124, 19125, 19126, 19128, 19131, 19132, 5216, 7310, 5001, 5105, 19133, 2]
 // Exports: default
 
-// Module 18871 (FriendsNavigator)
+// Module 19101 (FriendsNavigator)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1112 */;
-import DeviceUtils from "DeviceUtils" /* 4870 */;
-import native from "native" /* 4974 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5085 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7373 */;
-import HeaderShared from "HeaderShared" /* 8561 */;
-import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 8564 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13496 */;
+import DeviceUtils from "DeviceUtils" /* 5001 */;
+import native from "native" /* 5105 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5216 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7310 */;
+import HeaderShared from "HeaderShared" /* 9005 */;
+import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9008 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13600 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 8638 */;
-import createStyles from "createStyles" /* 4913 */;
+import NativeStackView from "NativeStackView" /* 9048 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -27,7 +27,7 @@ let closure_4;
 let hasOwnProperty;
 let obj2;
 let tmp;
-const AppFrameContainerDefault = tmp(18903);
+const AppFrameContainerDefault = tmp(19133);
 function RequestsSettingsModalButton(onPress) {
   let HeaderIconButton;
   let intl;

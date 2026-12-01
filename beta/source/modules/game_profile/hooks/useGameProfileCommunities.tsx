@@ -1,14 +1,14 @@
-// Module ID: 9934
-// Function ID: 9935
+// Module ID: 14257
+// Function ID: 14258
 // Name: useGameProfileCommunities
-// Dependencies: [5, 2140, 9935, 504, 9936, 1088, 2]
+// Dependencies: [5, 2142, 14258, 504, 14259, 1088, 2]
 
-// Module 9934 (useGameProfileCommunities)
+// Module 14257 (useGameProfileCommunities)
 import DurationsDefault from "Durations" /* 1088 */;
-import DiscoverableGuildsActionCreators from "DiscoverableGuildsActionCreators" /* 9936 */;
+import DiscoverableGuildsActionCreators from "DiscoverableGuildsActionCreators" /* 14259 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GameStore from "GameStore" /* 2140 */;
-import DiscoverableGuildsStore from "DiscoverableGuildsStore" /* 9935 */;
+import GameStore from "GameStore" /* 2142 */;
+import DiscoverableGuildsStore from "DiscoverableGuildsStore" /* 14258 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
@@ -75,7 +75,7 @@ let closure_6 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -107,7 +107,7 @@ let closure_6 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       }
       c1 = 3;
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp8) {
       c1 = 3;
       throw tmp8;

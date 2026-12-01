@@ -1,13 +1,13 @@
-// Module ID: 8501
-// Function ID: 8502
+// Module ID: 8165
+// Function ID: 8166
 // Name: imageConversion
-// Dependencies: [5, 3, 5975, 8493, 4724, 2]
+// Dependencies: [5, 3, 6403, 8157, 4855, 2]
 // Exports: convertFileToJpeg
 
-// Module 8501 (imageConversion)
+// Module 8165 (imageConversion)
 import LoggerDefault from "Logger" /* 3 */;
-import MediaTypes from "MediaTypes" /* 5975 */;
-import imageFilename from "imageFilename" /* 8493 */;
+import MediaTypes from "MediaTypes" /* 6403 */;
+import imageFilename from "imageFilename" /* 8157 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -46,7 +46,7 @@ let obj = function _convertViaSysimg() {
         obj = { value, done: true };
         return obj;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c6;
@@ -95,7 +95,7 @@ let obj = function _convertViaSysimg() {
             };
             c7 = 1;
             c8 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c7) {
           if (arg0 === 1) {

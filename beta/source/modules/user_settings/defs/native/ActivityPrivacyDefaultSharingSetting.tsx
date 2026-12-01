@@ -1,18 +1,18 @@
-// Module ID: 17416
-// Function ID: 17417
+// Module ID: 17625
+// Function ID: 17626
 // Name: ActivityPrivacyDefaultSharingSetting
-// Dependencies: [19, 8712, 1195, 1112, 4738, 16165, 5127, 17417, 2119, 11942, 2]
+// Dependencies: [19, 9556, 1196, 1112, 4869, 16366, 5258, 17626, 2121, 11972, 2]
 
-// Module 17416 (ActivityPrivacyDefaultSharingSetting)
+// Module 17625 (ActivityPrivacyDefaultSharingSetting)
 import intl6 from "intl" /* 1112 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import UserSettings from "UserSettings" /* 4738 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16165 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import SettingsConstants from "SettingsConstants" /* 9556 */;
+import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16366 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
@@ -62,7 +62,7 @@ let obj = {
       const obj2 = { direction: null, affectedGuildIds: null, settingName: activityRestrictionSettingName };
       ({ direction: obj4.direction, affectedGuildIds: obj4.affectedGuildIds } = affectedGuilds);
       const obj3 = ActionSheetActionCreatorsDefault;
-      obj3.openLazy(asyncRequire(17417, tmp3.paths), "ActivityPrivacyUpsellActionSheet", obj2);
+      obj3.openLazy(asyncRequire(17626, tmp3.paths), "ActivityPrivacyUpsellActionSheet", obj2);
     }
   }
 };

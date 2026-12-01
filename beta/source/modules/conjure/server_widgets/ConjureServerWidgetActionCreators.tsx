@@ -1,17 +1,17 @@
-// Module ID: 14564
-// Function ID: 14565
+// Module ID: 15002
+// Function ID: 15003
 // Name: ConjureServerWidgetActionCreators
-// Dependencies: [5, 502, 14562, 1071, 572, 1284, 6622, 2]
+// Dependencies: [5, 502, 15000, 1071, 572, 1286, 6936, 2]
 // Exports: fetchConjureServerProfileWidgets
 
-// Module 14564 (ConjureServerWidgetActionCreators)
+// Module 15002 (ConjureServerWidgetActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6622 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 14562 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15000 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4;
@@ -32,7 +32,7 @@ let obj = function _fetchConjureServerProfileWidgets() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c2;
@@ -71,7 +71,7 @@ let obj = function _fetchConjureServerProfileWidgets() {
           c2 = 0;
           if (closure_129_4.getId() !== id2) {
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           } else {
             const obj4 = closure_129_1(closure_129_2[4]);
             obj4.dispatch({ type: "CONJURE_SERVER_PROFILE_WIDGETS_FETCH_FAIL" });
@@ -89,7 +89,7 @@ let obj = function _fetchConjureServerProfileWidgets() {
           if (closure_129_4.getId() !== id2) {
             c2 = 0;
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           } else {
             const obj9 = { type: "CONJURE_SERVER_PROFILE_WIDGETS_FETCH_SUCCESS", projects: body };
             obj = closure_129_1(closure_129_2[4]);
@@ -98,7 +98,7 @@ let obj = function _fetchConjureServerProfileWidgets() {
           }
         }
         c4 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp27) {
         if (0 === c2) {
           c4 = 3;

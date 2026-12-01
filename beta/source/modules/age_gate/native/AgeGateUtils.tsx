@@ -1,21 +1,21 @@
-// Module ID: 11290
-// Function ID: 11291
+// Module ID: 9586
+// Function ID: 9587
 // Name: age_gate/AgeGateUtils
-// Dependencies: [4784, 4845, 1386, 1071, 1378, 10447, 2]
+// Dependencies: [4915, 4976, 1388, 1071, 1380, 7571, 2]
 // Exports: shouldNSFWGateGuild
 
-// Module 11290 (age_gate/AgeGateUtils)
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import UserStore from "UserStore" /* 1386 */;
+// Module 9586 (age_gate/AgeGateUtils)
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
 let metroRequire;
 let tmp;
-const AgeRestrictedContentSettingsUtils = tmp(10447);
+const AgeRestrictedContentSettingsUtils = tmp(7571);
 ({ GuildNSFWContentLevel: hasOwnProperty, Permissions: metroRequire } = Constants);
 const result = size.fileFinishedImporting("modules/age_gate/native/AgeGateUtils.tsx");
 
@@ -26,25 +26,21 @@ export function shouldNSFWGateGuild(guildId) {
     const currentUser = UserStore.getCurrentUser();
     if (null != guild) {
       if (null != currentUser) {
+        let tmp11 = guild.nsfwLevel === hasOwnProperty.AGE_RESTRICTED || guild.nsfwLevel === tmp10.EXPLICIT;
         let nsfwAllowed = currentUser.nsfwAllowed;
-        const nsfwLevel = guild.nsfwLevel;
-        const AGE_RESTRICTED = hasOwnProperty.AGE_RESTRICTED;
-        const nsfwLevel2 = guild.nsfwLevel;
-        const EXPLICIT = hasOwnProperty.EXPLICIT;
         const tmp9 = PermissionStore.can(metroRequire.ADMINISTRATOR, guild) || PermissionStore.can(metroRequire.MANAGE_GUILD, guild) || PermissionStore.can(metroRequire.KICK_MEMBERS, guild) || PermissionStore.can(metroRequire.BAN_MEMBERS, guild);
         if (nsfwAllowed) {
           const tmpResult = AgeRestrictedContentSettingsUtils;
           nsfwAllowed = tmpResult.getViewNsfwGuildsOrDefault();
         }
-        let tmp11 = !tmp9;
-        if (tmp11) {
-          let tmp12 = nsfwLevel2 === EXPLICIT;
-          if (!tmp12) {
-            tmp12 = nsfwLevel === AGE_RESTRICTED && !nsfwAllowed;
+        let tmp12 = !tmp9;
+        if (tmp12) {
+          if (tmp11) {
+            tmp11 = !nsfwAllowed;
           }
-          tmp11 = tmp12;
+          tmp12 = tmp11;
         }
-        return tmp11;
+        return tmp12;
       }
     }
     return false;

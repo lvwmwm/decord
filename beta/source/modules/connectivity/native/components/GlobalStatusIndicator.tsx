@@ -1,19 +1,19 @@
-// Module ID: 10862
-// Function ID: 10863
+// Module ID: 10275
+// Function ID: 10276
 // Name: GlobalStatusIndicator
-// Dependencies: [19, 17, 5128, 6620, 10863, 4762, 5654, 21, 10858, 504, 10719, 6494, 1112, 10864, 1653, 10856, 2]
+// Dependencies: [19, 17, 5259, 6934, 10276, 4893, 5852, 21, 10271, 504, 10132, 8451, 1112, 10277, 1655, 10269, 2]
 // Exports: default, useGlobalStatusIndicatorHeightSharedValue
 
-// Module 10862 (GlobalStatusIndicator)
-import _mod1653 from "module_1653" /* 1653 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 6494 */;
+// Module 10275 (GlobalStatusIndicator)
+import _mod1655 from "module_1655" /* 1655 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8451 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ActionSheetStore from "ActionSheetStore" /* 5128 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6620 */;
-import NativeMenuStore from "NativeMenuStore" /* 10863 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5654 */;
+import ActionSheetStore from "ActionSheetStore" /* 5259 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+import NativeMenuStore from "NativeMenuStore" /* 10276 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -172,7 +172,7 @@ export default function GlobalStatusIndicator(children) {
 };
 export function useGlobalStatusIndicatorHeightSharedValue(globalStatusIndicatorState) {
   let closure_0 = globalStatusIndicatorState;
-  const obj = _mod1653;
+  const obj = _mod1655;
   const sharedValue = obj.useSharedValue(globalStatusIndicatorState.height);
   const items = [globalStatusIndicatorState.height, sharedValue];
   const effect = react.useEffect(() => {

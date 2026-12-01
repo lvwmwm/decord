@@ -1,28 +1,28 @@
-// Module ID: 8029
-// Function ID: 8030
+// Module ID: 14333
+// Function ID: 14334
 // Name: StartEventModal
-// Dependencies: [5, 32, 19, 17, 4762, 4784, 4768, 7569, 21, 4913, 575, 6429, 7030, 1112, 1186, 7465, 5504, 8022, 504, 7633, 8030, 7017, 8023, 8034, 5511, 2]
+// Dependencies: [5, 32, 19, 17, 4893, 4915, 4899, 8476, 21, 5044, 575, 6131, 6153, 1112, 1187, 7445, 5635, 14332, 504, 8473, 14334, 7481, 7870, 14337, 5642, 2]
 // Exports: default
 
-// Module 8029 (StartEventModal)
+// Module 14333 (StartEventModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6429 */;
-import Pressables from "Pressables" /* 7030 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7465 */;
-import GuildEventModalConstants from "GuildEventModalConstants" /* 7569 */;
-import GuildEventCardDefault from "GuildEventCard" /* 8022 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import Pressables from "Pressables" /* 6153 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7445 */;
+import GuildEventModalConstants from "GuildEventModalConstants" /* 8476 */;
+import GuildEventCardDefault from "GuildEventCard" /* 14332 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 4768 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 4899 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1;
@@ -137,7 +137,7 @@ export default function StartEventModal(event) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -180,7 +180,7 @@ export default function StartEventModal(event) {
             return obj;
           }
           c0 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp10) {
           c0 = 3;
           throw tmp10;

@@ -1,16 +1,16 @@
-// Module ID: 8469
-// Function ID: 8470
+// Module ID: 8127
+// Function ID: 8128
 // Name: Upload
-// Dependencies: [568, 8445, 8442, 12, 8470, 1268, 2]
+// Dependencies: [568, 8128, 8129, 12, 8134, 1270, 2]
 // Exports: isResolvedUpload
 
-// Module 8469 (Upload)
+// Module 8127 (Upload)
 import _modDef12 from "module_12" /* 12 */;
 import _mod568 from "module_568" /* 568 */;
-import v1 from "v1" /* 1268 */;
-import UploadUtils from "UploadUtils" /* 8442 */;
-import UploadPlatform from "UploadPlatform" /* 8445 */;
-import FileUtilsAll from "FileUtils" /* 8470 */;
+import v1 from "v1" /* 1270 */;
+import UploadPlatform from "UploadPlatform" /* 8128 */;
+import UploadUtils from "UploadUtils" /* 8129 */;
+import FileUtilsAll from "FileUtils" /* 8134 */;
 import size from "module_2" /* 2 */;
 
 const EventEmitter = _mod568.EventEmitter;

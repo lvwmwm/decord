@@ -1,21 +1,21 @@
-// Module ID: 10916
-// Function ID: 10917
+// Module ID: 10331
+// Function ID: 10332
 // Name: ChannelCallNavigatorIcon
-// Dependencies: [19, 17, 10641, 1071, 21, 4913, 575, 7030, 4920, 5481, 1186, 2]
+// Dependencies: [19, 17, 10010, 1071, 21, 5044, 575, 6153, 5051, 5612, 1187, 2]
 // Exports: default
 
-// Module 10916 (ChannelCallNavigatorIcon)
+// Module 10331 (ChannelCallNavigatorIcon)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import shared from "shared" /* 4920 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5481 */;
-import Pressables from "Pressables" /* 7030 */;
-import ChannelCallStore from "ChannelCallStore" /* 10641 */;
+import native from "native" /* 1187 */;
+import shared from "shared" /* 5051 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5612 */;
+import Pressables from "Pressables" /* 6153 */;
+import ChannelCallStore from "ChannelCallStore" /* 10010 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -106,14 +106,14 @@ export default function ChannelCallNavigatorIcon(disableBackground) {
     tmp3Result3 = tmp3(IconComponent, obj5);
   } else {
     const obj6 = { source, color: tmp2.iconColor.color, size: native.Icon.Sizes.SMALL_20 };
-    const Icon = tmp6(1186).Icon;
+    const Icon = tmp6(1187).Icon;
     tmp3Result3 = tmp3(Icon, obj6);
   }
   items1[1] = tmp3Result3;
   let tmp3Result4 = null != membersCount && membersCount > 0;
   if (tmp3Result4) {
     const obj7 = { style: tmp2.text, children: membersCount };
-    tmp3Result4 = tmp3(tmp6(1186).LegacyText, obj7);
+    tmp3Result4 = tmp3(tmp6(1187).LegacyText, obj7);
   }
   items1[2] = tmp3Result4;
   items2 = [closure_8(closure_3, obj3), children];

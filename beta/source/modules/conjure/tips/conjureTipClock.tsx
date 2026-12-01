@@ -1,10 +1,10 @@
-// Module ID: 18465
-// Function ID: 18466
+// Module ID: 18690
+// Function ID: 18691
 // Name: conjureTipClock
 // Dependencies: [32, 19, 2]
 // Exports: nextConjureTipClockDelay, useConjureTipClock
 
-// Module 18465 (conjureTipClock)
+// Module 18690 (conjureTipClock)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

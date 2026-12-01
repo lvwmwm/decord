@@ -1,14 +1,14 @@
-// Module ID: 6657
-// Function ID: 6658
+// Module ID: 6970
+// Function ID: 6971
 // Name: ConjureGuildExperiment
-// Dependencies: [4784, 1071, 1450, 6658, 504, 2]
-// Exports: useHasConjureGuild, useIsConjureGuildEnabled
+// Dependencies: [4915, 1071, 1452, 6971, 504, 2]
+// Exports: hasConjureExperimentGuild, useHasConjureGuild, useIsConjureGuildEnabled
 
-// Module 6657 (ConjureGuildExperiment)
+// Module 6970 (ConjureGuildExperiment)
 import Constants from "Constants" /* 1071 */;
-import ConjureUserExperiment from "ConjureUserExperiment" /* 6658 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+import ConjureUserExperiment from "ConjureUserExperiment" /* 6971 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -51,16 +51,16 @@ function hasConjureGuild(arg0, DMAppChannel) {
   }
   return false;
 }
-function isConjureGuildEnabledWithoutExposure(id, location) {
+function isConjureGuildEnabledWithoutExposure(id, ConjureServerApplicationIds) {
   let enabled;
   let requiresUserExperiment;
-  const obj = { guildId: id, location };
+  const obj = { guildId: id, location: ConjureServerApplicationIds };
   const config = closure_4.getConfig(obj, { autoTrackExposure: false });
   ({ enabled, requiresUserExperiment } = config);
   if (enabled) {
     let isConjureUserEnabledResult = !requiresUserExperiment;
     if (requiresUserExperiment) {
-      const obj3 = { location };
+      const obj3 = { location: ConjureServerApplicationIds };
       const obj4 = { autoTrackExposure: false };
       const obj2 = ConjureUserExperiment;
       isConjureUserEnabledResult = obj2.isConjureUserEnabled(obj3, obj4);
@@ -120,6 +120,18 @@ export function useIsConjureGuildEnabled(arg0) {
 }
 export { isConjureGuildEnabled };
 export { hasConjureGuild };
+export function hasConjureExperimentGuild(guildsArray, useConjureServerWidgetOffers) {
+  const obj = guildsArray[Symbol.iterator]();
+  while (obj !== undefined) {
+    let obj2 = { guildId: tmp.id, location: useConjureServerWidgetOffers };
+    if (closure_4.getConfig(obj2).enabled) {
+      obj.return();
+      let flag = true;
+      return true;
+    }
+  }
+  return false;
+}
 export { isConjureGuildEnabledWithoutExposure };
 export { hasConjureGuildWithoutExposure };
 export function useHasConjureGuild(DMAppChannel, arg1) {

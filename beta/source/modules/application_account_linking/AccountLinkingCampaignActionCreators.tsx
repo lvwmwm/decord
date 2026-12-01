@@ -1,17 +1,17 @@
-// Module ID: 19107
-// Function ID: 19108
+// Module ID: 19337
+// Function ID: 19338
 // Name: AccountLinkingCampaignActionCreators
-// Dependencies: [5, 1386, 19102, 7522, 15005, 1284, 572, 2]
+// Dependencies: [5, 1388, 19332, 7514, 15213, 1286, 572, 2]
 // Exports: dismissAccountLinkingCampaign, fetchAccountLinkingCampaignDetectableApps, fetchAccountLinkingCampaigns
 
-// Module 19107 (AccountLinkingCampaignActionCreators)
+// Module 19337 (AccountLinkingCampaignActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import ApplicationAccountLinkingConstants from "ApplicationAccountLinkingConstants" /* 7522 */;
-import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15005 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import ApplicationAccountLinkingConstants from "ApplicationAccountLinkingConstants" /* 7514 */;
+import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15213 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1386 */;
-import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 19102 */;
+import UserStore from "UserStore" /* 1388 */;
+import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 19332 */;
 import size from "module_2" /* 2 */;
 
 let c7, c8, closure_4;
@@ -76,7 +76,7 @@ let obj = function _fetchAccountLinkingCampaignDetectableApps() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c5;
@@ -168,7 +168,7 @@ obj = function _fetchAccountLinkingCampaigns() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let tmp33;
@@ -201,7 +201,7 @@ obj = function _fetchAccountLinkingCampaigns() {
             tmp33 = undefined;
             c7 = 1;
             c8 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c7) {
           if (arg0 === 1) {

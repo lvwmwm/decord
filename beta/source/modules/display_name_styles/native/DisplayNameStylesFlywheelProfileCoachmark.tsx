@@ -1,17 +1,17 @@
-// Module ID: 18920
-// Function ID: 18921
+// Module ID: 19150
+// Function ID: 19151
 // Name: DisplayNameStylesFlywheelProfileCoachmark
-// Dependencies: [19, 17, 1386, 4759, 21, 4913, 504, 2173, 1112, 3248, 9087, 18921, 2]
+// Dependencies: [19, 17, 1388, 4890, 21, 5044, 504, 2175, 1112, 3304, 9569, 19151, 2]
 // Exports: default
 
-// Module 18920 (DisplayNameStylesFlywheelProfileCoachmark)
+// Module 19150 (DisplayNameStylesFlywheelProfileCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4759 */;
-import DisplayNameLockeAbstractUI from "DisplayNameLockeAbstractUI" /* 18921 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import DisplayNameLockeAbstractUI from "DisplayNameLockeAbstractUI" /* 19151 */;
 import react_mod from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
-import createStyles from "createStyles" /* 4913 */;
+import UserStore from "UserStore" /* 1388 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -41,11 +41,11 @@ export default function DisplayNameStylesFlywheelProfileCoachmark(visible) {
   const items = [UserStore];
   const obj = visible(504);
   const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
-  const obj2 = markAsDismissed(2173);
+  const obj2 = markAsDismissed(2175);
   const result = obj2.canUsePremiumProfileCustomization(stateFromStores);
   const intl = visible(1112).intl;
   const string = intl.string;
-  const tmp6 = markAsDismissed(3248);
+  const tmp6 = markAsDismissed(3304);
   const tmp4 = markAsDismissed;
   if (result) {
     stringResult = string(tmp6.h6sykk);
@@ -55,7 +55,7 @@ export default function DisplayNameStylesFlywheelProfileCoachmark(visible) {
   dependencyMap = stringResult;
   const intl2 = tmp(1112).intl;
   const string2 = intl2.string;
-  const tmp4Result = tmp4(3248);
+  const tmp4Result = tmp4(3304);
   if (result) {
     string2Result = string2(tmp4Result.TyUdka);
   } else {
@@ -77,7 +77,7 @@ export default function DisplayNameStylesFlywheelProfileCoachmark(visible) {
       return closure_1_7(closure_1_9, {});
     }
   }), items2);
-  const tmpResult = visible(9087);
+  const tmpResult = visible(9569);
   const coachmark = tmpResult.useCoachmark(targetRef, memo);
   return null;
 };

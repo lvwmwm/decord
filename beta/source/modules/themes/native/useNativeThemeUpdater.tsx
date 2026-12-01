@@ -1,12 +1,12 @@
-// Module ID: 19126
-// Function ID: 19127
+// Module ID: 19356
+// Function ID: 19357
 // Name: useNativeThemeUpdater
-// Dependencies: [19, 1191, 19127, 19128, 2]
+// Dependencies: [19, 1192, 19357, 19358, 2]
 // Exports: default
 
-// Module 19126 (useNativeThemeUpdater)
+// Module 19356 (useNativeThemeUpdater)
 import react from "react" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/themes/native/useNativeThemeUpdater.tsx");

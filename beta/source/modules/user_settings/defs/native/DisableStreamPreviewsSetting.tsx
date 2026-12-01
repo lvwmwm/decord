@@ -1,13 +1,13 @@
-// Module ID: 17371
-// Function ID: 17372
+// Module ID: 17580
+// Function ID: 17581
 // Name: DisableStreamPreviewsSetting
-// Dependencies: [8712, 4738, 11942, 1112, 2]
+// Dependencies: [9556, 4869, 11972, 1112, 2]
 
-// Module 17371 (DisableStreamPreviewsSetting)
+// Module 17580 (DisableStreamPreviewsSetting)
 import intl2 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4738 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import SettingsConstants from "SettingsConstants" /* 9556 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

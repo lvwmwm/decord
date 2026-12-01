@@ -1,15 +1,15 @@
-// Module ID: 4780
-// Function ID: 4781
+// Module ID: 4911
+// Function ID: 4912
 // Name: GuildRecord
-// Dependencies: [4777, 1071, 1412, 2152, 11, 4781, 2]
+// Dependencies: [4908, 1071, 1414, 2154, 11, 4912, 2]
 // Exports: getGuildAcronym, getGuildEveryoneRoleId, getGuildIconSource, getGuildIconURL, isGuildLurker, isGuildNSFW, isGuildOwner, isGuildOwnerWithRequiredMfaLevel, updateGameApplications, updateJoinedAt
 
-// Module 4780 (GuildRecord)
+// Module 4911 (GuildRecord)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1412 */;
-import StringUtils from "StringUtils" /* 2152 */;
-import ServerNSFWLevelExperiment from "ServerNSFWLevelExperiment" /* 4781 */;
-import PlainRecord from "PlainRecord" /* 4777 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import StringUtils from "StringUtils" /* 2154 */;
+import ServerNSFWLevelExperiment from "ServerNSFWLevelExperiment" /* 4912 */;
+import PlainRecord from "PlainRecord" /* 4908 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

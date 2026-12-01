@@ -1,8 +1,8 @@
-// Module ID: 5069
-// Function ID: 5070
+// Module ID: 5200
+// Function ID: 5201
 // Dependencies: [2]
 
-// Module 5069
+// Module 5200
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/OrbsIllustration_Hands.riv.js");

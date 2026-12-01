@@ -1,16 +1,16 @@
-// Module ID: 12223
-// Function ID: 12224
+// Module ID: 12326
+// Function ID: 12327
 // Name: build_overrides/BuildOverrideUtils
-// Dependencies: [5, 11899, 1378, 12224, 12226, 12225, 5861, 1375, 2]
+// Dependencies: [5, 11924, 1380, 12327, 12329, 12328, 6048, 1377, 2]
 // Exports: refreshBuildOverride, setBuildOverrideFromLink, toggleOverride
 
-// Module 12223 (build_overrides/BuildOverrideUtils)
-import BuildOverrideUtils from "BuildOverrideUtils" /* 1375 */;
-import ApplyBuildOverrideUtils from "ApplyBuildOverrideUtils" /* 12224 */;
-import BundleUpdaterDefault from "BundleUpdater" /* 12225 */;
+// Module 12326 (build_overrides/BuildOverrideUtils)
+import BuildOverrideUtils from "BuildOverrideUtils" /* 1377 */;
+import ApplyBuildOverrideUtils from "ApplyBuildOverrideUtils" /* 12327 */;
+import BundleUpdaterDefault from "BundleUpdater" /* 12328 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11899 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11924 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4;
@@ -37,7 +37,7 @@ let obj = function _setBuildOverride() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -84,7 +84,7 @@ let obj = function _setBuildOverride() {
             obj2.show(obj10);
           }
           c4 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp28) {
         c4 = 3;
@@ -111,7 +111,7 @@ obj = function _clearBuildOverride() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -152,7 +152,7 @@ obj = function _clearBuildOverride() {
             obj.show(obj8);
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp17) {
         c3 = 3;
@@ -177,7 +177,7 @@ obj = function _toggleOverride() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -222,7 +222,7 @@ obj = function _toggleOverride() {
                 if (null != id1) {
                   setBuildOverrideForBranch(id1);
                   c4 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               }
               c3 = 1;
@@ -251,7 +251,7 @@ obj = function _toggleOverride() {
           }
         }
         c4 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp28) {
         c4 = 3;
         throw tmp28;
@@ -275,7 +275,7 @@ obj = function _setBuildOverrideFromLink() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -341,7 +341,7 @@ obj = function _setBuildOverrideFromLink() {
           }
         }
         c4 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp25) {
         c4 = 3;
         throw tmp25;

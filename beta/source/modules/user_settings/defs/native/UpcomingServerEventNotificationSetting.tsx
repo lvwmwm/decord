@@ -1,15 +1,15 @@
-// Module ID: 16946
-// Function ID: 16947
+// Module ID: 17155
+// Function ID: 17156
 // Name: UpcomingServerEventNotificationSetting
-// Dependencies: [8712, 16947, 11942, 1112, 4738, 16948, 2]
+// Dependencies: [9556, 17156, 11972, 1112, 4869, 17157, 2]
 
-// Module 16946 (UpcomingServerEventNotificationSetting)
+// Module 17155 (UpcomingServerEventNotificationSetting)
 import intl2 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4738 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import UpcomingServerEventExperiment from "UpcomingServerEventExperiment" /* 16947 */;
-import UpcomingServerEventNotificationUtils from "UpcomingServerEventNotificationUtils" /* 16948 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import SettingsConstants from "SettingsConstants" /* 9556 */;
+import UpcomingServerEventExperiment from "UpcomingServerEventExperiment" /* 17156 */;
+import UpcomingServerEventNotificationUtils from "UpcomingServerEventNotificationUtils" /* 17157 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

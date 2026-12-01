@@ -1,22 +1,22 @@
-// Module ID: 19729
-// Function ID: 19730
+// Module ID: 19949
+// Function ID: 19950
 // Name: GuildSettingsAutomodRuleStore
-// Dependencies: [5, 1071, 1112, 1257, 12, 1254, 1262, 19730, 19735, 19731, 8676, 19728, 12409, 6349, 4828, 2]
+// Dependencies: [5, 1071, 1112, 1259, 12, 1256, 1264, 19950, 19955, 19951, 8232, 19948, 12536, 5793, 4959, 2]
 // Exports: useAutomodEditingRuleActions, useAutomodEditingRuleState
 
-// Module 19729 (GuildSettingsAutomodRuleStore)
+// Module 19949 (GuildSettingsAutomodRuleStore)
 import Constants from "Constants" /* 1071 */;
-import react_native from "react-native" /* 1262 */;
-import _slicedToArray from "_slicedToArray" /* 4828 */;
+import react_native from "react-native" /* 1264 */;
+import _slicedToArray from "_slicedToArray" /* 4959 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_1257 from "module_1257" /* 1257 */;
+import module_1259 from "module_1259" /* 1259 */;
 import size from "module_2" /* 2 */;
 
 let c10, c9, closure_7, errors;
 
 const AbortCodes = Constants.AbortCodes;
 let closure_5 = Object.freeze({ editingRule: null, hasChanges: false, isLoading: false, errorMessage: null });
-let closure_6 = module_1257.createWithEqualityFn((arg0, arg1) => {
+let closure_6 = module_1259.createWithEqualityFn((arg0, arg1) => {
   let closure_0 = arg0;
   let closure_1 = arg1;
   let obj = {
@@ -91,7 +91,7 @@ let closure_6 = module_1257.createWithEqualityFn((arg0, arg1) => {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c8;

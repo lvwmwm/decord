@@ -1,25 +1,25 @@
-// Module ID: 10703
-// Function ID: 10704
+// Module ID: 10116
+// Function ID: 10117
 // Name: SuccessResultModal
-// Dependencies: [19, 17, 4762, 4845, 4816, 1071, 1499, 21, 4913, 575, 9431, 1112, 6429, 6835, 1255, 504, 5127, 5098, 1626, 7017, 5600, 10704, 5504, 5511, 2]
+// Dependencies: [19, 17, 4893, 4976, 4947, 1071, 1501, 21, 5044, 575, 8911, 1112, 6131, 8602, 1257, 504, 5258, 5229, 1628, 7481, 5731, 10117, 5635, 5642, 2]
 // Exports: default
 
-// Module 10703 (SuccessResultModal)
+// Module 10116 (SuccessResultModal)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1499 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6429 */;
-import transitionToGuild2 from "transitionToGuild" /* 6835 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import transitionToGuild2 from "transitionToGuild" /* 8602 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -127,7 +127,7 @@ export default function SuccessResultModal(guild) {
       }
       transitionToGuild(id1);
       let id2;
-      const track = tmp10(1255).track;
+      const track = tmp10(1257).track;
       const OAUTH2_AUTHORIZE_SUCCESS_GO_TO_GUILD_CLICKED = React4.OAUTH2_AUTHORIZE_SUCCESS_GO_TO_GUILD_CLICKED;
       AnalyticsUtilsDefault;
       if (application != null) {

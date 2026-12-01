@@ -1,17 +1,17 @@
-// Module ID: 16512
-// Function ID: 16513
+// Module ID: 16721
+// Function ID: 16722
 // Name: useQuestForPlacement
-// Dependencies: [19, 8401, 8404, 16513, 9959, 504, 16514, 8402, 8411, 6565, 2]
+// Dependencies: [19, 8364, 8376, 16722, 9896, 504, 16723, 8365, 8382, 6879, 2]
 // Exports: default, useAdDecisionForPlacement, useAdRefreshLoop, useDeliveredCreativeForPlacement
 
-// Module 16512 (useQuestForPlacement)
+// Module 16721 (useQuestForPlacement)
 import react from "react" /* 19 */;
-import AdCreativeType from "AdCreativeType" /* 6565 */;
-import QuestActionCreators from "QuestActionCreators" /* 9959 */;
-import ReturnFullQuestStatusInDecisionExperiment from "ReturnFullQuestStatusInDecisionExperiment" /* 16513 */;
-import useAdRefreshLoop2 from "useAdRefreshLoop" /* 16514 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 8401 */;
-import QuestStore from "QuestStore" /* 8404 */;
+import AdCreativeType from "AdCreativeType" /* 6879 */;
+import QuestActionCreators from "QuestActionCreators" /* 9896 */;
+import ReturnFullQuestStatusInDecisionExperiment from "ReturnFullQuestStatusInDecisionExperiment" /* 16722 */;
+import useAdRefreshLoop2 from "useAdRefreshLoop" /* 16723 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 8364 */;
+import QuestStore from "QuestStore" /* 8376 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -72,7 +72,7 @@ export default function useFetchQuestForAdPlacement(arg0) {
   let tmp8 = null;
   if (null != stateFromStores1) {
     tmp8 = null;
-    const tmpResult2 = tmp(8411);
+    const tmpResult2 = tmp(8382);
     if (!tmpResult2.isQuestExpired(stateFromStores1)) {
       tmp8 = stateFromStores1;
     }

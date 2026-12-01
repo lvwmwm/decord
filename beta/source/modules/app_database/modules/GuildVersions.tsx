@@ -1,15 +1,15 @@
-// Module ID: 8355
-// Function ID: 8356
+// Module ID: 8318
+// Function ID: 8319
 // Name: GuildVersions
-// Dependencies: [32, 5, 4784, 3, 4791, 1254, 2]
+// Dependencies: [32, 5, 4915, 3, 4922, 1256, 2]
 
-// Module 8355 (GuildVersions)
+// Module 8318 (GuildVersions)
 import LoggerDefault from "Logger" /* 3 */;
-import GlobalUtils from "GlobalUtils" /* 1254 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 4791 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 4922 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 4784 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3;
@@ -78,7 +78,7 @@ class GuildVersions {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c4;

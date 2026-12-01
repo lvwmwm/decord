@@ -1,15 +1,15 @@
-// Module ID: 15195
-// Function ID: 15196
+// Module ID: 15385
+// Function ID: 15386
 // Name: GameOrganizationInviteList
-// Dependencies: [19, 21, 4913, 575, 5488, 15196, 7490, 1186, 1112, 2]
+// Dependencies: [19, 21, 5044, 575, 5619, 15386, 7483, 1187, 1112, 2]
 // Exports: default
 
-// Module 15195 (GameOrganizationInviteList)
+// Module 15385 (GameOrganizationInviteList)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import GameOrganizationInviteRowDefault from "GameOrganizationInviteRow" /* 15196 */;
+import GameOrganizationInviteRowDefault from "GameOrganizationInviteRow" /* 15386 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 function keyExtractor(id) {

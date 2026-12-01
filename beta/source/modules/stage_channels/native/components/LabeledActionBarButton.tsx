@@ -1,19 +1,19 @@
-// Module ID: 11039
-// Function ID: 11040
+// Module ID: 10529
+// Function ID: 10530
 // Name: LabeledActionBarButton
-// Dependencies: [19, 17, 1082, 21, 4913, 6555, 575, 7030, 5600, 1186, 2]
+// Dependencies: [19, 17, 1082, 21, 5044, 6869, 575, 6153, 5731, 1187, 2]
 // Exports: LabeledActionButton
 
-// Module 11039 (LabeledActionBarButton)
+// Module 10529 (LabeledActionBarButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import FastImageDefault from "FastImage" /* 5600 */;
-import LegacyTokens from "LegacyTokens" /* 6555 */;
-import Pressables from "Pressables" /* 7030 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import Pressables from "Pressables" /* 6153 */;
+import LegacyTokens from "LegacyTokens" /* 6869 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -21,7 +21,7 @@ let hasOwnProperty;
 let obj2;
 let obj3;
 let tmp7;
-const native = tmp7(1186);
+const native = tmp7(1187);
 const View = react_native.View;
 const Fonts = Constants.Fonts;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);

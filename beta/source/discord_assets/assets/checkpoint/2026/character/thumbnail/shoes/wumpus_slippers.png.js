@@ -1,8 +1,8 @@
-// Module ID: 6055
-// Function ID: 6056
+// Module ID: 6485
+// Function ID: 6486
 // Dependencies: [2]
 
-// Module 6055
+// Module 6485
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/shoes/wumpus_slippers.png.js");

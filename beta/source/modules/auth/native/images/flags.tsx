@@ -1,40 +1,40 @@
-// Module ID: 16843
-// Function ID: 16844
+// Module ID: 17052
+// Function ID: 17053
 // Name: flags
-// Dependencies: [16844, 16845, 16846, 16847, 16848, 16849, 16850, 16851, 16852, 16853, 16854, 16855, 16856, 16857, 16858, 16859, 16860, 16861, 16862, 16863, 16864, 16865, 16866, 16867, 16868, 16869, 16870, 16871, 16872, 16873, 16874, 2]
+// Dependencies: [17053, 17054, 17055, 17056, 17057, 17058, 17059, 17060, 17061, 17062, 17063, 17064, 17065, 17066, 17067, 17068, 17069, 17070, 17071, 17072, 17073, 17074, 17075, 17076, 17077, 17078, 17079, 17080, 17081, 17082, 17083, 2]
 
-// Module 16843 (flags)
-import AssetRegistry from "AssetRegistry" /* 16844 */;
-import AssetRegistry2 from "AssetRegistry" /* 16845 */;
-import AssetRegistry3 from "AssetRegistry" /* 16846 */;
-import AssetRegistry4 from "AssetRegistry" /* 16847 */;
-import AssetRegistry5 from "AssetRegistry" /* 16848 */;
-import AssetRegistry6 from "AssetRegistry" /* 16849 */;
-import AssetRegistry7 from "AssetRegistry" /* 16850 */;
-import AssetRegistry8 from "AssetRegistry" /* 16851 */;
-import AssetRegistry9 from "AssetRegistry" /* 16852 */;
-import AssetRegistry10 from "AssetRegistry" /* 16853 */;
-import AssetRegistry11 from "AssetRegistry" /* 16854 */;
-import AssetRegistry12 from "AssetRegistry" /* 16855 */;
-import AssetRegistry13 from "AssetRegistry" /* 16856 */;
-import AssetRegistry14 from "AssetRegistry" /* 16857 */;
-import AssetRegistry15 from "AssetRegistry" /* 16858 */;
-import AssetRegistry16 from "AssetRegistry" /* 16859 */;
-import AssetRegistry17 from "AssetRegistry" /* 16860 */;
-import AssetRegistry18 from "AssetRegistry" /* 16861 */;
-import AssetRegistry19 from "AssetRegistry" /* 16862 */;
-import AssetRegistry20 from "AssetRegistry" /* 16863 */;
-import AssetRegistry21 from "AssetRegistry" /* 16864 */;
-import AssetRegistry22 from "AssetRegistry" /* 16865 */;
-import AssetRegistry23 from "AssetRegistry" /* 16866 */;
-import AssetRegistry24 from "AssetRegistry" /* 16867 */;
-import AssetRegistry25 from "AssetRegistry" /* 16868 */;
-import AssetRegistry26 from "AssetRegistry" /* 16869 */;
-import AssetRegistry27 from "AssetRegistry" /* 16870 */;
-import AssetRegistry28 from "AssetRegistry" /* 16871 */;
-import AssetRegistry29 from "AssetRegistry" /* 16872 */;
-import AssetRegistry30 from "AssetRegistry" /* 16873 */;
-import AssetRegistry31 from "AssetRegistry" /* 16874 */;
+// Module 17052 (flags)
+import AssetRegistry from "AssetRegistry" /* 17053 */;
+import AssetRegistry2 from "AssetRegistry" /* 17054 */;
+import AssetRegistry3 from "AssetRegistry" /* 17055 */;
+import AssetRegistry4 from "AssetRegistry" /* 17056 */;
+import AssetRegistry5 from "AssetRegistry" /* 17057 */;
+import AssetRegistry6 from "AssetRegistry" /* 17058 */;
+import AssetRegistry7 from "AssetRegistry" /* 17059 */;
+import AssetRegistry8 from "AssetRegistry" /* 17060 */;
+import AssetRegistry9 from "AssetRegistry" /* 17061 */;
+import AssetRegistry10 from "AssetRegistry" /* 17062 */;
+import AssetRegistry11 from "AssetRegistry" /* 17063 */;
+import AssetRegistry12 from "AssetRegistry" /* 17064 */;
+import AssetRegistry13 from "AssetRegistry" /* 17065 */;
+import AssetRegistry14 from "AssetRegistry" /* 17066 */;
+import AssetRegistry15 from "AssetRegistry" /* 17067 */;
+import AssetRegistry16 from "AssetRegistry" /* 17068 */;
+import AssetRegistry17 from "AssetRegistry" /* 17069 */;
+import AssetRegistry18 from "AssetRegistry" /* 17070 */;
+import AssetRegistry19 from "AssetRegistry" /* 17071 */;
+import AssetRegistry20 from "AssetRegistry" /* 17072 */;
+import AssetRegistry21 from "AssetRegistry" /* 17073 */;
+import AssetRegistry22 from "AssetRegistry" /* 17074 */;
+import AssetRegistry23 from "AssetRegistry" /* 17075 */;
+import AssetRegistry24 from "AssetRegistry" /* 17076 */;
+import AssetRegistry25 from "AssetRegistry" /* 17077 */;
+import AssetRegistry26 from "AssetRegistry" /* 17078 */;
+import AssetRegistry27 from "AssetRegistry" /* 17079 */;
+import AssetRegistry28 from "AssetRegistry" /* 17080 */;
+import AssetRegistry29 from "AssetRegistry" /* 17081 */;
+import AssetRegistry30 from "AssetRegistry" /* 17082 */;
+import AssetRegistry31 from "AssetRegistry" /* 17083 */;
 import size from "module_2" /* 2 */;
 
 const obj = { bg: AssetRegistry, cs: AssetRegistry2, da: AssetRegistry3, de: AssetRegistry4, el: AssetRegistry5, "en-GB": AssetRegistry6, "en-US": AssetRegistry7, "es-ES": AssetRegistry8, "es-419": AssetRegistry9, fi: AssetRegistry10, fr: AssetRegistry11, hi: AssetRegistry12, hr: AssetRegistry13, hu: AssetRegistry14, it: AssetRegistry15, ja: AssetRegistry16, ko: AssetRegistry17, lt: AssetRegistry18, nl: AssetRegistry19, no: AssetRegistry20, pl: AssetRegistry21, "pt-BR": AssetRegistry22, ro: AssetRegistry23, ru: AssetRegistry24, "sv-SE": AssetRegistry25, th: AssetRegistry26, tr: AssetRegistry27, uk: AssetRegistry28, vi: AssetRegistry29, "zh-CN": AssetRegistry30, "zh-TW": AssetRegistry31 };

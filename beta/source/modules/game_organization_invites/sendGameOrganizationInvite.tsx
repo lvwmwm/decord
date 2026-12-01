@@ -1,15 +1,15 @@
-// Module ID: 12103
-// Function ID: 12104
+// Module ID: 12147
+// Function ID: 12148
 // Name: sendGameOrganizationInvite
-// Dependencies: [5, 12089, 8438, 4920, 1112, 12104, 2]
+// Dependencies: [5, 10498, 5777, 5051, 1112, 12148, 2]
 // Exports: default
 
-// Module 12103 (sendGameOrganizationInvite)
+// Module 12147 (sendGameOrganizationInvite)
 import intl4 from "intl" /* 1112 */;
-import shared from "shared" /* 4920 */;
-import Constants from "Constants" /* 8438 */;
-import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 12089 */;
-import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12104 */;
+import shared from "shared" /* 5051 */;
+import Constants from "Constants" /* 5777 */;
+import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10498 */;
+import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12148 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -36,7 +36,7 @@ let obj = function _sendGameOrganizationInvite() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -111,7 +111,7 @@ let obj = function _sendGameOrganizationInvite() {
               c6 = 0;
             }
             c8 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
           AccessibilityAnnouncer = closure_4;
           c7 = 3;

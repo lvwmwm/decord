@@ -1,17 +1,17 @@
-// Module ID: 19949
-// Function ID: 19950
+// Module ID: 20215
+// Function ID: 20216
 // Name: WarningNotice
-// Dependencies: [19, 17, 21, 4913, 575, 7225, 5504, 5511, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 7279, 5635, 5642, 2]
 // Exports: default
 
-// Module 19949 (WarningNotice)
+// Module 20215 (WarningNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import CircleErrorIcon2 from "CircleErrorIcon" /* 7225 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import CircleErrorIcon2 from "CircleErrorIcon" /* 7279 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -19,7 +19,7 @@ let hasOwnProperty;
 let obj2;
 let obj3;
 let tmp5;
-const components_Button_Button = tmp5(5511);
+const components_Button_Button = tmp5(5642);
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let createStyles = createStyles_mod;

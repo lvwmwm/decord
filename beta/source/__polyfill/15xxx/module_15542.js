@@ -1,30 +1,65 @@
 // Module ID: 15542
 // Function ID: 15543
-// Dependencies: [15453, 15543]
-// Exports: getSupportedUnits
+// Dependencies: [41, 42]
 
 // Module 15542
-const require = globalThis.__r;
-let _require;
+import _createClass from "_createClass" /* 42 */;
+import _classCallCheck from "_classCallCheck" /* 41 */;
 
+let map;
 
-export function getSupportedUnits(locale) {
-  _require = locale;
-  const units = require("module_15543").units;
-  return units.filter((item) => {
-    function isSupported(unit, arg1) {
-      let str = arg1;
-      if (undefined === arg1) {
-        str = "en";
-      }
-      try {
-        const obj = { style: "unit", unit };
-        const memoizedNumberFormat = locale(closure_1_1[0]).createMemoizedNumberFormat(str, obj);
-        return memoizedNumberFormat.resolvedOptions().unit === unit;
-      } catch (err) {
-        return false;
-      }
-    }
-    return isSupported(item, locale);
-  });
+class LRUCache {
+  constructor() {
+    _classCallCheck(this, LRUCache);
+    this.max = 1000;
+    this.map = new Map();
+    new Map();
+  }
 }
+const entry = {
+  key: "get",
+  value: function get(arg0) {
+    const self = this;
+    map = this.map;
+    const value = map.get(arg0);
+    let tmp2;
+    if (undefined !== value) {
+      const map2 = self.map;
+      map2.delete(arg0);
+      const map3 = self.map;
+      const result = map3.set(arg0, value);
+      tmp2 = value;
+    }
+    return tmp2;
+  }
+};
+const items = [
+  entry,
+  {
+    key: "delete",
+    value: function _delete(arg0) {
+      map = this.map;
+      return map.delete(arg0);
+    }
+  },
+  {
+    key: "set",
+    value: function set(arg0, arg1) {
+      const self = this;
+      if (!this.delete(arg0)) {
+        if (undefined !== arg1) {
+          if (self.map.size >= self.max) {
+            map = self.map;
+            const iter = map.keys();
+            self.delete(iter.next().value);
+          }
+          const map2 = self.map;
+          const result = map2.set(arg0, arg1);
+        }
+      }
+      return self;
+    }
+  }
+];
+
+export default _createClass(LRUCache, items);

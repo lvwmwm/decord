@@ -1,29 +1,29 @@
-// Module ID: 19548
-// Function ID: 19549
+// Module ID: 12429
+// Function ID: 12430
 // Name: InteractionModalUtils
-// Dependencies: [5, 32, 19, 502, 4762, 8315, 4825, 4946, 8467, 15651, 11904, 1071, 8248, 2117, 1412, 5554, 6874, 504, 5492, 11, 572, 10458, 1112, 38, 5968, 8537, 10554, 5973, 8442, 1284, 1088, 2]
+// Dependencies: [5, 32, 19, 502, 4893, 8118, 4956, 5077, 8125, 12430, 8826, 1071, 8825, 2119, 1414, 5685, 7612, 504, 5623, 11, 572, 10064, 1112, 38, 6396, 10099, 8830, 6401, 8129, 1286, 1088, 2]
 // Exports: useIframeModalState, useIsFirstTextInputInModal, useModalState
 
-// Module 19548 (InteractionModalUtils)
+// Module 12429 (InteractionModalUtils)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1412 */;
-import Server from "Server" /* 2117 */;
-import ComponentStateContext from "ComponentStateContext" /* 8248 */;
-import DraftStore from "DraftStore" /* 8315 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10458 */;
-import InteractionModalStore2 from "InteractionModalStore" /* 15651 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import Server from "Server" /* 2119 */;
+import DraftStore from "DraftStore" /* 8118 */;
+import ComponentStateContext from "ComponentStateContext" /* 8825 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10064 */;
+import InteractionModalStore2 from "InteractionModalStore" /* 12430 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildMemberStore from "GuildMemberStore" /* 4825 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 4946 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8467 */;
-import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 11904 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8125 */;
+import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8826 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,9 +31,9 @@ const InteractionModalStore = InteractionModalStore2;
 let _require, c0, c1, c5, c6, importDefault, set;
 
 let tmp5;
-const getURLForApplicationDefault = tmp5(5554);
+const getURLForApplicationDefault = tmp5(5685);
 function getData(arg0, arr, arg2) {
-  const f118025 = (type) => {
+  const f102640 = (type) => {
     let components;
     let items;
     let mapped;
@@ -45,7 +45,7 @@ function getData(arg0, arr, arg2) {
     let values2;
     type = type.type;
     if (Server.ComponentType.ACTION_ROW === type) {
-      const obj4 = { type: type.type, components: components.map(f118025) };
+      const obj4 = { type: type.type, components: components.map(f102640) };
       components = type.components;
       return obj4;
     } else if (Server.ComponentType.TEXT_INPUT === type) {
@@ -106,7 +106,7 @@ function getData(arg0, arr, arg2) {
               if (Server.ComponentType.TEXT_DISPLAY === type) {
                 return { type: type.type };
               } else if (Server.ComponentType.LABEL === type) {
-                const obj21 = { type: type.type, component: items.map(f118025)[0] };
+                const obj21 = { type: type.type, component: items.map(f102640)[0] };
                 items = [type.component];
                 return obj21;
               } else if (Server.ComponentType.RADIO_GROUP === type) {
@@ -168,7 +168,7 @@ function getData(arg0, arr, arg2) {
   };
   let closure_0 = arg0;
   let closure_1 = arg2;
-  return arr.map(f118025);
+  return arr.map(f102640);
 }
 function getUploadsForModal(id, arg1) {
   let closure_0 = arg1;
@@ -205,7 +205,7 @@ let obj = function _submitModal() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -297,7 +297,7 @@ let obj = function _submitModal() {
             }
             send();
             c6 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp10) {
           c6 = 3;
@@ -328,7 +328,15 @@ export function useIsFirstTextInputInModal(id) {
   if (first != null) {
     type = first.type;
   }
-  let tmp6 = type === tmp(2117).ComponentType.ACTION_ROW && first.components[0].id === id;
+  let tmp6 = type === tmp(2119).ComponentType.ACTION_ROW;
+  if (tmp6) {
+    const first1 = first.components[0];
+    id = undefined;
+    if (first1 != null) {
+      id = first1.id;
+    }
+    tmp6 = id === id;
+  }
   if (!tmp6) {
     let type1;
     if (first != null) {
@@ -392,7 +400,7 @@ export function useModalState(components, arg1) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -429,7 +437,7 @@ export function useModalState(components, arg1) {
           return obj;
         }
         c0 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp12) {
         c0 = 3;
         throw tmp12;

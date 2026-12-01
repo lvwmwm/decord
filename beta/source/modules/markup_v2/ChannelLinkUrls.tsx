@@ -1,11 +1,11 @@
-// Module ID: 8830
-// Function ID: 8831
+// Module ID: 14222
+// Function ID: 14223
 // Name: ChannelLinkUrls
-// Dependencies: [32, 5536, 2]
+// Dependencies: [32, 5667, 2]
 // Exports: parseChannelLinkUrl
 
-// Module 8830 (ChannelLinkUrls)
-import LinkUtils from "LinkUtils" /* 5536 */;
+// Module 14222 (ChannelLinkUrls)
+import LinkUtils from "LinkUtils" /* 5667 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -17,9 +17,9 @@ export function parseChannelLinkUrl(url) {
   const match = MEDIA_POST_URL_RE.exec(url);
   if (null != match) {
     const tmp6 = _slicedToArray(match, 5);
-    return { guildId: tmp6[1], channelId: tmp6[3], messageId: tmp6[4], parentChannelId: tmp6[2], conversationId: "Array" };
+    return { guildId: tmp6[1], channelId: tmp6[3], messageId: tmp6[4], parentChannelId: tmp6[2], conversationId: "getGuild" };
   } else {
-    const CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE = tmp(5536).CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE;
+    const CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE = tmp(5667).CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE;
     const match1 = CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE.exec(url);
     if (null == match1) {
       return null;
@@ -31,7 +31,7 @@ export function parseChannelLinkUrl(url) {
         const obj = /\D/;
         if (!obj.test(tmp9[2])) {
           if (null == tmp9[3]) {
-            const obj4 = { guildId: tmp10, channelId: tmp9[2], messageId: tmp9[3], parentChannelId: "Array", conversationId: tmpResult.tryParseConversationIdFromQuery(tmp13) };
+            const obj4 = { guildId: tmp10, channelId: tmp9[2], messageId: tmp9[3], parentChannelId: "t", conversationId: tmpResult.tryParseConversationIdFromQuery(tmp13) };
             tmp4 = obj4;
             tmpResult = LinkUtils;
           } else {

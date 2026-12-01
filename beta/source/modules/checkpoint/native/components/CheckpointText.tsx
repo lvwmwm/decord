@@ -1,14 +1,14 @@
-// Module ID: 12722
-// Function ID: 12723
+// Module ID: 12861
+// Function ID: 12862
 // Name: CheckpointText
-// Dependencies: [19, 5969, 21, 12540, 5504, 2]
+// Dependencies: [19, 6397, 21, 12679, 5635, 2]
 // Exports: default
 
-// Module 12722 (CheckpointText)
+// Module 12861 (CheckpointText)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import CheckpointConstants from "CheckpointConstants" /* 5969 */;
-import CheckpointStepHeaderRefContextDefault from "CheckpointStepHeaderRefContext" /* 12540 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import CheckpointConstants from "CheckpointConstants" /* 6397 */;
+import CheckpointStepHeaderRefContextDefault from "CheckpointStepHeaderRefContext" /* 12679 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

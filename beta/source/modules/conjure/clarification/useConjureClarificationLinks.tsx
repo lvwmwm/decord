@@ -1,14 +1,14 @@
-// Module ID: 18601
-// Function ID: 18602
+// Module ID: 18829
+// Function ID: 18830
 // Name: useConjureClarificationLinks
-// Dependencies: [5, 32, 19, 6621, 18438, 18342, 504, 6622, 18348, 2]
+// Dependencies: [5, 32, 19, 6935, 18659, 18555, 504, 6936, 18561, 2]
 // Exports: default
 
-// Module 18601 (useConjureClarificationLinks)
+// Module 18829 (useConjureClarificationLinks)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6621 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -73,7 +73,7 @@ export default function useConjureClarificationLinks(arg0, arg1, arg2) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c5;
@@ -121,7 +121,7 @@ export default function useConjureClarificationLinks(arg0, arg1, arg2) {
                 c5 = 0;
               }
               c7 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp14) {
             if (0 === c5) {

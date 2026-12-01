@@ -1,30 +1,26 @@
 // Module ID: 5450
 // Function ID: 5451
-// Dependencies: []
-// Exports: useDataMultiplier
+// Dependencies: [19, 21, 5447]
+// Exports: default
 
 // Module 5450
+import Fragment from "Fragment" /* 21 */;
+import TOUCHABLE_STATEDefault from "TOUCHABLE_STATE" /* 5447 */;
+import react from "react" /* 19 */;
 
-export function useDataMultiplier(arg0, arg1) {
-  let num;
-  const length = arg0.length;
-  const array = new Array(arg1);
-  let flag = false;
-  if (typeof arg0[0] === "object") {
-    flag = true;
+const jsx = Fragment.jsx;
+
+export default function _default(delayLongPress) {
+  let num = delayLongPress.delayLongPress;
+  if (num === undefined) {
+    num = 600;
   }
-  for (let num = 0; num < arg1; num = num + 1) {
-    let tmp4;
-    let tmp2 = arg0[num % length];
-    if (flag) {
-      let obj = {};
-      let merged = Object.assign(tmp2);
-      tmp4 = obj;
-    } else {
-      tmp4 = tmp2;
-    }
-    array[num] = tmp4;
+  let extraButtonProps = delayLongPress.extraButtonProps;
+  if (extraButtonProps === undefined) {
+    extraButtonProps = { rippleColor: "transparent", exclusive: true };
   }
-  const items = [array];
-  return items;
-}
+  const merged = Object.assign(delayLongPress, Object.assign({ delayLongPress: 0, extraButtonProps: 0 }));
+  TOUCHABLE_STATEDefault;
+  const merged1 = Object.assign(merged);
+  return <tmp2 delayLongPress={num} extraButtonProps={extraButtonProps} />;
+};

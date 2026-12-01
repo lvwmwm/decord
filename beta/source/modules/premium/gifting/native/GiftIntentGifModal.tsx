@@ -1,23 +1,23 @@
-// Module ID: 12339
-// Function ID: 12340
+// Module ID: 12404
+// Function ID: 12405
 // Name: GiftIntentGifModal
-// Dependencies: [32, 5, 19, 17, 4762, 1071, 4918, 21, 4913, 575, 8250, 8382, 1255, 7539, 5488, 504, 7461, 1112, 12340, 11357, 5511, 6429, 5492, 7095, 7092, 2]
+// Dependencies: [32, 5, 19, 17, 4893, 1071, 5049, 21, 5044, 575, 8246, 8346, 1257, 6381, 5619, 504, 7441, 1112, 12405, 10808, 5642, 6131, 5623, 7192, 7356, 2]
 // Exports: default
 
-// Module 12339 (GiftIntentGifModal)
+// Module 12404 (GiftIntentGifModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1112 */;
-import MessageConstants from "MessageConstants" /* 4918 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6429 */;
-import NavigatorHeader from "NavigatorHeader" /* 7095 */;
+import MessageConstants from "MessageConstants" /* 5049 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -50,7 +50,7 @@ let obj = function _sendGiftIntentGif() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -72,7 +72,7 @@ let obj = function _sendGiftIntentGif() {
               is_custom_message = undefined;
               url = 1;
               c4 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else {
             if (1 === url) {
@@ -120,7 +120,7 @@ let obj = function _sendGiftIntentGif() {
               items[0] = closure_130_1(closure_130_2[13]).PREMIUM_GIFT_INTENT_CARD;
               track(GIFT_INTENT_MESSAGE_SENT, obj10);
               c4 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
             const id = user.id;
             const sendMessage = closure_130_1(closure_130_2[10]).sendMessage;
@@ -264,7 +264,7 @@ const result = size.fileFinishedImporting("modules/premium/gifting/native/GiftIn
 
 export default function GiftIntentGifModal(arg0) {
   let onDismiss;
-  const f101941 = () => {
+  const f102574 = () => {
     let channelId;
     let giftIntentType;
     let intl;
@@ -293,7 +293,7 @@ export default function GiftIntentGifModal(arg0) {
       onDismiss();
     }
   }, items);
-  obj = { initialRouteName: constants.GIFT_INTENT_GIF, screens: require("react")(f101941) };
-  require("react")(f101941);
+  obj = { initialRouteName: constants.GIFT_INTENT_GIF, screens: require("react")(f102574) };
+  require("react")(f102574);
   return closure_10(require("Navigator").Navigator, obj);
 };

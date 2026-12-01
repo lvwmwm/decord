@@ -1,16 +1,16 @@
-// Module ID: 17577
-// Function ID: 17578
+// Module ID: 17786
+// Function ID: 17787
 // Name: AddFriendsScreenUtils
-// Dependencies: [5, 4762, 1071, 4918, 10256, 7737, 5594, 1112, 13134, 8250, 7740, 2]
+// Dependencies: [5, 4893, 1071, 5049, 11360, 7848, 5725, 1112, 13230, 8246, 7851, 2]
 // Exports: acceptIncomingRequest, addContactSuggestion, dismissIncomingRequest, sendWave
 
-// Module 17577 (AddFriendsScreenUtils)
+// Module 17786 (AddFriendsScreenUtils)
 import Constants from "Constants" /* 1071 */;
-import MessageConstants from "MessageConstants" /* 4918 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7740 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10256 */;
+import MessageConstants from "MessageConstants" /* 5049 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7851 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 11360 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import size from "module_2" /* 2 */;
 
 let channelId;
@@ -100,13 +100,13 @@ let obj = function _sendWave() {
           obj.openPrivateChannel(obj15);
         }
       }
-      await "HermesInternal";
+      await "JSON";
       channelId = tmp4;
       flag = closure_1;
       if (closure_1 === undefined) {
         flag = true;
       }
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -138,7 +138,7 @@ export function sendWave() {
 }
 export function addContactSuggestion(user) {
   let obj3;
-  const obj2 = { userId: user.id, context: obj3, type: "HermesInternal", fromFriendSuggestion: null };
+  const obj2 = { userId: user.id, context: obj3, type: "JSON", fromFriendSuggestion: null };
   obj3 = { location: AnalyticsSections.FRIENDS_ADD_FRIENDS_MODAL };
   obj = RelationshipActionCreatorsDefault;
   obj.addRelationship(obj2);

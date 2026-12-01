@@ -1,14 +1,14 @@
-// Module ID: 11663
-// Function ID: 11664
+// Module ID: 11704
+// Function ID: 11705
 // Name: PencilSparkleIcon
-// Dependencies: [19, 21, 575, 5599, 11664, 2]
+// Dependencies: [19, 21, 575, 5730, 11705, 2]
 // Exports: PencilSparkleIcon
 
-// Module 11663 (PencilSparkleIcon)
+// Module 11704 (PencilSparkleIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5599 */;
-import AssetRegistry from "AssetRegistry" /* 11664 */;
+import BaseIconImage2 from "BaseIconImage" /* 5730 */;
+import AssetRegistry from "AssetRegistry" /* 11705 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

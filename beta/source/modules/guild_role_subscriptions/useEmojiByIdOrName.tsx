@@ -1,11 +1,11 @@
-// Module ID: 16657
-// Function ID: 16658
+// Module ID: 16866
+// Function ID: 16867
 // Name: useEmojiByIdOrName
-// Dependencies: [6573, 504, 2]
+// Dependencies: [6884, 504, 2]
 // Exports: default, useEmojiByIdOrName
 
-// Module 16657 (useEmojiByIdOrName)
-import EmojiStore from "EmojiStore" /* 6573 */;
+// Module 16866 (useEmojiByIdOrName)
+import EmojiStore from "EmojiStore" /* 6884 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

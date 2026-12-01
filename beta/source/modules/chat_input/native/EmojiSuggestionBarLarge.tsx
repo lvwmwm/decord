@@ -1,26 +1,26 @@
-// Module ID: 13301
-// Function ID: 13302
+// Module ID: 13405
+// Function ID: 13406
 // Name: EmojiSuggestionBarLarge
-// Dependencies: [19, 17, 9066, 21, 4913, 575, 7597, 13302, 1653, 11304, 11323, 4974, 2]
+// Dependencies: [19, 17, 9541, 21, 5044, 575, 8488, 13406, 1655, 9733, 9755, 5105, 2]
 // Exports: EmojiSuggestionBarLarge
 
-// Module 13301 (EmojiSuggestionBarLarge)
+// Module 13405 (EmojiSuggestionBarLarge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 4974 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 7597 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 9066 */;
-import EmojiPickerListRow from "EmojiPickerListRow" /* 11304 */;
-import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13302 */;
+import native from "native" /* 5105 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8488 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 9541 */;
+import EmojiPickerListRow from "EmojiPickerListRow" /* 9733 */;
+import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13406 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let tmp;
 let tmp8;
-const _mod1653 = tmp8(1653);
-const _modDef1653 = tmp(1653);
+const _mod1655 = tmp8(1655);
+const _modDef1655 = tmp(1655);
 function EmojiSuggestionBarLargeAnimated(arg0) {
   let _undefined;
   let cleanUp;
@@ -64,7 +64,7 @@ function EmojiSuggestionBarLargeAnimated(arg0) {
   const items = [closure_8, suggestionBarHeight];
   let c0;
   [tmp10, tmp11] = items;
-  const tmp8Result2 = _mod1653;
+  const tmp8Result2 = _mod1655;
   class EmojiSuggestionBarLargeTsx1 {
     constructor() {
       const obj = { height: _undefined.get() };
@@ -103,14 +103,14 @@ function EmojiSuggestionBarLargeAnimated(arg0) {
         if (locked) {
           openEmojiActionSheet = dependencyMap;
         } else {
-          openEmojiActionSheet = tmp8(11323).openEmojiActionSheet;
+          openEmojiActionSheet = tmp8(9755).openEmojiActionSheet;
         }
         const tmp8Result = EmojiSuggestionBarUtils;
         return tmp7(EmojiEntranceAnimation, obj2, tmp8Result.getEmojiEntranceKey(tmp, index));
       }
     })
   };
-  View = _modDef1653.View;
+  View = _modDef1655.View;
   return <View style={items2}>{null}</View>;
 }
 function renderEmojiSuggestionBarLargeItem(arg0, arg1, transitionState, cleanUp) {

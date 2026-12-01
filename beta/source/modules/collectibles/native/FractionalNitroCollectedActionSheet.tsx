@@ -1,23 +1,23 @@
-// Module ID: 14256
-// Function ID: 14257
+// Module ID: 11630
+// Function ID: 11631
 // Name: FractionalNitroCollectedActionSheet
-// Dependencies: [19, 17, 1071, 1388, 21, 4913, 575, 9552, 5600, 14257, 5122, 8117, 4920, 9226, 9227, 5504, 1112, 2187, 5592, 5141, 9119, 7030, 9449, 5511, 5127, 5476, 2]
+// Dependencies: [19, 17, 1071, 1390, 21, 5044, 575, 11237, 5731, 11631, 5253, 6357, 5051, 9249, 9250, 5635, 1112, 2189, 5723, 5272, 9126, 6153, 9463, 5642, 5258, 5607, 2]
 // Exports: default
 
-// Module 14256 (FractionalNitroCollectedActionSheet)
+// Module 11630 (FractionalNitroCollectedActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
-import shared from "shared" /* 4920 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import FastImageDefault from "FastImage" /* 5600 */;
-import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 9552 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14257 */;
+import shared from "shared" /* 5051 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 11237 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11631 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -91,10 +91,10 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
   const tmp = closure_12();
   dependencyMap = tmp;
   const tmp2 = consumed;
-  const tmp4 = consumed(5122)();
+  const tmp4 = consumed(5253)();
   react = tmp4;
   let tmp5 = skuId;
-  let obj = skuId(8117);
+  let obj = skuId(6357);
   const fetchFractionalPremiumInfo = obj.useFetchFractionalPremiumInfo();
   const isFractionalPremiumActive = fetchFractionalPremiumInfo.isFractionalPremiumActive;
   const expiresAt = fetchFractionalPremiumInfo.expiresAt;
@@ -109,9 +109,9 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
       const tmp11 = FastImageDefault;
       const obj2 = shared;
       if (obj2.isThemeDark(closure_3)) {
-        tmp9Result = tmp9(9226);
+        tmp9Result = tmp9(9249);
       } else {
-        tmp9Result = tmp9(9227);
+        tmp9Result = tmp9(9250);
       }
       const obj3 = { source: tmp9Result };
       tmpResult = tmp(tmp11, obj3);
@@ -162,11 +162,11 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
     const obj2 = consumed(description[18]);
     obj2.openURL(articleURL);
   }, []);
-  const BottomSheet = skuId(5141).BottomSheet;
+  const BottomSheet = skuId(5272).BottomSheet;
   let tmp11 = closure_11;
   if (consumed) {
     let obj2 = { premiumType: TIER_2.TIER_2 };
-    tmp12Result = tmp12(tmp2(9119), obj2);
+    tmp12Result = tmp12(tmp2(9126), obj2);
     tmp15 = tmp12;
   } else {
     let obj3 = { skuId };
@@ -176,9 +176,9 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
   const obj4 = { children: items2 };
   items2 = [tmp12Result, ];
   const obj5 = { style: tmp.questionIconContainer, onPress: callback, children: tmp15(CircleQuestionIcon, obj6) };
-  const PressableOpacity = tmp5(7030).PressableOpacity;
+  const PressableOpacity = tmp5(6153).PressableOpacity;
   obj6 = { style: tmp.questionIcon, color: tmp2(575).colors.WHITE };
-  CircleQuestionIcon = tmp5(9449).CircleQuestionIcon;
+  CircleQuestionIcon = tmp5(9463).CircleQuestionIcon;
   items2[1] = tmp15(PressableOpacity, obj5);
   const items3 = [tmp10(tmp11, obj4), , ];
   const obj7 = { style: tmp.body, children: tmp10Result };
@@ -190,7 +190,7 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
     items4 = [memo, memo1, ];
     const obj10 = { size: "lg", text: null, onPress: null };
     const obj9 = { style: tmp.buttonContainer, children: items5 };
-    const Button = tmp5(5511).Button;
+    const Button = tmp5(5642).Button;
     let intl = tmp5(1112).intl;
     const string = intl.string;
     const t = tmp5(1112).t;
@@ -213,7 +213,7 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
           return obj.hideActionSheet();
         }
     };
-    const Button2 = tmp5(5511).Button;
+    const Button2 = tmp5(5642).Button;
     intl2 = tmp5(1112).intl;
     items5[1] = tmp15(Button2, obj11);
     items4[2] = closure_10(expiresAt, obj9);
@@ -221,6 +221,6 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
   }
   const obj12 = { handleDisabled: true, children: items3 };
   items3[1] = tmp15(expiresAt, obj7);
-  items3[2] = tmp15(tmp5(5476).ActionSheetHeaderBar, { variant: "floating" });
+  items3[2] = tmp15(tmp5(5607).ActionSheetHeaderBar, { variant: "floating" });
   return closure_10(BottomSheet, obj12);
 };

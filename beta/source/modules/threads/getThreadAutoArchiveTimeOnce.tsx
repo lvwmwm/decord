@@ -1,13 +1,13 @@
-// Module ID: 6672
-// Function ID: 6673
+// Module ID: 6985
+// Function ID: 6986
 // Name: getThreadAutoArchiveTimeOnce
-// Dependencies: [6619, 1088, 11, 2]
+// Dependencies: [6933, 1088, 11, 2]
 // Exports: default, getThreadLastActivityTime
 
-// Module 6672 (getThreadAutoArchiveTimeOnce)
+// Module 6985 (getThreadAutoArchiveTimeOnce)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ReadStateStore from "ReadStateStore" /* 6619 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/threads/getThreadAutoArchiveTimeOnce.tsx");

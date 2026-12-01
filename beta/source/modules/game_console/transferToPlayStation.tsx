@@ -1,15 +1,15 @@
-// Module ID: 11026
-// Function ID: 11027
+// Module ID: 10516
+// Function ID: 10517
 // Name: transferToPlayStation
-// Dependencies: [5, 1071, 11027, 11023, 11030, 572, 1284, 11031, 2]
+// Dependencies: [5, 1071, 10517, 10513, 10520, 572, 1286, 10521, 2]
 // Exports: transferToPlayStation
 
-// Module 11026 (transferToPlayStation)
+// Module 10516 (transferToPlayStation)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 11027 */;
-import ConsoleCommands from "ConsoleCommands" /* 11031 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 10517 */;
+import ConsoleCommands from "ConsoleCommands" /* 10521 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ let obj = function _transferToPlayStation() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -110,7 +110,7 @@ let obj = function _transferToPlayStation() {
           } else {
             closure_132_1(closure_132_2[4])(id.id, closure_0);
             c6 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp28) {
           c6 = 3;
@@ -139,7 +139,7 @@ obj = function _sendConnectVoiceCommand() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

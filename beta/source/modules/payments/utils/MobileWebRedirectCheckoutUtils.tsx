@@ -1,15 +1,15 @@
-// Module ID: 9237
-// Function ID: 9238
+// Module ID: 5839
+// Function ID: 5840
 // Name: MobileWebRedirectCheckoutUtils
-// Dependencies: [5630, 1071, 1241, 1625, 4952, 6570, 2]
+// Dependencies: [5761, 1071, 1243, 1627, 5083, 5783, 2]
 // Exports: captureMobileWebRedirectCheckoutSentryError, getCustomCheckoutFlow, getCustomCheckoutFlowForAnalytics, isMobileWebRedirectCheckoutEnabled, useGetCustomCheckoutFlow
 
-// Module 9237 (MobileWebRedirectCheckoutUtils)
-import SentryUtilsDefault from "SentryUtils" /* 1241 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1625 */;
-import BrowserRouter from "BrowserRouter" /* 4952 */;
-import PaymentConstants from "PaymentConstants" /* 5630 */;
-import _mod6570 from "module_6570" /* 6570 */;
+// Module 5839 (MobileWebRedirectCheckoutUtils)
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+import BrowserRouter from "BrowserRouter" /* 5083 */;
+import PaymentConstants from "PaymentConstants" /* 5761 */;
+import _mod5783 from "module_5783" /* 5783 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -46,7 +46,7 @@ export function useGetCustomCheckoutFlow() {
   const obj = BrowserRouter;
   const _location = obj.useLocation();
   ({ pathname, search } = _location);
-  const obj2 = _mod6570;
+  const obj2 = _mod5783;
   const parsed = obj2.parse(search);
   ({ deep_link_type, flow_type } = parsed);
   let tmp3;
@@ -64,7 +64,7 @@ export function useGetCustomCheckoutFlow() {
 export function getCustomCheckoutFlow() {
   let deep_link_type;
   let flow_type;
-  const obj = _mod6570;
+  const obj = _mod5783;
   const parsed = obj.parse(window.location.search);
   ({ deep_link_type, flow_type } = parsed);
   let tmp2;

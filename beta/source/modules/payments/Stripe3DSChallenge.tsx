@@ -1,11 +1,11 @@
-// Module ID: 9571
-// Function ID: 9572
+// Module ID: 11263
+// Function ID: 11264
 // Name: Stripe3DSChallenge
-// Dependencies: [5, 6375, 2]
+// Dependencies: [5, 5822, 2]
 // Exports: authenticateStripePaymentIntent
 
-// Module 9571 (Stripe3DSChallenge)
-import StripeUtils from "StripeUtils" /* 6375 */;
+// Module 11263 (Stripe3DSChallenge)
+import StripeUtils from "StripeUtils" /* 5822 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let obj = function _getLoadedStripe() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -117,7 +117,7 @@ obj = function _confirmCardPayment() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -157,7 +157,7 @@ obj = function _confirmCardPayment() {
             throw error;
           } else {
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         }
       } catch (tmp16) {
@@ -217,11 +217,11 @@ obj = function _authenticateStripePaymentIntent() {
         return obj;
       }
     }
-    await "HermesInternal";
+    await "JSON";
     closure_3 = tmp4;
     ({ client_secret: c0, payment_method_id: c1 } = closure_0);
     closure_2 = closure_1;
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

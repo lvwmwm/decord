@@ -1,21 +1,21 @@
-// Module ID: 6405
-// Function ID: 6406
+// Module ID: 6821
+// Function ID: 6822
 // Name: GuildLimitedAccessInfoAlert
-// Dependencies: [19, 4784, 6406, 1071, 21, 4913, 6407, 575, 1112, 5932, 1186, 5504, 2]
+// Dependencies: [19, 4915, 6822, 1071, 21, 5044, 6823, 575, 1112, 6119, 1187, 5635, 2]
 // Exports: default
 
-// Module 6405 (GuildLimitedAccessInfoAlert)
+// Module 6821 (GuildLimitedAccessInfoAlert)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import AlertDefault from "Alert" /* 5932 */;
-import GuildLimitedAccessConstants from "GuildLimitedAccessConstants" /* 6406 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import AlertDefault from "Alert" /* 6119 */;
+import GuildLimitedAccessConstants from "GuildLimitedAccessConstants" /* 6822 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4784 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
-import TextStyles from "TextStyles" /* 6407 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import TextStyles from "TextStyles" /* 6823 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -53,7 +53,7 @@ export default function GuildLimitedAccessInfoAlert(arg0) {
   const obj3 = { onClose, children: items };
   const obj4 = { style: tmp.header, children: intl3.string(intl4.t.kJwpBW) };
   const tmp8 = AlertDefault;
-  const LegacyText = tmp2(1186).LegacyText;
+  const LegacyText = tmp2(1187).LegacyText;
   intl3 = tmp2(1112).intl;
   items = [hasOwnProperty(LegacyText, obj4), ];
   const obj5 = { style: tmp.text, variant: "body-md/medium", children: formatResult1 };

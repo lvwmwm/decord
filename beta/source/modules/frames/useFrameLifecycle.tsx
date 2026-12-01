@@ -1,14 +1,14 @@
-// Module ID: 18712
-// Function ID: 18713
+// Module ID: 18942
+// Function ID: 18943
 // Name: useFrameLifecycle
-// Dependencies: [32, 5, 19, 6624, 10627, 18713, 18714, 6659, 2150, 5554, 2]
+// Dependencies: [32, 5, 19, 6938, 9998, 18943, 18944, 6972, 2152, 5685, 2]
 // Exports: default
 
-// Module 18712 (useFrameLifecycle)
+// Module 18942 (useFrameLifecycle)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import FramesConstants from "FramesConstants" /* 6624 */;
+import FramesConstants from "FramesConstants" /* 6938 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -67,8 +67,8 @@ export default function useFrameLifecycle(applicationId) {
       obj10 = { state: obj.Loading, frame: tmp3 };
       const obj7 = { state: obj.Loading, frame: tmp3 };
     } else if (isLoading) {
-      obj10 = { state: obj.Loading, frame: "Array" };
-      const obj8 = { state: obj.Loading, frame: "Array" };
+      obj10 = { state: obj.Loading, frame: "isArray" };
+      const obj8 = { state: obj.Loading, frame: "isArray" };
     } else {
       if (null != data) {
         if (tmp7) {
@@ -108,7 +108,7 @@ export default function useFrameLifecycle(applicationId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c2;
@@ -148,7 +148,7 @@ export default function useFrameLifecycle(applicationId) {
                 c2 = 0;
               }
               c3 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp12) {
             if (0 === c2) {

@@ -1,14 +1,14 @@
-// Module ID: 10041
-// Function ID: 10042
+// Module ID: 8922
+// Function ID: 8923
 // Name: WaterwheelsDiscoverExperiment
-// Dependencies: [1245, 502, 1386, 1450, 504, 2]
+// Dependencies: [1247, 502, 1388, 1452, 504, 2]
 // Exports: getWaterwheelsDiscoverEnabled, useWaterwheelsDiscoverEnabled
 
-// Module 10041 (WaterwheelsDiscoverExperiment)
-import ApexExperimentStore from "ApexExperimentStore" /* 1245 */;
+// Module 8922 (WaterwheelsDiscoverExperiment)
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1386 */;
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+import UserStore from "UserStore" /* 1388 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -20,41 +20,17 @@ const result = size.fileFinishedImporting("modules/waterwheels/WaterwheelsDiscov
 
 export const WaterwheelsDiscoverExperiment = apexExperiment;
 export function getWaterwheelsDiscoverEnabled(fetchDehydrated) {
-  const currentUser = UserStore.getCurrentUser();
-  let flag;
-  if (currentUser != null) {
-    flag = currentUser.isStaff();
-  }
-  if (flag == null) {
-    flag = false;
-  }
-  let enabled = flag;
-  if (enabled) {
-    const obj = { location: fetchDehydrated };
-    enabled = apexExperiment.getConfig(obj).enabled;
-  }
-  return enabled;
+  const obj = { location: fetchDehydrated };
+  return apexExperiment.getConfig(obj).enabled;
 }
 export function useWaterwheelsDiscoverEnabled(WaterwheelsDiscoverPanel_str) {
+  let _location;
   _require = WaterwheelsDiscoverPanel_str;
   let obj = require("get initialized");
   const items = [ApexExperimentStore, AuthenticationStore, UserStore];
   const items1 = [WaterwheelsDiscoverPanel_str];
   return obj.useStateFromStores(items, () => {
-    const currentUser = UserStore.getCurrentUser();
-    let flag;
-    const tmp = WaterwheelsDiscoverPanel_str;
-    if (currentUser != null) {
-      flag = currentUser.isStaff();
-    }
-    if (flag == null) {
-      flag = false;
-    }
-    let enabled = flag;
-    if (enabled) {
-      const obj = { location: tmp };
-      enabled = apexExperiment.getConfig(obj).enabled;
-    }
-    return enabled;
+    const obj = { location: _location };
+    return apexExperiment.getConfig(obj).enabled;
   }, items1);
 }

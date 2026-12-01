@@ -1,19 +1,19 @@
-// Module ID: 11284
-// Function ID: 11285
+// Module ID: 8620
+// Function ID: 8621
 // Name: SegmentedControlItem
-// Dependencies: [19, 17, 21, 4913, 575, 10603, 1653, 5514, 1378, 1112, 5504, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 8621, 1655, 5645, 1380, 1112, 5635, 2]
 // Exports: SegmentedControlItem
 
-// Module 11284 (SegmentedControlItem)
+// Module 8620 (SegmentedControlItem)
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import _mod1653 from "module_1653" /* 1653 */;
-import spring_spring from "spring/spring" /* 5514 */;
-import useStateFromSharedValue from "useStateFromSharedValue" /* 10603 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import spring_spring from "spring/spring" /* 5645 */;
+import useStateFromSharedValue from "useStateFromSharedValue" /* 8621 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -72,8 +72,8 @@ export function SegmentedControlItem(index) {
   let obj = useStateFromSharedValue;
   const derivedStateFromSharedValue = obj.useDerivedStateFromSharedValue(activeIndex, (arg0) => ({ selected: arg0 === index }));
   const items = [closure_10, tmp2, pressed, index, activeIndex, , ];
-  const useAnimatedStyle = _mod1653.useAnimatedStyle;
-  _mod1653;
+  const useAnimatedStyle = _mod1655.useAnimatedStyle;
+  _mod1655;
   items[5] = spring_spring.withSpring;
   items[6] = closure_7;
   let c0;
@@ -119,7 +119,7 @@ export function SegmentedControlItem(index) {
   items3 = [icon, ];
   const obj5 = { animated: true, variant: "body-sm/semibold", style: animatedStyle, lineClamp: 1, maxFontSizeMultiplier: num2, children: label };
   num2 = undefined;
-  const Text = tmp3(5504).Text;
+  const Text = tmp3(5635).Text;
   tmp18 = metroRequire;
   tmp19 = React3;
   if ("experimental_Large" === variant) {

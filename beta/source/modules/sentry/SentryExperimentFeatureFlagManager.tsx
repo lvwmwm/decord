@@ -1,14 +1,14 @@
-// Module ID: 20179
-// Function ID: 20180
+// Module ID: 20445
+// Function ID: 20446
 // Name: SentryExperimentFeatureFlagManager
-// Dependencies: [5530, 1245, 4946, 1241, 7484, 2]
+// Dependencies: [5661, 1247, 5077, 1243, 7476, 2]
 
-// Module 20179 (SentryExperimentFeatureFlagManager)
-import SentryUtilsDefault from "SentryUtils" /* 1241 */;
-import ExperimentStore from "ExperimentStore" /* 5530 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1245 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 4946 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7484 */;
+// Module 20445 (SentryExperimentFeatureFlagManager)
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import ExperimentStore from "ExperimentStore" /* 5661 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 let map;

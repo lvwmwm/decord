@@ -1,14 +1,14 @@
-// Module ID: 16045
-// Function ID: 16046
+// Module ID: 16246
+// Function ID: 16247
 // Name: AccountStandingSetting
-// Dependencies: [8712, 1071, 11942, 1112, 16046, 16049, 2]
+// Dependencies: [9556, 1071, 11972, 1112, 16247, 16250, 2]
 
-// Module 16045 (AccountStandingSetting)
+// Module 16246 (AccountStandingSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import useAccountStandingStatusLabel from "useAccountStandingStatusLabel" /* 16046 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import SettingsConstants from "SettingsConstants" /* 9556 */;
+import useAccountStandingStatusLabel from "useAccountStandingStatusLabel" /* 16247 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

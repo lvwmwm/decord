@@ -1,21 +1,21 @@
-// Module ID: 8494
-// Function ID: 8495
+// Module ID: 8158
+// Function ID: 8159
 // Name: CloudUploaderUtils
-// Dependencies: [2188, 502, 1360, 8442, 12, 1255, 2]
+// Dependencies: [2190, 502, 1362, 8129, 12, 1257, 2]
 // Exports: getUploadPayload, prepareMessagePayload
 
-// Module 8494 (CloudUploaderUtils)
+// Module 8158 (CloudUploaderUtils)
 import _modDef12 from "module_12" /* 12 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import UploadUtils from "UploadUtils" /* 8442 */;
-import LocaleStore from "LocaleStore" /* 2188 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import UploadUtils from "UploadUtils" /* 8129 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1360 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1362 */;
 import size from "module_2" /* 2 */;
 
 function getUploadPayload(self) {
   let obj2;
-  const obj = { filename: self.filename, file_size: self.currentSize, id: obj2.uniqueId(), original_content_type: "Array" };
+  const obj = { filename: self.filename, file_size: self.currentSize, id: obj2.uniqueId(), original_content_type: "t" };
   obj2 = _modDef12;
   return obj;
 }

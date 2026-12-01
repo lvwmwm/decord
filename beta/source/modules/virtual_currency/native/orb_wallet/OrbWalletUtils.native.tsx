@@ -1,16 +1,16 @@
-// Module ID: 16314
-// Function ID: 16315
+// Module ID: 16514
+// Function ID: 16515
 // Name: OrbWalletUtils
-// Dependencies: [19, 1073, 1388, 7539, 7520, 9110, 5127, 8074, 2]
+// Dependencies: [19, 1073, 1390, 6381, 6380, 9117, 5258, 6311, 2]
 // Exports: navigateToShopFromOrbWallet, useOpenNitroCheckoutFromOrbWallet, useOrbWalletAnalyticsPage
 
-// Module 16314 (OrbWalletUtils)
+// Module 16514 (OrbWalletUtils)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7539 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8074 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 9110 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 9117 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

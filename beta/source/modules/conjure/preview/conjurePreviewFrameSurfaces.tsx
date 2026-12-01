@@ -1,12 +1,12 @@
-// Module ID: 6944
-// Function ID: 6945
+// Module ID: 7679
+// Function ID: 7680
 // Name: conjurePreviewFrameSurfaces
-// Dependencies: [5557, 6622, 2]
+// Dependencies: [5688, 6936, 2]
 // Exports: declaresPreviewFrame, previewFrameLaunchType, previewFrameSurfaceOptions, resolvePreviewFrameSurface
 
-// Module 6944 (conjurePreviewFrameSurfaces)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5557 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6622 */;
+// Module 7679 (conjurePreviewFrameSurfaces)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
 import size from "module_2" /* 2 */;
 
 let obj = { type: EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL, declaredBy: ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL };

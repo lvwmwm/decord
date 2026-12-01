@@ -1,12 +1,12 @@
-// Module ID: 17158
-// Function ID: 17159
+// Module ID: 17366
+// Function ID: 17367
 // Name: DesignTogglesActions
-// Dependencies: [7098, 572, 2]
+// Dependencies: [7195, 572, 2]
 // Exports: clearAll, toggle
 
-// Module 17158 (DesignTogglesActions)
+// Module 17366 (DesignTogglesActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DesignTogglesStore from "DesignTogglesStore" /* 7098 */;
+import DesignTogglesStore from "DesignTogglesStore" /* 7195 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/devtools/design_toggles/DesignTogglesActions.tsx");

@@ -1,25 +1,25 @@
-// Module ID: 11624
-// Function ID: 11625
+// Module ID: 11088
+// Function ID: 11089
 // Name: UploadPreviewActionSheet
-// Dependencies: [32, 19, 17, 8315, 1071, 5142, 21, 4913, 575, 38, 8445, 1494, 1628, 5474, 5127, 8475, 11625, 1255, 5595, 8474, 11652, 11653, 5141, 5145, 5929, 5504, 1378, 9254, 11641, 7348, 7045, 11654, 11656, 1112, 7335, 11661, 10458, 7688, 11663, 5511, 5620, 2]
+// Dependencies: [32, 19, 17, 8118, 1071, 5273, 21, 5044, 575, 38, 8128, 1496, 1630, 5605, 5258, 8139, 11089, 1257, 5726, 8138, 11695, 11696, 5272, 5276, 6116, 5635, 1380, 8881, 11105, 6141, 6145, 11697, 11699, 1112, 7182, 11702, 10064, 7154, 11704, 5642, 5751, 2]
 // Exports: default
 
-// Module 11624 (UploadPreviewActionSheet)
+// Module 11088 (UploadPreviewActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 5142 */;
-import DraftStore from "DraftStore" /* 8315 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 8474 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10458 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11625 */;
-import AddImageDescriptionModalActionCreatorsDefault from "AddImageDescriptionModalActionCreators" /* 11656 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 5273 */;
+import DraftStore from "DraftStore" /* 8118 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 8138 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10064 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11089 */;
+import AddImageDescriptionModalActionCreatorsDefault from "AddImageDescriptionModalActionCreators" /* 11699 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let cropRect;

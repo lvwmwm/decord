@@ -1,16 +1,16 @@
-// Module ID: 18579
-// Function ID: 18580
+// Module ID: 18806
+// Function ID: 18807
 // Name: conjurePlanCommandText
-// Dependencies: [19, 18580, 4966, 2]
+// Dependencies: [19, 18807, 5097, 2]
 // Exports: conjurePlanCommandPattern, conjurePlanSlashCommandNames, conjurePlanTextMentionsCommand, splitConjurePlanCommandText, useConjurePlanCommandPattern, useConjurePlanSlashCommandNames
 
-// Module 18579 (conjurePlanCommandText)
-import escapeRegExpDefault from "escapeRegExp" /* 4966 */;
+// Module 18806 (conjurePlanCommandText)
+import escapeRegExpDefault from "escapeRegExp" /* 5097 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-const f115196 = (name) => name.name;
-const f115197 = (arg0, arg1) => arg1.length - arg0.length;
+const f116488 = (name) => name.name;
+const f116489 = (arg0, arg1) => arg1.length - arg0.length;
 const result = size.fileFinishedImporting("modules/conjure/plan/conjurePlanCommandText.tsx");
 
 export function conjurePlanSlashCommandNames(arr) {
@@ -18,7 +18,7 @@ export function conjurePlanSlashCommandNames(arr) {
     const obj = commands(closure_1_2[1]);
     return "/" === obj.conjurePlanCommandPrefix(item);
   });
-  return found.map(f115196);
+  return found.map(f116488);
 }
 export function useConjurePlanSlashCommandNames(commands) {
   const items = [commands];
@@ -27,7 +27,7 @@ export function useConjurePlanSlashCommandNames(commands) {
       const obj = commands(closure_1_2[1]);
       return "/" === obj.conjurePlanCommandPrefix(item);
     });
-    return found.map(f115196);
+    return found.map(f116488);
   }, items);
 }
 export function conjurePlanCommandPattern(arg0) {
@@ -36,7 +36,7 @@ export function conjurePlanCommandPattern(arg0) {
   } else {
     const items = [];
     HermesBuiltin.arraySpread(items, arg0, 0);
-    const sorted = items.sort(f115197);
+    const sorted = items.sort(f116489);
     const mapped = sorted.map(escapeRegExpDefault);
     const _RegExp = RegExp;
     const _HermesInternal = HermesInternal;
@@ -66,7 +66,7 @@ export function useConjurePlanCommandPattern(commandNames) {
     if (0 !== commandNames.length) {
       const items = [];
       HermesBuiltin.arraySpread(items, commandNames, 0);
-      const sorted = items.sort(f115197);
+      const sorted = items.sort(f116489);
       const mapped = sorted.map(escapeRegExpDefault);
       const _RegExp = RegExp;
       const _HermesInternal = HermesInternal;

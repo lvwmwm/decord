@@ -1,17 +1,17 @@
-// Module ID: 10519
-// Function ID: 10520
+// Module ID: 10077
+// Function ID: 10078
 // Name: ExplicitMediaSenderFalsePositiveActionSheet
-// Dependencies: [19, 8225, 8227, 21, 563, 10136, 10137, 10518, 10140, 5127, 8448, 2]
+// Dependencies: [19, 8813, 6789, 21, 563, 10078, 10079, 10076, 10082, 5258, 8938, 2]
 // Exports: default
 
-// Module 10519 (ExplicitMediaSenderFalsePositiveActionSheet)
+// Module 10077 (ExplicitMediaSenderFalsePositiveActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 8227 */;
-import ExplicitMediaFalsePositiveActionSheet2 from "ExplicitMediaFalsePositiveActionSheet" /* 10137 */;
-import ExplicitMediaRedactionActionCreators from "ExplicitMediaRedactionActionCreators" /* 10140 */;
-import ExplicitMediaFalsePositiveActionCreatorsDefault from "ExplicitMediaFalsePositiveActionCreators" /* 10518 */;
+import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6789 */;
+import ExplicitMediaFalsePositiveActionCreatorsDefault from "ExplicitMediaFalsePositiveActionCreators" /* 10076 */;
+import ExplicitMediaFalsePositiveActionSheet2 from "ExplicitMediaFalsePositiveActionSheet" /* 10079 */;
+import ExplicitMediaRedactionActionCreators from "ExplicitMediaRedactionActionCreators" /* 10082 */;
 import react_mod from "react" /* 19 */;
-import ExplicitMediaStore from "ExplicitMediaStore" /* 8225 */;
+import ExplicitMediaStore from "ExplicitMediaStore" /* 8813 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -34,7 +34,7 @@ export default function ExplicitMediaObscuredFalsePositiveActionSheet(channelId)
   dependencyMap = attachments.map((id) => id.id);
   const attachments1 = stateFromStores.attachments;
   react = attachments1.map((filename) => filename.filename);
-  let obj2 = channelId(10136);
+  let obj2 = channelId(10078);
   const obj3 = {
     onSuccess() {
       const obj = ExplicitMediaFalsePositiveActionSheet2;
@@ -55,13 +55,13 @@ export default function ExplicitMediaObscuredFalsePositiveActionSheet(channelId)
   reportFalsePositive = explicitMediaActions.reportFalsePositive;
   const isReportFalsePositiveLoading = explicitMediaActions.isReportFalsePositiveLoading;
   if (stateFromStores.attachments.length <= 0) {
-    const obj4 = messageId(5127);
+    const obj4 = messageId(5258);
     obj4.hideActionSheet();
   }
   const items1 = [reportFalsePositive];
   const callback = react.useCallback(() => {
     reportFalsePositive();
   }, items1);
-  const ExplicitMediaFalsePositiveActionSheet = tmp(10137).ExplicitMediaFalsePositiveActionSheet;
-  return <ExplicitMediaFalsePositiveActionSheet channelId={channelId} messageId={messageId} isReportFalsePositiveLoading={isReportFalsePositiveLoading} onConfirmPress={callback} analyticsContext={channelId(8448).TrackMediaRedactionContext.EXPLICIT_MEDIA_SENDER_FALSE_POSITIVE_FLOW} />;
+  const ExplicitMediaFalsePositiveActionSheet = tmp(10079).ExplicitMediaFalsePositiveActionSheet;
+  return <ExplicitMediaFalsePositiveActionSheet channelId={channelId} messageId={messageId} isReportFalsePositiveLoading={isReportFalsePositiveLoading} onConfirmPress={callback} analyticsContext={channelId(8938).TrackMediaRedactionContext.EXPLICIT_MEDIA_SENDER_FALSE_POSITIVE_FLOW} />;
 };

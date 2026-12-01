@@ -1,12 +1,12 @@
-// Module ID: 10992
-// Function ID: 10993
+// Module ID: 10411
+// Function ID: 10412
 // Name: VoiceChannelEffectsPersistedStore
-// Dependencies: [10748, 504, 572, 2]
+// Dependencies: [10162, 504, 572, 2]
 
-// Module 10992 (VoiceChannelEffectsPersistedStore)
+// Module 10411 (VoiceChannelEffectsPersistedStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 10748 */;
+import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 10162 */;
 import size from "module_2" /* 2 */;
 
 VoiceChannelEffectsConstants.VoiceChannelEffectAnimationType;

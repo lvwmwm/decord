@@ -1,16 +1,16 @@
-// Module ID: 20043
-// Function ID: 20044
+// Module ID: 20309
+// Function ID: 20310
 // Name: FormChannelPicker
-// Dependencies: [19, 4762, 21, 504, 5529, 16659, 7681, 7045, 5504, 1112, 5127, 20044, 2119, 2]
+// Dependencies: [19, 4893, 21, 504, 5660, 16868, 7147, 6145, 5635, 1112, 5258, 20310, 2121, 2]
 // Exports: default
 
-// Module 20043 (FormChannelPicker)
+// Module 20309 (FormChannelPicker)
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import useChannelNameDefault from "useChannelName" /* 5529 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import useChannelNameDefault from "useChannelName" /* 5660 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -31,15 +31,15 @@ export default function FormChannelPicker(channelId) {
   stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
   let tmp5Result = useChannelNameDefault(stateFromStores);
   if (null != stateFromStores) {
-    const tmpResult = tmp(16659);
+    const tmpResult = tmp(16868);
     let TextIcon = tmpResult.getChannelIconComponentOrDefault(stateFromStores);
   } else {
-    TextIcon = tmp(7681).TextIcon;
+    TextIcon = tmp(7147).TextIcon;
   }
-  const TableRow = tmp(7045).TableRow;
+  const TableRow = tmp(6145).TableRow;
   if (tmp5Result == null) {
     const obj3 = { variant: "body-md/medium", color: "text-muted", children: intl.string(tmp(1112).t.r2ptsz) };
-    const Text = tmp(5504).Text;
+    const Text = tmp(5635).Text;
     intl = tmp(1112).intl;
     tmp5Result = tmp5(Text, obj3);
   }
@@ -49,7 +49,7 @@ export default function FormChannelPicker(channelId) {
     const obj = { guildId: importDefault, selectedChannelId: id, onChannelSelected: dependencyMap };
     id = undefined;
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(20044, dependencyMap.paths);
+    const tmp2 = asyncRequire(20310, dependencyMap.paths);
     if (stateFromStores != null) {
       id = stateFromStores.id;
     }

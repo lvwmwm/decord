@@ -1,14 +1,14 @@
-// Module ID: 12829
-// Function ID: 12830
+// Module ID: 12967
+// Function ID: 12968
 // Name: VoiceMessagesUIStore
-// Dependencies: [12830, 560, 1653, 1262, 5514, 5515, 2]
+// Dependencies: [12968, 560, 1655, 1264, 5645, 5646, 2]
 // Exports: addVoiceMessageWave, hideVoiceMessagesTooltip, resetVoiceMessageState, setIsUsingHoldGesture, setIsVoiceMessageButtonMounted, setSavedVoiceMessageUploadData, setShowRecordingOverlay, setVoiceMessageAnimationState, setVoiceMessageRecordingId, setVoiceMessageRecordingState, setVoiceMessageStartTimeMillis, showVoiceMessagesTooltip
 
-// Module 12829 (VoiceMessagesUIStore)
-import react_native from "react-native" /* 1262 */;
-import _mod1653 from "module_1653" /* 1653 */;
-import spring_spring from "spring/spring" /* 5514 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 12830 */;
+// Module 12967 (VoiceMessagesUIStore)
+import react_native from "react-native" /* 1264 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import spring_spring from "spring/spring" /* 5645 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 12968 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -21,10 +21,10 @@ let c3;
 let obj = module_560.create(() => {
   let items;
   let obj2;
-  obj = { voiceMessageAnimationState: obj2.makeMutable(items), recordingStatus: null, recordingId: null, currWaveHeight: "Path", showRecordingOverlay: "Array", startTimeMillis: 0, waveform: [], waveformVersion: "Promise", showVoiceMessagesTooltip: 3, savedVoiceMessageUploadData: 30, isVoiceMessageButtonMounted: null, isUsingHoldGesture: "none" };
+  obj = { voiceMessageAnimationState: obj2.makeMutable(items), recordingStatus: null, recordingId: null, currWaveHeight: "formatToPlainString", showRecordingOverlay: "t", startTimeMillis: 0, waveform: [], waveformVersion: "String", showVoiceMessagesTooltip: "READY", savedVoiceMessageUploadData: "INITIAL_GUILD", isVoiceMessageButtonMounted: "READY_SUPPLEMENTAL", isUsingHoldGesture: "RESUMED" };
   items = [, ];
   ({ SENDING: arr[0], SENDING: arr[1] } = React2);
-  obj2 = _mod1653;
+  obj2 = _mod1655;
   return obj;
 });
 let result = size.fileFinishedImporting("modules/voice_messages/native/VoiceMessagesUIStore.tsx");
@@ -80,13 +80,13 @@ export function addVoiceMessageWave(arg0) {
   const currWaveHeight = obj.getState().currWaveHeight;
   if (null != currWaveHeight) {
     set = currWaveHeight.set;
-    obj = waveformVersion(5514);
+    obj = waveformVersion(5645);
     const result = arg0 / closure_3;
-    const result1 = set(obj.withSpring(result, waveformVersion(5515).Reanimated3DefaultSpringConfig));
+    const result1 = set(obj.withSpring(result, waveformVersion(5646).Reanimated3DefaultSpringConfig));
   }
   const items = [arg0, waveformVersion];
   waveform.push(items);
-  const obj2 = waveformVersion(1262);
+  const obj2 = waveformVersion(1264);
   obj2.batchUpdates(() => {
     obj = { waveformVersion: waveformVersion + 1 };
     obj.setState(obj);
@@ -110,13 +110,13 @@ export function resetVoiceMessageState() {
   let state;
   obj = react_native;
   obj.batchUpdates(() => {
-    state.setState({ waveform: [], waveformVersion: 0, showRecordingOverlay: false, startTimeMillis: "HermesInternal", savedVoiceMessageUploadData: "analyticsLocations" });
+    state.setState({ waveform: [], waveformVersion: 0, showRecordingOverlay: false, startTimeMillis: "fill", savedVoiceMessageUploadData: "action" });
   });
   const currWaveHeight = obj.getState().currWaveHeight;
   if (null != currWaveHeight) {
     set = currWaveHeight.set;
     const tmpResult = spring_spring;
-    const result = set(tmpResult.withSpring(0, tmp(5515).Reanimated3DefaultSpringConfig));
+    const result = set(tmpResult.withSpring(0, tmp(5646).Reanimated3DefaultSpringConfig));
   }
 }
 export function setSavedVoiceMessageUploadData(savedVoiceMessageUploadData) {

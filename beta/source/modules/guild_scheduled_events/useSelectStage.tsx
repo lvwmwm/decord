@@ -1,15 +1,15 @@
-// Module ID: 14697
-// Function ID: 14698
+// Module ID: 8603
+// Function ID: 8604
 // Name: useSelectStage
-// Dependencies: [5, 32, 19, 4762, 4816, 504, 7280, 2]
+// Dependencies: [5, 32, 19, 4893, 4947, 504, 7835, 2]
 // Exports: default
 
-// Module 14697 (useSelectStage)
+// Module 8603 (useSelectStage)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 import size from "module_2" /* 2 */;
 
 let c3, c6, channel;
@@ -50,7 +50,7 @@ export default function useSelectStage() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c5;
@@ -101,7 +101,7 @@ export default function useSelectStage() {
             c5 = 0;
           }
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp18) {
         let closure_4 = tmp18;

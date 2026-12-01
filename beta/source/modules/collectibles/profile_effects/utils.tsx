@@ -1,10 +1,10 @@
-// Module ID: 9014
-// Function ID: 9015
+// Module ID: 9472
+// Function ID: 9473
 // Name: utils
 // Dependencies: [32, 19, 12, 2]
 // Exports: sortEffectLayers, usePotentiallyRandomizedProfileEffect
 
-// Module 9014 (utils)
+// Module 9472 (utils)
 import _mod12 from "module_12" /* 12 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -26,11 +26,13 @@ export function sortEffectLayers(effects) {
   });
 }
 export function usePotentiallyRandomizedProfileEffect(arg0) {
-  let tmp4;
+  let tmp16;
+  let tmp17;
   let tmp5;
+  let tmp6;
   let tmp8;
   let tmp9;
-  const f94275 = (acc, randomizedSources) => {
+  const f96242 = (acc, randomizedSources) => {
     randomizedSources = randomizedSources.randomizedSources;
     let num;
     if (randomizedSources != null) {
@@ -50,52 +52,71 @@ export function usePotentiallyRandomizedProfileEffect(arg0) {
     }
     return tmp;
   };
-  const f94276 = (randomizedSources) => {
+  const f96243 = (randomizedSources) => {
     const tmp = null != randomizedSources.randomizedSources && randomizedSources.randomizedSources.length > 0;
     if (tmp) {
-      randomizedSources.src = randomizedSources.randomizedSources[closure_0].src;
+      randomizedSources.src = randomizedSources.randomizedSources[rounded1].src;
     }
     return randomizedSources;
   };
-  let tmp = react;
-  let closure_0;
-  let tmp6 = arg0;
-  [tmp4, tmp5] = _slicedToArray(react.useState(arg0), 2);
+  let tmp = arg1;
+  if (arg1 === undefined) {
+    tmp = null;
+  }
+  [tmp5, tmp6] = react.useState(arg0);
+  _slicedToArray(react.useState(arg0), 2);
+  let rounded;
+  let tmp10 = arg0;
+  [tmp8, tmp9] = react.useState(tmp);
   const useState = react.useState;
-  const tmp3 = _slicedToArray(react.useState(arg0), 2);
+  _slicedToArray(react.useState(tmp), 2);
   if (null != arg0) {
     const obj2 = _mod12;
     const cloneDeepResult = obj2.cloneDeep(arg0);
     const effects = cloneDeepResult.effects;
-    let num = 0;
-    let _Math = Math;
-    const _Math2 = Math;
-    const diff = effects.reduce(f94275, 0) - 1;
-    closure_0 = Math.floor(Math.random() * (diff + 1));
-    const effects1 = cloneDeepResult.effects;
-    cloneDeepResult.effects = effects1.map(f94276);
-    tmp6 = cloneDeepResult;
-  }
-  [tmp8, tmp9] = _slicedToArray(useState(tmp6), 2);
-  _slicedToArray(useState(tmp6), 2);
-  const obj = _mod12;
-  if (!obj.isEqual(tmp4, arg0)) {
-    tmp5(arg0);
-    closure_0 = undefined;
-    let tmp13 = arg0;
-    if (null != arg0) {
-      const tmp10Result = _mod12;
-      const cloneDeepResult1 = tmp10Result.cloneDeep(arg0);
-      const effects2 = cloneDeepResult1.effects;
+    const reduced = effects.reduce(f96242, 0);
+    if (null == tmp) {
+      let num = 1;
+      const _Math2 = Math;
       const _Math3 = Math;
-      const _Math4 = Math;
-      const diff1 = effects2.reduce(f94275, 0) - 1;
-      closure_0 = Math.floor(Math.random() * (diff1 + 1));
-      const effects3 = cloneDeepResult1.effects;
-      cloneDeepResult1.effects = effects3.map(f94276);
-      tmp13 = cloneDeepResult1;
+      const diff = reduced - 1;
+      rounded = Math.floor(Math.random() * (diff + 1));
+    } else {
+      let _Math = Math;
+      rounded = Math.floor(tmp * reduced);
     }
-    tmp9(tmp13);
+    const effects1 = cloneDeepResult.effects;
+    cloneDeepResult.effects = effects1.map(f96243);
+    tmp10 = cloneDeepResult;
   }
-  return tmp8;
+  [tmp16, tmp17] = _slicedToArray(useState(tmp10), 2);
+  _slicedToArray(useState(tmp10), 2);
+  const obj = _mod12;
+  const tmp20 = obj.isEqual(tmp5, arg0) && tmp8 === tmp;
+  if (!tmp20) {
+    tmp6(arg0);
+    tmp9(tmp);
+    let rounded1;
+    let tmp23 = arg0;
+    if (null != arg0) {
+      const tmp18Result = _mod12;
+      const cloneDeepResult1 = tmp18Result.cloneDeep(arg0);
+      const effects2 = cloneDeepResult1.effects;
+      const reduced1 = effects2.reduce(f96242, 0);
+      if (null == tmp) {
+        const _Math5 = Math;
+        const _Math6 = Math;
+        const diff1 = reduced1 - 1;
+        rounded1 = Math.floor(Math.random() * (diff1 + 1));
+      } else {
+        const _Math4 = Math;
+        rounded1 = Math.floor(tmp * reduced1);
+      }
+      const effects3 = cloneDeepResult1.effects;
+      cloneDeepResult1.effects = effects3.map(f96243);
+      tmp23 = cloneDeepResult1;
+    }
+    tmp17(tmp23);
+  }
+  return tmp16;
 }

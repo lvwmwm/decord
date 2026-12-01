@@ -1,20 +1,20 @@
-// Module ID: 15194
-// Function ID: 15195
+// Module ID: 15384
+// Function ID: 15385
 // Name: GameOrganizationInviteNoFriends
-// Dependencies: [19, 21, 4913, 575, 5127, 5090, 5929, 5504, 1112, 2639, 5511, 2]
+// Dependencies: [19, 21, 5044, 575, 5258, 5221, 6116, 5635, 1112, 2652, 5642, 2]
 // Exports: default
 
-// Module 15194 (GameOrganizationInviteNoFriends)
+// Module 15384 (GameOrganizationInviteNoFriends)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import _modDef2639 from "module_2639" /* 2639 */;
-import RootNavigationRef from "RootNavigationRef" /* 5090 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import Stack_Stack from "Stack/Stack" /* 5929 */;
+import _modDef2652 from "module_2652" /* 2652 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -49,7 +49,7 @@ export default function GameOrganizationInviteNoFriends(displayNoun) {
   const Stack = Stack_Stack.Stack;
   const obj2 = { spacing: nativeDefault.space.PX_8, children: items };
   const Stack2 = Stack_Stack.Stack;
-  const obj3 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.centeredText, children: intl.string(_modDef2639["3qrm/9"]) };
+  const obj3 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.centeredText, children: intl.string(_modDef2652["3qrm/9"]) };
   const Heading = Text_Text.Heading;
   intl = intl4.intl;
   items = [_false(Heading, obj3), ];
@@ -57,14 +57,14 @@ export default function GameOrganizationInviteNoFriends(displayNoun) {
   const Text = Text_Text.Text;
   const intl2 = intl4.intl;
   formatToPlainString = intl2.formatToPlainString;
-  prop = _modDef2639["NyR+6P"];
+  prop = _modDef2652["NyR+6P"];
   if (str == null) {
     str = "other";
   }
   items[1] = _false(Text, obj4);
   items1 = [React3(Stack2, obj2), ];
-  const obj5 = { text: intl3.string(_modDef2639.kdLF2T), onPress: handleAddFriends };
-  const Button = tmp3(5511).Button;
+  const obj5 = { text: intl3.string(_modDef2652.kdLF2T), onPress: handleAddFriends };
+  const Button = tmp3(5642).Button;
   intl3 = tmp3(1112).intl;
   items1[1] = _false(Button, obj5);
   return React3(Stack, obj);

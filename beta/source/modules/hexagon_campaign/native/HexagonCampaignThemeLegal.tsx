@@ -1,20 +1,18 @@
-// Module ID: 16426
-// Function ID: 16427
+// Module ID: 16628
+// Function ID: 16629
 // Name: HexagonCampaignThemeLegal
-// Dependencies: [19, 17, 4938, 21, 4913, 575, 5504, 1112, 4597, 15886, 5600, 16427, 2]
+// Dependencies: [19, 17, 5069, 21, 5044, 575, 5635, 1112, 4664, 16102, 16629, 2]
 // Exports: default
 
-// Module 16426 (HexagonCampaignThemeLegal)
+// Module 16628 (HexagonCampaignThemeLegal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4597 from "module_4597" /* 4597 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import FastImageDefault from "FastImage" /* 5600 */;
-import AssetRegistryDefault from "AssetRegistry" /* 16427 */;
+import _modDef4664 from "module_4664" /* 4664 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import react from "react" /* 19 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 4938 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5069 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -25,7 +23,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp2;
-const openHexagonCampaignLearnMore = tmp2(15886);
+const openHexagonCampaignLearnMore = tmp2(16102);
 const View = react_native.View;
 ({ HEXAGON_CAMPAIGN_NON_PREMIUM_CUTOFF_AT_MS: closure_4, HEXAGON_CAMPAIGN_PREMIUM_CUTOFF_AT_MS: hasOwnProperty } = HexagonCampaignConstants);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
@@ -51,10 +49,9 @@ export default function HexagonCampaignThemeLegal(animatedStyles) {
   let tmp2 = null != animatedStyles;
   dependencyMap = tmp2;
   let tmp5 = dependencyMap;
-  let obj = { animated: tmp2, variant: "body-xs/medium", color: str, style: items, children: intl.format(_modDef4597.y2YmJv, obj2) };
-  let Text = animatedStyles(5504).Text;
+  let obj = { animated: tmp2, variant: "body-xs/medium", color: str, style: items, children: intl.format(_modDef4664.y2YmJv, obj2) };
+  let Text = animatedStyles(5635).Text;
   let headerSecondary;
-  const tmp4 = animatedStyles;
   if (animatedStyles != null) {
     headerSecondary = animatedStyles.headerSecondary;
   }
@@ -81,13 +78,12 @@ export default function HexagonCampaignThemeLegal(animatedStyles) {
     }
   };
   const tmp3Result = closure_6(Text, obj);
-  let tmp9 = tmp3Result;
+  let tmp8 = tmp3Result;
   if (flag) {
     const obj3 = { style: tmp.legalWithLogo, children: items1 };
-    const obj4 = { source: AssetRegistryDefault, style: tmp.logo, resizeMode: "contain", accessible: false };
-    const tmp7Result = FastImageDefault;
-    items1 = [tmp3(tmp7Result, obj4), tmp3Result];
-    tmp9 = closure_7(View, obj3);
+    const obj4 = { style: tmp.logo, resizeMode: "contain", accessible: false };
+    items1 = [tmp3(tmp4(16629).HexagonCampaignLegalLogoImage, obj4), tmp3Result];
+    tmp8 = closure_7(View, obj3);
   }
-  return tmp9;
+  return tmp8;
 };

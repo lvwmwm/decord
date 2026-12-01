@@ -1,28 +1,28 @@
-// Module ID: 16410
-// Function ID: 16411
+// Module ID: 16612
+// Function ID: 16613
 // Name: QuestHomeOrbShopCarousel
-// Dependencies: [32, 19, 17, 1191, 8403, 8404, 6558, 21, 575, 16397, 4913, 504, 5504, 1112, 9895, 7490, 15883, 16411, 9545, 8421, 8430, 8936, 4974, 2]
+// Dependencies: [32, 19, 17, 1192, 8375, 8376, 6872, 21, 575, 16599, 5044, 504, 5635, 1112, 14228, 7483, 16099, 16613, 11213, 8384, 8394, 11216, 5105, 2]
 // Exports: default, useQuestHomeOrbShopCarouselData
 
-// Module 16410 (QuestHomeOrbShopCarousel)
+// Module 16612 (QuestHomeOrbShopCarousel)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import QuestConstants from "QuestConstants" /* 6558 */;
-import AnalyticsActions from "AnalyticsActions" /* 8421 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8936 */;
-import SkeletonCardDefault from "SkeletonCard" /* 9895 */;
-import usePopularOrbShopProducts from "usePopularOrbShopProducts" /* 16397 */;
-import QuestHomeOrbShopRewardCardDefault from "QuestHomeOrbShopRewardCard" /* 16411 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
+import AnalyticsActions from "AnalyticsActions" /* 8384 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 11216 */;
+import SkeletonCardDefault from "SkeletonCard" /* 14228 */;
+import usePopularOrbShopProducts from "usePopularOrbShopProducts" /* 16599 */;
+import QuestHomeOrbShopRewardCardDefault from "QuestHomeOrbShopRewardCard" /* 16613 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
-import BountyStore from "BountyStore" /* 8403 */;
-import QuestStore from "QuestStore" /* 8404 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
+import BountyStore from "BountyStore" /* 8375 */;
+import QuestStore from "QuestStore" /* 8376 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_12;
@@ -245,9 +245,9 @@ export default function QuestHomeOrbShopCarousel(showOrbShopPlaceholderCarousel)
       const trackQuestHomeOrbShopCarouselScroll = AnalyticsActions.trackQuestHomeOrbShopCarouselScroll;
       AnalyticsActions;
       if (rounded > tmp2) {
-        LEFT = tmp3(8430).HorizontalScrollingDirection.RIGHT;
+        LEFT = tmp3(8394).HorizontalScrollingDirection.RIGHT;
       } else {
-        LEFT = tmp3(8430).HorizontalScrollingDirection.LEFT;
+        LEFT = tmp3(8394).HorizontalScrollingDirection.LEFT;
       }
       const obj = { scrollingDirection: LEFT, carouselPosition: rounded, carouselSize: length };
       const result = trackQuestHomeOrbShopCarouselScroll(obj);

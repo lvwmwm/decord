@@ -1,18 +1,18 @@
-// Module ID: 9745
-// Function ID: 9746
+// Module ID: 8726
+// Function ID: 8727
 // Name: GuildProfileSheetBody
-// Dependencies: [19, 17, 7759, 9746, 21, 4913, 575, 7760, 504, 7520, 7539, 7761, 9747, 13814, 5511, 1112, 13815, 9748, 2]
+// Dependencies: [19, 17, 8544, 8727, 21, 5044, 575, 8545, 504, 6380, 6381, 8546, 8728, 14316, 5642, 1112, 14317, 8729, 2]
 // Exports: default
 
-// Module 9745 (GuildProfileSheetBody)
+// Module 8726 (GuildProfileSheetBody)
 import nativeDefault from "native" /* 575 */;
-import GuildProfileStore2 from "GuildProfileStore" /* 7759 */;
-import GuildProfileActionCreators from "GuildProfileActionCreators" /* 7761 */;
-import GuildProfileConstants from "GuildProfileConstants" /* 9746 */;
+import GuildProfileStore2 from "GuildProfileStore" /* 8544 */;
+import GuildProfileActionCreators from "GuildProfileActionCreators" /* 8546 */;
+import GuildProfileConstants from "GuildProfileConstants" /* 8727 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const GuildProfileStore = GuildProfileStore2;

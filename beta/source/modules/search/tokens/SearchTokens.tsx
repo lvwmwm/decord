@@ -1,28 +1,28 @@
-// Module ID: 13211
-// Function ID: 13212
+// Module ID: 13303
+// Function ID: 13304
 // Name: SearchTokens
-// Dependencies: [32, 4762, 4843, 4855, 4816, 4970, 1386, 13212, 13213, 1071, 2168, 12, 1112, 5529, 4969, 13214, 13215, 6677, 6556, 10063, 13216, 13209, 2]
+// Dependencies: [32, 4893, 4974, 4986, 4947, 5101, 1388, 13304, 13305, 1071, 2170, 12, 1112, 5660, 5100, 13306, 13307, 6989, 6870, 8948, 13308, 13301, 2]
 // Exports: buildCrossDMSearchTokensConfig, getLocalizedAuthorTypeAnswer, getLocalizedHasAnswer, getRandomDateShortcut, isMeAutcompleteAnswer, isSearchFilterTokenType, isValidFilterAnswerForSubmit, rebuildSearchTokenConfigs
 
-// Module 13211 (SearchTokens)
+// Module 13303 (SearchTokens)
 import _modDef12 from "module_12" /* 12 */;
 import intl50 from "intl" /* 1112 */;
-import _modDef2168 from "module_2168" /* 2168 */;
-import UserUtilsDefault from "UserUtils" /* 4969 */;
-import useChannelName from "useChannelName" /* 5529 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6556 */;
-import QueryTokenizer from "QueryTokenizer" /* 13209 */;
-import SearchTokensUtils from "SearchTokensUtils" /* 13215 */;
-import SearchTokenStreamerModeUtils from "SearchTokenStreamerModeUtils" /* 13216 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import useChannelName from "useChannelName" /* 5660 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6870 */;
+import QueryTokenizer from "QueryTokenizer" /* 13301 */;
+import SearchTokensUtils from "SearchTokensUtils" /* 13307 */;
+import SearchTokenStreamerModeUtils from "SearchTokenStreamerModeUtils" /* 13308 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 4843 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
-import StreamerModeStore from "StreamerModeStore" /* 4970 */;
-import UserStore from "UserStore" /* 1386 */;
-import SearchRecentMessageStore from "SearchRecentMessageStore" /* 13212 */;
-import SelectedSearchContextStore from "SelectedSearchContextStore" /* 13213 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 4974 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import StreamerModeStore from "StreamerModeStore" /* 5101 */;
+import UserStore from "UserStore" /* 1388 */;
+import SearchRecentMessageStore from "SearchRecentMessageStore" /* 13304 */;
+import SelectedSearchContextStore from "SelectedSearchContextStore" /* 13305 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -37,14 +37,14 @@ let closure_18;
 let closure_19;
 let hasOwnProperty;
 let metroRequire;
-const f103552 = (item) => item.toLowerCase();
-const f103553 = (item) => item.toLowerCase();
-const f103554 = (item) => item.toString();
+const f104249 = (item) => item.toLowerCase();
+const f104250 = (item) => item.toLowerCase();
+const f104251 = (item) => item.toString();
 function getShortcuts() {
   let obj = {};
   const intl = intl50.intl;
   obj[intl.string(intl50.t.HYiVEQ)] = () => {
-    const obj = _modDef2168();
+    const obj = _modDef2170();
     const startOfResult = obj.startOf("day");
     const addResult = startOfResult.add(0, "day");
     const items = [addResult, ];
@@ -54,7 +54,7 @@ function getShortcuts() {
   };
   const intl2 = intl50.intl;
   obj[intl2.string(intl50.t.cu86KC)] = () => {
-    const obj = _modDef2168();
+    const obj = _modDef2170();
     const startOfResult = obj.startOf("day");
     const addResult = startOfResult.add(-1, "day");
     const items = [addResult, ];
@@ -64,7 +64,7 @@ function getShortcuts() {
   };
   const intl3 = intl50.intl;
   obj[intl3.string(intl50.t["FvBj/6"])] = () => {
-    const obj = _modDef2168();
+    const obj = _modDef2170();
     const startOfResult = obj.startOf("week");
     const addResult = startOfResult.add(0, "week");
     const items = [addResult, ];
@@ -74,7 +74,7 @@ function getShortcuts() {
   };
   const intl4 = intl50.intl;
   obj[intl4.string(intl50.t["20uWCw"])] = () => {
-    const obj = _modDef2168();
+    const obj = _modDef2170();
     const startOfResult = obj.startOf("month");
     const addResult = startOfResult.add(0, "month");
     const items = [addResult, ];
@@ -84,7 +84,7 @@ function getShortcuts() {
   };
   const intl5 = intl50.intl;
   obj[intl5.string(intl50.t["dXC/hn"])] = () => {
-    const obj = _modDef2168();
+    const obj = _modDef2170();
     const startOfResult = obj.startOf("year");
     const addResult = startOfResult.add(0, "year");
     const items = [addResult, ];
@@ -157,11 +157,11 @@ function dateValidator(getFullMatch, arg1) {
     const _Set3 = Set;
     const self7 = this;
     const self8 = this;
-    const obj20 = _modDef2168;
+    const obj20 = _modDef2170;
     const monthsResult = obj20.months();
-    set = new Set(monthsResult.map(f103552));
+    set = new Set(monthsResult.map(f104249));
     if (set.has(formatted)) {
-      const obj17 = _modDef2168(formatted, "MMMM");
+      const obj17 = _modDef2170(formatted, "MMMM");
       const localResult = obj17.local();
       const items = [localResult, ];
       const cloneResult = localResult.clone();
@@ -172,11 +172,11 @@ function dateValidator(getFullMatch, arg1) {
       const _Set = Set;
       const self = this;
       const self2 = this;
-      const tmp26Result = _modDef2168;
+      const tmp26Result = _modDef2170;
       const weekdaysResult = tmp26Result.weekdays();
-      const set1 = new Set(weekdaysResult.map(f103553));
+      const set1 = new Set(weekdaysResult.map(f104250));
       if (set1.has(formatted)) {
-        const obj14 = _modDef2168(formatted, "dddd");
+        const obj14 = _modDef2170(formatted, "dddd");
         const localResult1 = obj14.local();
         const items1 = [localResult1, ];
         const cloneResult1 = localResult1.clone();
@@ -194,9 +194,9 @@ function dateValidator(getFullMatch, arg1) {
         const self6 = this;
         const tmp26Result2 = _modDef12;
         const rangeResult = tmp26Result2.range(2015, fullYear + 1);
-        set2 = new Set(rangeResult.map(f103554));
+        set2 = new Set(rangeResult.map(f104251));
         if (set2.has(formatted)) {
-          const obj11 = _modDef2168(formatted, "YYYY");
+          const obj11 = _modDef2170(formatted, "YYYY");
           const localResult2 = obj11.local();
           const items2 = [localResult2, ];
           const cloneResult2 = localResult2.clone();
@@ -204,7 +204,7 @@ function dateValidator(getFullMatch, arg1) {
           [obj9, obj10] = items2;
           _slicedToArray(items2, 2);
         } else {
-          const obj6 = _modDef2168(formatted, authStore3);
+          const obj6 = _modDef2170(formatted, authStore3);
           const localResult3 = obj6.local();
           const items3 = [localResult3, ];
           const cloneResult3 = localResult3.clone();
@@ -252,7 +252,7 @@ function isValidChannelAutocomplete(token, items) {
       const substr = str.substring(1, str.length - 1);
       replaced = substr.replaceAll(/\\(.)/g, (arg0, arg1) => arg1);
     }
-    obj2 = replaced(13214);
+    obj2 = replaced(13306);
     if (obj2.isGuildLikeSearchContext(items)) {
       let allThreadsForGuild;
       const guildId = items.guildId;
@@ -388,21 +388,21 @@ function isValidPinnedAutocomplete(getMatch) {
   return flag;
 }
 function generateDateAutocompletions() {
-  const obj = _modDef2168;
+  const obj = _modDef2170;
   const monthsResult = obj.months();
-  const items = [...from(new Set(monthsResult.map(f103552)))];
+  const items = [...from(new Set(monthsResult.map(f104249)))];
   const from2 = Array.from;
-  new Set(monthsResult.map(f103552));
-  obj2 = _modDef2168;
+  new Set(monthsResult.map(f104249));
+  obj2 = _modDef2170;
   const weekdaysResult = obj2.weekdays();
   const from3 = Array.from;
-  const set1 = new Set(weekdaysResult.map(f103553));
+  const set1 = new Set(weekdaysResult.map(f104250));
   const arraySpreadResult = HermesBuiltin.arraySpread(items, from2(set1), tmp2);
   const date = new Date();
   const fullYear = date.getFullYear();
   const obj4 = _modDef12;
   const rangeResult = obj4.range(2015, fullYear + 1);
-  set2 = new Set(rangeResult.map(f103554));
+  set2 = new Set(rangeResult.map(f104251));
   const arraySpreadResult3 = HermesBuiltin.arraySpread(items, from3(set2), arraySpreadResult);
   HermesBuiltin.arraySpread(items, Object.keys(getShortcuts()), arraySpreadResult3);
   return items;
@@ -615,16 +615,16 @@ function getChannelAutocompletions(arg0) {
       const guildId = searchContext.guildId;
       _require = undefined;
       importDefault = undefined;
-      let obj = { query: substr1, type, guildId, limit: Infinity, allowEmptyQueries: true, allowSnowflake: true, includeAllThreads: true, boosters: tmpResult.getBoosterMap(tmp(10063).AutocompleterResultTypes.TEXT_CHANNEL) };
+      let obj = { query: substr1, type, guildId, limit: Infinity, allowEmptyQueries: true, allowSnowflake: true, includeAllThreads: true, boosters: tmpResult.getBoosterMap(tmp(8948).AutocompleterResultTypes.TEXT_CHANNEL) };
       const queryChannels = AutocompleteUtilsDefault.queryChannels;
       AutocompleteUtilsDefault;
-      tmpResult = tmp(6556);
+      tmpResult = tmp(6870);
       const concat = queryChannels(obj).concat;
       queryChannels(obj);
-      obj2 = { query: substr1, type: type2, guildId, limit: Infinity, allowEmptyQueries: true, allowSnowflake: true, boosters: tmpResult4.getBoosterMap(tmp(10063).AutocompleterResultTypes.VOICE_CHANNEL) };
+      obj2 = { query: substr1, type: type2, guildId, limit: Infinity, allowEmptyQueries: true, allowSnowflake: true, boosters: tmpResult4.getBoosterMap(tmp(8948).AutocompleterResultTypes.VOICE_CHANNEL) };
       const queryChannels2 = AutocompleteUtilsDefault.queryChannels;
       AutocompleteUtilsDefault;
-      tmpResult4 = tmp(6556);
+      tmpResult4 = tmp(6870);
       const combined = concat(queryChannels2(obj2));
       const mapped = combined.map((record) => record.record);
       const tmp9 = importDefault;
@@ -657,17 +657,17 @@ function getChannelAutocompletions(arg0) {
         if (!StreamerModeStore.hidePersonalInformation) {
           const tmp5 = AutocompleteUtilsDefault;
           const queryGroupDMs = tmp5.queryGroupDMs;
-          const obj4 = { query: substr1, limit: maxResults, fuzzy: true, boosters: tmpResult5.getBoosterMap(tmp(10063).AutocompleterResultTypes.GROUP_DM) };
-          tmpResult5 = tmp(6556);
+          const obj4 = { query: substr1, limit: maxResults, fuzzy: true, boosters: tmpResult5.getBoosterMap(tmp(8948).AutocompleterResultTypes.GROUP_DM) };
+          tmpResult5 = tmp(6870);
           const queryGroupDMsResult = queryGroupDMs(obj4);
           const tmp6 = AutocompleteUtilsDefault;
           const queryDMChannels = tmp6.queryDMChannels;
-          const obj5 = { query: substr1, limit: maxResults, boosters: tmpResult6.getBoosterMap(tmp(10063).AutocompleterResultTypes.USER) };
-          tmpResult6 = tmp(6556);
+          const obj5 = { query: substr1, limit: maxResults, boosters: tmpResult6.getBoosterMap(tmp(8948).AutocompleterResultTypes.USER) };
+          tmpResult6 = tmp(6870);
           const queryDMChannelsResult = queryDMChannels(obj5);
           const tmp8 = _modDef12;
           const tmp8Result = tmp8(queryGroupDMsResult.concat(queryDMChannelsResult));
-          const sorted = tmp8Result.sort(tmp(10063).sortByMatchScore);
+          const sorted = tmp8Result.sort(tmp(8948).sortByMatchScore);
           const mapped1 = sorted.map((record) => {
             let id;
             record = record.record;
@@ -743,7 +743,7 @@ function makeSearchTokenConfigs(arg0) {
   let regExp7;
   let regExp8;
   let regExp9;
-  const f103564 = (text) => ({ text });
+  const f104261 = (text) => ({ text });
   _require = arg0;
   const intl = require("intl").intl;
   let items = [intl.string(require("intl").t.tPZo4p), , ];
@@ -827,7 +827,7 @@ function makeSearchTokenConfigs(arg0) {
         return tmp(closure_0, toLocaleLowerCase.toLocaleLowerCase());
       });
       const takeResult = found.take(maxResults);
-      const iter = takeResult.map(f103564);
+      const iter = takeResult.map(f104261);
       return iter.value();
     }
   };
@@ -889,7 +889,7 @@ function makeSearchTokenConfigs(arg0) {
         return tmp(closure_0, toLocaleLowerCase.toLocaleLowerCase());
       });
       const takeResult = found.take(maxResults);
-      const iter = takeResult.map(f103564);
+      const iter = takeResult.map(f104261);
       const valueResult = iter.value();
       return valueResult.map((text) => {
         const obj = { group: FILTER_AFTER, key: "" + FILTER_AFTER + "-" + text.text };
@@ -921,7 +921,7 @@ function makeSearchTokenConfigs(arg0) {
         return tmp(closure_0, toLocaleLowerCase.toLocaleLowerCase());
       });
       const takeResult = found.take(maxResults);
-      const iter = takeResult.map(f103564);
+      const iter = takeResult.map(f104261);
       const valueResult = iter.value();
       return valueResult.map((text) => {
         const obj = { group: FILTER_AFTER, key: "" + FILTER_AFTER + "-" + text.text };
@@ -955,7 +955,7 @@ function makeSearchTokenConfigs(arg0) {
         return tmp(closure_0, toLocaleLowerCase.toLocaleLowerCase());
       });
       const takeResult = found.take(maxResults);
-      const iter = takeResult.map(f103564);
+      const iter = takeResult.map(f104261);
       const valueResult = iter.value();
       return valueResult.map((text) => {
         const obj = { group: FILTER_AFTER, key: "" + FILTER_AFTER + "-" + text.text };
@@ -1079,7 +1079,7 @@ function makeSearchTokenConfigs(arg0) {
         return tmp(closure_0, toLocaleLowerCase.toLocaleLowerCase());
       });
       const takeResult = found.take(maxResults);
-      const iter = takeResult.map(f103564);
+      const iter = takeResult.map(f104261);
       return iter.value();
     }
   };

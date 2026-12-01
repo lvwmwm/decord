@@ -1,13 +1,13 @@
-// Module ID: 5638
-// Function ID: 5639
+// Module ID: 7069
+// Function ID: 7070
 // Name: reactParserFor
-// Dependencies: [19, 21, 5639, 5641, 2]
+// Dependencies: [19, 21, 7070, 6123, 2]
 // Exports: default
 
-// Module 5638 (reactParserFor)
+// Module 7069 (reactParserFor)
 import Fragment from "Fragment" /* 21 */;
-import MarkupParserDefault from "MarkupParser" /* 5639 */;
-import Spoiler from "Spoiler" /* 5641 */;
+import Spoiler from "Spoiler" /* 6123 */;
+import MarkupParserDefault from "MarkupParser" /* 7070 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,8 +1,8 @@
-// Module ID: 6186
-// Function ID: 6187
+// Module ID: 6616
+// Function ID: 6617
 // Dependencies: [2]
 
-// Module 6186
+// Module 6616
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/mage_shadow.png.js");

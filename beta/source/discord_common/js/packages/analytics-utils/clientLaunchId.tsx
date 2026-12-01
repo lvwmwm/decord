@@ -1,10 +1,10 @@
-// Module ID: 1353
-// Function ID: 1354
+// Module ID: 1355
+// Function ID: 1356
 // Name: clientLaunchId
-// Dependencies: [1268, 2]
+// Dependencies: [1270, 2]
 
-// Module 1353 (clientLaunchId)
-import v1_mod from "v1" /* 1268 */;
+// Module 1355 (clientLaunchId)
+import v1_mod from "v1" /* 1270 */;
 import size from "module_2" /* 2 */;
 
 let v1 = v1_mod;

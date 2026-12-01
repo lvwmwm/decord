@@ -1,12 +1,12 @@
-// Module ID: 15815
-// Function ID: 15816
+// Module ID: 16011
+// Function ID: 16012
 // Name: useTrackNavigatorScreenImpression
-// Dependencies: [5930, 1263, 2]
+// Dependencies: [6117, 1265, 2]
 // Exports: useTrackNavigatorScreenImpression
 
-// Module 15815 (useTrackNavigatorScreenImpression)
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1263 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5930 */;
+// Module 16011 (useTrackNavigatorScreenImpression)
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 6117 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_analytics/native/useTrackNavigatorScreenImpression.tsx");

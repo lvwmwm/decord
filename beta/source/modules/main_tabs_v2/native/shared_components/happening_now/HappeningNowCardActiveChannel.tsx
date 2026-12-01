@@ -1,24 +1,24 @@
-// Module ID: 17624
-// Function ID: 17625
+// Module ID: 17833
+// Function ID: 17834
 // Name: HappeningNowCardActiveChannel
-// Dependencies: [19, 17, 14999, 4762, 12835, 1386, 16713, 1071, 21, 4913, 504, 11, 1254, 12, 12383, 1255, 1098, 5529, 1112, 7636, 16714, 17618, 2]
+// Dependencies: [19, 17, 15207, 4893, 11541, 1388, 16922, 1071, 21, 5044, 504, 11, 1256, 12, 12473, 1257, 1098, 5660, 1112, 7097, 16923, 17827, 2]
 
-// Module 17624 (HappeningNowCardActiveChannel)
+// Module 17833 (HappeningNowCardActiveChannel)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import router_utils from "router_utils" /* 1098 */;
-import GlobalUtils from "GlobalUtils" /* 1254 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import ActiveChannelsStore2 from "ActiveChannelsStore" /* 14999 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 16713 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ActiveChannelsStore2 from "ActiveChannelsStore" /* 15207 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 16922 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import TypingStore from "TypingStore" /* 12835 */;
-import UserStore from "UserStore" /* 1386 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import TypingStore from "TypingStore" /* 11541 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const ActiveChannelsStore = ActiveChannelsStore2;

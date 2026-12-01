@@ -1,18 +1,18 @@
-// Module ID: 10921
-// Function ID: 10922
+// Module ID: 10336
+// Function ID: 10337
 // Name: useRaiseHandControl
-// Dependencies: [32, 19, 21, 10922, 10923, 6502, 10924, 5127, 10925, 7793, 6414, 2]
+// Dependencies: [32, 19, 21, 10337, 10338, 6855, 10339, 5258, 10340, 7871, 6829, 2]
 // Exports: default
 
-// Module 10921 (useRaiseHandControl)
+// Module 10336 (useRaiseHandControl)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5127 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6414 */;
-import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6502 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7793 */;
-import useLocalStorageState from "useLocalStorageState" /* 10923 */;
-import useCanRaiseHand from "useCanRaiseHand" /* 10924 */;
-import AgeVerificationSpeakerActionSheet from "AgeVerificationSpeakerActionSheet" /* 10925 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5258 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6829 */;
+import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6855 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7871 */;
+import useLocalStorageState from "useLocalStorageState" /* 10338 */;
+import useCanRaiseHand from "useCanRaiseHand" /* 10339 */;
+import AgeVerificationSpeakerActionSheet from "AgeVerificationSpeakerActionSheet" /* 10340 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -28,7 +28,7 @@ export default function useRaiseHandControl(id) {
   let first;
   let shouldAgeVerifyToSpeakForCurrentUser;
   let tmp2;
-  let tmp = shouldAgeVerifyToSpeakForCurrentUser(first(10922)(id), 2);
+  let tmp = shouldAgeVerifyToSpeakForCurrentUser(first(10337)(id), 2);
   [tmp2, require] = tmp;
   let obj = useLocalStorageState;
   const tmp3 = shouldAgeVerifyToSpeakForCurrentUser(obj.useLocalStorageState("age-verification-stage-popover-dismissed", false), 2);

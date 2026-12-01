@@ -1,13 +1,13 @@
-// Module ID: 8043
-// Function ID: 8044
+// Module ID: 14338
+// Function ID: 14339
 // Name: LiveStageNotificationsUtils
-// Dependencies: [5534, 4845, 1082, 504, 2]
+// Dependencies: [5665, 4976, 1082, 504, 2]
 // Exports: useCanSendStageStartNotification, useDefaultSendStartStageNotificationToggle
 
-// Module 8043 (LiveStageNotificationsUtils)
+// Module 14338 (LiveStageNotificationsUtils)
 import Constants from "Constants" /* 1082 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5534 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5665 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

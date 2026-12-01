@@ -1,13 +1,14 @@
-// Module ID: 12462
-// Function ID: 12463
+// Module ID: 12599
+// Function ID: 12600
 // Name: FamilyCenterModalRequestRouting
-// Dependencies: [5, 8336, 8337, 2]
-// Exports: resolveConnectionPrereqTarget
+// Dependencies: [5, 8215, 8220, 8216, 2]
+// Exports: getRequestErrorTarget, resolveConnectionPrereqTarget
 
-// Module 12462 (FamilyCenterModalRequestRouting)
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8336 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8337 */;
+// Module 12599 (FamilyCenterModalRequestRouting)
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8216 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8220 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8215 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6;
@@ -50,7 +51,7 @@ let obj = function _resolveConnectionPrereqTarget() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -78,7 +79,7 @@ let obj = function _resolveConnectionPrereqTarget() {
         } else if (1 === tmp4) {
           c4 = 0;
           c6 = 3;
-          const obj6 = { value: closure_131_4, done: true };
+          const obj6 = { value: closure_131_6, done: true };
           return obj6;
         } else if (arg0 === 1) {
           c6 = 3;
@@ -106,6 +107,7 @@ let obj = function _resolveConnectionPrereqTarget() {
   });
   return obj(...arguments);
 };
+const FAMILY_CENTER_INVALID_LINK_CODE_ERROR_CODE = FamilyCenterConstants.FAMILY_CENTER_INVALID_LINK_CODE_ERROR_CODE;
 const FamilyCenterFailureCode = FamilyCenterConstants.FamilyCenterFailureCode;
 const frozen = Object.freeze({ PREREQ_LOADING: "PREREQ_LOADING", CONFIRM_AGE: "CONFIRM_AGE", VERIFYING: "VERIFYING", REQUEST: "REQUEST", SENT: "SENT", ERROR: "ERROR", INVALID_CODE: "INVALID_CODE", MUST_BE_ADULT: "MUST_BE_ADULT" });
 obj = { section: frozen.ERROR, params: { failureCode: FamilyCenterFailureCode.GENERIC_ERROR } };
@@ -113,6 +115,19 @@ const result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterModa
 
 export const FamilyCenterModalRequestSections = frozen;
 export { getConnectionPrereqTarget };
+export function getRequestErrorTarget(code) {
+  let obj3;
+  let obj4;
+  if (code.code === FAMILY_CENTER_INVALID_LINK_CODE_ERROR_CODE) {
+    obj = { section: frozen.INVALID_CODE };
+    const obj2 = { section: frozen.INVALID_CODE };
+  } else {
+    obj = { section: frozen.ERROR, params: obj4 };
+    obj4 = { failureCode: obj3.getFailureCodeForAPIError(code) };
+    obj3 = FamilyCenterUtils;
+  }
+  return obj;
+}
 export function resolveConnectionPrereqTarget() {
   return obj(...arguments);
 }

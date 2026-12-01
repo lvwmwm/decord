@@ -1,40 +1,40 @@
-// Module ID: 13579
-// Function ID: 13580
+// Module ID: 13670
+// Function ID: 13671
 // Name: GuildDirectory
-// Dependencies: [19, 17, 4784, 6619, 13172, 13165, 13170, 1071, 21, 4913, 575, 13580, 13581, 13197, 13200, 5504, 5600, 13582, 1112, 5511, 7428, 10437, 13583, 13167, 7030, 13168, 13713, 504, 1628, 11772, 8268, 9, 7476, 4957, 13176, 1255, 13714, 13718, 13160, 13719, 2]
+// Dependencies: [19, 17, 4915, 6933, 13268, 13261, 13266, 1071, 21, 5044, 575, 13671, 13672, 13291, 13292, 5635, 5731, 13673, 1112, 5642, 7408, 12580, 13674, 13263, 6153, 13264, 13800, 504, 1630, 11814, 8251, 9, 7468, 5088, 13272, 1257, 13801, 13805, 13256, 13806, 2]
 // Exports: default
 
-// Module 13579 (GuildDirectory)
+// Module 13670 (GuildDirectory)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import components_Button_Button from "components/Button/Button" /* 5511 */;
-import FastImageDefault from "FastImage" /* 5600 */;
-import MagnifyingGlassIcon from "MagnifyingGlassIcon" /* 7428 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 8268 */;
-import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 10437 */;
-import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13160 */;
-import GuildDirectoryConstants2 from "GuildDirectoryConstants" /* 13165 */;
-import useCanManageGuildDirectoryEntry from "useCanManageGuildDirectoryEntry" /* 13167 */;
-import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13168 */;
-import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13176 */;
-import GuildDirectoryRowDefault from "GuildDirectoryRow" /* 13197 */;
-import GuildDirectoryPlaceholderRowDefault from "GuildDirectoryPlaceholderRow" /* 13200 */;
-import GuildDirectoryRowGenerator from "GuildDirectoryRowGenerator" /* 13581 */;
-import AssetRegistry from "AssetRegistry" /* 13582 */;
-import PlusMediumIcon from "PlusMediumIcon" /* 13713 */;
-import GuildDirectoryCategorySelectorDefault from "GuildDirectoryCategorySelector" /* 13719 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import MagnifyingGlassIcon from "MagnifyingGlassIcon" /* 7408 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 8251 */;
+import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12580 */;
+import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13256 */;
+import GuildDirectoryConstants2 from "GuildDirectoryConstants" /* 13261 */;
+import useCanManageGuildDirectoryEntry from "useCanManageGuildDirectoryEntry" /* 13263 */;
+import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13264 */;
+import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13272 */;
+import GuildDirectoryRowDefault from "GuildDirectoryRow" /* 13291 */;
+import GuildDirectoryPlaceholderRowDefault from "GuildDirectoryPlaceholderRow" /* 13292 */;
+import GuildDirectoryRowGenerator from "GuildDirectoryRowGenerator" /* 13672 */;
+import AssetRegistry from "AssetRegistry" /* 13673 */;
+import PlusMediumIcon from "PlusMediumIcon" /* 13800 */;
+import GuildDirectoryCategorySelectorDefault from "GuildDirectoryCategorySelector" /* 13806 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import ReadStateStore from "ReadStateStore" /* 6619 */;
-import GuildDirectoryStore from "GuildDirectoryStore" /* 13172 */;
-import GuildDirectoryConstants from "directory_channels/GuildDirectoryConstants" /* 13170 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
+import GuildDirectoryStore from "GuildDirectoryStore" /* 13268 */;
+import GuildDirectoryConstants from "directory_channels/GuildDirectoryConstants" /* 13266 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -55,7 +55,7 @@ let obj2;
 let obj3;
 let size;
 let tmp6;
-const HubProgressHeaderDefault = tmp6(13583);
+const HubProgressHeaderDefault = tmp6(13674);
 function keyExtractor(type, arg1) {
   let guildId;
   type = undefined;
@@ -162,13 +162,13 @@ function GuildDirectoryFooter(hideFooter) {
             },
         children: closure_19(closure_5, obj3)
       };
-      const PressableOpacity = tmp2(7030).PressableOpacity;
+      const PressableOpacity = tmp2(6153).PressableOpacity;
       intl = tmp2(1112).intl;
       obj3 = { style: tmp.footer, children: items };
       const obj4 = { style: tmp.addIcon, children: closure_18(PlusMediumIcon.PlusMediumIcon, {}) };
       items = [closure_18(closure_5, obj4), ];
       const obj5 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl2.string(intl4.t.H9jxS1) };
-      const Text = tmp2(5504).Text;
+      const Text = tmp2(5635).Text;
       intl2 = tmp2(1112).intl;
       items[1] = closure_18(Text, obj5);
       tmp4 = closure_18(PressableOpacity, obj2);
@@ -231,12 +231,12 @@ export default function GuildDirectory(channel) {
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guildId));
   let obj2 = react;
   dependencyMap = react.useRef(null);
-  const bottom = guildId(1628)().bottom;
-  const obj3 = channel(11772);
+  const bottom = guildId(1630)().bottom;
+  const obj3 = channel(11814);
   const bound = Math.max(bottom, obj3.useChatDockHeight());
-  const obj4 = channel(13580);
+  const obj4 = channel(13671);
   const hubProgressBarCompletedSteps = obj4.useHubProgressBarCompletedSteps(stateFromStores);
-  const obj5 = channel(13580);
+  const obj5 = channel(13671);
   if (null == obj5.getNextHubProgressStep(hubProgressBarCompletedSteps)) {
     sum = ref2;
   } else {
@@ -312,9 +312,9 @@ export default function GuildDirectory(channel) {
   }, items4);
   ref = obj2.useRef(null);
   ref2 = obj2.useRef(0);
-  const tmp2Result3 = tmp2(4957);
+  const tmp2Result3 = tmp2(5088);
   _location = tmp2Result3.useLocation();
-  const tmp2Result4 = tmp2(4957);
+  const tmp2Result4 = tmp2(5088);
   history = tmp2Result4.useHistory();
   const items5 = [_location, history];
   const effect2 = obj2.useEffect(() => {
@@ -378,9 +378,9 @@ export default function GuildDirectory(channel) {
         const obj9 = { style: tmp.border };
         items9 = [closure_18(currentCategoryId, obj9), , ];
         const obj10 = { guild: stateFromStores, channel };
-        items9[1] = closure_18(guildId(13714), obj10);
-        items9[2] = closure_18(tmp2(10437).TTIFirstContentfulPaint, { label: "guild_directory_empty" });
-        items10 = [closure_19(currentCategoryId, obj7), closure_18(tmp5(13718), {})];
+        items9[1] = closure_18(guildId(13801), obj10);
+        items9[2] = closure_18(tmp2(12580).TTIFirstContentfulPaint, { label: "guild_directory_empty" });
+        items10 = [closure_19(currentCategoryId, obj7), closure_18(tmp5(13805), {})];
       }
       tmp24Result = tmp24(tmp25, obj6);
     }
@@ -422,7 +422,7 @@ export default function GuildDirectory(channel) {
     const obj15 = { data: memo };
     items12 = [closure_18(directoryEntries, obj12), ];
     const obj16 = { background: guildId(575).colors.BACKGROUND_BASE_LOW };
-    const tmp5Result = guildId(13718);
+    const tmp5Result = guildId(13805);
     items12[1] = closure_18(tmp5Result, obj16);
     obj6 = obj11;
   }

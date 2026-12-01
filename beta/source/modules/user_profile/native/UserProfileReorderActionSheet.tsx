@@ -1,15 +1,15 @@
-// Module ID: 10250
-// Function ID: 10251
+// Module ID: 14604
+// Function ID: 14605
 // Name: UserProfileReorderActionSheet
-// Dependencies: [19, 21, 4913, 575, 1628, 5923, 7553, 5145, 5504, 1112, 2]
+// Dependencies: [19, 21, 5044, 575, 1630, 6110, 7547, 5276, 5635, 1112, 2]
 // Exports: default
 
-// Module 10250 (UserProfileReorderActionSheet)
+// Module 14604 (UserProfileReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1628 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -29,8 +29,9 @@ export default function UserProfileReorderActionSheet(returnFocusRef) {
   let items1;
   let items2;
   let obj2;
+  let scrollRef;
   returnFocusRef = returnFocusRef.returnFocusRef;
-  ({ dismissAccessibilityLabel, children } = returnFocusRef);
+  ({ dismissAccessibilityLabel, children, scrollRef } = returnFocusRef);
   const items = [returnFocusRef];
   const tmp = closure_6();
   const bottom = useSafeAreaInsetsDefault().bottom;
@@ -43,12 +44,12 @@ export default function UserProfileReorderActionSheet(returnFocusRef) {
     };
   }, items);
   let obj = { scrollable: true, startExpanded: true, dismissAccessibilityLabel, children: closure_5(BottomSheetScrollView, obj2) };
-  const ActionSheet = returnFocusRef(7553).ActionSheet;
-  obj2 = { contentContainerStyle: items1, children: items2 };
+  const ActionSheet = returnFocusRef(7547).ActionSheet;
+  obj2 = { ref: scrollRef, contentContainerStyle: items1, children: items2 };
   items1 = [tmp.content, { paddingBottom: bottom }];
-  BottomSheetScrollView = returnFocusRef(5145).BottomSheetScrollView;
+  BottomSheetScrollView = returnFocusRef(5276).BottomSheetScrollView;
   const obj3 = { variant: "body-sm/medium", color: "text-subtle", children: intl.string(returnFocusRef(1112).t["S7X7/T"]) };
-  const Text = returnFocusRef(5504).Text;
+  const Text = returnFocusRef(5635).Text;
   intl = returnFocusRef(1112).intl;
   items2 = [closure_4(Text, obj3), children];
   return closure_4(ActionSheet, obj);

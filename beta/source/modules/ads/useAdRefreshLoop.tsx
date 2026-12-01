@@ -1,23 +1,23 @@
-// Module ID: 16514
-// Function ID: 16515
+// Module ID: 16723
+// Function ID: 16724
 // Name: useAdRefreshLoop
-// Dependencies: [19, 8401, 6558, 9950, 8402, 6651, 9992, 16515, 6561, 504, 2]
+// Dependencies: [19, 8364, 6872, 9895, 8365, 6963, 9926, 16724, 6875, 504, 2]
 // Exports: useAdRefreshLoop
 
-// Module 16514 (useAdRefreshLoop)
+// Module 16723 (useAdRefreshLoop)
 import react from "react" /* 19 */;
-import QuestConstants from "QuestConstants" /* 6558 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 6651 */;
-import QuestsEligibility from "QuestsEligibility" /* 9950 */;
-import AdDeliveryActionCreators from "AdDeliveryActionCreators" /* 9992 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 8401 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 6963 */;
+import QuestsEligibility from "QuestsEligibility" /* 9895 */;
+import AdDeliveryActionCreators from "AdDeliveryActionCreators" /* 9926 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 8364 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
 function maybeRefreshAd(arr, QUEST_HOME_BANNER_DESKTOP, fn, arg3, refetchOnFocus) {
-  const f110035 = (item) => {
+  const f111192 = (item) => {
     const obj = require("AdDecisionUtils");
     return obj.isAdDecisionValid(item);
   };
@@ -25,8 +25,8 @@ function maybeRefreshAd(arr, QUEST_HOME_BANNER_DESKTOP, fn, arg3, refetchOnFocus
   const isEligibleForQuests = obj.getIsEligibleForQuests();
   let tmp5 = !isEligibleForQuests;
   if (isEligibleForQuests) {
-    tmp5 = arr.length > 0 && arr.every(f110035);
-    arr.length > 0 && arr.every(f110035);
+    tmp5 = arr.length > 0 && arr.every(f111192);
+    arr.length > 0 && arr.every(f111192);
   }
   if (!tmp5) {
     const obj2 = DiscordAppStateDefault;
@@ -38,7 +38,7 @@ function maybeRefreshAd(arr, QUEST_HOME_BANNER_DESKTOP, fn, arg3, refetchOnFocus
       }
     } else if (arr.length > 0) {
       const _Math = Math;
-      const clearQuestAdDecision = tmp2(9992).clearQuestAdDecision;
+      const clearQuestAdDecision = tmp2(9926).clearQuestAdDecision;
       const items = [];
       AdDeliveryActionCreators;
       HermesBuiltin.arraySpread(items, arr.map((ttlMillis) => ttlMillis.ttlMillis), 0);
@@ -68,12 +68,14 @@ export function useAdRefreshLoop(arg0, fetch) {
   } else {
     QUESTS_BAR_MOBILE = QuestsExperimentLocations.QUESTS_BAR_MOBILE;
   }
+  const tmp5 = null != arg0 && null == enabled;
+  if (enabled == null) {
+    enabled = useConfig({ location: QUESTS_BAR_MOBILE }, { autoTrackExposure: tmp5 }).enabled;
+  }
   let state = null;
-  const obj = { autoTrackExposure: null != arg0 };
-  enabled = useConfig({ location: QUESTS_BAR_MOBILE }, obj).enabled;
-  const obj2 = _fetch(tmp2[5]);
+  const obj = _fetch(tmp2[5]);
   if (enabled) {
-    state = obj2.useState();
+    state = obj.useState();
   }
   const items = [stateFromStores];
   const items1 = [arg0];

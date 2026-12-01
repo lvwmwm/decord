@@ -1,10 +1,10 @@
-// Module ID: 11267
-// Function ID: 11268
+// Module ID: 10793
+// Function ID: 10794
 // Name: react
 // Dependencies: [19, 2]
 // Exports: useBackspaceHandler
 
-// Module 11267 (react)
+// Module 10793 (react)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// Module ID: 6917
-// Function ID: 6918
+// Module ID: 7652
+// Function ID: 7653
 // Name: ApplicationAssetUtils
-// Dependencies: [32, 5, 6918, 1071, 38, 3, 1284, 572, 1447, 2]
+// Dependencies: [32, 5, 7653, 1071, 38, 3, 1286, 572, 1449, 2]
 // Exports: getAssetFromImageURL, getAssetIds, getAssetImage
 
-// Module 6917 (ApplicationAssetUtils)
+// Module 7652 (ApplicationAssetUtils)
 import _modDef38 from "module_38" /* 38 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1447 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationAssetsStore from "ApplicationAssetsStore" /* 6918 */;
+import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7653 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ let PlatformTypes;
 let metroRequire;
 let tmp;
 const LoggerDefault = tmp(3);
-const f89969 = (item) => {
+const f91973 = (item) => {
   let startsWithResult;
   if (item != null) {
     startsWithResult = item.startsWith("http:");
@@ -104,7 +104,7 @@ obj = function _resolveExternalAssets() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       while (true) {
@@ -175,7 +175,7 @@ obj = function _resolveExternalAssets() {
           }
         }
         c9 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     }
   });
@@ -183,7 +183,7 @@ obj = function _resolveExternalAssets() {
 };
 function updateUrlAssetIds(arr, arg1) {
   let num = 0;
-  if (arr.filter(f89969).length > 0) {
+  if (arr.filter(f91973).length > 0) {
     let num3 = 0;
     let num4 = 0;
     num = 0;
@@ -342,7 +342,7 @@ obj = function _fetchAssetIds() {
       if (closure_2 === undefined) {
         num13 = 1;
       }
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -522,7 +522,7 @@ export { fetchAssetIds };
 export function getAssetIds(id, arr) {
   const items = [];
   let num = 0;
-  if (arr.filter(f89969).length > 0) {
+  if (arr.filter(f91973).length > 0) {
     let num3 = 0;
     let num4 = 0;
     num = 0;

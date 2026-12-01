@@ -1,11 +1,11 @@
-// Module ID: 16775
-// Function ID: 16776
+// Module ID: 16984
+// Function ID: 16985
 // Name: CustomTypingIndicatorNewPresetsExperiment
-// Dependencies: [1450, 2]
+// Dependencies: [1452, 2]
 // Exports: useCustomTypingIndicatorNewPresetsConfig
 
-// Module 16775 (CustomTypingIndicatorNewPresetsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+// Module 16984 (CustomTypingIndicatorNewPresetsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj = { kind: "user", name: "2026-11-cti-new-presets", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

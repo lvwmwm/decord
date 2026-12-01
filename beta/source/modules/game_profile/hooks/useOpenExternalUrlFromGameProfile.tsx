@@ -1,11 +1,11 @@
-// Module ID: 9772
-// Function ID: 9773
+// Module ID: 8753
+// Function ID: 8754
 // Name: useOpenExternalUrlFromGameProfile
-// Dependencies: [32, 5, 19, 6900, 9773, 5588, 2]
+// Dependencies: [32, 5, 19, 7636, 8754, 5719, 2]
 // Exports: default
 
-// Module 9772 (useOpenExternalUrlFromGameProfile)
-import GameUtilsDefault from "GameUtils" /* 6900 */;
+// Module 8753 (useOpenExternalUrlFromGameProfile)
+import GameUtilsDefault from "GameUtils" /* 7636 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -29,7 +29,7 @@ let obj = function _getDeepLinkUrl() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -151,7 +151,7 @@ export default function useOpenExternalUrlFromGameProfile(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -188,7 +188,7 @@ export default function useOpenExternalUrlFromGameProfile(arg0) {
         } else if (1 === c4) {
           c3 = 0;
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;
@@ -214,7 +214,7 @@ export default function useOpenExternalUrlFromGameProfile(arg0) {
           }
         }
         c5 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp35) {
         if (0 === c3) {
           c5 = 3;

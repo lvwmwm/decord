@@ -1,13 +1,13 @@
-// Module ID: 4827
-// Function ID: 4828
+// Module ID: 4958
+// Function ID: 4959
 // Name: GuildDisableCommunicationConstants
-// Dependencies: [1071, 1112, 2187, 2]
+// Dependencies: [1071, 1112, 2189, 2]
 // Exports: getDisableCommunicationDurationOptions
 
-// Module 4827 (GuildDisableCommunicationConstants)
+// Module 4958 (GuildDisableCommunicationConstants)
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1112 */;
-import HelpdeskUtils from "HelpdeskUtils" /* 2187 */;
+import HelpdeskUtils from "HelpdeskUtils" /* 2189 */;
 import size from "module_2" /* 2 */;
 
 function getFriendlyDurationString(timeout_seconds) {

@@ -1,15 +1,15 @@
-// Module ID: 12055
-// Function ID: 12056
+// Module ID: 12099
+// Function ID: 12100
 // Name: useCanInviteGuildIds
-// Dependencies: [19, 4825, 4819, 4784, 4845, 12056, 504, 12057, 2]
+// Dependencies: [19, 4956, 4950, 4915, 4976, 12100, 504, 12101, 2]
 // Exports: default
 
-// Module 12055 (useCanInviteGuildIds)
+// Module 12099 (useCanInviteGuildIds)
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4825 */;
-import GuildRoleStore from "GuildRoleStore" /* 4819 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organization_invites/useCanInviteGuildIds.tsx");

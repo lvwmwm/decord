@@ -1,14 +1,14 @@
-// Module ID: 17511
-// Function ID: 17512
+// Module ID: 17720
+// Function ID: 17721
 // Name: RemoteAuthUtils
-// Dependencies: [32, 5, 1405, 17509, 2]
+// Dependencies: [32, 5, 1407, 17718, 2]
 // Exports: decodeEncodedUserRecord
 
-// Module 17511 (RemoteAuthUtils)
-import RemoteAuthCryptoDefault from "RemoteAuthCrypto" /* 17509 */;
+// Module 17720 (RemoteAuthUtils)
+import RemoteAuthCryptoDefault from "RemoteAuthCrypto" /* 17718 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserRecord from "UserRecord" /* 1405 */;
+import UserRecord from "UserRecord" /* 1407 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;
@@ -29,7 +29,7 @@ let obj = function _decodeEncodedUserRecord() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

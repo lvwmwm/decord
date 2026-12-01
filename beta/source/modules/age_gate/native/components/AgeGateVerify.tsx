@@ -1,27 +1,27 @@
-// Module ID: 19447
-// Function ID: 19448
+// Module ID: 19675
+// Function ID: 19676
 // Name: AgeGateVerify
-// Dependencies: [19, 17, 21, 4913, 575, 6419, 7017, 5504, 5511, 7793, 6414, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 6834, 7481, 5635, 5642, 7871, 6829, 2]
 // Exports: default
 
-// Module 19447 (AgeGateVerify)
+// Module 19675 (AgeGateVerify)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6414 */;
-import AgeGateUtils from "AgeGateUtils" /* 6419 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7017 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7793 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6829 */;
+import AgeGateUtils from "AgeGateUtils" /* 6834 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7871 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
 let obj2;
 let tmp2;
-const components_Button_Button = tmp2(5511);
+const components_Button_Button = tmp2(5642);
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let obj = { container: obj2, header: { textAlign: "center" }, body: { textAlign: "center" }, buttonWrapper: { width: "100%" } };

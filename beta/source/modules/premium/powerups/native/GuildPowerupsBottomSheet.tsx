@@ -1,35 +1,35 @@
-// Module ID: 13413
-// Function ID: 13414
+// Module ID: 13514
+// Function ID: 13515
 // Name: GuildPowerupsBottomSheet
-// Dependencies: [17, 4914, 8332, 8333, 21, 4913, 575, 13397, 13391, 13414, 13415, 504, 13416, 5060, 13418, 5504, 13419, 13421, 13422, 5617, 1112, 2856, 13408, 13428, 8001, 7998, 13429, 13430, 13435, 13440, 13441, 5511, 13439, 5141, 2]
+// Dependencies: [17, 5045, 8299, 8300, 21, 5044, 575, 13498, 13492, 13515, 13516, 504, 13517, 5191, 13519, 5635, 13520, 13522, 13523, 5748, 1112, 2880, 13509, 13531, 8302, 8579, 13532, 13533, 13538, 13543, 13544, 5642, 13542, 5272, 2]
 // Exports: default
 
-// Module 13413 (GuildPowerupsBottomSheet)
+// Module 13514 (GuildPowerupsBottomSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import _modDef2856 from "module_2856" /* 2856 */;
-import GameServerHostingRive from "GameServerHostingRive" /* 5060 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5141 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import components_Button_Button from "components/Button/Button" /* 5511 */;
-import Powerups from "Powerups" /* 8001 */;
-import GameServerConstants from "GameServerConstants" /* 8333 */;
-import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13391 */;
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13397 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13408 */;
-import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13414 */;
-import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13415 */;
-import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13419 */;
-import useGuildPowerupLevelPerksDefault from "useGuildPowerupLevelPerks" /* 13421 */;
-import GuildBoostingMarketingUtils from "GuildBoostingMarketingUtils" /* 13422 */;
-import useGuildPowerupCardFooterConfigDefault from "useGuildPowerupCardFooterConfig" /* 13428 */;
-import GuildPowerupAnalytics from "GuildPowerupAnalytics" /* 13439 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8332 */;
+import _modDef2880 from "module_2880" /* 2880 */;
+import GameServerHostingRive from "GameServerHostingRive" /* 5191 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5272 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import GameServerConstants from "GameServerConstants" /* 8300 */;
+import Powerups from "Powerups" /* 8302 */;
+import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13492 */;
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13498 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13509 */;
+import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13515 */;
+import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13516 */;
+import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13520 */;
+import useGuildPowerupLevelPerksDefault from "useGuildPowerupLevelPerks" /* 13522 */;
+import GuildBoostingMarketingUtils from "GuildBoostingMarketingUtils" /* 13523 */;
+import useGuildPowerupCardFooterConfigDefault from "useGuildPowerupCardFooterConfig" /* 13531 */;
+import GuildPowerupAnalytics from "GuildPowerupAnalytics" /* 13542 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8299 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -47,10 +47,10 @@ let obj7;
 let obj8;
 let obj9;
 let tmp2;
-const useCanGuildPowerupBeToggledDefault = tmp2(13429);
-const useGuildPowerupOnActivateDefault = tmp2(13430);
-const useGuildPowerupOnShowDeactivateDefault = tmp2(13435);
-const GuildPowerupsDisabledWarningDefault = tmp2(13441);
+const useCanGuildPowerupBeToggledDefault = tmp2(13532);
+const useGuildPowerupOnActivateDefault = tmp2(13533);
+const useGuildPowerupOnShowDeactivateDefault = tmp2(13538);
+const GuildPowerupsDisabledWarningDefault = tmp2(13544);
 function GuildPowerupsBottomSheetHeader(arg0) {
   let guildId;
   let items1;
@@ -81,7 +81,7 @@ function GuildPowerupsBottomSheetHeader(arg0) {
   }
   if (powerup.type === hasOwnProperty.LEVEL) {
     const obj2 = { style: tmp.gemContainer };
-    tmp15 = metroImportAll(tmp2(13416), obj2);
+    tmp15 = metroImportAll(tmp2(13517), obj2);
     tmp14 = metroImportAll;
   } else if (tmp10 === tmp9) {
     const obj3 = { style: tmp.image, children: metroImportAll(GameServerHostingRive.GameServerHostingRive, obj4) };
@@ -92,7 +92,7 @@ function GuildPowerupsBottomSheetHeader(arg0) {
   } else {
     tmp14 = metroImportAll;
     const obj6 = { imageUrl: str, style: tmp.image, isAnimated: true };
-    tmp15 = metroImportAll(tmp2(13418), obj6);
+    tmp15 = metroImportAll(tmp2(13519), obj6);
   }
   const obj7 = { children: items1 };
   items1 = [tmp15, ];
@@ -145,10 +145,10 @@ function GuildPowerupsBottomSheetBody(powerup) {
     if (tmp5Result) {
       const obj3 = { style: tmp.cooldownInfo, children: items1 };
       const obj4 = { size: "xs", color: nativeDefault.colors.TEXT_MUTED };
-      const CircleInformationIcon = tmp8(5617).CircleInformationIcon;
+      const CircleInformationIcon = tmp8(5748).CircleInformationIcon;
       items1 = [metroImportAll(CircleInformationIcon, obj4), ];
-      const obj5 = { variant: "body-sm/medium", color: "text-muted", children: intl.formatToPlainString(_modDef2856.GMhQcE, obj6) };
-      const Text = tmp8(5504).Text;
+      const obj5 = { variant: "body-sm/medium", color: "text-muted", children: intl.formatToPlainString(_modDef2880.GMhQcE, obj6) };
+      const Text = tmp8(5635).Text;
       intl = tmp8(1112).intl;
       obj6 = { cooldownDays: powerup.deactivationCooldownPeriodDays };
       items1[1] = metroImportAll(Text, obj5);
@@ -189,7 +189,7 @@ function GuildPowerupsBottomSheetFooter(arg0) {
     let result = powerup.skuId !== Powerups.GUILD_POWERUP_TAG_SKU_ID;
     const tmp6 = require;
     if (!result) {
-      const tmp6Result = tmp6(7998);
+      const tmp6Result = tmp6(8579);
       result = tmp6Result.canUseMobileServerTagSettings(guildId);
     }
     showConfigureButton = result;
@@ -218,7 +218,7 @@ function GuildPowerupsBottomSheetFooter(arg0) {
     const tmp17 = React4;
     const tmp18 = View;
     if (tmp14) {
-      const obj2 = { style: tmp.description, variant: "body-md/semibold", children: intl.string(_modDef2856["jo5++h"]) };
+      const obj2 = { style: tmp.description, variant: "body-md/semibold", children: intl.string(_modDef2880["jo5++h"]) };
       const Text = Text_Text.Text;
       intl = intl4.intl;
       tmp14 = metroImportAll(Text, obj2);
@@ -231,7 +231,7 @@ function GuildPowerupsBottomSheetFooter(arg0) {
     }
     items[1] = tmp21;
     if (showConfigureButton) {
-      const obj4 = { variant: "primary", text: intl2.string(_modDef2856.g5Ds69), onPress: tmp10 };
+      const obj4 = { variant: "primary", text: intl2.string(_modDef2880.g5Ds69), onPress: tmp10 };
       const Button = components_Button_Button.Button;
       intl2 = intl4.intl;
       showConfigureButton = metroImportAll(Button, obj4);
@@ -266,7 +266,7 @@ function GuildPowerupsBottomSheetFooter(arg0) {
       };
       const intl3 = tmp28(1112).intl;
       const string = intl3.string;
-      const tmp2Result = _modDef2856;
+      const tmp2Result = _modDef2880;
       if (isPowerupActive) {
         stringResult = string(tmp2Result.TZsu1U);
       } else {

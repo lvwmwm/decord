@@ -1,22 +1,22 @@
-// Module ID: 16611
-// Function ID: 16612
+// Module ID: 16820
+// Function ID: 16821
 // Name: QuestDockBountyBody
-// Dependencies: [19, 6558, 21, 16576, 16520, 16484, 16491, 9996, 1112, 10621, 8427, 9961, 9964, 6565, 8430, 6561, 16329, 16331, 9998, 16599, 9984, 16612, 7591, 10381, 2]
+// Dependencies: [19, 6872, 21, 16785, 16729, 16692, 16699, 9930, 1112, 9992, 8391, 9859, 9863, 6879, 8394, 6875, 16529, 16531, 9932, 16808, 9917, 16821, 7945, 14704, 2]
 
-// Module 16611 (QuestDockBountyBody)
+// Module 16820 (QuestDockBountyBody)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
-import QuestConstants from "QuestConstants" /* 6558 */;
-import QuestTypes from "QuestTypes" /* 6561 */;
-import AdCreativeType from "AdCreativeType" /* 6565 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 8427 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8430 */;
-import captureAdUserAction from "captureAdUserAction" /* 9961 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9964 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9998 */;
-import MobileQuestVideoWatchCtaCopy from "MobileQuestVideoWatchCtaCopy" /* 10621 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 16329 */;
-import BountiesModalTypes from "BountiesModalTypes" /* 16331 */;
+import QuestConstants from "QuestConstants" /* 6872 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
+import AdCreativeType from "AdCreativeType" /* 6879 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 8391 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
+import captureAdUserAction from "captureAdUserAction" /* 9859 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9932 */;
+import MobileQuestVideoWatchCtaCopy from "MobileQuestVideoWatchCtaCopy" /* 9992 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 16529 */;
+import BountiesModalTypes from "BountiesModalTypes" /* 16531 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

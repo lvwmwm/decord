@@ -1,30 +1,32 @@
-// Module ID: 17159
-// Function ID: 17160
+// Module ID: 17367
+// Function ID: 17368
 // Name: DevToolsComponentsTestingScreen
-// Dependencies: [32, 19, 17, 4816, 21, 4913, 575, 5968, 2117, 8248, 7047, 5504, 17160, 17163, 5511, 5929, 17164, 572, 2]
+// Dependencies: [32, 19, 17, 4947, 21, 5044, 575, 6396, 2119, 6406, 8825, 6146, 5635, 12425, 12431, 5642, 6116, 12432, 572, 2]
 // Exports: default
 
-// Module 17159 (DevToolsComponentsTestingScreen)
+// Module 17367 (DevToolsComponentsTestingScreen)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import Server from "Server" /* 2117 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import components_Button_Button from "components/Button/Button" /* 5511 */;
-import Stack_Stack from "Stack/Stack" /* 5929 */;
-import Card_Card from "Card/Card" /* 7047 */;
-import ComponentStateContext from "ComponentStateContext" /* 8248 */;
-import StringSelectActionComponentDefault from "StringSelectActionComponent" /* 17160 */;
-import SearchableSelectActionComponentDefault from "SearchableSelectActionComponent" /* 17163 */;
-import TextDisplayComponentDefault from "TextDisplayComponent" /* 17164 */;
+import Server from "Server" /* 2119 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
+import Card_Card from "Card/Card" /* 6146 */;
+import ComponentStateContext from "ComponentStateContext" /* 8825 */;
+import StringSelectActionComponentDefault from "StringSelectActionComponent" /* 12425 */;
+import SearchableSelectActionComponentDefault from "SearchableSelectActionComponent" /* 12431 */;
+import TextDisplayComponentDefault from "TextDisplayComponent" /* 12432 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 5968 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6396 */;
+import InteractionComponentTypes_mod from "InteractionComponentTypes" /* 6406 */;
 import size from "module_2" /* 2 */;
 
+let InteractionComponentTypes;
 let closure_12;
 let items;
 let metroImportAll;
@@ -37,6 +39,7 @@ function Select(type) {
   let items;
   let items1;
   let num;
+  let obj2;
   let tmp2;
   let tmp7Result;
   let tmp7Result1;
@@ -44,28 +47,29 @@ function Select(type) {
   c0 = undefined;
   const title = type.title;
   [tmp2, c0] = react.useState(false);
-  const obj = { maxValues: num, type, id: String(type) };
+  const obj = { maxValues: num, type, id: obj2.asComponentId(type) };
   _slicedToArray(react.useState(false), 2);
   const merged = Object.assign(unpackModuleId);
   num = 1;
   if (tmp2) {
     num = 4;
   }
-  const obj2 = ComponentStateContext;
-  const state = obj2.useComponentState(obj).state;
-  const obj3 = { style: { gap: 8 }, children: items };
+  obj2 = InteractionComponentTypes;
+  const obj3 = ComponentStateContext;
+  const state = obj3.useComponentState(obj).state;
+  const obj4 = { style: { gap: 8 }, children: items };
   const Card = Card_Card.Card;
   items = [metroImportDefault(Text_Text.Text, { variant: "heading-lg/medium", children: title }), , , ];
   if (obj.type === Server.ComponentType.STRING_SELECT) {
-    const obj4 = {};
+    const obj5 = {};
     const tmp15 = StringSelectActionComponentDefault;
     const merged1 = Object.assign(obj);
-    tmp7Result = tmp7(tmp15, obj4);
+    tmp7Result = tmp7(tmp15, obj5);
   } else {
-    const obj5 = { type: obj.type };
+    const obj6 = { type: obj.type };
     const tmp9 = SearchableSelectActionComponentDefault;
     const merged2 = Object.assign(obj);
-    tmp7Result = tmp7(tmp9, obj5);
+    tmp7Result = tmp7(tmp9, obj6);
   }
   items[1] = tmp7Result;
   let type1;
@@ -74,34 +78,34 @@ function Select(type) {
   }
   if (type1 === obj.type) {
     let mapped;
-    const Text = tmp4(5504).Text;
+    const Text = tmp4(5635).Text;
     if ("values" in state) {
       mapped = state.values;
     } else {
       const selectedOptions = state.selectedOptions;
       mapped = selectedOptions.map((label) => label.label);
     }
-    const obj6 = { variant: "body-md/normal", children: items1 };
+    const obj7 = { variant: "body-md/normal", children: items1 };
     items1 = ["Selected values: ", mapped.join(", ")];
-    tmp7Result1 = tmp6(Text, obj6);
+    tmp7Result1 = tmp6(Text, obj7);
   } else {
-    tmp7Result1 = tmp7(tmp4(5504).Text, { variant: "body-md/normal", children: "Nothing selected" });
+    tmp7Result1 = tmp7(tmp4(5635).Text, { variant: "body-md/normal", children: "Nothing selected" });
   }
   items[2] = tmp7Result1;
   let str3 = "off";
-  const Button = tmp4(5511).Button;
+  const Button = tmp4(5642).Button;
   if (tmp2) {
     str3 = "on";
   }
-  const obj7 = {
+  const obj8 = {
     text: "Toggle Multi Select (" + str3 + ")",
     onPress() {
       return _undefined((arg0) => !arg0);
     },
     size: "sm"
   };
-  items[3] = metroImportDefault(Button, obj7);
-  return metroImportAll(Card, obj3);
+  items[3] = metroImportDefault(Button, obj8);
+  return metroImportAll(Card, obj4);
 }
 const ScrollView = react_native.ScrollView;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
@@ -111,11 +115,13 @@ obj2 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 };
 createStyles = createStyles.createStyles;
 obj3 = { padding: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_32 };
 let closure_9 = createStyles(obj);
-let obj4 = { type: Server.ComponentType.STRING_SELECT, custom_id: "test", max_values: 1, min_values: 1, placeholder: "Choose...", options: items };
+let obj4 = { type: Server.ComponentType.STRING_SELECT, id: InteractionComponentTypes.asComponentId(0), custom_id: "test", max_values: 1, min_values: 1, placeholder: "Choose...", options: items };
 const transformComponents = InteractionComponentUtils.transformComponents;
+InteractionComponentTypes = InteractionComponentTypes_mod;
 items = [{ label: "test with a long label", value: "test" }, { label: "test 2 with a long label", value: "test2", description: "with description!" }, { label: "star with a long label", value: "star", emoji: { name: "\u2B50" } }, { label: "advaith", value: "advaith", emoji: { id: "889887673425199124", name: "advaith_anim", animated: true } }];
 let items1 = [obj4, ];
-let obj5 = { type: Server.ComponentType.TEXT_DISPLAY, content: "hello world! :eyes: **bold** `code` https://cdn.discordapp.com/attachments/1408191424968523819/1408191500277387274/advaith.webp\nhttps://discord.com [google](https://google.com) ||spoiler|| <t:1755730638:t> <a:wumpus_party:393564669765353483>" };
+let obj5 = { type: Server.ComponentType.TEXT_DISPLAY, id: InteractionComponentTypes.asComponentId(1), content: "hello world! :eyes: **bold** `code` https://cdn.discordapp.com/attachments/1408191424968523819/1408191500277387274/advaith.webp\nhttps://discord.com [google](https://google.com) ||spoiler|| <t:1755730638:t> <a:wumpus_party:393564669765353483>" };
+InteractionComponentTypes = InteractionComponentTypes_mod;
 items1[1] = obj5;
 const transformComponentsResult = transformComponents(items1);
 let c10 = transformComponentsResult;

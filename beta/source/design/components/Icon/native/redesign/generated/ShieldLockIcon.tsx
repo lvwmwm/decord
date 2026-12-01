@@ -1,14 +1,14 @@
-// Module ID: 13823
-// Function ID: 13824
+// Module ID: 14325
+// Function ID: 14326
 // Name: ShieldLockIcon
-// Dependencies: [19, 21, 575, 5599, 13824, 2]
+// Dependencies: [19, 21, 575, 5730, 14326, 2]
 // Exports: ShieldLockIcon
 
-// Module 13823 (ShieldLockIcon)
+// Module 14325 (ShieldLockIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5599 */;
-import AssetRegistry from "AssetRegistry" /* 13824 */;
+import BaseIconImage2 from "BaseIconImage" /* 5730 */;
+import AssetRegistry from "AssetRegistry" /* 14326 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

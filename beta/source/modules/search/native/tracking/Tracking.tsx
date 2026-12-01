@@ -1,18 +1,18 @@
-// Module ID: 13224
-// Function ID: 13225
+// Module ID: 13322
+// Function ID: 13323
 // Name: Tracking
-// Dependencies: [4762, 13217, 8575, 1071, 13225, 13210, 5650, 1268, 4738, 13227, 2]
+// Dependencies: [4893, 13309, 9019, 1071, 13323, 13302, 6014, 1270, 4869, 13325, 2]
 
-// Module 13224 (Tracking)
-import v1 from "v1" /* 1268 */;
-import UserSettings from "UserSettings" /* 4738 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5650 */;
-import TrackingConstants from "TrackingConstants" /* 8575 */;
-import SearchUtils from "SearchUtils" /* 13210 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13225 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13227 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import SearchQueryStore from "SearchQueryStore" /* 13217 */;
+// Module 13322 (Tracking)
+import v1 from "v1" /* 1270 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
+import TrackingConstants from "TrackingConstants" /* 9019 */;
+import SearchUtils from "SearchUtils" /* 13302 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13323 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13325 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SearchQueryStore from "SearchQueryStore" /* 13309 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

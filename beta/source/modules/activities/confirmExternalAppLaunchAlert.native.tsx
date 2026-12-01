@@ -1,22 +1,22 @@
-// Module ID: 10712
-// Function ID: 10713
+// Module ID: 10125
+// Function ID: 10126
 // Name: confirmExternalAppLaunchAlert
-// Dependencies: [19, 17, 2144, 21, 4913, 5600, 10713, 5504, 1112, 5511, 5592, 5860, 2]
+// Dependencies: [19, 17, 2146, 21, 5044, 5731, 10126, 5635, 1112, 5642, 5723, 6047, 2]
 // Exports: confirmExternalAppLaunchAlert
 
-// Module 10712 (confirmExternalAppLaunchAlert)
+// Module 10125 (confirmExternalAppLaunchAlert)
 import react_native from "react-native" /* 17 */;
 import intl4 from "intl" /* 1112 */;
-import Constants from "Constants" /* 2144 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import components_Button_Button from "components/Button/Button" /* 5511 */;
-import LinkingDefault from "Linking" /* 5592 */;
-import FastImageDefault from "FastImage" /* 5600 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5860 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10713 */;
+import Constants from "Constants" /* 2146 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import LinkingDefault from "Linking" /* 5723 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10126 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

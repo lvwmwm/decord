@@ -1,24 +1,24 @@
-// Module ID: 18270
-// Function ID: 18271
+// Module ID: 18484
+// Function ID: 18485
 // Name: ConjurePublishSheet
-// Dependencies: [5, 19, 17, 6621, 21, 4913, 575, 5127, 18269, 12301, 504, 7597, 18271, 5924, 5472, 5595, 1112, 4190, 18282, 7553, 7017, 5511, 18283, 7322, 1186, 5504, 2]
+// Dependencies: [5, 19, 17, 6935, 21, 5044, 575, 5258, 18483, 11471, 504, 8488, 18485, 6111, 5603, 5726, 1112, 4246, 18497, 7547, 7481, 5642, 18498, 7053, 1187, 5635, 2]
 // Exports: default
 
-// Module 18270 (ConjurePublishSheet)
+// Module 18484 (ConjurePublishSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import _modDef4190 from "module_4190" /* 4190 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import GuildIcon from "GuildIcon" /* 7322 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 12301 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 18269 */;
+import native from "native" /* 1187 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 11471 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 18483 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6621 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -71,7 +71,7 @@ function PublishSheetBody(project) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -154,7 +154,7 @@ function PublishSheetBody(project) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -187,7 +187,7 @@ function PublishSheetBody(project) {
               c1(c2[18])(closure_128_0.id);
             }
             c2 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp13) {
           c2 = 3;
@@ -209,7 +209,7 @@ function PublishSheetBody(project) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -234,11 +234,12 @@ function PublishSheetBody(project) {
             throw value;
           } else if (arg0 === 2) {
             c2 = 3;
-            obj = { value, done: true };
-            return obj;
+            const obj5 = { value, done: true };
+            return obj5;
           } else {
             current = value && closure_128_6.current;
             if (current) {
+              let obj7;
               closure_1_11();
               const appChannelsPrivate = closure_128_3.appChannelsPrivate;
               let isPrivate;
@@ -247,14 +248,22 @@ function PublishSheetBody(project) {
               if (appChannelsPrivate != null) {
                 isPrivate = appChannelsPrivate.isPrivate;
               }
-              run(tmp11, true === isPrivate);
+              obj = { appChannelsPrivate: true === isPrivate };
+              if (null != closure_128_3.placement) {
+                const obj6 = { viewMounts: closure_128_3.placement.wire };
+                obj7 = obj6;
+              } else {
+                obj7 = {};
+              }
+              const merged = Object.assign(obj7);
+              run(tmp11, obj);
             }
             c2 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
-        } catch (tmp17) {
+        } catch (tmp24) {
           c2 = 3;
-          throw tmp17;
+          throw tmp24;
         }
       }
     });
@@ -330,8 +339,16 @@ function PublishSheetBody(project) {
   if (!disabled) {
     disabled = null != tmp6.nameError;
   }
+  if (!disabled) {
+    const placement = tmp6.placement;
+    let blocked;
+    if (placement != null) {
+      blocked = placement.blocked;
+    }
+    disabled = true === blocked;
+  }
   items1[1] = saveEdits(Button, obj6);
-  obj7 = { style: tmp4Result.content, children: saveEdits(tmp(entryPoint[22]), obj8) };
+  obj7 = { style: tmp4Result.content, children: tmp14(tmp(tmp2[22]), obj8) };
   obj8 = {
     review: tmp6,
     onConjureIcon: function handleConjureIcon() {
@@ -354,7 +371,7 @@ function PublishDestination(destination) {
     name = destination.guild.name;
   } else {
     const intl = intl3.intl;
-    name = intl.string(_modDef4190["11Xr/r"]);
+    name = intl.string(_modDef4246["11Xr/r"]);
   }
   const obj = { style: tmp.destination, accessible: true, children: items };
   if ("server" === destination.type) {
@@ -365,17 +382,17 @@ function PublishDestination(destination) {
     tmp10 = metroImportDefault;
   } else {
     tmp8 = require;
-    const obj3 = { user: destination.user, guildId: "Array", size: native.AvatarSizes.NORMAL, accessible: true };
+    const obj3 = { user: destination.user, guildId: "t", size: native.AvatarSizes.NORMAL, accessible: true };
     const Avatar = native.Avatar;
     tmp10 = metroImportDefault;
     tmp11 = metroImportDefault(Avatar, obj3);
   }
   items = [tmp11, ];
   const obj4 = { style: tmp.destinationText, children: items1 };
-  const obj5 = { variant: "body-xs/normal", color: "text-subtle", children: intl2.string(_modDef4190.XHjO6t) };
-  const Text = tmp8(5504).Text;
+  const obj5 = { variant: "body-xs/normal", color: "text-subtle", children: intl2.string(_modDef4246.XHjO6t) };
+  const Text = tmp8(5635).Text;
   intl2 = tmp8(1112).intl;
-  items1 = [tmp10(Text, obj5), tmp10(tmp8(5504).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
+  items1 = [tmp10(Text, obj5), tmp10(tmp8(5635).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
   items[1] = metroImportAll(View, obj4);
   return metroImportAll(View, obj);
 }

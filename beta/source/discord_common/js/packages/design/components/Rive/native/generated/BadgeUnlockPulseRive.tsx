@@ -1,13 +1,13 @@
-// Module ID: 5036
-// Function ID: 5037
+// Module ID: 5167
+// Function ID: 5168
 // Name: BadgeUnlockPulseRive
-// Dependencies: [109, 19, 21, 4982, 5037, 5035, 2]
+// Dependencies: [109, 19, 21, 5113, 5168, 5166, 2]
 // Exports: BadgeUnlockPulseRive
 
-// Module 5036 (BadgeUnlockPulseRive)
+// Module 5167 (BadgeUnlockPulseRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 4982 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5035 */;
+import BaseRive2 from "BaseRive" /* 5113 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5166 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

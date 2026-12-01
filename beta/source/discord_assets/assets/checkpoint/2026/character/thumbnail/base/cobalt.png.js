@@ -1,8 +1,8 @@
-// Module ID: 6038
-// Function ID: 6039
+// Module ID: 6468
+// Function ID: 6469
 // Dependencies: [2]
 
-// Module 6038
+// Module 6468
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/base/cobalt.png.js");

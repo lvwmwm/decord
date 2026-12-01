@@ -1,16 +1,16 @@
-// Module ID: 14222
-// Function ID: 14223
+// Module ID: 13872
+// Function ID: 13873
 // Name: formatClearAfterOption
-// Dependencies: [9057, 4735, 1112, 9061, 1088, 1254, 2]
+// Dependencies: [9532, 4866, 1112, 9536, 1088, 1256, 2]
 // Exports: default
 
-// Module 14222 (formatClearAfterOption)
+// Module 13872 (formatClearAfterOption)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl10 from "intl" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1254 */;
-import DateUtils from "DateUtils" /* 4735 */;
-import Constants from "Constants" /* 9057 */;
-import getClearAfterDurationDefault from "getClearAfterDuration" /* 9061 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import DateUtils from "DateUtils" /* 4866 */;
+import Constants from "Constants" /* 9532 */;
+import getClearAfterDurationDefault from "getClearAfterDuration" /* 9536 */;
 import size from "module_2" /* 2 */;
 
 const ClearAfterValues = Constants.ClearAfterValues;

@@ -1,9 +1,9 @@
-// Module ID: 9781
-// Function ID: 9782
+// Module ID: 8767
+// Function ID: 8768
 // Name: SteamReleaseStatus
 // Dependencies: [2]
 
-// Module 9781 (SteamReleaseStatus)
+// Module 8767 (SteamReleaseStatus)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/SteamReleaseStatus.tsx");

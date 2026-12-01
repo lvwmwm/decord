@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1118 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/premium_group/images", width: 107.5, height: 107, scales: [2, 3], hash: "a5d02f8d3612a7fc7609c190b11244f3", name: "PremiumGroupEmbedImage", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/guild_sidebar", width: 24, height: 24, scales: [2, 3], hash: "ff39eeadf9f2f52f7094ca9f3833e97b", name: "img_guild_folder", type: "png" });

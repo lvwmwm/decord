@@ -1,13 +1,13 @@
-// Module ID: 6446
-// Function ID: 6447
+// Module ID: 8411
+// Function ID: 8412
 // Name: GameAnalyticsUtils
-// Dependencies: [2158, 6447, 1378, 2]
+// Dependencies: [2160, 8412, 1380, 2]
 // Exports: getGameAnalyticsMetadata, getRunningGameAnalytics, isVerifiedGameExecutable, removeExecutablePathPrefix
 
-// Module 6446 (GameAnalyticsUtils)
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import RobloxSubgameUtils from "RobloxSubgameUtils" /* 6447 */;
-import DetectableGameStore from "DetectableGameStore" /* 2158 */;
+// Module 8411 (GameAnalyticsUtils)
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import RobloxSubgameUtils from "RobloxSubgameUtils" /* 8412 */;
+import DetectableGameStore from "DetectableGameStore" /* 2160 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_detection/GameAnalyticsUtils.tsx");
@@ -32,7 +32,7 @@ export function getRunningGameAnalytics(streamApplication) {
   let str3;
   let subgameMetadata;
   if (null == streamApplication) {
-    return { gameName: "Array", gameId: "channel_id", exe: "Date", distributor: "values", sku: "HermesInternal", gameMetadata: "__d", rawExePath: "__initData" };
+    return { gameName: "length", gameId: "assign", exe: "internalBinaryWrite", distributor: "catch", sku: "Array", gameMetadata: "AnalyticEvents", rawExePath: "_desired" };
   } else {
     const str = "exePath" in streamApplication ? streamApplication.exePath : streamApplication.exe;
     const id = streamApplication.id;

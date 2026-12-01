@@ -1,10 +1,10 @@
-// Module ID: 7585
-// Function ID: 7586
+// Module ID: 8478
+// Function ID: 8479
 // Name: LazyAPIPromise
-// Dependencies: [5, 32, 19, 6349, 2]
+// Dependencies: [5, 32, 19, 5793, 2]
 // Exports: default
 
-// Module 7585 (LazyAPIPromise)
+// Module 8478 (LazyAPIPromise)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -33,7 +33,7 @@ export default function useLazyAPIPromise(arg0, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;

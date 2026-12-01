@@ -1,43 +1,43 @@
-// Module ID: 14135
-// Function ID: 14136
+// Module ID: 13992
+// Function ID: 13993
 // Name: GuildBoostingUpsell
-// Dependencies: [19, 17, 6550, 1388, 21, 4913, 575, 14114, 1112, 9370, 14136, 14137, 14139, 7776, 14140, 9489, 14141, 11133, 14142, 13425, 14143, 9487, 14144, 10011, 504, 9376, 14145, 5122, 5600, 9335, 4920, 9344, 9345, 5504, 9504, 14149, 14150, 14151, 2]
+// Dependencies: [19, 17, 6165, 1390, 21, 5044, 575, 13971, 1112, 9366, 13993, 13994, 13996, 8558, 13997, 9705, 13998, 10643, 13999, 13526, 14000, 9703, 14001, 9769, 504, 9377, 14002, 5253, 5731, 9331, 5051, 9340, 9341, 5635, 9718, 14006, 14007, 14008, 2]
 // Exports: default
 
-// Module 14135 (GuildBoostingUpsell)
+// Module 13992 (GuildBoostingUpsell)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl14 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
-import shared from "shared" /* 4920 */;
-import useThemeDefault from "useTheme" /* 5122 */;
-import FastImageDefault from "FastImage" /* 5600 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 7776 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9335 */;
-import BoostGemIcon from "BoostGemIcon" /* 9370 */;
-import useSubscriptionPlansLoaded from "useSubscriptionPlansLoaded" /* 9376 */;
-import UploadIcon from "UploadIcon" /* 9487 */;
-import ReactionIcon from "ReactionIcon" /* 9489 */;
-import PremiumFeatureListDefault from "PremiumFeatureList" /* 9504 */;
-import StarIcon from "StarIcon" /* 10011 */;
-import StickerIcon from "StickerIcon" /* 11133 */;
-import HeadphonesIcon from "HeadphonesIcon" /* 13425 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14114 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 14136 */;
-import BoostTier3Icon2 from "BoostTier3Icon" /* 14137 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 14139 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 14140 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 14141 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 14142 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 14143 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 14144 */;
-import GuildSubscriptionNoGuilds from "GuildSubscriptionNoGuilds" /* 14145 */;
-import GuildBoostingGuildListDefault from "GuildBoostingGuildList" /* 14150 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import shared from "shared" /* 5051 */;
+import useThemeDefault from "useTheme" /* 5253 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 8558 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9331 */;
+import BoostGemIcon from "BoostGemIcon" /* 9366 */;
+import useSubscriptionPlansLoaded from "useSubscriptionPlansLoaded" /* 9377 */;
+import UploadIcon from "UploadIcon" /* 9703 */;
+import ReactionIcon from "ReactionIcon" /* 9705 */;
+import PremiumFeatureListDefault from "PremiumFeatureList" /* 9718 */;
+import StarIcon from "StarIcon" /* 9769 */;
+import StickerIcon from "StickerIcon" /* 10643 */;
+import HeadphonesIcon from "HeadphonesIcon" /* 13526 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13971 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 13993 */;
+import BoostTier3Icon2 from "BoostTier3Icon" /* 13994 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 13996 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 13997 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 13998 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 13999 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 14000 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 14001 */;
+import GuildSubscriptionNoGuilds from "GuildSubscriptionNoGuilds" /* 14002 */;
+import GuildBoostingGuildListDefault from "GuildBoostingGuildList" /* 14007 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SortedGuildStore from "SortedGuildStore" /* 6550 */;
+import SortedGuildStore from "SortedGuildStore" /* 6165 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -131,29 +131,29 @@ export default function GuildBoostingUpsell(arg0) {
   const tmp7Result5 = FastImageDefault;
   const tmp2Result = shared;
   if (tmp2Result.isThemeDark(tmp8)) {
-    tmp7Result6 = tmp7(9344);
+    tmp7Result6 = tmp7(9340);
   } else {
-    tmp7Result6 = tmp7(9345);
+    tmp7Result6 = tmp7(9341);
   }
   items1[1] = metroRequire(tmp7Result5, obj7);
   const obj8 = { style: tmp.title, accessibilityRole: "header", variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl.string(intl14.t.hw6WTd) };
-  const Text = tmp2(5504).Text;
+  const Text = tmp2(5635).Text;
   intl = tmp2(1112).intl;
   items1[2] = metroRequire(Text, obj8);
   const obj9 = { style: tmp.cardText, variant: "body-md/medium", children: intl2.string(intl14.t.K5jBdG) };
-  const Text2 = tmp2(5504).Text;
+  const Text2 = tmp2(5635).Text;
   intl2 = tmp2(1112).intl;
   items1[3] = metroRequire(Text2, obj9);
   items2 = [metroImportDefault(_false, obj5), , , , , ];
   const obj10 = { style: tmp.title, accessibilityRole: "header", variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl3.string(intl14.t.RvfRTB) };
-  const Text3 = tmp2(5504).Text;
+  const Text3 = tmp2(5635).Text;
   intl3 = tmp2(1112).intl;
   items2[1] = metroRequire(Text3, obj10);
   const obj11 = { style: tmp.features, features: FEATURES_PREMIUM_GUILD_USER() };
   const tmp7Result7 = PremiumFeatureListDefault;
   items2[2] = metroRequire(tmp7Result7, obj11);
   const obj12 = { style: tmp.title, accessibilityRole: "header", variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl4.string(intl14.t["/pVhjb"]) };
-  const Text4 = tmp2(5504).Text;
+  const Text4 = tmp2(5635).Text;
   intl4 = tmp2(1112).intl;
   items2[3] = metroRequire(Text4, obj12);
   const obj13 = { style: tmp.features, features: items3 };
@@ -179,7 +179,7 @@ export default function GuildBoostingUpsell(arg0) {
   if (subscriptionPlansLoaded) {
     tmp13Result = null;
     if (fractionalState === tmp9.NONE) {
-      tmp13Result = tmp13(tmp7(14149), {});
+      tmp13Result = tmp13(tmp7(14006), {});
     }
   }
   items4 = [tmp13Result, , ];
@@ -189,11 +189,11 @@ export default function GuildBoostingUpsell(arg0) {
     const obj20 = { children: null };
     if (stateFromStores) {
       const obj21 = { style: tmp.cardText, variant: "body-md/medium", children: intl12.string(intl14.t.WRzob8) };
-      const Text7 = tmp2(5504).Text;
+      const Text7 = tmp2(5635).Text;
       intl12 = tmp2(1112).intl;
       const items5 = [metroRequire(Text7, obj21), , ];
       const obj22 = { style: tmp.cardText, variant: "body-md/semibold", children: intl13.string(intl14.t.j4bXcm) };
-      const Text8 = tmp2(5504).Text;
+      const Text8 = tmp2(5635).Text;
       intl13 = tmp2(1112).intl;
       items5[1] = metroRequire(Text8, obj22);
       const obj23 = { style: tmp.guildList };
@@ -204,11 +204,11 @@ export default function GuildBoostingUpsell(arg0) {
       const obj24 = { style: tmp.imgNoGuilds, source: guildSubscriptionNoGuildsSource };
       const items6 = [metroRequire(FastImageDefault, obj24), , ];
       const obj25 = { style: tmp.cardText, variant: "body-md/semibold", children: intl10.string(intl14.t.FHm4bZ) };
-      const Text5 = tmp2(5504).Text;
+      const Text5 = tmp2(5635).Text;
       intl10 = tmp2(1112).intl;
       items6[1] = metroRequire(Text5, obj25);
       const obj26 = { style: tmp.cardText, variant: "body-md/medium", children: intl11.string(intl14.t.PSLiiu) };
-      const Text6 = tmp2(5504).Text;
+      const Text6 = tmp2(5635).Text;
       intl11 = tmp2(1112).intl;
       items6[2] = metroRequire(Text6, obj26);
       obj20.children = items6;
@@ -220,7 +220,7 @@ export default function GuildBoostingUpsell(arg0) {
   let tmp13Result2 = null;
   if (subscriptionPlansLoaded) {
     const obj27 = { onLearnMorePremium, style: tmp.subscriptionUpsell };
-    tmp13Result2 = tmp13(tmp7(14151), obj27);
+    tmp13Result2 = tmp13(tmp7(14008), obj27);
   }
   items4[2] = tmp13Result2;
   items2[5] = metroImportDefault(_false, obj19);

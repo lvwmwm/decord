@@ -1,16 +1,16 @@
-// Module ID: 10256
-// Function ID: 10257
+// Module ID: 11360
+// Function ID: 11361
 // Name: PeopleUtils
-// Dependencies: [4855, 1071, 10257, 7740, 10258, 572, 4969, 2]
+// Dependencies: [4986, 1071, 11361, 7851, 11362, 572, 5100, 2]
 
-// Module 10256 (PeopleUtils)
+// Module 11360 (PeopleUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import UserUtilsDefault from "UserUtils" /* 4969 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7740 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10257 */;
-import AcceptFriendRequestModalActionCreators from "AcceptFriendRequestModalActionCreators" /* 10258 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7851 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 11361 */;
+import AcceptFriendRequestModalActionCreators from "AcceptFriendRequestModalActionCreators" /* 11362 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 import size from "module_2" /* 2 */;
 
 let onCancel;

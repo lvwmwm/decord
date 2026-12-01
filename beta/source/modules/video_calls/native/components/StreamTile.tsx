@@ -1,30 +1,30 @@
-// Module ID: 10724
-// Function ID: 10725
+// Module ID: 10137
+// Function ID: 10138
 // Name: StreamTile
-// Dependencies: [19, 17, 6400, 502, 1071, 5658, 21, 4913, 575, 4910, 5504, 1186, 504, 10725, 10727, 1112, 5943, 10732, 10740, 10734, 10722, 5173, 7030, 10743, 2]
+// Dependencies: [19, 17, 6814, 502, 1071, 5856, 21, 5044, 575, 5041, 5635, 1187, 504, 10138, 10140, 1112, 6808, 10145, 10155, 10147, 10135, 5304, 6153, 10157, 2]
 // Exports: default
 
-// Module 10724 (StreamTile)
+// Module 10137 (StreamTile)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5173 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import Constants2 from "Constants" /* 5658 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5943 */;
-import Pressables from "Pressables" /* 7030 */;
-import useParticipantTileTapGestureDefault from "useParticipantTileTapGesture" /* 10722 */;
-import useVideoStreamErrorDefault from "useVideoStreamError" /* 10725 */;
-import VideoEmptyStateDefault from "VideoEmptyState" /* 10727 */;
-import VideoRenderer from "VideoRenderer" /* 10732 */;
-import StreamQualityLiveIndicatorDefault from "StreamQualityLiveIndicator" /* 10740 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10743 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Constants2 from "Constants" /* 5856 */;
+import Pressables from "Pressables" /* 6153 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+import useParticipantTileTapGestureDefault from "useParticipantTileTapGesture" /* 10135 */;
+import useVideoStreamErrorDefault from "useVideoStreamError" /* 10138 */;
+import VideoEmptyStateDefault from "VideoEmptyState" /* 10140 */;
+import VideoRenderer from "VideoRenderer" /* 10145 */;
+import StreamQualityLiveIndicatorDefault from "StreamQualityLiveIndicator" /* 10155 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10157 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6400 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
-import ColorUtils_mod from "ColorUtils" /* 4910 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import ColorUtils_mod from "ColorUtils" /* 5041 */;
 import size_mod from "module_2" /* 2 */;
 
 const VideoRendererDefault = VideoRenderer;
@@ -41,7 +41,7 @@ let obj4;
 let size;
 let tmp5;
 let unpackModuleId;
-const native = tmp5(1186);
+const native = tmp5(1187);
 class StreamTextOverlay {
   constructor(subtext) {
     let items;
@@ -106,11 +106,11 @@ let closure_15 = react.memo(function StreamContent(participant) {
   if (null != stateFromStores) {
     const state = stateFromStores.state;
     if (ApplicationStreamStates.FAILED === state) {
-      const obj2 = { stream: stateFromStores, removeCloseButton: removeEmptyStateButton, removeSplashImage: removeEmptyStateImage, type: participant(10727).VideoEmptyTypes.STREAM_FAILED, style: StyleSheet.absoluteFill };
+      const obj2 = { stream: stateFromStores, removeCloseButton: removeEmptyStateButton, removeSplashImage: removeEmptyStateImage, type: participant(10140).VideoEmptyTypes.STREAM_FAILED, style: StyleSheet.absoluteFill };
       const tmp4Result = VideoEmptyStateDefault;
       return closure_10(tmp4Result, obj2);
     } else if (ApplicationStreamStates.ENDED === state) {
-      const obj3 = { stream: stateFromStores, removeCloseButton: removeEmptyStateButton, removeSplashImage: removeEmptyStateImage, type: participant(10727).VideoEmptyTypes.STREAM_ENDED, style: StyleSheet.absoluteFill };
+      const obj3 = { stream: stateFromStores, removeCloseButton: removeEmptyStateButton, removeSplashImage: removeEmptyStateImage, type: participant(10140).VideoEmptyTypes.STREAM_ENDED, style: StyleSheet.absoluteFill };
       const tmp4Result5 = VideoEmptyStateDefault;
       return closure_10(tmp4Result5, obj3);
     } else {
@@ -133,7 +133,7 @@ let closure_15 = react.memo(function StreamContent(participant) {
         }
       }
       if (null != tmp5) {
-        const obj7 = { stream: stateFromStores, removeCloseButton: removeEmptyStateButton, removeSplashImage: removeEmptyStateImage, type: participant(10727).VideoEmptyTypes.STREAM_FAILED, style: StyleSheet.absoluteFill, avError: tmp5 };
+        const obj7 = { stream: stateFromStores, removeCloseButton: removeEmptyStateButton, removeSplashImage: removeEmptyStateImage, type: participant(10140).VideoEmptyTypes.STREAM_FAILED, style: StyleSheet.absoluteFill, avError: tmp5 };
         const tmp4Result7 = VideoEmptyStateDefault;
         return closure_10(tmp4Result7, obj7);
       } else {
@@ -156,9 +156,9 @@ let closure_15 = react.memo(function StreamContent(participant) {
         const tmp25 = closure_10;
         const tmp4Result8 = VideoRendererDefault;
         if (ownerId === id) {
-          REMOTE_STREAM = tmp(10734).VideoSpinnerContext.SELF_STREAM;
+          REMOTE_STREAM = tmp(10147).VideoSpinnerContext.SELF_STREAM;
         } else {
-          REMOTE_STREAM = tmp(10734).VideoSpinnerContext.REMOTE_STREAM;
+          REMOTE_STREAM = tmp(10147).VideoSpinnerContext.REMOTE_STREAM;
         }
         const obj9 = { children: items1 };
         items1 = [tmp25(tmp4Result8, obj8), tmp9];

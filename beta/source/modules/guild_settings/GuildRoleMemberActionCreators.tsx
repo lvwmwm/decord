@@ -1,16 +1,16 @@
-// Module ID: 7495
-// Function ID: 7496
+// Module ID: 7488
+// Function ID: 7489
 // Name: GuildRoleMemberActionCreators
-// Dependencies: [5, 7494, 1071, 572, 1284, 1454, 6511, 2]
+// Dependencies: [5, 7487, 1071, 572, 1286, 1456, 6992, 2]
 // Exports: fetchMemberCounts, requestMembersForRole
 
-// Module 7495 (GuildRoleMemberActionCreators)
+// Module 7488 (GuildRoleMemberActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import LRUCacheDefault from "LRUCache" /* 1454 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6511 */;
+import LRUCacheDefault from "LRUCache" /* 1456 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7494 */;
+import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7487 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,7 +31,7 @@ let obj = function _fetchMemberCountsFromBackend() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -81,7 +81,7 @@ let obj = function _fetchMemberCountsFromBackend() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp19) {
           closure_3 = tmp19;
@@ -113,7 +113,7 @@ obj = function _fetchMemberCounts() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -144,7 +144,7 @@ obj = function _fetchMemberCounts() {
           return obj;
         }
         c1 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp6) {
         c1 = 3;
         throw tmp6;

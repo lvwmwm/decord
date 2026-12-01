@@ -1,11 +1,11 @@
-// Module ID: 19385
-// Function ID: 19386
+// Module ID: 19613
+// Function ID: 19614
 // Name: useControlAccessoryHeight
-// Dependencies: [19, 11754, 19350, 1653, 19356, 19236, 19354, 2]
+// Dependencies: [19, 11791, 19578, 1655, 19584, 19466, 19582, 2]
 // Exports: default
 
-// Module 19385 (useControlAccessoryHeight)
-import VoicePanelConsoleStatus from "VoicePanelConsoleStatus" /* 19356 */;
+// Module 19613 (useControlAccessoryHeight)
+import VoicePanelConsoleStatus from "VoicePanelConsoleStatus" /* 19584 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

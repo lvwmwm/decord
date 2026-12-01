@@ -1,35 +1,65 @@
-// Module ID: 18325
-// Function ID: 18326
+// Module ID: 18534
+// Function ID: 18535
 // Name: ConjureNativeLinkedText
-// Dependencies: [19, 21, 18326, 18335, 5504, 2]
+// Dependencies: [19, 21, 18535, 18544, 18545, 5635, 2]
 // Exports: conjureLinkedNodes, default
 
-// Module 18325 (ConjureNativeLinkedText)
+// Module 18534 (ConjureNativeLinkedText)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import conjureMarkup from "conjureMarkup" /* 18326 */;
-import conjureLinkifyBareDomains from "conjureLinkifyBareDomains" /* 18335 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import conjureMarkup from "conjureMarkup" /* 18535 */;
+import conjureLinkifyBareDomains from "conjureLinkifyBareDomains" /* 18544 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
+let tmp;
+const conjureShortLinks = tmp(18545);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/conjure/shared/native/ConjureNativeLinkedText.tsx");
 
-export default function ConjureNativeLinkedText(variant) {
-  let color;
+export default function ConjureNativeLinkedText(color) {
+  let linkifyBareDomains;
+  let parseConjureMarkup;
+  let shortLinks;
+  let shortenConjureLinksResult;
   let text;
-  variant = variant.variant;
-  ({ text, color } = variant);
+  let variant;
+  ({ text, variant, shortLinks } = color);
+  color = color.color;
+  if (shortLinks === undefined) {
+    shortLinks = false;
+  }
+  const obj = { variant, color, children: parseConjureMarkup(linkifyBareDomains(shortenConjureLinksResult), true, { allowLinks: true, linkVariant: variant }) };
   const Text = Text_Text.Text;
-  const parseConjureMarkup = conjureMarkup.parseConjureMarkup;
+  const tmp = jsx;
+  if (shortLinks === undefined) {
+    shortLinks = false;
+  }
+  parseConjureMarkup = conjureMarkup.parseConjureMarkup;
   conjureMarkup;
-  const obj2 = conjureLinkifyBareDomains;
-  return <Text variant={variant} color={color}>{parseConjureMarkup(obj2.linkifyBareDomains(text), true, { allowLinks: true, linkVariant: variant })}</Text>;
+  shortenConjureLinksResult = text;
+  linkifyBareDomains = conjureLinkifyBareDomains.linkifyBareDomains;
+  conjureLinkifyBareDomains;
+  if (shortLinks) {
+    const tmp2Result4 = conjureShortLinks;
+    shortenConjureLinksResult = tmp2Result4.shortenConjureLinks(text);
+  }
+  return tmp(Text, obj);
 };
-export function conjureLinkedNodes(hint, linkVariant) {
+export function conjureLinkedNodes(hint, linkVariant, shortLinks) {
+  let flag = shortLinks;
+  if (shortLinks === undefined) {
+    flag = false;
+  }
   const parseConjureMarkup = conjureMarkup.parseConjureMarkup;
   conjureMarkup;
-  const obj = conjureLinkifyBareDomains;
-  const obj2 = { allowLinks: true, linkVariant };
-  return parseConjureMarkup(obj.linkifyBareDomains(hint), true, obj2);
+  let shortenConjureLinksResult = hint;
+  const linkifyBareDomains = conjureLinkifyBareDomains.linkifyBareDomains;
+  conjureLinkifyBareDomains;
+  if (flag) {
+    const tmpResult = conjureShortLinks;
+    shortenConjureLinksResult = tmpResult.shortenConjureLinks(hint);
+  }
+  const obj = { allowLinks: true, linkVariant };
+  return parseConjureMarkup(linkifyBareDomains(shortenConjureLinksResult), true, obj);
 }

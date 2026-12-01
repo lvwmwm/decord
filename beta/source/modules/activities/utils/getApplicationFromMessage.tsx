@@ -1,13 +1,13 @@
-// Module ID: 14340
-// Function ID: 14341
+// Module ID: 14541
+// Function ID: 14542
 // Name: getApplicationFromMessage
-// Dependencies: [2142, 14337, 6897, 2]
+// Dependencies: [2144, 14538, 7633, 2]
 // Exports: getApplicationFromMessage
 
-// Module 14340 (getApplicationFromMessage)
-import SpotifyConstants from "SpotifyConstants" /* 6897 */;
-import SpotifyApplicationRecord from "SpotifyApplicationRecord" /* 14337 */;
-import ApplicationRecord from "ApplicationRecord" /* 2142 */;
+// Module 14541 (getApplicationFromMessage)
+import SpotifyConstants from "SpotifyConstants" /* 7633 */;
+import SpotifyApplicationRecord from "SpotifyApplicationRecord" /* 14538 */;
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
 import size from "module_2" /* 2 */;
 
 const SpotifyApplication = SpotifyApplicationRecord.SpotifyApplication;

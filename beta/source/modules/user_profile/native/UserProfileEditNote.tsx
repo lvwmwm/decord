@@ -1,18 +1,18 @@
-// Module ID: 14531
-// Function ID: 14532
+// Module ID: 14969
+// Function ID: 14970
 // Name: UserProfileEditNote
-// Dependencies: [32, 19, 17, 1071, 21, 4913, 1500, 14527, 14532, 7095, 14208, 7029, 1112, 5504, 7461, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5044, 1502, 14965, 14970, 7192, 9803, 7752, 1112, 5635, 7441, 2]
 // Exports: default
 
-// Module 14531 (UserProfileEditNote)
+// Module 14969 (UserProfileEditNote)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import NavigatorHeader from "NavigatorHeader" /* 7095 */;
-import NoteActionCreatorsDefault from "NoteActionCreators" /* 14532 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
+import NoteActionCreatorsDefault from "NoteActionCreators" /* 14970 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

@@ -1,11 +1,11 @@
-// Module ID: 16947
-// Function ID: 16948
+// Module ID: 17156
+// Function ID: 17157
 // Name: UpcomingServerEventExperiment
-// Dependencies: [1450, 2]
+// Dependencies: [1452, 2]
 // Exports: isEligibleForUpcomingServerEventNotifications, useUpcomingServerEventExperiment
 
-// Module 16947 (UpcomingServerEventExperiment)
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+// Module 17156 (UpcomingServerEventExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

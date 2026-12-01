@@ -1,9 +1,9 @@
-// Module ID: 7206
-// Function ID: 7207
+// Module ID: 7797
+// Function ID: 7798
 // Name: CrunchyrollLinkConstants
 // Dependencies: [2]
 
-// Module 7206 (CrunchyrollLinkConstants)
+// Module 7797 (CrunchyrollLinkConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/crunchyroll/CrunchyrollLinkConstants.tsx");

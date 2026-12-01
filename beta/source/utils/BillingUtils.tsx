@@ -1,16 +1,16 @@
-// Module ID: 4726
-// Function ID: 4727
+// Module ID: 4857
+// Function ID: 4858
 // Name: BillingUtils
-// Dependencies: [5, 4727, 1082, 4728, 1241, 1284, 4734, 2]
+// Dependencies: [5, 4858, 1082, 4859, 1243, 1286, 4865, 2]
 // Exports: calculateStandardizedUnits, captureBillingException, captureBillingMessage, createGatewayCheckoutContext, getLocalizedDisplayMonth, isExpectedHttpClientError, isOfTypeStripeError
 
-// Module 4726 (BillingUtils)
+// Module 4857 (BillingUtils)
 import Constants from "Constants" /* 1082 */;
-import SentryUtilsDefault from "SentryUtils" /* 1241 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import Constants2 from "Constants" /* 4727 */;
-import BraintreeUtils from "BraintreeUtils" /* 4728 */;
-import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 4734 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import Constants2 from "Constants" /* 4858 */;
+import BraintreeUtils from "BraintreeUtils" /* 4859 */;
+import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 4865 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ let obj = function _createGatewayCheckoutContext() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

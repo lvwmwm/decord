@@ -1,25 +1,25 @@
-// Module ID: 19820
-// Function ID: 19821
+// Module ID: 20053
+// Function ID: 20054
 // Name: SoundboardSoundCreationPreview
-// Dependencies: [32, 5, 19, 17, 4914, 5963, 5814, 21, 4913, 575, 5477, 1653, 9260, 7392, 10892, 1378, 19812, 504, 5123, 8205, 15799, 5594, 1112, 7020, 19821, 19822, 5504, 5511, 2]
+// Dependencies: [32, 5, 19, 17, 5045, 6926, 6002, 21, 5044, 575, 5608, 1655, 8887, 7329, 10304, 1380, 20045, 504, 5254, 9514, 15995, 5725, 1112, 7048, 20054, 20055, 5635, 5642, 2]
 // Exports: default
 
-// Module 19820 (SoundboardSoundCreationPreview)
+// Module 20053 (SoundboardSoundCreationPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1653 from "module_1653" /* 1653 */;
-import timing_timing from "timing/timing" /* 5123 */;
-import useToken from "useToken" /* 5477 */;
-import Constants from "Constants" /* 5814 */;
-import SoundboardConstants from "SoundboardConstants" /* 5963 */;
-import TextTrackTypeDefault from "TextTrackType" /* 9260 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import useToken from "useToken" /* 5608 */;
+import Constants from "Constants" /* 6002 */;
+import SoundboardConstants from "SoundboardConstants" /* 6926 */;
+import TextTrackTypeDefault from "TextTrackType" /* 8887 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5, dependencyMap, diff, set;
@@ -32,7 +32,7 @@ let obj4;
 let size;
 let tmp3;
 let unpackModuleId;
-const _modDef1653 = tmp3(1653);
+const _modDef1655 = tmp3(1655);
 function PlayheadLine(arg0) {
   let items2;
   let progress;
@@ -50,7 +50,7 @@ function PlayheadLine(arg0) {
   let c1;
   let c2;
   [tmp5, tmp6, tmp7, tmp8] = items;
-  const obj2 = _mod1653;
+  const obj2 = _mod1655;
   class SoundboardSoundCreationPreviewTsx1 {
     constructor() {
       obj = { left: null, opacity: null };
@@ -71,7 +71,7 @@ function PlayheadLine(arg0) {
   const animatedStyle = obj2.useAnimatedStyle(SoundboardSoundCreationPreviewTsx1);
   const obj3 = { pointerEvents: "none", style: items2 };
   items2 = [tmp.playheadLine, animatedStyle, { backgroundColor: token }];
-  return authStore(_modDef1653.View, obj3);
+  return authStore(_modDef1655.View, obj3);
 }
 let react = react_mod;
 const View = react_native.View;
@@ -115,11 +115,11 @@ let closure_16 = PlatformUtils.isIOS() ? (function VideoPreviewPlayer(onLoad) {
   uri = uri.uri;
   let volume = uri.volume;
   ({ onLoad, onEnd, onError } = uri);
-  let tmp = volume(7392)(onLoad);
+  let tmp = volume(7329)(onLoad);
   dependencyMap = tmp;
-  const tmp2 = volume(7392)(onEnd);
+  const tmp2 = volume(7329)(onEnd);
   let closure_3 = tmp2;
-  const tmp3 = volume(7392)(onError);
+  const tmp3 = volume(7329)(onError);
   let closure_4 = tmp3;
   const items = [uri, volume, tmp, tmp2, tmp3];
   const effect = react.useEffect(() => {
@@ -142,7 +142,7 @@ let closure_16 = PlatformUtils.isIOS() ? (function VideoPreviewPlayer(onLoad) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c3;
@@ -197,7 +197,7 @@ let closure_16 = PlatformUtils.isIOS() ? (function VideoPreviewPlayer(onLoad) {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp17) {
             closure_2 = tmp17;
@@ -291,7 +291,7 @@ export default function SoundboardSoundCreationPreview(source) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c2;
@@ -340,7 +340,7 @@ export default function SoundboardSoundCreationPreview(source) {
                 c2 = 0;
               }
               c4 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp18) {
             if (0 === c2) {
@@ -429,7 +429,7 @@ export default function SoundboardSoundCreationPreview(source) {
     if (!tmp2) {
       const result = sharedValue.set(tmp.fromRatio);
       set = sharedValue.set;
-      const obj = { duration: first2.durationMs, easing: _mod1653.Easing.linear };
+      const obj = { duration: first2.durationMs, easing: _mod1655.Easing.linear };
       const withTiming = timing_timing.withTiming;
       const toRatio = tmp.toRatio;
       timing_timing;
@@ -459,7 +459,7 @@ export default function SoundboardSoundCreationPreview(source) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -559,7 +559,7 @@ export default function SoundboardSoundCreationPreview(source) {
                 closure_129_12(false);
               }
               c5 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
           c3 = 0;
@@ -568,7 +568,7 @@ export default function SoundboardSoundCreationPreview(source) {
           }
         }
         c5 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp69) {
         onDurationChange = tmp69;
         if (0 === c3) {

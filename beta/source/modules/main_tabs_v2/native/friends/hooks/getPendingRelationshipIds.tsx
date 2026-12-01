@@ -1,12 +1,12 @@
-// Module ID: 18900
-// Function ID: 18901
+// Module ID: 19130
+// Function ID: 19131
 // Name: getPendingRelationshipIds
-// Dependencies: [4855, 1071, 2]
+// Dependencies: [4986, 1071, 2]
 // Exports: getPendingRelationshipIds
 
-// Module 18900 (getPendingRelationshipIds)
+// Module 19130 (getPendingRelationshipIds)
 import Constants from "Constants" /* 1071 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 import size from "module_2" /* 2 */;
 
 function filterFromPending(arg0) {

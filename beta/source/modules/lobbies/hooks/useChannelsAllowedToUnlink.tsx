@@ -1,19 +1,19 @@
-// Module ID: 19714
-// Function ID: 19715
+// Module ID: 19934
+// Function ID: 19935
 // Name: useChannelsAllowedToUnlink
-// Dependencies: [4843, 4845, 13853, 504, 2]
+// Dependencies: [4974, 4976, 11428, 504, 2]
 // Exports: getChannelsAllowedToUnlink, useChannelsAllowedToUnlink
 
-// Module 19714 (useChannelsAllowedToUnlink)
-import GuildChannelStore2 from "GuildChannelStore" /* 4843 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
+// Module 19934 (useChannelsAllowedToUnlink)
+import GuildChannelStore2 from "GuildChannelStore" /* 4974 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 const GuildChannelStore = GuildChannelStore2;
 let _require;
 
-const f118469 = (channel) => channel.channel;
+const f119732 = (channel) => channel.channel;
 let closure_3 = GuildChannelStore2.GUILD_SELECTABLE_CHANNELS_KEY;
 const result = size.fileFinishedImporting("modules/lobbies/hooks/useChannelsAllowedToUnlink.tsx");
 
@@ -33,15 +33,15 @@ export function getChannelsAllowedToUnlink(arg0) {
   } else {
     const arr = obj.getChannels(arg0)[closure_3];
     const found = arr.filter((channel) => {
-      const obj = id(closure_2_1[2]);
+      const obj = guildId(closure_2_1[2]);
       return obj.canUnlinkLobbyChannel(channel.channel, closure_0);
     });
-    items = found.map(f118469);
+    items = found.map(f119732);
   }
   return items;
 }
-export function useChannelsAllowedToUnlink(id) {
-  _require = id;
+export function useChannelsAllowedToUnlink(guildId) {
+  _require = guildId;
   let obj = require("get initialized");
   let items = [PermissionStore, GuildChannelStore];
   return obj.useStateFromStoresArray(items, () => {
@@ -55,10 +55,10 @@ export function useChannelsAllowedToUnlink(id) {
         } else {
           const arr = obj.getChannels(closure_0)[closure_3];
           const found = arr.filter((channel) => {
-            const obj = id(closure_2_1[2]);
+            const obj = guildId(closure_2_1[2]);
             return obj.canUnlinkLobbyChannel(channel.channel, closure_0);
           });
-          items = found.map(f118469);
+          items = found.map(f119732);
         }
         return items;
       }

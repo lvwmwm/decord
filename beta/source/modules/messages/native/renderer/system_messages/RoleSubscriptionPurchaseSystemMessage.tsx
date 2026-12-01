@@ -1,23 +1,23 @@
-// Module ID: 8771
-// Function ID: 8772
+// Module ID: 14409
+// Function ID: 14410
 // Name: RoleSubscriptionPurchaseSystemMessage
-// Dependencies: [4762, 4784, 1071, 6341, 8698, 8734, 8735, 8729, 1415, 1412, 8700, 1112, 8702, 2]
+// Dependencies: [4893, 4915, 1071, 6771, 12010, 14391, 14392, 10610, 1417, 1414, 14380, 1112, 14381, 2]
 // Exports: createRoleSubscriptionPurchaseSystemMessage
 
-// Module 8771 (RoleSubscriptionPurchaseSystemMessage)
+// Module 14409 (RoleSubscriptionPurchaseSystemMessage)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import AvatarUtils from "AvatarUtils" /* 1412 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1415 */;
-import useMessageAuthor from "useMessageAuthor" /* 6341 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8698 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8700 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8702 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8729 */;
-import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 8734 */;
-import transformSticker2 from "transformSticker" /* 8735 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildStore from "GuildStore" /* 4784 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
+import useMessageAuthor from "useMessageAuthor" /* 6771 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 10610 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
+import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
+import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 14391 */;
+import transformSticker2 from "transformSticker" /* 14392 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import size from "module_2" /* 2 */;
 
 const SystemChannelFlags = Constants.SystemChannelFlags;

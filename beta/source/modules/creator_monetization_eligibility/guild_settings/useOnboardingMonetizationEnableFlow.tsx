@@ -1,13 +1,13 @@
-// Module ID: 19999
-// Function ID: 20000
+// Module ID: 20265
+// Function ID: 20266
 // Name: useOnboardingMonetizationEnableFlow
-// Dependencies: [19, 4780, 1386, 1071, 6881, 563, 20000, 20001, 20002, 6873, 1112, 2187, 20003, 2]
+// Dependencies: [19, 4911, 1388, 1071, 7619, 563, 20266, 20267, 20268, 7611, 1112, 2189, 20269, 2]
 // Exports: default
 
-// Module 19999 (useOnboardingMonetizationEnableFlow)
-import GuildRecord from "GuildRecord" /* 4780 */;
+// Module 20265 (useOnboardingMonetizationEnableFlow)
+import GuildRecord from "GuildRecord" /* 4911 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -57,23 +57,23 @@ export default function useOnboardingMonetizationEnableFlow(features) {
     return tmp3;
   });
   let id;
-  const tmp10 = refresh(20000);
+  const tmp10 = refresh(20266);
   if (features != null) {
     id = features.id;
   }
   ({ submittedRequest, error, loading, createEnableRequest } = tmp10(id));
   let id1;
   tmp10(id);
-  const tmp9Result = refresh(20001);
+  const tmp9Result = refresh(20267);
   if (features != null) {
     id1 = features.id;
   }
   const tmp9ResultResult = tmp9Result(id1);
   refresh = tmp9ResultResult.refresh;
   ({ eligibility, loading: loading2, error: error2 } = tmp9ResultResult);
-  ({ isApplicationRejected, requestCooldownDuration } = refresh(20002)(eligibility));
+  ({ isApplicationRejected, requestCooldownDuration } = refresh(20268)(eligibility));
   let hasItem2;
-  refresh(20002)(eligibility);
+  refresh(20268)(eligibility);
   if (features != null) {
     const features3 = features.features;
     hasItem2 = features3.has(constants.CREATOR_MONETIZABLE_RESTRICTED);
@@ -88,8 +88,8 @@ export default function useOnboardingMonetizationEnableFlow(features) {
     tmp19 = true === hasItem3;
   }
   let id2;
-  const useIsMonetizationReapplicationDisabled = tmp(6873).useIsMonetizationReapplicationDisabled;
-  tmp(6873);
+  const useIsMonetizationReapplicationDisabled = tmp(7611).useIsMonetizationReapplicationDisabled;
+  tmp(7611);
   if (features != null) {
     id2 = features.id;
   }
@@ -107,7 +107,7 @@ export default function useOnboardingMonetizationEnableFlow(features) {
   }
   const intl = tmp(1112).intl;
   const aJUdOi = tmp(1112).t.aJUdOi;
-  const tmp9Result3 = refresh(2187);
+  const tmp9Result3 = refresh(2189);
   ({ faqUrl: null }.faqUrl) = tmp9Result3.getArticleURL(constants2.CREATOR_FAQ);
   const tmp26 = constants2;
   if (isApplicationRejected) {
@@ -129,7 +129,7 @@ export default function useOnboardingMonetizationEnableFlow(features) {
       isExpeditedOnboardingGuild = false === hasItem;
     }
     let formatResult1;
-    const tmpResult4 = tmp(20003);
+    const tmpResult4 = tmp(20269);
     const creatorMonetizationAcceptTermsCheckboxText = tmpResult4.getCreatorMonetizationAcceptTermsCheckboxText();
     if (isApplicationRejected) {
       if (true === canApply) {
@@ -161,7 +161,7 @@ export default function useOnboardingMonetizationEnableFlow(features) {
     const format = intl2.format;
     const obj5 = { requestCooldownDuration, creatorRevenuePolicyUrl: tmp9Result4.getArticleURL(tmp26.CREATOR_POLICY) };
     const TvX207 = tmp(1112).t.TvX207;
-    tmp9Result4 = refresh(2187);
+    tmp9Result4 = refresh(2189);
     formatResult2 = format(TvX207, obj5);
   }
 };

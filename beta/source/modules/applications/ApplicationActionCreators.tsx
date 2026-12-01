@@ -1,14 +1,14 @@
-// Module ID: 6659
-// Function ID: 6660
+// Module ID: 6972
+// Function ID: 6973
 // Name: ApplicationActionCreators
-// Dependencies: [5, 6660, 2142, 2164, 1071, 572, 1284, 504, 2]
+// Dependencies: [5, 6973, 2144, 2166, 1071, 572, 1286, 504, 2]
 // Exports: useApplicationWithLoggedOutContext
 
-// Module 6659 (ApplicationActionCreators)
+// Module 6972 (ApplicationActionCreators)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 6660 */;
-import ApplicationRecord from "ApplicationRecord" /* 2142 */;
-import ApplicationStore from "ApplicationStore" /* 2164 */;
+import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 6973 */;
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 import Constants from "Constants" /* 1071 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
@@ -39,7 +39,7 @@ let obj = function _fetchApplication() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -63,7 +63,7 @@ let obj = function _fetchApplication() {
               closure_3 = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {
@@ -249,7 +249,7 @@ obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -338,7 +338,7 @@ obj = {
             obj11.dispatch(obj10);
           }
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp26) {
           closure_2 = tmp26;
           if (0 === c3) {

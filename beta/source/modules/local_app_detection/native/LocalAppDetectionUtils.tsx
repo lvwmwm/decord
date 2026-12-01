@@ -1,13 +1,13 @@
-// Module ID: 15006
-// Function ID: 15007
+// Module ID: 15214
+// Function ID: 15215
 // Name: LocalAppDetectionUtils
-// Dependencies: [5, 6427, 1071, 15005, 1358, 6450, 1255, 572, 2]
+// Dependencies: [5, 6842, 1071, 15213, 1360, 8415, 1257, 572, 2]
 // Exports: detectLocalApps
 
-// Module 15006 (LocalAppDetectionUtils)
-import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15005 */;
+// Module 15214 (LocalAppDetectionUtils)
+import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15213 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConsentStore from "ConsentStore" /* 6427 */;
+import ConsentStore from "ConsentStore" /* 6842 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -67,7 +67,7 @@ let obj = function _detectLocalApps() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         while (true) {
@@ -114,7 +114,7 @@ let obj = function _detectLocalApps() {
               let obj7 = { type: "LOCAL_APP_DETECTION_COMPLETE", result };
               let dispatchResult = obj6.dispatch(obj7);
               c8 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else if (1 === tmp5) {
             c6 = 0;

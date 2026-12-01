@@ -1,14 +1,14 @@
-// Module ID: 12195
-// Function ID: 12196
+// Module ID: 12300
+// Function ID: 12301
 // Name: GamesActionCreators
-// Dependencies: [5, 1071, 10779, 12196, 1091, 8061, 5592, 572, 1284, 12197, 12199, 10784, 2]
+// Dependencies: [5, 1071, 10193, 12301, 1091, 8403, 5723, 572, 1286, 12302, 12304, 10198, 2]
 
-// Module 12195 (GamesActionCreators)
+// Module 12300 (GamesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LinkingDefault from "Linking" /* 5592 */;
-import Constants2 from "Constants" /* 10779 */;
-import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12196 */;
-import fetchDetectableGamesDefault from "fetchDetectableGames" /* 12197 */;
+import LinkingDefault from "Linking" /* 5723 */;
+import Constants2 from "Constants" /* 10193 */;
+import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12301 */;
+import fetchDetectableGamesDefault from "fetchDetectableGames" /* 12302 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -182,7 +182,7 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

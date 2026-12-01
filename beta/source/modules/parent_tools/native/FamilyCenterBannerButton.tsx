@@ -1,29 +1,29 @@
-// Module ID: 16190
-// Function ID: 16191
+// Module ID: 16391
+// Function ID: 16392
 // Name: FamilyCenterBannerButton
-// Dependencies: [19, 17, 1386, 8335, 8336, 1071, 6496, 21, 4913, 575, 9136, 5594, 1112, 12463, 563, 16191, 1255, 16192, 5127, 16193, 2119, 5929, 5511, 10142, 2824, 16196, 6429, 1379, 12460, 1625, 7795, 15094, 2]
+// Dependencies: [19, 17, 1388, 8214, 8215, 1071, 7873, 21, 5044, 575, 8213, 5725, 1112, 12600, 563, 16392, 1257, 16393, 5258, 16394, 2121, 6116, 5642, 12880, 2848, 16397, 6131, 1381, 12597, 1627, 7874, 15284, 2]
 // Exports: FamilyCenterParentQRCodeButton, FamilyCenterTeenQRCodeButton
 
-// Module 16190 (FamilyCenterBannerButton)
+// Module 16391 (FamilyCenterBannerButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1625 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import _modDef2824 from "module_2824" /* 2824 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import components_Button_Button from "components/Button/Button" /* 5511 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6496 */;
-import useUserLinks from "useUserLinks" /* 9136 */;
-import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16192 */;
-import QrCodeIcon from "QrCodeIcon" /* 16196 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import _modDef2848 from "module_2848" /* 2848 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
+import useUserLinks from "useUserLinks" /* 8213 */;
+import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16393 */;
+import QrCodeIcon from "QrCodeIcon" /* 16397 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8335 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8336 */;
+import UserStore from "UserStore" /* 1388 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8215 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -35,7 +35,7 @@ let metroImportAll;
 let metroImportDefault;
 let obj2;
 let tmp;
-const NativePermissionUtilsDefault = tmp(7795);
+const NativePermissionUtilsDefault = tmp(7874);
 function FamilyCenterTeenQRCodeButtonInner() {
   let currentUser;
   let getLinkCode;
@@ -99,7 +99,7 @@ function FamilyCenterTeenQRCodeButtonInner() {
       obj.track(AnalyticEvents.FAMILY_CENTER_ACTION, obj2);
       const obj4 = { linkCode: tmp, expiresAt: stateFromStores2, onRefresh: getLinkCode2 };
       const obj3 = ActionSheetActionCreatorsDefault;
-      obj3.openLazy(asyncRequire(16193, dependencyMap.paths), metroImportDefault, obj4);
+      obj3.openLazy(asyncRequire(16394, dependencyMap.paths), metroImportDefault, obj4);
     }
   }, items4);
   const obj8 = { direction: "horizontal", spacing: getLinkCode2(stateFromStores[9]).space.PX_8, style: tmp.container, children: items5 };
@@ -186,14 +186,14 @@ export function FamilyCenterParentQRCodeButton() {
     return tmp4;
   }
   let tmp = handleQrCodeScanSucess;
-  let obj = handleQrCodeScanSucess(9136);
+  let obj = handleQrCodeScanSucess(8213);
   if (obj.useHasMaxConnections()) {
     const tmp6 = null;
     return null;
   } else {
     let tmp4 = FamilyCenterBannerButton;
     let obj2 = {
-      text: intl.string(_modDef2824.z4a9HP),
+      text: intl.string(_modDef2848.z4a9HP),
       onPress() {
           let onScanSuccess;
           let tmp = importDefault;

@@ -10,13 +10,13 @@ import feedbackAsyncIntegration from "feedbackAsyncIntegration" /* 886 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 
-let _require, activeSpan, attr, computedMatch, createElement, currentScope, dependencyMap, isExact, obj1, op, rootSpan, setTransactionNameResult, str2, str3, tmp2, tmp2Result, tmp2Result1, tmp2Result2, updateNameResult;
+let _require, activeSpan, attr, computedMatch, createElement, currentScope, dependencyMap, isExact, obj1, op, rootSpan, setTransactionNameResult, str2, str3, tmp2Result, tmp2Result1, tmp2Result2, tmp3, updateNameResult;
 
-function instrumentReactRouter(f121001, arg1, arg2, location, reactrouter_v4, arg5, arg6) {
+function instrumentReactRouter(f122406, arg1, arg2, location, reactrouter_v4, arg5, arg6) {
   let obj2;
   let tmp5;
   let tmp6;
-  _require = f121001;
+  _require = f122406;
   dependencyMap = reactrouter_v4;
   let items = arg5;
   if (arg5 === undefined) {
@@ -26,10 +26,10 @@ function instrumentReactRouter(f121001, arg1, arg2, location, reactrouter_v4, ar
   function normalizeTransactionName(pathname) {
     if (0 !== items.length) {
       if (closure_3) {
-        const tmp3 = matchRoutes(tmp, pathname, tmp8);
-        for (const item10011 of tmp3) {
-          if (item10011.match.isExact) {
-            items = [item10011.match.path, ];
+        const tmp4 = matchRoutes(tmp, pathname, tmp2);
+        for (const item10012 of tmp4) {
+          if (item10012.match.isExact) {
+            items = [item10012.match.path, ];
             let str = "route";
             items[1] = "route";
             obj.return();
@@ -49,16 +49,16 @@ function instrumentReactRouter(f121001, arg1, arg2, location, reactrouter_v4, ar
       pathname = location.location.pathname;
     } else {
       let tmp = _require;
+      const tmp2 = dependencyMap;
       if (require("feedbackAsyncIntegration").WINDOW.location) {
         pathname = tmp(886).WINDOW.location.pathname;
       }
     }
     if (pathname) {
-      let tmp3 = items;
+      let tmp4 = items(normalizeTransactionName(pathname), 2);
       let tmp7 = _require;
-      const tmp8 = dependencyMap;
-      [tmp5, tmp6] = items(normalizeTransactionName(pathname), 2);
-      const tmp4 = items(normalizeTransactionName(pathname), 2);
+      let tmp8 = dependencyMap;
+      [tmp5, tmp6] = tmp4;
       let obj = { name: tmp5, attributes: obj2 };
       obj2 = {};
       const startBrowserTracingPageLoadSpan = require("feedbackAsyncIntegration").startBrowserTracingPageLoadSpan;
@@ -69,7 +69,7 @@ function instrumentReactRouter(f121001, arg1, arg2, location, reactrouter_v4, ar
       const tmp9 = require("feedbackAsyncIntegration");
       obj2[require("module_681").SEMANTIC_ATTRIBUTE_SENTRY_ORIGIN] = "auto.pageload.react." + reactrouter_v4;
       obj2[require("module_681").SEMANTIC_ATTRIBUTE_SENTRY_SOURCE] = tmp6;
-      let result = startBrowserTracingPageLoadSpan(f121001, obj);
+      let result = startBrowserTracingPageLoadSpan(f122406, obj);
     }
   }
   const tmp12 = arg2 && location.listen;
@@ -98,7 +98,7 @@ function instrumentReactRouter(f121001, arg1, arg2, location, reactrouter_v4, ar
   }
 }
 function matchRoutes(pathname, search, arg2) {
-  const f79827 = (path) => {
+  const f80680 = (path) => {
     let match;
     if (path.path) {
       match = closure_1(search, path);
@@ -116,7 +116,7 @@ function matchRoutes(pathname, search, arg2) {
         if (items === undefined) {
           items = [];
         }
-        routes.some(f79827);
+        routes.some(f80680);
       }
     }
     return match;
@@ -127,7 +127,7 @@ function matchRoutes(pathname, search, arg2) {
   if (arg3 === undefined) {
     items = [];
   }
-  pathname.some(f79827);
+  pathname.some(f80680);
   return items;
 }
 Object.defineProperty(exports, Symbol.toStringTag, { value: "Module" });
@@ -145,9 +145,9 @@ export function reactRouterV4BrowserTracingIntegration(instrumentNavigation) {
   instrumentNavigation = instrumentNavigation.instrumentNavigation;
   let closure_5 = undefined === instrumentNavigation || instrumentNavigation;
   const obj2 = {
-    afterAllSetup(f121001) {
-      require.afterAllSetup(f121001);
-      instrumentReactRouter(f121001, closure_4, closure_5, dependencyMap, "reactrouter_v4", _slicedToArray, react);
+    afterAllSetup(f122406) {
+      require.afterAllSetup(f122406);
+      instrumentReactRouter(f122406, closure_4, closure_5, dependencyMap, "reactrouter_v4", _slicedToArray, react);
     }
   };
   const merged1 = Object.assign(result);
@@ -166,9 +166,9 @@ export function reactRouterV5BrowserTracingIntegration(instrumentNavigation) {
   instrumentNavigation = instrumentNavigation.instrumentNavigation;
   let closure_5 = undefined === instrumentNavigation || instrumentNavigation;
   const obj2 = {
-    afterAllSetup(f121001) {
-      require.afterAllSetup(f121001);
-      instrumentReactRouter(f121001, closure_4, closure_5, dependencyMap, "reactrouter_v5", _slicedToArray, react);
+    afterAllSetup(f122406) {
+      require.afterAllSetup(f122406);
+      instrumentReactRouter(f122406, closure_4, closure_5, dependencyMap, "reactrouter_v5", _slicedToArray, react);
     }
   };
   const merged1 = Object.assign(result);

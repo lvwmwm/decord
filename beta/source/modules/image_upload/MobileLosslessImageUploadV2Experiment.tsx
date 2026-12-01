@@ -1,11 +1,11 @@
-// Module ID: 8488
-// Function ID: 8489
+// Module ID: 8152
+// Function ID: 8153
 // Name: MobileLosslessImageUploadV2Experiment
-// Dependencies: [1450, 2]
+// Dependencies: [1452, 2]
 // Exports: useMobileLosslessImageUploadV2Experiment
 
-// Module 8488 (MobileLosslessImageUploadV2Experiment)
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+// Module 8152 (MobileLosslessImageUploadV2Experiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj = { kind: "user", name: "2025-12-mobile-lossless-image-upload-v2", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

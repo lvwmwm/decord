@@ -1,10 +1,10 @@
-// Module ID: 5102
-// Function ID: 5103
+// Module ID: 5233
+// Function ID: 5234
 // Name: ZustandStore
-// Dependencies: [1257, 5103, 1262, 2]
+// Dependencies: [1259, 5234, 1264, 2]
 // Exports: createZustandStore
 
-// Module 5102 (ZustandStore)
+// Module 5233 (ZustandStore)
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ const result = size.fileFinishedImporting("lib/ZustandStore.tsx");
 export function createZustandStore(arg0) {
   let closure_1;
   _require = arg0;
-  let tmp = require("module_1257");
+  let tmp = require("module_1259");
   const createWithEqualityFn = tmp.createWithEqualityFn;
   let obj = require("combine");
   dependencyMap = createWithEqualityFn(obj.subscribeWithSelector((arg0, arg1, arg2) => {

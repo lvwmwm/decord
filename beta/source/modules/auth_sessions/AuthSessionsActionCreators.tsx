@@ -1,13 +1,13 @@
-// Module ID: 16278
-// Function ID: 16279
+// Module ID: 16479
+// Function ID: 16480
 // Name: AuthSessionsActionCreators
-// Dependencies: [5, 1071, 1284, 572, 2]
+// Dependencies: [5, 1071, 1286, 572, 2]
 // Exports: clearAuthSessions, fetchAuthSessions, logOutSessions
 
-// Module 16278 (AuthSessionsActionCreators)
+// Module 16479 (AuthSessionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -49,7 +49,7 @@ obj = function _logOutSessions() {
       items = arr2;
       if (0 === length.length) {
         let c4 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       items = [length];

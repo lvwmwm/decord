@@ -1,11 +1,11 @@
-// Module ID: 13120
-// Function ID: 13121
+// Module ID: 13216
+// Function ID: 13217
 // Name: MobileMarkdownFormatMenuExperiment
-// Dependencies: [1450, 2]
+// Dependencies: [1452, 2]
 // Exports: useIsMobileMarkdownFormatMenuEnabled
 
-// Module 13120 (MobileMarkdownFormatMenuExperiment)
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+// Module 13216 (MobileMarkdownFormatMenuExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-10-mobile-markdown-format-menu", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

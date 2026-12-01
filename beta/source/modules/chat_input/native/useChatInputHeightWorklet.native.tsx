@@ -1,11 +1,11 @@
-// Module ID: 12904
-// Function ID: 12905
+// Module ID: 13002
+// Function ID: 13003
 // Name: useChatInputHeightWorklet
-// Dependencies: [19, 1378, 1653, 12905, 12906, 12907, 2]
+// Dependencies: [19, 1380, 1655, 13003, 13004, 13005, 2]
 // Exports: default, getIsChatInputHeightWorkletEnabled
 
-// Module 12904 (useChatInputHeightWorklet)
-import PlatformUtils from "PlatformUtils" /* 1378 */;
+// Module 13002 (useChatInputHeightWorklet)
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -39,12 +39,12 @@ export default function useChatInputHeightWorklet(arg0) {
   ({ textFieldHeight, textFieldMinHeight } = arg0);
   let sharedValue;
   let tmp = sharedValue;
-  let obj = sharedValue(1653);
+  let obj = sharedValue(1655);
   sharedValue = obj.useSharedValue(0);
   const items = [closure_4, sharedValue, textFieldHeight, , ];
-  const useEvent = sharedValue(1653).useEvent;
-  const tmp4 = sharedValue(1653);
-  items[3] = sharedValue(12905).getChatInputHeightAnimationTimingWorklet;
+  const useEvent = sharedValue(1655).useEvent;
+  const tmp4 = sharedValue(1655);
+  items[3] = sharedValue(13003).getChatInputHeightAnimationTimingWorklet;
   items[4] = textFieldMinHeight;
   [tmp5, tmp6, tmp7, tmp8, tmp9] = items;
   function useChatInputHeightWorkletNativeTsx1(height) {
@@ -56,14 +56,14 @@ export default function useChatInputHeightWorklet(arg0) {
   useChatInputHeightWorkletNativeTsx1.__workletHash = 620916776372;
   useChatInputHeightWorkletNativeTsx1.__initData = tmp5;
   const event = useEvent(useChatInputHeightWorkletNativeTsx1, ["onChangeContentSize"]);
-  const tmpResult = tmp(1378);
+  const tmpResult = tmp(1380);
   const isAndroidResult = tmpResult.isAndroid();
-  const tmp12 = event(12906)();
-  const items2 = [closure_5, tmp12, event(12907)({ ignoreKeyboard: true }), ];
-  const tmp13 = event(12907)({ ignoreKeyboard: true });
-  const useAnimatedReaction = tmp(1653).useAnimatedReaction;
-  tmp(1653);
-  items2[3] = tmp(12905).getChatInputMaxHeightWorklet;
+  const tmp12 = event(13004)();
+  const items2 = [closure_5, tmp12, event(13005)({ ignoreKeyboard: true }), ];
+  const tmp13 = event(13005)({ ignoreKeyboard: true });
+  const useAnimatedReaction = tmp(1655).useAnimatedReaction;
+  tmp(1655);
+  items2[3] = tmp(13003).getChatInputMaxHeightWorklet;
   [tmp15, tmp16, tmp17, tmp18] = items2;
   function useChatInputHeightWorkletNativeTsx2() {
     const value = _undefined.get();
@@ -74,7 +74,7 @@ export default function useChatInputHeightWorklet(arg0) {
   useChatInputHeightWorkletNativeTsx2.__closure = items3;
   useChatInputHeightWorkletNativeTsx2.__workletHash = 9634242494291;
   useChatInputHeightWorkletNativeTsx2.__initData = tmp15;
-  const items4 = [closure_6, isAndroidResult, sharedValue, textFieldHeight, tmp(12905).getChatInputHeightAnimationTimingWorklet, textFieldMinHeight];
+  const items4 = [closure_6, isAndroidResult, sharedValue, textFieldHeight, tmp(13003).getChatInputHeightAnimationTimingWorklet, textFieldMinHeight];
   let c0;
   let c1;
   let c2;

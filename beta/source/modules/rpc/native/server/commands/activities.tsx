@@ -1,18 +1,18 @@
-// Module ID: 15751
-// Function ID: 15752
+// Module ID: 15945
+// Function ID: 15946
 // Name: commands/activities
-// Dependencies: [5, 6354, 1071, 6496, 15692, 6913, 15711, 6909, 8051, 6903, 6626, 6943, 8475, 7795, 10676, 6350, 2]
+// Dependencies: [5, 5798, 1071, 7873, 15881, 5782, 15906, 7645, 10430, 7639, 6940, 7678, 8139, 7874, 10048, 5794, 2]
 
-// Module 15751 (commands/activities)
-import NativePermissionConstants from "NativePermissionConstants" /* 6496 */;
-import RPCErrorDefault from "RPCError" /* 6909 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 6913 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 8051 */;
-import validateOpenInviteDialog from "validateOpenInviteDialog" /* 15711 */;
+// Module 15945 (commands/activities)
+import OAuth2Scopes from "OAuth2Scopes" /* 5782 */;
+import RPCErrorDefault from "RPCError" /* 7645 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
+import validateOpenInviteDialog from "validateOpenInviteDialog" /* 15906 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import Constants_mod from "Constants" /* 6354 */;
+import Constants_mod from "Constants" /* 5798 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15692 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15881 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c4;
@@ -49,7 +49,7 @@ let obj2 = {
     } else {
       const obj3 = { source: constants.ACTIVITY_INVITE, targetApplicationId: id };
       id = socket.application.id;
-      const showInstantInviteActionSheet = tmp(8051).showInstantInviteActionSheet;
+      const showInstantInviteActionSheet = tmp(10430).showInstantInviteActionSheet;
       instant_invite_InstantInviteUtils;
       const result1 = showInstantInviteActionSheet(tmp4, obj3);
     }
@@ -84,7 +84,7 @@ let obj4 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

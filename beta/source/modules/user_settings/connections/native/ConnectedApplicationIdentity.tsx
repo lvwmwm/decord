@@ -1,19 +1,19 @@
-// Module ID: 16257
-// Function ID: 16258
+// Module ID: 16458
+// Function ID: 16459
 // Name: ConnectedApplicationIdentity
-// Dependencies: [5, 32, 19, 17, 21, 4913, 16258, 1112, 1186, 5504, 11035, 5860, 16265, 5932, 1412, 5513, 10339, 7591, 9736, 7046, 7045, 7556, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5044, 16459, 1112, 1187, 5635, 10525, 6047, 16466, 6119, 1414, 5644, 14674, 7945, 8712, 6144, 6145, 7550, 2]
 // Exports: default
 
-// Module 16257 (ConnectedApplicationIdentity)
+// Module 16458 (ConnectedApplicationIdentity)
 import react_native from "react-native" /* 17 */;
 import intl6 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1412 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import Icon from "Icon" /* 5513 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5860 */;
-import AlertDefault from "Alert" /* 5932 */;
-import InfoBoxDefault from "InfoBox" /* 11035 */;
+import native from "native" /* 1187 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Icon from "Icon" /* 5644 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
+import AlertDefault from "Alert" /* 6119 */;
+import InfoBoxDefault from "InfoBox" /* 10525 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -25,7 +25,7 @@ let closure_1, v3;
 let metroImportAll;
 let metroImportDefault;
 let tmp;
-const IconDefault = tmp(5513);
+const IconDefault = tmp(5644);
 let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 const View = react_native.View;
@@ -160,7 +160,7 @@ export default function ConnectedApplicationIdentity(identity) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -204,7 +204,7 @@ export default function ConnectedApplicationIdentity(identity) {
               c3 = 0;
             }
             v3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           if (0 === c3) {

@@ -1,20 +1,20 @@
-// Module ID: 18599
-// Function ID: 18600
+// Module ID: 18827
+// Function ID: 18828
 // Name: ConjurePlanCommandMenuPreview
-// Dependencies: [19, 17, 21, 4913, 575, 12165, 5504, 1112, 5600, 1412, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 12269, 5635, 1112, 5731, 1414, 2]
 // Exports: default
 
-// Module 18599 (ConjurePlanCommandMenuPreview)
+// Module 18827 (ConjurePlanCommandMenuPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import AvatarUtils from "AvatarUtils" /* 1412 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import FastImageDefault from "FastImage" /* 5600 */;
-import ArrowAngleLeftUpIcon2 from "ArrowAngleLeftUpIcon" /* 12165 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import ArrowAngleLeftUpIcon2 from "ArrowAngleLeftUpIcon" /* 12269 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

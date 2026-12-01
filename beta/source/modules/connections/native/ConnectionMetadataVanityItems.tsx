@@ -1,24 +1,24 @@
-// Module ID: 12023
-// Function ID: 12024
+// Module ID: 12066
+// Function ID: 12067
 // Name: ConnectionMetadataVanityItems
-// Dependencies: [19, 17, 7025, 21, 4913, 575, 1112, 12024, 12025, 12, 2025, 5504, 1186, 7069, 2]
+// Dependencies: [19, 17, 6372, 21, 5044, 575, 1112, 12067, 12068, 12, 2027, 5635, 1187, 6371, 2]
 // Exports: generateBlueskyMetadataItems, generateEbayMetadataItems, generateLetterboxdMetadataItems, generatePaypalMetadataItems, generateRedditMetadataItems, generateRoleConnectionMetadataItems, generateSteamMetadataItems, generateTikTokMetadataItems, generateTwitterMetadataItems
 
-// Module 12023 (ConnectionMetadataVanityItems)
+// Module 12066 (ConnectionMetadataVanityItems)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import NumberUtils from "NumberUtils" /* 2025 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 7069 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12024 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 12025 */;
+import native from "native" /* 1187 */;
+import NumberUtils from "NumberUtils" /* 2027 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 6371 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12067 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12068 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 7025 */;
+import Constants from "Constants" /* 6372 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let application_metadata;

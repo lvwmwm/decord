@@ -1,14 +1,14 @@
-// Module ID: 12331
-// Function ID: 12332
+// Module ID: 12397
+// Function ID: 12398
 // Name: useExperimentAssignments
-// Dependencies: [32, 5530, 1245, 504, 5855, 2]
+// Dependencies: [32, 5661, 1247, 504, 5769, 2]
 // Exports: getExperimentServerAssignment, useExperimentAssignment, useExperimentServerAssignment
 
-// Module 12331 (useExperimentAssignments)
-import ExperimentManager from "ExperimentManager" /* 5855 */;
+// Module 12397 (useExperimentAssignments)
+import ExperimentManager from "ExperimentManager" /* 5769 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5530 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1245 */;
+import ExperimentStore from "ExperimentStore" /* 5661 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

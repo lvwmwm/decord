@@ -1,15 +1,15 @@
-// Module ID: 17783
-// Function ID: 17784
+// Module ID: 17993
+// Function ID: 17994
 // Name: OnboardingV2Utils
-// Dependencies: [4780, 4784, 1386, 1071, 504, 6880, 2]
+// Dependencies: [4911, 4915, 1388, 1071, 504, 7618, 2]
 // Exports: canSeeCreatorMonetizationOnboardingV2Upsell, useCanSeeCreatorMonetizationOnboardingV2Upsell
 
-// Module 17783 (OnboardingV2Utils)
+// Module 17993 (OnboardingV2Utils)
 import Constants from "Constants" /* 1071 */;
-import GuildRecord from "GuildRecord" /* 4780 */;
-import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 6880 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import UserStore from "UserStore" /* 1386 */;
+import GuildRecord from "GuildRecord" /* 4911 */;
+import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 7618 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

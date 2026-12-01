@@ -1,12 +1,12 @@
-// Module ID: 9598
-// Function ID: 9599
+// Module ID: 11644
+// Function ID: 11645
 // Name: MobileWebHandoffUtils
-// Dependencies: [5, 1071, 1268, 1284, 2]
+// Dependencies: [5, 1071, 1270, 1286, 2]
 
-// Module 9598 (MobileWebHandoffUtils)
+// Module 11644 (MobileWebHandoffUtils)
 import Constants from "Constants" /* 1071 */;
-import v1 from "v1" /* 1268 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
+import v1 from "v1" /* 1270 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let obj = function _createHandoffToken() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

@@ -1,9 +1,9 @@
-// Module ID: 5773
-// Function ID: 5774
+// Module ID: 5961
+// Function ID: 5962
 // Name: RTCConnectionEvent
 // Dependencies: [2]
 
-// Module 5773 (RTCConnectionEvent)
+// Module 5961 (RTCConnectionEvent)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/RTCConnectionEvent.tsx");

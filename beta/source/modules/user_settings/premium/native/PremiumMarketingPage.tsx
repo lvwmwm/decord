@@ -1,32 +1,32 @@
-// Module ID: 14070
-// Function ID: 14071
+// Module ID: 13927
+// Function ID: 13928
 // Name: PremiumMarketingPage
-// Dependencies: [32, 19, 17, 1386, 1071, 4759, 21, 4913, 575, 6555, 14071, 14055, 14056, 1500, 7520, 14065, 1628, 14072, 1653, 9399, 9147, 4945, 4746, 4747, 14073, 1112, 13146, 2173, 504, 8859, 8862, 14074, 14075, 9405, 14078, 10510, 14083, 14088, 14105, 7417, 1255, 14108, 2]
+// Dependencies: [32, 19, 17, 1388, 1071, 4890, 21, 5044, 575, 6869, 13928, 13911, 13912, 1502, 6380, 13921, 1630, 13929, 1655, 9400, 9167, 5076, 4877, 4878, 13930, 1112, 13242, 2175, 504, 9137, 9160, 13931, 13932, 9406, 13935, 9696, 13940, 13945, 13962, 7354, 1257, 13965, 2]
 // Exports: default
 
-// Module 14070 (PremiumMarketingPage)
+// Module 13927 (PremiumMarketingPage)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1628 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2173 */;
-import dismissible_content from "dismissible_content" /* 4746 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 4747 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4759 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 4945 */;
-import LegacyTokens from "LegacyTokens" /* 6555 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7520 */;
-import MarketingPageBannerTileDefault from "MarketingPageBannerTile" /* 9405 */;
-import NitroMobileRefreshExperiment from "NitroMobileRefreshExperiment" /* 14071 */;
-import PremiumMarketingFloatingSubscribeExperimentDefault from "PremiumMarketingFloatingSubscribeExperiment" /* 14072 */;
-import PlanSelectHeaderDefault from "PlanSelectHeader" /* 14074 */;
-import HeaderDefault from "Header" /* 14075 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 4878 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5076 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
+import LegacyTokens from "LegacyTokens" /* 6869 */;
+import MarketingPageBannerTileDefault from "MarketingPageBannerTile" /* 9406 */;
+import NitroMobileRefreshExperiment from "NitroMobileRefreshExperiment" /* 13928 */;
+import PremiumMarketingFloatingSubscribeExperimentDefault from "PremiumMarketingFloatingSubscribeExperiment" /* 13929 */;
+import PlanSelectHeaderDefault from "PlanSelectHeader" /* 13931 */;
+import HeaderDefault from "Header" /* 13932 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let navigation, set;
@@ -104,17 +104,17 @@ export default function PremiumMarketingPage(userHasSubscription) {
   let surface;
   let tmp = userHasSubscription;
   let tmp2 = dependencyMap;
-  let obj = userHasSubscription(14055);
-  const commonTriggerPoint = obj.useCommonTriggerPoint(userHasSubscription(14056).OpenNitroTriggerPoint);
+  let obj = userHasSubscription(13911);
+  const commonTriggerPoint = obj.useCommonTriggerPoint(userHasSubscription(13912).OpenNitroTriggerPoint);
   const tmp4 = bottom();
   let closure_8 = tmp4;
-  let obj2 = userHasSubscription(1500);
+  let obj2 = userHasSubscription(1502);
   navigation = obj2.useNavigation();
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   let obj3 = react;
   [c11, c12] = _slicedToArray(react.useState(false), 2);
   const tmp7 = _slicedToArray(react.useState(false), 2);
-  let obj4 = userHasSubscription(14065);
+  let obj4 = userHasSubscription(13921);
   let top = obj4.useYouBarSettingsCustomHeaderPaddingTop();
   const rect = useSafeAreaInsetsDefault();
   bottom = rect.bottom;
@@ -130,7 +130,7 @@ export default function PremiumMarketingPage(userHasSubscription) {
   ref = obj3.useRef(0);
   ref2 = obj3.useRef(0);
   ref3 = obj3.useRef(0);
-  const tmpResult = tmp(1653);
+  const tmpResult = tmp(1655);
   sharedValue = tmpResult.useSharedValue(false);
   onLayout = obj3.useCallback((nativeEvent) => {
     const layout = nativeEvent.nativeEvent.layout;
@@ -146,8 +146,8 @@ export default function PremiumMarketingPage(userHasSubscription) {
     const obj = { headerShown: userHasSubscription };
     navigation.setOptions(obj);
   }, items);
-  const tmpResult6 = tmp(9399);
-  promotionMarketingSurface = tmpResult6.usePromotionMarketingSurface(tmp(9147).MarketingSurfaceType.PREMIUM_TAB);
+  const tmpResult6 = tmp(9400);
+  promotionMarketingSurface = tmpResult6.usePromotionMarketingSurface(tmp(9167).MarketingSurfaceType.PREMIUM_TAB);
   let items1 = [promotionMarketingSurface];
   const effect = obj3.useEffect(() => {
     let isDismissed = null == promotionMarketingSurface;
@@ -169,8 +169,8 @@ export default function PremiumMarketingPage(userHasSubscription) {
     const obj5 = {
       style: items2,
       accessibilityLabel: intl.string(tmp(1112).t["13/7kX"]),
-      source: tmp6(13146),
-      size: tmp(14073).CircularIconButton.Sizes.MEDIUM_32,
+      source: tmp6(13242),
+      size: tmp(13930).CircularIconButton.Sizes.MEDIUM_32,
       iconStyle: tmp4.arrowIcon,
       onPress() {
           return onClose();
@@ -178,7 +178,7 @@ export default function PremiumMarketingPage(userHasSubscription) {
     };
     items2 = [, ];
     ({ backButton: arr3[0], backButtonBackground: arr3[1] } = tmp4);
-    const CircularIconButton = tmp(14073).CircularIconButton;
+    const CircularIconButton = tmp(13930).CircularIconButton;
     intl = tmp(1112).intl;
     tmp14 = c11(CircularIconButton, obj5);
   }
@@ -199,14 +199,14 @@ export default function PremiumMarketingPage(userHasSubscription) {
   if (flag == null) {
     flag = false;
   }
-  const tmpResult8 = tmp(9399);
-  surface = tmpResult8.usePromotionMarketingSurface(tmp(9147).MarketingSurfaceType.MARKETING_PAGE_BANNER);
-  const tmpResult9 = tmp(8859);
+  const tmpResult8 = tmp(9400);
+  surface = tmpResult8.usePromotionMarketingSurface(tmp(9167).MarketingSurfaceType.MARKETING_PAGE_BANNER);
+  const tmpResult9 = tmp(9137);
   const premiumTrialOffer = tmpResult9.usePremiumTrialOffer();
   let items4 = [, , ];
   ({ container: arr5[0], themedBackground: arr5[1] } = tmp4);
   let num = 0;
-  const tmpResult10 = tmp(8862);
+  const tmpResult10 = tmp(9160);
   const premiumDiscountOffer = tmpResult10.usePremiumDiscountOffer();
   const tmp19 = c12;
   const tmp20 = order;
@@ -274,7 +274,7 @@ export default function PremiumMarketingPage(userHasSubscription) {
       const obj7 = { style: items4, order, applicationId: react, onPaymentSuccess, onPaymentDismiss: UserStore, onLayout, onFirstCardLayout };
       items4 = [, ];
       ({ planSelectCardsSection: arr6[0], sectionWidth: arr6[1] } = closure_8);
-      tmp29Result = tmp29(tmp30(14078), obj7);
+      tmp29Result = tmp29(tmp30(13935), obj7);
       tmp40 = tmp29;
       tmp42 = tmp30;
       tmp32 = closure_8;
@@ -283,7 +283,7 @@ export default function PremiumMarketingPage(userHasSubscription) {
       const obj8 = { style: items5, order, applicationId: react, onPaymentSuccess, onPaymentDismiss: UserStore, onLayout, onFirstCardLayout };
       items5 = [, ];
       ({ sectionWithPadding: arr5[0], sectionWidth: arr5[1] } = closure_8);
-      tmp29Result = tmp29(tmp30(10510), obj8);
+      tmp29Result = tmp29(tmp30(9696), obj8);
       tmp40 = tmp29;
       tmp42 = tmp30;
     }
@@ -291,15 +291,15 @@ export default function PremiumMarketingPage(userHasSubscription) {
     const obj9 = { style: items6 };
     items6 = [, ];
     ({ sectionWithTopMargin: arr7[0], sectionWidth: arr7[1] } = tmp32);
-    items[7] = tmp40(tmp42(14083), obj9);
+    items[7] = tmp40(tmp42(13940), obj9);
     const obj10 = { style: items7, isFractionalOnly: flag };
     items7 = [, , ];
     ({ sectionWithTopMargin: arr8[0], sectionWithPadding: arr8[1], sectionWidth: arr8[2] } = tmp32);
-    items[8] = tmp40(tmp42(14088), obj10);
+    items[8] = tmp40(tmp42(13945), obj10);
     const items8 = [, , , ];
     ({ sectionWithTopMargin: arr9[0], sectionWithPadding: arr9[1], sectionWidth: arr9[2] } = tmp32);
     let tmp51 = null;
-    const tmp42Result = tmp42(14105);
+    const tmp42Result = tmp42(13962);
     if (closure_16) {
       const _Math = Math;
       tmp51 = { marginBottom: Math.max(bottom, tmp42(575).space.PX_16) + 48 };
@@ -315,7 +315,7 @@ export default function PremiumMarketingPage(userHasSubscription) {
   let obj6 = { style: items4, children: null };
   items4[2] = { paddingTop: num };
   let tmp21 = c11;
-  let items5 = [c11(tmp6(7417), {}), , ];
+  let items5 = [c11(tmp6(7354), {}), , ];
   let obj7 = {
     contentContainerStyle: tmp4.scrollContainer,
     onScroll: function handleScroll(nativeEvent) {
@@ -361,7 +361,7 @@ export default function PremiumMarketingPage(userHasSubscription) {
       let tmp21Result2 = null;
       if (tmp9) {
         let obj9 = { style: tmp4.sectionWidth, isVisible: sharedValue, backgroundColor: tmp4.themedBackground.backgroundColor };
-        tmp21Result2 = tmp21(tmp6(14108), obj9);
+        tmp21Result2 = tmp21(tmp6(13965), obj9);
       }
       items5[2] = tmp21Result2;
       obj6.children = items5;

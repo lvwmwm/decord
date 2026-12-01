@@ -1,36 +1,36 @@
-// Module ID: 9663
-// Function ID: 9664
+// Module ID: 8638
+// Function ID: 8639
 // Name: CallsUtils
-// Dependencies: [32, 5, 19, 17, 6400, 4762, 2131, 4816, 5561, 5674, 9664, 6496, 9666, 5861, 1112, 7795, 5809, 5843, 2018, 6494, 6529, 12, 9667, 9668, 9669, 1378, 504, 9670, 9665, 10965, 5675, 2]
+// Dependencies: [32, 5, 19, 17, 6814, 4893, 2133, 4947, 5692, 5864, 8639, 7873, 8641, 6048, 1112, 7874, 5997, 6036, 2020, 8451, 6798, 12, 8642, 8643, 8644, 1380, 504, 8645, 8640, 10388, 5865, 2]
 // Exports: getAudioDeviceToDisplayText, handleDisconnect, handleToggleSelfDeaf, handleToggleSelfMute, handleToggleVideo, showCameraDisabledAlert, showMinOSScreenshareRequirementAlert, showScreenshareDisabledAlert, showServerDeafenAlert, showServerMuteAlert, showSuppressedAlert, showTabletRequirementAlert, useImmediateMaskedSpeakerStates
 
-// Module 9663 (CallsUtils)
+// Module 8638 (CallsUtils)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl7 from "intl" /* 1112 */;
-import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2018 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5809 */;
-import AVError from "AVError" /* 5843 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5861 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 6494 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6496 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6529 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9667 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9668 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 9669 */;
-import useIsVideoModeDefault from "useIsVideoMode" /* 10965 */;
+import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2020 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5997 */;
+import AVError from "AVError" /* 6036 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6798 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8451 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8642 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8643 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 8644 */;
+import useIsVideoModeDefault from "useIsVideoMode" /* 10388 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6400 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import MediaEngineStore from "MediaEngineStore" /* 2131 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
-import VoiceStateStore from "VoiceStateStore" /* 5561 */;
-import AudioRouteStore from "AudioRouteStore" /* 5674 */;
-import AudioManagerStore from "AudioManagerStore" /* 9664 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import AudioRouteStore from "AudioRouteStore" /* 5864 */;
+import AudioManagerStore from "AudioManagerStore" /* 8639 */;
 import module_12_mod from "module_12" /* 12 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -96,13 +96,13 @@ let obj = function _handleToggleVideo() {
       obj = closure_131_1(closure_131_3[16]);
       obj.setVideoEnabled(true);
     }
-    await "HermesInternal";
+    await "JSON";
     closure_2 = tmp;
     flag3 = closure_1;
     if (closure_1 === undefined) {
       flag3 = true;
     }
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };
@@ -187,7 +187,7 @@ let tmp2 = PlatformUtils.isAndroid() ? (() => {
     }
     closure_3(isEnabled);
   }, items2);
-  const obj2 = { isAudioRouteEnabled, toggleAudio: callback, routeSource: isVideoMode(isBluetoothRoute ? 9668 : 9669) };
+  const obj2 = { isAudioRouteEnabled, toggleAudio: callback, routeSource: isVideoMode(isBluetoothRoute ? 8643 : 8644) };
   return obj2;
 });
 let result = size.fileFinishedImporting("modules/voice_calls/native/CallsUtils.tsx");
@@ -352,6 +352,6 @@ export const useImmediateMaskedSpeakerStates = () => {
   const effect = react.useEffect(() => {
     closure_3(closure_1);
   }, items2);
-  const obj2 = { isAudioRouteEnabled, toggleAudio: callback, routeSource: tmp3(tmp6 ? 9668 : 9669) };
+  const obj2 = { isAudioRouteEnabled, toggleAudio: callback, routeSource: tmp3(tmp6 ? 8643 : 8644) };
   return obj2;
 };

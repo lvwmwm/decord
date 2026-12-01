@@ -1,17 +1,17 @@
-// Module ID: 4864
-// Function ID: 4865
+// Module ID: 4995
+// Function ID: 4996
 // Name: EmojiPackStore
-// Dependencies: [1245, 4865, 4866, 504, 572, 2]
+// Dependencies: [1247, 4996, 4997, 504, 572, 2]
 
-// Module 4864 (EmojiPackStore)
+// Module 4995 (EmojiPackStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DefaultEmojisExperiment2 from "DefaultEmojisExperiment" /* 4865 */;
-import emojiPacksFromServer from "emojiPacksFromServer" /* 4866 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1245 */;
+import DefaultEmojisExperiment2 from "DefaultEmojisExperiment" /* 4996 */;
+import emojiPacksFromServer from "emojiPacksFromServer" /* 4997 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import size from "module_2" /* 2 */;
 
-const f86659 = (available) => {
+const f87639 = (available) => {
   let found;
   if (available.available) {
     const emojis = available.emojis;
@@ -21,7 +21,7 @@ const f86659 = (available) => {
   }
   return found;
 };
-const f86660 = (id) => id.id;
+const f87640 = (id) => id.id;
 function handleExperimentChange() {
   const DefaultEmojisExperiment = DefaultEmojisExperiment2.DefaultEmojisExperiment;
   enabled = DefaultEmojisExperiment.getConfig({ location: "emoji_pack_store" }, { autoTrackExposure: false }).enabled;
@@ -30,7 +30,7 @@ function handleExperimentChange() {
     let flatMapResult;
     if (enabled) {
       const packs = obj.packs;
-      flatMapResult = packs.flatMap(f86659);
+      flatMapResult = packs.flatMap(f87639);
     } else {
       flatMapResult = items;
     }
@@ -41,7 +41,7 @@ function handleExperimentChange() {
     const _Set = Set;
     const self = this;
     const self2 = this;
-    new Set(items.map(f86660));
+    new Set(items.map(f87640));
     flag = true;
   }
   return flag;
@@ -67,7 +67,7 @@ class EmojiPackStore extends PersistedStore {
     enabled = DefaultEmojisExperiment.getConfig({ location: "emoji_pack_store" }, { autoTrackExposure: false }).enabled;
     if (enabled) {
       packs = obj.packs;
-      flatMapResult = packs.flatMap(f86659);
+      flatMapResult = packs.flatMap(f87639);
     } else {
       flatMapResult = items;
     }
@@ -75,7 +75,7 @@ class EmojiPackStore extends PersistedStore {
       flatMapResult = items;
     }
     items = flatMapResult;
-    new Set(items.map(f86660));
+    new Set(items.map(f87640));
     items = [ApexExperimentStore];
     this.syncWith(items, handleExperimentChange);
   }
@@ -125,7 +125,7 @@ let obj2 = {
     const tmp = enabled;
     if (tmp) {
       const packs = obj.packs;
-      flatMapResult = packs.flatMap(f86659);
+      flatMapResult = packs.flatMap(f87639);
     } else {
       flatMapResult = items;
     }
@@ -133,7 +133,7 @@ let obj2 = {
       flatMapResult = items;
     }
     items = flatMapResult;
-    new Set(items.map(f86660));
+    new Set(items.map(f87640));
   },
   EMOJI_PACKS_FETCH_START: function handleFetchStart() {
     if ("FETCHING" === obj.fetchState) {
@@ -152,7 +152,7 @@ let obj2 = {
     const tmp2 = enabled;
     if (tmp2) {
       const packs2 = obj.packs;
-      flatMapResult = packs2.flatMap(f86659);
+      flatMapResult = packs2.flatMap(f87639);
     } else {
       flatMapResult = items;
     }
@@ -160,7 +160,7 @@ let obj2 = {
       flatMapResult = items;
     }
     items = flatMapResult;
-    new Set(items.map(f86660));
+    new Set(items.map(f87640));
   },
   EMOJI_PACKS_FETCH_FAIL: function handleFetchFail() {
     obj = { fetchState: "FAILED" };

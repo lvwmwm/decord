@@ -1,17 +1,17 @@
-// Module ID: 11268
-// Function ID: 11269
+// Module ID: 10794
+// Function ID: 10795
 // Name: MediaPostMultipleThumbnailActionSheet
-// Dependencies: [19, 17, 4759, 21, 4913, 575, 1628, 5141, 5145, 5504, 1112, 1186, 5511, 2]
+// Dependencies: [19, 17, 4890, 21, 5044, 575, 1630, 5272, 5276, 5635, 1112, 1187, 5642, 2]
 // Exports: default
 
-// Module 11268 (MediaPostMultipleThumbnailActionSheet)
+// Module 10794 (MediaPostMultipleThumbnailActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1628 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4759 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -54,27 +54,27 @@ export default function MediaPostThumbnailActionSheet(markAsDismissed) {
     children: closure_5(View, obj2)
   };
   obj2 = { style: tmp.container, children: closure_6(BottomSheetScrollView, obj3) };
-  const BottomSheet = markAsDismissed(5141).BottomSheet;
+  const BottomSheet = markAsDismissed(5272).BottomSheet;
   obj3 = { contentContainerStyle: items, children: items2 };
   items = [tmp.contentContainer, { paddingBottom: bottom }];
   const obj4 = { style: tmp.topContainer, children: closure_6(View, obj5) };
   obj5 = { style: tmp.setAsThumbnailContainer, children: items1 };
-  BottomSheetScrollView = markAsDismissed(5145).BottomSheetScrollView;
+  BottomSheetScrollView = markAsDismissed(5276).BottomSheetScrollView;
   const obj6 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl.string(markAsDismissed(1112).t.ews2pj) };
-  const Text = markAsDismissed(5504).Text;
+  const Text = markAsDismissed(5635).Text;
   intl = markAsDismissed(1112).intl;
-  items1 = [closure_5(Text, obj6), closure_5(markAsDismissed(1186).Checkbox, { selected: true })];
+  items1 = [closure_5(Text, obj6), closure_5(markAsDismissed(1187).Checkbox, { selected: true })];
   items2 = [closure_5(View, obj4), , , , , ];
   const obj7 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: intl2.string(markAsDismissed(1112).t.WJisip) };
-  const Text2 = markAsDismissed(5504).Text;
+  const Text2 = markAsDismissed(5635).Text;
   intl2 = markAsDismissed(1112).intl;
   items2[1] = closure_5(Text2, obj7);
-  items2[2] = closure_5(markAsDismissed(1186).Spacer, { size: 12 });
+  items2[2] = closure_5(markAsDismissed(1187).Spacer, { size: 12 });
   const obj8 = { variant: "body-md/normal", color: "text-default", style: tmp.description, children: intl3.string(markAsDismissed(1112).t.X6ZH6d) };
-  const Text3 = markAsDismissed(5504).Text;
+  const Text3 = markAsDismissed(5635).Text;
   intl3 = markAsDismissed(1112).intl;
   items2[3] = closure_5(Text3, obj8);
-  items2[4] = closure_5(markAsDismissed(1186).Spacer, { size: 48 });
+  items2[4] = closure_5(markAsDismissed(1187).Spacer, { size: 48 });
   const obj9 = {
     text: intl4.string(markAsDismissed(1112).t["NX+WJN"]),
     grow: true,
@@ -82,7 +82,7 @@ export default function MediaPostThumbnailActionSheet(markAsDismissed) {
       return markAsDismissed(ContentDismissActionType.UNKNOWN);
     }
   };
-  const Button = markAsDismissed(5511).Button;
+  const Button = markAsDismissed(5642).Button;
   intl4 = markAsDismissed(1112).intl;
   items2[5] = closure_5(Button, obj9);
   return closure_5(BottomSheet, obj);

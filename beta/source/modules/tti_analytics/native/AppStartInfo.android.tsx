@@ -1,11 +1,11 @@
-// Module ID: 8371
-// Function ID: 8372
+// Module ID: 8336
+// Function ID: 8337
 // Name: AppStartInfo
-// Dependencies: [32, 5, 8372, 5096, 2]
+// Dependencies: [32, 5, 8337, 5227, 2]
 
-// Module 8371 (AppStartInfo)
-import react_nativeDefault from "react-native" /* 5096 */;
-import react_nativeDefault2 from "react-native" /* 8372 */;
+// Module 8336 (AppStartInfo)
+import react_nativeDefault from "react-native" /* 5227 */;
+import react_nativeDefault2 from "react-native" /* 8337 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -41,7 +41,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

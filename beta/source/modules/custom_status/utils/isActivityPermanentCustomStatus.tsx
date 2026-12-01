@@ -1,11 +1,11 @@
-// Module ID: 17600
-// Function ID: 17601
+// Module ID: 17809
+// Function ID: 17810
 // Name: isActivityPermanentCustomStatus
-// Dependencies: [5652, 2]
+// Dependencies: [6016, 2]
 // Exports: isActivityPermanentCustomStatus
 
-// Module 17600 (isActivityPermanentCustomStatus)
-import ActivityTypes from "ActivityTypes" /* 5652 */;
+// Module 17809 (isActivityPermanentCustomStatus)
+import ActivityTypes from "ActivityTypes" /* 6016 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/custom_status/utils/isActivityPermanentCustomStatus.tsx");

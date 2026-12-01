@@ -1,27 +1,27 @@
-// Module ID: 18147
-// Function ID: 18148
+// Module ID: 18359
+// Function ID: 18360
 // Name: ICYMICardInCard
-// Dependencies: [19, 17, 4762, 4825, 4784, 1071, 21, 18106, 575, 9023, 7322, 1186, 5519, 504, 6342, 9456, 5943, 5504, 5529, 18148, 1112, 7681, 18146, 7030, 6638, 7022, 2]
+// Dependencies: [19, 17, 4893, 4956, 4915, 1071, 21, 18318, 575, 9421, 7053, 1187, 5650, 504, 6772, 8715, 6808, 5635, 5660, 18360, 1112, 7147, 18358, 6153, 6951, 7746, 2]
 // Exports: default
 
-// Module 18147 (ICYMICardInCard)
+// Module 18359 (ICYMICardInCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import GuildIcon from "GuildIcon" /* 7322 */;
-import TextIcon2 from "TextIcon" /* 7681 */;
-import ClipView from "ClipView" /* 9023 */;
-import openDetailsActionSheet from "openDetailsActionSheet" /* 18146 */;
-import getIconForChannel from "getIconForChannel" /* 18148 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
+import TextIcon2 from "TextIcon" /* 7147 */;
+import ClipView from "ClipView" /* 9421 */;
+import openDetailsActionSheet from "openDetailsActionSheet" /* 18358 */;
+import getIconForChannel from "getIconForChannel" /* 18360 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildMemberStore from "GuildMemberStore" /* 4825 */;
-import GuildStore from "GuildStore" /* 4784 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 18106 */;
+import createICYMIStyles from "createICYMIStyles" /* 18318 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;

@@ -1,35 +1,35 @@
-// Module ID: 16549
-// Function ID: 16550
+// Module ID: 16758
+// Function ID: 16759
 // Name: QuestContextMenu
-// Dependencies: [109, 19, 8404, 1071, 21, 7591, 7023, 1112, 9958, 504, 6561, 9996, 9982, 8425, 1378, 5628, 9955, 9998, 8430, 4922, 16505, 6565, 9959, 12430, 16476, 5613, 8427, 7545, 7340, 9961, 9964, 8658, 2]
+// Dependencies: [109, 19, 8376, 1071, 21, 7945, 7747, 1112, 9894, 504, 6875, 9930, 9915, 8389, 1380, 5759, 9891, 9932, 8394, 5053, 16714, 6879, 9896, 12485, 16684, 5744, 8391, 7539, 7187, 9859, 9863, 9068, 2]
 
-// Module 16549 (QuestContextMenu)
+// Module 16758 (QuestContextMenu)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 4922 */;
-import CopyIcon from "CopyIcon" /* 5613 */;
-import parseURLDefault from "parseURL" /* 5628 */;
-import QuestTypes from "QuestTypes" /* 6561 */;
-import AdCreativeType from "AdCreativeType" /* 6565 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7023 */;
-import CheckmarkLargeIcon2 from "CheckmarkLargeIcon" /* 7340 */;
-import IconButton2 from "IconButton" /* 7591 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 8427 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8430 */;
-import QuestUtils from "QuestUtils" /* 9955 */;
-import QuestActionCreators from "QuestActionCreators" /* 9959 */;
-import captureAdUserAction from "captureAdUserAction" /* 9961 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9964 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9982 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9998 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12430 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 16476 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 16505 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
+import CopyIcon from "CopyIcon" /* 5744 */;
+import parseURLDefault from "parseURL" /* 5759 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
+import AdCreativeType from "AdCreativeType" /* 6879 */;
+import CheckmarkLargeIcon2 from "CheckmarkLargeIcon" /* 7187 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7747 */;
+import IconButton2 from "IconButton" /* 7945 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 8391 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
+import captureAdUserAction from "captureAdUserAction" /* 9859 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
+import QuestUtils from "QuestUtils" /* 9891 */;
+import QuestActionCreators from "QuestActionCreators" /* 9896 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9915 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9932 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12485 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 16684 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 16714 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import QuestStore from "QuestStore" /* 8404 */;
+import QuestStore from "QuestStore" /* 8376 */;
 import size from "module_2" /* 2 */;
 
 function renderDefaultButton(ref) {

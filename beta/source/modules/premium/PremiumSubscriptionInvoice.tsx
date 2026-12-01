@@ -1,16 +1,16 @@
-// Module ID: 9361
-// Function ID: 9362
+// Module ID: 9357
+// Function ID: 9358
 // Name: PremiumSubscriptionInvoice
-// Dependencies: [109, 32, 5, 19, 2181, 1071, 2173, 1284, 572, 6349, 38, 6359, 2]
+// Dependencies: [109, 32, 5, 19, 2183, 1071, 2175, 1286, 572, 5793, 38, 5804, 2]
 // Exports: getItemUnitPriceWithDiscount, useFetchGenericInvoicePreview, useFetchSubscriptionGiftInvoicePreview, useFetchSubscriptionInvoicePreview, useGetSubscriptionInvoice
 
-// Module 9361 (PremiumSubscriptionInvoice)
+// Module 9357 (PremiumSubscriptionInvoice)
 import Constants from "Constants" /* 1071 */;
 import _objectWithoutProperties_mod from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import InvoiceRecord from "InvoiceRecord" /* 2181 */;
+import InvoiceRecord from "InvoiceRecord" /* 2183 */;
 import size from "module_2" /* 2 */;
 
 let apply_wallet_balance, payment_source_id, planId, sku_subscription_plan_id;
@@ -47,7 +47,7 @@ let obj = function _createSubscriptionInvoicePreview() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -91,7 +91,7 @@ let obj = function _createSubscriptionInvoicePreview() {
             value = undefined;
             currency = 1;
             renewal = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === currency) {
           if (arg0 === 1) {
@@ -203,7 +203,7 @@ obj = function _updateSubscriptionInvoicePreview() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let currency;
@@ -245,7 +245,7 @@ obj = function _updateSubscriptionInvoicePreview() {
             value = undefined;
             c5 = 1;
             location_stack = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {
@@ -356,7 +356,7 @@ obj = function _createOneTimePurchaseInvoicePreview() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -382,7 +382,7 @@ obj = function _createOneTimePurchaseInvoicePreview() {
               body = undefined;
               quantity = 1;
               apply_wallet_balance = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === quantity) {
             if (arg0 === 1) {
@@ -469,7 +469,7 @@ obj = function _getSubscriptionInvoice() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -491,7 +491,7 @@ obj = function _getSubscriptionInvoice() {
             body = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c3) {
           if (arg0 === 1) {
@@ -583,7 +583,7 @@ export function useFetchGenericInvoicePreview(preventFetch, arg1, arg2) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -633,7 +633,7 @@ export function useFetchGenericInvoicePreview(preventFetch, arg1, arg2) {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp28) {
             if (0 === c3) {
@@ -718,7 +718,7 @@ export function useFetchSubscriptionGiftInvoicePreview(preventFetch, arg1) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -768,7 +768,7 @@ export function useFetchSubscriptionGiftInvoicePreview(preventFetch, arg1) {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp28) {
             if (0 === c3) {
@@ -931,7 +931,7 @@ export function useFetchSubscriptionInvoicePreview(subscriptionId, arg1) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -981,7 +981,7 @@ export function useFetchSubscriptionInvoicePreview(subscriptionId, arg1) {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp28) {
             if (0 === c3) {
@@ -1054,7 +1054,7 @@ export function useGetSubscriptionInvoice(preventFetch, arg1) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -1104,7 +1104,7 @@ export function useGetSubscriptionInvoice(preventFetch, arg1) {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp28) {
             if (0 === c3) {

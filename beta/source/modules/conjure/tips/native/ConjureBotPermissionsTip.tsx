@@ -1,13 +1,13 @@
-// Module ID: 18471
-// Function ID: 18472
+// Module ID: 18695
+// Function ID: 18696
 // Name: ConjureBotPermissionsTip
-// Dependencies: [5, 19, 21, 12301, 18472, 10138, 1112, 4190, 18476, 2]
+// Dependencies: [5, 19, 21, 11471, 18696, 10080, 1112, 4246, 18700, 2]
 
-// Module 18471 (ConjureBotPermissionsTip)
+// Module 18695 (ConjureBotPermissionsTip)
 import Fragment from "Fragment" /* 21 */;
-import _modDef4190 from "module_4190" /* 4190 */;
-import ConjureTipHintDefault from "ConjureTipHint" /* 18472 */;
-import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 18476 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ConjureTipHintDefault from "ConjureTipHint" /* 18696 */;
+import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 18700 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ function BotPermissionsHint(projectId) {
   let closure_1;
   let closure_2;
   projectId = projectId.projectId;
-  dependencyMap = react.useContext(projectId(12301).ConjurePublishActionContext);
+  dependencyMap = react.useContext(projectId(11471).ConjurePublishActionContext);
   ConjureTipHintDefault;
   const intl = projectId(1112).intl;
   const format = intl.format;
@@ -27,7 +27,7 @@ function BotPermissionsHint(projectId) {
       return closure_1(...arguments);
     }
   };
-  const v0S9HY8 = _modDef4190["0S9HY8"];
+  const v0S9HY8 = _modDef4246["0S9HY8"];
   importDefault = _asyncToGenerator(async (arg0, value) => {
     let v3;
     if (projectId === 2) {
@@ -40,7 +40,7 @@ function BotPermissionsHint(projectId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -69,14 +69,14 @@ function BotPermissionsHint(projectId) {
           return obj;
         }
         projectId = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp9) {
         projectId = 3;
         throw tmp9;
       }
     }
   });
-  return <tmp icon={projectId(10138).ShieldIcon}>{format(v0S9HY8, obj2)}</tmp>;
+  return <tmp icon={projectId(10080).ShieldIcon}>{format(v0S9HY8, obj2)}</tmp>;
 }
 const jsx = Fragment.jsx;
 let obj = {

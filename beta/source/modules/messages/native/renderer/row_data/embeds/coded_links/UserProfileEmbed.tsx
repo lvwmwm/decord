@@ -1,106 +1,107 @@
-// Module ID: 14330
-// Function ID: 14331
+// Module ID: 14531
+// Function ID: 14532
 // Name: UserProfileEmbed
-// Dependencies: [6956, 1386, 8438, 8680, 1112, 8072, 8245, 5943, 12228, 2]
+// Dependencies: [5777, 12394, 1112, 11984, 11983, 2]
 // Exports: createUserProfileEmbed
 
-// Module 14330 (UserProfileEmbed)
-import intl5 from "intl" /* 1112 */;
-import useDisplayProfile from "useDisplayProfile" /* 8072 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8245 */;
-import Constants from "Constants" /* 8438 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8680 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 12228 */;
-import UserProfileStore from "UserProfileStore" /* 6956 */;
-import UserStore from "UserStore" /* 1386 */;
+// Module 14531 (UserProfileEmbed)
+import intl9 from "intl" /* 1112 */;
+import Constants from "Constants" /* 5777 */;
+import UserProfileEmbedCard from "UserProfileEmbedCard" /* 11983 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11984 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
 import size from "module_2" /* 2 */;
 
 const InviteTypes = Constants.InviteTypes;
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/UserProfileEmbed.tsx");
 
 export function createUserProfileEmbed(code, guild_id, arg2) {
+  let avatarUri;
+  let avatarUri2;
   let baseColors;
   let colors;
+  let displayName;
+  let formatToPlainString;
   let intl3;
+  let intl5;
+  let intl7;
+  let isPrivate;
+  let obj11;
+  let pronouns;
+  let prop;
+  let speedBumpType;
   let str3;
   let str4;
-  let tmp9Result;
-  let tmpResult2;
+  let str6;
+  let title;
+  let username;
   const obj = UserProfileEmbedRenderingMobileExperiment;
   if (obj.getIsUserProfileEmbedRenderingMobileEnabled("UserProfileEmbed")) {
-    let obj4;
     guild_id = undefined;
+    const readUserProfileEmbedCard = UserProfileEmbedCard.readUserProfileEmbedCard;
+    UserProfileEmbedCard;
     if (guild_id != null) {
       guild_id = guild_id.guild_id;
     }
-    const user = UserStore.getUser(code);
-    if (null == user) {
-      let tmp17 = !UserProfileStore.isFetchingProfile(code, guild_id);
-      UserProfileStore.isFetchingProfile(code, guild_id);
-      const obj8 = UserProfileStore;
-      if (tmp17) {
-        const userProfile = obj8.getUserProfile(code);
-        let num2;
-        if (userProfile != null) {
-          num2 = userProfile.fetchEndedAt;
-        }
-        if (num2 == null) {
-          num2 = 0;
-        }
-        tmp17 = num2 > 0;
-      }
-      let tmp19 = null;
-      if (!tmp17) {
-        const tmp21 = getEmbedThemeColorsDefault(arg2);
-        const colors2 = tmp21.colors;
-        const baseColors2 = tmp21.baseColors;
-        const obj2 = { headerText: str4.toUpperCase(), resolvingGradientEnd: null, resolvingGradientStart: null, type: InviteTypes.GUILD };
-        const intl4 = tmp(1112).intl;
-        ({ resolvingGradientEnd: obj9.resolvingGradientEnd, resolvingGradientStart: obj9.resolvingGradientStart } = colors2);
-        str4 = intl4.string(intl5.t.ZTNur7);
-        const merged = Object.assign(baseColors2);
-        tmp19 = obj2;
-      }
-      obj4 = tmp19;
-    } else {
-      let username;
-      let id;
-      if (guild_id != null) {
-        id = guild_id.id;
-      }
-      ({ colors, baseColors } = getEmbedThemeColorsDefault(arg2));
-      getEmbedThemeColorsDefault(arg2);
-      const tmpResult = useDisplayProfile;
-      const displayProfile = tmpResult.getDisplayProfile(user.id, guild_id);
-      let guildId = guild_id;
-      const tmp9 = importDefault;
-      if (null != displayProfile) {
-        guildId = displayProfile.guildId;
-      }
-      let str;
-      if (displayProfile != null) {
-        str = displayProfile.pronouns;
-      }
-      if (str == null) {
-        str = "";
-      }
-      if ("" !== str) {
-        const intl = tmp(1112).intl;
-        const obj3 = { username: user.username, pronouns: str };
-        username = intl.formatToPlainString(tmp(1112).t["lD2bO/"], obj3);
-      } else {
-        username = user.username;
-      }
-      obj4 = { thumbnailCornerRadius: 25, thumbnailUrl: tmpResult2.getAssetUriForEmbed(user.getAvatarSource(guildId)), headerText: str3.toUpperCase(), titleText: tmp9Result.getName(guildId, id, user), titleColor: colors.titleColor, subtitle: username, subtitleColor: colors.subtitleColor, acceptLabelText: intl3.string(intl5.t.iXAna6), canBeAccepted: true, embedCanBeTapped: true, type: InviteTypes.GUILD };
-      const merged1 = Object.assign(baseColors);
-      tmpResult2 = renderer_EmbedUtils;
-      const intl2 = tmp(1112).intl;
-      str3 = intl2.string(intl5.t.JxM9jQ);
-      tmp9Result = tmp9(5943);
-      intl3 = tmp(1112).intl;
-      ({ acceptLabelGreenColor: obj5.acceptLabelColor, acceptLabelGreenBackgroundColor: obj5.acceptLabelBackgroundColor } = colors);
+    let id;
+    if (guild_id != null) {
+      id = guild_id.id;
     }
-    return obj4;
+    const userProfileEmbedCard = readUserProfileEmbedCard(code, guild_id, id);
+    const type = userProfileEmbedCard.type;
+    if ("loading" === type) {
+      const tmp24 = getEmbedThemeColorsDefault(arg2);
+      const colors3 = tmp24.colors;
+      const baseColors2 = tmp24.baseColors;
+      const obj2 = { headerText: str6.toUpperCase(), resolvingGradientEnd: null, resolvingGradientStart: null, type: InviteTypes.GUILD };
+      const intl8 = tmp(1112).intl;
+      ({ resolvingGradientEnd: obj6.resolvingGradientEnd, resolvingGradientStart: obj6.resolvingGradientStart } = colors3);
+      str6 = intl8.string(intl9.t.ZTNur7);
+      const merged = Object.assign(baseColors2);
+      return obj2;
+    } else if ("hidden" === type) {
+      return null;
+    } else if ("restricted" === type) {
+      ({ speedBumpType, displayName, avatarUri: avatarUri2 } = userProfileEmbedCard);
+      const tmp18 = getEmbedThemeColorsDefault(arg2);
+      const colors2 = tmp18.colors;
+      const obj5 = { thumbnailCornerRadius: 25, thumbnailUrl: avatarUri2, headerText: str4.toUpperCase(), titleText: intl5.string(intl9.t.b33pLD), titleColor: colors2.titleColor, subtitle: formatToPlainString(prop, obj11), subtitleColor: colors2.subtitleColor, acceptLabelText: intl7.string(intl9.t.iXAna6), canBeAccepted: true, embedCanBeTapped: true, type: InviteTypes.GUILD };
+      const merged1 = Object.assign(tmp18.baseColors);
+      const intl4 = tmp(1112).intl;
+      str4 = intl4.string(intl9.t.JxM9jQ);
+      intl5 = tmp(1112).intl;
+      const intl6 = tmp(1112).intl;
+      formatToPlainString = intl6.formatToPlainString;
+      if ("block" === speedBumpType) {
+        prop = tmp(1112).t["8F+WNz"];
+      } else {
+        prop = tmp(1112).t["/cZp5s"];
+      }
+      obj11 = { username: displayName };
+      intl7 = tmp(1112).intl;
+      ({ acceptLabelGreenColor: obj4.acceptLabelColor, acceptLabelGreenBackgroundColor: obj4.acceptLabelBackgroundColor } = colors2);
+      return obj5;
+    } else if ("card" === type) {
+      ({ username, pronouns } = userProfileEmbedCard);
+      ({ title, avatarUri, isPrivate } = userProfileEmbedCard);
+      ({ colors, baseColors } = getEmbedThemeColorsDefault(arg2));
+      let formatToPlainStringResult = username;
+      getEmbedThemeColorsDefault(arg2);
+      if ("" !== pronouns) {
+        const intl = tmp(1112).intl;
+        const obj12 = { username, pronouns };
+        formatToPlainStringResult = intl.formatToPlainString(tmp(1112).t["lD2bO/"], obj12);
+      }
+      const obj13 = { thumbnailCornerRadius: 25, thumbnailUrl: avatarUri, headerText: str3.toUpperCase(), titleText: title, titleColor: colors.titleColor, subtitle: formatToPlainStringResult, subtitleColor: colors.subtitleColor, acceptLabelText: intl3.string(intl9.t.iXAna6), canBeAccepted: true, embedCanBeTapped: true, type: InviteTypes.GUILD };
+      const merged2 = Object.assign(baseColors);
+      const intl2 = tmp(1112).intl;
+      const string = intl2.string;
+      const t = tmp(1112).t;
+      str3 = string(isPrivate ? t.KPnd2O : t.JxM9jQ);
+      intl3 = tmp(1112).intl;
+      ({ acceptLabelGreenColor: obj3.acceptLabelColor, acceptLabelGreenBackgroundColor: obj3.acceptLabelBackgroundColor } = colors);
+      return obj13;
+    }
   } else {
     return null;
   }

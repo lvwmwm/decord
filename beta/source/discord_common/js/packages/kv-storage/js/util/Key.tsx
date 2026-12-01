@@ -1,11 +1,11 @@
-// Module ID: 4797
-// Function ID: 4798
+// Module ID: 4928
+// Function ID: 4929
 // Name: Key
-// Dependencies: [4798, 2]
+// Dependencies: [4929, 2]
 // Exports: combineKey, combineKeyPrefix
 
-// Module 4797 (Key)
-import TableId from "TableId" /* 4798 */;
+// Module 4928 (Key)
+import TableId from "TableId" /* 4929 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/kv-storage/js/util/Key.tsx");

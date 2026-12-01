@@ -1,29 +1,38 @@
-// Module ID: 18324
-// Function ID: 18325
+// Module ID: 18533
+// Function ID: 18534
 // Name: conjureSettingsSaved
-// Dependencies: [6925, 6967, 1112, 4190, 14757, 2]
+// Dependencies: [7660, 7694, 1112, 4246, 14759, 2]
 // Exports: settleProjectSettingsSave
 
-// Module 18324 (conjureSettingsSaved)
+// Module 18533 (conjureSettingsSaved)
 import intl2 from "intl" /* 1112 */;
-import _modDef4190 from "module_4190" /* 4190 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 6967 */;
-import conjureSettingsConnection from "conjureSettingsConnection" /* 14757 */;
-import ConjureChatStore from "ConjureChatStore" /* 6925 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7694 */;
+import conjureSettingsConnection from "conjureSettingsConnection" /* 14759 */;
+import ConjureChatStore from "ConjureChatStore" /* 7660 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;
 const result = size.fileFinishedImporting("modules/conjure/settings/conjureSettingsSaved.tsx");
 
-export function settleProjectSettingsSave(arg0, notifyAgent) {
-  if (!notifyAgent.notifyAgent) {
+export function settleProjectSettingsSave(arg0, incomplete) {
+  let notifyAgent;
+  let rebuildRequired;
+  let flag = incomplete.incomplete;
+  ({ rebuildRequired, notifyAgent } = incomplete);
+  if (flag === undefined) {
+    flag = false;
+  }
+  if (!notifyAgent) {
     if (!ConjureChatStore.hasPendingSettingsRequest(arg0)) {
-      if (tmp) {
+      if (rebuildRequired) {
         const obj = conjureSettingsConnection;
         const projectRebuild = obj.requestProjectRebuild(arg0);
       }
     }
   }
-  const intl = intl2.intl;
-  sendUserMessage(arg0, intl.string(_modDef4190["08bsJL"]));
+  if (!flag) {
+    const intl = intl2.intl;
+    sendUserMessage(arg0, intl.string(_modDef4246["08bsJL"]));
+  }
 }

@@ -1,12 +1,12 @@
-// Module ID: 14253
-// Function ID: 14254
+// Module ID: 11626
+// Function ID: 11627
 // Name: useOrbCheckoutOrder
-// Dependencies: [5, 32, 19, 5630, 1082, 14254, 9117, 9248, 4726, 6351, 2]
+// Dependencies: [5, 32, 19, 5761, 1082, 11627, 9124, 9271, 4857, 5795, 2]
 // Exports: useOrbCheckoutOrder
 
-// Module 14253 (useOrbCheckoutOrder)
+// Module 11626 (useOrbCheckoutOrder)
 import Constants from "Constants" /* 1082 */;
-import PaymentConstants from "PaymentConstants" /* 5630 */;
+import PaymentConstants from "PaymentConstants" /* 5761 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -36,7 +36,7 @@ export function useOrbCheckoutOrder(skuId) {
   c3 = undefined;
   _slicedToArray = undefined;
   react = undefined;
-  let obj = isOrdersCheckout(14254);
+  let obj = isOrdersCheckout(11627);
   isOrdersCheckout = obj.useConfig({ location: "orb_checkout_modal" }).enabled;
   let tmp = _slicedToArray(react.useState(null), 2);
   [tmp2, c2] = tmp;
@@ -77,7 +77,7 @@ export function useOrbCheckoutOrder(skuId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -171,7 +171,7 @@ export function useOrbCheckoutOrder(skuId) {
               c3 = 0;
               c3(false);
               c5 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp59) {
             closure_2 = tmp59;

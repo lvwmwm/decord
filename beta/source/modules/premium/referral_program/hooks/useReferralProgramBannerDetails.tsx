@@ -1,13 +1,13 @@
-// Module ID: 14031
-// Function ID: 14032
+// Module ID: 13887
+// Function ID: 13888
 // Name: useReferralProgramBannerDetails
-// Dependencies: [19, 1386, 8842, 504, 6954, 2]
+// Dependencies: [19, 1388, 9142, 504, 6135, 2]
 // Exports: useReferralProgramBannerDetails
 
-// Module 14031 (useReferralProgramBannerDetails)
+// Module 13887 (useReferralProgramBannerDetails)
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 8842 */;
+import UserStore from "UserStore" /* 1388 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 9142 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/referral_program/hooks/useReferralProgramBannerDetails.tsx");

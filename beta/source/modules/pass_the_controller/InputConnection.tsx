@@ -1,13 +1,13 @@
-// Module ID: 14893
-// Function ID: 14894
+// Module ID: 15099
+// Function ID: 15100
 // Name: InputConnection
-// Dependencies: [5682, 3, 14894, 14896, 14900, 2]
+// Dependencies: [5872, 3, 15100, 15102, 15106, 2]
 
-// Module 14893 (InputConnection)
+// Module 15099 (InputConnection)
 import LoggerDefault from "Logger" /* 3 */;
-import DatagramEvent from "DatagramEvent" /* 14896 */;
-import InputEvent from "InputEvent" /* 14900 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5682 */;
+import DatagramEvent from "DatagramEvent" /* 15102 */;
+import InputEvent from "InputEvent" /* 15106 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5872 */;
 import size from "module_2" /* 2 */;
 
 let _instance_members_initializer_InputConnection_;

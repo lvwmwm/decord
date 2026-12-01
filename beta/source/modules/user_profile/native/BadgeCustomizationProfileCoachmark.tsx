@@ -1,15 +1,15 @@
-// Module ID: 18925
-// Function ID: 18926
+// Module ID: 19155
+// Function ID: 19156
 // Name: BadgeCustomizationProfileCoachmark
-// Dependencies: [19, 1386, 4759, 504, 2173, 4927, 18926, 1112, 4981, 9087, 2]
+// Dependencies: [19, 1388, 4890, 504, 2175, 5058, 19156, 1112, 5112, 9569, 2]
 // Exports: default
 
-// Module 18925 (BadgeCustomizationProfileCoachmark)
+// Module 19155 (BadgeCustomizationProfileCoachmark)
 import intl4 from "intl" /* 1112 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4759 */;
-import BadgesCoachmarkRive from "BadgesCoachmarkRive" /* 4981 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import BadgesCoachmarkRive from "BadgesCoachmarkRive" /* 5112 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;

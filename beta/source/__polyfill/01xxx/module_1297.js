@@ -4,4 +4,4 @@
 
 // Module 1297
 
-export default Object.getOwnPropertyDescriptor;
+export default TypeError;

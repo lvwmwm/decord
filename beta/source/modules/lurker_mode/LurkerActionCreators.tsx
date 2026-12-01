@@ -1,15 +1,15 @@
-// Module ID: 7281
-// Function ID: 7282
+// Module ID: 14707
+// Function ID: 14708
 // Name: LurkerActionCreators
-// Dependencies: [5, 5654, 4846, 1071, 572, 1284, 1254, 2]
+// Dependencies: [5, 5852, 4977, 1071, 572, 1286, 1256, 2]
 // Exports: stopLurking
 
-// Module 7281 (LurkerActionCreators)
+// Module 14707 (LurkerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5654 */;
-import LurkingStore from "LurkingStore" /* 4846 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import LurkingStore from "LurkingStore" /* 4977 */;
 import size from "module_2" /* 2 */;
 
 let c0, c2, c3, closure_3, closure_4, length, lurkingSource, map;
@@ -31,7 +31,7 @@ let obj = function _stopLurkingAll() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -80,7 +80,7 @@ let obj = function _stopLurkingAll() {
                                   } else if (arg0 === 2) {
                                     return { value, done: true };
                                   } else {
-                                    return { value: "HermesInternal", done: null };
+                                    return { value: "JSON", done: "JSON" };
                                   }
                                 } else {
                                   try {
@@ -127,7 +127,7 @@ let obj = function _stopLurkingAll() {
                                         c5 = 0;
                                       }
                                       c7 = 3;
-                                      return { value: "HermesInternal", done: null };
+                                      return { value: "JSON", done: "JSON" };
                                     }
                                   } catch (tmp18) {
                                     closure_4 = tmp18;
@@ -159,7 +159,7 @@ let obj = function _stopLurkingAll() {
           return obj;
         }
         c1 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp10) {
         c1 = 3;
         throw tmp10;
@@ -199,14 +199,14 @@ obj = function _stopLurking() {
       obj = { value, done: true };
       return obj;
     }
-    await "HermesInternal";
+    await "JSON";
     closure_2 = tmp3;
     let tmp18 = closure_0;
     if (closure_0 === undefined) {
       tmp18 = null;
     }
     c0 = tmp18;
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

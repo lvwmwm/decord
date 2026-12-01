@@ -1,14 +1,14 @@
-// Module ID: 16598
-// Function ID: 16599
+// Module ID: 16807
+// Function ID: 16808
 // Name: useQuestDockAcceptQuest
-// Dependencies: [5, 19, 8404, 6558, 16520, 563, 16481, 16491, 9958, 16409, 13760, 6561, 8430, 16516, 9959, 16523, 2]
+// Dependencies: [5, 19, 8376, 6872, 16729, 563, 16689, 16699, 9894, 16611, 13847, 6875, 8394, 16725, 9896, 16732, 2]
 // Exports: useQuestDockAcceptQuest
 
-// Module 16598 (useQuestDockAcceptQuest)
-import QuestConstants from "QuestConstants" /* 6558 */;
+// Module 16807 (useQuestDockAcceptQuest)
+import QuestConstants from "QuestConstants" /* 6872 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import QuestStore from "QuestStore" /* 8404 */;
+import QuestStore from "QuestStore" /* 8376 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3;
@@ -54,7 +54,7 @@ export function useQuestDockAcceptQuest() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -126,7 +126,7 @@ export function useQuestDockAcceptQuest() {
             setRestingQuestDockMode(constants.COLLAPSED);
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp40) {
         c3 = 3;

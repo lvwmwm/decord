@@ -1,12 +1,12 @@
-// Module ID: 12404
-// Function ID: 12405
+// Module ID: 12531
+// Function ID: 12532
 // Name: Constants
-// Dependencies: [12405, 2, 12406, 12407]
+// Dependencies: [12532, 2, 12533, 12534]
 
-// Module 12404 (Constants)
-import AutomodTriggerType from "AutomodTriggerType" /* 12405 */;
-import AutomodEventType from "AutomodEventType" /* 12406 */;
-import AutomodActionType from "AutomodActionType" /* 12407 */;
+// Module 12531 (Constants)
+import AutomodTriggerType from "AutomodTriggerType" /* 12532 */;
+import AutomodEventType from "AutomodEventType" /* 12533 */;
+import AutomodActionType from "AutomodActionType" /* 12534 */;
 import size from "module_2" /* 2 */;
 
 const items = [AutomodTriggerType.AutomodTriggerType.USER_PROFILE, AutomodTriggerType.AutomodTriggerType.SERVER_POLICY, AutomodTriggerType.AutomodTriggerType.MENTION_SPAM, AutomodTriggerType.AutomodTriggerType.ML_SPAM, AutomodTriggerType.AutomodTriggerType.DEFAULT_KEYWORD_LIST, AutomodTriggerType.AutomodTriggerType.KEYWORD];

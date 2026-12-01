@@ -1,31 +1,27 @@
-// Module ID: 6931
-// Function ID: 6932
+// Module ID: 7666
+// Function ID: 7667
 // Name: ConjurePagesStore
 // Dependencies: [504, 572, 2]
 
-// Module 6931 (ConjurePagesStore)
+// Module 7666 (ConjurePagesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = { chatOpen: true, debugOpen: false, previewSelection: null, chatScroll: null };
 let c1 = null;
-let c2 = null;
-let c3 = false;
+let c2 = false;
 const map = new Map();
 const map1 = new Map();
 const set = new Set();
 const Store = get_initializedDefault.Store;
 class ConjurePagesStore extends Store {
-  getProjectId() {
-    return c2;
-  }
   isOnPage() {
-    return c3;
+    return c2;
   }
   getShownProjectId() {
     let tmp = null;
-    if (c3) {
+    if (c2) {
       tmp = c1;
     }
     return tmp;
@@ -48,26 +44,22 @@ class ConjurePagesStore extends Store {
 const prototype = ConjurePagesStore.prototype;
 ConjurePagesStore.displayName = "ConjurePagesStore";
 let obj = {
-  CONJURE_PAGES_VISIT: function handleVisit(inServer) {
-    let projectId2;
-    if (true !== inServer.inServer) {
-      const projectId = inServer.projectId;
-    }
-    let flag = !c3;
-    if (c3) {
-      flag = inServer.projectId !== projectId2;
+  CONJURE_PAGES_VISIT: function handleVisit(projectId) {
+    let flag = !c2;
+    if (c2) {
+      flag = projectId.projectId !== projectId;
     }
     if (flag) {
-      projectId2 = inServer.projectId;
-      c3 = true;
+      projectId = projectId.projectId;
+      c2 = true;
       flag = true;
     }
     return flag;
   },
   CONJURE_PAGES_LEAVE: function handleLeave() {
-    let flag = c3;
+    let flag = c2;
     if (flag) {
-      c3 = false;
+      c2 = false;
       flag = true;
     }
     return flag;
@@ -96,9 +88,6 @@ let obj = {
     projectId = projectId.projectId;
     set.add(projectId);
     map1.delete(projectId);
-    if (projectId === c2) {
-      c2 = null;
-    }
     let flag = projectId === c1;
     if (flag) {
       c1 = null;
@@ -108,8 +97,7 @@ let obj = {
   },
   LOGOUT: function handleLogout() {
     c1 = null;
-    c2 = null;
-    c3 = false;
+    c2 = false;
     map.clear();
     map1.clear();
     set.clear();

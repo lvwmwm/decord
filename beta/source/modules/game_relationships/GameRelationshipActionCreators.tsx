@@ -1,13 +1,13 @@
-// Module ID: 10257
-// Function ID: 10258
+// Module ID: 11361
+// Function ID: 11362
 // Name: GameRelationshipActionCreators
-// Dependencies: [5, 1071, 6349, 5860, 1112, 1284, 4920, 2]
+// Dependencies: [5, 1071, 5793, 6047, 1112, 1286, 5051, 2]
 
-// Module 10257 (GameRelationshipActionCreators)
+// Module 11361 (GameRelationshipActionCreators)
 import intl3 from "intl" /* 1112 */;
-import shared from "shared" /* 4920 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5860 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6349 */;
+import shared from "shared" /* 5051 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5793 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -58,10 +58,10 @@ let obj = function _deleteGameRelationship() {
       tmp();
       c4 = 0;
     }
-    await "HermesInternal";
+    await "JSON";
     let closure_2 = tmp;
     ({ userId: c0, applicationId: c1, onSuccess: c2 } = closure_0);
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };
@@ -85,9 +85,9 @@ obj = function _removeGameFriend() {
         }
       };
       await closure_130_7(obj5);
-      await "HermesInternal";
+      await "JSON";
       ({ userId: c0, applicationId: c1 } = closure_0);
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -114,9 +114,9 @@ obj = function _cancelGameFriendRequest() {
         }
       };
       await closure_130_7(obj5);
-      await "HermesInternal";
+      await "JSON";
       ({ userId: c0, applicationId: c1 } = closure_0);
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -136,7 +136,7 @@ obj = {
     }
     ({ userId, applicationId } = arg0);
     const FRIEND = constants.FRIEND;
-    const HTTP = onSuccess(1284).HTTP;
+    const HTTP = onSuccess(1286).HTTP;
     const request = { url: closure_4.USER_GAME_RELATIONSHIP(userId, applicationId), body: { type: FRIEND }, oldFormErrors: true, rejectWithError: false };
     const putResult = HTTP.put(request);
     const nextPromise = putResult.then(() => {

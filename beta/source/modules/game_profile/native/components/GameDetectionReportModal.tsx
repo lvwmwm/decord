@@ -1,20 +1,20 @@
-// Module ID: 9927
-// Function ID: 9928
+// Module ID: 14255
+// Function ID: 14256
 // Name: GameDetectionReportModal
-// Dependencies: [32, 19, 17, 21, 4913, 575, 1500, 9774, 9928, 9931, 9932, 6429, 1112, 7029, 7151, 7095, 5504, 7347, 7349, 7221, 5511, 7461, 7092, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 575, 1502, 8755, 8954, 10873, 8957, 6131, 1112, 7752, 7248, 7192, 5635, 7252, 7254, 7275, 5642, 7441, 7356, 2]
 // Exports: default
 
-// Module 9927 (GameDetectionReportModal)
+// Module 14255 (GameDetectionReportModal)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1112 */;
-import Navigator from "Navigator" /* 7092 */;
-import NavigatorHeader from "NavigatorHeader" /* 7095 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9774 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
+import Navigator from "Navigator" /* 7356 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let navigation, results;
@@ -180,7 +180,7 @@ function ReportContent(applicationId) {
     intl4 = tmp2(tmp3[12]).intl;
     items3 = [tmp17(Text2, obj6), ];
     const obj7 = {
-      value: "Array",
+      value: "t",
       onChange(arg0) {
           let closure_0 = arg0;
           const timerId = setTimeout(() => {

@@ -1,9 +1,9 @@
-// Module ID: 2121
-// Function ID: 2122
+// Module ID: 2123
+// Function ID: 2124
 // Name: LifecycleManager
 // Dependencies: [2]
 
-// Module 2121 (LifecycleManager)
+// Module 2123 (LifecycleManager)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/LifecycleManager.tsx");

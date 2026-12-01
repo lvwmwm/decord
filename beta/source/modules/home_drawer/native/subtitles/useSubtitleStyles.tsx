@@ -1,10 +1,10 @@
-// Module ID: 17914
-// Function ID: 17915
+// Module ID: 18126
+// Function ID: 18127
 // Name: useSubtitleStyles
-// Dependencies: [4913, 2]
+// Dependencies: [5044, 2]
 
-// Module 17914 (useSubtitleStyles)
-import createStyles from "createStyles" /* 4913 */;
+// Module 18126 (useSubtitleStyles)
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const styles = createStyles.createStyles({ subtitleRow: { flexDirection: "row", alignItems: "center" }, subtitleText: { flexShrink: 1 }, channelIcon: { marginRight: 2 }, unreadChannelIcon: { marginLeft: 2, marginRight: 2 } });

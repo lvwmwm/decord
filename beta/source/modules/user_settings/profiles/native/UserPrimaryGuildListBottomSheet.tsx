@@ -1,26 +1,26 @@
-// Module ID: 15919
-// Function ID: 15920
+// Module ID: 16135
+// Function ID: 16136
 // Name: UserPrimaryGuildListBottomSheet
-// Dependencies: [32, 19, 17, 8000, 21, 4913, 1378, 575, 7999, 4975, 7045, 5127, 1112, 7322, 9743, 7350, 13816, 12, 4922, 13819, 7539, 7553, 7515, 5511, 7427, 5141, 5504, 7490, 7709, 2]
+// Dependencies: [32, 19, 17, 8581, 21, 5044, 1380, 575, 8580, 5106, 6145, 5258, 1112, 7053, 8723, 7255, 14318, 12, 5053, 14321, 6381, 7547, 7508, 5642, 7407, 5272, 5635, 7483, 8089, 2]
 // Exports: default
 
-// Module 15919 (UserPrimaryGuildListBottomSheet)
+// Module 16135 (UserPrimaryGuildListBottomSheet)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl11 from "intl" /* 1112 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 4922 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import GuildIconDefault from "GuildIcon" /* 7322 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7539 */;
-import _mod7709 from "module_7709" /* 7709 */;
-import GuildTagConstants from "GuildTagConstants" /* 8000 */;
-import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 13819 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
+import GuildIconDefault from "GuildIcon" /* 7053 */;
+import _mod8089 from "module_8089" /* 8089 */;
+import GuildTagConstants from "GuildTagConstants" /* 8581 */;
+import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14321 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -65,15 +65,15 @@ let closure_11 = react.memo(function Item(item) {
   let guildTagBadgeUrl = null != item;
   if (guildTagBadgeUrl) {
     let badge;
-    const getGuildTagBadgeUrl = item(7999).getGuildTagBadgeUrl;
+    const getGuildTagBadgeUrl = item(8580).getGuildTagBadgeUrl;
     let id = item.id;
-    item(7999);
+    item(8580);
     if (profile != null) {
       badge = profile.badge;
     }
     guildTagBadgeUrl = getGuildTagBadgeUrl(id, badge, GuildTagBadgeSize.SIZE_24);
   }
-  let obj = item(4975);
+  let obj = item(5106);
   const radioA11yNative = obj.useRadioA11yNative({ selected });
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
   const obj2 = {
@@ -98,7 +98,7 @@ let closure_11 = react.memo(function Item(item) {
     accessibilityState,
     trailing: tmp15(tmp16, obj4)
   };
-  const TableRow = item(7045).TableRow;
+  const TableRow = item(6145).TableRow;
   if (null != item) {
     name = item.name;
   } else {
@@ -107,7 +107,7 @@ let closure_11 = react.memo(function Item(item) {
   }
   tmp11Result = null;
   if (null != item) {
-    const obj3 = { style: tmp.guildIcon, guild: item, size: item(7322).GuildIconSizes.SMALL_32 };
+    const obj3 = { style: tmp.guildIcon, guild: item, size: item(7053).GuildIconSizes.SMALL_32 };
     const tmp14 = GuildIconDefault;
     tmp11Result = tmp11(tmp14, obj3);
   }
@@ -122,10 +122,10 @@ let closure_11 = react.memo(function Item(item) {
     const obj9 = { containerStyles: null, textStyle: null, guildTag: tag, guildBadge: guildTagBadgeUrl, badgeSize: GuildTagBadgeSize.SIZE_16, textVariant: "heading-sm/semibold", textColor: "text-strong" };
     ({ tag: obj5.containerStyles, tagStyles: obj5.textStyle } = tmp);
     tag = profile.tag;
-    const BaseGuildTagChiplet = tmp8(9743).BaseGuildTagChiplet;
+    const BaseGuildTagChiplet = tmp8(8723).BaseGuildTagChiplet;
     tmp11Result2 = tmp11(BaseGuildTagChiplet, obj9);
   }
-  items = [tmp11Result2, closure_7(item(7350).FormRadio, { selected })];
+  items = [tmp11Result2, closure_7(item(7255).FormRadio, { selected })];
   return closure_7(TableRow, obj2);
 });
 const result = size.fileFinishedImporting("modules/user_settings/profiles/native/UserPrimaryGuildListBottomSheet.tsx");
@@ -291,7 +291,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
     ListEmptyComponent: memo(Text2, obj16),
     ItemSeparatorComponent() {
       const obj = { iconPush: true, style: divider.divider };
-      return metroImportDefault(_mod7709.FormDivider, obj);
+      return metroImportDefault(_mod8089.FormDivider, obj);
     },
     data: memo1,
     contentContainerStyle: { padding: 16 },

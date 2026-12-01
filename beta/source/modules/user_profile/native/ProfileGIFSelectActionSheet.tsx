@@ -1,21 +1,21 @@
-// Module ID: 15860
-// Function ID: 15861
+// Module ID: 16054
+// Function ID: 16055
 // Name: ProfileGIFSelectActionSheet
-// Dependencies: [32, 5, 19, 17, 21, 4913, 575, 15847, 7404, 15848, 8912, 8910, 8909, 8131, 7410, 5127, 5141, 7515, 1112, 8952, 11357, 2]
+// Dependencies: [32, 5, 19, 17, 21, 5044, 575, 16041, 7341, 16042, 9503, 9435, 11956, 6376, 7347, 5258, 5272, 7508, 1112, 9638, 10808, 2]
 // Exports: default
 
-// Module 15860 (ProfileGIFSelectActionSheet)
+// Module 16054 (ProfileGIFSelectActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5141 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7515 */;
-import GIFPickerDefault from "GIFPicker" /* 11357 */;
-import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 15847 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5272 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7508 */;
+import GIFPickerDefault from "GIFPicker" /* 10808 */;
+import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 16041 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;
@@ -25,7 +25,7 @@ let metroImportDefault;
 let obj2;
 let tmp2;
 const intl3 = tmp2(1112);
-const NitroWheelIcon = tmp2(8952);
+const NitroWheelIcon = tmp2(9638);
 const View = react_native.View;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let obj = { titleWrapper: { flex: 0 }, titleContainer: { justifyContent: "flex-start" }, gifPicker: obj2 };
@@ -56,7 +56,7 @@ export default function ProfileGIFSelectActionSheet(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -182,7 +182,7 @@ export default function ProfileGIFSelectActionSheet(arg0) {
                 let result = obj8.announcePendingAvatarChange("set");
               }
             } else if (constants.BANNER === tmp63) {
-              const obj18 = { assetOrigin: closure_0(closure_2[14]).AssetOriginTypes.NEW_ASSET, imageUri, description: "", originalAsset: "Array", originalMd5 };
+              const obj18 = { assetOrigin: closure_0(closure_2[14]).AssetOriginTypes.NEW_ASSET, imageUri, description: "", originalAsset: "t", originalMd5 };
               const createPendingImage2 = closure_0(closure_2[9]).createPendingImage;
               const tmp71 = closure_0(closure_2[9]);
               banner = createPendingImage2(obj18);
@@ -198,7 +198,7 @@ export default function ProfileGIFSelectActionSheet(arg0) {
             const obj10 = src(closure_2[15]);
             obj10.hideActionSheet();
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp53) {
           c5 = 3;

@@ -1,7 +1,18 @@
 // Module ID: 15543
 // Function ID: 15544
-// Dependencies: []
+// Dependencies: [15541]
 
 // Module 15543
+import _mod15541 from "module_15541" /* 15541 */;
 
-export const units = ["degree", "acre", "hectare", "percent", "bit", "byte", "gigabit", "gigabyte", "kilobit", "kilobyte", "megabit", "megabyte", "petabyte", "terabit", "terabyte", "day", "hour", "millisecond", "minute", "month", "second", "week", "year", "centimeter", "foot", "inch", "kilometer", "meter", "mile-scandinavian", "mile", "millimeter", "yard", "gram", "kilogram", "ounce", "pound", "stone", "celsius", "fahrenheit", "fluid-ounce", "gallon", "liter", "milliliter"];
+
+export default function(arg0, arg1, arg2) {
+  try {
+    const self = this;
+    const self2 = this;
+    const tmp5 = new _mod15541(arg1, arg2);
+    return tmp5.test(arg0);
+  } catch (err) {
+    return false;
+  }
+};

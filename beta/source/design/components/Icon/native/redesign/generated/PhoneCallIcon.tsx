@@ -1,14 +1,14 @@
-// Module ID: 8612
-// Function ID: 8613
+// Module ID: 9023
+// Function ID: 9024
 // Name: PhoneCallIcon
-// Dependencies: [19, 21, 575, 5599, 8613, 2]
+// Dependencies: [19, 21, 575, 5730, 9024, 2]
 // Exports: PhoneCallIcon
 
-// Module 8612 (PhoneCallIcon)
+// Module 9023 (PhoneCallIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5599 */;
-import AssetRegistry from "AssetRegistry" /* 8613 */;
+import BaseIconImage2 from "BaseIconImage" /* 5730 */;
+import AssetRegistry from "AssetRegistry" /* 9024 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

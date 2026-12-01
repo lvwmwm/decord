@@ -1,10 +1,10 @@
-// Module ID: 10024
-// Function ID: 10025
+// Module ID: 8876
+// Function ID: 8877
 // Name: portraitThumbnailHelpers
 // Dependencies: [2]
 // Exports: lerpVarWidthThumbnailScrollBounds
 
-// Module 10024 (portraitThumbnailHelpers)
+// Module 8876 (portraitThumbnailHelpers)
 import size from "module_2" /* 2 */;
 
 let tmp2;

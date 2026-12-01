@@ -1,17 +1,17 @@
-// Module ID: 19546
-// Function ID: 19547
+// Module ID: 19774
+// Function ID: 19775
 // Name: InteractionModalManager
-// Dependencies: [5, 2164, 8249, 1071, 5973, 19547, 2119, 1255, 4788, 1241, 19558, 15794, 5557, 19561, 7484, 2]
+// Dependencies: [5, 2166, 8245, 1071, 6401, 19775, 2121, 1257, 4919, 1243, 19776, 15990, 5688, 19779, 7476, 2]
 
-// Module 19546 (InteractionModalManager)
+// Module 19774 (InteractionModalManager)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 15794 */;
-import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 19558 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 15990 */;
+import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 19776 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2164 */;
-import InteractionStore from "InteractionStore" /* 8249 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7484 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import InteractionStore from "InteractionStore" /* 8245 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, data, iFrameModal, interactionDebugContext;
@@ -78,7 +78,7 @@ let obj = function _handleInteractionModalCreate() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -121,7 +121,7 @@ let obj = function _handleInteractionModalCreate() {
               obj.addBreadcrumb(obj8);
             }
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp18) {
           c4 = 3;

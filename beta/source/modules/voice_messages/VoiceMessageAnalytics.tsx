@@ -1,12 +1,12 @@
-// Module ID: 12414
-// Function ID: 12415
+// Module ID: 12541
+// Function ID: 12542
 // Name: VoiceMessageAnalytics
-// Dependencies: [1071, 1255, 2]
+// Dependencies: [1071, 1257, 2]
 // Exports: logVoiceMessagePlaybackEnded, logVoiceMessagePlaybackFailed, logVoiceMessagePlaybackStarted
 
-// Module 12414 (VoiceMessageAnalytics)
+// Module 12541 (VoiceMessageAnalytics)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

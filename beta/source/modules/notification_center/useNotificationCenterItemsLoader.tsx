@@ -1,19 +1,19 @@
-// Module ID: 18065
-// Function ID: 18066
+// Module ID: 18277
+// Function ID: 18278
 // Name: useNotificationCenterItemsLoader
-// Dependencies: [5, 32, 19, 6665, 6636, 18064, 6553, 504, 18066, 7476, 8205, 2]
+// Dependencies: [5, 32, 19, 6978, 6949, 18276, 6169, 504, 18278, 7468, 9514, 2]
 // Exports: useNotificationCenterItemsLoader
 
-// Module 18065 (useNotificationCenterItemsLoader)
-import ReadStateConstants from "ReadStateConstants" /* 6553 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7476 */;
-import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 18066 */;
+// Module 18277 (useNotificationCenterItemsLoader)
+import ReadStateConstants from "ReadStateConstants" /* 6169 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7468 */;
+import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 18278 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RecentMentionsStore from "RecentMentionsStore" /* 6665 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 6636 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 18064 */;
+import RecentMentionsStore from "RecentMentionsStore" /* 6978 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 6949 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 18276 */;
 import size from "module_2" /* 2 */;
 
 let c2, with_mentions;
@@ -132,7 +132,7 @@ export function useNotificationCenterItemsLoader(isFocused) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -197,7 +197,7 @@ export function useNotificationCenterItemsLoader(isFocused) {
           _undefined(false);
         }
         with_mentions = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp22) {
         with_mentions = 3;
         throw tmp22;

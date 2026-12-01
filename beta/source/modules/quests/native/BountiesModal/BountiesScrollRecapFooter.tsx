@@ -1,22 +1,22 @@
-// Module ID: 16379
-// Function ID: 16380
+// Module ID: 16579
+// Function ID: 16580
 // Name: BountiesScrollRecapFooter
-// Dependencies: [19, 17, 4914, 21, 4913, 575, 1378, 1112, 5504, 8958, 504, 5040, 2]
+// Dependencies: [19, 17, 5045, 21, 5044, 575, 1380, 1112, 5635, 9466, 504, 5171, 2]
 // Exports: BountiesScrollRecapFooter, BountiesScrollRecapFooterGradient
 
-// Module 16379 (BountiesScrollRecapFooter)
+// Module 16579 (BountiesScrollRecapFooter)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import BountiesScrollGradientRive2 from "BountiesScrollGradientRive" /* 5040 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import OrbsIcon from "OrbsIcon" /* 8958 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import BountiesScrollGradientRive2 from "BountiesScrollGradientRive" /* 5171 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import OrbsIcon from "OrbsIcon" /* 9466 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

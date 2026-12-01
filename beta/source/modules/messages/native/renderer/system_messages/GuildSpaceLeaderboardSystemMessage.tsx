@@ -1,21 +1,21 @@
-// Module ID: 8888
-// Function ID: 8889
+// Module ID: 14453
+// Function ID: 14454
 // Name: GuildSpaceLeaderboardSystemMessage
-// Dependencies: [4762, 1386, 4913, 575, 4833, 8690, 5943, 8698, 1112, 8700, 8245, 8889, 8702, 2]
+// Dependencies: [4893, 1388, 5044, 575, 4964, 10618, 6808, 12010, 1112, 14380, 8822, 8801, 14381, 2]
 // Exports: createGuildSpaceLeaderboardSystemMessage
 
-// Module 8888 (GuildSpaceLeaderboardSystemMessage)
+// Module 14453 (GuildSpaceLeaderboardSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 4833 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5943 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8245 */;
-import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8690 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8698 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8700 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8889 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import UserStore from "UserStore" /* 1386 */;
-import createStyles from "createStyles" /* 4913 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 4964 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8801 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
+import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 10618 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import UserStore from "UserStore" /* 1388 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj = { iconTintColor: nativeDefault.colors.ICON_MUTED };
@@ -123,7 +123,7 @@ export function createGuildSpaceLeaderboardSystemMessage(theme) {
           }
           const obj5 = { content: formatToParts(message2, obj2), iconUrl: tmpResult10.getAssetUriForEmbed(AssetRegistryDefault), iconTintColor: tmp16.iconTintColor };
           tmpResult10 = renderer_EmbedUtils;
-          const merged1 = Object.assign(tmp26(8702)(theme));
+          const merged1 = Object.assign(tmp26(14381)(theme));
           return obj5;
         }
       }

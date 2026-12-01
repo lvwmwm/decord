@@ -1,285 +1,101 @@
 // Module ID: 10975
 // Function ID: 10976
-// Dependencies: [10976, 32, 109, 19, 17, 10977, 21, 10979, 10980, 10981]
+// Dependencies: [10881, 10882]
+// Exports: parseDuration, parseNumberPattern, parseOrdinalNumberPattern, parseYear
 
 // Module 10975
-import _slicedToArray2 from "_slicedToArray" /* 32 */;
-import _objectWithoutProperties2 from "_objectWithoutProperties" /* 109 */;
-import _mod10977 from "module_10977" /* 10977 */;
-import react_native from "react-native" /* 10979 */;
-import styles from "styles" /* 10980 */;
-import module_10976 from "module_10976" /* 10976 */;
-import react from "react" /* 19 */;
-import react_native2 from "react-native" /* 17 */;
-import Fragment from "Fragment" /* 21 */;
+import repeatedTimeunitPattern from "repeatedTimeunitPattern" /* 10881 */;
+import findMostLikelyADYear from "findMostLikelyADYear" /* 10882 */;
 
-let tmp;
-let value;
-let weakMap;
-const _slicedToArray = module_10976(_slicedToArray2);
-const _objectWithoutProperties = module_10976(_objectWithoutProperties2);
-if (typeof WeakMap === "function") {
-  const _WeakMap = WeakMap;
-  const self = this;
-  const self2 = this;
-  weakMap = new WeakMap();
-  const _WeakMap2 = WeakMap;
-  const self3 = this;
-  const weakMap1 = new WeakMap();
+const combined = "(" + exports.NUMBER_PATTERN + ")\\s{0,5}(" + repeatedTimeunitPattern.matchAnyPattern(exports.TIME_UNIT_DICTIONARY) + ")\\s{0,5}";
+const regExp = new RegExp(combined, "i");
+
+export function parseNumberPattern(str) {
+  let num;
+  str = str.toLowerCase();
+  if (undefined !== exports.INTEGER_WORD_DICTIONARY[str]) {
+    num = exports.INTEGER_WORD_DICTIONARY[str];
+  } else {
+    num = 2;
+    if ("paar" !== str) {
+      let num3 = 0.5;
+      if ("half" !== str) {
+        num3 = 0.5;
+        if (!str.match(/halve?/)) {
+          const _parseFloat = parseFloat;
+          num3 = parseFloat(str.replace(",", "."));
+        }
+      }
+      num = num3;
+    }
+  }
+  return num;
 }
-if (!react) {
-  const merged = Object.assign({ default: null });
-  merged[0] = react;
-  value = merged;
-  if (null !== react) {
-    if (typeof react === "object") {
-      if (!weakMap) {
-        let str = "default";
-        value = merged;
-        const keys = Object.keys();
-        if (keys !== undefined) {
-          value = merged;
-          while (keys[tmp] !== undefined) {
-            let callResult = "default" !== tmp11;
-            if (callResult) {
-              let hasOwnProperty = {}.hasOwnProperty;
-              callResult = hasOwnProperty.call(react, tmp11);
-            }
-            if (!callResult) {
-              continue;
-            } else {
-              let _Object = Object;
-              let ownPropertyDescriptor = defineProperty;
-              if (ownPropertyDescriptor) {
-                let _Object2 = Object;
-                ownPropertyDescriptor = Object.getOwnPropertyDescriptor(react, tmp11);
-              }
-              if (!ownPropertyDescriptor) {
-                merged[tmp11] = react[tmp11];
-                continue;
-              } else {
-                let definePropertyResult1 = defineProperty(merged, tmp11, ownPropertyDescriptor);
-                continue;
-              }
-              continue;
-            }
-            continue;
+export function parseOrdinalNumberPattern(str) {
+  str = str.toLowerCase();
+  if (undefined !== exports.ORDINAL_WORD_DICTIONARY[str]) {
+    return exports.ORDINAL_WORD_DICTIONARY[str];
+  } else {
+    const _parseInt = parseInt;
+    return parseInt(str.replace(/(?:ste|de)$/i, ""));
+  }
+}
+export function parseYear(match) {
+  const obj = /voor Christus/i;
+  if (obj.test(match)) {
+    const _parseInt3 = parseInt;
+    return -parseInt(match.replace(/voor Christus/i, ""));
+  } else {
+    const obj2 = /na Christus/i;
+    if (obj2.test(match)) {
+      const _parseInt2 = parseInt;
+      return parseInt(match.replace(/na Christus/i, ""));
+    } else {
+      const _parseInt = parseInt;
+      const parsed = parseInt(match);
+      return findMostLikelyADYear.findMostLikelyADYear(parsed);
+    }
+  }
+}
+export function parseDuration(arg0) {
+  let str = arg0;
+  const obj = {};
+  let match = regExp.exec(arg0);
+  while (match) {
+    let num;
+    let str2 = match[1];
+    let str3 = str2.toLowerCase();
+    let tmp2 = exports;
+    if (undefined !== exports.INTEGER_WORD_DICTIONARY[str3]) {
+      num = tmp2.INTEGER_WORD_DICTIONARY[str3];
+    } else {
+      num = 2;
+      if ("paar" !== str3) {
+        let num2 = 0.5;
+        if ("half" !== str3) {
+          num2 = 0.5;
+          if (!str3.match(/halve?/)) {
+            let _parseFloat = parseFloat;
+            num2 = parseFloat(str3.replace(",", "."));
           }
         }
-      } else if (weakMap.has(react)) {
-        value = weakMap.get(react);
-      } else {
-        let result = weakMap.set(react, merged);
+        num = num2;
       }
-    } else {
-      value = merged;
     }
+    let str4 = match[2];
+    obj[tmp2.TIME_UNIT_DICTIONARY[str4.toLowerCase(str4)]] = num;
+    let substr = str.substring(match[0].length);
+    match = regExp.exec(substr);
+    str = substr;
   }
-} else {
-  value = react;
+  return obj;
 }
-const __INTERNAL_VIEW_CONFIG = module_10976(_mod10977);
-let closure_8 = ["onValueChange", "onSlidingStart", "onSlidingComplete", "onAccessibilityAction", "value", "minimumValue", "maximumValue", "step", "inverted", "tapToSeek", "lowerLimit", "upperLimit"];
-const _default = value.default;
-
-export default _default.forwardRef(function SliderComponent(onSlidingComplete, ref) {
-  let accessibilityState;
-  let closure_129_0;
-  let closure_129_7;
-  let closure_129_8;
-  let defaultSlider;
-  let disabled;
-  let items4;
-  let jsxResult;
-  let onSlidingStart;
-  let onValueChangeEvent;
-  let str;
-  let thumbImage;
-  let tmp15;
-  let tmp17;
-  let tmp23;
-  ({ onValueChange: closure_129_0, onSlidingStart } = onSlidingComplete);
-  onSlidingComplete = onSlidingComplete.onSlidingComplete;
-  const onAccessibilityAction = onSlidingComplete.onAccessibilityAction;
-  let SLIDER_DEFAULT_INITIAL_VALUE = onSlidingComplete.value;
-  if (undefined === SLIDER_DEFAULT_INITIAL_VALUE) {
-    const tmp = require;
-    SLIDER_DEFAULT_INITIAL_VALUE = react_native.constants.SLIDER_DEFAULT_INITIAL_VALUE;
-  }
-  const minimumValue = onSlidingComplete.minimumValue;
-  let num = 0;
-  if (undefined !== minimumValue) {
-    num = minimumValue;
-  }
-  const maximumValue = onSlidingComplete.maximumValue;
-  let num2 = 1;
-  if (undefined !== maximumValue) {
-    num2 = maximumValue;
-  }
-  const step = onSlidingComplete.step;
-  let num3 = 0;
-  if (undefined !== step) {
-    num3 = step;
-  }
-  const inverted = onSlidingComplete.inverted;
-  const tapToSeek = onSlidingComplete.tapToSeek;
-  let lowerLimit = onSlidingComplete.lowerLimit;
-  const tmp4 = undefined !== tapToSeek && tapToSeek;
-  if (undefined === lowerLimit) {
-    const Platform = react_native2.Platform;
-    const select = Platform.select;
-    const obj = { web: num, default: react_native.constants.LIMIT_MIN_VALUE };
-    lowerLimit = select(obj);
-  }
-  let upperLimit = onSlidingComplete.upperLimit;
-  if (undefined === upperLimit) {
-    const Platform2 = react_native2.Platform;
-    const select2 = Platform2.select;
-    const obj2 = { web: num2, default: react_native.constants.LIMIT_MAX_VALUE };
-    upperLimit = select2(obj2);
-  }
-  const defaultResult = _objectWithoutProperties.default(onSlidingComplete, closure_8);
-  let SLIDER_DEFAULT_INITIAL_VALUE2 = num;
-  const useState = value.useState;
-  if (null != SLIDER_DEFAULT_INITIAL_VALUE) {
-    SLIDER_DEFAULT_INITIAL_VALUE2 = SLIDER_DEFAULT_INITIAL_VALUE;
-  }
-  if (null == SLIDER_DEFAULT_INITIAL_VALUE2) {
-    SLIDER_DEFAULT_INITIAL_VALUE2 = react_native.constants.SLIDER_DEFAULT_INITIAL_VALUE;
-  }
-  [tmp15, closure_129_7] = _slicedToArray.default(useState(SLIDER_DEFAULT_INITIAL_VALUE2), 2);
-  _slicedToArray.default(useState(SLIDER_DEFAULT_INITIAL_VALUE2), 2);
-  [tmp17, closure_129_8] = _slicedToArray.default(value.useState(0), 2);
-  let DEFAULT_STEP_RESOLUTION = num3;
-  _slicedToArray.default(value.useState(0), 2);
-  if (!DEFAULT_STEP_RESOLUTION) {
-    DEFAULT_STEP_RESOLUTION = react_native.constants.DEFAULT_STEP_RESOLUTION;
-  }
-  const result = (num2 - num) / DEFAULT_STEP_RESOLUTION;
-  let closure_9 = num3 || result;
-  const _Array = Array;
-  if (num3) {
-    DEFAULT_STEP_RESOLUTION = result;
-  }
-  const obj4 = { length: DEFAULT_STEP_RESOLUTION + 1 };
-  const fromResult = from(obj4, (arg0, arg1) => num + arg1 * closure_9);
-  if ("ios" === react_native2.Platform.OS) {
-    defaultSlider = styles.styles.defaultSlideriOS;
-    tmp23 = require;
-  } else {
-    tmp23 = require;
-    defaultSlider = styles.styles.defaultSlider;
-  }
-  const items = [defaultSlider, defaultResult.style];
-  if (typeof defaultResult.disabled === "boolean") {
-    disabled = defaultResult.disabled;
-  } else {
-    const accessibilityState2 = defaultResult.accessibilityState;
-    let disabled1;
-    if (null != accessibilityState2) {
-      disabled1 = accessibilityState2.disabled;
-    }
-    disabled = true === disabled1;
-  }
-  if (typeof defaultResult.disabled === "boolean") {
-    const _Object = Object;
-    const obj5 = { disabled: defaultResult.disabled };
-    accessibilityState = Object.assign({}, defaultResult.accessibilityState, obj5);
-  } else {
-    accessibilityState = defaultResult.accessibilityState;
-  }
-  let fn = null;
-  if (onSlidingStart) {
-    fn = (nativeEvent) => {
-      onSlidingStart(nativeEvent.nativeEvent.value);
-    };
-  }
-  let fn2 = null;
-  if (onSlidingComplete) {
-    fn2 = (nativeEvent) => {
-      onSlidingComplete(nativeEvent.nativeEvent.value);
-    };
-  }
-  let fn3 = null;
-  if (onAccessibilityAction) {
-    fn3 = (arg0) => {
-      onAccessibilityAction(arg0);
-    };
-  }
-  let tmp28;
-  if (!Number.isNaN(SLIDER_DEFAULT_INITIAL_VALUE)) {
-    if (SLIDER_DEFAULT_INITIAL_VALUE) {
-      tmp28 = SLIDER_DEFAULT_INITIAL_VALUE;
-    }
-  }
-  const items1 = [lowerLimit, upperLimit];
-  const effect = obj3.useEffect(() => {
-    if (lowerLimit >= upperLimit) {
-      const _console = console;
-      console.warn("Invalid configuration: lower limit is supposed to be smaller than upper limit");
-    }
-  }, items1);
-  const items2 = [items, { justifyContent: "center" }];
-  const jsxs = Fragment.jsxs;
-  const View = tmp22.View;
-  if (defaultResult.StepMarker) {
-    ({ renderStepNumber: obj8.renderStepNumber, thumbImage: obj8.thumbImage, StepMarker: obj8.StepMarker } = defaultResult);
-    jsxResult = obj6.jsx(tmp23(10981).StepsIndicator, { options: fromResult, sliderWidth: tmp17, currentValue: tmp15, renderStepNumber: null, thumbImage: null, StepMarker: null, isLTR: tmp3 });
-  } else {
-    jsxResult = null;
-  }
-  const items3 = [jsxResult, ];
-  const jsx = obj6.jsx;
-  const _Object2 = Object;
-  const obj15 = {
-    minimumValue: num,
-    maximumValue: num2,
-    step: num3,
-    inverted: undefined !== inverted && inverted,
-    tapToSeek: tmp4,
-    value: tmp28,
-    lowerLimit,
-    upperLimit,
-    accessibilityState,
-    thumbImage,
-    ref,
-    style: items4,
-    onChange: onValueChangeEvent,
-    onRNCSliderSlidingStart: fn,
-    onRNCSliderSlidingComplete: fn2,
-    onRNCSliderValueChange: onValueChangeEvent,
-    disabled,
-    onStartShouldSetResponder() {
-      return true;
-    },
-    onResponderTerminationRequest() {
-      return false;
-    },
-    onRNCSliderAccessibilityAction: fn3,
-    thumbTintColor: str
-  };
-  if ("web" === react_native2.Platform.OS) {
-    thumbImage = defaultResult.thumbImage;
-  } else if (!defaultResult.StepMarker) {
-    if (defaultResult.thumbImage) {
-      const Image = tmp22.Image;
-      thumbImage = Image.resolveAssetSource(defaultResult.thumbImage);
-    }
-  }
-  onValueChangeEvent = function onValueChangeEvent(nativeEvent) {
-    if (closure_1_0) {
-      tmp(nativeEvent.nativeEvent.value);
-    }
-    closure_1_7(nativeEvent.nativeEvent.value);
-  };
-  items4 = [{ zIndex: 1, width: tmp17 }, defaultSlider, { alignContent: "center", alignItems: "center" }];
-  if (!defaultResult.thumbImage) {
-    str = defaultResult.thumbTintColor;
-  } else {
-    str = "transparent";
-  }
-  items3[1] = <_default {...assign({}, defaultResult, obj15)} />;
-  return <View onLayout={function onLayout(nativeEvent) {
-    closure_1_8(nativeEvent.nativeEvent.layout.width);
-  }} style={items2}>{items3}</View>;
-});
+export const WEEKDAY_DICTIONARY = { zondag: 0, zon: 0, "zon.": 0, zo: 0, "zo.": 0, maandag: 1, ma: 1, "ma.": 1, dinsdag: 2, din: 2, "din.": 2, di: 2, "di.": 2, woensdag: 3, woe: 3, "woe.": 3, wo: 3, "wo.": 3, donderdag: 4, dond: 4, "dond.": 4, do: 4, "do.": 4, vrijdag: 5, vrij: 5, "vrij.": 5, vr: 5, "vr.": 5, zaterdag: 6, zat: 6, "zat.": 6, za: 6, "za.": 6 };
+export const MONTH_DICTIONARY = { januari: 1, jan: 1, "jan.": 1, februari: 2, feb: 2, "feb.": 2, maart: 3, mar: 3, "mar.": 3, mrt: 3, "mrt.": 3, april: 4, apr: 4, "apr.": 4, mei: 5, juni: 6, jun: 6, "jun.": 6, juli: 7, jul: 7, "jul.": 7, augustus: 8, aug: 8, "aug.": 8, september: 9, sep: 9, "sep.": 9, sept: 9, "sept.": 9, oktober: 10, okt: 10, "okt.": 10, november: 11, nov: 11, "nov.": 11, december: 12, dec: 12, "dec.": 12 };
+export const INTEGER_WORD_DICTIONARY = { een: 1, twee: 2, drie: 3, vier: 4, vijf: 5, zes: 6, zeven: 7, acht: 8, negen: 9, tien: 10, elf: 11, twaalf: 12 };
+export const ORDINAL_WORD_DICTIONARY = { eerste: 1, tweede: 2, derde: 3, vierde: 4, vijfde: 5, zesde: 6, zevende: 7, achtste: 8, negende: 9, tiende: 10, elfde: 11, twaalfde: 12, dertiende: 13, veertiende: 14, vijftiende: 15, zestiende: 16, zeventiende: 17, achttiende: 18, negentiende: 19, twintigste: 20, eenentwintigste: 21, "twee\u00ebntwintigste": 22, drieentwintigste: 23, vierentwintigste: 24, vijfentwintigste: 25, zesentwintigste: 26, zevenentwintigste: 27, achtentwintig: 28, negenentwintig: 29, dertigste: 30, eenendertigste: 31 };
+export const TIME_UNIT_DICTIONARY = { sec: "second", second: "second", seconden: "second", min: "minute", mins: "minute", minute: "minute", minuut: "minute", minuten: "minute", minuutje: "minute", h: "hour", hr: "hour", hrs: "hour", uur: "hour", u: "hour", uren: "hour", dag: "day", dagen: "day", week: "week", weken: "week", maand: "month", maanden: "month", jaar: "year", jr: "year", jaren: "year" };
+export const NUMBER_PATTERN = "(?:" + repeatedTimeunitPattern.matchAnyPattern(exports.INTEGER_WORD_DICTIONARY) + "|[0-9]+|[0-9]+[\\.,][0-9]+|halve?|half|paar)";
+export const ORDINAL_NUMBER_PATTERN = "(?:" + repeatedTimeunitPattern.matchAnyPattern(exports.ORDINAL_WORD_DICTIONARY) + "|[0-9]{1,2}(?:ste|de)?)";
+export const YEAR_PATTERN = "(?:[1-9][0-9]{0,3}\\s*(?:voor Christus|na Christus)|[1-2][0-9]{3}|[5-9][0-9])";
+export const TIME_UNITS_PATTERN = repeatedTimeunitPattern.repeatedTimeunitPattern("(?:(?:binnen|in)\\s*)?", combined);

@@ -1,41 +1,22 @@
 // Module ID: 5404
 // Function ID: 5405
-// Dependencies: [5386, 19, 5405]
-// Exports: useLayoutState
+// Dependencies: [5375, 5392, 5366]
+// Exports: useNativeGesture
 
 // Module 5404
-import react2 from "react" /* 5405 */;
-import _slicedToArray from "_slicedToArray" /* 5386 */;
-import react from "react" /* 19 */;
+import ComposedGestureName from "ComposedGestureName" /* 5366 */;
+import _mod5375 from "module_5375" /* 5375 */;
+import _mod5392 from "module_5392" /* 5392 */;
 
-let c3;
-let closure_4;
-({ useState: c3, useCallback: closure_4 } = react);
+let closure_2 = {};
 
-export function useLayoutState(arg0) {
-  let closure_0;
-  let first;
-  [first, closure_0] = _false(arg0);
-  let obj = react2;
-  const recyclerViewContext = obj.useRecyclerViewContext();
-  const items = [first, ];
-  const items1 = [recyclerViewContext];
-  items[1] = React3((arg0, arg1) => {
-    closure_0 = arg0;
-    const tmp = closure_0((arg0) => {
-      let tmpResult = closure_0;
-      if (typeof closure_0 === "function") {
-        tmpResult = tmp(arg0);
-      }
-      return tmpResult;
-    });
-    const tmp2 = arg1;
-    if (!tmp2) {
-      const obj = recyclerViewContext;
-      if (recyclerViewContext != null) {
-        obj.layout();
-      }
-    }
-  }, items1);
-  return items;
+export function useNativeGesture(gestureHandlerProps) {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_2;
+  }
+  const obj = _mod5375;
+  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp);
+  const obj2 = _mod5392;
+  return obj2.useGesture(ComposedGestureName.SingleGestureName.Native, clonedAndRemappedConfig);
 }

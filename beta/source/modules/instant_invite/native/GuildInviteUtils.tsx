@@ -1,27 +1,27 @@
-// Module ID: 14430
-// Function ID: 14431
+// Module ID: 14868
+// Function ID: 14869
 // Name: GuildInviteUtils
-// Dependencies: [5, 19, 4843, 5534, 4825, 4784, 4845, 6550, 1386, 14431, 8438, 1071, 1255, 5127, 14432, 2119, 6677, 504, 4922, 1112, 7262, 8054, 13662, 2]
+// Dependencies: [5, 19, 4974, 5665, 4956, 4915, 4976, 6165, 1388, 14869, 5777, 1071, 1257, 5258, 14870, 2121, 6989, 504, 5053, 1112, 7820, 10432, 10499, 2]
 // Exports: sendGuildInvite, showGuildInviteActionSheet, useServerInviteRows
 
-// Module 14430 (GuildInviteUtils)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6677 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7262 */;
-import InstantInviteUtilsDefault from "InstantInviteUtils" /* 8054 */;
-import Constants2 from "Constants" /* 8438 */;
-import GuildInviteSendStateStore from "GuildInviteSendStateStore" /* 14431 */;
+// Module 14868 (GuildInviteUtils)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Constants2 from "Constants" /* 5777 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6989 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7820 */;
+import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10432 */;
+import GuildInviteSendStateStore from "GuildInviteSendStateStore" /* 14869 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 4843 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5534 */;
-import GuildMemberStore from "GuildMemberStore" /* 4825 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import SortedGuildStore from "SortedGuildStore" /* 6550 */;
-import UserStore from "UserStore" /* 1386 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5665 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import SortedGuildStore from "SortedGuildStore" /* 6165 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -46,7 +46,7 @@ let obj = function _sendGuildInvite() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c5;
@@ -117,7 +117,7 @@ let obj = function _sendGuildInvite() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp19) {
         if (0 === c5) {
@@ -143,7 +143,7 @@ export function showGuildInviteActionSheet(id2, newestAnalyticsLocation) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   const obj3 = { recipientId: id2, source: newestAnalyticsLocation };
-  const tmp3 = asyncRequire(14432, dependencyMap.paths);
+  const tmp3 = asyncRequire(14870, dependencyMap.paths);
   openLazy(tmp3, "invite-to-guilds-" + id2, obj3);
 }
 export function useServerInviteRows(id, query) {

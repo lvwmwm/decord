@@ -1,12 +1,12 @@
-// Module ID: 7979
-// Function ID: 7980
+// Module ID: 8061
+// Function ID: 8062
 // Name: GoogleWalletVerificationScreen
-// Dependencies: [5, 32, 19, 17, 21, 1500, 6411, 7843, 7808, 6365, 6370, 1112, 3444, 7811, 7813, 5929, 5504, 6545, 5511, 6414, 2]
+// Dependencies: [5, 32, 19, 17, 21, 1502, 6826, 7921, 7886, 5812, 5817, 1112, 3500, 7889, 7891, 6116, 5635, 6864, 5642, 6829, 2]
 // Exports: default
 
-// Module 7979 (GoogleWalletVerificationScreen)
+// Module 8061 (GoogleWalletVerificationScreen)
 import react_native from "react-native" /* 17 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6414 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6829 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -111,7 +111,7 @@ export default function GoogleWalletVerificationScreen(onClose) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let tmp50;
@@ -240,7 +240,7 @@ export default function GoogleWalletVerificationScreen(onClose) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp50) {
           if (0 === c3) {

@@ -1,21 +1,21 @@
-// Module ID: 8314
-// Function ID: 8315
+// Module ID: 8185
+// Function ID: 8186
 // Name: ApplicationCommandUtils
-// Dependencies: [4766, 8315, 5937, 1071, 1082, 8317, 2117, 5565, 1083, 12, 38, 14, 5650, 2]
+// Dependencies: [4897, 8118, 7074, 1071, 1082, 8186, 2119, 5696, 1083, 12, 38, 14, 6014, 2]
 // Exports: allChannelsSentinel, applicationPermissionsList, buildApplicationCommands, canUseApplicationCommands, extractInteractionDataProps, getApplicationCommandOptionQueryOptions, getApplicationCommandSection, getCommandAttachmentDraftType, getCommandTriggerSection, getInitialInteractionMetadata, getMatchingGroupCommands, hasAccess, hasCommandIndexForApp, isSnowflake, trackCommandSelected
 
-// Module 8314 (ApplicationCommandUtils)
+// Module 8185 (ApplicationCommandUtils)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef14 from "module_14" /* 14 */;
 import _modDef38 from "module_38" /* 38 */;
 import Constants2 from "Constants" /* 1082 */;
-import Server from "Server" /* 2117 */;
-import ChannelRecord from "ChannelRecord" /* 4766 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5565 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5650 */;
-import DraftStore from "DraftStore" /* 8315 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8317 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 5937 */;
+import Server from "Server" /* 2119 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
+import DraftStore from "DraftStore" /* 8118 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8186 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7074 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
@@ -37,7 +37,7 @@ function buildCommand(arg0) {
   let rootCommand;
   let subCommandPath;
   let useKeyedPermissions;
-  const f92826 = (choices) => {
+  const f93163 = (choices) => {
     let description;
     let mapped;
     let mapped1;
@@ -63,7 +63,7 @@ function buildCommand(arg0) {
     const options = choices.options;
     mapped1 = undefined;
     if (options != null) {
-      mapped1 = options.map(f92826);
+      mapped1 = options.map(f93163);
     }
     ({ name_localized: obj.serverLocalizedName, name_localized } = choices);
     if (name_localized == null) {
@@ -147,7 +147,7 @@ function buildCommand(arg0) {
   ({ description: obj3.untranslatedDescription, options } = command);
   mapped2 = undefined;
   if (options != null) {
-    mapped2 = options.map(f92826);
+    mapped2 = options.map(f93163);
   }
   deserializeResult = undefined;
   if (null != rootCommand.default_member_permissions) {
@@ -186,7 +186,7 @@ function buildSubCommands(arg0) {
   } else {
     const tmp2 = require;
     if (command.type !== Server.ApplicationCommandOptionType.SUB_COMMAND) {
-      if (command.type !== tmp2(2117).ApplicationCommandOptionType.SUB_COMMAND_GROUP) {
+      if (command.type !== tmp2(2119).ApplicationCommandOptionType.SUB_COMMAND_GROUP) {
         const obj = { rootCommand, command, applicationId, subCommandPath, useKeyedPermissions };
         const items1 = [buildCommand(obj)];
         return items1;
@@ -295,7 +295,7 @@ export function buildApplicationCommands(uniqByResult, useKeyedPermissions) {
   let obj = _modDef12;
   return obj.flatMap(uniqByResult, (id) => {
     _modDef38(null != id.id, "Missing command id");
-    const obj = { rootCommand: id, command: id, applicationId: id.application_id, subCommandPath: "Array", useKeyedPermissions };
+    const obj = { rootCommand: id, command: id, applicationId: id.application_id, subCommandPath: "t", useKeyedPermissions };
     return buildSubCommands(obj);
   });
 }
@@ -338,12 +338,12 @@ export function getApplicationCommandOptionQueryOptions(activeOption) {
   const STRING = Server.ApplicationCommandOptionType.STRING;
   const type2 = activeOption.type;
   const CHANNEL = Server.ApplicationCommandOptionType.CHANNEL;
-  const tmp3 = activeOption.type === Server.ApplicationCommandOptionType.USER || activeOption.type === tmp(2117).ApplicationCommandOptionType.MENTIONABLE;
-  const tmp4 = activeOption.type === tmp(2117).ApplicationCommandOptionType.ROLE || activeOption.type === tmp(2117).ApplicationCommandOptionType.MENTIONABLE;
+  const tmp3 = activeOption.type === Server.ApplicationCommandOptionType.USER || activeOption.type === tmp(2119).ApplicationCommandOptionType.MENTIONABLE;
+  const tmp4 = activeOption.type === tmp(2119).ApplicationCommandOptionType.ROLE || activeOption.type === tmp(2119).ApplicationCommandOptionType.MENTIONABLE;
   return { canMentionEveryone: type === STRING || tmp4, canMentionHere: type === STRING, canMentionChannels: type === STRING || type2 === CHANNEL, canMentionUsers: type === STRING || tmp3, canMentionRoles: type === STRING || tmp4, canMentionAnyGuildUser: tmp3, canMentionNonMentionableRoles: tmp4, canMentionOtherGlobals: type === STRING };
 }
-export function allChannelsSentinel(contextGuildId) {
-  const obj = _modDef14(contextGuildId);
+export function allChannelsSentinel(guildId) {
+  const obj = _modDef14(guildId);
   const str = obj.subtract(1);
   return str.toString();
 }

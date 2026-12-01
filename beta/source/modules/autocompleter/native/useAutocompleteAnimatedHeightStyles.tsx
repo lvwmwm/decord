@@ -1,14 +1,14 @@
-// Module ID: 13269
-// Function ID: 13270
+// Module ID: 13374
+// Function ID: 13375
 // Name: useAutocompleteAnimatedHeightStyles
-// Dependencies: [5099, 1653, 5123, 5126, 2]
+// Dependencies: [5230, 1655, 5254, 5257, 2]
 // Exports: default
 
-// Module 13269 (useAutocompleteAnimatedHeightStyles)
-import _mod1653 from "module_1653" /* 1653 */;
-import ScreenIndexFrozen from "ScreenIndexFrozen" /* 5099 */;
-import timing_timing from "timing/timing" /* 5123 */;
-import timingPresets from "timingPresets" /* 5126 */;
+// Module 13374 (useAutocompleteAnimatedHeightStyles)
+import _mod1655 from "module_1655" /* 1655 */;
+import ScreenIndexFrozen from "ScreenIndexFrozen" /* 5230 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import timingPresets from "timingPresets" /* 5257 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = { code: "(function useAutocompleteAnimatedHeightStylesTsx1(){let[withTiming,height,timingStandard,isFrozenSharedValue]=this.__closure;return{height:withTiming(height,timingStandard),display:!isFrozenSharedValue.get()?'flex':'none'};})" };
@@ -23,8 +23,8 @@ export default function useAutocompleteAnimatedHeightStyles(arg0, arg1) {
   let obj = ScreenIndexFrozen;
   const isScreenIndexFrozenSharedValue = obj.useIsScreenIndexFrozenSharedValue(arg1);
   const items = [closure_2, , , , ];
-  const useAnimatedStyle = _mod1653.useAnimatedStyle;
-  _mod1653;
+  const useAnimatedStyle = _mod1655.useAnimatedStyle;
+  _mod1655;
   items[1] = timing_timing.withTiming;
   items[2] = arg0;
   items[3] = timingPresets.timingStandard;

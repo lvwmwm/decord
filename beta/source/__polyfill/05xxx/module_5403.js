@@ -1,13 +1,22 @@
 // Module ID: 5403
 // Function ID: 5404
-// Dependencies: [5401]
-// Exports: getInvertedTransformStyle
+// Dependencies: [5375, 5392, 5366]
+// Exports: useManualGesture
 
 // Module 5403
-import PlatformConfig2 from "PlatformConfig" /* 5401 */;
+import ComposedGestureName from "ComposedGestureName" /* 5366 */;
+import _mod5375 from "module_5375" /* 5375 */;
+import _mod5392 from "module_5392" /* 5392 */;
 
+let closure_2 = {};
 
-export function getInvertedTransformStyle(horizontal) {
-  const PlatformConfig = PlatformConfig2.PlatformConfig;
-  return horizontal ? PlatformConfig.invertedTransformStyleHorizontal : PlatformConfig.invertedTransformStyle;
+export function useManualGesture(gestureHandlerProps) {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_2;
+  }
+  const obj = _mod5375;
+  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp);
+  const obj2 = _mod5392;
+  return obj2.useGesture(ComposedGestureName.SingleGestureName.Manual, clonedAndRemappedConfig);
 }

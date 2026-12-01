@@ -1,14 +1,14 @@
-// Module ID: 15127
-// Function ID: 15128
+// Module ID: 15317
+// Function ID: 15318
 // Name: ShareUtils
-// Dependencies: [5, 8315, 4918, 5595, 5617, 10458, 8514, 8445, 8468, 8382, 10444, 8250, 2]
+// Dependencies: [5, 8118, 5049, 5726, 5748, 10064, 8181, 8128, 8126, 8346, 10052, 8246, 2]
 // Exports: sendShareMessage, showInformationToast
 
-// Module 15127 (ShareUtils)
-import MessageConstants from "MessageConstants" /* 4918 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5595 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5617 */;
-import DraftStore from "DraftStore" /* 8315 */;
+// Module 15317 (ShareUtils)
+import MessageConstants from "MessageConstants" /* 5049 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5748 */;
+import DraftStore from "DraftStore" /* 8118 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ let obj = function _sendShareMessage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -61,7 +61,7 @@ let obj = function _sendShareMessage() {
             future = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {

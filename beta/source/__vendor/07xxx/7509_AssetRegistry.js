@@ -1,0 +1,10 @@
+// Module ID: 7509
+// Function ID: 7510
+// Name: AssetRegistry
+// Dependencies: [1118]
+
+// Module 7509 (AssetRegistry)
+import AssetRegistry from "AssetRegistry" /* 1118 */;
+
+
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 16, height: 16, scales: [2, 3], hash: "caac2b07bc236ca13298daea751700e3", name: "ic_arrow_down", type: "png" });

@@ -1,26 +1,26 @@
-// Module ID: 6924
-// Function ID: 6925
+// Module ID: 7659
+// Function ID: 7660
 // Name: ConjureRichPresenceStore
-// Dependencies: [32, 5, 109, 502, 6645, 4816, 4946, 6925, 6931, 6621, 4769, 6932, 6838, 6926, 5652, 6933, 2119, 6657, 6967, 504, 572, 2]
+// Dependencies: [32, 5, 109, 502, 6797, 4947, 5077, 7660, 7666, 6935, 4900, 7667, 7576, 7661, 6016, 7668, 2121, 6970, 7694, 504, 572, 2]
 
-// Module 6924 (ConjureRichPresenceStore)
+// Module 7659 (ConjureRichPresenceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelConstants from "ChannelConstants" /* 4769 */;
-import ActivityTypes from "ActivityTypes" /* 5652 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 6657 */;
-import conjureServerProject from "conjureServerProject" /* 6838 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 6932 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import ActivityTypes from "ActivityTypes" /* 6016 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 6970 */;
+import conjureServerProject from "conjureServerProject" /* 7576 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 7667 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import IdleStore from "IdleStore" /* 6645 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 4946 */;
-import ConjureChatStore from "ConjureChatStore" /* 6925 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 6931 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6621 */;
+import IdleStore from "IdleStore" /* 6797 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import ConjureChatStore from "ConjureChatStore" /* 7660 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7666 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ function updateActivity(withGracePeriod) {
   let obj8;
   let timeout;
   let timeout2;
-  const f89998 = () => {
+  const f92002 = () => {
     let found;
     let timeout = null;
     if (null != _null) {
@@ -51,7 +51,7 @@ function updateActivity(withGracePeriod) {
         timeout = null;
       }
       const _setTimeout = setTimeout;
-      timeout = setTimeout(f89998, closure_1_14);
+      timeout = setTimeout(f92002, closure_1_14);
       conjureRichPresenceStore.emitChange();
     }
   };
@@ -187,7 +187,7 @@ function updateActivity(withGracePeriod) {
         const tmp19 = require;
         if (null != obj2.conjureServerProjectGuildId(project)) {
           const messages = ConjureChatStore.getMessages(tmp11);
-          const tmp19Result = tmp19(6926);
+          const tmp19Result = tmp19(7661);
           const findOpenTurnResult = tmp19Result.findOpenTurn(messages);
           tmp18 = null;
           if (null != findOpenTurnResult) {
@@ -276,7 +276,7 @@ function updateActivity(withGracePeriod) {
         timeout2 = null;
       }
       let _setTimeout = setTimeout;
-      timeout2 = setTimeout(f89998, c14);
+      timeout2 = setTimeout(f92002, c14);
       flag = true;
     }
   }
@@ -327,7 +327,7 @@ let obj = function _fetchOwnedProjects() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -422,7 +422,7 @@ obj = function _resumeRunningProjects() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c2;
@@ -480,7 +480,7 @@ obj = function _resumeRunningProjects() {
           c2 = 0;
         }
         c4 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp17) {
         if (0 === c2) {
           c4 = 3;

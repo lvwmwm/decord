@@ -1,13 +1,13 @@
-// Module ID: 10180
-// Function ID: 10181
+// Module ID: 10775
+// Function ID: 10776
 // Name: ReportUtils
-// Dependencies: [4762, 4845, 1386, 1071, 2]
+// Dependencies: [4893, 4976, 1388, 1071, 2]
 // Exports: canDeleteAndReportMessage, canReportAndDeleteInChannel, canReportMessage, canReportUser
 
-// Module 10180 (ReportUtils)
-import ChannelStore from "ChannelStore" /* 4762 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import UserStore from "UserStore" /* 1386 */;
+// Module 10775 (ReportUtils)
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

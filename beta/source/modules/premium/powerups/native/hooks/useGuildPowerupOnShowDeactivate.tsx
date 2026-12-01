@@ -1,18 +1,18 @@
-// Module ID: 13435
-// Function ID: 13436
+// Module ID: 13538
+// Function ID: 13539
 // Name: useGuildPowerupOnShowDeactivate
-// Dependencies: [19, 21, 13436, 2119, 5862, 2]
+// Dependencies: [19, 21, 13539, 2121, 6049, 2]
 // Exports: default
 
-// Module 13435 (useGuildPowerupOnShowDeactivate)
+// Module 13538 (useGuildPowerupOnShowDeactivate)
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import useAlertStore from "useAlertStore" /* 5862 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import useAlertStore from "useAlertStore" /* 6049 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
-let closure_4 = react.lazy(() => asyncRequire(13436, dependencyMap.paths));
+let closure_4 = react.lazy(() => asyncRequire(13539, dependencyMap.paths));
 const result = size.fileFinishedImporting("modules/premium/powerups/native/hooks/useGuildPowerupOnShowDeactivate.tsx");
 
 export default function useGuildPowerupOnShowDeactivate(guildId, powerup) {

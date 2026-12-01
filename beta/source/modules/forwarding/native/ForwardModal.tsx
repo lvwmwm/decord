@@ -1,38 +1,38 @@
-// Module ID: 10059
-// Function ID: 10060
+// Module ID: 8943
+// Function ID: 8944
 // Name: ForwardModal
-// Dependencies: [5, 32, 19, 17, 8340, 8343, 10033, 4762, 5964, 10054, 10060, 9646, 21, 4913, 575, 1494, 10061, 504, 10057, 10056, 7101, 10072, 5595, 1112, 1254, 10074, 5862, 10075, 8579, 5646, 10076, 10077, 5948, 5129, 5130, 5594, 7545, 1378, 10080, 7029, 5609, 9659, 10081, 10095, 10125, 2]
+// Dependencies: [5, 32, 19, 17, 8304, 8307, 8914, 4893, 6392, 8937, 8944, 8945, 21, 5044, 575, 1496, 8946, 504, 8941, 8940, 7198, 8963, 5726, 1112, 1256, 8965, 6049, 8966, 8967, 6127, 9000, 9001, 6802, 5260, 5261, 5725, 7539, 1380, 9004, 7752, 5740, 10593, 11534, 14115, 11548, 2]
 // Exports: default
 
-// Module 10059 (ForwardModal)
+// Module 8943 (ForwardModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import HapticUtils from "HapticUtils" /* 5129 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5130 */;
-import ToastUtils from "ToastUtils" /* 5594 */;
-import LinkIcon from "LinkIcon" /* 5609 */;
-import ChannelUtils from "ChannelUtils" /* 5948 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7029 */;
-import ClipboardUtils from "ClipboardUtils" /* 7545 */;
-import UserRowConstants from "UserRowConstants" /* 9646 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 10056 */;
-import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 10057 */;
-import ForwardConstants from "ForwardConstants" /* 10060 */;
-import formatResults from "formatResults" /* 10061 */;
-import ForwardDestinationUtils from "ForwardDestinationUtils" /* 10072 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5261 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import LinkIcon from "LinkIcon" /* 5740 */;
+import ChannelUtils from "ChannelUtils" /* 6802 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7752 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 8940 */;
+import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 8941 */;
+import ForwardConstants from "ForwardConstants" /* 8944 */;
+import UserRowConstants from "UserRowConstants" /* 8945 */;
+import formatResults from "formatResults" /* 8946 */;
+import ForwardDestinationUtils from "ForwardDestinationUtils" /* 8963 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8340 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8343 */;
-import ICYMIStore from "ICYMIStore" /* 10033 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import MessageStore from "MessageStore" /* 5964 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 10054 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 8304 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8307 */;
+import ICYMIStore from "ICYMIStore" /* 8914 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 8937 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let failedDestinations;
@@ -210,7 +210,7 @@ export default function ForwardModal(message) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -367,7 +367,7 @@ export default function ForwardModal(message) {
             }
           }
           c4 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp94) {
           c4 = 3;
           throw tmp94;

@@ -1,20 +1,20 @@
-// Module ID: 15979
-// Function ID: 15980
+// Module ID: 16188
+// Function ID: 16189
 // Name: EditGuildIdentityAvatar
-// Dependencies: [19, 4825, 1386, 1071, 1388, 21, 4913, 504, 7520, 7539, 8907, 15948, 8912, 2173, 8131, 10464, 5127, 15949, 2119, 15860, 15860, 8905, 7030, 1112, 8213, 15959, 2]
+// Dependencies: [19, 4956, 1388, 1071, 1390, 21, 5044, 504, 6380, 6381, 11954, 16059, 9503, 2175, 6376, 9587, 5258, 16060, 2121, 16054, 16054, 14463, 6153, 1112, 9522, 16062, 2]
 // Exports: default
 
-// Module 15979 (EditGuildIdentityAvatar)
-import PremiumConstants from "PremiumConstants" /* 1388 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10464 */;
+// Module 16188 (EditGuildIdentityAvatar)
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9587 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4825 */;
-import UserStore from "UserStore" /* 1386 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -39,8 +39,6 @@ export default function EditGuildIdentityAvatar(guildId) {
   let setPendingAvatar;
   let statusStyle;
   let style;
-  let tmp24;
-  let tmp25;
   guildId = guildId.guildId;
   ({ disabled, disableStatus } = guildId);
   const userId = guildId.userId;
@@ -112,19 +110,11 @@ export default function EditGuildIdentityAvatar(guildId) {
     const obj6 = { style, disabled, onPress: tmp18, accessibilityRole: "button", accessibilityLabel: intl.string(tmp2(tmp3[23]).t["70lEQe"]), children: items3 };
     const PressableOpacity = tmp2(tmp3[22]).PressableOpacity;
     intl = tmp2(tmp3[23]).intl;
-    const obj7 = { user: stateFromStores, guildId: tmp24, pendingAvatarSrc: tmp25, pendingAvatarDecoration, statusStyle, disableStatus, style: avatarStyle };
-    tmp24 = undefined;
-    const tmp20 = closure_11;
-    const tmp6Result = tmp6(tmp3[24]);
-    if (null !== pendingAvatar) {
-      tmp24 = guildId;
-    }
-    tmp25 = undefined;
-    if (null !== pendingAvatar) {
-      tmp25 = pendingAvatarSrc;
-    }
-    items3 = [closure_10(tmp6Result, obj7), ];
+    const obj7 = { user: stateFromStores, guildId, pendingAvatarSrc, pendingAvatarDecoration, statusStyle, disableStatus, style: avatarStyle };
+    items3 = [closure_10(tmp6(tmp3[24]), obj7), ];
     let tmp21Result = !disabled;
+    const tmp20 = closure_11;
+    const tmp21 = closure_10;
     if (tmp21Result) {
       const obj8 = { style: tmp.editAvatarIcon };
       tmp21Result = tmp21(tmp6(tmp3[25]), obj8);

@@ -1,17 +1,17 @@
-// Module ID: 11177
-// Function ID: 11178
+// Module ID: 10694
+// Function ID: 10695
 // Name: bug_reporter/BugReportUtils
-// Dependencies: [5, 1191, 1071, 1284, 1112, 11178, 1378, 6432, 1263, 2]
+// Dependencies: [5, 1192, 1071, 1286, 1112, 10695, 1380, 6136, 1265, 2]
 // Exports: fetchBugReportConfig, getFeatureId, getPriorities, submitReport
 
-// Module 11177 (bug_reporter/BugReportUtils)
+// Module 10694 (bug_reporter/BugReportUtils)
 import intl9 from "intl" /* 1112 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6432 */;
-import DebugUploadManager from "DebugUploadManager" /* 11178 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6136 */;
+import DebugUploadManager from "DebugUploadManager" /* 10695 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -49,7 +49,7 @@ obj = function _submitReport() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c6;

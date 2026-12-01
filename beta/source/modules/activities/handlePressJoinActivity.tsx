@@ -1,22 +1,22 @@
-// Module ID: 10787
-// Function ID: 10788
+// Module ID: 10201
+// Function ID: 10202
 // Name: handlePressJoinActivity
-// Dependencies: [5, 2142, 4762, 4784, 4845, 1386, 5561, 4761, 10782, 10715, 5860, 1112, 6659, 6419, 10668, 10784, 2]
+// Dependencies: [5, 2144, 4893, 4915, 4976, 1388, 5692, 4892, 10196, 10128, 6047, 1112, 6972, 6834, 10039, 10198, 2]
 // Exports: maybeJoinEmbeddedActivity
 
-// Module 10787 (handlePressJoinActivity)
+// Module 10201 (handlePressJoinActivity)
 import intl11 from "intl" /* 1112 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5860 */;
-import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 10715 */;
-import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 10782 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
+import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 10128 */;
+import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 10196 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationRecord from "ApplicationRecord" /* 2142 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import UserStore from "UserStore" /* 1386 */;
-import VoiceStateStore from "VoiceStateStore" /* 5561 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4761 */;
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 import size from "module_2" /* 2 */;
 
 let application, currentUser;
@@ -155,7 +155,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
           tmp50(obj9);
         }
       }
-      await "HermesInternal";
+      await "JSON";
       if (arg0 === 1) {
         throw value;
       }
@@ -182,7 +182,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -211,7 +211,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
                 return obj;
               }
               c0 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             } catch (tmp12) {
               c0 = 3;
               throw tmp12;
@@ -220,7 +220,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
         });
         return obj(...arguments);
       };
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;

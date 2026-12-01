@@ -1,23 +1,23 @@
-// Module ID: 12053
-// Function ID: 12054
+// Module ID: 12097
+// Function ID: 12098
 // Name: useMemberListAction
-// Dependencies: [32, 19, 17, 4762, 4845, 4855, 1386, 9657, 1071, 21, 4913, 563, 12054, 12055, 7734, 12058, 12062, 7426, 12064, 12073, 12074, 1112, 11060, 11061, 4945, 4746, 12076, 12081, 10376, 12082, 2018, 8051, 5929, 7711, 7040, 12086, 2639, 2]
+// Dependencies: [32, 19, 17, 4893, 4976, 4986, 1388, 10732, 1071, 21, 5044, 563, 12098, 12099, 8528, 12102, 12106, 7406, 12108, 12117, 12118, 1112, 10550, 10551, 5076, 4877, 12120, 12125, 10456, 12126, 2020, 10430, 6116, 8091, 12130, 12132, 2652, 2]
 // Exports: default
 
-// Module 12053 (useMemberListAction)
+// Module 12097 (useMemberListAction)
 import react_native from "react-native" /* 17 */;
-import UsersFastListConstants from "UsersFastListConstants" /* 9657 */;
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12054 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12064 */;
+import UsersFastListConstants from "UsersFastListConstants" /* 10732 */;
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12098 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12108 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import UserStore from "UserStore" /* 1386 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ const View = react_native.View;
 const USERS_LIST_PADDING_BETWEEN_SECTIONS = UsersFastListConstants.USERS_LIST_PADDING_BETWEEN_SECTIONS;
 ({ Permissions: unpackModuleId, AnalyticsSections: closure_12, InstantInviteSources: map1 } = Constants);
 ({ jsx: closure_14, jsxs: closure_15 } = Fragment);
-let closure_16 = { listActionRenderer: "flex", listActionHeight: "channel_id" };
+let closure_16 = { listActionRenderer: "find", listActionHeight: "AnalyticEvents" };
 let closure_17 = [];
 let obj = { wrapper: { paddingTop: USERS_LIST_PADDING_BETWEEN_SECTIONS } };
 let closure_18 = createStyles.createStyles(obj);
@@ -333,7 +333,7 @@ export default function useMemberListAction(channel) {
               arrow: true
             };
             const RowButton2 = channel(stateFromStores[33]).RowButton;
-            obj9 = { IconComponent: channel(stateFromStores[34]).GameControllerIcon };
+            obj9 = { IconComponent: channel(stateFromStores[34]).ExperimentalBannerPlusIcon };
             Icon = channel(stateFromStores[33]).RowButton.Icon;
             intl6 = channel(stateFromStores[21]).intl;
             tmp42Result2 = tmp42(RowButton2, obj8);

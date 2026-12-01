@@ -1,14 +1,18 @@
-// Module ID: 8317
-// Function ID: 8318
+// Module ID: 8186
+// Function ID: 8187
 // Name: IntegrationPermissionUtils
-// Dependencies: [32, 2117, 5565, 2]
-// Exports: commandName, commandPermissionChannels, commandPermissionMembersRoles, keyPermissions, toPermissionKey
+// Dependencies: [32, 2119, 5696, 7742, 1083, 2]
+// Exports: commandName, commandPermissionChannels, commandPermissionMembersRoles, getRequiredPermissions, keyPermissions, toPermissionKey
 
-// Module 8317 (IntegrationPermissionUtils)
-import Server from "Server" /* 2117 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5565 */;
+// Module 8186 (IntegrationPermissionUtils)
+import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
+import Server from "Server" /* 2119 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
+
+const require = globalThis.__r;
+let _require;
 
 function commandPermissions(arg0, items) {
   let tmp6;
@@ -29,10 +33,10 @@ function commandPermissions(arg0, items) {
 }
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/permission/IntegrationPermissionUtils.tsx");
 
-export function commandName(arg0, arg1) {
-  let text = arg1;
-  if (arg0 === Server.ApplicationCommandType.CHAT) {
-    text = `/${arg1}`;
+export function commandName(type, displayName) {
+  let text = displayName;
+  if (type === Server.ApplicationCommandType.CHAT) {
+    text = `/${displayName}`;
   }
   return text;
 }
@@ -44,12 +48,20 @@ export function commandPermissionMembersRoles(arg0) {
   const items = [ApplicationCommandTypes.ApplicationCommandPermissionType.ROLE, ApplicationCommandTypes.ApplicationCommandPermissionType.USER];
   return commandPermissions(arg0, items);
 }
-export function toPermissionKey(allChannelsSentinelResult, CHANNEL) {
-  return "" + allChannelsSentinelResult + ":" + CHANNEL;
+export function toPermissionKey(id, CHANNEL) {
+  return "" + id + ":" + CHANNEL;
 }
 export function keyPermissions(permissions) {
   return Object.fromEntries(permissions.map((id) => {
     const items = ["" + id.id + ":" + id.type, id];
     return items;
   }));
+}
+export function getRequiredPermissions(defaultMemberPermissions) {
+  _require = defaultMemberPermissions;
+  const OrderedPermissions = require("permissions").OrderedPermissions;
+  return OrderedPermissions.filter((item) => {
+    const obj = BigFlagUtilsAll;
+    return obj.has(defaultMemberPermissions, item);
+  });
 }

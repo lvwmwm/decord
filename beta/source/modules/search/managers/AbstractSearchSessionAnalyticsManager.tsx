@@ -1,16 +1,16 @@
-// Module ID: 13226
-// Function ID: 13227
+// Module ID: 13324
+// Function ID: 13325
 // Name: AbstractSearchSessionAnalyticsManager
-// Dependencies: [1268, 13210, 2]
+// Dependencies: [1270, 13302, 2]
 
-// Module 13226 (AbstractSearchSessionAnalyticsManager)
-import SearchUtils from "SearchUtils" /* 13210 */;
+// Module 13324 (AbstractSearchSessionAnalyticsManager)
+import SearchUtils from "SearchUtils" /* 13302 */;
 import size from "module_2" /* 2 */;
 
 let set;
 
 let tmp;
-const v1 = tmp(1268);
+const v1 = tmp(1270);
 let result = size.fileFinishedImporting("modules/search/managers/AbstractSearchSessionAnalyticsManager.tsx");
 class AbstractSearchSessionAnalyticsManager {
   constructor() {

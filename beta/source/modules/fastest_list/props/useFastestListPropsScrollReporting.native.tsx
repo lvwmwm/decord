@@ -1,11 +1,11 @@
-// Module ID: 7443
-// Function ID: 7444
+// Module ID: 7423
+// Function ID: 7424
 // Name: useFastestListPropsScrollReporting
-// Dependencies: [1653, 2]
+// Dependencies: [1655, 2]
 // Exports: default
 
-// Module 7443 (useFastestListPropsScrollReporting)
-import _mod1653 from "module_1653" /* 1653 */;
+// Module 7423 (useFastestListPropsScrollReporting)
+import _mod1655 from "module_1655" /* 1655 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = { code: "(function useFastestListPropsScrollReportingNativeTsx1(event){let[scrollPosition,horizontal]=this.__closure;if(scrollPosition!=null){scrollPosition.set(horizontal?event.contentOffset.x:event.contentOffset.y);}})" };
@@ -19,7 +19,7 @@ export default function useFastestListPropsScrollReporting(scrollReporting, arg1
   if ("animatedScrollPosition" === scrollReporting.scrollReporting) {
     scrollPosition = scrollReporting.scrollPosition;
   }
-  _mod1653;
+  _mod1655;
   const items = [closure_2, scrollPosition, arg1];
   let c0;
   let c1;

@@ -1,14 +1,14 @@
-// Module ID: 16941
-// Function ID: 16942
+// Module ID: 17150
+// Function ID: 17151
 // Name: FriendGamingActivityNotificationUtils
-// Dependencies: [4858, 1071, 4738, 1255, 2]
+// Dependencies: [4989, 1071, 4869, 1257, 2]
 // Exports: onFriendGamingActivityNotificationSettingsChanged
 
-// Module 16941 (FriendGamingActivityNotificationUtils)
+// Module 17150 (FriendGamingActivityNotificationUtils)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import UserSettings from "UserSettings" /* 4738 */;
-import NotificationConstants from "NotificationConstants" /* 4858 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import NotificationConstants from "NotificationConstants" /* 4989 */;
 import size from "module_2" /* 2 */;
 
 const constants = NotificationConstants.NotificationSettingsUpdateType;

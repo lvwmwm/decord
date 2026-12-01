@@ -1,17 +1,17 @@
-// Module ID: 5624
-// Function ID: 5625
+// Module ID: 5755
+// Function ID: 5756
 // Name: BrowserManager
-// Dependencies: [5, 17, 1378, 5625, 5626, 560, 1091, 5592, 1254, 2]
+// Dependencies: [5, 17, 1380, 5756, 5757, 560, 1091, 5723, 1256, 2]
 // Exports: browserManagerClearWebsiteData, browserManagerCloseBrowser, browserManagerOpenUrl, browserManagerSelectBrowser, getBrowserManagerIsChromeInstalled, getBrowserManagerSelectedBrowser, getIsInAppBrowserOpen, openPlayStoreInlineInstall, subscribeToIsInAppBrowserOpen, useBrowserManagerIsChromeInstalled, useBrowserManagerSelectedBrowser, useBrowserManagerSupportsInAppBrowser, useIsInAppBrowserOpen
 
-// Module 5624 (BrowserManager)
+// Module 5755 (BrowserManager)
 import react_native from "react-native" /* 17 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import LinkingDefault from "Linking" /* 5592 */;
-import react_native2 from "react-native" /* 5625 */;
-import react_nativeDefault2 from "react-native" /* 5626 */;
+import LinkingDefault from "Linking" /* 5723 */;
+import react_native2 from "react-native" /* 5756 */;
+import react_nativeDefault2 from "react-native" /* 5757 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ let c0, c1, closure_7;
 
 let importDefaultResult;
 let tmp2;
-const GlobalUtils = tmp2(1254);
+const GlobalUtils = tmp2(1256);
 let obj = function _browserManagerClearWebsiteData() {
   obj = _asyncToGenerator(async (arg0, value) => {
     let obj3;
@@ -35,7 +35,7 @@ let obj = function _browserManagerClearWebsiteData() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -68,7 +68,7 @@ let obj = function _browserManagerClearWebsiteData() {
           return obj;
         }
         c0 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp7) {
         c0 = 3;
         throw tmp7;

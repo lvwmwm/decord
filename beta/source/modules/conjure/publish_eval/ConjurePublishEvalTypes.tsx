@@ -1,9 +1,9 @@
-// Module ID: 12320
-// Function ID: 12321
+// Module ID: 11492
+// Function ID: 11493
 // Name: ConjurePublishEvalTypes
 // Dependencies: [2]
 
-// Module 12320 (ConjurePublishEvalTypes)
+// Module 11492 (ConjurePublishEvalTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish_eval/ConjurePublishEvalTypes.tsx");

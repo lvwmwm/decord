@@ -1,21 +1,21 @@
-// Module ID: 7568
-// Function ID: 7569
-// Name: GuildScheduledEventModalActionCreators
-// Dependencies: [5, 4768, 7569, 5127, 7570, 2119, 7575, 14702, 2]
+// Module ID: 8615
+// Function ID: 8616
+// Name: guild_scheduled_events/GuildScheduledEventModalActionCreators
+// Dependencies: [5, 4899, 8476, 5258, 8616, 2121, 8468, 8637, 2]
 // Exports: openEndEventModal, transitionToEventDetailsFromInvite
 
-// Module 7568 (GuildScheduledEventModalActionCreators)
-import asyncRequire from "asyncRequire" /* 2119 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 4768 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import GuildEventModalConstants from "GuildEventModalConstants" /* 7569 */;
+// Module 8615 (guild_scheduled_events/GuildScheduledEventModalActionCreators)
+import asyncRequire from "asyncRequire" /* 2121 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 4899 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import GuildEventModalConstants from "GuildEventModalConstants" /* 8476 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, closure_3;
 
 let tmp3;
-const ScheduleUtils = tmp3(7575);
+const ScheduleUtils = tmp3(8468);
 function openGuildEventDetails(arg0) {
   let event;
   let eventId;
@@ -26,7 +26,7 @@ function openGuildEventDetails(arg0) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   obj = { eventId, event, onCloseActionSheet: onClose, recurrenceId };
-  const tmp4 = asyncRequire(7570, dependencyMap.paths);
+  const tmp4 = asyncRequire(8616, dependencyMap.paths);
   const tmp5 = closure_5;
   if (recurrenceId == null) {
     const tmp3Result = ScheduleUtils;
@@ -49,7 +49,7 @@ let obj = function _transitionToEventDetailsFromInvite() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -84,7 +84,7 @@ let obj = function _transitionToEventDetailsFromInvite() {
             }
             tmp7(obj);
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp16) {
           c5 = 3;
@@ -106,5 +106,5 @@ export function transitionToEventDetailsFromInvite() {
 export function openEndEventModal(channel) {
   obj = ActionSheetActionCreatorsDefault;
   const obj2 = { channel };
-  obj.openLazy(asyncRequire(14702, dependencyMap.paths), closure_4, obj2);
+  obj.openLazy(asyncRequire(8637, dependencyMap.paths), closure_4, obj2);
 }

@@ -1,23 +1,23 @@
-// Module ID: 18209
-// Function ID: 18210
+// Module ID: 18421
+// Function ID: 18422
 // Name: SubscribeButton
-// Dependencies: [5, 32, 19, 17, 4816, 4838, 1071, 4769, 21, 16642, 504, 9247, 5504, 5861, 1112, 7286, 2168, 1186, 18203, 5127, 18210, 2119, 18199, 7285, 5511, 11294, 2]
+// Dependencies: [5, 32, 19, 17, 4947, 4969, 1071, 4900, 21, 16851, 504, 9270, 5635, 6048, 1112, 7032, 2170, 1187, 18415, 5258, 18422, 2121, 18411, 7126, 5642, 9722, 2]
 // Exports: default
 
-// Module 18209 (SubscribeButton)
+// Module 18421 (SubscribeButton)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import ChannelConstants from "ChannelConstants" /* 4769 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5861 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 4838 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 4969 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -37,27 +37,27 @@ function SwitchTiersButton(activeSubscription) {
   activeSubscription = activeSubscription.activeSubscription;
   const activeListingId = activeSubscription.activeListingId;
   const changeToListingId = activeSubscription.changeToListingId;
-  let obj = changeToListingId(16642);
+  let obj = changeToListingId(16851);
   const first = _slicedToArray(obj.useName(activeListingId), 1)[0];
   const obj3 = { children: items };
-  const obj2 = activeListingId(2168)(activeSubscription.currentPeriodEnd);
+  const obj2 = activeListingId(2170)(activeSubscription.currentPeriodEnd);
   const obj4 = { variant: "body-xs/normal", color: "text-muted", children: intl.format(activeSubscription(1112).t.lA7ztO, obj5) };
   const formatResult = obj2.format("MMMM Do");
-  const Text = activeSubscription(5504).Text;
+  const Text = activeSubscription(5635).Text;
   intl = activeSubscription(1112).intl;
   obj5 = { activeListingName: first, billingEndDate: formatResult, emphasisHook };
-  items = [closure_12(Text, obj4), closure_12(activeSubscription(1186).Spacer, { size: 16 }), ];
+  items = [closure_12(Text, obj4), closure_12(activeSubscription(1187).Spacer, { size: 16 }), ];
   const obj6 = {
     text: intl2.string(activeSubscription(1112).t.SACegK),
     onPress: function handleSwitchTiers() {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
       const obj = { activeSubscription, activeListingId, changeToListingId };
-      const tmp2 = asyncRequire(18210, dependencyMap.paths);
+      const tmp2 = asyncRequire(18422, dependencyMap.paths);
       openLazy(tmp2, "ChangeSubscriptionCard:" + changeToListingId, obj);
     }
   };
-  const ArrowButton = activeSubscription(18203).ArrowButton;
+  const ArrowButton = activeSubscription(18415).ArrowButton;
   intl2 = activeSubscription(1112).intl;
   items[2] = closure_12(ArrowButton, obj6);
   return closure_13(View, obj3);
@@ -129,7 +129,7 @@ export default function SubscribeButton(listingId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -169,7 +169,7 @@ export default function SubscribeButton(listingId) {
           c3 = 0;
           closure_128_1(false);
           c4 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp19) {
         closure_2 = tmp19;

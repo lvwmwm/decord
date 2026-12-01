@@ -1,14 +1,14 @@
-// Module ID: 19901
-// Function ID: 19902
+// Module ID: 20167
+// Function ID: 20168
 // Name: IntroHeader
-// Dependencies: [19, 21, 7786, 19902, 19903, 19904, 4920, 5600, 2]
+// Dependencies: [19, 21, 8568, 20168, 20169, 20170, 5051, 5731, 2]
 // Exports: IntroHeader, getIntroHeaderSource, useIntroHeaderSource
 
-// Module 19901 (IntroHeader)
+// Module 20167 (IntroHeader)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 4920 */;
-import FastImageDefault from "FastImage" /* 5600 */;
-import _mod7786 from "module_7786" /* 7786 */;
+import shared from "shared" /* 5051 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import _mod8568 from "module_8568" /* 8568 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/IntroHeader.tsx");
 
 export function getIntroHeaderSource(theme) {
-  const obj = _mod7786;
+  const obj = _mod8568;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useIntroHeaderSource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod7786;
+  const obj2 = _mod8568;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function IntroHeader(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod7786;
+  const obj2 = _mod8568;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

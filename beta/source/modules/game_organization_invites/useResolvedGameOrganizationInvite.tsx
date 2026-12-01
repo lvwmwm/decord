@@ -1,12 +1,12 @@
-// Module ID: 12238
-// Function ID: 12239
+// Module ID: 12340
+// Function ID: 12341
 // Name: useResolvedGameOrganizationInvite
-// Dependencies: [11900, 11901, 504, 2]
+// Dependencies: [11926, 11927, 504, 2]
 // Exports: default
 
-// Module 12238 (useResolvedGameOrganizationInvite)
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11901 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11900 */;
+// Module 12340 (useResolvedGameOrganizationInvite)
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11927 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11926 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

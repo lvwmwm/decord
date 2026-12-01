@@ -1,19 +1,19 @@
-// Module ID: 16907
-// Function ID: 16908
+// Module ID: 17116
+// Function ID: 17117
 // Name: InAppNotificationsSetting
-// Dependencies: [8712, 1071, 4738, 11114, 1112, 3152, 1255, 11942, 15672, 16908, 2]
+// Dependencies: [9556, 1071, 4869, 10619, 1112, 3208, 1257, 11972, 15861, 17117, 2]
 
-// Module 16907 (InAppNotificationsSetting)
+// Module 17116 (InAppNotificationsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import _modDef3152 from "module_3152" /* 3152 */;
-import UserSettings from "UserSettings" /* 4738 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import FocusModeUtils from "FocusModeUtils" /* 11114 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 15672 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 16908 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11942 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import _modDef3208 from "module_3208" /* 3208 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import SettingsConstants from "SettingsConstants" /* 9556 */;
+import FocusModeUtils from "FocusModeUtils" /* 10619 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 15861 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17117 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
@@ -64,7 +64,7 @@ const createToggle2 = SettingBuilders.createToggle;
 const obj3 = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3152.sH5mu9);
+    return intl.string(_modDef3208.sH5mu9);
   },
   useDescription: function useRedesignInAppNotificationsDescription() {
     let stringResult;
@@ -72,10 +72,11 @@ const obj3 = {
     const focusModeEnabled = obj.useFocusModeEnabled();
     const intl = intl2.intl;
     const string = intl.string;
+    const tmp2 = _modDef3208;
     if (focusModeEnabled) {
-      stringResult = string(intl2.t.cIRG0s);
+      stringResult = string(tmp2.Zt0MV8);
     } else {
-      stringResult = string(_modDef3152["T/zMdV"]);
+      stringResult = string(tmp2["0r15Ud"]);
     }
     return stringResult;
   },

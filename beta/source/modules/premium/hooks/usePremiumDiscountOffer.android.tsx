@@ -1,15 +1,15 @@
-// Module ID: 8862
-// Function ID: 8863
-// Name: usePremiumDiscountOffer
-// Dependencies: [8851, 1388, 8863, 8170, 563, 2]
+// Module ID: 9160
+// Function ID: 9161
+// Name: hooks/usePremiumDiscountOffer
+// Dependencies: [9105, 1390, 9161, 9114, 563, 2]
 // Exports: usePremiumDiscountOffer
 
-// Module 8862 (usePremiumDiscountOffer)
+// Module 9160 (hooks/usePremiumDiscountOffer)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import ProductIds from "ProductIds" /* 8170 */;
-import useDiscountOfferDefault from "useDiscountOffer" /* 8863 */;
-import IAPStore from "IAPStore" /* 8851 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
+import premium_ProductIds from "premium/ProductIds" /* 9114 */;
+import useDiscountOfferDefault from "useDiscountOffer" /* 9161 */;
+import IAPStore from "IAPStore" /* 9105 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -18,7 +18,7 @@ let hasOwnProperty;
 const result = size.fileFinishedImporting("modules/premium/hooks/usePremiumDiscountOffer.android.tsx");
 
 export function usePremiumDiscountOffer() {
-  const f94050 = (item) => offerIds.has(item);
+  const f95593 = (item) => offerIds.has(item);
   let obj = useStateFromStores;
   const items = [IAPStore];
   const offerIds = obj.useStateFromStoresObject(items, () => {
@@ -26,21 +26,21 @@ export function usePremiumDiscountOffer() {
     return obj;
   }).offerIds;
   const tmp4 = useDiscountOfferDefault(React3);
-  const values = Object.values(ProductIds.DiscountIdToProductOfferId[React3]);
+  const values = Object.values(premium_ProductIds.DiscountIdToProductOfferId[React3]);
   let tmp5 = null;
   if (0 !== values.length) {
     let tmp6 = null;
-    if (values.every(f94050)) {
+    if (values.every(f95593)) {
       tmp6 = tmp4;
     }
     tmp5 = tmp6;
   }
   const tmp7 = useDiscountOfferDefault(hasOwnProperty);
-  const values2 = Object.values(ProductIds.DiscountIdToProductOfferId[hasOwnProperty]);
+  const values2 = Object.values(premium_ProductIds.DiscountIdToProductOfferId[hasOwnProperty]);
   let tmp8 = null;
   if (0 !== values2.length) {
     let tmp9 = null;
-    if (values2.every(f94050)) {
+    if (values2.every(f95593)) {
       tmp9 = tmp7;
     }
     tmp8 = tmp9;

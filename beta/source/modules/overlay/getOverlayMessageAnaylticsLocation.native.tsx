@@ -1,10 +1,10 @@
-// Module ID: 8528
-// Function ID: 8529
+// Module ID: 6793
+// Function ID: 6794
 // Name: getOverlayMessageAnaylticsLocation
 // Dependencies: [2]
 // Exports: default
 
-// Module 8528 (getOverlayMessageAnaylticsLocation)
+// Module 6793 (getOverlayMessageAnaylticsLocation)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/overlay/getOverlayMessageAnaylticsLocation.native.tsx");

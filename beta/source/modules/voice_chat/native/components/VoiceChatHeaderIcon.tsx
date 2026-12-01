@@ -1,22 +1,22 @@
-// Module ID: 11011
-// Function ID: 11012
+// Module ID: 10501
+// Function ID: 10502
 // Name: VoiceChatHeaderIcon
-// Dependencies: [19, 17, 6619, 1071, 21, 4913, 575, 5467, 504, 10916, 12, 4974, 7030, 1186, 2]
+// Dependencies: [19, 17, 6933, 1071, 21, 5044, 575, 5598, 504, 10331, 12, 5105, 6153, 1187, 2]
 // Exports: VoiceChatCallScreenHeaderIcon, default, useVoiceChatMentions
 
-// Module 11011 (VoiceChatHeaderIcon)
+// Module 10501 (VoiceChatHeaderIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 1186 */;
-import native2 from "native" /* 4974 */;
-import NavigatorConstants from "NavigatorConstants" /* 5467 */;
-import Pressables from "Pressables" /* 7030 */;
-import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 10916 */;
+import native from "native" /* 1187 */;
+import native2 from "native" /* 5105 */;
+import NavigatorConstants from "NavigatorConstants" /* 5598 */;
+import Pressables from "Pressables" /* 6153 */;
+import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 10331 */;
 import react from "react" /* 19 */;
-import ReadStateStore from "ReadStateStore" /* 6619 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -78,7 +78,7 @@ export default function VoiceChatHeaderIcon(disabled) {
   }
   items[1] = disabledOpacity;
   const obj2 = { source, color: tmp.badge.backgroundColor, size: native.Icon.Sizes.SMALL_20 };
-  const Icon = tmp3(1186).Icon;
+  const Icon = tmp3(1187).Icon;
   items1 = [metroRequire(Icon, obj2), children];
   return tmp2(PressableOpacity, obj);
 };

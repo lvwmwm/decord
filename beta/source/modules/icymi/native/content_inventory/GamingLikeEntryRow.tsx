@@ -1,22 +1,22 @@
-// Module ID: 18155
-// Function ID: 18156
+// Module ID: 18367
+// Function ID: 18368
 // Name: GamingLikeEntryRow
-// Dependencies: [19, 17, 1386, 21, 14475, 8010, 14480, 18106, 575, 504, 6342, 9456, 6864, 11963, 9765, 9774, 8012, 18156, 2119, 10043, 10058, 18158, 1112, 18160, 5504, 4969, 6638, 11, 671, 7030, 5600, 18161, 2]
+// Dependencies: [19, 17, 1388, 21, 14914, 8590, 14919, 18318, 575, 504, 6772, 8715, 7516, 8843, 8746, 8755, 8592, 18368, 2121, 8924, 8942, 18370, 1112, 18372, 5635, 5100, 6951, 11, 671, 6153, 5731, 18373, 2]
 // Exports: default
 
-// Module 18155 (GamingLikeEntryRow)
+// Module 18367 (GamingLikeEntryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import utils from "utils" /* 8010 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8012 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 10043 */;
-import BadgesAll from "Badges" /* 14475 */;
-import TrendingType from "TrendingType" /* 14480 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import utils from "utils" /* 8590 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8592 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8924 */;
+import BadgesAll from "Badges" /* 14914 */;
+import TrendingType from "TrendingType" /* 14919 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 18106 */;
+import createICYMIStyles from "createICYMIStyles" /* 18318 */;
 import size_mod from "module_2" /* 2 */;
 
 let Badge, GameShareModal;
@@ -165,7 +165,7 @@ export default function GamingLikeEntryRow(content) {
   }, items2);
   const items3 = [content];
   const callback1 = react.useCallback(() => {
-    const promise = asyncRequire(18156, dependencyMap.paths);
+    const promise = asyncRequire(18368, dependencyMap.paths);
     promise.then((GameShareModal) => {
       GameShareModal = GameShareModal.GameShareModal;
       if (null != GameShareModal) {

@@ -1,13 +1,13 @@
-// Module ID: 13886
-// Function ID: 13887
+// Module ID: 11530
+// Function ID: 11531
 // Name: openFavoritesGuildAddChannelModal
-// Dependencies: [10058, 13887, 2119, 6429, 2]
+// Dependencies: [8942, 11531, 2121, 6131, 2]
 // Exports: closeFavoritesGuildAddChannelModal, default
 
-// Module 13886 (openFavoritesGuildAddChannelModal)
-import asyncRequire from "asyncRequire" /* 2119 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6429 */;
-import showSearchableDestinationListModalDefault from "showSearchableDestinationListModal" /* 10058 */;
+// Module 11530 (openFavoritesGuildAddChannelModal)
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import showSearchableDestinationListModalDefault from "showSearchableDestinationListModal" /* 8942 */;
 import size from "module_2" /* 2 */;
 
 const FavoritesGuildAddChannelModal = "FavoritesGuildAddChannelModal";
@@ -18,7 +18,7 @@ export default function openFavoritesGuildAddChannelModal(arg0) {
   let source;
   ({ parentId, source } = arg0);
   const tmp = showSearchableDestinationListModalDefault;
-  tmp(asyncRequire(13887, dependencyMap.paths), { parentId, source }, FavoritesGuildAddChannelModal);
+  tmp(asyncRequire(11531, dependencyMap.paths), { parentId, source }, FavoritesGuildAddChannelModal);
 };
 export const FAVORITES_GUILD_ADD_CHANNEL_MODAL_KEY = "FavoritesGuildAddChannelModal";
 export function closeFavoritesGuildAddChannelModal() {

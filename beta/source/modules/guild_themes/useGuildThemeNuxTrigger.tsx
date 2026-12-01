@@ -1,13 +1,13 @@
-// Module ID: 17694
-// Function ID: 17695
+// Module ID: 17903
+// Function ID: 17904
 // Name: useGuildThemeNuxTrigger
-// Dependencies: [32, 19, 4759, 5116, 9080, 4746, 2]
+// Dependencies: [32, 19, 4890, 5247, 9562, 4877, 2]
 // Exports: default
 
-// Module 17694 (useGuildThemeNuxTrigger)
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4759 */;
-import GuildThemeResolver from "GuildThemeResolver" /* 5116 */;
-import useSelectedDismissibleContent2 from "useSelectedDismissibleContent" /* 9080 */;
+// Module 17903 (useGuildThemeNuxTrigger)
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import GuildThemeResolver from "GuildThemeResolver" /* 5247 */;
+import useSelectedDismissibleContent2 from "useSelectedDismissibleContent" /* 9562 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 let c0;
 
 let tmp;
-const dismissible_content = tmp(4746);
+const dismissible_content = tmp(4877);
 let constants = DismissibleContentConstants.DismissibleContentGroupName;
 const result = size.fileFinishedImporting("modules/guild_themes/useGuildThemeNuxTrigger.tsx");
 

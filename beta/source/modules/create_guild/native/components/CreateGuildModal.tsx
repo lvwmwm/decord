@@ -1,18 +1,18 @@
-// Module ID: 13621
-// Function ID: 13622
+// Module ID: 13712
+// Function ID: 13713
 // Name: CreateGuildModal
-// Dependencies: [19, 17, 4843, 7399, 1071, 21, 13366, 8062, 1255, 6511, 13620, 1263, 7095, 13622, 13651, 13193, 1112, 13660, 8561, 13669, 13670, 13683, 8626, 7092, 2]
+// Dependencies: [19, 17, 4974, 7336, 1071, 21, 13467, 10437, 1257, 6992, 13711, 1265, 7192, 13713, 13742, 13289, 1112, 13751, 9005, 13756, 13757, 13770, 9036, 7356, 2]
 // Exports: default
 
-// Module 13621 (CreateGuildModal)
+// Module 13712 (CreateGuildModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1263 */;
-import NavigatorHeader from "NavigatorHeader" /* 7095 */;
-import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13620 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
+import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13711 */;
 import react from "react" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 4843 */;
-import CreateGuildConstants from "CreateGuildConstants" /* 7399 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import CreateGuildConstants from "CreateGuildConstants" /* 7336 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -190,7 +190,7 @@ export default function CreateGuildModal(channel) {
     impressionProperties[metroRequire.JOIN_SERVER] = obj7;
     impressionProperties[tmp.ACCEPT_INVITE] = { impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_ADD_ACCEPT_INVITE, impressionProperties, fullscreen: true, headerTitle: headerTitle2, headerLeft, render: render2 };
     const obj9 = {
-      impressionName: "Array",
+      impressionName: "t",
       impressionProperties,
       fullscreen: true,
       ignoreKeyboard: null,

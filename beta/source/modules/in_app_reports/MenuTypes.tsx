@@ -1,10 +1,10 @@
-// Module ID: 10182
-// Function ID: 10183
+// Module ID: 8194
+// Function ID: 8195
 // Name: MenuTypes
-// Dependencies: [2, 5582]
+// Dependencies: [2, 5713]
 
-// Module 10182 (MenuTypes)
-import MediaTakedownRegulation from "MediaTakedownRegulation" /* 5582 */;
+// Module 8194 (MenuTypes)
+import MediaTakedownRegulation from "MediaTakedownRegulation" /* 5713 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/in_app_reports/MenuTypes.tsx");

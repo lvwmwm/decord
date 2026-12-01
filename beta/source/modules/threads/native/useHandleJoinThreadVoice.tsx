@@ -1,12 +1,12 @@
-// Module ID: 8627
-// Function ID: 8628
+// Module ID: 9037
+// Function ID: 9038
 // Name: useHandleJoinThreadVoice
-// Dependencies: [5, 4847, 7285, 7286, 2119, 8459, 6494, 2]
+// Dependencies: [5, 4978, 7126, 7032, 2121, 8115, 8451, 2]
 // Exports: default
 
-// Module 8627 (useHandleJoinThreadVoice)
+// Module 9037 (useHandleJoinThreadVoice)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 4847 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 4978 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -64,7 +64,7 @@ export default function useHandleJoinThreadVoice(arg0) {
     } else {
       value.openGuildVoiceModal(closure_129_0, "Thread Header");
       c3 = 3;
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
     await guildId(c2[4])(c2[6], c2.paths);
     return value.openMemberVerificationModal(guildId);

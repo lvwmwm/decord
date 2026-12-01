@@ -1,14 +1,14 @@
-// Module ID: 16080
-// Function ID: 16081
+// Module ID: 16281
+// Function ID: 16282
 // Name: MfaFactorUtils
-// Dependencies: [5, 15990, 502, 3, 6433, 2]
+// Dependencies: [5, 16191, 502, 3, 6844, 2]
 // Exports: isLastRemainingMfaFactor
 
-// Module 16080 (MfaFactorUtils)
+// Module 16281 (MfaFactorUtils)
 import LoggerDefault from "Logger" /* 3 */;
-import WebAuthnActionCreators from "WebAuthnActionCreators" /* 6433 */;
+import WebAuthnActionCreators from "WebAuthnActionCreators" /* 6844 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import WebAuthnStore from "WebAuthnStore" /* 15990 */;
+import WebAuthnStore from "WebAuthnStore" /* 16191 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -28,7 +28,7 @@ let obj = function _isLastRemainingMfaFactor() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;

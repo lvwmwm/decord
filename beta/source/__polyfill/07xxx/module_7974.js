@@ -1,122 +1,148 @@
 // Module ID: 7974
 // Function ID: 7975
-// Dependencies: [5, 17, 1266]
-// Exports: fetchText
+// Dependencies: [17]
+// Exports: default
 
 // Module 7974
 import react_native from "react-native" /* 17 */;
-import Buffer from "Buffer" /* 1266 */;
-import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 
-let c1;
-
-let obj = function _fetchText() {
-  obj = _asyncToGenerator(async (arg0, value) => {
-    function dataUriToXml(arg0) {
-      try {
-        const _decodeURIComponent = decodeURIComponent;
-        const str = decodeURIComponent(arg0);
-        const parts = str.split(",");
-        const substr = parts.slice(1);
-        return substr.join(",");
-      } catch (tmp2) {
-        const _Error = Error;
-        const _HermesInternal = HermesInternal;
-        const self = this;
-        const self2 = this;
-        const error = new Error("Decoding " + arg0 + " failed with error: " + tmp2);
-        throw error;
-      }
-    }
-    function fetchUriData(arg0) {
-      return closure_1_5(...arguments);
-    }
-    let closure_0 = arg0;
-    if (c1 === 2) {
-      c1 = 3;
-      const str3 = "Generator functions may not be called on executing generators";
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp2 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "HermesInternal", done: null };
-      }
+let c2;
+let c3;
+let closure_4;
+let hasOwnProperty;
+let map;
+let metroImportDefault;
+let metroRequire;
+let closure_0 = { top: 20, left: 20, right: 20, bottom: 30 };
+const Mixin = react_native.Touchable.Mixin;
+({ touchableHandleStartShouldSetResponder: map, touchableHandleResponderTerminationRequest: c2, touchableHandleResponderGrant: c3, touchableHandleResponderMove: closure_4, touchableHandleResponderRelease: hasOwnProperty, touchableHandleResponderTerminate: metroRequire, touchableGetInitialState: metroImportDefault } = Mixin);
+let obj = {
+  touchableHandleStartShouldSetResponder(arg0) {
+    let result;
+    const onStartShouldSetResponder = this.props.onStartShouldSetResponder;
+    if (onStartShouldSetResponder) {
+      result = onStartShouldSetResponder(arg0);
     } else {
-      try {
-        c1 = 2;
-        if (arg0 === 1) {
-          c1 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c1 = 3;
-          const obj3 = { value, done: true };
-          return obj3;
-        } else {
-          let tmp5 = null;
-          if (closure_0) {
-            let tmp3;
-            let str = "data:image/svg+xml;utf8";
-            if (closure_0.startsWith("data:image/svg+xml;utf8")) {
-              tmp3 = dataUriToXml(obj4);
-            } else {
-              const str2 = "data:image/svg+xml;base64";
-              if (closure_0.startsWith("data:image/svg+xml;base64")) {
-                tmp3 = decodeBase64Image(obj4);
-              } else {
-                tmp3 = fetchUriData(obj4);
-              }
-            }
-            tmp5 = tmp3;
-          }
-          c1 = 3;
-          obj = { value: tmp5, done: true };
-          return obj;
-        }
-      } catch (tmp6) {
-        c1 = 3;
-        throw tmp6;
+      result = map.call(tmp, arg0);
+    }
+    return result;
+  },
+  touchableHandleResponderTerminationRequest(arg0) {
+    let result;
+    const onResponderTerminationRequest = this.props.onResponderTerminationRequest;
+    if (onResponderTerminationRequest) {
+      result = onResponderTerminationRequest(arg0);
+    } else {
+      result = React2.call(tmp, arg0);
+    }
+    return result;
+  },
+  touchableHandleResponderGrant(arg0) {
+    let onResponderGrantResult;
+    const onResponderGrant = this.props.onResponderGrant;
+    if (onResponderGrant) {
+      onResponderGrantResult = onResponderGrant(arg0);
+    } else {
+      onResponderGrantResult = _false.call(tmp, arg0);
+    }
+    return onResponderGrantResult;
+  },
+  touchableHandleResponderMove(arg0) {
+    let onResponderMoveResult;
+    const onResponderMove = this.props.onResponderMove;
+    if (onResponderMove) {
+      onResponderMoveResult = onResponderMove(arg0);
+    } else {
+      onResponderMoveResult = React3.call(tmp, arg0);
+    }
+    return onResponderMoveResult;
+  },
+  touchableHandleResponderRelease(arg0) {
+    let onResponderReleaseResult;
+    const onResponderRelease = this.props.onResponderRelease;
+    if (onResponderRelease) {
+      onResponderReleaseResult = onResponderRelease(arg0);
+    } else {
+      onResponderReleaseResult = hasOwnProperty.call(tmp, arg0);
+    }
+    return onResponderReleaseResult;
+  },
+  touchableHandleResponderTerminate(arg0) {
+    let onResponderTerminateResult;
+    const onResponderTerminate = this.props.onResponderTerminate;
+    if (onResponderTerminate) {
+      onResponderTerminateResult = onResponderTerminate(arg0);
+    } else {
+      onResponderTerminateResult = metroRequire.call(tmp, arg0);
+    }
+    return onResponderTerminateResult;
+  },
+  touchableHandlePress(nativeEvent) {
+    const onPress = this.props.onPress;
+    if (onPress) {
+      onPress(nativeEvent);
+    }
+  },
+  touchableHandleActivePressIn(nativeEvent) {
+    const onPressIn = this.props.onPressIn;
+    if (onPressIn) {
+      onPressIn(nativeEvent);
+    }
+  },
+  touchableHandleActivePressOut(nativeEvent) {
+    const onPressOut = this.props.onPressOut;
+    if (onPressOut) {
+      onPressOut(nativeEvent);
+    }
+  },
+  touchableHandleLongPress(nativeEvent) {
+    const onLongPress = this.props.onLongPress;
+    if (onLongPress) {
+      onLongPress(nativeEvent);
+    }
+  },
+  touchableGetPressRectOffset() {
+    return this.props.pressRetentionOffset || closure_0;
+  },
+  touchableGetHitSlop() {
+    return this.props.hitSlop;
+  },
+  touchableGetHighlightDelayMS() {
+    return this.props.delayPressIn || 0;
+  },
+  touchableGetLongPressDelayMS() {
+    let num = this.props.delayLongPress;
+    let num2 = 0;
+    if (0 !== num) {
+      if (!num) {
+        num = 500;
       }
+      num2 = num;
     }
-  });
-  return obj(...arguments);
+    return num2;
+  },
+  touchableGetPressOutDelayMS() {
+    return this.props.delayPressOut || 0;
+  }
 };
-obj = function _fetchUriData() {
-  obj = _asyncToGenerator(async function(arg0) {
-    let c2;
-    let c3;
-    let closure_0 = arg0;
-    const _fetch = fetch;
-    let closure_1 = await fetch(closure_0);
-    if (!closure_1.ok) {
-      const _Error = Error;
-      const _HermesInternal = HermesInternal;
-      const self = this;
-      const self2 = this;
-      const error = new Error("Fetching " + closure_0 + " failed with status " + closure_1.status);
-      throw error;
-    }
-    await closure_1.text();
-    return arg1;
-  });
-  return obj(...arguments);
-};
-const Platform = react_native.Platform;
-function decodeBase64Image(arg0) {
-  const str = decodeURIComponent(arg0);
-  const str2 = str.split(";")[1];
-  const parts = str2.split(",");
-  const first = parts[0];
-  const substr = parts.slice(1);
-  const joined = substr.join(",");
-  const _Buffer = Buffer.Buffer;
-  const str3 = _Buffer.from(joined, first);
-  return str3.toString("utf-8");
-}
+const merged = Object.assign(Mixin);
+const keys = Object.keys(obj);
+let closure_10 = keys.map((item) => obj[item]);
+const length = keys.length;
 
-export function fetchText(c0) {
-  return obj(...arguments);
-}
+export default (self) => {
+  let num = 0;
+  if (0 < length) {
+    do {
+      obj = closure_10[num];
+      let bindResult = obj;
+      let tmp2 = keys[num];
+      if (typeof obj === "function") {
+        bindResult = obj.bind(self);
+      }
+      self[tmp2] = bindResult;
+      num = num + 1;
+    } while (num < length);
+  }
+  self.state = metroImportDefault();
+};

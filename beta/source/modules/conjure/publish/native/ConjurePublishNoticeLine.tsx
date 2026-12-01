@@ -1,18 +1,18 @@
-// Module ID: 18507
-// Function ID: 18508
+// Module ID: 18734
+// Function ID: 18735
 // Name: ConjurePublishNoticeLine
-// Dependencies: [19, 21, 18501, 18508, 18509, 5504, 1112, 18434, 6835, 18510, 4190, 5127, 18511, 2]
+// Dependencies: [19, 21, 18726, 18735, 18736, 5635, 1112, 18655, 8602, 18737, 4246, 5258, 18738, 2]
 // Exports: default
 
-// Module 18507 (ConjurePublishNoticeLine)
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5127 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import transitionToGuild from "transitionToGuild" /* 6835 */;
-import useConjurePublishedAppNameDefault from "useConjurePublishedAppName" /* 18501 */;
-import useConjurePublishedServerNameDefault from "useConjurePublishedServerName" /* 18508 */;
-import useConjureAutomodSettingsLinkDefault from "useConjureAutomodSettingsLink" /* 18509 */;
-import useConjurePatchNotesLink from "useConjurePatchNotesLink" /* 18510 */;
-import ConjurePublishNotesSheet from "ConjurePublishNotesSheet" /* 18511 */;
+// Module 18734 (ConjurePublishNoticeLine)
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5258 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import transitionToGuild from "transitionToGuild" /* 8602 */;
+import useConjurePublishedAppNameDefault from "useConjurePublishedAppName" /* 18726 */;
+import useConjurePublishedServerNameDefault from "useConjurePublishedServerName" /* 18735 */;
+import useConjureAutomodSettingsLinkDefault from "useConjureAutomodSettingsLink" /* 18736 */;
+import useConjurePatchNotesLink from "useConjurePatchNotesLink" /* 18737 */;
+import ConjurePublishNotesSheet from "ConjurePublishNotesSheet" /* 18738 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -54,7 +54,7 @@ function PatchNotesLink(projectId) {
               return _false(Text_Text.Text, obj, arg1);
             }
       };
-      formatResult = intl2.format(tmp(4190)["35VEu5"], obj2);
+      formatResult = intl2.format(tmp(4246)["35VEu5"], obj2);
     } else {
       let tmp7 = projectId;
       const intl = projectId(1112).intl;
@@ -75,7 +75,7 @@ function PatchNotesLink(projectId) {
               }
             }
       };
-      formatResult = intl.format(tmp(4190)["6/zJpD"], obj);
+      formatResult = intl.format(tmp(4246)["6/zJpD"], obj);
     }
     let obj3 = { children: items };
     items = [" ", formatResult];
@@ -133,7 +133,7 @@ export default function ConjurePublishNoticeLine(arg0) {
   const children = [format(publishNoticeMessageResult, obj), ];
   if (null != tmp4.guildId) {
     const obj2 = { guildId: tmp4.guildId, update: notice.update };
-    tmp10 = closure_3(tmp6(18509).ConjureAutomodSettingsLink, obj2);
+    tmp10 = closure_3(tmp6(18736).ConjureAutomodSettingsLink, obj2);
   } else {
     tmp10 = null;
     if (!tmp4.automod) {

@@ -1,18 +1,18 @@
-// Module ID: 7782
-// Function ID: 7783
+// Module ID: 8564
+// Function ID: 8565
 // Name: void/TextInput/TextInput
-// Dependencies: [19, 17, 1071, 21, 4913, 575, 4920, 1378, 4910, 2]
+// Dependencies: [19, 17, 1071, 21, 5044, 575, 5051, 1380, 5041, 2]
 
-// Module 7782 (void/TextInput/TextInput)
+// Module 8564 (void/TextInput/TextInput)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import ColorUtils from "ColorUtils" /* 4910 */;
-import shared from "shared" /* 4920 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
+import shared from "shared" /* 5051 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let Fonts;

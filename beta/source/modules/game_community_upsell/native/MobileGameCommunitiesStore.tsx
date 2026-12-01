@@ -1,12 +1,12 @@
-// Module ID: 17053
-// Function ID: 17054
+// Module ID: 17260
+// Function ID: 17261
 // Name: MobileGameCommunitiesStore
-// Dependencies: [6834, 504, 572, 2]
+// Dependencies: [8936, 504, 572, 2]
 
-// Module 17053 (MobileGameCommunitiesStore)
+// Module 17260 (MobileGameCommunitiesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 6834 */;
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8936 */;
 import size from "module_2" /* 2 */;
 
 let dismissedGuildIds;

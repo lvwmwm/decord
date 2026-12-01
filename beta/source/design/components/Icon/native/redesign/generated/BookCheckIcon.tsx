@@ -1,14 +1,14 @@
-// Module ID: 7676
-// Function ID: 7677
+// Module ID: 7142
+// Function ID: 7143
 // Name: BookCheckIcon
-// Dependencies: [19, 21, 575, 5599, 7663, 2]
+// Dependencies: [19, 21, 575, 5730, 7128, 2]
 // Exports: BookCheckIcon
 
-// Module 7676 (BookCheckIcon)
+// Module 7142 (BookCheckIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5599 */;
-import AssetRegistry from "AssetRegistry" /* 7663 */;
+import BaseIconImage2 from "BaseIconImage" /* 5730 */;
+import AssetRegistry from "AssetRegistry" /* 7128 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

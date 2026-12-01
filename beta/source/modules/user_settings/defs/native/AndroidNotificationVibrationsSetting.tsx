@@ -1,29 +1,30 @@
-// Module ID: 16923
-// Function ID: 16924
+// Module ID: 17132
+// Function ID: 17133
 // Name: AndroidNotificationVibrationsSetting
-// Dependencies: [16902, 8712, 1378, 16904, 1112, 11942, 15672, 16908, 2]
+// Dependencies: [17111, 9556, 1380, 17113, 1112, 11972, 15861, 3208, 17117, 2]
 
-// Module 16923 (AndroidNotificationVibrationsSetting)
+// Module 17132 (AndroidNotificationVibrationsSetting)
 import intl2 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 15672 */;
-import SettingsNotificationUtils from "SettingsNotificationUtils" /* 16904 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 16908 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 16902 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11942 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import _modDef3208 from "module_3208" /* 3208 */;
+import SettingsConstants from "SettingsConstants" /* 9556 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 15861 */;
+import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17113 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17117 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17111 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
-let c2;
+let c3;
 let setAndroidNotificationVibrationsEnabled;
-({ useAndroidNotificationVibrationsEnabled: c2, setAndroidNotificationVibrationsEnabled } = AndroidNotificationSettingsStore);
+({ useAndroidNotificationVibrationsEnabled: c3, setAndroidNotificationVibrationsEnabled } = AndroidNotificationSettingsStore);
 let obj = {
   useTitle() {
     const intl = intl2.intl;
     return intl.string(intl2.t["lFg/O1"]);
   },
   useValue: function useAndroidNotificationVibrationsSettingValue() {
-    let flag = React2();
+    let flag = _false();
     if (flag == null) {
       flag = false;
     }
@@ -37,7 +38,7 @@ const createToggle = SettingBuilders.createToggle;
 const obj2 = {
   parent: MobileUserSettings.NOTIFICATIONS,
   usePredicate() {
-    const tmp = React2();
+    const tmp = _false();
     const obj = PlatformUtils;
     let tmp5 = !obj.isIOS();
     obj.isIOS();
@@ -60,9 +61,13 @@ const toggle = createToggle(obj2);
 SettingBuilders = SettingBuilders_mod;
 const createToggle2 = SettingBuilders.createToggle;
 const obj3 = {
+  useTitle() {
+    const intl = intl2.intl;
+    return intl.string(_modDef3208.KHzigZ);
+  },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {
-    const tmp = React2();
+    const tmp = _false();
     const obj = PlatformUtils;
     let isDeclarativeSettingsUIAvailable = !obj.isIOS();
     obj.isIOS();

@@ -1,14 +1,14 @@
-// Module ID: 13919
-// Function ID: 13920
+// Module ID: 11587
+// Function ID: 11588
 // Name: useMobileCollectiblesPurchaseSKU
-// Dependencies: [1386, 504, 9562, 9602, 2]
+// Dependencies: [1388, 504, 11247, 11588, 2]
 // Exports: default
 
-// Module 13919 (useMobileCollectiblesPurchaseSKU)
+// Module 11587 (useMobileCollectiblesPurchaseSKU)
 import get_initialized from "get initialized" /* 504 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9562 */;
-import useMobilePurchaseSKUDefault from "useMobilePurchaseSKU" /* 9602 */;
-import UserStore from "UserStore" /* 1386 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 11247 */;
+import useMobilePurchaseSKUDefault from "useMobilePurchaseSKU" /* 11588 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/native/hooks/useMobileCollectiblesPurchaseSKU.android.tsx");

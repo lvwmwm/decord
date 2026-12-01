@@ -1,28 +1,28 @@
-// Module ID: 12006
-// Function ID: 12007
+// Module ID: 12049
+// Function ID: 12050
 // Name: OptInChannelsUtils
-// Dependencies: [19, 4762, 7477, 6619, 4855, 1386, 1071, 4769, 8327, 6553, 6683, 6677, 5529, 7478, 8321, 12007, 7476, 1098, 4945, 4746, 504, 1112, 2168, 11, 2]
+// Dependencies: [19, 4893, 7469, 6933, 4986, 1388, 1071, 4900, 8294, 6169, 7581, 6989, 5660, 7470, 8288, 12050, 7468, 1098, 5076, 4877, 504, 1112, 2170, 11, 2]
 // Exports: clearRecentChannels, getActiveAgoTimestamp, getFirstRouteFor, useChannelBrowserChannelCount, useChannelBrowserSections, useFilterCategoriesByQuery
 
-// Module 12006 (OptInChannelsUtils)
+// Module 12049 (OptInChannelsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl2 from "intl" /* 1112 */;
-import _modDef2168 from "module_2168" /* 2168 */;
-import useChannelName from "useChannelName" /* 5529 */;
-import ReadStateConstants from "ReadStateConstants" /* 6553 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6677 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7476 */;
-import ChannelListState from "ChannelListState" /* 8321 */;
-import GuildSidebarConstants from "GuildSidebarConstants" /* 8327 */;
-import RecentChannelsActionCreators from "RecentChannelsActionCreators" /* 12007 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import useChannelName from "useChannelName" /* 5660 */;
+import ReadStateConstants from "ReadStateConstants" /* 6169 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6989 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7468 */;
+import ChannelListState from "ChannelListState" /* 8288 */;
+import GuildSidebarConstants from "GuildSidebarConstants" /* 8294 */;
+import RecentChannelsActionCreators from "RecentChannelsActionCreators" /* 12050 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7477 */;
-import ReadStateStore from "ReadStateStore" /* 6619 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import UserStore from "UserStore" /* 1386 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7469 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 4769 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -233,7 +233,7 @@ export function getActiveAgoTimestamp(id) {
   const intl = intl2.intl;
   const formatToPlainString = intl.formatToPlainString;
   const v8N0BHR = intl2.t["8N0BHR"];
-  const tmp2 = _modDef2168;
+  const tmp2 = _modDef2170;
   const extractTimestamp = SnowflakeUtilsDefault.extractTimestamp;
   SnowflakeUtilsDefault;
   let lastMessageIdResult = ReadStateStore.lastMessageId(id);

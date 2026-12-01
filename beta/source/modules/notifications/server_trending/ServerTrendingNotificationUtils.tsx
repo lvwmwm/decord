@@ -1,14 +1,14 @@
-// Module ID: 16945
-// Function ID: 16946
+// Module ID: 17154
+// Function ID: 17155
 // Name: ServerTrendingNotificationUtils
-// Dependencies: [4858, 1071, 4738, 1255, 2]
+// Dependencies: [4989, 1071, 4869, 1257, 2]
 // Exports: onServerTrendingNotificationSettingsChanged
 
-// Module 16945 (ServerTrendingNotificationUtils)
+// Module 17154 (ServerTrendingNotificationUtils)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import UserSettings from "UserSettings" /* 4738 */;
-import NotificationConstants from "NotificationConstants" /* 4858 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import UserSettings from "UserSettings" /* 4869 */;
+import NotificationConstants from "NotificationConstants" /* 4989 */;
 import size from "module_2" /* 2 */;
 
 const constants = NotificationConstants.NotificationSettingsUpdateType;

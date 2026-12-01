@@ -1,12 +1,12 @@
-// Module ID: 17270
-// Function ID: 17271
+// Module ID: 17475
+// Function ID: 17476
 // Name: DesignSystemSheetsSetting
-// Dependencies: [8712, 1071, 11942, 17271, 2]
+// Dependencies: [9556, 1071, 11972, 17476, 2]
 
-// Module 17270 (DesignSystemSheetsSetting)
+// Module 17475 (DesignSystemSheetsSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import SettingsConstants from "SettingsConstants" /* 9556 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

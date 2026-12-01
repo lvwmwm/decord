@@ -1,16 +1,16 @@
-// Module ID: 20112
-// Function ID: 20113
+// Module ID: 20378
+// Function ID: 20379
 // Name: BasicGuildActionCreators
-// Dependencies: [5, 4784, 8693, 1071, 572, 1284, 2]
+// Dependencies: [5, 4915, 11930, 1071, 572, 1286, 2]
 // Exports: fetchBasicGuild
 
-// Module 20112 (BasicGuildActionCreators)
+// Module 20378 (BasicGuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import BasicGuildStore from "BasicGuildStore" /* 8693 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import BasicGuildStore from "BasicGuildStore" /* 11930 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, closure_3;
@@ -32,7 +32,7 @@ let obj = function _fetchBasicGuild() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -97,7 +97,7 @@ let obj = function _fetchBasicGuild() {
             closure_130_7.delete(guildId);
           }
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp44) {
           closure_3 = tmp44;
           if (0 === c4) {

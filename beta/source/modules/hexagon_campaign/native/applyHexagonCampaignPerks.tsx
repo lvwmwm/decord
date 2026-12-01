@@ -1,15 +1,15 @@
-// Module ID: 16416
-// Function ID: 16417
+// Module ID: 16618
+// Function ID: 16619
 // Name: applyHexagonCampaignPerks
-// Dependencies: [5, 1386, 15648, 4938, 1239, 14053, 16417, 4941, 16418, 15865, 16419, 4939, 16422, 16423, 2]
+// Dependencies: [5, 1388, 15838, 5069, 1241, 13909, 16619, 5072, 16620, 16067, 16621, 5070, 16624, 16625, 2]
 // Exports: applyHexagonCampaignPerks
 
-// Module 16416 (applyHexagonCampaignPerks)
-import ClientThemesConstants from "ClientThemesConstants" /* 1239 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 4938 */;
+// Module 16618 (applyHexagonCampaignPerks)
+import ClientThemesConstants from "ClientThemesConstants" /* 1241 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5069 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1386 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 15648 */;
+import UserStore from "UserStore" /* 1388 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 15838 */;
 import size from "module_2" /* 2 */;
 
 let c5, constants;
@@ -36,7 +36,7 @@ let obj = function _applyHexagonCampaignPerks() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -93,7 +93,7 @@ let obj = function _applyHexagonCampaignPerks() {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -148,7 +148,7 @@ let obj = function _applyHexagonCampaignPerks() {
             };
             analyticsLocations = 1;
             c5 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {

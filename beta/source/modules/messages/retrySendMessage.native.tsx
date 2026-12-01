@@ -1,13 +1,13 @@
-// Module ID: 12143
-// Function ID: 12144
+// Module ID: 12231
+// Function ID: 12232
 // Name: retrySendMessage
-// Dependencies: [4918, 8250, 10682, 8468, 10460, 2]
+// Dependencies: [5049, 8246, 10092, 8126, 10066, 2]
 // Exports: default
 
-// Module 12143 (retrySendMessage)
-import MessageConstants from "MessageConstants" /* 4918 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8250 */;
-import handleUploadAttachmentErrors from "handleUploadAttachmentErrors" /* 10460 */;
+// Module 12231 (retrySendMessage)
+import MessageConstants from "MessageConstants" /* 5049 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
+import handleUploadAttachmentErrors from "handleUploadAttachmentErrors" /* 10066 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

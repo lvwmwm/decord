@@ -1,13 +1,13 @@
-// Module ID: 11895
-// Function ID: 11896
+// Module ID: 11920
+// Function ID: 11921
 // Name: useShowChannelOptInNotice
-// Dependencies: [6552, 1071, 4769, 6663, 504, 6683, 2]
+// Dependencies: [6168, 1071, 4900, 6976, 504, 7581, 2]
 // Exports: default
 
-// Module 11895 (useShowChannelOptInNotice)
+// Module 11920 (useShowChannelOptInNotice)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 4769 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6552 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,8 +34,8 @@ export default function useShowChannelOptInNotice(getGuildId) {
     return result;
   });
   let guild_id;
-  const useCanSeeOnboardingHome = tmp(6683).useCanSeeOnboardingHome;
-  tmp(6683);
+  const useCanSeeOnboardingHome = tmp(7581).useCanSeeOnboardingHome;
+  tmp(7581);
   if (getGuildId != null) {
     guild_id = getGuildId.guild_id;
   }

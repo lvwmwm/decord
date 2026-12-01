@@ -1,8 +1,8 @@
-// Module ID: 5828
-// Function ID: 5829
+// Module ID: 6021
+// Function ID: 6022
 // Dependencies: [2]
 
-// Module 5828
+// Module 6021
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/video-backgrounds/backgrounds/cybercity.png.js");

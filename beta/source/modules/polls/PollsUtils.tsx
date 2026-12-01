@@ -1,23 +1,23 @@
-// Module ID: 8456
-// Function ID: 8457
+// Module ID: 12240
+// Function ID: 12241
 // Name: PollsUtils
-// Dependencies: [4762, 8457, 5964, 4845, 4855, 8521, 1071, 1268, 504, 6843, 1088, 2153, 6341, 1112, 5495, 12, 5943, 2]
+// Dependencies: [4893, 12241, 6392, 4976, 4986, 12242, 1071, 1270, 504, 7580, 1088, 2155, 6771, 1112, 5626, 12, 6808, 2]
 // Exports: createPollExpiryTimestamp, createPollServerDataFromCreateRequest, filterOutUUID, formatPollResultNotificationCenterText, generateEmptyPollAnswer, generateLocalCreationAnswerId, getPollAnswerVotesTooltipText, getPollReplyPreview, getPollResultsReplyPreview, getPollResultsReplyPreviewMobile, getTotalVotes, hasNonVoteReactions, isAnswerFilled, isIncompleteAnswer, isPollCreationEmpty, useCanPostPollsInChannel
 
-// Module 8456 (PollsUtils)
+// Module 12240 (PollsUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl7 from "intl" /* 1112 */;
-import v1 from "v1" /* 1268 */;
-import utils_StringUtils from "utils/StringUtils" /* 2153 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5943 */;
-import useMessageAuthor from "useMessageAuthor" /* 6341 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 6843 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import MessageReactionsStore from "MessageReactionsStore" /* 8457 */;
-import MessageStore from "MessageStore" /* 5964 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import PollsConstants from "PollsConstants" /* 8521 */;
+import v1 from "v1" /* 1270 */;
+import utils_StringUtils from "utils/StringUtils" /* 2155 */;
+import useMessageAuthor from "useMessageAuthor" /* 6771 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 7580 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MessageReactionsStore from "MessageReactionsStore" /* 12241 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import PollsConstants from "PollsConstants" /* 12242 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -28,14 +28,14 @@ let c10;
 let c9;
 let metroImportAll;
 let unpackModuleId;
-const f93196 = (rawName) => "poll_question_text" === rawName.rawName;
+const f102298 = (rawName) => "poll_question_text" === rawName.rawName;
 function getSampleOfVoterUsernamesForAnswer(message, id) {
   let blockedOrIgnored;
   let channel;
   const channelId = message.getChannelId();
   let tmp2 = closure_9;
   const obj = { id, name: "", animated: false };
-  const reactions = MessageReactionsStore.getReactions(channelId, message.id, obj, closure_9, channel(5495).ReactionTypes.VOTE);
+  const reactions = MessageReactionsStore.getReactions(channelId, message.id, obj, closure_9, channel(5626).ReactionTypes.VOTE);
   channel = ChannelStore.getChannel(channelId);
   let guildId = null;
   if (null != channel) {
@@ -122,7 +122,7 @@ const result = size.fileFinishedImporting("modules/polls/PollsUtils.tsx");
 
 export function generateEmptyPollAnswer() {
   let obj2;
-  const obj = { text: "Array", image: "Path", localCreationAnswerId: obj2.v4() };
+  const obj = { text: "t", image: "formatToPlainString", localCreationAnswerId: obj2.v4() };
   obj2 = v1;
   return obj;
 }
@@ -277,7 +277,7 @@ export function getPollResultsReplyPreview(message) {
   if (first != null) {
     const fields = first.fields;
     if (fields != null) {
-      const found = fields.find(f93196);
+      const found = fields.find(f102298);
       if (found != null) {
         str = found.rawValue;
       }
@@ -304,7 +304,7 @@ export function getPollResultsReplyPreviewMobile(message5) {
     if (first != null) {
       const fields = first.fields;
       if (fields != null) {
-        const found = fields.find(f93196);
+        const found = fields.find(f102298);
         if (found != null) {
           str = found.rawValue;
         }

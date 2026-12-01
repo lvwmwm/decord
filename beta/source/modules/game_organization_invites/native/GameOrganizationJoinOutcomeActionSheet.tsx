@@ -1,20 +1,17 @@
-// Module ID: 12256
-// Function ID: 12257
+// Module ID: 12357
+// Function ID: 12358
 // Name: GameOrganizationJoinOutcomeActionSheet
-// Dependencies: [19, 11901, 21, 5127, 12249, 11230, 7515, 5511, 2]
+// Dependencies: [19, 11927, 21, 5258, 12350, 10749, 7508, 5642, 2]
 // Exports: default
 
-// Module 12256 (GameOrganizationJoinOutcomeActionSheet)
+// Module 12357 (GameOrganizationJoinOutcomeActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import components_Button_Button from "components/Button/Button" /* 5511 */;
-import PromoSheet2 from "PromoSheet" /* 11230 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11901 */;
-import useGameOrganizationJoinOutcome from "useGameOrganizationJoinOutcome" /* 12249 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import PromoSheet2 from "PromoSheet" /* 10749 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11927 */;
+import useGameOrganizationJoinOutcomeDefault from "useGameOrganizationJoinOutcome" /* 12350 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
-
-const useGameOrganizationJoinOutcomeDefault = useGameOrganizationJoinOutcome;
 
 function hideSheet() {
   const obj = ActionSheetActionCreatorsDefault;
@@ -34,10 +31,5 @@ export default function GameOrganizationJoinOutcomeActionSheet(arg0) {
   const cta = tmp.cta;
   ({ title, subtitle } = tmp);
   const PromoSheet = PromoSheet2.PromoSheet;
-  const Button = components_Button_Button.Button;
-  let str = "primary";
-  if (cta.type === useGameOrganizationJoinOutcome.GameOrganizationJoinOutcomeCtaType.CLOSE) {
-    str = "secondary";
-  }
   return <PromoSheet header={null} title={title} description={subtitle} actions={null} />;
 };

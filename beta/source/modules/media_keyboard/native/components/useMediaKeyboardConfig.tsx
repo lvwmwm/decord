@@ -1,13 +1,13 @@
-// Module ID: 18425
-// Function ID: 18426
+// Module ID: 18646
+// Function ID: 18647
 // Name: useMediaKeyboardConfig
-// Dependencies: [19, 1624, 1071, 8456, 13102, 6893, 7466, 11625, 2117, 2]
+// Dependencies: [19, 1626, 1071, 12240, 13198, 7629, 10110, 11089, 2119, 2]
 // Exports: default
 
-// Module 18425 (useMediaKeyboardConfig)
-import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1624 */;
-import Server from "Server" /* 2117 */;
-import useUploadDisabledDefault from "useUploadDisabled" /* 13102 */;
+// Module 18646 (useMediaKeyboardConfig)
+import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1626 */;
+import Server from "Server" /* 2119 */;
+import useUploadDisabledDefault from "useUploadDisabled" /* 13198 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -30,12 +30,12 @@ export default function useMediaKeyboardConfig(arg0) {
   MediaKeyboardTarget = undefined;
   let mediaKeyboardDraftType;
   const tmp = context.target === MediaKeyboardTarget.COMMAND;
-  let obj = context(8456);
+  let obj = context(12240);
   const tmp4 = obj.useCanPostPollsInChannel(channel) && !tmp;
   importDefault = tmp4;
   const tmp5 = useUploadDisabledDefault(channel);
   dependencyMap = tmp5;
-  const tmp2Result = context(6893);
+  const tmp2Result = context(7629);
   let canStartThread = tmp2Result.useCanStartThread(channel);
   if (canStartThread) {
     const GUILD_THREADS_ONLY = mediaKeyboardDraftType.GUILD_THREADS_ONLY;
@@ -47,10 +47,10 @@ export default function useMediaKeyboardConfig(arg0) {
   if (canStartThread) {
     canStartThread = !tmp;
   }
-  const tmp2Result3 = context(7466);
+  const tmp2Result3 = context(10110);
   const tmp8 = tmp2Result3.useIsAppLauncherEnabled(channel.id) && !tmp;
   MediaKeyboardTarget = tmp8;
-  const tmp2Result4 = context(11625);
+  const tmp2Result4 = context(11089);
   mediaKeyboardDraftType = tmp2Result4.getMediaKeyboardDraftType(context.target);
   let items = [context, tmp4, tmp5, mediaKeyboardDraftType, canStartThread, tmp8];
   return canStartThread.useMemo(function() {

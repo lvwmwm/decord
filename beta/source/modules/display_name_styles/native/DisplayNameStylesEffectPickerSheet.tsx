@@ -1,24 +1,24 @@
-// Module ID: 16760
-// Function ID: 16761
+// Module ID: 16969
+// Function ID: 16970
 // Name: DisplayNameStylesEffectPickerSheet
-// Dependencies: [32, 19, 17, 1395, 21, 4913, 575, 8149, 16755, 5129, 5127, 5141, 16758, 1112, 3248, 5511, 5929, 9460, 9454, 9455, 2]
+// Dependencies: [32, 19, 17, 1397, 21, 5044, 575, 8725, 16964, 5260, 5258, 5272, 16967, 1112, 3304, 5642, 6116, 9813, 9810, 9811, 2]
 // Exports: default
 
-// Module 16760 (DisplayNameStylesEffectPickerSheet)
+// Module 16969 (DisplayNameStylesEffectPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1395 */;
-import _modDef3248 from "module_3248" /* 3248 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import HapticUtils from "HapticUtils" /* 5129 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9454 */;
-import types from "types" /* 9455 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 9460 */;
+import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1397 */;
+import _modDef3304 from "module_3304" /* 3304 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9810 */;
+import types from "types" /* 9811 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 9813 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -47,7 +47,7 @@ function EffectTile(arg0) {
   const string = intl.string;
   let OpWJ3f = useDisplayNameStylesEffectConfigs.DISPLAY_NAME_STYLES_EFFECT_NAMES[effectId];
   if (OpWJ3f == null) {
-    OpWJ3f = _modDef3248.OpWJ3f;
+    OpWJ3f = _modDef3304.OpWJ3f;
   }
   const stringResult = string(OpWJ3f);
   const items = [tmp.effectCard, ];
@@ -113,9 +113,9 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
   let closure_7;
   let tmp = closure_10();
   let tmp3 = dependencyMap;
-  let obj = userId(8149);
+  let obj = userId(8725);
   const bottomSheetRef = obj.useBottomSheetRef().bottomSheetRef;
-  let obj2 = userId(16755);
+  let obj2 = userId(16964);
   const displayNameStylesNewEffects = obj2.useDisplayNameStylesNewEffects(closure_7);
   ({ dotEffectIds: c2, dismissEffectDot: c3 } = displayNameStylesNewEffects);
   [first, closure_5] = first.useState(selectedEffectId);
@@ -128,12 +128,12 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
   let tmp9 = null;
   if (null != userId) {
     const obj3 = { ref: bottomSheetRef, header: closure_8(tmp12, obj4), children: closure_8(closure_5, obj6) };
-    const BottomSheet = tmp2(5141).BottomSheet;
-    obj4 = { title: intl.string(onSelectEffect(3248).RVtMxT), trailing: closure_8(Button, obj5) };
-    tmp12 = onSelectEffect(16758);
+    const BottomSheet = tmp2(5272).BottomSheet;
+    obj4 = { title: intl.string(onSelectEffect(3304).RVtMxT), trailing: closure_8(Button, obj5) };
+    tmp12 = onSelectEffect(16967);
     intl = tmp2(1112).intl;
     obj5 = { text: intl2.string(userId(1112).t.XqMe3N), onPress: tmp8, variant: "primary", size: "sm" };
-    Button = tmp2(5511).Button;
+    Button = tmp2(5642).Button;
     intl2 = tmp2(1112).intl;
     obj6 = { style: tmp.container, children: closure_8(closure_5, obj7) };
     obj7 = { style: tmp.contentContainer, children: closure_8(Stack, obj8) };
@@ -159,7 +159,7 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
           return closure_1_8(EffectTile, obj, effectId);
         })
     };
-    Stack = tmp2(5929).Stack;
+    Stack = tmp2(6116).Stack;
     tmp9 = closure_8(BottomSheet, obj3);
   }
   return tmp9;

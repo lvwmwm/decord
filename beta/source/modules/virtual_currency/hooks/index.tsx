@@ -1,11 +1,11 @@
-// Module ID: 9566
-// Function ID: 9567
-// Dependencies: [2, 9428, 9567, 9568]
+// Module ID: 11258
+// Function ID: 11259
+// Dependencies: [2, 9441, 11259, 11260]
 
-// Module 9566
-import useFetchVirtualCurrencyBalance from "useFetchVirtualCurrencyBalance" /* 9428 */;
-import useFetchVirtualCurrencyTotalRedeemed from "useFetchVirtualCurrencyTotalRedeemed" /* 9567 */;
-import useRedeemVirtualCurrency from "useRedeemVirtualCurrency" /* 9568 */;
+// Module 11258
+import useFetchVirtualCurrencyBalance from "useFetchVirtualCurrencyBalance" /* 9441 */;
+import useFetchVirtualCurrencyTotalRedeemed from "useFetchVirtualCurrencyTotalRedeemed" /* 11259 */;
+import useRedeemVirtualCurrency from "useRedeemVirtualCurrency" /* 11260 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/virtual_currency/hooks/index.tsx");

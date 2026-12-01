@@ -1,16 +1,16 @@
-// Module ID: 12285
-// Function ID: 12286
+// Module ID: 12387
+// Function ID: 12388
 // Name: useConjureSharedProjectAppChannel
-// Dependencies: [19, 4762, 4784, 4845, 504, 11979, 11980, 2]
+// Dependencies: [19, 4893, 4915, 4976, 504, 12008, 12009, 2]
 // Exports: default
 
-// Module 12285 (useConjureSharedProjectAppChannel)
-import ChannelStore2 from "ChannelStore" /* 4762 */;
-import conjureSharedProjectHome from "conjureSharedProjectHome" /* 11979 */;
-import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 11980 */;
+// Module 12387 (useConjureSharedProjectAppChannel)
+import ChannelStore2 from "ChannelStore" /* 4893 */;
+import conjureSharedProjectHome from "conjureSharedProjectHome" /* 12008 */;
+import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 12009 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

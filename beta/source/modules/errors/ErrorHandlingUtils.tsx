@@ -1,12 +1,12 @@
-// Module ID: 6832
-// Function ID: 6833
+// Module ID: 6366
+// Function ID: 6367
 // Name: ErrorHandlingUtils
-// Dependencies: [1071, 1241, 2]
+// Dependencies: [1071, 1243, 2]
 // Exports: captureOrIgnoreApiError
 
-// Module 6832 (ErrorHandlingUtils)
+// Module 6366 (ErrorHandlingUtils)
 import Constants from "Constants" /* 1071 */;
-import SentryUtilsDefault from "SentryUtils" /* 1241 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import size from "module_2" /* 2 */;
 
 const items = [, , ];

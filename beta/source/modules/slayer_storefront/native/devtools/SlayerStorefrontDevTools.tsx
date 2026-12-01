@@ -1,23 +1,23 @@
-// Module ID: 17169
-// Function ID: 17170
+// Module ID: 17371
+// Function ID: 17372
 // Name: SlayerStorefrontDevTools
-// Dependencies: [32, 5, 19, 17, 1386, 6674, 8851, 1071, 21, 4913, 575, 1284, 5488, 504, 9408, 1378, 9589, 9210, 5929, 7348, 7221, 7045, 2]
+// Dependencies: [32, 5, 19, 17, 1388, 6361, 9105, 1071, 21, 5044, 575, 1286, 5619, 504, 9409, 1380, 11655, 9232, 6116, 6141, 7275, 6145, 2]
 // Exports: default
 
-// Module 17169 (SlayerStorefrontDevTools)
+// Module 17371 (SlayerStorefrontDevTools)
 import nativeDefault from "native" /* 575 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import GPlayActionCreators from "GPlayActionCreators" /* 9210 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import GPlayActionCreators from "GPlayActionCreators" /* 9232 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1386 */;
-import SKUStore from "SKUStore" /* 6674 */;
-import IAPStore from "IAPStore" /* 8851 */;
+import UserStore from "UserStore" /* 1388 */;
+import SKUStore from "SKUStore" /* 6361 */;
+import IAPStore from "IAPStore" /* 9105 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, c8, c9;
@@ -44,7 +44,7 @@ let obj = function _describeStorefrontSkuFailure() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c7;
@@ -235,7 +235,7 @@ export default function SlayerStorefrontDevTools() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -296,7 +296,7 @@ export default function SlayerStorefrontDevTools() {
           closure_1(value);
         }
         c5 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp29) {
         c5 = 3;
         throw tmp29;

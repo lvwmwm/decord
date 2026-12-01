@@ -1,20 +1,20 @@
-// Module ID: 13548
-// Function ID: 13549
+// Module ID: 13639
+// Function ID: 13640
 // Name: ChatBeginningRowJoinApplication
-// Dependencies: [19, 17, 4845, 1386, 1071, 21, 4913, 575, 13549, 504, 13550, 7322, 5504, 1112, 4949, 6545, 5511, 2]
+// Dependencies: [19, 17, 4976, 1388, 1071, 21, 5044, 575, 13640, 504, 13641, 7053, 5635, 1112, 5080, 6864, 5642, 2]
 // Exports: default
 
-// Module 13548 (ChatBeginningRowJoinApplication)
+// Module 13639 (ChatBeginningRowJoinApplication)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 4949 */;
-import Text_Text from "Text/Text" /* 5504 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5080 */;
+import Text_Text from "Text/Text" /* 5635 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import UserStore from "UserStore" /* 1386 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

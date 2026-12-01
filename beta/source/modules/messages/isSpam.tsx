@@ -1,12 +1,12 @@
-// Module ID: 8300
-// Function ID: 8301
+// Module ID: 8282
+// Function ID: 8283
 // Name: isSpam
-// Dependencies: [1386, 1071, 8301, 2]
+// Dependencies: [1388, 1071, 8233, 2]
 // Exports: isSpam, isSpamSupported, isSpammer
 
-// Module 8300 (isSpam)
-import AutomodMessageUtils from "AutomodMessageUtils" /* 8301 */;
-import UserStore from "UserStore" /* 1386 */;
+// Module 8282 (isSpam)
+import AutomodMessageUtils from "AutomodMessageUtils" /* 8233 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,25 +1,25 @@
-// Module ID: 16111
-// Function ID: 16112
+// Module ID: 16312
+// Function ID: 16313
 // Name: BlockedUsersListV2
-// Dependencies: [19, 17, 4855, 21, 4913, 575, 7520, 7539, 1186, 16112, 1112, 7017, 5504, 7348, 16116, 504, 2]
+// Dependencies: [19, 17, 4986, 21, 5044, 575, 6380, 6381, 1187, 16313, 1112, 7481, 5635, 6141, 16317, 504, 2]
 // Exports: default
 
-// Module 16111 (BlockedUsersListV2)
+// Module 16312 (BlockedUsersListV2)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7017 */;
-import TableRowGroup2 from "TableRowGroup" /* 7348 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7520 */;
-import Blocked from "Blocked" /* 16112 */;
-import BlockedUserRowV2Default from "BlockedUserRowV2" /* 16116 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import TableRowGroup2 from "TableRowGroup" /* 6141 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 6380 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
+import Blocked from "Blocked" /* 16313 */;
+import BlockedUserRowV2Default from "BlockedUserRowV2" /* 16317 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;

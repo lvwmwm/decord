@@ -1,13 +1,13 @@
-// Module ID: 8002
-// Function ID: 8003
+// Module ID: 8582
+// Function ID: 8583
 // Name: GuildSettingsVanityURLActionCreators
-// Dependencies: [1071, 1284, 572, 2]
+// Dependencies: [1071, 1286, 572, 2]
 // Exports: fetchVanityUrl, resetCode, saveCode, setCode
 
-// Module 8002 (GuildSettingsVanityURLActionCreators)
+// Module 8582 (GuildSettingsVanityURLActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

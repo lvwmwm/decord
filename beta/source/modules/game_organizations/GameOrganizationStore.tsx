@@ -1,12 +1,12 @@
-// Module ID: 15136
-// Function ID: 15137
+// Module ID: 15326
+// Function ID: 15327
 // Name: GameOrganizationStore
-// Dependencies: [11902, 504, 572, 2]
+// Dependencies: [11928, 504, 572, 2]
 
-// Module 15136 (GameOrganizationStore)
+// Module 15326 (GameOrganizationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GameOrganizationModels from "GameOrganizationModels" /* 11902 */;
+import GameOrganizationModels from "GameOrganizationModels" /* 11928 */;
 import size from "module_2" /* 2 */;
 
 const React2 = {};

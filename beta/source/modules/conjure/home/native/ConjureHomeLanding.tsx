@@ -1,20 +1,20 @@
-// Module ID: 18639
-// Function ID: 18640
+// Module ID: 18869
+// Function ID: 18870
 // Name: ConjureHomeLanding
-// Dependencies: [5, 32, 19, 17, 6925, 6967, 21, 575, 4913, 18640, 1500, 1628, 18250, 1653, 18653, 18308, 18636, 18654, 18655, 18606, 6933, 1501, 18255, 1112, 4190, 6937, 5595, 18657, 7061, 5504, 18658, 18634, 18660, 2]
+// Dependencies: [5, 32, 19, 17, 7660, 7694, 21, 575, 5044, 18870, 1502, 1630, 18462, 1655, 18883, 18575, 18866, 18884, 18885, 18834, 7668, 1503, 18467, 1112, 4246, 7672, 5726, 18887, 6160, 5635, 18888, 18864, 18890, 2]
 // Exports: default
 
-// Module 18639 (ConjureHomeLanding)
+// Module 18869 (ConjureHomeLanding)
 import nativeDefault from "native" /* 575 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 6967 */;
-import ConjureHomeCarousel from "ConjureHomeCarousel" /* 18640 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7694 */;
+import ConjureHomeCarousel from "ConjureHomeCarousel" /* 18870 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConjureChatStore from "ConjureChatStore" /* 6925 */;
+import ConjureChatStore from "ConjureChatStore" /* 7660 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let _require, closure_0, closure_4, navigation;
@@ -180,12 +180,12 @@ export default function ConjureHomeLanding(focusRequest) {
     function whenFirstPromptShown(value) {
       closure_0 = value;
       const promise = new Promise((fn) => {
-        const f142001 = (role) => "user" === role.role;
+        const f143633 = (role) => "user" === role.role;
         closure_0 = fn;
         function check() {
           const messages = ref.getMessages(closure_0);
           const obj = ref;
-          if (messages.some(f142001)) {
+          if (messages.some(f143633)) {
             obj.removeChangeListener(check);
             const _clearTimeout = clearTimeout;
             clearTimeout(timerId);
@@ -200,7 +200,7 @@ export default function ConjureHomeLanding(focusRequest) {
         let obj = closure_1_8;
         closure_1_8.addChangeListener(check);
         let messages = closure_1_8.getMessages(closure_0);
-        if (messages.some(f142001)) {
+        if (messages.some(f143633)) {
           obj.removeChangeListener(check);
           let _clearTimeout = clearTimeout;
           clearTimeout(timerId);
@@ -221,7 +221,7 @@ export default function ConjureHomeLanding(focusRequest) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

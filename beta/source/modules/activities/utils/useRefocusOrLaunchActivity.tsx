@@ -1,15 +1,15 @@
-// Module ID: 10626
-// Function ID: 10627
+// Module ID: 9997
+// Function ID: 9998
 // Name: useRefocusOrLaunchActivity
-// Dependencies: [5, 19, 6623, 4761, 6624, 6659, 504, 10627, 10640, 12195, 2]
+// Dependencies: [5, 19, 6937, 4892, 6938, 6972, 504, 9998, 10009, 12300, 2]
 // Exports: default
 
-// Module 10626 (useRefocusOrLaunchActivity)
-import FramesConstants from "FramesConstants" /* 6624 */;
+// Module 9997 (useRefocusOrLaunchActivity)
+import FramesConstants from "FramesConstants" /* 6938 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 6623 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4761 */;
+import FramesStore from "FramesStore" /* 6937 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 import size from "module_2" /* 2 */;
 
 let c4;
@@ -45,7 +45,7 @@ export default function useRefocusOrLaunchActivity(applicationId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -113,7 +113,7 @@ export default function useRefocusOrLaunchActivity(applicationId) {
           }
         }
         c4 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp22) {
         runBeforeLaunchAttempt = tmp22;
         if (0 === c3) {

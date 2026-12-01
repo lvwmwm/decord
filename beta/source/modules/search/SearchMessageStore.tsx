@@ -1,18 +1,18 @@
-// Module ID: 6641
-// Function ID: 6642
+// Module ID: 6954
+// Function ID: 6955
 // Name: SearchMessageStore
-// Dependencies: [502, 4762, 4855, 1071, 6349, 5966, 4857, 504, 572, 2]
+// Dependencies: [502, 4893, 4986, 1071, 5793, 6394, 4988, 504, 572, 2]
 
-// Module 6641 (SearchMessageStore)
+// Module 6954 (SearchMessageStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ReactionUtils from "ReactionUtils" /* 4857 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 5966 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6349 */;
+import ReactionUtils from "ReactionUtils" /* 4988 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5793 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6394 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 import size from "module_2" /* 2 */;
 
 let set;

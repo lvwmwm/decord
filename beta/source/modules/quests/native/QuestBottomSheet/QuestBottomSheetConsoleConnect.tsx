@@ -1,31 +1,31 @@
-// Module ID: 16560
-// Function ID: 16561
+// Module ID: 16769
+// Function ID: 16770
 // Name: QuestBottomSheetConsoleConnect
-// Dependencies: [19, 17, 1071, 21, 575, 4913, 9958, 9996, 9998, 5127, 8194, 16518, 2119, 9961, 9964, 6565, 8430, 6561, 7024, 7348, 7045, 9906, 1112, 9798, 2]
+// Dependencies: [19, 17, 1071, 21, 575, 5044, 9894, 9930, 9932, 5258, 8110, 16727, 2121, 9859, 9863, 6879, 8394, 6875, 7748, 6141, 6145, 14234, 1112, 8784, 2]
 // Exports: default
 
-// Module 16560 (QuestBottomSheetConsoleConnect)
+// Module 16769 (QuestBottomSheetConsoleConnect)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import QuestTypes from "QuestTypes" /* 6561 */;
-import AdCreativeType from "AdCreativeType" /* 6565 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 7024 */;
-import TableRow3 from "TableRow" /* 7045 */;
-import TableRowGroup2 from "TableRowGroup" /* 7348 */;
-import openUserSettings from "openUserSettings" /* 8194 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8430 */;
-import XboxNeutralIcon from "XboxNeutralIcon" /* 9798 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9906 */;
-import captureAdUserAction3 from "captureAdUserAction" /* 9961 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9964 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9998 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import TableRowGroup2 from "TableRowGroup" /* 6141 */;
+import TableRow3 from "TableRow" /* 6145 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
+import AdCreativeType from "AdCreativeType" /* 6879 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 7748 */;
+import openUserSettings from "openUserSettings" /* 8110 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
+import XboxNeutralIcon from "XboxNeutralIcon" /* 8784 */;
+import captureAdUserAction3 from "captureAdUserAction" /* 9859 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9932 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 14234 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let Fragment;
@@ -118,11 +118,11 @@ export default function QuestBottomSheetConsoleConnect(quest) {
   function openQuestBottomSheet() {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { questId: quest.id, initialStep: importDefault, sourceQuestContent: dependencyMap };
-    obj.openLazy(asyncRequire(16518, dependencyMap.paths), "QuestBottomSheet", obj2);
+    obj.openLazy(asyncRequire(16727, dependencyMap.paths), "QuestBottomSheet", obj2);
   }
-  let obj = quest(9958);
+  let obj = quest(9894);
   const xboxAndPlaystationAccounts = obj.useConnectedAccounts().xboxAndPlaystationAccounts;
-  let obj2 = quest(9996);
+  let obj2 = quest(9930);
   let closure_4 = obj2.useGetQuestImpressionId();
   const items = [quest, xboxAndPlaystationAccounts];
   let obj3 = {

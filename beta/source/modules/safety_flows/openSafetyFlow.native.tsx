@@ -1,13 +1,13 @@
-// Module ID: 20150
-// Function ID: 20151
+// Module ID: 20416
+// Function ID: 20417
 // Name: openSafetyFlow
-// Dependencies: [5, 4756, 1071, 20151, 6429, 20152, 19639, 20153, 7989, 20154, 2119, 2]
+// Dependencies: [5, 4887, 1071, 20417, 6131, 20418, 19860, 20419, 8063, 20420, 2121, 2]
 // Exports: openSafetyFlow
 
-// Module 20150 (openSafetyFlow)
+// Module 20416 (openSafetyFlow)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 4756 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 4887 */;
 import size from "module_2" /* 2 */;
 
 let c6;
@@ -88,7 +88,7 @@ let obj = function _openSafetyFlow() {
       } else {
         c5 = 0;
         c7 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       if (4 === c6) {
@@ -105,7 +105,7 @@ let obj = function _openSafetyFlow() {
           if (null == task) {
             c5 = 0;
             c7 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           } else {
             const obj20 = closure_131_0(closure_131_2[6]);
             if (!obj20.isAppStoreConsentReinstatementEnabledForSession()) {
@@ -148,7 +148,7 @@ let obj = function _openSafetyFlow() {
         if (null == value) {
           c5 = 0;
           c7 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       }
       let initialScreen = getInitialScreenForTask(task);
@@ -159,14 +159,14 @@ let obj = function _openSafetyFlow() {
       pushLazy(tmp27, obj19, closure_131_0(closure_131_2[5]).SAFETY_FLOWS_MODAL_KEY);
       c5 = 0;
     }
-    await "HermesInternal";
+    await "JSON";
     initialScreen = tmp4;
     let obj6 = closure_0;
     if (closure_0 === undefined) {
       obj6 = {};
     }
     requiredAction = obj6.requiredAction;
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

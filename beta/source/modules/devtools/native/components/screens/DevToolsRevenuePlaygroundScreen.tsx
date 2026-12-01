@@ -1,39 +1,39 @@
-// Module ID: 17126
-// Function ID: 17127
+// Module ID: 17333
+// Function ID: 17334
 // Name: DevToolsRevenuePlaygroundScreen
-// Dependencies: [5, 32, 19, 17, 8878, 8143, 1230, 4762, 4816, 1386, 5507, 1388, 21, 572, 563, 1284, 5595, 7045, 7058, 7348, 7551, 8250, 1186, 575, 9478, 4913, 8859, 5127, 17127, 2119, 7556, 17134, 9287, 12225, 6429, 17135, 9110, 7539, 17138, 17143, 17145, 17148, 2]
+// Dependencies: [5, 32, 19, 17, 12029, 8324, 1232, 4893, 4947, 1388, 5638, 1390, 21, 572, 563, 1286, 5726, 6145, 6157, 6141, 7545, 8246, 1187, 575, 11154, 5044, 9137, 5258, 17334, 2121, 7550, 17341, 9280, 12328, 6131, 17342, 9117, 6381, 17345, 17350, 17352, 17355, 2]
 // Exports: default
 
-// Module 17126 (DevToolsRevenuePlaygroundScreen)
+// Module 17333 (DevToolsRevenuePlaygroundScreen)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import DevSettingsStore2 from "DevSettingsStore" /* 5507 */;
-import TableRow6 from "TableRow" /* 7045 */;
-import TableRowArrow from "TableRowArrow" /* 7058 */;
-import TableRowGroup4 from "TableRowGroup" /* 7348 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7539 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7551 */;
-import TableSwitchRow2 from "TableSwitchRow" /* 7556 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 9110 */;
-import IAPUtils from "IAPUtils" /* 9287 */;
-import BundleUpdaterDefault from "BundleUpdater" /* 12225 */;
-import DevSettingsActions from "DevSettingsActions" /* 17134 */;
+import native from "native" /* 1187 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import DevSettingsStore2 from "DevSettingsStore" /* 5638 */;
+import TableRowGroup4 from "TableRowGroup" /* 6141 */;
+import TableRow6 from "TableRow" /* 6145 */;
+import TableRowArrow from "TableRowArrow" /* 6157 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7545 */;
+import TableSwitchRow2 from "TableSwitchRow" /* 7550 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 9117 */;
+import IAPUtils from "IAPUtils" /* 9280 */;
+import BundleUpdaterDefault from "BundleUpdater" /* 12328 */;
+import DevSettingsActions from "DevSettingsActions" /* 17341 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8878 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8143 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1230 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
-import UserStore from "UserStore" /* 1386 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 12029 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8324 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import UserStore from "UserStore" /* 1388 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const DevSettingsStore = DevSettingsStore2;
@@ -246,7 +246,7 @@ function FriendAnniversary() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -317,7 +317,7 @@ function FriendAnniversary() {
           c4 = 0;
           closure_130_7(false);
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp49) {
         closure_3 = tmp49;
@@ -353,7 +353,7 @@ function FriendAnniversary() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -420,7 +420,7 @@ function FriendAnniversary() {
             c5 = 0;
             closure_1_8(false);
             c7 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp40) {
           closure_4 = tmp40;
@@ -689,10 +689,10 @@ function TrialOfferSheetExample() {
   }
   const tmp = premiumTrialOffer;
   const tmp2 = dependencyMap;
-  let obj = premiumTrialOffer(8859);
+  let obj = premiumTrialOffer(9137);
   premiumTrialOffer = obj.usePremiumTrialOffer();
-  const TableRowGroup = premiumTrialOffer(7348).TableRowGroup;
-  const TableRow = premiumTrialOffer(7045).TableRow;
+  const TableRowGroup = premiumTrialOffer(6141).TableRowGroup;
+  const TableRow = premiumTrialOffer(6145).TableRow;
   let obj2 = {
     label: "Trial Offer Nitro Basic",
     subLabel: str2,
@@ -701,12 +701,12 @@ function TrialOfferSheetExample() {
       if (null != premiumTrialOffer) {
         const obj2 = { fallbackPremiumType: tmp, userTrialOffer: tmp2, markAsDismissed };
         const obj = ActionSheetActionCreatorsDefault;
-        obj.openLazy(asyncRequire(17127, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
+        obj.openLazy(asyncRequire(17334, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
       }
     }
   };
   items = [closure_17(TableRow, obj2), ];
-  const TableRow2 = tmp(7045).TableRow;
+  const TableRow2 = tmp(6145).TableRow;
   const obj3 = { title: "Trial Offers", hasIcons: false, children: items };
   const obj4 = {
     label: "Trial Offer Nitro",
@@ -716,7 +716,7 @@ function TrialOfferSheetExample() {
       if (null != premiumTrialOffer) {
         const obj2 = { fallbackPremiumType: tmp, userTrialOffer: tmp2, markAsDismissed };
         const obj = ActionSheetActionCreatorsDefault;
-        obj.openLazy(asyncRequire(17127, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
+        obj.openLazy(asyncRequire(17334, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
       }
     }
   };

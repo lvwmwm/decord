@@ -1,28 +1,28 @@
-// Module ID: 9945
-// Function ID: 9946
+// Module ID: 14268
+// Function ID: 14269
 // Name: YouBannerDecorations
-// Dependencies: [19, 17, 2189, 1386, 4759, 1388, 21, 1358, 575, 4913, 9946, 8854, 4945, 4746, 1112, 504, 8072, 8180, 8191, 4920, 671, 2173, 9947, 9948, 9950, 9951, 9954, 9955, 6561, 13773, 13780, 13802, 13804, 8952, 10376, 13782, 5468, 2]
+// Dependencies: [19, 17, 2191, 1388, 4890, 1390, 21, 1360, 575, 5044, 14030, 9139, 5076, 4877, 1112, 504, 6163, 9486, 9490, 5051, 671, 2175, 14269, 14270, 9895, 14272, 14274, 9891, 6875, 14275, 14282, 14304, 14306, 9638, 10456, 14284, 5599, 2]
 // Exports: getFloatingNavBottomMargin, useHasSettingsBadge
 
-// Module 9945 (YouBannerDecorations)
+// Module 14268 (YouBannerDecorations)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1358 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
-import IntlLoaderStore from "IntlLoaderStore" /* 2189 */;
-import dismissible_content from "dismissible_content" /* 4746 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4759 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 4945 */;
-import QuestTypes from "QuestTypes" /* 6561 */;
-import useTrialOffer from "useTrialOffer" /* 8854 */;
-import PromotionsHooks from "PromotionsHooks" /* 9946 */;
-import Tracking from "Tracking" /* 9954 */;
-import QuestUtils from "QuestUtils" /* 9955 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import IntlLoaderStore from "IntlLoaderStore" /* 2191 */;
+import dismissible_content from "dismissible_content" /* 4877 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5076 */;
+import QuestTypes from "QuestTypes" /* 6875 */;
+import useTrialOffer from "useTrialOffer" /* 9139 */;
+import QuestUtils from "QuestUtils" /* 9891 */;
+import PromotionsHooks from "PromotionsHooks" /* 14030 */;
+import Tracking from "Tracking" /* 14274 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -182,11 +182,11 @@ const memoResult = react.memo(function YouBannerDecorations(navigateToSettings) 
     let tmp5 = currentUser;
     if (tmp5) {
       const tmpResult = DismissibleContentUnsafeUtils;
-      tmp5 = !tmpResult.UNSAFE_isDismissibleContentDismissed(tmp(4746).DismissibleContent.TRIAL_FOR_ALL_2026_SETTINGS_BADGE);
+      tmp5 = !tmpResult.UNSAFE_isDismissibleContentDismissed(tmp(4877).DismissibleContent.TRIAL_FOR_ALL_2026_SETTINGS_BADGE);
     }
     if (tmp5) {
       const tmpResult2 = DismissibleContentUnsafeUtils;
-      const result1 = tmpResult2.UNSAFE_markDismissibleContentAsDismissed(tmp(4746).DismissibleContent.TRIAL_FOR_ALL_2026_SETTINGS_BADGE);
+      const result1 = tmpResult2.UNSAFE_markDismissibleContentAsDismissed(tmp(4877).DismissibleContent.TRIAL_FOR_ALL_2026_SETTINGS_BADGE);
     }
   }, items2);
   const items4 = [showBadge, dismissBadge];

@@ -1,26 +1,26 @@
-// Module ID: 16229
-// Function ID: 16230
+// Module ID: 16430
+// Function ID: 16431
 // Name: WizardHatAndBookSpotIllustration
-// Dependencies: [19, 21, 16230, 16231, 16232, 7357, 5600, 2]
+// Dependencies: [19, 21, 16431, 16432, 16433, 7262, 5731, 2]
 // Exports: WizardHatAndBookSpotIllustration
 
-// Module 16229 (WizardHatAndBookSpotIllustration)
+// Module 16430 (WizardHatAndBookSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7357 */;
-import _modDef16230 from "module_16230" /* 16230 */;
-import _modDef16231 from "module_16231" /* 16231 */;
-import _modDef16232 from "module_16232" /* 16232 */;
+import react_native from "react-native" /* 7262 */;
+import _modDef16431 from "module_16431" /* 16431 */;
+import _modDef16432 from "module_16432" /* 16432 */;
+import _modDef16433 from "module_16433" /* 16433 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef16230 };
+let obj2 = { uri: _modDef16431 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef16231 };
+let obj3 = { uri: _modDef16432 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef16232 };
-({ uri: _modDef16232 });
+obj[3] = { uri: _modDef16433 };
+({ uri: _modDef16433 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/WizardHatAndBookSpotIllustration.native.tsx");
 

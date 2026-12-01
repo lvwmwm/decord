@@ -1,15 +1,15 @@
-// Module ID: 13748
-// Function ID: 13749
+// Module ID: 13835
+// Function ID: 13836
 // Name: DefaultRouteActionCreators
-// Dependencies: [4846, 1071, 4951, 4964, 572, 2]
+// Dependencies: [4977, 1071, 5082, 5095, 572, 2]
 // Exports: saveLastNonVoiceRoute, saveLastRoute
 
-// Module 13748 (DefaultRouteActionCreators)
+// Module 13835 (DefaultRouteActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import matchPathCompat from "matchPathCompat" /* 4951 */;
-import RouteUtils from "RouteUtils" /* 4964 */;
-import LurkingStore from "LurkingStore" /* 4846 */;
+import matchPathCompat from "matchPathCompat" /* 5082 */;
+import RouteUtils from "RouteUtils" /* 5095 */;
+import LurkingStore from "LurkingStore" /* 4977 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;

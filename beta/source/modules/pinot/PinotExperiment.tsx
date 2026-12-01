@@ -1,12 +1,12 @@
-// Module ID: 7772
-// Function ID: 7773
+// Module ID: 8554
+// Function ID: 8555
 // Name: PinotExperiment
-// Dependencies: [1245, 1450, 504, 2]
+// Dependencies: [1247, 1452, 504, 2]
 // Exports: isPinotAdminEnabled, isPinotMemberEnabled, useIsPinotAdminEnabled, useIsPinotChannelDiscoverableEnabled, useIsPinotMemberEnabled, useIsPinotMemberEnabledWithoutExposure, useIsPinotMemberNoticeEnabled, useIsPinotSummaryManagementEnabled
 
-// Module 7772 (PinotExperiment)
-import ApexExperimentStore from "ApexExperimentStore" /* 1245 */;
-import ApexExperiment_mod from "ApexExperiment" /* 1450 */;
+// Module 8554 (PinotExperiment)
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
+import ApexExperiment_mod from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

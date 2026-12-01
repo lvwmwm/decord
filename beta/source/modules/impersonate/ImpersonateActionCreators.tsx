@@ -1,23 +1,23 @@
-// Module ID: 7293
-// Function ID: 7294
+// Module ID: 7017
+// Function ID: 7018
 // Name: ImpersonateActionCreators
-// Dependencies: [4762, 4843, 4825, 4819, 4845, 4816, 6552, 4818, 1071, 4769, 1255, 5650, 4824, 572, 1098, 2]
+// Dependencies: [4893, 4974, 4956, 4950, 4976, 4947, 6168, 4949, 1071, 4900, 1257, 6014, 4955, 572, 1098, 2]
 // Exports: startImpersonating, stopImpersonating, updateImpersonatedChannels, updateImpersonatedData, updateImpersonatedRoles
 
-// Module 7293 (ImpersonateActionCreators)
+// Module 7017 (ImpersonateActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import ChannelConstants from "ChannelConstants" /* 4769 */;
-import ImpersonateTypes from "ImpersonateTypes" /* 4824 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5650 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildChannelStore from "GuildChannelStore" /* 4843 */;
-import GuildMemberStore from "GuildMemberStore" /* 4825 */;
-import GuildRoleStore from "GuildRoleStore" /* 4819 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6552 */;
-import ImpersonateStore from "ImpersonateStore" /* 4818 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import ImpersonateTypes from "ImpersonateTypes" /* 4955 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildChannelStore from "GuildChannelStore" /* 4974 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import ImpersonateStore from "ImpersonateStore" /* 4949 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

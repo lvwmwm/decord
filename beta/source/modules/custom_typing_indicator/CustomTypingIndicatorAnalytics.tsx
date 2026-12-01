@@ -1,11 +1,11 @@
-// Module ID: 12840
-// Function ID: 12841
+// Module ID: 12975
+// Function ID: 12976
 // Name: CustomTypingIndicatorAnalytics
-// Dependencies: [1399, 2]
+// Dependencies: [1401, 2]
 // Exports: getTypingIndicatorStyleAnalytics
 
-// Module 12840 (CustomTypingIndicatorAnalytics)
-import user from "user" /* 1399 */;
+// Module 12975 (CustomTypingIndicatorAnalytics)
+import user from "user" /* 1401 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/custom_typing_indicator/CustomTypingIndicatorAnalytics.tsx");

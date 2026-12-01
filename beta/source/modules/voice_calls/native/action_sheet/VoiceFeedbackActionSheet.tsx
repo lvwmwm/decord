@@ -1,22 +1,22 @@
-// Module ID: 19521
-// Function ID: 19522
+// Module ID: 19749
+// Function ID: 19750
 // Name: VoiceFeedbackActionSheet
-// Dependencies: [19, 1071, 10558, 21, 1255, 1112, 3088, 10561, 19515, 19522, 19516, 5127, 19517, 2119, 5594, 2]
+// Dependencies: [19, 1071, 12177, 21, 1257, 1112, 3144, 12180, 19743, 19750, 19744, 5258, 19745, 2121, 5725, 2]
 // Exports: default
 
-// Module 19521 (VoiceFeedbackActionSheet)
+// Module 19749 (VoiceFeedbackActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import Constants2 from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import _modDef3088 from "module_3088" /* 3088 */;
-import ToastUtils from "ToastUtils" /* 5594 */;
-import FeedbackUtils from "FeedbackUtils" /* 10561 */;
-import FeedbackActionSheetV2Default from "FeedbackActionSheetV2" /* 19515 */;
-import shouldShowLogUploadForCategory from "shouldShowLogUploadForCategory" /* 19516 */;
-import trackVoiceFeedbackDefault from "trackVoiceFeedback" /* 19522 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import _modDef3144 from "module_3144" /* 3144 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import FeedbackUtils from "FeedbackUtils" /* 12180 */;
+import FeedbackActionSheetV2Default from "FeedbackActionSheetV2" /* 19743 */;
+import shouldShowLogUploadForCategory from "shouldShowLogUploadForCategory" /* 19744 */;
+import trackVoiceFeedbackDefault from "trackVoiceFeedback" /* 19750 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 10558 */;
+import Constants from "Constants" /* 12177 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -59,35 +59,35 @@ export default function VoiceFeedbackActionSheet(analyticsData) {
   const intl = analyticsData(1112).intl;
   const stringResult = intl.string(analyticsData(1112).t.Ss6tlb);
   const intl2 = analyticsData(1112).intl;
-  let obj = { value: constants3.CONNECTION, label: intl3.string(_modDef3088.FVhMw6), problemsHeader: intl4.string(analyticsData(1112).t.FJmoxF), problemOptions: obj2.getConnectionFeedbackOptions(), freeformConfig: obj3 };
+  let obj = { value: constants3.CONNECTION, label: intl3.string(_modDef3144.FVhMw6), problemsHeader: intl4.string(analyticsData(1112).t.FJmoxF), problemOptions: obj2.getConnectionFeedbackOptions(), freeformConfig: obj3 };
   const stringResult1 = intl2.string(analyticsData(1112).t.tLi4cR);
   intl3 = analyticsData(1112).intl;
   intl4 = analyticsData(1112).intl;
-  obj2 = analyticsData(10561);
+  obj2 = analyticsData(12180);
   obj3 = { value: constants2.FREEFORM, label: intl5.string(analyticsData(1112).t.emlT91) };
   intl5 = analyticsData(1112).intl;
-  let obj4 = { value: constants3.AUDIO, label: intl6.string(_modDef3088.PL2l6A), problemsHeader: intl7.string(analyticsData(1112).t.FJmoxF), problemOptions: obj5.getAudioFeedbackOptions({ isMobile: true }), freeformConfig: obj6 };
+  let obj4 = { value: constants3.AUDIO, label: intl6.string(_modDef3144.PL2l6A), problemsHeader: intl7.string(analyticsData(1112).t.FJmoxF), problemOptions: obj5.getAudioFeedbackOptions({ isMobile: true }), freeformConfig: obj6 };
   intl6 = analyticsData(1112).intl;
   intl7 = analyticsData(1112).intl;
-  obj5 = analyticsData(10561);
+  obj5 = analyticsData(12180);
   obj6 = { value: constants.FREEFORM, label: intl8.string(analyticsData(1112).t.emlT91) };
   intl8 = analyticsData(1112).intl;
-  let obj7 = { value: constants3.VIDEO, label: intl9.string(_modDef3088["0WFzPh"]), problemsHeader: intl10.string(analyticsData(1112).t.FJmoxF), problemOptions: obj8.getVideoFeedbackOptions(), freeformConfig: obj9 };
+  let obj7 = { value: constants3.VIDEO, label: intl9.string(_modDef3144["0WFzPh"]), problemsHeader: intl10.string(analyticsData(1112).t.FJmoxF), problemOptions: obj8.getVideoFeedbackOptions(), freeformConfig: obj9 };
   intl9 = analyticsData(1112).intl;
   intl10 = analyticsData(1112).intl;
-  obj8 = analyticsData(10561);
+  obj8 = analyticsData(12180);
   obj9 = { value: constants6.FREEFORM, label: intl11.string(analyticsData(1112).t.emlT91) };
   intl11 = analyticsData(1112).intl;
-  const obj10 = { value: constants3.PEOPLE, label: intl12.string(_modDef3088.Moa3W9), problemsHeader: intl13.string(analyticsData(1112).t.FJmoxF), problemOptions: obj11.getPeopleFeedbackOptions(), freeformConfig: obj12 };
+  const obj10 = { value: constants3.PEOPLE, label: intl12.string(_modDef3144.Moa3W9), problemsHeader: intl13.string(analyticsData(1112).t.FJmoxF), problemOptions: obj11.getPeopleFeedbackOptions(), freeformConfig: obj12 };
   intl12 = analyticsData(1112).intl;
   intl13 = analyticsData(1112).intl;
-  obj11 = analyticsData(10561);
+  obj11 = analyticsData(12180);
   obj12 = { value: constants5.FREEFORM, label: intl14.string(analyticsData(1112).t.emlT91) };
   intl14 = analyticsData(1112).intl;
   FeedbackActionSheetV2Default;
   const intl15 = analyticsData(1112).intl;
   const items = [obj, obj4, obj7, obj10];
-  return <tmp3 headerLabel={stringResult} showHeaderCloseButton ratingBody={stringResult1} categoriesHeader={intl15.string(_modDef3088.tq8598)} optionsTree={items} trackOpen={trackOpen} trackReport={function trackReport(dontShowAgain) {
+  return <tmp3 headerLabel={stringResult} showHeaderCloseButton ratingBody={stringResult1} categoriesHeader={intl15.string(_modDef3144.tq8598)} optionsTree={items} trackOpen={trackOpen} trackReport={function trackReport(dontShowAgain) {
     let category;
     let feedback;
     let rating;
@@ -129,8 +129,8 @@ export default function VoiceFeedbackActionSheet(analyticsData) {
         if (obj3.shouldShowLogUploadForCategory(rating, category, reason)) {
           const obj7 = { mediaSessionId: null, rtcConnectionId: null };
           ({ media_session_id: obj6.mediaSessionId, rtc_connection_id: obj6.rtcConnectionId } = tmp7);
-          const tmp20Result = tmp20(5127);
-          tmp20Result.openLazy(asyncRequire(19517, dependencyMap.paths), "UploadLogs", obj7);
+          const tmp20Result = tmp20(5258);
+          tmp20Result.openLazy(asyncRequire(19745, dependencyMap.paths), "UploadLogs", obj7);
         }
       }
       const obj4 = ToastUtils;

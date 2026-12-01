@@ -1,60 +1,76 @@
-// Module ID: 18258
-// Function ID: 18259
+// Module ID: 18470
+// Function ID: 18471
 // Name: conjurePreviewTargets
-// Dependencies: [5557, 12300, 1112, 4190, 18259, 2]
+// Dependencies: [5688, 11470, 1112, 4246, 18471, 2]
 // Exports: activePreviewTarget, getPreviewTabLabel, previewTargetKey, previewTargets, selectPreviewTarget
 
-// Module 18258 (conjurePreviewTargets)
+// Module 18470 (conjurePreviewTargets)
 import intl5 from "intl" /* 1112 */;
-import _modDef4190 from "module_4190" /* 4190 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5557 */;
-import ConjurePreviewMode from "ConjurePreviewMode" /* 12300 */;
-import slugConjureChannelNameDefault from "slugConjureChannelName" /* 18259 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
+import ConjurePreviewMode from "ConjurePreviewMode" /* 11470 */;
+import slugConjureChannelNameDefault from "slugConjureChannelName" /* 18471 */;
 import size from "module_2" /* 2 */;
 
 function getPreviewTargetLabel(mode) {
   let obj2;
   mode = mode.mode;
   if ("frame" === mode) {
-    let previewFrameSurfaceLabel;
-    if (null == mode.appChannel) {
+    let name;
+    if (null != mode.view) {
+      name = mode.view.name;
+    } else if (null == mode.appChannel) {
       const obj3 = ConjurePreviewMode;
-      previewFrameSurfaceLabel = obj3.getPreviewFrameSurfaceLabel(mode.surface);
+      name = obj3.getPreviewFrameSurfaceLabel(mode.surface);
     } else {
       const intl4 = intl5.intl;
       const formatToPlainString = intl4.formatToPlainString;
       const obj = { surface: obj2.getPreviewFrameSurfaceLabel(mode.surface), channel: mode.appChannel };
-      const prop = _modDef4190["6xVl+N"];
+      const prop = _modDef4246["6xVl+N"];
       obj2 = ConjurePreviewMode;
-      previewFrameSurfaceLabel = formatToPlainString(prop, obj);
+      name = formatToPlainString(prop, obj);
     }
-    return previewFrameSurfaceLabel;
+    return name;
   } else if ("widget" === mode) {
     const intl3 = intl5.intl;
-    return intl3.string(_modDef4190.y5GiL1);
+    return intl3.string(_modDef4246.y5GiL1);
   } else if ("overlay" === mode) {
     const intl2 = intl5.intl;
-    return intl2.string(_modDef4190["2940LX"]);
+    return intl2.string(_modDef4246["2940LX"]);
   } else if ("bot" === mode) {
     const intl = intl5.intl;
-    return intl.string(_modDef4190.tjpaGN);
+    return intl.string(_modDef4246.tjpaGN);
   }
 }
 const result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewTargets.tsx");
 
-export function previewTargets(modes, frameSurfaceOptions, stateFromStores3) {
+export function previewTargets(modes, frameSurfaceOptions, stateFromStores3, stateFromStores4) {
   let items = stateFromStores3;
   if (stateFromStores3 === undefined) {
     items = [];
   }
+  let items1 = stateFromStores4;
+  if (stateFromStores4 === undefined) {
+    items1 = [];
+  }
   return modes.flatMap((mode) => {
-    let flatMapResult;
     let length;
+    let mapped;
     frameSurfaceOptions = mode;
     if ("frame" === mode) {
-      flatMapResult = frameSurfaceOptions.flatMap((surface) => {
+      let arr = items1;
+      if (items1.length > 0) {
+        mapped = arr.map((id) => {
+          const obj = { mode, surface: EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL, view: { id: id.id, name: id.name } };
+          return obj;
+        });
+      }
+      return mapped;
+    }
+    if ("frame" === mode) {
+      mapped = frameSurfaceOptions.flatMap((surface) => {
         mode = surface;
-        if (surface === mode(dependencyMap[0]).EmbeddedSurfaceType.APP_CHANNEL) {
+        if (surface === mode(items1[0]).EmbeddedSurfaceType.APP_CHANNEL) {
           let mapped;
           const arr = length;
           if (length.length > 1) {
@@ -67,15 +83,17 @@ export function previewTargets(modes, frameSurfaceOptions, stateFromStores3) {
       });
     } else {
       let obj = { mode };
-      flatMapResult = [obj];
+      mapped = [obj];
     }
-    return flatMapResult;
   });
 }
 export function previewTargetKey(target) {
   let mode;
   if ("frame" !== target.mode) {
     mode = target.mode;
+  } else if (null != target.view) {
+    const _HermesInternal3 = HermesInternal;
+    mode = "frame-view-" + target.view.id;
   } else if (null == target.appChannel) {
     const _HermesInternal2 = HermesInternal;
     mode = "frame-" + target.surface;
@@ -85,33 +103,45 @@ export function previewTargetKey(target) {
   }
   return mode;
 }
-export function activePreviewTarget(activeMode, frameSurface, appChannel) {
+export function activePreviewTarget(activeMode, frameSurface, appChannel, view) {
   let tmp = appChannel;
   if (appChannel === undefined) {
     tmp = null;
   }
-  let tmp2 = null;
+  let tmp2 = view;
+  if (view === undefined) {
+    tmp2 = null;
+  }
+  let tmp3 = null;
   if (null != activeMode) {
     let obj;
     if ("frame" !== activeMode) {
       obj = { mode: activeMode };
       const obj2 = { mode: activeMode };
+    } else if (null != tmp2) {
+      obj = { mode: activeMode, surface: EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL, view: tmp2 };
+      const obj3 = { mode: activeMode, surface: EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL, view: tmp2 };
     } else if (null == tmp) {
       obj = { mode: activeMode, surface: frameSurface };
-      const obj3 = { mode: activeMode, surface: frameSurface };
+      const obj4 = { mode: activeMode, surface: frameSurface };
     } else {
       obj = { mode: activeMode, surface: frameSurface, appChannel: tmp };
     }
-    tmp2 = obj;
+    tmp3 = obj;
   }
-  return tmp2;
+  return tmp3;
 }
 export { getPreviewTargetLabel };
 export function getPreviewTabLabel(mode, arg1) {
   if ("bot" === mode.mode) {
     const intl = intl5.intl;
-    return intl.string(_modDef4190.gThNz6);
+    return intl.string(_modDef4246.gThNz6);
   } else {
+    if ("frame" === mode.mode) {
+      if (null != mode.view) {
+        return mode.view.name;
+      }
+    }
     if ("frame" === mode.mode) {
       if (mode.surface === EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL) {
         let appChannel = mode.appChannel;
@@ -127,12 +157,17 @@ export function getPreviewTabLabel(mode, arg1) {
     return getPreviewTargetLabel(mode);
   }
 }
-export function selectPreviewTarget(mode, fn, fn2, fn3) {
+export function selectPreviewTarget(mode, fn, fn2, fn3, fn4) {
   if ("frame" === mode.mode) {
     fn2(mode.surface);
     if (null != mode.appChannel) {
       if (fn3 != null) {
         fn3(mode.appChannel);
+      }
+    }
+    if (null != mode.view) {
+      if (fn4 != null) {
+        fn4(mode.view.id);
       }
     }
   }

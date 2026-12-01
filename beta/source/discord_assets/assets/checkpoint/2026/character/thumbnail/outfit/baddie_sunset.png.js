@@ -1,8 +1,8 @@
-// Module ID: 6112
-// Function ID: 6113
+// Module ID: 6542
+// Function ID: 6543
 // Dependencies: [2]
 
-// Module 6112
+// Module 6542
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/baddie_sunset.png.js");

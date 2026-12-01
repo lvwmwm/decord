@@ -1,23 +1,23 @@
-// Module ID: 19059
-// Function ID: 19060
+// Module ID: 19289
+// Function ID: 19290
 // Name: Alerts
-// Dependencies: [19, 17, 4914, 15043, 15650, 10534, 21, 19060, 19061, 19065, 4913, 575, 504, 1653, 4974, 5123, 1706, 5514, 5515, 5861, 5924, 5919, 7076, 5867, 558, 19066, 2]
+// Dependencies: [19, 17, 5045, 15251, 15840, 12033, 21, 19290, 19291, 19295, 5044, 575, 504, 1655, 5105, 5254, 1708, 5645, 5646, 6048, 6111, 6106, 7049, 6054, 558, 19296, 2]
 
-// Module 19059 (Alerts)
+// Module 19289 (Alerts)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 4974 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5861 */;
-import OverlayViewDefault from "OverlayView" /* 5867 */;
-import ModalRegistryDefault from "ModalRegistry" /* 19060 */;
+import native from "native" /* 5105 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
+import OverlayViewDefault from "OverlayView" /* 6054 */;
+import ModalRegistryDefault from "ModalRegistry" /* 19290 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
-import PermissionSpeakStore from "PermissionSpeakStore" /* 15043 */;
-import PermissionVADStore from "PermissionVADStore" /* 15650 */;
-import AlertStore from "AlertStore" /* 10534 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import PermissionSpeakStore from "PermissionSpeakStore" /* 15251 */;
+import PermissionVADStore from "PermissionVADStore" /* 15840 */;
+import AlertStore from "AlertStore" /* 12033 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -300,7 +300,7 @@ function renderAlertItem(arg0, item, transitionState, cleanUp) {
   const obj = { item, transitionState, cleanUp };
   return unpackModuleId(AlertWrapper, obj, arg0);
 }
-let closure_23 = Object.freeze({ renderAlert: "Array", renderKey: "channel_id", props: "length" });
+let closure_23 = Object.freeze({ renderAlert: "height", renderKey: "code", props: "done" });
 const memoResult = react.memo(function Alerts() {
   let alertDismissable;
   let ref;
@@ -337,7 +337,7 @@ const memoResult = react.memo(function Alerts() {
           return <component />;
         };
       } else {
-        return { renderAlert: "Array", renderKey: "channel_id", props: "length" };
+        return { renderAlert: "height", renderKey: "code", props: "done" };
       }
     }
   });

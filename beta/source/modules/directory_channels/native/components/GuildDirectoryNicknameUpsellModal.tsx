@@ -1,28 +1,28 @@
-// Module ID: 13578
-// Function ID: 13579
+// Module ID: 13669
+// Function ID: 13670
 // Name: GuildDirectoryNicknameUpsellModal
-// Dependencies: [5, 32, 19, 17, 4784, 13568, 21, 4913, 5467, 575, 504, 5488, 7486, 6349, 7322, 5504, 1112, 7219, 1186, 5511, 13569, 13577, 7095, 7092, 5492, 2]
+// Dependencies: [5, 32, 19, 17, 4915, 13659, 21, 5044, 5598, 575, 504, 5619, 7478, 5793, 7053, 5635, 1112, 7274, 1187, 5642, 13660, 13668, 7192, 7356, 5623, 2]
 // Exports: default
 
-// Module 13578 (GuildDirectoryNicknameUpsellModal)
+// Module 13669 (GuildDirectoryNicknameUpsellModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import NavigatorConstants from "NavigatorConstants" /* 5467 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5488 */;
-import reactDefault from "react" /* 5492 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import NavigatorHeader from "NavigatorHeader" /* 7095 */;
-import GuildIcon from "GuildIcon" /* 7322 */;
-import Constants from "Constants" /* 13568 */;
+import native from "native" /* 1187 */;
+import NavigatorConstants from "NavigatorConstants" /* 5598 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5619 */;
+import reactDefault from "react" /* 5623 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
+import Constants from "Constants" /* 13659 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 4784 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -38,7 +38,7 @@ let obj4;
 let obj5;
 let tmp5;
 let unpackModuleId;
-const FreeFormInputGroupDefault = tmp5(7219);
+const FreeFormInputGroupDefault = tmp5(7274);
 function GuildDirectoryNicknameUpsell(arg0) {
   let Button;
   let _undefined;
@@ -74,7 +74,7 @@ function GuildDirectoryNicknameUpsell(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -122,7 +122,7 @@ function GuildDirectoryNicknameUpsell(arg0) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp25) {
           closure_2 = tmp25;
@@ -169,7 +169,7 @@ function GuildDirectoryNicknameUpsell(arg0) {
   }
   items3 = [tmp13(Text, obj7), ];
   const obj8 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: intl2.string(intl6.t.b3L8yx) };
-  const Text2 = tmp2(5504).Text;
+  const Text2 = tmp2(5635).Text;
   intl2 = tmp2(1112).intl;
   items3[1] = closure_10(Text2, obj8);
   items2[1] = closure_11(closure_6, obj6);
@@ -218,7 +218,7 @@ function GuildDirectoryNicknameUpsell(arg0) {
       return obj(...arguments);
     }
   };
-  Button = tmp2(5511).Button;
+  Button = tmp2(5642).Button;
   intl5 = tmp2(1112).intl;
   items2[4] = closure_10(closure_6, obj12);
   return closure_11(tmp12, obj3);

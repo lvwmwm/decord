@@ -1,16 +1,16 @@
-// Module ID: 6986
-// Function ID: 6987
+// Module ID: 7715
+// Function ID: 7716
 // Name: ConjureAnalytics
-// Dependencies: [6621, 1071, 6865, 5650, 1378, 1255, 2]
+// Dependencies: [6935, 1071, 7603, 6014, 1380, 1257, 2]
 // Exports: trackConjureBuilderOpened, trackConjureErrored, trackConjurePublishActionClicked, trackConjureTurnResulted
 
-// Module 6986 (ConjureAnalytics)
+// Module 7715 (ConjureAnalytics)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5650 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 6621 */;
-import ConjureUtils from "ConjureUtils" /* 6865 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 6935 */;
+import ConjureUtils from "ConjureUtils" /* 7603 */;
 import size from "module_2" /* 2 */;
 
 const ConjureProjectStore = ConjureProjectStore2;
@@ -195,7 +195,6 @@ export function trackConjureErrored(projectId, turnId) {
   trackWithMetadata(CONJURE_ERRORED, obj);
 }
 export function trackConjurePublishActionClicked(project_id, arg1) {
-  let action;
   let application_id;
   let entryPoint;
   let installScope;
@@ -204,9 +203,9 @@ export function trackConjurePublishActionClicked(project_id, arg1) {
   let surface;
   let tmp6;
   ({ publishState, installScope } = arg1);
-  ({ entryPoint, surface, action } = arg1);
+  ({ entryPoint, surface } = arg1);
   const project = ConjureProjectStore.getProject(project_id);
-  const obj = { project_id, application_id, entry_point: entryPoint, publish_state: tmp6, surface, install_scope: installScope, action };
+  const obj = { project_id, application_id, entry_point: entryPoint, publish_state: tmp6, surface, install_scope: installScope, action: "publish" };
   application_id = undefined;
   const trackWithMetadata = AppAnalyticsUtils.trackWithMetadata;
   const CONJURE_PUBLISH_ACTION_CLICKED = AnalyticEvents.CONJURE_PUBLISH_ACTION_CLICKED;

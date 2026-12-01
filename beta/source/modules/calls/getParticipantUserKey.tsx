@@ -1,10 +1,10 @@
-// Module ID: 6540
-// Function ID: 6541
+// Module ID: 6859
+// Function ID: 6860
 // Name: getParticipantUserKey
 // Dependencies: [2]
 // Exports: default
 
-// Module 6540 (getParticipantUserKey)
+// Module 6859 (getParticipantUserKey)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/calls/getParticipantUserKey.tsx");

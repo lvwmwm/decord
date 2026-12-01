@@ -1,22 +1,22 @@
-// Module ID: 14211
-// Function ID: 14212
+// Module ID: 9806
+// Function ID: 9807
 // Name: UserProfileCustomStatusActionSheet
-// Dependencies: [19, 17, 1386, 7564, 21, 4913, 575, 504, 14212, 5943, 1112, 13506, 8213, 9051, 2]
+// Dependencies: [19, 17, 1388, 7558, 21, 5044, 575, 504, 9807, 6808, 1112, 9808, 9522, 9528, 2]
 // Exports: default
 
-// Module 14211 (UserProfileCustomStatusActionSheet)
+// Module 9806 (UserProfileCustomStatusActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5943 */;
-import HeaderAvatarDefault from "HeaderAvatar" /* 8213 */;
-import UserProfileCustomStatusBubbleDefault from "UserProfileCustomStatusBubble" /* 9051 */;
-import UserProfileStackedActionSheetDefault from "UserProfileStackedActionSheet" /* 13506 */;
-import useCustomStatusActivityForUserDefault from "useCustomStatusActivityForUser" /* 14212 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+import HeaderAvatarDefault from "HeaderAvatar" /* 9522 */;
+import UserProfileCustomStatusBubbleDefault from "UserProfileCustomStatusBubble" /* 9528 */;
+import useCustomStatusActivityForUserDefault from "useCustomStatusActivityForUser" /* 9807 */;
+import UserProfileStackedActionSheetDefault from "UserProfileStackedActionSheet" /* 9808 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
-import Constants from "Constants" /* 7564 */;
+import UserStore from "UserStore" /* 1388 */;
+import Constants from "Constants" /* 7558 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let AVATAR_CONTAINER_SIZE;

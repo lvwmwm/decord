@@ -1,21 +1,21 @@
-// Module ID: 10616
-// Function ID: 10617
+// Module ID: 9987
+// Function ID: 9988
 // Name: IosAttributionImpressionRegistry
-// Dependencies: [5, 10617, 3, 10614, 10618, 10619, 2]
+// Dependencies: [5, 9988, 3, 9985, 9989, 9990, 2]
 // Exports: endImpression, getStoreKitCredential, registerViewThroughImpression
 
-// Module 10616 (IosAttributionImpressionRegistry)
+// Module 9987 (IosAttributionImpressionRegistry)
 import LoggerDefault from "Logger" /* 3 */;
-import IosAttributionNativeModule from "IosAttributionNativeModule" /* 10614 */;
-import IosAttributionFramework from "IosAttributionFramework" /* 10617 */;
-import IosAttributionMetrics from "IosAttributionMetrics" /* 10618 */;
+import IosAttributionNativeModule from "IosAttributionNativeModule" /* 9985 */;
+import IosAttributionFramework from "IosAttributionFramework" /* 9988 */;
+import IosAttributionMetrics from "IosAttributionMetrics" /* 9989 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let impressionToken;
 
 let obj3;
-const f98053 = () => {
+const f97158 = () => {
 
 };
 function isCurrentImpression(arg0, arg1) {
@@ -31,7 +31,7 @@ function endImpressionToken(arg0) {
   if (null != arg0) {
     obj = IosAttributionNativeModule;
     const endImpressionResult = obj.endImpression(arg0);
-    endImpressionResult.catch(f98053);
+    endImpressionResult.catch(f97158);
   }
 }
 let obj = function _startNativeImpression() {
@@ -66,7 +66,7 @@ let obj = function _startNativeImpression() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -94,7 +94,7 @@ let obj = function _startNativeImpression() {
               token = undefined;
               signAbort = 1;
               c4 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === signAbort) {
             if (arg0 === 1) {
@@ -115,7 +115,7 @@ let obj = function _startNativeImpression() {
                 const result = obj11.trackIosAttributionImpression(closure_130_0(closure_130_1[4]).IosAttributionImpressionResult.NO_FRAMEWORK, c2);
                 closure_130_7(impressionId, signAbort);
                 c4 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               } else {
                 const obj8 = { metadataSealed, impressionId, specs: items, signal: signAbort.signAbort.signal };
                 items = [viewThroughSpec];
@@ -183,7 +183,7 @@ let obj = function _startNativeImpression() {
               }
             }
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp83) {
           c4 = 3;
@@ -210,7 +210,7 @@ obj = function _getImpressionToken() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -295,7 +295,7 @@ obj = function _getStoreKitCredential() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -315,7 +315,7 @@ obj = function _getStoreKitCredential() {
               impressionToken = undefined;
               c3 = 1;
               c4 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {
@@ -336,7 +336,7 @@ obj = function _getStoreKitCredential() {
                 }
               }
               c4 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else if (arg0 === 1) {
             c4 = 3;
@@ -413,7 +413,7 @@ export function endImpression(arg0) {
     if (null != token) {
       const obj2 = IosAttributionNativeModule;
       const endImpressionResult = obj2.endImpression(token);
-      endImpressionResult.catch(f98053);
+      endImpressionResult.catch(f97158);
     }
   }
 }

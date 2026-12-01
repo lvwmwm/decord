@@ -1,37 +1,88 @@
 // Module ID: 15538
 // Function ID: 15539
-// Dependencies: [15453, 15539]
-// Exports: getSupportedNumberingSystems
+// Dependencies: [15534, 15535, 15532, 15536, 15533, 15537]
 
 // Module 15538
-const require = globalThis.__r;
-let _require;
+import _mod15532 from "module_15532" /* 15532 */;
+import _mod15533 from "module_15533" /* 15533 */;
+import _mod15534 from "module_15534" /* 15534 */;
+import _mod15535 from "module_15535" /* 15535 */;
+import _mod15536 from "module_15536" /* 15536 */;
+import _mod15537 from "module_15537" /* 15537 */;
 
 
-export function getSupportedNumberingSystems(locale) {
-  _require = locale;
-  const numberingSystemNames = require("numberingSystemNames").numberingSystemNames;
-  return numberingSystemNames.filter((item) => {
-    function isSupportedNumberingSystem(item, arg1) {
-      let str = arg1;
-      if (undefined === arg1) {
-        str = "en";
+export default function(version, arg1, version2, arg3) {
+  let tmp13;
+  let tmp13Result;
+  switch (arg1) {
+    case "===":
+    {
+      let version3 = version;
+      if (typeof version === "object") {
+        version3 = version.version;
       }
-      try {
-        const concat = "".concat;
-        const createMemoizedNumberFormat = locale(closure_1_1[0]).createMemoizedNumberFormat;
-        const combined = "".concat(str, "-u-nu-");
-        const memoizedNumberFormat = createMemoizedNumberFormat(combined.concat(item));
-        const obj3 = memoizedNumberFormat;
-        if (memoizedNumberFormat.resolvedOptions().numberingSystem !== item) {
-          if ("123" === obj3.format(123)) {
-            return false;
-          }
-        }
-        return true;
-      } catch (err) {
+      let version4 = version2;
+      if (typeof version2 === "object") {
+        version4 = version2.version;
       }
+      return version3 === version4;
     }
-    return isSupportedNumberingSystem(item, locale);
-  });
-}
+    case "!==":
+    {
+      if (typeof version === "object") {
+        const versionValue = version.version;
+      }
+      if (typeof version2 === "object") {
+        version2 = version2.version;
+      }
+      return version !== version2;
+    }
+    case "":
+    {
+      tmp13 = _mod15534;
+      tmp13Result = tmp13(version, version2, arg3);
+      return tmp13Result;
+    }
+    case "=":
+    {
+      tmp13 = _mod15534;
+      tmp13Result = tmp13(version, version2, arg3);
+      return tmp13Result;
+    }
+    case "==":
+    {
+      tmp13 = _mod15534;
+      tmp13Result = tmp13(version, version2, arg3);
+      return tmp13Result;
+    }
+    case "!=":
+    {
+      return _mod15535(version, version2, arg3);
+    }
+    case ">":
+    {
+      return _mod15532(version, version2, arg3);
+    }
+    case ">=":
+    {
+      return _mod15536(version, version2, arg3);
+    }
+    case "<":
+    {
+      return _mod15533(version, version2, arg3);
+    }
+    case "<=":
+    {
+      return _mod15537(version, version2, arg3);
+    }
+    default:
+    {
+      const _TypeError = TypeError;
+      const _HermesInternal = HermesInternal;
+      const self = this;
+      const self2 = this;
+      const typeError = new TypeError("Invalid operator: " + arg1);
+      throw typeError;
+    }
+  }
+};

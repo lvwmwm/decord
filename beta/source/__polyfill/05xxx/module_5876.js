@@ -1,47 +1,102 @@
 // Module ID: 5876
 // Function ID: 5877
-// Dependencies: [19, 17, 5874]
-// Exports: useRenderDebugInfo
+// Dependencies: []
 
 // Module 5876
-import react_native from "react-native" /* 17 */;
-import _mod5874 from "module_5874" /* 5874 */;
-import react from "react" /* 19 */;
-
-const require = globalThis.__r;
-let _require;
-
-const findNodeHandle = react_native.findNodeHandle;
-
-export function useRenderDebugInfo(arg0) {
-  let closure_0;
-  let ref1;
-  _require = arg0;
-  const ref = ref1.useRef(null);
-  ref1 = ref1.useRef(-1);
-  let closure_3 = ref1.useEffectEvent((arg0) => {
-    const current = ref1.current;
-    const RNSLog = _mod5874.RNSLog;
-    RNSLog.log("" + closure_0 + " [" + current + "] " + arg0);
-  });
-  const effect = ref1.useEffect(() => {
-    if (null != ref.current) {
-      let num = findNodeHandle(tmp.current);
-      if (num == null) {
-        num = -1;
+function classNames() {
+  let num = 0;
+  let str = "";
+  let str2 = "";
+  if (0 < arguments.length) {
+    do {
+      let str3 = arguments[num];
+      let tmp4 = str;
+      if (str3) {
+        let str4 = str3;
+        if (typeof str3 !== "string") {
+          str4 = str3;
+          if (typeof str3 !== "number") {
+            str4 = "";
+            if (typeof str3 === "object") {
+              let _Array = Array;
+              if (Array.isArray(str3)) {
+                str4 = classNames.apply(null, str3);
+              } else {
+                let _Object = Object;
+                if (str3.toString !== Object.prototype.toString) {
+                  let str5 = str3.toString;
+                  let str1 = str5.toString();
+                  if (!str1.includes("[native code]")) {
+                    str4 = str3.toString();
+                  }
+                }
+                let str6 = "";
+                let str7 = "";
+                let keys = Object.keys();
+                if (keys !== undefined) {
+                  let tmp7 = str6;
+                  str7 = str6;
+                  let tmp8 = keys[tmp];
+                  while (tmp8 !== undefined) {
+                    let tmp9 = hasOwnProperty.call(str3, tmp8) && str3[tmp8];
+                    if (!tmp9) {
+                      continue;
+                    } else {
+                      let tmp10 = tmp7;
+                      if (tmp8) {
+                        let text;
+                        if (tmp7) {
+                          text = `${tmp7} ${tmp8}`;
+                        } else {
+                          text = tmp7 + tmp8;
+                        }
+                        tmp10 = text;
+                      }
+                      str6 = tmp10;
+                      continue;
+                    }
+                    continue;
+                  }
+                }
+                str4 = str7;
+              }
+            }
+          }
+        }
+        let tmp13 = str;
+        if (str4) {
+          let text1;
+          if (str) {
+            text1 = `${str} ${str4}`;
+          } else {
+            text1 = str + str4;
+          }
+          tmp13 = text1;
+        }
+        tmp4 = tmp13;
       }
-      ref1.current = num;
-      if (-1 === ref1.current) {
-        closure_3("failed to find node handle");
-      }
-    }
-    closure_3("mounted");
-    return () => {
-      closure_1_3("unmounted");
-    };
-  }, []);
-  let current = ref1.current;
-  let RNSLog = require("module_5874").RNSLog;
-  RNSLog.log("" + arg0 + " [" + current + "] " + "rendered");
-  return ref;
+      num = num + 1;
+      str = tmp4;
+      str2 = tmp4;
+    } while (num < arguments.length);
+  }
+  return str2;
 }
+const hasOwnProperty = {}.hasOwnProperty;
+if (undefined !== module) {
+  if (module.exports) {
+    classNames.default = classNames;
+    module.exports = classNames;
+  }
+}
+if (typeof globalThis.define === "function") {
+  const define2 = globalThis.define;
+  if (typeof globalThis.define.amd === "object") {
+    const define3 = globalThis.define;
+    if (globalThis.define.amd) {
+      let str = "classnames";
+      globalThis.define("classnames", [], () => classNames);
+    }
+  }
+}
+window.classNames = classNames;

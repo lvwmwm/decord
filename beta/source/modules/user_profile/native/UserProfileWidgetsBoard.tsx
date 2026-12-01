@@ -1,25 +1,25 @@
-// Module ID: 10204
-// Function ID: 10205
+// Module ID: 14565
+// Function ID: 14566
 // Name: UserProfileWidgetsBoard
-// Dependencies: [19, 17, 8069, 6959, 21, 4913, 575, 10205, 8135, 7591, 9578, 1112, 10210, 10227, 10222, 10228, 5923, 10230, 10265, 10268, 6957, 10269, 10237, 10271, 10239, 10272, 10277, 6961, 10280, 10353, 2]
+// Dependencies: [19, 17, 6138, 6173, 21, 5044, 575, 14566, 6382, 7945, 11270, 1112, 14571, 14583, 14578, 14584, 6110, 14586, 14607, 14608, 6171, 14609, 14591, 14611, 14593, 14612, 14615, 6175, 14616, 14684, 2]
 // Exports: default
 
-// Module 10204 (UserProfileWidgetsBoard)
+// Module 14565 (UserProfileWidgetsBoard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import react_native2 from "react-native" /* 5923 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 6961 */;
-import Constants from "Constants" /* 8069 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 10205 */;
-import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 10210 */;
-import WidgetUtils from "WidgetUtils" /* 10222 */;
-import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 10237 */;
-import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 10239 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 10280 */;
+import react_native2 from "react-native" /* 6110 */;
+import Constants from "Constants" /* 6138 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 6175 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14566 */;
+import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 14571 */;
+import WidgetUtils from "WidgetUtils" /* 14578 */;
+import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 14591 */;
+import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 14593 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 14616 */;
 import react from "react" /* 19 */;
-import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 6959 */;
+import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 6173 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -50,9 +50,9 @@ function AddGameButton(ref) {
       return openUserProfileAddGameActionSheetDefault(obj);
     }
   };
-  const IconButton = ref(7591).IconButton;
+  const IconButton = ref(7945).IconButton;
   obj2 = { size: "sm", color: widgetType(575).colors.ICON_DEFAULT };
-  PlusSmallIcon = ref(9578).PlusSmallIcon;
+  PlusSmallIcon = ref(11270).PlusSmallIcon;
   intl = ref(1112).intl;
   return closure_8(IconButton, obj);
 }

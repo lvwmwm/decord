@@ -1,21 +1,21 @@
-// Module ID: 15656
-// Function ID: 15657
+// Module ID: 15845
+// Function ID: 15846
 // Name: AccessibilityManager
-// Dependencies: [5, 17, 4914, 1071, 1194, 15657, 572, 1255, 15660, 11759, 15658, 4973, 4920, 2]
+// Dependencies: [5, 17, 5045, 1071, 1195, 15846, 572, 1257, 15849, 11796, 15847, 5104, 5051, 2]
 
-// Module 15656 (AccessibilityManager)
+// Module 15845 (AccessibilityManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ThemeConstants from "ThemeConstants" /* 1194 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 4973 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11759 */;
-import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 15657 */;
-import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 15658 */;
-import react_native from "react-native" /* 15660 */;
+import ThemeConstants from "ThemeConstants" /* 1195 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5104 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11796 */;
+import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 15846 */;
+import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 15847 */;
+import react_native from "react-native" /* 15849 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native2 from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, set;
@@ -71,7 +71,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -104,7 +104,7 @@ let obj = {
             closure_0 = value;
             const result = closure_129_0.updateScreenReaderEnabled(closure_0);
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp11) {
           c3 = 3;

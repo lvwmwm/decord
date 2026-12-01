@@ -1,11 +1,11 @@
-// Module ID: 17571
-// Function ID: 17572
+// Module ID: 17780
+// Function ID: 17781
 // Name: usePrivateChannelWave
-// Dependencies: [5, 32, 19, 1071, 4918, 13134, 1098, 8250, 5595, 1112, 17572, 2]
+// Dependencies: [5, 32, 19, 1071, 5049, 13230, 1098, 8246, 5726, 1112, 17781, 2]
 // Exports: default
 
-// Module 17571 (usePrivateChannelWave)
-import MessageConstants from "MessageConstants" /* 4918 */;
+// Module 17780 (usePrivateChannelWave)
+import MessageConstants from "MessageConstants" /* 5049 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -43,7 +43,7 @@ export default function usePrivateChannelWave(id, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -102,7 +102,7 @@ export default function usePrivateChannelWave(id, arg1) {
           closure_129_2(false);
         }
         c5 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp39) {
         closure_2 = tmp39;
         if (0 === c3) {

@@ -1,17 +1,17 @@
-// Module ID: 18902
-// Function ID: 18903
+// Module ID: 19132
+// Function ID: 19133
 // Name: IgnoredUserRequestsScreen
-// Dependencies: [19, 4855, 1386, 9646, 1071, 21, 7520, 7539, 504, 18900, 8067, 9656, 2]
+// Dependencies: [19, 4986, 1388, 8945, 1071, 21, 6380, 6381, 504, 19130, 6134, 11356, 2]
 // Exports: default
 
-// Module 18902 (IgnoredUserRequestsScreen)
+// Module 19132 (IgnoredUserRequestsScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 8067 */;
-import UserRowConstants from "UserRowConstants" /* 9646 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
+import UserRowConstants from "UserRowConstants" /* 8945 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import UserStore from "UserStore" /* 1386 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const UserRowModes = UserRowConstants.UserRowModes;

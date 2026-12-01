@@ -1,17 +1,17 @@
-// Module ID: 19661
-// Function ID: 19662
+// Module ID: 19881
+// Function ID: 19882
 // Name: RTCLatencyTestManager
-// Dependencies: [2131, 5753, 5658, 1088, 3, 7484, 19662, 1378, 2]
+// Dependencies: [2133, 5943, 5856, 1088, 3, 7476, 19882, 1380, 2]
 
-// Module 19661 (RTCLatencyTestManager)
+// Module 19881 (RTCLatencyTestManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import Constants from "Constants" /* 5658 */;
-import RTCLatencyTestActionCreators from "RTCLatencyTestActionCreators" /* 19662 */;
-import MediaEngineStore from "MediaEngineStore" /* 2131 */;
-import RTCRegionStore from "RTCRegionStore" /* 5753 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7484 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import Constants from "Constants" /* 5856 */;
+import RTCLatencyTestActionCreators from "RTCLatencyTestActionCreators" /* 19882 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import RTCRegionStore from "RTCRegionStore" /* 5943 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 let mediaEngine;

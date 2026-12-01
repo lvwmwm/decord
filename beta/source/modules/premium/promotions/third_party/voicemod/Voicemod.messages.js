@@ -1,138 +1,204 @@
-// Module ID: 4576
-// Function ID: 4577
-// Dependencies: [1116, 4577, 4578, 4579, 4580, 4581, 4582, 4583, 4584, 4585, 4586, 4587, 4588, 4589, 4590, 4591, 4592, 4593, 4594, 4595, 4596, 1151, 2]
+// Module ID: 4632
+// Function ID: 4633
+// Dependencies: [1116, 4633, 4634, 4635, 4636, 4637, 4638, 4639, 4640, 4641, 4642, 4643, 4644, 4645, 4646, 4647, 4648, 4649, 4650, 4651, 4652, 4653, 4654, 4655, 4656, 4657, 4658, 4659, 4660, 4661, 4662, 4663, 1152, 2]
 
-// Module 4576
+// Module 4632
 import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
-import AssetRegistry from "AssetRegistry" /* 4577 */;
-import AssetRegistry2 from "AssetRegistry" /* 4578 */;
-import AssetRegistry3 from "AssetRegistry" /* 4579 */;
-import AssetRegistry4 from "AssetRegistry" /* 4580 */;
-import AssetRegistry5 from "AssetRegistry" /* 4581 */;
-import AssetRegistry6 from "AssetRegistry" /* 4582 */;
-import AssetRegistry7 from "AssetRegistry" /* 4583 */;
-import AssetRegistry8 from "AssetRegistry" /* 4584 */;
-import AssetRegistry9 from "AssetRegistry" /* 4585 */;
-import AssetRegistry10 from "AssetRegistry" /* 4586 */;
-import AssetRegistry11 from "AssetRegistry" /* 4587 */;
-import AssetRegistry12 from "AssetRegistry" /* 4588 */;
-import AssetRegistry13 from "AssetRegistry" /* 4589 */;
-import AssetRegistry14 from "AssetRegistry" /* 4590 */;
-import AssetRegistry15 from "AssetRegistry" /* 4591 */;
-import AssetRegistry16 from "AssetRegistry" /* 4592 */;
-import AssetRegistry17 from "AssetRegistry" /* 4593 */;
-import AssetRegistry18 from "AssetRegistry" /* 4594 */;
-import AssetRegistry19 from "AssetRegistry" /* 4595 */;
-import AssetRegistry20 from "AssetRegistry" /* 4596 */;
-import module_1151_mod from "module_1151" /* 1151 */;
+import AssetRegistry from "AssetRegistry" /* 4633 */;
+import AssetRegistry2 from "AssetRegistry" /* 4634 */;
+import AssetRegistry3 from "AssetRegistry" /* 4635 */;
+import AssetRegistry4 from "AssetRegistry" /* 4636 */;
+import AssetRegistry5 from "AssetRegistry" /* 4637 */;
+import AssetRegistry6 from "AssetRegistry" /* 4638 */;
+import AssetRegistry7 from "AssetRegistry" /* 4639 */;
+import AssetRegistry8 from "AssetRegistry" /* 4640 */;
+import AssetRegistry9 from "AssetRegistry" /* 4641 */;
+import AssetRegistry10 from "AssetRegistry" /* 4642 */;
+import AssetRegistry11 from "AssetRegistry" /* 4643 */;
+import AssetRegistry12 from "AssetRegistry" /* 4644 */;
+import AssetRegistry13 from "AssetRegistry" /* 4645 */;
+import AssetRegistry14 from "AssetRegistry" /* 4646 */;
+import AssetRegistry15 from "AssetRegistry" /* 4647 */;
+import AssetRegistry16 from "AssetRegistry" /* 4648 */;
+import AssetRegistry17 from "AssetRegistry" /* 4649 */;
+import AssetRegistry18 from "AssetRegistry" /* 4650 */;
+import AssetRegistry19 from "AssetRegistry" /* 4651 */;
+import AssetRegistry20 from "AssetRegistry" /* 4652 */;
+import AssetRegistry21 from "AssetRegistry" /* 4653 */;
+import AssetRegistry22 from "AssetRegistry" /* 4654 */;
+import AssetRegistry23 from "AssetRegistry" /* 4655 */;
+import AssetRegistry24 from "AssetRegistry" /* 4656 */;
+import AssetRegistry25 from "AssetRegistry" /* 4657 */;
+import AssetRegistry26 from "AssetRegistry" /* 4658 */;
+import AssetRegistry27 from "AssetRegistry" /* 4659 */;
+import AssetRegistry28 from "AssetRegistry" /* 4660 */;
+import AssetRegistry29 from "AssetRegistry" /* 4661 */;
+import AssetRegistry30 from "AssetRegistry" /* 4662 */;
+import AssetRegistry31 from "AssetRegistry" /* 4663 */;
+import module_1152_mod from "module_1152" /* 1152 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
-  da() {
+  bg() {
     const obj = AssetJsonUtils;
     const jsonAsset = obj.loadJsonAsset(AssetRegistry);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  de() {
+  cs() {
     const obj = AssetJsonUtils;
     const jsonAsset = obj.loadJsonAsset(AssetRegistry2);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  el() {
+  da() {
     const obj = AssetJsonUtils;
     const jsonAsset = obj.loadJsonAsset(AssetRegistry3);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  "es-419": () => {
+  de() {
     const obj = AssetJsonUtils;
     const jsonAsset = obj.loadJsonAsset(AssetRegistry4);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  "es-ES": () => {
+  el() {
     const obj = AssetJsonUtils;
     const jsonAsset = obj.loadJsonAsset(AssetRegistry5);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  fr() {
+  "en-GB": () => {
     const obj = AssetJsonUtils;
     const jsonAsset = obj.loadJsonAsset(AssetRegistry6);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  it() {
+  "es-419": () => {
     const obj = AssetJsonUtils;
     const jsonAsset = obj.loadJsonAsset(AssetRegistry7);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  ja() {
+  "es-ES": () => {
     const obj = AssetJsonUtils;
     const jsonAsset = obj.loadJsonAsset(AssetRegistry8);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  ko() {
+  fi() {
     const obj = AssetJsonUtils;
     const jsonAsset = obj.loadJsonAsset(AssetRegistry9);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  nl() {
+  fr() {
     const obj = AssetJsonUtils;
     const jsonAsset = obj.loadJsonAsset(AssetRegistry10);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  pl() {
+  hi() {
     const obj = AssetJsonUtils;
     const jsonAsset = obj.loadJsonAsset(AssetRegistry11);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  "pt-BR": () => {
+  hr() {
     const obj = AssetJsonUtils;
     const jsonAsset = obj.loadJsonAsset(AssetRegistry12);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  ru() {
+  hu() {
     const obj = AssetJsonUtils;
     const jsonAsset = obj.loadJsonAsset(AssetRegistry13);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  "sv-SE": () => {
+  it() {
     const obj = AssetJsonUtils;
     const jsonAsset = obj.loadJsonAsset(AssetRegistry14);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  th() {
+  ja() {
     const obj = AssetJsonUtils;
     const jsonAsset = obj.loadJsonAsset(AssetRegistry15);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  tr() {
+  ko() {
     const obj = AssetJsonUtils;
     const jsonAsset = obj.loadJsonAsset(AssetRegistry16);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  vi() {
+  lt() {
     const obj = AssetJsonUtils;
     const jsonAsset = obj.loadJsonAsset(AssetRegistry17);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  "zh-CN": () => {
+  nl() {
     const obj = AssetJsonUtils;
     const jsonAsset = obj.loadJsonAsset(AssetRegistry18);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  "zh-TW": () => {
+  no() {
     const obj = AssetJsonUtils;
     const jsonAsset = obj.loadJsonAsset(AssetRegistry19);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  "en-US": () => {
+  pl() {
     const obj = AssetJsonUtils;
     const jsonAsset = obj.loadJsonAsset(AssetRegistry20);
     return jsonAsset.then((result) => ({ default: result }));
+  },
+  "pt-BR": () => {
+    const obj = AssetJsonUtils;
+    const jsonAsset = obj.loadJsonAsset(AssetRegistry21);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  ro() {
+    const obj = AssetJsonUtils;
+    const jsonAsset = obj.loadJsonAsset(AssetRegistry22);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  ru() {
+    const obj = AssetJsonUtils;
+    const jsonAsset = obj.loadJsonAsset(AssetRegistry23);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  "sv-SE": () => {
+    const obj = AssetJsonUtils;
+    const jsonAsset = obj.loadJsonAsset(AssetRegistry24);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  th() {
+    const obj = AssetJsonUtils;
+    const jsonAsset = obj.loadJsonAsset(AssetRegistry25);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  tr() {
+    const obj = AssetJsonUtils;
+    const jsonAsset = obj.loadJsonAsset(AssetRegistry26);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  uk() {
+    const obj = AssetJsonUtils;
+    const jsonAsset = obj.loadJsonAsset(AssetRegistry27);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  vi() {
+    const obj = AssetJsonUtils;
+    const jsonAsset = obj.loadJsonAsset(AssetRegistry28);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  "zh-CN": () => {
+    const obj = AssetJsonUtils;
+    const jsonAsset = obj.loadJsonAsset(AssetRegistry29);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  "zh-TW": () => {
+    const obj = AssetJsonUtils;
+    const jsonAsset = obj.loadJsonAsset(AssetRegistry30);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  "en-US": () => {
+    const obj = AssetJsonUtils;
+    const jsonAsset = obj.loadJsonAsset(AssetRegistry31);
+    return jsonAsset.then((result) => ({ default: result }));
   }
 };
-let module_1151 = module_1151_mod;
-const loader = module_1151.createLoader(obj, "en-US");
-module_1151 = module_1151_mod;
-const messagesProxy = module_1151.makeMessagesProxy(loader);
+let module_1152 = module_1152_mod;
+const loader = module_1152.createLoader(obj, "en-US");
+module_1152 = module_1152_mod;
+const messagesProxy = module_1152.makeMessagesProxy(loader);
 const result = size.fileFinishedImporting("modules/premium/promotions/third_party/voicemod/Voicemod.messages.js");
 
 export default messagesProxy;

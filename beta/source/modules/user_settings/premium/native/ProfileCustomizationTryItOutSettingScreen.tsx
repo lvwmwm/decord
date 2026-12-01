@@ -1,24 +1,24 @@
-// Module ID: 17284
-// Function ID: 17285
+// Module ID: 17495
+// Function ID: 17496
 // Name: ProfileCustomizationTryItOutSettingScreen
-// Dependencies: [19, 17, 1386, 1071, 1395, 1388, 21, 4913, 575, 7520, 7539, 504, 9416, 8907, 8073, 8087, 16754, 8910, 1394, 1255, 15842, 2]
+// Dependencies: [19, 17, 1388, 1071, 1397, 1390, 21, 5044, 575, 6380, 6381, 504, 9426, 11954, 6310, 6324, 16963, 9435, 1396, 1257, 16084, 2]
 // Exports: default
 
-// Module 17284 (ProfileCustomizationTryItOutSettingScreen)
+// Module 17495 (ProfileCustomizationTryItOutSettingScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
-import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1394 */;
-import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1395 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8073 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8087 */;
-import UserProfileActionCreators from "UserProfileActionCreators" /* 8910 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1396 */;
+import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1397 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6310 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 6324 */;
+import UserProfileActionCreators from "UserProfileActionCreators" /* 9435 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;

@@ -1,13 +1,13 @@
-// Module ID: 17359
-// Function ID: 17360
+// Module ID: 17568
+// Function ID: 17569
 // Name: SecureFramesVerifiedDevicesSetting
-// Dependencies: [8712, 1071, 11942, 1112, 17360, 2]
+// Dependencies: [9556, 1071, 11972, 1112, 17569, 2]
 
-// Module 17359 (SecureFramesVerifiedDevicesSetting)
+// Module 17568 (SecureFramesVerifiedDevicesSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import SettingsConstants from "SettingsConstants" /* 9556 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

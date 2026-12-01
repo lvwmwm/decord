@@ -1,17 +1,17 @@
-// Module ID: 7581
-// Function ID: 7582
+// Module ID: 8485
+// Function ID: 8486
 // Name: GuildEventRsvpUtils
-// Dependencies: [502, 6633, 4768, 1112, 7582, 7583, 7575, 2]
+// Dependencies: [502, 5776, 4899, 1112, 8472, 8471, 8468, 2]
 // Exports: getExistingRsvp, getResponseOptions, handleRsvp
 
-// Module 7581 (GuildEventRsvpUtils)
+// Module 8485 (GuildEventRsvpUtils)
 import intl3 from "intl" /* 1112 */;
-import ScheduleUtils from "ScheduleUtils" /* 7575 */;
-import useEventException from "useEventException" /* 7582 */;
-import useEventSchedule from "useEventSchedule" /* 7583 */;
+import ScheduleUtils from "ScheduleUtils" /* 8468 */;
+import useEventSchedule from "useEventSchedule" /* 8471 */;
+import useEventException from "useEventException" /* 8472 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6633 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 4768 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5776 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 4899 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

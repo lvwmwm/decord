@@ -1,20 +1,20 @@
-// Module ID: 14000
-// Function ID: 14001
+// Module ID: 9880
+// Function ID: 9881
 // Name: BadgeDetailsUtils
-// Dependencies: [8137, 1388, 8070, 1112, 8138, 13996, 2152, 2]
+// Dependencies: [6384, 1390, 6139, 1112, 6385, 9872, 2154, 2]
 // Exports: getBadgeArtUrls, getBadgeCtaVariant, getBadgeDescriptionText, getBadgeProgressDisplay, getBadgeStatusText, getBadgeTitle, isLegacyDisplayBadge, isUpgradeableNitroViewer, shouldShowLegacyUnavailableNotice
 
-// Module 14000 (BadgeDetailsUtils)
+// Module 9880 (BadgeDetailsUtils)
 import intl5 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
-import StringUtils from "StringUtils" /* 2152 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8137 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 8138 */;
-import BadgeUtils from "BadgeUtils" /* 13996 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import StringUtils from "StringUtils" /* 2154 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6384 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 6385 */;
+import BadgeUtils from "BadgeUtils" /* 9872 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const BadgeId = tmp(8070);
+const BadgeId = tmp(6139);
 const getObtainedAtFromBadge = BadgeDirectoryStore.getObtainedAtFromBadge;
 const PremiumTypes = PremiumConstants.PremiumTypes;
 const result = size.fileFinishedImporting("modules/badges/BadgeDetailsUtils.tsx");
@@ -83,7 +83,7 @@ export function getBadgeTitle(badge, displayTier) {
     name2 = badge.name;
   }
   if (tmp3) {
-    const obj2 = { isNitro: tmp3, eyebrow: "Array", displayName: combined };
+    const obj2 = { isNitro: tmp3, eyebrow: "t", displayName: combined };
     combined = name2;
     if (null != name) {
       const _HermesInternal = HermesInternal;
@@ -97,7 +97,7 @@ export function getBadgeTitle(badge, displayTier) {
         const obj3 = { isNitro: tmp3, eyebrow: name2, displayName: name };
       }
     }
-    obj = { isNitro: tmp3, eyebrow: "Array", displayName: name2 };
+    obj = { isNitro: tmp3, eyebrow: "t", displayName: name2 };
   }
   return obj;
 }
@@ -120,7 +120,7 @@ export function getBadgeStatusText(badge, arg1) {
       stringResult = intl4.string(tmp5(1112).t["5LcHT0"]);
     } else {
       const tmp5Result = BadgeIdResolution;
-      const tmp7 = tmp5Result.isLegacyBadgeId(badge.badge_id) && !badge.is_earnable && badge.badge_id !== tmp5(8070).BadgeId.STAFF;
+      const tmp7 = tmp5Result.isLegacyBadgeId(badge.badge_id) && !badge.is_earnable && badge.badge_id !== tmp5(6139).BadgeId.STAFF;
       if (!tmp7) {
         if (null != tmp) {
           let formatToPlainStringResult;
@@ -291,7 +291,7 @@ export function getBadgeProgressDisplay(badge, viewerBadge) {
     simple_icon_url1 = prop1;
   }
   let progress_helper_text;
-  const isNullOrEmpty = tmp2(2152).isNullOrEmpty;
+  const isNullOrEmpty = tmp2(2154).isNullOrEmpty;
   StringUtils;
   if (first != null) {
     progress_helper_text = first.progress_helper_text;

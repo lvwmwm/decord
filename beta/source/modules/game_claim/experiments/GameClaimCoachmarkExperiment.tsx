@@ -1,11 +1,11 @@
-// Module ID: 17799
-// Function ID: 17800
+// Module ID: 18009
+// Function ID: 18010
 // Name: GameClaimCoachmarkExperiment
-// Dependencies: [5853, 2]
+// Dependencies: [6045, 2]
 // Exports: useGameClaimCoachmarkEnabled
 
-// Module 17799 (GameClaimCoachmarkExperiment)
-import createExperiment from "module_5853" /* 5853 */;
+// Module 18009 (GameClaimCoachmarkExperiment)
+import createExperiment from "module_6045" /* 6045 */;
 import size from "module_2" /* 2 */;
 
 let items;

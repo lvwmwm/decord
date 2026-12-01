@@ -1,14 +1,14 @@
-// Module ID: 7692
-// Function ID: 7693
+// Module ID: 7159
+// Function ID: 7160
 // Name: AnnouncementsSpoilerIcon
-// Dependencies: [19, 21, 575, 5599, 7652, 2]
+// Dependencies: [19, 21, 575, 5730, 7116, 2]
 // Exports: AnnouncementsSpoilerIcon
 
-// Module 7692 (AnnouncementsSpoilerIcon)
+// Module 7159 (AnnouncementsSpoilerIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5599 */;
-import AssetRegistry from "AssetRegistry" /* 7652 */;
+import BaseIconImage2 from "BaseIconImage" /* 5730 */;
+import AssetRegistry from "AssetRegistry" /* 7116 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

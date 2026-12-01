@@ -1,17 +1,17 @@
-// Module ID: 13528
-// Function ID: 13529
+// Module ID: 11380
+// Function ID: 11381
 // Name: StageChannelRichPresenceUtils
-// Dependencies: [32, 502, 4762, 4784, 6536, 6500, 1071, 2]
+// Dependencies: [32, 502, 4893, 4915, 6854, 6801, 1071, 2]
 // Exports: isStageActivity, packStageChannelPartyId, shouldShowActivity
 
-// Module 13528 (StageChannelRichPresenceUtils)
+// Module 11380 (StageChannelRichPresenceUtils)
 import Constants from "Constants" /* 1071 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6500 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6801 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6536 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6854 */;
 import size from "module_2" /* 2 */;
 
 function unpackStageChannelParty(party) {

@@ -1,36 +1,36 @@
-// Module ID: 7488
-// Function ID: 7489
+// Module ID: 7480
+// Function ID: 7481
 // Name: GuildOnboardingPrompts
-// Dependencies: [32, 5, 19, 17, 4914, 7309, 4762, 4784, 4816, 7471, 6822, 7468, 1071, 21, 1098, 4913, 5467, 575, 1491, 4910, 5600, 5468, 1091, 504, 1628, 1500, 1653, 7474, 6688, 1412, 2022, 1255, 5650, 5123, 7095, 7017, 7489, 1254, 5498, 5504, 1112, 2]
+// Dependencies: [32, 5, 19, 17, 5045, 7036, 4893, 4915, 4947, 7456, 7457, 7453, 1071, 21, 1098, 5044, 5598, 575, 1493, 5041, 5731, 5599, 1091, 504, 1630, 1502, 1655, 7461, 7462, 1414, 2024, 1257, 6014, 5254, 7192, 7481, 7482, 1256, 5629, 5635, 1112, 2]
 // Exports: default
 
-// Module 7488 (GuildOnboardingPrompts)
+// Module 7480 (GuildOnboardingPrompts)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import ColorUtils from "ColorUtils" /* 4910 */;
-import NavigatorConstants from "NavigatorConstants" /* 5467 */;
-import LinearGradientDefault from "LinearGradient" /* 5468 */;
-import FastImageDefault from "FastImage" /* 5600 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5650 */;
-import GuildOnboardingUtils from "GuildOnboardingUtils" /* 6688 */;
-import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 6822 */;
-import NavigatorHeader from "NavigatorHeader" /* 7095 */;
-import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7468 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7474 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ColorUtils from "ColorUtils" /* 5041 */;
+import NavigatorConstants from "NavigatorConstants" /* 5598 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
+import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7453 */;
+import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7457 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7461 */;
+import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7462 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
-import MemberVerificationFormStore from "MemberVerificationFormStore" /* 7309 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7471 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import MemberVerificationFormStore from "MemberVerificationFormStore" /* 7036 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7456 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -63,7 +63,7 @@ let obj = function _getBackgroundGradientColor() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -693,7 +693,7 @@ export default function GuildOnboardingPrompt(guildId) {
             const tmp8 = guildId;
             if (currentPromptIdx < prompts.length - 1) {
               const obj3 = { step: currentPromptIdx + 1, required: prompts[currentPromptIdx + 1].required };
-              const track2 = tmp3(1255).track;
+              const track2 = tmp3(1257).track;
               const GUILD_ONBOARDING_STEP_VIEWED = tmp6.GUILD_ONBOARDING_STEP_VIEWED;
               AnalyticsUtilsDefault;
               const tmp7Result = AppAnalyticsUtils;

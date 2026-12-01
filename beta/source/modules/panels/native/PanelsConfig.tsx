@@ -1,11 +1,11 @@
-// Module ID: 17533
-// Function ID: 17534
+// Module ID: 17742
+// Function ID: 17743
 // Name: PanelsConfig
-// Dependencies: [1186, 2]
+// Dependencies: [1187, 2]
 // Exports: isTimingConfig
 
-// Module 17533 (PanelsConfig)
-import native from "native" /* 1186 */;
+// Module 17742 (PanelsConfig)
+import native from "native" /* 1187 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;

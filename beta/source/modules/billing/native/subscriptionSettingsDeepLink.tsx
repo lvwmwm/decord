@@ -1,15 +1,15 @@
-// Module ID: 15221
-// Function ID: 15222
+// Module ID: 15411
+// Function ID: 15412
 // Name: subscriptionSettingsDeepLink
-// Dependencies: [5, 2178, 1071, 8194, 15222, 5127, 1112, 1255, 6360, 2]
+// Dependencies: [5, 2180, 1071, 8110, 15412, 5258, 1112, 1257, 5807, 2]
 // Exports: openSubscriptionSettingsFromDeepLink
 
-// Module 15221 (subscriptionSettingsDeepLink)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6360 */;
-import openUserSettings from "openUserSettings" /* 8194 */;
+// Module 15411 (subscriptionSettingsDeepLink)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5807 */;
+import openUserSettings from "openUserSettings" /* 8110 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SubscriptionStore from "SubscriptionStore" /* 2178 */;
+import SubscriptionStore from "SubscriptionStore" /* 2180 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -80,7 +80,7 @@ let obj = function _openSubscriptionSettingsFromDeepLink() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -114,7 +114,7 @@ let obj = function _openSubscriptionSettingsFromDeepLink() {
           closure_130_11();
           closure_130_8();
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;
@@ -142,7 +142,7 @@ let obj = function _openSubscriptionSettingsFromDeepLink() {
             showSubscriptionPicker();
           }
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
         const tmp28 = hasGuild;
         if (tmp28) {

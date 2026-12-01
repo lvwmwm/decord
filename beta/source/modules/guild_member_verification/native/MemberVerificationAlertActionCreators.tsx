@@ -1,15 +1,15 @@
-// Module ID: 6518
-// Function ID: 6519
+// Module ID: 6998
+// Function ID: 6999
 // Name: MemberVerificationAlertActionCreators
-// Dependencies: [19, 21, 2018, 5861, 6519, 2119, 6521, 6525, 5511, 1112, 14843, 14845, 14847, 2]
+// Dependencies: [19, 21, 2020, 6048, 6999, 2121, 7001, 7005, 5642, 1112, 7009, 7446, 7448, 2]
 // Exports: closeMemberVerificationAlert, openMemberVerificationCancelPendingAlert, openMemberVerificationIncompleteAlert, openMemberVerificationPendingAlert, openMemberVerificationRejectedAlert, openMemberVerificationSuccessAlert, openMemberVerificationUpdateAlert
 
-// Module 6518 (MemberVerificationAlertActionCreators)
+// Module 6998 (MemberVerificationAlertActionCreators)
 import Fragment from "Fragment" /* 21 */;
-import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2018 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import components_Button_Button from "components/Button/Button" /* 5511 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5861 */;
+import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2020 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -54,7 +54,7 @@ export function openMemberVerificationSuccessAlert(guildId, arg1) {
   const obj3 = {
     importer() {
       let handleConfirmAndAck;
-      const promise = asyncRequire(6519, dependencyMap.paths);
+      const promise = asyncRequire(6999, dependencyMap.paths);
       return promise.then((result) => {
         let closure_0 = result.default;
         return (arg0) => {
@@ -76,7 +76,7 @@ export function openMemberVerificationPendingAlert(guildId, arg1) {
   const obj2 = actions_AlertActionCreatorsDefault;
   const obj3 = {
     importer() {
-      const promise = asyncRequire(6521, dependencyMap.paths);
+      const promise = asyncRequire(7001, dependencyMap.paths);
       return promise.then((result) => {
         let closure_0 = result.default;
         return (arg0) => {
@@ -157,13 +157,13 @@ export function openMemberVerificationRejectedAlert(canWithdraw) {
     intl = tmp2(1112).intl;
   }
   dependencyMap = tmp(Button, obj);
-  let obj3 = onPress(2018);
+  let obj3 = onPress(2020);
   let result = obj3.dismissGlobalKeyboard();
-  let obj4 = onClose(5861);
+  let obj4 = onClose(6048);
   let obj5 = {
     importer() {
       let secondaryButton;
-      const promise = asyncRequire(14843, dependencyMap.paths);
+      const promise = asyncRequire(7009, dependencyMap.paths);
       return promise.then((result) => {
         let closure_0 = result.default;
         return (arg0) => {
@@ -224,7 +224,7 @@ export function openMemberVerificationIncompleteAlert(guildId, arg1) {
   const obj3 = {
     isDismissable: true,
     importer() {
-      const promise = asyncRequire(14847, dependencyMap.paths);
+      const promise = asyncRequire(7448, dependencyMap.paths);
       return promise.then((result) => {
         let closure_0 = result.default;
         return (arg0) => {

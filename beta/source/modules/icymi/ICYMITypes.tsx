@@ -1,10 +1,10 @@
-// Module ID: 10037
-// Function ID: 10038
+// Module ID: 8918
+// Function ID: 8919
 // Name: ICYMITypes
 // Dependencies: [1071, 2]
 // Exports: typeToString
 
-// Module 10037 (ICYMITypes)
+// Module 8918 (ICYMITypes)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

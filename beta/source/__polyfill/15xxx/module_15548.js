@@ -1,11 +1,18 @@
 // Module ID: 15548
 // Function ID: 15549
-// Dependencies: [15549, 15614]
+// Dependencies: [15541]
 
 // Module 15548
-import _mod15614 from "module_15614" /* 15614 */;
-import module_15549 from "module_15549" /* 15549 */;
+import _mod15541 from "module_15541" /* 15541 */;
 
-const obj = { target: "Object", stat: true, arity: 2, forced: Object.assign !== _mod15614 };
-const obj2 = { assign: _mod15614 };
-module_15549(obj, obj2);
+
+export default function(arg0, arg1) {
+  try {
+    const self = this;
+    const self2 = this;
+    const str = new _mod15541(arg0, arg1).range || "*";
+    return str;
+  } catch (err) {
+    return null;
+  }
+};

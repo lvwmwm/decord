@@ -1,14 +1,14 @@
-// Module ID: 13832
-// Function ID: 13833
+// Module ID: 11390
+// Function ID: 11391
 // Name: useActiveLeaderboardWinnerData
-// Dependencies: [4825, 4784, 1088, 504, 6844, 2]
+// Dependencies: [4956, 4915, 1088, 504, 7586, 2]
 // Exports: default, getActiveLeaderboardLeaderData, getActiveLeaderboardWinnerData, useActiveLeaderboardLeaderData, useHasActiveLeaderboardBadge
 
-// Module 13832 (useActiveLeaderboardWinnerData)
+// Module 11390 (useActiveLeaderboardWinnerData)
 import DurationsDefault from "Durations" /* 1088 */;
-import canUseGuildSpace from "canUseGuildSpace" /* 6844 */;
-import GuildMemberStore from "GuildMemberStore" /* 4825 */;
-import GuildStore from "GuildStore" /* 4784 */;
+import canUseGuildSpace from "canUseGuildSpace" /* 7586 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

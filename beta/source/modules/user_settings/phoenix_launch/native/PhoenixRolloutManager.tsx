@@ -1,14 +1,14 @@
-// Module ID: 19653
-// Function ID: 19654
+// Module ID: 19873
+// Function ID: 19874
 // Name: PhoenixRolloutManager
-// Dependencies: [5, 502, 3, 17195, 17192, 17193, 17194, 7484, 2]
+// Dependencies: [5, 502, 3, 17396, 17398, 17397, 17395, 7476, 2]
 
-// Module 19653 (PhoenixRolloutManager)
+// Module 19873 (PhoenixRolloutManager)
 import LoggerDefault from "Logger" /* 3 */;
-import react_nativeDefault from "react-native" /* 17195 */;
+import react_nativeDefault from "react-native" /* 17396 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7484 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 let c2, c4, c5, closure_2, id;
@@ -28,7 +28,7 @@ let obj = function _applyPhoenixRollout() {
         const obj5 = { value, done: true };
         return obj5;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -105,7 +105,7 @@ let obj = function _applyPhoenixRollout() {
           closure_129_5.error("The launch switch was not stored");
         }
         c3 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp30) {
         c3 = 3;
         throw tmp30;
@@ -137,7 +137,7 @@ class PhoenixRolloutManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -178,7 +178,7 @@ class PhoenixRolloutManager extends AutomaticLifecycleManager {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp12) {
           closure_2 = tmp12;

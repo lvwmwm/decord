@@ -1,17 +1,17 @@
-// Module ID: 10613
-// Function ID: 10614
+// Module ID: 9984
+// Function ID: 9985
 // Name: IosAttributionEligibility
-// Dependencies: [9994, 1378, 8400, 10614, 2]
+// Dependencies: [9928, 1380, 8363, 9985, 2]
 // Exports: getIosAttributionClickFramework, isCampaignIosAttributionEnabled, isIosAttributionEligible
 
-// Module 10613 (IosAttributionEligibility)
-import QuestDataUtils from "QuestDataUtils" /* 8400 */;
-import apexExperiment from "apexExperiment" /* 9994 */;
-import IosAttributionNativeModule from "IosAttributionNativeModule" /* 10614 */;
+// Module 9984 (IosAttributionEligibility)
+import QuestDataUtils from "QuestDataUtils" /* 8363 */;
+import apexExperiment from "apexExperiment" /* 9928 */;
+import IosAttributionNativeModule from "IosAttributionNativeModule" /* 9985 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const PlatformUtils = tmp(1378);
+const PlatformUtils = tmp(1380);
 const result = size.fileFinishedImporting("modules/ads/ios_attribution/IosAttributionEligibility.tsx");
 
 export function isIosAttributionEligible() {

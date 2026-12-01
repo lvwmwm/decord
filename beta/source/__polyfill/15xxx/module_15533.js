@@ -1,7 +1,9 @@
 // Module ID: 15533
 // Function ID: 15534
-// Dependencies: []
+// Dependencies: [15526]
 
 // Module 15533
+import _mod15526 from "module_15526" /* 15526 */;
 
-export const calendars = ["buddhist", "chinese", "coptic", "dangi", "ethioaa", "ethiopic", "gregory", "hebrew", "indian", "islamic", "islamic-civil", "islamic-rgsa", "islamic-tbla", "islamic-umalqura", "islamicc", "iso8601", "japanese", "persian", "roc"];
+
+export default (arg0, arg1, arg2) => _mod15526(arg0, arg1, arg2) < 0;

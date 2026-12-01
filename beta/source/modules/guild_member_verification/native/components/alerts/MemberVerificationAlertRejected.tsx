@@ -1,15 +1,15 @@
-// Module ID: 14843
-// Function ID: 14844
+// Module ID: 7009
+// Function ID: 7010
 // Name: MemberVerificationAlertRejected
-// Dependencies: [5, 19, 4825, 1386, 4947, 21, 13348, 504, 14844, 6526, 7286, 1112, 6522, 7151, 5511, 2]
+// Dependencies: [5, 19, 4956, 1388, 5078, 21, 7010, 504, 7011, 7006, 7032, 1112, 7002, 7248, 5642, 2]
 // Exports: default
 
-// Module 14843 (MemberVerificationAlertRejected)
+// Module 7009 (MemberVerificationAlertRejected)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 4825 */;
-import UserStore from "UserStore" /* 1386 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 4947 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import UserStore from "UserStore" /* 1388 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5078 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -90,7 +90,7 @@ export default function MemberVerificationAlertRejected(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -146,7 +146,7 @@ export default function MemberVerificationAlertRejected(guildId) {
           const obj2 = guildId(stateFromStores[10]);
           const result = obj2.openMemberVerificationModal(closure_128_0);
           stateFromStores = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp18) {
         stateFromStores = 3;

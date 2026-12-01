@@ -1,14 +1,14 @@
-// Module ID: 9037
-// Function ID: 9038
+// Module ID: 11225
+// Function ID: 11226
 // Name: useWishlistButtonState
-// Dependencies: [5, 32, 19, 6956, 7520, 2152, 504, 8982, 8990, 4920, 1112, 2]
+// Dependencies: [5, 32, 19, 6164, 6380, 2154, 504, 11117, 11125, 5051, 1112, 2]
 // Exports: useWishlistButtonState
 
-// Module 9037 (useWishlistButtonState)
+// Module 11225 (useWishlistButtonState)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 6956 */;
+import UserProfileStore from "UserProfileStore" /* 6164 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -84,7 +84,7 @@ export function useWishlistButtonState(onRemoveSuccess) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -200,7 +200,7 @@ export function useWishlistButtonState(onRemoveSuccess) {
             closure_129_10(false);
           }
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp81) {
           onAddSuccess = tmp81;
           if (0 === c3) {

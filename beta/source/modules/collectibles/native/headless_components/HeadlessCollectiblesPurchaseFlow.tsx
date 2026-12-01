@@ -1,25 +1,25 @@
-// Module ID: 14262
-// Function ID: 14263
+// Module ID: 11638
+// Function ID: 11639
 // Name: HeadlessCollectiblesPurchaseFlow
-// Dependencies: [19, 1071, 1082, 21, 8921, 9038, 13914, 1378, 2185, 9608, 9246, 5127, 8918, 14263, 2]
+// Dependencies: [19, 1071, 1082, 21, 9268, 11233, 11313, 1380, 2187, 11314, 9269, 5258, 11272, 11639, 2]
 // Exports: default
 
-// Module 14262 (HeadlessCollectiblesPurchaseFlow)
+// Module 11638 (HeadlessCollectiblesPurchaseFlow)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import BillingPlatformUtils from "BillingPlatformUtils" /* 2185 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8918 */;
-import ACOMExperiments from "ACOMExperiments" /* 8921 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 9038 */;
-import useCollectiblesExternalGatewayFacetDefault from "useCollectiblesExternalGatewayFacet" /* 13914 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import BillingPlatformUtils from "BillingPlatformUtils" /* 2187 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ACOMExperiments from "ACOMExperiments" /* 9268 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 11233 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 11272 */;
+import useCollectiblesExternalGatewayFacetDefault from "useCollectiblesExternalGatewayFacet" /* 11313 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
-const NativeCheckoutStoreProviderDefault = tmp3(9246);
+const NativeCheckoutStoreProviderDefault = tmp3(9269);
 const application_id = Constants.COLLECTIBLES_APPLICATION_ID;
 const PaymentGateways = Constants2.PaymentGateways;
 const jsx = Fragment.jsx;
@@ -61,7 +61,7 @@ export default function HeadlessCollectiblesPurchaseFlow(arg0) {
     }
     tmp7 = tmp8;
   }
-  const NativePaymentContextProvider = tmp(9608).NativePaymentContextProvider;
+  const NativePaymentContextProvider = tmp(11314).NativePaymentContextProvider;
   const items = [product.skuId];
   const obj5 = { is_gift: false, location_stack: analyticsLocations, payment_type: "sku", sku_id: product.skuId, application_id };
   NativeCheckoutStoreProviderDefault;

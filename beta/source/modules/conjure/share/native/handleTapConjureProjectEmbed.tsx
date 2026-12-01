@@ -1,22 +1,22 @@
-// Module ID: 12278
-// Function ID: 12279
+// Module ID: 12380
+// Function ID: 12381
 // Name: handleTapConjureProjectEmbed
-// Dependencies: [5, 6621, 11975, 11978, 10693, 12279, 5594, 1112, 4190, 9953, 12280, 12292, 2119, 2]
+// Dependencies: [5, 6935, 12004, 12007, 10105, 12381, 5725, 1112, 4246, 11465, 12382, 12391, 2121, 2]
 // Exports: default
 
-// Module 12278 (handleTapConjureProjectEmbed)
-import ConjureProjectStore2 from "ConjureProjectStore" /* 6621 */;
-import conjureSharedProjectCoverTargetDefault from "conjureSharedProjectCoverTarget" /* 11978 */;
-import launchConjureSharedProjectDefault from "launchConjureSharedProject" /* 12279 */;
+// Module 12380 (handleTapConjureProjectEmbed)
+import ConjureProjectStore2 from "ConjureProjectStore" /* 6935 */;
+import conjureSharedProjectCoverTargetDefault from "conjureSharedProjectCoverTarget" /* 12007 */;
+import launchConjureSharedProjectDefault from "launchConjureSharedProject" /* 12381 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11975 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12004 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let closure_4, project, status;
 
 let tmp;
-const openFrameDefault = tmp(10693);
+const openFrameDefault = tmp(10105);
 function runConjureSharedProjectCoverAction(applicationId, arg1, channelId) {
   function launchOrReport() {
     return obj(...arguments);
@@ -53,7 +53,7 @@ let obj = function _launchOrReport() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -92,7 +92,7 @@ let obj = function _launchOrReport() {
               c5 = 0;
             }
             c6 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp18) {
           if (0 === c5) {
@@ -126,7 +126,7 @@ obj = function _handleTapConjureProjectEmbed() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -204,7 +204,7 @@ obj = function _handleTapConjureProjectEmbed() {
             value.default(project, guildId.guildId, closure_0);
           }
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp27) {
           c6 = 3;
           throw tmp27;

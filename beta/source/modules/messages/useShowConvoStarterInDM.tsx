@@ -1,16 +1,16 @@
-// Module ID: 13135
-// Function ID: 13136
+// Module ID: 13231
+// Function ID: 13232
 // Name: useShowConvoStarterInDM
-// Dependencies: [19, 6634, 5964, 4855, 1386, 1071, 4769, 11788, 504, 2]
+// Dependencies: [19, 6947, 6392, 4986, 1388, 1071, 4900, 11830, 504, 2]
 // Exports: useShowConvoStarterInDM
 
-// Module 13135 (useShowConvoStarterInDM)
+// Module 13231 (useShowConvoStarterInDM)
 import react from "react" /* 19 */;
-import ChannelConstants from "ChannelConstants" /* 4769 */;
-import MessageRequestStore from "MessageRequestStore" /* 6634 */;
-import MessageStore from "MessageStore" /* 5964 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import UserStore_mod from "UserStore" /* 1386 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import MessageRequestStore from "MessageRequestStore" /* 6947 */;
+import MessageStore from "MessageStore" /* 6392 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore_mod from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

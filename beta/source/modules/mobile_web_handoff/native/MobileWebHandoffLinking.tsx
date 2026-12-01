@@ -1,13 +1,13 @@
-// Module ID: 9595
-// Function ID: 9596
+// Module ID: 11641
+// Function ID: 11642
 // Name: MobileWebHandoffLinking
-// Dependencies: [5, 502, 1071, 6429, 9596, 9598, 1255, 1253, 9599, 1379, 5592, 2]
+// Dependencies: [5, 502, 1071, 6131, 11642, 11644, 1257, 1255, 11645, 1381, 5723, 2]
 
-// Module 9595 (MobileWebHandoffLinking)
-import FingerprintUtils from "FingerprintUtils" /* 1253 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6429 */;
-import SimpleLoadingModal from "SimpleLoadingModal" /* 9596 */;
-import MobileWebHandoffUtilsDefault from "MobileWebHandoffUtils" /* 9598 */;
+// Module 11641 (MobileWebHandoffLinking)
+import FingerprintUtils from "FingerprintUtils" /* 1255 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import SimpleLoadingModal from "SimpleLoadingModal" /* 11642 */;
+import MobileWebHandoffUtilsDefault from "MobileWebHandoffUtils" /* 11644 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
@@ -20,7 +20,7 @@ let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const AnalyticsUtilsDefault = tmp(1255);
+const AnalyticsUtilsDefault = tmp(1257);
 function createHandoffTokenWithLoadingModal(arg0) {
   let authenticated;
   let fingerprint;
@@ -114,7 +114,7 @@ let obj = function _redirectWithHandoffToken() {
     } else {
       obj2.performURLNavigation(uRL.href);
     }
-    await "HermesInternal";
+    await "JSON";
     closure_4 = tmp4;
     let obj7 = closure_1;
     if (closure_1 === undefined) {
@@ -122,7 +122,7 @@ let obj = function _redirectWithHandoffToken() {
     }
     flag2 = obj7.forceExternalBrowser ?? false;
     nonce = Object.assign(obj7, Object.assign({ forceExternalBrowser: 0 }));
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };
@@ -141,7 +141,7 @@ obj = function _redirectDeveloperPortalWithHandoffToken() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -184,7 +184,7 @@ obj = function _redirectDeveloperPortalWithHandoffToken() {
             const obj5 = closure_131_1(closure_131_2[10]);
             obj5.performURLNavigation(uRL.href);
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp6) {
           c5 = 3;

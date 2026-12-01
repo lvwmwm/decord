@@ -1,21 +1,21 @@
-// Module ID: 11825
-// Function ID: 11826
+// Module ID: 11860
+// Function ID: 11861
 // Name: ConfirmBlockUserAlert
-// Dependencies: [19, 17, 1386, 11787, 21, 4913, 575, 504, 11826, 4969, 7740, 6509, 10181, 5932, 5511, 1112, 5504, 2]
+// Dependencies: [19, 17, 1388, 11829, 21, 5044, 575, 504, 11861, 5100, 7851, 7846, 8193, 6119, 5642, 1112, 5635, 2]
 // Exports: default
 
-// Module 11825 (ConfirmBlockUserAlert)
+// Module 11860 (ConfirmBlockUserAlert)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import components_Button_Button from "components/Button/Button" /* 5511 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7740 */;
-import ReportModals from "ReportModals" /* 10181 */;
-import Constants from "Constants" /* 11787 */;
+import components_Button_Button from "components/Button/Button" /* 5642 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7851 */;
+import ReportModals from "ReportModals" /* 8193 */;
+import Constants from "Constants" /* 11829 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;

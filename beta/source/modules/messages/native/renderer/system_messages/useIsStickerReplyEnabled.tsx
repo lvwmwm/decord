@@ -1,15 +1,15 @@
-// Module ID: 8734
-// Function ID: 8735
+// Module ID: 14391
+// Function ID: 14392
 // Name: useIsStickerReplyEnabled
-// Dependencies: [4825, 4845, 1386, 1071, 6893, 2]
+// Dependencies: [4956, 4976, 1388, 1071, 7629, 2]
 // Exports: computeIsStickerReplyEnabled
 
-// Module 8734 (useIsStickerReplyEnabled)
+// Module 14391 (useIsStickerReplyEnabled)
 import Constants from "Constants" /* 1071 */;
-import ThreadHooks from "ThreadHooks" /* 6893 */;
-import GuildMemberStore from "GuildMemberStore" /* 4825 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import UserStore from "UserStore" /* 1386 */;
+import ThreadHooks from "ThreadHooks" /* 7629 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const Permissions = Constants.Permissions;

@@ -1,17 +1,17 @@
-// Module ID: 13815
-// Function ID: 13816
+// Module ID: 14317
+// Function ID: 14318
 // Name: GuildProfileCreateTagUpsell
-// Dependencies: [19, 17, 21, 4913, 13816, 13818, 5127, 13819, 7539, 5504, 1112, 2]
+// Dependencies: [19, 17, 21, 5044, 14318, 14320, 5258, 14321, 6381, 5635, 1112, 2]
 // Exports: default
 
-// Module 13815 (GuildProfileCreateTagUpsell)
+// Module 14317 (GuildProfileCreateTagUpsell)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7539 */;
-import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 13819 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
+import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14321 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const Pressable = react_native.Pressable;
@@ -25,13 +25,13 @@ export default function GuildProfileCreateTagUpsell(guildId) {
   let creatableGuilds;
   let tmp2 = guildId;
   const tmp = closure_5();
-  let obj = guildId(13816);
-  const guildTagCreationUpsell = obj.useGuildTagCreationUpsell("GuildProfileCreateTagUpsell", creatableGuilds(13818));
+  let obj = guildId(14318);
+  const guildTagCreationUpsell = obj.useGuildTagCreationUpsell("GuildProfileCreateTagUpsell", creatableGuilds(14320));
   creatableGuilds = guildTagCreationUpsell.creatableGuilds;
   let tmp5 = null;
   if (guildTagCreationUpsell.isUpsellVisible) {
     ({ variant: "body-md/medium", color: "text-muted", children: intl.string(tmp2(1112).t.J0YWRq) });
-    const Text = tmp2(5504).Text;
+    const Text = tmp2(5635).Text;
     intl = tmp2(1112).intl;
     tmp5 = <Pressable style={tmp.upsell} role="button" onPress={function handlePress() {
       const obj = ActionSheetActionCreatorsDefault;

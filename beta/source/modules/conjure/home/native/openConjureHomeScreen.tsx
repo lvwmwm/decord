@@ -1,16 +1,16 @@
-// Module ID: 12293
-// Function ID: 12294
+// Module ID: 11464
+// Function ID: 11465
 // Name: openConjureHomeScreen
-// Dependencies: [7263, 5090, 9953, 2018, 5127, 6657, 2]
+// Dependencies: [5848, 5221, 11465, 2020, 5258, 6970, 2]
 // Exports: openConjureHomeScreenWhenReady
 
-// Module 12293 (openConjureHomeScreen)
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2018 */;
-import RootNavigationRef from "RootNavigationRef" /* 5090 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 6657 */;
-import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 7263 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9953 */;
+// Module 11464 (openConjureHomeScreen)
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5848 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 6970 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 11465 */;
 import size from "module_2" /* 2 */;
 
 function openConjureHomeScreen(projectId) {
@@ -69,7 +69,7 @@ export default openConjureHomeScreen;
 export const CONJURE_HOME_LINK_WAIT_MS = 10000;
 export function openConjureHomeScreenWhenReady(projectId) {
   let closure_2;
-  const f127840 = () => {
+  const f128455 = () => {
     openConjureHomeScreen(projectId, { entryPoint: "deep_link" });
   };
   let closure_0 = projectId;
@@ -81,7 +81,7 @@ export function openConjureHomeScreenWhenReady(projectId) {
       const _clearTimeout = clearTimeout;
       clearTimeout(closure_2);
       const obj = RootNavigationRef;
-      const result = obj.runWhenRootNavigationReady(f127840);
+      const result = obj.runWhenRootNavigationReady(f128455);
     }
   }, 10000);
   let tmp = addPostConnectionCallback(() => {
@@ -94,7 +94,7 @@ export function openConjureHomeScreenWhenReady(projectId) {
       const result = obj.hasConjureGuildWithoutExposure(openConjureHomeScreen_str);
       if (result) {
         const obj2 = RootNavigationRef;
-        const result1 = obj2.runWhenRootNavigationReady(f127840);
+        const result1 = obj2.runWhenRootNavigationReady(f128455);
       }
     }
   });

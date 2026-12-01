@@ -1,25 +1,25 @@
-// Module ID: 13001
-// Function ID: 13002
+// Module ID: 13099
+// Function ID: 13100
 // Name: Header
-// Dependencies: [19, 17, 1386, 10680, 1499, 1071, 21, 575, 4913, 1653, 504, 12925, 5477, 8128, 12930, 10679, 2150, 5557, 13002, 5504, 1186, 7591, 5610, 1255, 7545, 13003, 5594, 1112, 13004, 2]
+// Dependencies: [19, 17, 1388, 10090, 1501, 1071, 21, 575, 5044, 1655, 504, 13023, 5608, 6370, 13028, 10089, 2152, 5688, 13100, 5635, 1187, 7945, 5741, 1257, 7539, 13101, 5725, 1112, 13102, 2]
 // Exports: default
 
-// Module 13001 (Header)
+// Module 13099 (Header)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import ToastUtils from "ToastUtils" /* 5594 */;
-import ClipboardUtils from "ClipboardUtils" /* 7545 */;
-import useAvatarColorDefault from "useAvatarColor" /* 8128 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 10679 */;
-import getApplicationInstallURL2 from "getApplicationInstallURL" /* 13003 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import useAvatarColorDefault from "useAvatarColor" /* 6370 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 10089 */;
+import getApplicationInstallURL2 from "getApplicationInstallURL" /* 13101 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
-import AppLauncherStore from "AppLauncherStore" /* 10680 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1499 */;
+import UserStore from "UserStore" /* 1388 */;
+import AppLauncherStore from "AppLauncherStore" /* 10090 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -33,11 +33,11 @@ let rect1;
 let rect2;
 let size;
 let tmp5;
-const _modDef1653 = tmp5(1653);
-const AssetRegistryDefault = tmp5(5610);
-const EntityBorderAppIconDefault = tmp5(12930);
-const AppLauncherBackButtonDefault = tmp5(13002);
-const AppDetailsOverflowMenuDefault = tmp5(13004);
+const _modDef1655 = tmp5(1655);
+const AssetRegistryDefault = tmp5(5741);
+const EntityBorderAppIconDefault = tmp5(13028);
+const AppLauncherBackButtonDefault = tmp5(13100);
+const AppDetailsOverflowMenuDefault = tmp5(13102);
 let View = react_native.View;
 ({ DEFAULT_CONTENT_PADDING, SCREEN_BACKGROUND_COLOR } = AppLauncherNativeConstants);
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -103,10 +103,10 @@ export default function Header(application) {
   const tmp3 = closure_11();
   let appLauncherIconSource = null;
   if (null != application) {
-    const tmpResult = application(12925);
+    const tmpResult = application(13023);
     appLauncherIconSource = tmpResult.getAppLauncherIconSource(application);
   }
-  const tmpResult9 = application(5477);
+  const tmpResult9 = application(5608);
   let str = tmpResult9.useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
   let tmp7 = appLauncherIconSource;
   let tmp6 = useAvatarColorDefault;
@@ -131,9 +131,9 @@ export default function Header(application) {
     tmp13 = closure_7;
   }
   let items1 = [closure_12, , , ];
-  const useAnimatedStyle = tmp(1653).useAnimatedStyle;
-  application(1653);
-  items1[1] = application(1653).interpolate;
+  const useAnimatedStyle = tmp(1655).useAnimatedStyle;
+  application(1655);
+  items1[1] = application(1655).interpolate;
   items1[2] = scrollOffsetY;
   items1[3] = c10;
   let c0;
@@ -159,9 +159,9 @@ export default function Header(application) {
   HeaderTsx1.__initData = tmp18;
   const animatedStyle = useAnimatedStyle(HeaderTsx1);
   const items3 = [closure_13, , , ];
-  const useAnimatedStyle2 = tmp(1653).useAnimatedStyle;
-  application(1653);
-  items3[1] = application(1653).interpolate;
+  const useAnimatedStyle2 = tmp(1655).useAnimatedStyle;
+  application(1655);
+  items3[1] = application(1655).interpolate;
   items3[2] = scrollOffsetY;
   items3[3] = c10;
   c0 = undefined;
@@ -187,9 +187,9 @@ export default function Header(application) {
   HeaderTsx2.__initData = tmp24;
   const animatedStyle2 = useAnimatedStyle2(HeaderTsx2);
   const items5 = [closure_14, , , ];
-  const useAnimatedStyle3 = tmp(1653).useAnimatedStyle;
-  application(1653);
-  items5[1] = application(1653).interpolate;
+  const useAnimatedStyle3 = tmp(1655).useAnimatedStyle;
+  application(1655);
+  items5[1] = application(1655).interpolate;
   items5[2] = scrollOffsetY;
   items5[3] = c10;
   c0 = undefined;
@@ -215,9 +215,9 @@ export default function Header(application) {
   HeaderTsx3.__initData = tmp30;
   const animatedStyle3 = useAnimatedStyle3(HeaderTsx3);
   const items7 = [closure_15, , , ];
-  const useAnimatedStyle4 = tmp(1653).useAnimatedStyle;
-  application(1653);
-  items7[1] = application(1653).interpolate;
+  const useAnimatedStyle4 = tmp(1655).useAnimatedStyle;
+  application(1655);
+  items7[1] = application(1655).interpolate;
   items7[2] = scrollOffsetY;
   items7[3] = c10;
   c0 = undefined;
@@ -239,13 +239,13 @@ export default function Header(application) {
   let str2 = "";
   const animatedStyle4 = useAnimatedStyle4(HeaderTsx4);
   if (null != application) {
-    const tmpResult14 = application(10679);
+    const tmpResult14 = application(10089);
     str2 = tmpResult14.getSectionName(application);
   }
   let result = null != application && "flags" in application;
   if (result) {
-    const tmpResult15 = application(2150);
-    result = tmpResult15.supportsEmbeddedSurface(application, tmp(5557).EmbeddedSurfaceType.MAIN);
+    const tmpResult15 = application(2152);
+    result = tmpResult15.supportsEmbeddedSurface(application, tmp(5688).EmbeddedSurfaceType.MAIN);
   }
   dependencyMap = result;
   id = UserStore.getCurrentUser();
@@ -254,24 +254,24 @@ export default function Header(application) {
   const obj5 = { style: items10, pointerEvents: "none", children: tmp13(id, obj6) };
   items10 = [tmp3.expandedHeaderBanner, { backgroundColor: tmp6Result }];
   obj6 = { style: tmp3.appIconMask, children: tmp12 };
-  View = _modDef1653.View;
+  View = _modDef1655.View;
   items11 = [tmp13(id, obj5), , ];
   const obj7 = { style: items12, pointerEvents: "box-none", children: items14 };
   items12 = [tmp3.collapsedHeaderBanner, { backgroundColor: tmp6Result }, animatedStyle2];
-  const View2 = _modDef1653.View;
+  const View2 = _modDef1655.View;
   const obj8 = { style: items13, pointerEvents: "none" };
   items13 = [tmp3.collapsedHeaderBannerOverlay, animatedStyle4];
-  items14 = [tmp13(_modDef1653.View, obj8), tmp13(AppLauncherBackButtonDefault, { onPress: onPressBack }), , ];
-  const obj9 = { style: animatedStyle3, pointerEvents: "none", children: tmp13(application(5504).Heading, { variant: "heading-lg/semibold", color: "text-overlay-light", children: str2 }) };
-  const View3 = _modDef1653.View;
+  items14 = [tmp13(_modDef1655.View, obj8), tmp13(AppLauncherBackButtonDefault, { onPress: onPressBack }), , ];
+  const obj9 = { style: animatedStyle3, pointerEvents: "none", children: tmp13(application(5635).Heading, { variant: "heading-lg/semibold", color: "text-overlay-light", children: str2 }) };
+  const View3 = _modDef1655.View;
   items14[2] = tmp13(View3, obj9);
-  items14[3] = tmp13(application(1186).Spacer, { size: 32, pointerEvents: "none" });
+  items14[3] = tmp13(application(1187).Spacer, { size: 32, pointerEvents: "none" });
   items11[1] = closure_8(View2, obj7);
   let tmp42Result = null;
   const tmp43 = id;
   if (null != application) {
     tmp42Result = null;
-    const tmpResult16 = application(10679);
+    const tmpResult16 = application(10089);
     if (tmpResult16.isRealApplication(application)) {
       const obj10 = { style: tmp3.actionsWrapper, children: items15 };
       const obj11 = {
@@ -308,7 +308,7 @@ export default function Header(application) {
         accessibilityLabel: intl.string(application(1112).t.XWDihq),
         maxFontSizeMultiplier: 1.5
       };
-      const IconButton = tmp(7591).IconButton;
+      const IconButton = tmp(7945).IconButton;
       intl = tmp(1112).intl;
       items15 = [tmp13(IconButton, obj11), ];
       const obj12 = { application, onAddAppMenuClick };

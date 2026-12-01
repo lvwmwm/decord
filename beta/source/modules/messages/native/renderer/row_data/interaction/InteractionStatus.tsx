@@ -1,12 +1,12 @@
-// Module ID: 14281
-// Function ID: 14282
+// Module ID: 14482
+// Function ID: 14483
 // Name: InteractionStatus
-// Dependencies: [10635, 1112, 2]
+// Dependencies: [8829, 1112, 2]
 // Exports: createInteractionStatus
 
-// Module 14281 (InteractionStatus)
+// Module 14482 (InteractionStatus)
 import intl5 from "intl" /* 1112 */;
-import InteractionUtils from "InteractionUtils" /* 10635 */;
+import InteractionUtils from "InteractionUtils" /* 8829 */;
 import size from "module_2" /* 2 */;
 
 const constants = { LOADING: 0, [0]: "LOADING", FAILED: 1, [1]: "FAILED", EPHEMERAL_SUCCESS: 999, [999]: "EPHEMERAL_SUCCESS" };

@@ -1,20 +1,20 @@
-// Module ID: 15864
-// Function ID: 15865
+// Module ID: 16066
+// Function ID: 16067
 // Name: useUserProfileEditForm
-// Dependencies: [109, 5, 32, 19, 8132, 6956, 10212, 1386, 1071, 4938, 504, 7402, 15865, 9422, 4941, 7409, 15866, 6561, 7412, 15867, 6349, 1112, 8910, 572, 15868, 6954, 8142, 14604, 4738, 10224, 6958, 8136, 15140, 2]
+// Dependencies: [109, 5, 32, 19, 6377, 6164, 14573, 1388, 1071, 5069, 504, 7339, 16067, 9433, 5072, 7346, 16068, 6875, 7349, 16069, 5793, 1112, 9435, 572, 16070, 6135, 6389, 15041, 4869, 14580, 6172, 6383, 15330, 2]
 // Exports: default
 
-// Module 15864 (useUserProfileEditForm)
+// Module 16066 (useUserProfileEditForm)
 import Constants from "Constants" /* 1071 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 4938 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5069 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8132 */;
-import UserProfileStore from "UserProfileStore" /* 6956 */;
-import WidgetStore from "WidgetStore" /* 10212 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
+import UserProfileStore from "UserProfileStore" /* 6164 */;
+import WidgetStore from "WidgetStore" /* 14573 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let c13, c3, isSubmitting;
@@ -63,7 +63,7 @@ export default function useUserProfileEditForm() {
         const obj = { value, done: true };
         return obj;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       c13 = 2;
@@ -84,7 +84,7 @@ export default function useUserProfileEditForm() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -130,7 +130,7 @@ export default function useUserProfileEditForm() {
           }
         }
         c3 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp15) {
         c3 = 3;
         throw tmp15;

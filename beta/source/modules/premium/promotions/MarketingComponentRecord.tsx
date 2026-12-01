@@ -1,15 +1,15 @@
-// Module ID: 9145
-// Function ID: 9146
+// Module ID: 9165
+// Function ID: 9166
 // Name: MarketingComponentRecord
-// Dependencies: [1406, 1088, 9146, 1233, 9148, 9192, 1250, 2]
+// Dependencies: [1408, 1088, 9166, 1235, 9168, 9212, 1252, 2]
 
-// Module 9145 (MarketingComponentRecord)
+// Module 9165 (MarketingComponentRecord)
 import DurationsDefault from "Durations" /* 1088 */;
-import ProtoUtils from "ProtoUtils" /* 1233 */;
-import _modDef1250 from "module_1250" /* 1250 */;
-import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9146 */;
-import premium_marketing_component_properties from "premium_marketing_component_properties" /* 9148 */;
-import Record from "Record" /* 1406 */;
+import ProtoUtils from "ProtoUtils" /* 1235 */;
+import _modDef1252 from "module_1252" /* 1252 */;
+import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9166 */;
+import premium_marketing_component_properties from "premium_marketing_component_properties" /* 9168 */;
+import Record from "Record" /* 1408 */;
 import size from "module_2" /* 2 */;
 
 let startDate;
@@ -68,7 +68,7 @@ class MarketingComponentRecord extends Record {
       priority = startDate.priority;
     }
     if (priority == null) {
-      priority = tmp10(9192).FALLBACK_PROMOTION_PRIORITY;
+      priority = tmp10(9212).FALLBACK_PROMOTION_PRIORITY;
     }
     if (typeof MarketingComponentRecord === "function") {
       const self5 = this;
@@ -127,7 +127,7 @@ class MarketingComponentRecord extends Record {
         const _Math2 = Math;
         const result = 10000 * Math.min(1, Math.max(0, 0.2 * (diff / DurationsDefault.Millis.HOUR)));
         const _HermesInternal = HermesInternal;
-        const obj = _modDef1250;
+        const obj = _modDef1252;
         return obj.v3("" + self.promotionId + ":" + id) % 10000 < result;
       }
     }

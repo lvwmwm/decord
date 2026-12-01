@@ -1,42 +1,42 @@
-// Module ID: 8321
-// Function ID: 8322
+// Module ID: 8288
+// Function ID: 8289
 // Name: ChannelListState
-// Dependencies: [4761, 2164, 8322, 4817, 6633, 4818, 8323, 8324, 8325, 6618, 4847, 4766, 7483, 4762, 8320, 4784, 4845, 6619, 4816, 6552, 5561, 5657, 8326, 8327, 1071, 4769, 1082, 12, 6663, 6683, 8328, 6889, 8329, 38, 1254, 11, 5949, 2]
+// Dependencies: [4892, 2166, 8289, 4948, 5776, 4949, 8290, 8291, 8292, 6932, 4978, 4897, 7475, 4893, 8287, 4915, 4976, 6933, 4947, 6168, 5692, 5855, 8293, 8294, 1071, 4900, 1082, 12, 6976, 7581, 8295, 7625, 8296, 38, 1256, 11, 6803, 2]
 
-// Module 8321 (ChannelListState)
+// Module 8288 (ChannelListState)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import Constants2 from "Constants" /* 1082 */;
-import GlobalUtils from "GlobalUtils" /* 1254 */;
-import ChannelConstants from "ChannelConstants" /* 4769 */;
-import ChannelListUtils from "ChannelListUtils" /* 5949 */;
-import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 6889 */;
-import GuildSidebarConstants from "GuildSidebarConstants" /* 8327 */;
-import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 8328 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4761 */;
-import ApplicationStore from "ApplicationStore" /* 2164 */;
-import ChannelStatusStore from "ChannelStatusStore" /* 8322 */;
-import GatedChannelStore from "GatedChannelStore" /* 4817 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6633 */;
-import ImpersonateStore from "ImpersonateStore" /* 4818 */;
-import FavoritesSuggestionStore from "FavoritesSuggestionStore" /* 8323 */;
-import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 8324 */;
-import NewChannelsStore from "NewChannelsStore" /* 8325 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6618 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 4847 */;
-import ChannelRecord from "ChannelRecord" /* 4766 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7483 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 8320 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import ReadStateStore from "ReadStateStore" /* 6619 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6552 */;
-import VoiceStateStore from "VoiceStateStore" /* 5561 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5657 */;
-import ChannelListVoiceCategoryStore from "ChannelListVoiceCategoryStore" /* 8326 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import ChannelListUtils from "ChannelListUtils" /* 6803 */;
+import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7625 */;
+import GuildSidebarConstants from "GuildSidebarConstants" /* 8294 */;
+import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 8295 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ChannelStatusStore from "ChannelStatusStore" /* 8289 */;
+import GatedChannelStore from "GatedChannelStore" /* 4948 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5776 */;
+import ImpersonateStore from "ImpersonateStore" /* 4949 */;
+import FavoritesSuggestionStore from "FavoritesSuggestionStore" /* 8290 */;
+import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 8291 */;
+import NewChannelsStore from "NewChannelsStore" /* 8292 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6932 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 4978 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7475 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 8287 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
+import ChannelListVoiceCategoryStore from "ChannelListVoiceCategoryStore" /* 8293 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -49,9 +49,9 @@ let closure_16;
 let closure_17;
 let closure_30;
 let closure_31;
-const f92872 = (id) => id.id;
-const f92884 = (id) => id.id;
-const f92892 = (id) => id.id;
+const f93440 = (id) => id.id;
+const f93452 = (id) => id.id;
+const f93460 = (id) => id.id;
 function computeSubtitle(type, arg1, arg2) {
   type = type.type;
   if (constants.GUILD_VOICE === type) {
@@ -275,7 +275,7 @@ class ChannelListImpl {
     let self;
     let tmp34;
     let type;
-    const merged = Object.assign({ sortedNamedCategories: null, sections: null, rows: null, firstVoiceChannel: "Array", allChannelsById: 0, version: "rtc_participants" });
+    const merged = Object.assign({ sortedNamedCategories: null, sections: null, rows: null, firstVoiceChannel: "t", allChannelsById: 0, version: "&Agrave;" });
     merged.id = id;
     merged.hideMutedChannels = UserGuildSettingsStore.isGuildCollapsed(merged.id);
     merged.mutedChannelIds = UserGuildSettingsStore.getMutedChannels(merged.id);
@@ -284,9 +284,9 @@ class ChannelListImpl {
       optedInChannelsWithPendingUpdates = obj.getOptedInChannels(merged.id);
     }
     merged.optedInChannels = optedInChannelsWithPendingUpdates;
-    const obj2 = initializationData(6663);
+    const obj2 = initializationData(6976);
     merged.optInEnabled = obj2.isOptInEnabledForGuild(merged.id);
-    const obj3 = initializationData(6683);
+    const obj3 = initializationData(7581);
     merged.hideResourceChannels = obj3.canSeeOnboardingHome(merged.id);
     const _Set = Set;
     let guildFavorites = obj.getGuildFavorites(merged.id);
@@ -400,13 +400,13 @@ class ChannelListImpl {
       importDefault = tmp20;
       const arr7 = _modDef12(items);
       let iter = arr7.map((item) => new ChannelListChannelImpl(closure_1, item, closure_0));
-      let self4 = iter.keyBy(f92872);
+      let self4 = iter.keyBy(f93440);
       tmp20.channels = self4.value();
       merged.noParentCategory = tmp20;
       const self5 = this;
       let tmp26 = initializationData;
       merged.favoritesCategory = new ChannelListFavoritesCategory(merged, initializationData);
-      const obj6 = initializationData(8329);
+      const obj6 = initializationData(8296);
       if (obj6.isRecentlyActiveChannelsEnabled()) {
         self4 = this;
         tmp26 = mutableGuildChannelsForGuild;
@@ -429,7 +429,7 @@ class ChannelListImpl {
               tmp31.isMuted = false;
               const arr8 = _modDef12(items1);
               items1 = arr8.map((item) => new RecentsChannelListChannel(closure_1, item, closure_0));
-              iter = items1.keyBy(f92884);
+              iter = items1.keyBy(f93452);
               self4 = iter.value();
               tmp31.channels = self4;
               tmp33 = tmp31;
@@ -453,7 +453,7 @@ class ChannelListImpl {
           tmp42.categoriesById = obj4;
           const arr9 = _modDef12(items2);
           const mapped = arr9.map((item) => new VoiceChannelListChannel(closure_1, item, initializationData));
-          const iter2 = mapped.keyBy(f92892);
+          const iter2 = mapped.keyBy(f93460);
           tmp42.channels = iter2.value();
         }
         merged.voiceChannelsCategory = tmp42;
@@ -1101,7 +1101,7 @@ class ChannelListCategoryNoParent extends BaseChannelListCategory {
     importDefault = tmp22;
     const arr = _modDef12(arg1);
     const mapped = arr.map((item) => new ChannelListChannelImpl(closure_1, item, closure_0));
-    const iter = mapped.keyBy(f92872);
+    const iter = mapped.keyBy(f93440);
     tmp22.channels = iter.value();
     return tmp22;
   }
@@ -1381,7 +1381,7 @@ class ChannelListRecentsCategory extends BaseChannelListCategory {
         tmp2.isMuted = false;
         const arr = _modDef12(arg1);
         const mapped = arr.map((item) => new RecentsChannelListChannel(closure_1, item, closure_0));
-        const iter = mapped.keyBy(f92884);
+        const iter = mapped.keyBy(f93452);
         tmp2.channels = iter.value();
       }
     }
@@ -1461,7 +1461,7 @@ class ChannelListVoiceChannelsCategory extends BaseChannelListCategory {
       tmp2.categoriesById = categoriesById;
       const arr = _modDef12(arg1);
       const mapped = arr.map((item) => new VoiceChannelListChannel(closure_1, item, initializationData));
-      const iter = mapped.keyBy(f92892);
+      const iter = mapped.keyBy(f93460);
       tmp2.channels = iter.value();
     }
     return tmp2;

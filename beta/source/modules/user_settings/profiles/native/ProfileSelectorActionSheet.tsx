@@ -1,24 +1,24 @@
-// Module ID: 15987
-// Function ID: 15988
+// Module ID: 16081
+// Function ID: 16082
 // Name: ProfileSelectorActionSheet
-// Dependencies: [32, 19, 17, 4784, 6550, 15986, 21, 4913, 575, 7349, 1112, 9604, 7322, 504, 6556, 5488, 5863, 4922, 5127, 5141, 7515, 7427, 5504, 7490, 2]
+// Dependencies: [32, 19, 17, 4915, 6165, 16080, 21, 5044, 575, 7254, 1112, 11664, 7053, 504, 6870, 5619, 6050, 5053, 5258, 5272, 7508, 7407, 5635, 7483, 2]
 // Exports: default
 
-// Module 15987 (ProfileSelectorActionSheet)
+// Module 16081 (ProfileSelectorActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 4922 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import GuildIcon from "GuildIcon" /* 7322 */;
-import TableRadioRow2 from "TableRadioRow" /* 7349 */;
-import ProfileSelectorActionSheetConstants from "ProfileSelectorActionSheetConstants" /* 15986 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import GuildIcon from "GuildIcon" /* 7053 */;
+import TableRadioRow2 from "TableRadioRow" /* 7254 */;
+import ProfileSelectorActionSheetConstants from "ProfileSelectorActionSheetConstants" /* 16080 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import SortedGuildStore from "SortedGuildStore" /* 6550 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import SortedGuildStore from "SortedGuildStore" /* 6165 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -78,7 +78,7 @@ let closure_13 = react.memo(function ProfileOptionRow(option) {
   }
   if ("main" === option.type) {
     const obj2 = { size: "md", color: nativeDefault.colors.ICON_DEFAULT };
-    const ClydeIcon = tmp2(9604).ClydeIcon;
+    const ClydeIcon = tmp2(11664).ClydeIcon;
     tmpResult = tmp(ClydeIcon, obj2);
   } else {
     const obj3 = { guild: option.guild, size: GuildIcon.GuildIconSizes.XSMALL };

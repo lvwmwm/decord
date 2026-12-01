@@ -1,26 +1,26 @@
-// Module ID: 16353
-// Function ID: 16354
+// Module ID: 16553
+// Function ID: 16554
 // Name: BountyVideo
-// Dependencies: [32, 19, 17, 16333, 21, 1358, 9972, 575, 1653, 5468, 671, 4913, 16354, 16355, 5477, 5123, 5126, 16343, 16356, 16368, 5600, 1112, 16369, 16371, 16374, 9434, 2]
+// Dependencies: [32, 19, 17, 16533, 21, 1360, 9905, 575, 1655, 5599, 671, 5044, 16554, 16555, 5608, 5254, 5257, 16543, 16556, 16568, 5731, 1112, 16569, 16571, 16574, 9445, 2]
 // Exports: BountyVideo
 
-// Module 16353 (BountyVideo)
+// Module 16553 (BountyVideo)
 import nativeDefault from "native" /* 575 */;
-import timing_timing from "timing/timing" /* 5123 */;
-import timingPresets from "timingPresets" /* 5126 */;
-import LinearGradientDefault from "LinearGradient" /* 5468 */;
-import AssetUtils from "AssetUtils" /* 9972 */;
-import BountiesModalProgress from "BountiesModalProgress" /* 16354 */;
-import pickBountyVideoRendition from "pickBountyVideoRendition" /* 16355 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import timingPresets from "timingPresets" /* 5257 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
+import AssetUtils from "AssetUtils" /* 9905 */;
+import BountiesModalProgress from "BountiesModalProgress" /* 16554 */;
+import pickBountyVideoRendition from "pickBountyVideoRendition" /* 16555 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BountiesModalConstants from "BountiesModalConstants" /* 16333 */;
+import BountiesModalConstants from "BountiesModalConstants" /* 16533 */;
 import Fragment from "Fragment" /* 21 */;
-import PlatformUtils from "utils/PlatformUtils" /* 1358 */;
-import module_1653 from "module_1653" /* 1653 */;
+import PlatformUtils from "utils/PlatformUtils" /* 1360 */;
+import module_1655 from "module_1655" /* 1655 */;
 import module_671_mod from "module_671" /* 671 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let borderRadius, set;
@@ -43,7 +43,7 @@ if (PlatformUtils.isAndroid()) {
 }
 const contentInsets = { top: 48, bottom: 16, left: 16, right: 16 };
 const lg = nativeDefault.radii.lg;
-const LinearGradient = module_1653.createAnimatedComponent(LinearGradientDefault);
+const LinearGradient = module_1655.createAnimatedComponent(LinearGradientDefault);
 const start = { x: 0, y: 0 };
 const end = { x: 0, y: 1 };
 let module_671 = module_671_mod;

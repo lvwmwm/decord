@@ -1,36 +1,36 @@
-// Module ID: 9617
-// Function ID: 9618
+// Module ID: 11322
+// Function ID: 11323
 // Name: GiftAnimationData
-// Dependencies: [1388, 8881, 9618, 9619, 9620, 9621, 9622, 9623, 9624, 9625, 9626, 9627, 9628, 9629, 9630, 9631, 9632, 9633, 9634, 9635, 9636, 9637, 9638, 9639, 9640, 9641, 2]
+// Dependencies: [1390, 11321, 11323, 11324, 11325, 11326, 11327, 11328, 11329, 11330, 11331, 11332, 11333, 11334, 11335, 11336, 11337, 11338, 11339, 11340, 11341, 11342, 11343, 11344, 11345, 11346, 2]
 // Exports: getGiftAnimationData, getLottieType
 
-// Module 9617 (GiftAnimationData)
-import PremiumConstants from "PremiumConstants" /* 1388 */;
-import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8881 */;
-import _mod9618 from "module_9618" /* 9618 */;
-import _mod9619 from "module_9619" /* 9619 */;
-import _mod9620 from "module_9620" /* 9620 */;
-import _mod9621 from "module_9621" /* 9621 */;
-import _mod9622 from "module_9622" /* 9622 */;
-import _mod9623 from "module_9623" /* 9623 */;
-import _mod9624 from "module_9624" /* 9624 */;
-import _mod9625 from "module_9625" /* 9625 */;
-import _mod9626 from "module_9626" /* 9626 */;
-import _mod9627 from "module_9627" /* 9627 */;
-import _mod9628 from "module_9628" /* 9628 */;
-import _mod9629 from "module_9629" /* 9629 */;
-import _mod9630 from "module_9630" /* 9630 */;
-import _mod9631 from "module_9631" /* 9631 */;
-import _mod9632 from "module_9632" /* 9632 */;
-import _mod9633 from "module_9633" /* 9633 */;
-import _mod9634 from "module_9634" /* 9634 */;
-import _mod9635 from "module_9635" /* 9635 */;
-import _mod9636 from "module_9636" /* 9636 */;
-import _mod9637 from "module_9637" /* 9637 */;
-import _mod9638 from "module_9638" /* 9638 */;
-import _mod9639 from "module_9639" /* 9639 */;
-import _mod9640 from "module_9640" /* 9640 */;
-import _mod9641 from "module_9641" /* 9641 */;
+// Module 11322 (GiftAnimationData)
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumGiftingUtils from "PremiumGiftingUtils" /* 11321 */;
+import AssetRegistry from "AssetRegistry" /* 11323 */;
+import AssetRegistry2 from "AssetRegistry" /* 11324 */;
+import AssetRegistry3 from "AssetRegistry" /* 11325 */;
+import AssetRegistry4 from "AssetRegistry" /* 11326 */;
+import AssetRegistry5 from "AssetRegistry" /* 11327 */;
+import AssetRegistry6 from "AssetRegistry" /* 11328 */;
+import AssetRegistry7 from "AssetRegistry" /* 11329 */;
+import AssetRegistry8 from "AssetRegistry" /* 11330 */;
+import AssetRegistry9 from "AssetRegistry" /* 11331 */;
+import AssetRegistry10 from "AssetRegistry" /* 11332 */;
+import AssetRegistry11 from "AssetRegistry" /* 11333 */;
+import AssetRegistry12 from "AssetRegistry" /* 11334 */;
+import AssetRegistry13 from "AssetRegistry" /* 11335 */;
+import AssetRegistry14 from "AssetRegistry" /* 11336 */;
+import AssetRegistry15 from "AssetRegistry" /* 11337 */;
+import AssetRegistry16 from "AssetRegistry" /* 11338 */;
+import AssetRegistry17 from "AssetRegistry" /* 11339 */;
+import AssetRegistry18 from "AssetRegistry" /* 11340 */;
+import AssetRegistry19 from "AssetRegistry" /* 11341 */;
+import AssetRegistry20 from "AssetRegistry" /* 11342 */;
+import AssetRegistry21 from "AssetRegistry" /* 11343 */;
+import AssetRegistry22 from "AssetRegistry" /* 11344 */;
+import AssetRegistry23 from "AssetRegistry" /* 11345 */;
+import AssetRegistry24 from "AssetRegistry" /* 11346 */;
 import size from "module_2" /* 2 */;
 
 const PremiumGiftStyles = PremiumConstants.PremiumGiftStyles;
@@ -50,67 +50,67 @@ export function getLottieType(giftStyle) {
 export function getGiftAnimationData(giftStyle, ACTION) {
   if (PremiumGiftStyles.STANDARD_BOX === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod9618;
+      return AssetRegistry;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod9619;
+      return AssetRegistry2;
     } else {
-      return _mod9620;
+      return AssetRegistry3;
     }
   } else if (PremiumGiftStyles.CAKE === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod9621;
+      return AssetRegistry4;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod9622;
+      return AssetRegistry5;
     } else {
-      return _mod9623;
+      return AssetRegistry6;
     }
   } else if (PremiumGiftStyles.CHEST === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod9624;
+      return AssetRegistry7;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod9625;
+      return AssetRegistry8;
     } else {
-      return _mod9626;
+      return AssetRegistry9;
     }
   } else if (PremiumGiftStyles.COFFEE === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod9627;
+      return AssetRegistry10;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod9628;
+      return AssetRegistry11;
     } else {
-      return _mod9629;
+      return AssetRegistry12;
     }
   } else if (PremiumGiftStyles.SEASONAL_STANDARD_BOX === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod9630;
+      return AssetRegistry13;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod9631;
+      return AssetRegistry14;
     } else {
-      return _mod9632;
+      return AssetRegistry15;
     }
   } else if (PremiumGiftStyles.SEASONAL_CAKE === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod9633;
+      return AssetRegistry16;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod9634;
+      return AssetRegistry17;
     } else {
-      return _mod9635;
+      return AssetRegistry18;
     }
   } else if (PremiumGiftStyles.SEASONAL_CHEST === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod9636;
+      return AssetRegistry19;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod9637;
+      return AssetRegistry20;
     } else {
-      return _mod9638;
+      return AssetRegistry21;
     }
   } else if (PremiumGiftStyles.SEASONAL_COFFEE === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod9639;
+      return AssetRegistry22;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod9640;
+      return AssetRegistry23;
     } else {
-      return _mod9641;
+      return AssetRegistry24;
     }
   } else {
     if (PremiumGiftStyles.SNOWGLOBE !== giftStyle) {

@@ -1,14 +1,14 @@
-// Module ID: 18463
-// Function ID: 18464
+// Module ID: 18688
+// Function ID: 18689
 // Name: useConjureTipContext
-// Dependencies: [1386, 6982, 12301, 504, 18464, 18465, 18462, 18466, 6990, 18443, 18468, 2]
+// Dependencies: [1388, 7711, 11471, 504, 18689, 18690, 18687, 18691, 7720, 18668, 18692, 2]
 // Exports: default
 
-// Module 18463 (useConjureTipContext)
-import conjureTipImpressions from "conjureTipImpressions" /* 18462 */;
-import conjureTipDismissals from "conjureTipDismissals" /* 18468 */;
-import UserStore from "UserStore" /* 1386 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 6982 */;
+// Module 18688 (useConjureTipContext)
+import conjureTipImpressions from "conjureTipImpressions" /* 18687 */;
+import conjureTipDismissals from "conjureTipDismissals" /* 18692 */;
+import UserStore from "UserStore" /* 1388 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7711 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -88,8 +88,13 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   if (id1 == null) {
     id1 = id;
   }
+  let id2;
+  let tmpResult = tmp(tmp2[7]);
+  if (atResult != null) {
+    id2 = atResult.id;
+  }
+  const tmpResultResult = tmpResult(projectId, projectEvent1, id2);
   let num2;
-  const tmp17 = tmp(stateFromStores[7])(projectId, projectEvent1);
   if (projectEvent1 != null) {
     const settings_keys = projectEvent1.settings_keys;
     if (settings_keys != null) {
@@ -123,7 +128,11 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
     hasRunningTurnResult = null != tmp4Result21.pendingPlanRenderId(arr);
   }
   if (!hasRunningTurnResult) {
-    hasRunningTurnResult = null != tmp17;
+    let open;
+    if (tmpResultResult != null) {
+      open = tmpResultResult.open;
+    }
+    hasRunningTurnResult = true === open;
   }
   if (!hasRunningTurnResult) {
     hasRunningTurnResult = stateFromStores1;

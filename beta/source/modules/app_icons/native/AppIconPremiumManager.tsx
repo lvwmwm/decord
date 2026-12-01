@@ -1,20 +1,20 @@
-// Module ID: 19454
-// Function ID: 19455
+// Module ID: 19682
+// Function ID: 19683
 // Name: AppIconPremiumManager
-// Dependencies: [5, 15648, 1386, 10473, 1071, 4938, 3, 4939, 7484, 1378, 14053, 4941, 4943, 4945, 4746, 2173, 1255, 2]
+// Dependencies: [5, 15838, 1388, 9659, 1071, 5069, 3, 5070, 7476, 1380, 13909, 5072, 5074, 5076, 4877, 2175, 1257, 2]
 
-// Module 19454 (AppIconPremiumManager)
+// Module 19682 (AppIconPremiumManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 4938 */;
-import AppIconTypes from "AppIconTypes" /* 4939 */;
-import AppIconConstants from "AppIconConstants" /* 10473 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5069 */;
+import AppIconTypes from "AppIconTypes" /* 5070 */;
+import AppIconConstants from "AppIconConstants" /* 9659 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 15648 */;
-import UserStore from "UserStore" /* 1386 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7484 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 15838 */;
+import UserStore from "UserStore" /* 1388 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -69,7 +69,7 @@ class AppIconPremiumManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -147,7 +147,7 @@ class AppIconPremiumManager extends AutomaticLifecycleManager {
                     id = _undefined2.id;
                   } else {
                     c7 = 3;
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 }
               }
@@ -191,7 +191,7 @@ class AppIconPremiumManager extends AutomaticLifecycleManager {
               }
             }
             c7 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp88) {
           c7 = 3;

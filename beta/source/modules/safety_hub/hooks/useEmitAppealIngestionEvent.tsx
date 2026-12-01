@@ -1,14 +1,14 @@
-// Module ID: 12440
-// Function ID: 12441
+// Module ID: 12566
+// Function ID: 12567
 // Name: useEmitAppealIngestionEvent
-// Dependencies: [19, 7835, 7809, 1071, 504, 12421, 12423, 1255, 2]
+// Dependencies: [19, 7913, 7887, 1071, 504, 12549, 12551, 1257, 2]
 // Exports: useEmitAppealIngestionEvent
 
-// Module 12440 (useEmitAppealIngestionEvent)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7809 */;
+// Module 12566 (useEmitAppealIngestionEvent)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7887 */;
 import react from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 7835 */;
+import SafetyHubStore from "SafetyHubStore" /* 7913 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

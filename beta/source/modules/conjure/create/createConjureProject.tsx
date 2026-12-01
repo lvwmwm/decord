@@ -1,12 +1,12 @@
-// Module ID: 18655
-// Function ID: 18656
+// Module ID: 18885
+// Function ID: 18886
 // Name: createConjureProject
-// Dependencies: [5, 6967, 6933, 18656, 2]
+// Dependencies: [5, 7694, 7668, 18886, 2]
 // Exports: default
 
-// Module 18655 (createConjureProject)
+// Module 18885 (createConjureProject)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 6967 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7694 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, guild_id, templateId;
@@ -30,7 +30,7 @@ let obj = function _createConjureProject() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -51,7 +51,7 @@ let obj = function _createConjureProject() {
               value = undefined;
               c4 = 1;
               c5 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c4) {
             if (arg0 === 1) {

@@ -1,15 +1,15 @@
-// Module ID: 15376
-// Function ID: 15377
+// Module ID: 15566
+// Function ID: 15567
 // Name: queryAudioEffects
-// Dependencies: [5, 1071, 4, 1358, 15320, 4724, 572, 1255, 2]
+// Dependencies: [5, 1071, 4, 1360, 15510, 4855, 572, 1257, 2]
 // Exports: default
 
-// Module 15376 (queryAudioEffects)
+// Module 15566 (queryAudioEffects)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Constants from "Constants" /* 1071 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1358 */;
-import DiscordNativeDefault from "DiscordNative" /* 4724 */;
-import _modDef15320 from "module_15320" /* 15320 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
+import DiscordNativeDefault from "DiscordNative" /* 4855 */;
+import _modDef15510 from "module_15510" /* 15510 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -36,7 +36,7 @@ let obj = function _queryAudioEffects() {
         const error1 = new Error("Audio effects querying not supported on non-Windows platforms");
         return reject(error1);
       }
-      const obj5 = _modDef15320;
+      const obj5 = _modDef15510;
       if (!obj5.satisfies(DiscordNativeDefault.os.release, ">=10.0.22000")) {
         const _Error2 = Error;
         const self3 = this;
@@ -50,7 +50,7 @@ let obj = function _queryAudioEffects() {
       closure_132_5.error("Failed to probe audio effects for device", closure_2);
       const obj3 = closure_132_1(closure_132_2[7]);
       obj3.track(closure_132_4.AUDIO_EFFECTS_PROBE_COMPLETED, { succeeded: false });
-      value = await "HermesInternal";
+      value = await "JSON";
       const obj10 = { type: "MEDIA_ENGINE_SET_DEVICE_AUDIO_EFFECTS", deviceId };
       const dispatch = closure_132_1(closure_132_2[6]).dispatch;
       closure_132_1(closure_132_2[6]);

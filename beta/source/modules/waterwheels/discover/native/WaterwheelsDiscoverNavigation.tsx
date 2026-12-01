@@ -1,20 +1,20 @@
-// Module ID: 17840
-// Function ID: 17841
+// Module ID: 18050
+// Function ID: 18051
 // Name: WaterwheelsDiscoverNavigation
-// Dependencies: [4946, 1071, 10041, 17841, 6835, 2]
+// Dependencies: [5077, 1071, 8922, 18051, 8602, 2]
 // Exports: leaveWaterwheelsDiscover, selectWaterwheelsDiscover, selectWaterwheelsDiscoverFromGuildsBar
 
-// Module 17840 (WaterwheelsDiscoverNavigation)
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 10041 */;
-import transitionGuildsBarToGuildOrOpenSelectedChannelDefault from "transitionGuildsBarToGuildOrOpenSelectedChannel" /* 17841 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 4946 */;
+// Module 18050 (WaterwheelsDiscoverNavigation)
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8922 */;
+import transitionGuildsBarToGuildOrOpenSelectedChannelDefault from "transitionGuildsBarToGuildOrOpenSelectedChannel" /* 18051 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const transitionToGuild = tmp(6835);
+const transitionToGuild = tmp(8602);
 ({ ME: closure_4, WATERWHEELS: hasOwnProperty } = Constants);
 const WaterwheelsDiscoverNavigation = "WaterwheelsDiscoverNavigation";
 const result = size.fileFinishedImporting("modules/waterwheels/discover/native/WaterwheelsDiscoverNavigation.tsx");
@@ -30,10 +30,13 @@ export function selectWaterwheelsDiscoverFromGuildsBar() {
 }
 export function selectWaterwheelsDiscover() {
   const obj = WaterwheelsDiscoverExperiment;
-  if (obj.getWaterwheelsDiscoverEnabled(WaterwheelsDiscoverNavigation)) {
+  let flag = obj.getWaterwheelsDiscoverEnabled(WaterwheelsDiscoverNavigation);
+  if (flag) {
     const tmpResult = transitionToGuild;
     tmpResult.transitionToGuild(hasOwnProperty);
+    flag = true;
   }
+  return flag;
 }
 export function leaveWaterwheelsDiscover() {
   if (SelectedGuildStore.getGuildId() === hasOwnProperty) {

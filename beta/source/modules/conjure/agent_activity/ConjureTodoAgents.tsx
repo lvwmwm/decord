@@ -1,11 +1,11 @@
-// Module ID: 18453
-// Function ID: 18454
+// Module ID: 18678
+// Function ID: 18679
 // Name: ConjureTodoAgents
-// Dependencies: [18440, 2]
+// Dependencies: [18661, 2]
 // Exports: groupAgentsByTodo, runningTodoAgents, splitAgentOverflow
 
-// Module 18453 (ConjureTodoAgents)
-import ConjureTimelineTree from "ConjureTimelineTree" /* 18440 */;
+// Module 18678 (ConjureTodoAgents)
+import ConjureTimelineTree from "ConjureTimelineTree" /* 18661 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -14,7 +14,7 @@ let result = size.fileFinishedImporting("modules/conjure/agent_activity/ConjureT
 
 export const MAX_SHOWN_AGENTS = 3;
 export function runningTodoAgents(tasks) {
-  let obj;
+  let obj2;
   let taskId;
   const items = [];
   const iter = tasks[Symbol.iterator]();
@@ -22,14 +22,14 @@ export function runningTodoAgents(tasks) {
   while (iter !== undefined) {
     let tmp2 = nextResult;
     if ("running" === nextResult.task.status) {
-      let obj2 = { key: tmp2.taskId, name: taskId, task: obj.describeNode(tmp2.task), todoId: tmp2.task.todoId };
+      let obj = { key: tmp2.taskId, name: taskId, task: obj2.describeNode(tmp2.task), todoId: tmp2.task.todoId };
       taskId = tmp2.task.helperName;
       let push = items.push;
       if (taskId == null) {
         taskId = tmp2.taskId;
       }
-      obj = ConjureTimelineTree;
-      let arr = push(obj2);
+      obj2 = ConjureTimelineTree;
+      let arr = push(obj);
     }
     continue;
   }

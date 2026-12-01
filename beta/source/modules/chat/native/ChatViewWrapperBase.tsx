@@ -1,13 +1,13 @@
-// Module ID: 11785
-// Function ID: 11786
+// Module ID: 11827
+// Function ID: 11828
 // Name: ChatViewWrapperBase
-// Dependencies: [19, 21, 11783, 5491, 11784, 2]
+// Dependencies: [19, 21, 11825, 5622, 11826, 2]
 // Exports: default
 
-// Module 11785 (ChatViewWrapperBase)
+// Module 11827 (ChatViewWrapperBase)
 import Fragment from "Fragment" /* 21 */;
-import LayerScope2 from "LayerScope" /* 5491 */;
-import useChatViewPointerEventsDefault from "useChatViewPointerEvents" /* 11783 */;
+import LayerScope2 from "LayerScope" /* 5622 */;
+import useChatViewPointerEventsDefault from "useChatViewPointerEvents" /* 11825 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

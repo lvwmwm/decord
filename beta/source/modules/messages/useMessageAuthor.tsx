@@ -1,18 +1,18 @@
-// Module ID: 6341
-// Function ID: 6342
+// Module ID: 6771
+// Function ID: 6772
 // Name: useMessageAuthor
-// Dependencies: [4762, 4825, 4819, 4784, 4855, 1386, 38, 504, 4969, 6342, 2]
+// Dependencies: [4893, 4956, 4950, 4915, 4986, 1388, 38, 504, 5100, 6772, 2]
 // Exports: default, getMessageAuthor, useUserNickAndColor
 
-// Module 6341 (useMessageAuthor)
+// Module 6771 (useMessageAuthor)
 import _modDef38 from "module_38" /* 38 */;
-import UserUtilsDefault from "UserUtils" /* 4969 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildMemberStore from "GuildMemberStore" /* 4825 */;
-import GuildRoleStore from "GuildRoleStore" /* 4819 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildRoleStore from "GuildRoleStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

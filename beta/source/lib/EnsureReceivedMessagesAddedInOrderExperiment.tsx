@@ -1,10 +1,10 @@
-// Module ID: 6390
-// Function ID: 6391
+// Module ID: 6784
+// Function ID: 6785
 // Name: EnsureReceivedMessagesAddedInOrderExperiment
-// Dependencies: [1450, 2]
+// Dependencies: [1452, 2]
 
-// Module 6390 (EnsureReceivedMessagesAddedInOrderExperiment)
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+// Module 6784 (EnsureReceivedMessagesAddedInOrderExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

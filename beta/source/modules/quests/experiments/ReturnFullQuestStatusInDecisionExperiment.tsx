@@ -1,11 +1,11 @@
-// Module ID: 16513
-// Function ID: 16514
+// Module ID: 16722
+// Function ID: 16723
 // Name: ReturnFullQuestStatusInDecisionExperiment
-// Dependencies: [1450, 2]
+// Dependencies: [1452, 2]
 // Exports: getReturnFullQuestStatusInDecision
 
-// Module 16513 (ReturnFullQuestStatusInDecisionExperiment)
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+// Module 16722 (ReturnFullQuestStatusInDecisionExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-11-return-full-quest-status-in-decision", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true }, 2: { enabled: true }, 3: { enabled: true }, 4: { enabled: true }, 5: { enabled: true }, 6: { enabled: true }, 7: { enabled: true }, 8: { enabled: true }, 9: { enabled: true } } };

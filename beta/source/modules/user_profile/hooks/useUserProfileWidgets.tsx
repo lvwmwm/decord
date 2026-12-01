@@ -1,13 +1,13 @@
-// Module ID: 10218
-// Function ID: 10219
+// Module ID: 14574
+// Function ID: 14575
 // Name: useUserProfileWidgets
-// Dependencies: [502, 6956, 10212, 504, 2]
+// Dependencies: [502, 6164, 14573, 504, 2]
 // Exports: default
 
-// Module 10218 (useUserProfileWidgets)
+// Module 14574 (useUserProfileWidgets)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserProfileStore from "UserProfileStore" /* 6956 */;
-import WidgetStore from "WidgetStore" /* 10212 */;
+import UserProfileStore from "UserProfileStore" /* 6164 */;
+import WidgetStore from "WidgetStore" /* 14573 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

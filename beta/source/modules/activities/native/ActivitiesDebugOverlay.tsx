@@ -1,19 +1,19 @@
-// Module ID: 19302
-// Function ID: 19303
+// Module ID: 19532
+// Function ID: 19533
 // Name: ActivitiesDebugOverlay
-// Dependencies: [19, 17, 21, 4913, 4910, 575, 15689, 15690, 1628, 5504, 2]
+// Dependencies: [19, 17, 21, 5044, 5041, 575, 15878, 15879, 1630, 5635, 2]
 // Exports: default
 
-// Module 19302 (ActivitiesDebugOverlay)
+// Module 19532 (ActivitiesDebugOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import useThermalStateDefault from "useThermalState" /* 15689 */;
-import ThermalStates from "ThermalStates" /* 15690 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import useThermalStateDefault from "useThermalState" /* 15878 */;
+import ThermalStates from "ThermalStates" /* 15879 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
-import ColorUtils_mod from "ColorUtils" /* 4910 */;
+import createStyles_mod from "createStyles" /* 5044 */;
+import ColorUtils_mod from "ColorUtils" /* 5041 */;
 import size from "module_2" /* 2 */;
 
 let ColorUtils;
@@ -21,7 +21,7 @@ let closure_4;
 let hasOwnProperty;
 let rect;
 let tmp2;
-const useSafeAreaInsetsDefault = tmp2(1628);
+const useSafeAreaInsetsDefault = tmp2(1630);
 const View = react_native.View;
 ({ jsxs: closure_4, jsx: hasOwnProperty } = Fragment);
 let createStyles = createStyles_mod;

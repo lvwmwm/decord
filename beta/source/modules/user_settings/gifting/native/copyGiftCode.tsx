@@ -1,12 +1,12 @@
-// Module ID: 14185
-// Function ID: 14186
+// Module ID: 14043
+// Function ID: 14044
 // Name: copyGiftCode
-// Dependencies: [5, 6347, 7545, 5594, 2]
+// Dependencies: [5, 5791, 7539, 5725, 2]
 // Exports: default
 
-// Module 14185 (copyGiftCode)
-import GiftCodeUtils from "GiftCodeUtils" /* 6347 */;
-import ClipboardUtils from "ClipboardUtils" /* 7545 */;
+// Module 14043 (copyGiftCode)
+import GiftCodeUtils from "GiftCodeUtils" /* 5791 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let obj = function _copyGiftCode() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -71,7 +71,7 @@ let obj = function _copyGiftCode() {
               c4 = 0;
             }
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp9) {
           if (0 === c4) {

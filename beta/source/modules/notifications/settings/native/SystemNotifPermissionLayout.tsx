@@ -1,24 +1,24 @@
-// Module ID: 17433
-// Function ID: 17434
+// Module ID: 17642
+// Function ID: 17643
 // Name: SystemNotifPermissionLayout
-// Dependencies: [5, 32, 19, 13285, 17434, 1071, 6496, 13286, 21, 3152, 4913, 575, 13295, 16903, 504, 1378, 1255, 13287, 10870, 5929, 7047, 10369, 5504, 1112, 5511, 17437, 7802, 13288, 17438, 2]
+// Dependencies: [5, 32, 19, 13390, 17643, 1071, 7873, 13391, 21, 3208, 5044, 575, 13399, 17112, 504, 1380, 1257, 13392, 10283, 6116, 6146, 11507, 5635, 1112, 5642, 17646, 7880, 13393, 17647, 2]
 // Exports: default
 
-// Module 17433 (SystemNotifPermissionLayout)
+// Module 17642 (SystemNotifPermissionLayout)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import _modDef3152 from "module_3152" /* 3152 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6496 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13287 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import _modDef3208 from "module_3208" /* 3208 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13392 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13285 */;
-import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 17434 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13390 */;
+import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 17643 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13286 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,13 +37,12 @@ let obj6;
 let size;
 let tmp;
 let unpackModuleId;
-const react_nativeDefault = tmp(10870);
+const react_nativeDefault = tmp(10283);
 function SystemNotifPermissionHeader() {
   let BellSlashIcon;
   let Button;
   let Card;
   let NOTIFICATION_SETTINGS_PERMISSION_HEADER;
-  let QhXeCd;
   let Stack2;
   let items4;
   let items5;
@@ -53,6 +52,7 @@ function SystemNotifPermissionHeader() {
   let obj8;
   let string;
   let stringResult;
+  let v16rS15;
   let tmp = closure_20();
   obj = react;
   const context = react.useContext(closure_19);
@@ -125,20 +125,20 @@ function SystemNotifPermissionHeader() {
     const Heading = tmp3(tmp4[22]).Heading;
     if (null == context) {
       const intl2 = tmp3(tmp4[23]).intl;
-      stringResult = intl2.string(tmp6(tmp4[9])["4QQ7/n"]);
+      stringResult = intl2.string(tmp6(tmp4[9]).tzgzDS);
     } else {
       const intl = tmp3(tmp4[23]).intl;
       stringResult = intl.string(obj[context]);
     }
     items5 = [closure_15(Heading, obj12), ];
-    const obj13 = { variant: "body-sm/normal", color: "text-muted", style: tmp.centeredText, children: string(QhXeCd) };
+    const obj13 = { variant: "body-sm/normal", color: "text-muted", style: tmp.centeredText, children: string(v16rS15) };
     const Text = tmp3(tmp4[22]).Text;
     const intl3 = tmp3(tmp4[23]).intl;
     string = intl3.string;
     if (null == context) {
-      QhXeCd = tmp6(tmp4[9]).QhXeCd;
+      v16rS15 = tmp6(tmp4[9])["16rS15"];
     } else {
-      QhXeCd = obj2[context];
+      v16rS15 = obj2[context];
     }
     items5[1] = closure_15(Text, obj13);
     items4[1] = closure_16(Stack4, obj11);
@@ -147,10 +147,10 @@ function SystemNotifPermissionHeader() {
     Button = tmp3(tmp4[24]).Button;
     if (null == context) {
       const intl5 = tmp3(tmp4[23]).intl;
-      stringResult1 = intl5.string(tmp3(tmp4[23]).t["5xWOXv"]);
+      stringResult1 = intl5.string(tmp6(tmp4[9]).H7a8cl);
     } else {
       const intl4 = tmp3(tmp4[23]).intl;
-      stringResult1 = intl4.string(tmp6(tmp4[9]).FyqnR3);
+      stringResult1 = intl4.string(tmp6(tmp4[9]).q9AfQQ);
     }
     obj15 = { variant: "primary", size: "lg", grow: true, text: stringResult1, onPress: tmp18 };
     items4[2] = closure_15(Stack5, obj14);
@@ -162,8 +162,8 @@ function SystemNotifPermissionHeader() {
 let closure_10 = NativePermissionConstants.NotificationAuthorizationStatus;
 ({ EventActionLocation: unpackModuleId, EventActionType: closure_12, NotificationNudgeAnalyticsAction: map1, NotificationNudgeSurface: closure_14 } = NotificationPermissionConstants);
 ({ jsx: closure_15, jsxs: closure_16 } = Fragment);
-let obj = { "111_realtime": _modDef3152.dF4FmA, "222_social": _modDef3152.tgF0IR, "333_server": _modDef3152.rwJXCw, "444_other": _modDef3152["8gfmjs"] };
-let obj2 = { "111_realtime": _modDef3152.HszTZQ, "222_social": _modDef3152.UbGSlJ, "333_server": _modDef3152.Jweb0a, "444_other": _modDef3152.NQH8GA };
+let obj = { "111_realtime": _modDef3208.dF4FmA, "222_social": _modDef3208.tgF0IR, "333_server": _modDef3208.rwJXCw, "444_other": _modDef3208["8gfmjs"] };
+let obj2 = { "111_realtime": _modDef3208.CPpRtR, "222_social": _modDef3208.UbGSlJ, "333_server": _modDef3208.Jweb0a, "444_other": _modDef3208.XJ1gEw };
 const redux = react.createContext(undefined);
 let createStyles = createStyles_mod;
 let obj3 = { container: obj4, card: obj5, iconCircle: size, centeredText: { textAlign: "center" }, button: obj6 };
@@ -207,7 +207,7 @@ export default function SystemNotifPermissionLayout(node) {
             obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c2;
@@ -260,11 +260,11 @@ export default function SystemNotifPermissionLayout(node) {
                 } else {
                   c2 = 0;
                   c4 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               }
               c4 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp24) {
             if (0 === c2) {
@@ -292,21 +292,28 @@ export default function SystemNotifPermissionLayout(node) {
     let sections;
     obj = {
       sections: sections.map((label, index) => {
-        let intl;
-        let tmp = label;
+        let string;
+        let yVZ6qx;
+        let tmp2 = label;
         if (null != closure_1_2) {
-          tmp = label;
+          tmp2 = label;
           if (0 === index) {
-            tmp = label;
+            tmp2 = label;
             if (null == label.label) {
-              obj = { label: intl.string(unavailableNode(category[9])["/UdAvP"]) };
+              obj = { label: string(yVZ6qx) };
               const merged = Object.assign(label);
-              intl = node(category[23]).intl;
-              tmp = obj;
+              const intl = node(category[23]).intl;
+              string = intl.string;
+              if ("111_realtime" === tmp) {
+                yVZ6qx = unavailableNode(tmp7[9])["7m/dE/"];
+              } else {
+                yVZ6qx = unavailableNode(tmp7[9]).yVZ6qx;
+              }
+              tmp2 = obj;
             }
           }
         }
-        return tmp;
+        return tmp2;
       }),
       ListHeaderComponent: SystemNotifPermissionHeader
     };

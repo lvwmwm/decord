@@ -1,13 +1,13 @@
-// Module ID: 14706
-// Function ID: 14707
+// Module ID: 14713
+// Function ID: 14714
 // Name: VoicePanelSpoilerAlert
-// Dependencies: [19, 21, 5866, 5866, 1112, 6511, 6529, 2]
+// Dependencies: [19, 21, 6053, 6053, 1112, 6992, 6798, 2]
 // Exports: default
 
-// Module 14706 (VoicePanelSpoilerAlert)
+// Module 14713 (VoicePanelSpoilerAlert)
 import intl5 from "intl" /* 1112 */;
-import AlertModal2 from "AlertModal" /* 5866 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6511 */;
+import AlertModal2 from "AlertModal" /* 6053 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -17,7 +17,7 @@ let dependencyMap;
 let c3;
 let closure_4;
 let tmp;
-const SelectedChannelActionCreatorsDefault = tmp(6529);
+const SelectedChannelActionCreatorsDefault = tmp(6798);
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
 const result = size.fileFinishedImporting("modules/spoiler_channels/native/VoicePanelSpoilerAlert.tsx");
 

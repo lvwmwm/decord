@@ -1,12 +1,12 @@
-// Module ID: 13391
-// Function ID: 13392
+// Module ID: 13492
+// Function ID: 13493
 // Name: useGuildPowerupRollbackEnabled
-// Dependencies: [8001, 13392, 2]
+// Dependencies: [8302, 13493, 2]
 // Exports: default, isGuildPowerupRollbackEnabled, isGuildPowerupRollbackEnabledForSku
 
-// Module 13391 (useGuildPowerupRollbackEnabled)
-import Powerups from "Powerups" /* 8001 */;
-import ServerThemeExperiment from "ServerThemeExperiment" /* 13392 */;
+// Module 13492 (useGuildPowerupRollbackEnabled)
+import Powerups from "Powerups" /* 8302 */;
+import ServerThemeExperiment from "ServerThemeExperiment" /* 13493 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupRollbackEnabled.tsx");

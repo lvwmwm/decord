@@ -1,15 +1,15 @@
-// Module ID: 18397
-// Function ID: 18398
+// Module ID: 18618
+// Function ID: 18619
 // Name: ConjureChatMoreSheet
-// Dependencies: [19, 18398, 21, 5127, 7556, 7057, 7045, 6936, 14743, 18400, 7553, 1112, 4190, 7348, 2]
+// Dependencies: [19, 18619, 21, 5258, 7550, 6156, 6145, 7671, 14745, 18621, 7547, 1112, 4246, 6141, 2]
 // Exports: default
 
-// Module 18397 (ConjureChatMoreSheet)
+// Module 18618 (ConjureChatMoreSheet)
 import Fragment from "Fragment" /* 21 */;
-import _modDef4190 from "module_4190" /* 4190 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import react from "react" /* 19 */;
-import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 18398 */;
+import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 18619 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -19,7 +19,7 @@ function MoreRow(row) {
   row = row.row;
   if ("switch" === row.kind) {
     ({ label: obj3.label, subLabel: obj3.subLabel } = row);
-    const TableSwitchRow = row(7556).TableSwitchRow;
+    const TableSwitchRow = row(7550).TableSwitchRow;
     ({ value: obj3.value, disabled: obj3.disabled } = row);
     return <TableSwitchRow label={null} subLabel={null} icon={null} value={null} disabled={null} onValueChange={function onValueChange(arg0) {
       const tmp = arg0 && true === row.closesOnEnable;
@@ -35,7 +35,7 @@ function MoreRow(row) {
       str = "danger";
     }
     let tmp = jsx;
-    const TableRow = row(7045).TableRow;
+    const TableRow = row(6145).TableRow;
     return <TableRow label={row.label} variant={str} icon={null} onPress={function onPress() {
       const obj = ActionSheetActionCreatorsDefault;
       obj.hideActionSheet(ConjureChatMoreSheet_str);
@@ -64,23 +64,23 @@ export default function ConjureChatMoreSheet(canAnnotate) {
   const merged = Object.assign(canAnnotate, Object.assign({ canAnnotate: 0 }));
   const id = merged.project.id;
   let tmp4 = dependencyMap;
-  let obj = id(6936);
+  let obj = id(7671);
   const isConjureProjectMuted = obj.useIsConjureProjectMuted(id);
   const active = closure_5(id).active;
-  const obj2 = id(14743);
+  const obj2 = id(14745);
   const conjureControlActive = obj2.useConjureControlActive(id);
   const obj3 = { muted: isConjureProjectMuted, annotate: tmp };
-  const conjureChatMoreSections = id(18400).conjureChatMoreSections;
-  id(18400);
+  const conjureChatMoreSections = id(18621).conjureChatMoreSections;
+  id(18621);
   const merged1 = Object.assign(merged);
   if (canAnnotate) {
     tmp = { active, busy: conjureControlActive, onToggle };
     const obj4 = { active, busy: conjureControlActive, onToggle };
   }
   const result = conjureChatMoreSections(obj3);
-  const ActionSheet = tmp3(7553).ActionSheet;
+  const ActionSheet = tmp3(7547).ActionSheet;
   const intl = tmp3(1112).intl;
-  return <ActionSheet dismissAccessibilityLabel={intl.string(_modDef4190.OsD9T0)}>{result.map((arr) => {
+  return <ActionSheet dismissAccessibilityLabel={intl.string(_modDef4246.OsD9T0)}>{result.map((arr) => {
     const TableRowGroup = id(dependencyMap[13]).TableRowGroup;
     return <TableRowGroup key={arg0[0].key} hasIcons>{arg0.map((row) => {
       const obj = { row };

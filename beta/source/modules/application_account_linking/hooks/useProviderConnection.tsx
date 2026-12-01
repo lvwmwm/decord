@@ -1,14 +1,14 @@
-// Module ID: 7538
-// Function ID: 7539
+// Module ID: 7532
+// Function ID: 7533
 // Name: useProviderConnection
-// Dependencies: [5, 19, 6689, 504, 7068, 2]
+// Dependencies: [5, 19, 7463, 504, 7533, 2]
 // Exports: useProviderConnection
 
-// Module 7538 (useProviderConnection)
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7068 */;
+// Module 7532 (useProviderConnection)
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7533 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 6689 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7463 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -48,7 +48,7 @@ export function useProviderConnection(provider_id) {
         const obj = { value, done: true };
         return obj;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c5;

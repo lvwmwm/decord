@@ -1,14 +1,14 @@
-// Module ID: 11692
-// Function ID: 11693
+// Module ID: 11731
+// Function ID: 11732
 // Name: SavedMessagesActions
-// Dependencies: [5, 11689, 1071, 1284, 11685, 572, 2]
+// Dependencies: [5, 11728, 1071, 1286, 11724, 572, 2]
 // Exports: deleteSavedMessage, fetchAndUpdateSavedMessages, fetchBookmarks, upsertSavedMessage
 
-// Module 11692 (SavedMessagesActions)
+// Module 11731 (SavedMessagesActions)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11689 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11728 */;
 import size from "module_2" /* 2 */;
 
 let bookmarksFetchState, c3, c4, c8, results;
@@ -28,7 +28,7 @@ let obj = function _upsertSavedMessage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -109,7 +109,7 @@ obj = function _fetchSavedMessages() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c2;
@@ -168,7 +168,7 @@ obj = function _fetchSavedMessages() {
             return obj10;
           } else {
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else if (arg0 === 1) {
           c4 = 3;
@@ -301,13 +301,13 @@ obj = function _fetchBookmarks() {
       obj = closure_132_0(closure_132_2[4]);
       dispatch(obj17);
     }
-    await "HermesInternal";
+    await "JSON";
     let obj5 = closure_0;
     if (closure_0 === undefined) {
       obj5 = {};
     }
     flag = obj5.loadMore ?? false;
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

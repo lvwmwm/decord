@@ -1,15 +1,15 @@
-// Module ID: 17663
-// Function ID: 17664
+// Module ID: 17872
+// Function ID: 17873
 // Name: RedesignVoiceUserSummary
-// Dependencies: [19, 4816, 5657, 21, 504, 5948, 17662, 2]
+// Dependencies: [19, 4947, 5855, 21, 504, 6802, 17871, 2]
 // Exports: default
 
-// Module 17663 (RedesignVoiceUserSummary)
+// Module 17872 (RedesignVoiceUserSummary)
 import Fragment from "Fragment" /* 21 */;
-import ChannelUtils from "ChannelUtils" /* 5948 */;
+import ChannelUtils from "ChannelUtils" /* 6802 */;
 import react from "react" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5657 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -32,7 +32,7 @@ export default function RedesignVoiceUserSummary(channels) {
     const obj = ChannelUtils;
     return obj.isAnyVoiceStateStage(channels, stateFromStores1, stateFromStores);
   }, items3);
-  const obj4 = { channels, selectedChannelId: "r", selectedVoiceChannelId: stateFromStores1, voiceStates: stateFromStores };
+  const obj4 = { channels, selectedChannelId: "isArray", selectedVoiceChannelId: stateFromStores1, voiceStates: stateFromStores };
   const obj3 = channels(stateFromStores[5]);
   const summarizedVoiceUsers = obj3.computeSummarizedVoiceUsers(obj4);
   const users = summarizedVoiceUsers.filter((item) => null != item);

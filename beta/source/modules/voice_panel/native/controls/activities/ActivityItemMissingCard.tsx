@@ -1,16 +1,16 @@
-// Module ID: 19303
-// Function ID: 19304
+// Module ID: 19533
+// Function ID: 19534
 // Name: ActivityItemMissingCard
-// Dependencies: [5, 19, 17, 21, 4913, 575, 11754, 7520, 10787, 10839, 7030, 19304, 19305, 7324, 2]
+// Dependencies: [5, 19, 17, 21, 5044, 575, 11791, 6380, 10201, 10253, 6153, 19534, 19535, 7056, 2]
 
-// Module 19303 (ActivityItemMissingCard)
+// Module 19533 (ActivityItemMissingCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import NativeViewDefault from "NativeView" /* 7324 */;
+import NativeViewDefault from "NativeView" /* 7056 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let c1;
@@ -46,7 +46,7 @@ function ActivityItemEmptyCard(activity) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -76,7 +76,7 @@ function ActivityItemEmptyCard(activity) {
           return obj;
         } else {
           activity = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp4) {
         activity = 3;

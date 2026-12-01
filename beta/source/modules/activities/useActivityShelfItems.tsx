@@ -1,12 +1,12 @@
-// Module ID: 12913
-// Function ID: 12914
+// Module ID: 13011
+// Function ID: 13012
 // Name: useActivityShelfItems
-// Dependencies: [19, 5556, 504, 12914, 12915, 12916, 2]
+// Dependencies: [19, 5687, 504, 13012, 13013, 13014, 2]
 // Exports: default
 
-// Module 12913 (useActivityShelfItems)
+// Module 13011 (useActivityShelfItems)
 import react from "react" /* 19 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5556 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5687 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -26,11 +26,11 @@ export default function useActivityShelfItems(enableFilter) {
     const obj = { filter: filter.getFilter() };
     return obj;
   }).filter;
-  const obj2 = flag(12914);
+  const obj2 = flag(13012);
   const activityShelfData = obj2.useActivityShelfData(guildId);
-  const tmp2 = filter(12915)(activityShelfData);
+  const tmp2 = filter(13013)(activityShelfData);
   dependencyMap = tmp2;
-  const obj3 = flag(12916);
+  const obj3 = flag(13014);
   const developerActivityShelfItems = obj3.useDeveloperActivityShelfItems();
   const items1 = [developerActivityShelfItems, flag, filter, tmp2];
   return developerActivityShelfItems.useMemo(() => {

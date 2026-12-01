@@ -1,13 +1,13 @@
-// Module ID: 9241
-// Function ID: 9242
+// Module ID: 9263
+// Function ID: 9264
 // Name: BillingStandaloneUtils
-// Dependencies: [1071, 1379, 1268, 1284, 2]
+// Dependencies: [1071, 1381, 1270, 1286, 2]
 // Exports: goToBillingStandalonePageWithHandoff, goToStandalonePremiumCheckoutWeb
 
-// Module 9241 (BillingStandaloneUtils)
-import v1 from "v1" /* 1268 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import URLUtilsDefault from "URLUtils" /* 1379 */;
+// Module 9263 (BillingStandaloneUtils)
+import v1 from "v1" /* 1270 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

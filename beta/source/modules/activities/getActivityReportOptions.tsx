@@ -1,12 +1,12 @@
-// Module ID: 19519
-// Function ID: 19520
+// Module ID: 19747
+// Function ID: 19748
 // Name: getActivityReportOptions
-// Dependencies: [2144, 1112, 2]
+// Dependencies: [2146, 1112, 2]
 // Exports: default
 
-// Module 19519 (getActivityReportOptions)
+// Module 19747 (getActivityReportOptions)
 import intl7 from "intl" /* 1112 */;
-import Constants from "Constants" /* 2144 */;
+import Constants from "Constants" /* 2146 */;
 import size from "module_2" /* 2 */;
 
 const ActivityFeedbackReasons = Constants.ActivityFeedbackReasons;

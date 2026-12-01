@@ -1,22 +1,22 @@
-// Module ID: 9467
-// Function ID: 9468
+// Module ID: 11143
+// Function ID: 11144
 // Name: PremiumGiftPlanSelect
-// Dependencies: [32, 19, 17, 8137, 9143, 1388, 1071, 21, 4913, 575, 671, 1500, 1628, 1494, 9468, 5143, 7101, 504, 9479, 8070, 9466, 9480, 9485, 8626, 1653, 1186, 5123, 9509, 9482, 7539, 9510, 9544, 10606, 1112, 7151, 5600, 13944, 5468, 5467, 5504, 2]
+// Dependencies: [32, 19, 17, 6384, 9163, 1390, 1071, 21, 5044, 575, 671, 1502, 1630, 1496, 11144, 5274, 7198, 504, 11155, 6139, 11116, 11156, 11161, 9036, 1655, 1187, 5254, 11177, 11158, 6381, 11178, 11212, 10020, 1112, 7248, 5731, 11681, 5599, 5598, 5635, 2]
 // Exports: default
 
-// Module 9467 (PremiumGiftPlanSelect)
+// Module 11143 (PremiumGiftPlanSelect)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
-import PremiumGiftFeaturesCardDefault from "PremiumGiftFeaturesCard" /* 9485 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumGiftFeaturesCardDefault from "PremiumGiftFeaturesCard" /* 11161 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8137 */;
-import PromotionsStore from "PromotionsStore" /* 9143 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6384 */;
+import PromotionsStore from "PromotionsStore" /* 9163 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let navigation, state;
@@ -481,7 +481,7 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
     const tmp58 = currentIndex;
     tmp59 = c7;
     if (tmp57Result) {
-      const obj32 = { style: tmp13.avatar, guildId: "r", size: null != nextTier ? AvatarSizes.LARGE_48 : AvatarSizes.XLARGE, user: recipientUser };
+      const obj32 = { style: tmp13.avatar, guildId: "isArray", size: null != nextTier ? AvatarSizes.LARGE_48 : AvatarSizes.XLARGE, user: recipientUser };
       const Avatar = tmp(tmp2[25]).Avatar;
       AvatarSizes = tmp(tmp2[25]).AvatarSizes;
       tmp57Result = tmp57(Avatar, obj32);

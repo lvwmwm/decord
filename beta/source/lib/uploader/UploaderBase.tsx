@@ -1,16 +1,16 @@
-// Module ID: 8533
-// Function ID: 8534
+// Module ID: 10779
+// Function ID: 10780
 // Name: UploaderBase
-// Dependencies: [5, 1071, 4918, 3, 568, 12, 8495, 8472, 8473, 2]
+// Dependencies: [5, 1071, 5049, 3, 568, 12, 8159, 8136, 8137, 2]
 
-// Module 8533 (UploaderBase)
+// Module 10779 (UploaderBase)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import _mod568 from "module_568" /* 568 */;
 import Constants from "Constants" /* 1071 */;
-import MessageConstants from "MessageConstants" /* 4918 */;
-import uploader_UploadUtils from "uploader/UploadUtils" /* 8472 */;
-import UploadTargets from "UploadTargets" /* 8495 */;
+import MessageConstants from "MessageConstants" /* 5049 */;
+import uploader_UploadUtils from "uploader/UploadUtils" /* 8136 */;
+import UploadTargets from "UploadTargets" /* 8159 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -90,7 +90,7 @@ class UploaderBase extends EventEmitter {
     };
     let obj = _modDef12;
     tmp3.id = obj.uniqueId("Uploader");
-    tmp3._file = { id: tmp3.id, currentSize: 0, totalPreCompressionSize: 0, compressionProgress: 0, progress: 0, rate: 0, hasImage: false, hasVideo: false, attachmentsCount: 0, items: "analyticsLocations" };
+    tmp3._file = { id: tmp3.id, currentSize: 0, totalPreCompressionSize: 0, compressionProgress: 0, progress: 0, rate: 0, hasImage: false, hasVideo: false, attachmentsCount: 0, items: "JSON" };
     return tmp3;
   }
   _fileSize() {
@@ -127,7 +127,7 @@ class UploaderBase extends EventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c7;
@@ -409,7 +409,7 @@ class UploaderBase extends EventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -465,7 +465,7 @@ class UploaderBase extends EventEmitter {
             }
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp28) {
           c3 = 3;
           throw tmp28;

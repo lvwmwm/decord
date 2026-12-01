@@ -1,25 +1,25 @@
-// Module ID: 13852
-// Function ID: 13853
+// Module ID: 11427
+// Function ID: 11428
 // Name: InstantInvite
-// Dependencies: [19, 17, 4766, 1386, 1071, 21, 4913, 575, 504, 6864, 13853, 13854, 5861, 1112, 12739, 1098, 13855, 7047, 5929, 7526, 5504, 8658, 7591, 13859, 13860, 13862, 13865, 13866, 2]
+// Dependencies: [19, 17, 4897, 1388, 1071, 21, 5044, 575, 504, 7516, 11428, 11429, 6048, 1112, 11430, 1098, 11432, 6146, 6116, 7520, 5635, 9068, 7945, 11436, 11437, 11439, 11442, 11444, 2]
 // Exports: LinkedChannelInvite
 
-// Module 13852 (InstantInvite)
+// Module 11427 (InstantInvite)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import ChannelRecord from "ChannelRecord" /* 4766 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5861 */;
-import ArrowSmallRightIcon from "ArrowSmallRightIcon" /* 12739 */;
-import InstantInviteIconsDefault from "InstantInviteIcons" /* 13855 */;
-import InstantInviteCreatorDefault from "InstantInviteCreator" /* 13860 */;
-import InviteRolesDisplayDefault from "InviteRolesDisplay" /* 13865 */;
-import InstantInviteUsesLabelDefault from "InstantInviteUsesLabel" /* 13866 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
+import ArrowSmallRightIcon from "ArrowSmallRightIcon" /* 11430 */;
+import InstantInviteIconsDefault from "InstantInviteIcons" /* 11432 */;
+import InstantInviteCreatorDefault from "InstantInviteCreator" /* 11437 */;
+import InviteRolesDisplayDefault from "InviteRolesDisplay" /* 11442 */;
+import InstantInviteUsesLabelDefault from "InstantInviteUsesLabel" /* 11444 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -51,7 +51,7 @@ const memoResult = react.memo(function InstantInvite(invite) {
   }
   const items = [invite];
   const memo = react.useMemo(() => closure_5(invite.channel), items);
-  let obj = invite(13862);
+  let obj = invite(11439);
   const items1 = [invite.roles];
   const inviteActions = obj.useInviteActions({ invite, onInviteRevoked });
   const memo1 = react.useMemo(() => {
@@ -59,12 +59,12 @@ const memoResult = react.memo(function InstantInvite(invite) {
     return roles.map((id) => id.id);
   }, items1);
   let tmp9Result = memo1.length > 0 && null != id;
-  const Card = tmp4(7047).Card;
+  const Card = tmp4(6146).Card;
   const obj2 = { direction: "horizontal", justify: "space-between", children: items2 };
-  const Stack = tmp4(5929).Stack;
+  const Stack = tmp4(6116).Stack;
   items2 = [, ];
   const obj3 = { variant: "body-lg/semibold", tabularNumbers: true, children: invite.code };
-  items2[0] = closure_8(invite(5504).Text, obj3);
+  items2[0] = closure_8(invite(5635).Text, obj3);
   const obj4 = {
     items: inviteActions,
     children(ref) {
@@ -78,10 +78,10 @@ const memoResult = react.memo(function InstantInvite(invite) {
       return closure_1_8(IconButton, obj);
     }
   };
-  items2[1] = closure_8(invite(8658).ContextMenu, obj4);
+  items2[1] = closure_8(invite(9068).ContextMenu, obj4);
   const items3 = [closure_9(Stack, obj2), , , ];
   const obj5 = { channel: memo, expiresAt: invite.getExpiresAt() };
-  const InstantInviteDetails = tmp4(13859).InstantInviteDetails;
+  const InstantInviteDetails = tmp4(11436).InstantInviteDetails;
   items3[1] = closure_8(InstantInviteDetails, obj5);
   if (tmp9Result) {
     const obj6 = { roleIds: memo1, guildId: id };
@@ -91,7 +91,7 @@ const memoResult = react.memo(function InstantInvite(invite) {
   items3[2] = tmp9Result;
   const obj8 = { direction: "horizontal", align: "flex-end", children: items4 };
   const obj9 = { style: tmp.creatorWrapper, children: closure_8(InstantInviteCreatorDefault, obj10) };
-  const Stack2 = tmp4(5929).Stack;
+  const Stack2 = tmp4(6116).Stack;
   obj10 = { user: invite.inviter, guildId: id };
   items4 = [closure_8(View, obj9), closure_8(InstantInviteUsesLabelDefault, { uses, maxUses })];
   items3[3] = closure_9(Stack2, obj8);
@@ -126,17 +126,17 @@ export function LinkedChannelInvite(channel) {
   });
   let linkedLobby = channel.linkedLobby;
   let application_id;
-  const useGetOrFetchApplication = channel(6864).useGetOrFetchApplication;
-  const tmp5 = channel(6864);
+  const useGetOrFetchApplication = channel(7516).useGetOrFetchApplication;
+  const tmp5 = channel(7516);
   if (linkedLobby != null) {
     application_id = linkedLobby.application_id;
   }
   const getOrFetchApplication = useGetOrFetchApplication(application_id);
-  const tmp2Result = channel(13853);
+  const tmp2Result = channel(11428);
   canUnlinkLobbyChannel = tmp2Result.useCanUnlinkLobbyChannel(channel);
   let str;
   const id = channel.id;
-  const tmp10 = canUnlinkLobbyChannel(13854);
+  const tmp10 = canUnlinkLobbyChannel(11429);
   if (getOrFetchApplication != null) {
     str = getOrFetchApplication.name;
   }
@@ -182,15 +182,15 @@ export function LinkedChannelInvite(channel) {
     items[1] = obj2;
     return items;
   }, items2);
-  const Card = tmp2(7047).Card;
+  const Card = tmp2(6146).Card;
   let obj2 = { style: tmp.gameWrapper, children: items3 };
-  const Stack = tmp2(5929).Stack;
-  const obj3 = { game: getOrFetchApplication, size: channel(7526).GameIconSizes.SIZE_24 };
-  const tmp9Result = canUnlinkLobbyChannel(7526);
+  const Stack = tmp2(6116).Stack;
+  const obj3 = { game: getOrFetchApplication, size: channel(7520).GameIconSizes.SIZE_24 };
+  const tmp9Result = canUnlinkLobbyChannel(7520);
   items3 = [closure_8(tmp9Result, obj3), ];
   const obj4 = { ellipsizeMode: "tail", lineClamp: 1, variant: "body-lg/semibold", style: tmp.gameText, children: name };
   name = undefined;
-  const Text = tmp2(5504).Text;
+  const Text = tmp2(5635).Text;
   if (getOrFetchApplication != null) {
     name = getOrFetchApplication.name;
   }
@@ -211,11 +211,11 @@ export function LinkedChannelInvite(channel) {
       return closure_1_8(IconButton, obj);
     }
   };
-  items4[1] = closure_8(channel(8658).ContextMenu, obj7);
-  items5 = [closure_9(Stack, obj6), closure_8(tmp2(13859).InstantInviteDetails, { channel }), ];
+  items4[1] = closure_8(channel(9068).ContextMenu, obj7);
+  items5 = [closure_9(Stack, obj6), closure_8(tmp2(11436).InstantInviteDetails, { channel }), ];
   const obj8 = { direction: "horizontal", align: "flex-end", children: closure_8(View, obj9) };
-  obj9 = { style: tmp.creatorWrapper, children: closure_8(canUnlinkLobbyChannel(13860), obj10) };
-  const Stack2 = tmp2(5929).Stack;
+  obj9 = { style: tmp.creatorWrapper, children: closure_8(canUnlinkLobbyChannel(11437), obj10) };
+  const Stack2 = tmp2(6116).Stack;
   obj10 = { user: stateFromStores, guildId: channel.guild_id };
   items5[2] = closure_8(Stack2, obj8);
   return closure_9(Card, obj5);

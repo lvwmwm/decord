@@ -1,13 +1,13 @@
-// Module ID: 15256
-// Function ID: 15257
+// Module ID: 15446
+// Function ID: 15447
 // Name: NitroGem3Lottie
-// Dependencies: [19, 21, 9438, 15257, 2]
+// Dependencies: [19, 21, 9449, 15447, 2]
 // Exports: NitroGem3Lottie
 
-// Module 15256 (NitroGem3Lottie)
+// Module 15446 (NitroGem3Lottie)
 import Fragment from "Fragment" /* 21 */;
-import LottieIcon2 from "LottieIcon" /* 9438 */;
-import AssetRegistry from "AssetRegistry" /* 15257 */;
+import LottieIcon2 from "LottieIcon" /* 9449 */;
+import AssetRegistry from "AssetRegistry" /* 15447 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

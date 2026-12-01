@@ -1,19 +1,19 @@
-// Module ID: 18000
-// Function ID: 18001
+// Module ID: 18212
+// Function ID: 18213
 // Name: useVoicePanelDockContextMenuItems
-// Dependencies: [19, 1071, 11754, 18001, 10931, 18002, 18003, 18004, 10672, 6533, 1107, 18006, 1112, 5603, 18007, 18009, 3376, 14521, 11131, 18011, 7672, 10376, 18013, 2]
+// Dependencies: [19, 1071, 11791, 18213, 10346, 18214, 18215, 18216, 10043, 6812, 1107, 18218, 1112, 5734, 18219, 18221, 3432, 14959, 10641, 18223, 7138, 10456, 18225, 2]
 // Exports: default
 
-// Module 18000 (useVoicePanelDockContextMenuItems)
+// Module 18212 (useVoicePanelDockContextMenuItems)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import intl6 from "intl" /* 1112 */;
-import _modDef3376 from "module_3376" /* 3376 */;
-import UserPlusIcon from "UserPlusIcon" /* 5603 */;
-import ChatIcon from "ChatIcon" /* 7672 */;
-import SettingsIcon from "SettingsIcon" /* 10376 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18006 */;
-import ActivitiesIcon from "ActivitiesIcon" /* 18011 */;
+import _modDef3432 from "module_3432" /* 3432 */;
+import UserPlusIcon from "UserPlusIcon" /* 5734 */;
+import ChatIcon from "ChatIcon" /* 7138 */;
+import SettingsIcon from "SettingsIcon" /* 10456 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18218 */;
+import ActivitiesIcon from "ActivitiesIcon" /* 18223 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -89,9 +89,9 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
       const obj2 = { label: closure_6.text, IconComponent: MobilePhoneShareIcon, action: tmp14.onPress };
       tmp14 = closure_6;
       if (closure_6.isActive) {
-        MobilePhoneShareIcon = tmp15(18007).MobilePhoneXIcon;
+        MobilePhoneShareIcon = tmp15(18219).MobilePhoneXIcon;
       } else {
-        MobilePhoneShareIcon = tmp15(18009).MobilePhoneShareIcon;
+        MobilePhoneShareIcon = tmp15(18221).MobilePhoneShareIcon;
       }
       push2(obj2);
     }
@@ -108,7 +108,7 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
       const isVideoEnabled = closure_7.isVideoEnabled;
       const intl2 = intl6.intl;
       const string = intl2.string;
-      const tmp26 = _modDef3376;
+      const tmp26 = _modDef3432;
       if (isVideoEnabled) {
         stringResult = string(tmp26.q0eP6a);
       } else {
@@ -116,9 +116,9 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
       }
       const obj3 = { label: stringResult, IconComponent: VideoIcon, action: closure_7.onPress };
       if (closure_7.isVideoEnabled) {
-        VideoIcon = tmp28(14521).VideoSlashIcon;
+        VideoIcon = tmp28(14959).VideoSlashIcon;
       } else {
-        VideoIcon = tmp28(11131).VideoIcon;
+        VideoIcon = tmp28(10641).VideoIcon;
       }
       push3(obj3);
     }

@@ -1,18 +1,18 @@
-// Module ID: 8789
-// Function ID: 8790
+// Module ID: 14424
+// Function ID: 14425
 // Name: PollResultSystemMessage
-// Dependencies: [1389, 8698, 8700, 8790, 1112, 1412, 4859, 8791, 8831, 8702, 2]
+// Dependencies: [1391, 12010, 14380, 12239, 1112, 1414, 4990, 14425, 14432, 14381, 2]
 // Exports: createPollResultSystemMessage
 
-// Module 8789 (PollResultSystemMessage)
-import EmojiConstants from "EmojiConstants" /* 1389 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1412 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 4859 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8698 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8700 */;
-import PollTextUtils from "PollTextUtils" /* 8790 */;
-import MarkupParsers from "MarkupParsers" /* 8791 */;
-import parsePollResultSystemMessageEmbedDefault from "parsePollResultSystemMessageEmbed" /* 8831 */;
+// Module 14424 (PollResultSystemMessage)
+import EmojiConstants from "EmojiConstants" /* 1391 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 4990 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
+import PollTextUtils from "PollTextUtils" /* 12239 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
+import MarkupParsers from "MarkupParsers" /* 14425 */;
+import parsePollResultSystemMessageEmbedDefault from "parsePollResultSystemMessageEmbed" /* 14432 */;
 import size from "module_2" /* 2 */;
 
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;
@@ -35,7 +35,7 @@ export function createPollResultSystemMessage(message) {
     tmp5 = null;
     if (null != message.message.messageReference) {
       const obj = { content: formatToParts3Result };
-      const merged = Object.assign(tmp2(8702)(message));
+      const merged = Object.assign(tmp2(14381)(message));
       message = message.message;
       const roleStyle = message.roleStyle;
       const obj2 = useAuthorWithProcessedColor;

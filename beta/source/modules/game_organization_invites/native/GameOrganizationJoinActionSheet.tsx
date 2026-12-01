@@ -1,21 +1,21 @@
-// Module ID: 12274
-// Function ID: 12275
+// Module ID: 12376
+// Function ID: 12377
 // Name: GameOrganizationJoinActionSheet
-// Dependencies: [19, 17, 2164, 1386, 11901, 21, 4913, 575, 12238, 504, 12230, 7521, 12275, 5127, 12231, 5141, 7515, 11230, 1112, 2639, 5929, 7526, 7022, 1186, 5511, 7040, 2]
+// Dependencies: [19, 17, 2166, 1388, 11927, 21, 5044, 575, 12340, 504, 12332, 7513, 12377, 5258, 12333, 5272, 7508, 10749, 1112, 2652, 6116, 7520, 7746, 1187, 5642, 11673, 2]
 // Exports: default
 
-// Module 12274 (GameOrganizationJoinActionSheet)
+// Module 12376 (GameOrganizationJoinActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11901 */;
-import openGameOrganizationJoinModalDefault from "openGameOrganizationJoinModal" /* 12231 */;
-import prefetchGameOrganizationAccountLinkStateDefault from "prefetchGameOrganizationAccountLinkState" /* 12275 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11927 */;
+import openGameOrganizationJoinModalDefault from "openGameOrganizationJoinModal" /* 12333 */;
+import prefetchGameOrganizationAccountLinkStateDefault from "prefetchGameOrganizationAccountLinkState" /* 12377 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2164 */;
-import UserStore from "UserStore" /* 1386 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -31,7 +31,7 @@ const result = size.fileFinishedImporting("modules/game_organization_invites/nat
 
 export default function GameOrganizationJoinActionSheet(code) {
   let Button;
-  let GameControllerIcon;
+  let ExperimentalGameControllerLinkIcon;
   let Stack;
   let currentUser;
   let formatToPlainStringResult;
@@ -117,11 +117,11 @@ export default function GameOrganizationJoinActionSheet(code) {
               obj9 = { gameName: tmp4.application.name, displayNoun: str };
               intl2 = tmp6(tmp3[18]).intl;
               obj10 = { displayNoun: str };
-              obj11 = { text: intl3.string(analyticsLocations(id[19]).qD9GKX), icon: closure_8(GameControllerIcon, obj12), iconPosition: "start", size: "lg", onPress: tmp11 };
+              obj11 = { text: intl3.string(analyticsLocations(id[19]).qD9GKX), icon: closure_8(ExperimentalGameControllerLinkIcon, obj12), iconPosition: "start", size: "lg", onPress: tmp11 };
               Button = tmp6(tmp3[24]).Button;
               intl3 = tmp6(tmp3[18]).intl;
               obj12 = { size: "sm", color: analyticsLocations(id[7]).colors.WHITE };
-              GameControllerIcon = tmp6(tmp3[25]).GameControllerIcon;
+              ExperimentalGameControllerLinkIcon = tmp6(tmp3[25]).ExperimentalGameControllerLinkIcon;
               return closure_8(PromoSheet, obj3);
             }
           }

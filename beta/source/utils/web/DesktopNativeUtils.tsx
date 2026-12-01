@@ -1,17 +1,17 @@
-// Module ID: 7301
-// Function ID: 7302
+// Module ID: 7025
+// Function ID: 7026
 // Name: DesktopNativeUtils
-// Dependencies: [32, 5, 1071, 38, 6391, 1378, 510, 7302, 7303, 4, 7304, 7305, 1379, 1284, 5659, 2]
+// Dependencies: [32, 5, 1071, 38, 6785, 1380, 510, 7026, 7027, 4, 7028, 7029, 1381, 1286, 5857, 2]
 
-// Module 7301 (DesktopNativeUtils)
+// Module 7025 (DesktopNativeUtils)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5659 */;
-import flow_Client from "flow/Client" /* 6391 */;
-import DomainMigrationUtils from "DomainMigrationUtils" /* 7302 */;
-import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 7303 */;
-import IPCEvents from "IPCEvents" /* 7304 */;
+import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5857 */;
+import flow_Client from "flow/Client" /* 6785 */;
+import DomainMigrationUtils from "DomainMigrationUtils" /* 7026 */;
+import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 7027 */;
+import IPCEvents from "IPCEvents" /* 7028 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ const require = globalThis.__r;
 let _require, c10, c9, closeResult, importDefault;
 
 let tmp2;
-const FileExtensionUtils = tmp2(7305);
+const FileExtensionUtils = tmp2(7029);
 function sanitizeFilename(str) {
   try {
     const _decodeURIComponent = decodeURIComponent;
@@ -76,7 +76,7 @@ obj = function _transcodeImageToPng() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -729,7 +729,7 @@ let obj2 = {
               obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -763,7 +763,7 @@ let obj2 = {
                 const dock = closure_129_0.dock;
                 dock.cancelBounce(closure_0);
                 c3 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp10) {
               c3 = 3;
@@ -789,7 +789,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -818,7 +818,7 @@ let obj2 = {
             return obj;
           }
           c0 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp8) {
           c0 = 3;
           throw tmp8;
@@ -844,7 +844,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -951,7 +951,7 @@ let obj2 = {
             return obj;
           } else {
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp39) {
           c4 = 3;
@@ -975,7 +975,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -1023,7 +1023,7 @@ let obj2 = {
             return obj;
           } else {
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp12) {
           c3 = 3;
@@ -1036,7 +1036,7 @@ let obj2 = {
     if (null != uri) {
       const tmp = require;
       if (require("PlatformUtils").isPlatformEmbedded) {
-        const tmpResult = tmp(7305);
+        const tmpResult = tmp(7029);
         const decideFileExtensionResult = tmpResult.decideFileExtension(uri, contentType);
         const hasItem = null == decideFileExtensionResult || set2.has(decideFileExtensionResult);
         return hasItem;
@@ -1061,7 +1061,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c8;
@@ -1551,7 +1551,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -1700,7 +1700,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

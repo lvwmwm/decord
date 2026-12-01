@@ -1,27 +1,27 @@
-// Module ID: 5809
-// Function ID: 5810
+// Module ID: 5997
+// Function ID: 5998
 // Name: AudioActionCreators
-// Dependencies: [5, 5810, 5813, 4762, 2131, 5654, 4816, 1386, 1071, 5814, 5658, 3, 1255, 551, 572, 5815, 5772, 5819, 5836, 2]
+// Dependencies: [5, 5998, 6001, 4893, 2133, 5852, 4947, 1388, 1071, 6002, 5856, 3, 1257, 551, 572, 6003, 5960, 6007, 6029, 2]
 
-// Module 5809 (AudioActionCreators)
+// Module 5997 (AudioActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import debounceDefault from "debounce" /* 551 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import Constants2 from "Constants" /* 5658 */;
-import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5772 */;
-import Constants3 from "Constants" /* 5814 */;
-import AudioSettingsUtils from "AudioSettingsUtils" /* 5815 */;
-import applyBackgroundOption from "applyBackgroundOption" /* 5819 */;
-import StreamQualityUtils from "StreamQualityUtils" /* 5836 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import Constants2 from "Constants" /* 5856 */;
+import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5960 */;
+import Constants3 from "Constants" /* 6002 */;
+import AudioSettingsUtils from "AudioSettingsUtils" /* 6003 */;
+import applyBackgroundOption from "applyBackgroundOption" /* 6007 */;
+import StreamQualityUtils from "StreamQualityUtils" /* 6029 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SpatialAudioStore from "SpatialAudioStore" /* 5810 */;
-import CertifiedDeviceStore from "CertifiedDeviceStore" /* 5813 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import MediaEngineStore from "MediaEngineStore" /* 2131 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5654 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
-import UserStore from "UserStore" /* 1386 */;
+import SpatialAudioStore from "SpatialAudioStore" /* 5998 */;
+import CertifiedDeviceStore from "CertifiedDeviceStore" /* 6001 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -392,7 +392,7 @@ let obj2 = {
       }
       const obj4 = { volume, location_stack: tmp, voice_channel_type: type };
       type = undefined;
-      const track = tmp3(1255).track;
+      const track = tmp3(1257).track;
       const MEDIA_INPUT_VOLUME_CHANGED = constants2.MEDIA_INPUT_VOLUME_CHANGED;
       AnalyticsUtilsDefault;
       if (channel != null) {
@@ -416,7 +416,7 @@ let obj2 = {
       }
       const obj4 = { volume, location_stack: tmp, voice_channel_type: type };
       type = undefined;
-      const track = tmp3(1255).track;
+      const track = tmp3(1257).track;
       const MEDIA_OUTPUT_VOLUME_CHANGED = constants2.MEDIA_OUTPUT_VOLUME_CHANGED;
       AnalyticsUtilsDefault;
       if (channel != null) {
@@ -653,7 +653,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -687,7 +687,7 @@ let obj2 = {
             obj = c1(c2[14]);
             obj.dispatch(obj6);
             c2 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           c2 = 3;
@@ -743,7 +743,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -777,7 +777,7 @@ let obj2 = {
             obj = c1(c2[14]);
             obj.dispatch(obj6);
             c2 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           c2 = 3;

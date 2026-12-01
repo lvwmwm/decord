@@ -1,16 +1,16 @@
-// Module ID: 13106
-// Function ID: 13107
+// Module ID: 13202
+// Function ID: 13203
 // Name: MediaKeyboardButtonIcon
-// Dependencies: [19, 21, 5100, 1653, 1626, 5123, 5126, 10266, 2]
+// Dependencies: [19, 21, 5231, 1655, 1628, 5254, 5257, 9632, 2]
 // Exports: MediaKeyboardButtonIcon
 
-// Module 13106 (MediaKeyboardButtonIcon)
+// Module 13202 (MediaKeyboardButtonIcon)
 import Fragment from "Fragment" /* 21 */;
-import KeyboardTypes from "KeyboardTypes" /* 1626 */;
-import _mod1653 from "module_1653" /* 1653 */;
-import useKeyboardTypeDefault from "useKeyboardType" /* 5100 */;
-import timing_timing from "timing/timing" /* 5123 */;
-import timingPresets from "timingPresets" /* 5126 */;
+import KeyboardTypes from "KeyboardTypes" /* 1628 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import useKeyboardTypeDefault from "useKeyboardType" /* 5231 */;
+import timing_timing from "timing/timing" /* 5254 */;
+import timingPresets from "timingPresets" /* 5257 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -33,8 +33,8 @@ export function MediaKeyboardButtonIcon(arg0) {
     const merged = Object.assign(arg0, undefined);
     let items = [closure_4, useKeyboardTypeDefault(), , , ];
     const tmp15 = useKeyboardTypeDefault();
-    const useAnimatedStyle = _mod1653.useAnimatedStyle;
-    _mod1653;
+    const useAnimatedStyle = _mod1655.useAnimatedStyle;
+    _mod1655;
     items[2] = KeyboardTypes.KeyboardTypes;
     items[3] = timing_timing.withTiming;
     items[4] = timingPresets.timingStandard;
@@ -66,9 +66,9 @@ export function MediaKeyboardButtonIcon(arg0) {
     MediaKeyboardButtonIconTsx1.__workletHash = 8539740243314;
     MediaKeyboardButtonIconTsx1.__initData = tmp;
     const animatedStyle = useAnimatedStyle(MediaKeyboardButtonIconTsx1);
-    const View = tmp13(1653).View;
+    const View = tmp13(1655).View;
     const obj2 = {};
-    const PlusLargeIcon = tmp16(10266).PlusLargeIcon;
+    const PlusLargeIcon = tmp16(9632).PlusLargeIcon;
     const merged1 = Object.assign(merged);
     return <View style={animatedStyle}>{null}</View>;
   }

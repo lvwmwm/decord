@@ -1,13 +1,13 @@
-// Module ID: 8442
-// Function ID: 8443
+// Module ID: 8129
+// Function ID: 8130
 // Name: UploadUtils
-// Dependencies: [8443, 8444, 8445, 2]
+// Dependencies: [8130, 8131, 8128, 2]
 // Exports: getAttachmentPayload, getFile, getFileContentLength, getFileData, getMaxTotalAttachmentSize
 
-// Module 8442 (UploadUtils)
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8443 */;
-import clipPayloadUtils from "clipPayloadUtils" /* 8444 */;
-import UploadPlatform from "UploadPlatform" /* 8445 */;
+// Module 8129 (UploadUtils)
+import UploadPlatform from "UploadPlatform" /* 8128 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8130 */;
+import clipPayloadUtils from "clipPayloadUtils" /* 8131 */;
 import size from "module_2" /* 2 */;
 
 let reName;
@@ -169,7 +169,7 @@ export function getAttachmentPayload(id, index, name) {
     const obj2 = clipPayloadUtils;
     obj.clip_created_at = obj2.getClipCreatedAt(id.clip.createdAt);
     const obj3 = clipPayloadUtils;
-    obj.clip_participant_ids = obj3.getClipParticipantIds(id.clip.users);
+    obj.clip_participant_ids = obj3.getClipParticipantIds(id.clip);
     obj.clip_remote_id = id.clip.remoteClipId;
     const obj4 = clipPayloadUtils;
     obj.clip_events_timeline = obj4.getClipEventsTimeline(id.clip);

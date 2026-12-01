@@ -1,76 +1,102 @@
 // Module ID: 15549
 // Function ID: 15550
-// Dependencies: [15550, 15551, 15552, 15589, 15590, 15606, 15607]
+// Dependencies: [15512, 15541, 15532, 15537, 15533, 15536, 15543, 15540]
 
 // Module 15549
-import _mod15550 from "module_15550" /* 15550 */;
-import _mod15552 from "module_15552" /* 15552 */;
-import isForced from "isForced" /* 15589 */;
+import _mod15540 from "module_15540" /* 15540 */;
+
+const require = globalThis.__r;
+let _require, closure_1, dependencyMap;
 
 
-export default (dontCallGetSet, obj) => {
-  let _global;
-  let stat;
-  let target;
-  let tmp5;
-  ({ target, global: _global, stat } = dontCallGetSet);
-  const tmp3 = _mod15550;
-  if (_global) {
-    tmp5 = tmp3;
+export default function(arg0, arg1, arg2, arg3) {
+  let closure_0;
+  let obj;
+  let str;
+  let str3;
+  let tmpResult;
+  let tmpResult4;
+  _require = arg3;
+  let tmp = _require;
+  let tmp2 = dependencyMap;
+  const tmp3 = new require("module_15512")(arg0, arg3);
+  let tmp4 = new require("module_15541")(arg1, arg3);
+  if (">" === arg2) {
+    dependencyMap = tmp(15532);
+    tmpResult = tmp(15537);
+    const tmpResult3 = tmp(15533);
+    let closure_2 = tmpResult3;
+    str3 = ">=";
+    str = ">";
+    tmpResult4 = tmpResult3;
   } else {
-    let tmp4 = tmp3[target];
-    if (stat) {
-      if (!tmp4) {
-        tmp4 = tmp(15551)(target, {});
-      }
-      tmp5 = tmp4;
+    str = "<";
+    if ("<" === arg2) {
+      dependencyMap = tmp(15533);
+      tmpResult = tmp(15536);
+      tmpResult4 = tmp(15532);
+      closure_2 = tmpResult4;
+      str3 = "<=";
     } else {
-      tmp5 = tmp4 && tmp(15550)[target].prototype;
+      const _TypeError = TypeError;
+      let self = this;
+      let self2 = this;
+      const typeError = new TypeError("Must provide a hilo val of \"<\" or \">\"");
+      throw typeError;
     }
   }
-  if (tmp5) {
-    for (const key10024 in obj) {
-      let tmp8;
-      let tmp22 = obj[key10024];
-      let tmp21 = key10024;
-      if (dontCallGetSet.dontCallGetSet) {
-        obj = _mod15552;
-        let iter = obj.f(tmp5, key10024);
-        let value = iter && iter.value;
-        tmp8 = value;
-      } else {
-        tmp8 = tmp5[key10024];
-      }
-      let tmp11 = require;
-      let sum = key10024;
-      let tmp13 = isForced;
-      if (!_global) {
-        let str4 = "#";
-        if (stat) {
-          str4 = ".";
-        }
-        sum = target + str4 + key10024;
-      }
-      if (!tmp13(sum, dontCallGetSet.forced)) {
-        if (undefined !== tmp8) {
-          if (typeof tmp22 === typeof tmp8) {
-            continue;
+  if (tmp(15543)(tmp3, tmp4, arg3)) {
+    return false;
+  } else {
+    let num = 0;
+    let num3 = 0;
+    if (0 < tmp4.set.length) {
+      while (true) {
+        let arr = tmp4.set[num3];
+        _require = null;
+        dependencyMap = null;
+        let item = arr.forEach(function(semver) {
+          let tmp = semver;
+          if (semver.semver === _mod15540.ANY) {
+            const self = this;
+            const self2 = this;
+            tmp = new _mod15540(">=0.0.0");
+          }
+          semver = semver || tmp;
+          closure_1 = closure_1 || tmp;
+          const tmp4 = semver;
+          if (closure_1(tmp.semver, semver.semver, semver)) {
+            semver = tmp;
+          } else if (closure_2(tmp.semver, closure_1.semver, tmp4)) {
+            closure_1 = tmp;
+          }
+        });
+        if (_require.operator !== str) {
+          if (_require.operator !== str3) {
+            if (!dependencyMap.operator) {
+              if (tmpResult(tmp3, dependencyMap.semver)) {
+                obj = { v: false };
+              }
+            }
+            let obj2;
+            if (dependencyMap.operator === str3) {
+              if (tmpResult4(tmp3, dependencyMap.semver)) {
+                obj2 = { v: false };
+              }
+            }
+            obj = obj2;
+          }
+          if (obj) {
+            break;
           } else {
-            let tmp23 = tmp11(15590)(tmp22, tmp8);
+            num3 = num + 1;
+            num = num3;
           }
         }
-        continue;
+        obj = { v: false };
       }
-      let sham = dontCallGetSet.sham;
-      if (!sham) {
-        let sham2 = tmp8 && tmp8.sham;
-        sham = sham2;
-      }
-      if (sham) {
-        let tmp15 = tmp11(15606)(tmp22, "sham", true);
-      }
-      let tmp20 = tmp11(15607)(tmp5, tmp21, tmp22, dontCallGetSet);
-      continue;
+      return obj.v;
     }
+    return true;
   }
 };

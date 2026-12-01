@@ -1,20 +1,20 @@
-// Module ID: 17403
-// Function ID: 17404
+// Module ID: 17612
+// Function ID: 17613
 // Name: ParentalControlsMessageRequests
-// Dependencies: [8335, 8712, 9138, 16131, 17389, 7793, 6414, 16135, 16130, 11942, 1112, 2824, 2]
+// Dependencies: [8214, 9556, 8219, 16332, 17598, 7871, 6829, 16336, 16331, 11972, 1112, 2848, 2]
 
-// Module 17403 (ParentalControlsMessageRequests)
+// Module 17612 (ParentalControlsMessageRequests)
 import intl2 from "intl" /* 1112 */;
-import _modDef2824 from "module_2824" /* 2824 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7793 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import useSelectedTeen from "useSelectedTeen" /* 9138 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16130 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16131 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16135 */;
-import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 17389 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8335 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import _modDef2848 from "module_2848" /* 2848 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7871 */;
+import useSelectedTeen from "useSelectedTeen" /* 8219 */;
+import SettingsConstants from "SettingsConstants" /* 9556 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16331 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16332 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16336 */;
+import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 17598 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
@@ -25,7 +25,7 @@ let obj = {
   },
   useDescription() {
     const intl = intl2.intl;
-    return intl.string(_modDef2824["7aYkh1"]);
+    return intl.string(_modDef2848["7aYkh1"]);
   },
   parent: MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue() {
@@ -50,7 +50,7 @@ let obj = {
         const obj = DefaultDMSettingsExperiment;
         const tmp2 = require;
         if (obj.shouldAgeVerifyForDMDefaultOff()) {
-          const obj2 = { entryPoint: tmp2(6414).AgeVerificationModalEntryPoint.MESSAGE_REQUESTS_SETTINGS };
+          const obj2 = { entryPoint: tmp2(6829).AgeVerificationModalEntryPoint.MESSAGE_REQUESTS_SETTINGS };
           const showAgeVerificationGetStartedModal = AgeVerificationActionCreatorsDefault.showAgeVerificationGetStartedModal;
           AgeVerificationActionCreatorsDefault;
           const result = showAgeVerificationGetStartedModal(obj2);

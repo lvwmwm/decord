@@ -1,17 +1,17 @@
-// Module ID: 15726
-// Function ID: 15727
+// Module ID: 15920
+// Function ID: 15921
 // Name: setActivity
-// Dependencies: [32, 109, 5, 2164, 6354, 1071, 15692, 6913, 15685, 6909, 572, 15721, 5652, 7074, 12190, 10678, 12, 1088, 6917, 1255, 2]
+// Dependencies: [32, 109, 5, 2166, 5798, 1071, 15881, 5782, 15874, 7645, 572, 15915, 6016, 7769, 12295, 10088, 12, 1088, 7652, 1257, 2]
 
-// Module 15726 (setActivity)
-import OAuth2Scopes from "OAuth2Scopes" /* 6913 */;
+// Module 15920 (setActivity)
+import OAuth2Scopes from "OAuth2Scopes" /* 5782 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2164 */;
-import Constants_mod from "Constants" /* 6354 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import Constants_mod from "Constants" /* 5798 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 15692 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 15881 */;
 import size from "module_2" /* 2 */;
 
 let c17, c18;
@@ -71,7 +71,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         while (true) {

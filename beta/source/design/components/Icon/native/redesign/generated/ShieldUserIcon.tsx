@@ -1,14 +1,14 @@
-// Module ID: 7776
-// Function ID: 7777
+// Module ID: 8558
+// Function ID: 8559
 // Name: ShieldUserIcon
-// Dependencies: [19, 21, 575, 5599, 7777, 2]
+// Dependencies: [19, 21, 575, 5730, 8559, 2]
 // Exports: ShieldUserIcon
 
-// Module 7776 (ShieldUserIcon)
+// Module 8558 (ShieldUserIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5599 */;
-import AssetRegistry from "AssetRegistry" /* 7777 */;
+import BaseIconImage2 from "BaseIconImage" /* 5730 */;
+import AssetRegistry from "AssetRegistry" /* 8559 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

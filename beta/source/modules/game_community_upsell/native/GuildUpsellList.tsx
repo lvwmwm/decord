@@ -1,19 +1,19 @@
-// Module ID: 17811
-// Function ID: 17812
+// Module ID: 18021
+// Function ID: 18022
 // Name: GuildUpsellList
-// Dependencies: [5, 32, 19, 17, 17053, 21, 4913, 575, 5930, 1263, 1501, 504, 7520, 7539, 17812, 7490, 2]
+// Dependencies: [5, 32, 19, 17, 17260, 21, 5044, 575, 6117, 1265, 1503, 504, 6380, 6381, 18022, 7483, 2]
 // Exports: GuildUpsellList
 
-// Module 17811 (GuildUpsellList)
+// Module 18021 (GuildUpsellList)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import GameCommunityMultiGuildUpsellCardDefault from "GameCommunityMultiGuildUpsellCard" /* 17812 */;
+import GameCommunityMultiGuildUpsellCardDefault from "GameCommunityMultiGuildUpsellCard" /* 18022 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17053 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17260 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let set, viewableItems;
@@ -164,7 +164,7 @@ export function GuildUpsellList(numColumns) {
         }
       });
     }
-    await "HermesInternal";
+    await "JSON";
     const flag = false;
     closure_128_7(false);
   }), items1);

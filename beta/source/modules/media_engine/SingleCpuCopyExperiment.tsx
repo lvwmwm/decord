@@ -1,10 +1,10 @@
-// Module ID: 5807
-// Function ID: 5808
+// Module ID: 5995
+// Function ID: 5996
 // Name: SingleCpuCopyExperiment
-// Dependencies: [1450, 2]
+// Dependencies: [1452, 2]
 
-// Module 5807 (SingleCpuCopyExperiment)
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+// Module 5995 (SingleCpuCopyExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

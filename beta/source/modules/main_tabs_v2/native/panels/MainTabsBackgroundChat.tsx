@@ -1,15 +1,15 @@
-// Module ID: 17531
-// Function ID: 17532
+// Module ID: 17740
+// Function ID: 17741
 // Name: MainTabsBackgroundChat
-// Dependencies: [19, 21, 5092, 17529, 5105, 1501, 2]
+// Dependencies: [19, 21, 5223, 17738, 5236, 1503, 2]
 // Exports: BackgroundChatHost, BackgroundChatPortal, useIsBackgroundChatInGuilds
 
-// Module 17531 (MainTabsBackgroundChat)
+// Module 17740 (MainTabsBackgroundChat)
 import Fragment from "Fragment" /* 21 */;
-import Link from "Link" /* 1501 */;
-import useChatLayoutDefault from "useChatLayout" /* 5092 */;
-import Portal2 from "Portal" /* 5105 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 17529 */;
+import Link from "Link" /* 1503 */;
+import useChatLayoutDefault from "useChatLayout" /* 5223 */;
+import Portal2 from "Portal" /* 5236 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 17738 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -43,12 +43,12 @@ export function BackgroundChatPortal(arg0) {
     if (screen != null) {
       type = screen.type;
     }
-    isChatLockedOpen = type !== tmp(17529).ChannelScreenType.DEFAULT;
+    isChatLockedOpen = type !== tmp(17738).ChannelScreenType.DEFAULT;
   }
   let tmp7 = children;
   if (isChatLockedOpen) {
-    const Portal = tmp(5105).Portal;
-    const Provider = tmp(1501).NavigationContext.Provider;
+    const Portal = tmp(5236).Portal;
+    const Provider = tmp(1503).NavigationContext.Provider;
     tmp7 = <Portal hostName={c5}>{null}</Portal>;
   }
   return tmp7;

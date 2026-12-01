@@ -1,10 +1,10 @@
-// Module ID: 11176
-// Function ID: 11177
+// Module ID: 10693
+// Function ID: 10694
 // Name: BugReportUtils
-// Dependencies: [5, 3, 1268, 8474, 1241, 2]
+// Dependencies: [5, 3, 1270, 8138, 1243, 2]
 // Exports: getAttachments
 
-// Module 11176 (BugReportUtils)
+// Module 10693 (BugReportUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -40,7 +40,7 @@ let obj = function _getAttachments() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         while (true) {

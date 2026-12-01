@@ -1,9 +1,9 @@
-// Module ID: 6899
-// Function ID: 6900
+// Module ID: 7635
+// Function ID: 7636
 // Name: SpotifyProtocolStore
 // Dependencies: [504, 572, 2]
 
-// Module 6899 (SpotifyProtocolStore)
+// Module 7635 (SpotifyProtocolStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

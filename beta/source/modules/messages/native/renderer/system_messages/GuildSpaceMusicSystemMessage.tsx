@@ -1,23 +1,23 @@
-// Module ID: 8890
-// Function ID: 8891
+// Module ID: 14454
+// Function ID: 14455
 // Name: GuildSpaceMusicSystemMessage
-// Dependencies: [4762, 6538, 1386, 4913, 575, 8688, 8689, 5943, 8698, 1112, 8700, 8245, 8891, 8702, 2]
+// Dependencies: [4893, 6857, 1388, 5044, 575, 10616, 10617, 6808, 12010, 1112, 14380, 8822, 10312, 14381, 2]
 // Exports: createGuildSpaceMusicSystemMessage
 
-// Module 8890 (GuildSpaceMusicSystemMessage)
+// Module 14454 (GuildSpaceMusicSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5943 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8245 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8688 */;
-import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8689 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8698 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8700 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8702 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8891 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6538 */;
-import UserStore from "UserStore" /* 1386 */;
-import createStyles from "createStyles" /* 4913 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10312 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 10616 */;
+import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 10617 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
+import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6857 */;
+import UserStore from "UserStore" /* 1388 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let obj = { iconTintColor: nativeDefault.colors.ICON_MUTED };

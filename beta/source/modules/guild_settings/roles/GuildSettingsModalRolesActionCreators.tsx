@@ -1,9 +1,9 @@
-// Module ID: 19856
-// Function ID: 19857
+// Module ID: 20122
+// Function ID: 20123
 // Name: GuildSettingsModalRolesActionCreators
-// Dependencies: [5, 1071, 1284, 7730, 572, 2]
+// Dependencies: [5, 1071, 1286, 7865, 572, 2]
 
-// Module 19856 (GuildSettingsModalRolesActionCreators)
+// Module 20122 (GuildSettingsModalRolesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -35,7 +35,7 @@ let obj = function _updateGuildRole() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -64,7 +64,7 @@ let obj = function _updateGuildRole() {
             value = undefined;
             c4 = 1;
             hoist = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {

@@ -1,20 +1,20 @@
-// Module ID: 17123
-// Function ID: 17124
+// Module ID: 17330
+// Function ID: 17331
 // Name: CaptchaTestModal
-// Dependencies: [5, 32, 19, 17, 21, 4913, 575, 17124, 17125, 5595, 5504, 1186, 7017, 5511, 6429, 7095, 7092, 1112, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5044, 575, 17331, 17332, 5726, 5635, 1187, 7481, 5642, 6131, 7192, 7356, 1112, 2]
 // Exports: default
 
-// Module 17123 (CaptchaTestModal)
+// Module 17330 (CaptchaTestModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 7095 */;
-import CaptchaTestUtils from "CaptchaTestUtils" /* 17124 */;
-import CaptchaTestActionCreators from "CaptchaTestActionCreators" /* 17125 */;
+import NavigatorHeader from "NavigatorHeader" /* 7192 */;
+import CaptchaTestUtils from "CaptchaTestUtils" /* 17331 */;
+import CaptchaTestActionCreators from "CaptchaTestActionCreators" /* 17332 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -51,7 +51,7 @@ function CaptchaTestScreen(arg0) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c4;
@@ -104,7 +104,7 @@ function CaptchaTestScreen(arg0) {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp22) {
             closure_3 = tmp22;
             if (0 === c4) {

@@ -1,17 +1,17 @@
-// Module ID: 12449
-// Function ID: 12450
+// Module ID: 12586
+// Function ID: 12587
 // Name: AppealIngestionFreeTextAppealReasonActionSheet
-// Dependencies: [32, 19, 17, 7835, 21, 4913, 575, 504, 1112, 5141, 5929, 7030, 7151, 12438, 7461, 5504, 5511, 2]
+// Dependencies: [32, 19, 17, 7913, 21, 5044, 575, 504, 1112, 5272, 6116, 6153, 7248, 12564, 7441, 5635, 5642, 2]
 // Exports: default
 
-// Module 12449 (AppealIngestionFreeTextAppealReasonActionSheet)
+// Module 12586 (AppealIngestionFreeTextAppealReasonActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 7835 */;
+import SafetyHubStore from "SafetyHubStore" /* 7913 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

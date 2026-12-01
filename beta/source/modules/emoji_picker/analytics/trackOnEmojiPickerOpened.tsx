@@ -1,26 +1,26 @@
-// Module ID: 11281
-// Function ID: 11282
+// Module ID: 9584
+// Function ID: 9585
 // Name: trackOnEmojiPickerOpened
-// Dependencies: [19, 6573, 4762, 4816, 1071, 1389, 1227, 9071, 9072, 5650, 4863, 2]
+// Dependencies: [19, 6884, 4893, 4947, 1071, 1391, 1228, 9546, 9547, 6014, 4994, 2]
 // Exports: useTrackOnEmojiPickerOpenedForReactions
 
-// Module 11281 (trackOnEmojiPickerOpened)
+// Module 9584 (trackOnEmojiPickerOpened)
 import Constants from "Constants" /* 1071 */;
-import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1227 */;
-import EmojiConstants from "EmojiConstants" /* 1389 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 4863 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5650 */;
-import useTopAndNewlyAddedEmojis from "useTopAndNewlyAddedEmojis" /* 9071 */;
+import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1228 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 4994 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
+import useTopAndNewlyAddedEmojis from "useTopAndNewlyAddedEmojis" /* 9546 */;
 import react from "react" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6573 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
+import EmojiStore from "EmojiStore" /* 6884 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 import size from "module_2" /* 2 */;
 
 let animated;
 
 let tmp6;
-const useEmojiHotrail = tmp6(9072);
+const useEmojiHotrail = tmp6(9547);
 function trackOnEmojiPickerOpened(current) {
   let EXPRESSION_PICKER_OPENED;
   let analyticsObject;

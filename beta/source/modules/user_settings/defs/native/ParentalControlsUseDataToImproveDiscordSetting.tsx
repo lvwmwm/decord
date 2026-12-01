@@ -1,17 +1,17 @@
-// Module ID: 17411
-// Function ID: 17412
+// Module ID: 17620
+// Function ID: 17621
 // Name: ParentalControlsUseDataToImproveDiscordSetting
-// Dependencies: [8335, 8712, 1071, 16135, 8337, 16130, 11942, 1112, 2]
+// Dependencies: [8214, 9556, 1071, 16336, 8216, 16331, 11972, 1112, 2]
 
-// Module 17411 (ParentalControlsUseDataToImproveDiscordSetting)
+// Module 17620 (ParentalControlsUseDataToImproveDiscordSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8337 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16130 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16135 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8335 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8216 */;
+import SettingsConstants from "SettingsConstants" /* 9556 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16331 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16336 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

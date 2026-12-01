@@ -1,20 +1,20 @@
-// Module ID: 19817
-// Function ID: 19818
+// Module ID: 20050
+// Function ID: 20051
 // Name: SoundboardSoundEditModalRootScreen
-// Dependencies: [5, 32, 19, 17, 5963, 1389, 21, 4913, 575, 19818, 19819, 8205, 5474, 1148, 8155, 19811, 6830, 6350, 5594, 19820, 7221, 1112, 5504, 7030, 9063, 7496, 1412, 9489, 14515, 5511, 2]
+// Dependencies: [5, 32, 19, 17, 6926, 1391, 21, 5044, 575, 20051, 20052, 9514, 5605, 1148, 9495, 20044, 10408, 5794, 5725, 20053, 7275, 1112, 5635, 6153, 9538, 7489, 1414, 9705, 10400, 5642, 2]
 // Exports: default
 
-// Module 19817 (SoundboardSoundEditModalRootScreen)
+// Module 20050 (SoundboardSoundEditModalRootScreen)
 import nativeDefault from "native" /* 575 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 9063 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 9538 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SoundboardConstants from "SoundboardConstants" /* 5963 */;
-import EmojiConstants from "EmojiConstants" /* 1389 */;
+import SoundboardConstants from "SoundboardConstants" /* 6926 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -105,7 +105,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c5;
@@ -217,7 +217,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
               closure_131_3();
             }
             c7 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp72) {
           closure_4 = tmp72;
@@ -311,7 +311,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           while (true) {
@@ -387,7 +387,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                 c6 = 0;
                 closure_1.return();
                 c8 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
               let _decodeURI = decodeURI;
               decodeURI(closure_0.replace(/^file:\/\//, ""));
@@ -420,7 +420,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                 }
               }
               c8 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
         }

@@ -1,13 +1,13 @@
-// Module ID: 7834
-// Function ID: 7835
+// Module ID: 7912
+// Function ID: 7913
 // Name: ManualAgeAssuranceFallbackExperiment
-// Dependencies: [7835, 1450, 7808, 2]
+// Dependencies: [7913, 1452, 7886, 2]
 // Exports: isManualAgeAssuranceFallbackEnabled
 
-// Module 7834 (ManualAgeAssuranceFallbackExperiment)
-import SafetyHubUtils from "SafetyHubUtils" /* 7808 */;
-import SafetyHubStore from "SafetyHubStore" /* 7835 */;
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+// Module 7912 (ManualAgeAssuranceFallbackExperiment)
+import SafetyHubUtils from "SafetyHubUtils" /* 7886 */;
+import SafetyHubStore from "SafetyHubStore" /* 7913 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

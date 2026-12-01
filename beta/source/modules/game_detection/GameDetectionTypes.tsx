@@ -1,11 +1,11 @@
-// Module ID: 2161
-// Function ID: 2162
+// Module ID: 2163
+// Function ID: 2164
 // Name: GameDetectionTypes
-// Dependencies: [1406, 2142, 2]
+// Dependencies: [1408, 2144, 2]
 
-// Module 2161 (GameDetectionTypes)
-import ApplicationRecord from "ApplicationRecord" /* 2142 */;
-import Record from "Record" /* 1406 */;
+// Module 2163 (GameDetectionTypes)
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
+import Record from "Record" /* 1408 */;
 import size from "module_2" /* 2 */;
 
 const createExecutable = ApplicationRecord.createExecutable;

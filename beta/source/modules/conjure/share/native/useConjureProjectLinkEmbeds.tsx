@@ -1,22 +1,22 @@
-// Module ID: 11974
-// Function ID: 11975
+// Module ID: 12003
+// Function ID: 12004
 // Name: useConjureProjectLinkEmbeds
-// Dependencies: [19, 4914, 2164, 4762, 4825, 4784, 4845, 1386, 6621, 11975, 5635, 8899, 504, 1450, 11976, 11981, 11982, 11979, 2]
+// Dependencies: [19, 5045, 2166, 4893, 4956, 4915, 4976, 1388, 6935, 12004, 5766, 5788, 504, 1452, 12005, 12012, 11563, 12008, 2]
 // Exports: default
 
-// Module 11974 (useConjureProjectLinkEmbeds)
-import ChannelStore2 from "ChannelStore" /* 4762 */;
-import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 11976 */;
-import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 11981 */;
+// Module 12003 (useConjureProjectLinkEmbeds)
+import ChannelStore2 from "ChannelStore" /* 4893 */;
+import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12005 */;
+import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12012 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
-import ApplicationStore from "ApplicationStore" /* 2164 */;
-import GuildMemberStore from "GuildMemberStore" /* 4825 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import UserStore from "UserStore" /* 1386 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6621 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11975 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
+import UserStore from "UserStore" /* 1388 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12004 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -151,7 +151,7 @@ export default function useConjureProjectLinkEmbeds(channelId) {
           tmp14 = null == tmp12.creator;
         }
         if (tmp14) {
-          let tmp9Result = tmp9(11982);
+          let tmp9Result = tmp9(11563);
           let messageAuthor = tmp9Result.requestMessageAuthor(tmp12.ownerId);
         }
         let status = ConjureSharedProjectStore.getStatus(tmp4, tmp5);
@@ -166,7 +166,7 @@ export default function useConjureProjectLinkEmbeds(channelId) {
         }
         let sharedProjectHomeGuildId = null;
         if (null != project) {
-          let tmp9Result2 = tmp9(11979);
+          let tmp9Result2 = tmp9(12008);
           sharedProjectHomeGuildId = tmp9Result2.getSharedProjectHomeGuildId(tmp27);
         }
         if (null != sharedProjectHomeGuildId) {

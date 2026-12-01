@@ -1,15 +1,15 @@
-// Module ID: 9053
-// Function ID: 9054
+// Module ID: 8720
+// Function ID: 8721
 // Name: useGame
-// Dependencies: [5, 19, 2140, 1071, 504, 1088, 9054, 2]
+// Dependencies: [5, 19, 2142, 1071, 504, 1088, 8721, 2]
 // Exports: useGames
 
-// Module 9053 (useGame)
+// Module 8720 (useGame)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GameStore from "GameStore" /* 2140 */;
+import GameStore from "GameStore" /* 2142 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
@@ -89,12 +89,12 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
     const obj = { value, done: true };
     return obj;
   }
-  await "HermesInternal";
+  await "JSON";
   flag = closure_1;
   if (closure_1 === undefined) {
     flag = false;
   }
-  return "Path";
+  return "formatToPlainString";
 });
 const fetchStore = createFetchStore(GameStore, obj);
 const result = size.fileFinishedImporting("modules/games/hooks/useGame.tsx");

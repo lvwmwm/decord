@@ -1,14 +1,14 @@
-// Module ID: 10858
-// Function ID: 10859
+// Module ID: 10271
+// Function ID: 10272
 // Name: useVoiceStateForRemoteSession
-// Dependencies: [502, 5561, 5655, 504, 2]
+// Dependencies: [502, 5692, 5853, 504, 2]
 // Exports: default
 
-// Module 10858 (useVoiceStateForRemoteSession)
+// Module 10271 (useVoiceStateForRemoteSession)
 import get_initialized from "get initialized" /* 504 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import VoiceStateStore from "VoiceStateStore" /* 5561 */;
-import GameConsoleStore from "GameConsoleStore" /* 5655 */;
+import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import GameConsoleStore from "GameConsoleStore" /* 5853 */;
 import size from "module_2" /* 2 */;
 
 let id, voiceStateForSession;

@@ -1,15 +1,15 @@
-// Module ID: 13485
-// Function ID: 13486
+// Module ID: 13588
+// Function ID: 13589
 // Name: useFetchGuildBoostSlots
-// Dependencies: [5, 32, 19, 8744, 2118, 504, 1091, 9107, 8746, 2]
+// Dependencies: [5, 32, 19, 10366, 2120, 504, 1091, 9112, 10368, 2]
 // Exports: default
 
-// Module 13485 (useFetchGuildBoostSlots)
+// Module 13588 (useFetchGuildBoostSlots)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8744 */;
-import AppStateStore from "AppStateStore" /* 2118 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 10366 */;
+import AppStateStore from "AppStateStore" /* 2120 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -53,7 +53,7 @@ export default function useFetchGuildBoostSlots() {
               const obj4 = { value, done: true };
               return obj4;
             } else {
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -97,7 +97,7 @@ export default function useFetchGuildBoostSlots() {
               } else {
                 c1(false);
                 c2 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp11) {
               c2 = 3;

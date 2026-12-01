@@ -1,13 +1,13 @@
-// Module ID: 6929
-// Function ID: 6930
+// Module ID: 7664
+// Function ID: 7665
 // Name: conjureAgentReaction
-// Dependencies: [4859, 1112, 4190, 2]
+// Dependencies: [4990, 1112, 4246, 2]
 // Exports: agentReactionFromStep, getConjureAgentReactionLabel, sameAgentReaction
 
-// Module 6929 (conjureAgentReaction)
+// Module 7664 (conjureAgentReaction)
 import intl2 from "intl" /* 1112 */;
-import _modDef4190 from "module_4190" /* 4190 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 4859 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 4990 */;
 import size from "module_2" /* 2 */;
 
 const re3 = /^\d{17,20}$/;
@@ -59,5 +59,5 @@ export function getConjureAgentReactionLabel(reaction) {
     emojiName = obj.convertSurrogateToName(reaction.emoji, false);
   }
   const intl = intl2.intl;
-  return intl.formatToPlainString(_modDef4190.lxXLho, { emojiName });
+  return intl.formatToPlainString(_modDef4246.lxXLho, { emojiName });
 }

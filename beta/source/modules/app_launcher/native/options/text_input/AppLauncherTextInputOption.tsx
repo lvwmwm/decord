@@ -1,19 +1,19 @@
-// Module ID: 13048
-// Function ID: 13049
+// Module ID: 13147
+// Function ID: 13148
 // Name: AppLauncherTextInputOption
-// Dependencies: [32, 19, 17, 1389, 21, 4913, 7241, 12111, 2117, 9069, 13045, 10681, 1186, 13049, 1378, 13050, 2018, 9063, 2]
+// Dependencies: [32, 19, 17, 1391, 21, 5044, 7295, 12154, 2119, 9544, 13144, 10091, 1187, 13148, 1380, 13149, 2020, 9538, 2]
 // Exports: default
 
-// Module 13048 (AppLauncherTextInputOption)
+// Module 13147 (AppLauncherTextInputOption)
 import react_native from "react-native" /* 17 */;
-import EmojiConstants from "EmojiConstants" /* 1389 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2018 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 9063 */;
-import TopEmojisUtils from "TopEmojisUtils" /* 9069 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 9538 */;
+import TopEmojisUtils from "TopEmojisUtils" /* 9544 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -156,7 +156,7 @@ export default function AppLauncherTextInputOption(initialValue) {
     autoFocus: false,
     value,
     style: items4,
-    selectionColor: "Array",
+    selectionColor: "t",
     maxLength,
     autoComplete: null,
     onChangeText,

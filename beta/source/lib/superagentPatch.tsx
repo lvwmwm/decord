@@ -1,24 +1,24 @@
-// Module ID: 19414
-// Function ID: 19415
+// Module ID: 19642
+// Function ID: 19643
 // Name: superagentPatch
-// Dependencies: [5, 5530, 1071, 1285, 19415, 1379, 1450, 572, 1284, 502, 1360, 2188, 1386, 1255, 1378, 19416, 1113, 19417, 19418, 7, 1241, 19421, 2119, 6363, 17100, 7743, 6514, 19432, 6404, 19433, 1478, 2]
+// Dependencies: [5, 5661, 1071, 1287, 19643, 1381, 1452, 572, 1286, 502, 1362, 2190, 1388, 1257, 1380, 19644, 1113, 19645, 19646, 7, 1243, 19649, 2121, 5810, 17307, 7854, 6994, 19660, 6820, 19661, 1480, 2]
 
-// Module 19414 (superagentPatch)
+// Module 19642 (superagentPatch)
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import Constants from "Constants" /* 1071 */;
-import SentryUtilsDefault from "SentryUtils" /* 1241 */;
-import RequestDefault from "Request" /* 1285 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7743 */;
-import IdGenerator from "IdGenerator" /* 19415 */;
-import getTimeZoneDefault from "getTimeZone" /* 19417 */;
-import trackHttpRequestDefault from "trackHttpRequest" /* 19418 */;
-import GuildLimitedAccessUtils from "GuildLimitedAccessUtils" /* 19432 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import RequestDefault from "Request" /* 1287 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7854 */;
+import IdGenerator from "IdGenerator" /* 19643 */;
+import getTimeZoneDefault from "getTimeZone" /* 19645 */;
+import trackHttpRequestDefault from "trackHttpRequest" /* 19646 */;
+import GuildLimitedAccessUtils from "GuildLimitedAccessUtils" /* 19660 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ExperimentStore from "ExperimentStore" /* 5530 */;
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+import ExperimentStore from "ExperimentStore" /* 5661 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import Dispatcher from "Dispatcher" /* 572 */;
-import HTTPUtils_mod from "HTTPUtils" /* 1284 */;
+import HTTPUtils_mod from "HTTPUtils" /* 1286 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -296,7 +296,7 @@ let obj3 = {
         captcha_key = body.captcha_key;
       }
       if (captcha_key) {
-        const items = [asyncRequire(19421, dependencyMap.paths), asyncRequire(6363, dependencyMap.paths)];
+        const items = [asyncRequire(19649, dependencyMap.paths), asyncRequire(5810, dependencyMap.paths)];
         const allResult = all(items);
         const nextPromise = allResult.then((result) => {
           const iter = result[Symbol.iterator]();
@@ -351,7 +351,7 @@ let obj3 = {
           mfa = body3.mfa;
         }
         if (mfa) {
-          const promise4 = asyncRequire(17100, dependencyMap.paths);
+          const promise4 = asyncRequire(17307, dependencyMap.paths);
           const nextPromise2 = promise4.then((openMFAModal) => {
             openMFAModal.openMFAModal(closure_0.body.mfa, closure_1, closure_2);
           });
@@ -369,7 +369,7 @@ let obj3 = {
       code1 = body4.code;
     }
     if (isLimitedAccessErrorCode(statusCode, code1)) {
-      const promise3 = asyncRequire(6514, dependencyMap.paths);
+      const promise3 = asyncRequire(6994, dependencyMap.paths);
       promise3.then((result) => {
         result.default();
       });
@@ -377,14 +377,14 @@ let obj3 = {
     } else {
       const body5 = statusCode.body;
       let code2;
-      const isLimitedAccessErrorCode2 = tmp7(19432).isLimitedAccessErrorCode;
+      const isLimitedAccessErrorCode2 = tmp7(19660).isLimitedAccessErrorCode;
       const statusCode2 = statusCode.statusCode;
       GuildLimitedAccessUtils;
       if (body5 != null) {
         code2 = body5.code;
       }
       if (isLimitedAccessErrorCode2(statusCode2, code2)) {
-        const promise2 = asyncRequire(6404, dependencyMap.paths);
+        const promise2 = asyncRequire(6820, dependencyMap.paths);
         promise2.then((result) => {
           const body = closure_0.body;
           let guild_id;
@@ -396,20 +396,32 @@ let obj3 = {
         });
         flag = false;
       } else {
-        flag = 403 === statusCode.statusCode;
-        if (flag) {
+        if (403 === statusCode.statusCode) {
           const body6 = statusCode.body;
           let code3;
           if (body6 != null) {
             code3 = body6.code;
           }
-          flag = code3 === AbortCodes.RESTRICTED_HOURS_ACTIVE;
+          if (code3 === AbortCodes.RESTRICTED_HOURS_ACTIVE) {
+            const promise = asyncRequire(19661, dependencyMap.paths);
+            promise.then((openRestrictedHoursModal) => {
+              const result = openRestrictedHoursModal.openRestrictedHoursModal();
+            });
+            flag = false;
+          }
+        }
+        flag = 400 === statusCode.statusCode;
+        if (flag) {
+          const body7 = statusCode.body;
+          let code4;
+          if (body7 != null) {
+            code4 = body7.code;
+          }
+          flag = code4 === AbortCodes.SUSPENDED_USER_INVALID_TOKEN;
         }
         if (flag) {
-          const promise = asyncRequire(19433, dependencyMap.paths);
-          promise.then((openRestrictedHoursModal) => {
-            const result = openRestrictedHoursModal.openRestrictedHoursModal();
-          });
+          let obj = Dispatcher;
+          obj.dispatch({ type: "SUSPENDED_USER_TOKEN_EXPIRED" });
           flag = false;
         }
       }
@@ -433,7 +445,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -473,7 +485,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
         obj.report("Network", "Network detected online, retrying " + closure_0);
       }
       c4 = 3;
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp13) {
       c4 = 3;
       throw tmp13;

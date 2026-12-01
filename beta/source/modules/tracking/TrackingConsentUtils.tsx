@@ -1,9 +1,9 @@
-// Module ID: 15444
-// Function ID: 15445
+// Module ID: 15634
+// Function ID: 15635
 // Name: TrackingConsentUtils
 // Dependencies: [2]
 
-// Module 15444 (TrackingConsentUtils)
+// Module 15634 (TrackingConsentUtils)
 import size from "module_2" /* 2 */;
 
 const obj = {

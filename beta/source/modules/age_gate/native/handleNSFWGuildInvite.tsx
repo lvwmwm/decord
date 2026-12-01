@@ -1,24 +1,26 @@
-// Module ID: 10526
-// Function ID: 10527
+// Module ID: 12161
+// Function ID: 12162
 // Name: handleNSFWGuildInvite
-// Dependencies: [4780, 4784, 1071, 6422, 1378, 10527, 5575, 6423, 10529, 2]
+// Dependencies: [4911, 4915, 1388, 1071, 6837, 7571, 1380, 12162, 5706, 6838, 12163, 2]
 // Exports: handleNSFWGuildInvite, isNSFWInvite
 
-// Module 10526 (handleNSFWGuildInvite)
+// Module 12161 (handleNSFWGuildInvite)
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import GuildRecord from "GuildRecord" /* 4780 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5575 */;
-import AgeNoticeConstants from "AgeNoticeConstants" /* 6422 */;
-import AgeNoticeExperiment from "AgeNoticeExperiment" /* 6423 */;
-import NsfwGateGuildAlert from "NsfwGateGuildAlert" /* 10527 */;
-import NsfwServerInviteWarningAlert from "NsfwServerInviteWarningAlert" /* 10529 */;
-import GuildStore from "GuildStore" /* 4784 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import GuildRecord from "GuildRecord" /* 4911 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5706 */;
+import AgeNoticeConstants from "AgeNoticeConstants" /* 6837 */;
+import AgeNoticeExperiment from "AgeNoticeExperiment" /* 6838 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7571 */;
+import NsfwGateGuildAlert from "NsfwGateGuildAlert" /* 12162 */;
+import NsfwServerInviteWarningAlert from "NsfwServerInviteWarningAlert" /* 12163 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const isGuildLurker = GuildRecord.isGuildLurker;
 const GuildNSFWContentLevel = Constants.GuildNSFWContentLevel;
-let closure_5 = AgeNoticeConstants.AGE_NOTICE_NSFW_SERVER_LOCATION;
+let closure_6 = AgeNoticeConstants.AGE_NOTICE_NSFW_SERVER_LOCATION;
 const items = [, ];
 ({ EXPLICIT: arr[0], AGE_RESTRICTED: arr[1] } = GuildNSFWContentLevel);
 const set = new Set(items);
@@ -64,29 +66,42 @@ export function handleNSFWGuildInvite(invite, arg1) {
   }
   if (has(nsfw_level)) {
     const guild1 = GuildStore.getGuild(id);
-    const obj = PlatformUtils;
-    if (obj.isIOS()) {
-      let flag6 = !(null != guild1 && !isGuildLurker(guild1));
-      const tmp10 = null != guild1 && !isGuildLurker(guild1);
-      if (flag6) {
-        const tmp6Result = NsfwGateGuildAlert;
-        const result = tmp6Result.showNsfwGateGuildAlert(id);
-        flag6 = true;
-        if (onCancel != null) {
-          onCancel();
-          flag6 = true;
+    const currentUser = UserStore.getCurrentUser();
+    let nsfwAllowed;
+    if (currentUser != null) {
+      nsfwAllowed = currentUser.nsfwAllowed;
+    }
+    let viewNsfwGuildsOrDefault = true === nsfwAllowed;
+    if (viewNsfwGuildsOrDefault) {
+      const obj = AgeRestrictedContentSettingsUtils;
+      viewNsfwGuildsOrDefault = obj.getViewNsfwGuildsOrDefault();
+    }
+    const obj2 = PlatformUtils;
+    if (obj2.isIOS()) {
+      if (!viewNsfwGuildsOrDefault) {
+        let flag3 = !(null != guild1 && !isGuildLurker(guild1));
+        const tmp14 = null != guild1 && !isGuildLurker(guild1);
+        if (flag3) {
+          const tmp12Result = NsfwGateGuildAlert;
+          const result = tmp12Result.showNsfwGateGuildAlert(id);
+          flag3 = true;
+          if (onCancel != null) {
+            onCancel();
+            flag3 = true;
+          }
         }
+        return flag3;
       }
-      return flag6;
-    } else if (null != guild1) {
+    }
+    if (null != guild1) {
       return false;
     } else {
-      const tmp6Result4 = RegionalFeatureConfigUtils;
-      if (tmp6Result4.hasAgeGatedFeatures()) {
-        const tmp6Result5 = AgeNoticeExperiment;
-        if (tmp6Result5.isAgeNoticeEnabled(closure_5)) {
+      const tmp12Result4 = RegionalFeatureConfigUtils;
+      if (tmp12Result4.hasAgeGatedFeatures()) {
+        const tmp12Result5 = AgeNoticeExperiment;
+        if (tmp12Result5.isAgeNoticeEnabled(closure_6)) {
           c2 = false;
-          const obj2 = {
+          const obj3 = {
             onConfirm() {
                       c2 = true;
                       closure_1_0();
@@ -100,8 +115,8 @@ export function handleNSFWGuildInvite(invite, arg1) {
                       }
                     }
           };
-          const tmp6Result6 = NsfwServerInviteWarningAlert;
-          const result1 = tmp6Result6.showNsfwServerInviteWarningAlert(obj2);
+          const tmp12Result6 = NsfwServerInviteWarningAlert;
+          const result1 = tmp12Result6.showNsfwServerInviteWarningAlert(obj3);
           return true;
         } else {
           return false;

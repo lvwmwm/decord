@@ -1,14 +1,14 @@
-// Module ID: 16567
-// Function ID: 16568
+// Module ID: 16776
+// Function ID: 16777
 // Name: QuestPreviewToolSetting
-// Dependencies: [1071, 11942, 1112, 9958, 13802, 16568, 2]
+// Dependencies: [1071, 11972, 1112, 9894, 14304, 16777, 2]
 
-// Module 16567 (QuestPreviewToolSetting)
+// Module 16776 (QuestPreviewToolSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9958 */;
-import QuestsIcon from "QuestsIcon" /* 13802 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9894 */;
+import QuestsIcon from "QuestsIcon" /* 14304 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

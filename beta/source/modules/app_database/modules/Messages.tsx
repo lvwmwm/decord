@@ -1,21 +1,21 @@
-// Module ID: 8270
-// Function ID: 8271
+// Module ID: 8253
+// Function ID: 8254
 // Name: modules/Messages
-// Dependencies: [5, 32, 6394, 4762, 8271, 3, 6392, 4791, 8277, 8280, 4792, 11, 2]
+// Dependencies: [5, 32, 5850, 4893, 8254, 3, 6786, 4922, 8260, 8263, 4923, 11, 2]
 // Exports: isLikelyNotDelta
 
-// Module 8270 (modules/Messages)
+// Module 8253 (modules/Messages)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 4791 */;
-import _mod4792 from "module_4792" /* 4792 */;
-import requireSortedDescending from "requireSortedDescending" /* 6392 */;
-import isReadableChannel from "isReadableChannel" /* 8277 */;
-import KvMessage2 from "KvMessage" /* 8280 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 4922 */;
+import _mod4923 from "module_4923" /* 4923 */;
+import requireSortedDescending from "requireSortedDescending" /* 6786 */;
+import isReadableChannel from "isReadableChannel" /* 8260 */;
+import KvMessage2 from "KvMessage" /* 8263 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 6394 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import SaveableChannelsStore from "SaveableChannelsStore" /* 8271 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SaveableChannelsStore from "SaveableChannelsStore" /* 8254 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, dependencyMap, importDefault;
@@ -140,7 +140,7 @@ class Messages {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -200,7 +200,7 @@ class Messages {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -351,7 +351,7 @@ class Messages {
     const put = messagesTransactionResult.put;
     const KvMessage = KvMessage2.KvMessage;
     const fromMessageResult = KvMessage.fromMessage(guildId, channel_id, item10009, result);
-    put(guildId, channel_id, fromMessageResult, _mod4792.ConflictOptions.Skip);
+    put(guildId, channel_id, fromMessageResult, _mod4923.ConflictOptions.Skip);
   }
   upsertOne(guildId, channelId, message, database) {
     const obj = DatabaseDaosDefault;
@@ -360,7 +360,7 @@ class Messages {
     const put = messagesTransactionResult.put;
     const KvMessage = KvMessage2.KvMessage;
     const fromMessageResult = KvMessage.fromMessage(guildId, channelId, message, result);
-    put(guildId, channelId, fromMessageResult, _mod4792.ConflictOptions.Replace);
+    put(guildId, channelId, fromMessageResult, _mod4923.ConflictOptions.Replace);
     messagesTransactionResult.trimChannel(guildId, channelId, SaveableChannelsStore.saveLimit(channelId));
   }
   upsertMany(guild_id, channelId, messages, database) {
@@ -416,7 +416,7 @@ class Messages {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -468,7 +468,7 @@ class Messages {
             }
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp13) {
           c3 = 3;
           throw tmp13;

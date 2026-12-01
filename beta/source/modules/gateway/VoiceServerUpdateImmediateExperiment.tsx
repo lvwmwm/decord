@@ -1,11 +1,11 @@
-// Module ID: 14918
-// Function ID: 14919
+// Module ID: 15124
+// Function ID: 15125
 // Name: VoiceServerUpdateImmediateExperiment
-// Dependencies: [1450, 2]
+// Dependencies: [1452, 2]
 // Exports: isVoiceServerUpdateImmediateEnabled
 
-// Module 14918 (VoiceServerUpdateImmediateExperiment)
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+// Module 15124 (VoiceServerUpdateImmediateExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

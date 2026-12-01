@@ -1,11 +1,11 @@
-// Module ID: 15779
-// Function ID: 15780
+// Module ID: 15975
+// Function ID: 15976
 // Name: voiceSettingsEventHandlers
-// Dependencies: [15780, 10808, 2]
+// Dependencies: [15976, 10222, 2]
 
-// Module 15779 (voiceSettingsEventHandlers)
-import NativeRPCHelpers from "NativeRPCHelpers" /* 10808 */;
-import VoiceSettingsEventsFactory from "VoiceSettingsEventsFactory" /* 15780 */;
+// Module 15975 (voiceSettingsEventHandlers)
+import NativeRPCHelpers from "NativeRPCHelpers" /* 10222 */;
+import VoiceSettingsEventsFactory from "VoiceSettingsEventsFactory" /* 15976 */;
 import size from "module_2" /* 2 */;
 
 const importDefaultResultResult = VoiceSettingsEventsFactory(NativeRPCHelpers.getDeprecatedVoiceSettings, NativeRPCHelpers.getVoiceSettings);

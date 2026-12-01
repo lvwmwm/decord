@@ -1,14 +1,14 @@
-// Module ID: 5603
-// Function ID: 5604
+// Module ID: 5734
+// Function ID: 5735
 // Name: UserPlusIcon
-// Dependencies: [19, 21, 575, 5599, 5604, 2]
+// Dependencies: [19, 21, 575, 5730, 5735, 2]
 // Exports: UserPlusIcon
 
-// Module 5603 (UserPlusIcon)
+// Module 5734 (UserPlusIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5599 */;
-import AssetRegistry from "AssetRegistry" /* 5604 */;
+import BaseIconImage2 from "BaseIconImage" /* 5730 */;
+import AssetRegistry from "AssetRegistry" /* 5735 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

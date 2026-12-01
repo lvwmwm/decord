@@ -1,10 +1,10 @@
-// Module ID: 8537
-// Function ID: 8538
+// Module ID: 10099
+// Function ID: 10100
 // Name: stageAttachmentFiles
-// Dependencies: [5, 1071, 8468, 2]
+// Dependencies: [5, 1071, 8126, 2]
 // Exports: default
 
-// Module 8537 (stageAttachmentFiles)
+// Module 10099 (stageAttachmentFiles)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -72,13 +72,13 @@ let obj = function _stageAttachmentFiles() {
     });
     let tmp7 = globalThis;
     await Promise.all(constants);
-    await "HermesInternal";
+    await "JSON";
     constants = tmp;
     let flag = closure_1;
     if (closure_1 === undefined) {
       flag = false;
     }
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

@@ -1,11 +1,11 @@
-// Module ID: 16092
-// Function ID: 16093
+// Module ID: 16293
+// Function ID: 16294
 // Name: deleteWebAuthnCredentialWithToast
-// Dependencies: [5, 6433, 5595, 1112, 2]
+// Dependencies: [5, 6844, 5726, 1112, 2]
 // Exports: deleteWebAuthnCredentialWithToast
 
-// Module 16092 (deleteWebAuthnCredentialWithToast)
-import WebAuthnActionCreators from "WebAuthnActionCreators" /* 6433 */;
+// Module 16293 (deleteWebAuthnCredentialWithToast)
+import WebAuthnActionCreators from "WebAuthnActionCreators" /* 6844 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ let obj = function _deleteWebAuthnCredentialWithToast() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -74,7 +74,7 @@ let obj = function _deleteWebAuthnCredentialWithToast() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp25) {
           closure_3 = tmp25;

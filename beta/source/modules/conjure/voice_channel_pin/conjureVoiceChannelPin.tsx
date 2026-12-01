@@ -1,16 +1,16 @@
-// Module ID: 12312
-// Function ID: 12313
+// Module ID: 11482
+// Function ID: 11483
 // Name: conjureVoiceChannelPin
-// Dependencies: [5, 4762, 4845, 1071, 572, 6939, 11256, 2]
+// Dependencies: [5, 4893, 4976, 1071, 572, 7674, 8113, 2]
 // Exports: parseVoiceChannelPinOutcome, pinVoiceChannel, resolveVoiceChannelPin
 
-// Module 12312 (conjureVoiceChannelPin)
+// Module 11482 (conjureVoiceChannelPin)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 6939 */;
-import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 11256 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7674 */;
+import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8113 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -39,7 +39,7 @@ let obj = function _pinVoiceChannel() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;

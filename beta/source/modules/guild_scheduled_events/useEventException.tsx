@@ -1,11 +1,11 @@
-// Module ID: 7582
-// Function ID: 7583
+// Module ID: 8472
+// Function ID: 8473
 // Name: useEventException
-// Dependencies: [6633, 504, 2]
+// Dependencies: [5776, 504, 2]
 // Exports: default, getEventException
 
-// Module 7582 (useEventException)
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6633 */;
+// Module 8472 (useEventException)
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5776 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

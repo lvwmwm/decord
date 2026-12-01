@@ -1,18 +1,18 @@
-// Module ID: 9602
-// Function ID: 9603
+// Module ID: 11588
+// Function ID: 11589
 // Name: useMobilePurchaseSKU
-// Dependencies: [5, 19, 9112, 1386, 1071, 8852, 3, 9132, 5492, 1255, 572, 9117, 4726, 2152, 9319, 1268, 9135, 2]
+// Dependencies: [5, 19, 9119, 1388, 1071, 9106, 3, 9154, 5623, 1257, 572, 9124, 4857, 2154, 9312, 1270, 9157, 2]
 // Exports: default
 
-// Module 9602 (useMobilePurchaseSKU)
+// Module 11588 (useMobilePurchaseSKU)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 8852 */;
-import NativeCheckoutStore from "NativeCheckoutStore" /* 9112 */;
+import Constants2 from "Constants" /* 9106 */;
+import NativeCheckoutStore from "NativeCheckoutStore" /* 9119 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, orderRecord, v3;
@@ -139,7 +139,7 @@ export default function useMobilePurchaseSKU(skuId) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -180,7 +180,7 @@ export default function useMobilePurchaseSKU(skuId) {
               }
               closure_1_8();
               v3 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else if (1 === c5) {
             c4 = 0;
@@ -260,7 +260,7 @@ export default function useMobilePurchaseSKU(skuId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -420,7 +420,7 @@ export default function useMobilePurchaseSKU(skuId) {
           }
           c4 = 0;
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
         const obj18 = { productId: closure_130_1, skuId: closure_130_0, isOneTimePurchase: true, analyticsLoadId: closure_130_3, analyticsLocations: closure_130_2, analyticsData: closure_130_4, isGift: closure_130_19, giftInfoOptions: options, googleOfferId: closure_130_17, onPurchaseError: closure_130_22 };
         options = undefined;

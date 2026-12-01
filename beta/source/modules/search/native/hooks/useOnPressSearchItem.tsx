@@ -1,27 +1,27 @@
-// Module ID: 18749
-// Function ID: 18750
+// Module ID: 18980
+// Function ID: 18981
 // Name: useOnPressSearchItem
-// Dependencies: [5, 19, 8343, 4762, 13217, 8576, 18750, 8575, 1071, 4769, 13203, 13228, 1379, 5594, 1112, 7255, 5592, 1500, 13311, 18751, 13206, 8631, 8649, 1107, 6439, 8217, 7737, 5646, 6494, 2119, 6419, 14705, 5947, 7285, 7286, 1098, 13224, 2]
+// Dependencies: [5, 19, 8307, 4893, 13309, 9020, 18981, 9019, 1071, 4900, 13295, 13326, 1381, 5725, 1112, 7813, 5723, 1502, 13415, 18982, 13298, 9041, 9059, 1107, 6850, 8805, 7848, 6127, 8451, 2121, 6834, 14712, 7082, 7126, 7032, 1098, 13322, 2]
 // Exports: useOnPressConversationCitation, useOnPressDMItem, useOnPressGroupDMItem, useOnPressGuildTextChannel, useOnPressGuildVoiceChannel, useOnPressMediaItem, useOnPressMessageItem, useOnPressSearchHistoryText, useOnPressSearchLink
 
-// Module 18749 (useOnPressSearchItem)
+// Module 18980 (useOnPressSearchItem)
 import intl2 from "intl" /* 1112 */;
-import URLUtilsDefault from "URLUtils" /* 1379 */;
-import ChannelConstants from "ChannelConstants" /* 4769 */;
-import ToastUtils from "ToastUtils" /* 5594 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7255 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7737 */;
-import TrackingConstants from "TrackingConstants" /* 8575 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13203 */;
-import TrackingDefault from "Tracking" /* 13224 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13228 */;
-import SearchNavigatorConstants from "SearchNavigatorConstants" /* 18750 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7813 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
+import TrackingConstants from "TrackingConstants" /* 9019 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13295 */;
+import TrackingDefault from "Tracking" /* 13322 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13326 */;
+import SearchNavigatorConstants from "SearchNavigatorConstants" /* 18981 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8343 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import SearchQueryStore from "SearchQueryStore" /* 13217 */;
-import SearchConstants from "SearchConstants" /* 8576 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8307 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SearchQueryStore from "SearchQueryStore" /* 13309 */;
+import SearchConstants from "SearchConstants" /* 9020 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -66,7 +66,7 @@ let obj = function _handleVoiceOrStageChannelConnectPress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -96,7 +96,7 @@ let obj = function _handleVoiceOrStageChannelConnectPress() {
         } else {
           value.openGuildVoiceModal(closure_0, "Channel List");
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp11) {
         c3 = 3;
@@ -234,7 +234,7 @@ export function useOnPressConversationCitation(searchContext) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -301,7 +301,7 @@ export function useOnPressConversationCitation(searchContext) {
               }
             });
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         }
       } catch (tmp9) {
@@ -434,7 +434,7 @@ export function useOnPressMediaItem(searchContext) {
 }
 export function useOnPressGroupDMItem(searchContext) {
   searchContext = searchContext.searchContext;
-  obj = searchContext(1500);
+  obj = searchContext(1502);
   navigation = obj.useNavigation();
   const items = [navigation, searchContext];
   return react.useCallback((channelId) => {
@@ -463,7 +463,7 @@ export function useOnPressGroupDMItem(searchContext) {
 }
 export function useOnPressDMItem(searchContext) {
   searchContext = searchContext.searchContext;
-  obj = searchContext(1500);
+  obj = searchContext(1502);
   navigation = obj.useNavigation();
   const items = [navigation, searchContext];
   return react.useCallback((userId, arg1) => {
@@ -538,7 +538,7 @@ export function useOnPressGuildVoiceChannel(searchContext) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -583,7 +583,7 @@ export function useOnPressGuildVoiceChannel(searchContext) {
               }
             }
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else if (arg0 === 1) {
           c3 = 3;

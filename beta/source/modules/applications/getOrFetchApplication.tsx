@@ -1,13 +1,13 @@
-// Module ID: 12196
-// Function ID: 12197
+// Module ID: 12301
+// Function ID: 12302
 // Name: getOrFetchApplication
-// Dependencies: [5, 2164, 6659, 2]
+// Dependencies: [5, 2166, 6972, 2]
 // Exports: default
 
-// Module 12196 (getOrFetchApplication)
-import ApplicationActionCreators from "ApplicationActionCreators" /* 6659 */;
+// Module 12301 (getOrFetchApplication)
+import ApplicationActionCreators from "ApplicationActionCreators" /* 6972 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2164 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;
@@ -27,7 +27,7 @@ let obj = function _getOrFetchApplication() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;

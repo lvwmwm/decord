@@ -1,27 +1,27 @@
-// Module ID: 18758
-// Function ID: 18759
+// Module ID: 18989
+// Function ID: 18990
 // Name: DMRow
-// Dependencies: [5, 32, 19, 17, 4914, 5651, 4855, 1071, 21, 4913, 575, 5504, 4969, 13513, 504, 10392, 1186, 7778, 14114, 18743, 2]
+// Dependencies: [5, 32, 19, 17, 5045, 6015, 4986, 1071, 21, 5044, 575, 5635, 5100, 11365, 504, 8634, 1187, 8560, 13971, 18974, 2]
 
-// Module 18758 (DMRow)
+// Module 18989 (DMRow)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import UserUtils from "UserUtils" /* 4969 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7778 */;
-import BotTagDefault from "BotTag" /* 10392 */;
-import ActivityStatusDefault from "ActivityStatus" /* 13513 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14114 */;
+import native from "native" /* 1187 */;
+import UserUtils from "UserUtils" /* 5100 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8560 */;
+import BotTagDefault from "BotTag" /* 8634 */;
+import ActivityStatusDefault from "ActivityStatus" /* 11365 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13971 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
-import PresenceStore from "PresenceStore" /* 5651 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import PresenceStore from "PresenceStore" /* 6015 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const UserUtilsDefault = UserUtils;
@@ -117,7 +117,7 @@ const memoResult = react.memo(function DMRow(user) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -157,7 +157,7 @@ const memoResult = react.memo(function DMRow(user) {
           c3 = 0;
           closure_128_8(false);
           c4 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp20) {
         closure_2 = tmp20;
@@ -207,7 +207,7 @@ const memoResult = react.memo(function DMRow(user) {
     if (tmp4Result) {
       const obj5 = { style: title.tag, children: map1(Icon, obj6) };
       obj6 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: AssetRegistryDefault, disableColor: true };
-      Icon = tmp5(1186).Icon;
+      Icon = tmp5(1187).Icon;
       tmp4Result = tmp4(tmp2, obj5);
     }
     items[2] = tmp4Result;
@@ -215,7 +215,7 @@ const memoResult = react.memo(function DMRow(user) {
     if (tmp4Result2) {
       const obj7 = { style: title.tag, children: map1(Icon2, obj8) };
       obj8 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: AssetRegistryDefault2, disableColor: true };
-      Icon2 = tmp5(1186).Icon;
+      Icon2 = tmp5(1187).Icon;
       tmp4Result2 = tmp4(tmp2, obj7);
     }
     items[3] = tmp4Result2;

@@ -1,35 +1,35 @@
-// Module ID: 19144
-// Function ID: 19145
+// Module ID: 19374
+// Function ID: 19375
 // Name: LaunchPadSearchResults
-// Dependencies: [19, 17, 2188, 6664, 4784, 6553, 21, 4913, 575, 18769, 6835, 504, 5519, 19145, 7030, 18770, 19146, 7322, 18772, 19147, 10063, 19148, 19153, 19154, 19156, 17640, 5504, 1112, 1494, 18771, 7449, 2]
+// Dependencies: [19, 17, 2190, 6977, 4915, 6169, 21, 5044, 575, 19000, 8602, 504, 5650, 19375, 6153, 19001, 19376, 7053, 19003, 19377, 8948, 19378, 19383, 19384, 19386, 17849, 5635, 1112, 1496, 19002, 7429, 2]
 
-// Module 19144 (LaunchPadSearchResults)
+// Module 19374 (LaunchPadSearchResults)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import ReadStateConstants from "ReadStateConstants" /* 6553 */;
-import transitionToGuild from "transitionToGuild" /* 6835 */;
-import GuildIconDefault from "GuildIcon" /* 7322 */;
-import _mod10063 from "module_10063" /* 10063 */;
-import RedesignCategory from "RedesignCategory" /* 17640 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 18769 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 18770 */;
-import getScaledChannelRowHeightDefault from "getScaledChannelRowHeight" /* 18771 */;
-import renderChannelContentDefault from "renderChannelContent" /* 18772 */;
-import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 19145 */;
-import UnreadBadgeDefault from "UnreadBadge" /* 19146 */;
-import renderChannelBadgeDefault from "renderChannelBadge" /* 19147 */;
-import shared_TextChannelDefault from "shared/TextChannel" /* 19148 */;
-import shared_DMChannelDefault from "shared/DMChannel" /* 19153 */;
-import VoiceOrStageChannelDefault from "VoiceOrStageChannel" /* 19154 */;
-import LaunchPadSearchResultUserDefault from "LaunchPadSearchResultUser" /* 19156 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ReadStateConstants from "ReadStateConstants" /* 6169 */;
+import GuildIconDefault from "GuildIcon" /* 7053 */;
+import transitionToGuild from "transitionToGuild" /* 8602 */;
+import _mod8948 from "module_8948" /* 8948 */;
+import RedesignCategory from "RedesignCategory" /* 17849 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19000 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19001 */;
+import getScaledChannelRowHeightDefault from "getScaledChannelRowHeight" /* 19002 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19003 */;
+import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 19375 */;
+import UnreadBadgeDefault from "UnreadBadge" /* 19376 */;
+import renderChannelBadgeDefault from "renderChannelBadge" /* 19377 */;
+import shared_TextChannelDefault from "shared/TextChannel" /* 19378 */;
+import shared_DMChannelDefault from "shared/DMChannel" /* 19383 */;
+import VoiceOrStageChannelDefault from "VoiceOrStageChannel" /* 19384 */;
+import LaunchPadSearchResultUserDefault from "LaunchPadSearchResultUser" /* 19386 */;
 import react_mod from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2188 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 6664 */;
-import GuildStore from "GuildStore" /* 4784 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 6977 */;
+import GuildStore from "GuildStore" /* 4915 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -44,23 +44,23 @@ function renderItemJSX(result) {
     return null;
   } else {
     const type = result.type;
-    if (_mod10063.AutocompleterResultTypes.GUILD === type) {
+    if (_mod8948.AutocompleterResultTypes.GUILD === type) {
       const obj2 = { guild: result.record };
       return React4(closure_14, obj2);
-    } else if (_mod10063.AutocompleterResultTypes.TEXT_CHANNEL === type) {
+    } else if (_mod8948.AutocompleterResultTypes.TEXT_CHANNEL === type) {
       const obj3 = { channel: result.record, navigationReplace: true, showGuildBadgeIcon: true };
       return React4(shared_TextChannelDefault, obj3);
-    } else if (_mod10063.AutocompleterResultTypes.GROUP_DM === type) {
+    } else if (_mod8948.AutocompleterResultTypes.GROUP_DM === type) {
       const obj5 = { channel: result.record, navigationReplace: true };
       return React4(shared_DMChannelDefault, obj5);
-    } else if (_mod10063.AutocompleterResultTypes.VOICE_CHANNEL === type) {
+    } else if (_mod8948.AutocompleterResultTypes.VOICE_CHANNEL === type) {
       const obj6 = { channel: result.record };
       return React4(VoiceOrStageChannelDefault, obj6);
-    } else if (_mod10063.AutocompleterResultTypes.USER === type) {
+    } else if (_mod8948.AutocompleterResultTypes.USER === type) {
       const obj7 = { user: null, comparator: null };
       ({ record: obj4.user, comparator: obj4.comparator } = result);
       return React4(LaunchPadSearchResultUserDefault, obj7);
-    } else if (_mod10063.AutocompleterResultTypes.HEADER === type) {
+    } else if (_mod8948.AutocompleterResultTypes.HEADER === type) {
       const obj8 = { name: result.record.text, styles: tmp };
       const tmp13Result = RedesignCategory;
       return tmp13Result.renderCategoryItem(obj8);
@@ -113,7 +113,7 @@ let closure_14 = react.memo(function Guild(guild) {
     return obj;
   });
   ({ unread, mentionCount, isMentionLowImportance } = stateFromStoresObject);
-  const obj2 = guild(5519);
+  const obj2 = guild(5650);
   const fontScale = obj2.useFontScale();
   const items2 = [LocaleStore];
   const obj3 = guild(504);
@@ -121,7 +121,7 @@ let closure_14 = react.memo(function Guild(guild) {
   const obj4 = { onPress: callback, underlayColor: tmp.pressableUnderlayColor.backgroundColor, style: items3, children: tmp8(closure_11(closure_10, obj5), { fontScale }) };
   items3 = [tmp.pressable, { borderRadius: tmp2.container.borderRadius }];
   const tmp7 = renderChannelPressableWrapperDefault;
-  const PressableHighlight = guild(7030).PressableHighlight;
+  const PressableHighlight = guild(6153).PressableHighlight;
   obj5 = { children: items4 };
   items4 = [, , ];
   const obj6 = { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES };
@@ -243,7 +243,7 @@ const memoResult = react.memo(function InitialResultsInner(history) {
       } else {
         tmp3 = unreads[arg1];
       }
-      if (tmp3.type === _mod10063.AutocompleterResultTypes.VOICE_CHANNEL) {
+      if (tmp3.type === _mod8948.AutocompleterResultTypes.VOICE_CHANNEL) {
         diff = getScaledChannelRowHeightDefault(fontScale) + voiceUsers.voiceUsers.height - 2;
       } else {
         diff = getScaledChannelRowHeightDefault(fontScale);

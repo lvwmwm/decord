@@ -1,26 +1,26 @@
-// Module ID: 16267
-// Function ID: 16268
+// Module ID: 16468
+// Function ID: 16469
 // Name: UserSettingsAuthedApps
-// Dependencies: [19, 17, 6825, 1071, 21, 4913, 575, 7008, 7766, 14737, 5617, 504, 1501, 7012, 5504, 1112, 1500, 7045, 7754, 7411, 7415, 2]
+// Dependencies: [19, 17, 6390, 1071, 21, 5044, 575, 7736, 8548, 14739, 5748, 504, 1503, 7518, 5635, 1112, 1502, 6145, 8539, 7348, 7352, 2]
 // Exports: AuthorizedAppRow, AuthorizedAppsEmpty, AuthorizedAppsHeader, DisclosureIcon, useAuthorizedApps
 
-// Module 16267 (UserSettingsAuthedApps)
+// Module 16468 (UserSettingsAuthedApps)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5617 */;
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 6825 */;
-import applications from "applications" /* 7008 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7411 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7415 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 7754 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 7766 */;
-import EmbedIcon from "EmbedIcon" /* 14737 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5748 */;
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 6390 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7348 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7352 */;
+import applications from "applications" /* 7736 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 8539 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 8548 */;
+import EmbedIcon from "EmbedIcon" /* 14739 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const AuthorizedAppsStore = AuthorizedAppsStore2;
@@ -78,7 +78,7 @@ export function useAuthorizedApps() {
   });
   appAuthTokens = stateFromStoresObject.appAuthTokens;
   const fetchState = stateFromStoresObject.fetchState;
-  const obj2 = appAuthTokens(1501);
+  const obj2 = appAuthTokens(1503);
   const focusEffect = obj2.useFocusEffect(react.useCallback(() => {
     const obj = closure_1(dependencyMap[13]);
     return obj.fetch();
@@ -143,7 +143,7 @@ export function AuthorizedAppRow(app) {
   let start;
   app = app.app;
   ({ start, end } = app);
-  let obj = app(1500);
+  let obj = app(1502);
   importDefault = obj.useNavigation();
   let obj2 = {
     icon: closure_10(TableRowApplicationIconDefault, obj3),
@@ -163,7 +163,7 @@ export function AuthorizedAppRow(app) {
     start,
     end
   };
-  const TableRow = app(7045).TableRow;
+  const TableRow = app(6145).TableRow;
   obj3 = { application: app.application };
   return closure_10(TableRow, obj2);
 }

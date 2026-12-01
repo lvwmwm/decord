@@ -1,19 +1,19 @@
-// Module ID: 15724
-// Function ID: 15725
+// Module ID: 15918
+// Function ID: 15919
 // Name: providers
-// Dependencies: [5, 6689, 6354, 1071, 2144, 1082, 7068, 6909, 10806, 10809, 6691, 572, 1107, 7024, 2]
+// Dependencies: [5, 7463, 5798, 1071, 2146, 1082, 7533, 7645, 10220, 10223, 6179, 572, 1107, 7748, 2]
 
-// Module 15724 (providers)
+// Module 15918 (providers)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import RPCErrorDefault from "RPCError" /* 6909 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7068 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 10806 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7533 */;
+import RPCErrorDefault from "RPCError" /* 7645 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 10220 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 6689 */;
-import Constants_mod from "Constants" /* 6354 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7463 */;
+import Constants_mod from "Constants" /* 5798 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import Constants_mod3 from "Constants" /* 2144 */;
+import Constants_mod3 from "Constants" /* 2146 */;
 import Constants_mod4 from "Constants" /* 1082 */;
 import size from "module_2" /* 2 */;
 
@@ -47,7 +47,7 @@ let value = function _refreshProviderAccessToken() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -266,7 +266,7 @@ let closure_11 = _asyncToGenerator(async function(arg0, value) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -295,7 +295,7 @@ let closure_11 = _asyncToGenerator(async function(arg0, value) {
           access_token = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "Path", done: true };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === c3) {
         if (arg0 === 1) {

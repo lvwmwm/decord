@@ -1,37 +1,39 @@
-// Module ID: 15698
-// Function ID: 15699
+// Module ID: 15887
+// Function ID: 15888
 // Name: crossPlatformRPCCommands
-// Dependencies: [15699, 15703, 15705, 15706, 15707, 15708, 15709, 15710, 15712, 15722, 15723, 15724, 15725, 15726, 15727, 15728, 15735, 15737, 15740, 15741, 15742, 15743, 15744, 15745, 15746, 15747, 15748, 15749, 2]
+// Dependencies: [15888, 15892, 15894, 15895, 15896, 15899, 15900, 15903, 15904, 15905, 15907, 15916, 15917, 15918, 15919, 15920, 15921, 15922, 15929, 15931, 15934, 15935, 15936, 15937, 15938, 15939, 15940, 15941, 15942, 15943, 2]
 
-// Module 15698 (crossPlatformRPCCommands)
-import applicationDefault from "application" /* 15699 */;
-import certifiedDevicesDefault from "certifiedDevices" /* 15703 */;
-import channelsDefault from "channels" /* 15705 */;
-import commands_configDefault from "commands/config" /* 15706 */;
-import contextDefault from "context" /* 15707 */;
-import guildsDefault from "guilds" /* 15708 */;
-import imagesDefault from "images" /* 15709 */;
-import invitesDefault from "invites" /* 15710 */;
-import linksDefault from "links" /* 15712 */;
-import logsDefault from "logs" /* 15722 */;
-import networkingDefault from "networking" /* 15723 */;
-import providersDefault from "providers" /* 15724 */;
-import relationshipsDefault from "relationships" /* 15725 */;
-import setActivityDefault from "setActivity" /* 15726 */;
-import setOrientationLockStateDefault from "setOrientationLockState" /* 15727 */;
-import merged15Default from "merged15" /* 15728 */;
-import subscriptionsDefault from "subscriptions" /* 15735 */;
-import commands_userProfileDefault from "commands/userProfile" /* 15737 */;
-import usersDefault from "users" /* 15740 */;
-import userSettingsDefault from "userSettings" /* 15741 */;
-import platformBehaviorsDefault from "platformBehaviors" /* 15742 */;
-import soundboardDefault from "soundboard" /* 15743 */;
-import commands_conjureDevicePermissionsDefault from "commands/conjureDevicePermissions" /* 15744 */;
-import conjureLivePreviewDefault from "conjureLivePreview" /* 15745 */;
-import conjureVoiceDefault from "conjureVoice" /* 15746 */;
-import activitiesDefault from "activities" /* 15747 */;
-import questsDefault from "quests" /* 15748 */;
-import voiceChannelChatDefault from "voiceChannelChat" /* 15749 */;
+// Module 15887 (crossPlatformRPCCommands)
+import applicationDefault from "application" /* 15888 */;
+import certifiedDevicesDefault from "certifiedDevices" /* 15892 */;
+import channelsDefault from "channels" /* 15894 */;
+import commands_configDefault from "commands/config" /* 15895 */;
+import commands_confirmModalDefault from "commands/confirmModal" /* 15896 */;
+import contextDefault from "context" /* 15899 */;
+import gameProfileDefault from "gameProfile" /* 15900 */;
+import guildsDefault from "guilds" /* 15903 */;
+import imagesDefault from "images" /* 15904 */;
+import invitesDefault from "invites" /* 15905 */;
+import linksDefault from "links" /* 15907 */;
+import logsDefault from "logs" /* 15916 */;
+import networkingDefault from "networking" /* 15917 */;
+import providersDefault from "providers" /* 15918 */;
+import relationshipsDefault from "relationships" /* 15919 */;
+import setActivityDefault from "setActivity" /* 15920 */;
+import setOrientationLockStateDefault from "setOrientationLockState" /* 15921 */;
+import merged17Default from "merged17" /* 15922 */;
+import subscriptionsDefault from "subscriptions" /* 15929 */;
+import commands_userProfileDefault from "commands/userProfile" /* 15931 */;
+import usersDefault from "users" /* 15934 */;
+import userSettingsDefault from "userSettings" /* 15935 */;
+import platformBehaviorsDefault from "platformBehaviors" /* 15936 */;
+import soundboardDefault from "soundboard" /* 15937 */;
+import commands_conjureDevicePermissionsDefault from "commands/conjureDevicePermissions" /* 15938 */;
+import conjureLivePreviewDefault from "conjureLivePreview" /* 15939 */;
+import conjureVoiceDefault from "conjureVoice" /* 15940 */;
+import activitiesDefault from "activities" /* 15941 */;
+import questsDefault from "quests" /* 15942 */;
+import voiceChannelChatDefault from "voiceChannelChat" /* 15943 */;
 import size from "module_2" /* 2 */;
 
 const obj = {};
@@ -39,7 +41,9 @@ const application = Object.assign(applicationDefault);
 const certifiedDevices = Object.assign(certifiedDevicesDefault);
 const channels = Object.assign(channelsDefault);
 const config = Object.assign(commands_configDefault);
+const confirmModal = Object.assign(commands_confirmModalDefault);
 const context = Object.assign(contextDefault);
+const gameProfile = Object.assign(gameProfileDefault);
 const guilds = Object.assign(guildsDefault);
 const images = Object.assign(imagesDefault);
 const invites = Object.assign(invitesDefault);
@@ -50,7 +54,7 @@ const providers = Object.assign(providersDefault);
 const relationships = Object.assign(relationshipsDefault);
 const setActivity = Object.assign(setActivityDefault);
 const setOrientationLockState = Object.assign(setOrientationLockStateDefault);
-const merged15 = Object.assign(merged15Default);
+const merged17 = Object.assign(merged17Default);
 const subscriptions = Object.assign(subscriptionsDefault);
 const userProfile = Object.assign(commands_userProfileDefault);
 const users = Object.assign(usersDefault);

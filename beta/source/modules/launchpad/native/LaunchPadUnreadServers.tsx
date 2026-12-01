@@ -1,22 +1,22 @@
-// Module ID: 19137
-// Function ID: 19138
+// Module ID: 19367
+// Function ID: 19368
 // Name: LaunchPadUnreadServers
-// Dependencies: [19, 17, 4762, 6619, 1386, 1071, 21, 4913, 575, 6835, 19138, 504, 1186, 10129, 5600, 14309, 7737, 5646, 8566, 17640, 1494, 19143, 1112, 7449, 2]
+// Dependencies: [19, 17, 4893, 6933, 1388, 1071, 21, 5044, 575, 8602, 19368, 504, 1187, 9617, 5731, 14512, 7848, 6127, 9010, 17849, 1496, 19373, 1112, 7429, 2]
 
-// Module 19137 (LaunchPadUnreadServers)
+// Module 19367 (LaunchPadUnreadServers)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import transitionToChannel from "transitionToChannel" /* 5646 */;
-import transitionToGuild from "transitionToGuild" /* 6835 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7737 */;
-import isGuildSelectableDefault from "isGuildSelectable" /* 19143 */;
+import transitionToChannel from "transitionToChannel" /* 6127 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
+import transitionToGuild from "transitionToGuild" /* 8602 */;
+import isGuildSelectableDefault from "isGuildSelectable" /* 19373 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import ReadStateStore from "ReadStateStore" /* 6619 */;
-import UserStore from "UserStore" /* 1386 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import ReadStateStore from "ReadStateStore" /* 6933 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -55,7 +55,7 @@ let closure_13 = react.memo(function GuildItemInner(guildId) {
   const callback = react.useCallback(() => {
     onGuildSelect(guildId);
   }, items);
-  let obj = { style: tmp.guildWrapper, children: closure_10(onGuildSelect(19138), obj2) };
+  let obj = { style: tmp.guildWrapper, children: closure_10(onGuildSelect(19368), obj2) };
   const callback1 = react.useCallback(() => {
     const obj = transitionToGuild;
     obj.transitionToGuild(guildId);
@@ -103,7 +103,7 @@ let closure_14 = react.memo(function PrivateChannelItemInner(channelId) {
   }
   if (type === ChannelTypes.DM) {
     if (null != stateFromStores1) {
-      let obj2 = { style: tmp.privateChannelIcon, user: stateFromStores1, guildId: "Array", size: tmp2(tmp3[12]).AvatarSizes.LARGE_48 };
+      let obj2 = { style: tmp.privateChannelIcon, user: stateFromStores1, guildId: "t", size: tmp2(tmp3[12]).AvatarSizes.LARGE_48 };
       const Avatar = tmp2(tmp3[12]).Avatar;
       tmp9Result = closure_10(Avatar, obj2);
     }

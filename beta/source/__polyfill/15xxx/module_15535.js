@@ -1,7 +1,9 @@
 // Module ID: 15535
 // Function ID: 15536
-// Dependencies: []
+// Dependencies: [15526]
 
 // Module 15535
+import _mod15526 from "module_15526" /* 15526 */;
 
-export const collations = ["big5han", "compat", "dict", "direct", "ducet", "emoji", "eor", "gb2312", "phonebk", "phonetic", "pinyin", "reformed", "search", "searchjl", "standard", "stroke", "trad", "unihan", "zhuyin"];
+
+export default (arg0, arg1, arg2) => 0 !== _mod15526(arg0, arg1, arg2);

@@ -1,13 +1,13 @@
-// Module ID: 20027
-// Function ID: 20028
+// Module ID: 20293
+// Function ID: 20294
 // Name: useArchiveOrDelete
-// Dependencies: [5, 32, 19, 16629, 16642, 1112, 5861, 1186, 38, 5594, 2]
+// Dependencies: [5, 32, 19, 16838, 16851, 1112, 6048, 1187, 38, 5725, 2]
 // Exports: default
 
-// Module 20027 (useArchiveOrDelete)
+// Module 20293 (useArchiveOrDelete)
 import intl13 from "intl" /* 1112 */;
-import ToastUtilsAll from "ToastUtils" /* 5594 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 16642 */;
+import ToastUtilsAll from "ToastUtils" /* 5725 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 16851 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -52,7 +52,7 @@ export default function useArchiveOrDelete(guildId, groupListingId, editStateId,
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -125,7 +125,7 @@ export default function useArchiveOrDelete(guildId, groupListingId, editStateId,
               closure_128_3.goBack();
             }
             c2 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp30) {
           c2 = 3;

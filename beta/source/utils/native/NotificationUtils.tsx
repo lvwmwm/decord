@@ -1,14 +1,14 @@
-// Module ID: 13294
-// Function ID: 13295
+// Module ID: 13398
+// Function ID: 13399
 // Name: NotificationUtils
-// Dependencies: [5, 13285, 1071, 13288, 1255, 10866, 7802, 10888, 2]
+// Dependencies: [5, 13390, 1071, 13393, 1257, 10279, 7880, 10300, 2]
 
-// Module 13294 (NotificationUtils)
+// Module 13398 (NotificationUtils)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import PushNotificationDefault from "PushNotification" /* 10866 */;
-import SoundUtils from "SoundUtils" /* 10888 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13285 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import PushNotificationDefault from "PushNotification" /* 10279 */;
+import SoundUtils from "SoundUtils" /* 10300 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13390 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -16,7 +16,7 @@ const require = globalThis.__r;
 let _require, c0;
 
 let tmp;
-const react_nativeDefault = tmp(7802);
+const react_nativeDefault = tmp(7880);
 const PermissionStateType = PushNotificationPermissionStore.PermissionStateType;
 const AnalyticEvents = Constants.AnalyticEvents;
 let obj = {
@@ -89,7 +89,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -103,7 +103,7 @@ let obj = {
             return obj;
           } else {
             c0 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp3) {
           c0 = 3;

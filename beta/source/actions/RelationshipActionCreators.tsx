@@ -1,30 +1,30 @@
-// Module ID: 7740
-// Function ID: 7741
+// Module ID: 7851
+// Function ID: 7852
 // Name: RelationshipActionCreators
-// Dependencies: [32, 5, 4855, 1386, 1071, 7741, 6504, 7294, 5860, 6514, 1112, 7742, 7743, 7744, 6483, 6490, 1284, 4969, 4920, 6510, 572, 6509, 2]
+// Dependencies: [32, 5, 4986, 1388, 1071, 7852, 7841, 7018, 6047, 6994, 1112, 7853, 7854, 7855, 7856, 7863, 1286, 5100, 5051, 7847, 572, 7846, 2]
 
-// Module 7740 (RelationshipActionCreators)
+// Module 7851 (RelationshipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl10 from "intl" /* 1112 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import shared from "shared" /* 4920 */;
-import UserUtilsDefault from "UserUtils" /* 4969 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5860 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 6483 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 6490 */;
-import Constants2 from "Constants" /* 6504 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 6509 */;
-import SafetyToastsUtils from "SafetyToastsUtils" /* 6510 */;
-import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6514 */;
-import ContextMenuActionCreators from "ContextMenuActionCreators" /* 7294 */;
-import RelationshipConstants from "RelationshipConstants" /* 7741 */;
-import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 7742 */;
-import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7743 */;
-import FriendsUtils from "FriendsUtils" /* 7744 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import shared from "shared" /* 5051 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
+import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6994 */;
+import ContextMenuActionCreators from "ContextMenuActionCreators" /* 7018 */;
+import Constants2 from "Constants" /* 7841 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7846 */;
+import SafetyToastsUtils from "SafetyToastsUtils" /* 7847 */;
+import RelationshipConstants from "RelationshipConstants" /* 7852 */;
+import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 7853 */;
+import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7854 */;
+import FriendsUtils from "FriendsUtils" /* 7855 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7856 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 7863 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import UserStore from "UserStore" /* 1386 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -156,7 +156,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -251,12 +251,12 @@ let obj2 = {
     }
     dependencyMap = UserStore.getUser(userId);
     const relationshipType = RelationshipStore.getRelationshipType(userId);
-    const HTTP = type(1284).HTTP;
+    const HTTP = type(1286).HTTP;
     const request = { url: closure_8.USER_RELATIONSHIP(userId), body, context, oldFormErrors: true, rejectWithError: obj3.rejectWithMigratedError() };
     const put = HTTP.put;
     body = { type, from_friend_suggestion: fromFriendSuggestion, confirm_stranger_request: confirmStrangerRequest };
     const merged = Object.assign(captchaPayload);
-    obj3 = type(1284);
+    obj3 = type(1286);
     const putResult = put(request);
     const nextPromise = putResult.then(() => {
       if (type === constants.BLOCKED) {

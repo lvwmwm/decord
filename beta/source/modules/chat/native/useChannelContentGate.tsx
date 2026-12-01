@@ -1,21 +1,21 @@
-// Module ID: 11747
-// Function ID: 11748
+// Module ID: 11784
+// Function ID: 11785
 // Name: useChannelContentGate
-// Dependencies: [19, 21, 6419, 6439, 11290, 11748, 11750, 11752, 2]
+// Dependencies: [19, 21, 6834, 6850, 9586, 11785, 11787, 11789, 2]
 // Exports: renderChannelContentGate, useChannelContentGate
 
-// Module 11747 (useChannelContentGate)
+// Module 11784 (useChannelContentGate)
 import Fragment from "Fragment" /* 21 */;
-import AgeGateUtils from "AgeGateUtils" /* 6419 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6439 */;
-import NsfwGateChatDefault from "NsfwGateChat" /* 11748 */;
-import GuildNSFWDefault from "GuildNSFW" /* 11750 */;
-import ChannelSpoilerDefault from "ChannelSpoiler" /* 11752 */;
+import AgeGateUtils from "AgeGateUtils" /* 6834 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6850 */;
+import NsfwGateChatDefault from "NsfwGateChat" /* 11785 */;
+import GuildNSFWDefault from "GuildNSFW" /* 11787 */;
+import ChannelSpoilerDefault from "ChannelSpoiler" /* 11789 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const age_gate_AgeGateUtils = tmp(11290);
+const age_gate_AgeGateUtils = tmp(9586);
 const jsx = Fragment.jsx;
 const constants = { IOS_GUILD_NSFW: "NsfwGateChat", CHANNEL_NSFW: "GuildNSFW", CHANNEL_SPOILER: "ChannelSpoiler" };
 const result = size.fileFinishedImporting("modules/chat/native/useChannelContentGate.tsx");

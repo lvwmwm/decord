@@ -1,10 +1,10 @@
-// Module ID: 13181
-// Function ID: 13182
+// Module ID: 13277
+// Function ID: 13278
 // Name: directory_channels/GuildDirectoryUtils
-// Dependencies: [5, 19, 21, 13176, 5861, 13182, 2119, 2]
+// Dependencies: [5, 19, 21, 13272, 6048, 13278, 2121, 2]
 // Exports: onAddDirectoryGuildEntry
 
-// Module 13181 (directory_channels/GuildDirectoryUtils)
+// Module 13277 (directory_channels/GuildDirectoryUtils)
 import Fragment from "Fragment" /* 21 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -41,9 +41,9 @@ let obj = function _onAddDirectoryGuildEntry() {
       isDismissable: false
     };
     obj.openLazy(obj8);
-    await "HermesInternal";
+    await "JSON";
     ({ directoryChannelId: c0, directoryGuildName: c1, guild: c2, description: c3, category: c4, onClose: c5 } = closure_0);
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

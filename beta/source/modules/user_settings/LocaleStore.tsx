@@ -1,16 +1,16 @@
-// Module ID: 2188
-// Function ID: 2189
+// Module ID: 2190
+// Function ID: 2191
 // Name: LocaleStore
-// Dependencies: [5, 2189, 1230, 4724, 1112, 504, 572, 2]
+// Dependencies: [5, 2191, 1232, 4855, 1112, 504, 572, 2]
 
-// Module 2188 (LocaleStore)
+// Module 2190 (LocaleStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl from "intl" /* 1112 */;
-import IntlLoaderStore from "IntlLoaderStore" /* 2189 */;
-import DiscordNativeDefault from "DiscordNative" /* 4724 */;
+import IntlLoaderStore from "IntlLoaderStore" /* 2191 */;
+import DiscordNativeDefault from "DiscordNative" /* 4855 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1230 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3;
@@ -30,7 +30,7 @@ let obj = function _getSystemLocale() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

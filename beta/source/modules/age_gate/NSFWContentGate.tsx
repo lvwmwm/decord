@@ -1,13 +1,13 @@
-// Module ID: 6438
-// Function ID: 6439
+// Module ID: 6849
+// Function ID: 6850
 // Name: NSFWContentGate
-// Dependencies: [4780, 4784, 1386, 2]
+// Dependencies: [4911, 4915, 1388, 2]
 // Exports: currentUserCanSeeNSFW, isChannelOrGuildNSFW, isNSFWActivityVisible, userCannotSeeNSFWContent
 
-// Module 6438 (NSFWContentGate)
-import GuildRecord from "GuildRecord" /* 4780 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import UserStore from "UserStore" /* 1386 */;
+// Module 6849 (NSFWContentGate)
+import GuildRecord from "GuildRecord" /* 4911 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const isGuildNSFW = GuildRecord.isGuildNSFW;

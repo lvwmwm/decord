@@ -1,14 +1,14 @@
-// Module ID: 17028
-// Function ID: 17029
+// Module ID: 17235
+// Function ID: 17236
 // Name: CarIcon
-// Dependencies: [19, 21, 575, 5599, 17029, 2]
+// Dependencies: [19, 21, 575, 5730, 17236, 2]
 // Exports: CarIcon
 
-// Module 17028 (CarIcon)
+// Module 17235 (CarIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5599 */;
-import AssetRegistry from "AssetRegistry" /* 17029 */;
+import BaseIconImage2 from "BaseIconImage" /* 5730 */;
+import AssetRegistry from "AssetRegistry" /* 17236 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

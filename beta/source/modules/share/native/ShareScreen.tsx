@@ -1,26 +1,26 @@
-// Module ID: 15124
-// Function ID: 15125
+// Module ID: 15314
+// Function ID: 15315
 // Name: ShareScreen
-// Dependencies: [5, 32, 19, 17, 4766, 4762, 4845, 1071, 10060, 9646, 21, 4913, 575, 1112, 15125, 10061, 15126, 15127, 1255, 8579, 5646, 1378, 9719, 10460, 10128, 2119, 5862, 15128, 15129, 7102, 10080, 1625, 10081, 15130, 2]
+// Dependencies: [5, 32, 19, 17, 4897, 4893, 4976, 1071, 8944, 8945, 21, 5044, 575, 1112, 15315, 8946, 15316, 15317, 1257, 8967, 6127, 1380, 8693, 10066, 14130, 2121, 6049, 15318, 15319, 7199, 9004, 1627, 11534, 15320, 2]
 // Exports: default
 
-// Module 15124 (ShareScreen)
+// Module 15314 (ShareScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1112 */;
-import UserRowConstants from "UserRowConstants" /* 9646 */;
-import ForwardConstants from "ForwardConstants" /* 10060 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15128 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15129 */;
+import ForwardConstants from "ForwardConstants" /* 8944 */;
+import UserRowConstants from "UserRowConstants" /* 8945 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15318 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15319 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelRecord from "ChannelRecord" /* 4766 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let React, attachment_mimetypes, c4, channelId, closure_0, closure_1, closure_4, destination;
@@ -173,7 +173,7 @@ export default function ShareScreen(appEntryKey) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -280,7 +280,7 @@ export default function ShareScreen(appEntryKey) {
                                   } else if (arg0 === 2) {
                                     return { value, done: true };
                                   } else {
-                                    return { value: "HermesInternal", done: null };
+                                    return { value: "JSON", done: "JSON" };
                                   }
                                 } else {
                                   try {
@@ -301,7 +301,7 @@ export default function ShareScreen(appEntryKey) {
                                         tmp = undefined;
                                         c5 = 1;
                                         c6 = 1;
-                                        return { value: "Path", done: true };
+                                        return { value: "formatToPlainString", done: true };
                                       }
                                     } else if (1 === c5) {
                                       if (arg0 === 1) {
@@ -414,7 +414,7 @@ export default function ShareScreen(appEntryKey) {
                 closure_129_6(false);
                 closure_129_7.current = false;
                 React = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
             closure_10 = React.lazy(() => closure_1_0(paths[25])(paths[24], paths.paths));
@@ -456,7 +456,7 @@ export default function ShareScreen(appEntryKey) {
           return obj20;
         }
         React = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp102) {
         paths = tmp102;
         if (0 === c3) {

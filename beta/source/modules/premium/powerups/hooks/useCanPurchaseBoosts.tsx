@@ -1,14 +1,14 @@
-// Module ID: 13402
-// Function ID: 13403
+// Module ID: 13503
+// Function ID: 13504
 // Name: useCanPurchaseBoosts
-// Dependencies: [1386, 1388, 8119, 504, 2]
+// Dependencies: [1388, 1390, 6359, 504, 2]
 // Exports: default
 
-// Module 13402 (useCanPurchaseBoosts)
+// Module 13503 (useCanPurchaseBoosts)
 import get_initialized from "get initialized" /* 504 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
-import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8119 */;
-import UserStore from "UserStore" /* 1386 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 6359 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;

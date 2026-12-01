@@ -1,35 +1,35 @@
-// Module ID: 5628
-// Function ID: 5629
+// Module ID: 5759
+// Function ID: 5760
 // Name: parseURL
-// Dependencies: [32, 1071, 1073, 5537, 5629, 5630, 1488, 2068, 1381, 5631, 5635, 14717, 8899, 6347, 15070, 1379, 5536, 11, 7004, 9237, 1625, 1378, 9717, 1255, 1253, 15071, 2]
+// Dependencies: [32, 1071, 1073, 5668, 5760, 5761, 1490, 2070, 1383, 5762, 5766, 5790, 5788, 5791, 5838, 1381, 5667, 11, 5780, 5839, 1627, 1380, 5840, 1257, 1255, 5845, 2]
 // Exports: default
 
-// Module 5628 (parseURL)
+// Module 5759 (parseURL)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import URLUtilsDefault from "URLUtils" /* 1379 */;
-import urlParseDefault from "urlParse" /* 1381 */;
-import _modDef1488 from "module_1488" /* 1488 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1625 */;
-import _modDef2068 from "module_2068" /* 2068 */;
-import LinkUtils from "LinkUtils" /* 5536 */;
-import ConversationConstants from "ConversationConstants" /* 5537 */;
-import MobileNativeUpdateConstants from "MobileNativeUpdateConstants" /* 5629 */;
-import findCodedLinks from "findCodedLinks" /* 5631 */;
-import CodedLink from "CodedLink" /* 5635 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 6347 */;
-import Authorize from "Authorize" /* 7004 */;
-import conjureProjectLink from "conjureProjectLink" /* 8899 */;
-import MobileWebRedirectCheckoutUtils from "MobileWebRedirectCheckoutUtils" /* 9237 */;
-import SecureFramesDeeplinkExperiment from "SecureFramesDeeplinkExperiment" /* 9717 */;
-import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 14717 */;
-import QRLoginUtils from "QRLoginUtils" /* 15070 */;
-import urlPartToSettingsEnumDefault from "urlPartToSettingsEnum" /* 15071 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import URLUtilsDefault from "URLUtils" /* 1381 */;
+import urlParseDefault from "urlParse" /* 1383 */;
+import _modDef1490 from "module_1490" /* 1490 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+import _modDef2070 from "module_2070" /* 2070 */;
+import LinkUtils from "LinkUtils" /* 5667 */;
+import ConversationConstants from "ConversationConstants" /* 5668 */;
+import MobileNativeUpdateConstants from "MobileNativeUpdateConstants" /* 5760 */;
+import findCodedLinks from "findCodedLinks" /* 5762 */;
+import CodedLink from "CodedLink" /* 5766 */;
+import Authorize from "Authorize" /* 5780 */;
+import conjureProjectLink from "conjureProjectLink" /* 5788 */;
+import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 5790 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 5791 */;
+import QRLoginUtils from "QRLoginUtils" /* 5838 */;
+import MobileWebRedirectCheckoutUtils from "MobileWebRedirectCheckoutUtils" /* 5839 */;
+import SecureFramesDeeplinkExperiment from "SecureFramesDeeplinkExperiment" /* 5840 */;
+import urlPartToSettingsEnumDefault from "urlPartToSettingsEnum" /* 5845 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import PaymentConstants from "PaymentConstants" /* 5630 */;
+import PaymentConstants from "PaymentConstants" /* 5761 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -46,7 +46,7 @@ function parseQuery(arg0) {
     const tmp2 = importDefault;
     const _Object = Object;
     const _Object2 = Object;
-    const obj = _modDef1488;
+    const obj = _modDef1490;
     const entries = Object.entries(obj.parse(arg0));
     return fromEntries(entries.map((item) => {
       let tmp;
@@ -137,7 +137,7 @@ export default function parseURL(arg0) {
   if (arg1 === undefined) {
     flag = false;
   }
-  let obj = _modDef2068;
+  let obj = _modDef2070;
   const sanitizeUrlResult = obj.sanitizeUrl(arg0);
   if (null == sanitizeUrlResult) {
     const obj3 = { payload: obj4 };
@@ -341,8 +341,8 @@ export default function parseURL(arg0) {
               }
               if (null != pathname.match(re28)) {
                 let str5 = query;
-                const parse = _modDef1488.parse;
-                _modDef1488;
+                const parse = _modDef1490.parse;
+                _modDef1490;
                 if (query == null) {
                   str5 = "";
                 }
@@ -360,8 +360,8 @@ export default function parseURL(arg0) {
               if (null != pathname.match(re27)) {
                 let obj47;
                 let str27 = query;
-                const parse2 = _modDef1488.parse;
-                _modDef1488;
+                const parse2 = _modDef1490.parse;
+                _modDef1490;
                 if (query == null) {
                   str27 = "";
                 }
@@ -803,7 +803,7 @@ export default function parseURL(arg0) {
                     const MOBILE_WEB_HANDOFF_FAILURE = constants.MOBILE_WEB_HANDOFF_FAILURE;
                     AnalyticsUtilsDefault;
                     const obj99 = { fingerprint: fingerprint3 };
-                    tmp86Result = tmp86(1253);
+                    tmp86Result = tmp86(1255);
                     track(MOBILE_WEB_HANDOFF_FAILURE, obj97, obj99);
                     const _Error = Error;
                     const self = this;

@@ -1,26 +1,26 @@
-// Module ID: 14446
-// Function ID: 14447
+// Module ID: 14885
+// Function ID: 14886
 // Name: UserProfileOverflowMenuItems
-// Dependencies: [1071, 11818, 1112, 7740, 5127, 11820, 2119, 1263, 6509, 11819, 14447, 14447, 10181, 1378, 10252, 1255, 7545, 4969, 5594, 7551, 2]
+// Dependencies: [1071, 11853, 1112, 7851, 5258, 11855, 2121, 1265, 7846, 11854, 14886, 14886, 8193, 1380, 13626, 1257, 7539, 5100, 5725, 7545, 2]
 // Exports: getBlockMenuItem, getDeveloperCopyMenuItem, getIgnoreMenuItem, getReportMenuItem
 
-// Module 14446 (UserProfileOverflowMenuItems)
+// Module 14885 (UserProfileOverflowMenuItems)
 import intl6 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1263 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import UserUtilsDefault from "UserUtils" /* 4969 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import ToastUtils from "ToastUtils" /* 5594 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 6509 */;
-import ClipboardUtils from "ClipboardUtils" /* 7545 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7551 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7740 */;
-import ReportModals from "ReportModals" /* 10181 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 10252 */;
-import BotReportChooser from "BotReportChooser" /* 14447 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import UserUtilsDefault from "UserUtils" /* 5100 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import ToastUtils from "ToastUtils" /* 5725 */;
+import ClipboardUtils from "ClipboardUtils" /* 7539 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7545 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7846 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7851 */;
+import ReportModals from "ReportModals" /* 8193 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13626 */;
+import BotReportChooser from "BotReportChooser" /* 14886 */;
 import Constants from "Constants" /* 1071 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11818 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11853 */;
 import size from "module_2" /* 2 */;
 
 let avatarURL;
@@ -64,7 +64,7 @@ export function getIgnoreMenuItem(arg0, isBlocked) {
       obj.action = function action() {
         const openLazy = ActionSheetActionCreatorsDefault.openLazy;
         ActionSheetActionCreatorsDefault;
-        const tmp2 = asyncRequire(11820, dependencyMap.paths);
+        const tmp2 = asyncRequire(11855, dependencyMap.paths);
         let obj = {
           userId: require.id,
           channelId: importDefault,
@@ -122,7 +122,7 @@ export function getBlockMenuItem(arg0, isBlocked) {
       action() {
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           ActionSheetActionCreatorsDefault;
-          const tmp2 = asyncRequire(11819, dependencyMap.paths);
+          const tmp2 = asyncRequire(11854, dependencyMap.paths);
           let obj = {
             userId: require.id,
             channelId: importDefault,
@@ -171,7 +171,7 @@ export function getReportMenuItem(user, isInIarUserReportingExperiment) {
           if (user.bot) {
             const openLazy = ActionSheetActionCreatorsDefault.openLazy;
             const obj4 = { user, entrypoint, contextualGuildId: tmp3, contextualChannelId: importDefault };
-            const tmp19 = asyncRequire(14447, dependencyMap.paths);
+            const tmp19 = asyncRequire(14886, dependencyMap.paths);
             openLazy(tmp19, BotReportChooser.BOT_REPORT_CHOOSER_KEY, obj4, "replaceAll");
           } else {
             const obj2 = ReportModals;
@@ -184,7 +184,7 @@ export function getReportMenuItem(user, isInIarUserReportingExperiment) {
     tmp3 = obj;
   } else {
     tmp3 = null;
-    const tmpResult = user(1378);
+    const tmpResult = user(1380);
     if (tmpResult.isAndroid()) {
       let obj2 = {
         label: intl.string(tmp(1112).t.TbHyMG),
@@ -291,7 +291,7 @@ export function getDeveloperCopyMenuItem(arg0, arg1) {
       }
       const obj6 = { options: items, key: "copy-info", header: obj7, stackingBehavior: "stack", hasIcons: false };
       obj7 = { title: intl5.string(intl6.t.QvQeLv) };
-      const showSimpleActionSheet = tmp(7551).showSimpleActionSheet;
+      const showSimpleActionSheet = tmp(7545).showSimpleActionSheet;
       Sheet_showSimpleActionSheet;
       intl5 = tmp(1112).intl;
       let result = showSimpleActionSheet(obj6);

@@ -1,21 +1,21 @@
-// Module ID: 9438
-// Function ID: 9439
+// Module ID: 9449
+// Function ID: 9450
 // Name: LottieIcon
-// Dependencies: [19, 17, 21, 575, 7240, 4927, 5477, 5499, 2]
+// Dependencies: [19, 17, 21, 575, 7294, 5058, 5608, 5630, 2]
 // Exports: LottieIcon
 
-// Module 9438 (LottieIcon)
+// Module 9449 (LottieIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import LottieViewDefault from "LottieView" /* 5499 */;
-import IconSize from "IconSize" /* 7240 */;
+import LottieViewDefault from "LottieView" /* 5630 */;
+import IconSize from "IconSize" /* 7294 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 let tmp3;
-const react2 = tmp3(4927);
-const useToken = tmp3(5477);
+const react2 = tmp3(5058);
+const useToken = tmp3(5608);
 const View = react_native.View;
 const jsx = Fragment.jsx;
 let size = size_mod;

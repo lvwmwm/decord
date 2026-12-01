@@ -1,10 +1,10 @@
-// Module ID: 7985
-// Function ID: 7986
+// Module ID: 8064
+// Function ID: 8065
 // Name: AppStoreAgeAssurance
-// Dependencies: [5, 7986, 2]
+// Dependencies: [5, 8065, 2]
 
-// Module 7985 (AppStoreAgeAssurance)
-import PlayAgeSignals from "PlayAgeSignals" /* 7986 */;
+// Module 8064 (AppStoreAgeAssurance)
+import PlayAgeSignals from "PlayAgeSignals" /* 8065 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

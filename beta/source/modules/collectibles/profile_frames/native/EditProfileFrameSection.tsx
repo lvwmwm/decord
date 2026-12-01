@@ -1,21 +1,21 @@
-// Module ID: 15910
-// Function ID: 15911
+// Module ID: 16126
+// Function ID: 16127
 // Name: EditProfileFrameSection
-// Dependencies: [19, 17, 8082, 8174, 21, 575, 4913, 14273, 15909, 14274, 7539, 9032, 2]
+// Dependencies: [19, 17, 6319, 9507, 21, 575, 5044, 14474, 16125, 14475, 6381, 11171, 2]
 
-// Module 15910 (EditProfileFrameSection)
+// Module 16126 (EditProfileFrameSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7539 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 8082 */;
-import ProfileFrameConstants from "ProfileFrameConstants" /* 8174 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 9032 */;
-import useCollectibleListLayout from "useCollectibleListLayout" /* 14273 */;
-import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 14274 */;
-import useProfileFrameSections from "useProfileFrameSections" /* 15909 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 6319 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
+import ProfileFrameConstants from "ProfileFrameConstants" /* 9507 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 11171 */;
+import useCollectibleListLayout from "useCollectibleListLayout" /* 14474 */;
+import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 14475 */;
+import useProfileFrameSections from "useProfileFrameSections" /* 16125 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let profileFrame;
@@ -57,7 +57,7 @@ const memoResult = react.memo((arg0) => {
         return metroImportDefault(CollectiblesEditUserProfileListItems.EditCollectiblesListItemNone, obj2, "none");
       } else if (profileFrame === useProfileFrameSections.SHOP_ITEM) {
         const obj3 = { size: width, analyticsSource: AnalyticsLocationDefault.EDIT_PROFILE_FRAME_SHEET };
-        const EditCollectiblesListItemShop = tmp(14274).EditCollectiblesListItemShop;
+        const EditCollectiblesListItemShop = tmp(14475).EditCollectiblesListItemShop;
         return metroImportDefault(EditCollectiblesListItemShop, obj3, "shop");
       } else if (isProfileFrameRecord(profileFrame)) {
         const obj4 = { profileFrame, isSelected: require === profileFrame.skuId, setSelectedProfileFrame, size: width };

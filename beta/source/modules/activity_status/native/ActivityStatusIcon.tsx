@@ -1,13 +1,13 @@
-// Module ID: 13518
-// Function ID: 13519
+// Module ID: 11370
+// Function ID: 11371
 // Name: ActivityStatusIcon
-// Dependencies: [19, 21, 4913, 2]
+// Dependencies: [19, 21, 5044, 2]
 // Exports: default
 
-// Module 13518 (ActivityStatusIcon)
+// Module 11370 (ActivityStatusIcon)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

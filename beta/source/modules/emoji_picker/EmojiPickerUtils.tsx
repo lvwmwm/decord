@@ -1,28 +1,28 @@
-// Module ID: 9067
-// Function ID: 9068
+// Module ID: 9542
+// Function ID: 9543
 // Name: EmojiPickerUtils
-// Dependencies: [19, 6573, 4784, 6550, 1386, 6576, 1071, 1389, 1227, 1388, 1268, 9068, 5650, 9069, 9071, 9072, 504, 2108, 4863, 1112, 4859, 1255, 12, 1088, 4743, 2]
+// Dependencies: [19, 6884, 4915, 6165, 1388, 6887, 1071, 1391, 1228, 1390, 1270, 9543, 6014, 9544, 9546, 9547, 504, 2110, 4994, 1112, 4990, 1257, 12, 1088, 4874, 2]
 // Exports: getAriaIdForEmojiCategory, getEmojiSubCategory, getSearchPlaceholder, getStringForEmojiCategory, getUnicodeEmojiCategories, initializeSearch, trackEmojiFavorited, trackEmojiFocus, trackEmojiSearchEmpty, trackEmojiSearchResultsViewed, trackEmojiSearchSelect, trackEmojiSearchStart, trackEmojiSelect, trackPremiumSettingsPaneOpened, useEmojiCategories, useEmojiInPriorityOrder, useEmojiSearchResults, useFavoriteEmojis, useFrequentlyUsedEmojis, useFrequentlyUsedReactionEmojis, useIsFavoriteEmoji
 
-// Module 9067 (EmojiPickerUtils)
+// Module 9542 (EmojiPickerUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl13 from "intl" /* 1112 */;
-import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1227 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import v1 from "v1" /* 1268 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 4859 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 4863 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5650 */;
-import ExpressionPickerGridStores from "ExpressionPickerGridStores" /* 9068 */;
+import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1228 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import v1 from "v1" /* 1270 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 4990 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 4994 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
+import ExpressionPickerGridStores from "ExpressionPickerGridStores" /* 9543 */;
 import react_mod from "react" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6573 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import SortedGuildStore from "SortedGuildStore" /* 6550 */;
-import UserStore from "UserStore" /* 1386 */;
-import EmojiPickerConstants from "EmojiPickerConstants" /* 6576 */;
+import EmojiStore from "EmojiStore" /* 6884 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import SortedGuildStore from "SortedGuildStore" /* 6165 */;
+import UserStore from "UserStore" /* 1388 */;
+import EmojiPickerConstants from "EmojiPickerConstants" /* 6887 */;
 import Constants from "Constants" /* 1071 */;
-import EmojiConstants from "EmojiConstants" /* 1389 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 8701
-// Function ID: 8702
+// Module ID: 12011
+// Function ID: 12012
 // Name: createDisplayNameStylesMobile
-// Dependencies: [4914, 4825, 1386, 1396, 2]
+// Dependencies: [5045, 4956, 1388, 1398, 2]
 // Exports: createDisplayNameStylesMobile, getDisplayNameFontIdForMobileUser
 
-// Module 8701 (createDisplayNameStylesMobile)
-import DisplayNameFont from "DisplayNameFont" /* 1396 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
-import GuildMemberStore from "GuildMemberStore" /* 4825 */;
-import UserStore from "UserStore" /* 1386 */;
+// Module 12011 (createDisplayNameStylesMobile)
+import DisplayNameFont from "DisplayNameFont" /* 1398 */;
+import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/display_name_styles/native/createDisplayNameStylesMobile.tsx");

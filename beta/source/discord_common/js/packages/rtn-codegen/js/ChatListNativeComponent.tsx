@@ -1,9 +1,9 @@
-// Module ID: 10436
-// Function ID: 10437
+// Module ID: 12579
+// Function ID: 12580
 // Name: ChatListNativeComponent
 // Dependencies: [106, 65, 2]
 
-// Module 10436 (ChatListNativeComponent)
+// Module 12579 (ChatListNativeComponent)
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

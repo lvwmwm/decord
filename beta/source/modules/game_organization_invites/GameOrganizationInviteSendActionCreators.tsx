@@ -1,11 +1,11 @@
-// Module ID: 12104
-// Function ID: 12105
+// Module ID: 12148
+// Function ID: 12149
 // Name: GameOrganizationInviteSendActionCreators
-// Dependencies: [5, 1071, 4918, 1284, 6350, 7737, 8250, 12105, 2]
+// Dependencies: [5, 1071, 5049, 1286, 5794, 7848, 8246, 12149, 2]
 
-// Module 12104 (GameOrganizationInviteSendActionCreators)
+// Module 12148 (GameOrganizationInviteSendActionCreators)
 import Constants from "Constants" /* 1071 */;
-import MessageConstants from "MessageConstants" /* 4918 */;
+import MessageConstants from "MessageConstants" /* 5049 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -104,7 +104,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -154,7 +154,7 @@ let obj = {
             return obj;
           } else {
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp8) {
           c3 = 3;

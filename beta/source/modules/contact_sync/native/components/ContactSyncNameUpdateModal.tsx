@@ -1,22 +1,22 @@
-// Module ID: 16159
-// Function ID: 16160
+// Module ID: 16360
+// Function ID: 16361
 // Name: ContactSyncNameUpdateModal
-// Dependencies: [5, 32, 19, 17, 13589, 21, 6429, 4913, 575, 5467, 13591, 13595, 5595, 1112, 13609, 7095, 7092, 2]
+// Dependencies: [5, 32, 19, 17, 13680, 21, 6131, 5044, 575, 5598, 13682, 13686, 5726, 1112, 13700, 7192, 7356, 2]
 // Exports: default
 
-// Module 16159 (ContactSyncNameUpdateModal)
+// Module 16360 (ContactSyncNameUpdateModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import NavigatorConstants from "NavigatorConstants" /* 5467 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6429 */;
-import Navigator from "Navigator" /* 7092 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13589 */;
+import NavigatorConstants from "NavigatorConstants" /* 5598 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import Navigator from "Navigator" /* 7356 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13680 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 4913 */;
-import NavigatorHeader_mod from "NavigatorHeader" /* 7095 */;
+import createStyles from "createStyles" /* 5044 */;
+import NavigatorHeader_mod from "NavigatorHeader" /* 7192 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -49,7 +49,7 @@ function ContactSyncNameInputScreen() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -95,7 +95,7 @@ function ContactSyncNameInputScreen() {
               c3 = 0;
             }
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp25) {
           if (0 === c3) {

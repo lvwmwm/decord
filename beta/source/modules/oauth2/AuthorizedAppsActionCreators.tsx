@@ -1,14 +1,14 @@
-// Module ID: 7012
-// Function ID: 7013
+// Module ID: 7518
+// Function ID: 7519
 // Name: AuthorizedAppsActionCreators
-// Dependencies: [5, 6825, 1071, 4757, 572, 1284, 2]
+// Dependencies: [5, 6390, 1071, 4888, 572, 1286, 2]
 
-// Module 7012 (AuthorizedAppsActionCreators)
+// Module 7518 (AuthorizedAppsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import Timers from "Timers" /* 4757 */;
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 6825 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import Timers from "Timers" /* 4888 */;
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 6390 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -54,7 +54,7 @@ let obj = function _fetchAuthorizedApps() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;

@@ -1,12 +1,12 @@
-// Module ID: 15723
-// Function ID: 15724
+// Module ID: 15917
+// Function ID: 15918
 // Name: networking
-// Dependencies: [6354, 1071, 1284, 1255, 2]
+// Dependencies: [5798, 1071, 1286, 1257, 2]
 
-// Module 15723 (networking)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import Constants2 from "Constants" /* 6354 */;
+// Module 15917 (networking)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import Constants2 from "Constants" /* 5798 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

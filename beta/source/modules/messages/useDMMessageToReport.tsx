@@ -1,18 +1,18 @@
-// Module ID: 13491
-// Function ID: 13492
+// Module ID: 13594
+// Function ID: 13595
 // Name: useDMMessageToReport
-// Dependencies: [13492, 13493, 10343, 13341, 13494, 2]
+// Dependencies: [13595, 13596, 13597, 13442, 13598, 2]
 // Exports: useDMMessageToReport
 
-// Module 13491 (useDMMessageToReport)
-import useLongestChannelMessageBeforeReply from "useLongestChannelMessageBeforeReply" /* 13341 */;
-import useIsRelationshipTypeSpamReportable from "useIsRelationshipTypeSpamReportable" /* 13492 */;
-import getApplicationFromBotUserIdDefault from "getApplicationFromBotUserId" /* 13493 */;
-import useMessageRequestPreview from "useMessageRequestPreview" /* 13494 */;
+// Module 13594 (useDMMessageToReport)
+import useLongestChannelMessageBeforeReply from "useLongestChannelMessageBeforeReply" /* 13442 */;
+import useIsRelationshipTypeSpamReportable from "useIsRelationshipTypeSpamReportable" /* 13595 */;
+import getApplicationFromBotUserIdDefault from "getApplicationFromBotUserId" /* 13596 */;
+import useMessageRequestPreview from "useMessageRequestPreview" /* 13598 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
-const useIsOwnedConjureApplicationDefault = tmp4(10343);
+const useIsOwnedConjureApplicationDefault = tmp4(13597);
 const result = size.fileFinishedImporting("modules/messages/useDMMessageToReport.tsx");
 
 export function useDMMessageToReport(channel, id, arg2) {

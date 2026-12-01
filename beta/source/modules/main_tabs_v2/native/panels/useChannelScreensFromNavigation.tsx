@@ -1,20 +1,20 @@
-// Module ID: 17529
-// Function ID: 17530
+// Module ID: 17738
+// Function ID: 17739
 // Name: useChannelScreensFromNavigation
-// Dependencies: [32, 19, 4762, 4816, 4946, 1071, 4769, 5090, 5089, 5092, 2]
+// Dependencies: [32, 19, 4893, 4947, 5077, 1071, 4900, 5221, 5220, 5223, 2]
 // Exports: default, isActiveTabsGuilds, resolveAllChannelScreens
 
-// Module 17529 (useChannelScreensFromNavigation)
+// Module 17738 (useChannelScreensFromNavigation)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 4769 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5089 */;
-import RootNavigationRef from "RootNavigationRef" /* 5090 */;
-import useChatLayoutDefault from "useChatLayout" /* 5092 */;
+import ChannelConstants from "ChannelConstants" /* 4900 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
+import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import useChatLayoutDefault from "useChatLayout" /* 5223 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 4946 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;

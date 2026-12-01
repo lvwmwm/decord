@@ -1,22 +1,22 @@
-// Module ID: 8253
-// Function ID: 8254
+// Module ID: 6794
+// Function ID: 6795
 // Name: NetStats
-// Dependencies: [5, 17, 6394, 8254, 4784, 1071, 3, 1480, 1479, 5844, 1088, 510, 572, 5096, 8255, 8268, 9, 2]
+// Dependencies: [5, 17, 5850, 6795, 4915, 1071, 3, 1482, 1481, 6037, 1088, 510, 572, 5227, 6796, 8251, 9, 2]
 // Exports: getSignalStrength, isSlowNetwork
 
-// Module 8253 (NetStats)
+// Module 6794 (NetStats)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import configure from "configure" /* 1480 */;
-import react_nativeDefault from "react-native" /* 5096 */;
-import RTCBandwidthMonitor from "RTCBandwidthMonitor" /* 5844 */;
+import configure from "configure" /* 1482 */;
+import react_nativeDefault from "react-native" /* 5227 */;
+import RTCBandwidthMonitor from "RTCBandwidthMonitor" /* 6037 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 6394 */;
-import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 8254 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import NetworkUtils_mod from "utils/NetworkUtils" /* 1479 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
+import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6795 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import NetworkUtils_mod from "utils/NetworkUtils" /* 1481 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -24,7 +24,7 @@ let c14, c2, c3, c6, c7, closure_1_11, fileOnly, nativeStats, sendMessageOptions
 
 let AppState;
 let closure_4;
-const f92691 = (arg0) => {
+const f90392 = (arg0) => {
   let obj2;
   nativeStats = arg0;
   if (null == closure_1_11) {
@@ -42,7 +42,7 @@ function receiveNetworkInfoformation(result) {
   const SystemResourceManager = React3.SystemResourceManager;
   const getNetworkUsage = SystemResourceManager.getNetworkUsage;
   if (getNetworkUsage != null) {
-    const networkUsage = getNetworkUsage(f92691);
+    const networkUsage = getNetworkUsage(f90392);
   }
 }
 function updateNetworkUsage() {
@@ -50,7 +50,7 @@ function updateNetworkUsage() {
   const SystemResourceManager = React3.SystemResourceManager;
   const getNetworkUsage = SystemResourceManager.getNetworkUsage;
   if (getNetworkUsage != null) {
-    const networkUsage = getNetworkUsage(f92691);
+    const networkUsage = getNetworkUsage(f90392);
   }
 }
 ({ NativeModules: closure_4, AppState } = react_native);
@@ -149,7 +149,7 @@ class EventTracker {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -198,7 +198,7 @@ class EventTracker {
             const result = Storage.set("previousNetStatsEvents", length);
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp23) {
           c3 = 3;
           throw tmp23;
@@ -221,7 +221,7 @@ class EventTracker {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -276,7 +276,7 @@ class EventTracker {
             });
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp13) {
           c3 = 3;
           throw tmp13;
@@ -308,7 +308,7 @@ class EventTracker {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

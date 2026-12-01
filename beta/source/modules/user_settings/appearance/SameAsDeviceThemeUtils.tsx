@@ -1,18 +1,18 @@
-// Module ID: 16421
-// Function ID: 16422
+// Module ID: 16623
+// Function ID: 16624
 // Name: SameAsDeviceThemeUtils
-// Dependencies: [4937, 1191, 1194, 5826, 1238, 4920, 4941, 4973, 2]
+// Dependencies: [5068, 1192, 1195, 6019, 1240, 5051, 5072, 5104, 2]
 // Exports: disableSameAsDeviceTheme, enableSameAsDeviceTheme
 
-// Module 16421 (SameAsDeviceThemeUtils)
-import ClientThemesUtils from "ClientThemesUtils" /* 1238 */;
-import shared from "shared" /* 4920 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 4941 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 4973 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5826 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 4937 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
-import ThemeConstants from "ThemeConstants" /* 1194 */;
+// Module 16623 (SameAsDeviceThemeUtils)
+import ClientThemesUtils from "ClientThemesUtils" /* 1240 */;
+import shared from "shared" /* 5051 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5072 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5104 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 6019 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5068 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
+import ThemeConstants from "ThemeConstants" /* 1195 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

@@ -1,22 +1,22 @@
-// Module ID: 7994
-// Function ID: 7995
+// Module ID: 8575
+// Function ID: 8576
 // Name: GuildSettingsActionCreators
-// Dependencies: [5, 4818, 4846, 502, 4825, 4784, 7995, 1071, 3, 572, 1284, 7730, 8005, 7403, 7407, 6432, 1263, 4921, 1112, 1098, 7293, 2]
+// Dependencies: [5, 4949, 4977, 502, 4956, 4915, 8576, 1071, 3, 572, 1286, 7865, 8585, 7340, 7344, 6136, 1265, 5052, 1112, 1098, 7017, 2]
 
-// Module 7994 (GuildSettingsActionCreators)
+// Module 8575 (GuildSettingsActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1263 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6432 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 7730 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6136 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 7865 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 4818 */;
-import LurkingStore from "LurkingStore" /* 4846 */;
+import ImpersonateStore from "ImpersonateStore" /* 4949 */;
+import LurkingStore from "LurkingStore" /* 4977 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 4825 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 7995 */;
+import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 8576 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -34,16 +34,17 @@ let _asyncToGenerator = _asyncToGenerator_mod;
 let tmp3 = new LoggerDefault("GuildSettingsActionCreators");
 let closure_15 = tmp3;
 let obj = {
-  init(guildId, section, location, subsection) {
+  init(guildId, section, location, subsection, sectionParams) {
     obj = DispatcherDefault;
-    const obj2 = { type: "GUILD_SETTINGS_INIT", guildId, section, subsection, location };
+    const obj2 = { type: "GUILD_SETTINGS_INIT", guildId, section, subsection, location, sectionParams };
     obj.dispatch(obj2);
   },
-  open(guildId, arg1, arg2, arg3) {
+  open(guildId, arg1, arg2, arg3, arg4) {
     let closure_3;
     let SAFETY = arg1;
     let closure_2 = arg2;
     _asyncToGenerator = arg3;
+    let closure_4 = arg4;
     return (async (arg0, value) => {
       let guild;
       if (c0 === 2) {
@@ -56,7 +57,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -83,20 +84,21 @@ let obj = {
               SAFETY = constants2.SAFETY;
               subsection = constants.SAFETY_DM_AND_SPAM_PROTECTION;
             }
-            closure_1_16.init(guildId, SAFETY, closure_2, subsection);
+            closure_1_16.init(guildId, SAFETY, closure_2, subsection, closure_4);
             obj = closure_1_16;
+            const tmp12 = closure_4;
             if (null != SAFETY) {
               obj.setSection(SAFETY, subsection);
             }
-            const obj5 = { type: "GUILD_SETTINGS_OPEN", guildId, section: SAFETY, subsection };
+            const obj5 = { type: "GUILD_SETTINGS_OPEN", guildId, section: SAFETY, subsection, sectionParams: tmp12 };
             const obj2 = SAFETY(closure_1_2[9]);
             obj2.dispatch(obj5);
             c0 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
-        } catch (tmp24) {
+        } catch (tmp26) {
           c0 = 3;
-          throw tmp24;
+          throw tmp26;
         }
       }
     })();
@@ -289,7 +291,7 @@ let obj = {
     const obj5 = obj(572);
     obj5.dispatch({ type: "GUILD_SETTINGS_SUBMIT" });
     const pendingOriginalMd5s = GuildSettingsStore.getPendingOriginalMd5s();
-    const obj6 = obj(7403);
+    const obj6 = obj(7340);
     const obj7 = { [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_ICON]: pendingOriginalMd5s.icon, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_BANNER]: pendingOriginalMd5s.banner, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_INVITE_SPLASH]: pendingOriginalMd5s.splash, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_DISCOVERY_SPLASH]: pendingOriginalMd5s.discoverySplash };
     const headersForMd5 = obj6.buildHeadersForMd5(obj7);
     const HTTP = require("HTTPUtils").HTTP;
@@ -391,7 +393,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -448,7 +450,7 @@ let obj = {
               obj.transitionTo(constants.GUILD_DISCOVERY);
             }
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp20) {
           c3 = 3;
@@ -476,7 +478,7 @@ let obj = {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -528,7 +530,7 @@ let obj = {
             });
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp21) {
           c3 = 3;
           throw tmp21;
@@ -564,19 +566,19 @@ let obj = {
     obj3 = HTTPUtils;
     return post(request);
   },
-  disableIntegration(id, id2) {
+  disableIntegration(arg0, arg1) {
     let obj2;
     const HTTP = HTTPUtils.HTTP;
     const del = HTTP.del;
-    obj = { url: authStore.GUILD_INTEGRATION(id, id2), oldFormErrors: true, rejectWithError: obj2.rejectWithMigratedError() };
+    obj = { url: authStore.GUILD_INTEGRATION(arg0, arg1), oldFormErrors: true, rejectWithError: obj2.rejectWithMigratedError() };
     obj2 = HTTPUtils;
     return del(obj);
   },
-  updateIntegration(guildId, id, expire_behavior, expire_grace_period, enable_emoticons) {
+  updateIntegration(arg0, arg1, expire_behavior, expire_grace_period, enable_emoticons) {
     let body;
     let obj3;
     const HTTP = HTTPUtils.HTTP;
-    const request = { url: authStore.GUILD_INTEGRATION(guildId, id), body, oldFormErrors: true, rejectWithError: obj3.rejectWithMigratedError() };
+    const request = { url: authStore.GUILD_INTEGRATION(arg0, arg1), body, oldFormErrors: true, rejectWithError: obj3.rejectWithMigratedError() };
     const patch = HTTP.patch;
     body = { expire_behavior, expire_grace_period, enable_emoticons };
     obj3 = HTTPUtils;
@@ -605,7 +607,7 @@ let obj = {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -644,7 +646,7 @@ let obj = {
             return obj;
           } else {
             c0 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp8) {
           c0 = 3;
@@ -668,7 +670,7 @@ let obj = {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -707,7 +709,7 @@ let obj = {
             return obj;
           } else {
             c0 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp8) {
           c0 = 3;
@@ -730,7 +732,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -772,7 +774,7 @@ let obj = {
               return obj;
             }
             c2 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
           const tmp5 = closure_128_2;
           if (tmp5) {

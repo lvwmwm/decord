@@ -1,19 +1,19 @@
-// Module ID: 15944
-// Function ID: 15945
+// Module ID: 16160
+// Function ID: 16161
 // Name: UserProfileUpsellCardV2
-// Dependencies: [19, 17, 8951, 21, 4913, 575, 5468, 1091, 5504, 5511, 8952, 2]
+// Dependencies: [19, 17, 9127, 21, 5044, 575, 5599, 1091, 5635, 5642, 9638, 2]
 // Exports: default
 
-// Module 15944 (UserProfileUpsellCardV2)
+// Module 16160 (UserProfileUpsellCardV2)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import LinearGradientDefault from "LinearGradient" /* 5468 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import ColorConstants from "ColorConstants" /* 8951 */;
+import LinearGradientDefault from "LinearGradient" /* 5599 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import ColorConstants from "ColorConstants" /* 9127 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -84,9 +84,9 @@ export default function UserProfileUpsellCardV2(textAlign) {
   items2[1] = textCenter;
   items3 = [hasOwnProperty(Text, { style: items2, variant: "body-md/normal", color: "text-default", maxFontSizeMultiplier: 2.5, children: text }), , ];
   const obj3 = { icon: hasOwnProperty(NitroWheelIcon, obj4), text: buttonText, onPress: onButtonPress, variant: buttonVariant, loading: flag2, disabled: flag, grow: true };
-  const Button = tmp6(5511).Button;
+  const Button = tmp6(5642).Button;
   obj4 = { color: nativeDefault.colors.WHITE, size: "xs" };
-  NitroWheelIcon = tmp6(8952).NitroWheelIcon;
+  NitroWheelIcon = tmp6(9638).NitroWheelIcon;
   if (!flag) {
     flag = flag2;
   }

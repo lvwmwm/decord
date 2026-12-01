@@ -1,25 +1,25 @@
-// Module ID: 12940
-// Function ID: 12941
+// Module ID: 13038
+// Function ID: 13039
 // Name: AppLauncherSearchUtils
-// Dependencies: [32, 19, 10443, 10441, 10442, 12941, 5937, 5938, 10446, 2117, 10679, 10522, 12913, 12943, 12, 10681, 504, 5528, 12942, 12944, 2]
+// Dependencies: [32, 19, 10051, 10049, 10050, 13039, 7074, 7075, 10054, 2119, 10089, 10085, 13011, 13041, 12, 10091, 504, 5659, 13040, 13042, 2]
 // Exports: bucketApplicationDescriptionContains, bucketApplicationDescriptionStartsWith, bucketApplicationNameContains, bucketApplicationNameStartsWith, bucketCommandNameContains, bucketCommandOptionNameContains, bucketCommandSectionNameContains, bucketCommandSectionNameStartsWith, bucketFullCommandNameStartsWith, bucketOptionNameStartsWithOrCommandAndOptionStartsWith, bucketRootCommandNameStartsWith, defaultApplicationBucketing, defaultCommandBucketing, defaultCommandsSort, filterApplicationAllowed, filterCommandAllowed, sortCommandsByFreceny, useApplicationCommandsInContext, useGlobalSearchResults, useLocalSearchResults
 
-// Module 12940 (AppLauncherSearchUtils)
-import Server from "Server" /* 2117 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 5528 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 5937 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 5938 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 10446 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 10679 */;
-import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 12941 */;
-import SearchAppsRequestSource from "SearchAppsRequestSource" /* 12942 */;
-import ArraySearch from "ArraySearch" /* 12943 */;
-import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 12944 */;
+// Module 13038 (AppLauncherSearchUtils)
+import Server from "Server" /* 2119 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 5659 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7074 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 7075 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 10054 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 10089 */;
+import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 13039 */;
+import SearchAppsRequestSource from "SearchAppsRequestSource" /* 13040 */;
+import ArraySearch from "ArraySearch" /* 13041 */;
+import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 13042 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10443 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10441 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10442 */;
+import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10051 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10049 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10050 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -46,9 +46,9 @@ function useApplicationsInContext(allowFetch) {
   if ("channel" === context.type) {
     channel = context.channel;
   }
-  const usePermissionContext = onlyWithCommands(10446).usePermissionContext;
-  const tmp2 = onlyWithCommands(10446);
-  const items = [onlyWithCommands(2117).ApplicationCommandType.CHAT];
+  const usePermissionContext = onlyWithCommands(10054).usePermissionContext;
+  const tmp2 = onlyWithCommands(10054);
+  const items = [onlyWithCommands(2119).ApplicationCommandType.CHAT];
   const hasBaseAccessPermissions = usePermissionContext(channel, items).hasBaseAccessPermissions;
   let tmp3 = closure_9(context, hasBaseAccessPermissions, flag);
   const tmp4 = closure_10(hasBaseAccessPermissions, flag);
@@ -127,7 +127,7 @@ function useApplicationsInContext(allowFetch) {
     includeNonEmbeddedApps = includeBuiltIn;
   }
   if (includeNonEmbeddedApps) {
-    items2.push(onlyWithCommands(10679).FAKE_BUILT_IN_APP);
+    items2.push(onlyWithCommands(10089).FAKE_BUILT_IN_APP);
   }
   let obj = { apps: items2, loading: tmp28 };
   let fetching;
@@ -418,7 +418,7 @@ export function filterCommandAllowed(type) {
   if ("channel" === type.type) {
     channel = type.channel;
   }
-  const items = [tmp(2117).ApplicationCommandType.CHAT];
+  const items = [tmp(2119).ApplicationCommandType.CHAT];
   let closure_1 = buildPermissionContext(channel, items);
   let closure_2 = {};
   return (applicationId) => {
@@ -742,7 +742,7 @@ export function bucketCommandSectionNameStartsWith(arg0, arg1) {
       AppLauncherUtils;
       const tmp3 = require;
       if (FAKE_BUILT_IN_APP == null) {
-        FAKE_BUILT_IN_APP = tmp3(10679).FAKE_BUILT_IN_APP;
+        FAKE_BUILT_IN_APP = tmp3(10089).FAKE_BUILT_IN_APP;
       }
       const sectionName = getSectionName(FAKE_BUILT_IN_APP);
       const toLocaleLowerCaseResult = sectionName.toLocaleLowerCase();
@@ -766,7 +766,7 @@ export function bucketCommandSectionNameContains(arg0, arg1) {
       AppLauncherUtils;
       const tmp3 = require;
       if (FAKE_BUILT_IN_APP == null) {
-        FAKE_BUILT_IN_APP = tmp3(10679).FAKE_BUILT_IN_APP;
+        FAKE_BUILT_IN_APP = tmp3(10089).FAKE_BUILT_IN_APP;
       }
       const sectionName = getSectionName(FAKE_BUILT_IN_APP);
       const toLocaleLowerCaseResult = sectionName.toLocaleLowerCase();
@@ -923,7 +923,7 @@ export function useLocalSearchResults(context) {
       if ("channel" === context.type) {
         channel = tmp7.channel;
       }
-      const items = [tmp2(2117).ApplicationCommandType.CHAT];
+      const items = [tmp2(2119).ApplicationCommandType.CHAT];
       buildPermissionContext(channel, items);
       closure_2 = {};
       items1 = [
@@ -1357,7 +1357,7 @@ export function useGlobalSearchResults(fetches) {
     tmp = substr;
   }
   const tmp3 = query;
-  const tmp5 = entrypoint === query(10681).AppLauncherEntrypoint.VOICE;
+  const tmp5 = entrypoint === query(10091).AppLauncherEntrypoint.VOICE;
   dependencyMap = tmp5;
   guild_id = undefined;
   if ("channel" === context.type) {

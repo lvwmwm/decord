@@ -1,25 +1,25 @@
-// Module ID: 16163
-// Function ID: 16164
+// Module ID: 16364
+// Function ID: 16365
 // Name: IOSConversationSuggestionsSetting
-// Dependencies: [19, 17, 8712, 1257, 1262, 4828, 1378, 3, 11942, 1112, 2]
+// Dependencies: [19, 17, 9556, 1259, 1264, 4959, 1380, 3, 11972, 1112, 2]
 
-// Module 16163 (IOSConversationSuggestionsSetting)
+// Module 16364 (IOSConversationSuggestionsSetting)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import _slicedToArray from "_slicedToArray" /* 4828 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import _slicedToArray from "_slicedToArray" /* 4959 */;
+import SettingsConstants from "SettingsConstants" /* 9556 */;
 import react from "react" /* 19 */;
-import module_1257 from "module_1257" /* 1257 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import module_1259 from "module_1259" /* 1259 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 let conversationSuggestionsEnabled;
 
 const NativeModules = react_native.NativeModules;
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
-let closure_4 = module_1257.createWithEqualityFn(() => ({ isEnabled: true }));
+let closure_4 = module_1259.createWithEqualityFn(() => ({ isEnabled: true }));
 const IntentsHandler = NativeModules.IntentsHandler;
 let obj = {
   useTitle() {

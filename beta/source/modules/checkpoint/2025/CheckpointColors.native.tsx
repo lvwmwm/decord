@@ -1,11 +1,11 @@
-// Module ID: 10114
-// Function ID: 10115
+// Module ID: 14124
+// Function ID: 14125
 // Name: CheckpointColors
-// Dependencies: [10113, 575, 2]
+// Dependencies: [14123, 575, 2]
 
-// Module 10114 (CheckpointColors)
+// Module 14124 (CheckpointColors)
 import nativeDefault from "native" /* 575 */;
-import checkpoint_CheckpointConstants from "checkpoint/CheckpointConstants" /* 10113 */;
+import checkpoint_CheckpointConstants from "checkpoint/CheckpointConstants" /* 14123 */;
 import size from "module_2" /* 2 */;
 
 let items;

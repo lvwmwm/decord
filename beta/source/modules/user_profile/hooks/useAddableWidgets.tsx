@@ -1,23 +1,23 @@
-// Module ID: 14566
-// Function ID: 14567
+// Module ID: 15004
+// Function ID: 15005
 // Name: useAddableWidgets
-// Dependencies: [19, 10337, 1386, 6959, 10322, 4738, 563, 10218, 14567, 14568, 7539, 10341, 6961, 14569, 6957, 1254, 6962, 6958, 2]
+// Dependencies: [19, 11485, 1388, 6173, 14658, 4869, 563, 14574, 14365, 15005, 6381, 11484, 6175, 15006, 6171, 1256, 6176, 6172, 2]
 // Exports: default
 
-// Module 14566 (useAddableWidgets)
-import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 6959 */;
-import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 10322 */;
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 10341 */;
+// Module 15004 (useAddableWidgets)
+import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 6173 */;
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 11484 */;
+import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 14658 */;
 import react from "react" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10337 */;
-import UserStore from "UserStore" /* 1386 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 11485 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let importDefault, set;
 
 function hasAddableApplicationWidgetSurfaces(arg0) {
-  const tmp3 = null != arg0.surfaces[ApplicationWidgetConfigSurface.ApplicationWidgetConfigSurface.WIDGET_TOP] && null != arg0.surfaces[tmp(undefined, 10322).ApplicationWidgetConfigSurface.WIDGET_BOTTOM] && null != arg0.surfaces[tmp(undefined, 10322).ApplicationWidgetConfigSurface.ADD_WIDGET_PREVIEW];
+  const tmp3 = null != arg0.surfaces[ApplicationWidgetConfigSurface.ApplicationWidgetConfigSurface.WIDGET_TOP] && null != arg0.surfaces[tmp(undefined, 14658).ApplicationWidgetConfigSurface.WIDGET_BOTTOM] && null != arg0.surfaces[tmp(undefined, 14658).ApplicationWidgetConfigSurface.ADD_WIDGET_PREVIEW];
   return tmp3;
 }
 const WIDGET_SORT_ORDER = UserProfileWidgetConstants.WIDGET_SORT_ORDER;

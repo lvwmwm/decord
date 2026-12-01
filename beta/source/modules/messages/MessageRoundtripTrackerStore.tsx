@@ -1,19 +1,19 @@
-// Module ID: 8252
-// Function ID: 8253
+// Module ID: 8249
+// Function ID: 8250
 // Name: MessageRoundtripTrackerStore
-// Dependencies: [4762, 5534, 5794, 1071, 3, 8253, 1255, 8377, 504, 572, 2]
+// Dependencies: [4893, 5665, 5982, 1071, 3, 6794, 1257, 8250, 504, 572, 2]
 
-// Module 8252 (MessageRoundtripTrackerStore)
+// Module 8249 (MessageRoundtripTrackerStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import NetStats from "NetStats" /* 8253 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 8377 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5534 */;
-import NetworkStore from "NetworkStore" /* 5794 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import NetStats from "NetStats" /* 6794 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 8250 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5665 */;
+import NetworkStore from "NetworkStore" /* 5982 */;
 import size from "module_2" /* 2 */;
 
 function trackRoundtrip(channelId) {

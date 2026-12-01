@@ -1,8 +1,8 @@
-// Module ID: 6210
-// Function ID: 6211
+// Module ID: 6640
+// Function ID: 6641
 // Dependencies: [2]
 
-// Module 6210
+// Module 6640
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/magical_sapphire.png.js");

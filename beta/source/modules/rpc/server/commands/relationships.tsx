@@ -1,19 +1,19 @@
-// Module ID: 15725
-// Function ID: 15726
+// Module ID: 15919
+// Function ID: 15920
 // Name: relationships
-// Dependencies: [32, 4855, 1386, 6354, 1071, 15692, 6913, 1083, 6909, 10809, 2]
+// Dependencies: [32, 4986, 1388, 5798, 1071, 15881, 5782, 1083, 7645, 10223, 2]
 
-// Module 15725 (relationships)
+// Module 15919 (relationships)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import Constants2 from "Constants" /* 6354 */;
-import RPCErrorDefault from "RPCError" /* 6909 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 6913 */;
-import RPCHelpers from "RPCHelpers" /* 10809 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5782 */;
+import Constants2 from "Constants" /* 5798 */;
+import RPCErrorDefault from "RPCError" /* 7645 */;
+import RPCHelpers from "RPCHelpers" /* 10223 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import UserStore from "UserStore" /* 1386 */;
+import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 15692 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 15881 */;
 import size from "module_2" /* 2 */;
 
 let RPCCommands;

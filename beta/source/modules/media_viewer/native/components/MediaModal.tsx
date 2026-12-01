@@ -1,32 +1,32 @@
-// Module ID: 10019
-// Function ID: 10020
+// Module ID: 8871
+// Function ID: 8872
 // Name: MediaModal
-// Dependencies: [19, 17, 10020, 2118, 1071, 21, 8218, 10021, 8220, 504, 1378, 8223, 10026, 10029, 10031, 9254, 2018, 9431, 5129, 5130, 5127, 10032, 2119, 10148, 8221, 10581, 10583, 10588, 10593, 10594, 2]
+// Dependencies: [19, 17, 8872, 2120, 1071, 21, 8806, 8873, 8808, 504, 1380, 8811, 8851, 8878, 8880, 8881, 2020, 8911, 5260, 5261, 5258, 8913, 2121, 14131, 8809, 14150, 14152, 14157, 14161, 14162, 2]
 // Exports: default
 
-// Module 10019 (MediaModal)
+// Module 8871 (MediaModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import HapticUtils from "HapticUtils" /* 5129 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5130 */;
-import useVideoControls from "useVideoControls" /* 8220 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8223 */;
-import common_Video from "common/Video" /* 9254 */;
-import MediaModalPortal from "MediaModalPortal" /* 10026 */;
-import MediaModalTiktok from "MediaModalTiktok" /* 10029 */;
-import MediaModalWebVideoFile from "MediaModalWebVideoFile" /* 10031 */;
-import MediaModalOverlayDefault from "MediaModalOverlay" /* 10148 */;
-import MediaModalYoutubeDefault from "MediaModalYoutube" /* 10581 */;
-import MediaModalWebEmbedDefault from "MediaModalWebEmbed" /* 10583 */;
-import MediaModalVideoDefault from "MediaModalVideo" /* 10588 */;
-import MediaModalImageDefault from "MediaModalImage" /* 10593 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import HapticUtils from "HapticUtils" /* 5260 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5261 */;
+import useVideoControls from "useVideoControls" /* 8808 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8811 */;
+import MediaModalPortal from "MediaModalPortal" /* 8851 */;
+import MediaModalTiktok from "MediaModalTiktok" /* 8878 */;
+import MediaModalWebVideoFile from "MediaModalWebVideoFile" /* 8880 */;
+import common_Video from "common/Video" /* 8881 */;
+import MediaModalOverlayDefault from "MediaModalOverlay" /* 14131 */;
+import MediaModalYoutubeDefault from "MediaModalYoutube" /* 14150 */;
+import MediaModalWebEmbedDefault from "MediaModalWebEmbed" /* 14152 */;
+import MediaModalVideoDefault from "MediaModalVideo" /* 14157 */;
+import MediaModalImageDefault from "MediaModalImage" /* 14161 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AppFreezeStore from "AppFreezeStore" /* 10020 */;
-import AppStateStore from "AppStateStore" /* 2118 */;
+import AppFreezeStore from "AppFreezeStore" /* 8872 */;
+import AppStateStore from "AppStateStore" /* 2120 */;
 import size_mod from "module_2" /* 2 */;
 
 const MediaModalPortalDefault = MediaModalPortal;
@@ -152,7 +152,7 @@ export default function MediaModal(initialIndex) {
         portalControls = tmpResult5.createWebFileVideoControls();
       } else {
         const tmpResult6 = common_Video;
-        portalControls = tmpResult6.createVideoControls(tmp(8220).setPausedState);
+        portalControls = tmpResult6.createVideoControls(tmp(8808).setPausedState);
       }
       tmp5.current[combined] = portalControls;
       return portalControls;
@@ -210,7 +210,7 @@ export default function MediaModal(initialIndex) {
         const result = tmp2Result.triggerHapticFeedback(haptics_HapticFeedbackTypesDefault.IMPACT_LIGHT);
         const obj2 = { source: selectedMediaSource, disableDownload, shareable: tmp };
         const obj3 = ActionSheetActionCreatorsDefault;
-        obj3.openLazy(asyncRequire(10032, tmp3.paths), "MediaShareActionSheet", obj2);
+        obj3.openLazy(asyncRequire(8913, tmp3.paths), "MediaShareActionSheet", obj2);
       }
     }
   }, items5);

@@ -1,14 +1,14 @@
-// Module ID: 13167
-// Function ID: 13168
+// Module ID: 13263
+// Function ID: 13264
 // Name: useCanManageGuildDirectoryEntry
-// Dependencies: [4762, 4784, 4845, 1071, 504, 2]
+// Dependencies: [4893, 4915, 4976, 1071, 504, 2]
 // Exports: default, useCanCreateOrAddGuildInDirectory
 
-// Module 13167 (useCanManageGuildDirectoryEntry)
+// Module 13263 (useCanManageGuildDirectoryEntry)
 import Constants from "Constants" /* 1071 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PermissionStore from "PermissionStore" /* 4976 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

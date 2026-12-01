@@ -1,27 +1,27 @@
-// Module ID: 12907
-// Function ID: 12908
+// Module ID: 13005
+// Function ID: 13006
 // Name: useWindowDimensionsSharedValue
-// Dependencies: [1653, 1494, 12908, 11759, 2]
+// Dependencies: [1655, 1496, 13006, 11796, 2]
 // Exports: default, getWindowDimensionsWorklet
 
-// Module 12907 (useWindowDimensionsSharedValue)
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11759 */;
-import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 12908 */;
-import module_1653_mod from "module_1653" /* 1653 */;
-import useWindowDimensions_mod from "useWindowDimensions" /* 1494 */;
+// Module 13005 (useWindowDimensionsSharedValue)
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11796 */;
+import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13006 */;
+import module_1655_mod from "module_1655" /* 1655 */;
+import useWindowDimensions_mod from "useWindowDimensions" /* 1496 */;
 import size from "module_2" /* 2 */;
 
 let tmp10;
 let tmp11;
 let tmp9;
-let module_1653 = module_1653_mod;
-const makeMutable = module_1653.makeMutable;
+let module_1655 = module_1655_mod;
+const makeMutable = module_1655.makeMutable;
 const obj = {};
 let useWindowDimensions = useWindowDimensions_mod;
 const merged = Object.assign(useWindowDimensions.getWindowDimensions());
 const mutable = makeMutable(obj);
-module_1653 = module_1653_mod;
-const makeMutable2 = module_1653.makeMutable;
+module_1655 = module_1655_mod;
+const makeMutable2 = module_1655.makeMutable;
 const obj2 = {};
 useWindowDimensions = useWindowDimensions_mod;
 const merged1 = Object.assign(useWindowDimensions.getWindowDimensions({ ignoreKeyboard: true }));

@@ -1,24 +1,24 @@
-// Module ID: 12791
-// Function ID: 12792
+// Module ID: 12929
+// Function ID: 12930
 // Name: TraitPicker
-// Dependencies: [19, 17, 21, 4913, 12789, 575, 6336, 1112, 3440, 5504, 12722, 1494, 5093, 12792, 6015, 5970, 12794, 2]
+// Dependencies: [19, 17, 21, 5044, 12927, 575, 6766, 1112, 3496, 5635, 12861, 1496, 5224, 12930, 6445, 6398, 12932, 2]
 // Exports: default, useTraitOptionSize
 
-// Module 12791 (TraitPicker)
+// Module 12929 (TraitPicker)
 import react2 from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import _modDef3440 from "module_3440" /* 3440 */;
-import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5093 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6336 */;
-import CheckpointTextDefault from "CheckpointText" /* 12722 */;
-import TraitOptionList from "TraitOptionList" /* 12789 */;
-import TraitOptionDetailsDefault from "TraitOptionDetails" /* 12792 */;
-import useTraitPicker from "useTraitPicker" /* 12794 */;
+import _modDef3496 from "module_3496" /* 3496 */;
+import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5224 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6766 */;
+import CheckpointTextDefault from "CheckpointText" /* 12861 */;
+import TraitOptionList from "TraitOptionList" /* 12927 */;
+import TraitOptionDetailsDefault from "TraitOptionDetails" /* 12930 */;
+import useTraitPicker from "useTraitPicker" /* 12932 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 const TraitOptionListDefault = TraitOptionList;
@@ -50,8 +50,8 @@ function EarnedCountHeader(customizationOption) {
       return arg0;
     }
   };
-  const combined = "" + customizationOptionName + ", " + intl.formatToPlainString(_modDef3440.Vfq58K, obj2);
-  const obj3 = { variant: "body-md/medium", color: "text-default", style: tmp.earnedRow, accessibilityRole: "header", accessibilityLabel: combined, children: intl2.format(_modDef3440.Vfq58K, obj4) };
+  const combined = "" + customizationOptionName + ", " + intl.formatToPlainString(_modDef3496.Vfq58K, obj2);
+  const obj3 = { variant: "body-md/medium", color: "text-default", style: tmp.earnedRow, accessibilityRole: "header", accessibilityLabel: combined, children: intl2.format(_modDef3496.Vfq58K, obj4) };
   const Text = Text_Text.Text;
   intl2 = intl3.intl;
   obj4 = {
@@ -97,8 +97,8 @@ class TraitPickerOptionList {
     if (someResult) {
       TraitOptionListDefault;
       const merged1 = Object.assign(merged);
-      tmp4 = <tmp8 key={customizationOption} customizationOption={customizationOption} hideRarity={!merged(6336).getIsTraitRarityVisible(customizationOption)} />;
-      const obj2 = merged(6336);
+      tmp4 = <tmp8 key={customizationOption} customizationOption={customizationOption} hideRarity={!merged(6766).getIsTraitRarityVisible(customizationOption)} />;
+      const obj2 = merged(6766);
     } else {
       tmp4 = null;
     }

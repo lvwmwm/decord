@@ -1,15 +1,15 @@
-// Module ID: 7857
-// Function ID: 7858
+// Module ID: 7935
+// Function ID: 7936
 // Name: useAgeVerificationMethodsV2
-// Dependencies: [5, 32, 19, 6412, 7808, 7840, 572, 2]
+// Dependencies: [5, 32, 19, 6827, 7886, 7918, 572, 2]
 // Exports: useAgeVerificationMethodsV2
 
-// Module 7857 (useAgeVerificationMethodsV2)
+// Module 7935 (useAgeVerificationMethodsV2)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AgeVerificationStore from "AgeVerificationStore" /* 6412 */;
+import AgeVerificationStore from "AgeVerificationStore" /* 6827 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, c6;
@@ -27,7 +27,7 @@ export function useAgeVerificationMethodsV2() {
   let tmp2;
   let tmp4;
   let tmp6;
-  const f91613 = () => callback.methodsV2OutageBannerMessage;
+  const f92572 = () => callback.methodsV2OutageBannerMessage;
   const tmp = _slicedToArray(react.useState(() => {
     let methodsV2 = callback.methodsV2;
     if (methodsV2 == null) {
@@ -38,8 +38,8 @@ export function useAgeVerificationMethodsV2() {
   [tmp2, require] = tmp;
   const tmp3 = _slicedToArray(react.useState(() => callback.methodsV2FooterMessage), 2);
   [tmp4, importDefault] = tmp3;
-  [tmp6, dependencyMap] = _slicedToArray(react.useState(f91613), 2);
-  const tmp5 = _slicedToArray(react.useState(f91613), 2);
+  [tmp6, dependencyMap] = _slicedToArray(react.useState(f92572), 2);
+  const tmp5 = _slicedToArray(react.useState(f92572), 2);
   [first, _asyncToGenerator] = react.useState(() => null == callback.methodsV2);
   [first1, _slicedToArray] = react.useState(false);
   react = react.useRef(true);
@@ -58,7 +58,7 @@ export function useAgeVerificationMethodsV2() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -164,7 +164,7 @@ export function useAgeVerificationMethodsV2() {
             tmp66(false);
           }
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp66) {
         if (0 === c4) {

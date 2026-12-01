@@ -1,10 +1,10 @@
-// Module ID: 5681
-// Function ID: 5682
+// Module ID: 5871
+// Function ID: 5872
 // Name: Constants
-// Dependencies: [5658, 2]
+// Dependencies: [5856, 2]
 
-// Module 5681 (Constants)
-import Constants from "Constants" /* 5658 */;
+// Module 5871 (Constants)
+import Constants from "Constants" /* 5856 */;
 import size from "module_2" /* 2 */;
 
 const InputModes = Constants.InputModes;

@@ -1,15 +1,15 @@
-// Module ID: 11007
-// Function ID: 11008
+// Module ID: 10426
+// Function ID: 10427
 // Name: VideoBackgroundOptionsRadioGroup
-// Dependencies: [19, 1071, 21, 10741, 5824, 11008, 7347, 5819, 5822, 1112, 7349, 2]
+// Dependencies: [19, 1071, 21, 9754, 6012, 10427, 7252, 6007, 6010, 1112, 7254, 2]
 // Exports: default
 
-// Module 11007 (VideoBackgroundOptionsRadioGroup)
+// Module 10426 (VideoBackgroundOptionsRadioGroup)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import applyBackgroundOption from "applyBackgroundOption" /* 5819 */;
-import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5822 */;
-import VideoBackgroundOptions from "VideoBackgroundOptions" /* 11008 */;
+import applyBackgroundOption from "applyBackgroundOption" /* 6007 */;
+import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 6010 */;
+import VideoBackgroundOptions from "VideoBackgroundOptions" /* 10427 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 15849
-// Function ID: 15850
+// Module ID: 16043
+// Function ID: 16044
 // Name: UserProfileUpsellButton
-// Dependencies: [19, 1071, 1388, 21, 4913, 7520, 9126, 1255, 5511, 10464, 1112, 8952, 2]
+// Dependencies: [19, 1071, 1390, 21, 5044, 6380, 9136, 1257, 5642, 9587, 1112, 9638, 2]
 // Exports: default
 
-// Module 15849 (UserProfileUpsellButton)
+// Module 16043 (UserProfileUpsellButton)
 import Fragment from "Fragment" /* 21 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10464 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9587 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -29,8 +29,8 @@ export default function UserProfileUpsellButton(analyticsObject) {
   let analyticsLocations;
   const label = analyticsObject.label;
   const tmp = closure_10();
-  analyticsLocations = analyticsLocations(7520)().analyticsLocations;
-  let obj = analyticsObject(9126);
+  analyticsLocations = analyticsLocations(6380)().analyticsLocations;
+  let obj = analyticsObject(9136);
   let nitroTrialCtaOverride = obj.useNitroTrialCtaOverride();
   const items = [analyticsLocations, analyticsObject];
   const effect = react.useEffect(() => {
@@ -40,7 +40,7 @@ export default function UserProfileUpsellButton(analyticsObject) {
     const obj = AnalyticsUtilsDefault;
     obj.track(metroImportDefault.PREMIUM_UPSELL_VIEWED, obj2);
   }, items);
-  const Button = analyticsObject(5511).Button;
+  const Button = analyticsObject(5642).Button;
   if (nitroTrialCtaOverride == null) {
     nitroTrialCtaOverride = label;
   }

@@ -1,19 +1,19 @@
-// Module ID: 9549
-// Function ID: 9550
+// Module ID: 11224
+// Function ID: 11225
 // Name: CollectiblesShopVariantsUIStore
-// Dependencies: [1257, 4828, 9546, 8086, 2]
+// Dependencies: [1259, 4959, 11214, 6323, 2]
 // Exports: setSelectedVariantIndex, useSelectedVariantIndex
 
-// Module 9549 (CollectiblesShopVariantsUIStore)
-import _slicedToArray from "_slicedToArray" /* 4828 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8086 */;
-import module_1257 from "module_1257" /* 1257 */;
+// Module 11224 (CollectiblesShopVariantsUIStore)
+import _slicedToArray from "_slicedToArray" /* 4959 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6323 */;
+import module_1259 from "module_1259" /* 1259 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, map;
 
-const state = module_1257.createWithEqualityFn(() => {
+const state = module_1259.createWithEqualityFn(() => {
   const obj = { selectionStates: new Map() };
   new Map();
   return obj;

@@ -1,10 +1,10 @@
-// Module ID: 10025
-// Function ID: 10026
+// Module ID: 8877
+// Function ID: 8878
 // Name: resolveSelectedIndex
 // Dependencies: [2]
 // Exports: resolveSelectedIndex
 
-// Module 10025 (resolveSelectedIndex)
+// Module 8877 (resolveSelectedIndex)
 import size from "module_2" /* 2 */;
 
 let tmp2;

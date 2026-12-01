@@ -1,20 +1,20 @@
-// Module ID: 11170
-// Function ID: 11171
+// Module ID: 10683
+// Function ID: 10684
 // Name: Sticker
-// Dependencies: [19, 17, 1191, 21, 6387, 6386, 1112, 8736, 5600, 4920, 7497, 7498, 2]
+// Dependencies: [19, 17, 1192, 21, 6781, 6780, 1112, 10684, 5731, 5051, 7490, 7491, 2]
 // Exports: default, getStickerAssetUrl
 
-// Module 11170 (Sticker)
+// Module 10683 (Sticker)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
-import shared from "shared" /* 4920 */;
-import FastImageDefault from "FastImage" /* 5600 */;
-import StickersUtils from "StickersUtils" /* 6386 */;
-import StickersTypes from "StickersTypes" /* 6387 */;
-import NativeLottieViewDefault from "NativeLottieView" /* 8736 */;
+import shared from "shared" /* 5051 */;
+import FastImageDefault from "FastImage" /* 5731 */;
+import StickersUtils from "StickersUtils" /* 6780 */;
+import StickersTypes from "StickersTypes" /* 6781 */;
+import NativeLottieViewDefault from "NativeLottieView" /* 10684 */;
 import react from "react" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 import size from "module_2" /* 2 */;
 
 const PixelRatio = react_native.PixelRatio;
@@ -70,7 +70,7 @@ export default function Sticker(opaque) {
     if (str2 == null) {
       str2 = "";
     }
-    NativeLottieRenderMode = tmp(8736).NativeLottieRenderMode;
+    NativeLottieRenderMode = tmp(10684).NativeLottieRenderMode;
     tmp11Result = tmp8(tmp10, size1);
   } else {
     const obj4 = { enableAnimation: animated, resizeMode: "contain", style: size2, placeholder: tmp12Result, source: obj5, accessible: true, accessibilityLabel: formatToPlainStringResult };
@@ -79,9 +79,9 @@ export default function Sticker(opaque) {
     const tmp11 = jsx;
     const tmpResult6 = shared;
     if (tmpResult6.isThemeDark(ThemeStore.theme)) {
-      tmp12Result = tmp12(7497);
+      tmp12Result = tmp12(7490);
     } else {
-      tmp12Result = tmp12(7498);
+      tmp12Result = tmp12(7491);
     }
     obj5 = { uri: str };
     tmp11Result = tmp11(tmp13, obj4);

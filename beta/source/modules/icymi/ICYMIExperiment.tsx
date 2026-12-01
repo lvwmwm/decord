@@ -1,14 +1,14 @@
-// Module ID: 10046
-// Function ID: 10047
+// Module ID: 8927
+// Function ID: 8928
 // Name: ICYMIExperiment
-// Dependencies: [1245, 502, 1386, 504, 10041, 2]
+// Dependencies: [1247, 502, 1388, 504, 8922, 2]
 // Exports: getICYMIEnabled, icymiEnabled, useICYMIEnabled
 
-// Module 10046 (ICYMIExperiment)
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 10041 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1245 */;
+// Module 8927 (ICYMIExperiment)
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8922 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

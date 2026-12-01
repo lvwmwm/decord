@@ -1,10 +1,10 @@
-// Module ID: 6455
-// Function ID: 6456
+// Module ID: 8420
+// Function ID: 8421
 // Name: AndroidStopAndPauseVideoExperiment
-// Dependencies: [1450, 2]
+// Dependencies: [1452, 2]
 
-// Module 6455 (AndroidStopAndPauseVideoExperiment)
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+// Module 8420 (AndroidStopAndPauseVideoExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

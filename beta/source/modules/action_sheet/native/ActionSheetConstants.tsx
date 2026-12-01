@@ -1,9 +1,9 @@
-// Module ID: 5142
-// Function ID: 5143
+// Module ID: 5273
+// Function ID: 5274
 // Name: ActionSheetConstants
 // Dependencies: [2]
 
-// Module 5142 (ActionSheetConstants)
+// Module 5273 (ActionSheetConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/action_sheet/native/ActionSheetConstants.tsx");

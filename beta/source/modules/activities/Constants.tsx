@@ -1,15 +1,15 @@
-// Module ID: 2144
-// Function ID: 2145
+// Module ID: 2146
+// Function ID: 2147
 // Name: Constants
-// Dependencies: [1071, 2117, 2145, 2146, 2, 2147]
+// Dependencies: [1071, 2119, 2147, 2148, 2, 2149]
 // Exports: getAppIntentScheme
 
-// Module 2144 (Constants)
+// Module 2146 (Constants)
 import Constants from "Constants" /* 1071 */;
-import Server from "Server" /* 2117 */;
-import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2145 */;
-import EmbeddedActivitySupportedPlatforms from "EmbeddedActivitySupportedPlatforms" /* 2146 */;
-import ActivityApplications from "ActivityApplications" /* 2147 */;
+import Server from "Server" /* 2119 */;
+import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2147 */;
+import EmbeddedActivitySupportedPlatforms from "EmbeddedActivitySupportedPlatforms" /* 2148 */;
+import ActivityApplications from "ActivityApplications" /* 2149 */;
 import size from "module_2" /* 2 */;
 
 let items3;

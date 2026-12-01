@@ -1,17 +1,17 @@
-// Module ID: 18846
-// Function ID: 18847
+// Module ID: 19076
+// Function ID: 19077
 // Name: useAutoSearchPeopleTab
-// Dependencies: [19, 13217, 13219, 9651, 13228, 12, 13203, 2]
+// Dependencies: [19, 13309, 13311, 10448, 13326, 12, 13295, 2]
 // Exports: useAutoSearchPeopleTab
 
-// Module 18846 (useAutoSearchPeopleTab)
+// Module 19076 (useAutoSearchPeopleTab)
 import _mod12 from "module_12" /* 12 */;
-import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 9651 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13203 */;
-import SearchPlatformConstants from "SearchPlatformConstants" /* 13219 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13228 */;
+import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10448 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13295 */;
+import SearchPlatformConstants from "SearchPlatformConstants" /* 13311 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13326 */;
 import react from "react" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 13217 */;
+import SearchQueryStore from "SearchQueryStore" /* 13309 */;
 import size from "module_2" /* 2 */;
 
 let closure_5 = SearchPlatformConstants.SEARCH_TEXT_INPUT_DEBOUNCE_TIME;

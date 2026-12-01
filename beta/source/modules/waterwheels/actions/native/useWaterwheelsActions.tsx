@@ -1,26 +1,26 @@
-// Module ID: 17814
-// Function ID: 17815
+// Module ID: 18024
+// Function ID: 18025
 // Name: useWaterwheelsActions
-// Dependencies: [5, 19, 2140, 502, 4784, 13285, 1071, 6496, 5595, 10051, 6834, 1112, 2643, 7255, 17815, 572, 9766, 9054, 9769, 9774, 7024, 6516, 7803, 13294, 4949, 6511, 7285, 10045, 1284, 17816, 6517, 2]
+// Dependencies: [5, 19, 2142, 502, 4915, 13390, 1071, 7873, 5726, 8933, 8936, 1112, 2656, 7813, 18025, 572, 8747, 8721, 8750, 8755, 7748, 6996, 7881, 13398, 5080, 6992, 7126, 8926, 1286, 18026, 6997, 2]
 // Exports: useWaterwheelsActions
 
-// Module 17814 (useWaterwheelsActions)
+// Module 18024 (useWaterwheelsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 4949 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5595 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6496 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6511 */;
-import react_nativeDefault from "react-native" /* 7803 */;
-import GameActionCreators from "GameActionCreators" /* 9054 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 10051 */;
-import NotificationUtilsDefault from "NotificationUtils" /* 13294 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 17815 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5080 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
+import react_nativeDefault from "react-native" /* 7881 */;
+import GameActionCreators from "GameActionCreators" /* 8721 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8933 */;
+import NotificationUtilsDefault from "NotificationUtils" /* 13398 */;
+import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18025 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GameStore from "GameStore" /* 2140 */;
+import GameStore from "GameStore" /* 2142 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13285 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13390 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -64,7 +64,7 @@ let obj = function _openWaterwheelsGame() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -142,7 +142,7 @@ let obj = function _openWaterwheelsGame() {
                       gamesWithSupplementalData = assert;
                       assert.dispose();
                       c13 = 3;
-                      return { value: "HermesInternal", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } else {
                     c10 = 9;
@@ -171,7 +171,7 @@ let obj = function _openWaterwheelsGame() {
                       c10 = 0;
                       gamesWithSupplementalData = assert.dispose();
                       c13 = 3;
-                      return { value: "HermesInternal", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   }
                 }
@@ -679,7 +679,7 @@ obj = function _requestNotifications() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -710,7 +710,7 @@ obj = function _requestNotifications() {
           return obj;
         }
         c0 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp9) {
         c0 = 3;
         throw tmp9;
@@ -752,7 +752,7 @@ obj = function _joinWaterwheelsGuild() {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             let c2;
@@ -794,7 +794,7 @@ obj = function _joinWaterwheelsGuild() {
                 return obj;
               }
               c0 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: "JSON" };
             } catch (tmp10) {
               if (0 === c2) {
                 c0 = 3;
@@ -892,7 +892,7 @@ obj = function _joinWaterwheelsGuild() {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c11;
@@ -975,7 +975,7 @@ obj = function _joinWaterwheelsGuild() {
                     }
                   }
                   c14 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
                 break;
               }
@@ -1475,7 +1475,7 @@ obj = function _joinWaterwheelsGuild() {
                   return { value, done: true };
                 } else {
                   c14 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
                 break;
               }
@@ -1731,7 +1731,7 @@ obj = function _joinWaterwheelsGuild() {
                   return { value, done: true };
                 } else {
                   c14 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
                 break;
               }
@@ -1921,7 +1921,7 @@ obj = function _runGuarded() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -1961,7 +1961,7 @@ obj = function _runGuarded() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp13) {
         if (0 === c4) {

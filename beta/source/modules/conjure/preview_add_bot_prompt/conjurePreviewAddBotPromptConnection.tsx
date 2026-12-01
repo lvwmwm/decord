@@ -1,13 +1,13 @@
-// Module ID: 14754
-// Function ID: 14755
+// Module ID: 14756
+// Function ID: 14757
 // Name: conjurePreviewAddBotPromptConnection
-// Dependencies: [6621, 572, 6939, 2]
+// Dependencies: [6935, 572, 7674, 2]
 // Exports: answerConjurePreviewAddBotPrompt, conjurePreviewBotAdded
 
-// Module 14754 (conjurePreviewAddBotPromptConnection)
+// Module 14756 (conjurePreviewAddBotPromptConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 6939 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6621 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7674 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

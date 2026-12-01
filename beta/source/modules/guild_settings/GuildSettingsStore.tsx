@@ -1,32 +1,32 @@
-// Module ID: 7995
-// Function ID: 7996
+// Module ID: 8576
+// Function ID: 8577
 // Name: GuildSettingsStore
-// Dependencies: [4777, 7759, 4766, 4780, 7266, 1405, 4784, 1386, 1071, 7996, 7997, 11, 7998, 1284, 572, 8002, 4776, 8003, 2168, 8004, 504, 12, 510, 2]
+// Dependencies: [4908, 8544, 4897, 4911, 7822, 1407, 4915, 1388, 1071, 8577, 8578, 11, 8579, 1286, 572, 8582, 4907, 8583, 2170, 8584, 504, 12, 510, 2]
 
-// Module 7995 (GuildSettingsStore)
+// Module 8576 (GuildSettingsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import _modDef2168 from "module_2168" /* 2168 */;
-import ChannelRecord from "ChannelRecord" /* 4766 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 4776 */;
-import PlainRecord from "PlainRecord" /* 4777 */;
-import GuildRecord from "GuildRecord" /* 4780 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 7996 */;
-import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 7998 */;
-import GuildSettingsVanityURLActionCreators from "GuildSettingsVanityURLActionCreators" /* 8002 */;
-import getDefaultGuildSettingsSection from "getDefaultGuildSettingsSection" /* 8003 */;
-import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 8004 */;
-import GuildProfileStore from "GuildProfileStore" /* 7759 */;
-import InviteRecord from "InviteRecord" /* 7266 */;
-import UserRecord from "UserRecord" /* 1405 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import UserStore from "UserStore" /* 1386 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import ChannelRecord from "ChannelRecord" /* 4897 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 4907 */;
+import PlainRecord from "PlainRecord" /* 4908 */;
+import GuildRecord from "GuildRecord" /* 4911 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 8577 */;
+import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 8579 */;
+import GuildSettingsVanityURLActionCreators from "GuildSettingsVanityURLActionCreators" /* 8582 */;
+import getDefaultGuildSettingsSection from "getDefaultGuildSettingsSection" /* 8583 */;
+import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 8584 */;
+import GuildProfileStore from "GuildProfileStore" /* 8544 */;
+import InviteRecord from "InviteRecord" /* 7822 */;
+import UserRecord from "UserRecord" /* 1407 */;
+import GuildStore from "GuildStore" /* 4915 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
-import PublicGuildsConstants from "PublicGuildsConstants" /* 7997 */;
+import PublicGuildsConstants from "PublicGuildsConstants" /* 8578 */;
 import size from "module_2" /* 2 */;
 
 let c11, c12, closure_56, closure_9, defaultGuildSettingsSection, map;
@@ -37,11 +37,12 @@ let closure_25;
 let closure_26;
 let closure_28;
 let closure_29;
-function handleFormInit(type) {
+function handleFormInit(sectionParams) {
   let section;
-  ({ guildId, section, subsection } = type);
-  if ("GUILD_SETTINGS_INIT" === type.type) {
-    _location = type.location;
+  ({ guildId, section, subsection } = sectionParams);
+  sectionParams = sectionParams.sectionParams;
+  if ("GUILD_SETTINGS_INIT" === sectionParams.type) {
+    _location = sectionParams.location;
   }
   guild = GuildStore.getGuild(guildId);
   if (null == guild) {
@@ -70,8 +71,8 @@ function handleFormInit(type) {
     CLOSED = FormStates.OPEN;
     errors = {};
     c38 = null;
-    const obj5 = SnowflakeUtilsDefault;
-    roleId = obj5.castGuildIdAsEveryoneGuildRoleId(guildId);
+    const obj6 = SnowflakeUtilsDefault;
+    roleId = obj6.castGuildIdAsEveryoneGuildRoleId(guildId);
     NONE = guild.mfaLevel;
     obj = obj2;
     c12 = null;
@@ -86,16 +87,21 @@ function handleFormInit(type) {
       c11 = undefined;
     } else if (null != section) {
       const items = [{ key: "landing", name: constants.LANDING }];
-      const obj3 = { key: "landing", name: constants.LANDING };
+      const obj4 = { key: "landing", name: constants.LANDING };
       if (section === constants.TAG_CUSTOMIZE) {
-        const obj4 = { key: null, name: null };
+        const obj5 = { key: null, name: null };
         ({ TAG: obj2.key, TAG: obj2.name } = constants);
-        items.push(obj4);
+        items.push(obj5);
       }
-      const obj6 = { key: section, name: section };
-      items.push(obj6);
+      if (section === constants.INTEGRATION_APPLICATION) {
+        const obj7 = { key: null, name: null };
+        ({ INTEGRATIONS: obj3.key, INTEGRATIONS: obj3.name } = constants);
+        items.push(obj7);
+      }
+      const obj12 = { key: section, name: section, params: sectionParams };
+      items.push(obj12);
       c11 = { type: "stack", routes: items };
-      const obj10 = { type: "stack", routes: items };
+      const obj13 = { type: "stack", routes: items };
     }
   }
 }
@@ -120,7 +126,7 @@ function _createInvite(code) {
   ({ uses: obj.uses, max_uses: obj.maxUses, max_age: obj.maxAge } = code);
   created_at = code.created_at;
   ({ flags: obj.flags, roles: obj.roles } = code);
-  tmp7 = _modDef2168;
+  tmp7 = _modDef2170;
   const tmp4 = new tmp(obj);
   return tmp4;
 }
@@ -444,23 +450,25 @@ obj2 = {
       if (defaultGuildSettingsSection !== constants.INSTANT_INVITES) {
         if (defaultGuildSettingsSection !== constants.INVITES) {
           if (defaultGuildSettingsSection !== constants.INTEGRATIONS) {
-            if (defaultGuildSettingsSection !== constants.ROLES) {
-              if (defaultGuildSettingsSection === constants.MEMBERS) {
-                roleId = getGuildEveryoneRoleId(guild);
-              } else if (defaultGuildSettingsSection === constants.VANITY_URL) {
-                obj2 = GuildSettingsVanityURLActionCreators;
-                const vanityUrl = obj2.fetchVanityUrl(guild.id);
-              } else if (defaultGuildSettingsSection === constants.SAFETY) {
-                let SAFETY_OVERVIEW;
-                const dispatch = DispatcherDefault.dispatch;
-                DispatcherDefault;
-                if (null == c4) {
-                  SAFETY_OVERVIEW = constants2.SAFETY_OVERVIEW;
-                } else {
-                  SAFETY_OVERVIEW = c4;
+            if (defaultGuildSettingsSection !== constants.INTEGRATION_APPLICATION) {
+              if (defaultGuildSettingsSection !== constants.ROLES) {
+                if (defaultGuildSettingsSection === constants.MEMBERS) {
+                  roleId = getGuildEveryoneRoleId(guild);
+                } else if (defaultGuildSettingsSection === constants.VANITY_URL) {
+                  obj2 = GuildSettingsVanityURLActionCreators;
+                  const vanityUrl = obj2.fetchVanityUrl(guild.id);
+                } else if (defaultGuildSettingsSection === constants.SAFETY) {
+                  let SAFETY_OVERVIEW;
+                  const dispatch = DispatcherDefault.dispatch;
+                  DispatcherDefault;
+                  if (null == c4) {
+                    SAFETY_OVERVIEW = constants2.SAFETY_OVERVIEW;
+                  } else {
+                    SAFETY_OVERVIEW = c4;
+                  }
+                  obj = { type: "GUILD_SETTINGS_SAFETY_SET_SUBSECTION", subsection: SAFETY_OVERVIEW };
+                  dispatch(obj);
                 }
-                obj = { type: "GUILD_SETTINGS_SAFETY_SET_SUBSECTION", subsection: SAFETY_OVERVIEW };
-                dispatch(obj);
               }
             }
           }

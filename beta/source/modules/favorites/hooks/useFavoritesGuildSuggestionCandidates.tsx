@@ -1,18 +1,18 @@
-// Module ID: 17867
-// Function ID: 17868
+// Module ID: 18079
+// Function ID: 18080
 // Name: useFavoritesGuildSuggestionCandidates
-// Dependencies: [19, 17868, 8143, 4762, 17730, 10071, 17870, 504, 9651, 13888, 10082, 10069, 10063, 2]
+// Dependencies: [19, 18080, 8324, 4893, 17939, 8962, 18082, 504, 10448, 11532, 11535, 8960, 8948, 2]
 // Exports: default
 
-// Module 17867 (useFavoritesGuildSuggestionCandidates)
-import _mod10063 from "module_10063" /* 10063 */;
-import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 10069 */;
-import ShareConstants from "ShareConstants" /* 10071 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 17730 */;
+// Module 18079 (useFavoritesGuildSuggestionCandidates)
+import _mod8948 from "module_8948" /* 8948 */;
+import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 8960 */;
+import ShareConstants from "ShareConstants" /* 8962 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 17939 */;
 import react from "react" /* 19 */;
-import ChannelAffinitiesV2Store from "ChannelAffinitiesV2Store" /* 17868 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8143 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
+import ChannelAffinitiesV2Store from "ChannelAffinitiesV2Store" /* 18080 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8324 */;
+import ChannelStore from "ChannelStore" /* 4893 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -154,7 +154,7 @@ export default function useFavoritesGuildSuggestionCandidates(arg0) {
               let sum = tmp25 + 1;
               if (null != tmp20) {
                 let tmp24;
-                if (tmp20.type !== _mod10063.AutocompleterResultTypes.HEADER) {
+                if (tmp20.type !== _mod8948.AutocompleterResultTypes.HEADER) {
                   tmp24 = sum;
                   if (!set.has(tmp20.record.id)) {
                     break;

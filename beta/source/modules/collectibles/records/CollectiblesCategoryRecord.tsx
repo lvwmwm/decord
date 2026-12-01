@@ -1,14 +1,14 @@
-// Module ID: 8076
-// Function ID: 8077
+// Module ID: 6313
+// Function ID: 6314
 // Name: CollectiblesCategoryRecord
-// Dependencies: [8077, 8084, 2112, 8086, 8087, 2]
+// Dependencies: [6314, 6321, 2114, 6323, 6324, 2]
 
-// Module 8076 (CollectiblesCategoryRecord)
-import CollectiblesItemType from "CollectiblesItemType" /* 2112 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8086 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8087 */;
-import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8077 */;
-import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8084 */;
+// Module 6313 (CollectiblesCategoryRecord)
+import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6323 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 6324 */;
+import CollectiblesProductRecord from "CollectiblesProductRecord" /* 6314 */;
+import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 6321 */;
 import size from "module_2" /* 2 */;
 
 class CollectiblesCategoryRecord extends CollectiblesStoreListingRecord {

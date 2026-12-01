@@ -1,17 +1,17 @@
-// Module ID: 9966
-// Function ID: 9967
+// Module ID: 9898
+// Function ID: 9899
 // Name: QuestDecisionRoundtripTracker
-// Dependencies: [8401, 5794, 1071, 6565, 8402, 8253, 1255, 8377, 8256, 2]
+// Dependencies: [8364, 5982, 1071, 6879, 8365, 6794, 1257, 8250, 9899, 2]
 
-// Module 9966 (QuestDecisionRoundtripTracker)
+// Module 9898 (QuestDecisionRoundtripTracker)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import AdCreativeType from "AdCreativeType" /* 6565 */;
-import NetStats from "NetStats" /* 8253 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 8377 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 8402 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 8401 */;
-import NetworkStore from "NetworkStore" /* 5794 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import NetStats from "NetStats" /* 6794 */;
+import AdCreativeType from "AdCreativeType" /* 6879 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 8250 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 8365 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 8364 */;
+import NetworkStore from "NetworkStore" /* 5982 */;
 import size from "module_2" /* 2 */;
 
 function trackRoundtrip(apiResponseTimestamp, transition_case, fetched_at) {
@@ -58,7 +58,7 @@ function trackRoundtrip(apiResponseTimestamp, transition_case, fetched_at) {
     if (fetchedAt == null) {
       fetchedAt = null;
     }
-    tmp2Result = tmp2(8256);
+    tmp2Result = tmp2(9899);
     track(QUEST_DECISION_ROUNDTRIP, obj3);
   }
 }
@@ -70,10 +70,10 @@ class QuestDecisionRoundtripTracker {
     new Map();
     return merged;
   }
-  recordQuestRequestAttempt(endpoint, callerSource, MOBILE_HOME_DOCK_AREA) {
+  recordQuestRequestAttempt(endpoint, callerSource, QUEST_HOME_BANNER_DESKTOP) {
     const self = this;
-    let tmp = MOBILE_HOME_DOCK_AREA;
-    if (MOBILE_HOME_DOCK_AREA === undefined) {
+    let tmp = QUEST_HOME_BANNER_DESKTOP;
+    if (QUEST_HOME_BANNER_DESKTOP === undefined) {
       tmp = null;
     }
     const SymbolResult = Symbol();
@@ -199,7 +199,7 @@ class QuestDecisionRoundtripTracker {
             }
             const deliveredAdCreativeId = getDeliveredAdCreativeId(creative);
             let creative1;
-            const getDeliveredAdCreativeId2 = tmp12(8402).getDeliveredAdCreativeId;
+            const getDeliveredAdCreativeId2 = tmp12(8365).getDeliveredAdCreativeId;
             AdDecisionUtils;
             if (tmp6 != null) {
               creative1 = tmp6.creative;

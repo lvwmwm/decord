@@ -1,26 +1,26 @@
-// Module ID: 12944
-// Function ID: 12945
+// Module ID: 13042
+// Function ID: 13043
 // Name: ApplicationDirectoryActionCreators
-// Dependencies: [5, 5507, 2188, 1360, 6660, 12945, 12946, 12941, 12947, 12948, 1071, 572, 559, 1284, 12942, 1378, 12949, 12950, 12951, 2]
+// Dependencies: [5, 5638, 2190, 1362, 6973, 13043, 13044, 13039, 13045, 13046, 1071, 572, 559, 1286, 13040, 1380, 13047, 13048, 13049, 2]
 // Exports: fetchCollections, fetchIntegrationApplicationIdsForMyGuilds, getApplication, getCategories, getEmbedApplication, getSimilarApplications, search
 
-// Module 12944 (ApplicationDirectoryActionCreators)
+// Module 13042 (ApplicationDirectoryActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import ApplicationDirectoryApplicationsStore2 from "ApplicationDirectoryApplicationsStore" /* 6660 */;
-import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 12941 */;
-import ApplicationDirectoryCollectionsStore2 from "ApplicationDirectoryCollectionsStore" /* 12946 */;
-import ApplicationDirectorySimilarApplicationsStore2 from "ApplicationDirectorySimilarApplicationsStore" /* 12947 */;
-import MyGuildApplicationsStore2 from "MyGuildApplicationsStore" /* 12948 */;
-import ApplicationCollectionSurface from "ApplicationCollectionSurface" /* 12950 */;
-import ApplicationCollectionActiveState from "ApplicationCollectionActiveState" /* 12951 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import ApplicationDirectoryApplicationsStore2 from "ApplicationDirectoryApplicationsStore" /* 6973 */;
+import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 13039 */;
+import ApplicationDirectoryCollectionsStore2 from "ApplicationDirectoryCollectionsStore" /* 13044 */;
+import ApplicationDirectorySimilarApplicationsStore2 from "ApplicationDirectorySimilarApplicationsStore" /* 13045 */;
+import MyGuildApplicationsStore2 from "MyGuildApplicationsStore" /* 13046 */;
+import ApplicationCollectionSurface from "ApplicationCollectionSurface" /* 13048 */;
+import ApplicationCollectionActiveState from "ApplicationCollectionActiveState" /* 13049 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DevSettingsStore from "DevSettingsStore" /* 5507 */;
-import LocaleStore from "LocaleStore" /* 2188 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1360 */;
-import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 12945 */;
+import DevSettingsStore from "DevSettingsStore" /* 5638 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1362 */;
+import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 13043 */;
 import size from "module_2" /* 2 */;
 
 const MyGuildApplicationsStore = MyGuildApplicationsStore2;
@@ -42,7 +42,7 @@ let obj = function _getEmbedApplication() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -129,7 +129,7 @@ let obj = function _getEmbedApplication() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp21) {
           closure_4 = tmp21;
           if (0 === c5) {
@@ -207,14 +207,14 @@ obj = function _getApplication() {
         obj.dispatch(obj13);
         c6 = 0;
       }
-      await "HermesInternal";
+      await "JSON";
       applicationLastFetchTime = tmp;
       applicationFetchState = tmp4;
       obj5 = closure_1;
       if (closure_1 === undefined) {
         obj5 = {};
       }
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -236,7 +236,7 @@ obj = function _getCategories() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -280,7 +280,7 @@ obj = function _getCategories() {
           obj.dispatch(obj8);
         }
         c3 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp17) {
         c3 = 3;
         throw tmp17;
@@ -359,9 +359,9 @@ obj = function _getSimilarApplications() {
         obj14.dispatch(obj13);
         c6 = 0;
       }
-      await "HermesInternal";
+      await "JSON";
       ({ applicationId: c0, guildId: c1, options: c2 } = closure_0);
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -466,9 +466,9 @@ obj = function _search() {
         }
         c6 = 0;
       }
-      await "HermesInternal";
+      await "JSON";
       ({ query: c0, guildId: c1, options: c2, onSuccessCallback: c3 } = closure_0);
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -549,7 +549,7 @@ obj = function _fetchCollections() {
       obj.dispatch(obj16);
       c4 = 0;
     }
-    await "HermesInternal";
+    await "JSON";
     closure_2 = tmp;
     let obj5 = closure_0;
     if (closure_0 === undefined) {
@@ -557,7 +557,7 @@ obj = function _fetchCollections() {
     }
     APPLICATION_DIRECTORY = obj5.surface ?? ApplicationCollectionSurface.ApplicationCollectionSurface.APPLICATION_DIRECTORY;
     ACTIVE = obj5.activeState ?? ApplicationCollectionActiveState.ApplicationCollectionActiveState.ACTIVE;
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };
@@ -576,7 +576,7 @@ obj = function _fetchIntegrationApplicationIdsForMyGuilds() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -654,7 +654,7 @@ obj = function _fetchIntegrationApplicationIdsForMyGuilds() {
           c3 = 0;
         }
         c5 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp32) {
         if (0 === c3) {
           c5 = 3;

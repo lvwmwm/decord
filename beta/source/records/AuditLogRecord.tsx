@@ -1,14 +1,14 @@
-// Module ID: 19766
-// Function ID: 19767
+// Module ID: 19986
+// Function ID: 19987
 // Name: AuditLogRecord
-// Dependencies: [1406, 1071, 1241, 2168, 11, 2]
+// Dependencies: [1408, 1071, 1243, 2170, 11, 2]
 // Exports: AuditLogChange
 
-// Module 19766 (AuditLogRecord)
+// Module 19986 (AuditLogRecord)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import SentryUtilsDefault from "SentryUtils" /* 1241 */;
-import _modDef2168 from "module_2168" /* 2168 */;
-import Record from "Record" /* 1406 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import Record from "Record" /* 1408 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -288,7 +288,7 @@ class AuditLogRecord extends Record {
     tmp5.actionType = getActionType(tmp5.action);
     ({ targetId: tmp5.targetId, timestampStart } = timestampEnd);
     if (timestampStart == null) {
-      const tmp8 = _modDef2168;
+      const tmp8 = _modDef2170;
       const obj = SnowflakeUtilsDefault;
       timestampStart = tmp8(obj.extractTimestamp(tmp5.id));
     }

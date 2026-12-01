@@ -1,9 +1,9 @@
-// Module ID: 11705
-// Function ID: 11706
+// Module ID: 11743
+// Function ID: 11744
 // Name: SavedMessageSources
 // Dependencies: [2]
 
-// Module 11705 (SavedMessageSources)
+// Module 11743 (SavedMessageSources)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/saved_messages/SavedMessageSources.tsx");

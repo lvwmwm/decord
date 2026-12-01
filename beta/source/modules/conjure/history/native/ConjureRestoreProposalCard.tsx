@@ -1,16 +1,16 @@
-// Module ID: 18619
-// Function ID: 18620
+// Module ID: 18844
+// Function ID: 18845
 // Name: ConjureRestoreProposalCard
-// Dependencies: [19, 21, 18375, 18318, 5929, 5504, 1112, 4190, 5511, 2]
+// Dependencies: [19, 21, 18594, 18525, 6116, 5635, 1112, 4246, 5642, 2]
 // Exports: default
 
-// Module 18619 (ConjureRestoreProposalCard)
+// Module 18844 (ConjureRestoreProposalCard)
 import intl3 from "intl" /* 1112 */;
-import _modDef4190 from "module_4190" /* 4190 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import Stack_Stack from "Stack/Stack" /* 5929 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 18318 */;
-import ConjureHistoryFormat from "ConjureHistoryFormat" /* 18375 */;
+import _modDef4246 from "module_4246" /* 4246 */;
+import Text_Text from "Text/Text" /* 5635 */;
+import Stack_Stack from "Stack/Stack" /* 6116 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 18525 */;
+import ConjureHistoryFormat from "ConjureHistoryFormat" /* 18594 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -30,7 +30,7 @@ export default function ConjureRestoreProposalCard(arg0) {
   const relative = obj.formatAuthoredAt(proposal.authored_at).relative;
   const tmp5 = ConjureNativeCardSurfaceDefault;
   const Stack = Stack_Stack.Stack;
-  const obj2 = { variant: "body-sm/semibold", color: "text-muted", children: intl.string(_modDef4190["t+b0rz"]) };
+  const obj2 = { variant: "body-sm/semibold", color: "text-muted", children: intl.string(_modDef4246["t+b0rz"]) };
   const Text = Text_Text.Text;
   intl = intl3.intl;
   const items = [_false(Text, obj2), , ];
@@ -41,14 +41,14 @@ export default function ConjureRestoreProposalCard(arg0) {
   let tmp3Result = null;
   if (null != relative) {
     const obj4 = { variant: "body-sm/normal", color: "text-muted", children: relative };
-    tmp3Result = tmp3(tmp(5504).Text, obj4);
+    tmp3Result = tmp3(tmp(5635).Text, obj4);
   }
   items1[1] = tmp3Result;
   items[1] = React3(Stack2, { direction: "vertical", spacing: 4, children: items1 });
   let tmp3Result2 = null;
   if (null != onRestore) {
-    const obj5 = { text: intl2.string(_modDef4190.H8Jfhu), variant: "secondary", onPress: onRestore };
-    const Button = tmp(5511).Button;
+    const obj5 = { text: intl2.string(_modDef4246.H8Jfhu), variant: "secondary", onPress: onRestore };
+    const Button = tmp(5642).Button;
     intl2 = tmp(1112).intl;
     tmp3Result2 = tmp3(Button, obj5);
   }

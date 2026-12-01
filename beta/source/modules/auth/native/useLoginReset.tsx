@@ -1,10 +1,10 @@
-// Module ID: 7382
-// Function ID: 7383
+// Module ID: 7319
+// Function ID: 7320
 // Name: useLoginReset
-// Dependencies: [19, 502, 6425, 2]
+// Dependencies: [19, 502, 6840, 2]
 // Exports: default
 
-// Module 7382 (useLoginReset)
+// Module 7319 (useLoginReset)
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;

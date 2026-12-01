@@ -1,8 +1,8 @@
-// Module ID: 12646
-// Function ID: 12647
+// Module ID: 12785
+// Function ID: 12786
 // Dependencies: [2]
 
-// Module 12646
+// Module 12785
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_08_astronaut_stardust.webp.js");
