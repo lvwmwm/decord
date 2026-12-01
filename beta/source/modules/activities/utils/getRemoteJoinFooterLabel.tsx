@@ -1,10 +1,10 @@
-// Module ID: 14540
-// Function ID: 14541
+// Module ID: 14541
+// Function ID: 14542
 // Name: getRemoteJoinFooterLabel
 // Dependencies: [7769, 1112, 2]
 // Exports: getRemoteJoinFooterLabel
 
-// Module 14540 (getRemoteJoinFooterLabel)
+// Module 14541 (getRemoteJoinFooterLabel)
 import intl6 from "intl" /* 1112 */;
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7769 */;
 import size from "module_2" /* 2 */;

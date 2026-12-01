@@ -1,14 +1,14 @@
-// Module ID: 18496
-// Function ID: 18497
+// Module ID: 18497
+// Function ID: 18498
 // Name: useConjureViewPlacement
-// Dependencies: [32, 19, 4893, 11487, 504, 18480, 1112, 4246, 7709, 2]
+// Dependencies: [32, 19, 4893, 11487, 504, 18481, 1112, 4246, 7709, 2]
 // Exports: default
 
-// Module 18496 (useConjureViewPlacement)
+// Module 18497 (useConjureViewPlacement)
 import intl5 from "intl" /* 1112 */;
 import _modDef4246 from "module_4246" /* 4246 */;
 import ConjureViewsTypes from "ConjureViewsTypes" /* 7709 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 18480 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 18481 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
@@ -98,7 +98,7 @@ export default function useConjureViewPlacement(install_scope, views) {
   if (tmp12) {
     const obj4 = { personal: "user" === install_scope.install_scope, live: isConjureLiveResult, channelName, buildAppChannels: previewAppChannels };
     previewAppChannels = undefined;
-    let initialConjureViewPlacement = tmp7(18480).initialConjureViewPlacement;
+    let initialConjureViewPlacement = tmp7(18481).initialConjureViewPlacement;
     require("conjureViewPlacement");
     if (views != null) {
       previewAppChannels = views.previewAppChannels;
@@ -210,12 +210,12 @@ export default function useConjureViewPlacement(install_scope, views) {
           removeAppChannel(key) {
                   let closure_0 = key;
                   return closure_10((appChannels) => {
-                    const f140594 = () => null;
+                    const f140599 = () => null;
                     const obj = {
                       appChannels: appChannels.flatMap((key) => {
                         let tmp = key;
                         if (key.key === closure_0) {
-                          let items = f140596(key);
+                          let items = f140601(key);
                           if (items == null) {
                             items = [];
                           }
@@ -233,8 +233,8 @@ export default function useConjureViewPlacement(install_scope, views) {
                   let closure_0 = key;
                   let closure_1 = arg1;
                   return closure_10((appChannels) => {
-                    const f140595 = (arg0) => {
-                      const obj = { name: f140595 };
+                    const f140600 = (arg0) => {
+                      const obj = { name: f140600 };
                       const merged = Object.assign(arg0);
                       return obj;
                     };
@@ -242,7 +242,7 @@ export default function useConjureViewPlacement(install_scope, views) {
                       appChannels: appChannels.flatMap((key) => {
                         let tmp = key;
                         if (key.key === closure_0) {
-                          let items = f140596(key);
+                          let items = f140601(key);
                           if (items == null) {
                             items = [];
                           }
@@ -260,8 +260,8 @@ export default function useConjureViewPlacement(install_scope, views) {
                   let closure_0 = key;
                   let closure_1 = arg1;
                   return closure_10((appChannels) => {
-                    const f140596 = (arg0) => {
-                      const obj = { view: f140596 };
+                    const f140601 = (arg0) => {
+                      const obj = { view: f140601 };
                       const merged = Object.assign(arg0);
                       return obj;
                     };
@@ -269,7 +269,7 @@ export default function useConjureViewPlacement(install_scope, views) {
                       appChannels: appChannels.flatMap((key) => {
                         let tmp = key;
                         if (key.key === closure_0) {
-                          let items = f140596(key);
+                          let items = f140601(key);
                           if (items == null) {
                             items = [];
                           }

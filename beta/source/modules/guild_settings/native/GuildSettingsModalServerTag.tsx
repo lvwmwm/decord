@@ -1,10 +1,10 @@
-// Module ID: 20058
-// Function ID: 20059
+// Module ID: 20059
+// Function ID: 20060
 // Name: GuildSettingsModalServerTag
-// Dependencies: [5, 32, 19, 17, 8544, 4915, 8576, 1071, 8581, 21, 5044, 575, 1502, 8579, 504, 8545, 8580, 8546, 8575, 5725, 1112, 13475, 8302, 7192, 7752, 1503, 6048, 1187, 7396, 14316, 5635, 6141, 7550, 6145, 6116, 15332, 8089, 15329, 20059, 2]
+// Dependencies: [5, 32, 19, 17, 8544, 4915, 8576, 1071, 8581, 21, 5044, 575, 1502, 8579, 504, 8545, 8580, 8546, 8575, 5725, 1112, 13476, 8302, 7192, 7752, 1503, 6048, 1187, 7396, 14317, 5635, 6141, 7550, 6145, 6116, 15333, 8089, 15330, 20060, 2]
 // Exports: default
 
-// Module 20058 (GuildSettingsModalServerTag)
+// Module 20059 (GuildSettingsModalServerTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,7 +12,7 @@ import Powerups from "Powerups" /* 8302 */;
 import GuildProfileStore from "GuildProfileStore" /* 8544 */;
 import GuildProfileActionCreators from "GuildProfileActionCreators" /* 8546 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8575 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13475 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13476 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -383,7 +383,7 @@ export default function GuildSettingsModalServerTag(guildId) {
                   return obj.getGuildProfile(guildId, true);
                 }
         };
-        return closure_13(navigation(14316), obj8);
+        return closure_13(navigation(14317), obj8);
       } else if (null == stateFromStores1) {
         return closure_13(tmp2(7396).SceneLoadingIndicator, {});
       } else {
@@ -426,7 +426,7 @@ export default function GuildSettingsModalServerTag(guildId) {
           if (tmp33Result) {
             size = { badge: null, primaryTintColor: badgeColorPrimary, secondaryTintColor: badgeColorSecondary, width: null, height: null };
             ({ badge: obj15.badge, badgeColorPrimary } = stateFromStores1);
-            const GuildBadge = tmp2(15332).GuildBadge;
+            const GuildBadge = tmp2(15333).GuildBadge;
             badgeColorSecondary = stateFromStores1.badgeColorSecondary;
             ({ SIZE_16: obj15.width, SIZE_16: obj15.height } = closure_12);
             tmp33Result = tmp33(GuildBadge, size);
@@ -452,12 +452,12 @@ export default function GuildSettingsModalServerTag(guildId) {
           items14[2] = closure_13(Text2, obj18);
           const obj19 = { guildId, tag: null, badge: null, primaryColor: null, secondaryColor: null, isDirty: result1 };
           ({ tag: obj21.tag, badge: obj21.badge, badgeColorPrimary: obj21.primaryColor, badgeColorSecondary: obj21.secondaryColor } = stateFromStores1);
-          items14[3] = closure_13(navigation(15329), obj19);
+          items14[3] = closure_13(navigation(15330), obj19);
           obj16.children = items14;
           tmp41 = obj16;
         } else {
           const obj20 = { guildId, onUnlockPress: callback2 };
-          const items15 = [tmp33(tmp40(20059), obj20), tmp32Result2];
+          const items15 = [tmp33(tmp40(20060), obj20), tmp32Result2];
           obj16.children = items15;
           tmp41 = obj16;
         }

@@ -1,14 +1,14 @@
-// Module ID: 12967
-// Function ID: 12968
+// Module ID: 12968
+// Function ID: 12969
 // Name: VoiceMessagesUIStore
-// Dependencies: [12968, 560, 1655, 1264, 5645, 5646, 2]
+// Dependencies: [12969, 560, 1655, 1264, 5645, 5646, 2]
 // Exports: addVoiceMessageWave, hideVoiceMessagesTooltip, resetVoiceMessageState, setIsUsingHoldGesture, setIsVoiceMessageButtonMounted, setSavedVoiceMessageUploadData, setShowRecordingOverlay, setVoiceMessageAnimationState, setVoiceMessageRecordingId, setVoiceMessageRecordingState, setVoiceMessageStartTimeMillis, showVoiceMessagesTooltip
 
-// Module 12967 (VoiceMessagesUIStore)
+// Module 12968 (VoiceMessagesUIStore)
 import react_native from "react-native" /* 1264 */;
 import _mod1655 from "module_1655" /* 1655 */;
 import spring_spring from "spring/spring" /* 5645 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 12968 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 12969 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ let c3;
 let obj = module_560.create(() => {
   let items;
   let obj2;
-  obj = { voiceMessageAnimationState: obj2.makeMutable(items), recordingStatus: null, recordingId: null, currWaveHeight: "formatToPlainString", showRecordingOverlay: "t", startTimeMillis: 0, waveform: [], waveformVersion: "String", showVoiceMessagesTooltip: "READY", savedVoiceMessageUploadData: "INITIAL_GUILD", isVoiceMessageButtonMounted: "READY_SUPPLEMENTAL", isUsingHoldGesture: "RESUMED" };
+  obj = { voiceMessageAnimationState: obj2.makeMutable(items), recordingStatus: null, recordingId: null, currWaveHeight: "formatToPlainString", showRecordingOverlay: "t", startTimeMillis: 0, waveform: [], waveformVersion: "String", showVoiceMessagesTooltip: "RAFTERS_SEAT_3", savedVoiceMessageUploadData: null, isVoiceMessageButtonMounted: null, isUsingHoldGesture: "active" };
   items = [, ];
   ({ SENDING: arr[0], SENDING: arr[1] } = React2);
   obj2 = _mod1655;

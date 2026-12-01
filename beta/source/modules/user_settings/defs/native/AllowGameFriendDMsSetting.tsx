@@ -1,13 +1,13 @@
-// Module ID: 17604
-// Function ID: 17605
+// Module ID: 17605
+// Function ID: 17606
 // Name: AllowGameFriendDMsSetting
-// Dependencies: [9556, 11972, 1112, 4869, 17605, 2]
+// Dependencies: [9556, 11972, 1112, 4869, 17606, 2]
 
-// Module 17604 (AllowGameFriendDMsSetting)
+// Module 17605 (AllowGameFriendDMsSetting)
 import intl2 from "intl" /* 1112 */;
 import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import useIsAllowGameFriendDMsSettingVisible from "useIsAllowGameFriendDMsSettingVisible" /* 17605 */;
+import useIsAllowGameFriendDMsSettingVisible from "useIsAllowGameFriendDMsSettingVisible" /* 17606 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 17447
-// Function ID: 17448
+// Module ID: 17448
+// Function ID: 17449
 // Name: UserSettingsDesignSystemContextMenu
-// Dependencies: [19, 17, 21, 13820, 7450, 9626, 12059, 5754, 17448, 17449, 12054, 5044, 575, 12, 9068, 5642, 6146, 5635, 2]
+// Dependencies: [19, 17, 21, 13821, 7450, 9626, 12059, 5754, 17449, 17450, 12054, 5044, 575, 12, 9068, 5642, 6146, 5635, 2]
 // Exports: default
 
-// Module 17447 (UserSettingsDesignSystemContextMenu)
+// Module 17448 (UserSettingsDesignSystemContextMenu)
 import _mod12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5635 */;
@@ -15,9 +15,9 @@ import AssetRegistryDefault2 from "AssetRegistry" /* 7450 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 9626 */;
 import AssetRegistryDefault4 from "AssetRegistry" /* 12054 */;
 import AssetRegistryDefault5 from "AssetRegistry" /* 12059 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 13820 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 17448 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 17449 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 13821 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 17449 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 17450 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

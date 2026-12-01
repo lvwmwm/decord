@@ -1,10 +1,10 @@
-// Module ID: 13004
-// Function ID: 13005
+// Module ID: 13005
+// Function ID: 13006
 // Name: useKeyboardStateSharedValue
 // Dependencies: [1498, 1655, 5620, 2023, 5231, 11796, 2]
 // Exports: default, getKeyboardStateWorklet
 
-// Module 13004 (useKeyboardStateSharedValue)
+// Module 13005 (useKeyboardStateSharedValue)
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11796 */;
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1498 */;
 import module_1655 from "module_1655" /* 1655 */;

@@ -1,10 +1,10 @@
-// Module ID: 20187
-// Function ID: 20188
+// Module ID: 20188
+// Function ID: 20189
 // Name: FinishingTouchesScreen
-// Dependencies: [32, 19, 17, 8576, 4950, 8578, 1071, 21, 5608, 575, 504, 4981, 8575, 1083, 20129, 20176, 20175, 20173, 1112, 5635, 5731, 6116, 6141, 20185, 7550, 2189, 2]
+// Dependencies: [32, 19, 17, 8576, 4950, 8578, 1071, 21, 5608, 575, 504, 4981, 8575, 1083, 20130, 20177, 20176, 20174, 1112, 5635, 5731, 6116, 6141, 20186, 7550, 2189, 2]
 // Exports: default
 
-// Module 20187 (FinishingTouchesScreen)
+// Module 20188 (FinishingTouchesScreen)
 import react_native from "react-native" /* 17 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
@@ -67,7 +67,7 @@ export default function FinishingTouchesScreen() {
   let tmp14;
   let tmp4Result5;
   let tmp4Result6;
-  const f120587 = (item) => {
+  const f120591 = (item) => {
     const obj = PermissionUtilsAll;
     return obj.canEveryone(item, guild);
   };
@@ -87,8 +87,8 @@ export default function FinishingTouchesScreen() {
   defaultMessageNotifications = _slicedToArray(useState(prop), 1)[0];
   const ONLY_MENTIONS = constants2.ONLY_MENTIONS;
   [first1, tmp11] = obj.useState(false);
-  [tmp13, tmp14] = _slicedToArray(obj.useState(!closure_9.some(f120587)), 2);
-  const tmp12 = _slicedToArray(obj.useState(!closure_9.some(f120587)), 2);
+  [tmp13, tmp14] = _slicedToArray(obj.useState(!closure_9.some(f120591)), 2);
+  const tmp12 = _slicedToArray(obj.useState(!closure_9.some(f120591)), 2);
   const first2 = _slicedToArray(obj.useState(tmp13), 1)[0];
   let prop1;
   const tmp8 = constants2;
@@ -146,11 +146,11 @@ export default function FinishingTouchesScreen() {
       }
     }
   }, []);
-  const tmp20 = tmp4(20176)();
-  const tmp2Result = guild(20175);
+  const tmp20 = tmp4(20177)();
+  const tmp2Result = guild(20176);
   const enableCommunitySharedStyles = tmp2Result.useEnableCommunitySharedStyles();
-  let obj4 = { headerRef: ref, currentStep: tmp2(20173).EnableCommunityModalSteps.STEP_3, onSuccess: callback1, disableNextStep: !first1, buttonText: intl.string(tmp2(1112).t.XGl4ba), children: items3 };
-  const EnableCommunityModalScreen = tmp2(20173).EnableCommunityModalScreen;
+  let obj4 = { headerRef: ref, currentStep: tmp2(20174).EnableCommunityModalSteps.STEP_3, onSuccess: callback1, disableNextStep: !first1, buttonText: intl.string(tmp2(1112).t.XGl4ba), children: items3 };
+  const EnableCommunityModalScreen = tmp2(20174).EnableCommunityModalScreen;
   intl = tmp2(1112).intl;
   let obj5 = { style: enableCommunitySharedStyles.content, children: items2 };
   const obj6 = { ref, accessibilityRole: "header", variant: "body-md/semibold", color: "text-subtle", children: intl2.formatToPlainString(tmp2(1112).t.tInpJj, { number: 3, total: 3 }) };
@@ -173,7 +173,7 @@ export default function FinishingTouchesScreen() {
   const TableRowGroup = tmp2(6141).TableRowGroup;
   const obj11 = { formSwitchDisabled: defaultMessageNotifications === ONLY_MENTIONS, children: closure_14(TableSwitchRow, obj12) };
   obj12 = { label: intl5.format(guild(1112).t.K8Eg4P, obj13), value: prop2 === tmp8.ONLY_MENTIONS, disabled: defaultMessageNotifications === ONLY_MENTIONS, onValueChange: callback };
-  const tmp4Result = tmp4(20185);
+  const tmp4Result = tmp4(20186);
   TableSwitchRow = tmp2(7550).TableSwitchRow;
   intl5 = tmp2(1112).intl;
   prop2 = undefined;
@@ -189,7 +189,7 @@ export default function FinishingTouchesScreen() {
   items4 = [closure_14(tmp4Result, obj11), ];
   const obj15 = { formSwitchDisabled: first2, children: closure_14(TableSwitchRow2, obj16) };
   obj16 = { label: intl6.format(guild(1112).t.v8qCoG, obj17), value: tmp13, disabled: first2, onValueChange: tmp14 };
-  const tmp4Result4 = tmp4(20185);
+  const tmp4Result4 = tmp4(20186);
   TableSwitchRow2 = tmp2(7550).TableSwitchRow;
   intl6 = tmp2(1112).intl;
   obj17 = {

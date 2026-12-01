@@ -1,10 +1,10 @@
-// Module ID: 14358
-// Function ID: 14359
+// Module ID: 14359
+// Function ID: 14360
 // Name: CallStateHooks
 // Dependencies: [6934, 502, 6941, 5852, 1071, 5694, 504, 10271, 2]
 // Exports: default
 
-// Module 14358 (CallStateHooks)
+// Module 14359 (CallStateHooks)
 import CallConstants from "CallConstants" /* 5694 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

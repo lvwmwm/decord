@@ -1,10 +1,10 @@
-// Module ID: 14067
-// Function ID: 14068
+// Module ID: 14068
+// Function ID: 14069
 // Name: MessagePreviewReactions
 // Dependencies: [19, 8304, 8307, 8937, 21, 504, 6380, 6381, 12251, 2]
 // Exports: default
 
-// Module 14067 (MessagePreviewReactions)
+// Module 14068 (MessagePreviewReactions)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import ChannelConversationsStore from "ChannelConversationsStore" /* 8304 */;

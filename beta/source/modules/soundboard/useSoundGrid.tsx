@@ -1,15 +1,15 @@
-// Module ID: 18246
-// Function ID: 18247
+// Module ID: 18247
+// Function ID: 18248
 // Name: useSoundGrid
-// Dependencies: [32, 19, 4893, 4915, 4976, 4947, 1388, 6924, 6926, 1390, 7090, 10365, 18247, 504, 2175, 18248, 8473, 5605, 18249, 2]
+// Dependencies: [32, 19, 4893, 4915, 4976, 4947, 1388, 6924, 6926, 1390, 7090, 10365, 18248, 504, 2175, 18249, 8473, 5605, 18250, 2]
 // Exports: default, useSearchCategories
 
-// Module 18246 (useSoundGrid)
+// Module 18247 (useSoundGrid)
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import SoundboardTypes from "SoundboardTypes" /* 7090 */;
 import useManageResourcePermissions from "useManageResourcePermissions" /* 8473 */;
-import useSoundOrganizer from "useSoundOrganizer" /* 18247 */;
-import TopSoundboardSoundsActionCreators from "TopSoundboardSoundsActionCreators" /* 18249 */;
+import useSoundOrganizer from "useSoundOrganizer" /* 18248 */;
+import TopSoundboardSoundsActionCreators from "TopSoundboardSoundsActionCreators" /* 18250 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
@@ -371,7 +371,7 @@ export default function useSoundGrid(guild_id) {
               })
         };
         obj11 = { type: tmp10(7090).SoundboardSoundGridSectionType.DEFAULTS };
-        const sortSoundsOldestToNewestCreationDate = tmp10(18247).sortSoundsOldestToNewestCreationDate;
+        const sortSoundsOldestToNewestCreationDate = tmp10(18248).sortSoundsOldestToNewestCreationDate;
         result1 = value7;
         if (null != sortSoundsOldestToNewestCreationDate) {
           result1 = sortSoundsOldestToNewestCreationDate(value7);
@@ -399,7 +399,7 @@ export default function useSoundGrid(guild_id) {
               })
         };
         obj14 = { type: tmp10(7090).SoundboardSoundGridSectionType.DEFAULTS };
-        const sortSoundsOldestToNewestCreationDate2 = tmp10(18247).sortSoundsOldestToNewestCreationDate;
+        const sortSoundsOldestToNewestCreationDate2 = tmp10(18248).sortSoundsOldestToNewestCreationDate;
         result2 = value8;
         if (null != sortSoundsOldestToNewestCreationDate2) {
           result2 = sortSoundsOldestToNewestCreationDate2(value8);

@@ -1,19 +1,19 @@
-// Module ID: 19036
-// Function ID: 19037
+// Module ID: 19037
+// Function ID: 19038
 // Name: SmartSearchFeedback
-// Dependencies: [32, 19, 17, 13299, 21, 5044, 575, 13340, 13323, 504, 7483, 5635, 1112, 4470, 14075, 9062, 9064, 2]
+// Dependencies: [32, 19, 17, 13300, 21, 5044, 575, 13341, 13324, 504, 7483, 5635, 1112, 4470, 14076, 9062, 9064, 2]
 // Exports: SmartSearchFeedback
 
-// Module 19036 (SmartSearchFeedback)
+// Module 19037 (SmartSearchFeedback)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4470 from "module_4470" /* 4470 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13323 */;
-import SmartSearchActionCreators from "SmartSearchActionCreators" /* 13340 */;
-import IconActionButtonDefault from "IconActionButton" /* 14075 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13324 */;
+import SmartSearchActionCreators from "SmartSearchActionCreators" /* 13341 */;
+import IconActionButtonDefault from "IconActionButton" /* 14076 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SmartSearchResultsStore from "SmartSearchResultsStore" /* 13299 */;
+import SmartSearchResultsStore from "SmartSearchResultsStore" /* 13300 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;

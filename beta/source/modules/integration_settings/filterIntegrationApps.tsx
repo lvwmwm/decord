@@ -1,10 +1,10 @@
-// Module ID: 20008
-// Function ID: 20009
+// Module ID: 20009
+// Function ID: 20010
 // Name: fuzzysearch
 // Dependencies: [6989, 2]
 // Exports: default
 
-// Module 20008 (fuzzysearch)
+// Module 20009 (fuzzysearch)
 import fuzzysearchDefault from "fuzzysearch" /* 6989 */;
 import size from "module_2" /* 2 */;
 

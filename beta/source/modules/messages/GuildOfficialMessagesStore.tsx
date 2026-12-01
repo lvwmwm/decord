@@ -1,9 +1,9 @@
-// Module ID: 15218
-// Function ID: 15219
+// Module ID: 15219
+// Function ID: 15220
 // Name: GuildOfficialMessagesStore
 // Dependencies: [4893, 4956, 4915, 4986, 1388, 1071, 6394, 1406, 504, 572, 2]
 
-// Module 15218 (GuildOfficialMessagesStore)
+// Module 15219 (GuildOfficialMessagesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

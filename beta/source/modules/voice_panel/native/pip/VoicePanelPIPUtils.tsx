@@ -1,10 +1,10 @@
-// Module ID: 19409
-// Function ID: 19410
+// Module ID: 19410
+// Function ID: 19411
 // Name: VoicePanelPIPUtils
-// Dependencies: [6934, 6814, 502, 11792, 19410, 5694, 11793, 6817, 10158, 5689, 575, 2]
+// Dependencies: [6934, 6814, 502, 11792, 19411, 5694, 11793, 6817, 10158, 5689, 575, 2]
 // Exports: calculatePIPPositionFromVelocity, clampPIPScale, computePIPParticipantToShow, computePIPSize, createPIPBlockList, getClampedPIPPosition, getPIPMode, getPIPWindowDimensions, getScaledPIPContainerHeight, getVoicePanelPIPBorderRadius, pipXYtoAbsoluteXY
 
-// Module 19409 (VoicePanelPIPUtils)
+// Module 19410 (VoicePanelPIPUtils)
 import nativeDefault from "native" /* 575 */;
 import isActivityParticipantCurrentUserCurrentSession from "isActivityParticipantCurrentUserCurrentSession" /* 5689 */;
 import CallConstants from "CallConstants" /* 5694 */;
@@ -14,7 +14,7 @@ import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11792 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 19410 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 19411 */;
 import MorphablePanelConstants from "MorphablePanelConstants" /* 11793 */;
 import size_mod from "module_2" /* 2 */;
 

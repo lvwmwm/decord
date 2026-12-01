@@ -1,10 +1,10 @@
-// Module ID: 19425
-// Function ID: 19426
+// Module ID: 19426
+// Function ID: 19427
 // Name: useHandleOAuthNavigation
 // Dependencies: [19, 1071, 10114, 6131, 7731, 2121, 1107, 2]
 // Exports: default
 
-// Module 19425 (useHandleOAuthNavigation)
+// Module 19426 (useHandleOAuthNavigation)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import Constants2 from "Constants" /* 10114 */;

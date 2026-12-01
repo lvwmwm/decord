@@ -1,17 +1,17 @@
-// Module ID: 18795
-// Function ID: 18796
+// Module ID: 18796
+// Function ID: 18797
 // Name: ConjureTodoList
-// Dependencies: [19, 17, 21, 5044, 575, 1112, 4246, 18678, 18698, 5635, 7183, 18660, 18796, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 1112, 4246, 18679, 18699, 5635, 7183, 18661, 18797, 2]
 // Exports: default
 
-// Module 18795 (ConjureTodoList)
+// Module 18796 (ConjureTodoList)
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1112 */;
 import _modDef4246 from "module_4246" /* 4246 */;
 import Text_Text from "Text/Text" /* 5635 */;
-import ConjureTodoState from "ConjureTodoState" /* 18660 */;
-import ConjureTodoAgents from "ConjureTodoAgents" /* 18678 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 18698 */;
+import ConjureTodoState from "ConjureTodoState" /* 18661 */;
+import ConjureTodoAgents from "ConjureTodoAgents" /* 18679 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 18699 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -195,7 +195,7 @@ export default function ConjureTodoList(announceProgress) {
   const onToggleExpanded = announceProgress.onToggleExpanded;
   let tmp = closure_8();
   dependencyMap = tmp;
-  let obj = agents(18660);
+  let obj = agents(18661);
   ({ completed, total } = obj.todoProgress(todos));
   let items = [agents];
   obj.todoProgress(todos);
@@ -218,10 +218,10 @@ export default function ConjureTodoList(announceProgress) {
   let tmp9 = closure_6;
   let obj2 = { title: intl3.string(flag2(4246).RtzECX), meta: tmp9(ConjureNativeCollapsibleMeta, { accessibilityLiveRegion: str, accessibilityLabel: formatToPlainStringResult1, children: formatToPlainStringResult }), showHeader: total > 0, superseded: flag3, expanded: flag4, onToggleExpanded, showLabel: intl4.string(tmp6(4246).RKyN9q), hideLabel: intl5.string(tmp6(4246).xydHoj), children: closure_7(closure_5, obj3) };
   formatToPlainStringResult1 = intl2.formatToPlainString(flag2(4246)["7tzwKB"], { completed, total });
-  const tmp10 = flag2(18796);
+  const tmp10 = flag2(18797);
   intl3 = tmp2(1112).intl;
   str = "none";
-  ConjureNativeCollapsibleMeta = tmp2(18796).ConjureNativeCollapsibleMeta;
+  ConjureNativeCollapsibleMeta = tmp2(18797).ConjureNativeCollapsibleMeta;
   if (flag) {
     str = "none";
     if (!flag3) {

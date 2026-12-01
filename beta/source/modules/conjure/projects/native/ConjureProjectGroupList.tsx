@@ -1,10 +1,10 @@
-// Module ID: 14296
-// Function ID: 14297
+// Module ID: 14297
+// Function ID: 14298
 // Name: ConjureProjectGroupList
-// Dependencies: [19, 17, 4915, 7707, 6935, 21, 5044, 575, 2020, 5258, 7576, 14297, 11464, 7048, 5635, 14278, 504, 14298, 6409, 1112, 4246, 6145, 7053, 12418, 14295, 6141, 14299, 7559, 9818, 8491, 14288, 14301, 5642, 7668, 2]
+// Dependencies: [19, 17, 4915, 7707, 6935, 21, 5044, 575, 2020, 5258, 7576, 14298, 11464, 7048, 5635, 14279, 504, 14299, 6409, 1112, 4246, 6145, 7053, 12418, 14296, 6141, 14300, 7559, 9818, 8491, 14289, 14302, 5642, 7668, 2]
 // Exports: default
 
-// Module 14296 (ConjureProjectGroupList)
+// Module 14297 (ConjureProjectGroupList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
@@ -17,10 +17,10 @@ import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndic
 import GuildIcon from "GuildIcon" /* 7053 */;
 import conjureServerProject from "conjureServerProject" /* 7576 */;
 import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11464 */;
-import useConjureProjectGroupsDefault from "useConjureProjectGroups" /* 14288 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 14295 */;
-import openConjureProject from "openConjureProject" /* 14297 */;
-import useConjureProjectGroupState from "useConjureProjectGroupState" /* 14299 */;
+import useConjureProjectGroupsDefault from "useConjureProjectGroups" /* 14289 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 14296 */;
+import openConjureProject from "openConjureProject" /* 14298 */;
+import useConjureProjectGroupState from "useConjureProjectGroupState" /* 14300 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 4915 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7707 */;
@@ -245,7 +245,7 @@ let closure_15 = react.memo(function ProjectRow(project) {
     hideServer = false;
   }
   const tmp = closure_11();
-  let obj = project(14278);
+  let obj = project(14279);
   const conjureHomeProjectState = obj.useConjureHomeProjectState(project.id);
   let obj2 = project(504);
   const items = [ConjurePublishStatusStore];
@@ -261,11 +261,11 @@ let closure_15 = react.memo(function ProjectRow(project) {
     }
     return publishState;
   }, items1);
-  let obj3 = project(14278);
+  let obj3 = project(14279);
   let result = obj3.conjureHomeProjectShowsDraft(conjureHomeProjectState, stateFromStores);
-  let obj4 = project(14278);
+  let obj4 = project(14279);
   let result1 = obj4.conjureProjectLastActivityTime(project);
-  const obj5 = project(14298);
+  const obj5 = project(14299);
   const conjureProjectShareTargetDetails = obj5.useConjureProjectShareTargetDetails(project);
   if (!hideServer) {
     tmp11 = conjureProjectShareTargetDetails;
@@ -301,7 +301,7 @@ let closure_15 = react.memo(function ProjectRow(project) {
     }
     if (label == null) {
       let stringResult2 = null;
-      const tmp2Result = project(14298);
+      const tmp2Result = project(14299);
       if (tmp2Result.isConjureProjectWithoutServer(project)) {
         const intl2 = tmp2(1112).intl;
         stringResult2 = intl2.string(_modDef4246.poYQxw);

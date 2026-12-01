@@ -1,10 +1,10 @@
-// Module ID: 16110
-// Function ID: 16111
+// Module ID: 16111
+// Function ID: 16112
 // Name: CustomizeBadgesSheet
-// Dependencies: [19, 17, 6377, 1388, 6384, 1071, 5273, 1390, 21, 5044, 575, 5260, 9069, 16111, 9068, 1112, 7291, 7289, 5748, 6146, 9857, 5635, 9872, 8491, 7329, 1655, 5254, 5257, 15041, 1708, 9070, 5304, 5053, 9864, 1630, 504, 2175, 6380, 6381, 5603, 9102, 9696, 6383, 1257, 6389, 5726, 5272, 11546, 16112, 7048, 7508, 5276, 2]
+// Dependencies: [19, 17, 6377, 1388, 6384, 1071, 5273, 1390, 21, 5044, 575, 5260, 9069, 16112, 9068, 1112, 7291, 7289, 5748, 6146, 9857, 5635, 9872, 8491, 7329, 1655, 5254, 5257, 15042, 1708, 9070, 5304, 5053, 9864, 1630, 504, 2175, 6380, 6381, 5603, 9102, 9696, 6383, 1257, 6389, 5726, 5272, 11546, 16113, 7048, 7508, 5276, 2]
 // Exports: default
 
-// Module 16110 (CustomizeBadgesSheet)
+// Module 16111 (CustomizeBadgesSheet)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
@@ -31,8 +31,8 @@ import openPremiumModalDefault from "openPremiumModal" /* 9102 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9696 */;
 import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 9857 */;
 import BadgeUtils from "BadgeUtils" /* 9872 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 15041 */;
-import BadgeGrid from "BadgeGrid" /* 16111 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 15042 */;
+import BadgeGrid from "BadgeGrid" /* 16112 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
@@ -98,7 +98,7 @@ function BadgeVisibilityMenu(badge) {
   }
   const obj2 = { items, align: str, disableGesture: true, triggerOnLongPress: true, children };
   items = [obj];
-  const result = index % tmp2(16111).BADGE_GRID_COLUMNS;
+  const result = index % tmp2(16112).BADGE_GRID_COLUMNS;
   str = "right";
   if (0 !== result) {
     let str2 = "above";

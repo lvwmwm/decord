@@ -1,13 +1,13 @@
-// Module ID: 15347
-// Function ID: 15348
+// Module ID: 15348
+// Function ID: 15349
 // Name: GuildBadgeForce
-// Dependencies: [19, 21, 1270, 15334, 7947, 2]
+// Dependencies: [19, 21, 1270, 15335, 7947, 2]
 // Exports: GuildBadgeForce
 
-// Module 15347 (GuildBadgeForce)
+// Module 15348 (GuildBadgeForce)
 import v1 from "v1" /* 1270 */;
 import inlineStyles from "inlineStyles" /* 7947 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15334 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15335 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

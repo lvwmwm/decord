@@ -1,10 +1,10 @@
-// Module ID: 16773
-// Function ID: 16774
+// Module ID: 16774
+// Function ID: 16775
 // Name: QuestOrbMultiplierPerkInfoActionSheet
-// Dependencies: [19, 17, 1071, 21, 5044, 575, 5258, 8110, 9634, 5723, 2189, 5642, 1112, 1630, 5607, 5195, 5635, 9913, 4050, 5272, 16770, 2]
+// Dependencies: [19, 17, 1071, 21, 5044, 575, 5258, 8110, 9634, 5723, 2189, 5642, 1112, 1630, 5607, 5195, 5635, 9913, 4050, 5272, 16771, 2]
 // Exports: default
 
-// Module 16773 (QuestOrbMultiplierPerkInfoActionSheet)
+// Module 16774 (QuestOrbMultiplierPerkInfoActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
@@ -188,6 +188,6 @@ export default function QuestOrbMultiplierPerkInfoActionSheet(multiplier) {
   let obj2 = { scrollable: false, handleDisabled: true, startExpanded: true, contentStyles, children: closure_8(tmp7, obj3) };
   const BottomSheet = tmp(5272).BottomSheet;
   obj3 = { visible: tmp4, children: closure_8(SheetContent, { title: memo, body: memo1, eligibleToReceivePremiumRewards: result }) };
-  tmp7 = orbMultiplierEligibility(16770);
+  tmp7 = orbMultiplierEligibility(16771);
   return closure_8(BottomSheet, obj2);
 };

@@ -1,17 +1,17 @@
-// Module ID: 18628
-// Function ID: 18629
+// Module ID: 18629
+// Function ID: 18630
 // Name: ConjureProjectHeaderTitle
-// Dependencies: [19, 17, 21, 5044, 575, 6153, 1112, 4246, 14295, 5635, 6160, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 6153, 1112, 4246, 14296, 5635, 6160, 2]
 // Exports: default
 
-// Module 18628 (ConjureProjectHeaderTitle)
+// Module 18629 (ConjureProjectHeaderTitle)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import _modDef4246 from "module_4246" /* 4246 */;
 import Text_Text from "Text/Text" /* 5635 */;
 import Pressables from "Pressables" /* 6153 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 14295 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 14296 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;

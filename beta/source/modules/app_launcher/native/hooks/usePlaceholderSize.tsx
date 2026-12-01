@@ -1,10 +1,10 @@
-// Module ID: 13026
-// Function ID: 13027
+// Module ID: 13027
+// Function ID: 13028
 // Name: react
 // Dependencies: [19, 2]
 // Exports: usePlaceholderWidth
 
-// Module 13026 (react)
+// Module 13027 (react)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

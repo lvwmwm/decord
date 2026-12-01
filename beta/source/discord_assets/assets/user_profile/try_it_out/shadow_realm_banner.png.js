@@ -1,8 +1,8 @@
-// Module ID: 16150
-// Function ID: 16151
+// Module ID: 16151
+// Function ID: 16152
 // Dependencies: [2]
 
-// Module 16150
+// Module 16151
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/user_profile/try_it_out/shadow_realm_banner.png.js");

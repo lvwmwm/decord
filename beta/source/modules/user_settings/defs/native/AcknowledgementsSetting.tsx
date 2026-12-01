@@ -1,9 +1,9 @@
-// Module ID: 17178
-// Function ID: 17179
+// Module ID: 17179
+// Function ID: 17180
 // Name: AcknowledgementsSetting
 // Dependencies: [1071, 5723, 11972, 1112, 5748, 2]
 
-// Module 17178 (AcknowledgementsSetting)
+// Module 17179 (AcknowledgementsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import LinkingDefault from "Linking" /* 5723 */;

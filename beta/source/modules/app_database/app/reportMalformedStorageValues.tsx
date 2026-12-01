@@ -1,10 +1,10 @@
-// Module ID: 19737
-// Function ID: 19738
+// Module ID: 19738
+// Function ID: 19739
 // Name: reportMalformedStorageValues
 // Dependencies: [4923, 1243, 2]
 // Exports: default
 
-// Module 19737 (reportMalformedStorageValues)
+// Module 19738 (reportMalformedStorageValues)
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import _mod4923 from "module_4923" /* 4923 */;
 import size from "module_2" /* 2 */;

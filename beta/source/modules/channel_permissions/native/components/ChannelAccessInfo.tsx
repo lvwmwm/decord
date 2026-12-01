@@ -1,10 +1,10 @@
-// Module ID: 13464
-// Function ID: 13465
+// Module ID: 13465
+// Function ID: 13466
 // Name: ChannelAccessInfo
-// Dependencies: [19, 17, 4911, 4956, 4950, 21, 5044, 575, 1112, 504, 8528, 1256, 5635, 6153, 12126, 1187, 13463, 7156, 8561, 8558, 10348, 2]
+// Dependencies: [19, 17, 4911, 4956, 4950, 21, 5044, 575, 1112, 504, 8528, 1256, 5635, 6153, 12126, 1187, 13464, 7156, 8561, 8558, 10348, 2]
 // Exports: default
 
-// Module 13464 (ChannelAccessInfo)
+// Module 13465 (ChannelAccessInfo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
@@ -158,7 +158,7 @@ export default function ChannelAccessInfo(guild) {
     obj9 = { children: items5 };
     const MEMBERS = constants.MEMBERS;
     const length = existingMembers.length;
-    channel(13463);
+    channel(13464);
     items5 = [renderCounts(MEMBERS, length, 0, tmp2(7156).GroupIcon), ];
     const ROLES = constants.ROLES;
     const length2 = stateFromStoresArray.length;

@@ -1,10 +1,10 @@
-// Module ID: 17874
-// Function ID: 17875
+// Module ID: 17875
+// Function ID: 17876
 // Name: RedesignGuildHeader
-// Dependencies: [19, 17, 5045, 5259, 6124, 1071, 21, 9015, 5253, 5051, 5650, 17875, 4918, 17847, 6125, 5608, 575, 5648, 11546, 5044, 1655, 10593, 17876, 1496, 504, 1503, 5645, 5646, 15322, 1414, 1112, 5731, 17914, 2]
+// Dependencies: [19, 17, 5045, 5259, 6124, 1071, 21, 9015, 5253, 5051, 5650, 17876, 4918, 17848, 6125, 5608, 575, 5648, 11546, 5044, 1655, 10593, 17877, 1496, 504, 1503, 5645, 5646, 15323, 1414, 1112, 5731, 17915, 2]
 // Exports: useRedesignGuildHeaderHeight
 
-// Module 17874 (RedesignGuildHeader)
+// Module 17875 (RedesignGuildHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
@@ -19,10 +19,10 @@ import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6125 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9015 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10593 */;
 import roundToNearestPixelDefault from "roundToNearestPixel" /* 11546 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15322 */;
-import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 17847 */;
-import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 17875 */;
-import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 17876 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15323 */;
+import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 17848 */;
+import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 17876 */;
+import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 17877 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5045 */;

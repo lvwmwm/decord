@@ -1,19 +1,19 @@
-// Module ID: 16177
-// Function ID: 16178
+// Module ID: 16178
+// Function ID: 16179
 // Name: UserProfileEditFormTabs
-// Dependencies: [32, 19, 17, 9438, 6138, 7558, 21, 5044, 575, 16176, 5105, 9490, 9527, 1655, 9488, 8488, 14574, 6172, 14581, 5229, 1112, 16178, 14565, 15010, 15074, 8618, 13620, 2]
+// Dependencies: [32, 19, 17, 9438, 6138, 7558, 21, 5044, 575, 16177, 5105, 9490, 9527, 1655, 9488, 8488, 14575, 6172, 14582, 5229, 1112, 16179, 14566, 15011, 15075, 8618, 13621, 2]
 
-// Module 16177 (UserProfileEditFormTabs)
+// Module 16178 (UserProfileEditFormTabs)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import ChatInputUtils from "ChatInputUtils" /* 5229 */;
 import Constants from "Constants" /* 6138 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 6172 */;
 import Constants2 from "Constants" /* 7558 */;
-import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 14565 */;
-import UserProfileWidgetsEmptyStateDefault from "UserProfileWidgetsEmptyState" /* 15010 */;
-import reactDefault from "react" /* 16176 */;
-import UserProfileWidgetEditingHeaderDefault from "UserProfileWidgetEditingHeader" /* 16178 */;
+import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 14566 */;
+import UserProfileWidgetsEmptyStateDefault from "UserProfileWidgetsEmptyState" /* 15011 */;
+import reactDefault from "react" /* 16177 */;
+import UserProfileWidgetEditingHeaderDefault from "UserProfileWidgetEditingHeader" /* 16179 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -159,11 +159,11 @@ const memoResult = react.memo(function UserProfileEditFormTabs(userId) {
   const tmp6Result = tmp6(first.useState(num2), 2);
   first = tmp6Result[0];
   absoluteFill = tmp6Result[1];
-  arr5 = tmp15(14574)(userId);
+  arr5 = tmp15(14575)(userId);
   closure_7 = tmp20;
   const items5 = [arr5];
   const memo = first.useMemo(() => arr5.filter(UserProfileGameWidgetTypes.isGameWidget), items5);
-  const tmp2Result7 = tmp2(14581);
+  const tmp2Result7 = tmp2(14582);
   const fetchSuggestedGames = tmp2Result7.useFetchSuggestedGames(true, memo);
   const items6 = [first];
   const layoutEffect = first.useLayoutEffect(() => {
@@ -212,7 +212,7 @@ const memoResult = react.memo(function UserProfileEditFormTabs(userId) {
     items[1] = obj2;
     return items;
   }, items7);
-  const tmp2Result8 = tmp2(15074);
+  const tmp2Result8 = tmp2(15075);
   const measuredTabItems = tmp2Result8.useMeasuredTabItems(memo1);
   ({ items, pageHeights } = measuredTabItems);
   const tmp2Result9 = tmp2(8618);
@@ -254,13 +254,13 @@ const memoResult = react.memo(function UserProfileEditFormTabs(userId) {
   items14 = [closure_9(containerBackground(1655).View, obj5), ];
   let obj6 = { state: segmentedControlState, variant: str };
   str = undefined;
-  const Tabs = tmp2(13620).Tabs;
+  const Tabs = tmp2(13621).Tabs;
   const tmp35 = arr5;
   if (hasCustomProfileTheme) {
     str = "overlay";
   }
   items14[1] = closure_9(Tabs, obj6);
-  items15 = [closure_11(View, obj4), closure_9(containerBackground(15074), { state: segmentedControlState, pageHeights, scrollPosition, scrollViewRef })];
+  items15 = [closure_11(View, obj4), closure_9(containerBackground(15075), { state: segmentedControlState, pageHeights, scrollPosition, scrollViewRef })];
   return closure_11(tmp35, obj3);
 });
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileEditFormTabs.tsx");

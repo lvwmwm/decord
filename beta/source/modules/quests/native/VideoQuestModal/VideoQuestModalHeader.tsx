@@ -1,10 +1,10 @@
-// Module ID: 16759
-// Function ID: 16760
+// Module ID: 16760
+// Function ID: 16761
 // Name: VideoQuestModalHeader
-// Dependencies: [19, 17, 8378, 21, 5044, 575, 16734, 9894, 8391, 4959, 9991, 5635, 1112, 16755, 2]
+// Dependencies: [19, 17, 8378, 21, 5044, 575, 16735, 9894, 8391, 4959, 9991, 5635, 1112, 16756, 2]
 // Exports: default
 
-// Module 16759 (VideoQuestModalHeader)
+// Module 16760 (VideoQuestModalHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import VideoQuestUIStore from "VideoQuestUIStore" /* 8378 */;
@@ -50,7 +50,7 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
   const withTextShadow = showCurrentVideoTime.withTextShadow;
   let textShadow = undefined !== withTextShadow && withTextShadow;
   const tmp2 = closure_7();
-  let obj = quest(16734);
+  let obj = quest(16735);
   quest = obj.useVideoQuestModalContext().quest;
   let obj2 = quest(9894);
   const questTaskDetails = obj2.useQuestTaskDetails(quest);
@@ -100,6 +100,6 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
     }
   }
   items1[1] = closure_5(Text2, obj7);
-  items2 = [closure_6(View, obj4), closure_5(questTaskDetails(16755), { iconColor: closeButtonIconColor, onClose })];
+  items2 = [closure_6(View, obj4), closure_5(questTaskDetails(16756), { iconColor: closeButtonIconColor, onClose })];
   return closure_6(View, obj3);
 };

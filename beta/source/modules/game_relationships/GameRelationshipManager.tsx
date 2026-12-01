@@ -1,9 +1,9 @@
-// Module ID: 16000
-// Function ID: 16001
+// Module ID: 16001
+// Function ID: 16002
 // Name: GameRelationshipManager
 // Dependencies: [8323, 1071, 2123, 572, 6972, 2]
 
-// Module 16000 (GameRelationshipManager)
+// Module 16001 (GameRelationshipManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import GameRelationshipStore from "GameRelationshipStore" /* 8323 */;

@@ -1,10 +1,10 @@
-// Module ID: 18159
-// Function ID: 18160
+// Module ID: 18160
+// Function ID: 18161
 // Name: useGuildsBarCreatePendingFolderNode
-// Dependencies: [19, 5078, 6166, 504, 12379, 18160, 7006, 6170, 1112, 2]
+// Dependencies: [19, 5078, 6166, 504, 12379, 18161, 7006, 6170, 1112, 2]
 // Exports: default
 
-// Module 18159 (useGuildsBarCreatePendingFolderNode)
+// Module 18160 (useGuildsBarCreatePendingFolderNode)
 import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 7006 */;
 import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12379 */;
 import react from "react" /* 19 */;
@@ -35,7 +35,7 @@ export default function useGuildsBarCreatePendingFolderNode() {
     }
   }, items2);
   if (arr2.length > 0) {
-    const obj3 = { folderId: stateFromStores(18160).SpecialGuildsNodeIds.PENDING_JOIN_REQUESTS_FOLDER, folderName: intl.string(stateFromStores(1112).t["scsU+l"]), expanded: stateFromStores1, guildIds: arr2 };
+    const obj3 = { folderId: stateFromStores(18161).SpecialGuildsNodeIds.PENDING_JOIN_REQUESTS_FOLDER, folderName: intl.string(stateFromStores(1112).t["scsU+l"]), expanded: stateFromStores1, guildIds: arr2 };
     const createFolderNode = tmp2(6170).createFolderNode;
     stateFromStores(6170);
     intl = tmp2(1112).intl;

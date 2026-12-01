@@ -1,10 +1,10 @@
-// Module ID: 18212
-// Function ID: 18213
+// Module ID: 18213
+// Function ID: 18214
 // Name: useVoicePanelDockContextMenuItems
-// Dependencies: [19, 1071, 11791, 18213, 10346, 18214, 18215, 18216, 10043, 6812, 1107, 18218, 1112, 5734, 18219, 18221, 3432, 14959, 10641, 18223, 7138, 10456, 18225, 2]
+// Dependencies: [19, 1071, 11791, 18214, 10346, 18215, 18216, 18217, 10043, 6812, 1107, 18219, 1112, 5734, 18220, 18222, 3432, 14960, 10641, 18224, 7138, 10456, 18226, 2]
 // Exports: default
 
-// Module 18212 (useVoicePanelDockContextMenuItems)
+// Module 18213 (useVoicePanelDockContextMenuItems)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import intl6 from "intl" /* 1112 */;
@@ -12,8 +12,8 @@ import _modDef3432 from "module_3432" /* 3432 */;
 import UserPlusIcon from "UserPlusIcon" /* 5734 */;
 import ChatIcon from "ChatIcon" /* 7138 */;
 import SettingsIcon from "SettingsIcon" /* 10456 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18218 */;
-import ActivitiesIcon from "ActivitiesIcon" /* 18223 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18219 */;
+import ActivitiesIcon from "ActivitiesIcon" /* 18224 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -89,9 +89,9 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
       const obj2 = { label: closure_6.text, IconComponent: MobilePhoneShareIcon, action: tmp14.onPress };
       tmp14 = closure_6;
       if (closure_6.isActive) {
-        MobilePhoneShareIcon = tmp15(18219).MobilePhoneXIcon;
+        MobilePhoneShareIcon = tmp15(18220).MobilePhoneXIcon;
       } else {
-        MobilePhoneShareIcon = tmp15(18221).MobilePhoneShareIcon;
+        MobilePhoneShareIcon = tmp15(18222).MobilePhoneShareIcon;
       }
       push2(obj2);
     }
@@ -116,7 +116,7 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
       }
       const obj3 = { label: stringResult, IconComponent: VideoIcon, action: closure_7.onPress };
       if (closure_7.isVideoEnabled) {
-        VideoIcon = tmp28(14959).VideoSlashIcon;
+        VideoIcon = tmp28(14960).VideoSlashIcon;
       } else {
         VideoIcon = tmp28(10641).VideoIcon;
       }

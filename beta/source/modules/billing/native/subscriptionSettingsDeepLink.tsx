@@ -1,10 +1,10 @@
-// Module ID: 15411
-// Function ID: 15412
+// Module ID: 15412
+// Function ID: 15413
 // Name: subscriptionSettingsDeepLink
-// Dependencies: [5, 2180, 1071, 8110, 15412, 5258, 1112, 1257, 5807, 2]
+// Dependencies: [5, 2180, 1071, 8110, 15413, 5258, 1112, 1257, 5807, 2]
 // Exports: openSubscriptionSettingsFromDeepLink
 
-// Module 15411 (subscriptionSettingsDeepLink)
+// Module 15412 (subscriptionSettingsDeepLink)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5807 */;
 import openUserSettings from "openUserSettings" /* 8110 */;

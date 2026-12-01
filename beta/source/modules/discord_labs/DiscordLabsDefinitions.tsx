@@ -1,10 +1,10 @@
-// Module ID: 15188
-// Function ID: 15189
+// Module ID: 15189
+// Function ID: 15190
 // Name: DiscordLabsDefinitions
 // Dependencies: [2]
 // Exports: isDefinedLab
 
-// Module 15188 (DiscordLabsDefinitions)
+// Module 15189 (DiscordLabsDefinitions)
 import size from "module_2" /* 2 */;
 
 const items = [];

@@ -1,15 +1,15 @@
-// Module ID: 15305
-// Function ID: 15306
+// Module ID: 15306
+// Function ID: 15307
 // Name: GuildSettingsPickerBottomSheet
-// Dependencies: [19, 17, 21, 5044, 575, 15306, 5272, 7508, 15310, 5258, 5642, 38, 8575, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 15307, 5272, 7508, 15311, 5258, 5642, 38, 8575, 2]
 
-// Module 15305 (GuildSettingsPickerBottomSheet)
+// Module 15306 (GuildSettingsPickerBottomSheet)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8575 */;
-import GuildPickerDefault from "GuildPicker" /* 15310 */;
+import GuildPickerDefault from "GuildPicker" /* 15311 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5044 */;
@@ -38,7 +38,7 @@ class GuildSettingsPickerBottomSheet {
     feature = feature.feature;
     ({ section: importDefault, subsection: dependencyMap, guildId } = feature);
     const tmp = closure_6();
-    let obj = feature(15306);
+    let obj = feature(15307);
     const guildSettingsPickerFeature = obj.useGuildSettingsPickerFeature(feature);
     ({ selectGuildCta, title, description, isGuildSupported } = guildSettingsPickerFeature);
     let obj2 = { startExpanded: true, header: closure_4(feature(7508).BottomSheetTitleHeader, { title, subtitle: description }), children: closure_5(guildId, obj3) };

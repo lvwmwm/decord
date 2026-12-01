@@ -1,10 +1,10 @@
-// Module ID: 16692
-// Function ID: 16693
+// Module ID: 16693
+// Function ID: 16694
 // Name: QuestDockHooks
-// Dependencies: [32, 19, 16693, 6872, 16695, 504, 16696, 16699, 11818, 16697, 16701, 1655, 9797, 1708, 16694, 1088, 9930, 9859, 9863, 16703, 8394, 6875, 5258, 16704, 2121, 1496, 9905, 9014, 5608, 575, 2]
+// Dependencies: [32, 19, 16694, 6872, 16696, 504, 16697, 16700, 11818, 16698, 16702, 1655, 9797, 1708, 16695, 1088, 9930, 9859, 9863, 16704, 8394, 6875, 5258, 16705, 2121, 1496, 9905, 9014, 5608, 575, 2]
 // Exports: useActionSheetPressHandler, useBountyPreviewImageUrl, useIsQuestDockExpanded, useQuestDockAppThemedBackgroundColor, useQuestDockDismissalReset, useQuestDockExpandHandler, useQuestDockExternalOffset, useQuestDockModeAnimatedReaction
 
-// Module 16692 (QuestDockHooks)
+// Module 16693 (QuestDockHooks)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
@@ -19,16 +19,16 @@ import captureAdUserAction2 from "captureAdUserAction" /* 9859 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
 import AssetUtils from "AssetUtils" /* 9905 */;
 import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11818 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 16696 */;
-import useYouBarMargins from "useYouBarMargins" /* 16697 */;
-import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 16699 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 16701 */;
-import AdCreativeUtils from "AdCreativeUtils" /* 16703 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 16697 */;
+import useYouBarMargins from "useYouBarMargins" /* 16698 */;
+import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 16700 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 16702 */;
+import AdCreativeUtils from "AdCreativeUtils" /* 16704 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 16693 */;
+import QuestDockStore from "QuestDockStore" /* 16694 */;
 import QuestConstants from "QuestConstants" /* 6872 */;
-import QuestDockConstants from "QuestDockConstants" /* 16695 */;
+import QuestDockConstants from "QuestDockConstants" /* 16696 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -45,7 +45,7 @@ let tmp;
 let unpackModuleId;
 const _mod1708 = tmp(1708);
 const cheapWorkletShallowEqual = tmp(9797);
-const QuestDockUtils = tmp(16694);
+const QuestDockUtils = tmp(16695);
 ({ DEFAULT_PORTRAIT_ASPECT_RATIO: metroRequire, QuestDockMode: metroImportDefault } = QuestConstants);
 ({ QUEST_DOCK_CLOSED_HEIGHT: metroImportAll, QUEST_DOCK_COLLAPSED_HEIGHT: c9, QUEST_DOCK_EXTERNAL_OFFSET_CLOSED: c10, QUEST_DOCK_EXTERNAL_OFFSET_COLLAPSED_WITH_YOU_BAR: unpackModuleId, QUEST_DOCK_EXTERNAL_OFFSET_EXPANDED_WITH_YOU_BAR: closure_12, QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED: map1 } = QuestDockConstants);
 let closure_14 = { code: "(function QuestDockHooksTsx1(){let[restingQuestDockMode,minExpandedContentHeight,windowDimensions,safeArea,youBarHorizontalMargin]=this.__closure;return{restingQuestDockMode:restingQuestDockMode.get(),minExpandedContentHeight:minExpandedContentHeight.get(),windowWidth:windowDimensions.get().width,windowHeight:windowDimensions.get().height,safeArea:safeArea.get(),youBarHorizontalMargin:youBarHorizontalMargin};})" };
@@ -356,7 +356,7 @@ export function useActionSheetPressHandler(questCreative) {
     captureAdUserAction(obj);
     const obj3 = ActionSheetActionCreatorsDefault;
     const obj4 = { creative, impressionId: questImpressionId };
-    obj3.openLazy(asyncRequire(16704, dependencyMap.paths), "QuestDockContextMenuActionSheet", obj4);
+    obj3.openLazy(asyncRequire(16705, dependencyMap.paths), "QuestDockContextMenuActionSheet", obj4);
   }, items);
 }
 export function useQuestDockExpandHandler(questDockCreative) {

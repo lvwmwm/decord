@@ -1,9 +1,9 @@
-// Module ID: 19759
-// Function ID: 19760
+// Module ID: 19760
+// Function ID: 19761
 // Name: GuildOnboardingHomeManager
-// Dependencies: [32, 5, 4949, 502, 4893, 4956, 4915, 5077, 7582, 8175, 4962, 7476, 1406, 6131, 19760, 2121, 7583, 1091, 13241, 7581, 7584, 2]
+// Dependencies: [32, 5, 4949, 502, 4893, 4956, 4915, 5077, 7582, 8175, 4962, 7476, 1406, 6131, 19761, 2121, 7583, 1091, 13242, 7581, 7584, 2]
 
-// Module 19759 (GuildOnboardingHomeManager)
+// Module 19760 (GuildOnboardingHomeManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
@@ -105,7 +105,7 @@ class GuildOnboardingHomeManager extends AutomaticLifecycleManager {
             if (0 !== num) {
               const pushLazy = ModalActionCreatorsDefault.pushLazy;
               const obj = { initialPercent: (num - 1) / num, numActions: num };
-              const tmp11 = asyncRequire(19760, tmp2.paths);
+              const tmp11 = asyncRequire(19761, tmp2.paths);
               const obj2 = { animation: ConstantsIOS.ModalAnimation.FADE };
               const NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY = tmp(7583).NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY;
               pushLazy(tmp11, obj, NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY, obj2);

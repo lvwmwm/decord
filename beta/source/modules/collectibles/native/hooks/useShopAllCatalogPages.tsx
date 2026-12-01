@@ -1,10 +1,10 @@
-// Module ID: 17503
-// Function ID: 17504
+// Module ID: 17504
+// Function ID: 17505
 // Name: useShopAllCatalogPages
 // Dependencies: [32, 19, 11282, 6313, 1071, 11612, 11616, 504, 559, 6311, 2]
 // Exports: default
 
-// Module 17503 (useShopAllCatalogPages)
+// Module 17504 (useShopAllCatalogPages)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 11616 */;

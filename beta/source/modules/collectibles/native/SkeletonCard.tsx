@@ -1,10 +1,10 @@
-// Module ID: 14228
-// Function ID: 14229
+// Module ID: 14229
+// Function ID: 14230
 // Name: SkeletonCard
 // Dependencies: [19, 21, 5044, 575, 11213, 1655, 5254, 2]
 // Exports: default
 
-// Module 14228 (SkeletonCard)
+// Module 14229 (SkeletonCard)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1655 from "module_1655" /* 1655 */;

@@ -1,9 +1,9 @@
-// Module ID: 16025
-// Function ID: 16026
+// Module ID: 16026
+// Function ID: 16027
 // Name: components_native/ErrorBoundary
 // Dependencies: [5, 32, 19, 17, 11924, 21, 5044, 504, 12326, 5642, 1112, 5105, 1243, 572, 1187, 10450, 5635, 2]
 
-// Module 16025 (components_native/ErrorBoundary)
+// Module 16026 (components_native/ErrorBoundary)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl4 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;

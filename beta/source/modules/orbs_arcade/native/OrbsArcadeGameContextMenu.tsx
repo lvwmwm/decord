@@ -1,15 +1,15 @@
-// Module ID: 16685
-// Function ID: 16686
+// Module ID: 16686
+// Function ID: 16687
 // Name: OrbsArcadeGameContextMenu
-// Dependencies: [5, 19, 1388, 21, 16650, 5726, 1112, 504, 9463, 16653, 16654, 14085, 9068, 7945, 7747, 2]
+// Dependencies: [5, 19, 1388, 21, 16651, 5726, 1112, 504, 9463, 16654, 16655, 14086, 9068, 7945, 7747, 2]
 // Exports: default
 
-// Module 16685 (OrbsArcadeGameContextMenu)
+// Module 16686 (OrbsArcadeGameContextMenu)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1112 */;
 import CircleQuestionIcon from "CircleQuestionIcon" /* 9463 */;
-import RefreshIcon from "RefreshIcon" /* 14085 */;
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 16650 */;
+import RefreshIcon from "RefreshIcon" /* 14086 */;
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 16651 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;

@@ -1,10 +1,10 @@
-// Module ID: 14585
-// Function ID: 14586
+// Module ID: 14586
+// Function ID: 14587
 // Name: useHasSavedWidget
 // Dependencies: [502, 6164, 504, 2]
 // Exports: useHasSavedWidget
 
-// Module 14585 (useHasSavedWidget)
+// Module 14586 (useHasSavedWidget)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserProfileStore from "UserProfileStore" /* 6164 */;
 import size from "module_2" /* 2 */;

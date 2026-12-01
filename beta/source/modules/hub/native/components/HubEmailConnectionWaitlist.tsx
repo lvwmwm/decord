@@ -1,10 +1,10 @@
-// Module ID: 13781
-// Function ID: 13782
+// Module ID: 13782
+// Function ID: 13783
 // Name: HubEmailConnectionWaitlist
-// Dependencies: [19, 17, 1071, 21, 5044, 575, 1502, 7752, 1112, 5731, 13782, 1187, 5635, 5642, 2]
+// Dependencies: [19, 17, 1071, 21, 5044, 575, 1502, 7752, 1112, 5731, 13783, 1187, 5635, 5642, 2]
 // Exports: default
 
-// Module 13781 (HubEmailConnectionWaitlist)
+// Module 13782 (HubEmailConnectionWaitlist)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -53,7 +53,7 @@ export default function HubEmailConnectionWaitlist(onClose) {
     navigation.setOptions(obj);
   }, items);
   const obj2 = { style: tmp.container, children: items1 };
-  const obj3 = { source: navigation(13782), style: tmp.header };
+  const obj3 = { source: navigation(13783), style: tmp.header };
   const tmp4 = navigation(5731);
   items1 = [closure_5(tmp4, obj3), , , ];
   const obj4 = { style: tmp.title, accessibilityRole: "header", children: intl.string(onClose(1112).t.OaloU5) };

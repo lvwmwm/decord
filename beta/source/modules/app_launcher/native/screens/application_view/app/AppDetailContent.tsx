@@ -1,10 +1,10 @@
-// Module ID: 13098
-// Function ID: 13099
+// Module ID: 13099
+// Function ID: 13100
 // Name: AppDetailContent
-// Dependencies: [5, 19, 17, 10049, 1501, 1071, 7074, 21, 5044, 13099, 575, 13026, 6145, 12154, 13076, 8185, 10112, 1112, 1630, 10097, 2119, 13107, 10089, 5696, 13023, 1380, 13109, 5635, 13111, 13073, 13113, 13119, 1187, 13122, 13124, 5258, 6014, 10113, 2]
+// Dependencies: [5, 19, 17, 10049, 1501, 1071, 7074, 21, 5044, 13100, 575, 13027, 6145, 12154, 13077, 8185, 10112, 1112, 1630, 10097, 2119, 13108, 10089, 5696, 13024, 1380, 13110, 5635, 13112, 13074, 13114, 13120, 1187, 13123, 13125, 5258, 6014, 10113, 2]
 // Exports: default
 
-// Module 13098 (AppDetailContent)
+// Module 13099 (AppDetailContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -17,12 +17,12 @@ import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7074 */
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8185 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 10089 */;
 import AppLauncherContext from "AppLauncherContext" /* 12154 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13023 */;
-import react2 from "react" /* 13026 */;
-import CommandRowButtonDefault from "CommandRowButton" /* 13076 */;
-import Header from "Header" /* 13099 */;
-import BillIcon from "BillIcon" /* 13109 */;
-import ShopIcon from "ShopIcon" /* 13111 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13024 */;
+import react2 from "react" /* 13027 */;
+import CommandRowButtonDefault from "CommandRowButton" /* 13077 */;
+import Header from "Header" /* 13100 */;
+import BillIcon from "BillIcon" /* 13110 */;
+import ShopIcon from "ShopIcon" /* 13112 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10049 */;
@@ -112,8 +112,8 @@ class CommandRow {
       sectionName
     };
     fn = undefined;
-    const useCommandRowSend = command(13076).useCommandRowSend;
-    const tmp5 = command(13076);
+    const useCommandRowSend = command(13077).useCommandRowSend;
+    const tmp5 = command(13077);
     if (installOnDemand) {
       let closure_0 = _asyncToGenerator(async (arg0, value) => {
         let obj5;

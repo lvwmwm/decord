@@ -1,18 +1,18 @@
-// Module ID: 19003
-// Function ID: 19004
+// Module ID: 19004
+// Function ID: 19005
 // Name: renderChannelContent
-// Dependencies: [19, 17, 6124, 6169, 21, 5044, 1380, 19000, 7129, 19004, 5635, 7162, 7943, 17861, 2]
+// Dependencies: [19, 17, 6124, 6169, 21, 5044, 1380, 19001, 7129, 19005, 5635, 7162, 7943, 17862, 2]
 // Exports: default
 
-// Module 19003 (renderChannelContent)
+// Module 19004 (renderChannelContent)
 import react_native from "react-native" /* 17 */;
 import Text_Text from "Text/Text" /* 5635 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6124 */;
 import ReadStateConstants from "ReadStateConstants" /* 6169 */;
 import LockIcon from "LockIcon" /* 7162 */;
 import WarningIcon from "WarningIcon" /* 7943 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19000 */;
-import ChannelTitleDefault from "ChannelTitle" /* 19004 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19001 */;
+import ChannelTitleDefault from "ChannelTitle" /* 19005 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
@@ -115,7 +115,7 @@ function ChannelContent(arg0) {
     items3[1] = isNSFWResult;
     if (isSubscriptionGated) {
       const obj12 = { locked: needSubscriptionToAccess, isInMainTabsExperiment: true };
-      isSubscriptionGated = tmp9(tmp2(17861), obj12);
+      isSubscriptionGated = tmp9(tmp2(17862), obj12);
     }
     items3[2] = isSubscriptionGated;
     tmp11Result = tmp11(tmp10, obj8);

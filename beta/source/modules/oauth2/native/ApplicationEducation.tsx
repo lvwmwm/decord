@@ -1,10 +1,10 @@
-// Module ID: 14730
-// Function ID: 14731
+// Module ID: 14731
+// Function ID: 14732
 // Name: ApplicationEducation
-// Dependencies: [19, 17, 1071, 21, 5044, 575, 7738, 5782, 1112, 5729, 14731, 7757, 10456, 5635, 14733, 2]
+// Dependencies: [19, 17, 1071, 21, 5044, 575, 7738, 5782, 1112, 5729, 14732, 7757, 10456, 5635, 14734, 2]
 // Exports: default
 
-// Module 14730 (ApplicationEducation)
+// Module 14731 (ApplicationEducation)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,8 +14,8 @@ import OAuth2Scopes from "OAuth2Scopes" /* 5782 */;
 import useIsSocialLayerParentApplicationDefault from "useIsSocialLayerParentApplication" /* 7738 */;
 import GameControllerIcon from "GameControllerIcon" /* 7757 */;
 import SettingsIcon from "SettingsIcon" /* 10456 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 14731 */;
-import AuthorizeFormSeparator from "AuthorizeFormSeparator" /* 14733 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 14732 */;
+import AuthorizeFormSeparator from "AuthorizeFormSeparator" /* 14734 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5044 */;

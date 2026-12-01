@@ -1,10 +1,10 @@
-// Module ID: 18370
-// Function ID: 18371
+// Module ID: 18371
+// Function ID: 18372
 // Name: useReplyActions
-// Dependencies: [5, 19, 4893, 8118, 1388, 1391, 5049, 504, 8592, 10064, 7848, 18371, 5100, 8346, 8246, 18369, 5258, 5726, 1112, 16402, 8924, 9538, 5626, 18371, 2121, 2]
+// Dependencies: [5, 19, 4893, 8118, 1388, 1391, 5049, 504, 8592, 10064, 7848, 18372, 5100, 8346, 8246, 18370, 5258, 5726, 1112, 16403, 8924, 9538, 5626, 18372, 2121, 2]
 // Exports: useReplyActions
 
-// Module 18370 (useReplyActions)
+// Module 18371 (useReplyActions)
 import EmojiConstants from "EmojiConstants" /* 1391 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
 import MessageConstants from "MessageConstants" /* 5049 */;
@@ -255,7 +255,7 @@ export function useReplyActions(content) {
             obj2.feedItemActioned(obj3);
             const obj5 = { content, author: tmp, sendMessage, onPressEmoji: callback1 };
             const obj4 = ActionSheetActionCreatorsDefault;
-            obj4.openLazy(asyncRequire(18371, tmp10.paths), "ReactActionSheet", obj5);
+            obj4.openLazy(asyncRequire(18372, tmp10.paths), "ReactActionSheet", obj5);
           }
         }, items6),
       openEmojiPicker: callback2

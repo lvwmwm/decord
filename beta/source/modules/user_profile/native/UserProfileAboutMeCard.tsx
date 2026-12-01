@@ -1,10 +1,10 @@
-// Module ID: 13874
-// Function ID: 13875
+// Module ID: 13875
+// Function ID: 13876
 // Name: UserProfileAboutMeCard
-// Dependencies: [19, 17, 2190, 4956, 4915, 7558, 1071, 1501, 21, 5044, 5608, 575, 5635, 6382, 1112, 13875, 504, 6371, 11, 11664, 7053, 13876, 1187, 7813, 6380, 13877, 5258, 5221, 1098, 7395, 5229, 1628, 6134, 13878, 5642, 7557, 2]
+// Dependencies: [19, 17, 2190, 4956, 4915, 7558, 1071, 1501, 21, 5044, 5608, 575, 5635, 6382, 1112, 13876, 504, 6371, 11, 11664, 7053, 13877, 1187, 7813, 6380, 13878, 5258, 5221, 1098, 7395, 5229, 1628, 6134, 13879, 5642, 7557, 2]
 // Exports: default
 
-// Module 13874 (UserProfileAboutMeCard)
+// Module 13875 (UserProfileAboutMeCard)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -18,9 +18,9 @@ import Text_Text from "Text/Text" /* 5635 */;
 import UserProfileAnalyticsContext from "UserProfileAnalyticsContext" /* 6382 */;
 import UserProfileCardDefault from "UserProfileCard" /* 7557 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 7813 */;
-import BioTextDefault from "BioText" /* 13875 */;
-import useFriendsSinceDate from "useFriendsSinceDate" /* 13876 */;
-import UserProfileAboutMeCardCommandDefault from "UserProfileAboutMeCardCommand" /* 13878 */;
+import BioTextDefault from "BioText" /* 13876 */;
+import useFriendsSinceDate from "useFriendsSinceDate" /* 13877 */;
+import UserProfileAboutMeCardCommandDefault from "UserProfileAboutMeCardCommand" /* 13879 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
 import GuildMemberStore from "GuildMemberStore" /* 4956 */;

@@ -1,10 +1,10 @@
-// Module ID: 12934
-// Function ID: 12935
+// Module ID: 12935
+// Function ID: 12936
 // Name: useTraitPickerOptions
 // Dependencies: [19, 1388, 12629, 6445, 6398, 504, 2110, 6766, 6767, 6443, 1112, 2]
 // Exports: getTraitOptionStatus, useTraitPickerOptions
 
-// Module 12934 (useTraitPickerOptions)
+// Module 12935 (useTraitPickerOptions)
 import intl2 from "intl" /* 1112 */;
 import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6398 */;
 import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6445 */;

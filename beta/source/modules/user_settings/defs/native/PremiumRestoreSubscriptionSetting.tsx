@@ -1,9 +1,9 @@
-// Module ID: 16869
-// Function ID: 16870
+// Module ID: 16870
+// Function ID: 16871
 // Name: PremiumRestoreSubscriptionSetting
-// Dependencies: [1388, 21, 9112, 6048, 1112, 16870, 2121, 504, 1380, 11972, 9638, 2]
+// Dependencies: [1388, 21, 9112, 6048, 1112, 16871, 2121, 504, 1380, 11972, 9638, 2]
 
-// Module 16869 (PremiumRestoreSubscriptionSetting)
+// Module 16870 (PremiumRestoreSubscriptionSetting)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1112 */;

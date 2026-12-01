@@ -1,12 +1,12 @@
-// Module ID: 15350
-// Function ID: 15351
+// Module ID: 15351
+// Function ID: 15352
 // Name: GuildBadgePsychic
-// Dependencies: [19, 21, 15334, 7947, 2]
+// Dependencies: [19, 21, 15335, 7947, 2]
 // Exports: GuildBadgePsychic
 
-// Module 15350 (GuildBadgePsychic)
+// Module 15351 (GuildBadgePsychic)
 import inlineStyles from "inlineStyles" /* 7947 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15334 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15335 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

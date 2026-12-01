@@ -1,19 +1,19 @@
-// Module ID: 19642
-// Function ID: 19643
+// Module ID: 19643
+// Function ID: 19644
 // Name: superagentPatch
-// Dependencies: [5, 5661, 1071, 1287, 19643, 1381, 1452, 572, 1286, 502, 1362, 2190, 1388, 1257, 1380, 19644, 1113, 19645, 19646, 7, 1243, 19649, 2121, 5810, 17307, 7854, 6994, 19660, 6820, 19661, 1480, 2]
+// Dependencies: [5, 5661, 1071, 1287, 19644, 1381, 1452, 572, 1286, 502, 1362, 2190, 1388, 1257, 1380, 19645, 1113, 19646, 19647, 7, 1243, 19650, 2121, 5810, 17308, 7854, 6994, 19661, 6820, 19662, 1480, 2]
 
-// Module 19642 (superagentPatch)
+// Module 19643 (superagentPatch)
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import RequestDefault from "Request" /* 1287 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
 import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7854 */;
-import IdGenerator from "IdGenerator" /* 19643 */;
-import getTimeZoneDefault from "getTimeZone" /* 19645 */;
-import trackHttpRequestDefault from "trackHttpRequest" /* 19646 */;
-import GuildLimitedAccessUtils from "GuildLimitedAccessUtils" /* 19660 */;
+import IdGenerator from "IdGenerator" /* 19644 */;
+import getTimeZoneDefault from "getTimeZone" /* 19646 */;
+import trackHttpRequestDefault from "trackHttpRequest" /* 19647 */;
+import GuildLimitedAccessUtils from "GuildLimitedAccessUtils" /* 19661 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ExperimentStore from "ExperimentStore" /* 5661 */;
 import ApexExperiment from "ApexExperiment" /* 1452 */;
@@ -296,7 +296,7 @@ let obj3 = {
         captcha_key = body.captcha_key;
       }
       if (captcha_key) {
-        const items = [asyncRequire(19649, dependencyMap.paths), asyncRequire(5810, dependencyMap.paths)];
+        const items = [asyncRequire(19650, dependencyMap.paths), asyncRequire(5810, dependencyMap.paths)];
         const allResult = all(items);
         const nextPromise = allResult.then((result) => {
           const iter = result[Symbol.iterator]();
@@ -351,7 +351,7 @@ let obj3 = {
           mfa = body3.mfa;
         }
         if (mfa) {
-          const promise4 = asyncRequire(17307, dependencyMap.paths);
+          const promise4 = asyncRequire(17308, dependencyMap.paths);
           const nextPromise2 = promise4.then((openMFAModal) => {
             openMFAModal.openMFAModal(closure_0.body.mfa, closure_1, closure_2);
           });
@@ -377,7 +377,7 @@ let obj3 = {
     } else {
       const body5 = statusCode.body;
       let code2;
-      const isLimitedAccessErrorCode2 = tmp7(19660).isLimitedAccessErrorCode;
+      const isLimitedAccessErrorCode2 = tmp7(19661).isLimitedAccessErrorCode;
       const statusCode2 = statusCode.statusCode;
       GuildLimitedAccessUtils;
       if (body5 != null) {
@@ -403,7 +403,7 @@ let obj3 = {
             code3 = body6.code;
           }
           if (code3 === AbortCodes.RESTRICTED_HOURS_ACTIVE) {
-            const promise = asyncRequire(19661, dependencyMap.paths);
+            const promise = asyncRequire(19662, dependencyMap.paths);
             promise.then((openRestrictedHoursModal) => {
               const result = openRestrictedHoursModal.openRestrictedHoursModal();
             });

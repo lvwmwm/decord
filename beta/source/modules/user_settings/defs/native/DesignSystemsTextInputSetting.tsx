@@ -1,9 +1,9 @@
-// Module ID: 17452
-// Function ID: 17453
+// Module ID: 17453
+// Function ID: 17454
 // Name: DesignSystemsTextInputSetting
-// Dependencies: [9556, 1071, 11972, 17453, 2]
+// Dependencies: [9556, 1071, 11972, 17454, 2]
 
-// Module 17452 (DesignSystemsTextInputSetting)
+// Module 17453 (DesignSystemsTextInputSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;

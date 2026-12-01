@@ -1,10 +1,10 @@
-// Module ID: 16418
-// Function ID: 16419
+// Module ID: 16419
+// Function ID: 16420
 // Name: FamilyCenterActivityItemPreview
-// Dependencies: [19, 17, 9507, 21, 5044, 16417, 575, 5731, 9481, 9491, 11171, 13111, 9366, 9638, 2114, 2111, 2]
+// Dependencies: [19, 17, 9507, 21, 5044, 16418, 575, 5731, 9481, 9491, 11171, 13112, 9366, 9638, 2114, 2111, 2]
 // Exports: default
 
-// Module 16418 (FamilyCenterActivityItemPreview)
+// Module 16419 (FamilyCenterActivityItemPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,7 +15,7 @@ import NameplateUtils from "NameplateUtils" /* 9481 */;
 import useMaybeFetchProfileFrameDefault from "useMaybeFetchProfileFrame" /* 9491 */;
 import ProfileFrameConstants from "ProfileFrameConstants" /* 9507 */;
 import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 11171 */;
-import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 16417 */;
+import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 16418 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;

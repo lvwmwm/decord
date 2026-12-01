@@ -1,10 +1,10 @@
-// Module ID: 18509
-// Function ID: 18510
+// Module ID: 18510
+// Function ID: 18511
 // Name: ConjureViewPlacementSection
-// Dependencies: [19, 17, 21, 5044, 575, 5635, 1112, 4246, 5642, 11270, 7187, 9068, 14802, 7275, 7709, 7945, 5751, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 5635, 1112, 4246, 5642, 11270, 7187, 9068, 14803, 7275, 7709, 7945, 5751, 2]
 // Exports: default
 
-// Module 18509 (ConjureViewPlacementSection)
+// Module 18510 (ConjureViewPlacementSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1112 */;
@@ -31,7 +31,7 @@ let obj6;
 let obj7;
 let obj8;
 let tmp2;
-const ChevronLargeDownIcon = tmp2(14802);
+const ChevronLargeDownIcon = tmp2(14803);
 function ViewPicker(label) {
   let items1;
   label = label.label;

@@ -1,9 +1,9 @@
-// Module ID: 16456
-// Function ID: 16457
+// Module ID: 16457
+// Function ID: 16458
 // Name: AuthorizedAppsSetting
-// Dependencies: [9556, 1071, 11972, 1112, 7323, 16457, 2]
+// Dependencies: [9556, 1071, 11972, 1112, 7323, 16458, 2]
 
-// Module 16456 (AuthorizedAppsSetting)
+// Module 16457 (AuthorizedAppsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import KeyIcon from "KeyIcon" /* 7323 */;

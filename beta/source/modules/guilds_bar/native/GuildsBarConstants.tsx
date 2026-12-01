@@ -1,10 +1,10 @@
-// Module ID: 18086
-// Function ID: 18087
+// Module ID: 18087
+// Function ID: 18088
 // Name: GuildsBarConstants
 // Dependencies: [5608, 575, 2]
 // Exports: useGuildWrapperSize
 
-// Module 18086 (GuildsBarConstants)
+// Module 18087 (GuildsBarConstants)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5608 */;
 import size from "module_2" /* 2 */;

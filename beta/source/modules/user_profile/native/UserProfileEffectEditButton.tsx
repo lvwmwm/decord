@@ -1,10 +1,10 @@
-// Module ID: 16119
-// Function ID: 16120
+// Module ID: 16120
+// Function ID: 16121
 // Name: UserProfileEffectEditButton
-// Dependencies: [19, 17, 7558, 9468, 1082, 21, 5044, 575, 6376, 11621, 5258, 16120, 2121, 1112, 16097, 7048, 5731, 11583, 9471, 1187, 14476, 2]
+// Dependencies: [19, 17, 7558, 9468, 1082, 21, 5044, 575, 6376, 11621, 5258, 16121, 2121, 1112, 16098, 7048, 5731, 11583, 9471, 1187, 14477, 2]
 // Exports: default
 
-// Module 16119 (UserProfileEffectEditButton)
+// Module 16120 (UserProfileEffectEditButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -93,7 +93,7 @@ export default function UserProfileEffectEditButton(isTryItOut) {
   const callback = userProfileEffect.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { user, currentProfileEffect: userProfileEffect, guildId, isTryItOut };
-    obj.openLazy(asyncRequire(16120, dependencyMap.paths), "Profile Effect", obj2);
+    obj.openLazy(asyncRequire(16121, dependencyMap.paths), "Profile Effect", obj2);
   }, items);
   if (product != null) {
     name = product.name;

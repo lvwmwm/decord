@@ -1,10 +1,10 @@
-// Module ID: 16466
-// Function ID: 16467
+// Module ID: 16467
+// Function ID: 16468
 // Name: UserSettingsAuthedApp
-// Dependencies: [19, 17, 4892, 6390, 4893, 4986, 6168, 2190, 1071, 11411, 11853, 21, 5044, 575, 5748, 5635, 1502, 1503, 1112, 7518, 10002, 7738, 504, 13603, 1414, 6049, 13601, 5258, 11854, 2121, 1265, 7851, 7846, 7348, 7352, 7813, 5221, 7477, 7472, 11, 13028, 13120, 6141, 7550, 2325, 6145, 2]
+// Dependencies: [19, 17, 4892, 6390, 4893, 4986, 6168, 2190, 1071, 11411, 11853, 21, 5044, 575, 5748, 5635, 1502, 1503, 1112, 7518, 10002, 7738, 504, 13604, 1414, 6049, 13602, 5258, 11854, 2121, 1265, 7851, 7846, 7348, 7352, 7813, 5221, 7477, 7472, 11, 13029, 13121, 6141, 7550, 2325, 6145, 2]
 // Exports: default, handleDeleteApp
 
-// Module 16466 (UserSettingsAuthedApp)
+// Module 16467 (UserSettingsAuthedApp)
 import nativeDefault from "native" /* 575 */;
 import intl14 from "intl" /* 1112 */;
 import Link from "Link" /* 1503 */;
@@ -21,7 +21,7 @@ import MaskedLinkUtils from "MaskedLinkUtils" /* 7813 */;
 import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10002 */;
 import ChannelDetailsConstants from "ChannelDetailsConstants" /* 11411 */;
 import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11853 */;
-import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 13601 */;
+import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 13602 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;

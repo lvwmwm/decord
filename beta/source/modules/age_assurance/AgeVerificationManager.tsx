@@ -1,9 +1,9 @@
-// Module ID: 19680
-// Function ID: 19681
+// Module ID: 19681
+// Function ID: 19682
 // Name: AgeVerificationManager
 // Dependencies: [6953, 4893, 6392, 4947, 1388, 1071, 3, 1093, 12596, 8084, 8246, 11715, 7476, 6826, 6783, 2]
 
-// Module 19680 (AgeVerificationManager)
+// Module 19681 (AgeVerificationManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import UserStore2 from "UserStore" /* 1388 */;

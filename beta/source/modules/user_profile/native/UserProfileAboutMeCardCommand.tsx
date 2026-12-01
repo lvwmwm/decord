@@ -1,9 +1,9 @@
-// Module ID: 13878
-// Function ID: 13879
+// Module ID: 13879
+// Function ID: 13880
 // Name: UserProfileAboutMeCardCommand
 // Dependencies: [19, 1071, 21, 5044, 575, 5635, 5229, 12151, 1257, 6014, 5258, 12156, 8185, 5696, 2]
 
-// Module 13878 (UserProfileAboutMeCardCommand)
+// Module 13879 (UserProfileAboutMeCardCommand)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

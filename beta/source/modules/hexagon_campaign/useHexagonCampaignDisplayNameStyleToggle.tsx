@@ -1,10 +1,10 @@
-// Module ID: 16105
-// Function ID: 16106
+// Module ID: 16106
+// Function ID: 16107
 // Name: useHexagonCampaignDisplayNameStyleToggle
-// Dependencies: [5, 32, 19, 1388, 5069, 6376, 6772, 5072, 5605, 11956, 16067, 2]
+// Dependencies: [5, 32, 19, 1388, 5069, 6376, 6772, 5072, 5605, 11956, 16068, 2]
 // Exports: useHexagonCampaignDisplayNameStyleToggle
 
-// Module 16105 (useHexagonCampaignDisplayNameStyleToggle)
+// Module 16106 (useHexagonCampaignDisplayNameStyleToggle)
 import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6772 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 11956 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;

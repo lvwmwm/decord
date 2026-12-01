@@ -1,9 +1,9 @@
-// Module ID: 19682
-// Function ID: 19683
+// Module ID: 19683
+// Function ID: 19684
 // Name: AppIconPremiumManager
-// Dependencies: [5, 15838, 1388, 9659, 1071, 5069, 3, 5070, 7476, 1380, 13909, 5072, 5074, 5076, 4877, 2175, 1257, 2]
+// Dependencies: [5, 15839, 1388, 9659, 1071, 5069, 3, 5070, 7476, 1380, 13910, 5072, 5074, 5076, 4877, 2175, 1257, 2]
 
-// Module 19682 (AppIconPremiumManager)
+// Module 19683 (AppIconPremiumManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
@@ -12,7 +12,7 @@ import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5069 */;
 import AppIconTypes from "AppIconTypes" /* 5070 */;
 import AppIconConstants from "AppIconConstants" /* 9659 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 15838 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 15839 */;
 import UserStore from "UserStore" /* 1388 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;

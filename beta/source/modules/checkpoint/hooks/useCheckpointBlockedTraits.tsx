@@ -1,10 +1,10 @@
-// Module ID: 12673
-// Function ID: 12674
+// Module ID: 12674
+// Function ID: 12675
 // Name: useCheckpointBlockedTraits
 // Dependencies: [1388, 12629, 504, 2110, 6444, 6443, 2]
 // Exports: default
 
-// Module 12673 (useCheckpointBlockedTraits)
+// Module 12674 (useCheckpointBlockedTraits)
 import get_initialized from "get initialized" /* 504 */;
 import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6443 */;
 import UserStore from "UserStore" /* 1388 */;

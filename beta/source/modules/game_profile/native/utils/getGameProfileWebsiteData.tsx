@@ -1,10 +1,10 @@
-// Module ID: 14240
-// Function ID: 14241
+// Module ID: 14241
+// Function ID: 14242
 // Name: getGameProfileWebsiteData
-// Dependencies: [19, 21, 8765, 8548, 8755, 1112, 14241, 13320, 13318, 13316, 14243, 14245, 14247, 14249, 14251, 7930, 14178, 8774, 2]
+// Dependencies: [19, 21, 8765, 8548, 8755, 1112, 14242, 13321, 13319, 13317, 14244, 14246, 14248, 14250, 14252, 7930, 14179, 8774, 2]
 // Exports: default
 
-// Module 14240 (getGameProfileWebsiteData)
+// Module 14241 (getGameProfileWebsiteData)
 import Fragment from "Fragment" /* 21 */;
 import ThirdPartyGameApplicationWebsiteCategory from "ThirdPartyGameApplicationWebsiteCategory" /* 8765 */;
 import react from "react" /* 19 */;

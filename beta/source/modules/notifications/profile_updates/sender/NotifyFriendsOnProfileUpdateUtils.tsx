@@ -1,10 +1,10 @@
-// Module ID: 17633
-// Function ID: 17634
+// Module ID: 17634
+// Function ID: 17635
 // Name: NotifyFriendsOnProfileUpdateUtils
 // Dependencies: [4989, 1071, 4869, 1257, 2]
 // Exports: onNotifyFriendsOnProfileUpdateSettingsChanged
 
-// Module 17633 (NotifyFriendsOnProfileUpdateUtils)
+// Module 17634 (NotifyFriendsOnProfileUpdateUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import UserSettings from "UserSettings" /* 4869 */;

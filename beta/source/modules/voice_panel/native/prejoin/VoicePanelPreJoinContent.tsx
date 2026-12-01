@@ -1,9 +1,9 @@
-// Module ID: 19546
-// Function ID: 19547
+// Module ID: 19547
+// Function ID: 19548
 // Name: VoicePanelPreJoinContent
-// Dependencies: [5, 32, 19, 17, 4892, 5853, 15230, 6814, 502, 4893, 2133, 4976, 5854, 1388, 5692, 5855, 11792, 11795, 1071, 15234, 5856, 21, 5044, 11797, 575, 11791, 504, 6834, 7835, 6798, 8421, 6817, 7056, 5635, 1112, 14947, 7516, 4965, 19536, 1496, 1655, 1708, 10196, 10201, 10253, 6153, 19534, 5642, 6117, 1265, 7279, 8649, 6808, 6145, 11546, 11920, 6380, 6381, 1257, 19485, 18231, 19547, 5645, 5105, 5646, 18263, 19549, 2]
+// Dependencies: [5, 32, 19, 17, 4892, 5853, 15231, 6814, 502, 4893, 2133, 4976, 5854, 1388, 5692, 5855, 11792, 11795, 1071, 15235, 5856, 21, 5044, 11797, 575, 11791, 504, 6834, 7835, 6798, 8421, 6817, 7056, 5635, 1112, 14948, 7516, 4965, 19537, 1496, 1655, 1708, 10196, 10201, 10253, 6153, 19535, 5642, 6117, 1265, 7279, 8649, 6808, 6145, 11546, 11920, 6380, 6381, 1257, 19486, 18232, 19548, 5645, 5105, 5646, 18264, 19550, 2]
 
-// Module 19546 (VoicePanelPreJoinContent)
+// Module 19547 (VoicePanelPreJoinContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1112 */;
@@ -24,13 +24,13 @@ import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11792 */;
 import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11795 */;
 import calculateVoicePanelHeaderSpecs from "calculateVoicePanelHeaderSpecs" /* 11797 */;
-import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 15234 */;
+import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 15235 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 import GameConsoleStore from "GameConsoleStore" /* 5853 */;
-import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 15230 */;
+import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 15231 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
@@ -152,7 +152,7 @@ function ActivityInfo(activity) {
   let tmp14;
   let tmp15;
   let tmp8;
-  const f118717 = () => {
+  const f118721 = () => {
     const obj = activity(first[39]);
     return obj.getWindowDimensions().width - 2 * (EDGE_GUTTER + 16);
   };
@@ -172,8 +172,8 @@ function ActivityInfo(activity) {
   const context = react.useContext(analyticsLocations(application[25]));
   const channelId = context.channelId;
   const windowDimensions = context.windowDimensions;
-  [r10039, tmp8] = embeddedActivityJoinability(react.useState(f118717), 2);
-  embeddedActivityJoinability(react.useState(f118717), 2);
+  [r10039, tmp8] = embeddedActivityJoinability(react.useState(f118721), 2);
+  embeddedActivityJoinability(react.useState(f118721), 2);
   const items1 = [closure_31, windowDimensions];
   let c0;
   [tmp10, tmp11] = items1;
@@ -829,7 +829,7 @@ const memoResult = react.memo(function VoicePanelPreJoinWrapper() {
   const context = react.useContext(guildId(11791));
   const channelId = context.channelId;
   guildId = context.guildId;
-  const tmp2 = guildId(18263)(channelId);
+  const tmp2 = guildId(18264)(channelId);
   dependencyMap = tmp2;
   let obj = channelId(504);
   let items = [SortedVoiceStateStore, VoiceChannelBlockedUserStore, EmbeddedActivitiesStore, MediaEngineStore, ApplicationStreamingStore];
@@ -874,7 +874,7 @@ const memoResult = react.memo(function VoicePanelPreJoinWrapper() {
       };
       return obj;
     }
-  }, items1, channelId(19549).areVoicePanelPreJoinContentPropsEqual);
+  }, items1, channelId(19550).areVoicePanelPreJoinContentPropsEqual);
   const obj2 = { item: stateFromStores, renderItem };
   return closure_25(channelId(5105).TransitionItem, obj2);
 });

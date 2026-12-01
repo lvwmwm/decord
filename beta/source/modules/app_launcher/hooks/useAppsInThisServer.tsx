@@ -1,10 +1,10 @@
-// Module ID: 13091
-// Function ID: 13092
+// Module ID: 13092
+// Function ID: 13093
 // Name: useAppsInThisServer
-// Dependencies: [19, 10049, 1388, 7074, 504, 10097, 2119, 10057, 13090, 12, 10086, 2]
+// Dependencies: [19, 10049, 1388, 7074, 504, 10097, 2119, 10057, 13091, 12, 10086, 2]
 // Exports: default
 
-// Module 13091 (useAppsInThisServer)
+// Module 13092 (useAppsInThisServer)
 import _modDef12 from "module_12" /* 12 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7074 */;
 import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10049 */;

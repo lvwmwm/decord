@@ -1,9 +1,9 @@
-// Module ID: 17815
-// Function ID: 17816
+// Module ID: 17816
+// Function ID: 17817
 // Name: HappeningNowCardLiveStage
-// Dependencies: [19, 17, 16922, 1071, 21, 5044, 575, 1257, 12307, 2121, 17816, 17817, 17818, 16923, 7164, 1187, 17827, 5660, 1112, 6808, 2]
+// Dependencies: [19, 17, 16923, 1071, 21, 5044, 575, 1257, 12307, 2121, 17817, 17818, 17819, 16924, 7164, 1187, 17828, 5660, 1112, 6808, 2]
 
-// Module 17815 (HappeningNowCardLiveStage)
+// Module 17816 (HappeningNowCardLiveStage)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,10 +12,10 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
 import useChannelNameDefault from "useChannelName" /* 5660 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
-import HappeningNowCard from "HappeningNowCard" /* 16923 */;
-import useLiveStageData from "useLiveStageData" /* 17816 */;
+import HappeningNowCard from "HappeningNowCard" /* 16924 */;
+import useLiveStageData from "useLiveStageData" /* 17817 */;
 import react from "react" /* 19 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 16922 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 16923 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;

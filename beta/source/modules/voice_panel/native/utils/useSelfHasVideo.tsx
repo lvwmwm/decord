@@ -1,10 +1,10 @@
-// Module ID: 19479
-// Function ID: 19480
+// Module ID: 19480
+// Function ID: 19481
 // Name: useSelfHasVideo
 // Dependencies: [6934, 502, 2133, 504, 10158, 2]
 // Exports: default
 
-// Module 19479 (useSelfHasVideo)
+// Module 19480 (useSelfHasVideo)
 import participantHasVideo from "participantHasVideo" /* 10158 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

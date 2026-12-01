@@ -1,9 +1,9 @@
-// Module ID: 15918
-// Function ID: 15919
+// Module ID: 15919
+// Function ID: 15920
 // Name: providers
 // Dependencies: [5, 7463, 5798, 1071, 2146, 1082, 7533, 7645, 10220, 10223, 6179, 572, 1107, 7748, 2]
 
-// Module 15918 (providers)
+// Module 15919 (providers)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7533 */;

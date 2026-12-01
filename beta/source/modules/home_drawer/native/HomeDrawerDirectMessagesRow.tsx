@@ -1,10 +1,10 @@
-// Module ID: 18113
-// Function ID: 18114
+// Module ID: 18114
+// Function ID: 18115
 // Name: HomeDrawerDirectMessagesRow
-// Dependencies: [19, 17, 6015, 4986, 1071, 21, 5044, 575, 504, 5635, 1112, 18110, 5226, 5223, 2]
+// Dependencies: [19, 17, 6015, 4986, 1071, 21, 5044, 575, 504, 5635, 1112, 18111, 5226, 5223, 2]
 // Exports: default
 
-// Module 18113 (HomeDrawerDirectMessagesRow)
+// Module 18114 (HomeDrawerDirectMessagesRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -51,7 +51,7 @@ function HomeDrawerDMsRow() {
     tmp5 = metroImportAll(View, obj2);
   }
   const obj6 = { title: metroImportDefault(Text2, obj7), subtitle: tmp5 };
-  const HomeDrawerSharedItem = tmp2(18110).HomeDrawerSharedItem;
+  const HomeDrawerSharedItem = tmp2(18111).HomeDrawerSharedItem;
   obj7 = { variant: "body-md/medium", color: "text-default", lineClamp: 1, children: intl2.string(intl3.t.YUU0RF) };
   Text2 = tmp2(5635).Text;
   intl2 = tmp2(1112).intl;

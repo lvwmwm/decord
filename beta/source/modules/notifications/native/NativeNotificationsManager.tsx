@@ -1,9 +1,9 @@
-// Module ID: 20361
-// Function ID: 20362
+// Module ID: 20362
+// Function ID: 20363
 // Name: NativeNotificationsManager
 // Dependencies: [5, 6977, 1071, 3, 7476, 1380, 10279, 10282, 9495, 1257, 2]
 
-// Module 20361 (NativeNotificationsManager)
+// Module 20362 (NativeNotificationsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;

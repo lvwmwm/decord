@@ -1,10 +1,10 @@
-// Module ID: 15592
-// Function ID: 15593
+// Module ID: 15593
+// Function ID: 15594
 // Name: Collapsible
 // Dependencies: [32, 19, 17, 21, 5044, 575, 1655, 5645, 2]
 // Exports: default
 
-// Module 15592 (Collapsible)
+// Module 15593 (Collapsible)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1655 from "module_1655" /* 1655 */;

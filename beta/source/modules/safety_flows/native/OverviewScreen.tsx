@@ -1,11 +1,11 @@
-// Module ID: 20421
-// Function ID: 20422
+// Module ID: 20422
+// Function ID: 20423
 // Name: OverviewScreen
-// Dependencies: [19, 21, 5044, 20422, 1502, 20423, 7889, 7891, 6116, 575, 5635, 1112, 3176, 6141, 11847, 20417, 11625, 20424, 11549, 2]
+// Dependencies: [19, 21, 5044, 20423, 1502, 20424, 7889, 7891, 6116, 575, 5635, 1112, 3176, 6141, 11847, 20418, 11625, 20425, 11549, 2]
 // Exports: default
 
-// Module 20421 (OverviewScreen)
-import SafetyFlowsUtils from "SafetyFlowsUtils" /* 20423 */;
+// Module 20422 (OverviewScreen)
+import SafetyFlowsUtils from "SafetyFlowsUtils" /* 20424 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5044 */;
@@ -30,7 +30,7 @@ export default function OverviewScreen() {
   let items4;
   let task;
   let tmp = closure_6();
-  let obj = task(20422);
+  let obj = task(20423);
   task = obj.useSafetyFlowTask().task;
   const obj2 = task(1502);
   navigation = obj2.useNavigation();
@@ -81,7 +81,7 @@ export default function OverviewScreen() {
   items3 = [closure_4(ModalContent, obj8), ];
   const obj10 = { children: items4 };
   const ModalFooter = tmp2(11625).ModalFooter;
-  items4 = [closure_4(navigation(20424), {}), ];
+  items4 = [closure_4(navigation(20425), {}), ];
   const obj11 = { variant: "primary", text: intl4.string(navigation(3176).Ks6opt), onPress: callback };
   const ModalActionButton = tmp2(11549).ModalActionButton;
   intl4 = tmp2(1112).intl;

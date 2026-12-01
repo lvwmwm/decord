@@ -1,9 +1,9 @@
-// Module ID: 17102
-// Function ID: 17103
+// Module ID: 17103
+// Function ID: 17104
 // Name: TimestampHourCycleSetting
 // Dependencies: [19, 9556, 4869, 1112, 1196, 11972, 5715, 2]
 
-// Module 17102 (TimestampHourCycleSetting)
+// Module 17103 (TimestampHourCycleSetting)
 import intl4 from "intl" /* 1112 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
 import UserSettings from "UserSettings" /* 4869 */;

@@ -1,10 +1,10 @@
-// Module ID: 13241
-// Function ID: 13242
+// Module ID: 13242
+// Function ID: 13243
 // Name: GuildOnboardingHomeActionCreators
 // Dependencies: [5, 4949, 4893, 7582, 8175, 1071, 572, 1286, 7583, 1257, 6127, 11, 2]
 // Exports: clearNewMemberActions, completeNewMemberAction, fetchGuildHomeSettings, fetchNewMemberActions, selectHomeResourceChannel, selectNewMemberActionChannel
 
-// Module 13241 (GuildOnboardingHomeActionCreators)
+// Module 13242 (GuildOnboardingHomeActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;

@@ -1,0 +1,10 @@
+// Module ID: 16400
+// Function ID: 16401
+// Name: AssetRegistry
+// Dependencies: [1118]
+
+// Module 16400 (AssetRegistry)
+import AssetRegistry from "AssetRegistry" /* 1118 */;
+
+
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/parent_tools/images", width: 243, height: 119, scales: [2, 3], hash: "44dec859ba2af83dfb19efb48b2c9584", name: "family_center_activity_banner_image_teen", type: "png" });

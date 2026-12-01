@@ -1,10 +1,10 @@
-// Module ID: 18142
-// Function ID: 18143
+// Module ID: 18143
+// Function ID: 18144
 // Name: HomeDrawerDM
-// Dependencies: [19, 17, 4897, 4986, 6168, 1388, 1082, 21, 5044, 504, 5660, 18143, 16944, 11746, 11507, 5635, 10640, 5705, 18110, 5226, 5223, 2]
+// Dependencies: [19, 17, 4897, 4986, 6168, 1388, 1082, 21, 5044, 504, 5660, 18144, 16945, 11746, 11507, 5635, 10640, 5705, 18111, 5226, 5223, 2]
 // Exports: default
 
-// Module 18142 (HomeDrawerDM)
+// Module 18143 (HomeDrawerDM)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1082 */;
 import ChannelRecord from "ChannelRecord" /* 4897 */;
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5635 */;
 import useChannelName from "useChannelName" /* 5660 */;
 import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5705 */;
 import ChannelRowPreview2 from "ChannelRowPreview" /* 10640 */;
-import useMessagePreviewsDefault from "useMessagePreviews" /* 16944 */;
+import useMessagePreviewsDefault from "useMessagePreviews" /* 16945 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 4986 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
@@ -52,7 +52,7 @@ function HomeDrawerDMExpandedChildren(channel) {
     }
     return tmp2;
   });
-  const obj3 = channel(18143);
+  const obj3 = channel(18144);
   let tmp3 = useMessagePreviewsDefault(channel, { unread: obj3.useBaseChannelUnreadBadgeState(channel, false).unread });
   let closure_4 = tmp3;
   const items2 = [UserGuildSettingsStore];
@@ -121,7 +121,7 @@ function HomeDrawerDMExpandedChildren(channel) {
     }
     return tmp2;
   }, items5);
-  return closure_10(channel(18110).HomeDrawerSharedItem, { title, subtitle });
+  return closure_10(channel(18111).HomeDrawerSharedItem, { title, subtitle });
 }
 const View = react_native.View;
 const isMultiUserDM = ChannelRecord.isMultiUserDM;

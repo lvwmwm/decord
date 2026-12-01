@@ -1,10 +1,10 @@
-// Module ID: 13088
-// Function ID: 13089
+// Module ID: 13089
+// Function ID: 13090
 // Name: useAppLauncherFrecents
-// Dependencies: [19, 6390, 1388, 13089, 2146, 7074, 2119, 10097, 504, 7518, 5782, 13090, 10086, 10089, 10111, 2]
+// Dependencies: [19, 6390, 1388, 13090, 2146, 7074, 2119, 10097, 504, 7518, 5782, 13091, 10086, 10089, 10111, 2]
 // Exports: default, useAppLauncherFrecentApps
 
-// Module 13088 (useAppLauncherFrecents)
+// Module 13089 (useAppLauncherFrecents)
 import Server from "Server" /* 2119 */;
 import Constants from "Constants" /* 2146 */;
 import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 6390 */;
@@ -12,7 +12,7 @@ import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /
 import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 10097 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
-import AppLauncherLastUsedCommandStore from "AppLauncherLastUsedCommandStore" /* 13089 */;
+import AppLauncherLastUsedCommandStore from "AppLauncherLastUsedCommandStore" /* 13090 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7074 */;
 import size from "module_2" /* 2 */;
 

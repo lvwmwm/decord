@@ -1,10 +1,10 @@
-// Module ID: 16135
-// Function ID: 16136
+// Module ID: 16136
+// Function ID: 16137
 // Name: UserPrimaryGuildListBottomSheet
-// Dependencies: [32, 19, 17, 8581, 21, 5044, 1380, 575, 8580, 5106, 6145, 5258, 1112, 7053, 8723, 7255, 14318, 12, 5053, 14321, 6381, 7547, 7508, 5642, 7407, 5272, 5635, 7483, 8089, 2]
+// Dependencies: [32, 19, 17, 8581, 21, 5044, 1380, 575, 8580, 5106, 6145, 5258, 1112, 7053, 8723, 7255, 14319, 12, 5053, 14322, 6381, 7547, 7508, 5642, 7407, 5272, 5635, 7483, 8089, 2]
 // Exports: default
 
-// Module 16135 (UserPrimaryGuildListBottomSheet)
+// Module 16136 (UserPrimaryGuildListBottomSheet)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,7 +15,7 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import GuildIconDefault from "GuildIcon" /* 7053 */;
 import _mod8089 from "module_8089" /* 8089 */;
 import GuildTagConstants from "GuildTagConstants" /* 8581 */;
-import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14321 */;
+import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14322 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

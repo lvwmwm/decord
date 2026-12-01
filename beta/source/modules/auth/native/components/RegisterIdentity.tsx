@@ -1,18 +1,18 @@
-// Module ID: 17681
-// Function ID: 17682
+// Module ID: 17682
+// Function ID: 17683
 // Name: RegisterIdentity
-// Dependencies: [5, 32, 19, 17, 17671, 17672, 21, 5044, 5650, 7309, 1502, 17682, 1091, 17668, 17688, 17689, 17670, 5605, 7328, 7331, 17690, 5642, 1112, 7305, 7049, 17691, 17692, 8618, 8619, 2]
+// Dependencies: [5, 32, 19, 17, 17672, 17673, 21, 5044, 5650, 7309, 1502, 17683, 1091, 17669, 17689, 17690, 17671, 5605, 7328, 7331, 17691, 5642, 1112, 7305, 7049, 17692, 17693, 8618, 8619, 2]
 // Exports: RegisterIdentity
 
-// Module 17681 (RegisterIdentity)
+// Module 17682 (RegisterIdentity)
 import intl3 from "intl" /* 1112 */;
 import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7328 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 17671 */;
-import RegistrationConstants from "RegistrationConstants" /* 17672 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 17672 */;
+import RegistrationConstants from "RegistrationConstants" /* 17673 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
@@ -168,7 +168,7 @@ function RegisterIdentityBase(inputMode) {
   dependencyMap = obj2.useNavigation();
   const tmp5 = closure_11((errors) => errors.errors);
   let message = tmp5;
-  let obj3 = inputMode(17682);
+  let obj3 = inputMode(17683);
   const identityRegistrationStep = obj3.useIdentityRegistrationStep(inputMode(1091).AuthStates.REGISTER_IDENTITY, inputMode);
   const loginEmail = identityRegistrationStep.loginEmail;
   const identityErrorMessage = identityRegistrationStep.identityErrorMessage;
@@ -176,7 +176,7 @@ function RegisterIdentityBase(inputMode) {
   ({ setLoginEmail, loginPhone, updateLoginPhone, preventSubmitIdentity, identityError } = identityRegistrationStep);
   [tmp8, c8] = loginEmail(identityErrorMessage.useState(false), 2);
   const tmp7 = loginEmail(identityErrorMessage.useState(false), 2);
-  let closure_9 = identityErrorMessage.useContext(inputMode(17668).TrackRegistrationContext);
+  let closure_9 = identityErrorMessage.useContext(inputMode(17669).TrackRegistrationContext);
   const items = [tmp5.message, identityErrorMessage];
   const memo = identityErrorMessage.useMemo(() => {
     message = identityErrorMessage;
@@ -185,10 +185,10 @@ function RegisterIdentityBase(inputMode) {
     }
     return message;
   }, items);
-  const tmp10 = setInputMode(17688);
+  const tmp10 = setInputMode(17689);
   tmp10(inputMode(1091).AuthStates.REGISTER_IDENTITY);
-  const tmp12 = setInputMode(17689);
-  let obj4 = inputMode(17670);
+  const tmp12 = setInputMode(17690);
+  let obj4 = inputMode(17671);
   tmp12(obj4.getPreviousRegistrationTransitionStep(inputMode(1091).AuthStates.REGISTER_IDENTITY));
   setInputMode(5605)(() => {
     obj = { step: constants.ACCOUNT_IDENTITY, actionType: map1.VIEWED };
@@ -198,7 +198,7 @@ function RegisterIdentityBase(inputMode) {
   obj6 = { style: tmp2.container, contentContainerStyle: tmp2.scrollContent, keyboardShouldPersistTaps: "handled", children: items1 };
   items1 = [controlComponent, , , ];
   const tmp16 = setInputMode(7331);
-  items1[1] = closure_14(inputMode(17690).RegisterPhoneOrEmailInput, { loginPhone, loginEmail, setLoginPhone: updateLoginPhone, setLoginEmail, inputMode, onSubmit: handleSubmit, inputError: identityError, autoFocus: true });
+  items1[1] = closure_14(inputMode(17691).RegisterPhoneOrEmailInput, { loginPhone, loginEmail, setLoginPhone: updateLoginPhone, setLoginEmail, inputMode, onSubmit: handleSubmit, inputError: identityError, autoFocus: true });
   let obj7 = { style: tmp2.button, children: closure_14(Button, obj8) };
   obj8 = { loading: tmp8, size: "lg", text: intl.string(inputMode(1112).t.PDTjLN), onPress: handleSubmit, disabled: preventSubmitIdentity };
   Button = inputMode(5642).Button;
@@ -242,11 +242,11 @@ export function RegisterIdentity() {
   let tmp8;
   let obj = hasItem(5650);
   const tmp3 = closure_16(45 * min(2, obj.useFontScale()));
-  let obj2 = hasItem(17691);
+  let obj2 = hasItem(17692);
   const deviceCountry = obj2.getDeviceCountry();
   hasItem = null != deviceCountry;
   if (hasItem) {
-    const EMAIL_FIRST_COUNTRIES = tmp(17692).EMAIL_FIRST_COUNTRIES;
+    const EMAIL_FIRST_COUNTRIES = tmp(17693).EMAIL_FIRST_COUNTRIES;
     hasItem = EMAIL_FIRST_COUNTRIES.has(deviceCountry);
   }
   let items = [hasItem];

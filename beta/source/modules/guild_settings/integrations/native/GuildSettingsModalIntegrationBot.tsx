@@ -1,10 +1,10 @@
-// Module ID: 20099
-// Function ID: 20100
+// Module ID: 20100
+// Function ID: 20101
 // Name: GuildSettingsModalIntegrationBot
-// Dependencies: [19, 1071, 21, 5044, 575, 1502, 20100, 6116, 5731, 1414, 5635, 1112, 8634, 7536, 6145, 20016, 20082, 12279, 6146, 20014, 2]
+// Dependencies: [19, 1071, 21, 5044, 575, 1502, 20101, 6116, 5731, 1414, 5635, 1112, 8634, 7536, 6145, 20017, 20083, 12279, 6146, 20015, 2]
 // Exports: default
 
-// Module 20099 (GuildSettingsModalIntegrationBot)
+// Module 20100 (GuildSettingsModalIntegrationBot)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1112 */;
@@ -13,9 +13,9 @@ import FastImageDefault from "FastImage" /* 5731 */;
 import Stack_Stack from "Stack/Stack" /* 6116 */;
 import BotTagDefault from "BotTag" /* 8634 */;
 import RobotIcon from "RobotIcon" /* 12279 */;
-import IntegrationAppUtils from "IntegrationAppUtils" /* 20016 */;
-import GuildSettingsModalIntegrationSectionTitleDefault from "GuildSettingsModalIntegrationSectionTitle" /* 20082 */;
-import useIntegrationBotDefault from "useIntegrationBot" /* 20100 */;
+import IntegrationAppUtils from "IntegrationAppUtils" /* 20017 */;
+import GuildSettingsModalIntegrationSectionTitleDefault from "GuildSettingsModalIntegrationSectionTitle" /* 20083 */;
+import useIntegrationBotDefault from "useIntegrationBot" /* 20101 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5044 */;
@@ -146,7 +146,7 @@ export default function GuildSettingsModalIntegrationBot(application) {
       tmp11Result = tmp11(Card, obj5);
     } else {
       const obj = { text: intl.string(intl5.t.pfLnza) };
-      const tmp10Result = tmp10(20014);
+      const tmp10Result = tmp10(20015);
       intl = tmp6(1112).intl;
       tmp11Result = tmp11(tmp10Result, obj);
     }

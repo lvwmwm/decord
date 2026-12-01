@@ -1,18 +1,16 @@
 // Module ID: 15519
 // Function ID: 15520
-// Dependencies: [15511]
+// Dependencies: [15512]
 
 // Module 15519
-import _mod15511 from "module_15511" /* 15511 */;
+import _mod15512 from "module_15512" /* 15512 */;
 
 
-export default (str, arg1) => {
-  const tmp = _mod15511;
-  str = str.trim();
-  const tmpResult = tmp(str.replace(/^[=v]+/, ""), arg1);
+export default (arg0, arg1) => {
+  const tmp = _mod15512(arg0, arg1);
   let version = null;
-  if (tmpResult) {
-    version = tmpResult.version;
+  if (tmp) {
+    version = tmp.version;
   }
   return version;
 };

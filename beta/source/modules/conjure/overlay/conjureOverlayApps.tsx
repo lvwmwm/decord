@@ -1,10 +1,10 @@
-// Module ID: 15182
-// Function ID: 15183
+// Module ID: 15183
+// Function ID: 15184
 // Name: conjureOverlayApps
 // Dependencies: [6936, 2]
 // Exports: isConjureOverlayApp, isConjureServerOverlayApp
 
-// Module 15182 (conjureOverlayApps)
+// Module 15183 (conjureOverlayApps)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
 import size from "module_2" /* 2 */;
 

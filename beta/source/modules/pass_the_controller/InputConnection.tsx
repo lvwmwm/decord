@@ -1,12 +1,12 @@
-// Module ID: 15099
-// Function ID: 15100
+// Module ID: 15100
+// Function ID: 15101
 // Name: InputConnection
-// Dependencies: [5872, 3, 15100, 15102, 15106, 2]
+// Dependencies: [5872, 3, 15101, 15103, 15107, 2]
 
-// Module 15099 (InputConnection)
+// Module 15100 (InputConnection)
 import LoggerDefault from "Logger" /* 3 */;
-import DatagramEvent from "DatagramEvent" /* 15102 */;
-import InputEvent from "InputEvent" /* 15106 */;
+import DatagramEvent from "DatagramEvent" /* 15103 */;
+import InputEvent from "InputEvent" /* 15107 */;
 import TypedEventEmitter from "TypedEventEmitter" /* 5872 */;
 import size from "module_2" /* 2 */;
 

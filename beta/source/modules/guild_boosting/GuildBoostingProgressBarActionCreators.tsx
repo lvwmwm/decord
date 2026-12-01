@@ -1,10 +1,10 @@
-// Module ID: 17962
-// Function ID: 17963
+// Module ID: 17963
+// Function ID: 17964
 // Name: GuildBoostingProgressBarActionCreators
 // Dependencies: [572, 2]
 // Exports: resetGuildPremiumSubscriptionCount, updateGuildPremiumSubscriptionCount
 
-// Module 17962 (GuildBoostingProgressBarActionCreators)
+// Module 17963 (GuildBoostingProgressBarActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 15991
-// Function ID: 15992
+// Module ID: 15992
+// Function ID: 15993
 // Name: MediaPlayerManager
-// Dependencies: [17, 4892, 6966, 4893, 6392, 4976, 2120, 1071, 5670, 15992, 1082, 3, 560, 1264, 2123, 5221, 572, 1380, 558, 8246, 6964, 2]
+// Dependencies: [17, 4892, 6966, 4893, 6392, 4976, 2120, 1071, 5670, 15993, 1082, 3, 560, 1264, 2123, 5221, 572, 1380, 558, 8246, 6964, 2]
 // Exports: isPlaybackComplete
 
-// Module 15991 (MediaPlayerManager)
+// Module 15992 (MediaPlayerManager)
 import LoggerDefault from "Logger" /* 3 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -21,7 +21,7 @@ import ChannelStore from "ChannelStore" /* 4893 */;
 import MessageStore from "MessageStore" /* 6392 */;
 import PermissionStore from "PermissionStore" /* 4976 */;
 import AppStateStore from "AppStateStore" /* 2120 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 15992 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 15993 */;
 import module_560 from "module_560" /* 560 */;
 import LifecycleManager from "LifecycleManager" /* 2123 */;
 import size from "module_2" /* 2 */;
@@ -53,13 +53,13 @@ const useMediaPlayerManagerStore = module_560.create((arg0) => {
     wasPipClosedByUser: null,
     progress: null,
     rate: "formatToPlainString",
-    showPip: "Djibouti",
+    showPip: "runtime_frame",
     closePip() {
       const obj = react_native;
       obj.batchUpdates(() => closure_1_0({ showPip: false }));
     },
     displayedMediaItemIdsPerChannel: {},
-    currentlyDisplayedChannelId: null
+    currentlyDisplayedChannelId: true
   };
   return obj;
 });
@@ -320,7 +320,7 @@ class MediaPlayerManager extends LifecycleManager {
       const tmp8 = source;
       if (!tmp7(activeMediaPlayerSource, tmp8)) {
         const setState = tmp.setState;
-        obj = { activeMediaPlayerSource: source, mediaSourceMessage: orFetchMediaSourceMessage, progress: "fileFinishedImporting", rate: false, isPlaying: false, wasPipClosedByUser: "__setInternalHeight" };
+        obj = { activeMediaPlayerSource: source, mediaSourceMessage: orFetchMediaSourceMessage, progress: "fileFinishedImporting", rate: false, isPlaying: false, wasPipClosedByUser: "man_tipping_hand" };
         orFetchMediaSourceMessage = undefined;
         if (null != source) {
           orFetchMediaSourceMessage = self.getOrFetchMediaSourceMessage(tmp4);

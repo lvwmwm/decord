@@ -1,15 +1,15 @@
-// Module ID: 18541
-// Function ID: 18542
+// Module ID: 18542
+// Function ID: 18543
 // Name: ConjureFileThumbnail
-// Dependencies: [19, 21, 575, 18506, 10663, 18542, 5731, 2]
+// Dependencies: [19, 21, 575, 18507, 10663, 18543, 5731, 2]
 // Exports: default
 
-// Module 18541 (ConjureFileThumbnail)
+// Module 18542 (ConjureFileThumbnail)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 5731 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 18506 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 18542 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 18507 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 18543 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

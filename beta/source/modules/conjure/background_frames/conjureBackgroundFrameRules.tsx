@@ -1,20 +1,20 @@
-// Module ID: 15956
-// Function ID: 15957
+// Module ID: 15957
+// Function ID: 15958
 // Name: conjureBackgroundFrameRules
-// Dependencies: [4892, 6937, 1194, 15957, 14748, 6938, 7691, 15873, 5688, 7678, 2]
+// Dependencies: [4892, 6937, 1194, 15958, 14749, 6938, 7691, 15874, 5688, 7678, 2]
 // Exports: isBuilderPreviewFrame, shouldRunInBackgroundOnRelease
 
-// Module 15956 (conjureBackgroundFrameRules)
+// Module 15957 (conjureBackgroundFrameRules)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
 import FramesConstants from "FramesConstants" /* 6938 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 7678 */;
 import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7691 */;
-import validateConjureAppFrame from "validateConjureAppFrame" /* 15873 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 15874 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 import FramesStore from "FramesStore" /* 6937 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
-import VoiceChannelAppStore from "VoiceChannelAppStore" /* 15957 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14748 */;
+import VoiceChannelAppStore from "VoiceChannelAppStore" /* 15958 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14749 */;
 import size from "module_2" /* 2 */;
 
 const FrameIntent = FramesConstants.FrameIntent;

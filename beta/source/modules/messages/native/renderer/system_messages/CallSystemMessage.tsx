@@ -1,10 +1,10 @@
-// Module ID: 14386
-// Function ID: 14387
+// Module ID: 14387
+// Function ID: 14388
 // Name: CallSystemMessage
-// Dependencies: [6934, 502, 5692, 1071, 5694, 10627, 10623, 1112, 1417, 4866, 14381, 2]
+// Dependencies: [6934, 502, 5692, 1071, 5694, 10627, 10623, 1112, 1417, 4866, 14382, 2]
 // Exports: createCallSystemMessage
 
-// Module 14386 (CallSystemMessage)
+// Module 14387 (CallSystemMessage)
 import Constants from "Constants" /* 1071 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
 import DateUtils from "DateUtils" /* 4866 */;
@@ -19,7 +19,7 @@ import size from "module_2" /* 2 */;
 let user;
 
 let tmp4;
-const createCommonMessageDefault = tmp4(14381);
+const createCommonMessageDefault = tmp4(14382);
 const ME = Constants.ME;
 const ParticipantTypes = CallConstants.ParticipantTypes;
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/CallSystemMessage.tsx");

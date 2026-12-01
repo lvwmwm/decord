@@ -1,10 +1,10 @@
-// Module ID: 15259
-// Function ID: 15260
+// Module ID: 15260
+// Function ID: 15261
 // Name: getPinotReadyAction
 // Dependencies: [11894, 2]
 // Exports: getPinotReadyAction
 
-// Module 15259 (getPinotReadyAction)
+// Module 15260 (getPinotReadyAction)
 import PinotMemberSettingStore from "PinotMemberSettingStore" /* 11894 */;
 import size from "module_2" /* 2 */;
 

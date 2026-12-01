@@ -1,7 +1,7 @@
 // Module ID: 12028
 // Function ID: 12029
 // Name: MessagesHandlers
-// Dependencies: [109, 5, 32, 2166, 9042, 11926, 6973, 10597, 5776, 12029, 8376, 8303, 11806, 4978, 8324, 502, 4893, 11937, 4956, 4915, 5763, 7656, 6392, 4976, 6015, 4947, 5077, 7655, 11965, 1388, 8226, 1071, 11927, 5777, 1390, 7887, 1111, 6381, 12032, 12034, 2121, 12035, 12036, 12075, 12078, 10623, 8451, 7544, 1112, 9023, 10641, 12151, 5258, 12156, 5696, 12158, 12159, 5759, 5775, 12160, 12167, 9090, 9093, 10850, 1380, 12200, 7629, 10791, 12201, 12203, 8724, 6134, 11, 12205, 12207, 9044, 9047, 11805, 6406, 12212, 9553, 5260, 5261, 12235, 1098, 12222, 12281, 6865, 6014, 8233, 9550, 12282, 6016, 12283, 7769, 1406, 12286, 12296, 10088, 12297, 12298, 12299, 12300, 10109, 5723, 12311, 10356, 11976, 5764, 8475, 10441, 1627, 8363, 9891, 6877, 9896, 8394, 5766, 7820, 12312, 12326, 11655, 12330, 12331, 8602, 12332, 12333, 12376, 12378, 12380, 5788, 5768, 12392, 10113, 12401, 1257, 6834, 6850, 7835, 6798, 7562, 9587, 12161, 7189, 9305, 6131, 11941, 12402, 9117, 8110, 12403, 11115, 12404, 6117, 1265, 11391, 5726, 12406, 575, 8800, 12408, 5748, 12409, 8246, 6396, 2119, 6047, 8829, 12411, 12414, 12420, 12421, 12487, 12489, 7840, 10600, 10598, 12490, 12494, 12529, 12530, 6127, 7539, 5725, 12541, 12542, 5667, 8936, 12543, 12544, 8938, 7871, 6829, 12546, 12236, 8811, 8805, 12594, 10075, 12597, 8084, 12616, 11414, 12168, 12617, 12618, 12619, 8940, 12620, 12623, 12626, 12943, 12949, 12952, 2]
+// Dependencies: [109, 5, 32, 2166, 9042, 11926, 6973, 10597, 5776, 12029, 8376, 8303, 11806, 4978, 8324, 502, 4893, 11937, 4956, 4915, 5763, 7656, 6392, 4976, 6015, 4947, 5077, 7655, 11965, 1388, 8226, 1071, 11927, 5777, 1390, 7887, 1111, 6381, 12032, 12034, 2121, 12035, 12036, 12075, 12078, 10623, 8451, 7544, 1112, 9023, 10641, 12151, 5258, 12156, 5696, 12158, 12159, 5759, 5775, 12160, 12167, 9090, 9093, 10850, 1380, 12200, 7629, 10791, 12201, 12203, 8724, 6134, 11, 12205, 12207, 9044, 9047, 11805, 6406, 12212, 9553, 5260, 5261, 12235, 1098, 12222, 12281, 6865, 6014, 8233, 9550, 12282, 6016, 12283, 7769, 1406, 12286, 12296, 10088, 12297, 12298, 12299, 12300, 10109, 5723, 12311, 10356, 11976, 5764, 8475, 10441, 1627, 8363, 9891, 6877, 9896, 8394, 5766, 7820, 12312, 12326, 11655, 12330, 12331, 8602, 12332, 12333, 12376, 12378, 12380, 5788, 5768, 12392, 10113, 12401, 1257, 6834, 6850, 7835, 6798, 7562, 9587, 12161, 7189, 9305, 6131, 11941, 12402, 9117, 8110, 12403, 11115, 12404, 6117, 1265, 11391, 5726, 12406, 575, 8800, 12408, 5748, 12409, 8246, 6396, 2119, 6047, 8829, 12411, 12414, 12420, 12421, 12487, 12489, 7840, 10600, 10598, 12490, 12494, 12529, 12530, 6127, 7539, 5725, 12541, 12542, 5667, 8936, 12543, 12544, 8938, 7871, 6829, 12546, 12236, 8811, 8805, 12594, 10075, 12597, 8084, 12616, 11414, 12168, 12617, 12618, 12619, 8940, 12620, 12623, 12626, 12944, 12950, 12953, 2]
 
 // Module 12028 (MessagesHandlers)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -104,9 +104,9 @@ import jumpToReferencedMessageDefault from "jumpToReferencedMessage" /* 12617 */
 import handleForwardBreadcrumbDefault from "handleForwardBreadcrumb" /* 12618 */;
 import getInlineForwardOptions from "getInlineForwardOptions" /* 12619 */;
 import openSoundmojiActionSheetDefault from "openSoundmojiActionSheet" /* 12620 */;
-import createAppMessageEmbed from "createAppMessageEmbed" /* 12943 */;
-import previewSharedClientTheme from "previewSharedClientTheme" /* 12949 */;
-import sharedClientThemeViewed from "sharedClientThemeViewed" /* 12952 */;
+import createAppMessageEmbed from "createAppMessageEmbed" /* 12944 */;
+import previewSharedClientTheme from "previewSharedClientTheme" /* 12950 */;
+import sharedClientThemeViewed from "sharedClientThemeViewed" /* 12953 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -2876,7 +2876,7 @@ class MessagesHandlers {
       const message = obj.params.getMessage(nativeSyntheticEventData.messageId);
       if (null != message) {
         const obj2 = { message };
-        const handleTapAppMessageEmbed = tmp(12943).handleTapAppMessageEmbed;
+        const handleTapAppMessageEmbed = tmp(12944).handleTapAppMessageEmbed;
         createAppMessageEmbed;
         const merged = Object.assign(nativeSyntheticEventData);
         const result = handleTapAppMessageEmbed(obj2);
@@ -2888,7 +2888,7 @@ class MessagesHandlers {
       const message = obj.params.getMessage(nativeSyntheticEventData.messageId);
       if (null != message) {
         const obj2 = { message };
-        const handleTapPreviewSharedClientTheme = tmp(12949).handleTapPreviewSharedClientTheme;
+        const handleTapPreviewSharedClientTheme = tmp(12950).handleTapPreviewSharedClientTheme;
         previewSharedClientTheme;
         const merged = Object.assign(nativeSyntheticEventData);
         const result = handleTapPreviewSharedClientTheme(obj2);
@@ -2900,7 +2900,7 @@ class MessagesHandlers {
       const message = obj.params.getMessage(nativeSyntheticEventData.messageId);
       if (null != message) {
         const obj2 = { message };
-        const handleSharedClientThemeViewed = tmp(12952).handleSharedClientThemeViewed;
+        const handleSharedClientThemeViewed = tmp(12953).handleSharedClientThemeViewed;
         sharedClientThemeViewed;
         const merged = Object.assign(nativeSyntheticEventData);
         const result = handleSharedClientThemeViewed(obj2);

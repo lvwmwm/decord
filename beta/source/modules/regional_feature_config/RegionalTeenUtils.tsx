@@ -1,10 +1,10 @@
-// Module ID: 13399
-// Function ID: 13400
+// Module ID: 13400
+// Function ID: 13401
 // Name: RegionalTeenUtils
 // Dependencies: [19, 5707, 5710, 504, 11505, 8212, 2]
 // Exports: useIsTeenInCountrySet, useIsTeenInStrictCountry, useUserCountryCode
 
-// Module 13399 (RegionalTeenUtils)
+// Module 13400 (RegionalTeenUtils)
 import CountryCodes from "CountryCodes" /* 5710 */;
 import MessageRequestActionCreators from "MessageRequestActionCreators" /* 11505 */;
 import react from "react" /* 19 */;
@@ -13,7 +13,7 @@ import size from "module_2" /* 2 */;
 
 let userCountryCode;
 
-const f104556 = () => userCountryCode.getUserCountryCode();
+const f104560 = () => userCountryCode.getUserCountryCode();
 let items = ["GB", "AU", ...CountryCodes.CountryCodesSets.EU_COUNTRIES];
 const set = new Set(items);
 const result = size.fileFinishedImporting("modules/regional_feature_config/RegionalTeenUtils.tsx");
@@ -22,7 +22,7 @@ export function useUserCountryCode() {
   let stateFromStores;
   const items = [RegionalFeatureConfigStore];
   const obj = stateFromStores(504);
-  stateFromStores = obj.useStateFromStores(items, f104556);
+  stateFromStores = obj.useStateFromStores(items, f104560);
   const items1 = [stateFromStores];
   const effect = react.useEffect(() => {
     if (null == stateFromStores) {
@@ -36,7 +36,7 @@ export function useIsTeenInCountrySet(set) {
   let stateFromStores;
   const items = [RegionalFeatureConfigStore];
   const obj = stateFromStores(504);
-  stateFromStores = obj.useStateFromStores(items, f104556);
+  stateFromStores = obj.useStateFromStores(items, f104560);
   const items1 = [stateFromStores];
   const effect = react.useEffect(() => {
     if (null == stateFromStores) {
@@ -53,7 +53,7 @@ export function useIsTeenInStrictCountry() {
   let obj = set;
   const items = [RegionalFeatureConfigStore];
   const obj2 = stateFromStores(504);
-  stateFromStores = obj2.useStateFromStores(items, f104556);
+  stateFromStores = obj2.useStateFromStores(items, f104560);
   const items1 = [stateFromStores];
   const effect = react.useEffect(() => {
     if (null == stateFromStores) {

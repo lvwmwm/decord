@@ -1,10 +1,10 @@
-// Module ID: 16989
-// Function ID: 16990
+// Module ID: 16990
+// Function ID: 16991
 // Name: CustomTypingIndicatorAnimationPickerSheet
-// Dependencies: [32, 19, 17, 21, 5044, 575, 6146, 5635, 1401, 1112, 4248, 7547, 12987, 6116, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 575, 6146, 5635, 1401, 1112, 4248, 7547, 12988, 6116, 2]
 // Exports: default
 
-// Module 16989 (CustomTypingIndicatorAnimationPickerSheet)
+// Module 16990 (CustomTypingIndicatorAnimationPickerSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 6116 */;
@@ -95,7 +95,7 @@ export default function CustomTypingIndicatorAnimationPickerSheet(onChange) {
   const obj6 = { style: tmp.previewRow, children: closure_6(tmp4, obj7) };
   obj7 = { config: obj8, size: 54 };
   obj8 = { emojis, animation, typingSuggestion: onChange(1401).TypingSuggestion.UNSPECIFIED };
-  tmp4 = animation(12987);
+  tmp4 = animation(12988);
   items1 = [closure_6(View, obj6), ];
   const obj9 = {
     spacing: 8,

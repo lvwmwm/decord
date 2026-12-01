@@ -1,9 +1,9 @@
-// Module ID: 20417
-// Function ID: 20418
+// Module ID: 20418
+// Function ID: 20419
 // Name: types
 // Dependencies: [1112, 3176, 2]
 
-// Module 20417 (types)
+// Module 20418 (types)
 import intl5 from "intl" /* 1112 */;
 import _modDef3176 from "module_3176" /* 3176 */;
 import size from "module_2" /* 2 */;

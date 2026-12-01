@@ -1,9 +1,9 @@
-// Module ID: 15122
-// Function ID: 15123
+// Module ID: 15123
+// Function ID: 15124
 // Name: WorkSchedulerTelemetry
 // Dependencies: [32, 12, 2]
 
-// Module 15122 (WorkSchedulerTelemetry)
+// Module 15123 (WorkSchedulerTelemetry)
 import _mod12 from "module_12" /* 12 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;

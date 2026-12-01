@@ -1,10 +1,10 @@
-// Module ID: 19048
-// Function ID: 19049
+// Module ID: 19049
+// Function ID: 19050
 // Name: GroupDMNitroCapBanner
 // Dependencies: [19, 17, 21, 5044, 575, 5608, 9399, 5599, 9638, 2]
 // Exports: default
 
-// Module 19048 (GroupDMNitroCapBanner)
+// Module 19049 (GroupDMNitroCapBanner)
 import nativeDefault from "native" /* 575 */;
 import LinearGradientDefault from "LinearGradient" /* 5599 */;
 import useToken from "useToken" /* 5608 */;

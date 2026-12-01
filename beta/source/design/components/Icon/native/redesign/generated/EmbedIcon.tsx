@@ -1,14 +1,14 @@
-// Module ID: 14739
-// Function ID: 14740
+// Module ID: 14740
+// Function ID: 14741
 // Name: EmbedIcon
-// Dependencies: [19, 21, 575, 5730, 14740, 2]
+// Dependencies: [19, 21, 575, 5730, 14741, 2]
 // Exports: EmbedIcon
 
-// Module 14739 (EmbedIcon)
+// Module 14740 (EmbedIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 14740 */;
+import AssetRegistry from "AssetRegistry" /* 14741 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

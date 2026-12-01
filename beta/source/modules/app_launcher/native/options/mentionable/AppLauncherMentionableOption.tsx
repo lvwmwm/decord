@@ -1,10 +1,10 @@
-// Module ID: 13153
-// Function ID: 13154
+// Module ID: 13154
+// Function ID: 13155
 // Name: AppLauncherMentionableOption
-// Dependencies: [32, 19, 5045, 4950, 1388, 1082, 21, 5044, 575, 504, 13154, 11412, 13155, 1187, 13156, 13157, 13151, 5258, 13155, 2121, 2]
+// Dependencies: [32, 19, 5045, 4950, 1388, 1082, 21, 5044, 575, 504, 13155, 11412, 13156, 1187, 13157, 13158, 13152, 5258, 13156, 2121, 2]
 // Exports: default
 
-// Module 13153 (AppLauncherMentionableOption)
+// Module 13154 (AppLauncherMentionableOption)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,10 +12,10 @@ import Constants from "Constants" /* 1082 */;
 import native from "native" /* 1187 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13154 */;
-import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13155 */;
-import AppLauncherRoleListActionSheet from "AppLauncherRoleListActionSheet" /* 13156 */;
-import UsernameTextDefault from "UsernameText" /* 13157 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13155 */;
+import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13156 */;
+import AppLauncherRoleListActionSheet from "AppLauncherRoleListActionSheet" /* 13157 */;
+import UsernameTextDefault from "UsernameText" /* 13158 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5045 */;
@@ -45,7 +45,7 @@ function MentionableIcon(mentionable) {
     } else if (AppLauncherMentionableListActionSheet.MentionableItemTypes.ROLE === type) {
       return jsx(AppLauncherRoleListActionSheet.RoleIcon, { role: mentionable.result });
     } else {
-      const GLOBAL = tmp2(13155).MentionableItemTypes.GLOBAL;
+      const GLOBAL = tmp2(13156).MentionableItemTypes.GLOBAL;
       return tmp7;
     }
   }
@@ -142,7 +142,7 @@ export default function AppLauncherMentionableOption(option) {
         },
         onActionSheetDismiss: _slicedToArray
       };
-      const tmp4 = asyncRequire(13155, dependencyMap.paths);
+      const tmp4 = asyncRequire(13156, dependencyMap.paths);
       openLazy(tmp4, AppLauncherMentionableListActionSheet.APP_LAUNCHER_MENTIONABLE_LIST_ACTION_SHEET_KEY, obj);
     },
     autoFocus

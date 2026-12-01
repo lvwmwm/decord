@@ -1,10 +1,10 @@
-// Module ID: 18467
-// Function ID: 18468
+// Module ID: 18468
+// Function ID: 18469
 // Name: conjureStandaloneScenes
 // Dependencies: [1071, 4900, 1098, 11464, 2]
 // Exports: projectOpener, pushServerProjectScreen, takeServerProjectEntryPoint
 
-// Module 18467 (conjureStandaloneScenes)
+// Module 18468 (conjureStandaloneScenes)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1098 */;
 import ChannelConstants from "ChannelConstants" /* 4900 */;

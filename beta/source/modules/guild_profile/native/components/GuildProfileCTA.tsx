@@ -1,10 +1,10 @@
-// Module ID: 14323
-// Function ID: 14324
+// Module ID: 14324
+// Function ID: 14325
 // Name: GuildProfileCTA
-// Dependencies: [19, 5763, 1071, 1081, 21, 12378, 9437, 5258, 8602, 7820, 12161, 14324, 5080, 6998, 7015, 7032, 8936, 6996, 5642, 1112, 2]
+// Dependencies: [19, 5763, 1071, 1081, 21, 12378, 9437, 5258, 8602, 7820, 12161, 14325, 5080, 6998, 7015, 7032, 8936, 6996, 5642, 1112, 2]
 // Exports: default
 
-// Module 14323 (GuildProfileCTA)
+// Module 14324 (GuildProfileCTA)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;

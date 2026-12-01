@@ -1,10 +1,10 @@
-// Module ID: 17476
-// Function ID: 17477
+// Module ID: 17477
+// Function ID: 17478
 // Name: UserSettingsDesignSystemSheets
-// Dependencies: [32, 19, 17, 1071, 21, 5044, 7547, 7508, 8509, 7548, 6116, 7275, 7549, 5258, 5642, 1112, 10749, 17477, 6146, 5635, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5044, 7547, 7508, 8509, 7548, 6116, 7275, 7549, 5258, 5642, 1112, 10749, 17478, 6146, 5635, 2]
 // Exports: default
 
-// Module 17476 (UserSettingsDesignSystemSheets)
+// Module 17477 (UserSettingsDesignSystemSheets)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
@@ -18,7 +18,7 @@ import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7508 */;
 import ActionSheet2 from "ActionSheet" /* 7547 */;
 import ActionSheetRow from "ActionSheetRow" /* 7549 */;
 import PromoSheet2 from "PromoSheet" /* 10749 */;
-import _modDef17477 from "module_17477" /* 17477 */;
+import _modDef17478 from "module_17478" /* 17478 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -129,7 +129,7 @@ function DemoPromoSheet() {
   intl = intl2.intl;
   const obj2 = { graphic: obj3, gradientColor: "purple", title: "Here's a Promo Sheet", description: "You can use this to promote new features, products, or anything else you'd like!", actions: tmp };
   obj3 = { type: "image", src: obj4, aspectRatio: "16/9" };
-  obj4 = { uri: _modDef17477 };
+  obj4 = { uri: _modDef17478 };
   tmp = metroImportDefault(Button, obj);
   const PromoSheet = PromoSheet2.PromoSheet;
   return metroImportDefault(PromoSheet, obj2);

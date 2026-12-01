@@ -1,10 +1,10 @@
-// Module ID: 14507
-// Function ID: 14508
+// Module ID: 14508
+// Function ID: 14509
 // Name: GuildInvite
-// Dependencies: [17, 4911, 6814, 4893, 4956, 4915, 5763, 4986, 1388, 12944, 1071, 5777, 12394, 1112, 8229, 575, 5100, 5051, 12395, 12396, 4907, 2189, 8822, 13768, 13767, 14508, 14509, 5778, 14510, 1406, 7834, 1414, 2024, 7097, 8740, 5660, 2]
+// Dependencies: [17, 4911, 6814, 4893, 4956, 4915, 5763, 4986, 1388, 12945, 1071, 5777, 12394, 1112, 8229, 575, 5100, 5051, 12395, 12396, 4907, 2189, 8822, 13769, 13768, 14509, 14510, 5778, 14511, 1406, 7834, 1414, 2024, 7097, 8740, 5660, 2]
 // Exports: createDisabledGuildInvite, createErroredGuildInvite, createExpiredGuildInvite, createGuildInvite, createResolvingGuildInvite
 
-// Module 14507 (GuildInvite)
+// Module 14508 (GuildInvite)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1112 */;
@@ -24,11 +24,11 @@ import react_native2 from "react-native" /* 8229 */;
 import GuildBadgeImageSource from "GuildBadgeImageSource" /* 8740 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12944 */;
-import InviteErrorUtils from "InviteErrorUtils" /* 13767 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13768 */;
-import GuestUtilsDefault from "GuestUtils" /* 14508 */;
-import getHeaderTextForInvite2 from "getHeaderTextForInvite" /* 14510 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12945 */;
+import InviteErrorUtils from "InviteErrorUtils" /* 13768 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13769 */;
+import GuestUtilsDefault from "GuestUtils" /* 14509 */;
+import getHeaderTextForInvite2 from "getHeaderTextForInvite" /* 14511 */;
 import GuildRecord from "GuildRecord" /* 4911 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
@@ -287,7 +287,7 @@ export function createGuildInvite(invite, isOwnInvite, theme) {
   const items = [GuildMemberStore];
   const tmpResult = GuestUtilsDefault;
   const canAcceptInviteResult = tmpResult.canAcceptInvite(items, invite);
-  const channel = tmp(14509)(invite).channel;
+  const channel = tmp(14510)(invite).channel;
   const tmp7 = null != channel && channel.isGuildVocal();
   let flag;
   if (channel != null) {

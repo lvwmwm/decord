@@ -1,10 +1,10 @@
-// Module ID: 19522
-// Function ID: 19523
+// Module ID: 19523
+// Function ID: 19524
 // Name: useTapGestures
 // Dependencies: [19, 11791, 5304, 1708, 5254, 5645, 5260, 2]
 // Exports: default
 
-// Module 19522 (useTapGestures)
+// Module 19523 (useTapGestures)
 import _mod1708 from "module_1708" /* 1708 */;
 import timing_timing from "timing/timing" /* 5254 */;
 import HapticUtils from "HapticUtils" /* 5260 */;

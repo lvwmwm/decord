@@ -1,10 +1,10 @@
-// Module ID: 12999
-// Function ID: 13000
+// Module ID: 13000
+// Function ID: 13001
 // Name: DraftCommandUtils
 // Dependencies: [7075, 8119, 10097, 2]
 // Exports: resolveDraftCommand, toDraftCommand
 
-// Module 12999 (DraftCommandUtils)
+// Module 13000 (DraftCommandUtils)
 import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 7075 */;
 import DraftCommand from "DraftCommand" /* 8119 */;
 import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 10097 */;

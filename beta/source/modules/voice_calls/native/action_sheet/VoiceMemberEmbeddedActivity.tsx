@@ -1,10 +1,10 @@
-// Module ID: 14348
-// Function ID: 14349
+// Module ID: 14349
+// Function ID: 14350
 // Name: VoiceMemberEmbeddedActivity
 // Dependencies: [32, 19, 17, 4892, 4893, 1388, 1191, 5273, 21, 1187, 5044, 575, 7516, 1256, 504, 4965, 10196, 1496, 7102, 10201, 6153, 1112, 5731, 5635, 10252, 5643, 2]
 // Exports: calculateActivityRowHeight, default
 
-// Module 14348 (VoiceMemberEmbeddedActivity)
+// Module 14349 (VoiceMemberEmbeddedActivity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;

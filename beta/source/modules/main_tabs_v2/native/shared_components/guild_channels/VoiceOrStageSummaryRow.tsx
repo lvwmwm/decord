@@ -1,9 +1,9 @@
-// Module ID: 18994
-// Function ID: 18995
+// Module ID: 18995
+// Function ID: 18996
 // Name: guild_channels/VoiceOrStageSummaryRow
-// Dependencies: [19, 17, 21, 5044, 575, 10645, 5635, 1187, 18995, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 10645, 5635, 1187, 18996, 2]
 
-// Module 18994 (guild_channels/VoiceOrStageSummaryRow)
+// Module 18995 (guild_channels/VoiceOrStageSummaryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;

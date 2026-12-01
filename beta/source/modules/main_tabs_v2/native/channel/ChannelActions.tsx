@@ -1,7 +1,7 @@
 // Module ID: 9017
 // Function ID: 9018
 // Name: ChannelActions
-// Dependencies: [19, 17, 6952, 4897, 4893, 5692, 9018, 1071, 9019, 21, 5044, 9021, 7138, 9022, 1112, 9023, 575, 9025, 7168, 9027, 9028, 9036, 504, 7629, 9037, 9038, 12472, 14071, 14074, 8451, 14087, 7408, 13256, 9032, 1380, 5229, 13255, 13322, 11970, 1107, 5221, 12211, 7140, 11511, 14088, 14075, 6834, 14089, 14090, 2]
+// Dependencies: [19, 17, 6952, 4897, 4893, 5692, 9018, 1071, 9019, 21, 5044, 9021, 7138, 9022, 1112, 9023, 575, 9025, 7168, 9027, 9028, 9036, 504, 7629, 9037, 9038, 12472, 14072, 14075, 8451, 14088, 7408, 13257, 9032, 1380, 5229, 13256, 13323, 11970, 1107, 5221, 12211, 7140, 11511, 14089, 14076, 6834, 14090, 14091, 2]
 // Exports: default
 
 // Module 9017 (ChannelActions)
@@ -20,12 +20,12 @@ import PhoneHangUpIcon2 from "PhoneHangUpIcon" /* 9025 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9032 */;
 import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 11511 */;
 import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11970 */;
-import useSearchContext from "useSearchContext" /* 13255 */;
-import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13256 */;
-import TrackingDefault from "Tracking" /* 13322 */;
-import IconActionButtonDefault from "IconActionButton" /* 14075 */;
-import ConversationCoachmark from "ConversationCoachmark" /* 14088 */;
-import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 14090 */;
+import useSearchContext from "useSearchContext" /* 13256 */;
+import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13257 */;
+import TrackingDefault from "Tracking" /* 13323 */;
+import IconActionButtonDefault from "IconActionButton" /* 14076 */;
+import ConversationCoachmark from "ConversationCoachmark" /* 14089 */;
+import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 14091 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 6952 */;
 import ChannelRecord from "ChannelRecord" /* 4897 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
@@ -435,7 +435,7 @@ export default function ChannelActions(channelId) {
   const tmp5 = View;
   if (obj2.useHasForumSearchQuery(channelId)) {
     const obj4 = { channelId };
-    tmp4Result = tmp4(tmp(14089).ForumChannelCloseSearchButton, obj4);
+    tmp4Result = tmp4(tmp(14090).ForumChannelCloseSearchButton, obj4);
   } else {
     if (!isDM) {
       if (!isMultiUserDM) {

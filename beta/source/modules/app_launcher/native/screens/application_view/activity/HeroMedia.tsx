@@ -1,10 +1,10 @@
-// Module ID: 13055
-// Function ID: 13056
+// Module ID: 13056
+// Function ID: 13057
 // Name: HeroMedia
-// Dependencies: [19, 5045, 1501, 21, 5044, 12155, 10253, 504, 7516, 13030, 8881, 1112, 2]
+// Dependencies: [19, 5045, 1501, 21, 5044, 12155, 10253, 504, 7516, 13031, 8881, 1112, 2]
 // Exports: default, useHeroMediaDimensions
 
-// Module 13055 (HeroMedia)
+// Module 13056 (HeroMedia)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;
@@ -17,7 +17,7 @@ import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
 
 let tmp6;
-const getPreviewVideoAssetUrlDefault = tmp6(13030);
+const getPreviewVideoAssetUrlDefault = tmp6(13031);
 const DEFAULT_CONTENT_PADDING = AppLauncherNativeConstants.DEFAULT_CONTENT_PADDING;
 const jsx = Fragment.jsx;
 let closure_6 = createStyles.createStyles({ mediaBackground: { backgroundColor: "black" } });

@@ -1,9 +1,9 @@
-// Module ID: 16006
-// Function ID: 16007
+// Module ID: 16007
+// Function ID: 16008
 // Name: LocalMessageCacheManager
-// Dependencies: [5, 32, 4987, 502, 4893, 6392, 12223, 1071, 16007, 3, 1088, 510, 2170, 4866, 10098, 8246, 12282, 12231, 2121, 2123, 572, 6783, 8967, 2]
+// Dependencies: [5, 32, 4987, 502, 4893, 6392, 12223, 1071, 16008, 3, 1088, 510, 2170, 4866, 10098, 8246, 12282, 12231, 2121, 2123, 572, 6783, 8967, 2]
 
-// Module 16006 (LocalMessageCacheManager)
+// Module 16007 (LocalMessageCacheManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -21,7 +21,7 @@ import ChannelStore from "ChannelStore" /* 4893 */;
 import MessageStore from "MessageStore" /* 6392 */;
 import SendMessageOptionsStore from "SendMessageOptionsStore" /* 12223 */;
 import Constants from "Constants" /* 1071 */;
-import MutexUtils from "MutexUtils" /* 16007 */;
+import MutexUtils from "MutexUtils" /* 16008 */;
 import LifecycleManager from "LifecycleManager" /* 2123 */;
 import size from "module_2" /* 2 */;
 

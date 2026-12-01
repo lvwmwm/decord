@@ -1,17 +1,17 @@
-// Module ID: 15314
-// Function ID: 15315
+// Module ID: 15315
+// Function ID: 15316
 // Name: ShareScreen
-// Dependencies: [5, 32, 19, 17, 4897, 4893, 4976, 1071, 8944, 8945, 21, 5044, 575, 1112, 15315, 8946, 15316, 15317, 1257, 8967, 6127, 1380, 8693, 10066, 14130, 2121, 6049, 15318, 15319, 7199, 9004, 1627, 11534, 15320, 2]
+// Dependencies: [5, 32, 19, 17, 4897, 4893, 4976, 1071, 8944, 8945, 21, 5044, 575, 1112, 15316, 8946, 15317, 15318, 1257, 8967, 6127, 1380, 8693, 10066, 14131, 2121, 6049, 15319, 15320, 7199, 9004, 1627, 11534, 15321, 2]
 // Exports: default
 
-// Module 15314 (ShareScreen)
+// Module 15315 (ShareScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1112 */;
 import ForwardConstants from "ForwardConstants" /* 8944 */;
 import UserRowConstants from "UserRowConstants" /* 8945 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15318 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15319 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15319 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15320 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

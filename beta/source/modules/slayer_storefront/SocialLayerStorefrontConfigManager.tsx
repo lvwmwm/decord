@@ -1,9 +1,9 @@
-// Module ID: 15236
-// Function ID: 15237
+// Module ID: 15237
+// Function ID: 15238
 // Name: SocialLayerStorefrontConfigManager
 // Dependencies: [7476, 9409, 2]
 
-// Module 15236 (SocialLayerStorefrontConfigManager)
+// Module 15237 (SocialLayerStorefrontConfigManager)
 import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 9409 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;

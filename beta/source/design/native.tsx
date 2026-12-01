@@ -1,9 +1,9 @@
-// Module ID: 15412
-// Function ID: 15413
+// Module ID: 15413
+// Function ID: 15414
 // Name: native
-// Dependencies: [5059, 5652, 6143, 15413, 2, 5053, 5054, 5106, 5107, 5058, 5210, 5211, 5212, 5066, 5105, 5161, 5645, 5646, 5254, 5257, 5256, 10591, 5044, 6107, 15414, 15419, 15420, 15421, 5635, 5639, 15422, 15426, 13214, 5608, 5208, 9575, 5272, 8725, 5604, 10749, 7547, 7548, 8509, 7508, 11574, 15431, 5607, 8563, 7546, 7545, 7549, 6106, 15432, 15434, 15436, 15438, 15440, 10353, 15442, 15444, 15446, 15448, 15450, 15452, 15454, 15456, 15458, 15460, 5642, 5655, 15462, 15464, 7945, 6148, 5653, 10494, 8498, 15463, 6864, 12483, 7183, 7255, 7551, 15407, 6145, 6157, 6159, 7550, 6141, 6144, 6156, 7252, 7182, 14953, 7254, 8091, 6053, 6049, 6146, 8619, 13623, 8618, 11826, 13620, 13807, 6160, 9457, 15465, 15470, 9069, 9068, 15471, 9070, 15473, 15474, 15478, 5727, 7942, 7276, 7296, 8562, 7295, 7407, 7282, 15480, 7442, 7441, 7275, 15481, 9570, 9574, 9569, 9578, 15483, 7890, 5624, 5622, 6116, 5610, 8092, 7356, 15484, 7357, 15485, 5598, 7192, 7392, 7752, 1502, 7398, 15486, 7198, 11417, 5618, 7396, 11628, 12374, 11549, 7891, 15487, 11625, 11548, 7889, 12375, 7253, 14938, 15488, 13625, 11576, 11577, 10400, 7048]
+// Dependencies: [5059, 5652, 6143, 15414, 2, 5053, 5054, 5106, 5107, 5058, 5210, 5211, 5212, 5066, 5105, 5161, 5645, 5646, 5254, 5257, 5256, 10591, 5044, 6107, 15415, 15420, 15421, 15422, 5635, 5639, 15423, 15427, 13215, 5608, 5208, 9575, 5272, 8725, 5604, 10749, 7547, 7548, 8509, 7508, 11574, 15432, 5607, 8563, 7546, 7545, 7549, 6106, 15433, 15435, 15437, 15439, 15441, 10353, 15443, 15445, 15447, 15449, 15451, 15453, 15455, 15457, 15459, 15461, 5642, 5655, 15463, 15465, 7945, 6148, 5653, 10494, 8498, 15464, 6864, 12483, 7183, 7255, 7551, 15408, 6145, 6157, 6159, 7550, 6141, 6144, 6156, 7252, 7182, 14954, 7254, 8091, 6053, 6049, 6146, 8619, 13624, 8618, 11826, 13621, 13808, 6160, 9457, 15466, 15471, 9069, 9068, 15472, 9070, 15474, 15475, 15479, 5727, 7942, 7276, 7296, 8562, 7295, 7407, 7282, 15481, 7442, 7441, 7275, 15482, 9570, 9574, 9569, 9578, 15484, 7890, 5624, 5622, 6116, 5610, 8092, 7356, 15485, 7357, 15486, 5598, 7192, 7392, 7752, 1502, 7398, 15487, 7198, 11417, 5618, 7396, 11628, 12374, 11549, 7891, 15488, 11625, 11548, 7889, 12375, 7253, 14939, 15489, 13626, 11576, 11577, 10400, 7048]
 
-// Module 15412 (native)
+// Module 15413 (native)
 import useNavigation from "useNavigation" /* 1502 */;
 import createStyles from "createStyles" /* 5044 */;
 import AccessibilityAnnouncer from "AccessibilityAnnouncer" /* 5053 */;
@@ -127,54 +127,54 @@ import StickyWrapper from "StickyWrapper" /* 11826 */;
 import StepModal from "StepModal" /* 12374 */;
 import ModalStepIndicator from "ModalStepIndicator" /* 12375 */;
 import Checkbox from "Checkbox" /* 12483 */;
-import DynamicRive from "DynamicRive" /* 13214 */;
-import Tabs from "Tabs" /* 13620 */;
-import SegmentedControlPages from "SegmentedControlPages" /* 13623 */;
-import GuildIconPile from "GuildIconPile" /* 13625 */;
-import TabsGradientDefault from "TabsGradient" /* 13807 */;
-import AvatarPile from "AvatarPile" /* 14938 */;
-import TableSliderRow from "TableSliderRow" /* 14953 */;
-import RowGroup from "RowGroup" /* 15407 */;
-import BackdropConstants from "BackdropConstants" /* 15413 */;
-import Menu from "Menu" /* 15414 */;
-import MenuGroup from "MenuGroup" /* 15419 */;
-import MenuItem from "MenuItem" /* 15420 */;
-import MenuPopout from "MenuPopout" /* 15421 */;
-import AILoader from "AILoader" /* 15422 */;
-import AIShimmer from "AIShimmer" /* 15426 */;
-import ActionSheetPresenter from "ActionSheetPresenter" /* 15431 */;
-import MessagesTabLottie from "MessagesTabLottie" /* 15432 */;
-import ServerTabLottie from "ServerTabLottie" /* 15434 */;
-import YouTabLottie from "YouTabLottie" /* 15436 */;
-import NotificationsTabLottie from "NotificationsTabLottie" /* 15438 */;
-import MicrophoneLottie from "MicrophoneLottie" /* 15440 */;
-import NitroGem1Lottie from "NitroGem1Lottie" /* 15442 */;
-import NitroGem2Lottie from "NitroGem2Lottie" /* 15444 */;
-import NitroGem3Lottie from "NitroGem3Lottie" /* 15446 */;
-import NitroGem6Lottie from "NitroGem6Lottie" /* 15448 */;
-import NitroGem9Lottie from "NitroGem9Lottie" /* 15450 */;
-import NitroGem12Lottie from "NitroGem12Lottie" /* 15452 */;
-import NitroGem15Lottie from "NitroGem15Lottie" /* 15454 */;
-import NitroGem18Lottie from "NitroGem18Lottie" /* 15456 */;
-import NitroGem24Lottie from "NitroGem24Lottie" /* 15458 */;
-import MessageRequestLottie from "MessageRequestLottie" /* 15460 */;
-import ToggleButton from "ToggleButton" /* 15462 */;
-import useToggleButtonProps from "useToggleButtonProps" /* 15463 */;
-import ToggleIconButton from "ToggleIconButton" /* 15464 */;
-import TagGroup from "TagGroup" /* 15465 */;
-import ContextMenuItem from "ContextMenuItem" /* 15470 */;
-import ContextMenuContainer from "ContextMenuContainer" /* 15471 */;
-import useManaTextMigrationHighlightRestartNotice from "useManaTextMigrationHighlightRestartNotice" /* 15473 */;
-import Toast from "Toast" /* 15474 */;
-import ToastContainer from "ToastContainer" /* 15478 */;
-import GhostInput from "GhostInput" /* 15480 */;
-import SplitTextInput from "SplitTextInput" /* 15481 */;
-import CoachmarkConstants from "CoachmarkConstants" /* 15483 */;
-import useAccessibilityNativeStackFocusTracking from "useAccessibilityNativeStackFocusTracking" /* 15484 */;
-import createAccessibleNativeStackNavigator from "createAccessibleNativeStackNavigator" /* 15485 */;
-import useFocusRefOnNavigationDefault from "useFocusRefOnNavigation" /* 15486 */;
-import ModalDisclaimer from "ModalDisclaimer" /* 15487 */;
-import AvatarDuoPile from "AvatarDuoPile" /* 15488 */;
+import DynamicRive from "DynamicRive" /* 13215 */;
+import Tabs from "Tabs" /* 13621 */;
+import SegmentedControlPages from "SegmentedControlPages" /* 13624 */;
+import GuildIconPile from "GuildIconPile" /* 13626 */;
+import TabsGradientDefault from "TabsGradient" /* 13808 */;
+import AvatarPile from "AvatarPile" /* 14939 */;
+import TableSliderRow from "TableSliderRow" /* 14954 */;
+import RowGroup from "RowGroup" /* 15408 */;
+import BackdropConstants from "BackdropConstants" /* 15414 */;
+import Menu from "Menu" /* 15415 */;
+import MenuGroup from "MenuGroup" /* 15420 */;
+import MenuItem from "MenuItem" /* 15421 */;
+import MenuPopout from "MenuPopout" /* 15422 */;
+import AILoader from "AILoader" /* 15423 */;
+import AIShimmer from "AIShimmer" /* 15427 */;
+import ActionSheetPresenter from "ActionSheetPresenter" /* 15432 */;
+import MessagesTabLottie from "MessagesTabLottie" /* 15433 */;
+import ServerTabLottie from "ServerTabLottie" /* 15435 */;
+import YouTabLottie from "YouTabLottie" /* 15437 */;
+import NotificationsTabLottie from "NotificationsTabLottie" /* 15439 */;
+import MicrophoneLottie from "MicrophoneLottie" /* 15441 */;
+import NitroGem1Lottie from "NitroGem1Lottie" /* 15443 */;
+import NitroGem2Lottie from "NitroGem2Lottie" /* 15445 */;
+import NitroGem3Lottie from "NitroGem3Lottie" /* 15447 */;
+import NitroGem6Lottie from "NitroGem6Lottie" /* 15449 */;
+import NitroGem9Lottie from "NitroGem9Lottie" /* 15451 */;
+import NitroGem12Lottie from "NitroGem12Lottie" /* 15453 */;
+import NitroGem15Lottie from "NitroGem15Lottie" /* 15455 */;
+import NitroGem18Lottie from "NitroGem18Lottie" /* 15457 */;
+import NitroGem24Lottie from "NitroGem24Lottie" /* 15459 */;
+import MessageRequestLottie from "MessageRequestLottie" /* 15461 */;
+import ToggleButton from "ToggleButton" /* 15463 */;
+import useToggleButtonProps from "useToggleButtonProps" /* 15464 */;
+import ToggleIconButton from "ToggleIconButton" /* 15465 */;
+import TagGroup from "TagGroup" /* 15466 */;
+import ContextMenuItem from "ContextMenuItem" /* 15471 */;
+import ContextMenuContainer from "ContextMenuContainer" /* 15472 */;
+import useManaTextMigrationHighlightRestartNotice from "useManaTextMigrationHighlightRestartNotice" /* 15474 */;
+import Toast from "Toast" /* 15475 */;
+import ToastContainer from "ToastContainer" /* 15479 */;
+import GhostInput from "GhostInput" /* 15481 */;
+import SplitTextInput from "SplitTextInput" /* 15482 */;
+import CoachmarkConstants from "CoachmarkConstants" /* 15484 */;
+import useAccessibilityNativeStackFocusTracking from "useAccessibilityNativeStackFocusTracking" /* 15485 */;
+import createAccessibleNativeStackNavigator from "createAccessibleNativeStackNavigator" /* 15486 */;
+import useFocusRefOnNavigationDefault from "useFocusRefOnNavigation" /* 15487 */;
+import ModalDisclaimer from "ModalDisclaimer" /* 15488 */;
+import AvatarDuoPile from "AvatarDuoPile" /* 15489 */;
 import size from "module_2" /* 2 */;
 
 const AnimatedEnterExitItemDefault = AnimatedEnterExitItem;

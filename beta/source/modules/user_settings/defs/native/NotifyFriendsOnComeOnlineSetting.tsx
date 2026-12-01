@@ -1,14 +1,14 @@
-// Module ID: 17628
-// Function ID: 17629
+// Module ID: 17629
+// Function ID: 17630
 // Name: NotifyFriendsOnComeOnlineSetting
-// Dependencies: [9556, 11972, 1112, 3048, 4869, 17148, 2]
+// Dependencies: [9556, 11972, 1112, 3048, 4869, 17149, 2]
 
-// Module 17628 (NotifyFriendsOnComeOnlineSetting)
+// Module 17629 (NotifyFriendsOnComeOnlineSetting)
 import intl2 from "intl" /* 1112 */;
 import _modDef3048 from "module_3048" /* 3048 */;
 import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import FriendOnlineNotificationUtils from "FriendOnlineNotificationUtils" /* 17148 */;
+import FriendOnlineNotificationUtils from "FriendOnlineNotificationUtils" /* 17149 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

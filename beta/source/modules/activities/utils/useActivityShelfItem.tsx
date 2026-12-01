@@ -1,10 +1,10 @@
-// Module ID: 13029
-// Function ID: 13030
+// Module ID: 13030
+// Function ID: 13031
 // Name: useActivityShelfItem
-// Dependencies: [5, 4892, 2146, 1071, 5695, 1380, 10253, 13030, 13031, 2119, 6974, 10195, 10194, 7516, 4965, 6380, 12300, 10198, 10002, 2]
+// Dependencies: [5, 4892, 2146, 1071, 5695, 1380, 10253, 13031, 13032, 2119, 6974, 10195, 10194, 7516, 4965, 6380, 12300, 10198, 10002, 2]
 // Exports: default, getStaffReleasePhase
 
-// Module 13029 (useActivityShelfItem)
+// Module 13030 (useActivityShelfItem)
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import Constants2 from "Constants" /* 2146 */;
@@ -17,14 +17,14 @@ import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10002 */;
 import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 10194 */;
 import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 10195 */;
 import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 10253 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13031 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13032 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 import size from "module_2" /* 2 */;
 
 let c2;
 
-const f103550 = (str) => str.toUpperCase();
+const f103554 = (str) => str.toUpperCase();
 function useActivityAction(applicationId) {
   let context;
   let fetchesApplication;
@@ -316,7 +316,7 @@ export default function useActivityShelfItem(backgroundResolution) {
   const obj2 = { applicationId: application.id, size: num, names: assetNames, format: "webp" };
   const tmp8 = useEmbeddedActivityBackgroundDefault(obj2);
   if (null != activity.activity_preview_video_asset_id) {
-    tmp9 = tmp(13030)(application.id, activity.activity_preview_video_asset_id);
+    tmp9 = tmp(13031)(application.id, activity.activity_preview_video_asset_id);
   }
   let channel;
   const tmpResult = useEmbeddedAppsForChannelDefault;
@@ -339,7 +339,7 @@ export default function useActivityShelfItem(backgroundResolution) {
     let replaced;
     if (STAFF_RELEASE_PHASES.includes(str)) {
       const str4 = str.replace("_", " ");
-      replaced = str4.replace(/(^\w|\s\w)/g, f103550);
+      replaced = str4.replace(/(^\w|\s\w)/g, f103554);
     }
     tmp16 = replaced;
   } else {
@@ -366,7 +366,7 @@ export function getStaffReleasePhase(application, client_platform_config) {
   let replaced;
   if (STAFF_RELEASE_PHASES.includes(str)) {
     const str4 = str.replace("_", " ");
-    replaced = str4.replace(/(^\w|\s\w)/g, f103550);
+    replaced = str4.replace(/(^\w|\s\w)/g, f103554);
   }
   return replaced;
 }

@@ -1,16 +1,16 @@
-// Module ID: 14589
-// Function ID: 14590
+// Module ID: 14590
+// Function ID: 14591
 // Name: UserProfileWidgetGameDetailsReorderActionSheet
-// Dependencies: [19, 17, 502, 21, 5044, 575, 14583, 14590, 14591, 504, 14574, 6172, 14578, 14604, 1112, 2]
+// Dependencies: [19, 17, 502, 21, 5044, 575, 14584, 14591, 14592, 504, 14575, 6172, 14579, 14605, 1112, 2]
 // Exports: default
 
-// Module 14589 (UserProfileWidgetGameDetailsReorderActionSheet)
+// Module 14590 (UserProfileWidgetGameDetailsReorderActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import WidgetUtils from "WidgetUtils" /* 14578 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14583 */;
-import UserProfileWidgetDraggableCardDefault from "UserProfileWidgetDraggableCard" /* 14590 */;
+import WidgetUtils from "WidgetUtils" /* 14579 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14584 */;
+import UserProfileWidgetDraggableCardDefault from "UserProfileWidgetDraggableCard" /* 14591 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import createStyles from "createStyles" /* 5044 */;
@@ -20,7 +20,7 @@ let dependencyMap;
 
 let obj2;
 let tmp;
-const UserProfileGameDetailsRowDefault = tmp(14591);
+const UserProfileGameDetailsRowDefault = tmp(14592);
 const View = react_native.View;
 const jsx = Fragment.jsx;
 let obj = { list: obj2 };
@@ -54,7 +54,7 @@ export default function UserProfileWidgetGameDetailsReorderActionSheet(widgetTyp
   let obj = widgetType(504);
   const items = [AuthenticationStore];
   const stateFromStores = obj.useStateFromStores(items, () => id.getId());
-  const tmp3 = stateFromStores(14574)(stateFromStores);
+  const tmp3 = stateFromStores(14575)(stateFromStores);
   dependencyMap = tmp3;
   const items1 = [tmp3, widgetType];
   const memo = react.useMemo(() => {
@@ -72,7 +72,7 @@ export default function UserProfileWidgetGameDetailsReorderActionSheet(widgetTyp
     }
     return uniqueWidgetGames;
   }, items1);
-  stateFromStores(14604);
+  stateFromStores(14605);
   const intl = widgetType(1112).intl;
   ({ accessibilityRole: "list", style: tmp.list, children: memo.map((game) => <closure_8 key={arg0.gameId} userId={stateFromStores} game={arg0} />) });
   return <tmp4 dismissAccessibilityLabel={intl.string(widgetType(1112).t.rnh54p)} returnFocusRef={returnFocusRef}>{null}</tmp4>;

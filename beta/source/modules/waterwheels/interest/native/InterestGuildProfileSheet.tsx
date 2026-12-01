@@ -1,10 +1,10 @@
-// Module ID: 18037
-// Function ID: 18038
+// Module ID: 18038
+// Function ID: 18039
 // Name: InterestGuildProfileSheet
-// Dependencies: [32, 19, 17, 1071, 21, 5044, 575, 5253, 5608, 8725, 1496, 1630, 18038, 671, 8726, 18039, 18040, 5272, 5599, 5276, 5607, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5044, 575, 5253, 5608, 8725, 1496, 1630, 18039, 671, 8726, 18040, 18041, 5272, 5599, 5276, 5607, 2]
 // Exports: default
 
-// Module 18037 (InterestGuildProfileSheet)
+// Module 18038 (InterestGuildProfileSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -16,8 +16,8 @@ import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5272 */;
 import BottomSheetModal from "BottomSheetModal" /* 5276 */;
 import LinearGradientDefault from "LinearGradient" /* 5599 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 5607 */;
-import InterestGuildProfileBannerDefault from "InterestGuildProfileBanner" /* 18039 */;
-import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 18040 */;
+import InterestGuildProfileBannerDefault from "InterestGuildProfileBanner" /* 18040 */;
+import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 18041 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -84,8 +84,8 @@ export default function InterestGuildProfileSheet(guildId) {
   [tmp9, c10] = _slicedToArray(react.useState(0), 2);
   let obj5 = { windowHeight: height, contentHeight: tmp7, footerHeight: sum, safeAreaBottom: bottom };
   const tmp8 = _slicedToArray(react.useState(0), 2);
-  const getInterestGuildProfileSheetLayout = guildId(18038).getInterestGuildProfileSheetLayout;
-  guildId(18038);
+  const getInterestGuildProfileSheetLayout = guildId(18039).getInterestGuildProfileSheetLayout;
+  guildId(18039);
   if (sum <= 0) {
     sum = nativeDefault.space.PX_48 + nativeDefault.space.PX_32;
   }

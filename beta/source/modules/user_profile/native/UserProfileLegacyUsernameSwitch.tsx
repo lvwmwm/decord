@@ -1,10 +1,10 @@
-// Module ID: 16136
-// Function ID: 16137
+// Module ID: 16137
+// Function ID: 16138
 // Name: UserProfileLegacyUsernameSwitch
-// Dependencies: [19, 21, 4869, 16097, 1112, 7339, 11956, 2]
+// Dependencies: [19, 21, 4869, 16098, 1112, 7339, 11956, 2]
 // Exports: default
 
-// Module 16136 (UserProfileLegacyUsernameSwitch)
+// Module 16137 (UserProfileLegacyUsernameSwitch)
 import Fragment from "Fragment" /* 21 */;
 import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7339 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 11956 */;
@@ -43,7 +43,7 @@ export default function UserProfileLegacyUsernameSwitch(pendingLegacyUsernameDis
       }
     }
   };
-  const UserProfileEditFormSwitch = tmp(16097).UserProfileEditFormSwitch;
+  const UserProfileEditFormSwitch = tmp(16098).UserProfileEditFormSwitch;
   intl = tmp(1112).intl;
   const intl2 = tmp(1112).intl;
   const tmp5 = jsx;

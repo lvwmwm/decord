@@ -1,7 +1,7 @@
 // Module ID: 9005
 // Function ID: 9006
 // Name: HeaderShared
-// Dependencies: [19, 17, 9006, 21, 5044, 575, 5608, 7193, 5635, 6153, 1380, 9007, 9012, 1630, 1503, 9014, 558, 9017, 14095, 1187, 2]
+// Dependencies: [19, 17, 9006, 21, 5044, 575, 5608, 7193, 5635, 6153, 1380, 9007, 9012, 1630, 1503, 9014, 558, 9017, 14096, 1187, 2]
 // Exports: HeaderIconButton, getDefaultChannelStackHeaderProps, getDefaultStackHeaderProps, getRenderBackImage, getRenderHeaderTextButton, getRenderModalBackImage, getRenderModalCloseImage, renderHeader
 
 // Module 9005 (HeaderShared)
@@ -14,7 +14,7 @@ import Pressables from "Pressables" /* 6153 */;
 import react_native from "react-native" /* 9006 */;
 import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9012 */;
 import ChannelActionsDefault from "ChannelActions" /* 9017 */;
-import ChannelHeaderDefault from "ChannelHeader" /* 14095 */;
+import ChannelHeaderDefault from "ChannelHeader" /* 14096 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

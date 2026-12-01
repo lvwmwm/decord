@@ -1,10 +1,10 @@
-// Module ID: 18439
-// Function ID: 18440
+// Module ID: 18440
+// Function ID: 18441
 // Name: useFirstMessageOrEmbedContent
 // Dependencies: [2]
 // Exports: default
 
-// Module 18439 (useFirstMessageOrEmbedContent)
+// Module 18440 (useFirstMessageOrEmbedContent)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_onboarding_home/useFirstMessageOrEmbedContent.tsx");

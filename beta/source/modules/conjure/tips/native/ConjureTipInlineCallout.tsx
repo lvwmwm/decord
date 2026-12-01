@@ -1,10 +1,10 @@
-// Module ID: 18842
-// Function ID: 18843
+// Module ID: 18843
+// Function ID: 18844
 // Name: ConjureTipInlineCallout
 // Dependencies: [19, 17, 21, 5044, 575, 7945, 7248, 1112, 2]
 // Exports: default
 
-// Module 18842 (ConjureTipInlineCallout)
+// Module 18843 (ConjureTipInlineCallout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;

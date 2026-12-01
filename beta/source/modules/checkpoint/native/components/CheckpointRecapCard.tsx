@@ -1,17 +1,17 @@
-// Module ID: 12922
-// Function ID: 12923
+// Module ID: 12923
+// Function ID: 12924
 // Name: CheckpointRecapCard
-// Dependencies: [19, 17, 21, 575, 12648, 12650, 12679, 6423, 6765, 1655, 12643, 12651, 2]
+// Dependencies: [19, 17, 21, 575, 12648, 12650, 12680, 6423, 6765, 1655, 12643, 12651, 2]
 // Exports: default
 
-// Module 12922 (CheckpointRecapCard)
+// Module 12923 (CheckpointRecapCard)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import CheckpointCharacterAccessibilityUtils from "CheckpointCharacterAccessibilityUtils" /* 6765 */;
 import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 12648 */;
 import useCheckpointCompositeRevealStyleDefault from "useCheckpointCompositeRevealStyle" /* 12650 */;
-import CheckpointStepHeaderRefContextDefault from "CheckpointStepHeaderRefContext" /* 12679 */;
+import CheckpointStepHeaderRefContextDefault from "CheckpointStepHeaderRefContext" /* 12680 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

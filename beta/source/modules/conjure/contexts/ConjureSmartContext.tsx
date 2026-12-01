@@ -1,11 +1,11 @@
-// Module ID: 18518
-// Function ID: 18519
+// Module ID: 18519
+// Function ID: 18520
 // Name: ConjureSmartContext
-// Dependencies: [32, 19, 7660, 7694, 7699, 504, 14761, 1112, 4246, 7721, 2]
+// Dependencies: [32, 19, 7660, 7694, 7699, 504, 14762, 1112, 4246, 7721, 2]
 // Exports: useConjureContextSwitchRow, useConjureSmartContextSetting
 
-// Module 18518 (ConjureSmartContext)
-import conjureSmartContextConnection from "conjureSmartContextConnection" /* 14761 */;
+// Module 18519 (ConjureSmartContext)
+import conjureSmartContextConnection from "conjureSmartContextConnection" /* 14762 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ConjureChatStore from "ConjureChatStore" /* 7660 */;

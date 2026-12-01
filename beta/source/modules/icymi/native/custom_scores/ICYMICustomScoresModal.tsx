@@ -1,10 +1,10 @@
-// Module ID: 18321
-// Function ID: 18322
+// Module ID: 18322
+// Function ID: 18323
 // Name: ICYMICustomScoresModal
-// Dependencies: [19, 21, 9048, 5044, 575, 7356, 9005, 1112, 11420, 18322, 18323, 2]
+// Dependencies: [19, 21, 9048, 5044, 575, 7356, 9005, 1112, 11420, 18323, 18324, 2]
 // Exports: default
 
-// Module 18321 (ICYMICustomScoresModal)
+// Module 18322 (ICYMICustomScoresModal)
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

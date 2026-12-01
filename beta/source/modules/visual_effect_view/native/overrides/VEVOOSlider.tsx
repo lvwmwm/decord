@@ -1,9 +1,9 @@
-// Module ID: 17661
-// Function ID: 17662
+// Module ID: 17662
+// Function ID: 17663
 // Name: VEVOOSlider
 // Dependencies: [19, 17, 21, 5044, 1380, 575, 10400, 2]
 
-// Module 17661 (VEVOOSlider)
+// Module 17662 (VEVOOSlider)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

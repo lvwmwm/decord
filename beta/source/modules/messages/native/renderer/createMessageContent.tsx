@@ -1,7 +1,7 @@
 // Module ID: 8244
 // Function ID: 8245
 // Name: createMessageContent
-// Dependencies: [17, 5045, 2166, 5068, 6884, 8231, 8245, 4977, 11932, 8303, 4978, 8124, 1192, 502, 4893, 4956, 4915, 4986, 11965, 1388, 5049, 8226, 1071, 8581, 5660, 12394, 11, 9031, 6850, 1112, 8822, 14373, 14374, 6780, 1406, 12240, 10615, 4869, 14376, 7078, 14377, 14378, 14379, 6979, 14383, 14455, 14425, 14456, 8812, 8938, 14457, 8823, 14420, 14461, 6771, 1417, 1414, 14463, 1187, 7586, 11390, 11399, 11403, 11391, 11395, 14406, 14481, 1256, 14482, 4963, 6371, 14483, 14484, 4866, 14485, 14486, 8580, 7627, 575, 14487, 9080, 14489, 14490, 14449, 14493, 14494, 14500, 14535, 14537, 14552, 14382, 9626, 14553, 14556, 14559, 14560, 12616, 12011, 2]
+// Dependencies: [17, 5045, 2166, 5068, 6884, 8231, 8245, 4977, 11932, 8303, 4978, 8124, 1192, 502, 4893, 4956, 4915, 4986, 11965, 1388, 5049, 8226, 1071, 8581, 5660, 12394, 11, 9031, 6850, 1112, 8822, 14374, 14375, 6780, 1406, 12240, 10615, 4869, 14377, 7078, 14378, 14379, 14380, 6979, 14384, 14456, 14426, 14457, 8812, 8938, 14458, 8823, 14421, 14462, 6771, 1417, 1414, 14464, 1187, 7586, 11390, 11399, 11403, 11391, 11395, 14407, 14482, 1256, 14483, 4963, 6371, 14484, 14485, 4866, 14486, 14487, 8580, 7627, 575, 14488, 9080, 14490, 14491, 14450, 14494, 14495, 14501, 14536, 14538, 14553, 14383, 9626, 14554, 14557, 14560, 14561, 12616, 12011, 2]
 
 // Module 8244 (createMessageContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -90,7 +90,7 @@ function createThreadEmbed(message, roleStyle, isInlineReplyPreview, channel1, o
                 archived = threadMetadata.archived;
               }
               if (archived) {
-                const obj3 = { title: channelName, messageCountLabel: result, messageCountAccessibilityLabel: result1, messagePreviewString: intl4.string(intl20.t.ZTo4HS), archived: true, archivedIconUrl: tmp13Result2.getAssetUriForEmbed(tmp18(14373)), backgroundColor };
+                const obj3 = { title: channelName, messageCountLabel: result, messageCountAccessibilityLabel: result1, messagePreviewString: intl4.string(intl20.t.ZTo4HS), archived: true, archivedIconUrl: tmp13Result2.getAssetUriForEmbed(tmp18(14374)), backgroundColor };
                 intl4 = tmp13(1112).intl;
                 obj4 = obj3;
                 tmp13Result2 = renderer_EmbedUtils;

@@ -1,10 +1,10 @@
-// Module ID: 13850
-// Function ID: 13851
+// Module ID: 13851
+// Function ID: 13852
 // Name: QuestContentImpressionTracker
-// Dependencies: [32, 19, 2120, 9862, 1071, 21, 7483, 6832, 504, 9930, 13851, 6879, 2]
+// Dependencies: [32, 19, 2120, 9862, 1071, 21, 7483, 6832, 504, 9930, 13852, 6879, 2]
 // Exports: BillableAdPlacementImpressionTrackerNative, QuestContentImpressionTrackerNative
 
-// Module 13850 (QuestContentImpressionTracker)
+// Module 13851 (QuestContentImpressionTracker)
 import react2 from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
@@ -171,7 +171,7 @@ function AdContentImpressionTrackerBaseNative(skipRemountKey) {
     tmp16 = key;
   }
   const obj7 = { key: tmp16, adContentIds };
-  const QuestContentImpressionTracker = tmp(13851).QuestContentImpressionTracker;
+  const QuestContentImpressionTracker = tmp(13852).QuestContentImpressionTracker;
   const tmp18 = "questOrQuests" in skipRemountKey;
   const merged3 = Object.assign(obj6);
   const tmp17 = createElement;

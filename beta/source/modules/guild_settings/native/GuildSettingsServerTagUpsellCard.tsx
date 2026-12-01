@@ -1,16 +1,16 @@
-// Module ID: 20059
-// Function ID: 20060
+// Module ID: 20060
+// Function ID: 20061
 // Name: GuildSettingsServerTagUpsellCard
-// Dependencies: [19, 17, 8298, 1071, 21, 5044, 575, 504, 8302, 13516, 13484, 5105, 5599, 6116, 13519, 5635, 1112, 5642, 17957, 2]
+// Dependencies: [19, 17, 8298, 1071, 21, 5044, 575, 504, 8302, 13517, 13485, 5105, 5599, 6116, 13520, 5635, 1112, 5642, 17958, 2]
 // Exports: default
 
-// Module 20059 (GuildSettingsServerTagUpsellCard)
+// Module 20060 (GuildSettingsServerTagUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import LinearGradientDefault from "LinearGradient" /* 5599 */;
 import Powerups from "Powerups" /* 8302 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13484 */;
-import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13516 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13485 */;
+import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13517 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8298 */;
@@ -87,7 +87,7 @@ export default function GuildSettingsServerTagUpsellCard(guildId) {
   tmp8Result = null != tmp6;
   if (tmp8Result) {
     const obj9 = { imageUrl: tmp6, style: tmp.powerupImage };
-    tmp8Result = tmp8(tmp5(13519), obj9);
+    tmp8Result = tmp8(tmp5(13520), obj9);
   }
   items5 = [closure_7(closure_4, obj8), , ];
   const obj10 = { spacing: nativeDefault.space.PX_8, style: tmp.textBlock, children: items6 };
@@ -103,7 +103,7 @@ export default function GuildSettingsServerTagUpsellCard(guildId) {
   intl2 = tmp2(1112).intl;
   items6[1] = closure_7(Text2, obj12);
   items5[1] = closure_8(Stack2, obj10);
-  const obj13 = { variant: "primary", size: "lg", text: intl3.string(tmp2(1112).t.kMRDWs), icon: closure_7(tmp2(17957).BoostTier2Icon, { color: "white" }), iconPosition: "start", onPress: onUnlockPress };
+  const obj13 = { variant: "primary", size: "lg", text: intl3.string(tmp2(1112).t.kMRDWs), icon: closure_7(tmp2(17958).BoostTier2Icon, { color: "white" }), iconPosition: "start", onPress: onUnlockPress };
   const Button = tmp2(5642).Button;
   intl3 = tmp2(1112).intl;
   items5[2] = closure_7(Button, obj13);

@@ -1,9 +1,9 @@
-// Module ID: 16010
-// Function ID: 16011
+// Module ID: 16011
+// Function ID: 16012
 // Name: DiscordGestureHandlerRootViewNativeComponent
 // Dependencies: [65, 2]
 
-// Module 16010 (DiscordGestureHandlerRootViewNativeComponent)
+// Module 16011 (DiscordGestureHandlerRootViewNativeComponent)
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 

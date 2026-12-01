@@ -1,19 +1,19 @@
-// Module ID: 14423
-// Function ID: 14424
+// Module ID: 14424
+// Function ID: 14425
 // Name: GuildReportFalseAlarmSystemMessage
-// Dependencies: [4893, 14376, 12010, 14419, 14380, 14420, 14381, 1112, 1417, 1414, 2]
+// Dependencies: [4893, 14377, 12010, 14420, 14381, 14421, 14382, 1112, 1417, 1414, 2]
 // Exports: createGuildReportFalseAlarmSystemMessage
 
-// Module 14423 (GuildReportFalseAlarmSystemMessage)
+// Module 14424 (GuildReportFalseAlarmSystemMessage)
 import intl3 from "intl" /* 1112 */;
 import AvatarUtils from "AvatarUtils" /* 1414 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 14376 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
-import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
-import GuildAlertModeSystemMessage from "GuildAlertModeSystemMessage" /* 14419 */;
-import getTagPropertiesDefault from "getTagProperties" /* 14420 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 14377 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14381 */;
+import createCommonMessageDefault from "createCommonMessage" /* 14382 */;
+import GuildAlertModeSystemMessage from "GuildAlertModeSystemMessage" /* 14420 */;
+import getTagPropertiesDefault from "getTagProperties" /* 14421 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
 import size from "module_2" /* 2 */;
 

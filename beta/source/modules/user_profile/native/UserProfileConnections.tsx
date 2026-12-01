@@ -1,10 +1,10 @@
-// Module ID: 15048
-// Function ID: 15049
+// Module ID: 15049
+// Function ID: 15050
 // Name: UserProfileConnections
-// Dependencies: [19, 17, 2190, 5101, 7558, 1071, 6372, 21, 1187, 5044, 575, 12066, 5608, 5051, 12071, 12072, 6382, 6371, 6179, 1414, 7813, 6014, 5723, 5260, 7539, 5725, 1112, 5635, 6145, 5730, 12485, 5105, 504, 15049, 7557, 6141, 15052, 2]
+// Dependencies: [19, 17, 2190, 5101, 7558, 1071, 6372, 21, 1187, 5044, 575, 12066, 5608, 5051, 12071, 12072, 6382, 6371, 6179, 1414, 7813, 6014, 5723, 5260, 7539, 5725, 1112, 5635, 6145, 5730, 12485, 5105, 504, 15050, 7557, 6141, 15053, 2]
 // Exports: UserProfileAccountConnectionsCard, UserProfileApplicationRoleConnectionsCard
 
-// Module 15048 (UserProfileConnections)
+// Module 15049 (UserProfileConnections)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -21,7 +21,7 @@ import MaskedLinkUtils from "MaskedLinkUtils" /* 7813 */;
 import ConnectionMetadataVanityItems from "ConnectionMetadataVanityItems" /* 12066 */;
 import AssetRegistryDefault from "AssetRegistry" /* 12071 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 12072 */;
-import useUserProfileApplicationRoleConnectionsDefault from "useUserProfileApplicationRoleConnections" /* 15052 */;
+import useUserProfileApplicationRoleConnectionsDefault from "useUserProfileApplicationRoleConnections" /* 15053 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
 import StreamerModeStore from "StreamerModeStore" /* 5101 */;
@@ -468,8 +468,8 @@ export function UserProfileAccountConnectionsCard(userId) {
   const items1 = [StreamerModeStore];
   const obj3 = userId(504);
   const stateFromStores = obj3.useStateFromStores(items1, () => StreamerModeStore.hidePersonalInformation);
-  ({ connections, appIdentities } = theme(15049)(userId));
-  theme(15049)(userId);
+  ({ connections, appIdentities } = theme(15050)(userId));
+  theme(15050)(userId);
   const tmp6 = theme;
   if (!stateFromStores) {
     const items2 = [];

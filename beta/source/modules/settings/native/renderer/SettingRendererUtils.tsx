@@ -1,10 +1,10 @@
-// Module ID: 16202
-// Function ID: 16203
+// Module ID: 16203
+// Function ID: 16204
 // Name: SettingRendererUtils
-// Dependencies: [11973, 1071, 9556, 7348, 7352, 7299, 1380, 2020, 16032, 38, 16034, 16203, 12, 2]
+// Dependencies: [11973, 1071, 9556, 7348, 7352, 7299, 1380, 2020, 16033, 38, 16035, 16204, 12, 2]
 // Exports: getDesignSystemScreens, getInitialScrollIndex, getScoredSettingListSearchResultItems, getSettingListSearchResultItems, getSettingScreens, getSettingSearchableTitles, getSettingTitle, onRouteSettingOnPress, toSettingListItems
 
-// Module 16202 (SettingRendererUtils)
+// Module 16203 (SettingRendererUtils)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
@@ -13,9 +13,9 @@ import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7299 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7348 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7352 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingHookHarness from "SettingHookHarness" /* 16032 */;
-import SettingsRendererConfig from "SettingsRendererConfig" /* 16034 */;
-import SettingTreeManagerDefault from "SettingTreeManager" /* 16203 */;
+import SettingHookHarness from "SettingHookHarness" /* 16033 */;
+import SettingsRendererConfig from "SettingsRendererConfig" /* 16035 */;
+import SettingTreeManagerDefault from "SettingTreeManager" /* 16204 */;
 import SettingRendererConstants from "SettingRendererConstants" /* 11973 */;
 import size from "module_2" /* 2 */;
 
@@ -79,7 +79,7 @@ export function getSettingTitle(id) {
 }
 export function getSettingSearchableTitles() {
   let items;
-  const entries = Object.entries(items(16034).SETTING_RENDERER_CONFIG);
+  const entries = Object.entries(items(16035).SETTING_RENDERER_CONFIG);
   items = [];
   const item = entries.forEach((item) => {
     let tmp2;
@@ -93,7 +93,7 @@ export function getSettingSearchableTitles() {
         items = [tmp2, ];
         const items1 = [cachedSettingTitle];
         const push = items.push;
-        const tmp4Result = tmp4(16032);
+        const tmp4Result = tmp4(16033);
         HermesBuiltin.arraySpread(items1, tmp4Result.getCachedSettingSearchTerms(tmp2), 1);
         items[1] = items1;
         push(items);
@@ -105,7 +105,7 @@ export function getSettingSearchableTitles() {
 export function getSettingScreens() {
   let items = [];
   set = new Set();
-  const entries = Object.entries(items(16034).SETTING_RENDERER_CONFIG);
+  const entries = Object.entries(items(16035).SETTING_RENDERER_CONFIG);
   const item = entries.forEach((item) => {
     let tmp;
     let tmp2;
@@ -123,7 +123,7 @@ export function getSettingScreens() {
 }
 export function getDesignSystemScreens() {
   let items = [];
-  const entries = Object.entries(items(16034).SETTING_RENDERER_CONFIG);
+  const entries = Object.entries(items(16035).SETTING_RENDERER_CONFIG);
   const item = entries.forEach((item) => {
     let tmp;
     let tmp2;

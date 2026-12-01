@@ -1,9 +1,9 @@
-// Module ID: 19889
-// Function ID: 19890
+// Module ID: 19890
+// Function ID: 19891
 // Name: SelfPresenceStoreManager
 // Dependencies: [7655, 7476, 572, 2]
 
-// Module 19889 (SelfPresenceStoreManager)
+// Module 19890 (SelfPresenceStoreManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;

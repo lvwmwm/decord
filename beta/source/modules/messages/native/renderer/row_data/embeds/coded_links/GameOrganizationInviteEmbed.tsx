@@ -1,10 +1,10 @@
-// Module ID: 14533
-// Function ID: 14534
+// Module ID: 14534
+// Function ID: 14535
 // Name: GameOrganizationInviteEmbed
-// Dependencies: [11926, 4915, 12944, 11927, 5777, 12394, 1112, 2652, 8229, 575, 8822, 7438, 14534, 12331, 12107, 12139, 7103, 5041, 2]
+// Dependencies: [11926, 4915, 12945, 11927, 5777, 12394, 1112, 2652, 8229, 575, 8822, 7438, 14535, 12331, 12107, 12139, 7103, 5041, 2]
 // Exports: createGameOrganizationInviteEmbed
 
-// Module 14533 (GameOrganizationInviteEmbed)
+// Module 14534 (GameOrganizationInviteEmbed)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1112 */;
 import _modDef2652 from "module_2652" /* 2652 */;
@@ -18,8 +18,8 @@ import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /*
 import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 12107 */;
 import canGoToGameOrganizationGuildDefault from "canGoToGameOrganizationGuild" /* 12331 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12944 */;
-import getGameOrganizationInviteCtaStateDefault from "getGameOrganizationInviteCtaState" /* 14534 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12945 */;
+import getGameOrganizationInviteCtaStateDefault from "getGameOrganizationInviteCtaState" /* 14535 */;
 import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11926 */;
 import GuildStore from "GuildStore" /* 4915 */;
 import size from "module_2" /* 2 */;

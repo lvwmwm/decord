@@ -1,9 +1,9 @@
-// Module ID: 17580
-// Function ID: 17581
+// Module ID: 17581
+// Function ID: 17582
 // Name: DisableStreamPreviewsSetting
 // Dependencies: [9556, 4869, 11972, 1112, 2]
 
-// Module 17580 (DisableStreamPreviewsSetting)
+// Module 17581 (DisableStreamPreviewsSetting)
 import intl2 from "intl" /* 1112 */;
 import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;

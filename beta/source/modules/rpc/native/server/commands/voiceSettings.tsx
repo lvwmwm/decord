@@ -1,9 +1,9 @@
-// Module ID: 15966
-// Function ID: 15967
+// Module ID: 15967
+// Function ID: 15968
 // Name: voiceSettings
 // Dependencies: [5798, 1071, 5782, 10222, 2]
 
-// Module 15966 (voiceSettings)
+// Module 15967 (voiceSettings)
 import Constants from "Constants" /* 1071 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 5782 */;
 import Constants2 from "Constants" /* 5798 */;

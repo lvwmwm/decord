@@ -1,13 +1,13 @@
-// Module ID: 18731
-// Function ID: 18732
+// Module ID: 18732
+// Function ID: 18733
 // Name: openConjureSetupAskForm
-// Dependencies: [19, 21, 5258, 18732, 18513, 18664, 2]
+// Dependencies: [19, 21, 5258, 18733, 18514, 18665, 2]
 // Exports: default
 
-// Module 18731 (openConjureSetupAskForm)
+// Module 18732 (openConjureSetupAskForm)
 import Fragment from "Fragment" /* 21 */;
-import ConjureSettingsSheetDefault from "ConjureSettingsSheet" /* 18513 */;
-import conjureSettingsAsks from "conjureSettingsAsks" /* 18664 */;
+import ConjureSettingsSheetDefault from "ConjureSettingsSheet" /* 18514 */;
+import conjureSettingsAsks from "conjureSettingsAsks" /* 18665 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -34,10 +34,10 @@ export default function openConjureSetupAskForm(projectId, kind) {
         return obj.markSettingsRequestSaved(askId);
       };
     }
-    const obj4 = { content: tmp10(tmp12, obj2), key: tmp7(18513).CONJURE_SETTINGS_SHEET_KEY };
+    const obj4 = { content: tmp10(tmp12, obj2), key: tmp7(18514).CONJURE_SETTINGS_SHEET_KEY };
     showActionSheet2(obj4);
   } else {
-    let obj = { content: null, key: askId(18732).CONJURE_SECRETS_SHEET_KEY };
+    let obj = { content: null, key: askId(18733).CONJURE_SECRETS_SHEET_KEY };
     const showActionSheet = askId(5258).showActionSheet;
     askId(5258);
     showActionSheet(obj);

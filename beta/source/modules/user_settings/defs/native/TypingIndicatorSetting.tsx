@@ -1,21 +1,21 @@
-// Module ID: 16983
-// Function ID: 16984
+// Module ID: 16984
+// Function ID: 16985
 // Name: TypingIndicatorSetting
-// Dependencies: [19, 1071, 21, 16984, 16234, 4877, 16233, 4874, 11972, 1112, 4248, 16985, 12973, 16987, 2]
+// Dependencies: [19, 1071, 21, 16985, 16235, 4877, 16234, 4874, 11972, 1112, 4248, 16986, 12974, 16988, 2]
 
-// Module 16983 (TypingIndicatorSetting)
+// Module 16984 (TypingIndicatorSetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import _modDef4248 from "module_4248" /* 4248 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4874 */;
 import dismissible_content from "dismissible_content" /* 4877 */;
-import CustomTypingIndicatorExperiment from "CustomTypingIndicatorExperiment" /* 12973 */;
-import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16233 */;
-import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 16984 */;
-import ChatDotsIcon from "ChatDotsIcon" /* 16985 */;
+import CustomTypingIndicatorExperiment from "CustomTypingIndicatorExperiment" /* 12974 */;
+import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16234 */;
+import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 16985 */;
+import ChatDotsIcon from "ChatDotsIcon" /* 16986 */;
 import react from "react" /* 19 */;
-import DismissibleBadgeUtils_mod from "DismissibleBadgeUtils" /* 16234 */;
+import DismissibleBadgeUtils_mod from "DismissibleBadgeUtils" /* 16235 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
@@ -52,7 +52,7 @@ let obj = {
   usePreNavigationAction() {
     let closure_2;
     let enabled;
-    let obj = enabled(16984);
+    let obj = enabled(16985);
     enabled = obj.useCustomTypingIndicatorNewPresetsConfig(TypingIndicatorSetting).enabled;
     const tmp = closure_6();
     let closure_1 = tmp;

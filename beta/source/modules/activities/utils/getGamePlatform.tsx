@@ -1,12 +1,12 @@
-// Module ID: 19100
-// Function ID: 19101
+// Module ID: 19101
+// Function ID: 19102
 // Name: getGamePlatform
-// Dependencies: [6016, 14908, 7769, 2]
+// Dependencies: [6016, 14909, 7769, 2]
 // Exports: default
 
-// Module 19100 (getGamePlatform)
+// Module 19101 (getGamePlatform)
 import ActivityTypes from "ActivityTypes" /* 6016 */;
-import isOnXboxDefault from "isOnXbox" /* 14908 */;
+import isOnXboxDefault from "isOnXbox" /* 14909 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/getGamePlatform.tsx");

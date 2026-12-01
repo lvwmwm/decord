@@ -1,10 +1,10 @@
-// Module ID: 18529
-// Function ID: 18530
+// Module ID: 18530
+// Function ID: 18531
 // Name: conjureGuildPickerSources
 // Dependencies: [19, 4956, 4950, 1388, 504, 1256, 5100, 6991, 6992, 2]
 // Exports: conjureMemberUsername, useConjureGuildMemberUsers, useConjureGuildRoles, useConjureMemberRequests
 
-// Module 18529 (conjureGuildPickerSources)
+// Module 18530 (conjureGuildPickerSources)
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import UserUtils from "UserUtils" /* 5100 */;
 import GuildUtilsDefault from "GuildUtils" /* 6991 */;

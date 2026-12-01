@@ -1,14 +1,14 @@
-// Module ID: 16661
-// Function ID: 16662
+// Module ID: 16662
+// Function ID: 16663
 // Name: useOrbsArcadeRewardAccentColor
-// Dependencies: [32, 16645, 11621, 9413, 671, 2]
+// Dependencies: [32, 16646, 11621, 9413, 671, 2]
 // Exports: default
 
-// Module 16661 (useOrbsArcadeRewardAccentColor)
+// Module 16662 (useOrbsArcadeRewardAccentColor)
 import _modDef671 from "module_671" /* 671 */;
 import useCollectiblesShopStylesDefault from "useCollectiblesShopStyles" /* 9413 */;
 import useFetchCollectiblesProduct2 from "useFetchCollectiblesProduct" /* 11621 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 16645 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 16646 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

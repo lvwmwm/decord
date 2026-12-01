@@ -1,10 +1,10 @@
-// Module ID: 14027
-// Function ID: 14028
+// Module ID: 14028
+// Function ID: 14029
 // Name: UserSettingsPremiumGifting
-// Dependencies: [32, 19, 17, 6384, 2180, 6360, 1071, 1390, 21, 5044, 575, 6141, 9107, 1502, 1630, 504, 14028, 12, 5791, 9110, 14030, 6139, 14031, 14032, 9377, 6364, 9112, 6389, 7348, 7352, 9696, 5731, 14033, 5635, 1112, 14034, 14040, 2912, 14044, 14056, 14059, 14061, 9264, 7354, 2944, 14062, 7048, 2]
+// Dependencies: [32, 19, 17, 6384, 2180, 6360, 1071, 1390, 21, 5044, 575, 6141, 9107, 1502, 1630, 504, 14029, 12, 5791, 9110, 14031, 6139, 14032, 14033, 9377, 6364, 9112, 6389, 7348, 7352, 9696, 5731, 14034, 5635, 1112, 14035, 14041, 2912, 14045, 14057, 14060, 14062, 9264, 7354, 2944, 14063, 7048, 2]
 // Exports: default
 
-// Module 14027 (UserSettingsPremiumGifting)
+// Module 14028 (UserSettingsPremiumGifting)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import GiftCodeUtils from "GiftCodeUtils" /* 5791 */;
@@ -14,9 +14,9 @@ import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreat
 import UserSettingsUtils from "UserSettingsUtils" /* 7352 */;
 import BillingActionCreatorsDefault from "BillingActionCreators" /* 9112 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9696 */;
-import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14028 */;
-import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14034 */;
-import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14044 */;
+import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14029 */;
+import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14035 */;
+import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14045 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

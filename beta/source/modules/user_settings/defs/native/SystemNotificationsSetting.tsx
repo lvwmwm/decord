@@ -1,16 +1,16 @@
-// Module ID: 17118
-// Function ID: 17119
+// Module ID: 17119
+// Function ID: 17120
 // Name: SystemNotificationsSetting
-// Dependencies: [5, 9556, 1071, 7873, 13391, 7880, 13398, 1257, 10279, 11972, 1112, 2]
+// Dependencies: [5, 9556, 1071, 7873, 13392, 7880, 13399, 1257, 10279, 11972, 1112, 2]
 
-// Module 17118 (SystemNotificationsSetting)
+// Module 17119 (SystemNotificationsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
 import react_nativeDefault from "react-native" /* 7880 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13391 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13392 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

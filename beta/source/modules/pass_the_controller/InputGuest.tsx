@@ -1,12 +1,12 @@
-// Module ID: 15110
-// Function ID: 15111
+// Module ID: 15111
+// Function ID: 15112
 // Name: InputGuest
-// Dependencies: [5, 3, 15106, 572, 2]
+// Dependencies: [5, 3, 15107, 572, 2]
 
-// Module 15110 (InputGuest)
+// Module 15111 (InputGuest)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import InputEvent from "InputEvent" /* 15106 */;
+import InputEvent from "InputEvent" /* 15107 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

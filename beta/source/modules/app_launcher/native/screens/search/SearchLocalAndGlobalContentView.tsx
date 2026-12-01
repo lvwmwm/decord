@@ -1,10 +1,10 @@
-// Module ID: 13075
-// Function ID: 13076
+// Module ID: 13076
+// Function ID: 13077
 // Name: SearchLocalAndGlobalContentView
-// Dependencies: [32, 19, 17, 10049, 13039, 1501, 21, 5044, 575, 13023, 13028, 13076, 10091, 1112, 6145, 10089, 13026, 1630, 7406, 10110, 13038, 5696, 8185, 13077, 13078, 5053, 13061, 13054, 13073, 5635, 13079, 8491, 13080, 2]
+// Dependencies: [32, 19, 17, 10049, 13040, 1501, 21, 5044, 575, 13024, 13029, 13077, 10091, 1112, 6145, 10089, 13027, 1630, 7406, 10110, 13039, 5696, 8185, 13078, 13079, 5053, 13062, 13055, 13074, 5635, 13080, 8491, 13081, 2]
 // Exports: SearchLocalAndGlobalContentView
 
-// Module 13075 (SearchLocalAndGlobalContentView)
+// Module 13076 (SearchLocalAndGlobalContentView)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
@@ -14,9 +14,9 @@ import TableRow2 from "TableRow" /* 6145 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8185 */;
 import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10049 */;
 import AppLauncherTypes from "AppLauncherTypes" /* 10091 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13023 */;
-import react2 from "react" /* 13026 */;
-import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 13039 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13024 */;
+import react2 from "react" /* 13027 */;
+import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 13040 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;
@@ -69,14 +69,14 @@ function CommandRow(arg0) {
   let onPressSend;
   let tmp = hasOptions;
   ({ context, onPress, isFirstRow, isLastRow, beforeExecuteCommand, onExecuteCommand } = arg0);
-  obj = hasOptions(13023);
+  obj = hasOptions(13024);
   const appLauncherIconSource = obj.getAppLauncherIconSource(application);
   let tmp4 = null != appLauncherIconSource;
   if (tmp4) {
     const obj2 = { iconSource: appLauncherIconSource };
-    tmp4 = closure_10(onPressSend(13028), obj2);
+    tmp4 = closure_10(onPressSend(13029), obj2);
   }
-  const tmpResult = tmp(13076);
+  const tmpResult = tmp(13077);
   const obj3 = { command, context, beforeExecuteCommand, onExecuteCommand, sectionName: tmp(10091).AppLauncherSectionName.SEARCH };
   const commandRowSend = tmpResult.useCommandRowSend(obj3);
   hasOptions = commandRowSend.hasOptions;
@@ -100,7 +100,7 @@ function CommandRow(arg0) {
       onPressSend();
     }
   }, items1);
-  const obj4 = { icon: tmp4, label: command.displayName, subLabel: tmpResult2.getSectionName(application), subLabelLineClamp: 1, start: isFirstRow, end: isLastRow, onPress, accessibilityActions: memo, onAccessibilityAction: callback, trailing: closure_10(onPressSend(13076), { hasOptions, sending, onPressSend }) };
+  const obj4 = { icon: tmp4, label: command.displayName, subLabel: tmpResult2.getSectionName(application), subLabelLineClamp: 1, start: isFirstRow, end: isLastRow, onPress, accessibilityActions: memo, onAccessibilityAction: callback, trailing: closure_10(onPressSend(13077), { hasOptions, sending, onPressSend }) };
   const TableRow = tmp(6145).TableRow;
   tmpResult2 = tmp(10089);
   return closure_10(TableRow, obj4);

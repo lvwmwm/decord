@@ -1,10 +1,10 @@
-// Module ID: 13812
-// Function ID: 13813
+// Module ID: 13813
+// Function ID: 13814
 // Name: ForumTagFilterActionSheet
 // Dependencies: [32, 19, 6884, 12448, 1071, 21, 5044, 8117, 5605, 7547, 7508, 1112, 8509, 5276, 6141, 7182, 504, 7489, 1414, 2]
 // Exports: default
 
-// Module 13812 (ForumTagFilterActionSheet)
+// Module 13813 (ForumTagFilterActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import EmojiDefault from "Emoji" /* 7489 */;

@@ -1,10 +1,10 @@
-// Module ID: 13347
-// Function ID: 13348
+// Module ID: 13348
+// Function ID: 13349
 // Name: useEventsButtonProps
-// Dependencies: [19, 6933, 6168, 6169, 504, 8465, 7126, 7032, 8475, 5258, 13348, 2121, 1112, 13352, 2]
+// Dependencies: [19, 6933, 6168, 6169, 504, 8465, 7126, 7032, 8475, 5258, 13349, 2121, 1112, 13353, 2]
 // Exports: default
 
-// Module 13347 (useEventsButtonProps)
+// Module 13348 (useEventsButtonProps)
 import asyncRequire from "asyncRequire" /* 2121 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import ReadStateConstants from "ReadStateConstants" /* 6169 */;
@@ -61,7 +61,7 @@ export default function useEventsButtonProps(id) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     ActionSheetActionCreatorsDefault;
     const obj = { guildId: user.id };
-    const tmp2 = asyncRequire(13348, dependencyMap.paths);
+    const tmp2 = asyncRequire(13349, dependencyMap.paths);
     openLazy(tmp2, "UpcomingEventsLongPress-" + user.id, obj);
   }, items4);
   if (arr4.length > 0) {
@@ -72,10 +72,10 @@ export default function useEventsButtonProps(id) {
     const intl = tmp(1112).intl;
     name = intl.string(tmp(1112).t.tlopTM);
   }
-  let mode = tmp(13352).ChannelModes.DEFAULT;
+  let mode = tmp(13353).ChannelModes.DEFAULT;
   const tmp8 = hasUnread && !eventsMuted;
   if (tmp8) {
-    mode = tmp(13352).ChannelModes.UNREAD_IMPORTANT;
+    mode = tmp(13353).ChannelModes.UNREAD_IMPORTANT;
   }
   return { hasUnread, mentionCount, mode, name, eventsMuted, handlePress, handleLongPress };
 };

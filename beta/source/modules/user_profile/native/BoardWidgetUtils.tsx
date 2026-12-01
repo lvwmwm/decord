@@ -1,12 +1,12 @@
-// Module ID: 14686
-// Function ID: 14687
+// Module ID: 14687
+// Function ID: 14688
 // Name: BoardWidgetUtils
-// Dependencies: [6175, 6172, 14578, 2]
+// Dependencies: [6175, 6172, 14579, 2]
 // Exports: reorderBoardWidgets
 
-// Module 14686 (BoardWidgetUtils)
+// Module 14687 (BoardWidgetUtils)
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 6175 */;
-import WidgetUtils from "WidgetUtils" /* 14578 */;
+import WidgetUtils from "WidgetUtils" /* 14579 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

@@ -1,10 +1,10 @@
-// Module ID: 16626
-// Function ID: 16627
+// Module ID: 16627
+// Function ID: 16628
 // Name: AppIcon
 // Dependencies: [19, 17, 9659, 21, 5044, 575, 5253, 5051, 5731, 2]
 // Exports: default
 
-// Module 16626 (AppIcon)
+// Module 16627 (AppIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

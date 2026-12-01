@@ -1,13 +1,13 @@
-// Module ID: 17641
-// Function ID: 17642
+// Module ID: 17642
+// Function ID: 17643
 // Name: MobileNotifSettingsRouteBuilders
-// Dependencies: [1112, 3208, 17117, 2]
+// Dependencies: [1112, 3208, 17118, 2]
 // Exports: buildCategoryCallsMessagesSettingsSection, buildCategoryDiscoveryHighlightsSettingsSection, buildCategoryFriendsActivitySettingsSection, buildCategoryServersSettingsSection, buildFriendActivityTitleSettingsSection, buildOverviewCategoriesSection, buildReactionsChoiceSettingsSection
 
-// Module 17641 (MobileNotifSettingsRouteBuilders)
+// Module 17642 (MobileNotifSettingsRouteBuilders)
 import intl2 from "intl" /* 1112 */;
 import _modDef3208 from "module_3208" /* 3208 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17117 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17118 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/notifications/settings/native/MobileNotifSettingsRouteBuilders.tsx");

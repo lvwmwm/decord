@@ -447,7 +447,7 @@ export function chatInputHandleSendText(text) {
               body: checkResult.body,
               confirmText: intl2.string(intl4.t.KJnHq3),
               onConfirm() {
-                          obj = { text: require, parsedMessage, tts: "assign", source: null, params };
+                          obj = { text: require, parsedMessage, tts: "assign", source: 16777559, params };
                           chatInputSendMessage(obj);
                         },
               cancelText: intl3.string(intl4.t.fsBWmS)
@@ -478,7 +478,7 @@ export function chatInputHandleSendText(text) {
             obj5.openLazy(tmp20(2121)(12445, tmp21.paths), "add-media-to-original-forum-post", obj4);
           }
         }
-        const obj6 = { text, parsedMessage: tmp2, tts: "assign", source: "hasIcons", params };
+        const obj6 = { text, parsedMessage: tmp2, tts: "assign", source: 102487104.25000584, params };
         chatInputSendMessage(obj6);
       }
     }

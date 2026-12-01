@@ -1,10 +1,10 @@
-// Module ID: 20387
-// Function ID: 20388
+// Module ID: 20388
+// Function ID: 20389
 // Name: AVErrorContext
 // Dependencies: [2133, 5852, 4947, 8405, 5869, 6817, 2]
 // Exports: getCommonErrorContext, getStreamErrorContext, getVoiceChannelErrorContext
 
-// Module 20387 (AVErrorContext)
+// Module 20388 (AVErrorContext)
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5869 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
 import MediaEngineStore from "MediaEngineStore" /* 2133 */;

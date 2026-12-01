@@ -1,10 +1,10 @@
-// Module ID: 14232
-// Function ID: 14233
+// Module ID: 14233
+// Function ID: 14234
 // Name: GameProfileVisibilityUtils
 // Dependencies: [8747, 7177, 2]
 // Exports: isGameDisplayable
 
-// Module 14232 (GameProfileVisibilityUtils)
+// Module 14233 (GameProfileVisibilityUtils)
 import useGameProfileObscured from "useGameProfileObscured" /* 7177 */;
 import useShouldOpenGameProfileModal from "useShouldOpenGameProfileModal" /* 8747 */;
 import size from "module_2" /* 2 */;

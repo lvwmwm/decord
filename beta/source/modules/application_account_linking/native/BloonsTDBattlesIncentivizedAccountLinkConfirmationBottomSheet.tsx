@@ -1,10 +1,10 @@
-// Module ID: 19343
-// Function ID: 19344
+// Module ID: 19344
+// Function ID: 19345
 // Name: BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet
-// Dependencies: [19, 1073, 21, 19341, 6380, 6381, 19336, 1112, 3758, 5642, 5258, 6311, 2]
+// Dependencies: [19, 1073, 21, 19342, 6380, 6381, 19337, 1112, 3758, 5642, 5258, 6311, 2]
 // Exports: default
 
-// Module 19343 (BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet)
+// Module 19344 (BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet)
 import Fragment from "Fragment" /* 21 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import _modDef3758 from "module_3758" /* 3758 */;
@@ -12,7 +12,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
-import IncentivizedAccountLinkConfirmationPromoSheetDefault from "IncentivizedAccountLinkConfirmationPromoSheet" /* 19336 */;
+import IncentivizedAccountLinkConfirmationPromoSheetDefault from "IncentivizedAccountLinkConfirmationPromoSheet" /* 19337 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -23,7 +23,7 @@ let result = size.fileFinishedImporting("modules/application_account_linking/nat
 export default function BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet() {
   let analyticsLocations;
   let intl3;
-  const bloonsTDBattlesUpsellExperiment = analyticsLocations(19341).bloonsTDBattlesUpsellExperiment;
+  const bloonsTDBattlesUpsellExperiment = analyticsLocations(19342).bloonsTDBattlesUpsellExperiment;
   const orbQuantity = bloonsTDBattlesUpsellExperiment.useConfig({ location: "BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet" }).orbQuantity;
   const tmp = useAnalyticsLocationsDefault;
   analyticsLocations = tmp(AnalyticsLocationDefault.ACTION_SHEET).analyticsLocations;

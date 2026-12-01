@@ -1,9 +1,9 @@
-// Module ID: 17049
-// Function ID: 17050
+// Module ID: 17050
+// Function ID: 17051
 // Name: AnimateStickersSetting
 // Dependencies: [19, 9556, 4872, 4869, 1112, 11972, 2]
 
-// Module 17049 (AnimateStickersSetting)
+// Module 17050 (AnimateStickersSetting)
 import intl4 from "intl" /* 1112 */;
 import UserSettings from "UserSettings" /* 4869 */;
 import StickersConstants from "StickersConstants" /* 4872 */;

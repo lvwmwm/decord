@@ -1,10 +1,10 @@
-// Module ID: 14217
-// Function ID: 14218
+// Module ID: 14218
+// Function ID: 14219
 // Name: transformNativeMarkupEmoji
 // Dependencies: [4990, 6121, 1414, 2]
 // Exports: transformNativeEmoji
 
-// Module 14217 (transformNativeMarkupEmoji)
+// Module 14218 (transformNativeMarkupEmoji)
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 4990 */;
 import MarkupTypes from "MarkupTypes" /* 6121 */;

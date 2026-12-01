@@ -1,12 +1,12 @@
-// Module ID: 17523
-// Function ID: 17524
+// Module ID: 17524
+// Function ID: 17525
 // Name: useGetProductsFromSkus
-// Dependencies: [19, 6312, 504, 17524, 2]
+// Dependencies: [19, 6312, 504, 17525, 2]
 // Exports: default
 
-// Module 17523 (useGetProductsFromSkus)
+// Module 17524 (useGetProductsFromSkus)
 import react from "react" /* 19 */;
-import uniqByDefault from "uniqBy" /* 17524 */;
+import uniqByDefault from "uniqBy" /* 17525 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6312 */;
 import size from "module_2" /* 2 */;
 

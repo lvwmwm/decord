@@ -1,13 +1,13 @@
-// Module ID: 17627
-// Function ID: 17628
+// Module ID: 17628
+// Function ID: 17629
 // Name: FriendRequestsNotesSetting
-// Dependencies: [9556, 11972, 1112, 15080, 4869, 2]
+// Dependencies: [9556, 11972, 1112, 15081, 4869, 2]
 
-// Module 17627 (FriendRequestsNotesSetting)
+// Module 17628 (FriendRequestsNotesSetting)
 import intl2 from "intl" /* 1112 */;
 import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import HideFriendRequestNotesUtils from "HideFriendRequestNotesUtils" /* 15080 */;
+import HideFriendRequestNotesUtils from "HideFriendRequestNotesUtils" /* 15081 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

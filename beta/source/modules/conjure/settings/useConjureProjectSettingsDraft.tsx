@@ -1,10 +1,10 @@
-// Module ID: 18515
-// Function ID: 18516
+// Module ID: 18516
+// Function ID: 18517
 // Name: useConjureProjectSettingsDraft
-// Dependencies: [5, 32, 19, 6935, 504, 18516, 18486, 18518, 7720, 18492, 18491, 6936, 7603, 18519, 7693, 11471, 1112, 4246, 18495, 7668, 2]
+// Dependencies: [5, 32, 19, 6935, 504, 18517, 18487, 18519, 7720, 18493, 18492, 6936, 7603, 18520, 7693, 11471, 1112, 4246, 18496, 7668, 2]
 // Exports: default
 
-// Module 18515 (useConjureProjectSettingsDraft)
+// Module 18516 (useConjureProjectSettingsDraft)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

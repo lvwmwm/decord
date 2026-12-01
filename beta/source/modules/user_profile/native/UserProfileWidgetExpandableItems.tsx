@@ -1,10 +1,10 @@
-// Module ID: 14610
-// Function ID: 14611
+// Module ID: 14611
+// Function ID: 14612
 // Name: UserProfileWidgetExpandableItems
 // Dependencies: [32, 19, 17, 21, 5044, 575, 5635, 1112, 2]
 // Exports: WidgetViewMoreButton, useExpandableItems
 
-// Module 14610 (UserProfileWidgetExpandableItems)
+// Module 14611 (UserProfileWidgetExpandableItems)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

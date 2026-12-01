@@ -1,9 +1,9 @@
-// Module ID: 17108
-// Function ID: 17109
+// Module ID: 17109
+// Function ID: 17110
 // Name: ClearWebBrowserDataSetting
 // Dependencies: [5, 9556, 6053, 1112, 5755, 5726, 11972, 1380, 1091, 2]
 
-// Module 17108 (ClearWebBrowserDataSetting)
+// Module 17109 (ClearWebBrowserDataSetting)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl4 from "intl" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;

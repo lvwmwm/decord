@@ -1,16 +1,16 @@
-// Module ID: 18606
-// Function ID: 18607
+// Module ID: 18607
+// Function ID: 18608
 // Name: ConjureNativeMarkdown
-// Dependencies: [19, 17, 21, 575, 5044, 18607, 5635, 18535, 18608, 2]
+// Dependencies: [19, 17, 21, 575, 5044, 18608, 5635, 18536, 18609, 2]
 // Exports: ConjureRevealedMarkdown
 
-// Module 18606 (ConjureNativeMarkdown)
+// Module 18607 (ConjureNativeMarkdown)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5635 */;
-import conjureMarkup from "conjureMarkup" /* 18535 */;
-import ConjureMarkdownBlocks from "ConjureMarkdownBlocks" /* 18607 */;
-import useConjureRevealedText from "useConjureRevealedText" /* 18608 */;
+import conjureMarkup from "conjureMarkup" /* 18536 */;
+import ConjureMarkdownBlocks from "ConjureMarkdownBlocks" /* 18608 */;
+import useConjureRevealedText from "useConjureRevealedText" /* 18609 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;

@@ -1,10 +1,10 @@
-// Module ID: 19305
-// Function ID: 19306
+// Module ID: 19306
+// Function ID: 19307
 // Name: RobloxConnectionCoachmark
-// Dependencies: [32, 19, 17, 7463, 1388, 15212, 1071, 4890, 21, 5044, 575, 5105, 1630, 5258, 5272, 7508, 7548, 6116, 7746, 5635, 1112, 5642, 14111, 7748, 8110, 5066, 6179, 1414, 1187, 504, 15213, 7533, 5076, 4877, 2]
+// Dependencies: [32, 19, 17, 7463, 1388, 15213, 1071, 4890, 21, 5044, 575, 5105, 1630, 5258, 5272, 7508, 7548, 6116, 7746, 5635, 1112, 5642, 14112, 7748, 8110, 5066, 6179, 1414, 1187, 504, 15214, 7533, 5076, 4877, 2]
 // Exports: default, useShouldShowRobloxConnectionCoachmark
 
-// Module 19305 (RobloxConnectionCoachmark)
+// Module 19306 (RobloxConnectionCoachmark)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -23,7 +23,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7463 */;
 import UserStore from "UserStore" /* 1388 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15212 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15213 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
@@ -176,7 +176,7 @@ export default function RobloxConnectionActionSheet(markAsDismissed) {
   const Button = markAsDismissed(5642).Button;
   intl3 = markAsDismissed(1112).intl;
   obj12 = { size: "sm", color: nativeDefault.colors.WHITE };
-  WindowLaunchIcon = markAsDismissed(14111).WindowLaunchIcon;
+  WindowLaunchIcon = markAsDismissed(14112).WindowLaunchIcon;
   items3 = [closure_13(Button, obj11), ];
   const obj13 = { text: intl4.string(markAsDismissed(1112).t.DiGJy3), variant: "secondary", size: "lg", onPress: handleCancel };
   const Button2 = markAsDismissed(5642).Button;

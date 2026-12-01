@@ -1,9 +1,9 @@
-// Module ID: 16498
-// Function ID: 16499
+// Module ID: 16499
+// Function ID: 16500
 // Name: PremiumManagePlanSetting
-// Dependencies: [9556, 1071, 11972, 1112, 16499, 2]
+// Dependencies: [9556, 1071, 11972, 1112, 16500, 2]
 
-// Module 16498 (PremiumManagePlanSetting)
+// Module 16499 (PremiumManagePlanSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;

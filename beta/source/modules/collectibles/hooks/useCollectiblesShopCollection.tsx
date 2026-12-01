@@ -1,10 +1,10 @@
-// Module ID: 17559
-// Function ID: 17560
+// Module ID: 17560
+// Function ID: 17561
 // Name: useCollectiblesShopCollection
 // Dependencies: [19, 11282, 6313, 11612, 11613, 504, 11610, 11616, 2]
 // Exports: default
 
-// Module 17559 (useCollectiblesShopCollection)
+// Module 17560 (useCollectiblesShopCollection)
 import CollectiblesShopManager2 from "CollectiblesShopManager" /* 11613 */;
 import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 11616 */;
 import react from "react" /* 19 */;

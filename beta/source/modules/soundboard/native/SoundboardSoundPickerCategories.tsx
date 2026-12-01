@@ -1,9 +1,9 @@
-// Module ID: 18260
-// Function ID: 18261
+// Module ID: 18261
+// Function ID: 18262
 // Name: SoundboardSoundPickerCategories
-// Dependencies: [19, 17, 18244, 1388, 1071, 21, 5044, 575, 7090, 7053, 1112, 10838, 5753, 18258, 8800, 6153, 1187, 7162, 5304, 5260, 5261, 504, 2175, 9653, 1630, 5236, 10483, 7483, 2]
+// Dependencies: [19, 17, 18245, 1388, 1071, 21, 5044, 575, 7090, 7053, 1112, 10838, 5753, 18259, 8800, 6153, 1187, 7162, 5304, 5260, 5261, 504, 2175, 9653, 1630, 5236, 10483, 7483, 2]
 
-// Module 18260 (SoundboardSoundPickerCategories)
+// Module 18261 (SoundboardSoundPickerCategories)
 import nativeDefault from "native" /* 575 */;
 import HapticUtils from "HapticUtils" /* 5260 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5261 */;
@@ -13,8 +13,8 @@ import SoundboardTypes from "SoundboardTypes" /* 7090 */;
 import LockIcon from "LockIcon" /* 7162 */;
 import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 9653 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10838 */;
-import ExpressionPickerStore from "ExpressionPickerStore" /* 18244 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18258 */;
+import ExpressionPickerStore from "ExpressionPickerStore" /* 18245 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18259 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1388 */;

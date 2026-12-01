@@ -1,10 +1,10 @@
-// Module ID: 14475
-// Function ID: 14476
+// Module ID: 14476
+// Function ID: 14477
 // Name: CollectiblesEditUserProfileListItems
-// Dependencies: [19, 17, 1388, 1073, 21, 5044, 575, 6153, 5260, 5261, 1187, 14476, 5635, 1112, 6380, 6311, 5258, 14477, 11226, 504, 2175, 14466, 6324, 2]
+// Dependencies: [19, 17, 1388, 1073, 21, 5044, 575, 6153, 5260, 5261, 1187, 14477, 5635, 1112, 6380, 6311, 5258, 14478, 11226, 504, 2175, 14467, 6324, 2]
 // Exports: EditCollectiblesListItemNone, EditCollectiblesListItemProduct, EditCollectiblesListItemShop
 
-// Module 14475 (CollectiblesEditUserProfileListItems)
+// Module 14476 (CollectiblesEditUserProfileListItems)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -19,8 +19,8 @@ import Text_Text from "Text/Text" /* 5635 */;
 import Pressables from "Pressables" /* 6153 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 6324 */;
-import useCollectiblesDataDefault from "useCollectiblesData" /* 14466 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14476 */;
+import useCollectiblesDataDefault from "useCollectiblesData" /* 14467 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14477 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
@@ -138,7 +138,7 @@ export function EditCollectiblesListItemShop(analyticsSource) {
     children: items1
   };
   const merged1 = Object.assign(merged);
-  let obj2 = { source: analyticsLocations(14477), size: analyticsSource(1187).IconSizes.LARGE };
+  let obj2 = { source: analyticsLocations(14478), size: analyticsSource(1187).IconSizes.LARGE };
   const Icon = analyticsSource(1187).Icon;
   items1 = [closure_7(Icon, obj2), , ];
   let obj3 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp2.optionCellText, children: intl.string(analyticsSource(1112).t.pWG4ze) };

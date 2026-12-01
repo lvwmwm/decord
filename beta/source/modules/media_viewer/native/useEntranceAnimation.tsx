@@ -1,10 +1,10 @@
-// Module ID: 14166
-// Function ID: 14167
+// Module ID: 14167
+// Function ID: 14168
 // Name: useEntranceAnimation
 // Dependencies: [32, 19, 1187, 560, 1264, 5254, 1708, 2]
 // Exports: useEntranceAnimation
 
-// Module 14166 (useEntranceAnimation)
+// Module 14167 (useEntranceAnimation)
 import native from "native" /* 1187 */;
 import react_native from "react-native" /* 1264 */;
 import _mod1708 from "module_1708" /* 1708 */;

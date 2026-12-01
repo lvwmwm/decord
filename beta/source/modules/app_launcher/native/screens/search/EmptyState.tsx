@@ -1,10 +1,10 @@
-// Module ID: 13080
-// Function ID: 13081
+// Module ID: 13081
+// Function ID: 13082
 // Name: EmptyState
-// Dependencies: [19, 17, 21, 5044, 13023, 10091, 1112, 5053, 5635, 2]
+// Dependencies: [19, 17, 21, 5044, 13024, 10091, 1112, 5053, 5635, 2]
 // Exports: default
 
-// Module 13080 (EmptyState)
+// Module 13081 (EmptyState)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
@@ -25,7 +25,7 @@ export default function EmptyState(showsGenericMessage) {
     flag = false;
   }
   const tmp = closure_5();
-  const obj = flag(13023);
+  const obj = flag(13024);
   const logAppLauncherEmptyStateView = obj.useLogAppLauncherEmptyStateView(flag(10091).AppLauncherEmptyStateType.SEARCH_EMPTY, query);
   const items = [flag];
   const effect = react.useEffect(() => {

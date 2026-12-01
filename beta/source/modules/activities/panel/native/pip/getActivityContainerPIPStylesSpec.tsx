@@ -1,10 +1,10 @@
-// Module ID: 19430
-// Function ID: 19431
+// Module ID: 19431
+// Function ID: 19432
 // Name: getActivityContainerPIPStylesSpec
 // Dependencies: [5670, 2147, 11546, 2]
 // Exports: default
 
-// Module 19430 (getActivityContainerPIPStylesSpec)
+// Module 19431 (getActivityContainerPIPStylesSpec)
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2147 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5670 */;
 import roundToNearestPixelDefault from "roundToNearestPixel" /* 11546 */;

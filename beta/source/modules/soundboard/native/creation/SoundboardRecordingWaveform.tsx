@@ -1,15 +1,15 @@
-// Module ID: 20047
-// Function ID: 20048
+// Module ID: 20048
+// Function ID: 20049
 // Name: SoundboardRecordingWaveform
-// Dependencies: [19, 17, 12968, 21, 5044, 575, 1655, 5645, 5646, 2]
+// Dependencies: [19, 17, 12969, 21, 5044, 575, 1655, 5645, 5646, 2]
 
-// Module 20047 (SoundboardRecordingWaveform)
+// Module 20048 (SoundboardRecordingWaveform)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import spring_spring from "spring/spring" /* 5645 */;
 import springPresets from "springPresets" /* 5646 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 12968 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 12969 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;

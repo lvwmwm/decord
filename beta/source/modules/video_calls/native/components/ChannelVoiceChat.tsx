@@ -1,7 +1,7 @@
 // Module ID: 10592
 // Function ID: 10593
 // Name: ChannelVoiceChat
-// Dependencies: [19, 17, 10010, 21, 5044, 575, 8967, 1630, 10132, 12, 10014, 5253, 10593, 10594, 10020, 5051, 11783, 6153, 1112, 1187, 12070, 13821, 2]
+// Dependencies: [19, 17, 10010, 21, 5044, 575, 8967, 1630, 10132, 12, 10014, 5253, 10593, 10594, 10020, 5051, 11783, 6153, 1112, 1187, 12070, 13822, 2]
 
 // Module 10592 (ChannelVoiceChat)
 import react_native from "react-native" /* 17 */;
@@ -135,7 +135,7 @@ const memoResult = react.memo(function ChannelVoice(channel) {
   obj11 = { source: guild_id(12070), size: id(1187).Icon.Sizes.MEDIUM };
   Icon = tmp7(1187).Icon;
   items7 = [closure_6(PressableOpacity, obj10), ];
-  const obj12 = { style: tmp.chatHeaderTitleContainer, children: closure_6(id(13821).ChannelTitle, { guildId: guild_id, channelId: id }) };
+  const obj12 = { style: tmp.chatHeaderTitleContainer, children: closure_6(id(13822).ChannelTitle, { guildId: guild_id, channelId: id }) };
   items7[1] = closure_6(View, obj12);
   items3[4] = closure_7(View, obj9);
   items2[1] = closure_7(ChannelContainer, obj5);

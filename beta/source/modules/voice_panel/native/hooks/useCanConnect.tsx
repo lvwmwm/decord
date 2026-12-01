@@ -1,10 +1,10 @@
-// Module ID: 19507
-// Function ID: 19508
+// Module ID: 19508
+// Function ID: 19509
 // Name: useCanConnect
 // Dependencies: [4893, 4915, 4976, 5692, 1082, 504, 6802, 2]
 // Exports: default
 
-// Module 19507 (useCanConnect)
+// Module 19508 (useCanConnect)
 import Constants from "Constants" /* 1082 */;
 import ChannelUtils from "ChannelUtils" /* 6802 */;
 import ChannelStore from "ChannelStore" /* 4893 */;

@@ -1,9 +1,9 @@
-// Module ID: 17777
-// Function ID: 17778
+// Module ID: 17778
+// Function ID: 17779
 // Name: MessagesItemChannelAvatar
 // Dependencies: [19, 5045, 502, 6015, 11541, 1388, 6124, 21, 5044, 575, 1187, 504, 9617, 2]
 
-// Module 17777 (MessagesItemChannelAvatar)
+// Module 17778 (MessagesItemChannelAvatar)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6124 */;

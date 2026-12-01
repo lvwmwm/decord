@@ -1,17 +1,17 @@
 // Module ID: 2140
 // Function ID: 2141
 // Name: ClipsStore
-// Dependencies: [32, 5, 2141, 502, 8132, 1071, 5944, 15492, 4855, 15493, 1406, 15494, 15496, 15497, 504, 572, 2]
+// Dependencies: [32, 5, 2141, 502, 8132, 1071, 5944, 15493, 4855, 15494, 1406, 15495, 15497, 15498, 504, 572, 2]
 
 // Module 2140 (ClipsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
 import DiscordNativeDefault from "DiscordNative" /* 4855 */;
-import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 15492 */;
-import clipPOVOverlap from "clipPOVOverlap" /* 15494 */;
-import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 15496 */;
-import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 15497 */;
+import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 15493 */;
+import clipPOVOverlap from "clipPOVOverlap" /* 15495 */;
+import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 15497 */;
+import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 15498 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import RunningGameStore from "RunningGameStore" /* 2141 */;

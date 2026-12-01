@@ -1,10 +1,10 @@
-// Module ID: 17119
-// Function ID: 17120
+// Module ID: 17120
+// Function ID: 17121
 // Name: ReactionNotificationsSettings
 // Dependencies: [9556, 4988, 4869, 1112, 1196, 11972, 2]
 // Exports: onChange
 
-// Module 17119 (ReactionNotificationsSettings)
+// Module 17120 (ReactionNotificationsSettings)
 import intl4 from "intl" /* 1112 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
 import UserSettings from "UserSettings" /* 4869 */;

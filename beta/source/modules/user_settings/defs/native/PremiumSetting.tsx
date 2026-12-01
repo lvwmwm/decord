@@ -1,16 +1,16 @@
-// Module ID: 16493
-// Function ID: 16494
+// Module ID: 16494
+// Function ID: 16495
 // Name: PremiumSetting
-// Dependencies: [19, 1388, 2180, 1071, 21, 2175, 1112, 9110, 9305, 16494, 11972, 9638, 16497, 2]
+// Dependencies: [19, 1388, 2180, 1071, 21, 2175, 1112, 9110, 9305, 16495, 11972, 9638, 16498, 2]
 
-// Module 16493 (PremiumSetting)
+// Module 16494 (PremiumSetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import PremiumUtils from "PremiumUtils" /* 2175 */;
 import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 9110 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 9638 */;
-import PremiumTabBadgeDefault from "PremiumTabBadge" /* 16494 */;
+import PremiumTabBadgeDefault from "PremiumTabBadge" /* 16495 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import SubscriptionStore from "SubscriptionStore" /* 2180 */;

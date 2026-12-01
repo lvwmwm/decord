@@ -1,9 +1,9 @@
-// Module ID: 15208
-// Function ID: 15209
+// Module ID: 15209
+// Function ID: 15210
 // Name: GuildProductsStore
 // Dependencies: [1088, 11, 4971, 504, 572, 2]
 
-// Module 15208 (GuildProductsStore)
+// Module 15209 (GuildProductsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

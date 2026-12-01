@@ -1,17 +1,17 @@
-// Module ID: 18830
-// Function ID: 18831
+// Module ID: 18831
+// Function ID: 18832
 // Name: ConjureImageOptions
 // Dependencies: [32, 1112, 4246, 7816, 2]
 // Exports: answeredOptionIds, hasTypedAnswer, imageOptionCaption, imageOptionViewerSize, imageOptionsLayout, isImageQuestion, noImageAnswer, ownImageOption, ownImageUploadText, registrableDomain, uploadHint, viewableImageOptions
 
-// Module 18830 (ConjureImageOptions)
+// Module 18831 (ConjureImageOptions)
 import intl3 from "intl" /* 1112 */;
 import _modDef4246 from "module_4246" /* 4246 */;
 import MaskedLinkStoreMethodsAdditional from "MaskedLinkStoreMethodsAdditional" /* 7816 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size_mod from "module_2" /* 2 */;
 
-const f116577 = (image) => null != image.image;
+const f116581 = (image) => null != image.image;
 let closure_4 = [];
 let size = size_mod;
 const result = size.fileFinishedImporting("modules/conjure/clarification/ConjureImageOptions.tsx");
@@ -20,7 +20,7 @@ export function isImageQuestion(upload) {
   let someResult = true === upload.upload;
   if (!someResult) {
     const options = upload.options;
-    someResult = options.some(f116577);
+    someResult = options.some(f116581);
   }
   return someResult;
 }
@@ -32,7 +32,7 @@ export function hasTypedAnswer(allow_custom) {
       let someResult = true === allow_custom.upload;
       if (!someResult) {
         const options = allow_custom.options;
-        someResult = options.some(f116577);
+        someResult = options.some(f116581);
       }
       tmp2 = !someResult;
     }

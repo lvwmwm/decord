@@ -1,9 +1,9 @@
-// Module ID: 20466
-// Function ID: 20467
+// Module ID: 20467
+// Function ID: 20468
 // Name: native_required_assets_icons
-// Dependencies: [7105, 7102, 12270, 9003, 7197, 20467, 9620, 11747, 9367, 15093, 7188, 13459, 7493, 9819, 6158, 20468, 20469, 16684, 16486, 12521, 20470, 20471, 18207, 18205, 5747, 7292, 7290, 7758, 10826, 7103, 10345, 19995, 20472, 7121, 7122, 5741, 7135, 10766, 12961, 10322, 10507, 8660, 7747, 10312, 9046, 8859, 9626, 9024, 9026, 11500, 7800, 14235, 11093, 9706, 14086, 12280, 13366, 10081, 15091, 12153, 17826, 7106, 10644, 9561, 7099, 16834, 12209, 14446, 11413, 7107, 10404, 7944, 14112, 18502, 7249, 8785, 2]
+// Dependencies: [7105, 7102, 12270, 9003, 7197, 20468, 9620, 11747, 9367, 15094, 7188, 13460, 7493, 9819, 6158, 20469, 20470, 16685, 16487, 12521, 20471, 20472, 18208, 18206, 5747, 7292, 7290, 7758, 10826, 7103, 10345, 19996, 20473, 7121, 7122, 5741, 7135, 10766, 12962, 10322, 10507, 8660, 7747, 10312, 9046, 8859, 9626, 9024, 9026, 11500, 7800, 14236, 11093, 9706, 14087, 12280, 13367, 10081, 15092, 12153, 17827, 7106, 10644, 9561, 7099, 16835, 12209, 14447, 11413, 7107, 10404, 7944, 14113, 18503, 7249, 8785, 2]
 
-// Module 20466 (native_required_assets_icons)
+// Module 20467 (native_required_assets_icons)
 import AssetRegistryDefault from "AssetRegistry" /* 5741 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 5747 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 6158 */;
@@ -57,29 +57,29 @@ import AssetRegistryDefault50 from "AssetRegistry" /* 12209 */;
 import AssetRegistryDefault51 from "AssetRegistry" /* 12270 */;
 import AssetRegistryDefault52 from "AssetRegistry" /* 12280 */;
 import AssetRegistryDefault53 from "AssetRegistry" /* 12521 */;
-import AssetRegistryDefault54 from "AssetRegistry" /* 12961 */;
-import AssetRegistryDefault55 from "AssetRegistry" /* 13366 */;
-import AssetRegistryDefault56 from "AssetRegistry" /* 13459 */;
-import AssetRegistryDefault57 from "AssetRegistry" /* 14086 */;
-import AssetRegistryDefault58 from "AssetRegistry" /* 14112 */;
-import AssetRegistryDefault59 from "AssetRegistry" /* 14235 */;
-import AssetRegistryDefault60 from "AssetRegistry" /* 14446 */;
-import AssetRegistryDefault61 from "AssetRegistry" /* 15091 */;
-import AssetRegistryDefault62 from "AssetRegistry" /* 15093 */;
-import AssetRegistryDefault63 from "AssetRegistry" /* 16486 */;
-import AssetRegistryDefault64 from "AssetRegistry" /* 16684 */;
-import AssetRegistryDefault65 from "AssetRegistry" /* 16834 */;
-import AssetRegistryDefault66 from "AssetRegistry" /* 17826 */;
-import AssetRegistryDefault67 from "AssetRegistry" /* 18205 */;
-import AssetRegistryDefault68 from "AssetRegistry" /* 18207 */;
-import AssetRegistryDefault69 from "AssetRegistry" /* 18502 */;
-import AssetRegistryDefault70 from "AssetRegistry" /* 19995 */;
-import AssetRegistryDefault71 from "AssetRegistry" /* 20467 */;
-import AssetRegistryDefault72 from "AssetRegistry" /* 20468 */;
-import AssetRegistryDefault73 from "AssetRegistry" /* 20469 */;
-import AssetRegistryDefault74 from "AssetRegistry" /* 20470 */;
-import AssetRegistryDefault75 from "AssetRegistry" /* 20471 */;
-import AssetRegistryDefault76 from "AssetRegistry" /* 20472 */;
+import AssetRegistryDefault54 from "AssetRegistry" /* 12962 */;
+import AssetRegistryDefault55 from "AssetRegistry" /* 13367 */;
+import AssetRegistryDefault56 from "AssetRegistry" /* 13460 */;
+import AssetRegistryDefault57 from "AssetRegistry" /* 14087 */;
+import AssetRegistryDefault58 from "AssetRegistry" /* 14113 */;
+import AssetRegistryDefault59 from "AssetRegistry" /* 14236 */;
+import AssetRegistryDefault60 from "AssetRegistry" /* 14447 */;
+import AssetRegistryDefault61 from "AssetRegistry" /* 15092 */;
+import AssetRegistryDefault62 from "AssetRegistry" /* 15094 */;
+import AssetRegistryDefault63 from "AssetRegistry" /* 16487 */;
+import AssetRegistryDefault64 from "AssetRegistry" /* 16685 */;
+import AssetRegistryDefault65 from "AssetRegistry" /* 16835 */;
+import AssetRegistryDefault66 from "AssetRegistry" /* 17827 */;
+import AssetRegistryDefault67 from "AssetRegistry" /* 18206 */;
+import AssetRegistryDefault68 from "AssetRegistry" /* 18208 */;
+import AssetRegistryDefault69 from "AssetRegistry" /* 18503 */;
+import AssetRegistryDefault70 from "AssetRegistry" /* 19996 */;
+import AssetRegistryDefault71 from "AssetRegistry" /* 20468 */;
+import AssetRegistryDefault72 from "AssetRegistry" /* 20469 */;
+import AssetRegistryDefault73 from "AssetRegistry" /* 20470 */;
+import AssetRegistryDefault74 from "AssetRegistry" /* 20471 */;
+import AssetRegistryDefault75 from "AssetRegistry" /* 20472 */;
+import AssetRegistryDefault76 from "AssetRegistry" /* 20473 */;
 import size from "module_2" /* 2 */;
 
 const obj = { AnnouncementsIcon: AssetRegistryDefault7, AppsIcon: AssetRegistryDefault5, ArrowAngleLeftUpIcon: AssetRegistryDefault51, ArrowAngleRightUpIcon: AssetRegistryDefault26, ArrowLargeLeftIcon: AssetRegistryDefault14, ArrowLargeRightIcon: AssetRegistryDefault71, AttachmentIcon: AssetRegistryDefault32, BellZIcon: AssetRegistryDefault48, BoostGemIcon: AssetRegistryDefault30, ChannelListMagnifyingGlassIcon: AssetRegistryDefault62, CheckmarkLargeIcon: AssetRegistryDefault13, ChatXIcon: AssetRegistryDefault56, CheckmarkSmallIcon: AssetRegistryDefault18, ChevronSmallDownIcon: AssetRegistryDefault35, ChevronSmallRightIcon: AssetRegistryDefault3, CircleErrorIcon: AssetRegistryDefault72, CircleInformationIcon: AssetRegistryDefault73, CircleQuestionIcon: AssetRegistryDefault64, ClipsIcon: AssetRegistryDefault63, ClockWarningIcon: AssetRegistryDefault53, ConnectionAverageIcon: AssetRegistryDefault74, ConnectionBadIcon: AssetRegistryDefault75, ConnectionFineIcon: AssetRegistryDefault68, ConnectionUnknownIcon: AssetRegistryDefault67, DownloadIcon: AssetRegistryDefault2, EyeIcon: AssetRegistryDefault17, EyeSlashIcon: AssetRegistryDefault16, GameControllerIcon: AssetRegistryDefault20, GifIcon: AssetRegistryDefault44, GroupIcon: AssetRegistryDefault6, HandRequestSpeakIcon: AssetRegistryDefault39, HomeIcon: AssetRegistryDefault70, ImageBrokenIcon: AssetRegistryDefault76, ImageIcon: AssetRegistryDefault10, ImageWarningIcon: AssetRegistryDefault11, LinkIcon: AssetRegistryDefault, LockIcon: AssetRegistryDefault12, LockUnlockedIcon: AssetRegistryDefault43, MaximizeIcon: AssetRegistryDefault54, MicrophoneArrowRightIcon: AssetRegistryDefault38, MicrophoneIcon: AssetRegistryDefault41, MicrophoneSlashIcon: AssetRegistryDefault23, MoreHorizontalIcon: AssetRegistryDefault19, MusicIcon: AssetRegistryDefault37, PaperIcon: AssetRegistryDefault29, PauseIcon: AssetRegistryDefault25, PencilIcon: AssetRegistryDefault33, PhoneCallIcon: AssetRegistryDefault27, PhoneHangUpIcon: AssetRegistryDefault28, PinIcon: AssetRegistryDefault47, PlayIcon: AssetRegistryDefault21, PlaystationNeutralIcon: AssetRegistryDefault59, PollsIcon: AssetRegistryDefault45, ReactionIcon: AssetRegistryDefault34, RefreshIcon: AssetRegistryDefault57, RobotIcon: AssetRegistryDefault52, ScreenIcon: AssetRegistryDefault55, ShieldIcon: AssetRegistryDefault36, SignPostIcon: AssetRegistryDefault61, SlashBoxIcon: AssetRegistryDefault49, SpotifyNeutralIcon: AssetRegistryDefault66, StageIcon: AssetRegistryDefault8, StickerIcon: AssetRegistryDefault42, SuperReactionIcon: AssetRegistryDefault31, ThreadIcon: AssetRegistryDefault4, TicketIcon: AssetRegistryDefault65, TopicsIcon: AssetRegistryDefault50, UserCheckIcon: AssetRegistryDefault60, UserCircleIcon: AssetRegistryDefault46, VoiceNormalIcon: AssetRegistryDefault9, VoiceXIcon: AssetRegistryDefault40, WarningIcon: AssetRegistryDefault22, WindowLaunchIcon: AssetRegistryDefault58, WindowTopIcon: AssetRegistryDefault69, XSmallIcon: AssetRegistryDefault15, XboxNeutralIcon: AssetRegistryDefault24 };

@@ -1,15 +1,15 @@
-// Module ID: 20054
-// Function ID: 20055
+// Module ID: 20055
+// Function ID: 20056
 // Name: SoundboardWaveformDisplay
-// Dependencies: [19, 17, 12968, 21, 5044, 575, 206, 13222, 2]
+// Dependencies: [19, 17, 12969, 21, 5044, 575, 206, 13223, 2]
 // Exports: default
 
-// Module 20054 (SoundboardWaveformDisplay)
+// Module 20055 (SoundboardWaveformDisplay)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 12968 */;
-import downsampleWaveformDefault from "downsampleWaveform" /* 13222 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 12969 */;
+import downsampleWaveformDefault from "downsampleWaveform" /* 13223 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;

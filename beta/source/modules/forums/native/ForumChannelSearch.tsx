@@ -1,9 +1,9 @@
-// Module ID: 14089
-// Function ID: 14090
+// Module ID: 14090
+// Function ID: 14091
 // Name: ForumChannelSearch
 // Dependencies: [19, 17, 4893, 8121, 21, 5044, 1503, 11910, 9005, 5642, 1112, 9032, 504, 7407, 8117, 2]
 
-// Module 14089 (ForumChannelSearch)
+// Module 14090 (ForumChannelSearch)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Tracking from "Tracking" /* 8117 */;

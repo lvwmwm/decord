@@ -1,10 +1,10 @@
-// Module ID: 17206
-// Function ID: 17207
+// Module ID: 17207
+// Function ID: 17208
 // Name: UserSettingsPushNotificationLogs
-// Dependencies: [5, 32, 19, 17, 1071, 21, 5044, 575, 7296, 510, 10697, 1630, 7407, 6153, 1112, 8692, 10698, 12880, 7483, 5635, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 5044, 575, 7296, 510, 10697, 1630, 7407, 6153, 1112, 8692, 10698, 12881, 7483, 5635, 2]
 // Exports: default
 
-// Module 17206 (UserSettingsPushNotificationLogs)
+// Module 17207 (UserSettingsPushNotificationLogs)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -238,7 +238,7 @@ export default function UserSettingsPushNotificationLogs() {
         }
       }
     }),
-    children: closure_7(defaultValue(12880).ShareIcon, {})
+    children: closure_7(defaultValue(12881).ShareIcon, {})
   };
   const PressableOpacity = defaultValue(6153).PressableOpacity;
   intl = defaultValue(1112).intl;

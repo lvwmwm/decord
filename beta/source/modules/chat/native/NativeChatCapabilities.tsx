@@ -1,10 +1,10 @@
-// Module ID: 14460
-// Function ID: 14461
+// Module ID: 14461
+// Function ID: 14462
 // Name: NativeChatCapabilities
 // Dependencies: [17, 1380, 12021, 2]
 // Exports: nativeChatSupportsAudioEmbeds
 
-// Module 14460 (NativeChatCapabilities)
+// Module 14461 (NativeChatCapabilities)
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import react_nativeDefault from "react-native" /* 12021 */;

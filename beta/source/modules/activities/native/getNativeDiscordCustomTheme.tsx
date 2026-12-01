@@ -1,10 +1,10 @@
-// Module ID: 15973
-// Function ID: 15974
+// Module ID: 15974
+// Function ID: 15975
 // Name: getNativeDiscordCustomTheme
 // Dependencies: [5068, 5250, 1242, 5214, 5051, 5041, 2]
 // Exports: default
 
-// Module 15973 (getNativeDiscordCustomTheme)
+// Module 15974 (getNativeDiscordCustomTheme)
 import MobileThemesUtils from "MobileThemesUtils" /* 5250 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5068 */;
 import size from "module_2" /* 2 */;

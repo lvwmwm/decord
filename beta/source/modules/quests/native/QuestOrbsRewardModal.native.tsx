@@ -1,10 +1,10 @@
-// Module ID: 13852
-// Function ID: 13853
+// Module ID: 13853
+// Function ID: 13854
 // Name: QuestOrbsRewardModal
-// Dependencies: [32, 5, 19, 17, 5045, 1388, 2120, 6872, 21, 6131, 13852, 2121, 5044, 575, 1496, 1630, 9466, 7199, 7248, 1112, 2025, 5731, 13853, 13854, 13855, 504, 11258, 1091, 9910, 13856, 9891, 6875, 9275, 7481, 5635, 5642, 2]
+// Dependencies: [32, 5, 19, 17, 5045, 1388, 2120, 6872, 21, 6131, 13853, 2121, 5044, 575, 1496, 1630, 9466, 7199, 7248, 1112, 2025, 5731, 13854, 13855, 13856, 504, 11258, 1091, 9910, 13857, 9891, 6875, 9275, 7481, 5635, 5642, 2]
 // Exports: default, openQuestOrbsRewardModal
 
-// Module 13852 (QuestOrbsRewardModal)
+// Module 13853 (QuestOrbsRewardModal)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
@@ -13,8 +13,8 @@ import FastImageDefault from "FastImage" /* 5731 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import XSmallIcon from "XSmallIcon" /* 7248 */;
 import OrbsIcon2 from "OrbsIcon" /* 9466 */;
-import _modDef13853 from "module_13853" /* 13853 */;
 import _modDef13854 from "module_13854" /* 13854 */;
+import _modDef13855 from "module_13855" /* 13855 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -44,7 +44,7 @@ let obj3;
 let obj4;
 let obj6;
 let tmp17;
-const _modDef13855 = tmp17(13855);
+const _modDef13856 = tmp17(13856);
 function OrbsBalance(balance) {
   let items;
   balance = balance.balance;
@@ -91,7 +91,7 @@ function StaticOrb() {
   let tmp2;
   const obj = { style: { width: "100%", height: "100%" }, children: gesture(tmp2, obj2) };
   obj2 = { source: obj3, style: tmp.animatedOrb, fadeDuration: 0 };
-  obj3 = { uri: _modDef13853 };
+  obj3 = { uri: _modDef13854 };
   tmp = closure_25();
   tmp2 = FastImageDefault;
   return gesture(metroImportAll, obj);
@@ -150,11 +150,11 @@ function AnimatedOrbContainer(isAppActive) {
     tmp13 = gesture(tmp12, obj2);
   }
   items1 = [tmp13, , ];
-  const obj3 = { uri: _modDef13854, style: items2, onLoad: callback1, animate: !tmp15Result && isAppActive };
+  const obj3 = { uri: _modDef13855, style: items2, onLoad: callback1, animate: !tmp15Result && isAppActive };
   items2 = [tmp.animatedOrb, (tmp15Result || !first1) && { opacity: 0 }];
   items1[1] = gesture(closure_24, obj3);
   if (tmp15Result) {
-    const obj4 = { uri: _modDef13855, style: tmp.animatedOrb, onLoad: callback, animate: isAppActive };
+    const obj4 = { uri: _modDef13856, style: tmp.animatedOrb, onLoad: callback, animate: isAppActive };
     tmp15Result = gesture(closure_24, obj4);
   }
   items1[2] = tmp15Result;

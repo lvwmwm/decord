@@ -1,9 +1,9 @@
-// Module ID: 20364
-// Function ID: 20365
+// Module ID: 20365
+// Function ID: 20366
 // Name: InappropriateConversationsManager
 // Dependencies: [10300, 5939, 7476, 2]
 
-// Module 20364 (InappropriateConversationsManager)
+// Module 20365 (InappropriateConversationsManager)
 import clampDefault from "clamp" /* 5939 */;
 import SoundUtils from "SoundUtils" /* 10300 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;

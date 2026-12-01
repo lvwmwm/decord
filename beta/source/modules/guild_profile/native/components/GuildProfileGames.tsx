@@ -1,7 +1,7 @@
 // Module ID: 8745
 // Function ID: 8746
 // Name: GuildProfileGames
-// Dependencies: [19, 17, 21, 5044, 575, 8746, 8755, 14309, 5635, 14313, 5726, 5258, 14314, 2121, 6153, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 8746, 8755, 14310, 5635, 14314, 5726, 5258, 14315, 2121, 6153, 2]
 // Exports: default
 
 // Module 8745 (GuildProfileGames)
@@ -21,7 +21,7 @@ let hasOwnProperty;
 let metroRequire;
 let rect;
 let tmp;
-const GameIconDefault = tmp(14309);
+const GameIconDefault = tmp(14310);
 function ClickableGameIcon(game) {
   let activityLevel;
   let onPress;

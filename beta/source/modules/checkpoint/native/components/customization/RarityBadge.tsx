@@ -1,10 +1,10 @@
-// Module ID: 12931
-// Function ID: 12932
+// Module ID: 12932
+// Function ID: 12933
 // Name: RarityBadge
 // Dependencies: [32, 19, 17, 6397, 21, 5044, 575, 6398, 7947, 6766, 5635, 1112, 9638, 2]
 // Exports: default
 
-// Module 12931 (RarityBadge)
+// Module 12932 (RarityBadge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6398 */;

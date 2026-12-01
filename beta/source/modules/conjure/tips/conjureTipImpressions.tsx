@@ -1,10 +1,10 @@
-// Module ID: 18687
-// Function ID: 18688
+// Module ID: 18688
+// Function ID: 18689
 // Name: conjureTipImpressions
 // Dependencies: [2]
 // Exports: conjureTipShownAt, countOwnMessagesSince, isConjureTipCoolingDown, recordConjureTipImpression
 
-// Module 18687 (conjureTipImpressions)
+// Module 18688 (conjureTipImpressions)
 import size from "module_2" /* 2 */;
 
 const map = new Map();

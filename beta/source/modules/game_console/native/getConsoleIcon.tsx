@@ -1,10 +1,10 @@
-// Module ID: 14328
-// Function ID: 14329
+// Module ID: 14329
+// Function ID: 14330
 // Name: getConsoleIcon
 // Dependencies: [1071, 5694, 7774, 10582, 2]
 // Exports: default, getConsoleIconForVoicePlatform
 
-// Module 14328 (getConsoleIcon)
+// Module 14329 (getConsoleIcon)
 import Constants from "Constants" /* 1071 */;
 import CallConstants from "CallConstants" /* 5694 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7774 */;

@@ -1,10 +1,10 @@
-// Module ID: 15286
-// Function ID: 15287
+// Module ID: 15287
+// Function ID: 15288
 // Name: BuildOverrideModal
-// Dependencies: [19, 17, 11924, 21, 5044, 575, 5253, 5051, 15287, 15288, 504, 12326, 2170, 7481, 5731, 5635, 1112, 5642, 6131, 2]
+// Dependencies: [19, 17, 11924, 21, 5044, 575, 5253, 5051, 15288, 15289, 504, 12326, 2170, 7481, 5731, 5635, 1112, 5642, 6131, 2]
 // Exports: default
 
-// Module 15286 (BuildOverrideModal)
+// Module 15287 (BuildOverrideModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12326 */;
@@ -56,9 +56,9 @@ export default function BuildOverrideModal(overrideUrl) {
   const tmp4 = stateFromStores(5253)();
   const obj = str(5051);
   if (obj.isThemeDark(tmp4)) {
-    tmp2Result = tmp2(15287);
-  } else {
     tmp2Result = tmp2(15288);
+  } else {
+    tmp2Result = tmp2(15289);
   }
   const items = [BuildOverrideStore];
   const items1 = [str];

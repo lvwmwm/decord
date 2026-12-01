@@ -1,17 +1,17 @@
-// Module ID: 15954
-// Function ID: 15955
+// Module ID: 15955
+// Function ID: 15956
 // Name: pictureInPictureInteractive
-// Dependencies: [5798, 1071, 6938, 10193, 15881, 15873, 9998, 15955, 2]
+// Dependencies: [5798, 1071, 6938, 10193, 15882, 15874, 9998, 15956, 2]
 
-// Module 15954 (pictureInPictureInteractive)
+// Module 15955 (pictureInPictureInteractive)
 import Constants2 from "Constants" /* 1071 */;
 import FramesConstants from "FramesConstants" /* 6938 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9998 */;
 import Constants3 from "Constants" /* 10193 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 15873 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 15955 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 15874 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 15956 */;
 import Constants from "Constants" /* 5798 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15881 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15882 */;
 import size from "module_2" /* 2 */;
 
 let RPC_AUTHENTICATED_SCOPE;

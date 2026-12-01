@@ -1,10 +1,10 @@
-// Module ID: 19087
-// Function ID: 19088
+// Module ID: 19088
+// Function ID: 19089
 // Name: ChannelDetailsLinkedLobby
 // Dependencies: [19, 17, 1071, 21, 5044, 575, 7516, 5635, 1112, 2189, 2]
 // Exports: default
 
-// Module 19087 (ChannelDetailsLinkedLobby)
+// Module 19088 (ChannelDetailsLinkedLobby)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

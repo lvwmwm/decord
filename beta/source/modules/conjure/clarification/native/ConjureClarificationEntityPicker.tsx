@@ -1,10 +1,10 @@
-// Module ID: 18835
-// Function ID: 18836
+// Module ID: 18836
+// Function ID: 18837
 // Name: ConjureClarificationEntityPicker
-// Dependencies: [19, 4974, 4915, 21, 18575, 6141, 6145, 18658, 7053, 5258, 11466, 18675, 18836, 18528, 18837, 504, 7603, 11773, 1112, 4246, 18553, 2]
+// Dependencies: [19, 4974, 4915, 21, 18576, 6141, 6145, 18659, 7053, 5258, 11466, 18676, 18837, 18529, 18838, 504, 7603, 11773, 1112, 4246, 18554, 2]
 // Exports: default
 
-// Module 18835 (ConjureClarificationEntityPicker)
+// Module 18836 (ConjureClarificationEntityPicker)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
 import _modDef4246 from "module_4246" /* 4246 */;
@@ -14,9 +14,9 @@ import TableRow2 from "TableRow" /* 6145 */;
 import ConjureUtils from "ConjureUtils" /* 7603 */;
 import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11466 */;
 import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11773 */;
-import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 18553 */;
-import ConjureClarification from "ConjureClarification" /* 18658 */;
-import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 18675 */;
+import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 18554 */;
+import ConjureClarification from "ConjureClarification" /* 18659 */;
+import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 18676 */;
 import react from "react" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 4974 */;
 import GuildStore from "GuildStore" /* 4915 */;
@@ -90,7 +90,7 @@ function ProjectPicker(arg0) {
       name = first.name;
     }
     if (name == null) {
-      const tmp4Result = tmp4(18658);
+      const tmp4Result = tmp4(18659);
       name = tmp4Result.clarificationPickerPlaceholder("project", false);
     }
     let obj = { hasIcons: false, children: null };

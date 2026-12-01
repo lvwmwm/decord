@@ -1,16 +1,16 @@
-// Module ID: 19496
-// Function ID: 19497
+// Module ID: 19497
+// Function ID: 19498
 // Name: VoicePanelHeaderUserState
-// Dependencies: [19, 6934, 21, 1655, 8491, 5044, 575, 19497, 19495, 8650, 7056, 11791, 504, 5254, 2]
+// Dependencies: [19, 6934, 21, 1655, 8491, 5044, 575, 19498, 19496, 8650, 7056, 11791, 504, 5254, 2]
 
-// Module 19496 (VoicePanelHeaderUserState)
+// Module 19497 (VoicePanelHeaderUserState)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import NativeViewDefault from "NativeView" /* 7056 */;
 import native from "native" /* 8491 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
-import useStableParticipant from "useStableParticipant" /* 19495 */;
-import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 19497 */;
+import useStableParticipant from "useStableParticipant" /* 19496 */;
+import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 19498 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
 import module_1655 from "module_1655" /* 1655 */;
@@ -49,7 +49,7 @@ function useVoicePanelHeaderUserStateIcons(participant, guildId, userIcons) {
       let obj3 = { style: tmp.floatingIcon, state: tmp9.videoIconState };
       let arr = push(<BackgroundBlurView key="video" blurTheme="dark" style={tmp.floatingIconWrapper}>{null}</BackgroundBlurView>);
     }
-    if (tmp9.type === tmp11(19497).VoicePanelCardUserStateIconType.MUTE_DEAFEN_ICON) {
+    if (tmp9.type === tmp11(19498).VoicePanelCardUserStateIconType.MUTE_DEAFEN_ICON) {
       let tmp35 = jsx;
       let push2 = items.push;
       let tmp36 = jsx;

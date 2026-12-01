@@ -1,10 +1,10 @@
-// Module ID: 12943
-// Function ID: 12944
+// Module ID: 12944
+// Function ID: 12945
 // Name: createAppMessageEmbed
-// Dependencies: [32, 1388, 7653, 2166, 1501, 12944, 6972, 12945, 12394, 1112, 12946, 10089, 7652, 10088, 12947, 12948, 1414, 1381, 8356, 12300, 6381, 5696, 5229, 1628, 10113, 7539, 5725, 1256, 2]
+// Dependencies: [32, 1388, 7653, 2166, 1501, 12945, 6972, 12946, 12394, 1112, 12947, 10089, 7652, 10088, 12948, 12949, 1414, 1381, 8356, 12300, 6381, 5696, 5229, 1628, 10113, 7539, 5725, 1256, 2]
 // Exports: createAppMessageEmbed, getAppLinkGateResult, handleTapAppMessageEmbed
 
-// Module 12943 (createAppMessageEmbed)
+// Module 12944 (createAppMessageEmbed)
 import intl7 from "intl" /* 1112 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import URLUtilsDefault from "URLUtils" /* 1381 */;
@@ -25,11 +25,11 @@ import AppLauncherUtils from "AppLauncherUtils" /* 10089 */;
 import ApplicationUtils from "ApplicationUtils" /* 10113 */;
 import GamesActionCreatorsDefault from "GamesActionCreators" /* 12300 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12944 */;
-import ContentClassificationVisibility from "ContentClassificationVisibility" /* 12945 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 12946 */;
-import getPlayInContext from "getPlayInContext" /* 12947 */;
-import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 12948 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12945 */;
+import ContentClassificationVisibility from "ContentClassificationVisibility" /* 12946 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 12947 */;
+import getPlayInContext from "getPlayInContext" /* 12948 */;
+import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 12949 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserStore from "UserStore" /* 1388 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;

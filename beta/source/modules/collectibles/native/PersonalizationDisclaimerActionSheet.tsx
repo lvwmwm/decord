@@ -1,10 +1,10 @@
-// Module ID: 17542
-// Function ID: 17543
+// Module ID: 17543
+// Function ID: 17544
 // Name: PersonalizationDisclaimerActionSheet
 // Dependencies: [19, 1071, 21, 5044, 575, 5723, 2189, 5272, 5635, 1112, 6864, 5642, 12485, 5258, 2]
 // Exports: default
 
-// Module 17542 (PersonalizationDisclaimerActionSheet)
+// Module 17543 (PersonalizationDisclaimerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;

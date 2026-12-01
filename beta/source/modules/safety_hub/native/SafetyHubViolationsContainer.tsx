@@ -1,10 +1,10 @@
-// Module ID: 16258
-// Function ID: 16259
+// Module ID: 16259
+// Function ID: 16260
 // Name: SafetyHubViolationsContainer
-// Dependencies: [32, 19, 17, 7913, 7887, 1071, 21, 5044, 575, 12548, 7943, 5635, 1112, 14063, 9818, 7886, 11, 16259, 7888, 6131, 12546, 2121, 12551, 504, 1257, 12549, 2]
+// Dependencies: [32, 19, 17, 7913, 7887, 1071, 21, 5044, 575, 12548, 7943, 5635, 1112, 14064, 9818, 7886, 11, 16260, 7888, 6131, 12546, 2121, 12551, 504, 1257, 12549, 2]
 // Exports: ConnectedSafetyHubViolationsContainer
 
-// Module 16258 (SafetyHubViolationsContainer)
+// Module 16259 (SafetyHubViolationsContainer)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
@@ -94,7 +94,7 @@ function SafetyHubViolationsHeader(count) {
   items1[1] = unpackModuleId(Text2, { variant: "footnote/normal", color: "text-muted", children: stringResult });
   items[1] = authStore2(metroRequire, obj4);
   if (opened) {
-    ChevronSmallDownIcon = tmp7(14063).ChevronSmallUpIcon;
+    ChevronSmallDownIcon = tmp7(14064).ChevronSmallUpIcon;
   } else {
     ChevronSmallDownIcon = tmp7(9818).ChevronSmallDownIcon;
   }
@@ -255,7 +255,7 @@ class SafetyHubViolationsContainer {
     let obj11;
     let obj9;
     let status;
-    const f110233 = (classification) => {
+    const f110237 = (classification) => {
       const obj = { classification };
       return closure_1_11(ClassificationDetail, obj, classification.id);
     };
@@ -305,9 +305,9 @@ class SafetyHubViolationsContainer {
     items3[0] = closure_11(SafetyHubViolationsHeader, obj4);
     if (opened) {
       const obj5 = { style: tmp.separator };
-      const items4 = [closure_11(stateFromStores, obj5), memo.length > 0 && memo.map(f110233), , , ];
+      const items4 = [closure_11(stateFromStores, obj5), memo.length > 0 && memo.map(f110237), , , ];
       let tmp11Result = memo.length < classifications.length;
-      memo.length > 0 && memo.map(f110233);
+      memo.length > 0 && memo.map(f110237);
       if (tmp11Result) {
         const obj6 = { children: items5 };
         const obj7 = { style: tmp.separator };

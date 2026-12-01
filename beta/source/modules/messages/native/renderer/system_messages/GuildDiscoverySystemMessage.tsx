@@ -1,12 +1,12 @@
-// Module ID: 14398
-// Function ID: 14399
+// Module ID: 14399
+// Function ID: 14400
 // Name: GuildDiscoverySystemMessage
-// Dependencies: [4893, 4915, 1112, 14381, 2]
+// Dependencies: [4893, 4915, 1112, 14382, 2]
 // Exports: createGuildDiscoveryDisqualifiedSystemMessage, createGuildDiscoveryGracePeriodFinalWarningSystemMessage, createGuildDiscoveryGracePeriodInitialWarningSystemMessage, createGuildDiscoveryRequalifiedSystemMessage
 
-// Module 14398 (GuildDiscoverySystemMessage)
+// Module 14399 (GuildDiscoverySystemMessage)
 import intl3 from "intl" /* 1112 */;
-import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
+import createCommonMessageDefault from "createCommonMessage" /* 14382 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
 import GuildStore from "GuildStore" /* 4915 */;
 import size from "module_2" /* 2 */;

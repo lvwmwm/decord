@@ -1,17 +1,17 @@
-// Module ID: 18485
-// Function ID: 18486
+// Module ID: 18486
+// Function ID: 18487
 // Name: useConjurePublishReview
-// Dependencies: [5, 32, 19, 4915, 4976, 1388, 6935, 7707, 1071, 6936, 18486, 18488, 18489, 18490, 504, 18495, 18479, 18496, 18480, 8528, 7668, 2]
+// Dependencies: [5, 32, 19, 4915, 4976, 1388, 6935, 7707, 1071, 6936, 18487, 18489, 18490, 18491, 504, 18496, 18480, 18497, 18481, 8528, 7668, 2]
 // Exports: default
 
-// Module 18485 (useConjurePublishReview)
+// Module 18486 (useConjurePublishReview)
 import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 8528 */;
-import conjurePublishReview from "conjurePublishReview" /* 18479 */;
-import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 18486 */;
-import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 18489 */;
-import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 18490 */;
+import conjurePublishReview from "conjurePublishReview" /* 18480 */;
+import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 18487 */;
+import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 18490 */;
+import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 18491 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -28,7 +28,7 @@ let _require, c1, c4, closure_2, constants, dependencyMap, importDefault;
 let closure_12;
 let tmp;
 let unpackModuleId;
-const useConjureViewPlacementDefault = tmp(18496);
+const useConjureViewPlacementDefault = tmp(18497);
 let isProjectOwner = ConjureProjectStore.isProjectOwner;
 ({ ChannelTypes: unpackModuleId, Permissions: closure_12 } = Constants);
 let items = ["app_channel", ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY, ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL];
@@ -209,7 +209,7 @@ export default function useConjurePublishReview(id, arg1) {
   if (null == tmp20) {
     length = memo.filter((creates) => creates.creates).length;
   } else {
-    const conjureViewPlacementCreatedChannels = tmp4(18480).conjureViewPlacementCreatedChannels;
+    const conjureViewPlacementCreatedChannels = tmp4(18481).conjureViewPlacementCreatedChannels;
     const draft = tmp20.draft;
     require("conjureViewPlacement");
     if (appChannels == null) {

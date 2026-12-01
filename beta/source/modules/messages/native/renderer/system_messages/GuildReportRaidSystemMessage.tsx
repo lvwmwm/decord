@@ -1,18 +1,18 @@
-// Module ID: 14422
-// Function ID: 14423
+// Module ID: 14423
+// Function ID: 14424
 // Name: GuildReportRaidSystemMessage
-// Dependencies: [4893, 4915, 14376, 12010, 14419, 14380, 14420, 14381, 1112, 1417, 1414, 2]
+// Dependencies: [4893, 4915, 14377, 12010, 14420, 14381, 14421, 14382, 1112, 1417, 1414, 2]
 // Exports: createGuildReportRaidSystemMessage
 
-// Module 14422 (GuildReportRaidSystemMessage)
+// Module 14423 (GuildReportRaidSystemMessage)
 import intl3 from "intl" /* 1112 */;
 import AvatarUtils from "AvatarUtils" /* 1414 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 14376 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
-import GuildAlertModeSystemMessage from "GuildAlertModeSystemMessage" /* 14419 */;
-import getTagPropertiesDefault from "getTagProperties" /* 14420 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 14377 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14381 */;
+import GuildAlertModeSystemMessage from "GuildAlertModeSystemMessage" /* 14420 */;
+import getTagPropertiesDefault from "getTagProperties" /* 14421 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
 import GuildStore from "GuildStore" /* 4915 */;
 import size from "module_2" /* 2 */;
@@ -52,7 +52,7 @@ export function createGuildReportRaidSystemMessage(roleStyle) {
   }
   const obj4 = { content: intl.formatToParts(intl3.t["MTmH+u"], obj3), username: intl2.string(intl3.t.hG1StD), usernameColor: automodUsernameColor, avatarURL: ensureAvatarSource(makeSource(tmp8Result4.getAutomodAvatarURL())).uri };
   const tmp11 = getTagPropertiesDefault({ message, channel, isSystemDM: true, colors: tmp3 });
-  const merged = Object.assign(tmp(14381)(roleStyle));
+  const merged = Object.assign(tmp(14382)(roleStyle));
   intl = tmp8(1112).intl;
   intl2 = tmp8(1112).intl;
   if (automodUsernameColor == null) {

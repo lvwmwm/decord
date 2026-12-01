@@ -1,10 +1,10 @@
-// Module ID: 17849
-// Function ID: 17850
+// Module ID: 17850
+// Function ID: 17851
 // Name: RedesignCategory
-// Dependencies: [19, 17, 8291, 7475, 6168, 6124, 21, 5044, 1380, 575, 5635, 13800, 6153, 9818, 12048, 11408, 504, 5660, 11529, 17850, 17851, 7471, 1112, 7545, 12049, 7285, 2]
+// Dependencies: [19, 17, 8291, 7475, 6168, 6124, 21, 5044, 1380, 575, 5635, 13801, 6153, 9818, 12048, 11408, 504, 5660, 11529, 17851, 17852, 7471, 1112, 7545, 12049, 7285, 2]
 // Exports: CategoryChannel, RecentlyActiveCategory, SuggestedCategory, useCategoryPressEvents
 
-// Module 17849 (RedesignCategory)
+// Module 17850 (RedesignCategory)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
@@ -14,8 +14,8 @@ import CircleXIcon from "CircleXIcon" /* 7285 */;
 import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7471 */;
 import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7545 */;
 import useFavoritesGuildCategoryAddActionDefault from "useFavoritesGuildCategoryAddAction" /* 11529 */;
-import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 17850 */;
-import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 17851 */;
+import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 17851 */;
+import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 17852 */;
 import react from "react" /* 19 */;
 import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 8291 */;
 import CategoryCollapseStore from "CategoryCollapseStore" /* 7475 */;
@@ -92,7 +92,7 @@ function renderCategoryItem(muted) {
     Icon = trailingAction.Icon;
   }
   if (Icon == null) {
-    Icon = trailingAction(13800).PlusMediumIcon;
+    Icon = trailingAction(13801).PlusMediumIcon;
   }
   let tmp10Result = null;
   if (null != trailingAction) {

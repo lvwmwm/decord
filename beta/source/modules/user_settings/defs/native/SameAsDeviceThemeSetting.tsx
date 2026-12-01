@@ -1,13 +1,13 @@
-// Module ID: 16930
-// Function ID: 16931
+// Module ID: 16931
+// Function ID: 16932
 // Name: SameAsDeviceThemeSetting
-// Dependencies: [1192, 9556, 504, 16621, 11972, 1112, 2]
+// Dependencies: [1192, 9556, 504, 16622, 11972, 1112, 2]
 
-// Module 16930 (SameAsDeviceThemeSetting)
+// Module 16931 (SameAsDeviceThemeSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1112 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 16621 */;
+import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 16622 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;

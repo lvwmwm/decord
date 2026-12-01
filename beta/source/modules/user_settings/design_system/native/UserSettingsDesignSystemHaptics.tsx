@@ -1,10 +1,10 @@
-// Module ID: 17481
-// Function ID: 17482
+// Module ID: 17482
+// Function ID: 17483
 // Name: UserSettingsDesignSystemHaptics
 // Dependencies: [19, 17, 21, 5044, 5642, 5260, 5261, 6116, 6146, 5635, 5262, 2]
 // Exports: default
 
-// Module 17481 (UserSettingsDesignSystemHaptics)
+// Module 17482 (UserSettingsDesignSystemHaptics)
 import react_native from "react-native" /* 17 */;
 import HapticUtils from "HapticUtils" /* 5260 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5261 */;

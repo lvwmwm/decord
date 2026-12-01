@@ -1,12 +1,12 @@
-// Module ID: 13117
-// Function ID: 13118
+// Module ID: 13118
+// Function ID: 13119
 // Name: useShowTryItOutButtonInAppLauncher
-// Dependencies: [10111, 13118, 10087, 2]
+// Dependencies: [10111, 13119, 10087, 2]
 // Exports: default
 
-// Module 13117 (useShowTryItOutButtonInAppLauncher)
+// Module 13118 (useShowTryItOutButtonInAppLauncher)
 import getPrimaryAppCommand from "getPrimaryAppCommand" /* 10111 */;
-import useIsAppDMDefault from "useIsAppDM" /* 13118 */;
+import useIsAppDMDefault from "useIsAppDM" /* 13119 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

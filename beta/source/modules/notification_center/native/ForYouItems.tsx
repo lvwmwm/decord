@@ -1,9 +1,9 @@
-// Module ID: 18282
-// Function ID: 18283
+// Module ID: 18283
+// Function ID: 18284
 // Name: ForYouItems
-// Dependencies: [5, 32, 19, 17, 5045, 2166, 4893, 4915, 1388, 18276, 1071, 6843, 21, 5044, 5635, 575, 6120, 18281, 1112, 1406, 14432, 12240, 11706, 10868, 8086, 504, 8819, 1187, 13635, 18283, 1502, 5759, 5847, 6950, 1257, 14492, 9780, 12174, 5726, 12197, 2121, 5258, 18284, 5751, 18278, 7544, 18285, 18286, 11, 6153, 18287, 6951, 15079, 1503, 4869, 5705, 18297, 18298, 18299, 18300, 18301, 18307, 674, 18308, 18309, 1256, 18280, 8488, 11814, 7483, 18310, 2]
+// Dependencies: [5, 32, 19, 17, 5045, 2166, 4893, 4915, 1388, 18277, 1071, 6843, 21, 5044, 5635, 575, 6120, 18282, 1112, 1406, 14433, 12240, 11706, 10868, 8086, 504, 8819, 1187, 13636, 18284, 1502, 5759, 5847, 6950, 1257, 14493, 9780, 12174, 5726, 12197, 2121, 5258, 18285, 5751, 18279, 7544, 18286, 18287, 11, 6153, 18288, 6951, 15080, 1503, 4869, 5705, 18298, 18299, 18300, 18301, 18302, 18308, 674, 18309, 18310, 1256, 18281, 8488, 11814, 7483, 18311, 2]
 
-// Module 18282 (ForYouItems)
+// Module 18283 (ForYouItems)
 import nativeDefault from "native" /* 575 */;
 import _mod674 from "module_674" /* 674 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
@@ -15,17 +15,17 @@ import handleSupportedURLDefault from "handleSupportedURL" /* 5847 */;
 import CustomMarkupAll from "CustomMarkup" /* 6120 */;
 import PushNotificationConstants from "PushNotificationConstants" /* 6843 */;
 import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 6950 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13635 */;
-import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 18280 */;
-import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 18281 */;
-import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 18297 */;
-import ForYouRecentActivitySectionHeader from "ForYouRecentActivitySectionHeader" /* 18298 */;
-import ForYouHoistedItemsHeader from "ForYouHoistedItemsHeader" /* 18299 */;
-import ForYouSuggestedFriendsSectionHeaderDefault from "ForYouSuggestedFriendsSectionHeader" /* 18300 */;
-import ForYouSuggestedFriendRowDefault from "ForYouSuggestedFriendRow" /* 18301 */;
-import ForYouShowAllRow from "ForYouShowAllRow" /* 18307 */;
-import ForYouUnreadClearedState from "ForYouUnreadClearedState" /* 18308 */;
-import ForYouLoadMore from "ForYouLoadMore" /* 18309 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13636 */;
+import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 18281 */;
+import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 18282 */;
+import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 18298 */;
+import ForYouRecentActivitySectionHeader from "ForYouRecentActivitySectionHeader" /* 18299 */;
+import ForYouHoistedItemsHeader from "ForYouHoistedItemsHeader" /* 18300 */;
+import ForYouSuggestedFriendsSectionHeaderDefault from "ForYouSuggestedFriendsSectionHeader" /* 18301 */;
+import ForYouSuggestedFriendRowDefault from "ForYouSuggestedFriendRow" /* 18302 */;
+import ForYouShowAllRow from "ForYouShowAllRow" /* 18308 */;
+import ForYouUnreadClearedState from "ForYouUnreadClearedState" /* 18309 */;
+import ForYouLoadMore from "ForYouLoadMore" /* 18310 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -35,7 +35,7 @@ import ApplicationStore from "ApplicationStore" /* 2166 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
 import GuildStore from "GuildStore" /* 4915 */;
 import UserStore from "UserStore" /* 1388 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 18276 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 18277 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
@@ -177,7 +177,7 @@ function ForYouMessagePreviewV2(item) {
         first = embeds[0];
       }
     }
-    const tmp19 = guild_id(14432)(first);
+    const tmp19 = guild_id(14433)(first);
     result = stringResult;
     if (null != tmp19) {
       const tmp4Result = item(12240);

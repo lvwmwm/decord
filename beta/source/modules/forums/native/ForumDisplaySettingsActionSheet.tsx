@@ -1,10 +1,10 @@
-// Module ID: 13811
-// Function ID: 13812
+// Module ID: 13812
+// Function ID: 13813
 // Name: ForumDisplaySettingsActionSheet
 // Dependencies: [32, 19, 4893, 12448, 21, 1112, 4902, 4903, 4904, 504, 5605, 8117, 7547, 7508, 8509, 5276, 6116, 575, 7252, 7254, 2]
 // Exports: default
 
-// Module 13811 (ForumDisplaySettingsActionSheet)
+// Module 13812 (ForumDisplaySettingsActionSheet)
 import Tracking from "Tracking" /* 8117 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

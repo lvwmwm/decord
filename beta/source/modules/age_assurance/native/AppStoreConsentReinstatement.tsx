@@ -1,10 +1,10 @@
-// Module ID: 19860
-// Function ID: 19861
+// Module ID: 19861
+// Function ID: 19862
 // Name: AppStoreConsentReinstatement
 // Dependencies: [5, 5707, 1388, 3, 8068, 8063, 1380, 8075, 8076, 2]
 // Exports: beginAppStoreConsentReinstatement, cancelAppStoreConsentReinstatement, isAppStoreConsentReinstatementEnabledForSession, settleAppStoreConsentReinstatement
 
-// Module 19860 (AppStoreConsentReinstatement)
+// Module 19861 (AppStoreConsentReinstatement)
 import LoggerDefault from "Logger" /* 3 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8063 */;

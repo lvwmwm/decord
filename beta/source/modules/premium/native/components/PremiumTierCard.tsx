@@ -1,10 +1,10 @@
-// Module ID: 14056
-// Function ID: 14057
+// Module ID: 14057
+// Function ID: 14058
 // Name: PremiumTierCard
-// Dependencies: [19, 17, 1390, 9127, 21, 5044, 575, 5599, 1091, 5731, 2175, 14057, 14058, 9245, 9148, 9149, 9240, 6146, 2]
+// Dependencies: [19, 17, 1390, 9127, 21, 5044, 575, 5599, 1091, 5731, 2175, 14058, 14059, 9245, 9148, 9149, 9240, 6146, 2]
 // Exports: default
 
-// Module 14056 (PremiumTierCard)
+// Module 14057 (PremiumTierCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -61,9 +61,9 @@ export default function _default(premiumType) {
     textLogoTier2 = tmp.textLogoTier2;
   }
   if (PremiumTypes.TIER_0 === premiumType) {
-    tmp5Result = tmp5(14057);
-  } else if (PremiumTypes.TIER_1 === premiumType) {
     tmp5Result = tmp5(14058);
+  } else if (PremiumTypes.TIER_1 === premiumType) {
+    tmp5Result = tmp5(14059);
   } else if (PremiumTypes.TIER_2 === premiumType) {
     tmp5Result = tmp5(9245);
   }

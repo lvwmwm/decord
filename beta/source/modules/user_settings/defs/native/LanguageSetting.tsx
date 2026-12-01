@@ -1,12 +1,12 @@
-// Module ID: 17050
-// Function ID: 17051
+// Module ID: 17051
+// Function ID: 17052
 // Name: LanguageSetting
-// Dependencies: [2190, 1071, 504, 1112, 11972, 14264, 17051, 2]
+// Dependencies: [2190, 1071, 504, 1112, 11972, 14265, 17052, 2]
 
-// Module 17050 (LanguageSetting)
+// Module 17051 (LanguageSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import LanguageIcon from "LanguageIcon" /* 14264 */;
+import LanguageIcon from "LanguageIcon" /* 14265 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;

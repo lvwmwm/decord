@@ -1,10 +1,10 @@
-// Module ID: 14858
-// Function ID: 14859
+// Module ID: 14859
+// Function ID: 14860
 // Name: ApplicationPresenceUtils
 // Dependencies: [4893, 2]
 // Exports: shouldDisableUserPresenceInChannel
 
-// Module 14858 (ApplicationPresenceUtils)
+// Module 14859 (ApplicationPresenceUtils)
 import ChannelStore from "ChannelStore" /* 4893 */;
 import size from "module_2" /* 2 */;
 

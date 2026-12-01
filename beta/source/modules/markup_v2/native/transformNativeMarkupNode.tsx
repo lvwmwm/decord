@@ -1,9 +1,9 @@
-// Module ID: 14216
-// Function ID: 14217
+// Module ID: 14217
+// Function ID: 14218
 // Name: transformNativeMarkupNode
-// Dependencies: [32, 6121, 7179, 7178, 14217, 14218, 14219, 14221, 2]
+// Dependencies: [32, 6121, 7179, 7178, 14218, 14219, 14220, 14222, 2]
 
-// Module 14216 (transformNativeMarkupNode)
+// Module 14217 (transformNativeMarkupNode)
 import MarkupTypes from "MarkupTypes" /* 6121 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;

@@ -1,27 +1,27 @@
-// Module ID: 19321
-// Function ID: 19322
+// Module ID: 19322
+// Function ID: 19323
 // Name: ShopIllocon
-// Dependencies: [19, 21, 19322, 19323, 19324, 7262, 5731, 2]
+// Dependencies: [19, 21, 19323, 19324, 19325, 7262, 5731, 2]
 // Exports: ShopIllocon
 
-// Module 19321 (ShopIllocon)
+// Module 19322 (ShopIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 5731 */;
 import react_native from "react-native" /* 7262 */;
-import _modDef19322 from "module_19322" /* 19322 */;
 import _modDef19323 from "module_19323" /* 19323 */;
 import _modDef19324 from "module_19324" /* 19324 */;
+import _modDef19325 from "module_19325" /* 19325 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19322 };
+let obj2 = { uri: _modDef19323 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19323 };
-({ uri: _modDef19323 });
-obj[3] = { uri: _modDef19324 };
+obj[2] = { uri: _modDef19324 };
 ({ uri: _modDef19324 });
+obj[3] = { uri: _modDef19325 };
+({ uri: _modDef19325 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ShopIllocon.native.tsx");
 

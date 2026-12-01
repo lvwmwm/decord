@@ -1,10 +1,10 @@
-// Module ID: 14952
-// Function ID: 14953
+// Module ID: 14953
+// Function ID: 14954
 // Name: UserProfileVoiceSettings
-// Dependencies: [19, 17, 6924, 6814, 2133, 4976, 5852, 1071, 1082, 5856, 21, 5044, 6382, 504, 6804, 8709, 10536, 5869, 10393, 5997, 10399, 6141, 14953, 1112, 6005, 14954, 14956, 7557, 8659, 10506, 14957, 13524, 1257, 14959, 10641, 7279, 5635, 13626, 14325, 8089, 5258, 8686, 8682, 2]
+// Dependencies: [19, 17, 6924, 6814, 2133, 4976, 5852, 1071, 1082, 5856, 21, 5044, 6382, 504, 6804, 8709, 10536, 5869, 10393, 5997, 10399, 6141, 14954, 1112, 6005, 14955, 14957, 7557, 8659, 10506, 14958, 13525, 1257, 14960, 10641, 7279, 5635, 13627, 14326, 8089, 5258, 8686, 8682, 2]
 // Exports: default
 
-// Module 14952 (UserProfileVoiceSettings)
+// Module 14953 (UserProfileVoiceSettings)
 import react_native from "react-native" /* 17 */;
 import Constants2 from "Constants" /* 1082 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
@@ -13,8 +13,8 @@ import Constants3 from "Constants" /* 5856 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5997 */;
 import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 6005 */;
 import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 8686 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13626 */;
-import completeStreamVolumeMovedTutorialDefault from "completeStreamVolumeMovedTutorial" /* 14956 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13627 */;
+import completeStreamVolumeMovedTutorialDefault from "completeStreamVolumeMovedTutorial" /* 14957 */;
 import react from "react" /* 19 */;
 import SoundboardStore from "SoundboardStore" /* 6924 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;

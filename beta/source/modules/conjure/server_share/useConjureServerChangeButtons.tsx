@@ -1,10 +1,10 @@
-// Module ID: 18848
-// Function ID: 18849
+// Module ID: 18849
+// Function ID: 18850
 // Name: useConjureServerChangeButtons
-// Dependencies: [4915, 7660, 6935, 4246, 504, 1112, 7576, 18574, 2]
+// Dependencies: [4915, 7660, 6935, 4246, 504, 1112, 7576, 18575, 2]
 // Exports: default
 
-// Module 18848 (useConjureServerChangeButtons)
+// Module 18849 (useConjureServerChangeButtons)
 import _modDef4246 from "module_4246" /* 4246 */;
 import ConjureProjectStore2 from "ConjureProjectStore" /* 6935 */;
 import GuildStore from "GuildStore" /* 4915 */;

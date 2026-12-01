@@ -1,10 +1,10 @@
-// Module ID: 20140
-// Function ID: 20141
+// Module ID: 20141
+// Function ID: 20142
 // Name: RolePermissionTemplatesActionSheet
-// Dependencies: [19, 17, 1071, 21, 5044, 575, 1257, 5258, 5725, 7508, 1112, 7547, 20118, 6047, 2]
+// Dependencies: [19, 17, 1071, 21, 5044, 575, 1257, 5258, 5725, 7508, 1112, 7547, 20119, 6047, 2]
 // Exports: default
 
-// Module 20140 (RolePermissionTemplatesActionSheet)
+// Module 20141 (RolePermissionTemplatesActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

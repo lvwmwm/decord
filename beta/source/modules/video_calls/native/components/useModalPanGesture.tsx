@@ -1,10 +1,10 @@
-// Module ID: 13840
-// Function ID: 13841
+// Module ID: 13841
+// Function ID: 13842
 // Name: useModalPanGesture
 // Dependencies: [1655, 5304, 1708, 5645, 6131, 2]
 // Exports: default
 
-// Module 13840 (useModalPanGesture)
+// Module 13841 (useModalPanGesture)
 import _mod1655 from "module_1655" /* 1655 */;
 import _mod1708 from "module_1708" /* 1708 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;

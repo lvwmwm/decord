@@ -1,10 +1,10 @@
-// Module ID: 14372
-// Function ID: 14373
+// Module ID: 14373
+// Function ID: 14374
 // Name: uploadMessageAttachments
 // Dependencies: [5, 11965, 10778, 6394, 572, 2]
 // Exports: uploadMessageAttachments
 
-// Module 14372 (uploadMessageAttachments)
+// Module 14373 (uploadMessageAttachments)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UploadStore from "UploadStore" /* 11965 */;
 import size from "module_2" /* 2 */;

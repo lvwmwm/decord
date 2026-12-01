@@ -1,10 +1,10 @@
-// Module ID: 14411
-// Function ID: 14412
+// Module ID: 14412
+// Function ID: 14413
 // Name: GuildProductPurchaseSystemMessage
-// Dependencies: [4987, 4893, 1071, 6771, 12010, 1417, 1414, 10612, 14380, 1112, 14381, 2]
+// Dependencies: [4987, 4893, 1071, 6771, 12010, 1417, 1414, 10612, 14381, 1112, 14382, 2]
 // Exports: createGuildProductPurchaseSystemMessage
 
-// Module 14411 (GuildProductPurchaseSystemMessage)
+// Module 14412 (GuildProductPurchaseSystemMessage)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import AvatarUtils from "AvatarUtils" /* 1414 */;
@@ -12,8 +12,8 @@ import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
 import useMessageAuthor from "useMessageAuthor" /* 6771 */;
 import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 10612 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
-import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14381 */;
+import createCommonMessageDefault from "createCommonMessage" /* 14382 */;
 import MessageRecord from "MessageRecord" /* 4987 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 14392
-// Function ID: 14393
+// Module ID: 14393
+// Function ID: 14394
 // Name: transformSticker
 // Dependencies: [4872, 6780, 10684, 8847, 1112, 4869, 2]
 // Exports: transformSticker
 
-// Module 14392 (transformSticker)
+// Module 14393 (transformSticker)
 import intl3 from "intl" /* 1112 */;
 import StickersConstants from "StickersConstants" /* 4872 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 18110
-// Function ID: 18111
+// Module ID: 18111
+// Function ID: 18112
 // Name: HomeDrawerShared
 // Dependencies: [19, 17, 21, 5044, 2]
 // Exports: HomeDrawerSharedItem
 
-// Module 18110 (HomeDrawerShared)
+// Module 18111 (HomeDrawerShared)
 import react_native from "react-native" /* 17 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

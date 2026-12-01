@@ -1,10 +1,10 @@
-// Module ID: 14911
-// Function ID: 14912
+// Module ID: 14912
+// Function ID: 14913
 // Name: UserProfileActivityBadges
-// Dependencies: [19, 17, 21, 5044, 14682, 8402, 7667, 7173, 6016, 11371, 10311, 7757, 14912, 14913, 575, 14914, 8590, 7156, 5635, 12208, 2]
+// Dependencies: [19, 17, 21, 5044, 14683, 8402, 7667, 7173, 6016, 11371, 10311, 7757, 14913, 14914, 575, 14915, 8590, 7156, 5635, 12208, 2]
 // Exports: EpisodeBadge, PartyBadge, TimestampBadge
 
-// Module 14911 (UserProfileActivityBadges)
+// Module 14912 (UserProfileActivityBadges)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5635 */;
@@ -12,9 +12,9 @@ import ActivityTypes from "ActivityTypes" /* 6016 */;
 import conjurePresenceActivity from "conjurePresenceActivity" /* 7667 */;
 import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 8402 */;
 import utils from "utils" /* 8590 */;
-import useTimestampTickedNow from "useTimestampTickedNow" /* 14912 */;
-import shouldShowActivityTimeBarDefault from "shouldShowActivityTimeBar" /* 14913 */;
-import Badges from "Badges" /* 14914 */;
+import useTimestampTickedNow from "useTimestampTickedNow" /* 14913 */;
+import shouldShowActivityTimeBarDefault from "shouldShowActivityTimeBar" /* 14914 */;
+import Badges from "Badges" /* 14915 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5044 */;
@@ -63,7 +63,7 @@ export function TimestampBadge(activity) {
         flag2 = false;
       }
       if (flag2) {
-        AppsIcon = tmp2(14682).HourglassIcon;
+        AppsIcon = tmp2(14683).HourglassIcon;
       } else {
         if (!isEmbeddedActivityDefault(activity)) {
           const tmp2Result = conjurePresenceActivity;

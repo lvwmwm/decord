@@ -1,10 +1,10 @@
-// Module ID: 18504
-// Function ID: 18505
+// Module ID: 18505
+// Function ID: 18506
 // Name: conjureManagedCopyStatusText
 // Dependencies: [1112, 4246, 4866, 2]
 // Exports: conjureCopySourceLine, conjureCopySyncLine
 
-// Module 18504 (conjureManagedCopyStatusText)
+// Module 18505 (conjureManagedCopyStatusText)
 import intl7 from "intl" /* 1112 */;
 import _modDef4246 from "module_4246" /* 4246 */;
 import DateUtils from "DateUtils" /* 4866 */;

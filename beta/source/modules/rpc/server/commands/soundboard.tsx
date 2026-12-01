@@ -1,9 +1,9 @@
-// Module ID: 15937
-// Function ID: 15938
+// Module ID: 15938
+// Function ID: 15939
 // Name: soundboard
 // Dependencies: [5, 6924, 1388, 5798, 1082, 5782, 10408, 7090, 10220, 10413, 10406, 7645, 10415, 6381, 2]
 
-// Module 15937 (soundboard)
+// Module 15938 (soundboard)
 import OAuth2Scopes from "OAuth2Scopes" /* 5782 */;
 import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 10220 */;
 import SoundboardActionCreators from "SoundboardActionCreators" /* 10408 */;

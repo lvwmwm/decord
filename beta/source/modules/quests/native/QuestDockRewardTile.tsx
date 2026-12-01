@@ -1,9 +1,9 @@
-// Module ID: 13844
-// Function ID: 13845
+// Module ID: 13845
+// Function ID: 13846
 // Name: QuestDockRewardTile
 // Dependencies: [32, 19, 17, 5045, 21, 5044, 575, 1380, 504, 9905, 8881, 5731, 2]
 
-// Module 13844 (QuestDockRewardTile)
+// Module 13845 (QuestDockRewardTile)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AssetUtils from "AssetUtils" /* 9905 */;

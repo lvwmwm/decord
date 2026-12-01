@@ -1,27 +1,27 @@
-// Module ID: 18783
-// Function ID: 18784
+// Module ID: 18784
+// Function ID: 18785
 // Name: BeeIllocon
-// Dependencies: [19, 21, 18784, 18785, 18786, 7262, 5731, 2]
+// Dependencies: [19, 21, 18785, 18786, 18787, 7262, 5731, 2]
 // Exports: BeeIllocon
 
-// Module 18783 (BeeIllocon)
+// Module 18784 (BeeIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 5731 */;
 import react_native from "react-native" /* 7262 */;
-import _modDef18784 from "module_18784" /* 18784 */;
 import _modDef18785 from "module_18785" /* 18785 */;
 import _modDef18786 from "module_18786" /* 18786 */;
+import _modDef18787 from "module_18787" /* 18787 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef18784 };
+let obj2 = { uri: _modDef18785 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef18785 };
-({ uri: _modDef18785 });
-obj[3] = { uri: _modDef18786 };
+obj[2] = { uri: _modDef18786 };
 ({ uri: _modDef18786 });
+obj[3] = { uri: _modDef18787 };
+({ uri: _modDef18787 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BeeIllocon.native.tsx");
 

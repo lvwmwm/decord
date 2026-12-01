@@ -1,9 +1,9 @@
-// Module ID: 15917
-// Function ID: 15918
+// Module ID: 15918
+// Function ID: 15919
 // Name: networking
 // Dependencies: [5798, 1071, 1286, 1257, 2]
 
-// Module 15917 (networking)
+// Module 15918 (networking)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import Constants2 from "Constants" /* 5798 */;

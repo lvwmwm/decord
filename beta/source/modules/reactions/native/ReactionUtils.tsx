@@ -1,7 +1,7 @@
 // Module ID: 9093
 // Function ID: 9094
 // Name: reactions/ReactionUtils
-// Dependencies: [4893, 6392, 5077, 1388, 1071, 1391, 21, 4988, 5260, 5261, 9092, 2175, 5258, 9094, 2121, 5229, 9538, 5626, 6014, 14066, 14067, 14068, 14069, 9705, 9560, 6047, 1112, 5635, 2]
+// Dependencies: [4893, 6392, 5077, 1388, 1071, 1391, 21, 4988, 5260, 5261, 9092, 2175, 5258, 9094, 2121, 5229, 9538, 5626, 6014, 14067, 14068, 14069, 14070, 9705, 9560, 6047, 1112, 5635, 2]
 // Exports: handleAddNewReactions, handleOutOfSuperReactions, handleRemoveAllReactions, handleViewPreviewReactions, handleViewReactions
 
 // Module 9093 (reactions/ReactionUtils)
@@ -19,8 +19,8 @@ import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
 import ReactionActionCreators from "ReactionActionCreators" /* 9092 */;
 import SuperReactionIcon from "SuperReactionIcon" /* 9560 */;
 import ReactionIcon from "ReactionIcon" /* 9705 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14068 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14069 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14069 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14070 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
 import MessageStore from "MessageStore" /* 6392 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
@@ -174,7 +174,7 @@ export function handleViewReactions(isPoll) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj3 = { messageId, channelId, emoji };
     ActionSheetActionCreatorsDefault;
-    const tmp21 = asyncRequire(14066, dependencyMap.paths);
+    const tmp21 = asyncRequire(14067, dependencyMap.paths);
     const merged2 = Object.assign(merged);
     openLazy(tmp21, "MessageReactions", obj3);
   }
@@ -183,7 +183,7 @@ export function handleViewReactions(isPoll) {
 export function handleViewPreviewReactions(id2, id, emoji) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { messageId: id2, channelId: id, emoji };
-  obj.openLazy(asyncRequire(14067, dependencyMap.paths), "MessagePreviewReactions", obj2);
+  obj.openLazy(asyncRequire(14068, dependencyMap.paths), "MessagePreviewReactions", obj2);
 }
 export const ADD_REACTION_ICONS = obj;
 export const ADD_REACTION_ICON_COMPONENTS = obj2;

@@ -1,9 +1,9 @@
-// Module ID: 15851
-// Function ID: 15852
+// Module ID: 15852
+// Function ID: 15853
 // Name: SystemTelecomManager
-// Dependencies: [5, 32, 17, 5850, 4897, 502, 4893, 2133, 5852, 4986, 4947, 1388, 5692, 5855, 1071, 5856, 3, 15852, 572, 15853, 1257, 6014, 6381, 6798, 11, 7850, 5997, 10358, 1270, 15854, 5660, 7848, 1380, 2123, 2]
+// Dependencies: [5, 32, 17, 5850, 4897, 502, 4893, 2133, 5852, 4986, 4947, 1388, 5692, 5855, 1071, 5856, 3, 15853, 572, 15854, 1257, 6014, 6381, 6798, 11, 7850, 5997, 10358, 1270, 15855, 5660, 7848, 1380, 2123, 2]
 
-// Module 15851 (SystemTelecomManager)
+// Module 15852 (SystemTelecomManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
@@ -20,8 +20,8 @@ import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators"
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
 import CallActionCreatorsDefault from "CallActionCreators" /* 7850 */;
 import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10358 */;
-import SystemTelecomPlatform from "SystemTelecomPlatform" /* 15853 */;
-import SystemTelecomUtils from "SystemTelecomUtils" /* 15854 */;
+import SystemTelecomPlatform from "SystemTelecomPlatform" /* 15854 */;
+import SystemTelecomUtils from "SystemTelecomUtils" /* 15855 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
@@ -36,7 +36,7 @@ import VoiceStateStore from "VoiceStateStore" /* 5692 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
 import Constants_mod from "Constants" /* 1071 */;
 import Constants_mod2 from "Constants" /* 5856 */;
-import react_native2 from "react-native" /* 15852 */;
+import react_native2 from "react-native" /* 15853 */;
 import LifecycleManager from "LifecycleManager" /* 2123 */;
 import size from "module_2" /* 2 */;
 

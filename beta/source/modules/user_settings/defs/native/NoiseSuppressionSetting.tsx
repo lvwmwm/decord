@@ -1,9 +1,9 @@
-// Module ID: 16882
-// Function ID: 16883
+// Module ID: 16883
+// Function ID: 16884
 // Name: NoiseSuppressionSetting
 // Dependencies: [2133, 9556, 504, 10419, 11972, 1112, 2]
 
-// Module 16882 (NoiseSuppressionSetting)
+// Module 16883 (NoiseSuppressionSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1112 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;

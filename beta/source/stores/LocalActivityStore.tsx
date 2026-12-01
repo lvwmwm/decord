@@ -1,7 +1,7 @@
 // Module ID: 7656
 // Function ID: 7657
 // Name: LocalActivityStore
-// Dependencies: [32, 4892, 2166, 2141, 7657, 7658, 7632, 1232, 6814, 4893, 2160, 14770, 4947, 5854, 1071, 4869, 9489, 6016, 12, 14771, 14772, 8412, 1345, 7769, 12295, 1406, 504, 572, 2]
+// Dependencies: [32, 4892, 2166, 2141, 7657, 7658, 7632, 1232, 6814, 4893, 2160, 14771, 4947, 5854, 1071, 4869, 9489, 6016, 12, 14772, 14773, 8412, 1345, 7769, 12295, 1406, 504, 572, 2]
 
 // Module 7656 (LocalActivityStore)
 import _modDef12 from "module_12" /* 12 */;
@@ -23,7 +23,7 @@ import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
 import DetectableGameStore from "DetectableGameStore" /* 2160 */;
-import ExternalStreamingStore from "ExternalStreamingStore" /* 14770 */;
+import ExternalStreamingStore from "ExternalStreamingStore" /* 14771 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 import SessionsStore from "SessionsStore" /* 5854 */;
 import size from "module_2" /* 2 */;

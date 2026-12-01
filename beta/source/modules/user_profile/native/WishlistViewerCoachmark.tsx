@@ -1,23 +1,23 @@
-// Module ID: 15087
-// Function ID: 15088
+// Module ID: 15088
+// Function ID: 15089
 // Name: WishlistViewerCoachmark
-// Dependencies: [19, 17, 4890, 21, 5044, 5731, 15088, 1112, 9569, 2]
+// Dependencies: [19, 17, 4890, 21, 5044, 5731, 15089, 1112, 9569, 2]
 // Exports: default
 
-// Module 15087 (WishlistViewerCoachmark)
+// Module 15088 (WishlistViewerCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1112 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
 import FastImageDefault from "FastImage" /* 5731 */;
-import _modDef15088 from "module_15088" /* 15088 */;
+import _modDef15089 from "module_15089" /* 15089 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 function CoachmarkImage() {
   const tmp = closure_7();
-  const obj3 = { uri: _modDef15088 };
+  const obj3 = { uri: _modDef15089 };
   FastImageDefault;
   return <View style={tmp.imageContainer}>{null}</View>;
 }

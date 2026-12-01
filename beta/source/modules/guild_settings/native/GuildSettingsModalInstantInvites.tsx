@@ -1,10 +1,10 @@
-// Module ID: 20153
-// Function ID: 20154
+// Module ID: 20154
+// Function ID: 20155
 // Name: GuildSettingsModalInstantInvites
-// Dependencies: [32, 19, 17, 10597, 7822, 4893, 4915, 8576, 1071, 21, 5044, 575, 1112, 2189, 7182, 5635, 6156, 14818, 13344, 504, 12, 10600, 10598, 5258, 12490, 2121, 5726, 11427, 7396, 1187, 20154, 7483, 5618, 2]
+// Dependencies: [32, 19, 17, 10597, 7822, 4893, 4915, 8576, 1071, 21, 5044, 575, 1112, 2189, 7182, 5635, 6156, 14819, 13345, 504, 12, 10600, 10598, 5258, 12490, 2121, 5726, 11427, 7396, 1187, 20155, 7483, 5618, 2]
 // Exports: default
 
-// Module 20153 (GuildSettingsModalInstantInvites)
+// Module 20154 (GuildSettingsModalInstantInvites)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
@@ -15,7 +15,7 @@ import Text_Text from "Text/Text" /* 5635 */;
 import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 10598 */;
 import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 10600 */;
 import InstantInvite from "InstantInvite" /* 11427 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14818 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14819 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

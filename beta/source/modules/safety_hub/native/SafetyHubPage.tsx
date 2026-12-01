@@ -1,10 +1,10 @@
-// Module ID: 16251
-// Function ID: 16252
+// Module ID: 16252
+// Function ID: 16253
 // Name: SafetyHubPage
-// Dependencies: [19, 17, 502, 7913, 7887, 1071, 21, 6840, 12553, 8084, 7942, 1112, 504, 3596, 5635, 16252, 1401, 16253, 5044, 575, 16254, 12593, 12551, 16248, 5605, 12550, 1257, 5812, 5817, 5258, 16255, 2121, 16256, 16258, 2]
+// Dependencies: [19, 17, 502, 7913, 7887, 1071, 21, 6840, 12553, 8084, 7942, 1112, 504, 3596, 5635, 16253, 1401, 16254, 5044, 575, 16255, 12593, 12551, 16249, 5605, 12550, 1257, 5812, 5817, 5258, 16256, 2121, 16257, 16259, 2]
 // Exports: default
 
-// Module 16251 (SafetyHubPage)
+// Module 16252 (SafetyHubPage)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1112 */;
@@ -21,8 +21,8 @@ import InlineNotice6 from "InlineNotice" /* 7942 */;
 import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8084 */;
 import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12550 */;
 import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12553 */;
-import useAvailableAgeVerificationMethods from "useAvailableAgeVerificationMethods" /* 16252 */;
-import useShouldShowInitialGoogleWalletBanner from "useShouldShowInitialGoogleWalletBanner" /* 16253 */;
+import useAvailableAgeVerificationMethods from "useAvailableAgeVerificationMethods" /* 16253 */;
+import useShouldShowInitialGoogleWalletBanner from "useShouldShowInitialGoogleWalletBanner" /* 16254 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -265,7 +265,7 @@ export default function SafetyHubPage(visible) {
     if (tmp) {
       if (null != safetyHubFetchError) {
         const obj2 = ActionSheetActionCreatorsDefault;
-        obj2.openLazy(asyncRequire(16255, dependencyMap.paths), "SafetyHubErrorActionSheet", {});
+        obj2.openLazy(asyncRequire(16256, dependencyMap.paths), "SafetyHubErrorActionSheet", {});
       }
     }
     const obj = ActionSheetActionCreatorsDefault;

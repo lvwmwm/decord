@@ -1,10 +1,10 @@
-// Module ID: 13096
-// Function ID: 13097
+// Module ID: 13097
+// Function ID: 13098
 // Name: AppLauncherApplicationViewScreen
-// Dependencies: [19, 17, 10049, 1501, 7074, 21, 5044, 12154, 13097, 10089, 1628, 13098, 7516, 1655, 13099, 2]
+// Dependencies: [19, 17, 10049, 1501, 7074, 21, 5044, 12154, 13098, 10089, 1628, 13099, 7516, 1655, 13100, 2]
 // Exports: default
 
-// Module 13096 (AppLauncherApplicationViewScreen)
+// Module 13097 (AppLauncherApplicationViewScreen)
 import Fragment from "Fragment" /* 21 */;
 import KeyboardTypes from "KeyboardTypes" /* 1628 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7074 */;

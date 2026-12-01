@@ -1,10 +1,10 @@
-// Module ID: 16534
-// Function ID: 16535
+// Module ID: 16535
+// Function ID: 16536
 // Name: BountiesScrollPromptFooter
-// Dependencies: [19, 17, 5045, 6872, 21, 5044, 575, 5254, 5257, 504, 1630, 1655, 5171, 16535, 16536, 9575, 2]
+// Dependencies: [19, 17, 5045, 6872, 21, 5044, 575, 5254, 5257, 504, 1630, 1655, 5171, 16536, 16537, 9575, 2]
 // Exports: default
 
-// Module 16534 (BountiesScrollPromptFooter)
+// Module 16535 (BountiesScrollPromptFooter)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,8 +14,8 @@ import timing_timing from "timing/timing" /* 5254 */;
 import timingPresets from "timingPresets" /* 5257 */;
 import QuestConstants from "QuestConstants" /* 6872 */;
 import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 9575 */;
-import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 16535 */;
-import useVisibilityTransition from "useVisibilityTransition" /* 16536 */;
+import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 16536 */;
+import useVisibilityTransition from "useVisibilityTransition" /* 16537 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import Fragment from "Fragment" /* 21 */;

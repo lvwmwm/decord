@@ -1,10 +1,10 @@
-// Module ID: 18267
-// Function ID: 18268
+// Module ID: 18268
+// Function ID: 18269
 // Name: Notifications
-// Dependencies: [19, 17, 9430, 4890, 21, 5044, 575, 5221, 7310, 18268, 7481, 6153, 1112, 16077, 5635, 18269, 11724, 18270, 17736, 6380, 6381, 8251, 7198, 5622, 18274, 18275, 13805, 12580, 5216, 1630, 17756, 10593, 5105, 2]
+// Dependencies: [19, 17, 9430, 4890, 21, 5044, 575, 5221, 7310, 18269, 7481, 6153, 1112, 16078, 5635, 18270, 11724, 18271, 17737, 6380, 6381, 8251, 7198, 5622, 18275, 18276, 13806, 12580, 5216, 1630, 17757, 10593, 5105, 2]
 // Exports: ThemedNotificationsModal
 
-// Module 18267 (Notifications)
+// Module 18268 (Notifications)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
@@ -20,14 +20,14 @@ import useIsWindowLargeDefault from "useIsWindowLarge" /* 7310 */;
 import MainTabsConstants from "MainTabsConstants" /* 9430 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10593 */;
 import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12580 */;
-import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 13805 */;
-import useAppFrameDefault from "useAppFrame" /* 17736 */;
-import TabsPerformanceTracker from "TabsPerformanceTracker" /* 17756 */;
-import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 18268 */;
-import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 18269 */;
-import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 18270 */;
-import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 18274 */;
-import NotificationCenterForYou from "NotificationCenterForYou" /* 18275 */;
+import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 13806 */;
+import useAppFrameDefault from "useAppFrame" /* 17737 */;
+import TabsPerformanceTracker from "TabsPerformanceTracker" /* 17757 */;
+import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 18269 */;
+import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 18270 */;
+import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 18271 */;
+import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 18275 */;
+import NotificationCenterForYou from "NotificationCenterForYou" /* 18276 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;

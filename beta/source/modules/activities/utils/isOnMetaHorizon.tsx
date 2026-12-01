@@ -1,10 +1,10 @@
-// Module ID: 14924
-// Function ID: 14925
+// Module ID: 14925
+// Function ID: 14926
 // Name: isOnMetaHorizon
 // Dependencies: [2146, 7769, 2]
 // Exports: default
 
-// Module 14924 (isOnMetaHorizon)
+// Module 14925 (isOnMetaHorizon)
 import Constants from "Constants" /* 2146 */;
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7769 */;
 import size from "module_2" /* 2 */;

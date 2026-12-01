@@ -1,9 +1,9 @@
-// Module ID: 13329
-// Function ID: 13330
+// Module ID: 13330
+// Function ID: 13331
 // Name: SearchMemberTabStore
 // Dependencies: [4893, 1071, 8948, 4981, 6991, 504, 572, 2]
 
-// Module 13329 (SearchMemberTabStore)
+// Module 13330 (SearchMemberTabStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

@@ -1,17 +1,17 @@
-// Module ID: 18034
-// Function ID: 18035
+// Module ID: 18035
+// Function ID: 18036
 // Name: useWaterwheelsDiscoverAnalytics
-// Dependencies: [32, 19, 17, 502, 5077, 1071, 18033, 1503, 18035, 18036, 8933, 18025, 572, 2]
+// Dependencies: [32, 19, 17, 502, 5077, 1071, 18034, 1503, 18036, 18037, 8933, 18026, 572, 2]
 // Exports: default
 
-// Module 18034 (useWaterwheelsDiscoverAnalytics)
+// Module 18035 (useWaterwheelsDiscoverAnalytics)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8933 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18025 */;
-import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18033 */;
-import WaterwheelsDiscoverAnalytics from "WaterwheelsDiscoverAnalytics" /* 18036 */;
+import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18026 */;
+import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18034 */;
+import WaterwheelsDiscoverAnalytics from "WaterwheelsDiscoverAnalytics" /* 18037 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

@@ -1,10 +1,10 @@
-// Module ID: 13007
-// Function ID: 13008
+// Module ID: 13008
+// Function ID: 13009
 // Name: AppLauncherKeyboard
-// Dependencies: [19, 17, 1071, 4890, 13008, 21, 5044, 575, 12155, 12154, 11820, 5274, 13009, 1655, 13018, 1708, 5105, 5276, 13019, 1380, 6014, 1627, 1500, 1628, 6110, 13050, 10091, 13053, 2]
+// Dependencies: [19, 17, 1071, 4890, 13009, 21, 5044, 575, 12155, 12154, 11820, 5274, 13010, 1655, 13019, 1708, 5105, 5276, 13020, 1380, 6014, 1627, 1500, 1628, 6110, 13051, 10091, 13054, 2]
 // Exports: setAppLauncherA11yFocusReturnRef
 
-// Module 13007 (AppLauncherKeyboard)
+// Module 13008 (AppLauncherKeyboard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -16,9 +16,9 @@ import native from "native" /* 5105 */;
 import BottomSheetModal from "BottomSheetModal" /* 5276 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
 import react_native2 from "react-native" /* 6110 */;
-import PortalKeyboardConstants from "PortalKeyboardConstants" /* 13008 */;
-import completeAppLauncherOnboardingDefault from "completeAppLauncherOnboarding" /* 13018 */;
-import AppLauncherOnboardingLayerDefault from "AppLauncherOnboardingLayer" /* 13019 */;
+import PortalKeyboardConstants from "PortalKeyboardConstants" /* 13009 */;
+import completeAppLauncherOnboardingDefault from "completeAppLauncherOnboarding" /* 13019 */;
+import AppLauncherOnboardingLayerDefault from "AppLauncherOnboardingLayer" /* 13020 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;

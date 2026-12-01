@@ -1,10 +1,10 @@
-// Module ID: 13896
-// Function ID: 13897
+// Module ID: 13897
+// Function ID: 13898
 // Name: ReferralProgramShareConfirmationActionSheet
-// Dependencies: [17, 1071, 21, 5044, 575, 5100, 9143, 1187, 5635, 1112, 5642, 7138, 5258, 7848, 2189, 5272, 7508, 6116, 13897, 2]
+// Dependencies: [17, 1071, 21, 5044, 575, 5100, 9143, 1187, 5635, 1112, 5642, 7138, 5258, 7848, 2189, 5272, 7508, 6116, 13898, 2]
 // Exports: default
 
-// Module 13896 (ReferralProgramShareConfirmationActionSheet)
+// Module 13897 (ReferralProgramShareConfirmationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -131,7 +131,7 @@ export default function ReferralProgramShareConfirmationActionSheet(trialCreatio
   const formatResult = format(AwGSWl, obj);
   const BottomSheet = tmp5(5272).BottomSheet;
   obj4 = { children: items };
-  const obj5 = { style: tmp.headerAsset, children: closure_5(tmp5(13897).FistBumpSpotIllustration, {}) };
+  const obj5 = { style: tmp.headerAsset, children: closure_5(tmp5(13898).FistBumpSpotIllustration, {}) };
   Stack = tmp5(6116).Stack;
   items = [closure_5(View, obj5), , , ];
   const obj6 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.header, children: stringResult };

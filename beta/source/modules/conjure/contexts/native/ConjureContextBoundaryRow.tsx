@@ -1,10 +1,10 @@
-// Module ID: 18723
-// Function ID: 18724
+// Module ID: 18724
+// Function ID: 18725
 // Name: ConjureContextBoundaryRow
-// Dependencies: [19, 17, 21, 5044, 575, 18518, 12118, 5635, 6049, 6053, 1112, 4246, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 18519, 12118, 5635, 6049, 6053, 1112, 4246, 2]
 // Exports: default
 
-// Module 18723 (ConjureContextBoundaryRow)
+// Module 18724 (ConjureContextBoundaryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
@@ -50,7 +50,7 @@ export default function ConjureContextBoundaryRow(arg0) {
   let action;
   ({ projectId, contextSwitch } = arg0);
   const tmp = closure_7();
-  let obj = action(18518);
+  let obj = action(18519);
   const conjureContextSwitchRow = obj.useConjureContextSwitchRow(projectId, contextSwitch);
   if (null == conjureContextSwitchRow) {
     return null;

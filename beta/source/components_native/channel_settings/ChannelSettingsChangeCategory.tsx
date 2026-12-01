@@ -1,10 +1,10 @@
-// Module ID: 19220
-// Function ID: 19221
+// Module ID: 19221
+// Function ID: 19222
 // Name: ChannelSettingsChangeCategory
 // Dependencies: [32, 717, 19, 4893, 7469, 4915, 4976, 4986, 1388, 1071, 21, 5044, 575, 5105, 7470, 11556, 4981, 6992, 6047, 1112, 5660, 6145, 6141, 8089, 6116, 5635, 504, 1502, 12128, 38, 2]
 // Exports: default
 
-// Module 19220 (ChannelSettingsChangeCategory)
+// Module 19221 (ChannelSettingsChangeCategory)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -79,7 +79,7 @@ class ChannelSettingsChangeCategory extends Component {
   handleSetCategory(id) {
     let obj7;
     let parent_id;
-    const f134838 = () => closure_1_2.pop();
+    const f134843 = () => closure_1_2.pop();
     let self = this;
     _require = id;
     function saveUpdates() {
@@ -92,7 +92,7 @@ class ChannelSettingsChangeCategory extends Component {
       } else {
         const obj = GuildActionCreatorsDefault;
         const batchChannelUpdateResult = obj.batchChannelUpdate(tmp, GuildCategoryStore);
-        return batchChannelUpdateResult.then(f134838);
+        return batchChannelUpdateResult.then(f134843);
       }
     }
     const props = this.props;
@@ -209,7 +209,7 @@ class ChannelSettingsChangeCategory extends Component {
                           } else {
                             const obj = channel(channel1[17]);
                             const batchChannelUpdateResult = obj.batchChannelUpdate(tmp, closure_1_7);
-                            batchChannelUpdateResult.then(f134838);
+                            batchChannelUpdateResult.then(f134843);
                           }
                         },
                   onCancel: saveUpdates,
@@ -239,7 +239,7 @@ class ChannelSettingsChangeCategory extends Component {
           } else {
             const obj5 = GuildActionCreatorsDefault;
             let batchChannelUpdateResult = obj5.batchChannelUpdate(tmp26, GuildCategoryStore);
-            batchChannelUpdateResult.then(f134838);
+            batchChannelUpdateResult.then(f134843);
           }
         });
       }

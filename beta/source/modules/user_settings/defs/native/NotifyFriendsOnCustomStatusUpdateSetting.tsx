@@ -1,15 +1,15 @@
-// Module ID: 17629
-// Function ID: 17630
+// Module ID: 17630
+// Function ID: 17631
 // Name: NotifyFriendsOnCustomStatusUpdateSetting
-// Dependencies: [9556, 11972, 1112, 3048, 4869, 17630, 17631, 2]
+// Dependencies: [9556, 11972, 1112, 3048, 4869, 17631, 17632, 2]
 
-// Module 17629 (NotifyFriendsOnCustomStatusUpdateSetting)
+// Module 17630 (NotifyFriendsOnCustomStatusUpdateSetting)
 import intl2 from "intl" /* 1112 */;
 import _modDef3048 from "module_3048" /* 3048 */;
 import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import NotifyFriendsOnCustomStatusUpdateUtils from "NotifyFriendsOnCustomStatusUpdateUtils" /* 17630 */;
-import NotifyFriendsOnCustomStatusUpdateExperiment from "NotifyFriendsOnCustomStatusUpdateExperiment" /* 17631 */;
+import NotifyFriendsOnCustomStatusUpdateUtils from "NotifyFriendsOnCustomStatusUpdateUtils" /* 17631 */;
+import NotifyFriendsOnCustomStatusUpdateExperiment from "NotifyFriendsOnCustomStatusUpdateExperiment" /* 17632 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

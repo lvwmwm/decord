@@ -1,11 +1,11 @@
-// Module ID: 18590
-// Function ID: 18591
+// Module ID: 18591
+// Function ID: 18592
 // Name: conjureExternalConnectionRequests
-// Dependencies: [5, 14754, 18591, 2]
+// Dependencies: [5, 14755, 18592, 2]
 // Exports: fetchProjectMcpConnection, formatMcpConnectionExpiry, requestExternalAuthorizeUrl
 
-// Module 18590 (conjureExternalConnectionRequests)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 14754 */;
+// Module 18591 (conjureExternalConnectionRequests)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 14755 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

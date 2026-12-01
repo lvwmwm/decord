@@ -1,10 +1,10 @@
-// Module ID: 14532
-// Function ID: 14533
+// Module ID: 14533
+// Function ID: 14534
 // Name: createConjureProjectLinkEmbed
-// Dependencies: [17, 12944, 5044, 575, 1112, 4246, 11569, 12005, 12394, 12946, 14376, 12006, 2]
+// Dependencies: [17, 12945, 5044, 575, 1112, 4246, 11569, 12005, 12394, 12947, 14377, 12006, 2]
 // Exports: default
 
-// Module 14532 (createConjureProjectLinkEmbed)
+// Module 14533 (createConjureProjectLinkEmbed)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4246 from "module_4246" /* 4246 */;
@@ -12,8 +12,8 @@ import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11569 */;
 import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12005 */;
 import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12006 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12944 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 12946 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12945 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 12947 */;
 import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
 
@@ -88,7 +88,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
       }
       const obj4 = { displayType: "ready" === conjureProjectLinkCard.type ? ConjureProjectEmbedDisplayType.READY : ConjureProjectEmbedDisplayType.INFO_ONLY, title: application.name, description: tmp21, creatorContent: formatToPartsResult, creatorAvatarUrl, projectTypes: mapped, noticeText: stringResult1, iconUrl: iconURL, iconFallback: tmp27, coverUrl: coverImageURL, installLabel: stringResult2, remixLabel: null, coverAction, coverActionLabel: stringResult3, accessibilityLabel: intl6.formatToPlainString(_modDef4246.c8DqSD, obj8) };
       const merged3 = Object.assign(obj2);
-      ConjureProjectEmbedDisplayType = tmp(12946).ConjureProjectEmbedDisplayType;
+      ConjureProjectEmbedDisplayType = tmp(12947).ConjureProjectEmbedDisplayType;
       tmp21 = null;
       if ("" !== str3) {
         tmp21 = str3;
@@ -103,7 +103,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
         const merged4 = Object.assign(creator.onClick);
         defaultUsernameColor = creator.onClick.linkColor;
         if (defaultUsernameColor == null) {
-          defaultUsernameColor = tmp6(14376)(theme).defaultUsernameColor;
+          defaultUsernameColor = tmp6(14377)(theme).defaultUsernameColor;
         }
         formatToPartsResult = formatToParts(dMdop9, obj5);
       }

@@ -1,11 +1,11 @@
-// Module ID: 16245
-// Function ID: 16246
+// Module ID: 16246
+// Function ID: 16247
 // Name: AgeGroupConfirmAccountStatusSetting
-// Dependencies: [9556, 11972, 16240, 2]
+// Dependencies: [9556, 11972, 16241, 2]
 
-// Module 16245 (AgeGroupConfirmAccountStatusSetting)
+// Module 16246 (AgeGroupConfirmAccountStatusSetting)
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 16240 */;
+import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 16241 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

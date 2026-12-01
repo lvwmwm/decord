@@ -1,20 +1,20 @@
-// Module ID: 17110
-// Function ID: 17111
+// Module ID: 17111
+// Function ID: 17112
 // Name: SettingsNotificationScreen
-// Dependencies: [19, 17, 17111, 9556, 21, 5044, 575, 13392, 17112, 17113, 5635, 1112, 6146, 7279, 11972, 17114, 17115, 16198, 2]
+// Dependencies: [19, 17, 17112, 9556, 21, 5044, 575, 13393, 17113, 17114, 5635, 1112, 6146, 7279, 11972, 17115, 17116, 16199, 2]
 
-// Module 17110 (SettingsNotificationScreen)
+// Module 17111 (SettingsNotificationScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1112 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13392 */;
-import SettingLayoutDefault from "SettingLayout" /* 16198 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17111 */;
-import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 17112 */;
-import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17113 */;
-import NotificationPermissionSettingsHeaderDefault from "NotificationPermissionSettingsHeader" /* 17114 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13393 */;
+import SettingLayoutDefault from "SettingLayout" /* 16199 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17112 */;
+import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 17113 */;
+import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17114 */;
+import NotificationPermissionSettingsHeaderDefault from "NotificationPermissionSettingsHeader" /* 17115 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5044 */;

@@ -1,14 +1,14 @@
-// Module ID: 13312
-// Function ID: 13313
+// Module ID: 13313
+// Function ID: 13314
 // Name: TiktokNeutralIcon
-// Dependencies: [19, 21, 575, 5730, 13313, 2]
+// Dependencies: [19, 21, 575, 5730, 13314, 2]
 // Exports: TiktokNeutralIcon
 
-// Module 13312 (TiktokNeutralIcon)
+// Module 13313 (TiktokNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 13313 */;
+import AssetRegistry from "AssetRegistry" /* 13314 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// Module ID: 17123
-// Function ID: 17124
+// Module ID: 17124
+// Function ID: 17125
 // Name: EmailNotificationsSetting
-// Dependencies: [9556, 1071, 1112, 17124, 11972, 15861, 3208, 17117, 2]
+// Dependencies: [9556, 1071, 1112, 17125, 11972, 15862, 3208, 17118, 2]
 
-// Module 17123 (EmailNotificationsSetting)
+// Module 17124 (EmailNotificationsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import _modDef3208 from "module_3208" /* 3208 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 15861 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17117 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 15862 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17118 */;
 import SettingBuilders_mod from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 19495
-// Function ID: 19496
+// Module ID: 19496
+// Function ID: 19497
 // Name: useStableParticipant
 // Dependencies: [6934, 502, 2133, 1388, 5694, 558, 504, 6808, 6945, 10158, 2]
 // Exports: default, isStableActivityParticipant, isStableParticipantWithUser, isStableStreamParticipant, isStableUserParticipant, stableParticipantHasVideo
 
-// Module 19495 (useStableParticipant)
+// Module 19496 (useStableParticipant)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import CallConstants from "CallConstants" /* 5694 */;
 import NicknameUtils from "NicknameUtils" /* 6808 */;

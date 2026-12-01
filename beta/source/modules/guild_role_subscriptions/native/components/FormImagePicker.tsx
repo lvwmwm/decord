@@ -1,10 +1,10 @@
-// Module ID: 20288
-// Function ID: 20289
+// Module ID: 20289
+// Function ID: 20290
 // Name: FormImagePicker
-// Dependencies: [5, 19, 17, 21, 5044, 575, 8138, 1449, 12548, 1112, 5731, 18507, 9625, 5635, 5642, 2]
+// Dependencies: [5, 19, 17, 21, 5044, 575, 8138, 1449, 12548, 1112, 5731, 18508, 9625, 5635, 5642, 2]
 // Exports: default
 
-// Module 20288 (FormImagePicker)
+// Module 20289 (FormImagePicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
@@ -168,7 +168,7 @@ class ImagePickerIcon {
       tmp10 = tmp12;
     } else {
       tmp10 = closure_6;
-      tmp12Result = closure_6(tmp9(18507).ImagePlusIcon, {});
+      tmp12Result = closure_6(tmp9(18508).ImagePlusIcon, {});
     }
     items3 = [tmp12Result, ];
     let tmp10Result = null != image && !flag;

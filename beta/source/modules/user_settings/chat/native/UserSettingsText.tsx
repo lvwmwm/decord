@@ -1,10 +1,10 @@
-// Module ID: 17091
-// Function ID: 17092
+// Module ID: 17092
+// Function ID: 17093
 // Name: UserSettingsText
 // Dependencies: [19, 17, 1388, 2180, 1193, 1194, 1071, 21, 5044, 575, 1257, 4869, 6019, 5608, 504, 2175, 1502, 7348, 1187, 10845, 5635, 1112, 8089, 6116, 6141, 7550, 7252, 7254, 2]
 // Exports: default, setDataSavingMode, setImageDescriptions, setLowQualityImageMode, setStickerAutocomplete, setVideoUploadQuality
 
-// Module 17091 (UserSettingsText)
+// Module 17092 (UserSettingsText)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import UnsyncedUserSettingsStore2 from "UnsyncedUserSettingsStore" /* 1194 */;

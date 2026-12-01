@@ -1,9 +1,9 @@
-// Module ID: 17170
-// Function ID: 17171
+// Module ID: 17171
+// Function ID: 17172
 // Name: LaunchpadSetting
 // Dependencies: [9556, 11968, 4869, 1196, 1112, 11972, 11969, 2]
 
-// Module 17170 (LaunchpadSetting)
+// Module 17171 (LaunchpadSetting)
 import intl9 from "intl" /* 1112 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
 import UserSettings from "UserSettings" /* 4869 */;

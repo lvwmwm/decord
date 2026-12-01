@@ -1,15 +1,15 @@
-// Module ID: 13394
-// Function ID: 13395
+// Module ID: 13395
+// Function ID: 13396
 // Name: MultiAccountStore
-// Dependencies: [13395, 13396, 1097, 11556, 504, 572, 2]
+// Dependencies: [13396, 13397, 1097, 11556, 504, 572, 2]
 
-// Module 13394 (MultiAccountStore)
+// Module 13395 (MultiAccountStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import TokenManagerAll from "TokenManager" /* 1097 */;
 import DragAndDropUtils from "DragAndDropUtils" /* 11556 */;
-import Constants from "Constants" /* 13395 */;
-import isStaffFromRawUserDefault from "isStaffFromRawUser" /* 13396 */;
+import Constants from "Constants" /* 13396 */;
+import isStaffFromRawUserDefault from "isStaffFromRawUser" /* 13397 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, canUseMultiAccountMobile;

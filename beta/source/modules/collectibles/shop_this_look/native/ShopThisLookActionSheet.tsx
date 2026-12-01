@@ -1,10 +1,10 @@
-// Module ID: 14878
-// Function ID: 14879
+// Module ID: 14879
+// Function ID: 14880
 // Name: ShopThisLookActionSheet
-// Dependencies: [19, 17, 11611, 5273, 7558, 21, 5044, 575, 11168, 5726, 1112, 11610, 504, 14879, 6323, 14881, 11675, 11230, 14856, 14882, 6380, 6381, 5258, 6311, 9808, 5635, 2]
+// Dependencies: [19, 17, 11611, 5273, 7558, 21, 5044, 575, 11168, 5726, 1112, 11610, 504, 14880, 6323, 14882, 11675, 11230, 14857, 14883, 6380, 6381, 5258, 6311, 9808, 5635, 2]
 // Exports: default
 
-// Module 14878 (ShopThisLookActionSheet)
+// Module 14879 (ShopThisLookActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
@@ -15,8 +15,8 @@ import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6323 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import Constants from "Constants" /* 7558 */;
 import WishlistItemCardBase from "WishlistItemCardBase" /* 11168 */;
-import ShopThisLookUtils from "ShopThisLookUtils" /* 14879 */;
-import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 14881 */;
+import ShopThisLookUtils from "ShopThisLookUtils" /* 14880 */;
+import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 14882 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import StorefrontProductStore from "StorefrontProductStore" /* 11611 */;
@@ -197,8 +197,8 @@ export default function ShopThisLookActionSheet(arg0) {
   let obj = require("useMaybeFetchEquippedCollectibleProducts");
   const equippedCollectibleSkuIds = obj.useEquippedCollectibleSkuIds(userId, guildId);
   let obj2 = { maxWidth: ACTION_SHEET_MAX_WIDTH };
-  ({ cardWidth: c0, rowWidth, gap } = analyticsLocations(14882)(obj2));
-  analyticsLocations(14882)(obj2);
+  ({ cardWidth: c0, rowWidth, gap } = analyticsLocations(14883)(obj2));
+  analyticsLocations(14883)(obj2);
   const tmp3 = analyticsLocations(6380);
   analyticsLocations = tmp3(analyticsLocations(6381).USER_PROFILE_OVERFLOW_MENU).analyticsLocations;
   const items = [analyticsLocations];

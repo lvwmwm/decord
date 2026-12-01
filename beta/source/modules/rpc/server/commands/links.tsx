@@ -1,9 +1,9 @@
-// Module ID: 15907
-// Function ID: 15908
+// Module ID: 15908
+// Function ID: 15909
 // Name: links
-// Dependencies: [5, 4892, 2166, 5798, 1071, 2146, 15897, 1257, 4965, 1380, 15908, 15874, 15909, 5050, 15910, 5719, 7813, 15911, 7645, 15881, 10223, 10220, 8110, 2152, 15912, 15915, 2]
+// Dependencies: [5, 4892, 2166, 5798, 1071, 2146, 15898, 1257, 4965, 1380, 15909, 15875, 15910, 5050, 15911, 5719, 7813, 15912, 7645, 15882, 10223, 10220, 8110, 2152, 15913, 15916, 2]
 
-// Module 15907 (links)
+// Module 15908 (links)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4965 */;
@@ -11,20 +11,20 @@ import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5050 *
 import RPCErrorDefault from "RPCError" /* 7645 */;
 import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 10220 */;
 import RPCHelpers from "RPCHelpers" /* 10223 */;
-import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 15874 */;
-import _asyncToGeneratorDefault from "_asyncToGenerator" /* 15897 */;
-import getEmbeddedActivityPopoutWindowKeyDefault from "getEmbeddedActivityPopoutWindowKey" /* 15908 */;
-import internalDeepLinks from "internalDeepLinks" /* 15909 */;
-import fetchIsLinkTrusted2 from "fetchIsLinkTrusted" /* 15910 */;
-import openActivityShareLinkModal2 from "openActivityShareLinkModal" /* 15912 */;
-import getFrameChannelIdDefault from "getFrameChannelId" /* 15915 */;
+import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 15875 */;
+import _asyncToGeneratorDefault from "_asyncToGenerator" /* 15898 */;
+import getEmbeddedActivityPopoutWindowKeyDefault from "getEmbeddedActivityPopoutWindowKey" /* 15909 */;
+import internalDeepLinks from "internalDeepLinks" /* 15910 */;
+import fetchIsLinkTrusted2 from "fetchIsLinkTrusted" /* 15911 */;
+import openActivityShareLinkModal2 from "openActivityShareLinkModal" /* 15913 */;
+import getFrameChannelIdDefault from "getFrameChannelId" /* 15916 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
 import Constants_mod from "Constants" /* 5798 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Constants_mod3 from "Constants" /* 2146 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15881 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15882 */;
 import size from "module_2" /* 2 */;
 
 let currentEmbeddedActivity, getApplication;

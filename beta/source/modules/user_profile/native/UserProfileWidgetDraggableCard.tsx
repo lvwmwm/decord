@@ -1,9 +1,9 @@
-// Module ID: 14590
-// Function ID: 14591
+// Module ID: 14591
+// Function ID: 14592
 // Name: UserProfileWidgetDraggableCard
 // Dependencies: [19, 17, 21, 5044, 575, 6146, 7560, 2]
 
-// Module 14590 (UserProfileWidgetDraggableCard)
+// Module 14591 (UserProfileWidgetDraggableCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Card_Card from "Card/Card" /* 6146 */;

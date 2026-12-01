@@ -1,10 +1,10 @@
-// Module ID: 13622
-// Function ID: 13623
+// Module ID: 13623
+// Function ID: 13624
 // Name: getTabItemA11yName
 // Dependencies: [1112, 2225, 2]
 // Exports: getTabItemA11yName
 
-// Module 13622 (getTabItemA11yName)
+// Module 13623 (getTabItemA11yName)
 import intl4 from "intl" /* 1112 */;
 import _modDef2225 from "module_2225" /* 2225 */;
 import size from "module_2" /* 2 */;

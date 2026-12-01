@@ -1,13 +1,13 @@
-// Module ID: 14360
-// Function ID: 14361
+// Module ID: 14361
+// Function ID: 14362
 // Name: OngoingCallTimer
-// Dependencies: [19, 6941, 21, 504, 11, 14361, 2]
+// Dependencies: [19, 6941, 21, 504, 11, 14362, 2]
 // Exports: default
 
-// Module 14360 (OngoingCallTimer)
+// Module 14361 (OngoingCallTimer)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Fragment from "Fragment" /* 21 */;
-import TimerDefault from "Timer" /* 14361 */;
+import TimerDefault from "Timer" /* 14362 */;
 import react from "react" /* 19 */;
 import CallStore from "CallStore" /* 6941 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 16181
-// Function ID: 16182
+// Module ID: 16182
+// Function ID: 16183
 // Name: UserProfilePremiumUpsellCard
-// Dependencies: [19, 1071, 21, 6381, 5044, 16112, 5635, 1502, 7348, 1112, 9136, 6380, 9102, 9696, 1630, 2]
+// Dependencies: [19, 1071, 21, 6381, 5044, 16113, 5635, 1502, 7348, 1112, 9136, 6380, 9102, 9696, 1630, 2]
 // Exports: UserProfilePremiumUpsellCard
 
-// Module 16181 (UserProfilePremiumUpsellCard)
+// Module 16182 (UserProfilePremiumUpsellCard)
 import Fragment from "Fragment" /* 21 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
@@ -12,7 +12,7 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7348 */;
 import openPremiumModalDefault from "openPremiumModal" /* 9102 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9696 */;
-import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16112 */;
+import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16113 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import createStyles from "createStyles" /* 5044 */;

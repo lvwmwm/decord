@@ -1,10 +1,10 @@
-// Module ID: 14554
-// Function ID: 14555
+// Module ID: 14555
+// Function ID: 14556
 // Name: createMediaPostPreviewEmbedContent
-// Dependencies: [17, 5638, 4893, 4915, 5077, 1388, 11931, 6805, 5667, 1112, 12010, 14380, 575, 6404, 6807, 14555, 8938, 6826, 6806, 2]
+// Dependencies: [17, 5638, 4893, 4915, 5077, 1388, 11931, 6805, 5667, 1112, 12010, 14381, 575, 6404, 6807, 14556, 8938, 6826, 6806, 2]
 // Exports: default
 
-// Module 14554 (createMediaPostPreviewEmbedContent)
+// Module 14555 (createMediaPostPreviewEmbedContent)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1112 */;
 import LinkUtils from "LinkUtils" /* 5667 */;
@@ -16,7 +16,7 @@ import AgeVerificationUtils from "AgeVerificationUtils" /* 6826 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8938 */;
 import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 11931 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14381 */;
 import react_native from "react-native" /* 17 */;
 import DevSettingsStore from "DevSettingsStore" /* 5638 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
@@ -110,7 +110,7 @@ export default function createMediaPostPreviewEmbedContent(message, roleStyle, u
                 mediaPostEmbedCommonData.coverImage = tmpResult12.withMediaFormat(mediaPostEmbedCommonData.coverImage, "webp");
               }
               if (mediaPostEmbedCommonData.shouldShowBlurredThumbnailImage) {
-                const obj5 = { blurredCoverImage: _false.resolveAssetSource(tmp10(14555)).uri, footer: formatToPartsResult, ctaButtonColor: tmp11 };
+                const obj5 = { blurredCoverImage: _false.resolveAssetSource(tmp10(14556)).uri, footer: formatToPartsResult, ctaButtonColor: tmp11 };
                 const merged = Object.assign(mediaPostEmbedCommonData);
                 return obj5;
               } else {

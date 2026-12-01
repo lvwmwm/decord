@@ -1,10 +1,10 @@
-// Module ID: 18942
-// Function ID: 18943
+// Module ID: 18943
+// Function ID: 18944
 // Name: useFrameLifecycle
-// Dependencies: [32, 5, 19, 6938, 9998, 18943, 18944, 6972, 2152, 5685, 2]
+// Dependencies: [32, 5, 19, 6938, 9998, 18944, 18945, 6972, 2152, 5685, 2]
 // Exports: default
 
-// Module 18942 (useFrameLifecycle)
+// Module 18943 (useFrameLifecycle)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

@@ -1,9 +1,9 @@
-// Module ID: 17488
-// Function ID: 17489
+// Module ID: 17489
+// Function ID: 17490
 // Name: DesignSystemDragHandleSetting
-// Dependencies: [9556, 1071, 11972, 17489, 2]
+// Dependencies: [9556, 1071, 11972, 17490, 2]
 
-// Module 17488 (DesignSystemDragHandleSetting)
+// Module 17489 (DesignSystemDragHandleSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;

@@ -1,10 +1,10 @@
-// Module ID: 17855
-// Function ID: 17856
+// Module ID: 17856
+// Function ID: 17857
 // Name: FavoritesGuildCategorySettingsModal
 // Dependencies: [32, 19, 17, 4896, 4906, 21, 5044, 575, 1502, 504, 4918, 10743, 9005, 1112, 6047, 1187, 6116, 7275, 6141, 6145, 5751, 11417, 11419, 2]
 // Exports: default
 
-// Module 17855 (FavoritesGuildCategorySettingsModal)
+// Module 17856 (FavoritesGuildCategorySettingsModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;

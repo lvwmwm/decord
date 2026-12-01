@@ -1,9 +1,9 @@
-// Module ID: 17578
-// Function ID: 17579
+// Module ID: 17579
+// Function ID: 17580
 // Name: ManageSponsoredContentSetting
-// Dependencies: [9556, 1071, 11972, 1112, 2289, 17579, 2]
+// Dependencies: [9556, 1071, 11972, 1112, 2289, 17580, 2]
 
-// Module 17578 (ManageSponsoredContentSetting)
+// Module 17579 (ManageSponsoredContentSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import _modDef2289 from "module_2289" /* 2289 */;

@@ -1,10 +1,10 @@
-// Module ID: 13970
-// Function ID: 13971
+// Module ID: 13971
+// Function ID: 13972
 // Name: GuildBoostSlotsInventory
-// Dependencies: [19, 17, 1192, 4915, 10366, 2180, 1071, 21, 5044, 575, 6823, 9134, 5635, 1112, 11, 6153, 6865, 7053, 5731, 13971, 504, 1414, 13972, 13976, 5807, 10368, 12, 2]
+// Dependencies: [19, 17, 1192, 4915, 10366, 2180, 1071, 21, 5044, 575, 6823, 9134, 5635, 1112, 11, 6153, 6865, 7053, 5731, 13972, 504, 1414, 13973, 13977, 5807, 10368, 12, 2]
 // Exports: default
 
-// Module 13970 (GuildBoostSlotsInventory)
+// Module 13971 (GuildBoostSlotsInventory)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
@@ -19,7 +19,7 @@ import BoostingActionCreators from "BoostingActionCreators" /* 6865 */;
 import GuildIcon from "GuildIcon" /* 7053 */;
 import useCountdownDefault from "useCountdown" /* 9134 */;
 import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 10368 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13971 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13972 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
 import GuildStore from "GuildStore" /* 4915 */;
@@ -44,7 +44,7 @@ let size;
 let size1;
 let tmp2;
 let unpackModuleId;
-const SubscriptionPlaceholderPattern = tmp2(13972);
+const SubscriptionPlaceholderPattern = tmp2(13973);
 function GuildBoostSlotCooldown(cooldownEndsAt) {
   let days;
   let hours;
@@ -323,7 +323,7 @@ function BoostedGuild(arg0) {
     tmp11Result = tmp11(tmp10, obj8);
   }
   items3[1] = tmp11Result;
-  items3[2] = closure_10(tmp12(13976), { guild: stateFromStores, theme: stateFromStores1 });
+  items3[2] = closure_10(tmp12(13977), { guild: stateFromStores, theme: stateFromStores1 });
   items4 = [closure_11(View, obj6), ];
   const obj9 = { guild: stateFromStores, numGuildBoostSlots: guildBoostSlots.length };
   items4[1] = closure_10(BoostedGuildInfo, obj9);

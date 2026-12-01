@@ -1,9 +1,9 @@
-// Module ID: 19366
-// Function ID: 19367
+// Module ID: 19367
+// Function ID: 19368
 // Name: LaunchPad
-// Dependencies: [32, 19, 17, 5259, 8286, 6965, 6932, 4897, 502, 4893, 8386, 6977, 4915, 15252, 6933, 6165, 6168, 5692, 1071, 21, 575, 5044, 6153, 5635, 504, 1655, 5229, 1708, 7407, 1112, 14917, 8599, 17217, 1380, 16031, 11514, 8960, 5220, 8961, 8948, 1496, 1630, 8949, 13836, 1257, 19367, 19374, 17411, 19387, 19388, 2]
+// Dependencies: [32, 19, 17, 5259, 8286, 6965, 6932, 4897, 502, 4893, 8386, 6977, 4915, 15253, 6933, 6165, 6168, 5692, 1071, 21, 575, 5044, 6153, 5635, 504, 1655, 5229, 1708, 7407, 1112, 14918, 8599, 17218, 1380, 16032, 11514, 8960, 5220, 8961, 8948, 1496, 1630, 8949, 13837, 1257, 19368, 19375, 17412, 19388, 19389, 2]
 
-// Module 19366 (LaunchPad)
+// Module 19367 (LaunchPad)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
@@ -26,7 +26,7 @@ import ChannelStore from "ChannelStore" /* 4893 */;
 import DeveloperExperimentStore from "DeveloperExperimentStore" /* 8386 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 6977 */;
 import GuildStore from "GuildStore" /* 4915 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15252 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15253 */;
 import ReadStateStore from "ReadStateStore" /* 6933 */;
 import SortedGuildStore from "SortedGuildStore" /* 6165 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
@@ -53,7 +53,7 @@ let obj3;
 let obj4;
 let size;
 let tmp;
-const DevToolsNavigator = tmp(16031);
+const DevToolsNavigator = tmp(16032);
 function TabButton(selected) {
   let accessibilityLabel;
   let colors;

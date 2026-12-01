@@ -1,10 +1,10 @@
-// Module ID: 17925
-// Function ID: 17926
+// Module ID: 17926
+// Function ID: 17927
 // Name: GuildLiveChannelNotice
-// Dependencies: [19, 17, 6813, 4898, 6814, 4976, 5855, 4899, 1082, 21, 575, 1187, 7068, 10656, 7179, 6125, 1380, 5648, 5044, 5635, 13526, 10645, 6834, 2020, 8451, 7835, 5253, 9015, 5642, 5051, 5660, 504, 1112, 7097, 8610, 8482, 8506, 8615, 6862, 6856, 6812, 8465, 7164, 17924, 11408, 6146, 2]
+// Dependencies: [19, 17, 6813, 4898, 6814, 4976, 5855, 4899, 1082, 21, 575, 1187, 7068, 10656, 7179, 6125, 1380, 5648, 5044, 5635, 13527, 10645, 6834, 2020, 8451, 7835, 5253, 9015, 5642, 5051, 5660, 504, 1112, 7097, 8610, 8482, 8506, 8615, 6862, 6856, 6812, 8465, 7164, 17925, 11408, 6146, 2]
 // Exports: getScaledLiveChannelNoticeHeight
 
-// Module 17925 (GuildLiveChannelNotice)
+// Module 17926 (GuildLiveChannelNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -123,7 +123,7 @@ function UserSummaryRow(arg0) {
       items2 = [, ];
       ({ badge: arr3[0], audienceBadge: arr3[1] } = tmp);
       let obj4 = { size: "custom", style: obj5.makeSizeStyle(14) };
-      const HeadphonesIcon = max(13526).HeadphonesIcon;
+      const HeadphonesIcon = max(13527).HeadphonesIcon;
       obj5 = max(10645);
       items3 = [tmp8(HeadphonesIcon, obj4), ];
       let obj6 = { variant: "body-xs/semibold", style: { marginLeft: 4 }, maxFontSizeMultiplier: 1, children: audienceCount };
@@ -448,7 +448,7 @@ const memoResult = react.memo(function GuildLiveChannelNotice(guild) {
   const style = guild.style;
   const tmp2 = activeEventOrStageInstanceChannel;
   const tmp = closure_29();
-  let obj = activeEventOrStageInstanceChannel(17924);
+  let obj = activeEventOrStageInstanceChannel(17925);
   activeEventOrStageInstanceChannel = obj.useActiveEventOrStageInstanceChannel(guild.id);
   let obj2 = activeEventOrStageInstanceChannel(8465);
   const guildActiveEvent = obj2.useGuildActiveEvent(guild.id);

@@ -1,10 +1,10 @@
-// Module ID: 19089
-// Function ID: 19090
+// Module ID: 19090
+// Function ID: 19091
 // Name: ChannelDetailsTopicGradient
 // Dependencies: [19, 5608, 575, 671, 2]
 // Exports: useChannelTopicGradientBackground
 
-// Module 19089 (ChannelDetailsTopicGradient)
+// Module 19090 (ChannelDetailsTopicGradient)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import react from "react" /* 19 */;

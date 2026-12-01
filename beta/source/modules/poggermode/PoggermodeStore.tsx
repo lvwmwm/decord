@@ -1,16 +1,16 @@
-// Module ID: 14369
-// Function ID: 14370
+// Module ID: 14370
+// Function ID: 14371
 // Name: PoggermodeStore
-// Dependencies: [502, 4947, 8342, 8343, 1071, 4971, 4888, 14370, 1107, 504, 572, 2]
+// Dependencies: [502, 4947, 8342, 8343, 1071, 4971, 4888, 14371, 1107, 504, 572, 2]
 // Exports: getComboId, isComboing, shouldTrackMessage
 
-// Module 14369 (PoggermodeStore)
+// Module 14370 (PoggermodeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import SecondaryIndexMap from "SecondaryIndexMap" /* 4971 */;
-import PoggermodeUtils from "PoggermodeUtils" /* 14370 */;
+import PoggermodeUtils from "PoggermodeUtils" /* 14371 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 8342 */;

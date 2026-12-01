@@ -1,10 +1,10 @@
-// Module ID: 18421
-// Function ID: 18422
+// Module ID: 18422
+// Function ID: 18423
 // Name: SubscribeButton
-// Dependencies: [5, 32, 19, 17, 4947, 4969, 1071, 4900, 21, 16851, 504, 9270, 5635, 6048, 1112, 7032, 2170, 1187, 18415, 5258, 18422, 2121, 18411, 7126, 5642, 9722, 2]
+// Dependencies: [5, 32, 19, 17, 4947, 4969, 1071, 4900, 21, 16852, 504, 9270, 5635, 6048, 1112, 7032, 2170, 1187, 18416, 5258, 18423, 2121, 18412, 7126, 5642, 9722, 2]
 // Exports: default
 
-// Module 18421 (SubscribeButton)
+// Module 18422 (SubscribeButton)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
@@ -37,7 +37,7 @@ function SwitchTiersButton(activeSubscription) {
   activeSubscription = activeSubscription.activeSubscription;
   const activeListingId = activeSubscription.activeListingId;
   const changeToListingId = activeSubscription.changeToListingId;
-  let obj = changeToListingId(16851);
+  let obj = changeToListingId(16852);
   const first = _slicedToArray(obj.useName(activeListingId), 1)[0];
   const obj3 = { children: items };
   const obj2 = activeListingId(2170)(activeSubscription.currentPeriodEnd);
@@ -53,11 +53,11 @@ function SwitchTiersButton(activeSubscription) {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
       const obj = { activeSubscription, activeListingId, changeToListingId };
-      const tmp2 = asyncRequire(18422, dependencyMap.paths);
+      const tmp2 = asyncRequire(18423, dependencyMap.paths);
       openLazy(tmp2, "ChangeSubscriptionCard:" + changeToListingId, obj);
     }
   };
-  const ArrowButton = activeSubscription(18415).ArrowButton;
+  const ArrowButton = activeSubscription(18416).ArrowButton;
   intl2 = activeSubscription(1112).intl;
   items[2] = closure_12(ArrowButton, obj6);
   return closure_13(View, obj3);

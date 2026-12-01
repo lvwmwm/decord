@@ -1,10 +1,10 @@
-// Module ID: 20156
-// Function ID: 20157
+// Module ID: 20157
+// Function ID: 20158
 // Name: GuildSettingsModalTemplate
-// Dependencies: [5, 32, 19, 17, 21, 5044, 575, 20157, 8089, 5635, 1112, 7396, 1502, 6053, 12312, 5793, 7192, 7752, 6116, 7275, 7441, 5642, 5618, 6146, 7526, 7285, 20158, 7539, 5725, 7276, 8491, 5744, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5044, 575, 20158, 8089, 5635, 1112, 7396, 1502, 6053, 12312, 5793, 7192, 7752, 6116, 7275, 7441, 5642, 5618, 6146, 7526, 7285, 20159, 7539, 5725, 7276, 8491, 5744, 2]
 // Exports: default
 
-// Module 20156 (GuildSettingsModalTemplate)
+// Module 20157 (GuildSettingsModalTemplate)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1112 */;
@@ -19,7 +19,7 @@ import ClipboardUtils from "ClipboardUtils" /* 7539 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 7752 */;
 import native from "native" /* 8491 */;
 import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12312 */;
-import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 20157 */;
+import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 20158 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -725,7 +725,7 @@ let closure_14 = react.memo(function TemplateControls(arg0) {
   };
   [first, _slicedToArray] = react.useState(false);
   const tmp3 = dependencyMap;
-  const tmp4 = guildTemplate(20158)(guildTemplate.code);
+  const tmp4 = guildTemplate(20159)(guildTemplate.code);
   react = tmp4;
   obj = { spacing: guildTemplate(575).space.PX_12, children: items };
   const Stack = Stack_Stack.Stack;

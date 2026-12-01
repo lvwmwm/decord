@@ -1,15 +1,15 @@
-// Module ID: 16592
-// Function ID: 16593
+// Module ID: 16593
+// Function ID: 16594
 // Name: QuestHomeBounties
-// Dependencies: [32, 19, 17, 8375, 4890, 21, 575, 5044, 4877, 9562, 16593, 572, 16599, 9894, 504, 16606, 16612, 2]
+// Dependencies: [32, 19, 17, 8375, 4890, 21, 575, 5044, 4877, 9562, 16594, 572, 16600, 9894, 504, 16607, 16613, 2]
 
-// Module 16592 (QuestHomeBounties)
+// Module 16593 (QuestHomeBounties)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
-import BountiesCtaHeaderDefault from "BountiesCtaHeader" /* 16606 */;
-import QuestHomeOrbShopCarouselDefault from "QuestHomeOrbShopCarousel" /* 16612 */;
+import BountiesCtaHeaderDefault from "BountiesCtaHeader" /* 16607 */;
+import QuestHomeOrbShopCarouselDefault from "QuestHomeOrbShopCarousel" /* 16613 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import BountyStore from "BountyStore" /* 8375 */;
@@ -113,8 +113,8 @@ const memoResult = react.memo(function QuestHomeBounties(shopCarouselConfig) {
     if (!stateFromStores) {
       let tmp11 = "none" !== placement && obtainableOrbRewards > 0;
       if (tmp11) {
-        tmp11 = orbShopProducts.length >= tmp(16599).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL || showOrbShopPlaceholderCarousel;
-        orbShopProducts.length >= tmp(16599).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL || showOrbShopPlaceholderCarousel;
+        tmp11 = orbShopProducts.length >= tmp(16600).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL || showOrbShopPlaceholderCarousel;
+        orbShopProducts.length >= tmp(16600).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL || showOrbShopPlaceholderCarousel;
       }
       let tmp14Result = null;
       if (tmp11) {

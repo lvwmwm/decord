@@ -1,10 +1,10 @@
-// Module ID: 14606
-// Function ID: 14607
+// Module ID: 14607
+// Function ID: 14608
 // Name: UserProfileWidgetGameReorderGrid
-// Dependencies: [32, 19, 17, 21, 5044, 14592, 1655, 5254, 5257, 1708, 5260, 5304, 1112, 5053, 7329, 11546, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 14593, 1655, 5254, 5257, 1708, 5260, 5304, 1112, 5053, 7329, 11546, 2]
 // Exports: default
 
-// Module 14606 (UserProfileWidgetGameReorderGrid)
+// Module 14607 (UserProfileWidgetGameReorderGrid)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1112 */;

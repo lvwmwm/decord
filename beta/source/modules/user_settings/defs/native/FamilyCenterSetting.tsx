@@ -1,17 +1,17 @@
-// Module ID: 16379
-// Function ID: 16380
+// Module ID: 16380
+// Function ID: 16381
 // Name: FamilyCenterSetting
-// Dependencies: [19, 1071, 21, 16380, 16381, 7943, 575, 1112, 2848, 11972, 7156, 16384, 2]
+// Dependencies: [19, 1071, 21, 16381, 16382, 7943, 575, 1112, 2848, 11972, 7156, 16385, 2]
 
-// Module 16379 (FamilyCenterSetting)
+// Module 16380 (FamilyCenterSetting)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import _modDef2848 from "module_2848" /* 2848 */;
 import GroupIcon from "GroupIcon" /* 7156 */;
-import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 16380 */;
-import useParentalConsentWarning from "useParentalConsentWarning" /* 16381 */;
+import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 16381 */;
+import useParentalConsentWarning from "useParentalConsentWarning" /* 16382 */;
 import react from "react" /* 19 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 13193
-// Function ID: 13194
+// Module ID: 13194
+// Function ID: 13195
 // Name: application_commands/ApplicationCommandUtils
-// Dependencies: [8118, 8125, 7074, 1414, 13194, 13195, 5696, 2109, 11087, 10064, 2]
+// Dependencies: [8118, 8125, 7074, 1414, 13195, 13196, 5696, 2109, 11087, 10064, 2]
 // Exports: getApplicationCommandsIconSource, openCommandAttachmentPreview
 
-// Module 13193 (application_commands/ApplicationCommandUtils)
+// Module 13194 (application_commands/ApplicationCommandUtils)
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import AssetRegistryDefault from "AssetRegistry" /* 2109 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
@@ -12,8 +12,8 @@ import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7074 */
 import DraftStore from "DraftStore" /* 8118 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10064 */;
 import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11087 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13194 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 13195 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13195 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 13196 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8125 */;
 import size from "module_2" /* 2 */;
 

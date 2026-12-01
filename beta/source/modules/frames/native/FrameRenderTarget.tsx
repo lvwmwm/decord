@@ -1,11 +1,11 @@
-// Module ID: 18638
-// Function ID: 18639
+// Module ID: 18639
+// Function ID: 18640
 // Name: FrameRenderTarget
-// Dependencies: [19, 17, 21, 5044, 18639, 15962, 7897, 2]
+// Dependencies: [19, 17, 21, 5044, 18640, 15963, 7897, 2]
 // Exports: default
 
-// Module 18638 (FrameRenderTarget)
-import FramePoolManagerDefault from "FramePoolManager" /* 15962 */;
+// Module 18639 (FrameRenderTarget)
+import FramePoolManagerDefault from "FramePoolManager" /* 15963 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -45,7 +45,7 @@ export default function FrameRenderTarget(frameId) {
   const landscapeSafeAreasConfig = presentation.landscapeSafeAreasConfig;
   const items = [layoutMode, portraitSafeAreasConfig, landscapeSafeAreasConfig];
   const memo = react.useMemo(() => ({ layoutMode, portraitSafeAreasConfig, landscapeSafeAreasConfig }), items);
-  const tmp4 = webViewKey(18639)(frameId, level, memo);
+  const tmp4 = webViewKey(18640)(frameId, level, memo);
   webViewKey = tmp4.webViewKey;
   const temporaryParentNodeTag = tmp4.temporaryParentNodeTag;
   if (null == webViewKey) {

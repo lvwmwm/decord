@@ -1,10 +1,10 @@
-// Module ID: 15394
-// Function ID: 15395
+// Module ID: 15395
+// Function ID: 15396
 // Name: GuildPopoutActionCreators
 // Dependencies: [5, 1071, 572, 1286, 2]
 // Exports: fetchGuildForPopout
 
-// Module 15394 (GuildPopoutActionCreators)
+// Module 15395 (GuildPopoutActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;

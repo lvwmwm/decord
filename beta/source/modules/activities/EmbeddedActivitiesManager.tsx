@@ -1,9 +1,9 @@
-// Module ID: 15987
-// Function ID: 15988
+// Module ID: 15988
+// Function ID: 15989
 // Name: EmbeddedActivitiesManager
-// Dependencies: [5, 2166, 6934, 4897, 502, 4893, 5852, 4947, 1388, 15891, 4892, 1071, 15890, 1286, 4965, 10120, 6042, 1257, 9998, 10087, 10103, 10107, 6130, 1270, 2154, 10054, 2123, 1107, 572, 5691, 5685, 10003, 10008, 6972, 10039, 1112, 10197, 10041, 10201, 12300, 6401, 6381, 2]
+// Dependencies: [5, 2166, 6934, 4897, 502, 4893, 5852, 4947, 1388, 15892, 4892, 1071, 15891, 1286, 4965, 10120, 6042, 1257, 9998, 10087, 10103, 10107, 6130, 1270, 2154, 10054, 2123, 1107, 572, 5691, 5685, 10003, 10008, 6972, 10039, 1112, 10197, 10041, 10201, 12300, 6401, 6381, 2]
 
-// Module 15987 (EmbeddedActivitiesManager)
+// Module 15988 (EmbeddedActivitiesManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
@@ -22,7 +22,7 @@ import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 10087 */;
 import tryLaunchAsFrame from "tryLaunchAsFrame" /* 10103 */;
 import pendingFrameLaunch from "pendingFrameLaunch" /* 10107 */;
 import getShelfItemDataDefault from "getShelfItemData" /* 10120 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 15890 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 15891 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
@@ -31,7 +31,7 @@ import ChannelStore from "ChannelStore" /* 4893 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 import UserStore from "UserStore" /* 1388 */;
-import ActivityShelfStore from "ActivityShelfStore" /* 15891 */;
+import ActivityShelfStore from "ActivityShelfStore" /* 15892 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 import Constants from "Constants" /* 1071 */;
 import LifecycleManager from "LifecycleManager" /* 2123 */;

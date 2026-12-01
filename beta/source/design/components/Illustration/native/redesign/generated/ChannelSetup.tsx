@@ -1,10 +1,10 @@
-// Module ID: 20179
-// Function ID: 20180
+// Module ID: 20180
+// Function ID: 20181
 // Name: ChannelSetup
-// Dependencies: [19, 21, 8568, 20180, 20181, 20182, 5051, 5731, 2]
+// Dependencies: [19, 21, 8568, 20181, 20182, 20183, 5051, 5731, 2]
 // Exports: ChannelSetup, getChannelSetupSource, useChannelSetupSource
 
-// Module 20179 (ChannelSetup)
+// Module 20180 (ChannelSetup)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5051 */;
 import FastImageDefault from "FastImage" /* 5731 */;

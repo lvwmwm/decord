@@ -1,14 +1,14 @@
-// Module ID: 13199
-// Function ID: 13200
+// Module ID: 13200
+// Function ID: 13201
 // Name: ThreadPlusIcon
-// Dependencies: [19, 21, 575, 5730, 13200, 2]
+// Dependencies: [19, 21, 575, 5730, 13201, 2]
 // Exports: ThreadPlusIcon
 
-// Module 13199 (ThreadPlusIcon)
+// Module 13200 (ThreadPlusIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 13200 */;
+import AssetRegistry from "AssetRegistry" /* 13201 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

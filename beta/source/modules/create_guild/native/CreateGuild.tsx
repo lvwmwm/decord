@@ -1,10 +1,10 @@
-// Module ID: 13290
-// Function ID: 13291
+// Module ID: 13291
+// Function ID: 13292
 // Name: CreateGuild
 // Dependencies: [19, 17, 1388, 1071, 21, 5044, 575, 5274, 6110, 6116, 5635, 1112, 12318, 7275, 7550, 5642, 7305, 2]
 // Exports: default
 
-// Module 13290 (CreateGuild)
+// Module 13291 (CreateGuild)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

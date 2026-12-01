@@ -1,10 +1,10 @@
-// Module ID: 17547
-// Function ID: 17548
+// Module ID: 17548
+// Function ID: 17549
 // Name: ShelfBlock
-// Dependencies: [19, 17, 6312, 1073, 1071, 21, 5044, 575, 1502, 11216, 17521, 6380, 6381, 504, 17523, 16602, 1257, 6311, 11213, 5731, 5635, 5642, 1112, 5622, 7483, 2]
+// Dependencies: [19, 17, 6312, 1073, 1071, 21, 5044, 575, 1502, 11216, 17522, 6380, 6381, 504, 17524, 16603, 1257, 6311, 11213, 5731, 5635, 5642, 1112, 5622, 7483, 2]
 // Exports: default
 
-// Module 17547 (ShelfBlock)
+// Module 17548 (ShelfBlock)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;

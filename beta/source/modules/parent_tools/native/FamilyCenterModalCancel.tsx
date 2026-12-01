@@ -1,10 +1,10 @@
-// Module ID: 16445
-// Function ID: 16446
+// Module ID: 16446
+// Function ID: 16447
 // Name: FamilyCenterModalCancel
-// Dependencies: [19, 17, 21, 5044, 575, 8218, 6131, 5725, 1112, 12600, 38, 7889, 7891, 16440, 7753, 5635, 2848, 16407, 11625, 6864, 5642, 7192, 11628, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 8218, 6131, 5725, 1112, 12600, 38, 7889, 7891, 16441, 7753, 5635, 2848, 16408, 11625, 6864, 5642, 7192, 11628, 2]
 // Exports: default
 
-// Module 16445 (FamilyCenterModalCancel)
+// Module 16446 (FamilyCenterModalCancel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
@@ -57,13 +57,13 @@ function FamilyCenterModalCancelScreen(otherUser) {
   obj4 = { style: tmp.header, children: items1 };
   const ModalContent = otherUser(7891).ModalContent;
   const obj5 = { otherUser, iconSrc: cancelLinkRequest(7753) };
-  const tmp8 = cancelLinkRequest(16440);
+  const tmp8 = cancelLinkRequest(16441);
   items1 = [closure_5(tmp8, obj5), , ];
   const obj6 = { style: tmp.headerText, variant: "body-lg/semibold", children: intl.string(cancelLinkRequest(2848).HynllX) };
   const Text = otherUser(5635).Text;
   intl = otherUser(1112).intl;
   items1[1] = closure_5(Text, obj6);
-  items1[2] = closure_5(cancelLinkRequest(16407), { user: otherUser });
+  items1[2] = closure_5(cancelLinkRequest(16408), { user: otherUser });
   items2 = [closure_5(ModalContent, obj3), ];
   const obj7 = { children: closure_6(ButtonGroup, obj8) };
   const ModalFooter = otherUser(11625).ModalFooter;

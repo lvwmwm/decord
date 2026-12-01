@@ -1,10 +1,10 @@
-// Module ID: 18024
-// Function ID: 18025
+// Module ID: 18025
+// Function ID: 18026
 // Name: useWaterwheelsActions
-// Dependencies: [5, 19, 2142, 502, 4915, 13390, 1071, 7873, 5726, 8933, 8936, 1112, 2656, 7813, 18025, 572, 8747, 8721, 8750, 8755, 7748, 6996, 7881, 13398, 5080, 6992, 7126, 8926, 1286, 18026, 6997, 2]
+// Dependencies: [5, 19, 2142, 502, 4915, 13391, 1071, 7873, 5726, 8933, 8936, 1112, 2656, 7813, 18026, 572, 8747, 8721, 8750, 8755, 7748, 6996, 7881, 13399, 5080, 6992, 7126, 8926, 1286, 18027, 6997, 2]
 // Exports: useWaterwheelsActions
 
-// Module 18024 (useWaterwheelsActions)
+// Module 18025 (useWaterwheelsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5080 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
@@ -13,14 +13,14 @@ import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
 import react_nativeDefault from "react-native" /* 7881 */;
 import GameActionCreators from "GameActionCreators" /* 8721 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8933 */;
-import NotificationUtilsDefault from "NotificationUtils" /* 13398 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18025 */;
+import NotificationUtilsDefault from "NotificationUtils" /* 13399 */;
+import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18026 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GameStore from "GameStore" /* 2142 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 4915 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13390 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

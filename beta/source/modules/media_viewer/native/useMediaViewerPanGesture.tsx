@@ -1,10 +1,10 @@
-// Module ID: 14163
-// Function ID: 14164
+// Module ID: 14164
+// Function ID: 14165
 // Name: useMediaViewerPanGesture
 // Dependencies: [19, 1655, 8808, 8807, 5645, 1708, 7329, 5304, 2]
 // Exports: useMediaViewerPanGesture, useMediaViewerPanGestureConfig
 
-// Module 14163 (useMediaViewerPanGesture)
+// Module 14164 (useMediaViewerPanGesture)
 import _mod1708 from "module_1708" /* 1708 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
 import spring_spring from "spring/spring" /* 5645 */;

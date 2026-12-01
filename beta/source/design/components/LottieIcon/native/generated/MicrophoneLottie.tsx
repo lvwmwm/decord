@@ -1,13 +1,13 @@
-// Module ID: 15440
-// Function ID: 15441
+// Module ID: 15441
+// Function ID: 15442
 // Name: MicrophoneLottie
-// Dependencies: [19, 21, 9449, 15441, 2]
+// Dependencies: [19, 21, 9449, 15442, 2]
 // Exports: MicrophoneLottie
 
-// Module 15440 (MicrophoneLottie)
+// Module 15441 (MicrophoneLottie)
 import Fragment from "Fragment" /* 21 */;
 import LottieIcon2 from "LottieIcon" /* 9449 */;
-import AssetRegistry from "AssetRegistry" /* 15441 */;
+import AssetRegistry from "AssetRegistry" /* 15442 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

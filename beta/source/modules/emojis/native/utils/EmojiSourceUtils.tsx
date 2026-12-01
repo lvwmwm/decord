@@ -1,10 +1,10 @@
-// Module ID: 17822
-// Function ID: 17823
+// Module ID: 17823
+// Function ID: 17824
 // Name: EmojiSourceUtils
 // Dependencies: [5, 4994, 1414, 2025, 2]
 // Exports: getEmojiSource
 
-// Module 17822 (EmojiSourceUtils)
+// Module 17823 (EmojiSourceUtils)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

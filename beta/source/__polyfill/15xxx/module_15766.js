@@ -1,18 +1,17 @@
 // Module ID: 15766
 // Function ID: 15767
-// Dependencies: []
+// Dependencies: [15767]
 
 // Module 15766
-let all = typeof document === "object";
-if (typeof document === "object") {
-  const _document = document;
-  all = document.all;
-}
-if (undefined === all) {
-  let fn;
-  if (undefined !== all) {
-    fn = (fn) => typeof fn === "function" || fn === all;
+import _mod15767 from "module_15767" /* 15767 */;
+
+
+export default (obj) => {
+  let tmp2;
+  if (typeof obj === "object") {
+    tmp2 = null !== obj;
+  } else {
+    tmp2 = _mod15767(obj);
   }
-  module.exports = fn;
-}
-fn = (fn) => typeof fn === "function";
+  return tmp2;
+};

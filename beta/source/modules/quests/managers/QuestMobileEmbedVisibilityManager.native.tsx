@@ -1,9 +1,9 @@
-// Module ID: 20370
-// Function ID: 20371
+// Module ID: 20371
+// Function ID: 20372
 // Name: QuestMobileEmbedVisibilityManager
-// Dependencies: [32, 5259, 6934, 9018, 6966, 4897, 4893, 4947, 12033, 2120, 8376, 9862, 1071, 8383, 7476, 1456, 5766, 6875, 6879, 13851, 6964, 5220, 1091, 1092, 6049, 8394, 5221, 2]
+// Dependencies: [32, 5259, 6934, 9018, 6966, 4897, 4893, 4947, 12033, 2120, 8376, 9862, 1071, 8383, 7476, 1456, 5766, 6875, 6879, 13852, 6964, 5220, 1091, 1092, 6049, 8394, 5221, 2]
 
-// Module 20370 (QuestMobileEmbedVisibilityManager)
+// Module 20371 (QuestMobileEmbedVisibilityManager)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
@@ -18,7 +18,7 @@ import isChannelFocused from "isChannelFocused" /* 6964 */;
 import getQuestLogger from "getQuestLogger" /* 8383 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
 import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 9862 */;
-import ContentImpressionTracker from "ContentImpressionTracker" /* 13851 */;
+import ContentImpressionTracker from "ContentImpressionTracker" /* 13852 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ActionSheetStore from "ActionSheetStore" /* 5259 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;

@@ -1,10 +1,10 @@
-// Module ID: 14377
-// Function ID: 14378
+// Module ID: 14378
+// Function ID: 14379
 // Name: formatMessageForwards
 // Dependencies: [11930, 4893, 4915, 4976, 4986, 1388, 1414, 1112, 5658, 4866, 11, 5660, 2]
 // Exports: maybeCreateSingleForwardForMessage
 
-// Module 14377 (formatMessageForwards)
+// Module 14378 (formatMessageForwards)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl4 from "intl" /* 1112 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;

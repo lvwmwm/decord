@@ -1,9 +1,9 @@
-// Module ID: 15919
-// Function ID: 15920
+// Module ID: 15920
+// Function ID: 15921
 // Name: relationships
-// Dependencies: [32, 4986, 1388, 5798, 1071, 15881, 5782, 1083, 7645, 10223, 2]
+// Dependencies: [32, 4986, 1388, 5798, 1071, 15882, 5782, 1083, 7645, 10223, 2]
 
-// Module 15919 (relationships)
+// Module 15920 (relationships)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 5782 */;
 import Constants2 from "Constants" /* 5798 */;
@@ -13,7 +13,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import RelationshipStore from "RelationshipStore" /* 4986 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 15881 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 15882 */;
 import size from "module_2" /* 2 */;
 
 let RPCCommands;

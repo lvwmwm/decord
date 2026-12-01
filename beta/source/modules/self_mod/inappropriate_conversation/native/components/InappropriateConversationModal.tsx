@@ -1,10 +1,10 @@
-// Module ID: 17373
-// Function ID: 17374
+// Module ID: 17374
+// Function ID: 17375
 // Name: InappropriateConversationModal
-// Dependencies: [32, 19, 17, 1388, 11829, 21, 5044, 575, 504, 5100, 1502, 7258, 5635, 1112, 5642, 11836, 17374, 11842, 17375, 7192, 11865, 6131, 11837, 7356, 2]
+// Dependencies: [32, 19, 17, 1388, 11829, 21, 5044, 575, 504, 5100, 1502, 7258, 5635, 1112, 5642, 11836, 17375, 11842, 17376, 7192, 11865, 6131, 11837, 7356, 2]
 // Exports: default
 
-// Module 17373 (InappropriateConversationModal)
+// Module 17374 (InappropriateConversationModal)
 import react2 from "react" /* 19 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -18,7 +18,7 @@ import TrafficConeSpotIllustration from "TrafficConeSpotIllustration" /* 7258 */
 import SafetyWarningUtils from "SafetyWarningUtils" /* 11836 */;
 import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 11837 */;
 import SafetyTipsSectionDefault from "SafetyTipsSection" /* 11842 */;
-import TakeActionScreenDefault from "TakeActionScreen" /* 17374 */;
+import TakeActionScreenDefault from "TakeActionScreen" /* 17375 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1388 */;
@@ -160,7 +160,7 @@ function CrisisTextLineScreen(trackAnalyticsEvent) {
   trackAnalyticsEvent = trackAnalyticsEvent.trackAnalyticsEvent;
   const tmp = closure_15();
   const obj = { style: tmp.container, children: items };
-  items = [closure_13(trackAnalyticsEvent(17375).SafetyChatSpotIllustration, {}), , ];
+  items = [closure_13(trackAnalyticsEvent(17376).SafetyChatSpotIllustration, {}), , ];
   const obj2 = { style: tmp.warningText, children: items1 };
   const obj3 = { variant: "heading-xl/semibold", style: tmp.takeoverHeader, accessibilityRole: "header", children: intl.string(trackAnalyticsEvent(1112).t.NUMAsF) };
   const Text = trackAnalyticsEvent(5635).Text;

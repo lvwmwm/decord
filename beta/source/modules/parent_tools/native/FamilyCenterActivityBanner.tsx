@@ -1,10 +1,10 @@
-// Module ID: 16390
-// Function ID: 16391
+// Module ID: 16391
+// Function ID: 16392
 // Name: FamilyCenterActivityBanner
-// Dependencies: [19, 17, 21, 5044, 8213, 8218, 16391, 575, 12603, 1112, 2848, 5731, 16398, 16399, 5635, 2]
+// Dependencies: [19, 17, 21, 5044, 8213, 8218, 16392, 575, 12603, 1112, 2848, 5731, 16399, 16400, 5635, 2]
 // Exports: default
 
-// Module 16390 (FamilyCenterActivityBanner)
+// Module 16391 (FamilyCenterActivityBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
@@ -25,7 +25,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const FamilyCenterBannerButton = tmp2(16391);
+const FamilyCenterBannerButton = tmp2(16392);
 function FamilyCenterActivityBannerButton() {
   let tmp2Result;
   const tmp = closure_6();
@@ -77,7 +77,7 @@ export default function FamilyCenterActivityBanner() {
   const intl4 = intl5.intl;
   const obj2 = { style: tmp4.container, children: items };
   const ageSpecificText2 = useAgeSpecificText2(formatResult, intl4.format(_modDef2848.EMCf6j, { articleLink: "https://support.discord.com/hc/articles/14155043715735" }));
-  const obj3 = { source: importDefault(tmp3 ? 16398 : 16399), style: tmp4.art };
+  const obj3 = { source: importDefault(tmp3 ? 16399 : 16400), style: tmp4.art };
   const tmp16 = FastImageDefault;
   items = [React3(tmp16, obj3), , , ];
   const obj4 = { style: tmp4.header, variant: "heading-lg/semibold", children: ageSpecificText };

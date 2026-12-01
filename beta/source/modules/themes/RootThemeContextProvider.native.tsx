@@ -1,16 +1,16 @@
-// Module ID: 16022
-// Function ID: 16023
+// Module ID: 16023
+// Function ID: 16024
 // Name: RootThemeContextProvider
-// Dependencies: [19, 5045, 1192, 1082, 21, 504, 5216, 16023, 5105, 10591, 5639, 2]
+// Dependencies: [19, 5045, 1192, 1082, 21, 504, 5216, 16024, 5105, 10591, 5639, 2]
 // Exports: RootThemeContextProvider
 
-// Module 16022 (RootThemeContextProvider)
+// Module 16023 (RootThemeContextProvider)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1082 */;
 import native from "native" /* 5105 */;
 import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5216 */;
-import PlainTextExperiment from "PlainTextExperiment" /* 16023 */;
+import PlainTextExperiment from "PlainTextExperiment" /* 16024 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import ThemeStore from "ThemeStore" /* 1192 */;

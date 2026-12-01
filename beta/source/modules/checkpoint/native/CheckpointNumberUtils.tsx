@@ -1,10 +1,10 @@
-// Module ID: 12891
-// Function ID: 12892
+// Module ID: 12892
+// Function ID: 12893
 // Name: CheckpointNumberUtils
 // Dependencies: [2162, 1112, 3496, 2]
 // Exports: formatCheckpointStatAccessibilityLabel, formatCheckpointStatNumber
 
-// Module 12891 (CheckpointNumberUtils)
+// Module 12892 (CheckpointNumberUtils)
 import intl8 from "intl" /* 1112 */;
 import _modDef3496 from "module_3496" /* 3496 */;
 import FunctionUtils from "FunctionUtils" /* 2162 */;

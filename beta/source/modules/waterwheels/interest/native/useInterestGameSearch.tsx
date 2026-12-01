@@ -1,10 +1,10 @@
-// Module ID: 18064
-// Function ID: 18065
+// Module ID: 18065
+// Function ID: 18066
 // Name: useInterestGameSearch
 // Dependencies: [5, 32, 19, 7175, 8957, 7176, 8956, 10873, 8955, 2]
 // Exports: default
 
-// Module 18064 (useInterestGameSearch)
+// Module 18065 (useInterestGameSearch)
 import GameAutocompleteUtils from "GameAutocompleteUtils" /* 7176 */;
 import GameSearchSession from "GameSearchSession" /* 8956 */;
 import GameSearchFilterGroup from "GameSearchFilterGroup" /* 8957 */;

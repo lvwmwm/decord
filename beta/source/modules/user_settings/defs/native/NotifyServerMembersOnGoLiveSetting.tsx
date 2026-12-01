@@ -1,14 +1,14 @@
-// Module ID: 17634
-// Function ID: 17635
+// Module ID: 17635
+// Function ID: 17636
 // Name: NotifyServerMembersOnGoLiveSetting
-// Dependencies: [9556, 11972, 1112, 3048, 4869, 17635, 2]
+// Dependencies: [9556, 11972, 1112, 3048, 4869, 17636, 2]
 
-// Module 17634 (NotifyServerMembersOnGoLiveSetting)
+// Module 17635 (NotifyServerMembersOnGoLiveSetting)
 import intl2 from "intl" /* 1112 */;
 import _modDef3048 from "module_3048" /* 3048 */;
 import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import go_live_GoLiveNotificationUtils from "go_live/GoLiveNotificationUtils" /* 17635 */;
+import go_live_GoLiveNotificationUtils from "go_live/GoLiveNotificationUtils" /* 17636 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

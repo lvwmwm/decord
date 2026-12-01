@@ -1,9 +1,9 @@
-// Module ID: 18426
-// Function ID: 18427
+// Module ID: 18427
+// Function ID: 18428
 // Name: GuildFeedBanner
-// Dependencies: [19, 17, 15393, 4915, 18427, 1071, 21, 5044, 575, 1655, 1496, 5253, 15394, 1380, 1414, 7057, 504, 7310, 11994, 5731, 5051, 18428, 18429, 5254, 5257, 7053, 5635, 1187, 6153, 5726, 1112, 11899, 8737, 2]
+// Dependencies: [19, 17, 15394, 4915, 18428, 1071, 21, 5044, 575, 1655, 1496, 5253, 15395, 1380, 1414, 7057, 504, 7310, 11994, 5731, 5051, 18429, 18430, 5254, 5257, 7053, 5635, 1187, 6153, 5726, 1112, 11899, 8737, 2]
 
-// Module 18426 (GuildFeedBanner)
+// Module 18427 (GuildFeedBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -11,11 +11,11 @@ import PlatformUtils from "PlatformUtils" /* 1380 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import timing_timing from "timing/timing" /* 5254 */;
 import timingPresets from "timingPresets" /* 5257 */;
-import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15394 */;
+import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15395 */;
 import react from "react" /* 19 */;
-import GuildPopoutStore from "GuildPopoutStore" /* 15393 */;
+import GuildPopoutStore from "GuildPopoutStore" /* 15394 */;
 import GuildStore from "GuildStore" /* 4915 */;
-import GuildFeedConstants from "GuildFeedConstants" /* 18427 */;
+import GuildFeedConstants from "GuildFeedConstants" /* 18428 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
@@ -166,9 +166,9 @@ function GuildFeedBanner(guild) {
     let tmp8Result3;
     const tmp2Result6 = tmp2(5051);
     if (tmp2Result6.isThemeDark(tmp10)) {
-      tmp8Result3 = tmp8(18428);
-    } else {
       tmp8Result3 = tmp8(18429);
+    } else {
+      tmp8Result3 = tmp8(18430);
     }
     memo = tmp8Result3;
   }

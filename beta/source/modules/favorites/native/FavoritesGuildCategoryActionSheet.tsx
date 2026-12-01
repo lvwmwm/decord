@@ -1,13 +1,13 @@
-// Module ID: 17853
-// Function ID: 17854
+// Module ID: 17854
+// Function ID: 17855
 // Name: FavoritesGuildCategoryActionSheet
-// Dependencies: [19, 4896, 21, 5660, 11529, 4869, 7547, 7508, 7549, 9632, 1112, 10456, 17854, 11083, 7539, 5725, 504, 2]
+// Dependencies: [19, 4896, 21, 5660, 11529, 4869, 7547, 7508, 7549, 9632, 1112, 10456, 17855, 11083, 7539, 5725, 504, 2]
 // Exports: default
 
-// Module 17853 (FavoritesGuildCategoryActionSheet)
+// Module 17854 (FavoritesGuildCategoryActionSheet)
 import ToastUtils from "ToastUtils" /* 5725 */;
 import ClipboardUtils from "ClipboardUtils" /* 7539 */;
-import openFavoritesGuildCategorySettingsModalDefault from "openFavoritesGuildCategorySettingsModal" /* 17854 */;
+import openFavoritesGuildCategorySettingsModalDefault from "openFavoritesGuildCategorySettingsModal" /* 17855 */;
 import react from "react" /* 19 */;
 import FavoriteStore from "FavoriteStore" /* 4896 */;
 import Fragment from "Fragment" /* 21 */;

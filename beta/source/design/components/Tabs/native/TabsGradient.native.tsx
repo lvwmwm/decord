@@ -1,10 +1,10 @@
-// Module ID: 13807
-// Function ID: 13808
+// Module ID: 13808
+// Function ID: 13809
 // Name: TabsGradient
 // Dependencies: [19, 1071, 21, 1655, 5599, 5044, 5645, 2]
 // Exports: default
 
-// Module 13807 (TabsGradient)
+// Module 13808 (TabsGradient)
 import Constants from "Constants" /* 1071 */;
 import _mod1655 from "module_1655" /* 1655 */;
 import LinearGradientDefault from "LinearGradient" /* 5599 */;

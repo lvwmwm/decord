@@ -1,10 +1,10 @@
-// Module ID: 14713
-// Function ID: 14714
+// Module ID: 14714
+// Function ID: 14715
 // Name: VoicePanelSpoilerAlert
 // Dependencies: [19, 21, 6053, 6053, 1112, 6992, 6798, 2]
 // Exports: default
 
-// Module 14713 (VoicePanelSpoilerAlert)
+// Module 14714 (VoicePanelSpoilerAlert)
 import intl5 from "intl" /* 1112 */;
 import AlertModal2 from "AlertModal" /* 6053 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;

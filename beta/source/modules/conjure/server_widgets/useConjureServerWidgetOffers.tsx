@@ -1,19 +1,19 @@
-// Module ID: 15001
-// Function ID: 15002
+// Module ID: 15002
+// Function ID: 15003
 // Name: useConjureServerWidgetOffers
-// Dependencies: [5, 19, 11485, 4915, 1388, 15000, 559, 11484, 1286, 504, 1452, 6970, 15002, 14574, 6175, 15003, 15004, 2]
+// Dependencies: [5, 19, 11485, 4915, 1388, 15001, 559, 11484, 1286, 504, 1452, 6970, 15003, 14575, 6175, 15004, 15005, 2]
 // Exports: default
 
-// Module 15001 (useConjureServerWidgetOffers)
+// Module 15002 (useConjureServerWidgetOffers)
 import BackoffDefault from "Backoff" /* 559 */;
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 6175 */;
-import useAddableWidgets from "useAddableWidgets" /* 15004 */;
+import useAddableWidgets from "useAddableWidgets" /* 15005 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 11485 */;
 import GuildStore from "GuildStore" /* 4915 */;
 import UserStore from "UserStore" /* 1388 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15000 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15001 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// Module ID: 13380
-// Function ID: 13381
+// Module ID: 13381
+// Function ID: 13382
 // Name: ApplicationCommandLoadingItem
 // Dependencies: [19, 17, 10792, 21, 5044, 575, 5650, 2]
 // Exports: default
 
-// Module 13380 (ApplicationCommandLoadingItem)
+// Module 13381 (ApplicationCommandLoadingItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useFontScale from "useFontScale" /* 5650 */;

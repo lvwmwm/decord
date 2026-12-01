@@ -1,9 +1,9 @@
-// Module ID: 13387
-// Function ID: 13388
+// Module ID: 13388
+// Function ID: 13389
 // Name: ApplicationCommandManager
-// Dependencies: [32, 8118, 8184, 1071, 7075, 1626, 12443, 12442, 8182, 8185, 10097, 5696, 10093, 2119, 10064, 5231, 1628, 13131, 12, 12479, 12999, 5669, 13133, 12444, 5260, 6014, 10791, 2]
+// Dependencies: [32, 8118, 8184, 1071, 7075, 1626, 12443, 12442, 8182, 8185, 10097, 5696, 10093, 2119, 10064, 5231, 1628, 13132, 12, 12479, 13000, 5669, 13134, 12444, 5260, 6014, 10791, 2]
 
-// Module 13387 (ApplicationCommandManager)
+// Module 13388 (ApplicationCommandManager)
 import _modDef12 from "module_12" /* 12 */;
 import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1626 */;
 import Server from "Server" /* 2119 */;
@@ -20,7 +20,7 @@ import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /*
 import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12442 */;
 import ChatInputParser from "ChatInputParser" /* 12443 */;
 import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12444 */;
-import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13133 */;
+import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13134 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ApplicationCommandStore from "ApplicationCommandStore" /* 8184 */;
 import Constants from "Constants" /* 1071 */;
@@ -616,7 +616,7 @@ class ApplicationCommandManager {
                   return tmp20;
                 }
               } else {
-                const tmp3Result2 = tmp3(12999);
+                const tmp3Result2 = tmp3(13000);
                 const draftCommand = tmp3Result2.resolveDraftCommand(channel, text, DraftStore.getDraftCommand(channel.id, DraftType.ChannelMessage));
                 if (null != draftCommand) {
                   const obj8 = { command: obj9, section: draftCommand.section };
@@ -1232,7 +1232,7 @@ class ApplicationCommandManager {
       }
       if (tmp92) {
         self.optionValues = self.getAllCommandOptionValues(activeCommand, editId.text);
-        const obj7 = obj11(13131);
+        const obj7 = obj11(13132);
         self.optionValidationResults = obj7.getValidationResults(activeCommand, self.optionValues, editId.channel.guild_id, editId.channel.id, false);
         const chatInputNodes = self.chatInputNodes;
         self.chatInputNodes = chatInputNodes.map((type) => {

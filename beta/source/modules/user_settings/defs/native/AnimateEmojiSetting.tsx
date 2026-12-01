@@ -1,9 +1,9 @@
-// Module ID: 17048
-// Function ID: 17049
+// Module ID: 17049
+// Function ID: 17050
 // Name: AnimateEmojiSetting
 // Dependencies: [9556, 11972, 1112, 4869, 2]
 
-// Module 17048 (AnimateEmojiSetting)
+// Module 17049 (AnimateEmojiSetting)
 import intl2 from "intl" /* 1112 */;
 import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;

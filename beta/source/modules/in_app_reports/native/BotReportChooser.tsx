@@ -1,10 +1,10 @@
-// Module ID: 14886
-// Function ID: 14887
+// Module ID: 14887
+// Function ID: 14888
 // Name: BotReportChooser
 // Dependencies: [19, 2166, 21, 7547, 5635, 1112, 7549, 5258, 8193, 504, 6972, 2]
 // Exports: default
 
-// Module 14886 (BotReportChooser)
+// Module 14887 (BotReportChooser)
 import get_initialized from "get initialized" /* 504 */;
 import intl3 from "intl" /* 1112 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;

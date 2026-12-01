@@ -1,10 +1,10 @@
-// Module ID: 19013
-// Function ID: 19014
+// Module ID: 19014
+// Function ID: 19015
 // Name: PollBadge
 // Dependencies: [19, 17, 21, 5044, 575, 1187, 11093, 5635, 1112, 2]
 // Exports: default
 
-// Module 19013 (PollBadge)
+// Module 19014 (PollBadge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;

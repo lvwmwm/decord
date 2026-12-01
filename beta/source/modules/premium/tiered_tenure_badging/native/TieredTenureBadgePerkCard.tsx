@@ -1,10 +1,10 @@
-// Module ID: 13880
-// Function ID: 13881
+// Module ID: 13881
+// Function ID: 13882
 // Name: TieredTenureBadgePerkCard
-// Dependencies: [19, 17, 1388, 1071, 21, 5044, 9866, 13881, 9864, 9852, 13882, 504, 9826, 1257, 9875, 6139, 5258, 9825, 2121, 9825, 1112, 13884, 5635, 9851, 9376, 5731, 2]
+// Dependencies: [19, 17, 1388, 1071, 21, 5044, 9866, 13882, 9864, 9852, 13883, 504, 9826, 1257, 9875, 6139, 5258, 9825, 2121, 9825, 1112, 13885, 5635, 9851, 9376, 5731, 2]
 // Exports: TieredTenureBadgePerkCard
 
-// Module 13880 (TieredTenureBadgePerkCard)
+// Module 13881 (TieredTenureBadgePerkCard)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;

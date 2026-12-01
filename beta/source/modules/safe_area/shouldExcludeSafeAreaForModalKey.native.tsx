@@ -1,10 +1,10 @@
-// Module ID: 19240
-// Function ID: 19241
+// Module ID: 19241
+// Function ID: 19242
 // Name: shouldExcludeSafeAreaForModalKey
 // Dependencies: [1071, 12635, 10114, 8695, 8451, 2]
 // Exports: shouldExcludeSafeAreaForModalKey
 
-// Module 19240 (shouldExcludeSafeAreaForModalKey)
+// Module 19241 (shouldExcludeSafeAreaForModalKey)
 import Constants2 from "Constants" /* 1071 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8451 */;
 import SharePreparingModalConstants from "SharePreparingModalConstants" /* 8695 */;

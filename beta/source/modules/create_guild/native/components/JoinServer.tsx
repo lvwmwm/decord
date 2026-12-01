@@ -1,10 +1,10 @@
-// Module ID: 13756
-// Function ID: 13757
+// Module ID: 13757
+// Function ID: 13758
 // Name: JoinServer
-// Dependencies: [32, 19, 7336, 21, 5044, 5598, 1502, 7192, 13685, 7481, 7335, 1112, 7820, 2]
+// Dependencies: [32, 19, 7336, 21, 5044, 5598, 1502, 7192, 13686, 7481, 7335, 1112, 7820, 2]
 // Exports: default
 
-// Module 13756 (JoinServer)
+// Module 13757 (JoinServer)
 import Fragment from "Fragment" /* 21 */;
 import NavigatorConstants from "NavigatorConstants" /* 5598 */;
 import NavigatorHeader from "NavigatorHeader" /* 7192 */;

@@ -1,9 +1,9 @@
-// Module ID: 17778
-// Function ID: 17779
+// Module ID: 17779
+// Function ID: 17780
 // Name: MessagesItemChannelContent
-// Dependencies: [19, 17, 6933, 6169, 21, 5044, 575, 1187, 9078, 7290, 10674, 11500, 5066, 5253, 504, 16944, 2170, 6984, 17779, 11, 5660, 17780, 5608, 9810, 9811, 5635, 8723, 8634, 10640, 5705, 11365, 1112, 17782, 2]
+// Dependencies: [19, 17, 6933, 6169, 21, 5044, 575, 1187, 9078, 7290, 10674, 11500, 5066, 5253, 504, 16945, 2170, 6984, 17780, 11, 5660, 17781, 5608, 9810, 9811, 5635, 8723, 8634, 10640, 5705, 11365, 1112, 17783, 2]
 
-// Module 17778 (MessagesItemChannelContent)
+// Module 17779 (MessagesItemChannelContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -20,8 +20,8 @@ import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9810 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 10674 */;
 import ActivityStatusDefault from "ActivityStatus" /* 11365 */;
 import AssetRegistryDefault4 from "AssetRegistry" /* 11500 */;
-import useMessagePreviewsDefault from "useMessagePreviews" /* 16944 */;
-import usePrivateChannelWaveDefault from "usePrivateChannelWave" /* 17780 */;
+import useMessagePreviewsDefault from "useMessagePreviews" /* 16945 */;
+import usePrivateChannelWaveDefault from "usePrivateChannelWave" /* 17781 */;
 import react from "react" /* 19 */;
 import ReadStateStore from "ReadStateStore" /* 6933 */;
 import Fragment from "Fragment" /* 21 */;
@@ -171,8 +171,8 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
   if (tmp12) {
     tmp12 = !tmp3(6984)(channel.id);
   }
-  const useRelativeTimestamp = channel(17779).useRelativeTimestamp;
-  channel(17779);
+  const useRelativeTimestamp = channel(17780).useRelativeTimestamp;
+  channel(17780);
   let id = stateFromStores;
   const extractTimestamp = SnowflakeUtilsDefault.extractTimestamp;
   SnowflakeUtilsDefault;
@@ -318,7 +318,7 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
       const tmp43 = closure_8;
       if (waveShouldShow) {
         const obj23 = { wavePressed, hasNameplate };
-        tmp22Result8 = tmp22(tmp3(17782), obj23);
+        tmp22Result8 = tmp22(tmp3(17783), obj23);
       }
       const obj24 = { children: items9 };
       items9[1] = tmp22Result8;

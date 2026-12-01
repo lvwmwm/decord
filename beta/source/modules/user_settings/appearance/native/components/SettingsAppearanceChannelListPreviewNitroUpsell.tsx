@@ -1,9 +1,9 @@
-// Module ID: 16929
-// Function ID: 16930
+// Module ID: 16930
+// Function ID: 16931
 // Name: SettingsAppearanceChannelListPreviewNitroUpsell
 // Dependencies: [19, 17, 5045, 1071, 21, 1655, 5599, 5645, 5646, 5044, 575, 6380, 6381, 9102, 9696, 5642, 1112, 1187, 504, 9575, 2]
 
-// Module 16929 (SettingsAppearanceChannelListPreviewNitroUpsell)
+// Module 16930 (SettingsAppearanceChannelListPreviewNitroUpsell)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import LinearGradientDefault from "LinearGradient" /* 5599 */;

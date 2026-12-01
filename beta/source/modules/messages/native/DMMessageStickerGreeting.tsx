@@ -1,10 +1,10 @@
-// Module ID: 13229
-// Function ID: 13230
+// Module ID: 13230
+// Function ID: 13231
 // Name: DMMessageStickerGreeting
-// Dependencies: [5, 32, 19, 17, 6928, 6392, 1388, 21, 5044, 575, 5214, 5608, 5041, 5726, 13230, 8246, 1112, 504, 1087, 5100, 13231, 10833, 1655, 5254, 1187, 10832, 5599, 6153, 10683, 5635, 5642, 2]
+// Dependencies: [5, 32, 19, 17, 6928, 6392, 1388, 21, 5044, 575, 5214, 5608, 5041, 5726, 13231, 8246, 1112, 504, 1087, 5100, 13232, 10833, 1655, 5254, 1187, 10832, 5599, 6153, 10683, 5635, 5642, 2]
 // Exports: default
 
-// Module 13229 (DMMessageStickerGreeting)
+// Module 13230 (DMMessageStickerGreeting)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5214 */;
@@ -85,7 +85,7 @@ export default function DMMessageStickerGreeting(channel) {
   }
   const intl2 = tmp(1112).intl;
   const formatToPlainStringResult = intl2.formatToPlainString(tmp(1112).t.m0zYbV, { username: name });
-  const tmpResult = tmp(13231);
+  const tmpResult = tmp(13232);
   showConvoStarterInDM = tmpResult.useShowConvoStarterInDM(channel);
   const items2 = [StickersStore];
   const items3 = [showConvoStarterInDM];

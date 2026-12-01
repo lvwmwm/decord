@@ -1,10 +1,10 @@
-// Module ID: 18410
-// Function ID: 18411
+// Module ID: 18411
+// Function ID: 18412
 // Name: useTrackRoleSubscriptionUpsellAnalytics
-// Dependencies: [19, 4969, 1071, 16839, 18411, 504, 6380, 1098, 1257, 6014, 2]
+// Dependencies: [19, 4969, 1071, 16840, 18412, 504, 6380, 1098, 1257, 6014, 2]
 // Exports: default
 
-// Module 18410 (useTrackRoleSubscriptionUpsellAnalytics)
+// Module 18411 (useTrackRoleSubscriptionUpsellAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;

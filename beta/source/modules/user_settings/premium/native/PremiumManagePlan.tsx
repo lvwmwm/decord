@@ -1,10 +1,10 @@
-// Module ID: 13966
-// Function ID: 13967
+// Module ID: 13967
+// Function ID: 13968
 // Name: PremiumManagePlan
-// Dependencies: [5, 32, 19, 17, 6143, 2172, 1388, 2176, 2179, 2180, 6360, 2120, 9105, 1071, 5761, 1390, 21, 3, 5044, 575, 1502, 6153, 7196, 5635, 1112, 6380, 9357, 6381, 504, 5105, 5051, 1091, 5807, 5623, 9230, 9363, 1257, 9354, 9362, 2175, 38, 6326, 5731, 13967, 13968, 9329, 9339, 9245, 5642, 9318, 9361, 7158, 9697, 9370, 7943, 2189, 6146, 5599, 1187, 9639, 1630, 13921, 6359, 5605, 7615, 9375, 13923, 9405, 4910, 5611, 7348, 7352, 9365, 13945, 2]
+// Dependencies: [5, 32, 19, 17, 6143, 2172, 1388, 2176, 2179, 2180, 6360, 2120, 9105, 1071, 5761, 1390, 21, 3, 5044, 575, 1502, 6153, 7196, 5635, 1112, 6380, 9357, 6381, 504, 5105, 5051, 1091, 5807, 5623, 9230, 9363, 1257, 9354, 9362, 2175, 38, 6326, 5731, 13968, 13969, 9329, 9339, 9245, 5642, 9318, 9361, 7158, 9697, 9370, 7943, 2189, 6146, 5599, 1187, 9639, 1630, 13922, 6359, 5605, 7615, 9375, 13924, 9405, 4910, 5611, 7348, 7352, 9365, 13946, 2]
 // Exports: default
 
-// Module 13966 (PremiumManagePlan)
+// Module 13967 (PremiumManagePlan)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -34,8 +34,8 @@ import PremiumAccountCreditDefault from "PremiumAccountCredit" /* 9365 */;
 import PremiumNitroHomeUtils from "PremiumNitroHomeUtils" /* 9405 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9639 */;
 import PremiumFeaturesCardDefault from "PremiumFeaturesCard" /* 9697 */;
-import useFPDurationLeftDefault from "useFPDurationLeft" /* 13923 */;
-import PremiumFeaturesTableDefault from "PremiumFeaturesTable" /* 13945 */;
+import useFPDurationLeftDefault from "useFPDurationLeft" /* 13924 */;
+import PremiumFeaturesTableDefault from "PremiumFeaturesTable" /* 13946 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -719,7 +719,7 @@ export default function PremiumManagePlan() {
   let items9;
   let tmp10;
   let tmp11;
-  const f105726 = () => {
+  const f105730 = () => {
     const items = [SubscriptionStore.getPremiumTypeSubscription(), SubscriptionStore.hasFetchedSubscriptions()];
     return items;
   };
@@ -727,7 +727,7 @@ export default function PremiumManagePlan() {
   const rect = useSafeAreaInsetsDefault();
   const top = rect.top;
   const bottom = rect.bottom;
-  let obj = navigation(13921);
+  let obj = navigation(13922);
   const youBarSettingsOutsideSafeAreaTop = obj.useYouBarSettingsOutsideSafeAreaTop();
   let obj2 = navigation(1502);
   navigation = obj2.useNavigation();
@@ -741,8 +741,8 @@ export default function PremiumManagePlan() {
   const stateFromStores = obj4.useStateFromStores(items1, () => SubscriptionPlanStore.isLoadedForPremiumSKUs());
   const items2 = [SubscriptionStore];
   const obj5 = navigation(504);
-  [tmp10, tmp11] = obj5.useStateFromStoresArray(items2, f105726);
-  _slicedToArray(obj5.useStateFromStoresArray(items2, f105726), 2);
+  [tmp10, tmp11] = obj5.useStateFromStoresArray(items2, f105730);
+  _slicedToArray(obj5.useStateFromStoresArray(items2, f105730), 2);
   const items3 = [UserStore];
   const obj6 = navigation(504);
   const stateFromStores1 = obj6.useStateFromStores(items3, () => currentUser.getCurrentUser());
@@ -762,7 +762,7 @@ export default function PremiumManagePlan() {
   const obj8 = navigation(9375);
   let isInReverseTrial = obj8.useIsInReverseTrial();
   const tmp15 = useFPDurationLeftDefault;
-  const tmp15Result = tmp15(tmp12.endsAt, navigation(13923).CountDownMessageTypes.SHORT_TIME);
+  const tmp15Result = tmp15(tmp12.endsAt, navigation(13924).CountDownMessageTypes.SHORT_TIME);
   const obj9 = navigation(2175);
   const unactivatedFractionalPremiumDurationString = obj9.getUnactivatedFractionalPremiumDurationString(tmp12);
   if (null !== tmp10) {

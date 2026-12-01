@@ -1,10 +1,10 @@
-// Module ID: 16028
-// Function ID: 16029
+// Module ID: 16029
+// Function ID: 16030
 // Name: ThemedStatusBar
 // Dependencies: [19, 1192, 502, 21, 504, 5220, 5051, 10269, 10020, 2]
 // Exports: default
 
-// Module 16028 (ThemedStatusBar)
+// Module 16029 (ThemedStatusBar)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import shared from "shared" /* 5051 */;

@@ -1,14 +1,14 @@
-// Module ID: 19910
-// Function ID: 19911
+// Module ID: 19911
+// Function ID: 19912
 // Name: FavoriteManager
-// Dependencies: [502, 17939, 1071, 10743, 4918, 7476, 2]
+// Dependencies: [502, 17940, 1071, 10743, 4918, 7476, 2]
 
-// Module 19910 (FavoriteManager)
+// Module 19911 (FavoriteManager)
 import Constants from "Constants" /* 1071 */;
 import FavoritesUtils from "FavoritesUtils" /* 4918 */;
 import FavoritesActionCreators from "FavoritesActionCreators" /* 10743 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 17939 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 17940 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 

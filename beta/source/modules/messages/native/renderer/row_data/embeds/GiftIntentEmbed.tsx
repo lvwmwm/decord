@@ -1,10 +1,10 @@
-// Module ID: 14448
-// Function ID: 14449
+// Module ID: 14449
+// Function ID: 14450
 // Name: GiftIntentEmbed
 // Dependencies: [12029, 1388, 1390, 5044, 575, 1112, 11321, 5100, 8822, 5733, 11310, 10826, 2]
 // Exports: createGiftIntentEmbed
 
-// Module 14448 (GiftIntentEmbed)
+// Module 14449 (GiftIntentEmbed)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;

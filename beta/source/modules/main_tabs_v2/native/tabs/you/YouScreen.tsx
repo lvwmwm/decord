@@ -1,10 +1,10 @@
-// Module ID: 19135
-// Function ID: 19136
+// Module ID: 19136
+// Function ID: 19137
 // Name: YouScreen
-// Dependencies: [32, 19, 17, 6164, 2190, 16200, 6977, 1388, 18177, 1071, 1073, 4890, 7558, 21, 1655, 10483, 5044, 1360, 575, 671, 5221, 563, 1112, 6153, 16077, 8488, 14857, 6117, 1265, 6163, 1630, 9486, 5253, 14863, 5223, 1496, 4869, 1503, 19136, 1414, 9512, 7310, 14268, 6382, 10044, 9491, 14854, 6381, 9505, 5001, 4877, 9562, 5731, 19137, 12973, 5622, 19145, 19146, 5105, 19147, 9506, 9497, 14860, 1089, 11105, 9471, 19149, 12580, 6310, 11117, 8110, 6311, 9530, 8251, 2]
+// Dependencies: [32, 19, 17, 6164, 2190, 16201, 6977, 1388, 18178, 1071, 1073, 4890, 7558, 21, 1655, 10483, 5044, 1360, 575, 671, 5221, 563, 1112, 6153, 16078, 8488, 14858, 6117, 1265, 6163, 1630, 9486, 5253, 14864, 5223, 1496, 4869, 1503, 19137, 1414, 9512, 7310, 14269, 6382, 10044, 9491, 14855, 6381, 9505, 5001, 4877, 9562, 5731, 19138, 12974, 5622, 19146, 19147, 5105, 19148, 9506, 9497, 14861, 1089, 11105, 9471, 19150, 12580, 6310, 11117, 8110, 6311, 9530, 8251, 2]
 // Exports: default
 
-// Module 19135 (YouScreen)
+// Module 19136 (YouScreen)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -16,17 +16,17 @@ import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */
 import RootNavigationRef from "RootNavigationRef" /* 5221 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6310 */;
 import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10483 */;
-import YouBannerDecorations from "YouBannerDecorations" /* 14268 */;
-import BackIconWithBadge from "BackIconWithBadge" /* 16077 */;
+import YouBannerDecorations from "YouBannerDecorations" /* 14269 */;
+import BackIconWithBadge from "BackIconWithBadge" /* 16078 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserProfileStore from "UserProfileStore" /* 6164 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16200 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16201 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 6977 */;
 import UserStore from "UserStore" /* 1388 */;
-import YouConstants from "YouConstants" /* 18177 */;
+import YouConstants from "YouConstants" /* 18178 */;
 import Constants from "Constants" /* 7558 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1655_mod from "module_1655" /* 1655 */;

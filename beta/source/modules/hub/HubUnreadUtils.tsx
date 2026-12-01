@@ -1,12 +1,12 @@
-// Module ID: 17949
-// Function ID: 17950
+// Module ID: 17950
+// Function ID: 17951
 // Name: HubUnreadUtils
-// Dependencies: [13268, 6933, 504, 11, 13260, 2]
+// Dependencies: [13269, 6933, 504, 11, 13261, 2]
 // Exports: useHubUnreadCount
 
-// Module 17949 (HubUnreadUtils)
-import GuildDirectoryUtils from "GuildDirectoryUtils" /* 13260 */;
-import GuildDirectoryStore from "GuildDirectoryStore" /* 13268 */;
+// Module 17950 (HubUnreadUtils)
+import GuildDirectoryUtils from "GuildDirectoryUtils" /* 13261 */;
+import GuildDirectoryStore from "GuildDirectoryStore" /* 13269 */;
 import ReadStateStore from "ReadStateStore" /* 6933 */;
 import size from "module_2" /* 2 */;
 

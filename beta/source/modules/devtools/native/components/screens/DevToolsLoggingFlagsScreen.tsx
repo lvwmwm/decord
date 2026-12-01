@@ -1,10 +1,10 @@
-// Module ID: 17225
-// Function ID: 17226
+// Module ID: 17226
+// Function ID: 17227
 // Name: DevToolsLoggingFlagsScreen
 // Dependencies: [17, 1362, 21, 5044, 575, 504, 6141, 7550, 1363, 2]
 // Exports: default
 
-// Module 17225 (DevToolsLoggingFlagsScreen)
+// Module 17226 (DevToolsLoggingFlagsScreen)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;

@@ -1,9 +1,9 @@
-// Module ID: 17442
-// Function ID: 17443
+// Module ID: 17443
+// Function ID: 17444
 // Name: DesignSystemSegmentedControlSetting
-// Dependencies: [9556, 1071, 11972, 17443, 2]
+// Dependencies: [9556, 1071, 11972, 17444, 2]
 
-// Module 17442 (DesignSystemSegmentedControlSetting)
+// Module 17443 (DesignSystemSegmentedControlSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;

@@ -1,10 +1,10 @@
-// Module ID: 20458
-// Function ID: 20459
+// Module ID: 20459
+// Function ID: 20460
 // Name: handleAppStateChanged
-// Dependencies: [502, 2120, 1071, 3, 10, 572, 5852, 20457, 8251, 5104, 9, 1257, 2]
+// Dependencies: [502, 2120, 1071, 3, 10, 572, 5852, 20458, 8251, 5104, 9, 1257, 2]
 // Exports: default
 
-// Module 20458 (handleAppStateChanged)
+// Module 20459 (handleAppStateChanged)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
@@ -13,7 +13,7 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import ThemeActionCreators from "ThemeActionCreators" /* 5104 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
 import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 8251 */;
-import BundleUpdaterActionCreatorsDefault from "BundleUpdaterActionCreators" /* 20457 */;
+import BundleUpdaterActionCreatorsDefault from "BundleUpdaterActionCreators" /* 20458 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AppStateStore from "AppStateStore" /* 2120 */;
 import Constants from "Constants" /* 1071 */;

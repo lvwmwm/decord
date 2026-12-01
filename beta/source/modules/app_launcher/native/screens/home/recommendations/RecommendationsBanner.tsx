@@ -1,9 +1,9 @@
-// Module ID: 13063
-// Function ID: 13064
+// Module ID: 13064
+// Function ID: 13065
 // Name: RecommendationsBanner
-// Dependencies: [19, 17, 1407, 1071, 21, 5044, 12154, 13055, 10253, 5731, 6163, 9511, 1414, 6370, 2]
+// Dependencies: [19, 17, 1407, 1071, 21, 5044, 12154, 13056, 10253, 5731, 6163, 9511, 1414, 6370, 2]
 
-// Module 13063 (RecommendationsBanner)
+// Module 13064 (RecommendationsBanner)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
@@ -39,7 +39,7 @@ let closure_10 = react.memo(function RecommendationBannerEmbedded(applicationId)
   const tmp = dependencyMap;
   let obj = heroMediaDimensions(12154);
   const width = obj.useRequiredAppLauncherContext().width;
-  let obj2 = heroMediaDimensions(13055);
+  let obj2 = heroMediaDimensions(13056);
   heroMediaDimensions = obj2.useHeroMediaDimensions({ width });
   let obj3 = { applicationId, size: heroMediaDimensions.width, names: ["embedded_cover"] };
   const tmp4 = useEmbeddedActivityBackgroundDefault(obj3);

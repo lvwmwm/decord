@@ -1,10 +1,10 @@
-// Module ID: 15273
-// Function ID: 15274
+// Module ID: 15274
+// Function ID: 15275
 // Name: OneTimeLoginModal
-// Dependencies: [5, 19, 17, 502, 1388, 1071, 1241, 21, 5044, 575, 1630, 1496, 1360, 1257, 6131, 5220, 1098, 6049, 6053, 7279, 1112, 6053, 6840, 10593, 5214, 5731, 15274, 5635, 7306, 2]
+// Dependencies: [5, 19, 17, 502, 1388, 1071, 1241, 21, 5044, 575, 1630, 1496, 1360, 1257, 6131, 5220, 1098, 6049, 6053, 7279, 1112, 6053, 6840, 10593, 5214, 5731, 15275, 5635, 7306, 2]
 // Exports: default
 
-// Module 15273 (OneTimeLoginModal)
+// Module 15274 (OneTimeLoginModal)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
 import ClientThemesConstants from "ClientThemesConstants" /* 1241 */;
@@ -282,7 +282,7 @@ export default function OneTimeLoginModal(token) {
   items6 = [closure_12(tmp11, obj2), ];
   let obj4 = { style: tmp.container, children: items9 };
   let obj5 = { style: tmp.centerContent, children: items7 };
-  let obj6 = { source: token(15274), style: tmp.logo };
+  let obj6 = { source: token(15275), style: tmp.logo };
   const tmp12 = FastImageDefault;
   items7 = [closure_12(tmp12, obj6), ];
   let obj7 = { style: tmp.loadingContainer, children: items8 };

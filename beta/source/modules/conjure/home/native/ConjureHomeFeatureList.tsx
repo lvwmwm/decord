@@ -1,9 +1,9 @@
-// Module ID: 18888
-// Function ID: 18889
+// Module ID: 18889
+// Function ID: 18890
 // Name: ConjureHomeFeatureList
-// Dependencies: [19, 17, 21, 5044, 575, 7526, 5599, 8800, 5635, 9790, 12279, 1112, 4246, 5608, 5753, 10080, 671, 18889, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 7526, 5599, 8800, 5635, 9790, 12279, 1112, 4246, 5608, 5753, 10080, 671, 18890, 2]
 
-// Module 18888 (ConjureHomeFeatureList)
+// Module 18889 (ConjureHomeFeatureList)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import intl3 from "intl" /* 1112 */;

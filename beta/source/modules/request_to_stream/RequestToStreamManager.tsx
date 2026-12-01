@@ -1,18 +1,18 @@
-// Module ID: 20409
-// Function ID: 20410
+// Module ID: 20410
+// Function ID: 20411
 // Name: RequestToStreamManager
-// Dependencies: [6814, 6392, 14899, 14933, 1071, 7476, 14928, 11, 14930, 8421, 2]
+// Dependencies: [6814, 6392, 14900, 14934, 1071, 7476, 14929, 11, 14931, 8421, 2]
 
-// Module 20409 (RequestToStreamManager)
+// Module 20410 (RequestToStreamManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
 import StreamActionCreatorsAll from "StreamActionCreators" /* 8421 */;
-import MobileRequestToStreamExperiment2 from "MobileRequestToStreamExperiment" /* 14928 */;
-import useStreamRequestActivities from "useStreamRequestActivities" /* 14930 */;
-import RequestToStreamConstants from "RequestToStreamConstants" /* 14933 */;
+import MobileRequestToStreamExperiment2 from "MobileRequestToStreamExperiment" /* 14929 */;
+import useStreamRequestActivities from "useStreamRequestActivities" /* 14931 */;
+import RequestToStreamConstants from "RequestToStreamConstants" /* 14934 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import MessageStore from "MessageStore" /* 6392 */;
-import RequestToStreamStore from "RequestToStreamStore" /* 14899 */;
+import RequestToStreamStore from "RequestToStreamStore" /* 14900 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,12 @@
-// Module ID: 19957
-// Function ID: 19958
+// Module ID: 19958
+// Function ID: 19959
 // Name: getActionInfo
-// Dependencies: [12531, 7285, 7147, 12520, 13458, 19958, 2]
+// Dependencies: [12531, 7285, 7147, 12520, 13459, 19959, 2]
 // Exports: getActionInfo
 
-// Module 19957 (getActionInfo)
+// Module 19958 (getActionInfo)
 import Constants from "Constants" /* 12531 */;
-import BaseActionInfo from "BaseActionInfo" /* 19958 */;
+import BaseActionInfo from "BaseActionInfo" /* 19959 */;
 import size from "module_2" /* 2 */;
 
 const AutomodActionType = Constants.AutomodActionType;
@@ -27,7 +27,7 @@ export function getActionInfo(actionType, action, triggerType) {
     } else if (AutomodActionType.USER_COMMUNICATION_DISABLED === actionType) {
       CircleXIcon = tmp(12520).ClockWarningIcon;
     } else if (AutomodActionType.QUARANTINE_USER === actionType) {
-      CircleXIcon = tmp(13458).ChatXIcon;
+      CircleXIcon = tmp(13459).ChatXIcon;
     }
     if (CircleXIcon == null) {
       CircleXIcon = tmp(7285).CircleXIcon;

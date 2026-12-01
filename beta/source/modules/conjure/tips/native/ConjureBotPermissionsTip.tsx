@@ -1,13 +1,13 @@
-// Module ID: 18695
-// Function ID: 18696
+// Module ID: 18696
+// Function ID: 18697
 // Name: ConjureBotPermissionsTip
-// Dependencies: [5, 19, 21, 11471, 18696, 10080, 1112, 4246, 18700, 2]
+// Dependencies: [5, 19, 21, 11471, 18697, 10080, 1112, 4246, 18701, 2]
 
-// Module 18695 (ConjureBotPermissionsTip)
+// Module 18696 (ConjureBotPermissionsTip)
 import Fragment from "Fragment" /* 21 */;
 import _modDef4246 from "module_4246" /* 4246 */;
-import ConjureTipHintDefault from "ConjureTipHint" /* 18696 */;
-import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 18700 */;
+import ConjureTipHintDefault from "ConjureTipHint" /* 18697 */;
+import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 18701 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

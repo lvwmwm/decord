@@ -1,10 +1,10 @@
-// Module ID: 17950
-// Function ID: 17951
+// Module ID: 17951
+// Function ID: 17952
 // Name: HubSideBarProgressOverview
-// Dependencies: [19, 10443, 21, 13671, 1112, 13467, 15404, 5258, 13675, 2121, 2]
+// Dependencies: [19, 10443, 21, 13672, 1112, 13468, 15405, 5258, 13676, 2121, 2]
 // Exports: default
 
-// Module 17950 (HubSideBarProgressOverview)
+// Module 17951 (HubSideBarProgressOverview)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
@@ -21,16 +21,16 @@ const result = size.fileFinishedImporting("modules/hub/native/components/progres
 
 export default function HubSidebarProgressOverview(guild) {
   guild = guild.guild;
-  let obj = guild(13671);
+  let obj = guild(13672);
   const hubProgressBarCompletedSteps = obj.useHubProgressBarCompletedSteps(guild);
-  let obj2 = guild(13671);
+  let obj2 = guild(13672);
   const nextHubProgressStep = obj2.getNextHubProgressStep(hubProgressBarCompletedSteps);
   if (null == nextHubProgressStep) {
     return null;
   } else {
     let formatToPlainStringResult;
     size = hubProgressBarCompletedSteps.size;
-    const tmpResult = guild(13671);
+    const tmpResult = guild(13672);
     const hubProgressTitleForStep = tmpResult.getHubProgressTitleForStep(nextHubProgressStep);
     if (size < total) {
       const intl2 = tmp(1112).intl;
@@ -44,12 +44,12 @@ export default function HubSidebarProgressOverview(guild) {
       formatToPlainStringResult = intl.string(tmp(1112).t["+Gyklt"]);
     }
     const _Math = Math;
-    const bound = Math.max(tmp(13467).MIN_PROGRESS_PERCENT, 100 * size / tmp12);
-    return jsx(guild(15404).GuildProgressOverviewView, {
+    const bound = Math.max(tmp(13468).MIN_PROGRESS_PERCENT, 100 * size / tmp12);
+    return jsx(guild(15405).GuildProgressOverviewView, {
       onPress: function handlePress() {
           const obj = ActionSheetActionCreatorsDefault;
           const obj2 = { guild, analyticsSource: "Channels Sidebar" };
-          obj.openLazy(asyncRequire(13675, dependencyMap.paths), _false, obj2);
+          obj.openLazy(asyncRequire(13676, dependencyMap.paths), _false, obj2);
         },
       title: hubProgressTitleForStep,
       subtitle: formatToPlainStringResult,

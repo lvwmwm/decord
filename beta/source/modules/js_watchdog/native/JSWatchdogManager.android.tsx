@@ -1,9 +1,9 @@
-// Module ID: 19792
-// Function ID: 19793
+// Module ID: 19793
+// Function ID: 19794
 // Name: JSWatchdogManager
-// Dependencies: [5, 1071, 3, 1088, 7476, 19793, 1243, 1257, 8251, 8388, 6796, 2]
+// Dependencies: [5, 1071, 3, 1088, 7476, 19794, 1243, 1257, 8251, 8388, 6796, 2]
 
-// Module 19792 (JSWatchdogManager)
+// Module 19793 (JSWatchdogManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;

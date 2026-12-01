@@ -1,9 +1,9 @@
-// Module ID: 19374
-// Function ID: 19375
+// Module ID: 19375
+// Function ID: 19376
 // Name: LaunchPadSearchResults
-// Dependencies: [19, 17, 2190, 6977, 4915, 6169, 21, 5044, 575, 19000, 8602, 504, 5650, 19375, 6153, 19001, 19376, 7053, 19003, 19377, 8948, 19378, 19383, 19384, 19386, 17849, 5635, 1112, 1496, 19002, 7429, 2]
+// Dependencies: [19, 17, 2190, 6977, 4915, 6169, 21, 5044, 575, 19001, 8602, 504, 5650, 19376, 6153, 19002, 19377, 7053, 19004, 19378, 8948, 19379, 19384, 19385, 19387, 17850, 5635, 1112, 1496, 19003, 7429, 2]
 
-// Module 19374 (LaunchPadSearchResults)
+// Module 19375 (LaunchPadSearchResults)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
@@ -12,18 +12,18 @@ import ReadStateConstants from "ReadStateConstants" /* 6169 */;
 import GuildIconDefault from "GuildIcon" /* 7053 */;
 import transitionToGuild from "transitionToGuild" /* 8602 */;
 import _mod8948 from "module_8948" /* 8948 */;
-import RedesignCategory from "RedesignCategory" /* 17849 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19000 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19001 */;
-import getScaledChannelRowHeightDefault from "getScaledChannelRowHeight" /* 19002 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19003 */;
-import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 19375 */;
-import UnreadBadgeDefault from "UnreadBadge" /* 19376 */;
-import renderChannelBadgeDefault from "renderChannelBadge" /* 19377 */;
-import shared_TextChannelDefault from "shared/TextChannel" /* 19378 */;
-import shared_DMChannelDefault from "shared/DMChannel" /* 19383 */;
-import VoiceOrStageChannelDefault from "VoiceOrStageChannel" /* 19384 */;
-import LaunchPadSearchResultUserDefault from "LaunchPadSearchResultUser" /* 19386 */;
+import RedesignCategory from "RedesignCategory" /* 17850 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19001 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19002 */;
+import getScaledChannelRowHeightDefault from "getScaledChannelRowHeight" /* 19003 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19004 */;
+import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 19376 */;
+import UnreadBadgeDefault from "UnreadBadge" /* 19377 */;
+import renderChannelBadgeDefault from "renderChannelBadge" /* 19378 */;
+import shared_TextChannelDefault from "shared/TextChannel" /* 19379 */;
+import shared_DMChannelDefault from "shared/DMChannel" /* 19384 */;
+import VoiceOrStageChannelDefault from "VoiceOrStageChannel" /* 19385 */;
+import LaunchPadSearchResultUserDefault from "LaunchPadSearchResultUser" /* 19387 */;
 import react_mod from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 6977 */;

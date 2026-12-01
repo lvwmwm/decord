@@ -1,10 +1,10 @@
-// Module ID: 15388
-// Function ID: 15389
+// Module ID: 15389
+// Function ID: 15390
 // Name: GuildAntiRaidModalActionCreators
-// Dependencies: [10599, 6131, 15389, 2121, 2]
+// Dependencies: [10599, 6131, 15390, 2121, 2]
 // Exports: openReportRaidModal
 
-// Module 15388 (GuildAntiRaidModalActionCreators)
+// Module 15389 (GuildAntiRaidModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2121 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 10599 */;
@@ -22,5 +22,5 @@ export function openReportRaidModal(id) {
     },
     guildId: id
   };
-  obj.pushLazy(asyncRequire(15389, dependencyMap.paths), obj2, closure_3);
+  obj.pushLazy(asyncRequire(15390, dependencyMap.paths), obj2, closure_3);
 }

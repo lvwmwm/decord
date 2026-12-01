@@ -1,10 +1,10 @@
-// Module ID: 13632
-// Function ID: 13633
+// Module ID: 13633
+// Function ID: 13634
 // Name: UserProfileConfirmThreadRemove
 // Dependencies: [19, 21, 5100, 6053, 1112, 6053, 2]
 // Exports: default
 
-// Module 13632 (UserProfileConfirmThreadRemove)
+// Module 13633 (UserProfileConfirmThreadRemove)
 import intl5 from "intl" /* 1112 */;
 import UserUtilsDefault from "UserUtils" /* 5100 */;
 import AlertModal2 from "AlertModal" /* 6053 */;

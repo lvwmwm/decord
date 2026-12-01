@@ -1,16 +1,16 @@
-// Module ID: 12909
-// Function ID: 12910
+// Module ID: 12910
+// Function ID: 12911
 // Name: CheckpointGameCard
-// Dependencies: [19, 17, 2142, 6397, 21, 5044, 575, 504, 1414, 5731, 8059, 5635, 12861, 2]
+// Dependencies: [19, 17, 2142, 6397, 21, 5044, 575, 504, 1414, 5731, 8059, 5635, 12862, 2]
 // Exports: CheckpointGameCard, CheckpointGameCardDescription
 
-// Module 12909 (CheckpointGameCard)
+// Module 12910 (CheckpointGameCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import Text_Text from "Text/Text" /* 5635 */;
 import FastImageDefault from "FastImage" /* 5731 */;
-import CheckpointTextDefault from "CheckpointText" /* 12861 */;
+import CheckpointTextDefault from "CheckpointText" /* 12862 */;
 import react from "react" /* 19 */;
 import GameStore from "GameStore" /* 2142 */;
 import CheckpointConstants from "CheckpointConstants" /* 6397 */;

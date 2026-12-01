@@ -1,15 +1,15 @@
-// Module ID: 13330
-// Function ID: 13331
+// Module ID: 13331
+// Function ID: 13332
 // Name: SearchPeopleTabStore
-// Dependencies: [4893, 6986, 12, 13331, 11352, 1112, 504, 572, 2]
+// Dependencies: [4893, 6986, 12, 13332, 11352, 1112, 504, 572, 2]
 
-// Module 13330 (SearchPeopleTabStore)
+// Module 13331 (SearchPeopleTabStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1112 */;
 import useUserListData from "useUserListData" /* 11352 */;
-import NewMessageUserList from "NewMessageUserList" /* 13331 */;
+import NewMessageUserList from "NewMessageUserList" /* 13332 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
 import FrecencyStore from "FrecencyStore" /* 6986 */;
 import size from "module_2" /* 2 */;
@@ -54,7 +54,7 @@ class PeopleSearchManager {
         const obj2 = _modDef12;
         const chainResult = obj2.chain(ChannelStore.getMutablePrivateChannels());
         const values = chainResult.values();
-        const found = values.filter(trimmed1(13331).filterGroupDMs);
+        const found = values.filter(trimmed1(13332).filterGroupDMs);
         const mapped = found.map((id) => {
           const items = [id, , ];
           const obj = NewMessageUserList;

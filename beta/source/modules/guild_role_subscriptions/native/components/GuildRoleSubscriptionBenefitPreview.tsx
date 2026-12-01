@@ -1,18 +1,18 @@
-// Module ID: 20321
-// Function ID: 20322
+// Module ID: 20322
+// Function ID: 20323
 // Name: GuildRoleSubscriptionBenefitPreview
-// Dependencies: [19, 17, 16831, 21, 5044, 16865, 7559, 5635, 16868, 16857, 5660, 1112, 2]
+// Dependencies: [19, 17, 16832, 21, 5044, 16866, 7559, 5635, 16869, 16858, 5660, 1112, 2]
 // Exports: GuildRoleSubscriptionBenefitPreview
 
-// Module 20321 (GuildRoleSubscriptionBenefitPreview)
+// Module 20322 (GuildRoleSubscriptionBenefitPreview)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1112 */;
 import Text_Text from "Text/Text" /* 5635 */;
 import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7559 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 16831 */;
-import GuildRoleSubscriptionTierTemplatesUtils from "GuildRoleSubscriptionTierTemplatesUtils" /* 16857 */;
-import EmojiIconDefault from "EmojiIcon" /* 16865 */;
-import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 16868 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 16832 */;
+import GuildRoleSubscriptionTierTemplatesUtils from "GuildRoleSubscriptionTierTemplatesUtils" /* 16858 */;
+import EmojiIconDefault from "EmojiIcon" /* 16866 */;
+import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 16869 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5044 */;

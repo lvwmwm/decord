@@ -1,21 +1,21 @@
-// Module ID: 16179
-// Function ID: 16180
+// Module ID: 16180
+// Function ID: 16181
 // Name: UserProfileWidgetReorderActionSheet
-// Dependencies: [19, 17, 502, 6173, 21, 5044, 575, 14578, 14608, 14591, 14611, 14593, 14583, 14590, 7516, 14681, 6172, 504, 14685, 14604, 1112, 2]
+// Dependencies: [19, 17, 502, 6173, 21, 5044, 575, 14579, 14609, 14592, 14612, 14594, 14584, 14591, 7516, 14682, 6172, 504, 14686, 14605, 1112, 2]
 // Exports: default
 
-// Module 16179 (UserProfileWidgetReorderActionSheet)
+// Module 16180 (UserProfileWidgetReorderActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 6172 */;
 import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 6173 */;
 import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7516 */;
-import WidgetUtils from "WidgetUtils" /* 14578 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14583 */;
-import UserProfileWidgetDraggableCardDefault from "UserProfileWidgetDraggableCard" /* 14590 */;
-import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 14593 */;
-import UserProfileReorderActionSheetDefault from "UserProfileReorderActionSheet" /* 14604 */;
+import WidgetUtils from "WidgetUtils" /* 14579 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14584 */;
+import UserProfileWidgetDraggableCardDefault from "UserProfileWidgetDraggableCard" /* 14591 */;
+import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 14594 */;
+import UserProfileReorderActionSheetDefault from "UserProfileReorderActionSheet" /* 14605 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import createStyles from "createStyles" /* 5044 */;
@@ -23,7 +23,7 @@ import size from "module_2" /* 2 */;
 
 let obj2;
 let tmp4;
-const UserProfileApplicationWidgetIconDefault = tmp4(14681);
+const UserProfileApplicationWidgetIconDefault = tmp4(14682);
 function CompactGameWidgetContent(userId) {
   let columns;
   let coverWidth;
@@ -118,7 +118,7 @@ export default function UserProfileWidgetReorderActionSheet(returnFocusRef) {
   const items = [AuthenticationStore];
   const obj = stateFromStores(504);
   stateFromStores = obj.useStateFromStores(items, () => id.getId());
-  const obj2 = stateFromStores(14685);
+  const obj2 = stateFromStores(14686);
   const boardWidgets = obj2.useBoardWidgets(stateFromStores);
   UserProfileReorderActionSheetDefault;
   const intl = stateFromStores(1112).intl;

@@ -1,9 +1,9 @@
-// Module ID: 15215
-// Function ID: 15216
+// Module ID: 15216
+// Function ID: 15217
 // Name: LocalPushNotificationStore
 // Dependencies: [4915, 6800, 7729, 1071, 10279, 2170, 1112, 504, 572, 2]
 
-// Module 15215 (LocalPushNotificationStore)
+// Module 15216 (LocalPushNotificationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1071 */;

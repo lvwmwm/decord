@@ -1,7 +1,7 @@
 // Module ID: 9485
 // Function ID: 9486
 // Name: UserProfilePreview
-// Dependencies: [32, 19, 17, 6377, 7558, 21, 5044, 575, 504, 6163, 9486, 9488, 9489, 9490, 6376, 9491, 9503, 8580, 9504, 9505, 5105, 9506, 9497, 9511, 9473, 9521, 9526, 9528, 9809, 13874, 9471, 2]
+// Dependencies: [32, 19, 17, 6377, 7558, 21, 5044, 575, 504, 6163, 9486, 9488, 9489, 9490, 6376, 9491, 9503, 8580, 9504, 9505, 5105, 9506, 9497, 9511, 9473, 9521, 9526, 9528, 9809, 13875, 9471, 2]
 // Exports: default
 
 // Module 9485 (UserProfilePreview)
@@ -328,7 +328,7 @@ export default function UserProfilePreview(compact) {
     items9 = [tmp9.card, tmp8.aboutMeCard, ];
     const obj20 = { backgroundColor: containerBackground };
     items9[2] = obj20;
-    tmp31Result6 = tmp31(tmp4(13874), obj19);
+    tmp31Result6 = tmp31(tmp4(13875), obj19);
   }
   items8[2] = tmp31Result6;
   items6[1] = closure_10(tmp4Result9, obj14);

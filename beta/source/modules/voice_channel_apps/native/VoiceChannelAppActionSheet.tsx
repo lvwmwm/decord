@@ -1,13 +1,13 @@
-// Module ID: 19183
-// Function ID: 19184
+// Module ID: 19184
+// Function ID: 19185
 // Name: VoiceChannelAppActionSheet
-// Dependencies: [19, 21, 1112, 4344, 19180, 5258, 7547, 7508, 7252, 7254, 19182, 2]
+// Dependencies: [19, 21, 1112, 4344, 19181, 5258, 7547, 7508, 7252, 7254, 19183, 2]
 // Exports: default
 
-// Module 19183 (VoiceChannelAppActionSheet)
+// Module 19184 (VoiceChannelAppActionSheet)
 import _modDef4344 from "module_4344" /* 4344 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import VoiceChannelAppIconDefault from "VoiceChannelAppIcon" /* 19182 */;
+import VoiceChannelAppIconDefault from "VoiceChannelAppIcon" /* 19183 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -35,7 +35,7 @@ export default function VoiceChannelAppActionSheet(guildId) {
   let tmp = onChange;
   let tmp2 = dependencyMap;
   guildId = guildId.guildId;
-  let obj = onChange(19180);
+  let obj = onChange(19181);
   const voiceChannelAppSettingOptions = obj.useVoiceChannelAppSettingOptions(guildId, selectedApplicationId);
   ({ options, listState } = voiceChannelAppSettingOptions);
   const items = [onChange];

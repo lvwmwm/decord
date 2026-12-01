@@ -1,10 +1,10 @@
-// Module ID: 13992
-// Function ID: 13993
+// Module ID: 13993
+// Function ID: 13994
 // Name: GuildBoostingUpsell
-// Dependencies: [19, 17, 6165, 1390, 21, 5044, 575, 13971, 1112, 9366, 13993, 13994, 13996, 8558, 13997, 9705, 13998, 10643, 13999, 13526, 14000, 9703, 14001, 9769, 504, 9377, 14002, 5253, 5731, 9331, 5051, 9340, 9341, 5635, 9718, 14006, 14007, 14008, 2]
+// Dependencies: [19, 17, 6165, 1390, 21, 5044, 575, 13972, 1112, 9366, 13994, 13995, 13997, 8558, 13998, 9705, 13999, 10643, 14000, 13527, 14001, 9703, 14002, 9769, 504, 9377, 14003, 5253, 5731, 9331, 5051, 9340, 9341, 5635, 9718, 14007, 14008, 14009, 2]
 // Exports: default
 
-// Module 13992 (GuildBoostingUpsell)
+// Module 13993 (GuildBoostingUpsell)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl14 from "intl" /* 1112 */;
@@ -21,18 +21,18 @@ import ReactionIcon from "ReactionIcon" /* 9705 */;
 import PremiumFeatureListDefault from "PremiumFeatureList" /* 9718 */;
 import StarIcon from "StarIcon" /* 9769 */;
 import StickerIcon from "StickerIcon" /* 10643 */;
-import HeadphonesIcon from "HeadphonesIcon" /* 13526 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13971 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 13993 */;
-import BoostTier3Icon2 from "BoostTier3Icon" /* 13994 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 13996 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 13997 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 13998 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 13999 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 14000 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 14001 */;
-import GuildSubscriptionNoGuilds from "GuildSubscriptionNoGuilds" /* 14002 */;
-import GuildBoostingGuildListDefault from "GuildBoostingGuildList" /* 14007 */;
+import HeadphonesIcon from "HeadphonesIcon" /* 13527 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13972 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 13994 */;
+import BoostTier3Icon2 from "BoostTier3Icon" /* 13995 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 13997 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 13998 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 13999 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 14000 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 14001 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 14002 */;
+import GuildSubscriptionNoGuilds from "GuildSubscriptionNoGuilds" /* 14003 */;
+import GuildBoostingGuildListDefault from "GuildBoostingGuildList" /* 14008 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import SortedGuildStore from "SortedGuildStore" /* 6165 */;
@@ -179,7 +179,7 @@ export default function GuildBoostingUpsell(arg0) {
   if (subscriptionPlansLoaded) {
     tmp13Result = null;
     if (fractionalState === tmp9.NONE) {
-      tmp13Result = tmp13(tmp7(14006), {});
+      tmp13Result = tmp13(tmp7(14007), {});
     }
   }
   items4 = [tmp13Result, , ];
@@ -220,7 +220,7 @@ export default function GuildBoostingUpsell(arg0) {
   let tmp13Result2 = null;
   if (subscriptionPlansLoaded) {
     const obj27 = { onLearnMorePremium, style: tmp.subscriptionUpsell };
-    tmp13Result2 = tmp13(tmp7(14008), obj27);
+    tmp13Result2 = tmp13(tmp7(14009), obj27);
   }
   items4[2] = tmp13Result2;
   items2[5] = metroImportDefault(_false, obj19);

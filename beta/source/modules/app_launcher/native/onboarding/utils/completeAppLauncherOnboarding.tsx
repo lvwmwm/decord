@@ -1,10 +1,10 @@
-// Module ID: 13018
-// Function ID: 13019
+// Module ID: 13019
+// Function ID: 13020
 // Name: completeAppLauncherOnboarding
 // Dependencies: [5076, 4877, 2]
 // Exports: default
 
-// Module 13018 (completeAppLauncherOnboarding)
+// Module 13019 (completeAppLauncherOnboarding)
 import dismissible_content from "dismissible_content" /* 4877 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5076 */;
 import size from "module_2" /* 2 */;

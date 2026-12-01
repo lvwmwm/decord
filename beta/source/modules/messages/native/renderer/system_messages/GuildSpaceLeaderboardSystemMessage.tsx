@@ -1,10 +1,10 @@
-// Module ID: 14453
-// Function ID: 14454
+// Module ID: 14454
+// Function ID: 14455
 // Name: GuildSpaceLeaderboardSystemMessage
-// Dependencies: [4893, 1388, 5044, 575, 4964, 10618, 6808, 12010, 1112, 14380, 8822, 8801, 14381, 2]
+// Dependencies: [4893, 1388, 5044, 575, 4964, 10618, 6808, 12010, 1112, 14381, 8822, 8801, 14382, 2]
 // Exports: createGuildSpaceLeaderboardSystemMessage
 
-// Module 14453 (GuildSpaceLeaderboardSystemMessage)
+// Module 14454 (GuildSpaceLeaderboardSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 4964 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
@@ -12,7 +12,7 @@ import AssetRegistryDefault from "AssetRegistry" /* 8801 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 10618 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14381 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
 import UserStore from "UserStore" /* 1388 */;
 import createStyles from "createStyles" /* 5044 */;
@@ -123,7 +123,7 @@ export function createGuildSpaceLeaderboardSystemMessage(theme) {
           }
           const obj5 = { content: formatToParts(message2, obj2), iconUrl: tmpResult10.getAssetUriForEmbed(AssetRegistryDefault), iconTintColor: tmp16.iconTintColor };
           tmpResult10 = renderer_EmbedUtils;
-          const merged1 = Object.assign(tmp26(14381)(theme));
+          const merged1 = Object.assign(tmp26(14382)(theme));
           return obj5;
         }
       }

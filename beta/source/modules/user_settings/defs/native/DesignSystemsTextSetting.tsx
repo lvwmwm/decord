@@ -1,9 +1,9 @@
-// Module ID: 17421
-// Function ID: 17422
+// Module ID: 17422
+// Function ID: 17423
 // Name: DesignSystemsTextSetting
-// Dependencies: [9556, 1071, 11972, 17422, 2]
+// Dependencies: [9556, 1071, 11972, 17423, 2]
 
-// Module 17421 (DesignSystemsTextSetting)
+// Module 17422 (DesignSystemsTextSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;

@@ -1,9 +1,9 @@
-// Module ID: 19011
-// Function ID: 19012
+// Module ID: 19012
+// Function ID: 19013
 // Name: MessageRow
-// Dependencies: [19, 17, 5045, 4896, 4893, 4915, 6168, 1071, 21, 5044, 575, 504, 7097, 5660, 1187, 5635, 10674, 10838, 8634, 5100, 6135, 19012, 11746, 19013, 6771, 9080, 6850, 18974, 1112, 10640, 5705, 2]
+// Dependencies: [19, 17, 5045, 4896, 4893, 4915, 6168, 1071, 21, 5044, 575, 504, 7097, 5660, 1187, 5635, 10674, 10838, 8634, 5100, 6135, 19013, 11746, 19014, 6771, 9080, 6850, 18975, 1112, 10640, 5705, 2]
 
-// Module 19011 (MessageRow)
+// Module 19012 (MessageRow)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -18,8 +18,8 @@ import BotTagDefault from "BotTag" /* 8634 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 9080 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10674 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 10838 */;
-import SearchListRow2 from "SearchListRow" /* 18974 */;
-import useSearchMessageTimestamp from "useSearchMessageTimestamp" /* 19012 */;
+import SearchListRow2 from "SearchListRow" /* 18975 */;
+import useSearchMessageTimestamp from "useSearchMessageTimestamp" /* 19013 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5045 */;
@@ -37,7 +37,7 @@ let closure_4;
 let obj2;
 let tmp5;
 let unpackModuleId;
-const PollBadgeDefault = tmp5(19013);
+const PollBadgeDefault = tmp5(19014);
 function GuildChannelMessageRowHeader(channel) {
   let isFavorite;
   let items1;
@@ -118,7 +118,7 @@ function PrivateChannelMessageRowLabel(message) {
       });
     }
   }, items1);
-  let obj = message(19012);
+  let obj = message(19013);
   const searchMessageTimestamp = obj.useSearchMessageTimestamp(message, channel);
   const obj2 = { style: tmp.labelContainer, children: items3 };
   const obj3 = { style: tmp.authorRow, children: items2 };
@@ -149,7 +149,7 @@ function PrivateChannelMessageRowLabel(message) {
   let tmp9Result2 = null;
   if (message.isPoll()) {
     const obj8 = { style: tmp.pollBadge };
-    tmp9Result2 = tmp9(channel(19013), obj8);
+    tmp9Result2 = tmp9(channel(19014), obj8);
   }
   items3[3] = tmp9Result2;
   return closure_12(closure_4, obj2);

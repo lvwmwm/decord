@@ -1,10 +1,10 @@
-// Module ID: 19925
-// Function ID: 19926
+// Module ID: 19926
+// Function ID: 19927
 // Name: NewTermsModal
 // Dependencies: [5, 32, 19, 17, 4887, 1071, 21, 5044, 575, 7544, 1112, 6840, 1630, 7198, 6111, 6135, 6117, 1265, 5635, 5642, 12548, 8627, 2]
 // Exports: default
 
-// Module 19925 (NewTermsModal)
+// Module 19926 (NewTermsModal)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1112 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;

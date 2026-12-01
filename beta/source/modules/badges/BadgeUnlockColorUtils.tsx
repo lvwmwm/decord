@@ -1,10 +1,10 @@
-// Module ID: 13862
-// Function ID: 13863
+// Module ID: 13863
+// Function ID: 13864
 // Name: BadgeUnlockColorUtils
 // Dependencies: [5041, 2]
 // Exports: pickBadgeColor
 
-// Module 13862 (BadgeUnlockColorUtils)
+// Module 13863 (BadgeUnlockColorUtils)
 import ColorUtils from "ColorUtils" /* 5041 */;
 import size from "module_2" /* 2 */;
 

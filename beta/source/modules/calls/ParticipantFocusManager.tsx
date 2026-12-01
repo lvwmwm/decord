@@ -1,9 +1,9 @@
-// Module ID: 19870
-// Function ID: 19871
+// Module ID: 19871
+// Function ID: 19872
 // Name: ParticipantFocusManager
 // Dependencies: [5852, 6934, 7476, 2]
 
-// Module 19870 (ParticipantFocusManager)
+// Module 19871 (ParticipantFocusManager)
 import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;

@@ -1,9 +1,9 @@
-// Module ID: 15619
-// Function ID: 15620
+// Module ID: 15620
+// Function ID: 15621
 // Name: Atoms
 // Dependencies: [17, 2, 8106, 5635]
 
-// Module 15619 (Atoms)
+// Module 15620 (Atoms)
 import react_native from "react-native" /* 17 */;
 import Text_Text from "Text/Text" /* 5635 */;
 import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8106 */;

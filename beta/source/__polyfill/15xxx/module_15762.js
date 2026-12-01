@@ -1,20 +1,15 @@
 // Module ID: 15762
 // Function ID: 15763
-// Dependencies: [15747]
+// Dependencies: [15741]
 
 // Module 15762
-import _mod15747 from "module_15747" /* 15747 */;
+import _mod15741 from "module_15741" /* 15741 */;
 
-let _window = 0;
-let closure_1 = Math.random();
-let closure_2 = _mod15747((1).toString);
+const tmp = _mod15741.navigator && _mod15741.navigator.userAgent;
+let str = "";
+if (tmp) {
+  const _String = String;
+  str = String(tmp);
+}
 
-export default (arg0) => {
-  let _window;
-  let str = "";
-  if (undefined !== arg0) {
-    str = arg0;
-  }
-  _window = _window + 1;
-  return `Symbol(${str}` + ")_" + closure_2(_window + closure_1, 36);
-};
+export default str;

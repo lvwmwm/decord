@@ -1,9 +1,9 @@
-// Module ID: 15871
-// Function ID: 15872
+// Module ID: 15872
+// Function ID: 15873
 // Name: RPCServerManager
-// Dependencies: [32, 8376, 4893, 4956, 4915, 2133, 6015, 5852, 4986, 4947, 1388, 5692, 5798, 1071, 6938, 10193, 5856, 1380, 572, 1257, 15872, 504, 1256, 10224, 15877, 10225, 7638, 5846, 15878, 15880, 7643, 10223, 8391, 2]
+// Dependencies: [32, 8376, 4893, 4956, 4915, 2133, 6015, 5852, 4986, 4947, 1388, 5692, 5798, 1071, 6938, 10193, 5856, 1380, 572, 1257, 15873, 504, 1256, 10224, 15878, 10225, 7638, 5846, 15879, 15881, 7643, 10223, 8391, 2]
 
-// Module 15871 (RPCServerManager)
+// Module 15872 (RPCServerManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
@@ -18,9 +18,9 @@ import Constants4 from "Constants" /* 10193 */;
 import RPCHelpers from "RPCHelpers" /* 10223 */;
 import transformMessage from "transformMessage" /* 10224 */;
 import getRemoteIconURLDefault from "getRemoteIconURL" /* 10225 */;
-import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 15872 */;
-import useThermalState from "useThermalState" /* 15878 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 15880 */;
+import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 15873 */;
+import useThermalState from "useThermalState" /* 15879 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 15881 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import QuestStore from "QuestStore" /* 8376 */;
 import ChannelStore from "ChannelStore" /* 4893 */;

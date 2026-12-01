@@ -1,14 +1,14 @@
-// Module ID: 18720
-// Function ID: 18721
+// Module ID: 18721
+// Function ID: 18722
 // Name: ConjureMentionText
-// Dependencies: [19, 1388, 21, 504, 5100, 18716, 18709, 18537, 2]
+// Dependencies: [19, 1388, 21, 504, 5100, 18717, 18710, 18538, 2]
 // Exports: default
 
-// Module 18720 (ConjureMentionText)
+// Module 18721 (ConjureMentionText)
 import UserUtils from "UserUtils" /* 5100 */;
-import ConjureFileMentionDefault from "ConjureFileMention" /* 18537 */;
-import conjureMentions from "conjureMentions" /* 18709 */;
-import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 18716 */;
+import ConjureFileMentionDefault from "ConjureFileMention" /* 18538 */;
+import conjureMentions from "conjureMentions" /* 18710 */;
+import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 18717 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,15 +1,15 @@
-// Module ID: 12960
-// Function ID: 12961
+// Module ID: 12961
+// Function ID: 12962
 // Name: createConversationHeader
-// Dependencies: [8226, 8822, 12961, 1112, 4148, 12024, 2]
+// Dependencies: [8226, 8822, 12962, 1112, 4148, 12024, 2]
 // Exports: default, findConversationHeaderRowIndex
 
-// Module 12960 (createConversationHeader)
+// Module 12961 (createConversationHeader)
 import intl2 from "intl" /* 1112 */;
 import _modDef4148 from "module_4148" /* 4148 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import computeScrollData from "computeScrollData" /* 12024 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12961 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12962 */;
 import RowGeneratorConstants from "RowGeneratorConstants" /* 8226 */;
 import size from "module_2" /* 2 */;
 

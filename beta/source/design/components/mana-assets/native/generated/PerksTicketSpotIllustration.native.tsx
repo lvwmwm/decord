@@ -1,26 +1,26 @@
-// Module ID: 20225
-// Function ID: 20226
+// Module ID: 20226
+// Function ID: 20227
 // Name: PerksTicketSpotIllustration
-// Dependencies: [19, 21, 20226, 20227, 20228, 7262, 5731, 2]
+// Dependencies: [19, 21, 20227, 20228, 20229, 7262, 5731, 2]
 // Exports: PerksTicketSpotIllustration
 
-// Module 20225 (PerksTicketSpotIllustration)
+// Module 20226 (PerksTicketSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7262 */;
-import _modDef20226 from "module_20226" /* 20226 */;
 import _modDef20227 from "module_20227" /* 20227 */;
 import _modDef20228 from "module_20228" /* 20228 */;
+import _modDef20229 from "module_20229" /* 20229 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20226 };
+let obj2 = { uri: _modDef20227 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20227 };
+let obj3 = { uri: _modDef20228 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20228 };
-({ uri: _modDef20228 });
+obj[3] = { uri: _modDef20229 };
+({ uri: _modDef20229 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/PerksTicketSpotIllustration.native.tsx");
 

@@ -1,9 +1,9 @@
-// Module ID: 19713
-// Function ID: 19714
+// Module ID: 19714
+// Function ID: 19715
 // Name: CustomStatusManager
 // Dependencies: [7655, 1071, 4888, 7476, 4869, 10620, 4874, 1227, 10619, 2]
 
-// Module 19713 (CustomStatusManager)
+// Module 19714 (CustomStatusManager)
 import UserSettings from "UserSettings" /* 4869 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4874 */;
 import Timers from "Timers" /* 4888 */;

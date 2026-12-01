@@ -1,10 +1,10 @@
-// Module ID: 16421
-// Function ID: 16422
+// Module ID: 16422
+// Function ID: 16423
 // Name: FamilyCenterSettingsControls
-// Dependencies: [19, 17, 8215, 1071, 21, 5044, 575, 5635, 1112, 2848, 6131, 16422, 2121, 16425, 6145, 8213, 16408, 1502, 16426, 6116, 6141, 5642, 9158, 6356, 5725, 16332, 8216, 16427, 2]
+// Dependencies: [19, 17, 8215, 1071, 21, 5044, 575, 5635, 1112, 2848, 6131, 16423, 2121, 16426, 6145, 8213, 16409, 1502, 16427, 6116, 6141, 5642, 9158, 6356, 5725, 16333, 8216, 16428, 2]
 // Exports: default
 
-// Module 16421 (FamilyCenterSettingsControls)
+// Module 16422 (FamilyCenterSettingsControls)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -16,7 +16,7 @@ import LayerActionCreators from "LayerActionCreators" /* 6356 */;
 import useUserLinks from "useUserLinks" /* 8213 */;
 import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8216 */;
 import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 9158 */;
-import useUserIsTeenAgeGroupDefault from "useUserIsTeenAgeGroup" /* 16427 */;
+import useUserIsTeenAgeGroupDefault from "useUserIsTeenAgeGroup" /* 16428 */;
 import react from "react" /* 19 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8215 */;
 import Fragment from "Fragment" /* 21 */;
@@ -59,7 +59,7 @@ function SpendingLimitRow(teenId) {
     flag = true;
   }
   const tmp = closure_10();
-  let obj = teenId(16425);
+  let obj = teenId(16426);
   const spendingLimitDisplayState = obj.useSpendingLimitDisplayState(cap);
   const kind = spendingLimitDisplayState.kind;
   if ("off" === kind) {
@@ -112,7 +112,7 @@ function SpendingLimitRow(teenId) {
     fn = () => {
       const obj = ModalActionCreatorsDefault;
       const obj2 = { teenId };
-      obj.pushLazy(asyncRequire(16422, dependencyMap.paths), obj2, hasOwnProperty, { animation: "slide_from_right" });
+      obj.pushLazy(asyncRequire(16423, dependencyMap.paths), obj2, hasOwnProperty, { animation: "slide_from_right" });
     };
   }
   return tmp15(TableRow, obj15);
@@ -232,9 +232,9 @@ function FamilyCenterSettingsParentalControls() {
   const tmp = closure_10();
   let tmp2 = selectedTeenUser;
   let tmp3 = dependencyMap;
-  let obj = selectedTeenUser(16408);
+  let obj = selectedTeenUser(16409);
   selectedTeenUser = obj.useSelectedTeenUser();
-  const obj2 = selectedTeenUser(16408);
+  const obj2 = selectedTeenUser(16409);
   const shouldLoadSettingsForSelectedTeenUser = obj2.useShouldLoadSettingsForSelectedTeenUser();
   const obj3 = selectedTeenUser(1502);
   dependencyMap = obj3.useNavigation();
@@ -248,7 +248,7 @@ function FamilyCenterSettingsParentalControls() {
   if (rules == null) {
     rules = [];
   }
-  const ParentalControlledSpendingLimit = tmp2(16332).ParentalControlledSpendingLimit;
+  const ParentalControlledSpendingLimit = tmp2(16333).ParentalControlledSpendingLimit;
   let id;
   const useControlledSetting = ParentalControlledSpendingLimit.useControlledSetting;
   if (selectedTeenUser != null) {
@@ -256,8 +256,8 @@ function FamilyCenterSettingsParentalControls() {
   }
   const controlledSetting = useControlledSetting(id);
   let id1;
-  const useHasLoadedSettingsForTeen = tmp2(16408).useHasLoadedSettingsForTeen;
-  tmp2(16408);
+  const useHasLoadedSettingsForTeen = tmp2(16409).useHasLoadedSettingsForTeen;
+  tmp2(16409);
   if (selectedTeenUser != null) {
     id1 = selectedTeenUser.id;
   }
@@ -279,9 +279,9 @@ function FamilyCenterSettingsParentalControls() {
       const teenSettingsAndConsents = obj.fetchTeenSettingsAndConsents(tmp.id);
     }
   }, items);
-  ({ subLabel, trailing } = shouldLoadSettingsForSelectedTeenUser(16426)(rules));
+  ({ subLabel, trailing } = shouldLoadSettingsForSelectedTeenUser(16427)(rules));
   const obj4 = { style: tmp.parentalControlsContainer, children: items1 };
-  shouldLoadSettingsForSelectedTeenUser(16426)(rules);
+  shouldLoadSettingsForSelectedTeenUser(16427)(rules);
   const Stack = tmp2(6116).Stack;
   const obj5 = { variant: "body-sm/semibold", children: intl.string(shouldLoadSettingsForSelectedTeenUser(2848).ahKIJO) };
   const Text = tmp2(5635).Text;

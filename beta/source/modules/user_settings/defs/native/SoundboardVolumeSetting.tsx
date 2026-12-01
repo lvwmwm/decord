@@ -1,9 +1,9 @@
-// Module ID: 16879
-// Function ID: 16880
+// Module ID: 16880
+// Function ID: 16881
 // Name: SoundboardVolumeSetting
 // Dependencies: [9556, 11972, 1112, 10406, 10408, 6381, 2]
 
-// Module 16879 (SoundboardVolumeSetting)
+// Module 16880 (SoundboardVolumeSetting)
 import intl2 from "intl" /* 1112 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;

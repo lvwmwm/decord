@@ -1,15 +1,15 @@
-// Module ID: 19532
-// Function ID: 19533
+// Module ID: 19533
+// Function ID: 19534
 // Name: ActivitiesDebugOverlay
-// Dependencies: [19, 17, 21, 5044, 5041, 575, 15878, 15879, 1630, 5635, 2]
+// Dependencies: [19, 17, 21, 5044, 5041, 575, 15879, 15880, 1630, 5635, 2]
 // Exports: default
 
-// Module 19532 (ActivitiesDebugOverlay)
+// Module 19533 (ActivitiesDebugOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5635 */;
-import useThermalStateDefault from "useThermalState" /* 15878 */;
-import ThermalStates from "ThermalStates" /* 15879 */;
+import useThermalStateDefault from "useThermalState" /* 15879 */;
+import ThermalStates from "ThermalStates" /* 15880 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;

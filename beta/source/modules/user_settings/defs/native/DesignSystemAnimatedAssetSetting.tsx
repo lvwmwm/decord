@@ -1,9 +1,9 @@
-// Module ID: 17482
-// Function ID: 17483
+// Module ID: 17483
+// Function ID: 17484
 // Name: DesignSystemAnimatedAssetSetting
-// Dependencies: [9556, 1071, 11972, 17483, 2]
+// Dependencies: [9556, 1071, 11972, 17484, 2]
 
-// Module 17482 (DesignSystemAnimatedAssetSetting)
+// Module 17483 (DesignSystemAnimatedAssetSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;

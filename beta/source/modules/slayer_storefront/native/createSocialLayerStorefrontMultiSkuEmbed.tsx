@@ -1,15 +1,15 @@
-// Module ID: 14525
-// Function ID: 14526
+// Module ID: 14526
+// Function ID: 14527
 // Name: createSocialLayerStorefrontMultiSkuEmbed
-// Dependencies: [2166, 6361, 7591, 1071, 5777, 12944, 12000, 12001, 13602, 5787, 14526, 12394, 14527, 5804, 7589, 2]
+// Dependencies: [2166, 6361, 7591, 1071, 5777, 12945, 12000, 12001, 13603, 5787, 14527, 12394, 14528, 5804, 7589, 2]
 // Exports: createSocialLayerStorefrontMultiSkuEmbed
 
-// Module 14525 (createSocialLayerStorefrontMultiSkuEmbed)
+// Module 14526 (createSocialLayerStorefrontMultiSkuEmbed)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 5777 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12944 */;
-import isSocialLayerApplicationDefault from "isSocialLayerApplication" /* 13602 */;
-import getSocialLayerStorefrontSkuEmbedDetails from "getSocialLayerStorefrontSkuEmbedDetails" /* 14526 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12945 */;
+import isSocialLayerApplicationDefault from "isSocialLayerApplication" /* 13603 */;
+import getSocialLayerStorefrontSkuEmbedDetails from "getSocialLayerStorefrontSkuEmbedDetails" /* 14527 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
 import SKUStore from "SKUStore" /* 6361 */;
 import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7591 */;
@@ -72,7 +72,7 @@ export function createSocialLayerStorefrontMultiSkuEmbed(arg0) {
               const obj3 = { backgroundColor: tmpResult4.getSocialLayerStorefrontEmbedColors(ThemeTypes.DARK).backgroundColor, extendedType: CodedLinkExtendedType.SOCIAL_LAYER_STOREFRONT_MULTI_SKU_EMBED, type: InviteTypes.GUILD, headerText: storefront.title, headerLogoUrl: assetURL, headerBackgroundImageUrl: socialLayerStorefrontBackgroundImageURL, headerAccessibilityLabel: "" + application.name + " " + storefront.title, firstItemFullWidth: flatMapResult.length % 2 === 1, items: flatMapResult, embedCanBeTapped: true };
               let merged = Object.assign(tmp18(12394)(ThemeTypes.DARK).baseColors);
               assetURL = undefined;
-              tmpResult4 = application(14527);
+              tmpResult4 = application(14528);
               if (null != lightThemeLogoAssetId) {
                 const tmpResult5 = application(5804);
                 assetURL = tmpResult5.getAssetURL(application.id, lightThemeLogoAssetId, 128);

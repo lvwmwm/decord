@@ -1,7 +1,7 @@
 // Module ID: 7655
 // Function ID: 7656
 // Name: SelfPresenceStore
-// Dependencies: [4892, 7632, 1232, 4893, 2160, 6797, 2164, 7656, 6015, 5854, 1071, 6016, 6362, 4869, 14773, 11379, 1345, 12, 504, 572, 2]
+// Dependencies: [4892, 7632, 1232, 4893, 2160, 6797, 2164, 7656, 6015, 5854, 1071, 6016, 6362, 4869, 14774, 11379, 1345, 12, 504, 572, 2]
 
 // Module 7655 (SelfPresenceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -11,7 +11,7 @@ import UserSettings from "UserSettings" /* 4869 */;
 import PresenceStore2 from "PresenceStore" /* 6015 */;
 import ActivityTypes from "ActivityTypes" /* 6016 */;
 import LibraryApplicationUtils from "LibraryApplicationUtils" /* 6362 */;
-import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 14773 */;
+import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 14774 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 import SpotifyStore from "SpotifyStore" /* 7632 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;

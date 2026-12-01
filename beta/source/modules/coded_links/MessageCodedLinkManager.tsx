@@ -1,12 +1,12 @@
-// Module ID: 19795
-// Function ID: 19796
+// Module ID: 19796
+// Function ID: 19797
 // Name: MessageCodedLinkManager
-// Dependencies: [5, 8248, 5763, 1082, 5762, 5766, 19796, 7820, 7866, 19803, 12100, 19805, 12377, 19806, 13042, 7476, 19807, 2]
+// Dependencies: [5, 8248, 5763, 1082, 5762, 5766, 19797, 7820, 7866, 19804, 12100, 19806, 12377, 19807, 13043, 7476, 19808, 2]
 
-// Module 19795 (MessageCodedLinkManager)
+// Module 19796 (MessageCodedLinkManager)
 import Constants from "Constants" /* 1082 */;
 import findCodedLinksDefault from "findCodedLinks" /* 5762 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 19807 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 19808 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 8248 */;
 import InviteStore from "InviteStore" /* 5763 */;

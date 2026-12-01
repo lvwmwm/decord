@@ -1,9 +1,9 @@
-// Module ID: 13448
-// Function ID: 13449
+// Module ID: 13449
+// Function ID: 13450
 // Name: ChatInputGuardLurking
-// Dependencies: [19, 4977, 4893, 12969, 1071, 21, 504, 1098, 6014, 11768, 10442, 1196, 8936, 6992, 6996, 13440, 1112, 2]
+// Dependencies: [19, 4977, 4893, 12970, 1071, 21, 504, 1098, 6014, 11768, 10442, 1196, 8936, 6992, 6996, 13441, 1112, 2]
 
-// Module 13448 (ChatInputGuardLurking)
+// Module 13449 (ChatInputGuardLurking)
 import Fragment from "Fragment" /* 21 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
@@ -12,7 +12,7 @@ import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6996 */;
 import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 8936 */;
 import HubProgressActionCreators from "HubProgressActionCreators" /* 10442 */;
 import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 11768 */;
-import ChatInputConstants from "ChatInputConstants" /* 12969 */;
+import ChatInputConstants from "ChatInputConstants" /* 12970 */;
 import react from "react" /* 19 */;
 import LurkingStore from "LurkingStore" /* 4977 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
@@ -99,7 +99,7 @@ const memoResult = react.memo(function ChatInputGuardLurking(channel) {
     type = lurkingSource.type;
   }
   if (type === constants2.DIRECTORY_ENTRY) {
-    guildId(13440);
+    guildId(13441);
     const intl9 = tmp2(1112).intl;
     const intl10 = tmp2(1112).intl;
     const intl11 = tmp2(1112).intl;
@@ -107,7 +107,7 @@ const memoResult = react.memo(function ChatInputGuardLurking(channel) {
   } else {
     let obj9;
     const tmp15 = jsx;
-    const tmp17 = guildId(13440);
+    const tmp17 = guildId(13441);
     if (null != channel.pendingGameProfileReturn) {
       let obj3 = { type: "button-action", message: intl6.string(tmp2(1112).t.G42YmG), buttonSecondaryText: intl7.string(tmp2(1112).t.DjifDP), buttonSecondaryOnPress: null, buttonSecondaryLoading: null, buttonPrimaryText: intl8.string(tmp2(1112).t.RLch70), buttonPrimaryOnPress: callback2 };
       intl6 = tmp2(1112).intl;

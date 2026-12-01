@@ -1,10 +1,10 @@
-// Module ID: 19466
-// Function ID: 19467
+// Module ID: 19467
+// Function ID: 19468
 // Name: VoicePanelFloatingCTAUtils
-// Dependencies: [32, 19, 17, 6934, 19467, 5776, 4893, 4899, 21, 5253, 11791, 18263, 8465, 563, 8473, 8468, 8605, 5258, 8475, 19468, 8607, 8091, 8610, 1112, 7248, 18214, 10551, 10273, 10268, 8087, 10284, 10344, 6116, 575, 7945, 7840, 7492, 11764, 10264, 7164, 7836, 19469, 9563, 8621, 5076, 7279, 4877, 18242, 13524, 5271, 2]
+// Dependencies: [32, 19, 17, 6934, 19468, 5776, 4893, 4899, 21, 5253, 11791, 18264, 8465, 563, 8473, 8468, 8605, 5258, 8475, 19469, 8607, 8091, 8610, 1112, 7248, 18215, 10551, 10273, 10268, 8087, 10284, 10344, 6116, 575, 7945, 7840, 7492, 11764, 10264, 7164, 7836, 19470, 9563, 8621, 5076, 7279, 4877, 18243, 13525, 5271, 2]
 // Exports: useShouldShowFloatingCTA
 
-// Module 19466 (VoicePanelFloatingCTAUtils)
+// Module 19467 (VoicePanelFloatingCTAUtils)
 import react_native from "react-native" /* 17 */;
 import intl6 from "intl" /* 1112 */;
 import dismissible_content from "dismissible_content" /* 4877 */;
@@ -14,11 +14,11 @@ import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5776 */;
 import XSmallIcon from "XSmallIcon" /* 7248 */;
 import StageChannelActionCreators from "StageChannelActionCreators" /* 7840 */;
 import speakOnStageDefault from "speakOnStage" /* 11764 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18242 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18243 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
-import EventBannerStore from "EventBannerStore" /* 19467 */;
+import EventBannerStore from "EventBannerStore" /* 19468 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -30,7 +30,7 @@ let closure_12;
 let tmp;
 let unpackModuleId;
 const getDeviceSpecificString2 = tmp(5271);
-const SoundboardIcon = tmp(13524);
+const SoundboardIcon = tmp(13525);
 function useStageCTAProps(stateFromStores) {
   let Icon;
   let Icon2;
@@ -53,7 +53,7 @@ function useStageCTAProps(stateFromStores) {
   let tmp = showControls;
   const context = react.useContext(showControls(11791));
   showControls = context.showControls;
-  const tmp4 = showControls(18263)(context.channelId);
+  const tmp4 = showControls(18264)(context.channelId);
   const obj2 = require("StageChannelUnifiedCallExperiment");
   const isStageUnifiedCall = obj2.useIsStageUnifiedCall(stateFromStores, "VoicePanelFloatingCTA");
   const tmp7 = showControls(10268)();
@@ -118,7 +118,7 @@ function useStageCTAProps(stateFromStores) {
     tmp16 = obj3;
   }
   _require = stateFromStores;
-  const tmp20 = tmp(18263)(obj.useContext(tmp(11791)).channelId);
+  const tmp20 = tmp(18264)(obj.useContext(tmp(11791)).channelId);
   const tmp5Result3 = require("StageChannelUnifiedCallExperiment");
   const isStageUnifiedCall1 = tmp5Result3.useIsStageUnifiedCall(stateFromStores, "VoicePanelFloatingCTA");
   let id2;
@@ -199,7 +199,7 @@ function useFloatingCTAProps(stateFromStores) {
   let nextRecurrenceIdInEvent;
   const tmp5 = setShowFloatingCTA(5253)();
   let id1;
-  const tmp6 = setShowFloatingCTA(18263)(react.useContext(setShowFloatingCTA(11791)).channelId);
+  const tmp6 = setShowFloatingCTA(18264)(react.useContext(setShowFloatingCTA(11791)).channelId);
   const useImminentUpcomingGuildEvents = require("useGuildScheduledEvents").useImminentUpcomingGuildEvents;
   require("useGuildScheduledEvents");
   if (stateFromStores != null) {
@@ -273,7 +273,7 @@ function useFloatingCTAProps(stateFromStores) {
   const context = obj.useContext(tmp(11791));
   ({ channelId, isDockEnabled } = context);
   const items4 = [ChannelRTCStore];
-  const tmp29 = tmp(18263)(channelId);
+  const tmp29 = tmp(18264)(channelId);
   const tmp7Result11 = require("useStateFromStores");
   const stateFromStores1 = tmp7Result11.useStateFromStores(items4, () => {
     let id;

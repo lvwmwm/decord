@@ -1,10 +1,10 @@
-// Module ID: 14961
-// Function ID: 14962
+// Module ID: 14962
+// Function ID: 14963
 // Name: UserProfileModeratorActions
-// Dependencies: [19, 6854, 4893, 4974, 4956, 4915, 4976, 5692, 1071, 4962, 21, 5044, 575, 6145, 6382, 5258, 11368, 504, 7629, 12496, 4901, 10083, 5660, 6804, 6802, 4981, 1112, 10319, 7840, 10321, 8089, 7168, 11773, 2121, 6992, 10456, 6131, 12497, 1406, 12273, 4963, 12520, 12501, 8659, 10506, 8655, 13526, 9025, 5738, 12522, 12524, 12526, 14962, 13626, 8115, 7557, 6141, 2]
+// Dependencies: [19, 6854, 4893, 4974, 4956, 4915, 4976, 5692, 1071, 4962, 21, 5044, 575, 6145, 6382, 5258, 11368, 504, 7629, 12496, 4901, 10083, 5660, 6804, 6802, 4981, 1112, 10319, 7840, 10321, 8089, 7168, 11773, 2121, 6992, 10456, 6131, 12497, 1406, 12273, 4963, 12520, 12501, 8659, 10506, 8655, 13527, 9025, 5738, 12522, 12524, 12526, 14963, 13627, 8115, 7557, 6141, 2]
 // Exports: default
 
-// Module 14961 (UserProfileModeratorActions)
+// Module 14962 (UserProfileModeratorActions)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl18 from "intl" /* 1112 */;
@@ -21,7 +21,7 @@ import GuildMemberUtils from "GuildMemberUtils" /* 12496 */;
 import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 12501 */;
 import showKickConfirmModalDefault from "showKickConfirmModal" /* 12522 */;
 import showBanConfirmModalDefault from "showBanConfirmModal" /* 12526 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13626 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13627 */;
 import react from "react" /* 19 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6854 */;
 import ChannelStore from "ChannelStore" /* 4893 */;

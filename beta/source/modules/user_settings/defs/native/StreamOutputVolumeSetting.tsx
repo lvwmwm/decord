@@ -1,9 +1,9 @@
-// Module ID: 16878
-// Function ID: 16879
+// Module ID: 16879
+// Function ID: 16880
 // Name: StreamOutputVolumeSetting
 // Dependencies: [6814, 502, 2133, 9556, 504, 5869, 38, 5997, 10393, 11972, 1112, 2]
 
-// Module 16878 (StreamOutputVolumeSetting)
+// Module 16879 (StreamOutputVolumeSetting)
 import _modDef38 from "module_38" /* 38 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl3 from "intl" /* 1112 */;

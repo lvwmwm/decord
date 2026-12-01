@@ -1,10 +1,10 @@
-// Module ID: 16769
-// Function ID: 16770
+// Module ID: 16770
+// Function ID: 16771
 // Name: QuestBottomSheetConsoleConnect
-// Dependencies: [19, 17, 1071, 21, 575, 5044, 9894, 9930, 9932, 5258, 8110, 16727, 2121, 9859, 9863, 6879, 8394, 6875, 7748, 6141, 6145, 14234, 1112, 8784, 2]
+// Dependencies: [19, 17, 1071, 21, 575, 5044, 9894, 9930, 9932, 5258, 8110, 16728, 2121, 9859, 9863, 6879, 8394, 6875, 7748, 6141, 6145, 14235, 1112, 8784, 2]
 // Exports: default
 
-// Module 16769 (QuestBottomSheetConsoleConnect)
+// Module 16770 (QuestBottomSheetConsoleConnect)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
@@ -21,7 +21,7 @@ import XboxNeutralIcon from "XboxNeutralIcon" /* 8784 */;
 import captureAdUserAction3 from "captureAdUserAction" /* 9859 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
 import QuestPlatformUtils from "QuestPlatformUtils" /* 9932 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 14234 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 14235 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment_mod from "Fragment" /* 21 */;
@@ -118,7 +118,7 @@ export default function QuestBottomSheetConsoleConnect(quest) {
   function openQuestBottomSheet() {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { questId: quest.id, initialStep: importDefault, sourceQuestContent: dependencyMap };
-    obj.openLazy(asyncRequire(16727, dependencyMap.paths), "QuestBottomSheet", obj2);
+    obj.openLazy(asyncRequire(16728, dependencyMap.paths), "QuestBottomSheet", obj2);
   }
   let obj = quest(9894);
   const xboxAndPlaystationAccounts = obj.useConnectedAccounts().xboxAndPlaystationAccounts;

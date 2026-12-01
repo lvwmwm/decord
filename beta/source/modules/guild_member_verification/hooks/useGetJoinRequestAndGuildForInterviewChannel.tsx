@@ -1,10 +1,10 @@
-// Module ID: 13640
-// Function ID: 13641
+// Module ID: 13641
+// Function ID: 13642
 // Name: useGetJoinRequestAndGuildForInterviewChannel
 // Dependencies: [32, 19, 4915, 4976, 7007, 5078, 1071, 11, 504, 7006, 2]
 // Exports: default
 
-// Module 13640 (useGetJoinRequestAndGuildForInterviewChannel)
+// Module 13641 (useGetJoinRequestAndGuildForInterviewChannel)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 7006 */;

@@ -1,9 +1,9 @@
-// Module ID: 16224
-// Function ID: 16225
+// Module ID: 16225
+// Function ID: 16226
 // Name: AccountPhoneSetting
 // Dependencies: [1388, 9556, 7400, 504, 6131, 7399, 2121, 7402, 11972, 1112, 2]
 
-// Module 16224 (AccountPhoneSetting)
+// Module 16225 (AccountPhoneSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1112 */;
 import asyncRequire from "asyncRequire" /* 2121 */;

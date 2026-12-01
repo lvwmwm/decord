@@ -1,10 +1,10 @@
-// Module ID: 20088
-// Function ID: 20089
+// Module ID: 20089
+// Function ID: 20090
 // Name: CommandPermissionLockout
 // Dependencies: [4950, 8528, 5696, 1112, 2]
 // Exports: getCommandPermissionLockout, getCommandPermissionLockoutMessage
 
-// Module 20088 (CommandPermissionLockout)
+// Module 20089 (CommandPermissionLockout)
 import intl4 from "intl" /* 1112 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 8528 */;

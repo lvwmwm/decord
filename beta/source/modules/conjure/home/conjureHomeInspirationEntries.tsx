@@ -1,10 +1,10 @@
-// Module ID: 18882
-// Function ID: 18883
+// Module ID: 18883
+// Function ID: 18884
 // Name: conjureHomeInspirationEntries
 // Dependencies: [1112, 4246, 2]
 // Exports: conjureHomeCategoryLabel, conjureHomeInspirationEntries
 
-// Module 18882 (conjureHomeInspirationEntries)
+// Module 18883 (conjureHomeInspirationEntries)
 import intl22 from "intl" /* 1112 */;
 import _modDef4246 from "module_4246" /* 4246 */;
 import size from "module_2" /* 2 */;

@@ -1,8 +1,8 @@
-// Module ID: 13589
-// Function ID: 13590
+// Module ID: 13590
+// Function ID: 13591
 // Dependencies: [2]
 
-// Module 13589
+// Module 13590
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BoostGemIllocon-2x.png.js");

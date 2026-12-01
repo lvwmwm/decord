@@ -1,10 +1,10 @@
-// Module ID: 12676
-// Function ID: 12677
+// Module ID: 12677
+// Function ID: 12678
 // Name: useCheckpointCharacterExit
 // Dependencies: [32, 19, 5045, 12640, 504, 7329, 2]
 // Exports: default
 
-// Module 12676 (useCheckpointCharacterExit)
+// Module 12677 (useCheckpointCharacterExit)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5045 */;

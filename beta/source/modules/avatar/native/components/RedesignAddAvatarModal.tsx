@@ -1,13 +1,13 @@
-// Module ID: 19839
-// Function ID: 19840
+// Module ID: 19840
+// Function ID: 19841
 // Name: RedesignAddAvatarModal
-// Dependencies: [5, 32, 19, 17, 6377, 1071, 21, 5044, 575, 1630, 504, 16042, 19820, 9503, 9513, 8138, 11956, 6376, 5635, 1112, 19829, 5642, 19817, 2]
+// Dependencies: [5, 32, 19, 17, 6377, 1071, 21, 5044, 575, 1630, 504, 16043, 19821, 9503, 9513, 8138, 11956, 6376, 5635, 1112, 19830, 5642, 19818, 2]
 // Exports: default
 
-// Module 19839 (RedesignAddAvatarModal)
+// Module 19840 (RedesignAddAvatarModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 19817 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 19818 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

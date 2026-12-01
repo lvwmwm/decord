@@ -1,10 +1,10 @@
-// Module ID: 20431
-// Function ID: 20432
+// Module ID: 20432
+// Function ID: 20433
 // Name: ParentalConsentConnectionHeader
 // Dependencies: [19, 17, 1388, 21, 5044, 5598, 575, 1630, 504, 5635, 6840, 1112, 3176, 2]
 // Exports: ParentalConsentConnectionNavbar
 
-// Module 20431 (ParentalConsentConnectionHeader)
+// Module 20432 (ParentalConsentConnectionHeader)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;

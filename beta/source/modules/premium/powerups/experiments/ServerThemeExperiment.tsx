@@ -1,12 +1,12 @@
-// Module ID: 13493
-// Function ID: 13494
+// Module ID: 13494
+// Function ID: 13495
 // Name: ServerThemeExperiment
-// Dependencies: [1071, 6045, 13494, 2]
+// Dependencies: [1071, 6045, 13495, 2]
 // Exports: getServerThemeEnabled, getServerThemeRollbackEnabled, resolveServerThemeConfig, useServerThemeEnabled, useServerThemeRollbackEnabled
 
-// Module 13493 (ServerThemeExperiment)
+// Module 13494 (ServerThemeExperiment)
 import Constants from "Constants" /* 1071 */;
-import ServerThemeApexShadowExperiment2 from "ServerThemeApexShadowExperiment" /* 13494 */;
+import ServerThemeApexShadowExperiment2 from "ServerThemeApexShadowExperiment" /* 13495 */;
 import createExperiment from "module_6045" /* 6045 */;
 import size from "module_2" /* 2 */;
 

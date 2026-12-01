@@ -1,16 +1,16 @@
-// Module ID: 17137
-// Function ID: 17138
+// Module ID: 17138
+// Function ID: 17139
 // Name: HighlightNotificationsSetting
-// Dependencies: [4915, 9556, 1071, 504, 11972, 1112, 17138, 3208, 17117, 2]
+// Dependencies: [4915, 9556, 1071, 504, 11972, 1112, 17139, 3208, 17118, 2]
 // Exports: useHighlightNotifications
 
-// Module 17137 (HighlightNotificationsSetting)
+// Module 17138 (HighlightNotificationsSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import _modDef3208 from "module_3208" /* 3208 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17117 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17118 */;
 import GuildStore from "GuildStore" /* 4915 */;
 import SettingBuilders_mod from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;

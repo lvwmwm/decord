@@ -1,10 +1,10 @@
-// Module ID: 14528
-// Function ID: 14529
+// Module ID: 14529
+// Function ID: 14530
 // Name: createSocialLayerStorefrontProductDetailsEmbed
-// Dependencies: [17, 2166, 6164, 11118, 502, 1388, 6361, 5777, 12944, 1390, 12394, 1112, 13602, 7594, 7589, 4146, 14526, 11999, 2175, 7598, 9456, 14527, 9791, 11232, 12000, 2]
+// Dependencies: [17, 2166, 6164, 11118, 502, 1388, 6361, 5777, 12945, 1390, 12394, 1112, 13603, 7594, 7589, 4146, 14527, 11999, 2175, 7598, 9456, 14528, 9791, 11232, 12000, 2]
 // Exports: createSocialLayerStorefrontProductDetailsEmbed
 
-// Module 14528 (createSocialLayerStorefrontProductDetailsEmbed)
+// Module 14529 (createSocialLayerStorefrontProductDetailsEmbed)
 import react_native from "react-native" /* 17 */;
 import intl6 from "intl" /* 1112 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
@@ -16,10 +16,10 @@ import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7598 */;
 import socialLayerStorefrontEmbedPrice2 from "socialLayerStorefrontEmbedPrice" /* 11999 */;
 import SocialLayerStorefrontMobileEmbedExperiment from "SocialLayerStorefrontMobileEmbedExperiment" /* 12000 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12944 */;
-import isSocialLayerApplicationDefault from "isSocialLayerApplication" /* 13602 */;
-import getSocialLayerStorefrontSkuEmbedDetails from "getSocialLayerStorefrontSkuEmbedDetails" /* 14526 */;
-import socialLayerStorefrontEmbedColors from "socialLayerStorefrontEmbedColors" /* 14527 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12945 */;
+import isSocialLayerApplicationDefault from "isSocialLayerApplication" /* 13603 */;
+import getSocialLayerStorefrontSkuEmbedDetails from "getSocialLayerStorefrontSkuEmbedDetails" /* 14527 */;
+import socialLayerStorefrontEmbedColors from "socialLayerStorefrontEmbedColors" /* 14528 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
 import UserProfileStore from "UserProfileStore" /* 6164 */;
 import WishlistStore from "WishlistStore" /* 11118 */;

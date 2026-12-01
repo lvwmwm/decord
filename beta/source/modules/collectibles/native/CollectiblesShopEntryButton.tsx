@@ -1,13 +1,13 @@
-// Module ID: 14306
-// Function ID: 14307
+// Module ID: 14307
+// Function ID: 14308
 // Name: CollectiblesShopEntryButton
-// Dependencies: [32, 19, 5697, 4890, 21, 9562, 4877, 14282, 13111, 1112, 14307, 563, 5698, 6337, 11077, 2]
+// Dependencies: [32, 19, 5697, 4890, 21, 9562, 4877, 14283, 13112, 1112, 14308, 563, 5698, 6337, 11077, 2]
 // Exports: default
 
-// Module 14306 (CollectiblesShopEntryButton)
+// Module 14307 (CollectiblesShopEntryButton)
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
-import YouScreenNavIconDefault from "YouScreenNavIcon" /* 14282 */;
-import MobileShopButtonCoachmarkDefault from "MobileShopButtonCoachmark" /* 14307 */;
+import YouScreenNavIconDefault from "YouScreenNavIcon" /* 14283 */;
+import MobileShopButtonCoachmarkDefault from "MobileShopButtonCoachmark" /* 14308 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 5697 */;
@@ -36,7 +36,7 @@ function CoachmarkVariant(shopButtonRef) {
   const obj2 = { children: items };
   const obj3 = {
     ref: shopButtonRef,
-    IconComponent: navigateToShop(13111).ShopIcon,
+    IconComponent: navigateToShop(13112).ShopIcon,
     accessibilityLabel: intl.string(navigateToShop(1112).t.pWG4ze),
     onPress() {
       const tmp = closure_2;

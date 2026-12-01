@@ -1,10 +1,10 @@
-// Module ID: 13671
-// Function ID: 13672
+// Module ID: 13672
+// Function ID: 13673
 // Name: HubProgressBarUtils
 // Dependencies: [19, 1232, 7463, 10443, 1071, 504, 1196, 1112, 1256, 1406, 2]
 // Exports: getHubProgressTitleForStep, getNextHubProgressStep, useHubProgressBarCompletedSteps
 
-// Module 13671 (HubProgressBarUtils)
+// Module 13672 (HubProgressBarUtils)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;

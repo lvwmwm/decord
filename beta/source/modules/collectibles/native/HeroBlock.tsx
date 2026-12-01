@@ -1,17 +1,17 @@
-// Module ID: 17514
-// Function ID: 17515
+// Module ID: 17515
+// Function ID: 17516
 // Name: HeroBlock
-// Dependencies: [19, 17, 6312, 1073, 21, 5044, 575, 14228, 11213, 16649, 17515, 17518, 17521, 504, 9895, 17522, 17523, 16602, 6380, 6381, 11216, 17533, 17535, 5622, 17536, 1112, 7483, 2]
+// Dependencies: [19, 17, 6312, 1073, 21, 5044, 575, 14229, 11213, 16650, 17516, 17519, 17522, 504, 9895, 17523, 17524, 16603, 6380, 6381, 11216, 17534, 17536, 5622, 17537, 1112, 7483, 2]
 // Exports: default
 
-// Module 17514 (HeroBlock)
+// Module 17515 (HeroBlock)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 11213 */;
 import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 11216 */;
-import SkeletonCardDefault from "SkeletonCard" /* 14228 */;
-import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 16649 */;
+import SkeletonCardDefault from "SkeletonCard" /* 14229 */;
+import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 16650 */;
 import react_mod from "react" /* 19 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6312 */;
 import Fragment from "Fragment" /* 21 */;
@@ -23,7 +23,7 @@ let metroImportAll;
 let metroImportDefault;
 let obj2;
 let tmp2;
-const FeaturedFirstCardCoachmarkAnchorDefault = tmp2(17533);
+const FeaturedFirstCardCoachmarkAnchorDefault = tmp2(17534);
 function SkeletonLoading(accessibilityLabel) {
   let arr;
   let obj = {
@@ -48,10 +48,10 @@ function OrbsExclusiveHeroHeader(heroBlock) {
   const OrbsArcadeExperiment = OrbsArcadeExperiment2.OrbsArcadeExperiment;
   if (OrbsArcadeExperiment.useConfig({ location: "HeroBlock" }).enabled) {
     const obj2 = { productsTitle: heroBlock.mobileProductsTitle };
-    tmp2Result = tmp2(tmp3(17518), obj2);
+    tmp2Result = tmp2(tmp3(17519), obj2);
   } else {
     const obj = { heroBlock, category };
-    tmp2Result = tmp2(tmp3(17515), obj);
+    tmp2Result = tmp2(tmp3(17516), obj);
   }
   return tmp2Result;
 }

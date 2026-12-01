@@ -1,10 +1,10 @@
-// Module ID: 14380
-// Function ID: 14381
+// Module ID: 14381
+// Function ID: 14382
 // Name: formatUsernameOnClick
 // Dependencies: [1388, 9080, 12011, 2]
 // Exports: default
 
-// Module 14380 (formatUsernameOnClick)
+// Module 14381 (formatUsernameOnClick)
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 9080 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;

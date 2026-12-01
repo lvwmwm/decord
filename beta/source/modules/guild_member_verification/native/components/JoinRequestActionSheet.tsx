@@ -1,9 +1,9 @@
-// Module ID: 18453
-// Function ID: 18454
+// Module ID: 18454
+// Function ID: 18455
 // Name: JoinRequestActionSheet
-// Dependencies: [19, 17, 5045, 1407, 1388, 1071, 21, 5044, 504, 6163, 8725, 1655, 9486, 5253, 7535, 5608, 575, 1089, 9415, 7008, 4945, 6310, 5272, 1187, 11606, 1112, 5105, 5276, 18454, 5607, 2]
+// Dependencies: [19, 17, 5045, 1407, 1388, 1071, 21, 5044, 504, 6163, 8725, 1655, 9486, 5253, 7535, 5608, 575, 1089, 9415, 7008, 4945, 6310, 5272, 1187, 11606, 1112, 5105, 5276, 18455, 5607, 2]
 
-// Module 18453 (JoinRequestActionSheet)
+// Module 18454 (JoinRequestActionSheet)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import isChangelogUserDefault from "isChangelogUser" /* 4945 */;

@@ -1,16 +1,16 @@
-// Module ID: 12938
-// Function ID: 12939
+// Module ID: 12939
+// Function ID: 12940
 // Name: FinalizeTraitTabs
-// Dependencies: [19, 17, 5045, 6397, 21, 575, 5258, 12939, 2121, 5044, 1380, 1112, 12874, 5635, 6766, 504, 5608, 12879, 3496, 9818, 2]
+// Dependencies: [19, 17, 5045, 6397, 21, 575, 5258, 12940, 2121, 5044, 1380, 1112, 12875, 5635, 6766, 504, 5608, 12880, 3496, 9818, 2]
 // Exports: FinalizeTraitTabs
 
-// Module 12938 (FinalizeTraitTabs)
+// Module 12939 (FinalizeTraitTabs)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import CheckpointPressable from "CheckpointPressable" /* 12874 */;
-import showNitroLockedToastDefault from "showNitroLockedToast" /* 12879 */;
+import CheckpointPressable from "CheckpointPressable" /* 12875 */;
+import showNitroLockedToastDefault from "showNitroLockedToast" /* 12880 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5045 */;
@@ -358,7 +358,7 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
           if (tmp3) {
             const obj = { selectedOption: activeCustomizationOption, onSelectOption: dependencyMap };
             const obj2 = ActionSheetActionCreatorsDefault;
-            obj2.openLazy(asyncRequire(12939, dependencyMap.paths), "CheckpointFinalizeTraitPicker", obj);
+            obj2.openLazy(asyncRequire(12940, dependencyMap.paths), "CheckpointFinalizeTraitPicker", obj);
           } else if (null != moreTabOption) {
             dependencyMap(tmp4);
           }

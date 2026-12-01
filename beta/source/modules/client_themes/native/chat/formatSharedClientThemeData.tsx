@@ -1,10 +1,10 @@
-// Module ID: 14486
-// Function ID: 14487
+// Module ID: 14487
+// Function ID: 14488
 // Name: formatSharedClientThemeData
 // Dependencies: [17, 9639, 1112, 3112, 2]
 // Exports: formatSharedClientThemeData
 
-// Module 14486 (formatSharedClientThemeData)
+// Module 14487 (formatSharedClientThemeData)
 import react_native from "react-native" /* 17 */;
 import intl4 from "intl" /* 1112 */;
 import _modDef3112 from "module_3112" /* 3112 */;

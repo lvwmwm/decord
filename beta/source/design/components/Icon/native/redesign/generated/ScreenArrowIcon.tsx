@@ -1,10 +1,10 @@
-// Module ID: 13528
-// Function ID: 13529
+// Module ID: 13529
+// Function ID: 13530
 // Name: ScreenArrowIcon
 // Dependencies: [19, 21, 575, 5730, 10382, 2]
 // Exports: ScreenArrowIcon
 
-// Module 13528 (ScreenArrowIcon)
+// Module 13529 (ScreenArrowIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5730 */;

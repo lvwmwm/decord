@@ -1,9 +1,9 @@
-// Module ID: 17492
-// Function ID: 17493
+// Module ID: 17493
+// Function ID: 17494
 // Name: DesignSystemAIShimmerSetting
-// Dependencies: [9556, 1071, 11972, 17493, 2]
+// Dependencies: [9556, 1071, 11972, 17494, 2]
 
-// Module 17492 (DesignSystemAIShimmerSetting)
+// Module 17493 (DesignSystemAIShimmerSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;

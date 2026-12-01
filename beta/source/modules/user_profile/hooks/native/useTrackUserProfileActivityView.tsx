@@ -1,10 +1,10 @@
-// Module ID: 14927
-// Function ID: 14928
+// Module ID: 14928
+// Function ID: 14929
 // Name: useTrackUserProfileActivityView
 // Dependencies: [32, 19, 11139, 504, 2]
 // Exports: default
 
-// Module 14927 (useTrackUserProfileActivityView)
+// Module 14928 (useTrackUserProfileActivityView)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 11139 */;

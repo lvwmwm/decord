@@ -1,15 +1,15 @@
-// Module ID: 13562
-// Function ID: 13563
+// Module ID: 13563
+// Function ID: 13564
 // Name: GuildPowerupsLevelsSection
-// Dependencies: [19, 17, 21, 575, 1360, 5044, 13551, 1112, 2880, 13563, 13564, 2]
+// Dependencies: [19, 17, 21, 575, 1360, 5044, 13552, 1112, 2880, 13564, 13565, 2]
 // Exports: default
 
-// Module 13562 (GuildPowerupsLevelsSection)
+// Module 13563 (GuildPowerupsLevelsSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import MarketingCardsScroller2 from "MarketingCardsScroller" /* 13563 */;
-import GuildPowerupsLevelCardDefault from "GuildPowerupsLevelCard" /* 13564 */;
+import MarketingCardsScroller2 from "MarketingCardsScroller" /* 13564 */;
+import GuildPowerupsLevelCardDefault from "GuildPowerupsLevelCard" /* 13565 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "utils/PlatformUtils" /* 1360 */;
@@ -60,7 +60,7 @@ export default function GuildPowerupsLevelsSection(arg0) {
     isScrollingRef.current = current;
   }, []);
   let obj2 = { title: intl.string(listings(2880)["TXY/b0"]), description: intl2.string(listings(2880).aJv4PB) };
-  const tmp3 = listings(13551);
+  const tmp3 = listings(13552);
   intl = intl3.intl;
   intl2 = intl3.intl;
   items1 = [closure_5(tmp3, obj2), ];

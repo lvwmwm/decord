@@ -1,10 +1,10 @@
-// Module ID: 17150
-// Function ID: 17151
+// Module ID: 17151
+// Function ID: 17152
 // Name: FriendGamingActivityNotificationUtils
 // Dependencies: [4989, 1071, 4869, 1257, 2]
 // Exports: onFriendGamingActivityNotificationSettingsChanged
 
-// Module 17150 (FriendGamingActivityNotificationUtils)
+// Module 17151 (FriendGamingActivityNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import UserSettings from "UserSettings" /* 4869 */;

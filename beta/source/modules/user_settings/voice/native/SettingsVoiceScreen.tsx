@@ -1,10 +1,10 @@
-// Module ID: 16873
-// Function ID: 16874
+// Module ID: 16874
+// Function ID: 16875
 // Name: SettingsVoiceScreen
-// Dependencies: [19, 17, 2133, 9556, 1071, 21, 2189, 5044, 5253, 5051, 10424, 10425, 5731, 1112, 5304, 10423, 5635, 10420, 11972, 16198, 2]
+// Dependencies: [19, 17, 2133, 9556, 1071, 21, 2189, 5044, 5253, 5051, 10424, 10425, 5731, 1112, 5304, 10423, 5635, 10420, 11972, 16199, 2]
 // Exports: default
 
-// Module 16873 (SettingsVoiceScreen)
+// Module 16874 (SettingsVoiceScreen)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl10 from "intl" /* 1112 */;
@@ -15,7 +15,7 @@ import SettingsConstants from "SettingsConstants" /* 9556 */;
 import NoiseCancellationUtils from "NoiseCancellationUtils" /* 10420 */;
 import KrispLogo2 from "KrispLogo" /* 10423 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
-import SettingLayoutDefault from "SettingLayout" /* 16198 */;
+import SettingLayoutDefault from "SettingLayout" /* 16199 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2133 */;
 import Fragment from "Fragment" /* 21 */;

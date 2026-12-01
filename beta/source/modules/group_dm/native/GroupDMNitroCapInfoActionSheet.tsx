@@ -1,10 +1,10 @@
-// Module ID: 13164
-// Function ID: 13165
+// Module ID: 13165
+// Function ID: 13166
 // Name: GroupDMNitroCapInfoActionSheet
 // Dependencies: [19, 17, 12111, 21, 5044, 575, 5258, 5272, 5635, 1112, 5642, 2]
 // Exports: default
 
-// Module 13164 (GroupDMNitroCapInfoActionSheet)
+// Module 13165 (GroupDMNitroCapInfoActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;

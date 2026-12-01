@@ -1,14 +1,14 @@
-// Module ID: 13316
-// Function ID: 13317
+// Module ID: 13317
+// Function ID: 13318
 // Name: InstagramNeutralIcon
-// Dependencies: [19, 21, 575, 5730, 13317, 2]
+// Dependencies: [19, 21, 575, 5730, 13318, 2]
 // Exports: InstagramNeutralIcon
 
-// Module 13316 (InstagramNeutralIcon)
+// Module 13317 (InstagramNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 13317 */;
+import AssetRegistry from "AssetRegistry" /* 13318 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

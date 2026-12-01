@@ -1,14 +1,14 @@
-// Module ID: 18910
-// Function ID: 18911
+// Module ID: 18911
+// Function ID: 18912
 // Name: ConjurePerfTraceStatsHeader
-// Dependencies: [19, 17, 21, 5044, 575, 18911, 7718, 5635, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 18912, 7718, 5635, 2]
 // Exports: default
 
-// Module 18910 (ConjurePerfTraceStatsHeader)
+// Module 18911 (ConjurePerfTraceStatsHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5635 */;
-import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 18911 */;
+import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 18912 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
@@ -57,7 +57,7 @@ export default function ConjurePerfTraceStatsHeader(stats) {
   let items;
   stats = stats.stats;
   let tmp = stats;
-  let obj = stats(18911);
+  let obj = stats(18912);
   const perfModelSummaryResult = obj.perfModelSummary(stats);
   let tmp4 = closure_6();
   dependencyMap = tmp4;

@@ -1,10 +1,10 @@
-// Module ID: 18514
-// Function ID: 18515
+// Module ID: 18515
+// Function ID: 18516
 // Name: useConjureProjectSettingsForm
-// Dependencies: [5, 32, 19, 17, 4950, 1071, 21, 5044, 575, 504, 6936, 5258, 1112, 4246, 7547, 5635, 7508, 8509, 7407, 6141, 7182, 18515, 18488, 18503, 18505, 6145, 18520, 2121, 18520, 18521, 15465, 18522, 18524, 2]
+// Dependencies: [5, 32, 19, 17, 4950, 1071, 21, 5044, 575, 504, 6936, 5258, 1112, 4246, 7547, 5635, 7508, 8509, 7407, 6141, 7182, 18516, 18489, 18504, 18506, 6145, 18521, 2121, 18521, 18522, 15466, 18523, 18525, 2]
 // Exports: default
 
-// Module 18514 (useConjureProjectSettingsForm)
+// Module 18515 (useConjureProjectSettingsForm)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import asyncRequire from "asyncRequire" /* 2121 */;
 import _modDef4246 from "module_4246" /* 4246 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 18520 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 18521 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -483,7 +483,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
               const openLazy = ActionSheetActionCreatorsDefault.openLazy;
               ActionSheetActionCreatorsDefault;
               const obj = { options: sharingOptions, value, onChange };
-              const tmp2 = asyncRequire(18520, dependencyMap.paths);
+              const tmp2 = asyncRequire(18521, dependencyMap.paths);
               return openLazy(tmp2, ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, obj, "stack");
             }
       };

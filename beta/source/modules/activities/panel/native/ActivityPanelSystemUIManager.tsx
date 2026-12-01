@@ -1,14 +1,14 @@
-// Module ID: 19446
-// Function ID: 19447
+// Module ID: 19447
+// Function ID: 19448
 // Name: ActivityPanelSystemUIManager
-// Dependencies: [19, 5670, 21, 19426, 1380, 10020, 10022, 2]
+// Dependencies: [19, 5670, 21, 19427, 1380, 10020, 10022, 2]
 
-// Module 19446 (ActivityPanelSystemUIManager)
+// Module 19447 (ActivityPanelSystemUIManager)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5670 */;
 import StatusBarDefault from "StatusBar" /* 10020 */;
 import HomeIndicatorDefault from "HomeIndicator" /* 10022 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19426 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19427 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

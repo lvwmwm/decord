@@ -1,10 +1,10 @@
-// Module ID: 13171
-// Function ID: 13172
+// Module ID: 13172
+// Function ID: 13173
 // Name: getAppDMApplication
 // Dependencies: [2166, 6164, 1388, 2]
 // Exports: getAppDMApplication
 
-// Module 13171 (getAppDMApplication)
+// Module 13172 (getAppDMApplication)
 import ApplicationStore from "ApplicationStore" /* 2166 */;
 import UserProfileStore from "UserProfileStore" /* 6164 */;
 import UserStore from "UserStore" /* 1388 */;

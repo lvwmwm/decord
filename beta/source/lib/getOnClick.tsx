@@ -1,7 +1,7 @@
 // Module ID: 7819
 // Function ID: 7820
 // Name: getOnClick
-// Dependencies: [32, 5, 2166, 5776, 7591, 502, 4956, 4915, 5763, 6392, 4947, 5077, 6165, 1071, 1073, 7592, 572, 5764, 7820, 8480, 2121, 6992, 7605, 8615, 5762, 5766, 5786, 5719, 1257, 12947, 10088, 14502, 12300, 8356, 14720, 5787, 11655, 9895, 1381, 9891, 6877, 5790, 6311, 6014, 5667, 8840, 12081, 2]
+// Dependencies: [32, 5, 2166, 5776, 7591, 502, 4956, 4915, 5763, 6392, 4947, 5077, 6165, 1071, 1073, 7592, 572, 5764, 7820, 8480, 2121, 6992, 7605, 8615, 5762, 5766, 5786, 5719, 1257, 12948, 10088, 14503, 12300, 8356, 14721, 5787, 11655, 9895, 1381, 9891, 6877, 5790, 6311, 6014, 5667, 8840, 12081, 2]
 // Exports: default
 
 // Module 7819 (getOnClick)
@@ -322,7 +322,7 @@ export default function getOnClick(assetURL) {
           const tmp3Result = _slicedToArray2;
           result = tmp3Result.parseStorefrontSkuCodedLink(code);
           if (result == null) {
-            result = { applicationId: "find", skuId: "AnalyticEvents" };
+            result = { applicationId: "t", skuId: "formatToPlainString" };
           }
         }
         ({ applicationId, skuId } = result);
@@ -414,7 +414,7 @@ export default function getOnClick(assetURL) {
         }
         [closure_129_0, closure_129_1] = _undefined.code.split("-");
         _slicedToArray(_undefined.code.split("-"), 2);
-        const promise = asyncRequire(14720, dependencyMap.paths);
+        const promise = asyncRequire(14721, dependencyMap.paths);
         promise.then((openGuildProductLink) => {
           openGuildProductLink.openGuildProductLink(closure_1_0, closure_1_1);
         });

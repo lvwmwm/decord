@@ -1,10 +1,10 @@
-// Module ID: 16160
-// Function ID: 16161
+// Module ID: 16161
+// Function ID: 16162
 // Name: UserProfileUpsellCardV2
 // Dependencies: [19, 17, 9127, 21, 5044, 575, 5599, 1091, 5635, 5642, 9638, 2]
 // Exports: default
 
-// Module 16160 (UserProfileUpsellCardV2)
+// Module 16161 (UserProfileUpsellCardV2)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;

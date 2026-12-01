@@ -1,14 +1,14 @@
-// Module ID: 19619
-// Function ID: 19620
+// Module ID: 19620
+// Function ID: 19621
 // Name: HideSelfStreamAndVideoConfirmDialog
-// Dependencies: [19, 17, 19618, 21, 5044, 1112, 6119, 5635, 6019, 2]
+// Dependencies: [19, 17, 19619, 21, 5044, 1112, 6119, 5635, 6019, 2]
 // Exports: default
 
-// Module 19619 (HideSelfStreamAndVideoConfirmDialog)
+// Module 19620 (HideSelfStreamAndVideoConfirmDialog)
 import react_native from "react-native" /* 17 */;
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 6019 */;
 import AlertDefault from "Alert" /* 6119 */;
-import HideSelfStreamAndVideoConstants from "HideSelfStreamAndVideoConstants" /* 19618 */;
+import HideSelfStreamAndVideoConstants from "HideSelfStreamAndVideoConstants" /* 19619 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5044 */;

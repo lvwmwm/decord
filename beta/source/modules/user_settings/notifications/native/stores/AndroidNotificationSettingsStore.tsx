@@ -1,10 +1,10 @@
-// Module ID: 17111
-// Function ID: 17112
+// Module ID: 17112
+// Function ID: 17113
 // Name: AndroidNotificationSettingsStore
 // Dependencies: [5, 1259, 1380, 10279, 1264, 4959, 2]
 // Exports: initializeAndroidNotificationSettingsStore, setAndroidMessageNotificationsEnabled, setAndroidNotificationLightsEnabled, setAndroidNotificationSoundsEnabled, setAndroidNotificationVibrationsEnabled, useAndroidMessageNotificationsEnabled, useAndroidNotificationLightsEnabled, useAndroidNotificationSoundsEnabled, useAndroidNotificationVibrationsEnabled
 
-// Module 17111 (AndroidNotificationSettingsStore)
+// Module 17112 (AndroidNotificationSettingsStore)
 import _slicedToArray from "_slicedToArray" /* 4959 */;
 import PushNotificationDefault from "PushNotification" /* 10279 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -145,7 +145,7 @@ let obj = function _initializeAndroidNotificationSettingsStore() {
   });
   return obj(...arguments);
 };
-let closure_4 = module_1259.createWithEqualityFn(() => ({ isLightsEnabled: "t", isVibrationsEnabled: "Symbol", isSoundsEnabled: "code", isNotifyEveryTime: "accessible" }));
+let closure_4 = module_1259.createWithEqualityFn(() => ({ isLightsEnabled: "t", isVibrationsEnabled: "Symbol", isSoundsEnabled: "code", isNotifyEveryTime: "x" }));
 let result = size.fileFinishedImporting("modules/user_settings/notifications/native/stores/AndroidNotificationSettingsStore.tsx");
 
 export function initializeAndroidNotificationSettingsStore() {

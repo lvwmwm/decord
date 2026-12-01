@@ -1,19 +1,19 @@
-// Module ID: 13449
-// Function ID: 13450
+// Module ID: 13450
+// Function ID: 13451
 // Name: ChatInputGuardGuildMemberVerification
-// Dependencies: [19, 5045, 12969, 1071, 21, 5044, 7010, 5080, 13450, 1112, 6014, 6998, 13451, 7248, 7032, 504, 13440, 5731, 5629, 13452, 2]
+// Dependencies: [19, 5045, 12970, 1071, 21, 5044, 7010, 5080, 13451, 1112, 6014, 6998, 13452, 7248, 7032, 504, 13441, 5731, 5629, 13453, 2]
 
-// Module 13449 (ChatInputGuardGuildMemberVerification)
+// Module 13450 (ChatInputGuardGuildMemberVerification)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1112 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
 import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6998 */;
 import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 7032 */;
-import ChatInputConstants from "ChatInputConstants" /* 12969 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13440 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13450 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13451 */;
+import ChatInputConstants from "ChatInputConstants" /* 12970 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13441 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13451 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13452 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import createStyles from "createStyles" /* 5044 */;

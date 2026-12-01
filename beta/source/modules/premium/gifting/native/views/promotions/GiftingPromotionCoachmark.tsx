@@ -1,10 +1,10 @@
-// Module ID: 19304
-// Function ID: 19305
+// Module ID: 19305
+// Function ID: 19306
 // Name: GiftingPromotionCoachmark
 // Dependencies: [19, 17, 5045, 9163, 1071, 4890, 21, 5044, 575, 504, 11164, 11153, 11165, 6832, 5258, 6380, 6381, 11115, 5272, 5731, 11176, 5635, 5642, 11309, 1112, 2]
 // Exports: default
 
-// Module 19304 (GiftingPromotionCoachmark)
+// Module 19305 (GiftingPromotionCoachmark)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;

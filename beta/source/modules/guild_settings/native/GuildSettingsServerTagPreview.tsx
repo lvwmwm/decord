@@ -1,10 +1,10 @@
-// Module ID: 15329
-// Function ID: 15330
+// Module ID: 15330
+// Function ID: 15331
 // Name: GuildSettingsServerTagPreview
-// Dependencies: [5, 32, 19, 17, 1388, 8581, 21, 5044, 575, 504, 6808, 1414, 15330, 5635, 1112, 6116, 5731, 15331, 8723, 15332, 15376, 5642, 6146, 2]
+// Dependencies: [5, 32, 19, 17, 1388, 8581, 21, 5044, 575, 504, 6808, 1414, 15331, 5635, 1112, 6116, 5731, 15332, 8723, 15333, 15377, 5642, 6146, 2]
 // Exports: default
 
-// Module 15329 (GuildSettingsServerTagPreview)
+// Module 15330 (GuildSettingsServerTagPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildTagConstants from "GuildTagConstants" /* 8581 */;
@@ -188,7 +188,7 @@ export default function GuildSettingsServerTagPreview(guildId) {
   let obj5 = { style: items3, children: items4 };
   items3 = [, ];
   ({ message: arr4[0], unfocused: arr4[1] } = tmp);
-  const obj6 = { source: tmp4(15331), style: tmp.avatar, importantForAccessibility: "no" };
+  const obj6 = { source: tmp4(15332), style: tmp.avatar, importantForAccessibility: "no" };
   const tmp4Result = tmp4(5731);
   items4 = [tmp17(tmp4Result, obj6), ];
   const obj7 = { style: tmp.messageBody, children: items5 };
@@ -216,7 +216,7 @@ export default function GuildSettingsServerTagPreview(guildId) {
     const BaseGuildTagChiplet = tmp2(8723).BaseGuildTagChiplet;
     if (null != badge) {
       size = { badge, primaryTintColor: primaryColor, secondaryTintColor: secondaryColor, width: null, height: null };
-      const GuildBadge = tmp2(15332).GuildBadge;
+      const GuildBadge = tmp2(15333).GuildBadge;
       ({ SIZE_12: obj15.width, SIZE_12: obj15.height } = GuildTagBadgeSize);
       tmp17Result = tmp17(GuildBadge, size);
     }
@@ -233,7 +233,7 @@ export default function GuildSettingsServerTagPreview(guildId) {
   const obj16 = { style: items10, children: items11 };
   items10 = [, ];
   ({ message: arr11[0], unfocused: arr11[1] } = tmp);
-  const obj17 = { source: tmp4(15376), style: tmp.avatar, importantForAccessibility: "no" };
+  const obj17 = { source: tmp4(15377), style: tmp.avatar, importantForAccessibility: "no" };
   const tmp4Result2 = tmp4(5731);
   items11 = [tmp17(tmp4Result2, obj17), ];
   const obj18 = { style: tmp.messageBody, children: items12 };

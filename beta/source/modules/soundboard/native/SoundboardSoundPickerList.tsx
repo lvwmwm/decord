@@ -1,9 +1,9 @@
-// Module ID: 18250
-// Function ID: 18251
+// Module ID: 18251
+// Function ID: 18252
 // Name: SoundboardSoundPickerList
-// Dependencies: [19, 17, 1388, 18245, 21, 5044, 575, 7090, 1112, 9775, 504, 2175, 9653, 9729, 18251, 5650, 12, 7053, 1187, 18258, 10838, 5753, 8800, 9728, 7429, 5635, 2]
+// Dependencies: [19, 17, 1388, 18246, 21, 5044, 575, 7090, 1112, 9775, 504, 2175, 9653, 9729, 18252, 5650, 12, 7053, 1187, 18259, 10838, 5753, 8800, 9728, 7429, 5635, 2]
 
-// Module 18250 (SoundboardSoundPickerList)
+// Module 18251 (SoundboardSoundPickerList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
@@ -20,10 +20,10 @@ import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 9728 */
 import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 9729 */;
 import chunkDefault from "chunk" /* 9775 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10838 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18258 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18259 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
-import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18245 */;
+import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18246 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
@@ -99,7 +99,7 @@ function SoundPickerButtonRow(section) {
         const sound = type.sound;
         const obj = { sound, channel, style: soundButtonNotFirst, isSectionLocked };
         soundButtonNotFirst = null;
-        const SoundButton = tmp(18251).SoundButton;
+        const SoundButton = tmp(18252).SoundButton;
         const tmp7 = metroImportDefault;
         if (index > 0) {
           soundButtonNotFirst = soundButtonNotFirst.soundButtonNotFirst;

@@ -1,10 +1,10 @@
-// Module ID: 19194
-// Function ID: 19195
+// Module ID: 19195
+// Function ID: 19196
 // Name: ChannelSettingsPermissionsOverview
-// Dependencies: [32, 5, 19, 17, 4951, 4893, 4950, 4915, 4986, 1388, 1071, 21, 5044, 575, 6047, 1112, 5660, 4981, 12128, 8530, 8113, 12, 6141, 6145, 14085, 1502, 13800, 10799, 16939, 504, 2119, 11438, 19195, 13760, 9005, 7848, 1655, 2]
+// Dependencies: [32, 5, 19, 17, 4951, 4893, 4950, 4915, 4986, 1388, 1071, 21, 5044, 575, 6047, 1112, 5660, 4981, 12128, 8530, 8113, 12, 6141, 6145, 14086, 1502, 13801, 10799, 16940, 504, 2119, 11438, 19196, 13761, 9005, 7848, 1655, 2]
 // Exports: default
 
-// Module 19194 (ChannelSettingsPermissionsOverview)
+// Module 19195 (ChannelSettingsPermissionsOverview)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,8 +16,8 @@ import TableRow3 from "TableRow" /* 6145 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
 import RoleLabel from "RoleLabel" /* 10799 */;
 import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 11438 */;
-import CircleMinusIcon2 from "CircleMinusIcon" /* 16939 */;
-import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 19195 */;
+import CircleMinusIcon2 from "CircleMinusIcon" /* 16940 */;
+import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 19196 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -165,7 +165,7 @@ function ChannelPermissionSyncModule(channel) {
     formatToPlainStringResult = formatToPlainString(t.OIhm0M, obj4);
   }
   obj5 = { title: formatToPlainStringResult, hasIcons: true, children: tmp6(TableRow, obj6) };
-  obj6 = { icon: tmp6(tmp3(14085).RefreshIcon, {}), label: intl2.string(tmp3(1112).t.NVwuHq), onPress: callback };
+  obj6 = { icon: tmp6(tmp3(14086).RefreshIcon, {}), label: intl2.string(tmp3(1112).t.NVwuHq), onPress: callback };
   TableRow = tmp3(6145).TableRow;
   intl2 = tmp3(1112).intl;
   return closure_16(tmp7, obj2);
@@ -230,7 +230,7 @@ function RoleRow(onDelete) {
     tmp2Result = null;
     if (!tmp) {
       const obj2 = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL, accessibilityLabel: intl.string(intl5.t.N86XcP) };
-      const CircleMinusIcon = tmp3(16939).CircleMinusIcon;
+      const CircleMinusIcon = tmp3(16940).CircleMinusIcon;
       intl = tmp3(1112).intl;
       tmp2Result = tmp2(CircleMinusIcon, obj2);
     }

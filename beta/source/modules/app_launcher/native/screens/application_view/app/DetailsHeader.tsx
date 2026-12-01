@@ -1,14 +1,14 @@
-// Module ID: 13119
-// Function ID: 13120
+// Module ID: 13120
+// Function ID: 13121
 // Name: DetailsHeader
-// Dependencies: [32, 19, 17, 21, 5044, 575, 1655, 10089, 13120, 10044, 6832, 7055, 5635, 1112, 5254, 5257, 1708, 7232, 5599, 1091, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 575, 1655, 10089, 13121, 10044, 6832, 7055, 5635, 1112, 5254, 5257, 1708, 7232, 5599, 1091, 2]
 
-// Module 13119 (DetailsHeader)
+// Module 13120 (DetailsHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1708 from "module_1708" /* 1708 */;
 import timing_timing from "timing/timing" /* 5254 */;
 import timingPresets from "timingPresets" /* 5257 */;
-import BioMarkupUtils from "BioMarkupUtils" /* 13120 */;
+import BioMarkupUtils from "BioMarkupUtils" /* 13121 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

@@ -1,14 +1,14 @@
-// Module ID: 17093
-// Function ID: 17094
+// Module ID: 17094
+// Function ID: 17095
 // Name: DataSavingModeSetting
-// Dependencies: [1194, 9556, 504, 17091, 4869, 11972, 1112, 2]
+// Dependencies: [1194, 9556, 504, 17092, 4869, 11972, 1112, 2]
 
-// Module 17093 (DataSavingModeSetting)
+// Module 17094 (DataSavingModeSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1112 */;
 import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import UserSettingsText from "UserSettingsText" /* 17091 */;
+import UserSettingsText from "UserSettingsText" /* 17092 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;

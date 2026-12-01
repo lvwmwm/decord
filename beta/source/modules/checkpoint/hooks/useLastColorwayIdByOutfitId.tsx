@@ -1,10 +1,10 @@
-// Module ID: 12936
-// Function ID: 12937
+// Module ID: 12937
+// Function ID: 12938
 // Name: useLastColorwayIdByOutfitId
 // Dependencies: [32, 19, 12629, 504, 6444, 6443, 2]
 // Exports: default
 
-// Module 12936 (useLastColorwayIdByOutfitId)
+// Module 12937 (useLastColorwayIdByOutfitId)
 import get_initialized from "get initialized" /* 504 */;
 import CheckpointTrait from "CheckpointTrait" /* 6444 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

@@ -1,9 +1,9 @@
-// Module ID: 19733
-// Function ID: 19734
+// Module ID: 19734
+// Function ID: 19735
 // Name: ExplicitMediaManager
-// Dependencies: [8303, 502, 6953, 4893, 6392, 4947, 5077, 15195, 6789, 1071, 1081, 8938, 8812, 8815, 8817, 572, 10082, 5812, 5817, 19734, 19735, 11, 6394, 5924, 7476, 2]
+// Dependencies: [8303, 502, 6953, 4893, 6392, 4947, 5077, 15196, 6789, 1071, 1081, 8938, 8812, 8815, 8817, 572, 10082, 5812, 5817, 19735, 19736, 11, 6394, 5924, 7476, 2]
 
-// Module 19733 (ExplicitMediaManager)
+// Module 19734 (ExplicitMediaManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
@@ -16,21 +16,21 @@ import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8815 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8817 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8938 */;
 import ExplicitMediaRedactionActionCreators from "ExplicitMediaRedactionActionCreators" /* 10082 */;
-import uniqWithDefault from "uniqWith" /* 19735 */;
+import uniqWithDefault from "uniqWith" /* 19736 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelSectionStore from "ChannelSectionStore" /* 6953 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
 import MessageStore from "MessageStore" /* 6392 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
-import ExplicitMediaSearchStore from "ExplicitMediaSearchStore" /* 15195 */;
+import ExplicitMediaSearchStore from "ExplicitMediaSearchStore" /* 15196 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 const ReferencedMessageStore = ReferencedMessageStore2;
 let messageByReference, set;
 
-const f119190 = (channel_id) => {
+const f119194 = (channel_id) => {
   const tmp = obj;
   if (null == obj[channel_id.channel_id]) {
     tmp[channel_id.channel_id] = { numOfAttachments: 0, numOfAttachmentsPendingScan: 0, numOfEmbeds: 0, numOfEmbedsPendingScan: 0 };
@@ -216,7 +216,7 @@ function withoutScheduledTimeout(arg0) {
 }
 function handleUnscannedMessages(found2, isMessageUpdate) {
   let found1;
-  const f119184 = (id) => id.id;
+  const f119188 = (id) => id.id;
   let obj = isMessageUpdate;
   if (isMessageUpdate == null) {
     obj = {};
@@ -305,7 +305,7 @@ function handleUnscannedMessages(found2, isMessageUpdate) {
         if (tmp) {
           const result = obj.sendMultiChannelMessagesForScanning(found);
         } else {
-          const result1 = obj.sendMessagesForScanning(found[0].channel_id, found.map(f119184));
+          const result1 = obj.sendMessagesForScanning(found[0].channel_id, found.map(f119188));
         }
       }
     }, 800 * Math.random());
@@ -314,7 +314,7 @@ function handleUnscannedMessages(found2, isMessageUpdate) {
     if (tmp) {
       let result = obj2.sendMultiChannelMessagesForScanning(found1);
     } else {
-      let result1 = obj2.sendMessagesForScanning(found1[0].channel_id, found1.map(f119184));
+      let result1 = obj2.sendMessagesForScanning(found1[0].channel_id, found1.map(f119188));
     }
   }
 }
@@ -355,14 +355,14 @@ function processMessagesFromAction(firstMessages, isMessageUpdate) {
     HermesBuiltin.arraySpread(items, found1, HermesBuiltin.arraySpread(items, found, 0));
     tmp3 = items;
   }
-  const arr4 = obj2(19735)(tmp3, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
+  const arr4 = obj2(19736)(tmp3, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
   const found2 = arr4.filter((item) => {
     obj = obj(dependencyMap[12]);
     return obj.hasUnscannedMedia(item);
   });
   let obj = {};
   obj2 = {};
-  const item = arr4.forEach(f119190);
+  const item = arr4.forEach(f119194);
   const obj3 = obj2(11);
   const entries = obj3.entries(obj);
   const item1 = entries.forEach((item) => {
@@ -639,14 +639,14 @@ function maybeScanMessagesForChannelId(channelId) {
       HermesBuiltin.arraySpread(items, found1, HermesBuiltin.arraySpread(items, found, 0));
       tmp4 = items;
     }
-    const arr5 = obj2(19735)(tmp4, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
+    const arr5 = obj2(19736)(tmp4, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
     const found2 = arr5.filter((item) => {
       obj = obj(dependencyMap[12]);
       return obj.hasUnscannedMedia(item);
     });
     let obj = {};
     obj2 = {};
-    const item = arr5.forEach(f119190);
+    const item = arr5.forEach(f119194);
     const obj3 = obj2(11);
     const entries = obj3.entries(obj);
     const item1 = entries.forEach((item) => {

@@ -1,10 +1,10 @@
-// Module ID: 16615
-// Function ID: 16616
+// Module ID: 16616
+// Function ID: 16617
 // Name: HexagonCampaignQuestHomeHeader
-// Dependencies: [19, 17, 5069, 1071, 21, 5044, 575, 5105, 5075, 5608, 671, 8384, 6879, 8394, 6875, 8250, 16616, 16632, 5599, 16635, 5635, 1112, 16638, 6116, 4664, 16102, 5642, 5051, 2]
+// Dependencies: [19, 17, 5069, 1071, 21, 5044, 575, 5105, 5075, 5608, 671, 8384, 6879, 8394, 6875, 8250, 16617, 16633, 5599, 16636, 5635, 1112, 16639, 6116, 4664, 16103, 5642, 5051, 2]
 // Exports: default
 
-// Module 16615 (HexagonCampaignQuestHomeHeader)
+// Module 16616 (HexagonCampaignQuestHomeHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5069 */;
@@ -104,11 +104,11 @@ export default function HexagonCampaignQuestHomeHeader() {
     const obj4 = { style: tmp.container, children: items3 };
     const obj5 = { style: tmp.banner, children: items2 };
     const obj6 = { style: tmp.bannerImage, resizeMode: "cover", accessible: false };
-    items2 = [closure_8(tmp2(16632).HexagonCampaignHeroBackgroundImage, obj6), , , ];
+    items2 = [closure_8(tmp2(16633).HexagonCampaignHeroBackgroundImage, obj6), , , ];
     const obj7 = { colors: memo, locations: [0.716, 0.823, 1], style: absoluteFill.absoluteFill, pointerEvents: "none" };
     items2[1] = closure_8(token(5599), obj7);
     const obj8 = { style: tmp.logo, resizeMode: "contain", accessible: false };
-    items2[2] = closure_8(isHexagonCampaignQuestHomeHeaderEnabled(16635).HexagonCampaignLogoImage, obj8);
+    items2[2] = closure_8(isHexagonCampaignQuestHomeHeaderEnabled(16636).HexagonCampaignLogoImage, obj8);
     const obj9 = { style: tmp.sponsoredTag, children: closure_8(Text, obj10) };
     obj10 = { variant: "body-sm/semibold", color: "text-overlay-light", children: intl.string(isHexagonCampaignQuestHomeHeaderEnabled(1112).t.OJjFi5) };
     Text = tmp2(5635).Text;
@@ -117,7 +117,7 @@ export default function HexagonCampaignQuestHomeHeader() {
     items3 = [closure_9(closure_5, obj5), ];
     const obj11 = { style: tmp.cardShadow, children: closure_9(closure_5, obj12) };
     obj12 = { style: tmp.card, children: items4 };
-    const obj13 = { style: tmp.cardArt, children: closure_8(isHexagonCampaignQuestHomeHeaderEnabled(16638).BundleAbstractUI, { accessible: false }) };
+    const obj13 = { style: tmp.cardArt, children: closure_8(isHexagonCampaignQuestHomeHeaderEnabled(16639).BundleAbstractUI, { accessible: false }) };
     items4 = [closure_8(closure_5, obj13), ];
     const obj14 = { direction: "vertical", spacing: token(575).space.PX_12, style: tmp.cardContent, children: items7 };
     const Stack = tmp2(6116).Stack;

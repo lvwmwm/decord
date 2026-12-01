@@ -1,10 +1,10 @@
-// Module ID: 14378
-// Function ID: 14379
+// Module ID: 14379
+// Function ID: 14380
 // Name: transformReactions
 // Dependencies: [4994, 1414, 8847, 4988, 11719, 1380, 1243, 2]
 // Exports: default
 
-// Module 14378 (transformReactions)
+// Module 14379 (transformReactions)
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;

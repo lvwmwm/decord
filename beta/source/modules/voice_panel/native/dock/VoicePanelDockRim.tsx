@@ -1,9 +1,9 @@
-// Module ID: 13417
-// Function ID: 13418
+// Module ID: 13418
+// Function ID: 13419
 // Name: VoicePanelDockRim
-// Dependencies: [19, 17, 21, 5044, 5608, 575, 5041, 1655, 13418, 5599, 2]
+// Dependencies: [19, 17, 21, 5044, 5608, 575, 5041, 1655, 13419, 5599, 2]
 
-// Module 13417 (VoicePanelDockRim)
+// Module 13418 (VoicePanelDockRim)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -35,7 +35,7 @@ const memoResult = react.memo(function VoicePanelDockRim(style) {
   const items1 = [closure_7, ];
   const useAnimatedStyle = token(1655).useAnimatedStyle;
   token(1655);
-  items1[1] = token(13418).voicePanelDockRimOpacity;
+  items1[1] = token(13419).voicePanelDockRimOpacity;
   let c0;
   [tmp8, tmp9] = items1;
   class VoicePanelDockRimTsx1 {
@@ -51,7 +51,7 @@ const memoResult = react.memo(function VoicePanelDockRim(style) {
   const animatedStyle = useAnimatedStyle(VoicePanelDockRimTsx1);
   const items3 = [tmp.rim, style, animatedStyle];
   const View = tmp4(1655).View;
-  const VoicePanelDockRimLevel = tmp2(13418).VoicePanelDockRimLevel;
+  const VoicePanelDockRimLevel = tmp2(13419).VoicePanelDockRimLevel;
   return <View style={items3} pointerEvents="none">{null}</View>;
 });
 const result = size.fileFinishedImporting("modules/voice_panel/native/dock/VoicePanelDockRim.tsx");

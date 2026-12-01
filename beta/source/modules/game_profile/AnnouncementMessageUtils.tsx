@@ -1,10 +1,10 @@
-// Module ID: 14203
-// Function ID: 14204
+// Module ID: 14204
+// Function ID: 14205
 // Name: AnnouncementMessageUtils
 // Dependencies: [4987, 2119, 6403, 6404, 1089, 12206, 6394, 12244, 1112, 1449, 1381, 2]
 // Exports: getAnnouncementMediaURL, getPollExpiryLabel, getPosterUrl, toAnnouncementMessages
 
-// Module 14203 (AnnouncementMessageUtils)
+// Module 14204 (AnnouncementMessageUtils)
 import URLUtilsDefault from "URLUtils" /* 1381 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
 import MessageRecord from "MessageRecord" /* 4987 */;

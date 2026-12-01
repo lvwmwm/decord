@@ -1,10 +1,10 @@
-// Module ID: 19505
-// Function ID: 19506
+// Module ID: 19506
+// Function ID: 19507
 // Name: activityPlatformToConnectedAccountType
 // Dependencies: [1071, 7769, 2]
 // Exports: default
 
-// Module 19505 (activityPlatformToConnectedAccountType)
+// Module 19506 (activityPlatformToConnectedAccountType)
 import Constants from "Constants" /* 1071 */;
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7769 */;
 import size from "module_2" /* 2 */;

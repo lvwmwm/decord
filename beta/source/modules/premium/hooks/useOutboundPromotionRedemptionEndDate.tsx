@@ -1,10 +1,10 @@
-// Module ID: 14035
-// Function ID: 14036
+// Module ID: 14036
+// Function ID: 14037
 // Name: useOutboundPromotionRedemptionEndDate
 // Dependencies: [19, 2170, 4866, 2]
 // Exports: default
 
-// Module 14035 (useOutboundPromotionRedemptionEndDate)
+// Module 14036 (useOutboundPromotionRedemptionEndDate)
 import DateUtils from "DateUtils" /* 4866 */;
 import react from "react" /* 19 */;
 import module_2170 from "module_2170" /* 2170 */;

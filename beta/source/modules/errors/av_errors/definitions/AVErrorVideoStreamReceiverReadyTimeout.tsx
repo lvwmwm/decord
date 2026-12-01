@@ -1,9 +1,9 @@
-// Module ID: 20401
-// Function ID: 20402
+// Module ID: 20402
+// Function ID: 20403
 // Name: AVErrorVideoStreamReceiverReadyTimeout
 // Dependencies: [502, 6942, 6036, 2]
 
-// Module 20401 (AVErrorVideoStreamReceiverReadyTimeout)
+// Module 20402 (AVErrorVideoStreamReceiverReadyTimeout)
 import AVError from "AVError" /* 6036 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import VideoStreamStore from "VideoStreamStore" /* 6942 */;

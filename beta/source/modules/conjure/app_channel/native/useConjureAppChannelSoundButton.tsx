@@ -1,10 +1,10 @@
-// Module ID: 14071
-// Function ID: 14072
+// Module ID: 14072
+// Function ID: 14073
 // Name: useConjureAppChannelSoundButton
-// Dependencies: [19, 6937, 6938, 7603, 5688, 14072, 504, 14073, 10403, 7168, 1112, 4246, 5726, 9998, 2]
+// Dependencies: [19, 6937, 6938, 7603, 5688, 14073, 504, 14074, 10403, 7168, 1112, 4246, 5726, 9998, 2]
 // Exports: default
 
-// Module 14071 (useConjureAppChannelSoundButton)
+// Module 14072 (useConjureAppChannelSoundButton)
 import intl2 from "intl" /* 1112 */;
 import _modDef4246 from "module_4246" /* 4246 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;

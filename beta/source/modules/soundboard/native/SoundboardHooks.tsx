@@ -1,16 +1,16 @@
-// Module ID: 18252
-// Function ID: 18253
+// Module ID: 18253
+// Function ID: 18254
 // Name: SoundboardHooks
-// Dependencies: [5, 19, 5045, 1192, 18245, 5272, 504, 5051, 5164, 4874, 10408, 2]
+// Dependencies: [5, 19, 5045, 1192, 18246, 5272, 504, 5051, 5164, 4874, 10408, 2]
 // Exports: useMaybeFetchSoundboardSounds, useSoundButtonStyleConfig
 
-// Module 18252 (SoundboardHooks)
+// Module 18253 (SoundboardHooks)
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5272 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
-import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18245 */;
+import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18246 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1;

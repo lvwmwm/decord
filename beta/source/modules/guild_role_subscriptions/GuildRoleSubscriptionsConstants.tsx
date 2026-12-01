@@ -1,9 +1,9 @@
-// Module ID: 16831
-// Function ID: 16832
+// Module ID: 16832
+// Function ID: 16833
 // Name: GuildRoleSubscriptionsConstants
 // Dependencies: [1390, 1082, 2]
 
-// Module 16831 (GuildRoleSubscriptionsConstants)
+// Module 16832 (GuildRoleSubscriptionsConstants)
 import Constants from "Constants" /* 1082 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;

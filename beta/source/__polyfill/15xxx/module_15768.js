@@ -1,27 +1,21 @@
 // Module ID: 15768
 // Function ID: 15769
-// Dependencies: [15766, 15740]
+// Dependencies: [15759, 15769, 15767, 15770]
 
 // Module 15768
-import _mod15740 from "module_15740" /* 15740 */;
-import _mod15766 from "module_15766" /* 15766 */;
+import _mod15759 from "module_15759" /* 15759 */;
+import _mod15767 from "module_15767" /* 15767 */;
+import _mod15769 from "module_15769" /* 15769 */;
 
+let tmp;
+const _mod15770 = tmp(15770);
 
-export default function(arg0, arg1) {
-  let tmp3;
-  if (arguments.length < 2) {
-    const tmp7 = _mod15740[arg0];
-    let tmp8;
-    if (_mod15766(tmp7)) {
-      tmp8 = tmp7;
-    }
-    tmp3 = tmp8;
-  } else {
-    tmp3 = _mod15740[arg0];
-    const tmp = require;
-    if (tmp3) {
-      tmp3 = tmp(15740)[arg0][arg1];
-    }
+export default _mod15759 ? ((arg0) => typeof arg0 === "symbol") : ((arg0) => {
+  const tmp3 = _mod15769("Symbol");
+  let tmpResultResult = _mod15767(tmp3);
+  if (tmpResultResult) {
+    const tmpResult = _mod15770;
+    tmpResultResult = tmpResult(tmp3.prototype, Object(arg0));
   }
-  return tmp3;
-};
+  return tmpResultResult;
+});

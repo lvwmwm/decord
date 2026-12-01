@@ -1,12 +1,12 @@
-// Module ID: 17601
-// Function ID: 17602
+// Module ID: 17602
+// Function ID: 17603
 // Name: ReactCompilerSetting
-// Dependencies: [4869, 15578, 11972, 17200, 2]
+// Dependencies: [4869, 15579, 11972, 17201, 2]
 
-// Module 17601 (ReactCompilerSetting)
+// Module 17602 (ReactCompilerSetting)
 import UserSettings from "UserSettings" /* 4869 */;
-import ReactCompilerGating from "ReactCompilerGating" /* 15578 */;
-import WrenchIcon from "WrenchIcon" /* 17200 */;
+import ReactCompilerGating from "ReactCompilerGating" /* 15579 */;
+import WrenchIcon from "WrenchIcon" /* 17201 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

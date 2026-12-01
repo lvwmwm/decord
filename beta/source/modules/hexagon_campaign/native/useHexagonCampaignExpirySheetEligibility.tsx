@@ -1,19 +1,19 @@
-// Module ID: 19354
-// Function ID: 19355
+// Module ID: 19355
+// Function ID: 19356
 // Name: useHexagonCampaignExpirySheetEligibility
-// Dependencies: [32, 19, 5068, 5850, 1192, 1388, 15838, 5069, 1195, 5072, 5075, 504, 13909, 5103, 16625, 5076, 4877, 16619, 2]
+// Dependencies: [32, 19, 5068, 5850, 1192, 1388, 15839, 5069, 1195, 5072, 5075, 504, 13910, 5103, 16626, 5076, 4877, 16620, 2]
 // Exports: useHexagonCampaignExpirySheetEligibility
 
-// Module 19354 (useHexagonCampaignExpirySheetEligibility)
+// Module 19355 (useHexagonCampaignExpirySheetEligibility)
 import ThemeConstants from "ThemeConstants" /* 1195 */;
-import restoreHexagonCampaignPerks from "restoreHexagonCampaignPerks" /* 16625 */;
+import restoreHexagonCampaignPerks from "restoreHexagonCampaignPerks" /* 16626 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5068 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
 import UserStore from "UserStore" /* 1388 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 15838 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 15839 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5069 */;
 import size from "module_2" /* 2 */;
 

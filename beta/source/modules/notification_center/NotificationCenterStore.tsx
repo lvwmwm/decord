@@ -1,9 +1,9 @@
-// Module ID: 18276
-// Function ID: 18277
+// Module ID: 18277
+// Function ID: 18278
 // Name: NotificationCenterStore
 // Dependencies: [32, 6978, 1088, 504, 6950, 11, 572, 2]
 
-// Module 18276 (NotificationCenterStore)
+// Module 18277 (NotificationCenterStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

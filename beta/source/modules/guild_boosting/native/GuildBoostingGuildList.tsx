@@ -1,10 +1,10 @@
-// Module ID: 14007
-// Function ID: 14008
+// Module ID: 14008
+// Function ID: 14009
 // Name: GuildBoostingGuildList
-// Dependencies: [19, 17, 4915, 6165, 1071, 21, 5044, 575, 5253, 504, 10371, 12548, 8602, 7348, 7053, 5635, 5731, 10857, 1112, 13976, 2]
+// Dependencies: [19, 17, 4915, 6165, 1071, 21, 5044, 575, 5253, 504, 10371, 12548, 8602, 7348, 7053, 5635, 5731, 10857, 1112, 13977, 2]
 // Exports: default
 
-// Module 14007 (GuildBoostingGuildList)
+// Module 14008 (GuildBoostingGuildList)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,7 +17,7 @@ import transitionToGuild from "transitionToGuild" /* 8602 */;
 import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 10371 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10857 */;
 import TouchableHitBoxDefault from "TouchableHitBox" /* 12548 */;
-import BoostedGuildTierProgressCircleDefault from "BoostedGuildTierProgressCircle" /* 13976 */;
+import BoostedGuildTierProgressCircleDefault from "BoostedGuildTierProgressCircle" /* 13977 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 4915 */;
 import SortedGuildStore from "SortedGuildStore" /* 6165 */;

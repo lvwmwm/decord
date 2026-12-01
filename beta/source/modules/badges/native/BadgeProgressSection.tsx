@@ -1,10 +1,10 @@
-// Module ID: 13868
-// Function ID: 13869
+// Module ID: 13869
+// Function ID: 13870
 // Name: BadgeProgressSection
 // Dependencies: [19, 17, 21, 5044, 575, 9880, 5635, 1112, 9858, 2]
 // Exports: default
 
-// Module 13868 (BadgeProgressSection)
+// Module 13869 (BadgeProgressSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;

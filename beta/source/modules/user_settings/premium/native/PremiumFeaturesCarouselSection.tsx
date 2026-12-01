@@ -1,10 +1,10 @@
-// Module ID: 13940
-// Function ID: 13941
+// Module ID: 13941
+// Function ID: 13942
 // Name: PremiumFeaturesCarouselSection
-// Dependencies: [32, 19, 17, 1071, 9127, 1390, 21, 575, 5044, 5599, 1091, 5635, 5731, 1112, 13941, 13942, 13943, 13944, 5274, 1627, 11178, 1187, 6380, 8488, 1496, 1257, 2]
+// Dependencies: [32, 19, 17, 1071, 9127, 1390, 21, 575, 5044, 5599, 1091, 5635, 5731, 1112, 13942, 13943, 13944, 13945, 5274, 1627, 11178, 1187, 6380, 8488, 1496, 1257, 2]
 // Exports: default
 
-// Module 13940 (PremiumFeaturesCarouselSection)
+// Module 13941 (PremiumFeaturesCarouselSection)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;

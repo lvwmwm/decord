@@ -1,14 +1,14 @@
-// Module ID: 13398
-// Function ID: 13399
+// Module ID: 13399
+// Function ID: 13400
 // Name: NotificationUtils
-// Dependencies: [5, 13390, 1071, 13393, 1257, 10279, 7880, 10300, 2]
+// Dependencies: [5, 13391, 1071, 13394, 1257, 10279, 7880, 10300, 2]
 
-// Module 13398 (NotificationUtils)
+// Module 13399 (NotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import PushNotificationDefault from "PushNotification" /* 10279 */;
 import SoundUtils from "SoundUtils" /* 10300 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13390 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13391 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

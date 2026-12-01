@@ -1,23 +1,23 @@
-// Module ID: 18670
-// Function ID: 18671
+// Module ID: 18671
+// Function ID: 18672
 // Name: conjureAttachmentDrafts
-// Dependencies: [109, 5233, 7694, 18540, 1112, 4246, 18506, 572, 2]
+// Dependencies: [109, 5233, 7694, 18541, 1112, 4246, 18507, 572, 2]
 // Exports: addConjureAttachmentDrafts, clearConjureAttachmentDrafts, conjureAttachmentTooLargeText, removeConjureAttachmentDraft, sendConjureCardReply, uploadConjureAttachment, useConjureAttachmentDraftList
 
-// Module 18670 (conjureAttachmentDrafts)
+// Module 18671 (conjureAttachmentDrafts)
 import intl2 from "intl" /* 1112 */;
 import _modDef4246 from "module_4246" /* 4246 */;
 import ZustandStore from "ZustandStore" /* 5233 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 7694 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 18506 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 18540 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 18507 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 18541 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
 let closure_8;
 
-const f116246 = () => {
+const f116250 = () => {
 
 };
 function _toPropertyKey(obj) {
@@ -81,7 +81,7 @@ function discardDraft(projectId, item10010) {
     const id = item10010.ref.id;
     const obj = conjureAttachmentRequests;
     const result = obj.deleteStagedAttachment(projectId, id);
-    result.catch(f116246);
+    result.catch(f116250);
   }
 }
 function discardProject(projectId, deleteFromWorker) {
@@ -263,7 +263,7 @@ export function removeConjureAttachmentDraft(projectId, chat, arg2) {
       const id = found.ref.id;
       const obj2 = conjureAttachmentRequests;
       const result = obj2.deleteStagedAttachment(projectId, id);
-      result.catch(f116246);
+      result.catch(f116250);
     }
     const found1 = tmp2.filter((localId) => localId.localId !== closure_0);
     const draftsByProject = obj.getState().draftsByProject;

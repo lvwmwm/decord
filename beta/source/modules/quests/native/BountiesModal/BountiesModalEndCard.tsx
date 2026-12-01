@@ -1,10 +1,10 @@
-// Module ID: 16587
-// Function ID: 16588
+// Module ID: 16588
+// Function ID: 16589
 // Name: BountiesModalEndCard
-// Dependencies: [17, 21, 5044, 1655, 5254, 5257, 5599, 16576, 2]
+// Dependencies: [17, 21, 5044, 1655, 5254, 5257, 5599, 16577, 2]
 // Exports: default
 
-// Module 16587 (BountiesModalEndCard)
+// Module 16588 (BountiesModalEndCard)
 import _mod1655 from "module_1655" /* 1655 */;
 import timing_timing from "timing/timing" /* 5254 */;
 import timingPresets from "timingPresets" /* 5257 */;

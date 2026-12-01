@@ -1,9 +1,9 @@
-// Module ID: 20077
-// Function ID: 20078
+// Module ID: 20078
+// Function ID: 20079
 // Name: IntegrationPermissionStore
 // Dependencies: [8185, 8186, 504, 572, 2]
 
-// Module 20077 (IntegrationPermissionStore)
+// Module 20078 (IntegrationPermissionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8185 */;

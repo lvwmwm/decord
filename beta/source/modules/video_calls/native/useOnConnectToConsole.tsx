@@ -1,10 +1,10 @@
-// Module ID: 14327
-// Function ID: 14328
+// Module ID: 14328
+// Function ID: 14329
 // Name: useOnConnectToConsole
 // Dependencies: [19, 1071, 5076, 4877, 7749, 7784, 10512, 2]
 // Exports: onConnectToConsole, useOnConnectToConsole
 
-// Module 14327 (useOnConnectToConsole)
+// Module 14328 (useOnConnectToConsole)
 import dismissible_content from "dismissible_content" /* 4877 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5076 */;
 import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 7749 */;

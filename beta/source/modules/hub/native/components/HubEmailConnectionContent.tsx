@@ -1,10 +1,10 @@
-// Module ID: 13774
-// Function ID: 13775
+// Module ID: 13775
+// Function ID: 13776
 // Name: HubEmailConnectionContent
-// Dependencies: [5, 32, 19, 17, 4893, 13762, 1071, 21, 5044, 575, 5058, 1502, 5619, 5258, 13775, 2121, 13776, 5793, 1112, 5635, 13770, 13777, 7274, 1187, 5642, 2]
+// Dependencies: [5, 32, 19, 17, 4893, 13763, 1071, 21, 5044, 575, 5058, 1502, 5619, 5258, 13776, 2121, 13777, 5793, 1112, 5635, 13771, 13778, 7274, 1187, 5642, 2]
 // Exports: default
 
-// Module 13774 (HubEmailConnectionContent)
+// Module 13775 (HubEmailConnectionContent)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl8 from "intl" /* 1112 */;
@@ -15,7 +15,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
-import HubConstants from "HubConstants" /* 13762 */;
+import HubConstants from "HubConstants" /* 13763 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
@@ -33,8 +33,8 @@ let tmp;
 const native = tmp(1187);
 const Text_Text = tmp(5635);
 const components_Button_Button = tmp(5642);
-const HubEmailConnectionModal = tmp(13770);
-const InkQuillSpotIllustration = tmp(13777);
+const HubEmailConnectionModal = tmp(13771);
+const InkQuillSpotIllustration = tmp(13778);
 let react = react_mod;
 ({ View: metroRequire, ScrollView: metroImportDefault } = react_native);
 ({ HubEmailConnectionSteps: c9, INVITE_ROUTING_HUB_GUILD_ID: c10 } = HubConstants);

@@ -1,10 +1,10 @@
-// Module ID: 17508
-// Function ID: 17509
+// Module ID: 17509
+// Function ID: 17510
 // Name: useCollectiblesShopDeepLinkProps
 // Dependencies: [19, 6312, 6355, 504, 6323, 2]
 // Exports: useCollectiblesShopDeepLinkProps
 
-// Module 17508 (useCollectiblesShopDeepLinkProps)
+// Module 17509 (useCollectiblesShopDeepLinkProps)
 import react from "react" /* 19 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6312 */;
 import CollectiblesShopStore from "CollectiblesShopStore" /* 6355 */;

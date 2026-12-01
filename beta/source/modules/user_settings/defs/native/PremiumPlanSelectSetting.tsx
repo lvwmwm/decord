@@ -1,9 +1,9 @@
-// Module ID: 16503
-// Function ID: 16504
+// Module ID: 16504
+// Function ID: 16505
 // Name: PremiumPlanSelectSetting
-// Dependencies: [9556, 1071, 11972, 1112, 16504, 2]
+// Dependencies: [9556, 1071, 11972, 1112, 16505, 2]
 
-// Module 16503 (PremiumPlanSelectSetting)
+// Module 16504 (PremiumPlanSelectSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;

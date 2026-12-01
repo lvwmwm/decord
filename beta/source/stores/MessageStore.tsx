@@ -1,7 +1,7 @@
 // Module ID: 6392
 // Function ID: 6393
 // Name: MessageStore
-// Dependencies: [32, 4949, 6393, 2190, 502, 4893, 6782, 4974, 4956, 4915, 4976, 4986, 4947, 5077, 1388, 1071, 3, 11, 6783, 5850, 6394, 1406, 12, 6788, 6771, 4988, 6791, 14850, 504, 12281, 6401, 2119, 572, 2]
+// Dependencies: [32, 4949, 6393, 2190, 502, 4893, 6782, 4974, 4956, 4915, 4976, 4986, 4947, 5077, 1388, 1071, 3, 11, 6783, 5850, 6394, 1406, 12, 6788, 6771, 4988, 6791, 14851, 504, 12281, 6401, 2119, 572, 2]
 
 // Module 6392 (MessageStore)
 import LoggerDefault from "Logger" /* 3 */;
@@ -18,7 +18,7 @@ import ChannelMessagesDefault from "ChannelMessages" /* 6783 */;
 import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6788 */;
 import MessageQueue from "MessageQueue" /* 6791 */;
 import canEditMessageDefault from "canEditMessage" /* 12281 */;
-import GuildAutomodMessageStoreUtils from "GuildAutomodMessageStoreUtils" /* 14850 */;
+import GuildAutomodMessageStoreUtils from "GuildAutomodMessageStoreUtils" /* 14851 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ImpersonateStore from "ImpersonateStore" /* 4949 */;
 import EphemeralMessageStore from "EphemeralMessageStore" /* 6393 */;

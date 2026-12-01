@@ -1,10 +1,10 @@
-// Module ID: 18578
-// Function ID: 18579
+// Module ID: 18579
+// Function ID: 18580
 // Name: openConjureShareSheet
-// Dependencies: [5258, 18579, 2121, 2]
+// Dependencies: [5258, 18580, 2121, 2]
 // Exports: default
 
-// Module 18578 (openConjureShareSheet)
+// Module 18579 (openConjureShareSheet)
 import asyncRequire from "asyncRequire" /* 2121 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import size from "module_2" /* 2 */;
@@ -13,5 +13,5 @@ const result = size.fileFinishedImporting("modules/conjure/share/native/openConj
 
 export default function openConjureShareSheet(arg0) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(18579, dependencyMap.paths), "ConjureShareSheet", arg0);
+  obj.openLazy(asyncRequire(18580, dependencyMap.paths), "ConjureShareSheet", arg0);
 };

@@ -1,10 +1,10 @@
-// Module ID: 14256
-// Function ID: 14257
+// Module ID: 14257
+// Function ID: 14258
 // Name: GameProfileCommunities
-// Dependencies: [32, 5, 19, 17, 4915, 4947, 8792, 1071, 4900, 21, 5044, 575, 4907, 504, 8750, 8787, 8755, 7574, 8936, 6381, 6996, 14199, 1112, 14257, 14260, 5258, 14262, 5635, 7945, 14264, 12, 14196, 2]
+// Dependencies: [32, 5, 19, 17, 4915, 4947, 8792, 1071, 4900, 21, 5044, 575, 4907, 504, 8750, 8787, 8755, 7574, 8936, 6381, 6996, 14200, 1112, 14258, 14261, 5258, 14263, 5635, 7945, 14265, 12, 14197, 2]
 // Exports: default
 
-// Module 14256 (GameProfileCommunities)
+// Module 14257 (GameProfileCommunities)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -15,9 +15,9 @@ import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8750
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
 import GameProfileNavTypes from "GameProfileNavTypes" /* 8787 */;
 import GameProfileConstants from "GameProfileConstants" /* 8792 */;
-import useGameProfileCommunitiesDefault from "useGameProfileCommunities" /* 14257 */;
-import useGameProfileCommunitiesLocaleFilterDefault from "useGameProfileCommunitiesLocaleFilter" /* 14260 */;
-import GameProfileCommunitiesLocaleFilterActionSheet from "GameProfileCommunitiesLocaleFilterActionSheet" /* 14262 */;
+import useGameProfileCommunitiesDefault from "useGameProfileCommunities" /* 14258 */;
+import useGameProfileCommunitiesLocaleFilterDefault from "useGameProfileCommunitiesLocaleFilter" /* 14261 */;
+import GameProfileCommunitiesLocaleFilterActionSheet from "GameProfileCommunitiesLocaleFilterActionSheet" /* 14263 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -262,7 +262,7 @@ export default function GameProfileCommunities(game) {
   intl = game(1112).intl;
   items1 = [closure_11(Heading, obj3), ];
   if (showLocaleFilter) {
-    const obj4 = { size: "sm", variant: "secondary", icon: closure_11(game(14264).LanguageIcon, { size: "sm" }), accessibilityLabel: intl2.string(game(1112).t.OlOHDH), onPress: callback };
+    const obj4 = { size: "sm", variant: "secondary", icon: closure_11(game(14265).LanguageIcon, { size: "sm" }), accessibilityLabel: intl2.string(game(1112).t.OlOHDH), onPress: callback };
     const IconButton = tmp12(7945).IconButton;
     intl2 = tmp12(1112).intl;
     showLocaleFilter = tmp11(IconButton, obj4);

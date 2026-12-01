@@ -1,10 +1,10 @@
-// Module ID: 18525
-// Function ID: 18526
+// Module ID: 18526
+// Function ID: 18527
 // Name: ConjureNativeCardSurface
 // Dependencies: [19, 21, 5044, 575, 6146, 2]
 // Exports: default
 
-// Module 18525 (ConjureNativeCardSurface)
+// Module 18526 (ConjureNativeCardSurface)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Card_Card from "Card/Card" /* 6146 */;

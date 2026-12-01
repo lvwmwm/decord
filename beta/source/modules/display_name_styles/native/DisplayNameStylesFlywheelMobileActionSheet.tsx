@@ -1,17 +1,17 @@
-// Module ID: 19310
-// Function ID: 19311
+// Module ID: 19311
+// Function ID: 19312
 // Name: DisplayNameStylesFlywheelMobileActionSheet
-// Dependencies: [19, 17, 1388, 1071, 4890, 21, 5058, 5051, 5253, 504, 2175, 9153, 1112, 3304, 5076, 4877, 16167, 8110, 7395, 5272, 7481, 5607, 19311, 5731, 19315, 5635, 5642, 5044, 575, 2]
+// Dependencies: [19, 17, 1388, 1071, 4890, 21, 5058, 5051, 5253, 504, 2175, 9153, 1112, 3304, 5076, 4877, 16168, 8110, 7395, 5272, 7481, 5607, 19312, 5731, 19316, 5635, 5642, 5044, 575, 2]
 // Exports: default
 
-// Module 19310 (DisplayNameStylesFlywheelMobileActionSheet)
+// Module 19311 (DisplayNameStylesFlywheelMobileActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import dismissible_content from "dismissible_content" /* 4877 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5076 */;
 import openUserSettings from "openUserSettings" /* 8110 */;
-import openPremiumTryItOutModal from "openPremiumTryItOutModal" /* 16167 */;
+import openPremiumTryItOutModal from "openPremiumTryItOutModal" /* 16168 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
@@ -134,12 +134,12 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
   };
   items4[0] = closure_9(tmp2(5607).ActionSheetHeaderBar, obj8);
   const obj9 = { style: tmp6.imageContainer, children: items5 };
-  items5 = [enabled && tmp14(tmp2(19311).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" }), ];
+  items5 = [enabled && tmp14(tmp2(19312).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" }), ];
   let tmp14Result = !enabled;
-  enabled && closure_9(tmp2(19311).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" });
+  enabled && closure_9(tmp2(19312).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" });
   if (tmp14Result) {
     const obj10 = { source: obj11, style: tmp6.image, resizeMode: "contain" };
-    obj11 = { uri: ref(19315) };
+    obj11 = { uri: ref(19316) };
     const tmp4Result = ref(5731);
     tmp14Result = tmp14(tmp4Result, obj10);
   }

@@ -1,10 +1,10 @@
-// Module ID: 20328
-// Function ID: 20329
+// Module ID: 20329
+// Function ID: 20330
 // Name: GuildSettingsRoleSubscriptionTierEdit
-// Dependencies: [32, 19, 17, 4969, 20286, 16831, 1071, 4890, 21, 5044, 575, 1502, 20297, 20293, 7611, 6141, 5635, 5642, 5751, 7481, 20324, 20322, 20300, 16838, 20282, 13184, 20329, 1112, 16851, 5725, 7192, 7752, 8618, 4877, 20330, 2121, 11077, 11078, 8619, 2]
+// Dependencies: [32, 19, 17, 4969, 20287, 16832, 1071, 4890, 21, 5044, 575, 1502, 20298, 20294, 7611, 6141, 5635, 5642, 5751, 7481, 20325, 20323, 20301, 16839, 20283, 13185, 20330, 1112, 16852, 5725, 7192, 7752, 8618, 4877, 20331, 2121, 11077, 11078, 8619, 2]
 // Exports: default
 
-// Module 20328 (GuildSettingsRoleSubscriptionTierEdit)
+// Module 20329 (GuildSettingsRoleSubscriptionTierEdit)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
@@ -19,20 +19,20 @@ import TrashIcon2 from "TrashIcon" /* 5751 */;
 import TableRowGroup from "TableRowGroup" /* 6141 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
 import CreatorMonetizationRestrictionsHooks from "CreatorMonetizationRestrictionsHooks" /* 7611 */;
-import ErrorBlockDefault from "ErrorBlock" /* 13184 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 16831 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 16838 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20282 */;
-import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 20293 */;
-import EditStateContextProvider2 from "EditStateContextProvider" /* 20297 */;
-import GuildRoleSubscriptionTierBenefitsModal from "GuildRoleSubscriptionTierBenefitsModal" /* 20300 */;
-import GuildRoleSubscriptionTierDesignModal from "GuildRoleSubscriptionTierDesignModal" /* 20322 */;
-import GuildRoleSubscriptionTierDetailsModal from "GuildRoleSubscriptionTierDetailsModal" /* 20324 */;
-import ActionableNoticeDefault from "ActionableNotice" /* 20329 */;
+import ErrorBlockDefault from "ErrorBlock" /* 13185 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 16832 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 16839 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20283 */;
+import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 20294 */;
+import EditStateContextProvider2 from "EditStateContextProvider" /* 20298 */;
+import GuildRoleSubscriptionTierBenefitsModal from "GuildRoleSubscriptionTierBenefitsModal" /* 20301 */;
+import GuildRoleSubscriptionTierDesignModal from "GuildRoleSubscriptionTierDesignModal" /* 20323 */;
+import GuildRoleSubscriptionTierDetailsModal from "GuildRoleSubscriptionTierDetailsModal" /* 20325 */;
+import ActionableNoticeDefault from "ActionableNotice" /* 20330 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20286 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 20287 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
@@ -226,7 +226,7 @@ export default function GuildSettingsRoleSubscriptionTierEdit(guildId) {
   let obj7;
   let obj8;
   let tmp17;
-  const f120774 = (currentScene) => {
+  const f120778 = (currentScene) => {
     let DETAILS = currentScene.currentScene;
     if (DETAILS == null) {
       DETAILS = handleCreateOrUpdateFromEditState.DETAILS;
@@ -306,9 +306,9 @@ export default function GuildSettingsRoleSubscriptionTierEdit(guildId) {
       presentError(anyErrorMessage);
     }
   }, items1);
-  [tmp17, c14] = _slicedToArray(loading.useRoleTierEditStore(f120774), 2);
+  [tmp17, c14] = _slicedToArray(loading.useRoleTierEditStore(f120778), 2);
   const items2 = [navigation, hasChanges, first1, loading, callback];
-  _slicedToArray(loading.useRoleTierEditStore(f120774), 2);
+  _slicedToArray(loading.useRoleTierEditStore(f120778), 2);
   const layoutEffect1 = obj.useLayoutEffect(() => {
     let onPress;
     let title;

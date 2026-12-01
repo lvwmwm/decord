@@ -1,10 +1,10 @@
-// Module ID: 18917
-// Function ID: 18918
+// Module ID: 18918
+// Function ID: 18919
 // Name: ConjureDebugSnapshot
 // Dependencies: [7700, 7695, 2]
 // Exports: conjureDebugSnapshot
 
-// Module 18917 (ConjureDebugSnapshot)
+// Module 18918 (ConjureDebugSnapshot)
 import ConjureDebugLogStore from "ConjureDebugLogStore" /* 7700 */;
 import ConjureDebugStore from "ConjureDebugStore" /* 7695 */;
 import size from "module_2" /* 2 */;

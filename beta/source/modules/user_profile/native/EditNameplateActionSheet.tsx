@@ -1,17 +1,17 @@
-// Module ID: 16129
-// Function ID: 16130
+// Module ID: 16130
+// Function ID: 16131
 // Name: EditNameplateActionSheet
-// Dependencies: [32, 19, 17, 6330, 2112, 4956, 1071, 21, 5044, 575, 8725, 6380, 6381, 1257, 11956, 9432, 5272, 7508, 1112, 14465, 11151, 504, 16130, 14472, 6376, 16131, 14478, 14479, 14466, 9479, 5599, 11953, 2]
+// Dependencies: [32, 19, 17, 6330, 2112, 4956, 1071, 21, 5044, 575, 8725, 6380, 6381, 1257, 11956, 9432, 5272, 7508, 1112, 14466, 11151, 504, 16131, 14473, 6376, 16132, 14479, 14480, 14467, 9479, 5599, 11953, 2]
 // Exports: default
 
-// Module 16129 (EditNameplateActionSheet)
+// Module 16130 (EditNameplateActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import NameplateRecord from "NameplateRecord" /* 2112 */;
 import useShopProductItems from "useShopProductItems" /* 9432 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 11956 */;
-import EditNameplateSection from "EditNameplateSection" /* 16131 */;
+import EditNameplateSection from "EditNameplateSection" /* 16132 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6330 */;
@@ -138,7 +138,7 @@ function NameplateActionSheetPreview(arg0) {
   ({ previewSkuId, user, guildId } = arg0);
   const tmp = closure_13();
   let tmp3 = dependencyMap;
-  const tmp4 = purchase(14466)(previewSkuId);
+  const tmp4 = purchase(14467)(previewSkuId);
   const product = tmp4.product;
   _require = product;
   purchase = tmp4.purchase;
@@ -264,7 +264,7 @@ export default function EditNameplateActionSheet(arg0) {
   const obj7 = { user, currentSkuId: skuId, selectedSkuId: skuId1, onApply: callback1, analyticsLocations, analyticsSource: tmp8(6381).EDIT_NAMEPLATE_SHEET };
   skuId = undefined;
   tmp13 = closure_11;
-  const tmp14 = first(14465);
+  const tmp14 = first(14466);
   tmp8 = first;
   if (currentNameplate != null) {
     skuId = currentNameplate.skuId;

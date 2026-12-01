@@ -1,10 +1,10 @@
-// Module ID: 18669
-// Function ID: 18670
+// Module ID: 18670
+// Function ID: 18671
 // Name: ConjureChatGrouping
 // Dependencies: [2]
 // Exports: groupChatRows
 
-// Module 18669 (ConjureChatGrouping)
+// Module 18670 (ConjureChatGrouping)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/chat/ConjureChatGrouping.tsx");

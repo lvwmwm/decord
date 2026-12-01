@@ -1,10 +1,10 @@
-// Module ID: 14931
-// Function ID: 14932
+// Module ID: 14932
+// Function ID: 14933
 // Name: useCanRequestStreamFromUser
 // Dependencies: [4893, 4956, 4950, 4976, 1071, 504, 12, 4981, 2]
 // Exports: default
 
-// Module 14931 (useCanRequestStreamFromUser)
+// Module 14932 (useCanRequestStreamFromUser)
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
 import PermissionUtilsAll from "PermissionUtils" /* 4981 */;

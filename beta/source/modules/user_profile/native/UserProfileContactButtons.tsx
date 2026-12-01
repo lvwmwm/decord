@@ -1,10 +1,10 @@
-// Module ID: 15083
-// Function ID: 15084
+// Module ID: 15084
+// Function ID: 15085
 // Name: UserProfileContactButtons
-// Dependencies: [19, 17, 4986, 1071, 21, 5044, 575, 5642, 6380, 6382, 14975, 504, 5100, 15084, 5734, 1112, 13626, 7851, 12156, 5258, 6131, 7848, 15086, 7945, 7138, 9023, 14093, 2]
+// Dependencies: [19, 17, 4986, 1071, 21, 5044, 575, 5642, 6380, 6382, 14976, 504, 5100, 15085, 5734, 1112, 13627, 7851, 12156, 5258, 6131, 7848, 15087, 7945, 7138, 9023, 14094, 2]
 // Exports: default
 
-// Module 15083 (UserProfileContactButtons)
+// Module 15084 (UserProfileContactButtons)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,8 +14,8 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7851 */;
 import navigateToLastChannelDefault from "navigateToLastChannel" /* 12156 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13626 */;
-import ConfirmStartCall from "ConfirmStartCall" /* 14093 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13627 */;
+import ConfirmStartCall from "ConfirmStartCall" /* 14094 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 4986 */;
 import Fragment from "Fragment" /* 21 */;
@@ -72,7 +72,7 @@ function FriendRequestButton(user) {
     _location = newestAnalyticsLocation;
   }
   dependencyMap = { location: _location };
-  const tmp3Result = user(14975);
+  const tmp3Result = user(14976);
   const gameFriendsForUser = tmp3Result.useGameFriendsForUser(user.id);
   const items = [userDisplayName];
   const tmp3Result2 = user(504);
@@ -90,7 +90,7 @@ function FriendRequestButton(user) {
         let stringResult;
         let string2Result;
         if (stateFromStores === RelationshipTypes.PENDING_OUTGOING) {
-          UserPlusIcon = tmp3(15084).UserClockIcon;
+          UserPlusIcon = tmp3(15085).UserClockIcon;
         } else {
           UserPlusIcon = tmp3(5734).UserPlusIcon;
         }

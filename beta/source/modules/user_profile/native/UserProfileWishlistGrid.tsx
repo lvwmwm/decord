@@ -1,10 +1,10 @@
-// Module ID: 15059
-// Function ID: 15060
+// Module ID: 15060
+// Function ID: 15061
 // Name: UserProfileWishlistGrid
-// Dependencies: [5, 32, 19, 17, 6312, 11677, 11118, 11121, 11119, 1388, 6361, 6164, 6138, 1071, 1073, 1390, 21, 3, 5044, 575, 5105, 5051, 5635, 1112, 14882, 6382, 6380, 11149, 9270, 504, 15038, 11632, 14972, 11169, 15060, 15061, 15062, 15063, 15066, 5221, 5726, 5258, 12115, 2175, 9114, 6048, 11115, 6381, 1360, 9409, 7594, 11655, 6134, 2187, 6311, 11311, 11641, 4857, 11272, 15067, 2121, 5748, 5642, 13800, 7945, 9625, 11675, 6308, 2]
+// Dependencies: [5, 32, 19, 17, 6312, 11677, 11118, 11121, 11119, 1388, 6361, 6164, 6138, 1071, 1073, 1390, 21, 3, 5044, 575, 5105, 5051, 5635, 1112, 14883, 6382, 6380, 11149, 9270, 504, 15039, 11632, 14973, 11169, 15061, 15062, 15063, 15064, 15067, 5221, 5726, 5258, 12115, 2175, 9114, 6048, 11115, 6381, 1360, 9409, 7594, 11655, 6134, 2187, 6311, 11311, 11641, 4857, 11272, 15068, 2121, 5748, 5642, 13801, 7945, 9625, 11675, 6308, 2]
 // Exports: default
 
-// Module 15059 (UserProfileWishlistGrid)
+// Module 15060 (UserProfileWishlistGrid)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -131,7 +131,7 @@ export default function UserProfileWishlistGrid(wishlistId) {
   let stringResult;
   let tmp38;
   let tmp5;
-  const f107913 = () => {
+  const f107917 = () => {
     set = new Set();
     return set;
   };
@@ -317,10 +317,10 @@ export default function UserProfileWishlistGrid(wishlistId) {
     userId1 = stateFromStores.userId;
   }
   closure_16 = tmp2Result7({ ownerId: userId1, wishlistId, isVisible });
-  [c17, c18] = analyticsLocations(obj12.useState(f107913), 2);
+  [c17, c18] = analyticsLocations(obj12.useState(f107917), 2);
   let obj4 = { wishlistId, onAction: trackUserProfileWishlistAction, productLines: tmp38, isVisible };
   tmp38 = null;
-  analyticsLocations(obj12.useState(f107913), 2);
+  analyticsLocations(obj12.useState(f107917), 2);
   const tmp2Result8 = tmp2(tmp3[38]);
   if (null != stateFromStores) {
     tmp38 = memo(stateFromStores);
@@ -679,7 +679,7 @@ export default function UserProfileWishlistGrid(wishlistId) {
     tmp(obj);
     const obj2 = ActionSheetActionCreatorsDefault;
     const obj3 = { wishlistId: tmp2, analyticsContext: context, analyticsLocations };
-    obj2.openLazy(asyncRequire(15067, dependencyMap.paths), "EditWishlistActionSheet", obj3, "stack");
+    obj2.openLazy(asyncRequire(15068, dependencyMap.paths), "EditWishlistActionSheet", obj3, "stack");
   }, items15);
   const callback1 = obj12.useCallback(() => {
     let items;

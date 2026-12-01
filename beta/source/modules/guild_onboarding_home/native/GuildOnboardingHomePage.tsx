@@ -1,16 +1,16 @@
-// Module ID: 18424
-// Function ID: 18425
+// Module ID: 18425
+// Function ID: 18426
 // Name: GuildOnboardingHomePage
-// Dependencies: [19, 5661, 7582, 8175, 1071, 21, 1655, 504, 7584, 13241, 1257, 6014, 6992, 18425, 18426, 18430, 18434, 18435, 18438, 7581, 2]
+// Dependencies: [19, 5661, 7582, 8175, 1071, 21, 1655, 504, 7584, 13242, 1257, 6014, 6992, 18426, 18427, 18431, 18435, 18436, 18439, 7581, 2]
 // Exports: default
 
-// Module 18424 (GuildOnboardingHomePage)
+// Module 18425 (GuildOnboardingHomePage)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
 import GuildOnboardingHomeSettingsStore2 from "GuildOnboardingHomeSettingsStore" /* 7582 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13241 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13242 */;
 import react from "react" /* 19 */;
 import ExperimentStore from "ExperimentStore" /* 5661 */;
 import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8175 */;
@@ -108,21 +108,21 @@ function GuildOnboardingHomePage(guildId) {
     let obj4 = { guildId, hideDescription: tmp5 };
     const obj3 = { guildId, scrollValue: sharedValue, children: items3 };
     items3 = [, ];
-    const tmp4Result = stateFromStores(18425);
-    items3[0] = closure_9(stateFromStores(18426), obj4);
+    const tmp4Result = stateFromStores(18426);
+    items3[0] = closure_9(stateFromStores(18427), obj4);
     if (tmp5) {
       let tmp15 = closure_10;
       const obj5 = { children: items4 };
       const obj6 = { guildId };
-      items4 = [tmp13(tmp4(18430), obj6), , ];
+      items4 = [tmp13(tmp4(18431), obj6), , ];
       const obj7 = { guildId };
-      items4[1] = closure_9(stateFromStores(18434), obj7);
+      items4[1] = closure_9(stateFromStores(18435), obj7);
       const obj8 = { guildId };
-      items4[2] = closure_9(stateFromStores(18435), obj8);
+      items4[2] = closure_9(stateFromStores(18436), obj8);
       tmp13Result = tmp11(closure_10, obj5);
     } else {
       const obj9 = { guildId };
-      tmp13Result = tmp13(tmp4(18438), obj9);
+      tmp13Result = tmp13(tmp4(18439), obj9);
     }
     items3[1] = tmp13Result;
     tmp11Result2 = tmp11(tmp4Result, obj3);

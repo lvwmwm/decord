@@ -1,10 +1,10 @@
-// Module ID: 12866
-// Function ID: 12867
+// Module ID: 12867
+// Function ID: 12868
 // Name: CheckpointBackground
 // Dependencies: [19, 6397, 1071, 21, 5044, 5599, 5731, 12636, 2]
 // Exports: default
 
-// Module 12866 (CheckpointBackground)
+// Module 12867 (CheckpointBackground)
 import Constants from "Constants" /* 1071 */;
 import CheckpointConstants from "CheckpointConstants" /* 6397 */;
 import react from "react" /* 19 */;

@@ -1,19 +1,19 @@
-// Module ID: 19353
-// Function ID: 19354
+// Module ID: 19354
+// Function ID: 19355
 // Name: useLaunchAccountLinkingCampaign
-// Dependencies: [32, 19, 2166, 15212, 6390, 6842, 19332, 1071, 504, 1380, 7516, 2119, 7515, 7517, 2]
+// Dependencies: [32, 19, 2166, 15213, 6390, 6842, 19333, 1071, 504, 1380, 7516, 2119, 7515, 7517, 2]
 // Exports: default
 
-// Module 19353 (useLaunchAccountLinkingCampaign)
+// Module 19354 (useLaunchAccountLinkingCampaign)
 import Constants from "Constants" /* 1071 */;
 import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 6390 */;
 import useAuthorizationApp from "useAuthorizationApp" /* 7515 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15212 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15213 */;
 import ConsentStore from "ConsentStore" /* 6842 */;
-import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 19332 */;
+import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 19333 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

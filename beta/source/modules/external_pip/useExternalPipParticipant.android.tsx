@@ -1,16 +1,16 @@
-// Module ID: 19408
-// Function ID: 19409
+// Module ID: 19409
+// Function ID: 19410
 // Name: useExternalPipParticipant
-// Dependencies: [19, 6934, 15241, 6814, 502, 2133, 5852, 5694, 11792, 19409, 10158, 504, 2]
+// Dependencies: [19, 6934, 15242, 6814, 502, 2133, 5852, 5694, 11792, 19410, 10158, 504, 2]
 // Exports: default
 
-// Module 19408 (useExternalPipParticipant)
+// Module 19409 (useExternalPipParticipant)
 import CallConstants from "CallConstants" /* 5694 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11792 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 19409 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 19410 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
-import PIPSpeakerStore from "PIPSpeakerStore" /* 15241 */;
+import PIPSpeakerStore from "PIPSpeakerStore" /* 15242 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2133 */;
@@ -54,7 +54,7 @@ function getExternalPipSelectedParticipant(batchedStoreListener, selectedPartici
 }
 const ParticipantTypes = CallConstants.ParticipantTypes;
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
-let closure_9 = { participantType: "formatToPlainString", selectedParticipantId: "delete", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: "Force self harm content obscure blur effect on for message media and embeds" };
+let closure_9 = { participantType: "formatToPlainString", selectedParticipantId: "delete", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: "palms_up_together_tone2" };
 let items = [ChannelRTCStore, ApplicationStreamingStore, AuthenticationStore, MediaEngineStore];
 const result = size.fileFinishedImporting("modules/external_pip/useExternalPipParticipant.android.tsx");
 

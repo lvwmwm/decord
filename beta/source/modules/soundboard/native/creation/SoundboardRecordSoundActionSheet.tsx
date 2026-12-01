@@ -1,10 +1,10 @@
-// Module ID: 20046
-// Function ID: 20047
+// Module ID: 20047
+// Function ID: 20048
 // Name: SoundboardRecordSoundActionSheet
-// Dependencies: [32, 5, 19, 17, 2133, 7873, 12968, 21, 5869, 13221, 5044, 575, 12, 7874, 5725, 8566, 1112, 7547, 5635, 20047, 8156, 5642, 20048, 2]
+// Dependencies: [32, 5, 19, 17, 2133, 7873, 12969, 21, 5869, 13222, 5044, 575, 12, 7874, 5725, 8566, 1112, 7547, 5635, 20048, 8156, 5642, 20049, 2]
 // Exports: default
 
-// Module 20046 (SoundboardRecordSoundActionSheet)
+// Module 20047 (SoundboardRecordSoundActionSheet)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,12 +12,12 @@ import intl6 from "intl" /* 1112 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
 import utils_TimeUtils from "utils/TimeUtils" /* 8156 */;
 import reactDefault from "react" /* 8566 */;
-import showSoundboardSoundEditModalDefault from "showSoundboardSoundEditModal" /* 20048 */;
+import showSoundboardSoundEditModalDefault from "showSoundboardSoundEditModal" /* 20049 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 12968 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 12969 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
@@ -36,8 +36,8 @@ let obj5;
 let obj6;
 let tmp13;
 let unpackModuleId;
-const SoundboardRecordingWaveformDefault = tmp13(20047);
-const f120038 = (arg0) => {
+const SoundboardRecordingWaveformDefault = tmp13(20048);
+const f120042 = (arg0) => {
   let num = arg0;
   if (arg0 == null) {
     num = 0;
@@ -45,7 +45,7 @@ const f120038 = (arg0) => {
   return num;
 };
 function getRecordedLevels(arg0) {
-  return Array.from(arg0, f120038);
+  return Array.from(arg0, f120042);
 }
 let obj = function _startSoundboardRecording() {
   obj = _asyncToGenerator(async (arg0, value) => {
@@ -253,7 +253,7 @@ export default function SoundboardRecordSoundActionSheet(arg0) {
           ref4.current(true);
         } else {
           const _Array = Array;
-          memo(diff, Array.from(tmp5.current, f120038));
+          memo(diff, Array.from(tmp5.current, f120042));
         }
       }
     }

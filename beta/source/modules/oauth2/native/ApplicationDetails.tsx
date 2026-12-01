@@ -1,10 +1,10 @@
-// Module ID: 14738
-// Function ID: 14739
+// Module ID: 14739
+// Function ID: 14740
 // Name: ApplicationDetails
-// Dependencies: [19, 17, 21, 5044, 575, 7735, 8548, 14739, 11, 5781, 5740, 1112, 7162, 7737, 12524, 5753, 5782, 12279, 10080, 5635, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 7735, 8548, 14740, 11, 5781, 5740, 1112, 7162, 7737, 12524, 5753, 5782, 12279, 10080, 5635, 2]
 // Exports: default
 
-// Module 14738 (ApplicationDetails)
+// Module 14739 (ApplicationDetails)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,7 +12,7 @@ import Text_Text from "Text/Text" /* 5635 */;
 import scopes from "scopes" /* 5781 */;
 import disclosures from "disclosures" /* 7735 */;
 import GlobeEarthIcon from "GlobeEarthIcon" /* 8548 */;
-import EmbedIcon from "EmbedIcon" /* 14739 */;
+import EmbedIcon from "EmbedIcon" /* 14740 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5044 */;

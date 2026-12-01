@@ -1,10 +1,10 @@
-// Module ID: 13072
-// Function ID: 13073
+// Module ID: 13073
+// Function ID: 13074
 // Name: useTrackAppLauncherItemImpressionOnFirstView
 // Dependencies: [19, 12154, 1503, 6117, 1265, 2]
 // Exports: useTrackAppLauncherItemImpressionOnFirstView
 
-// Module 13072 (useTrackAppLauncherItemImpressionOnFirstView)
+// Module 13073 (useTrackAppLauncherItemImpressionOnFirstView)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
 import useTrackImpression from "useTrackImpression" /* 6117 */;
 import react from "react" /* 19 */;

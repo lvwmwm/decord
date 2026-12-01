@@ -1,10 +1,10 @@
-// Module ID: 19265
-// Function ID: 19266
+// Module ID: 19266
+// Function ID: 19267
 // Name: RestrictedMessagePreviewActions
-// Dependencies: [19, 17, 4986, 1071, 11853, 21, 5044, 575, 13594, 504, 7851, 11360, 13626, 5100, 5258, 11854, 2121, 8193, 7848, 5642, 1112, 5635, 2]
+// Dependencies: [19, 17, 4986, 1071, 11853, 21, 5044, 575, 13595, 504, 7851, 11360, 13627, 5100, 5258, 11854, 2121, 8193, 7848, 5642, 1112, 5635, 2]
 // Exports: default
 
-// Module 19265 (RestrictedMessagePreviewActions)
+// Module 19266 (RestrictedMessagePreviewActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
@@ -14,7 +14,7 @@ import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 78
 import ReportModals from "ReportModals" /* 8193 */;
 import PeopleUtilsDefault from "PeopleUtils" /* 11360 */;
 import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11853 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13626 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13627 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 4986 */;
 import Constants from "Constants" /* 1071 */;

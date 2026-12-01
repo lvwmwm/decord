@@ -1,10 +1,10 @@
-// Module ID: 12995
-// Function ID: 12996
+// Module ID: 12996
+// Function ID: 12997
 // Name: useChatInputRefs
-// Dependencies: [19, 8184, 6928, 8118, 8345, 8352, 1388, 9091, 1071, 7075, 5049, 5623, 5229, 12, 12996, 12998, 12442, 12999, 13000, 9641, 8181, 5231, 1628, 1500, 1380, 5232, 2020, 6110, 1257, 12222, 8246, 12224, 12441, 8346, 12440, 6780, 13001, 7299, 2]
+// Dependencies: [19, 8184, 6928, 8118, 8345, 8352, 1388, 9091, 1071, 7075, 5049, 5623, 5229, 12, 12997, 12999, 12442, 13000, 13001, 9641, 8181, 5231, 1628, 1500, 1380, 5232, 2020, 6110, 1257, 12222, 8246, 12224, 12441, 8346, 12440, 6780, 13002, 7299, 2]
 // Exports: default
 
-// Module 12995 (useChatInputRefs)
+// Module 12996 (useChatInputRefs)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import MessageConstants from "MessageConstants" /* 5049 */;
@@ -17,7 +17,7 @@ import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9091 */
 import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 12222 */;
 import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12224 */;
 import ChatInputSendUtils from "ChatInputSendUtils" /* 12440 */;
-import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 12996 */;
+import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 12997 */;
 import react_mod from "react" /* 19 */;
 import ApplicationCommandStore from "ApplicationCommandStore" /* 8184 */;
 import StickersStore from "StickersStore" /* 6928 */;

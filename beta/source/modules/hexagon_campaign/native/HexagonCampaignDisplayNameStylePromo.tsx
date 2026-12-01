@@ -1,15 +1,15 @@
-// Module ID: 16098
-// Function ID: 16099
+// Module ID: 16099
+// Function ID: 16100
 // Name: HexagonCampaignDisplayNameStylePromo
-// Dependencies: [19, 17, 21, 5044, 575, 5105, 16099, 16100, 5635, 1112, 4664, 16102, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 5105, 16100, 16101, 5635, 1112, 4664, 16103, 2]
 // Exports: default
 
-// Module 16098 (HexagonCampaignDisplayNameStylePromo)
+// Module 16099 (HexagonCampaignDisplayNameStylePromo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5635 */;
-import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16100 */;
-import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 16102 */;
+import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16101 */;
+import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 16103 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5044 */;

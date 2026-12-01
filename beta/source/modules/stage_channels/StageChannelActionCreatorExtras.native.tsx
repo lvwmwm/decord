@@ -1,7 +1,7 @@
 // Module ID: 7836
 // Function ID: 7837
 // Name: StageChannelActionCreatorExtras
-// Dependencies: [6966, 7837, 6801, 1071, 5258, 7839, 2121, 8085, 8088, 14706, 10273, 1107, 8451, 5220, 6131, 10016, 6134, 8087, 2]
+// Dependencies: [6966, 7837, 6801, 1071, 5258, 7839, 2121, 8085, 8088, 14707, 10273, 1107, 8451, 5220, 6131, 10016, 6134, 8087, 2]
 // Exports: navigateToStage, openEndGuildEventConfirmationModal, openEndStageModal, openStageBlockedUsersSheet, openStageChannelSettings, openStageSettingsSheet, shouldShowBlockedUsers, showChannelChangeConfirmationAlert, showPlatformUserProfile
 
 // Module 7836 (StageChannelActionCreatorExtras)
@@ -73,7 +73,7 @@ export function openStageSettingsSheet(channelId, onOpenRTCDebugOverlay) {
 export function openEndStageModal(channel) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { channel };
-  obj.openLazy(asyncRequire(14706, dependencyMap.paths), metroImportAll, obj2);
+  obj.openLazy(asyncRequire(14707, dependencyMap.paths), metroImportAll, obj2);
 }
 export { openStageChannel };
 export function showPlatformUserProfile(arg0) {

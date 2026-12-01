@@ -1,10 +1,10 @@
-// Module ID: 14777
-// Function ID: 14778
+// Module ID: 14778
+// Function ID: 14779
 // Name: getPreviousSafeRouteForNsfwReturn
 // Dependencies: [6965, 4893, 4974, 4915, 4947, 1071, 6834, 6850, 2]
 // Exports: default
 
-// Module 14777 (getPreviousSafeRouteForNsfwReturn)
+// Module 14778 (getPreviousSafeRouteForNsfwReturn)
 import AgeGateUtils from "AgeGateUtils" /* 6834 */;
 import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6850 */;
 import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 6965 */;

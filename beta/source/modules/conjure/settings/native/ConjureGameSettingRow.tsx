@@ -1,15 +1,15 @@
-// Module ID: 18546
-// Function ID: 18547
+// Module ID: 18547
+// Function ID: 18548
 // Name: ConjureGameSettingRow
-// Dependencies: [19, 17, 21, 5044, 575, 18547, 18548, 1112, 4246, 5635, 6141, 6145, 5258, 18549, 7182, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 18548, 18549, 1112, 4246, 5635, 6141, 6145, 5258, 18550, 7182, 2]
 // Exports: default
 
-// Module 18546 (ConjureGameSettingRow)
+// Module 18547 (ConjureGameSettingRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4246 from "module_4246" /* 4246 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5258 */;
-import ConjureGamePickerSheetDefault from "ConjureGamePickerSheet" /* 18549 */;
+import ConjureGamePickerSheetDefault from "ConjureGamePickerSheet" /* 18550 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5044 */;
@@ -37,14 +37,14 @@ export default function ConjureGameSettingRow(def) {
   def = def.def;
   ({ hint, value, pickingEmpty, disabled, onChange: importDefault, onPickingEmptyChange: dependencyMap } = def);
   let tmp = closure_6();
-  let obj = def(18547);
+  let obj = def(18548);
   let closure_3 = obj.useConjureGameNameLookup();
   let items = value;
   if (!Array.isArray(value)) {
     items = [];
   }
   const isArray = Array.isArray(value) && 0 === value.length && !pickingEmpty;
-  if (def.key === def(18548).CONJURE_OVERLAY_GAMES_SETTING_KEY) {
+  if (def.key === def(18549).CONJURE_OVERLAY_GAMES_SETTING_KEY) {
     const intl = tmp2(1112).intl;
     hint = intl.string(_modDef4246.cqWCNY);
   } else if (hint == null) {

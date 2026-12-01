@@ -1,10 +1,10 @@
-// Module ID: 13629
-// Function ID: 13630
+// Module ID: 13630
+// Function ID: 13631
 // Name: UserProfileConfirmRemoveGameFriend
 // Dependencies: [19, 21, 6383, 11360, 6053, 1112, 6053, 2]
 // Exports: default
 
-// Module 13629 (UserProfileConfirmRemoveGameFriend)
+// Module 13630 (UserProfileConfirmRemoveGameFriend)
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6383 */;
 import PeopleUtilsDefault from "PeopleUtils" /* 11360 */;
 import react from "react" /* 19 */;

@@ -1,10 +1,10 @@
-// Module ID: 17561
-// Function ID: 17562
+// Module ID: 17562
+// Function ID: 17563
 // Name: CollectiblesProgressiveImage
 // Dependencies: [19, 17, 21, 1655, 5731, 5254, 2]
 // Exports: CollectiblesProgressiveImage
 
-// Module 17561 (CollectiblesProgressiveImage)
+// Module 17562 (CollectiblesProgressiveImage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _mod1655 from "module_1655" /* 1655 */;

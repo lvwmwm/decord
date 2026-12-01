@@ -1,10 +1,10 @@
-// Module ID: 20135
-// Function ID: 20136
+// Module ID: 20136
+// Function ID: 20137
 // Name: EnhancedRoleColorsSelectStyleModal
-// Dependencies: [17, 20115, 20117, 20114, 1082, 21, 5044, 575, 5253, 7078, 20136, 1112, 8225, 5272, 7508, 5258, 9081, 4953, 9080, 11758, 5635, 2880, 2]
+// Dependencies: [17, 20116, 20118, 20115, 1082, 21, 5044, 575, 5253, 7078, 20137, 1112, 8225, 5272, 7508, 5258, 9081, 4953, 9080, 11758, 5635, 2880, 2]
 // Exports: default
 
-// Module 20135 (EnhancedRoleColorsSelectStyleModal)
+// Module 20136 (EnhancedRoleColorsSelectStyleModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl6 from "intl" /* 1112 */;
@@ -17,10 +17,10 @@ import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7508 */;
 import RowGeneratorDefault from "RowGenerator" /* 8225 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 9080 */;
 import _modDef11758 from "module_11758" /* 11758 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20114 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20115 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20117 */;
-import useGuildSettingsRoleExampleMessage2 from "useGuildSettingsRoleExampleMessage" /* 20136 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20115 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20116 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20118 */;
+import useGuildSettingsRoleExampleMessage2 from "useGuildSettingsRoleExampleMessage" /* 20137 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5044 */;

@@ -1,10 +1,10 @@
-// Module ID: 16975
-// Function ID: 16976
+// Module ID: 16976
+// Function ID: 16977
 // Name: GummyStripesFromHue
-// Dependencies: [32, 19, 21, 5044, 1396, 1655, 16049, 2]
+// Dependencies: [32, 19, 21, 5044, 1396, 1655, 16050, 2]
 // Exports: default
 
-// Module 16975 (GummyStripesFromHue)
+// Module 16976 (GummyStripesFromHue)
 import _modDef1655 from "module_1655" /* 1655 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

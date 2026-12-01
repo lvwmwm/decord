@@ -1,9 +1,9 @@
-// Module ID: 14939
-// Function ID: 14940
+// Module ID: 14940
+// Function ID: 14941
 // Name: CutoutableAvatarImage
-// Dependencies: [19, 17, 14940, 21, 3, 1414, 14512, 14941, 9421, 5731, 1655, 5645, 1270, 7947, 558, 2]
+// Dependencies: [19, 17, 14941, 21, 3, 1414, 14513, 14942, 9421, 5731, 1655, 5645, 1270, 7947, 558, 2]
 
-// Module 14939 (CutoutableAvatarImage)
+// Module 14940 (CutoutableAvatarImage)
 import LoggerDefault from "Logger" /* 3 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import v1 from "v1" /* 1270 */;
@@ -13,9 +13,9 @@ import spring_spring from "spring/spring" /* 5645 */;
 import FastImageDefault from "FastImage" /* 5731 */;
 import inlineStyles from "inlineStyles" /* 7947 */;
 import ClipView from "ClipView" /* 9421 */;
-import getChannelIcon from "getChannelIcon" /* 14512 */;
-import ChannelAnimationConstants from "ChannelAnimationConstants" /* 14940 */;
-import getReactNativeSVGImageSourceDefault from "getReactNativeSVGImageSource" /* 14941 */;
+import getChannelIcon from "getChannelIcon" /* 14513 */;
+import ChannelAnimationConstants from "ChannelAnimationConstants" /* 14941 */;
+import getReactNativeSVGImageSourceDefault from "getReactNativeSVGImageSource" /* 14942 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

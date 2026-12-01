@@ -1,9 +1,9 @@
-// Module ID: 17490
-// Function ID: 17491
+// Module ID: 17491
+// Function ID: 17492
 // Name: DesignSystemAILoaderSetting
-// Dependencies: [9556, 1071, 11972, 17491, 2]
+// Dependencies: [9556, 1071, 11972, 17492, 2]
 
-// Module 17490 (DesignSystemAILoaderSetting)
+// Module 17491 (DesignSystemAILoaderSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;

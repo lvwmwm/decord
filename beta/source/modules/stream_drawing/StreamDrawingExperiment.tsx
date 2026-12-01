@@ -1,12 +1,12 @@
-// Module ID: 15153
-// Function ID: 15154
+// Module ID: 15154
+// Function ID: 15155
 // Name: StreamDrawingExperiment
-// Dependencies: [4893, 4915, 1071, 1452, 504, 15152, 2]
+// Dependencies: [4893, 4915, 1071, 1452, 504, 15153, 2]
 // Exports: getIsStreamDrawingEnabled, useIsStreamDrawingEnabled
 
-// Module 15153 (StreamDrawingExperiment)
+// Module 15154 (StreamDrawingExperiment)
 import Constants from "Constants" /* 1071 */;
-import StreamDrawingChannel from "StreamDrawingChannel" /* 15152 */;
+import StreamDrawingChannel from "StreamDrawingChannel" /* 15153 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
 import GuildStore from "GuildStore" /* 4915 */;
 import ApexExperiment_mod from "ApexExperiment" /* 1452 */;

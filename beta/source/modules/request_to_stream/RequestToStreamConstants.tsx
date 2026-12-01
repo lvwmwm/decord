@@ -1,9 +1,9 @@
-// Module ID: 14933
-// Function ID: 14934
+// Module ID: 14934
+// Function ID: 14935
 // Name: RequestToStreamConstants
 // Dependencies: [1088, 2]
 
-// Module 14933 (RequestToStreamConstants)
+// Module 14934 (RequestToStreamConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 import size from "module_2" /* 2 */;
 

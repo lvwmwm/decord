@@ -1,10 +1,10 @@
-// Module ID: 18286
-// Function ID: 18287
+// Module ID: 18287
+// Function ID: 18288
 // Name: getNotificationCenterItemBody
 // Dependencies: [5776, 4915, 4986, 1388, 1071, 1112, 5100, 6950, 2154, 38, 2]
 // Exports: default, getFriendRequestSentBody
 
-// Module 18286 (getNotificationCenterItemBody)
+// Module 18287 (getNotificationCenterItemBody)
 import _modDef38 from "module_38" /* 38 */;
 import intl13 from "intl" /* 1112 */;
 import StringUtils from "StringUtils" /* 2154 */;

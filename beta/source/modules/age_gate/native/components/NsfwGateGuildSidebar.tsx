@@ -1,10 +1,10 @@
-// Module ID: 18084
-// Function ID: 18085
+// Module ID: 18085
+// Function ID: 18086
 // Name: NsfwGateGuildSidebar
-// Dependencies: [19, 17, 4956, 4915, 1388, 7570, 1071, 21, 5044, 575, 504, 1257, 7571, 17876, 1187, 6823, 1112, 2189, 2]
+// Dependencies: [19, 17, 4956, 4915, 1388, 7570, 1071, 21, 5044, 575, 504, 1257, 7571, 17877, 1187, 6823, 1112, 2189, 2]
 // Exports: default
 
-// Module 18084 (NsfwGateGuildSidebar)
+// Module 18085 (NsfwGateGuildSidebar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;

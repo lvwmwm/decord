@@ -1,10 +1,10 @@
-// Module ID: 17887
-// Function ID: 17888
+// Module ID: 17888
+// Function ID: 17889
 // Name: GuildSettingsModalChannels
-// Dependencies: [19, 17, 4893, 4915, 4976, 4986, 1388, 17885, 1071, 21, 5044, 6823, 575, 4918, 5105, 1112, 5051, 1089, 8089, 1187, 17888, 504, 7097, 5660, 6153, 1630, 5642, 7544, 8531, 11270, 7752, 4981, 11555, 17889, 5618, 8113, 17890, 17886, 12324, 16925, 10743, 12128, 6992, 6047, 1502, 38, 5650, 2]
+// Dependencies: [19, 17, 4893, 4915, 4976, 4986, 1388, 17886, 1071, 21, 5044, 6823, 575, 4918, 5105, 1112, 5051, 1089, 8089, 1187, 17889, 504, 7097, 5660, 6153, 1630, 5642, 7544, 8531, 11270, 7752, 4981, 11555, 17890, 5618, 8113, 17891, 17887, 12324, 16926, 10743, 12128, 6992, 6047, 1502, 38, 5650, 2]
 // Exports: default
 
-// Module 17887 (GuildSettingsModalChannels)
+// Module 17888 (GuildSettingsModalChannels)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -26,9 +26,9 @@ import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 811
 import FavoritesActionCreators from "FavoritesActionCreators" /* 10743 */;
 import ChannelSortingUtils from "ChannelSortingUtils" /* 11555 */;
 import AssetRegistryDefault from "AssetRegistry" /* 12324 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 16925 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 17886 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 17890 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 16926 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 17887 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 17891 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
@@ -36,7 +36,7 @@ import GuildStore from "GuildStore" /* 4915 */;
 import PermissionStore from "PermissionStore" /* 4976 */;
 import RelationshipStore from "RelationshipStore" /* 4986 */;
 import UserStore from "UserStore" /* 1388 */;
-import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 17885 */;
+import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 17886 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5044 */;
@@ -151,7 +151,7 @@ function ChannelItem(isFavoritesGuild) {
   if (stateFromStores) {
     tmp7Result2 = null;
     if (sortingEnabled) {
-      const obj10 = { source: tmp13(17888), style: actionIconStyle };
+      const obj10 = { source: tmp13(17889), style: actionIconStyle };
       const Icon2 = tmp(8089).FormRow.Icon;
       tmp7Result2 = tmp7(Icon2, obj10);
     }
@@ -317,7 +317,7 @@ class Category extends PureComponent {
     } else {
       tmp3Result = null;
       if (null != sortHandlers) {
-        const obj6 = { source: tmp11(17888), style: actionIconStyle };
+        const obj6 = { source: tmp11(17889), style: actionIconStyle };
         const Icon = tmp5(1187).Icon;
         tmp3Result = tmp3(Icon, obj6);
       }

@@ -1,9 +1,9 @@
-// Module ID: 16355
-// Function ID: 16356
+// Module ID: 16356
+// Function ID: 16357
 // Name: AndroidViewNsfwDmCommandsSetting
 // Dependencies: [9556, 7571, 6834, 7572, 6826, 1380, 7871, 6829, 4869, 11972, 1112, 2]
 
-// Module 16355 (AndroidViewNsfwDmCommandsSetting)
+// Module 16356 (AndroidViewNsfwDmCommandsSetting)
 import intl2 from "intl" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 6826 */;

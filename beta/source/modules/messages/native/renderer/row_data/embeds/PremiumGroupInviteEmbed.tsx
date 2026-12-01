@@ -1,16 +1,16 @@
-// Module ID: 14437
-// Function ID: 14438
+// Module ID: 14438
+// Function ID: 14439
 // Name: PremiumGroupInviteEmbed
-// Dependencies: [2188, 5044, 575, 8822, 14438, 9700, 1112, 3692, 2]
+// Dependencies: [2188, 5044, 575, 8822, 14439, 9700, 1112, 3692, 2]
 // Exports: createPremiumGroupInviteEmbed
 
-// Module 14437 (PremiumGroupInviteEmbed)
+// Module 14438 (PremiumGroupInviteEmbed)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import createStyles from "createStyles" /* 5044 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
 import PremiumGroupUtils from "PremiumGroupUtils" /* 9700 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14438 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14439 */;
 import PremiumGroupConstants from "PremiumGroupConstants" /* 2188 */;
 import size from "module_2" /* 2 */;
 

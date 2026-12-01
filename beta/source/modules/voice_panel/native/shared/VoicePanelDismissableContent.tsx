@@ -1,9 +1,9 @@
-// Module ID: 19555
-// Function ID: 19556
+// Module ID: 19556
+// Function ID: 19557
 // Name: VoicePanelDismissableContent
-// Dependencies: [32, 19, 6934, 11792, 5694, 21, 19556, 2121, 11791, 1655, 1708, 4877, 11077, 11078, 2]
+// Dependencies: [32, 19, 6934, 11792, 5694, 21, 19557, 2121, 11791, 1655, 1708, 4877, 11077, 11078, 2]
 
-// Module 19555 (VoicePanelDismissableContent)
+// Module 19556 (VoicePanelDismissableContent)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
 import CallConstants from "CallConstants" /* 5694 */;
@@ -17,7 +17,7 @@ import size from "module_2" /* 2 */;
 let tmp;
 const SelectedDismissibleContentDefault = tmp(11077);
 function VoiceControlsNuxActionSheetImporter() {
-  return asyncRequire(19556, dependencyMap.paths);
+  return asyncRequire(19557, dependencyMap.paths);
 }
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const isActivityParticipant = CallConstants.isActivityParticipant;

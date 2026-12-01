@@ -1,10 +1,10 @@
-// Module ID: 18891
-// Function ID: 18892
+// Module ID: 18892
+// Function ID: 18893
 // Name: ConjureProjectList
-// Dependencies: [5, 32, 19, 17, 1232, 6935, 21, 5044, 575, 1630, 1502, 18892, 18893, 18467, 18894, 18575, 5258, 18895, 11452, 5221, 18624, 7671, 18572, 18513, 7545, 7192, 7199, 13800, 1112, 5635, 4246, 5642, 7668, 18905, 6141, 6145, 14287, 7670, 504, 6951, 14295, 17955, 18629, 7746, 2]
+// Dependencies: [5, 32, 19, 17, 1232, 6935, 21, 5044, 575, 1630, 1502, 18893, 18894, 18468, 18895, 18576, 5258, 18896, 11452, 5221, 18625, 7671, 18573, 18514, 7545, 7192, 7199, 13801, 1112, 5635, 4246, 5642, 7668, 18906, 6141, 6145, 14288, 7670, 504, 6951, 14296, 17956, 18630, 7746, 2]
 // Exports: default
 
-// Module 18891 (ConjureProjectList)
+// Module 18892 (ConjureProjectList)
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1112 */;
 import _modDef4246 from "module_4246" /* 4246 */;
@@ -14,10 +14,10 @@ import Text_Text from "Text/Text" /* 5635 */;
 import TableRowGroup2 from "TableRowGroup" /* 6141 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7668 */;
 import ConjureRemixSheet from "ConjureRemixSheet" /* 11452 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 14295 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 18467 */;
-import ConjureHeaderIconButtonDefault from "ConjureHeaderIconButton" /* 18629 */;
-import ConjureCreateSheet from "ConjureCreateSheet" /* 18895 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 14296 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 18468 */;
+import ConjureHeaderIconButtonDefault from "ConjureHeaderIconButton" /* 18630 */;
+import ConjureCreateSheet from "ConjureCreateSheet" /* 18896 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -87,7 +87,7 @@ function ProjectRow(project) {
     const obj5 = { style: tmp.projectRowTrailing, children: items2 };
     if (null != conjureProjectBadge && conjureProjectBadge > 0 && !stateFromStores) {
       const obj6 = { value: conjureProjectBadge };
-      tmp14Result3 = tmp14(tmp18(17955), obj6);
+      tmp14Result3 = tmp14(tmp18(17956), obj6);
     }
     items2 = [tmp14Result3, ];
     const obj7 = { IconComponent: project(7746).MoreHorizontalIcon, onPress: onMore, accessibilityLabel: intl4.string(project(1112).t["UKOtz+"]) };

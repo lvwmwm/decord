@@ -1,10 +1,10 @@
-// Module ID: 13923
-// Function ID: 13924
+// Module ID: 13924
+// Function ID: 13925
 // Name: useFPDurationLeft
 // Dependencies: [1112, 9134, 4866, 1243, 2]
 // Exports: default
 
-// Module 13923 (useFPDurationLeft)
+// Module 13924 (useFPDurationLeft)
 import intl from "intl" /* 1112 */;
 import useCountdownDefault from "useCountdown" /* 9134 */;
 import size from "module_2" /* 2 */;

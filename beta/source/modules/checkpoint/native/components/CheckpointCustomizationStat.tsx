@@ -1,10 +1,10 @@
-// Module ID: 12924
-// Function ID: 12925
+// Module ID: 12925
+// Function ID: 12926
 // Name: CheckpointCustomizationStat
-// Dependencies: [19, 17, 12629, 6397, 21, 5044, 575, 6766, 10506, 1112, 3496, 7138, 3464, 11447, 12646, 7757, 8610, 504, 12891, 6769, 12900, 12860, 12861, 2]
+// Dependencies: [19, 17, 12629, 6397, 21, 5044, 575, 6766, 10506, 1112, 3496, 7138, 3464, 11447, 12646, 7757, 8610, 504, 12892, 6769, 12901, 12861, 12862, 2]
 // Exports: default
 
-// Module 12924 (CheckpointCustomizationStat)
+// Module 12925 (CheckpointCustomizationStat)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -19,10 +19,10 @@ import CalendarIcon from "CalendarIcon" /* 8610 */;
 import MicrophoneIcon from "MicrophoneIcon" /* 10506 */;
 import ServerIcon from "ServerIcon" /* 11447 */;
 import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12646 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12860 */;
-import CheckpointTextDefault from "CheckpointText" /* 12861 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12891 */;
-import CheckpointTagDefault from "CheckpointTag" /* 12900 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12861 */;
+import CheckpointTextDefault from "CheckpointText" /* 12862 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12892 */;
+import CheckpointTagDefault from "CheckpointTag" /* 12901 */;
 import react from "react" /* 19 */;
 import CheckpointStore from "CheckpointStore" /* 12629 */;
 import Fragment from "Fragment" /* 21 */;

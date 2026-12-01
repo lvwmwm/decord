@@ -1,9 +1,9 @@
-// Module ID: 20368
-// Function ID: 20369
+// Module ID: 20369
+// Function ID: 20370
 // Name: QuestFetchManager
-// Dependencies: [5, 8376, 1088, 7476, 9895, 1243, 9896, 1380, 6963, 20369, 2]
+// Dependencies: [5, 8376, 1088, 7476, 9895, 1243, 9896, 1380, 6963, 20370, 2]
 
-// Module 20368 (QuestFetchManager)
+// Module 20369 (QuestFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;

@@ -1,17 +1,17 @@
-// Module ID: 14473
-// Function ID: 14474
+// Module ID: 14474
+// Function ID: 14475
 // Name: EditAvatarDecorationSection
-// Dependencies: [19, 17, 6317, 1415, 21, 5044, 14474, 14468, 14475, 6381, 9420, 2]
+// Dependencies: [19, 17, 6317, 1415, 21, 5044, 14475, 14469, 14476, 6381, 9420, 2]
 
-// Module 14473 (EditAvatarDecorationSection)
+// Module 14474 (EditAvatarDecorationSection)
 import react_native from "react-native" /* 17 */;
 import AvatarDecorationConstants from "AvatarDecorationConstants" /* 1415 */;
 import AvatarDecorationRecord from "AvatarDecorationRecord" /* 6317 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 9420 */;
-import useAvatarDecorationSections from "useAvatarDecorationSections" /* 14468 */;
-import useCollectibleListLayout from "useCollectibleListLayout" /* 14474 */;
-import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 14475 */;
+import useAvatarDecorationSections from "useAvatarDecorationSections" /* 14469 */;
+import useCollectibleListLayout from "useCollectibleListLayout" /* 14475 */;
+import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 14476 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
@@ -60,7 +60,7 @@ const memoResult = react.memo((size) => {
         return metroImportDefault(CollectiblesEditUserProfileListItems.EditCollectiblesListItemNone, obj2, "none");
       } else if (avatarDecoration === useAvatarDecorationSections.SHOP_ITEM) {
         const obj3 = { size, analyticsSource: AnalyticsLocationDefault.EDIT_AVATAR_DECORATION_SHEET };
-        const EditCollectiblesListItemShop = tmp(14475).EditCollectiblesListItemShop;
+        const EditCollectiblesListItemShop = tmp(14476).EditCollectiblesListItemShop;
         return metroImportDefault(EditCollectiblesListItemShop, obj3, "shop");
       } else if (isAvatarDecorationRecord(avatarDecoration)) {
         const obj4 = { avatarDecoration, isSelected: require === avatarDecoration.skuId, setSelectedAvatarDecoration, isTryItOut, size };

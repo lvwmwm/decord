@@ -1,14 +1,14 @@
-// Module ID: 17632
-// Function ID: 17633
+// Module ID: 17633
+// Function ID: 17634
 // Name: NotifyFriendsOnProfileUpdateSetting
-// Dependencies: [9556, 11972, 1112, 3080, 4869, 17633, 2]
+// Dependencies: [9556, 11972, 1112, 3080, 4869, 17634, 2]
 
-// Module 17632 (NotifyFriendsOnProfileUpdateSetting)
+// Module 17633 (NotifyFriendsOnProfileUpdateSetting)
 import intl2 from "intl" /* 1112 */;
 import _modDef3080 from "module_3080" /* 3080 */;
 import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import NotifyFriendsOnProfileUpdateUtils from "NotifyFriendsOnProfileUpdateUtils" /* 17633 */;
+import NotifyFriendsOnProfileUpdateUtils from "NotifyFriendsOnProfileUpdateUtils" /* 17634 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

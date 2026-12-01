@@ -1,13 +1,13 @@
-// Module ID: 18147
-// Function ID: 18148
+// Module ID: 18148
+// Function ID: 18149
 // Name: GuildsBarPendingGuild
-// Dependencies: [19, 5078, 4911, 5077, 6165, 21, 5044, 575, 18098, 5608, 504, 7053, 18129, 18101, 5080, 6998, 18051, 18136, 18090, 1655, 18118, 5731, 2]
+// Dependencies: [19, 5078, 4911, 5077, 6165, 21, 5044, 575, 18099, 5608, 504, 7053, 18130, 18102, 5080, 6998, 18052, 18137, 18091, 1655, 18119, 5731, 2]
 
-// Module 18147 (GuildsBarPendingGuild)
+// Module 18148 (GuildsBarPendingGuild)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import GuildIcon from "GuildIcon" /* 7053 */;
-import getGuildsBarGuildMenuItemsDefault from "getGuildsBarGuildMenuItems" /* 18090 */;
+import getGuildsBarGuildMenuItemsDefault from "getGuildsBarGuildMenuItems" /* 18091 */;
 import react from "react" /* 19 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5078 */;
 import GuildRecord from "GuildRecord" /* 4911 */;

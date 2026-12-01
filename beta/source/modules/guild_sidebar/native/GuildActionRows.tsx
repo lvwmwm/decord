@@ -1,10 +1,10 @@
-// Module ID: 17945
-// Function ID: 17946
+// Module ID: 17946
+// Function ID: 17947
 // Name: GuildActionRows
-// Dependencies: [19, 17, 8292, 6933, 6124, 7453, 6169, 21, 5044, 575, 12039, 5076, 4877, 563, 8288, 6131, 12038, 2121, 13352, 13247, 1112, 15092, 2]
+// Dependencies: [19, 17, 8292, 6933, 6124, 7453, 6169, 21, 5044, 575, 12039, 5076, 4877, 563, 8288, 6131, 12038, 2121, 13353, 13248, 1112, 15093, 2]
 // Exports: GuildRolesAndChannelsRow
 
-// Module 17945 (GuildActionRows)
+// Module 17946 (GuildActionRows)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -54,9 +54,9 @@ export function GuildRolesAndChannelsRow(guild) {
     const obj2 = { guildId: id };
     obj.pushLazy(asyncRequire(12038, dependencyMap.paths), obj2, closure_7);
   }, items2);
-  let SELECTED = guild(13352).ChannelModes.DEFAULT;
+  let SELECTED = guild(13353).ChannelModes.DEFAULT;
   if (selected) {
-    SELECTED = tmp5(13352).ChannelModes.SELECTED;
+    SELECTED = tmp5(13353).ChannelModes.SELECTED;
   }
   let tmp10 = !result;
   if (result) {
@@ -67,9 +67,9 @@ export function GuildRolesAndChannelsRow(guild) {
   }
   let tmp11 = null;
   if (tmp10) {
-    tmp11 = <View style={tmp.channelInfoContainer}>{jsx(guild(13247).NewBadge, {})}</View>;
+    tmp11 = <View style={tmp.channelInfoContainer}>{jsx(guild(13248).NewBadge, {})}</View>;
   }
-  tmp2(13352);
+  tmp2(13353);
   const intl = tmp5(1112).intl;
   const string = intl.string;
   const t = tmp5(1112).t;
@@ -78,7 +78,7 @@ export function GuildRolesAndChannelsRow(guild) {
   } else {
     stringResult = string(t.et6wav);
   }
-  const BaseChannelName = tmp5(13352).BaseChannelName;
+  const BaseChannelName = tmp5(13353).BaseChannelName;
   const intl2 = tmp5(1112).intl;
   const string2 = intl2.string;
   const t2 = tmp5(1112).t;
@@ -87,7 +87,7 @@ export function GuildRolesAndChannelsRow(guild) {
   } else {
     string2(t2.et6wav);
   }
-  ({ mode: SELECTED, IconComponent: guild(15092).ChannelListMagnifyingGlassIcon });
-  const BaseChannelIcon = tmp5(13352).BaseChannelIcon;
+  ({ mode: SELECTED, IconComponent: guild(15093).ChannelListMagnifyingGlassIcon });
+  const BaseChannelIcon = tmp5(13353).BaseChannelIcon;
   return <tmp2Result onPress={callback} style={tmp.container} accessible accessibilityLabel={stringResult} accessibilityState={{ selected }} mode={SELECTED} name={null} icon={null} channelInfo={tmp11} />;
 }

@@ -1,10 +1,10 @@
-// Module ID: 13881
-// Function ID: 13882
+// Module ID: 13882
+// Function ID: 13883
 // Name: NitroHomeBadgeDirectoryExperiment
 // Dependencies: [1452, 2]
 // Exports: useIsNitroHomeBadgeDirectoryEnabled
 
-// Module 13881 (NitroHomeBadgeDirectoryExperiment)
+// Module 13882 (NitroHomeBadgeDirectoryExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

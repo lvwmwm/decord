@@ -1,10 +1,10 @@
-// Module ID: 19692
-// Function ID: 19693
+// Module ID: 19693
+// Function ID: 19694
 // Name: background_sync/BackgroundSync
-// Dependencies: [32, 5, 4897, 4893, 6933, 2120, 8255, 1071, 6928, 6884, 4915, 3, 1088, 510, 10780, 1380, 572, 1243, 1257, 4922, 1286, 4923, 11, 12, 8318, 8321, 8319, 17212, 8253, 1256, 8263, 2]
+// Dependencies: [32, 5, 4897, 4893, 6933, 2120, 8255, 1071, 6928, 6884, 4915, 3, 1088, 510, 10780, 1380, 572, 1243, 1257, 4922, 1286, 4923, 11, 12, 8318, 8321, 8319, 17213, 8253, 1256, 8263, 2]
 // Exports: backgroundSync
 
-// Module 19692 (background_sync/BackgroundSync)
+// Module 19693 (background_sync/BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import Storage4 from "Storage" /* 510 */;

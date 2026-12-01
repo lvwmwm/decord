@@ -1,9 +1,9 @@
-// Module ID: 18194
-// Function ID: 18195
+// Module ID: 18195
+// Function ID: 18196
 // Name: YouBarAvatar
-// Dependencies: [5, 32, 19, 17, 5045, 7655, 1388, 16698, 1071, 21, 5044, 575, 504, 1187, 5105, 1655, 6945, 9421, 5645, 1708, 5608, 9420, 14463, 5260, 8110, 2121, 5304, 2]
+// Dependencies: [5, 32, 19, 17, 5045, 7655, 1388, 16699, 1071, 21, 5044, 575, 504, 1187, 5105, 1655, 6945, 9421, 5645, 1708, 5608, 9420, 14464, 5260, 8110, 2121, 5304, 2]
 
-// Module 18194 (YouBarAvatar)
+// Module 18195 (YouBarAvatar)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1187 */;
@@ -18,7 +18,7 @@ import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
 import UserStore from "UserStore" /* 1388 */;
-import YouBarConstants from "YouBarConstants" /* 16698 */;
+import YouBarConstants from "YouBarConstants" /* 16699 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
@@ -303,13 +303,13 @@ function YouBarAvatarLarge(transitionState) {
     if (tmp46Result) {
       const obj9 = { size: tmp2Result20.getDecorationSizeForAvatarSize(size), avatarDecoration, decorationStyle: rect1, animate: stateFromStores1 && "always", cutout: getDecorationCutoutForAvatarCutout(memo, (tmp2Result24.getDecorationSizeForAvatarSize(size) - tmp5) / 2) };
       const tmp40Result4 = OFFLINE(9420);
-      tmp2Result20 = tmp2(14463);
+      tmp2Result20 = tmp2(14464);
       rect1 = { position: "absolute", top: -tmp2Result21.getDecorationSizeForAvatarSize(size) - tmp5 / 2, left: -tmp2Result22.getDecorationSizeForAvatarSize(size) - tmp5 / 2 };
-      tmp2Result21 = tmp2(14463);
-      tmp2Result22 = tmp2(14463);
-      getDecorationCutoutForAvatarCutout = tmp2(14463).getDecorationCutoutForAvatarCutout;
-      tmp2(14463);
-      tmp2Result24 = tmp2(14463);
+      tmp2Result21 = tmp2(14464);
+      tmp2Result22 = tmp2(14464);
+      getDecorationCutoutForAvatarCutout = tmp2(14464).getDecorationCutoutForAvatarCutout;
+      tmp2(14464);
+      tmp2Result24 = tmp2(14464);
       tmp46Result = tmp46(tmp40Result4, obj9, avatarDecoration.asset);
     }
     items8[3] = tmp46Result;

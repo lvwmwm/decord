@@ -1,10 +1,10 @@
-// Module ID: 14897
-// Function ID: 14898
+// Module ID: 14898
+// Function ID: 14899
 // Name: AddOrOpenAppButton
-// Dependencies: [5, 32, 19, 10049, 1071, 1501, 21, 13118, 10113, 5258, 7539, 13101, 5725, 1381, 12485, 11270, 1112, 5642, 575, 6972, 7848, 5229, 1628, 1257, 2]
+// Dependencies: [5, 32, 19, 10049, 1071, 1501, 21, 13119, 10113, 5258, 7539, 13102, 5725, 1381, 12485, 11270, 1112, 5642, 575, 6972, 7848, 5229, 1628, 1257, 2]
 // Exports: default
 
-// Module 14897 (AddOrOpenAppButton)
+// Module 14898 (AddOrOpenAppButton)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;
@@ -13,8 +13,8 @@ import ToastUtils from "ToastUtils" /* 5725 */;
 import ClipboardUtils from "ClipboardUtils" /* 7539 */;
 import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10049 */;
 import ApplicationUtils from "ApplicationUtils" /* 10113 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13101 */;
-import useIsAppDMDefault from "useIsAppDM" /* 13118 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13102 */;
+import useIsAppDMDefault from "useIsAppDM" /* 13119 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

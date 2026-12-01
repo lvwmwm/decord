@@ -1,24 +1,24 @@
-// Module ID: 18389
-// Function ID: 18390
+// Module ID: 18390
+// Function ID: 18391
 // Name: GuildOpenNotificationNudge
-// Dependencies: [32, 19, 4956, 4915, 5077, 6168, 13390, 13391, 1071, 21, 504, 18390, 1112, 17112, 13392, 7462, 5095, 9562, 4877, 13393, 5258, 18389, 2121, 2]
+// Dependencies: [32, 19, 4956, 4915, 5077, 6168, 13391, 13392, 1071, 21, 504, 18391, 1112, 17113, 13393, 7462, 5095, 9562, 4877, 13394, 5258, 18390, 2121, 2]
 // Exports: default, useGuildOpenNudge
 
-// Module 18389 (GuildOpenNotificationNudge)
+// Module 18390 (GuildOpenNotificationNudge)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7462 */;
-import PushNotificationPermissionStore2 from "PushNotificationPermissionStore" /* 13390 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13393 */;
-import NotificationNudgeBottomSheetDefault from "NotificationNudgeBottomSheet" /* 18390 */;
+import PushNotificationPermissionStore2 from "PushNotificationPermissionStore" /* 13391 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13394 */;
+import NotificationNudgeBottomSheetDefault from "NotificationNudgeBottomSheet" /* 18391 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 4956 */;
 import GuildStore from "GuildStore" /* 4915 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13391 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -81,9 +81,9 @@ export function useGuildOpenNudge() {
     }
     return guildId;
   });
-  let obj2 = stateFromStores3(17112);
+  let obj2 = stateFromStores3(17113);
   const inHoldout = obj2.useConfig({ location: "useGuildOpenNudge" }).inHoldout;
-  let obj3 = stateFromStores(13392);
+  let obj3 = stateFromStores(13393);
   const canSeePushNotificationNudge = obj3.useCanSeePushNotificationNudge();
   const items1 = [UserGuildSettingsStore];
   const obj4 = stateFromStores(504);
@@ -194,7 +194,7 @@ export function useGuildOpenNudge() {
       const result = obj.setPushPermissionReactivationSeen(PermissionPromptType.GUILD_OPEN_BOTTOM_SHEET);
       const obj3 = { guildId: tmp, markAsDismissed };
       const obj2 = ActionSheetActionCreatorsDefault;
-      obj2.openLazy(asyncRequire(18389, dependencyMap.paths), c16, obj3);
+      obj2.openLazy(asyncRequire(18390, dependencyMap.paths), c16, obj3);
     }
   }, items6);
 }

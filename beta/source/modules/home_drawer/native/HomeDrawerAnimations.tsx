@@ -1,9 +1,9 @@
-// Module ID: 17760
-// Function ID: 17761
+// Module ID: 17761
+// Function ID: 17762
 // Name: HomeDrawerAnimations
 // Dependencies: [1655, 2]
 
-// Module 17760 (HomeDrawerAnimations)
+// Module 17761 (HomeDrawerAnimations)
 import _mod1655 from "module_1655" /* 1655 */;
 import size from "module_2" /* 2 */;
 

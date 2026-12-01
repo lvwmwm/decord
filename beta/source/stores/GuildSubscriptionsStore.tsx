@@ -1,14 +1,14 @@
 // Module ID: 7631
 // Function ID: 7632
 // Name: GuildSubscriptionsStore
-// Dependencies: [32, 5661, 4977, 7632, 502, 7654, 6953, 4893, 6167, 4956, 4915, 5852, 4986, 4947, 5077, 1071, 14774, 572, 12, 4918, 504, 2]
+// Dependencies: [32, 5661, 4977, 7632, 502, 7654, 6953, 4893, 6167, 4956, 4915, 5852, 4986, 4947, 5077, 1071, 14775, 572, 12, 4918, 504, 2]
 
 // Module 7631 (GuildSubscriptionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FavoritesUtils from "FavoritesUtils" /* 4918 */;
 import ChannelMemberStore from "ChannelMemberStore" /* 7654 */;
-import GuildSubscriptionsDefault from "GuildSubscriptions" /* 14774 */;
+import GuildSubscriptionsDefault from "GuildSubscriptions" /* 14775 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ExperimentStore from "ExperimentStore" /* 5661 */;
 import LurkingStore from "LurkingStore" /* 4977 */;

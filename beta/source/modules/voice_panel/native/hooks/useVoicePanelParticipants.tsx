@@ -1,10 +1,10 @@
-// Module ID: 19475
-// Function ID: 19476
+// Module ID: 19476
+// Function ID: 19477
 // Name: useVoicePanelParticipants
-// Dependencies: [32, 19, 6934, 6854, 502, 4893, 5852, 5692, 5855, 11792, 1071, 10273, 18263, 504, 17977, 11791, 11794, 2]
+// Dependencies: [32, 19, 6934, 6854, 502, 4893, 5852, 5692, 5855, 11792, 1071, 10273, 18264, 504, 17978, 11791, 11794, 2]
 // Exports: default, useChunkedParticipants
 
-// Module 19475 (useVoicePanelParticipants)
+// Module 19476 (useVoicePanelParticipants)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

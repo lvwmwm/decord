@@ -1,10 +1,10 @@
-// Module ID: 17548
-// Function ID: 17549
+// Module ID: 17549
+// Function ID: 17550
 // Name: useCollectiblesShopHeader
-// Dependencies: [19, 17, 1388, 1073, 1071, 6872, 6138, 21, 5044, 575, 13111, 5635, 1112, 504, 9441, 9895, 16510, 6311, 6381, 7492, 1257, 5258, 9891, 6875, 6131, 6134, 9444, 7945, 9790, 9068, 17549, 1502, 2]
+// Dependencies: [19, 17, 1388, 1073, 1071, 6872, 6138, 21, 5044, 575, 13112, 5635, 1112, 504, 9441, 9895, 16511, 6311, 6381, 7492, 1257, 5258, 9891, 6875, 6131, 6134, 9444, 7945, 9790, 9068, 17550, 1502, 2]
 // Exports: default
 
-// Module 17548 (useCollectiblesShopHeader)
+// Module 17549 (useCollectiblesShopHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -16,7 +16,7 @@ import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 61
 import Constants2 from "Constants" /* 6138 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
 import QuestConstants from "QuestConstants" /* 6872 */;
-import ShopIcon from "ShopIcon" /* 13111 */;
+import ShopIcon from "ShopIcon" /* 13112 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;

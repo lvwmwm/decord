@@ -1,10 +1,10 @@
-// Module ID: 19163
-// Function ID: 19164
+// Module ID: 19164
+// Function ID: 19165
 // Name: YouExpiringTrialOfferCard
-// Dependencies: [19, 17, 15220, 1071, 9127, 1390, 21, 1088, 5044, 575, 19164, 1257, 1112, 2170, 563, 9137, 9134, 19162, 2189, 5635, 2175, 6153, 1187, 9638, 5599, 7557, 2]
+// Dependencies: [19, 17, 15221, 1071, 9127, 1390, 21, 1088, 5044, 575, 19165, 1257, 1112, 2170, 563, 9137, 9134, 19163, 2189, 5635, 2175, 6153, 1187, 9638, 5599, 7557, 2]
 // Exports: default
 
-// Module 19163 (YouExpiringTrialOfferCard)
+// Module 19164 (YouExpiringTrialOfferCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
@@ -14,9 +14,9 @@ import _modDef2170 from "module_2170" /* 2170 */;
 import LinearGradientDefault from "LinearGradient" /* 5599 */;
 import ColorConstants from "ColorConstants" /* 9127 */;
 import useCountdownDefault from "useCountdown" /* 9134 */;
-import NoticeActionCreatorsDefault from "NoticeActionCreators" /* 19164 */;
+import NoticeActionCreatorsDefault from "NoticeActionCreators" /* 19165 */;
 import react from "react" /* 19 */;
-import NoticeStore from "NoticeStore" /* 15220 */;
+import NoticeStore from "NoticeStore" /* 15221 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
@@ -87,7 +87,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
     }
   }
   const time = tmp7(num, closure_15);
-  const tmp4Result = tmp4(19162);
+  const tmp4Result = tmp4(19163);
   shouldShowExpiringTrialOfferCard = tmp4Result.useShouldShowExpiringTrialOfferCard();
   const items1 = [stateFromStores, shouldShowExpiringTrialOfferCard, premiumTrialOffer];
   const effect = stateFromStores.useEffect(() => {

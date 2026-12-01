@@ -1,14 +1,14 @@
-// Module ID: 16942
-// Function ID: 16943
+// Module ID: 16943
+// Function ID: 16944
 // Name: AndroidClassicChatFontScaleSetting
-// Dependencies: [16891, 9556, 4959, 1264, 1112, 11972, 1380, 2]
+// Dependencies: [16892, 9556, 4959, 1264, 1112, 11972, 1380, 2]
 
-// Module 16942 (AndroidClassicChatFontScaleSetting)
+// Module 16943 (AndroidClassicChatFontScaleSetting)
 import intl2 from "intl" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import _slicedToArray from "_slicedToArray" /* 4959 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import FontScaleStore from "FontScaleStore" /* 16891 */;
+import FontScaleStore from "FontScaleStore" /* 16892 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

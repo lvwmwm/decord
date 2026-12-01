@@ -1,16 +1,16 @@
-// Module ID: 16478
-// Function ID: 16479
+// Module ID: 16479
+// Function ID: 16480
 // Name: UserSettingsSessions
-// Dependencies: [32, 19, 17, 1388, 1071, 21, 5044, 6823, 575, 16295, 504, 16479, 6116, 6141, 1112, 6145, 7481, 5635, 1256, 6153, 1187, 7753, 1502, 16480, 7348, 16481, 13365, 10581, 7325, 16482, 2]
+// Dependencies: [32, 19, 17, 1388, 1071, 21, 5044, 6823, 575, 16296, 504, 16480, 6116, 6141, 1112, 6145, 7481, 5635, 1256, 6153, 1187, 7753, 1502, 16481, 7348, 16482, 13366, 10581, 7325, 16483, 2]
 // Exports: default
 
-// Module 16478 (UserSettingsSessions)
+// Module 16479 (UserSettingsSessions)
 import nativeDefault from "native" /* 575 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7348 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 10581 */;
-import AuthSessionsActionCreators from "AuthSessionsActionCreators" /* 16479 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 16480 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 16481 */;
+import AuthSessionsActionCreators from "AuthSessionsActionCreators" /* 16480 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 16481 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 16482 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -54,7 +54,7 @@ function UserSettingsSessions() {
   let tmp21Result;
   let tmp7;
   const tmp = closure_13();
-  let obj = otherSessions(16295);
+  let obj = otherSessions(16296);
   let authSessions = obj.useAuthSessions();
   ({ currentSession, otherSessions } = authSessions);
   const items = [UserStore];
@@ -199,10 +199,10 @@ function SessionInfo(session) {
           if ("android" !== trimmed) {
             if ("horizon os" === trimmed) {
               tmp9 = session;
-              obj = { text: os, iconSource: AssetRegistryDefault2, IconComponent: session(16482).VrHeadsetIcon };
-              const obj2 = { text: os, iconSource: AssetRegistryDefault2, IconComponent: session(16482).VrHeadsetIcon };
+              obj = { text: os, iconSource: AssetRegistryDefault2, IconComponent: session(16483).VrHeadsetIcon };
+              const obj2 = { text: os, iconSource: AssetRegistryDefault2, IconComponent: session(16483).VrHeadsetIcon };
             } else {
-              obj = { text: os, iconSource: AssetRegistryDefault4, IconComponent: session(13365).ScreenIcon };
+              obj = { text: os, iconSource: AssetRegistryDefault4, IconComponent: session(13366).ScreenIcon };
               tmp9 = session;
             }
           }
@@ -214,7 +214,7 @@ function SessionInfo(session) {
       let formatDateResult = null;
       ({ text, iconSource, IconComponent } = obj);
       if (!current) {
-        const tmp9Result = tmp9(16295);
+        const tmp9Result = tmp9(16296);
         formatDateResult = tmp9Result.formatDate(session.approx_last_used_time);
       }
       const items = [text, platform];
@@ -273,7 +273,7 @@ function SessionInfo(session) {
       return closure_10(TableRow, obj12);
     }
   }
-  const obj19 = { text: intl.string(session(1112).t.cDHCNY), iconSource: AssetRegistryDefault4, IconComponent: session(13365).ScreenIcon };
+  const obj19 = { text: intl.string(session(1112).t.cDHCNY), iconSource: AssetRegistryDefault4, IconComponent: session(13366).ScreenIcon };
   intl = session(1112).intl;
   tmp9 = session;
   obj = obj19;

@@ -1,9 +1,9 @@
-// Module ID: 14940
-// Function ID: 14941
+// Module ID: 14941
+// Function ID: 14942
 // Name: ChannelAnimationConstants
 // Dependencies: [5645, 2]
 
-// Module 14940 (ChannelAnimationConstants)
+// Module 14941 (ChannelAnimationConstants)
 import spring_spring from "spring/spring" /* 5645 */;
 import size from "module_2" /* 2 */;
 

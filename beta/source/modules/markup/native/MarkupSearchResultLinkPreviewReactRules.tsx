@@ -1,10 +1,10 @@
-// Module ID: 19017
-// Function ID: 19018
+// Module ID: 19018
+// Function ID: 19019
 // Name: MarkupSearchResultLinkPreviewReactRules
 // Dependencies: [10651, 2]
 // Exports: createSearchResultLinkPreviewReactRules
 
-// Module 19017 (MarkupSearchResultLinkPreviewReactRules)
+// Module 19018 (MarkupSearchResultLinkPreviewReactRules)
 import MarkupMessagePreviewReactRules from "MarkupMessagePreviewReactRules" /* 10651 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 19454
-// Function ID: 19455
+// Module ID: 19455
+// Function ID: 19456
 // Name: PlayableActivityFrameHeader
-// Dependencies: [19, 17, 5670, 6872, 21, 5044, 575, 19455, 19449, 19434, 7692, 5304, 16574, 5635, 1112, 4728, 7945, 7248, 6053, 2]
+// Dependencies: [19, 17, 5670, 6872, 21, 5044, 575, 19456, 19450, 19435, 7692, 5304, 16575, 5635, 1112, 4728, 7945, 7248, 6053, 2]
 // Exports: default
 
-// Module 19454 (PlayableActivityFrameHeader)
+// Module 19455 (PlayableActivityFrameHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
@@ -58,7 +58,7 @@ export default function PlayableActivityFrameHeader(arg0) {
   let productName;
   let tmp9;
   let wrapperOffset;
-  const f135063 = () => {
+  const f135068 = () => {
     const obj = require("leaveFrame");
     return obj.leaveFrame(closure_1_0);
   };
@@ -67,7 +67,7 @@ export default function PlayableActivityFrameHeader(arg0) {
   let setMode;
   function onLeave() {
     setMode(ActivityPanelModes.DISCONNECTED);
-    const timerId = setTimeout(f135063, 400);
+    const timerId = setTimeout(f135068, 400);
   }
   let tmp = closure_9();
   const tmp4 = isClaimed(setMode[7])(playable.id);
@@ -133,7 +133,7 @@ export default function PlayableActivityFrameHeader(arg0) {
       } else {
         setMode(ActivityPanelModes.DISCONNECTED);
         const _setTimeout = setTimeout;
-        const timerId = setTimeout(f135063, 400);
+        const timerId = setTimeout(f135068, 400);
       }
     }
   };

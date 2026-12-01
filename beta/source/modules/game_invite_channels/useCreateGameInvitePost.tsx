@@ -1,10 +1,10 @@
-// Module ID: 13819
-// Function ID: 13820
+// Module ID: 13820
+// Function ID: 13821
 // Name: useCreateGameInvitePost
 // Dependencies: [5, 32, 19, 7656, 7655, 8352, 1071, 4900, 12472, 9995, 504, 12296, 10062, 8353, 2]
 // Exports: useCreateGameInvitePost
 
-// Module 13819 (useCreateGameInvitePost)
+// Module 13820 (useCreateGameInvitePost)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 4900 */;
 import SlowmodeStore2 from "SlowmodeStore" /* 8352 */;

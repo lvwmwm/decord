@@ -1,16 +1,16 @@
-// Module ID: 14452
-// Function ID: 14453
+// Module ID: 14453
+// Function ID: 14454
 // Name: GuildSpaceSystemMessage
-// Dependencies: [32, 4893, 1388, 1256, 1112, 2720, 12010, 14380, 14381, 14453, 14454, 2]
+// Dependencies: [32, 4893, 1388, 1256, 1112, 2720, 12010, 14381, 14382, 14454, 14455, 2]
 // Exports: createGuildSpaceSystemMessage
 
-// Module 14452 (GuildSpaceSystemMessage)
+// Module 14453 (GuildSpaceSystemMessage)
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import _modDef2720 from "module_2720" /* 2720 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14380 */;
-import GuildSpaceLeaderboardSystemMessage from "GuildSpaceLeaderboardSystemMessage" /* 14453 */;
-import GuildSpaceMusicSystemMessage from "GuildSpaceMusicSystemMessage" /* 14454 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14381 */;
+import GuildSpaceLeaderboardSystemMessage from "GuildSpaceLeaderboardSystemMessage" /* 14454 */;
+import GuildSpaceMusicSystemMessage from "GuildSpaceMusicSystemMessage" /* 14455 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
 import UserStore from "UserStore" /* 1388 */;
@@ -58,12 +58,12 @@ export function createGuildSpaceSystemMessage(message) {
         obj4 = { userId: tmp22.id, message, author: userAuthorWithProcessedColor, roleStyle };
         if (null != tmp23) {
           const obj5 = { userId: tmp23.id, message, author: userAuthorWithProcessedColor1, roleStyle };
-          tmp12 = tmp15(14380)(obj5);
+          tmp12 = tmp15(14381)(obj5);
         }
         formatToPartsResult = formatToParts(zUiZPF, obj3);
       }
       const obj6 = { content: formatToPartsResult };
-      const merged = Object.assign(tmp15(14381)(message));
+      const merged = Object.assign(tmp15(14382)(message));
       guildSpaceLeaderboardSystemMessage = obj6;
     }
     const intl = tmp9(1112).intl;

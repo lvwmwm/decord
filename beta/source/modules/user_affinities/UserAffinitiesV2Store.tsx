@@ -12,15 +12,15 @@ import size from "module_2" /* 2 */;
 
 let _null;
 
-const f93622 = (otherUserId) => !blockedOrIgnored.isBlockedOrIgnored(otherUserId.otherUserId);
-const f93623 = (otherUserId) => {
+const f93625 = (otherUserId) => !blockedOrIgnored.isBlockedOrIgnored(otherUserId.otherUserId);
+const f93626 = (otherUserId) => {
   const items = [otherUserId.otherUserId, otherUserId];
   return items;
 };
 function recomputeAffinities() {
   const userAffinities = obj.userAffinities;
-  const found = userAffinities.filter(f93622);
-  map = new Map(found.map(f93623));
+  const found = userAffinities.filter(f93625);
+  map = new Map(found.map(f93626));
   if (null != _null) {
     let value = map.get(_null.otherUserId);
     if (value == null) {
@@ -53,10 +53,10 @@ class UserAffinitiesV2Store extends PersistedStore {
       obj.lastFetched = userAffinities.lastFetched;
       const _Map = Map;
       const userAffinities1 = obj.userAffinities;
-      const found = userAffinities1.filter(f93622);
+      const found = userAffinities1.filter(f93625);
       const self2 = this;
       const self3 = this;
-      map = new Map(found.map(f93623));
+      map = new Map(found.map(f93626));
       if (null != _null) {
         let value = map.get(_null.otherUserId);
         if (value == null) {
@@ -158,8 +158,8 @@ const obj2 = {
     c3 = false;
     obj.userAffinities = affineUsers;
     const userAffinities = obj.userAffinities;
-    const found = userAffinities.filter(f93622);
-    map = new Map(found.map(f93623));
+    const found = userAffinities.filter(f93625);
+    map = new Map(found.map(f93626));
     if (null != _null) {
       let value = map.get(_null.otherUserId);
       if (value == null) {

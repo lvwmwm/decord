@@ -1,15 +1,15 @@
-// Module ID: 16362
-// Function ID: 16363
+// Module ID: 16363
+// Function ID: 16364
 // Name: DiscoveryByPhoneSetting
-// Dependencies: [9556, 1071, 1112, 4869, 1406, 13686, 11972, 2]
+// Dependencies: [9556, 1071, 1112, 4869, 1406, 13687, 11972, 2]
 
-// Module 16362 (DiscoveryByPhoneSetting)
+// Module 16363 (DiscoveryByPhoneSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
 import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13686 */;
+import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13687 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

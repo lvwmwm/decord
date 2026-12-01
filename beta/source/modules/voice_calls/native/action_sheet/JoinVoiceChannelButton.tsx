@@ -1,10 +1,10 @@
-// Module ID: 14346
-// Function ID: 14347
+// Module ID: 14347
+// Function ID: 14348
 // Name: JoinVoiceChannelButton
 // Dependencies: [19, 17, 4976, 1071, 21, 5044, 10346, 504, 1112, 2020, 6798, 5642, 2]
 // Exports: default
 
-// Module 14346 (JoinVoiceChannelButton)
+// Module 14347 (JoinVoiceChannelButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;

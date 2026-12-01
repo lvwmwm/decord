@@ -1,9 +1,9 @@
-// Module ID: 19527
-// Function ID: 19528
+// Module ID: 19528
+// Function ID: 19529
 // Name: VoicePanelNoStageSpeakersCard
 // Dependencies: [19, 21, 5044, 575, 7056, 5635, 1112, 4376, 2]
 
-// Module 19527 (VoicePanelNoStageSpeakersCard)
+// Module 19528 (VoicePanelNoStageSpeakersCard)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;

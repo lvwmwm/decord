@@ -1,9 +1,9 @@
-// Module ID: 17841
-// Function ID: 17842
+// Module ID: 17842
+// Function ID: 17843
 // Name: MessagesItemSuggestedFriendsHeader
 // Dependencies: [19, 17, 21, 5635, 575, 5044, 1655, 8621, 10593, 1112, 2]
 
-// Module 17841 (MessagesItemSuggestedFriendsHeader)
+// Module 17842 (MessagesItemSuggestedFriendsHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1655 from "module_1655" /* 1655 */;
 import Text_Text from "Text/Text" /* 5635 */;

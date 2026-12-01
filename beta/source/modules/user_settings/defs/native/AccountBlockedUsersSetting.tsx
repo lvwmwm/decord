@@ -1,9 +1,9 @@
-// Module ID: 16311
-// Function ID: 16312
+// Module ID: 16312
+// Function ID: 16313
 // Name: AccountBlockedUsersSetting
-// Dependencies: [4986, 9556, 1071, 504, 1112, 11972, 9077, 16312, 2]
+// Dependencies: [4986, 9556, 1071, 504, 1112, 11972, 9077, 16313, 2]
 
-// Module 16311 (AccountBlockedUsersSetting)
+// Module 16312 (AccountBlockedUsersSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;

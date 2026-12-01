@@ -1,10 +1,10 @@
-// Module ID: 16707
-// Function ID: 16708
+// Module ID: 16708
+// Function ID: 16709
 // Name: QuestDockDismissalToast
 // Dependencies: [5726, 1112, 5748, 2]
 // Exports: displayQuestDismissalToast
 
-// Module 16707 (QuestDockDismissalToast)
+// Module 16708 (QuestDockDismissalToast)
 import intl2 from "intl" /* 1112 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5748 */;

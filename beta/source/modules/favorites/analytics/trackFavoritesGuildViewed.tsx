@@ -1,10 +1,10 @@
-// Module ID: 19097
-// Function ID: 19098
+// Module ID: 19098
+// Function ID: 19099
 // Name: trackFavoritesGuildViewed
 // Dependencies: [1388, 4896, 1071, 1390, 2110, 1257, 10754, 2]
 // Exports: default
 
-// Module 19097 (trackFavoritesGuildViewed)
+// Module 19098 (trackFavoritesGuildViewed)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;

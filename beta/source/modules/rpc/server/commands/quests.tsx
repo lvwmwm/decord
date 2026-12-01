@@ -1,9 +1,9 @@
-// Module ID: 15942
-// Function ID: 15943
+// Module ID: 15943
+// Function ID: 15944
 // Name: quests
-// Dependencies: [8376, 1071, 15881, 5782, 10223, 8391, 7645, 1257, 572, 9994, 2]
+// Dependencies: [8376, 1071, 15882, 5782, 10223, 8391, 7645, 1257, 572, 9994, 2]
 
-// Module 15942 (quests)
+// Module 15943 (quests)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 5782 */;
@@ -13,7 +13,7 @@ import QuestMatchingUtils from "QuestMatchingUtils" /* 9994 */;
 import RPCHelpers from "RPCHelpers" /* 10223 */;
 import QuestStore from "QuestStore" /* 8376 */;
 import Constants from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15881 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15882 */;
 import size from "module_2" /* 2 */;
 
 let RPCCommands;

@@ -1,9 +1,9 @@
-// Module ID: 13479
-// Function ID: 13480
+// Module ID: 13480
+// Function ID: 13481
 // Name: OwnedGameServersStore
 // Dependencies: [8300, 504, 572, 2]
 
-// Module 13479 (OwnedGameServersStore)
+// Module 13480 (OwnedGameServersStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GameServerConstants from "GameServerConstants" /* 8300 */;

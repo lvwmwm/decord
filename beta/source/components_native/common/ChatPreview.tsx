@@ -1,7 +1,7 @@
 // Module ID: 9087
 // Function ID: 9088
 // Name: ChatPreview
-// Dependencies: [19, 17, 5045, 5259, 4893, 1388, 8226, 21, 5044, 575, 5105, 9088, 8225, 9090, 12018, 12956, 4866, 1112, 12024, 12, 9041, 6127, 12167, 12076, 12035, 6406, 2020, 12212, 9553, 9093, 9092, 12034, 12036, 12075, 12078, 11787, 11789, 12572, 1380, 7481, 6153, 5635, 4869, 504, 1496, 6850, 6834, 2]
+// Dependencies: [19, 17, 5045, 5259, 4893, 1388, 8226, 21, 5044, 575, 5105, 9088, 8225, 9090, 12018, 12957, 4866, 1112, 12024, 12, 9041, 6127, 12167, 12076, 12035, 6406, 2020, 12212, 9553, 9093, 9092, 12034, 12036, 12075, 12078, 11787, 11789, 12572, 1380, 7481, 6153, 5635, 4869, 504, 1496, 6850, 6834, 2]
 // Exports: ChatPreview
 
 // Module 9087 (ChatPreview)
@@ -156,7 +156,7 @@ class ChatPreviewBase extends PureComponent {
         let item1 = items.forEach((arr, index) => {
           let c1;
           let obj8;
-          const f142301 = (message) => {
+          const f142306 = (message) => {
             const content = obj3.content;
             const obj = { rowType: constants2.MESSAGE, changeType: constants.NOOP, roleStyle, message, isFirst: message === closure_0 };
             content.unshift(obj);
@@ -194,7 +194,7 @@ class ChatPreviewBase extends PureComponent {
               tmp8 = obj3;
             }
             obj3 = tmp8;
-            const item = arr.forEach(f142301);
+            const item = arr.forEach(f142306);
             tmp8.revealed = arr[arr.length - 1].id === messages.revealedMessageId;
             tmp8.context = arr[arr.length - 1].id;
             const intl2 = _undefined(changeType[17]).intl;
@@ -210,7 +210,7 @@ class ChatPreviewBase extends PureComponent {
               tmp14 = obj5;
             }
             obj5 = tmp14;
-            const item1 = arr.forEach(f142301);
+            const item1 = arr.forEach(f142306);
             tmp14.revealed = arr[arr.length - 1].id === messages.revealedMessageId;
             tmp14.context = arr[arr.length - 1].id;
             const intl = _undefined(changeType[17]).intl;

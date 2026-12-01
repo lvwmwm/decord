@@ -1,10 +1,10 @@
-// Module ID: 15901
-// Function ID: 15902
+// Module ID: 15902
+// Function ID: 15903
 // Name: resolveGameForProfile
 // Dependencies: [5, 2166, 2142, 1071, 6972, 8720, 2]
 // Exports: default
 
-// Module 15901 (resolveGameForProfile)
+// Module 15902 (resolveGameForProfile)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;

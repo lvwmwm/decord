@@ -1,10 +1,10 @@
-// Module ID: 19744
-// Function ID: 19745
+// Module ID: 19745
+// Function ID: 19746
 // Name: shouldShowLogUploadForCategory
 // Dependencies: [12177, 2]
 // Exports: shouldShowLogUploadForCategory
 
-// Module 19744 (shouldShowLogUploadForCategory)
+// Module 19745 (shouldShowLogUploadForCategory)
 import Constants from "Constants" /* 12177 */;
 import size from "module_2" /* 2 */;
 

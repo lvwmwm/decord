@@ -1,10 +1,10 @@
-// Module ID: 14374
-// Function ID: 14375
+// Module ID: 14375
+// Function ID: 14376
 // Name: ForumPostActions
-// Dependencies: [1071, 8822, 7188, 8600, 1243, 5741, 1112, 2189, 14375, 7445, 1414, 8847, 4988, 4994, 2]
+// Dependencies: [1071, 8822, 7188, 8600, 1243, 5741, 1112, 2189, 14376, 7445, 1414, 8847, 4988, 4994, 2]
 // Exports: createDefaultReaction, createForumPostActions
 
-// Module 14374 (ForumPostActions)
+// Module 14375 (ForumPostActions)
 import Constants from "Constants" /* 1071 */;
 import ReactionUtils from "ReactionUtils" /* 4988 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
@@ -130,7 +130,7 @@ export function createForumPostActions(arg0) {
   }
   let tmp14;
   if (showMediaPostSharePrompt) {
-    const obj = { title: intl2.string(tmp8(1112).t["5uAO7d"]), subtitle: formatToParts(YtCu5p, obj2), cta: intl4.string(tmp8(1112).t.C5UQC9), icon: tmp8Result3.getAssetUriForEmbed(tmp6(14375)), closeIcon: tmp8Result4.getAssetUriForEmbed(tmp6(7445)) };
+    const obj = { title: intl2.string(tmp8(1112).t["5uAO7d"]), subtitle: formatToParts(YtCu5p, obj2), cta: intl4.string(tmp8(1112).t.C5UQC9), icon: tmp8Result3.getAssetUriForEmbed(tmp6(14376)), closeIcon: tmp8Result4.getAssetUriForEmbed(tmp6(7445)) };
     intl2 = tmp8(1112).intl;
     const intl3 = tmp8(1112).intl;
     formatToParts = intl3.formatToParts;

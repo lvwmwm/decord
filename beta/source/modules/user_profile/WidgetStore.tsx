@@ -1,9 +1,9 @@
-// Module ID: 14573
-// Function ID: 14574
+// Module ID: 14574
+// Function ID: 14575
 // Name: WidgetStore
 // Dependencies: [32, 1388, 6164, 504, 1256, 12, 572, 2]
 
-// Module 14573 (WidgetStore)
+// Module 14574 (WidgetStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

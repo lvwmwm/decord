@@ -1,10 +1,10 @@
-// Module ID: 13865
-// Function ID: 13866
+// Module ID: 13866
+// Function ID: 13867
 // Name: BadgeSocialComparison
-// Dependencies: [19, 17, 1388, 6384, 21, 5044, 575, 6139, 13866, 1112, 2154, 9858, 5635, 5731, 13867, 1655, 504, 9872, 2]
+// Dependencies: [19, 17, 1388, 6384, 21, 5044, 575, 6139, 13867, 1112, 2154, 9858, 5635, 5731, 13868, 1655, 504, 9872, 2]
 // Exports: default
 
-// Module 13865 (BadgeSocialComparison)
+// Module 13866 (BadgeSocialComparison)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1655 from "module_1655" /* 1655 */;
@@ -33,9 +33,9 @@ function getActivityStatCount(badge) {
   const tmp3 = badge_id === BadgeId.BadgeId.GAME_VARIETY || badge_id === BadgeId.BadgeId.STREAMING || badge_id === BadgeId.BadgeId.GAME_TIME;
   if (tmp3) {
     if (badge.badge_id === BadgeId.BadgeId.GAME_VARIETY) {
-      let HOURS = tmp(13866).BadgeUnit.GAMES;
+      let HOURS = tmp(13867).BadgeUnit.GAMES;
     } else {
-      HOURS = tmp(13866).BadgeUnit.HOURS;
+      HOURS = tmp(13867).BadgeUnit.HOURS;
     }
     const stats = badge.stats;
     let value;
@@ -81,7 +81,7 @@ function EligibleBadgeSocialComparison(arg0) {
   ({ contentOpacity, viewerTier, displayedTier } = arg0);
   const tmp = closure_8();
   let tmp3 = dependencyMap;
-  let obj = displayedUserId(13867);
+  let obj = displayedUserId(13868);
   const badgeSocialComparisonMobileEnabled = obj.useBadgeSocialComparisonMobileEnabled({ location: "BadgeSocialComparisonMobile" });
   const items = [closure_11, contentOpacity];
   let c0;

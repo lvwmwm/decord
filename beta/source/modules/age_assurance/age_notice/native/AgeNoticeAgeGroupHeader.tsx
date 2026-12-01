@@ -1,10 +1,10 @@
-// Module ID: 16236
-// Function ID: 16237
+// Module ID: 16237
+// Function ID: 16238
 // Name: AgeNoticeAgeGroupHeader
-// Dependencies: [32, 19, 17, 6837, 4890, 21, 5044, 575, 4877, 12165, 3532, 7871, 16226, 9562, 5748, 5635, 1112, 6153, 7248, 16237, 5642, 2]
+// Dependencies: [32, 19, 17, 6837, 4890, 21, 5044, 575, 4877, 12165, 3532, 7871, 16227, 9562, 5748, 5635, 1112, 6153, 7248, 16238, 5642, 2]
 // Exports: AgeNoticeAgeGroupHeader
 
-// Module 16236 (AgeNoticeAgeGroupHeader)
+// Module 16237 (AgeNoticeAgeGroupHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
@@ -15,7 +15,7 @@ import Text_Text from "Text/Text" /* 5635 */;
 import AgeNoticeConstants from "AgeNoticeConstants" /* 6837 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7871 */;
 import useAgeGroupPresentation from "useAgeGroupPresentation" /* 12165 */;
-import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 16237 */;
+import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 16238 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

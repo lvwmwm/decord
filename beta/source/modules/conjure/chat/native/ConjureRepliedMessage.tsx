@@ -1,14 +1,14 @@
-// Module ID: 18708
-// Function ID: 18709
+// Module ID: 18709
+// Function ID: 18710
 // Name: ConjureRepliedMessage
-// Dependencies: [19, 17, 21, 18698, 5044, 575, 11563, 5100, 18620, 18709, 1112, 4246, 18710, 1187, 5635, 18716, 2]
+// Dependencies: [19, 17, 21, 18699, 5044, 575, 11563, 5100, 18621, 18710, 1112, 4246, 18711, 1187, 5635, 18717, 2]
 // Exports: default
 
-// Module 18708 (ConjureRepliedMessage)
+// Module 18709 (ConjureRepliedMessage)
 import nativeDefault from "native" /* 575 */;
 import _modDef4246 from "module_4246" /* 4246 */;
-import ConjureDesignFeedback from "ConjureDesignFeedback" /* 18620 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 18698 */;
+import ConjureDesignFeedback from "ConjureDesignFeedback" /* 18621 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 18699 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -22,7 +22,7 @@ let metroRequire;
 let obj2;
 let rect;
 let tmp11;
-const ConjureSelectedMentionDefault = tmp11(18716);
+const ConjureSelectedMentionDefault = tmp11(18717);
 ({ Pressable: closure_4, View: hasOwnProperty } = react_native);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 const diff = ConjureNativeStatusLine.MESSAGE_EDGE_INSET + ConjureNativeStatusLine.MESSAGE_AVATAR_SIZE / 2 - 1;
@@ -57,8 +57,8 @@ export default function ConjureRepliedMessage(replied) {
     return obj.parseConjureDesignRemark(replied.content);
   }, items);
   let body;
-  const useConjureMentionNames = replied(18709).useConjureMentionNames;
-  replied(18709);
+  const useConjureMentionNames = replied(18710).useConjureMentionNames;
+  replied(18710);
   if (memo != null) {
     body = memo.body;
   }
@@ -78,7 +78,7 @@ export default function ConjureRepliedMessage(replied) {
   if (null != messageAuthorUser) {
     const obj5 = { style: tmp.avatar, children: closure_6(ConjureUserAvatar, obj6) };
     obj6 = { userId: replied.userId, size: replied(1187).AvatarSizes.SIZE_16 };
-    ConjureUserAvatar = tmp2(18710).ConjureUserAvatar;
+    ConjureUserAvatar = tmp2(18711).ConjureUserAvatar;
     tmp12Result = tmp12(tmp13, obj5);
   }
   items1[1] = tmp12Result;

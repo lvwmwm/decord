@@ -1,10 +1,10 @@
-// Module ID: 13984
-// Function ID: 13985
+// Module ID: 13985
+// Function ID: 13986
 // Name: BoostingUnavailablePill
-// Dependencies: [17, 2188, 21, 5044, 575, 5258, 13985, 2121, 1112, 3692, 5635, 2]
+// Dependencies: [17, 2188, 21, 5044, 575, 5258, 13986, 2121, 1112, 3692, 5635, 2]
 // Exports: default
 
-// Module 13984 (BoostingUnavailablePill)
+// Module 13985 (BoostingUnavailablePill)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
@@ -27,7 +27,7 @@ function handlePress() {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   const obj = { aboutText: formatToPlainString(prop, obj2) };
   ActionSheetActionCreatorsDefault;
-  const tmp2 = asyncRequire(13985, dependencyMap.paths);
+  const tmp2 = asyncRequire(13986, dependencyMap.paths);
   const intl = intl2.intl;
   formatToPlainString = intl.formatToPlainString;
   obj2 = { premiumGroupProductName: closure_5() };

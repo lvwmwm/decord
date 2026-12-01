@@ -1,10 +1,10 @@
-// Module ID: 18528
-// Function ID: 18529
+// Module ID: 18529
+// Function ID: 18530
 // Name: useConjureSettingPickerOptions
-// Dependencies: [32, 19, 4974, 4915, 4986, 5101, 1388, 6935, 504, 7603, 6936, 1112, 4246, 12, 18529, 5660, 6808, 2]
+// Dependencies: [32, 19, 4974, 4915, 4986, 5101, 1388, 6935, 504, 7603, 6936, 1112, 4246, 12, 18530, 5660, 6808, 2]
 // Exports: conjureSettingPickedIds, default, useConjureSettingsGuildId, useConjureSettingsServers, withPickCap, withSavedPicks
 
-// Module 18528 (useConjureSettingPickerOptions)
+// Module 18529 (useConjureSettingPickerOptions)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
 import ConjureUtils from "ConjureUtils" /* 7603 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

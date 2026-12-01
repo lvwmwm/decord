@@ -1,14 +1,14 @@
-// Module ID: 19453
-// Function ID: 19454
+// Module ID: 19454
+// Function ID: 19455
 // Name: useMainFramePlayable
-// Dependencies: [6937, 16690, 6938, 504, 2]
+// Dependencies: [6937, 16691, 6938, 504, 2]
 // Exports: default
 
-// Module 19453 (useMainFramePlayable)
+// Module 19454 (useMainFramePlayable)
 import get_initialized from "get initialized" /* 504 */;
 import FramesConstants from "FramesConstants" /* 6938 */;
 import FramesStore from "FramesStore" /* 6937 */;
-import PlayableStore from "PlayableStore" /* 16690 */;
+import PlayableStore from "PlayableStore" /* 16691 */;
 import size from "module_2" /* 2 */;
 
 let playableForFrame;

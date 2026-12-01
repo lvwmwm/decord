@@ -1,9 +1,9 @@
-// Module ID: 13360
-// Function ID: 13361
+// Module ID: 13361
+// Function ID: 13362
 // Name: Autocomplete
-// Dependencies: [19, 17, 4915, 4986, 1388, 1071, 10792, 21, 5044, 575, 8089, 504, 5100, 1187, 8633, 6145, 6159, 1112, 8837, 7097, 5660, 5635, 5731, 13361, 10832, 6153, 10683, 12, 7092, 13362, 2153, 2154, 8059, 13363, 2]
+// Dependencies: [19, 17, 4915, 4986, 1388, 1071, 10792, 21, 5044, 575, 8089, 504, 5100, 1187, 8633, 6145, 6159, 1112, 8837, 7097, 5660, 5635, 5731, 13362, 10832, 6153, 10683, 12, 7092, 13363, 2153, 2154, 8059, 13364, 2]
 
-// Module 13360 (Autocomplete)
+// Module 13361 (Autocomplete)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -22,8 +22,8 @@ import AssetRegistryDefault from "AssetRegistry" /* 8837 */;
 import StickerDefault from "Sticker" /* 10683 */;
 import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 10792 */;
 import StickersHooks from "StickersHooks" /* 10832 */;
-import ChannelAutocompleteEmojiUpsellDefault from "ChannelAutocompleteEmojiUpsell" /* 13361 */;
-import GameSearchRowExperimentDefault from "GameSearchRowExperiment" /* 13362 */;
+import ChannelAutocompleteEmojiUpsellDefault from "ChannelAutocompleteEmojiUpsell" /* 13362 */;
+import GameSearchRowExperimentDefault from "GameSearchRowExperiment" /* 13363 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 4915 */;
 import RelationshipStore from "RelationshipStore" /* 4986 */;
@@ -314,7 +314,7 @@ const obj10 = {
     tmp9Result = undefined;
     if (extraChromeEnabled) {
       const obj8 = { platforms: game.platformAvailability };
-      tmp9Result = tmp9(tmp2(13363), obj8);
+      tmp9Result = tmp9(tmp2(13364), obj8);
     }
     return tmp9(FormRow, obj6);
   },

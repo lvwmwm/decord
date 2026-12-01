@@ -1,10 +1,10 @@
-// Module ID: 19086
-// Function ID: 19087
+// Module ID: 19087
+// Function ID: 19088
 // Name: PinotChannelDetailsLabel
 // Dependencies: [19, 21, 5044, 575, 11886, 1112, 3564, 6153, 5726, 5635, 2]
 // Exports: PinotChannelDetailsLabel
 
-// Module 19086 (PinotChannelDetailsLabel)
+// Module 19087 (PinotChannelDetailsLabel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3564 from "module_3564" /* 3564 */;

@@ -1,10 +1,10 @@
-// Module ID: 14255
-// Function ID: 14256
+// Module ID: 14256
+// Function ID: 14257
 // Name: GameDetectionReportModal
 // Dependencies: [32, 19, 17, 21, 5044, 575, 1502, 8755, 8954, 10873, 8957, 6131, 1112, 7752, 7248, 7192, 5635, 7252, 7254, 7275, 5642, 7441, 7356, 2]
 // Exports: default
 
-// Module 14255 (GameDetectionReportModal)
+// Module 14256 (GameDetectionReportModal)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1112 */;
 import NavigatorHeader from "NavigatorHeader" /* 7192 */;

@@ -1,13 +1,13 @@
-// Module ID: 13419
-// Function ID: 13420
+// Module ID: 13420
+// Function ID: 13421
 // Name: useVoicePanelDockLevelProps
-// Dependencies: [19, 4893, 2133, 4947, 6853, 13420, 1071, 12971, 504, 10504, 10407, 2]
+// Dependencies: [19, 4893, 2133, 4947, 6853, 13421, 1071, 12972, 504, 10504, 10407, 2]
 // Exports: useVoicePanelDockGlowLevelProps, useVoicePanelDockSpeakerLevelProps
 
-// Module 13419 (useVoicePanelDockLevelProps)
+// Module 13420 (useVoicePanelDockLevelProps)
 import Constants from "Constants" /* 1071 */;
 import MediaEngineStore2 from "MediaEngineStore" /* 2133 */;
-import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 13420 */;
+import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 13421 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
@@ -33,7 +33,7 @@ export function useVoicePanelDockGlowLevelProps() {
   let voiceChannelId;
   let obj = react;
   const context = react.useContext(closure_9);
-  const obj2 = num2(12971);
+  const obj2 = num2(12972);
   const shouldAnimateSpeakerLevels = obj2.useShouldAnimateSpeakerLevels("VoicePanelDock");
   const items = [SelectedChannelStore, ChannelStore];
   const obj3 = num2(504);

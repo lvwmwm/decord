@@ -1,10 +1,10 @@
-// Module ID: 18825
-// Function ID: 18826
+// Module ID: 18826
+// Function ID: 18827
 // Name: ConjurePlanAutomodOutcomes
 // Dependencies: [4958, 1112, 4246, 7068, 2]
 // Exports: groupPlanAutomodExamples, planAutomodReasonText, renderPlanAutomodExampleContent
 
-// Module 18825 (ConjurePlanAutomodOutcomes)
+// Module 18826 (ConjurePlanAutomodOutcomes)
 import intl7 from "intl" /* 1112 */;
 import _modDef4246 from "module_4246" /* 4246 */;
 import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 4958 */;

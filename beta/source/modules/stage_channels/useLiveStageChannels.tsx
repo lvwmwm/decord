@@ -1,10 +1,10 @@
-// Module ID: 17923
-// Function ID: 17924
+// Module ID: 17924
+// Function ID: 17925
 // Name: useLiveStageChannels
 // Dependencies: [4893, 4976, 4898, 4901, 504, 1256, 11, 2]
 // Exports: default, getAllLiveStageChannels, useAllLiveStageChannels
 
-// Module 17923 (useLiveStageChannels)
+// Module 17924 (useLiveStageChannels)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import ChannelStore from "ChannelStore" /* 4893 */;

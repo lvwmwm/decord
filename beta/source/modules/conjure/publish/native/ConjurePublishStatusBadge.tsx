@@ -1,16 +1,16 @@
-// Module ID: 18630
-// Function ID: 18631
+// Module ID: 18631
+// Function ID: 18632
 // Name: ConjurePublishStatusBadge
-// Dependencies: [19, 17, 21, 5044, 18629, 575, 5608, 1655, 5254, 13593, 2]
+// Dependencies: [19, 17, 21, 5044, 18630, 575, 5608, 1655, 5254, 13594, 2]
 // Exports: conjurePublishBadgeSize, default
 
-// Module 18630 (ConjurePublishStatusBadge)
+// Module 18631 (ConjurePublishStatusBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1655 from "module_1655" /* 1655 */;
 import timing_timing from "timing/timing" /* 5254 */;
-import ConjureHeaderIconButton from "ConjureHeaderIconButton" /* 18629 */;
+import ConjureHeaderIconButton from "ConjureHeaderIconButton" /* 18630 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;

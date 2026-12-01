@@ -1,10 +1,10 @@
-// Module ID: 14604
-// Function ID: 14605
+// Module ID: 14605
+// Function ID: 14606
 // Name: UserProfileReorderActionSheet
 // Dependencies: [19, 21, 5044, 575, 1630, 6110, 7547, 5276, 5635, 1112, 2]
 // Exports: default
 
-// Module 14604 (UserProfileReorderActionSheet)
+// Module 14605 (UserProfileReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
 import react from "react" /* 19 */;

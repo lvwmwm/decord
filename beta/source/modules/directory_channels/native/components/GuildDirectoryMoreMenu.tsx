@@ -1,19 +1,19 @@
-// Module ID: 13269
-// Function ID: 13270
+// Module ID: 13270
+// Function ID: 13271
 // Name: GuildDirectoryMoreMenu
-// Dependencies: [19, 21, 13263, 13270, 6048, 1112, 13272, 1187, 8193, 9625, 5751, 9792, 9068, 7945, 7746, 575, 2]
+// Dependencies: [19, 21, 13264, 13271, 6048, 1112, 13273, 1187, 8193, 9625, 5751, 9792, 9068, 7945, 7746, 575, 2]
 // Exports: default
 
-// Module 13269 (GuildDirectoryMoreMenu)
+// Module 13270 (GuildDirectoryMoreMenu)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
 import ReportModals from "ReportModals" /* 8193 */;
-import useCanManageGuildDirectoryEntryDefault from "useCanManageGuildDirectoryEntry" /* 13263 */;
-import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13270 */;
-import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13272 */;
+import useCanManageGuildDirectoryEntryDefault from "useCanManageGuildDirectoryEntry" /* 13264 */;
+import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13271 */;
+import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13273 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

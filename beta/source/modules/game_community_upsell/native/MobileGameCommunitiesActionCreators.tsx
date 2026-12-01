@@ -1,18 +1,18 @@
-// Module ID: 18020
-// Function ID: 18021
+// Module ID: 18021
+// Function ID: 18022
 // Name: MobileGameCommunitiesActionCreators
-// Dependencies: [5, 15212, 17260, 1071, 15213, 17261, 1286, 1490, 572, 504, 1088, 2]
+// Dependencies: [5, 15213, 17261, 1071, 15214, 17262, 1286, 1490, 572, 504, 1088, 2]
 // Exports: dismissGuild
 
-// Module 18020 (MobileGameCommunitiesActionCreators)
+// Module 18021 (MobileGameCommunitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import _modDef1490 from "module_1490" /* 1490 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15212 */;
-import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17260 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15213 */;
+import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17261 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 

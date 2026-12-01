@@ -1,14 +1,14 @@
-// Module ID: 19739
-// Function ID: 19740
+// Module ID: 19740
+// Function ID: 19741
 // Name: feedback/FeedbackManager
-// Dependencies: [7564, 19740, 12177, 19741, 4869, 510, 12, 7476, 2]
+// Dependencies: [7564, 19741, 12177, 19742, 4869, 510, 12, 7476, 2]
 
-// Module 19739 (feedback/FeedbackManager)
+// Module 19740 (feedback/FeedbackManager)
 import _mod12 from "module_12" /* 12 */;
 import UserSettings from "UserSettings" /* 4869 */;
-import FeedbackConfig from "FeedbackConfig" /* 19741 */;
+import FeedbackConfig from "FeedbackConfig" /* 19742 */;
 import HotspotStore from "hotspot/HotspotStore" /* 7564 */;
-import FeedbackOverrideStore from "FeedbackOverrideStore" /* 19740 */;
+import FeedbackOverrideStore from "FeedbackOverrideStore" /* 19741 */;
 import Constants from "Constants" /* 12177 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;

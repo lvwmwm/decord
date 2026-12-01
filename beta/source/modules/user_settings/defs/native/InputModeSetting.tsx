@@ -1,9 +1,9 @@
-// Module ID: 16874
-// Function ID: 16875
+// Module ID: 16875
+// Function ID: 16876
 // Name: InputModeSetting
 // Dependencies: [2133, 9556, 5856, 504, 1112, 11972, 10396, 2]
 
-// Module 16874 (InputModeSetting)
+// Module 16875 (InputModeSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl3 from "intl" /* 1112 */;
 import Constants from "Constants" /* 5856 */;

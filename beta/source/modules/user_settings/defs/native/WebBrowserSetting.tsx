@@ -1,13 +1,13 @@
-// Module ID: 17105
-// Function ID: 17106
+// Module ID: 17106
+// Function ID: 17107
 // Name: WebBrowserSetting
-// Dependencies: [1071, 11972, 1112, 17106, 8548, 17107, 2]
+// Dependencies: [1071, 11972, 1112, 17107, 8548, 17108, 2]
 
-// Module 17105 (WebBrowserSetting)
+// Module 17106 (WebBrowserSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import GlobeEarthIcon from "GlobeEarthIcon" /* 8548 */;
-import SelectWebBrowserSetting from "SelectWebBrowserSetting" /* 17106 */;
+import SelectWebBrowserSetting from "SelectWebBrowserSetting" /* 17107 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

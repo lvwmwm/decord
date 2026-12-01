@@ -1,10 +1,10 @@
-// Module ID: 16728
-// Function ID: 16729
+// Module ID: 16729
+// Function ID: 16730
 // Name: QuestBottomSheetHeader
-// Dependencies: [32, 19, 17, 1388, 21, 5044, 575, 9894, 8391, 16689, 504, 9910, 8389, 1112, 16727, 6875, 16729, 16692, 5274, 6110, 5635, 6153, 7746, 2]
+// Dependencies: [32, 19, 17, 1388, 21, 5044, 575, 9894, 8391, 16690, 504, 9910, 8389, 1112, 16728, 6875, 16730, 16693, 5274, 6110, 5635, 6153, 7746, 2]
 // Exports: default
 
-// Module 16728 (QuestBottomSheetHeader)
+// Module 16729 (QuestBottomSheetHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react_native2 from "react-native" /* 6110 */;
@@ -48,9 +48,9 @@ export default function QuestBottomSheetHeader(arg0) {
   let tmp = closure_9();
   let tmp2 = isScreenReaderEnabled;
   let tmp3 = dependencyMap;
-  let obj = isScreenReaderEnabled(16729);
+  let obj = isScreenReaderEnabled(16730);
   const questCreative = obj.useQuestCreative(quest);
-  let obj2 = isScreenReaderEnabled(16692);
+  let obj2 = isScreenReaderEnabled(16693);
   let closure_2;
   let gameTitle;
   let c4;
@@ -86,7 +86,7 @@ export default function QuestBottomSheetHeader(arg0) {
     const obj2 = { quest };
     return obj.hasStreamOnDesktopTask(obj2);
   }, items);
-  const tmp2Result12 = tmp2(16689);
+  const tmp2Result12 = tmp2(16690);
   hasWatchVideoOnMobileTasks = tmp2Result12.useHasWatchVideoOnMobileTasks(quest.config);
   const items1 = [UserStore];
   const tmp2Result13 = tmp2(504);

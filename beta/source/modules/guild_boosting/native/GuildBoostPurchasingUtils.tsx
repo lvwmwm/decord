@@ -1,10 +1,10 @@
-// Module ID: 13537
-// Function ID: 13538
+// Module ID: 13538
+// Function ID: 13539
 // Name: GuildBoostPurchasingUtils
 // Dependencies: [5, 2180, 1071, 1390, 6048, 1112, 1257, 5807, 9363, 9152, 9114, 9353, 2175, 2]
 // Exports: launchGuildBoostFlowOrAlert
 
-// Module 13537 (GuildBoostPurchasingUtils)
+// Module 13538 (GuildBoostPurchasingUtils)
 import intl3 from "intl" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;

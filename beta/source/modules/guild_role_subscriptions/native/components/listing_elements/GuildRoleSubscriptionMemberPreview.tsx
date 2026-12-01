@@ -1,10 +1,10 @@
-// Module ID: 16863
-// Function ID: 16864
+// Module ID: 16864
+// Function ID: 16865
 // Name: GuildRoleSubscriptionMemberPreview
 // Dependencies: [19, 17, 1388, 21, 5044, 575, 1112, 504, 6808, 1414, 7538, 5731, 5635, 1089, 1187, 7555, 2]
 // Exports: GuildRoleSubscriptionMemberPreview
 
-// Module 16863 (GuildRoleSubscriptionMemberPreview)
+// Module 16864 (GuildRoleSubscriptionMemberPreview)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;

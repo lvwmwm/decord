@@ -1,10 +1,10 @@
-// Module ID: 16727
-// Function ID: 16728
+// Module ID: 16728
+// Function ID: 16729
 // Name: QuestBottomSheet
-// Dependencies: [32, 19, 17, 8376, 6872, 21, 5044, 575, 8383, 9896, 5726, 1112, 9894, 9932, 6875, 16689, 504, 13850, 8391, 5272, 16728, 16730, 9930, 8394, 9859, 9863, 6879, 16766, 16768, 16769, 8389, 7943, 5635, 2]
+// Dependencies: [32, 19, 17, 8376, 6872, 21, 5044, 575, 8383, 9896, 5726, 1112, 9894, 9932, 6875, 16690, 504, 13851, 8391, 5272, 16729, 16731, 9930, 8394, 9859, 9863, 6879, 16767, 16769, 16770, 8389, 7943, 5635, 2]
 // Exports: default
 
-// Module 16727 (QuestBottomSheet)
+// Module 16728 (QuestBottomSheet)
 import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,9 +14,9 @@ import utils_QuestUtils from "utils/QuestUtils" /* 8389 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 8391 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
 import hooks_QuestHooks from "hooks/QuestHooks" /* 9894 */;
-import QuestHooks from "QuestHooks" /* 16689 */;
-import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 16728 */;
-import QuestBottomSheetProgressCard from "QuestBottomSheetProgressCard" /* 16766 */;
+import QuestHooks from "QuestHooks" /* 16690 */;
+import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 16729 */;
+import QuestBottomSheetProgressCard from "QuestBottomSheetProgressCard" /* 16767 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import QuestStore from "QuestStore" /* 8376 */;
 import QuestConstants from "QuestConstants" /* 6872 */;
@@ -37,7 +37,7 @@ let obj4;
 let obj5;
 let tmp11;
 let unpackModuleId;
-const QuestBottomSheetFooterDefault = tmp11(16730);
+const QuestBottomSheetFooterDefault = tmp11(16731);
 function QuestBottomSheet(initialStep) {
   let BottomSheet;
   let closure_0;
@@ -152,7 +152,7 @@ function useEnrolledQuestContentProps(quest) {
   }
   const userStatus = quest.userStatus;
   let completedAt;
-  const obj5 = quest(16689);
+  const obj5 = quest(16690);
   const hasWatchVideoOnMobileTasks = obj5.useHasWatchVideoOnMobileTasks(quest.config);
   if (userStatus != null) {
     completedAt = userStatus.completedAt;
@@ -246,9 +246,9 @@ function useEnrolledQuestContentProps(quest) {
     items[2] = obj3;
     return items;
   }, items3);
-  const tmpResult10 = tmp(16689);
+  const tmpResult10 = tmp(16690);
   hasWatchVideoOnMobileTasks1 = tmpResult10.useHasWatchVideoOnMobileTasks(quest.config);
-  const tmpResult11 = tmp(16689);
+  const tmpResult11 = tmp(16690);
   isMobileActivityQuest = tmpResult11.useMobileActivityQuest(quest).isMobileActivityQuest;
   const items4 = [tmp5Result[1], memo3, memo1, memo2, hasWatchVideoOnMobileTasks1, isMobileActivityQuest];
   const memo4 = obj7.useMemo(() => {

@@ -1,10 +1,10 @@
-// Module ID: 12947
-// Function ID: 12948
+// Module ID: 12948
+// Function ID: 12949
 // Name: getPlayInContext
 // Dependencies: [4892, 4947, 504, 10127, 2]
 // Exports: getPlayInContext, usePlayInContext
 
-// Module 12947 (getPlayInContext)
+// Module 12948 (getPlayInContext)
 import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 10127 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;

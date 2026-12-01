@@ -1,20 +1,20 @@
-// Module ID: 18208
-// Function ID: 18209
+// Module ID: 18209
+// Function ID: 18210
 // Name: VoicePanelDockSlot
-// Dependencies: [19, 17, 16693, 13420, 21, 11822, 1655, 8621, 11791, 18209, 18211, 18266, 5645, 12971, 11994, 5225, 11817, 504, 2]
+// Dependencies: [19, 17, 16694, 13421, 21, 11822, 1655, 8621, 11791, 18210, 18212, 18267, 5645, 12972, 11994, 5225, 11817, 504, 2]
 
-// Module 18208 (VoicePanelDockSlot)
+// Module 18209 (VoicePanelDockSlot)
 import _mod1655 from "module_1655" /* 1655 */;
 import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5225 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
 import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11817 */;
 import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11822 */;
-import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 13420 */;
-import VoicePanelDockGlow from "VoicePanelDockGlow" /* 18209 */;
-import useVoicePanelDockMicLiveDefault from "useVoicePanelDockMicLive" /* 18266 */;
+import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 13421 */;
+import VoicePanelDockGlow from "VoicePanelDockGlow" /* 18210 */;
+import useVoicePanelDockMicLiveDefault from "useVoicePanelDockMicLive" /* 18267 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import QuestDockStore from "QuestDockStore" /* 16693 */;
+import QuestDockStore from "QuestDockStore" /* 16694 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let tmp6;
 const _modDef1655 = tmp(1655);
 const spring_spring = tmp(5645);
 const useStateFromSharedValueDefault = tmp(8621);
-const VoicePanelDockDefault = tmp(18211);
+const VoicePanelDockDefault = tmp(18212);
 function VoicePanelDockSlotDock(micLive) {
   let dockMinimizeProgress;
   let dockTouched;
@@ -389,7 +389,7 @@ let closure_21 = { code: "(function VoicePanelDockSlotTsx9(){let[dockHeight,shee
 const memoResult = react.memo(function VoicePanelDockSlot(placement) {
   let tmp7Result;
   placement = placement.placement;
-  const obj = placement(12971);
+  const obj = placement(12972);
   const isMobileRTCV2Enabled = obj.useIsMobileRTCV2Enabled("VoicePanelDockSlot");
   const tmp2 = useVoicePanelDockState();
   const obj2 = placement(11994);

@@ -1,10 +1,10 @@
-// Module ID: 20442
-// Function ID: 20443
+// Module ID: 20443
+// Function ID: 20444
 // Name: UserApplicationIdentityManager
-// Dependencies: [14674, 7476, 2]
+// Dependencies: [14675, 7476, 2]
 
-// Module 20442 (UserApplicationIdentityManager)
-import UserApplicationIdentityActionCreators from "UserApplicationIdentityActionCreators" /* 14674 */;
+// Module 20443 (UserApplicationIdentityManager)
+import UserApplicationIdentityActionCreators from "UserApplicationIdentityActionCreators" /* 14675 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
 import size from "module_2" /* 2 */;
 

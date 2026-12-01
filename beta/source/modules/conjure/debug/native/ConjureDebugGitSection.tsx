@@ -1,10 +1,10 @@
-// Module ID: 18928
-// Function ID: 18929
+// Module ID: 18929
+// Function ID: 18930
 // Name: ConjureDebugGitSection
-// Dependencies: [32, 19, 17, 21, 5044, 575, 7141, 9625, 13858, 18929, 8610, 18931, 11447, 18933, 10377, 10663, 7526, 7943, 7285, 17413, 17415, 18935, 18923, 5635, 5106, 6053, 6116, 7183, 5642, 10687, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 575, 7141, 9625, 13859, 18930, 8610, 18932, 11447, 18934, 10377, 10663, 7526, 7943, 7285, 17414, 17416, 18936, 18924, 5635, 5106, 6053, 6116, 7183, 5642, 10687, 2]
 // Exports: ConjureDebugGitSection, ConjureDebugRestartAgent
 
-// Module 18928 (ConjureDebugGitSection)
+// Module 18929 (ConjureDebugGitSection)
 import nativeDefault from "native" /* 575 */;
 import AlertModal from "AlertModal" /* 6053 */;
 import FolderIcon from "FolderIcon" /* 7141 */;
@@ -16,14 +16,14 @@ import PencilIcon from "PencilIcon" /* 9625 */;
 import SpeedometerIcon from "SpeedometerIcon" /* 10377 */;
 import FileIcon from "FileIcon" /* 10663 */;
 import ServerIcon from "ServerIcon" /* 11447 */;
-import CloudIcon from "CloudIcon" /* 13858 */;
-import ArrowSmallUpIcon from "ArrowSmallUpIcon" /* 17413 */;
-import ArrowSmallDownIcon from "ArrowSmallDownIcon" /* 17415 */;
-import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 18923 */;
-import ListNumberedIcon from "ListNumberedIcon" /* 18929 */;
-import SaveIcon from "SaveIcon" /* 18931 */;
-import CloudDownloadIcon from "CloudDownloadIcon" /* 18933 */;
-import ConjureDebugGit from "ConjureDebugGit" /* 18935 */;
+import CloudIcon from "CloudIcon" /* 13859 */;
+import ArrowSmallUpIcon from "ArrowSmallUpIcon" /* 17414 */;
+import ArrowSmallDownIcon from "ArrowSmallDownIcon" /* 17416 */;
+import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 18924 */;
+import ListNumberedIcon from "ListNumberedIcon" /* 18930 */;
+import SaveIcon from "SaveIcon" /* 18932 */;
+import CloudDownloadIcon from "CloudDownloadIcon" /* 18934 */;
+import ConjureDebugGit from "ConjureDebugGit" /* 18936 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

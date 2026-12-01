@@ -1,12 +1,12 @@
-// Module ID: 19687
-// Function ID: 19688
+// Module ID: 19688
+// Function ID: 19689
 // Name: AudioSessionModeManager
-// Dependencies: [17, 4892, 6854, 6814, 502, 4893, 2133, 4947, 5692, 2120, 1071, 1380, 19688, 7476, 2]
+// Dependencies: [17, 4892, 6854, 6814, 502, 4893, 2133, 4947, 5692, 2120, 1071, 1380, 19689, 7476, 2]
 
-// Module 19687 (AudioSessionModeManager)
+// Module 19688 (AudioSessionModeManager)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import VoicePermissionManager from "VoicePermissionManager" /* 19688 */;
+import VoicePermissionManager from "VoicePermissionManager" /* 19689 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6854 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;

@@ -1,20 +1,20 @@
-// Module ID: 19289
-// Function ID: 19290
+// Module ID: 19290
+// Function ID: 19291
 // Name: Alerts
-// Dependencies: [19, 17, 5045, 15251, 15840, 12033, 21, 19290, 19291, 19295, 5044, 575, 504, 1655, 5105, 5254, 1708, 5645, 5646, 6048, 6111, 6106, 7049, 6054, 558, 19296, 2]
+// Dependencies: [19, 17, 5045, 15252, 15841, 12033, 21, 19291, 19292, 19296, 5044, 575, 504, 1655, 5105, 5254, 1708, 5645, 5646, 6048, 6111, 6106, 7049, 6054, 558, 19297, 2]
 
-// Module 19289 (Alerts)
+// Module 19290 (Alerts)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5105 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
 import OverlayViewDefault from "OverlayView" /* 6054 */;
-import ModalRegistryDefault from "ModalRegistry" /* 19290 */;
+import ModalRegistryDefault from "ModalRegistry" /* 19291 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import PermissionSpeakStore from "PermissionSpeakStore" /* 15251 */;
-import PermissionVADStore from "PermissionVADStore" /* 15840 */;
+import PermissionSpeakStore from "PermissionSpeakStore" /* 15252 */;
+import PermissionVADStore from "PermissionVADStore" /* 15841 */;
 import AlertStore from "AlertStore" /* 12033 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
@@ -300,7 +300,7 @@ function renderAlertItem(arg0, item, transitionState, cleanUp) {
   const obj = { item, transitionState, cleanUp };
   return unpackModuleId(AlertWrapper, obj, arg0);
 }
-let closure_23 = Object.freeze({ renderAlert: "height", renderKey: "code", props: "done" });
+let closure_23 = Object.freeze({ renderAlert: "fileFinishedImporting", renderKey: "AnalyticEvents", props: "AnalyticEvents" });
 const memoResult = react.memo(function Alerts() {
   let alertDismissable;
   let ref;
@@ -337,7 +337,7 @@ const memoResult = react.memo(function Alerts() {
           return <component />;
         };
       } else {
-        return { renderAlert: "height", renderKey: "code", props: "done" };
+        return { renderAlert: "fileFinishedImporting", renderKey: "AnalyticEvents", props: "AnalyticEvents" };
       }
     }
   });

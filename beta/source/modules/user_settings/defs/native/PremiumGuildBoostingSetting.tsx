@@ -1,9 +1,9 @@
-// Module ID: 16505
-// Function ID: 16506
+// Module ID: 16506
+// Function ID: 16507
 // Name: PremiumGuildBoostingSetting
-// Dependencies: [1071, 11972, 1112, 9366, 13969, 2]
+// Dependencies: [1071, 11972, 1112, 9366, 13970, 2]
 
-// Module 16505 (PremiumGuildBoostingSetting)
+// Module 16506 (PremiumGuildBoostingSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import BoostGemIcon from "BoostGemIcon" /* 9366 */;

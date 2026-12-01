@@ -1,9 +1,9 @@
-// Module ID: 13494
-// Function ID: 13495
+// Module ID: 13495
+// Function ID: 13496
 // Name: ServerThemeApexShadowExperiment
 // Dependencies: [1452, 2]
 
-// Module 13494 (ServerThemeApexShadowExperiment)
+// Module 13495 (ServerThemeApexShadowExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,12 @@
-// Module ID: 13507
-// Function ID: 13508
+// Module ID: 13508
+// Function ID: 13509
 // Name: useShowGuildPowerupRollbackSheet
-// Dependencies: [32, 19, 4890, 13508, 9562, 13510, 5258, 2]
+// Dependencies: [32, 19, 4890, 13509, 9562, 13511, 5258, 2]
 // Exports: default
 
-// Module 13507 (useShowGuildPowerupRollbackSheet)
+// Module 13508 (useShowGuildPowerupRollbackSheet)
 import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
-import openGuildPowerupRollbackSheetDefault from "openGuildPowerupRollbackSheet" /* 13510 */;
+import openGuildPowerupRollbackSheetDefault from "openGuildPowerupRollbackSheet" /* 13511 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -33,8 +33,8 @@ export default function useShowGuildPowerupRollbackSheet(arg0, arg1) {
   dependencyMap = undefined;
   _slicedToArray = undefined;
   let tmp = dependencyMap;
-  ({ shouldShow, modalConfig } = first(13508)(arg0, arg1));
-  const tmp2 = first(13508)(arg0, arg1);
+  ({ shouldShow, modalConfig } = first(13509)(arg0, arg1));
+  const tmp2 = first(13509)(arg0, arg1);
   if (shouldShow) {
     shouldShow = null != modalConfig;
   }

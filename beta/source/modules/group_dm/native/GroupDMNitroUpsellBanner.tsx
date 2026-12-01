@@ -1,10 +1,10 @@
-// Module ID: 19047
-// Function ID: 19048
+// Module ID: 19048
+// Function ID: 19049
 // Name: GroupDMNitroUpsellBanner
-// Dependencies: [32, 19, 17, 5045, 12111, 21, 575, 5044, 1630, 18462, 5608, 1655, 671, 5645, 5599, 504, 12112, 12109, 12116, 19048, 5642, 1112, 9639, 5635, 2]
+// Dependencies: [32, 19, 17, 5045, 12111, 21, 575, 5044, 1630, 18463, 5608, 1655, 671, 5645, 5599, 504, 12112, 12109, 12116, 19049, 5642, 1112, 9639, 5635, 2]
 // Exports: default
 
-// Module 19047 (GroupDMNitroUpsellBanner)
+// Module 19048 (GroupDMNitroUpsellBanner)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -15,7 +15,7 @@ import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12109 */;
 import GroupDMConstants from "GroupDMConstants" /* 12111 */;
 import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12112 */;
 import useGroupDMNitroUpsellActionDefault from "useGroupDMNitroUpsellAction" /* 12116 */;
-import GroupDMNitroCapBannerDefault from "GroupDMNitroCapBanner" /* 19048 */;
+import GroupDMNitroCapBannerDefault from "GroupDMNitroCapBanner" /* 19049 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

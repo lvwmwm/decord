@@ -1,10 +1,10 @@
-// Module ID: 14944
-// Function ID: 14945
+// Module ID: 14945
+// Function ID: 14946
 // Name: getActivityJoinability
-// Dependencies: [1071, 12296, 12292, 10088, 5688, 10196, 10039, 8403, 14543, 1380, 12289, 12290, 12291, 2]
+// Dependencies: [1071, 12296, 12292, 10088, 5688, 10196, 10039, 8403, 14544, 1380, 12289, 12290, 12291, 2]
 // Exports: default
 
-// Module 14944 (getActivityJoinability)
+// Module 14945 (getActivityJoinability)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
 import hasFlagDefault from "hasFlag" /* 8403 */;
@@ -15,7 +15,7 @@ import _slicedToArray from "_slicedToArray" /* 12289 */;
 import hasPartySize from "hasPartySize" /* 12290 */;
 import getIsInParty from "getIsInParty" /* 12292 */;
 import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12296 */;
-import isActivityJoinableOnCurrentPlatformDefault from "isActivityJoinableOnCurrentPlatform" /* 14543 */;
+import isActivityJoinableOnCurrentPlatformDefault from "isActivityJoinableOnCurrentPlatform" /* 14544 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

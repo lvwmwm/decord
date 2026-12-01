@@ -1,9 +1,9 @@
-// Module ID: 19484
-// Function ID: 19485
+// Module ID: 19485
+// Function ID: 19486
 // Name: VoicePanelUI
-// Dependencies: [32, 19, 17, 6934, 8872, 6966, 11792, 11790, 5694, 11793, 21, 3, 5645, 5044, 575, 1655, 1627, 11791, 1630, 5304, 9797, 1708, 11796, 19485, 19486, 5260, 11822, 19409, 5608, 11797, 10269, 13005, 11801, 19470, 11546, 5953, 19487, 5813, 19489, 19490, 6380, 6381, 1264, 19491, 5622, 19492, 19514, 19546, 19550, 19553, 19554, 9999, 19555, 19557, 19567, 19575, 2]
+// Dependencies: [32, 19, 17, 6934, 8872, 6966, 11792, 11790, 5694, 11793, 21, 3, 5645, 5044, 575, 1655, 1627, 11791, 1630, 5304, 9797, 1708, 11796, 19486, 19487, 5260, 11822, 19410, 5608, 11797, 10269, 13006, 11801, 19471, 11546, 5953, 19488, 5813, 19490, 19491, 6380, 6381, 1264, 19492, 5622, 19493, 19515, 19547, 19551, 19554, 19555, 9999, 19556, 19558, 19568, 19576, 2]
 
-// Module 19484 (VoicePanelUI)
+// Module 19485 (VoicePanelUI)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
@@ -16,7 +16,7 @@ import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 102
 import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11790 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
 import MorphablePanelConstants from "MorphablePanelConstants" /* 11793 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13005 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13006 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -73,20 +73,20 @@ const roundToNearestPixelDefault = tmp(11546);
 const updateSharedValueIfChangedDefault = tmp(11796);
 const calculateVoicePanelHeaderSpecsDefault = tmp2(11797);
 const VoicePanelPIPStateContext = tmp3(11801);
-const PanelSizeUtils = tmp3(19470);
-const useControlsLockDefault = tmp2(19485);
-const VoicePanelDockSheet = tmp3(19487);
-const VoicePanelDockSheetLayersDefault = tmp(19489);
-const voicePanelLayoutTransitionDefault = tmp(19490);
-const useControlsHoverGestureDefault = tmp2(19491);
-const VoicePanelHeaderDefault = tmp2(19492);
-const VoicePanelCardViewDefault = tmp2(19514);
-const VoicePanelPreJoinContentDefault = tmp2(19546);
-const VoicePanelVoiceChannelAppDefault = tmp2(19550);
-const VoicePanelSystemUIManagerDefault = tmp2(19553);
-const VoicePanelAccessibilityViewDefault = tmp2(19554);
-const VoicePanelDismissableContentDefault = tmp2(19555);
-const VoicePanelControlsDefault = tmp2(19575);
+const PanelSizeUtils = tmp3(19471);
+const useControlsLockDefault = tmp2(19486);
+const VoicePanelDockSheet = tmp3(19488);
+const VoicePanelDockSheetLayersDefault = tmp(19490);
+const voicePanelLayoutTransitionDefault = tmp(19491);
+const useControlsHoverGestureDefault = tmp2(19492);
+const VoicePanelHeaderDefault = tmp2(19493);
+const VoicePanelCardViewDefault = tmp2(19515);
+const VoicePanelPreJoinContentDefault = tmp2(19547);
+const VoicePanelVoiceChannelAppDefault = tmp2(19551);
+const VoicePanelSystemUIManagerDefault = tmp2(19554);
+const VoicePanelAccessibilityViewDefault = tmp2(19555);
+const VoicePanelDismissableContentDefault = tmp2(19556);
+const VoicePanelControlsDefault = tmp2(19576);
 function NOOP() {
 
 }
@@ -2343,11 +2343,11 @@ const memoResult = react.memo(function VoicePanelUI() {
     const tmp119 = AnimatedWrapper;
     if (isDockEnabled) {
       const obj22 = { children: tmp113 };
-      tmp111Result = tmp111(tmp14(19487).VoicePanelContentWithDock, obj22);
+      tmp111Result = tmp111(tmp14(19488).VoicePanelContentWithDock, obj22);
     }
     items37[1] = tmp111(tmp119, obj21);
     obj23 = { children: items36 };
-    items37[2] = tmp111(tmp2(isDockEnabled ? 19557 : 19567), {});
+    items37[2] = tmp111(tmp2(isDockEnabled ? 19558 : 19568), {});
     const obj24 = { gestureState: sharedValue4 };
     items37[3] = tmp111(VoicePanelControlsDefault, obj24);
     items36[2] = tmp111(GestureDetector3, obj19);

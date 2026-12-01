@@ -1,10 +1,10 @@
-// Module ID: 14062
-// Function ID: 14063
+// Module ID: 14063
+// Function ID: 14064
 // Name: UserSettingsGiftingBadgeProgress
-// Dependencies: [32, 19, 17, 6384, 21, 5044, 575, 6380, 6381, 504, 6139, 5635, 1112, 2944, 11158, 11160, 5642, 11309, 11115, 14063, 9818, 2]
+// Dependencies: [32, 19, 17, 6384, 21, 5044, 575, 6380, 6381, 504, 6139, 5635, 1112, 2944, 11158, 11160, 5642, 11309, 11115, 14064, 9818, 2]
 // Exports: default
 
-// Module 14062 (UserSettingsGiftingBadgeProgress)
+// Module 14063 (UserSettingsGiftingBadgeProgress)
 import nativeDefault from "native" /* 575 */;
 import _modDef2944 from "module_2944" /* 2944 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
@@ -323,7 +323,7 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     items6 = [closure_9(Text2, obj22), ];
     const tmp20 = closure_5;
     if (tmp11Result) {
-      ChevronSmallDownIcon = tmp7(14063).ChevronSmallUpIcon;
+      ChevronSmallDownIcon = tmp7(14064).ChevronSmallUpIcon;
     } else {
       ChevronSmallDownIcon = tmp7(9818).ChevronSmallDownIcon;
     }

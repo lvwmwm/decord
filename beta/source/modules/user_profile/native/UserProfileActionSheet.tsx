@@ -1,9 +1,9 @@
-// Module ID: 14853
-// Function ID: 14854
+// Module ID: 14854
+// Function ID: 14855
 // Name: UserProfileActionSheet
-// Dependencies: [32, 19, 17, 4893, 4956, 1388, 6377, 7558, 1071, 5273, 21, 5044, 5276, 1655, 1630, 504, 6163, 6380, 6381, 8725, 4869, 6382, 10044, 9491, 14854, 14855, 14856, 9506, 9497, 9478, 9486, 14857, 1496, 5598, 9505, 5253, 5608, 575, 14852, 14858, 6135, 4945, 6310, 1257, 5221, 5223, 14859, 5258, 1502, 6134, 5272, 1187, 11606, 1112, 5105, 14860, 1380, 14861, 8110, 14862, 14865, 14971, 9471, 5607, 15089, 1196, 2]
+// Dependencies: [32, 19, 17, 4893, 4956, 1388, 6377, 7558, 1071, 5273, 21, 5044, 5276, 1655, 1630, 504, 6163, 6380, 6381, 8725, 4869, 6382, 10044, 9491, 14855, 14856, 14857, 9506, 9497, 9478, 9486, 14858, 1496, 5598, 9505, 5253, 5608, 575, 14853, 14859, 6135, 4945, 6310, 1257, 5221, 5223, 14860, 5258, 1502, 6134, 5272, 1187, 11606, 1112, 5105, 14861, 1380, 14862, 8110, 14863, 14866, 14972, 9471, 5607, 15090, 1196, 2]
 
-// Module 14853 (UserProfileActionSheet)
+// Module 14854 (UserProfileActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import _mod1655 from "module_1655" /* 1655 */;
 import isChangelogUserDefault from "isChangelogUser" /* 4945 */;
@@ -18,7 +18,7 @@ import openUserSettings from "openUserSettings" /* 8110 */;
 import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 9497 */;
 import scaleProfileFrameDefault from "scaleProfileFrame" /* 9505 */;
 import ProfileFrameDefault from "ProfileFrame" /* 9506 */;
-import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 14858 */;
+import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 14859 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

@@ -1,10 +1,10 @@
-// Module ID: 17770
-// Function ID: 17771
+// Module ID: 17771
+// Function ID: 17772
 // Name: MessagesHeader
-// Dependencies: [19, 17, 1071, 21, 575, 13162, 6125, 5648, 5044, 1655, 5645, 5646, 17765, 5221, 13295, 7193, 7945, 9632, 1112, 5635, 7409, 17771, 5642, 5735, 2]
+// Dependencies: [19, 17, 1071, 21, 575, 13163, 6125, 5648, 5044, 1655, 5645, 5646, 17766, 5221, 13296, 7193, 7945, 9632, 1112, 5635, 7409, 17772, 5642, 5735, 2]
 // Exports: getMessagesHeaderHeight
 
-// Module 17770 (MessagesHeader)
+// Module 17771 (MessagesHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _modDef1655 from "module_1655" /* 1655 */;
@@ -13,8 +13,8 @@ import AssetRegistryDefault from "AssetRegistry" /* 5735 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6125 */;
 import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 7193 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 7409 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13162 */;
-import MessageRequestsButtonDefault from "MessageRequestsButton" /* 17771 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13163 */;
+import MessageRequestsButtonDefault from "MessageRequestsButton" /* 17772 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -100,7 +100,7 @@ const memoResult = react.memo(function MessagesHeader(height) {
   MessagesHeaderTsx1.__workletHash = 7032090280260;
   MessagesHeaderTsx1.__initData = tmp6;
   const animatedStyle = useAnimatedStyle(MessagesHeaderTsx1);
-  const tmp3Result = height(17765);
+  const tmp3Result = height(17766);
   const isHomeDrawerEnabled = tmp3Result.useIsHomeDrawerEnabled();
   const callback = obj.useCallback(() => {
     const obj = height(dependencyMap[13]);

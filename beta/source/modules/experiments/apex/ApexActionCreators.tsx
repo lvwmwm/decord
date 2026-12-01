@@ -86,11 +86,11 @@ let obj = function _fetchApexExperimentsMetadata() {
           c6 = 3;
           return { value: "JSON", done: "JSON" };
         }
-      } catch (tmp20) {
-        closure_3 = tmp20;
+      } catch (tmp16) {
+        closure_3 = tmp16;
         if (0 === c4) {
           c6 = 3;
-          throw tmp20;
+          throw tmp16;
         } else {
           c5 = 1;
         }

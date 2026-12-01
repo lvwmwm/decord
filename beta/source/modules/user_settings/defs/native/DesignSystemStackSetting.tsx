@@ -1,9 +1,9 @@
-// Module ID: 17459
-// Function ID: 17460
+// Module ID: 17460
+// Function ID: 17461
 // Name: DesignSystemStackSetting
-// Dependencies: [9556, 1071, 11972, 17460, 2]
+// Dependencies: [9556, 1071, 11972, 17461, 2]
 
-// Module 17459 (DesignSystemStackSetting)
+// Module 17460 (DesignSystemStackSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;

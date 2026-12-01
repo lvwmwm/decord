@@ -1,10 +1,10 @@
-// Module ID: 17582
-// Function ID: 17583
+// Module ID: 17583
+// Function ID: 17584
 // Name: DataAndPrivacyScreen
-// Dependencies: [19, 6842, 9556, 1071, 21, 17574, 1112, 2189, 8682, 1502, 16370, 16373, 11972, 16327, 16198, 2]
+// Dependencies: [19, 6842, 9556, 1071, 21, 17575, 1112, 2189, 8682, 1502, 16371, 16374, 11972, 16328, 16199, 2]
 // Exports: default
 
-// Module 17582 (DataAndPrivacyScreen)
+// Module 17583 (DataAndPrivacyScreen)
 import intl8 from "intl" /* 1112 */;
 import SecureFramesUtils from "SecureFramesUtils" /* 8682 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
@@ -62,7 +62,7 @@ export default function DataAndPrivacySettings() {
   let stackNavigation;
   let obj = stackNavigation(1502);
   stackNavigation = obj.useStackNavigation();
-  let obj2 = stackNavigation(17574);
+  let obj2 = stackNavigation(17575);
   const pinotDataPrivacySections = obj2.usePinotDataPrivacySections();
   let obj3 = { settings: items, subLabel: format(prop, obj4) };
   items = [MobileUserSettings.USE_DATA_TO_IMPROVE_DISCORD];
@@ -170,8 +170,8 @@ export default function DataAndPrivacySettings() {
     HermesBuiltin.arraySpread(items, items3, tmp3 + 1);
     return createList(obj);
   }, items8);
-  const obj22 = { screen: stackNavigation(16327).SettingsScreen.DATA_AND_PRIVACY };
-  const tmp13 = items1(16327);
-  items9 = [closure_8(tmp13, obj22), closure_8(items1(16198), { node: memo })];
+  const obj22 = { screen: stackNavigation(16328).SettingsScreen.DATA_AND_PRIVACY };
+  const tmp13 = items1(16328);
+  items9 = [closure_8(tmp13, obj22), closure_8(items1(16199), { node: memo })];
   return closure_10(closure_9, obj21);
 };

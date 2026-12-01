@@ -1,10 +1,10 @@
-// Module ID: 14546
-// Function ID: 14547
+// Module ID: 14547
+// Function ID: 14548
 // Name: isMostRecentDeadEndInvite
 // Dependencies: [1071, 12287, 2]
 // Exports: isMostRecentDeadEndInvite
 
-// Module 14546 (isMostRecentDeadEndInvite)
+// Module 14547 (isMostRecentDeadEndInvite)
 import Constants from "Constants" /* 1071 */;
 import isInviteActiveDefault from "isInviteActive" /* 12287 */;
 import size from "module_2" /* 2 */;

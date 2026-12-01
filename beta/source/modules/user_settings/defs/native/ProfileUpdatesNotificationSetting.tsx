@@ -1,13 +1,13 @@
-// Module ID: 17151
-// Function ID: 17152
+// Module ID: 17152
+// Function ID: 17153
 // Name: ProfileUpdatesNotificationSetting
-// Dependencies: [9556, 11972, 1112, 4869, 17152, 2]
+// Dependencies: [9556, 11972, 1112, 4869, 17153, 2]
 
-// Module 17151 (ProfileUpdatesNotificationSetting)
+// Module 17152 (ProfileUpdatesNotificationSetting)
 import intl2 from "intl" /* 1112 */;
 import UserSettings from "UserSettings" /* 4869 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import ProfileUpdatesNotificationUtils from "ProfileUpdatesNotificationUtils" /* 17152 */;
+import ProfileUpdatesNotificationUtils from "ProfileUpdatesNotificationUtils" /* 17153 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

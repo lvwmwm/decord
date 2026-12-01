@@ -1,14 +1,14 @@
-// Module ID: 14270
-// Function ID: 14271
+// Module ID: 14271
+// Function ID: 14272
 // Name: useHasNewAdContent
-// Dependencies: [32, 14271, 8376, 1088, 504, 8382, 6879, 9562, 4877, 2]
+// Dependencies: [32, 14272, 8376, 1088, 504, 8382, 6879, 9562, 4877, 2]
 // Exports: default
 
-// Module 14270 (useHasNewAdContent)
+// Module 14271 (useHasNewAdContent)
 import DurationsDefault from "Durations" /* 1088 */;
 import AdCreativeType from "AdCreativeType" /* 6879 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import AdContentSeenStore from "AdContentSeenStore" /* 14271 */;
+import AdContentSeenStore from "AdContentSeenStore" /* 14272 */;
 import QuestStore from "QuestStore" /* 8376 */;
 import size from "module_2" /* 2 */;
 

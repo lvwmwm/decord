@@ -1,18 +1,18 @@
-// Module ID: 18734
-// Function ID: 18735
+// Module ID: 18735
+// Function ID: 18736
 // Name: ConjurePublishNoticeLine
-// Dependencies: [19, 21, 18726, 18735, 18736, 5635, 1112, 18655, 8602, 18737, 4246, 5258, 18738, 2]
+// Dependencies: [19, 21, 18727, 18736, 18737, 5635, 1112, 18656, 8602, 18738, 4246, 5258, 18739, 2]
 // Exports: default
 
-// Module 18734 (ConjurePublishNoticeLine)
+// Module 18735 (ConjurePublishNoticeLine)
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5258 */;
 import Text_Text from "Text/Text" /* 5635 */;
 import transitionToGuild from "transitionToGuild" /* 8602 */;
-import useConjurePublishedAppNameDefault from "useConjurePublishedAppName" /* 18726 */;
-import useConjurePublishedServerNameDefault from "useConjurePublishedServerName" /* 18735 */;
-import useConjureAutomodSettingsLinkDefault from "useConjureAutomodSettingsLink" /* 18736 */;
-import useConjurePatchNotesLink from "useConjurePatchNotesLink" /* 18737 */;
-import ConjurePublishNotesSheet from "ConjurePublishNotesSheet" /* 18738 */;
+import useConjurePublishedAppNameDefault from "useConjurePublishedAppName" /* 18727 */;
+import useConjurePublishedServerNameDefault from "useConjurePublishedServerName" /* 18736 */;
+import useConjureAutomodSettingsLinkDefault from "useConjureAutomodSettingsLink" /* 18737 */;
+import useConjurePatchNotesLink from "useConjurePatchNotesLink" /* 18738 */;
+import ConjurePublishNotesSheet from "ConjurePublishNotesSheet" /* 18739 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -133,7 +133,7 @@ export default function ConjurePublishNoticeLine(arg0) {
   const children = [format(publishNoticeMessageResult, obj), ];
   if (null != tmp4.guildId) {
     const obj2 = { guildId: tmp4.guildId, update: notice.update };
-    tmp10 = closure_3(tmp6(18736).ConjureAutomodSettingsLink, obj2);
+    tmp10 = closure_3(tmp6(18737).ConjureAutomodSettingsLink, obj2);
   } else {
     tmp10 = null;
     if (!tmp4.automod) {

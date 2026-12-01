@@ -1,14 +1,14 @@
-// Module ID: 18853
-// Function ID: 18854
+// Module ID: 18854
+// Function ID: 18855
 // Name: ConjureThinkingOverlay
-// Dependencies: [19, 17, 7660, 21, 5044, 575, 18854, 18606, 504, 18608, 6146, 9780, 5635, 1112, 4246, 2]
+// Dependencies: [19, 17, 7660, 21, 5044, 575, 18855, 18607, 504, 18609, 6146, 9780, 5635, 1112, 4246, 2]
 // Exports: default
 
-// Module 18853 (ConjureThinkingOverlay)
+// Module 18854 (ConjureThinkingOverlay)
 import nativeDefault from "native" /* 575 */;
 import _modDef4246 from "module_4246" /* 4246 */;
-import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 18606 */;
-import conjureThinkingTail from "conjureThinkingTail" /* 18854 */;
+import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 18607 */;
+import conjureThinkingTail from "conjureThinkingTail" /* 18855 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ConjureChatStore from "ConjureChatStore" /* 7660 */;
@@ -104,8 +104,8 @@ export default function ConjureThinkingOverlay(projectId) {
   const obj = projectId(504);
   const stateFromStores = obj.useStateFromStores(items, () => ConjureChatStore.getThinkingActivity(projectId), items1);
   let str;
-  const useConjureRevealedText = projectId(18608).useConjureRevealedText;
-  projectId(18608);
+  const useConjureRevealedText = projectId(18609).useConjureRevealedText;
+  projectId(18609);
   if (stateFromStores != null) {
     str = stateFromStores.text;
   }

@@ -1,21 +1,21 @@
-// Module ID: 16808
-// Function ID: 16809
+// Module ID: 16809
+// Function ID: 16810
 // Name: QuestDockInsetHeaderBody
-// Dependencies: [19, 17, 16695, 21, 575, 5044, 13844, 13843, 16692, 1630, 16770, 16767, 5635, 5642, 1187, 2]
+// Dependencies: [19, 17, 16696, 21, 575, 5044, 13845, 13844, 16693, 1630, 16771, 16768, 5635, 5642, 1187, 2]
 // Exports: QuestDockBodyQuestRewardTile, QuestDockBodyRewardTile
 
-// Module 16808 (QuestDockInsetHeaderBody)
+// Module 16809 (QuestDockInsetHeaderBody)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
 import Text_Text from "Text/Text" /* 5635 */;
-import QuestRewardTileDefault from "QuestRewardTile" /* 13843 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 13844 */;
-import QuestDockHooks from "QuestDockHooks" /* 16692 */;
-import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 16767 */;
-import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 16770 */;
+import QuestRewardTileDefault from "QuestRewardTile" /* 13844 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 13845 */;
+import QuestDockHooks from "QuestDockHooks" /* 16693 */;
+import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 16768 */;
+import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 16771 */;
 import react from "react" /* 19 */;
-import QuestDockConstants from "QuestDockConstants" /* 16695 */;
+import QuestDockConstants from "QuestDockConstants" /* 16696 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;

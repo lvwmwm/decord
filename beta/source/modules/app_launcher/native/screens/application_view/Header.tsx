@@ -1,10 +1,10 @@
-// Module ID: 13099
-// Function ID: 13100
+// Module ID: 13100
+// Function ID: 13101
 // Name: Header
-// Dependencies: [19, 17, 1388, 10090, 1501, 1071, 21, 575, 5044, 1655, 504, 13023, 5608, 6370, 13028, 10089, 2152, 5688, 13100, 5635, 1187, 7945, 5741, 1257, 7539, 13101, 5725, 1112, 13102, 2]
+// Dependencies: [19, 17, 1388, 10090, 1501, 1071, 21, 575, 5044, 1655, 504, 13024, 5608, 6370, 13029, 10089, 2152, 5688, 13101, 5635, 1187, 7945, 5741, 1257, 7539, 13102, 5725, 1112, 13103, 2]
 // Exports: default
 
-// Module 13099 (Header)
+// Module 13100 (Header)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import ToastUtils from "ToastUtils" /* 5725 */;
 import useAvatarColorDefault from "useAvatarColor" /* 6370 */;
 import ClipboardUtils from "ClipboardUtils" /* 7539 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 10089 */;
-import getApplicationInstallURL2 from "getApplicationInstallURL" /* 13101 */;
+import getApplicationInstallURL2 from "getApplicationInstallURL" /* 13102 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import AppLauncherStore from "AppLauncherStore" /* 10090 */;
@@ -35,9 +35,9 @@ let size;
 let tmp5;
 const _modDef1655 = tmp5(1655);
 const AssetRegistryDefault = tmp5(5741);
-const EntityBorderAppIconDefault = tmp5(13028);
-const AppLauncherBackButtonDefault = tmp5(13100);
-const AppDetailsOverflowMenuDefault = tmp5(13102);
+const EntityBorderAppIconDefault = tmp5(13029);
+const AppLauncherBackButtonDefault = tmp5(13101);
+const AppDetailsOverflowMenuDefault = tmp5(13103);
 let View = react_native.View;
 ({ DEFAULT_CONTENT_PADDING, SCREEN_BACKGROUND_COLOR } = AppLauncherNativeConstants);
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -103,7 +103,7 @@ export default function Header(application) {
   const tmp3 = closure_11();
   let appLauncherIconSource = null;
   if (null != application) {
-    const tmpResult = application(13023);
+    const tmpResult = application(13024);
     appLauncherIconSource = tmpResult.getAppLauncherIconSource(application);
   }
   const tmpResult9 = application(5608);

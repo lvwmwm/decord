@@ -1,14 +1,14 @@
-// Module ID: 18926
-// Function ID: 18927
+// Module ID: 18927
+// Function ID: 18928
 // Name: ConjureDebugAgentTab
-// Dependencies: [19, 17, 21, 5044, 575, 18923, 1112, 4246, 18921, 7697, 18927, 5642, 5635, 18920, 18928, 18925, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 18924, 1112, 4246, 18922, 7697, 18928, 5642, 5635, 18921, 18929, 18926, 2]
 // Exports: default
 
-// Module 18926 (ConjureDebugAgentTab)
+// Module 18927 (ConjureDebugAgentTab)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 18923 */;
-import useConjureDebugAgentStateDefault from "useConjureDebugAgentState" /* 18927 */;
+import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 18924 */;
+import useConjureDebugAgentStateDefault from "useConjureDebugAgentState" /* 18928 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
@@ -26,10 +26,10 @@ const _modDef4246 = tmp2(4246);
 const Text_Text = tmp9(5635);
 const components_Button_Button = tmp9(5642);
 const ConjureUsageTypes = tmp9(7697);
-const ConjureDebugLabels = tmp9(18920);
-const ConjureDebugFormat = tmp9(18921);
-const ConjureDebugAnalytics = tmp9(18925);
-const ConjureDebugGitSection = tmp9(18928);
+const ConjureDebugLabels = tmp9(18921);
+const ConjureDebugFormat = tmp9(18922);
+const ConjureDebugAnalytics = tmp9(18926);
+const ConjureDebugGitSection = tmp9(18929);
 const View = react_native.View;
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let createStyles = createStyles_mod;

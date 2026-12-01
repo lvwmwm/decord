@@ -1,9 +1,9 @@
-// Module ID: 18231
-// Function ID: 18232
+// Module ID: 18232
+// Function ID: 18233
 // Name: VoicePanelChannelOptInNotice
-// Dependencies: [19, 21, 7471, 7056, 6145, 1112, 6156, 15092, 2]
+// Dependencies: [19, 21, 7471, 7056, 6145, 1112, 6156, 15093, 2]
 
-// Module 18231 (VoicePanelChannelOptInNotice)
+// Module 18232 (VoicePanelChannelOptInNotice)
 import Fragment from "Fragment" /* 21 */;
 import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7471 */;
 import react from "react" /* 19 */;
@@ -27,7 +27,7 @@ const memoResult = react.memo(function VoicePanelChannelOptInNotice(channel) {
   const TableRow = channel(6145).TableRow;
   intl = channel(1112).intl;
   intl2 = channel(1112).intl;
-  ({ IconComponent: channel(15092).ChannelListMagnifyingGlassIcon });
+  ({ IconComponent: channel(15093).ChannelListMagnifyingGlassIcon });
   const TableRowIcon = channel(6156).TableRowIcon;
   return <tmp2 style={style}>{null}</tmp2>;
 });

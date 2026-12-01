@@ -1,10 +1,10 @@
-// Module ID: 18600
-// Function ID: 18601
+// Module ID: 18601
+// Function ID: 18602
 // Name: useUsesPreviewApp
 // Dependencies: [6935, 504, 6936, 2]
 // Exports: default
 
-// Module 18600 (useUsesPreviewApp)
+// Module 18601 (useUsesPreviewApp)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
 import size from "module_2" /* 2 */;

@@ -1,15 +1,15 @@
-// Module ID: 19364
-// Function ID: 19365
+// Module ID: 19365
+// Function ID: 19366
 // Name: LaunchPadPullTab
-// Dependencies: [19, 17, 11968, 12969, 21, 5044, 575, 18462, 1655, 13005, 19365, 5645, 1112, 19285, 15092, 2]
+// Dependencies: [19, 17, 11968, 12970, 21, 5044, 575, 18463, 1655, 13006, 19366, 5645, 1112, 19286, 15093, 2]
 
-// Module 19364 (LaunchPadPullTab)
+// Module 19365 (LaunchPadPullTab)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ChatInputConstants from "ChatInputConstants" /* 12969 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13005 */;
-import useLaunchPadPullTabMinimizedDefault from "useLaunchPadPullTabMinimized" /* 19365 */;
+import ChatInputConstants from "ChatInputConstants" /* 12970 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13006 */;
+import useLaunchPadPullTabMinimizedDefault from "useLaunchPadPullTabMinimized" /* 19366 */;
 import react from "react" /* 19 */;
 import LaunchPadConstants from "LaunchPadConstants" /* 11968 */;
 import createStyles_mod from "createStyles" /* 5044 */;
@@ -28,8 +28,8 @@ let size;
 let tmp2;
 let unpackModuleId;
 const _modDef1655 = tmp2(1655);
-const useAnimatedKeyboardHeightDefault = tmp2(18462);
-const showLaunchPadDefault = tmp2(19285);
+const useAnimatedKeyboardHeightDefault = tmp2(18463);
+const showLaunchPadDefault = tmp2(19286);
 const Pressable = react_native.Pressable;
 ({ LAUNCH_PAD_MARGIN: closure_4, LAUNCH_PAD_PULL_TAB_BORDER_RADIUS } = LaunchPadConstants);
 const LAUNCH_PAD_PULL_TAB_HEIGHT = LaunchPadConstants.LAUNCH_PAD_PULL_TAB_HEIGHT;
@@ -190,7 +190,7 @@ const memoResult = react.memo(function LaunchPadPullTab(gestureState) {
   LaunchPadPullTabTsx1.__initData = tmp28;
   const items4 = [closure_16, launchPadSharedState, updaters, sharedValue, launchPadPullTabState, CHAT_INPUT_HEIGHT, tmp8, , , ];
   const useAnimatedReaction = tmp6Result2.useAnimatedReaction;
-  items4[7] = updaters(13005).getWindowDimensionsWorklet;
+  items4[7] = updaters(13006).getWindowDimensionsWorklet;
   items4[8] = LAUNCH_PAD_PULL_TAB_HEIGHT;
   items4[9] = closure_10;
   c0 = undefined;

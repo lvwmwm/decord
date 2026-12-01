@@ -1,9 +1,9 @@
-// Module ID: 16222
-// Function ID: 16223
+// Module ID: 16223
+// Function ID: 16224
 // Name: AccountDisplayNameSetting
-// Dependencies: [1388, 9556, 1071, 504, 11972, 1112, 16036, 2]
+// Dependencies: [1388, 9556, 1071, 504, 11972, 1112, 16037, 2]
 
-// Module 16222 (AccountDisplayNameSetting)
+// Module 16223 (AccountDisplayNameSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;

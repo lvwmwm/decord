@@ -1,9 +1,9 @@
-// Module ID: 18870
-// Function ID: 18871
+// Module ID: 18871
+// Function ID: 18872
 // Name: ConjureHomeCarousel
-// Dependencies: [19, 17, 5045, 2120, 1071, 21, 575, 7757, 7173, 18871, 13365, 10080, 12279, 5044, 1655, 18873, 5731, 1414, 5635, 16522, 18874, 18882, 504, 1503, 8488, 1112, 4246, 2]
+// Dependencies: [19, 17, 5045, 2120, 1071, 21, 575, 7757, 7173, 18872, 13366, 10080, 12279, 5044, 1655, 18874, 5731, 1414, 5635, 16523, 18875, 18883, 504, 1503, 8488, 1112, 4246, 2]
 
-// Module 18870 (ConjureHomeCarousel)
+// Module 18871 (ConjureHomeCarousel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,11 +13,11 @@ import AppsIcon from "AppsIcon" /* 7173 */;
 import GameControllerIcon from "GameControllerIcon" /* 7757 */;
 import ShieldIcon from "ShieldIcon" /* 10080 */;
 import RobotIcon from "RobotIcon" /* 12279 */;
-import ScreenIcon from "ScreenIcon" /* 13365 */;
-import LocalSvgDefault from "LocalSvg" /* 16522 */;
-import WidgetsIcon from "WidgetsIcon" /* 18871 */;
-import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 18873 */;
-import conjureHomeInspirationArtDefault from "conjureHomeInspirationArt" /* 18874 */;
+import ScreenIcon from "ScreenIcon" /* 13366 */;
+import LocalSvgDefault from "LocalSvg" /* 16523 */;
+import WidgetsIcon from "WidgetsIcon" /* 18872 */;
+import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 18874 */;
+import conjureHomeInspirationArtDefault from "conjureHomeInspirationArt" /* 18875 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5045 */;
 import AppStateStore from "AppStateStore" /* 2120 */;
@@ -42,7 +42,7 @@ let size1;
 let tmp3;
 const AvatarUtils = tmp3(1414);
 const Text_Text = tmp3(5635);
-const conjureHomeInspirationEntries = tmp3(18882);
+const conjureHomeInspirationEntries = tmp3(18883);
 let View = react_native.View;
 const AppStates = Constants.AppStates;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);

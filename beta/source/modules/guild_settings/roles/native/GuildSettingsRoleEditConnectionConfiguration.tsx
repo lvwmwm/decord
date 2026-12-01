@@ -1,10 +1,10 @@
-// Module ID: 20143
-// Function ID: 20144
+// Module ID: 20144
+// Function ID: 20145
 // Name: GuildSettingsRoleEditConnectionConfiguration
-// Dependencies: [32, 19, 17, 1071, 6372, 21, 5044, 575, 5253, 12053, 1187, 1414, 5051, 6145, 1112, 6153, 7248, 7550, 20144, 1380, 5635, 6179, 6141, 2]
+// Dependencies: [32, 19, 17, 1071, 6372, 21, 5044, 575, 5253, 12053, 1187, 1414, 5051, 6145, 1112, 6153, 7248, 7550, 20145, 1380, 5635, 6179, 6141, 2]
 // Exports: default
 
-// Module 20143 (GuildSettingsRoleEditConnectionConfiguration)
+// Module 20144 (GuildSettingsRoleEditConnectionConfiguration)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
@@ -18,7 +18,7 @@ import TableRowGroup3 from "TableRowGroup" /* 6141 */;
 import PlatformsDefault from "Platforms" /* 6179 */;
 import XSmallIcon from "XSmallIcon" /* 7248 */;
 import useGetOrFetchApplicationBatched2 from "useGetOrFetchApplicationBatched" /* 12053 */;
-import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 20144 */;
+import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 20145 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 6372 */;
@@ -244,7 +244,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
   }
   let tmp2 = metadataField;
   let tmp3 = dependencyMap;
-  let obj = metadataField(20144);
+  let obj = metadataField(20145);
   const realizedOperatorForResult = obj.realizedOperatorFor(operator);
   c7 = realizedOperatorForResult;
   value = undefined;
@@ -253,7 +253,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
       value = iter.value;
     }
   }
-  const tmp2Result = tmp2(20144);
+  const tmp2Result = tmp2(20145);
   const str = tmp2Result.displayedValueFor(value, realizedOperatorForResult);
   str1 = str.toString();
   [value, tmp10] = react.useState(str1);

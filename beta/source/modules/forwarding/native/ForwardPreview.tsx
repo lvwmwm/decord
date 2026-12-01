@@ -1,10 +1,10 @@
-// Module ID: 14118
-// Function ID: 14119
+// Module ID: 14119
+// Function ID: 14120
 // Name: ForwardPreview
-// Dependencies: [19, 17, 21, 5044, 575, 5253, 8839, 8225, 9081, 14119, 6420, 12, 14120, 1112, 13529, 9948, 7154, 9619, 5731, 1495, 9421, 5635, 14121, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 5253, 8839, 8225, 9081, 14120, 6420, 12, 14121, 1112, 13530, 9948, 7154, 9619, 5731, 1495, 9421, 5635, 14122, 2]
 // Exports: ForwardPreview
 
-// Module 14118 (ForwardPreview)
+// Module 14119 (ForwardPreview)
 import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -18,9 +18,9 @@ import RowGeneratorTypes from "RowGeneratorTypes" /* 8839 */;
 import ChatItemDefault from "ChatItem" /* 9081 */;
 import ClipView from "ClipView" /* 9421 */;
 import CirclePlayIcon from "CirclePlayIcon" /* 9948 */;
-import ForwardPreviewUtils from "ForwardPreviewUtils" /* 14119 */;
-import MosaicMediaType from "MosaicMediaType" /* 14120 */;
-import CheckpointForwardPreviewDefault from "CheckpointForwardPreview" /* 14121 */;
+import ForwardPreviewUtils from "ForwardPreviewUtils" /* 14120 */;
+import MosaicMediaType from "MosaicMediaType" /* 14121 */;
+import CheckpointForwardPreviewDefault from "CheckpointForwardPreview" /* 14122 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
@@ -149,7 +149,7 @@ export function ForwardPreview(message) {
         const intl4 = tmp2(1112).intl;
         const obj3 = { image_count: num, video_count: num2 };
         formatToPlainStringResult = intl4.formatToPlainString(tmp2(1112).t.Lr0Top, obj3);
-        AttachmentIcon = tmp2(13529).ImagesIcon;
+        AttachmentIcon = tmp2(13530).ImagesIcon;
       }
       if (num2 > 0) {
         if (attachments.length === num2) {
@@ -214,7 +214,7 @@ export function ForwardPreview(message) {
       if (1 === num) {
         ImagesIcon = tmp2(7154).ImageIcon;
       } else {
-        ImagesIcon = tmp2(13529).ImagesIcon;
+        ImagesIcon = tmp2(13530).ImagesIcon;
       }
       AttachmentIcon = ImagesIcon;
       formatToPlainStringResult = formatToPlainStringResult1;

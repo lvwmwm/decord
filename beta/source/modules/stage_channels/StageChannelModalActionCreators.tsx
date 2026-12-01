@@ -1,7 +1,7 @@
 // Module ID: 7835
 // Function ID: 7836
 // Name: StageChannelModalActionCreators
-// Dependencies: [5, 6814, 4893, 4915, 4976, 4947, 4901, 7836, 14707, 6992, 14708, 6798, 6817, 8421, 14709, 2]
+// Dependencies: [5, 6814, 4893, 4915, 4976, 4947, 4901, 7836, 14708, 6992, 14709, 6798, 6817, 8421, 14710, 2]
 // Exports: connectOrLurkStage, navigateToStage, showUserProfile
 
 // Module 7835 (StageChannelModalActionCreators)

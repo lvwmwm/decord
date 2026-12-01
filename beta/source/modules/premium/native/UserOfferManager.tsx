@@ -1,9 +1,9 @@
-// Module ID: 19912
-// Function ID: 19913
+// Module ID: 19913
+// Function ID: 19914
 // Name: UserOfferManager
 // Dependencies: [1388, 9140, 1082, 7476, 9268, 2110, 9316, 2]
 
-// Module 19912 (UserOfferManager)
+// Module 19913 (UserOfferManager)
 import Constants from "Constants" /* 1082 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
 import ACOMExperiments from "ACOMExperiments" /* 9268 */;

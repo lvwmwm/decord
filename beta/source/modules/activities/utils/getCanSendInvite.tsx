@@ -1,10 +1,10 @@
-// Module ID: 14544
-// Function ID: 14545
+// Module ID: 14545
+// Function ID: 14546
 // Name: getCanSendInvite
 // Dependencies: [1071, 12287, 8403, 12289, 12290, 12291, 2]
 // Exports: getCanSendInvite
 
-// Module 14544 (getCanSendInvite)
+// Module 14545 (getCanSendInvite)
 import isInviteActiveDefault from "isInviteActive" /* 12287 */;
 import _slicedToArray from "_slicedToArray" /* 12289 */;
 import hasPartySize from "hasPartySize" /* 12290 */;

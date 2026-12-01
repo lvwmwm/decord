@@ -1,12 +1,12 @@
-// Module ID: 13497
-// Function ID: 13498
+// Module ID: 13498
+// Function ID: 13499
 // Name: guildTheme
-// Dependencies: [8298, 8299, 504, 8302, 13498, 13493, 2]
+// Dependencies: [8298, 8299, 504, 8302, 13499, 13494, 2]
 // Exports: shouldShowGuildThemeRollback, useShouldShowGuildThemeRollback
 
-// Module 13497 (guildTheme)
+// Module 13498 (guildTheme)
 import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8299 */;
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13498 */;
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13499 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8298 */;
 import size from "module_2" /* 2 */;
 

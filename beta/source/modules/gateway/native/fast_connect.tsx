@@ -1,7 +1,7 @@
 // Module ID: 15
 // Function ID: 16
 // Name: fast_connect
-// Dependencies: [16, 17, 499, 3, 500, 1265, 10358, 15147, 15636, 8314, 15129, 15116, 10, 9, 2]
+// Dependencies: [16, 17, 499, 3, 500, 1265, 10358, 15148, 15637, 8314, 15130, 15117, 10, 9, 2]
 // Exports: closeFastConnectSocket, createFastConnectSocket, getLastFastConnectIdentifyUserId, identifyWebSocket
 
 // Module 15 (fast_connect)
@@ -14,8 +14,8 @@ import QosToken from "QosToken" /* 500 */;
 import discord_common_AnalyticsUtilsAll from "discord_common/AnalyticsUtils" /* 1265 */;
 import isCacheEnabled from "isCacheEnabled" /* 8314 */;
 import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10358 */;
-import GatewayCapabilities from "GatewayCapabilities" /* 15147 */;
-import react_nativeDefault from "react-native" /* 15636 */;
+import GatewayCapabilities from "GatewayCapabilities" /* 15148 */;
+import react_nativeDefault from "react-native" /* 15637 */;
 import checkEnv from "checkEnv" /* 16 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ function createFastConnectSocket() {
   let obj;
   let obj3;
   if (null != window.WebSocket) {
-    obj = obj3(15129);
+    obj = obj3(15130);
     constants = obj.getConstants();
     let flag;
     if (constants != null) {
@@ -45,7 +45,7 @@ function createFastConnectSocket() {
     obj.log(`[FAST CONNECT] ${tmp7}`);
     const _Date = Date;
     let closure_0 = Date.now();
-    const tmp9 = obj3(15116)(combined);
+    const tmp9 = obj3(15117)(combined);
     const _parseFloat = parseFloat;
     const parsed = parseFloat(tmp9._socketId);
     const _isNaN = isNaN;
@@ -53,7 +53,7 @@ function createFastConnectSocket() {
     if (isNaN(parsed)) {
       obj2.log("[FAST CONNECT] Unable to create socketId from NaN value ", tmp9._socketId);
     } else {
-      const tmp3Result = obj3(15129);
+      const tmp3Result = obj3(15130);
       if (flag) {
         const result = tmp3Result.enableZstdStreamSupport(parsed);
       } else {

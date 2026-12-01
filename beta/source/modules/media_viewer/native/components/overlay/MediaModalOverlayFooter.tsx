@@ -1,10 +1,10 @@
-// Module ID: 14144
-// Function ID: 14145
+// Module ID: 14145
+// Function ID: 14146
 // Name: MediaModalOverlayFooter
-// Dependencies: [32, 19, 17, 21, 5044, 575, 1655, 12017, 5254, 1187, 14145, 5304, 1708, 7481, 5607, 14146, 14136, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 575, 1655, 12017, 5254, 1187, 14146, 5304, 1708, 7481, 5607, 14147, 14137, 2]
 // Exports: MediaModalOverlayFooter
 
-// Module 14144 (MediaModalOverlayFooter)
+// Module 14145 (MediaModalOverlayFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;

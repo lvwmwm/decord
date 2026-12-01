@@ -1,14 +1,14 @@
-// Module ID: 13771
-// Function ID: 13772
+// Module ID: 13772
+// Function ID: 13773
 // Name: HubEmailConnectionStudentPrompt
-// Dependencies: [19, 17, 13762, 1071, 21, 5044, 6823, 575, 1502, 13770, 1187, 1112, 7496, 5731, 13772, 1257, 13773, 2]
+// Dependencies: [19, 17, 13763, 1071, 21, 5044, 6823, 575, 1502, 13771, 1187, 1112, 7496, 5731, 13773, 1257, 13774, 2]
 // Exports: default
 
-// Module 13771 (HubEmailConnectionStudentPrompt)
+// Module 13772 (HubEmailConnectionStudentPrompt)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import HubConstants from "HubConstants" /* 13762 */;
+import HubConstants from "HubConstants" /* 13763 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -56,7 +56,7 @@ export default function HubEmailConnectionStudentPrompt(onClose) {
   dependencyMap = obj.useNavigation();
   let obj2 = { children: closure_7(View, obj3) };
   obj3 = { style: tmp.container, children: items };
-  const HubEmailConnectionScreen = onClose(13770).HubEmailConnectionScreen;
+  const HubEmailConnectionScreen = onClose(13771).HubEmailConnectionScreen;
   const obj4 = { style: tmp.header, children: intl.string(onClose(1112).t["+/Pv0h"]) };
   const LegacyText = onClose(1187).LegacyText;
   intl = onClose(1112).intl;
@@ -74,14 +74,14 @@ export default function HubEmailConnectionStudentPrompt(onClose) {
       closure_2.push(HubEmailConnectionSteps.VERIFY_EMAIL, obj2);
     }
   };
-  obj6 = { source: invite(13772) };
+  obj6 = { source: invite(13773) };
   const tmp2 = invite(7496);
   tmp3 = invite(5731);
   intl2 = onClose(1112).intl;
   intl3 = onClose(1112).intl;
   items[1] = closure_6(tmp2, obj5);
   const obj7 = { DEPRECATED_style: tmp.row, leading: closure_6(tmp5, obj8), trailing: invite(7496).Arrow, label: intl4.string(onClose(1112).t.GLG9n4), onPress: onClose };
-  obj8 = { source: invite(13773) };
+  obj8 = { source: invite(13774) };
   const tmp4 = invite(7496);
   tmp5 = invite(5731);
   intl4 = onClose(1112).intl;

@@ -1,9 +1,9 @@
-// Module ID: 18240
-// Function ID: 18241
+// Module ID: 18241
+// Function ID: 18242
 // Name: VoicePanelDockControls
-// Dependencies: [19, 17, 4893, 2133, 6966, 11815, 1071, 21, 5044, 575, 504, 10504, 10407, 5608, 5260, 7945, 1112, 8657, 8659, 10506, 6798, 9026, 13525, 11791, 18237, 18241, 18261, 18264, 2]
+// Dependencies: [19, 17, 4893, 2133, 6966, 11815, 1071, 21, 5044, 575, 504, 10504, 10407, 5608, 5260, 7945, 1112, 8657, 8659, 10506, 6798, 9026, 13526, 11791, 18238, 18242, 18262, 18265, 2]
 
-// Module 18240 (VoicePanelDockControls)
+// Module 18241 (VoicePanelDockControls)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import native from "native" /* 575 */;
@@ -16,10 +16,10 @@ import AssetRegistryDefault from "AssetRegistry" /* 9026 */;
 import VoiceActionUtils from "VoiceActionUtils" /* 10504 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
 import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11815 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13525 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18237 */;
-import useSoundboardConfig from "useSoundboardConfig" /* 18241 */;
-import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim" /* 18264 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13526 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 18238 */;
+import useSoundboardConfig from "useSoundboardConfig" /* 18242 */;
+import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim" /* 18265 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
 import MediaEngineStore from "MediaEngineStore" /* 2133 */;
@@ -140,7 +140,7 @@ const memoResult = react.memo(function VoicePanelDockControls(measureGlowOffset)
   const tmp8 = authStore;
   if (obj.useStateFromStores(items, () => mode.getMode() === constants.PUSH_TO_TALK)) {
     const obj3 = { measureGlowOffset };
-    tmp10Result = tmp10(tmp2(18261), obj3);
+    tmp10Result = tmp10(tmp2(18262), obj3);
     tmp14 = tmp10;
   } else {
     const obj4 = { measureGlowOffset, hideWhilePressed: true, style: items1, children: React4(DockMuteButton, obj6) };

@@ -1,10 +1,10 @@
-// Module ID: 16273
-// Function ID: 16274
+// Module ID: 16274
+// Function ID: 16275
 // Name: TwoFASetupScan
-// Dependencies: [32, 19, 21, 5044, 575, 7539, 16271, 16267, 7481, 1187, 1112, 5635, 6153, 2]
+// Dependencies: [32, 19, 21, 5044, 575, 7539, 16272, 16268, 7481, 1187, 1112, 5635, 6153, 2]
 // Exports: default
 
-// Module 16273 (TwoFASetupScan)
+// Module 16274 (TwoFASetupScan)
 import nativeDefault from "native" /* 575 */;
 import ClipboardUtils from "ClipboardUtils" /* 7539 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -45,9 +45,9 @@ export default function TwoFASetupScan(totpSecret) {
     const obj = ClipboardUtils;
     obj.copy(totpSecret.replace(/[^a-zA-Z0-9]/g, ""));
   }, items);
-  let obj = totpSecret(16271);
+  let obj = totpSecret(16272);
   const twoFASetupStyles = obj.useTwoFASetupStyles();
-  const TwoFASetupModalScreen = totpSecret(16267).TwoFASetupModalScreen;
+  const TwoFASetupModalScreen = totpSecret(16268).TwoFASetupModalScreen;
   const obj2 = { bottom: true, style: tmp.container, children: items2 };
   const SafeAreaPaddingView = totpSecret(7481).SafeAreaPaddingView;
   const obj3 = { style: items1, children: intl.string(totpSecret(1112).t["hg/+aT"]) };

@@ -1,14 +1,14 @@
-// Module ID: 12913
-// Function ID: 12914
+// Module ID: 12914
+// Function ID: 12915
 // Name: CheckpointFriendsStatsScreen
-// Dependencies: [32, 19, 17, 5045, 12629, 6397, 12640, 21, 575, 5044, 12869, 504, 12914, 12915, 12859, 5100, 6768, 12916, 1655, 1496, 12918, 12861, 1112, 3496, 12678, 12919, 3464, 12920, 2]
+// Dependencies: [32, 19, 17, 5045, 12629, 6397, 12640, 21, 575, 5044, 12870, 504, 12915, 12916, 12860, 5100, 6768, 12917, 1655, 1496, 12919, 12862, 1112, 3496, 12679, 12920, 3464, 12921, 2]
 // Exports: default
 
-// Module 12913 (CheckpointFriendsStatsScreen)
+// Module 12914 (CheckpointFriendsStatsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CheckpointConstants from "CheckpointConstants" /* 6397 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 12869 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 12870 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5045 */;

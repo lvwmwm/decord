@@ -1,10 +1,10 @@
-// Module ID: 17575
-// Function ID: 17576
+// Module ID: 17576
+// Function ID: 17577
 // Name: PinotMemberSetting
 // Dependencies: [17, 1071, 9556, 21, 5044, 575, 11972, 1112, 3564, 8554, 11893, 2189, 5635, 7942, 2]
 // Exports: usePinotDataPrivacySections
 
-// Module 17575 (PinotMemberSetting)
+// Module 17576 (PinotMemberSetting)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

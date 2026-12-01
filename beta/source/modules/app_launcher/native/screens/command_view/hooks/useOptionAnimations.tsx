@@ -1,10 +1,10 @@
-// Module ID: 13136
-// Function ID: 13137
+// Module ID: 13137
+// Function ID: 13138
 // Name: useOptionAnimations
 // Dependencies: [32, 19, 5254, 1655, 1708, 2]
 // Exports: useOptionEnteringAnimation
 
-// Module 13136 (useOptionAnimations)
+// Module 13137 (useOptionAnimations)
 import _mod1655 from "module_1655" /* 1655 */;
 import _mod1708 from "module_1708" /* 1708 */;
 import timing_timing from "timing/timing" /* 5254 */;

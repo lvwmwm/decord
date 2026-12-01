@@ -1,20 +1,20 @@
-// Module ID: 13038
-// Function ID: 13039
+// Module ID: 13039
+// Function ID: 13040
 // Name: AppLauncherSearchUtils
-// Dependencies: [32, 19, 10051, 10049, 10050, 13039, 7074, 7075, 10054, 2119, 10089, 10085, 13011, 13041, 12, 10091, 504, 5659, 13040, 13042, 2]
+// Dependencies: [32, 19, 10051, 10049, 10050, 13040, 7074, 7075, 10054, 2119, 10089, 10085, 13012, 13042, 12, 10091, 504, 5659, 13041, 13043, 2]
 // Exports: bucketApplicationDescriptionContains, bucketApplicationDescriptionStartsWith, bucketApplicationNameContains, bucketApplicationNameStartsWith, bucketCommandNameContains, bucketCommandOptionNameContains, bucketCommandSectionNameContains, bucketCommandSectionNameStartsWith, bucketFullCommandNameStartsWith, bucketOptionNameStartsWithOrCommandAndOptionStartsWith, bucketRootCommandNameStartsWith, defaultApplicationBucketing, defaultCommandBucketing, defaultCommandsSort, filterApplicationAllowed, filterCommandAllowed, sortCommandsByFreceny, useApplicationCommandsInContext, useGlobalSearchResults, useLocalSearchResults
 
-// Module 13038 (AppLauncherSearchUtils)
+// Module 13039 (AppLauncherSearchUtils)
 import Server from "Server" /* 2119 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 5659 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7074 */;
 import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 7075 */;
 import CommandPermissionContext from "CommandPermissionContext" /* 10054 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 10089 */;
-import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 13039 */;
-import SearchAppsRequestSource from "SearchAppsRequestSource" /* 13040 */;
-import ArraySearch from "ArraySearch" /* 13041 */;
-import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 13042 */;
+import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 13040 */;
+import SearchAppsRequestSource from "SearchAppsRequestSource" /* 13041 */;
+import ArraySearch from "ArraySearch" /* 13042 */;
+import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 13043 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10051 */;

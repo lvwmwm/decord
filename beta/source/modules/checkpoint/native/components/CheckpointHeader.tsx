@@ -1,10 +1,10 @@
-// Module ID: 12923
-// Function ID: 12924
+// Module ID: 12924
+// Function ID: 12925
 // Name: CheckpointHeader
-// Dependencies: [17, 12629, 6397, 21, 5044, 575, 5260, 6131, 6428, 6429, 1630, 504, 10403, 7168, 12863, 12655, 12637, 1112, 7248, 2]
+// Dependencies: [17, 12629, 6397, 21, 5044, 575, 5260, 6131, 6428, 6429, 1630, 504, 10403, 7168, 12864, 12655, 12637, 1112, 7248, 2]
 // Exports: default
 
-// Module 12923 (CheckpointHeader)
+// Module 12924 (CheckpointHeader)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,7 +17,7 @@ import _modDef6429 from "module_6429" /* 6429 */;
 import XSmallIcon from "XSmallIcon" /* 7248 */;
 import CheckpointActionCreators from "CheckpointActionCreators" /* 12637 */;
 import CheckpointHeaderButtonDefault from "CheckpointHeaderButton" /* 12655 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12863 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12864 */;
 import CheckpointStore from "CheckpointStore" /* 12629 */;
 import CheckpointConstants from "CheckpointConstants" /* 6397 */;
 import Fragment from "Fragment" /* 21 */;

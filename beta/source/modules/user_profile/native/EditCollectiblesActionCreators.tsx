@@ -1,10 +1,10 @@
-// Module ID: 14467
-// Function ID: 14468
+// Module ID: 14468
+// Function ID: 14469
 // Name: EditCollectiblesActionCreators
 // Dependencies: [1071, 8110, 2]
 // Exports: navigateToNitroManagement
 
-// Module 14467 (EditCollectiblesActionCreators)
+// Module 14468 (EditCollectiblesActionCreators)
 import Constants from "Constants" /* 1071 */;
 import openUserSettings from "openUserSettings" /* 8110 */;
 import size from "module_2" /* 2 */;

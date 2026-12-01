@@ -1,12 +1,12 @@
-// Module ID: 17174
-// Function ID: 17175
+// Module ID: 17175
+// Function ID: 17176
 // Name: SupportSetting
-// Dependencies: [11972, 1112, 9463, 17175, 2]
+// Dependencies: [11972, 1112, 9463, 17176, 2]
 
-// Module 17174 (SupportSetting)
+// Module 17175 (SupportSetting)
 import intl2 from "intl" /* 1112 */;
 import CircleQuestionIcon from "CircleQuestionIcon" /* 9463 */;
-import SupportUtils from "SupportUtils" /* 17175 */;
+import SupportUtils from "SupportUtils" /* 17176 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

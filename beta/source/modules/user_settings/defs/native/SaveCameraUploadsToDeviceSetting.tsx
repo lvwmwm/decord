@@ -1,9 +1,9 @@
-// Module ID: 17094
-// Function ID: 17095
+// Module ID: 17095
+// Function ID: 17096
 // Name: SaveCameraUploadsToDeviceSetting
 // Dependencies: [1194, 9556, 504, 6019, 11972, 1112, 2]
 
-// Module 17094 (SaveCameraUploadsToDeviceSetting)
+// Module 17095 (SaveCameraUploadsToDeviceSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1112 */;
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 6019 */;

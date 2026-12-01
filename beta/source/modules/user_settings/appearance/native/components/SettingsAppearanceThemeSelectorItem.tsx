@@ -1,10 +1,10 @@
-// Module ID: 16901
-// Function ID: 16902
+// Module ID: 16902
+// Function ID: 16903
 // Name: SettingsAppearanceThemeSelectorItem
-// Dependencies: [19, 17, 1192, 16900, 1082, 21, 5044, 575, 5042, 5066, 10593, 1187, 16902, 563, 5608, 16903, 5250, 1242, 5106, 6153, 1112, 2]
+// Dependencies: [19, 17, 1192, 16901, 1082, 21, 5044, 575, 5042, 5066, 10593, 1187, 16903, 563, 5608, 16904, 5250, 1242, 5106, 6153, 1112, 2]
 // Exports: default
 
-// Module 16901 (SettingsAppearanceThemeSelectorItem)
+// Module 16902 (SettingsAppearanceThemeSelectorItem)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -18,7 +18,7 @@ import useToken from "useToken" /* 5608 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10593 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
-import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 16900 */;
+import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 16901 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;
@@ -32,8 +32,8 @@ let tmp;
 let tmp5;
 let tmp8;
 const native = tmp(1187);
-const AssetRegistryDefault = tmp8(16902);
-const SynchronizeIconNativeDefault = tmp5(16903);
+const AssetRegistryDefault = tmp8(16903);
+const SynchronizeIconNativeDefault = tmp5(16904);
 function GradientThemeBackground(arg0) {
   let isThemeLocked;
   let item;

@@ -1,8 +1,8 @@
-// Module ID: 17477
-// Function ID: 17478
+// Module ID: 17478
+// Function ID: 17479
 // Dependencies: [2]
 
-// Module 17477
+// Module 17478
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BugSpotIllustration-2x.png.js");

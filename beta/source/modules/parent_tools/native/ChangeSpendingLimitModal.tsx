@@ -1,10 +1,10 @@
-// Module ID: 16422
-// Function ID: 16423
+// Module ID: 16423
+// Function ID: 16424
 // Name: ChangeSpendingLimitModal
-// Dependencies: [5, 19, 17, 8215, 21, 5044, 575, 7943, 5635, 1112, 2848, 6131, 16423, 5726, 5725, 7889, 7891, 7048, 11625, 5642, 6326, 6116, 7275, 6864, 7192, 11628, 2]
+// Dependencies: [5, 19, 17, 8215, 21, 5044, 575, 7943, 5635, 1112, 2848, 6131, 16424, 5726, 5725, 7889, 7891, 7048, 11625, 5642, 6326, 6116, 7275, 6864, 7192, 11628, 2]
 // Exports: default
 
-// Module 16422 (ChangeSpendingLimitModal)
+// Module 16423 (ChangeSpendingLimitModal)
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import NavigatorHeader from "NavigatorHeader" /* 7192 */;

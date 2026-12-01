@@ -1,10 +1,10 @@
-// Module ID: 16393
-// Function ID: 16394
+// Module ID: 16394
+// Function ID: 16395
 // Name: shareGuardianConnectLink
 // Dependencies: [8215, 8692, 1112, 2848, 2]
 // Exports: shareGuardianConnectLink
 
-// Module 16393 (shareGuardianConnectLink)
+// Module 16394 (shareGuardianConnectLink)
 import intl2 from "intl" /* 1112 */;
 import _modDef2848 from "module_2848" /* 2848 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8215 */;

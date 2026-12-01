@@ -1,16 +1,16 @@
-// Module ID: 14194
-// Function ID: 14195
+// Module ID: 14195
+// Function ID: 14196
 // Name: GameProfileLinkAccount
-// Dependencies: [19, 17, 2166, 1388, 21, 5044, 575, 7310, 14195, 14196, 7513, 504, 8755, 1112, 5731, 1187, 5635, 5642, 11673, 2]
+// Dependencies: [19, 17, 2166, 1388, 21, 5044, 575, 7310, 14196, 14197, 7513, 504, 8755, 1112, 5731, 1187, 5635, 5642, 11673, 2]
 // Exports: default
 
-// Module 14194 (GameProfileLinkAccount)
+// Module 14195 (GameProfileLinkAccount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7310 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
-import GameProfileSection from "GameProfileSection" /* 14195 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 14196 */;
+import GameProfileSection from "GameProfileSection" /* 14196 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 14197 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
 import UserStore from "UserStore" /* 1388 */;
@@ -105,7 +105,7 @@ let closure_11 = react.memo(function GameProfileLinkAccountSkeleton() {
   let tmp5Result = !tmp4;
   if (tmp5Result) {
     const obj13 = { style: tmp.skeletonCardContentBodySecondary };
-    tmp5Result = tmp5(tmp2(14196), obj13);
+    tmp5Result = tmp5(tmp2(14197), obj13);
   }
   items4[2] = tmp5Result;
   const obj14 = { showViewAllSkeleton: false, skeletonTitleWidth: 90, children: metroImportDefault(View, obj) };

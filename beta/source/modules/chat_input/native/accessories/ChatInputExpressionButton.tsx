@@ -1,9 +1,9 @@
-// Module ID: 13149
-// Function ID: 13150
+// Module ID: 13150
+// Function ID: 13151
 // Name: ChatInputExpressionButton
 // Dependencies: [19, 21, 5044, 575, 5608, 6153, 1112, 1187, 11708, 9706, 2]
 
-// Module 13149 (ChatInputExpressionButton)
+// Module 13150 (ChatInputExpressionButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;

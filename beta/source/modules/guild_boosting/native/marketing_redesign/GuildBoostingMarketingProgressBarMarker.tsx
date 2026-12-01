@@ -1,10 +1,10 @@
-// Module ID: 14792
-// Function ID: 14793
+// Module ID: 14793
+// Function ID: 14794
 // Name: GuildBoostingMarketingProgressBarMarker
-// Dependencies: [19, 17, 1071, 21, 14793, 14794, 14795, 5044, 575, 5253, 1655, 5041, 5051, 5645, 13583, 5731, 12054, 5635, 10365, 2]
+// Dependencies: [19, 17, 1071, 21, 14794, 14795, 14796, 5044, 575, 5253, 1655, 5041, 5051, 5645, 13584, 5731, 12054, 5635, 10365, 2]
 // Exports: default
 
-// Module 14792 (GuildBoostingMarketingProgressBarMarker)
+// Module 14793 (GuildBoostingMarketingProgressBarMarker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,9 +12,9 @@ import useThemeDefault from "useTheme" /* 5253 */;
 import spring_spring from "spring/spring" /* 5645 */;
 import FastImageDefault from "FastImage" /* 5731 */;
 import AssetRegistryDefault from "AssetRegistry" /* 12054 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14793 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 14794 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 14795 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14794 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 14795 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 14796 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
@@ -116,7 +116,7 @@ function ProgressBarMarkerInnerContent(arg0) {
   if (tier !== BoostedGuildTiers.NONE) {
     let tmp23Result;
     if (isDisabled) {
-      tmp23Result = tmp23(tmp5(13583).BoostGemSlashIcon, { size: "xxs", color: "currentColor" });
+      tmp23Result = tmp23(tmp5(13584).BoostGemSlashIcon, { size: "xxs", color: "currentColor" });
     } else {
       obj2 = { source: obj2[tier], style: items3 };
       items3 = [isTierUnlocked ? tmp.progressBarMarkerInnerCircleIconUnlocked : tmp.progressBarMarkerInnerCircleIcon, ];

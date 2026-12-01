@@ -1,15 +1,15 @@
-// Module ID: 16414
-// Function ID: 16415
+// Module ID: 16415
+// Function ID: 16416
 // Name: FamilyCenterActivitySection
-// Dependencies: [32, 19, 17, 8215, 21, 5044, 575, 8218, 8220, 16409, 5635, 5725, 1112, 2848, 12600, 16415, 6153, 2]
+// Dependencies: [32, 19, 17, 8215, 21, 5044, 575, 8218, 8220, 16410, 5635, 5725, 1112, 2848, 12600, 16416, 6153, 2]
 // Exports: default
 
-// Module 16414 (FamilyCenterActivitySection)
+// Module 16415 (FamilyCenterActivitySection)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5635 */;
 import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8218 */;
 import FamilyCenterUtils from "FamilyCenterUtils" /* 8220 */;
-import useFamilyCenterActivities from "useFamilyCenterActivities" /* 16409 */;
+import useFamilyCenterActivities from "useFamilyCenterActivities" /* 16410 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -101,9 +101,9 @@ export default function FamilyCenterActivitySection(displayType) {
   let tmp20Result;
   displayType = displayType.displayType;
   const tmp = closure_13();
-  let obj = displayType(16409);
+  let obj = displayType(16410);
   const actionsForDisplayType = obj.useActionsForDisplayType(displayType);
-  const obj2 = displayType(16409);
+  const obj2 = displayType(16410);
   const actionTotalsForDisplayType = obj2.useActionTotalsForDisplayType(displayType);
   const callback = react.useCallback(() => {
     const presentFailedToast = displayType(closure_2[11]).presentFailedToast;

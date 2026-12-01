@@ -1,10 +1,10 @@
-// Module ID: 17872
-// Function ID: 17873
+// Module ID: 17873
+// Function ID: 17874
 // Name: RedesignVoiceUserSummary
-// Dependencies: [19, 4947, 5855, 21, 504, 6802, 17871, 2]
+// Dependencies: [19, 4947, 5855, 21, 504, 6802, 17872, 2]
 // Exports: default
 
-// Module 17872 (RedesignVoiceUserSummary)
+// Module 17873 (RedesignVoiceUserSummary)
 import Fragment from "Fragment" /* 21 */;
 import ChannelUtils from "ChannelUtils" /* 6802 */;
 import react from "react" /* 19 */;

@@ -1,10 +1,10 @@
-// Module ID: 18635
-// Function ID: 18636
+// Module ID: 18636
+// Function ID: 18637
 // Name: useInlineFrameOAuthNavigation
 // Dependencies: [5, 19, 6937, 6938, 1071, 10114, 6131, 7731, 2121, 1107, 2]
 // Exports: default
 
-// Module 18635 (useInlineFrameOAuthNavigation)
+// Module 18636 (useInlineFrameOAuthNavigation)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;

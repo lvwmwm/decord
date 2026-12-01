@@ -1,9 +1,9 @@
-// Module ID: 18165
-// Function ID: 18166
+// Module ID: 18166
+// Function ID: 18167
 // Name: YouBar
-// Dependencies: [5, 19, 17, 5068, 5077, 1388, 16698, 1071, 4890, 21, 5044, 575, 16689, 12971, 11814, 11822, 11994, 16697, 16702, 1655, 5645, 8922, 8927, 14272, 18166, 16226, 504, 11385, 18175, 5221, 5260, 1256, 12, 18176, 2121, 5220, 12157, 8602, 4877, 1112, 8110, 11817, 5304, 1708, 1187, 18190, 18191, 18192, 18197, 18199, 18201, 13417, 5105, 18202, 18203, 2]
+// Dependencies: [5, 19, 17, 5068, 5077, 1388, 16699, 1071, 4890, 21, 5044, 575, 16690, 12972, 11814, 11822, 11994, 16698, 16703, 1655, 5645, 8922, 8927, 14273, 18167, 16227, 504, 11385, 18176, 5221, 5260, 1256, 12, 18177, 2121, 5220, 12157, 8602, 4877, 1112, 8110, 11817, 5304, 1708, 1187, 18191, 18192, 18193, 18198, 18200, 18202, 13418, 5105, 18203, 18204, 2]
 
-// Module 18165 (YouBar)
+// Module 18166 (YouBar)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -18,15 +18,15 @@ import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
 import openUserSettings from "openUserSettings" /* 8110 */;
 import transitionToGuild from "transitionToGuild" /* 8602 */;
 import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12157 */;
-import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18202 */;
-import ConnectionBannerDefault from "ConnectionBanner" /* 18203 */;
+import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18203 */;
+import ConnectionBannerDefault from "ConnectionBanner" /* 18204 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5068 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
 import UserStore from "UserStore" /* 1388 */;
-import YouBarConstants from "YouBarConstants" /* 16698 */;
+import YouBarConstants from "YouBarConstants" /* 16699 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
 import size_mod from "module_2" /* 2 */;

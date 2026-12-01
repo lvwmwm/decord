@@ -1,9 +1,9 @@
-// Module ID: 19492
-// Function ID: 19493
+// Module ID: 19493
+// Function ID: 19494
 // Name: VoicePanelHeader
-// Dependencies: [32, 19, 17, 6934, 5661, 10297, 502, 4893, 2133, 4986, 6853, 1388, 11792, 11795, 11790, 11815, 5694, 1082, 21, 5044, 575, 1655, 5645, 5646, 5611, 7056, 11791, 10552, 504, 10299, 10273, 19445, 1112, 10310, 10312, 10313, 5274, 18263, 19493, 5660, 1708, 5608, 11797, 5254, 1092, 18213, 18214, 19494, 7198, 19495, 5997, 8709, 8663, 5105, 18393, 19496, 9819, 19498, 14325, 19500, 19509, 10550, 19511, 19512, 2]
+// Dependencies: [32, 19, 17, 6934, 5661, 10297, 502, 4893, 2133, 4986, 6853, 1388, 11792, 11795, 11790, 11815, 5694, 1082, 21, 5044, 575, 1655, 5645, 5646, 5611, 7056, 11791, 10552, 504, 10299, 10273, 19446, 1112, 10310, 10312, 10313, 5274, 18264, 19494, 5660, 1708, 5608, 11797, 5254, 1092, 18214, 18215, 19495, 7198, 19496, 5997, 8709, 8663, 5105, 18394, 19497, 9819, 19499, 14326, 19501, 19510, 10550, 19512, 19513, 2]
 
-// Module 19492 (VoicePanelHeader)
+// Module 19493 (VoicePanelHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl5 from "intl" /* 1112 */;
@@ -17,9 +17,9 @@ import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11790 *
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
 import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11795 */;
 import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11815 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18263 */;
-import MobileGoLiveEntrypointExperimentDefault from "MobileGoLiveEntrypointExperiment" /* 19493 */;
-import useStableParticipant from "useStableParticipant" /* 19495 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18264 */;
+import MobileGoLiveEntrypointExperimentDefault from "MobileGoLiveEntrypointExperiment" /* 19494 */;
+import useStableParticipant from "useStableParticipant" /* 19496 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -56,16 +56,16 @@ const AssetRegistryDefault = tmp2(9819);
 const AssetRegistryDefault2 = tmp2(10550);
 const useMyCurrentStageChannelRoleDefault = tmp2(10552);
 const calculateVoicePanelHeaderSpecsDefault = tmp2(11797);
-const ThemedHeaderBackgroundGradientDefault = tmp2(18393);
-const VoicePanelIconButtonDefault = tmp2(19445);
-const useVoicePanelNavArrowPressedDefault = tmp2(19494);
-const useStableParticipantDefault = tmp2(19495);
-const VoicePanelHeaderUserStateDefault = tmp2(19496);
-const VoicePanelTitleButtonDefault = tmp2(19498);
-const VoicePanelHeaderSpeakerDefault = tmp2(19500);
-const VoiceChannelAppHeaderButtonsDefault = tmp2(19509);
-const AssetRegistryDefault3 = tmp2(19511);
-const VoicePanelHeaderChatButtonDefault = tmp2(19512);
+const ThemedHeaderBackgroundGradientDefault = tmp2(18394);
+const VoicePanelIconButtonDefault = tmp2(19446);
+const useVoicePanelNavArrowPressedDefault = tmp2(19495);
+const useStableParticipantDefault = tmp2(19496);
+const VoicePanelHeaderUserStateDefault = tmp2(19497);
+const VoicePanelTitleButtonDefault = tmp2(19499);
+const VoicePanelHeaderSpeakerDefault = tmp2(19501);
+const VoiceChannelAppHeaderButtonsDefault = tmp2(19510);
+const AssetRegistryDefault3 = tmp2(19512);
+const VoicePanelHeaderChatButtonDefault = tmp2(19513);
 function MusicMuteButton(channelId) {
   let muted;
   let speaker;
@@ -89,7 +89,7 @@ function MusicMuteButton(channelId) {
   if (showStageMusicMuteButton) {
     if (speaker) {
       let stringResult;
-      const tmpResult = stateFromStores(19445);
+      const tmpResult = stateFromStores(19446);
       const intl = tmp4(1112).intl;
       const string = intl.string;
       const t = tmp4(1112).t;
@@ -846,11 +846,11 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
     flag = false;
   }
   if (channelType !== tmp5(1092).ChannelTypes.GUILD_STAGE_VOICE) {
-    flag = treatment === tmp5(19493).MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_CHAT;
+    flag = treatment === tmp5(19494).MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_CHAT;
   }
-  const tmp5Result22 = tmp5(18213);
+  const tmp5Result22 = tmp5(18214);
   let canInviteMembers = tmp5Result22.useCanInviteMembers(channelId);
-  const tmp5Result23 = tmp5(18214);
+  const tmp5Result23 = tmp5(18215);
   const inviteMembersCallback = tmp5Result23.useInviteMembersCallback(channelId);
   const tmp98 = useVoicePanelNavArrowPressedDefault();
   const tmp5Result24 = tmp5(7198);
@@ -1027,7 +1027,7 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
     tmp115Result8 = null;
     if (flag2) {
       const obj16 = { size: "xs", color: nativeDefault.colors.TEXT_SUBTLE, style: tmp.shieldIconMargin };
-      const ShieldLockIcon = tmp5(14325).ShieldLockIcon;
+      const ShieldLockIcon = tmp5(14326).ShieldLockIcon;
       tmp115Result8 = tmp115(ShieldLockIcon, obj16);
     }
   }

@@ -1,10 +1,10 @@
-// Module ID: 19548
-// Function ID: 19549
+// Module ID: 19549
+// Function ID: 19550
 // Name: useVoiceChannelGames
 // Dependencies: [19, 502, 6015, 7655, 1388, 504, 8718, 8719, 7177, 2]
 // Exports: default
 
-// Module 19548 (useVoiceChannelGames)
+// Module 19549 (useVoiceChannelGames)
 import useGameProfileObscured from "useGameProfileObscured" /* 7177 */;
 import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 8718 */;
 import react from "react" /* 19 */;

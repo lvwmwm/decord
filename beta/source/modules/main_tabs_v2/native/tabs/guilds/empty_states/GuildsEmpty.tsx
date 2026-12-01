@@ -1,9 +1,9 @@
-// Module ID: 18070
-// Function ID: 18071
+// Module ID: 18071
+// Function ID: 18072
 // Name: GuildsEmpty
-// Dependencies: [32, 19, 17, 4911, 502, 4915, 5077, 1071, 21, 5044, 575, 5635, 13711, 18071, 1112, 6116, 5642, 1503, 563, 6117, 1265, 4918, 5222, 10044, 16701, 2]
+// Dependencies: [32, 19, 17, 4911, 502, 4915, 5077, 1071, 21, 5044, 575, 5635, 13712, 18072, 1112, 6116, 5642, 1503, 563, 6117, 1265, 4918, 5222, 10044, 16702, 2]
 
-// Module 18070 (GuildsEmpty)
+// Module 18071 (GuildsEmpty)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
 import GuildRecord from "GuildRecord" /* 4911 */;
@@ -11,8 +11,8 @@ import FavoritesUtils from "FavoritesUtils" /* 4918 */;
 import Text_Text from "Text/Text" /* 5635 */;
 import components_Button_Button from "components/Button/Button" /* 5642 */;
 import Stack_Stack from "Stack/Stack" /* 6116 */;
-import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13711 */;
-import CheersSpotIllustration from "CheersSpotIllustration" /* 18071 */;
+import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13712 */;
+import CheersSpotIllustration from "CheersSpotIllustration" /* 18072 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -206,7 +206,7 @@ const memoResult = react.memo(function GuildsEmpty(arg0) {
   }, items1);
   const tmp2Result = navigation(10044);
   const isScreenLandscape = tmp2Result.useIsScreenLandscape();
-  navigation(16701);
+  navigation(16702);
   let tmp14Result = null;
   if (stateFromStores) {
     const obj4 = { style: items2, children: items3 };

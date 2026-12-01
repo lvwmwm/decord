@@ -1,10 +1,10 @@
-// Module ID: 14930
-// Function ID: 14931
+// Module ID: 14931
+// Function ID: 14932
 // Name: useStreamRequestActivities
 // Dependencies: [19, 502, 6015, 7655, 7769, 8718, 504, 2]
 // Exports: default, getStreamRequestActivities
 
-// Module 14930 (useStreamRequestActivities)
+// Module 14931 (useStreamRequestActivities)
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7769 */;
 import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 8718 */;
 import react from "react" /* 19 */;

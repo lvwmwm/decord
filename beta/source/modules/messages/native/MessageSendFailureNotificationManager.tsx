@@ -1,9 +1,9 @@
-// Module ID: 20371
-// Function ID: 20372
+// Module ID: 20372
+// Function ID: 20373
 // Name: MessageSendFailureNotificationManager
 // Dependencies: [4947, 5077, 1388, 2120, 1071, 7729, 10628, 10630, 10279, 1112, 7476, 2]
 
-// Module 20371 (MessageSendFailureNotificationManager)
+// Module 20372 (MessageSendFailureNotificationManager)
 import intl3 from "intl" /* 1112 */;
 import Constants2 from "Constants" /* 7729 */;
 import PushNotificationDefault from "PushNotification" /* 10279 */;

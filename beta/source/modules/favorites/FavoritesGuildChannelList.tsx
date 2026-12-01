@@ -1,10 +1,10 @@
-// Module ID: 18076
-// Function ID: 18077
+// Module ID: 18077
+// Function ID: 18078
 // Name: FavoritesGuildChannelList
 // Dependencies: [32, 19, 4892, 5850, 5776, 6932, 4978, 4897, 7475, 4893, 8287, 4915, 4976, 6933, 4947, 6168, 4896, 4975, 4906, 8294, 1082, 8288, 1196, 10757, 12, 10756, 1256, 10744, 2]
 // Exports: useFavoritesGuildChannelList
 
-// Module 18076 (FavoritesGuildChannelList)
+// Module 18077 (FavoritesGuildChannelList)
 import Constants from "Constants" /* 1082 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
 import createFavoritesGuildChannelRecord from "createFavoritesGuildChannelRecord" /* 4975 */;
@@ -92,7 +92,7 @@ function computeFavoritesState(favoriteChannels, arg1) {
   let closure_12;
   let closure_3;
   let closure_4;
-  const f133442 = (arg0) => {
+  const f133447 = (arg0) => {
     let position;
     let record;
     let sum;
@@ -272,7 +272,7 @@ function computeFavoritesState(favoriteChannels, arg1) {
           activeJoinedUnreadThreadsForParent = closure_3_6.getActiveJoinedRelevantThreadsForParent(isPrivate.guild_id, isPrivate.id);
         });
         const found = mapped.filter(favoriteChannels(_undefined[26]).isNotNullish);
-        const iter = found.sortBy(f133442);
+        const iter = found.sortBy(f133447);
         closure_7 = iter.value();
       }
       return closure_7;
@@ -416,7 +416,7 @@ function computeFavoritesState(favoriteChannels, arg1) {
               });
               let tmp4 = items;
               const found = mapped.filter(items(_undefined[26]).isNotNullish);
-              const iter = found.sortBy(f133442);
+              const iter = found.sortBy(f133447);
               closure_1 = iter.value();
             }
             return closure_1;

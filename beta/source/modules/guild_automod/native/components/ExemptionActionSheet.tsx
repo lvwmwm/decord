@@ -1,10 +1,10 @@
-// Module ID: 19982
-// Function ID: 19983
+// Module ID: 19983
+// Function ID: 19984
 // Name: ExemptionActionSheet
 // Dependencies: [32, 19, 17, 21, 5044, 575, 7406, 6989, 7182, 5272, 7508, 8509, 1112, 5258, 7407, 7412, 2]
 // Exports: default
 
-// Module 19982 (ExemptionActionSheet)
+// Module 19983 (ExemptionActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;

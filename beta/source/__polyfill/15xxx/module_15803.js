@@ -1,19 +1,16 @@
 // Module ID: 15803
 // Function ID: 15804
-// Dependencies: [15755, 15762]
+// Dependencies: [15767, 15741]
 
 // Module 15803
-import _mod15755 from "module_15755" /* 15755 */;
-import _mod15762 from "module_15762" /* 15762 */;
+import _mod15741 from "module_15741" /* 15741 */;
+import module_15767 from "module_15767" /* 15767 */;
 
-let closure_2 = _mod15755("keys");
+let _moduleResult = module_15767(_mod15741.WeakMap);
+if (_moduleResult) {
+  const _String = String;
+  const obj = /native code/;
+  _moduleResult = obj.test(String(_mod15741.WeakMap));
+}
 
-export default (arg0) => {
-  let tmp2 = closure_2[arg0];
-  if (!tmp2) {
-    const tmp5 = _mod15762(arg0);
-    tmp[arg0] = tmp5;
-    tmp2 = tmp5;
-  }
-  return tmp2;
-};
+export default _moduleResult;

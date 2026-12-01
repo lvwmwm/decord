@@ -1,10 +1,10 @@
-// Module ID: 15024
-// Function ID: 15025
+// Module ID: 15025
+// Function ID: 15026
 // Name: UserProfileWidgetAddActionSheet
-// Dependencies: [32, 19, 17, 21, 5044, 575, 5635, 1112, 1630, 5276, 15020, 15011, 15021, 11465, 15022, 5258, 7516, 6145, 13104, 4246, 15007, 6141, 15025, 15026, 15001, 8618, 7547, 7508, 13620, 13623, 2]
+// Dependencies: [32, 19, 17, 21, 5044, 575, 5635, 1112, 1630, 5276, 15021, 15012, 15022, 11465, 15023, 5258, 7516, 6145, 13105, 4246, 15008, 6141, 15026, 15027, 15002, 8618, 7547, 7508, 13621, 13624, 2]
 // Exports: default
 
-// Module 15024 (UserProfileWidgetAddActionSheet)
+// Module 15025 (UserProfileWidgetAddActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
@@ -14,14 +14,14 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258
 import BottomSheetModal from "BottomSheetModal" /* 5276 */;
 import Text_Text from "Text/Text" /* 5635 */;
 import ConjureMobileExperiment from "ConjureMobileExperiment" /* 11465 */;
-import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 15001 */;
-import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 15007 */;
-import UserProfileWidgetOptionAddButtonDefault from "UserProfileWidgetOptionAddButton" /* 15011 */;
-import useAddProfileWidgetDefault from "useAddProfileWidget" /* 15020 */;
-import ConjureCustomWidget from "ConjureCustomWidget" /* 15021 */;
-import UserProfileWidgetOptionConjureButtonDefault from "UserProfileWidgetOptionConjureButton" /* 15022 */;
-import useStableAddableWidgetsDefault from "useStableAddableWidgets" /* 15025 */;
-import UserProfileAddableWidgetCategories from "UserProfileAddableWidgetCategories" /* 15026 */;
+import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 15002 */;
+import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 15008 */;
+import UserProfileWidgetOptionAddButtonDefault from "UserProfileWidgetOptionAddButton" /* 15012 */;
+import useAddProfileWidgetDefault from "useAddProfileWidget" /* 15021 */;
+import ConjureCustomWidget from "ConjureCustomWidget" /* 15022 */;
+import UserProfileWidgetOptionConjureButtonDefault from "UserProfileWidgetOptionConjureButton" /* 15023 */;
+import useStableAddableWidgetsDefault from "useStableAddableWidgets" /* 15026 */;
+import UserProfileAddableWidgetCategories from "UserProfileAddableWidgetCategories" /* 15027 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -141,7 +141,7 @@ function ServerWidgetOptionRow(widget) {
     }
   };
   const TableRow = tmp(6145).TableRow;
-  obj3 = { IconComponent: widget(13104).CirclePlusIcon };
+  obj3 = { IconComponent: widget(13105).CirclePlusIcon };
   Icon = tmp(6145).TableRow.Icon;
   intl = tmp(1112).intl;
   return closure_6(TableRow, obj2);

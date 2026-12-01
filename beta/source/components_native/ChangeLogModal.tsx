@@ -1,10 +1,10 @@
-// Module ID: 17180
-// Function ID: 17181
+// Module ID: 17181
+// Function ID: 17182
 // Name: ChangeLogModal
-// Dependencies: [19, 17, 1071, 4946, 21, 5044, 575, 5105, 1257, 8805, 17181, 5731, 8881, 1112, 6153, 12548, 10844, 1187, 14426, 1496, 14427, 1503, 7192, 2170, 13431, 5635, 6131, 7356, 2]
+// Dependencies: [19, 17, 1071, 4946, 21, 5044, 575, 5105, 1257, 8805, 17182, 5731, 8881, 1112, 6153, 12548, 10844, 1187, 14427, 1496, 14428, 1503, 7192, 2170, 13432, 5635, 6131, 7356, 2]
 // Exports: default
 
-// Module 17180 (ChangeLogModal)
+// Module 17181 (ChangeLogModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -18,8 +18,8 @@ import openMediaModal2 from "openMediaModal" /* 8805 */;
 import common_VideoDefault from "common/Video" /* 8881 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10844 */;
 import TouchableHitBoxDefault from "TouchableHitBox" /* 12548 */;
-import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate" /* 14426 */;
-import _modDef17181 from "module_17181" /* 17181 */;
+import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate" /* 14427 */;
+import _modDef17182 from "module_17182" /* 17182 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
@@ -306,7 +306,7 @@ class ChangeLog extends PureComponent2 {
               },
           useLocalHTML: true
         };
-        items = [closure_7(_modDef17181, obj4), ];
+        items = [closure_7(_modDef17182, obj4), ];
         let tmp6Result = null;
         const tmp4 = closure_8;
         const tmp5 = View;

@@ -1,8 +1,8 @@
-// Module ID: 16633
-// Function ID: 16634
+// Module ID: 16634
+// Function ID: 16635
 // Dependencies: [2]
 
-// Module 16633
+// Module 16634
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/quests/hexagon_campaign/hexagon_campaign_hero_background-2x.webp.js");

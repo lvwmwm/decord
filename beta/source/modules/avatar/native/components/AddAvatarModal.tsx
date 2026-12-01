@@ -1,9 +1,9 @@
-// Module ID: 19819
-// Function ID: 19820
+// Module ID: 19820
+// Function ID: 19821
 // Name: AddAvatarModal
-// Dependencies: [5, 32, 19, 17, 6377, 1071, 21, 5044, 575, 5598, 6823, 1630, 504, 16042, 19820, 9503, 9513, 8138, 11956, 6376, 5635, 1112, 19829, 1187, 5642, 19817, 1265, 7752, 7192, 7356, 2]
+// Dependencies: [5, 32, 19, 17, 6377, 1071, 21, 5044, 575, 5598, 6823, 1630, 504, 16043, 19821, 9503, 9513, 8138, 11956, 6376, 5635, 1112, 19830, 1187, 5642, 19818, 1265, 7752, 7192, 7356, 2]
 
-// Module 19819 (AddAvatarModal)
+// Module 19820 (AddAvatarModal)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,8 +14,8 @@ import NavigatorHeader from "NavigatorHeader" /* 7192 */;
 import Navigator from "Navigator" /* 7356 */;
 import RecentAvatarUtils from "RecentAvatarUtils" /* 9503 */;
 import VideoBackground from "VideoBackground" /* 9513 */;
-import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16042 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 19817 */;
+import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16043 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 19818 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -148,8 +148,8 @@ function AddAvatarScreen() {
   let pendingImage;
   const stateFromStores = obj.useStateFromStores(items, () => pendingChanges.getPendingChanges().pendingAvatar);
   if (null != selectedAvatar) {
-    let obj2 = { imageUri: tmp9(19820).DEFAULT_AVATARS[selectedAvatar], description: tmp9Result3.generateAvatarDescription() };
-    let createPendingImage = tmp9(16042).createPendingImage;
+    let obj2 = { imageUri: tmp9(19821).DEFAULT_AVATARS[selectedAvatar], description: tmp9Result3.generateAvatarDescription() };
+    let createPendingImage = tmp9(16043).createPendingImage;
     ProfilePendingImageUtils;
     tmp9Result3 = RecentAvatarUtils;
     pendingImage = createPendingImage(obj2);
@@ -190,7 +190,7 @@ function AddAvatarScreen() {
       return obj(...arguments);
     }
   };
-  items3[1] = closure_9(selectedAvatar(19829), obj8);
+  items3[1] = closure_9(selectedAvatar(19830), obj8);
   let obj9 = { style: tmp.errorContainer, children: tmp18(LegacyText, obj10) };
   obj10 = { style: tmp.errorText, children: stringResult };
   LegacyText = tmp9(1187).LegacyText;
@@ -199,7 +199,7 @@ function AddAvatarScreen() {
     stringResult = intl3.string(intl5.t.XyLlVm);
   }
   items3[2] = closure_9(tmp17, obj9);
-  items4 = [tmp16(tmp17, obj4), tmp18(tmp7(19820), { onAvatarSelect: tmp6, selectedAvatar }), ];
+  items4 = [tmp16(tmp17, obj4), tmp18(tmp7(19821), { onAvatarSelect: tmp6, selectedAvatar }), ];
   const obj11 = { style: tmp.buttonContainer, children: closure_9(Button, obj12) };
   obj12 = {
     text: intl4.string(intl5.t.PDTjLN),

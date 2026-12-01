@@ -1,10 +1,10 @@
-// Module ID: 15380
-// Function ID: 15381
+// Module ID: 15381
+// Function ID: 15382
 // Name: GameOrganizationActionCreators
 // Dependencies: [5, 2144, 1071, 572, 1286, 11928, 5793, 2]
 // Exports: fetchGameOrganization, fetchLinkableGameOrganizations
 
-// Module 15380 (GameOrganizationActionCreators)
+// Module 15381 (GameOrganizationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;

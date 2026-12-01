@@ -1,17 +1,17 @@
-// Module ID: 18383
-// Function ID: 18384
+// Module ID: 18384
+// Function ID: 18385
 // Name: ICYMIHeader
-// Dependencies: [19, 17, 21, 18318, 575, 5635, 1112, 2]
+// Dependencies: [19, 17, 21, 18319, 575, 5635, 1112, 2]
 // Exports: default
 
-// Module 18383 (ICYMIHeader)
+// Module 18384 (ICYMIHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import Text_Text from "Text/Text" /* 5635 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 18318 */;
+import createICYMIStyles from "createICYMIStyles" /* 18319 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

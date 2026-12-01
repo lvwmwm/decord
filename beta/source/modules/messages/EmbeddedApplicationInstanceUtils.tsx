@@ -1,10 +1,10 @@
-// Module ID: 14536
-// Function ID: 14537
+// Module ID: 14537
+// Function ID: 14538
 // Name: EmbeddedApplicationInstanceUtils
 // Dependencies: [19, 1112, 10110, 10196, 2]
 // Exports: useJoinOrStartButtonState
 
-// Module 14536 (EmbeddedApplicationInstanceUtils)
+// Module 14537 (EmbeddedApplicationInstanceUtils)
 import intl12 from "intl" /* 1112 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 13864
-// Function ID: 13865
+// Module ID: 13865
+// Function ID: 13866
 // Name: badgeUnlockArt
 // Dependencies: [9880, 2]
 // Exports: getBadgeUnlockArt
 
-// Module 13864 (badgeUnlockArt)
+// Module 13865 (badgeUnlockArt)
 import BadgeDetailsUtils from "BadgeDetailsUtils" /* 9880 */;
 import size from "module_2" /* 2 */;
 

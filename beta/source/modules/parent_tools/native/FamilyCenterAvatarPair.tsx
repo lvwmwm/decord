@@ -1,10 +1,10 @@
-// Module ID: 16440
-// Function ID: 16441
+// Module ID: 16441
+// Function ID: 16442
 // Name: FamilyCenterAvatarPair
 // Dependencies: [19, 17, 1388, 21, 5044, 575, 563, 1187, 2]
 // Exports: default
 
-// Module 16440 (FamilyCenterAvatarPair)
+// Module 16441 (FamilyCenterAvatarPair)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;

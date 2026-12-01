@@ -1,11 +1,11 @@
-// Module ID: 14847
-// Function ID: 14848
+// Module ID: 14848
+// Function ID: 14849
 // Name: SkippedClientHeartbeatUtil
-// Dependencies: [1388, 14848, 2]
+// Dependencies: [1388, 14849, 2]
 // Exports: shouldLogClientHeartbeatSkipped
 
-// Module 14847 (SkippedClientHeartbeatUtil)
-import sampleWithUserId from "sampleWithUserId" /* 14848 */;
+// Module 14848 (SkippedClientHeartbeatUtil)
+import sampleWithUserId from "sampleWithUserId" /* 14849 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 

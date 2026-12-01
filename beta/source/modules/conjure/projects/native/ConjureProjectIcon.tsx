@@ -1,10 +1,10 @@
-// Module ID: 14295
-// Function ID: 14296
+// Module ID: 14296
+// Function ID: 14297
 // Name: ConjureProjectIcon
 // Dependencies: [19, 17, 21, 5044, 575, 11570, 5731, 1414, 11567, 5608, 671, 11497, 2]
 // Exports: ConjureNewProjectIcon, default
 
-// Module 14295 (ConjureProjectIcon)
+// Module 14296 (ConjureProjectIcon)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import AvatarUtils from "AvatarUtils" /* 1414 */;

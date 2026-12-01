@@ -1,10 +1,10 @@
-// Module ID: 13375
-// Function ID: 13376
+// Module ID: 13376
+// Function ID: 13377
 // Name: ApplicationCommandDiscovery
-// Dependencies: [32, 19, 17, 7074, 13376, 10792, 1071, 21, 13377, 5044, 575, 5650, 13378, 10097, 2119, 10055, 5053, 1112, 6014, 12, 13379, 5696, 13380, 13381, 1187, 10866, 2]
+// Dependencies: [32, 19, 17, 7074, 13377, 10792, 1071, 21, 13378, 5044, 575, 5650, 13379, 10097, 2119, 10055, 5053, 1112, 6014, 12, 13380, 5696, 13381, 13382, 1187, 10866, 2]
 // Exports: default
 
-// Module 13375 (ApplicationCommandDiscovery)
+// Module 13376 (ApplicationCommandDiscovery)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
@@ -15,10 +15,10 @@ import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
 import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10055 */;
 import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 10792 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10866 */;
-import ApplicationCommandsCategoriesConstants from "ApplicationCommandsCategoriesConstants" /* 13376 */;
-import ApplicationSectionHeader from "ApplicationSectionHeader" /* 13377 */;
-import ApplicationCommandDiscoveryManager from "ApplicationCommandDiscoveryManager" /* 13378 */;
-import ApplicationCommandsCategoriesDefault from "ApplicationCommandsCategories" /* 13379 */;
+import ApplicationCommandsCategoriesConstants from "ApplicationCommandsCategoriesConstants" /* 13377 */;
+import ApplicationSectionHeader from "ApplicationSectionHeader" /* 13378 */;
+import ApplicationCommandDiscoveryManager from "ApplicationCommandDiscoveryManager" /* 13379 */;
+import ApplicationCommandsCategoriesDefault from "ApplicationCommandsCategories" /* 13380 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

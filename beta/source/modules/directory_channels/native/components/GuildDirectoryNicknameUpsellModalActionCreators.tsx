@@ -1,9 +1,9 @@
-// Module ID: 13668
-// Function ID: 13669
+// Module ID: 13669
+// Function ID: 13670
 // Name: GuildDirectoryNicknameUpsellModalActionCreators
-// Dependencies: [6131, 13669, 2121, 2]
+// Dependencies: [6131, 13670, 2121, 2]
 
-// Module 13668 (GuildDirectoryNicknameUpsellModalActionCreators)
+// Module 13669 (GuildDirectoryNicknameUpsellModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2121 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import size from "module_2" /* 2 */;
@@ -12,7 +12,7 @@ const GUILD_DIRECTORY_NICKNAME_UPSELL_MODAL_KEY = "GUILD_DIRECTORY_NICKNAME_UPSE
 let obj = {
   open(merged) {
     const obj = ModalActionCreatorsDefault;
-    obj.pushLazy(asyncRequire(13669, dependencyMap.paths), merged, GUILD_DIRECTORY_NICKNAME_UPSELL_MODAL_KEY);
+    obj.pushLazy(asyncRequire(13670, dependencyMap.paths), merged, GUILD_DIRECTORY_NICKNAME_UPSELL_MODAL_KEY);
   },
   close() {
     const obj = ModalActionCreatorsDefault;

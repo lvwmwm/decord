@@ -1,17 +1,17 @@
-// Module ID: 19917
-// Function ID: 19918
+// Module ID: 19918
+// Function ID: 19919
 // Name: VerificationModal
-// Dependencies: [5, 19, 17, 19918, 4887, 1388, 1071, 21, 5044, 1187, 19919, 1112, 5642, 1503, 1265, 7192, 7752, 8627, 7544, 6840, 19923, 7263, 7272, 7269, 7337, 7401, 7402, 7264, 19924, 7434, 7350, 504, 5258, 5229, 7356, 2]
+// Dependencies: [5, 19, 17, 19919, 4887, 1388, 1071, 21, 5044, 1187, 19920, 1112, 5642, 1503, 1265, 7192, 7752, 8627, 7544, 6840, 19924, 7263, 7272, 7269, 7337, 7401, 7402, 7264, 19925, 7434, 7350, 504, 5258, 5229, 7356, 2]
 // Exports: default
 
-// Module 19917 (VerificationModal)
+// Module 19918 (VerificationModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Link from "Link" /* 1503 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import PhoneVerificationStore from "PhoneVerificationStore" /* 19918 */;
+import PhoneVerificationStore from "PhoneVerificationStore" /* 19919 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 4887 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
@@ -50,7 +50,7 @@ function PhoneThenEmailInterstitial(navigation) {
   });
   const Button = navigation(5642).Button;
   intl3 = navigation(1112).intl;
-  return <EmptyState Illustration={navigation(19919).VerifyPhone} title={intl.string(navigation(1112).t.KLnLIP)} body={intl2.string(navigation(1112).t.XGbCq3)}>{null}</EmptyState>;
+  return <EmptyState Illustration={navigation(19920).VerifyPhone} title={intl.string(navigation(1112).t.KLnLIP)} body={intl2.string(navigation(1112).t.XGbCq3)}>{null}</EmptyState>;
 }
 const View = react_native.View;
 ({ UserRequiredActions: c9, VerificationModalScenes: c10 } = Constants);

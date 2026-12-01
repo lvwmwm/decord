@@ -1,9 +1,9 @@
-// Module ID: 13460
-// Function ID: 13461
+// Module ID: 13461
+// Function ID: 13462
 // Name: ChatInputGuardReadonly
-// Dependencies: [19, 4897, 4893, 4974, 4976, 6933, 4986, 1388, 12969, 1071, 21, 13244, 504, 1256, 1112, 5660, 6014, 1098, 11, 13440, 2]
+// Dependencies: [19, 4897, 4893, 4974, 4976, 6933, 4986, 1388, 12970, 1071, 21, 13245, 504, 1256, 1112, 5660, 6014, 1098, 11, 13441, 2]
 
-// Module 13460 (ChatInputGuardReadonly)
+// Module 13461 (ChatInputGuardReadonly)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Fragment from "Fragment" /* 21 */;
 import router_utils from "router_utils" /* 1098 */;
@@ -11,7 +11,7 @@ import GlobalUtils from "GlobalUtils" /* 1256 */;
 import ChannelRecord from "ChannelRecord" /* 4897 */;
 import GuildChannelStore2 from "GuildChannelStore" /* 4974 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
-import ChatInputConstants from "ChatInputConstants" /* 12969 */;
+import ChatInputConstants from "ChatInputConstants" /* 12970 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 4893 */;
 import PermissionStore from "PermissionStore" /* 4976 */;

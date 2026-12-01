@@ -1,15 +1,15 @@
-// Module ID: 20055
-// Function ID: 20056
+// Module ID: 20056
+// Function ID: 20057
 // Name: SoundboardWaveformTrimHandles
-// Dependencies: [32, 19, 17, 21, 20045, 5044, 575, 1655, 5304, 1112, 2]
+// Dependencies: [32, 19, 17, 21, 20046, 5044, 575, 1655, 5304, 1112, 2]
 // Exports: default
 
-// Module 20055 (SoundboardWaveformTrimHandles)
+// Module 20056 (SoundboardWaveformTrimHandles)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1655 from "module_1655" /* 1655 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
-import SoundboardAudioNative from "SoundboardAudioNative" /* 20045 */;
+import SoundboardAudioNative from "SoundboardAudioNative" /* 20046 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,10 +1,10 @@
-// Module ID: 14522
-// Function ID: 14523
+// Module ID: 14523
+// Function ID: 14524
 // Name: BuildOverrideEmbed
-// Dependencies: [17, 11924, 5777, 12394, 12326, 14523, 1379, 1112, 8229, 575, 5051, 12395, 12396, 14521, 2]
+// Dependencies: [17, 11924, 5777, 12394, 12326, 14524, 1379, 1112, 8229, 575, 5051, 12395, 12396, 14522, 2]
 // Exports: createBuildOverrideEmbed
 
-// Module 14522 (BuildOverrideEmbed)
+// Module 14523 (BuildOverrideEmbed)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1112 */;
@@ -15,8 +15,8 @@ import react_native2 from "react-native" /* 8229 */;
 import BuildOverrideStore2 from "BuildOverrideStore" /* 11924 */;
 import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12326 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14521 */;
-import validateBuildOverrideDefault from "validateBuildOverride" /* 14523 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14522 */;
+import validateBuildOverrideDefault from "validateBuildOverride" /* 14524 */;
 import size from "module_2" /* 2 */;
 
 const BuildOverrideStore = BuildOverrideStore2;

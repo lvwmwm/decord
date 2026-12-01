@@ -1,7 +1,7 @@
 // Module ID: 12014
 // Function ID: 12015
 // Name: MessagesRenderer
-// Dependencies: [5, 32, 19, 9091, 4956, 4976, 6933, 8226, 1071, 21, 9, 12015, 9090, 11542, 9088, 8225, 12018, 11978, 12, 11, 12022, 9896, 11990, 12024, 12025, 8246, 12026, 12027, 12028, 12953, 6785, 1243, 12020, 12575, 12962, 11989, 558, 5766, 5775, 11997, 12963, 12572, 12035, 1380, 1628, 6875, 12964, 2]
+// Dependencies: [5, 32, 19, 9091, 4956, 4976, 6933, 8226, 1071, 21, 9, 12015, 9090, 11542, 9088, 8225, 12018, 11978, 12, 11, 12022, 9896, 11990, 12024, 12025, 8246, 12026, 12027, 12028, 12954, 6785, 1243, 12020, 12575, 12963, 11989, 558, 5766, 5775, 11997, 12964, 12572, 12035, 1380, 1628, 6875, 12965, 2]
 
 // Module 12014 (MessagesRenderer)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -28,8 +28,8 @@ import computeScrollData from "computeScrollData" /* 12024 */;
 import MessagesHandlers from "MessagesHandlers" /* 12028 */;
 import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12035 */;
 import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12575 */;
-import NavigationTTIDefinition from "NavigationTTIDefinition" /* 12962 */;
-import MessagesUtilsDefault from "MessagesUtils" /* 12963 */;
+import NavigationTTIDefinition from "NavigationTTIDefinition" /* 12963 */;
+import MessagesUtilsDefault from "MessagesUtils" /* 12964 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -109,7 +109,7 @@ class MessagesRenderer {
     let loadMoreBefore;
     let scrollToTopMessage;
     let updateNativeRows;
-    const f101600 = (id) => id.id;
+    const f101603 = (id) => id.id;
     ref = ref.ref;
     const merged = Object.assign(ref, Object.assign({ ref: 0 }));
     dependencyMap = undefined;
@@ -496,7 +496,7 @@ class MessagesRenderer {
     }), 1)[0];
     const imperativeHandle = current.useImperativeHandle(ref, () => ({ scrollToBottom, jumpToPresent, scrollToNewMessages, getChatRef }));
     let obj7 = { chatManager, rowGenerator: first1, animatingStickerMessageIdRef: ref4, canAddNewReactions: callback1, channel: merged.channel, messages: merged.messages, isMessagesReady: merged.isMessagesReady, uploads: merged.uploads, roleStyle: merged.roleStyle, oldestUnreadMessageId: merged.oldestUnreadMessageId, replyingMessageId: merged.replyingMessageId, inlineAttachmentMedia: merged.inlineAttachmentMedia, inlineEmbedMedia: merged.inlineEmbedMedia, renderEmbeds: merged.renderEmbeds, renderReactions: merged.renderReactions, animateEmoji: merged.animateEmoji, gifAutoPlay: merged.gifAutoPlay, timestampHourCycle: merged.timestampHourCycle, currentUserId: merged.currentUserId, renderCommunicationDisabled: merged.renderCommunicationDisabled, selectedSummary: merged.selectedSummary, selectedConversation: merged.selectedConversation, enableSwipeActions: merged.enableSwipeActions, isResourceChannel: merged.isResourceChannel, shouldObscureSpoiler: merged.shouldObscureSpoiler, shouldDisableInteractiveComponents: merged.shouldDisableInteractiveComponents, unloadableContentEntryMessageIds: merged.unloadableContentEntryMessageIds, containerWidth: merged.containerWidth, chatRef: ref6, loadedRef: ref5, animatedRef: ref1, hasMoreMessagesAfterForLastUpdateRef: ref2, updateNativeRows, isLoadingAtTop, channelLatestMessageLoadingStatsManager, channelId: merged.channelId, isMessagesCached: merged.isMessagesCached, chatUpdatesQueue, shouldJumpToOriginalPost: callback3, findMessageIndex, scrollToTopMessage, useReducedMotion: merged.useReducedMotion };
-    let tmp29 = tmp21(12953)(obj7);
+    let tmp29 = tmp21(12954)(obj7);
     ({ updateRows: c35, scrollToMessageId: c36 } = tmp29);
     const effect = current.useEffect(() => {
       let channelId;
@@ -530,7 +530,7 @@ class MessagesRenderer {
       ({ channelId, messages: messages2 } = messages);
       const recordMessageRender = first(hasJumpedToOriginalPost[10]).recordMessageRender;
       first(hasJumpedToOriginalPost[10]);
-      const mapped = messages2.map(f101600);
+      const mapped = messages2.map(f101603);
       let hasFetched = messages2.hasFetched;
       if (!hasFetched) {
         hasFetched = messages2.ready && !messages2.cached;
@@ -539,7 +539,7 @@ class MessagesRenderer {
       ({ channelId: channelId2, messages: messages3 } = messages);
       const recordMessageRender2 = tmp15(hasJumpedToOriginalPost[10]).recordMessageRender;
       first(hasJumpedToOriginalPost[10]);
-      const mapped1 = messages3.map(f101600);
+      const mapped1 = messages3.map(f101603);
       let hasFetched2 = messages3.hasFetched;
       if (!hasFetched2) {
         hasFetched2 = messages3.ready && !messages3.cached;
@@ -783,7 +783,7 @@ class MessagesRenderer {
                                                                                                                                                       let tmp67 = first;
                                                                                                                                                       const tmp69 = first(hasJumpedToOriginalPost[10]);
                                                                                                                                                       const recordMessageRender = tmp69.recordMessageRender;
-                                                                                                                                                      const mapped = messages.map(f101600);
+                                                                                                                                                      const mapped = messages.map(f101603);
                                                                                                                                                       let hasFetched = messages.hasFetched;
                                                                                                                                                       if (!hasFetched) {
                                                                                                                                                         hasFetched = messages.ready && !messages.cached;
@@ -1188,7 +1188,7 @@ class MessagesRenderer {
             ({ channelId: channelId3, messages: messages3 } = tmp2);
             const tmp101 = first(hasJumpedToOriginalPost[10]);
             const recordMessageRender2 = tmp101.recordMessageRender;
-            const mapped1 = messages3.map(f101600);
+            const mapped1 = messages3.map(f101603);
             let hasFetched2 = messages3.hasFetched;
             if (!hasFetched2) {
               hasFetched2 = messages3.ready && !messages3.cached;
@@ -1357,7 +1357,7 @@ class MessagesRenderer {
     };
     items4 = [handleVisibleMessagesChange(tmp21(12572), obj9), ];
     let obj10 = { messages: merged.messages };
-    items4[1] = handleVisibleMessagesChange(tmp15(12964).ChatTTITracker, obj10);
+    items4[1] = handleVisibleMessagesChange(tmp15(12965).ChatTTITracker, obj10);
     return c18(findMessageIndex, obj8);
   }
 }

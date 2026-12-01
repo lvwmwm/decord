@@ -1,10 +1,10 @@
-// Module ID: 18042
-// Function ID: 18043
+// Module ID: 18043
+// Function ID: 18044
 // Name: WaterwheelsDiscoverCard
-// Dependencies: [32, 19, 17, 2142, 4915, 1071, 21, 575, 5044, 4907, 504, 18043, 5650, 8933, 5731, 5635, 8736, 7559, 1112, 2656, 5642, 18032, 11447, 5599, 8799, 18044, 6160, 14311, 17762, 7757, 18031, 18030, 2]
+// Dependencies: [32, 19, 17, 2142, 4915, 1071, 21, 575, 5044, 4907, 504, 18044, 5650, 8933, 5731, 5635, 8736, 7559, 1112, 2656, 5642, 18033, 11447, 5599, 8799, 18045, 6160, 14312, 17763, 7757, 18032, 18031, 2]
 // Exports: default
 
-// Module 18042 (WaterwheelsDiscoverCard)
+// Module 18043 (WaterwheelsDiscoverCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1112 */;
@@ -14,11 +14,11 @@ import Text_Text from "Text/Text" /* 5635 */;
 import FastImageDefault from "FastImage" /* 5731 */;
 import GameControllerIcon2 from "GameControllerIcon" /* 7757 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8933 */;
-import useChannelListWidthDefault from "useChannelListWidth" /* 17762 */;
-import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18030 */;
-import WaterwheelsPostCardDefault from "WaterwheelsPostCard" /* 18031 */;
-import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18032 */;
-import selectDiscoverServerAction from "selectDiscoverServerAction" /* 18043 */;
+import useChannelListWidthDefault from "useChannelListWidth" /* 17763 */;
+import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18031 */;
+import WaterwheelsPostCardDefault from "WaterwheelsPostCard" /* 18032 */;
+import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18033 */;
+import selectDiscoverServerAction from "selectDiscoverServerAction" /* 18044 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -625,7 +625,7 @@ function GamePoster(game) {
     children: items3
   };
   intl2 = tmp2(1112).intl;
-  const obj4 = { style: tmp.posterClip, children: closure_11(game(18044).GameCoverFromURLs, obj5) };
+  const obj4 = { style: tmp.posterClip, children: closure_11(game(18045).GameCoverFromURLs, obj5) };
   obj5 = { gameId: game.gameId, name: game.name, coverUrl: game.coverUrl, iconGame: stateFromStores, width: 114, aspectRatio: 0.6909090909090909 };
   items3 = [closure_11(closure_7, obj4), , ];
   const obj6 = { pointerEvents: "none", style: tmp.posterBorder };
@@ -636,7 +636,7 @@ function GamePoster(game) {
   const tmp8 = closure_5;
   if (null != game.l30Rank) {
     const obj7 = { style: tmp.posterRank, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_11(Badge, obj8) };
-    obj8 = { type: obj9, variant: "inverted", icon: game(14311).FireIcon };
+    obj8 = { type: obj9, variant: "inverted", icon: game(14312).FireIcon };
     obj9 = { text: intl3.formatToPlainString(game(1112).t.UA6RoE, obj10) };
     Badge = tmp2(6160).Badge;
     intl3 = tmp2(1112).intl;

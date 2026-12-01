@@ -1,12 +1,12 @@
-// Module ID: 16475
-// Function ID: 16476
+// Module ID: 16476
+// Function ID: 16477
 // Name: DevicesSetting
-// Dependencies: [1071, 11972, 1112, 16476, 16478, 2]
+// Dependencies: [1071, 11972, 1112, 16477, 16479, 2]
 
-// Module 16475 (DevicesSetting)
+// Module 16476 (DevicesSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import LaptopPhoneIcon from "LaptopPhoneIcon" /* 16476 */;
+import LaptopPhoneIcon from "LaptopPhoneIcon" /* 16477 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

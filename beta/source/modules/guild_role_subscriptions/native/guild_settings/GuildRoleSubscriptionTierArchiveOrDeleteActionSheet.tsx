@@ -1,10 +1,10 @@
-// Module ID: 20292
-// Function ID: 20293
+// Module ID: 20293
+// Function ID: 20294
 // Name: GuildRoleSubscriptionTierArchiveOrDeleteActionSheet
-// Dependencies: [19, 17, 21, 5044, 575, 1630, 38, 20293, 5272, 5276, 5635, 1187, 5642, 5258, 1112, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 1630, 38, 20294, 5272, 5276, 5635, 1187, 5642, 5258, 1112, 2]
 // Exports: default
 
-// Module 20292 (GuildRoleSubscriptionTierArchiveOrDeleteActionSheet)
+// Module 20293 (GuildRoleSubscriptionTierArchiveOrDeleteActionSheet)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
@@ -15,7 +15,7 @@ import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5272 */;
 import BottomSheetModal from "BottomSheetModal" /* 5276 */;
 import Text_Text from "Text/Text" /* 5635 */;
 import components_Button_Button from "components/Button/Button" /* 5642 */;
-import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 20293 */;
+import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 20294 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

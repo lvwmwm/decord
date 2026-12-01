@@ -1,9 +1,9 @@
-// Module ID: 19756
-// Function ID: 19757
+// Module ID: 19757
+// Function ID: 19758
 // Name: FrecencyUserSettingsManager
 // Dependencies: [5, 10051, 10050, 6884, 6924, 6927, 6986, 1232, 1081, 1365, 1088, 7476, 4874, 1233, 1234, 12, 2]
 
-// Module 19756 (FrecencyUserSettingsManager)
+// Module 19757 (FrecencyUserSettingsManager)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import frecency_user_settings from "frecency_user_settings" /* 1233 */;

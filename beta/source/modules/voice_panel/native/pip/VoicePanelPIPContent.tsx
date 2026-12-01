@@ -1,9 +1,9 @@
-// Module ID: 19568
-// Function ID: 19569
+// Module ID: 19569
+// Function ID: 19570
 // Name: VoicePanelPIPContent
-// Dependencies: [32, 19, 17, 4892, 6934, 10024, 6814, 502, 4893, 1388, 11792, 19410, 1071, 5694, 10193, 21, 5044, 575, 1655, 5599, 11791, 19474, 10154, 1107, 5105, 11801, 7056, 19409, 563, 2147, 1496, 1708, 10202, 19406, 5969, 10158, 1187, 11175, 10185, 11794, 19407, 5953, 19569, 5955, 2]
+// Dependencies: [32, 19, 17, 4892, 6934, 10024, 6814, 502, 4893, 1388, 11792, 19411, 1071, 5694, 10193, 21, 5044, 575, 1655, 5599, 11791, 19475, 10154, 1107, 5105, 11801, 7056, 19410, 563, 2147, 1496, 1708, 10202, 19407, 5969, 10158, 1187, 11175, 10185, 11794, 19408, 5953, 19570, 5955, 2]
 
-// Module 19568 (VoicePanelPIPContent)
+// Module 19569 (VoicePanelPIPContent)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import useWindowDimensions from "useWindowDimensions" /* 1496 */;
@@ -19,11 +19,11 @@ import Constants2 from "Constants" /* 10193 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11792 */;
 import VoicePanelCardLayoutManager from "VoicePanelCardLayoutManager" /* 11794 */;
-import useUserTileBackgroundDefault from "useUserTileBackground" /* 19406 */;
-import VideoActionCreators from "VideoActionCreators" /* 19407 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 19409 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 19410 */;
-import VoicePanelStreamOutputSinkStack from "VoicePanelStreamOutputSinkStack" /* 19474 */;
+import useUserTileBackgroundDefault from "useUserTileBackground" /* 19407 */;
+import VideoActionCreators from "VideoActionCreators" /* 19408 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 19410 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 19411 */;
+import VoicePanelStreamOutputSinkStack from "VoicePanelStreamOutputSinkStack" /* 19475 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -811,7 +811,7 @@ function Stream(participantId) {
   }, items7);
   if (stateFromStores === constants.ENDED) {
     const obj3 = { style: tmp.streamEmptyImage, resizeMode: "contain" };
-    tmp22 = closure_21(tmp2(19569).StreamEnded, obj3);
+    tmp22 = closure_21(tmp2(19570).StreamEnded, obj3);
   } else {
     tmp22 = null;
     if (stateFromStores !== tmp17.FAILED) {

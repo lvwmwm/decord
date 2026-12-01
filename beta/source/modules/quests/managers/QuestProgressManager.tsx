@@ -1,9 +1,9 @@
-// Module ID: 20447
-// Function ID: 20448
+// Module ID: 20448
+// Function ID: 20449
 // Name: QuestProgressManager
-// Dependencies: [5, 32, 4892, 6937, 2141, 6814, 2160, 5855, 8376, 19442, 6872, 6938, 1088, 8383, 8382, 9994, 6873, 9896, 6875, 8394, 8413, 8412, 7476, 6880, 8391, 6817, 1256, 8411, 8389, 2]
+// Dependencies: [5, 32, 4892, 6937, 2141, 6814, 2160, 5855, 8376, 19443, 6872, 6938, 1088, 8383, 8382, 9994, 6873, 9896, 6875, 8394, 8413, 8412, 7476, 6880, 8391, 6817, 1256, 8411, 8389, 2]
 
-// Module 20447 (QuestProgressManager)
+// Module 20448 (QuestProgressManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
@@ -27,7 +27,7 @@ import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
 import DetectableGameStore from "DetectableGameStore" /* 2160 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
 import QuestStore from "QuestStore" /* 8376 */;
-import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 19442 */;
+import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 19443 */;
 import QuestConstants from "QuestConstants" /* 6872 */;
 import getQuestLogger from "getQuestLogger" /* 8383 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;

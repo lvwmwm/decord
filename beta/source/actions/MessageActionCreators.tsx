@@ -1,7 +1,7 @@
 // Module ID: 8246
 // Function ID: 8247
 // Name: MessageActionCreators
-// Dependencies: [32, 5, 8247, 5850, 7007, 8248, 8249, 8342, 8344, 8303, 6928, 6814, 502, 4893, 8345, 4915, 5763, 6392, 4976, 6015, 6933, 8352, 1388, 1071, 8354, 7868, 5049, 17, 3, 5762, 8355, 5766, 8357, 8358, 6014, 8363, 6877, 8384, 1257, 5764, 5775, 8401, 5791, 8404, 1112, 2189, 8129, 572, 10098, 5837, 10072, 8938, 1286, 6394, 7580, 9, 8264, 6783, 11, 4922, 4942, 8253, 14366, 10780, 10441, 14367, 2175, 8348, 1406, 7627, 12240, 14368, 6791, 12288, 14372, 10068, 9614, 9642, 7008, 1088, 8232, 2119, 8115, 5051, 11154, 6047, 2]
+// Dependencies: [32, 5, 8247, 5850, 7007, 8248, 8249, 8342, 8344, 8303, 6928, 6814, 502, 4893, 8345, 4915, 5763, 6392, 4976, 6015, 6933, 8352, 1388, 1071, 8354, 7868, 5049, 17, 3, 5762, 8355, 5766, 8357, 8358, 6014, 8363, 6877, 8384, 1257, 5764, 5775, 8401, 5791, 8404, 1112, 2189, 8129, 572, 10098, 5837, 10072, 8938, 1286, 6394, 7580, 9, 8264, 6783, 11, 4922, 4942, 8253, 14367, 10780, 10441, 14368, 2175, 8348, 1406, 7627, 12240, 14369, 6791, 12288, 14373, 10068, 9614, 9642, 7008, 1088, 8232, 2119, 8115, 5051, 11154, 6047, 2]
 
 // Module 8246 (MessageActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
@@ -30,7 +30,7 @@ import createNonce from "createNonce" /* 10072 */;
 import createMessage from "createMessage" /* 10098 */;
 import getInviteURLDefault from "getInviteURL" /* 10441 */;
 import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 11154 */;
-import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 14367 */;
+import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 14368 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
@@ -447,7 +447,7 @@ let obj17 = {
   sendExplicitMediaClydeError(c0, attachments, EXPLICIT_MEDIA_ADD_MEDIA_TO_FORUM_POST_BLOCKED) {
     let message;
     let messageName;
-    const f93298 = () => {
+    const f93301 = () => {
       let intl;
       const obj = { message: intl.string(require("intl").t.i4AbAS), messageName: "BOT_GUILD_EXPLICIT_CONTENT" };
       intl = require("intl").intl;
@@ -471,8 +471,8 @@ let obj17 = {
         intl = require("intl").intl;
         return obj;
       });
-      ({ message, messageName } = withResult1.otherwise(f93298));
-      withResult1.otherwise(f93298);
+      ({ message, messageName } = withResult1.otherwise(f93301));
+      withResult1.otherwise(f93301);
       const obj8 = createNonce;
       const nonce = obj8.createNonce();
       obj17.sendBotMessage(c0, message, messageName, nonce);
@@ -2690,9 +2690,9 @@ let obj17 = {
         const obj = id(c3[47]);
         const obj2 = { type: "MESSAGE_DELETE", id, channelId, local };
         const dispatchResult = obj.dispatch(obj2);
-        dispatchResult.then(f142141);
+        dispatchResult.then(f142146);
       }
-      const f142141 = () => {
+      const f142146 = () => {
         const AccessibilityAnnouncer = channelId(closure_1_3[83]).AccessibilityAnnouncer;
         const announce = AccessibilityAnnouncer.announce;
         const intl = channelId(closure_1_3[44]).intl;
@@ -2753,7 +2753,7 @@ let obj17 = {
               const obj = id(c3[47]);
               const obj2 = { type: "MESSAGE_DELETE", id, channelId, local };
               const dispatchResult = obj.dispatch(obj2);
-              dispatchResult.then(f142141);
+              dispatchResult.then(f142146);
             });
           }
           c3 = 3;

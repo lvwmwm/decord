@@ -1,10 +1,10 @@
-// Module ID: 16068
-// Function ID: 16069
+// Module ID: 16069
+// Function ID: 16070
 // Name: HexagonCampaignAnalytics
 // Dependencies: [5, 19, 5069, 1071, 8384, 6879, 8394, 8250, 1257, 2]
 // Exports: trackHexagonCampaignContentClicked, trackHexagonCampaignContentViewed, trackHexagonCampaignPerkAction, useTrackHexagonCampaignContentViewed
 
-// Module 16068 (HexagonCampaignAnalytics)
+// Module 16069 (HexagonCampaignAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import AdCreativeType from "AdCreativeType" /* 6879 */;

@@ -1,10 +1,10 @@
-// Module ID: 16330
-// Function ID: 16331
+// Module ID: 16331
+// Function ID: 16332
 // Name: AgeNoticeSettingsNotices
-// Dependencies: [19, 17, 1388, 6837, 7841, 21, 5044, 575, 16197, 12165, 7942, 1112, 3532, 16237, 7871, 6829, 6838, 5706, 6826, 16331, 8212, 2]
+// Dependencies: [19, 17, 1388, 6837, 7841, 21, 5044, 575, 16198, 12165, 7942, 1112, 3532, 16238, 7871, 6829, 6838, 5706, 6826, 16332, 8212, 2]
 // Exports: ContentFiltersTeenNotice, ContentFiltersUnconfirmedNotice, MessageRequestsNotice, shouldShowTeenNotice, shouldShowUnconfirmedNotice, useIsEnabled, useMessageRequestsNoticeVariant
 
-// Module 16330 (AgeNoticeSettingsNotices)
+// Module 16331 (AgeNoticeSettingsNotices)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,9 +16,9 @@ import AgeNoticeConstants from "AgeNoticeConstants" /* 6837 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7871 */;
 import useUserIsTeen from "useUserIsTeen" /* 8212 */;
 import useAgeGroupPresentation from "useAgeGroupPresentation" /* 12165 */;
-import SafetySettingsUtils from "SafetySettingsUtils" /* 16197 */;
-import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 16237 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16331 */;
+import SafetySettingsUtils from "SafetySettingsUtils" /* 16198 */;
+import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 16238 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16332 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 7841 */;

@@ -1,10 +1,10 @@
-// Module ID: 13763
-// Function ID: 13764
+// Module ID: 13764
+// Function ID: 13765
 // Name: InviteRolesList
 // Dependencies: [19, 17, 21, 5044, 4954, 6116, 5635, 1112, 11443, 2]
 // Exports: default
 
-// Module 13763 (InviteRolesList)
+// Module 13764 (InviteRolesList)
 import react_native from "react-native" /* 17 */;
 import GuildRoleUtils from "GuildRoleUtils" /* 4954 */;
 import RolePillDefault from "RolePill" /* 11443 */;

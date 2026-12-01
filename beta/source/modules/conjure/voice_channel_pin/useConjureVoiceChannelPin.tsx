@@ -1,10 +1,10 @@
-// Module ID: 18728
-// Function ID: 18729
+// Module ID: 18729
+// Function ID: 18730
 // Name: useConjureVoiceChannelPin
 // Dependencies: [5, 32, 19, 4893, 4974, 4976, 4986, 1388, 6935, 7713, 1071, 504, 5660, 11482, 2]
 // Exports: useConjureVoiceChannelPinForm, useConjureVoiceChannelPinOutcome
 
-// Module 18728 (useConjureVoiceChannelPin)
+// Module 18729 (useConjureVoiceChannelPin)
 import GuildChannelStore2 from "GuildChannelStore" /* 4974 */;
 import useChannelName from "useChannelName" /* 5660 */;
 import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 11482 */;

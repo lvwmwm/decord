@@ -1,13 +1,13 @@
-// Module ID: 16246
-// Function ID: 16247
+// Module ID: 16247
+// Function ID: 16248
 // Name: AccountStandingSetting
-// Dependencies: [9556, 1071, 11972, 1112, 16247, 16250, 2]
+// Dependencies: [9556, 1071, 11972, 1112, 16248, 16251, 2]
 
-// Module 16246 (AccountStandingSetting)
+// Module 16247 (AccountStandingSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import useAccountStandingStatusLabel from "useAccountStandingStatusLabel" /* 16247 */;
+import useAccountStandingStatusLabel from "useAccountStandingStatusLabel" /* 16248 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

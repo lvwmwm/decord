@@ -1,9 +1,9 @@
-// Module ID: 16459
-// Function ID: 16460
+// Module ID: 16460
+// Function ID: 16461
 // Name: ConnectedAccount
-// Dependencies: [5, 32, 19, 17, 7463, 4915, 1071, 6372, 21, 5044, 1187, 575, 6823, 7533, 504, 5642, 1112, 5635, 7053, 6179, 6142, 5105, 16460, 10525, 6047, 6119, 7748, 16461, 16464, 7550, 6371, 12066, 5723, 2189, 7945, 8710, 14085, 3628, 1414, 5051, 8712, 6144, 6145, 2]
+// Dependencies: [5, 32, 19, 17, 7463, 4915, 1071, 6372, 21, 5044, 1187, 575, 6823, 7533, 504, 5642, 1112, 5635, 7053, 6179, 6142, 5105, 16461, 10525, 6047, 6119, 7748, 16462, 16465, 7550, 6371, 12066, 5723, 2189, 7945, 8710, 14086, 3628, 1414, 5051, 8712, 6144, 6145, 2]
 
-// Module 16459 (ConnectedAccount)
+// Module 16460 (ConnectedAccount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1112 */;
@@ -22,9 +22,9 @@ import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreat
 import TableSwitchRow2 from "TableSwitchRow" /* 7550 */;
 import XLargeBoldIcon from "XLargeBoldIcon" /* 8712 */;
 import InfoBoxDefault from "InfoBox" /* 10525 */;
-import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 16460 */;
-import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 16461 */;
-import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 16464 */;
+import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 16461 */;
+import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 16462 */;
+import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 16465 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -768,7 +768,7 @@ class ConnectedAccount extends PureComponent {
       if (self.state.metadataAlreadyRefreshed) {
         tmp19Result = tmp19(tmp2(8710).CheckmarkLargeBoldIcon, { size: "sm" });
       } else {
-        tmp19Result = tmp19(tmp2(14085).RefreshIcon, { size: "sm" });
+        tmp19Result = tmp19(tmp2(14086).RefreshIcon, { size: "sm" });
       }
       const obj12 = { size: "sm", variant: "icon-only", icon: tmp19Result, accessibilityLabel: intl2.string(account(1112).t.wzzjk9), onPress: handleRefresh, disabled: self.state.metadataRefreshing || self.state.metadataAlreadyRefreshed };
       intl2 = tmp2(1112).intl;

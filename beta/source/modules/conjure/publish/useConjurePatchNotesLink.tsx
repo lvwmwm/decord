@@ -1,10 +1,10 @@
-// Module ID: 18737
-// Function ID: 18738
+// Module ID: 18738
+// Function ID: 18739
 // Name: useConjurePatchNotesLink
 // Dependencies: [19, 6935, 7707, 1071, 11471, 504, 1098, 2]
 // Exports: conjurePatchNotesEditorProps, default, openConjureSentPatchNotes
 
-// Module 18737 (useConjurePatchNotesLink)
+// Module 18738 (useConjurePatchNotesLink)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1098 */;
 import ConjureProjectStore2 from "ConjureProjectStore" /* 6935 */;

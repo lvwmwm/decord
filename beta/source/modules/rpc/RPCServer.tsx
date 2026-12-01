@@ -87,7 +87,7 @@ class RPCServer {
     this.onDisconnect(abortController, arg1);
   }
   handleRequest(socket, arg1) {
-    const f125685 = function() {
+    const f125689 = function() {
       return closure_0(...arguments);
     };
     let closure_2 = arg1;
@@ -221,8 +221,8 @@ class RPCServer {
         }
       })();
     });
-    const then2 = then(f125685).then;
-    then(f125685);
+    const then2 = then(f125689).then;
+    then(f125689);
     let closure_0 = self((command) => {
       let closure_1;
       let c3 = 0;

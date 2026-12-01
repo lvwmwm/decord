@@ -1,10 +1,10 @@
-// Module ID: 20339
-// Function ID: 20340
+// Module ID: 20340
+// Function ID: 20341
 // Name: GuildRoleSubscriptionTierTemplateRolePreview
 // Dependencies: [19, 17, 1388, 21, 5044, 575, 1112, 563, 6808, 5731, 5635, 1089, 1187, 7555, 2]
 // Exports: GuildRoleSubscriptionRolePreview
 
-// Module 20339 (GuildRoleSubscriptionTierTemplateRolePreview)
+// Module 20340 (GuildRoleSubscriptionTierTemplateRolePreview)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;

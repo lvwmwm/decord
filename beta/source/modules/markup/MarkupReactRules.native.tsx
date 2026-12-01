@@ -1,7 +1,7 @@
 // Module ID: 6122
 // Function ID: 6123
 // Name: MarkupReactRules
-// Dependencies: [19, 17, 5045, 4893, 4950, 1071, 4900, 1082, 21, 575, 6123, 5635, 5044, 6127, 5667, 5221, 6131, 6134, 6047, 1112, 7539, 5725, 7053, 1187, 1381, 7813, 5723, 12159, 12076, 7179, 504, 5041, 9080, 5258, 12093, 2121, 11, 4869, 5731, 9756, 12055, 15090, 15092, 5740, 12037, 15094, 12151, 10656, 6121, 1380, 7073, 7097, 10652, 10657, 2]
+// Dependencies: [19, 17, 5045, 4893, 4950, 1071, 4900, 1082, 21, 575, 6123, 5635, 5044, 6127, 5667, 5221, 6131, 6134, 6047, 1112, 7539, 5725, 7053, 1187, 1381, 7813, 5723, 12159, 12076, 7179, 504, 5041, 9080, 5258, 12093, 2121, 11, 4869, 5731, 9756, 12055, 15091, 15093, 5740, 12037, 15095, 12151, 10656, 6121, 1380, 7073, 7097, 10652, 10657, 2]
 // Exports: default, plainMentionRenderer, plainSpoilerRenderer
 
 // Module 6122 (MarkupReactRules)
@@ -634,7 +634,7 @@ function MarkupStaticRouteLink(state) {
   const node = state.node;
   ({ output, styles, variants } = state);
   let tmp = closure_16();
-  let SignPostIcon = state(15090).SignPostIcon;
+  let SignPostIcon = state(15091).SignPostIcon;
   const channelId = node.channelId;
   if (StaticChannelId.GUILD_HOME !== channelId) {
     if (StaticChannelId.SERVER_GUIDE !== channelId) {
@@ -645,7 +645,7 @@ function MarkupStaticRouteLink(state) {
           }
         }
       }
-      SignPostIcon = tmp2(15092).ChannelListMagnifyingGlassIcon;
+      SignPostIcon = tmp2(15093).ChannelListMagnifyingGlassIcon;
     }
     let str = "button";
     if (state.noStyleAndInteraction) {
@@ -719,7 +719,7 @@ function MarkupStaticRouteLink(state) {
       return tmp7Result;
     }
   }
-  SignPostIcon = tmp2(15090).SignPostIcon;
+  SignPostIcon = tmp2(15091).SignPostIcon;
 }
 function MarkupAttachmentLink(state) {
   let SMALL;
@@ -745,7 +745,7 @@ function MarkupAttachmentLink(state) {
     str2 = "body-xs/medium";
   }
   let obj = { variant: str2, style: tmp.channelMentionText, children: items };
-  const obj2 = { themedColor: node(575).colors.MENTION_FOREGROUND, source: node(15094), size: SMALL };
+  const obj2 = { themedColor: node(575).colors.MENTION_FOREGROUND, source: node(15095), size: SMALL };
   const ThemedIcon = tmp3(1187).ThemedIcon;
   const fontScale = closure_4.getFontScale();
   if (fontScale < 1) {

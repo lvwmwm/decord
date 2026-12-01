@@ -1,27 +1,27 @@
-// Module ID: 13747
-// Function ID: 13748
+// Module ID: 13748
+// Function ID: 13749
 // Name: WorldIllocon
-// Dependencies: [19, 21, 13748, 13749, 13750, 7262, 5731, 2]
+// Dependencies: [19, 21, 13749, 13750, 13751, 7262, 5731, 2]
 // Exports: WorldIllocon
 
-// Module 13747 (WorldIllocon)
+// Module 13748 (WorldIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 5731 */;
 import react_native from "react-native" /* 7262 */;
-import _modDef13748 from "module_13748" /* 13748 */;
 import _modDef13749 from "module_13749" /* 13749 */;
 import _modDef13750 from "module_13750" /* 13750 */;
+import _modDef13751 from "module_13751" /* 13751 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef13748 };
+let obj2 = { uri: _modDef13749 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef13749 };
-({ uri: _modDef13749 });
-obj[3] = { uri: _modDef13750 };
+obj[2] = { uri: _modDef13750 };
 ({ uri: _modDef13750 });
+obj[3] = { uri: _modDef13751 };
+({ uri: _modDef13751 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/WorldIllocon.native.tsx");
 

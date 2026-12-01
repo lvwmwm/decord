@@ -1,10 +1,10 @@
-// Module ID: 15053
-// Function ID: 15054
+// Module ID: 15054
+// Function ID: 15055
 // Name: CheckpointProfileEntrypoint
-// Dependencies: [21, 5258, 15054, 2121, 6770, 6145, 1112, 3496, 14126, 12634, 2]
+// Dependencies: [21, 5258, 15055, 2121, 6770, 6145, 1112, 3496, 14127, 12634, 2]
 // Exports: default
 
-// Module 15053 (CheckpointProfileEntrypoint)
+// Module 15054 (CheckpointProfileEntrypoint)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
@@ -35,7 +35,7 @@ function CheckpointProfileEntrypointRow(source) {
   const TableRow = source(6145).TableRow;
   intl = source(1112).intl;
   intl2 = source(1112).intl;
-  ({ IconComponent: source(14126).ExperimentalCheckpointIcon });
+  ({ IconComponent: source(14127).ExperimentalCheckpointIcon });
   const Icon = source(6145).TableRow.Icon;
   fn = undefined;
   const tmp2 = jsx;
@@ -43,7 +43,7 @@ function CheckpointProfileEntrypointRow(source) {
     fn = () => {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { mode: checkpointQAMode };
-      obj.openLazy(asyncRequire(15054, dependencyMap.paths), "CheckpointTestingActionSheet", obj2);
+      obj.openLazy(asyncRequire(15055, dependencyMap.paths), "CheckpointTestingActionSheet", obj2);
     };
   }
   return tmp2(TableRow, obj2);

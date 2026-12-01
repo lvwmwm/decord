@@ -1,10 +1,10 @@
-// Module ID: 16763
-// Function ID: 16764
+// Module ID: 16764
+// Function ID: 16765
 // Name: useVideoQuestClickCtaAndMaybeCloseModal
 // Dependencies: [19, 1071, 9930, 5759, 9915, 9932, 8394, 2]
 // Exports: useVideoQuestClickCtaAndMaybeCloseModal
 
-// Module 16763 (useVideoQuestClickCtaAndMaybeCloseModal)
+// Module 16764 (useVideoQuestClickCtaAndMaybeCloseModal)
 import Constants from "Constants" /* 1071 */;
 import parseURLDefault from "parseURL" /* 5759 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;

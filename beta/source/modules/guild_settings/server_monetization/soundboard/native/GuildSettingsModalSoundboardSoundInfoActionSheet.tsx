@@ -1,10 +1,10 @@
-// Module ID: 20057
-// Function ID: 20058
+// Module ID: 20058
+// Function ID: 20059
 // Name: GuildSettingsModalSoundboardSoundInfoActionSheet
-// Dependencies: [5, 32, 19, 17, 6924, 21, 504, 20052, 6048, 1112, 1187, 10408, 5725, 5272, 7508, 575, 6141, 6145, 7168, 9625, 20048, 5751, 2]
+// Dependencies: [5, 32, 19, 17, 6924, 21, 504, 20053, 6048, 1112, 1187, 10408, 5725, 5272, 7508, 575, 6141, 6145, 7168, 9625, 20049, 5751, 2]
 
-// Module 20057 (GuildSettingsModalSoundboardSoundInfoActionSheet)
-import showSoundboardSoundEditModalDefault from "showSoundboardSoundEditModal" /* 20048 */;
+// Module 20058 (GuildSettingsModalSoundboardSoundInfoActionSheet)
+import showSoundboardSoundEditModalDefault from "showSoundboardSoundEditModal" /* 20049 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

@@ -1,10 +1,10 @@
-// Module ID: 16434
-// Function ID: 16435
+// Module ID: 16435
+// Function ID: 16436
 // Name: FamilyCenterAcceptedLinks
-// Dependencies: [19, 17, 8215, 21, 5044, 575, 8218, 8213, 12603, 1112, 2848, 5635, 16435, 16436, 6153, 6131, 16439, 2121, 1187, 16441, 2]
+// Dependencies: [19, 17, 8215, 21, 5044, 575, 8218, 8213, 12603, 1112, 2848, 5635, 16436, 16437, 6153, 6131, 16440, 2121, 1187, 16442, 2]
 // Exports: default
 
-// Module 16434 (FamilyCenterAcceptedLinks)
+// Module 16435 (FamilyCenterAcceptedLinks)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
@@ -14,8 +14,8 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
 import useUserLinks from "useUserLinks" /* 8213 */;
 import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8218 */;
 import useAgeSpecificText2 from "useAgeSpecificText" /* 12603 */;
-import FamilyCenterEmptyDefault from "FamilyCenterEmpty" /* 16435 */;
-import FamilyCenterLinkRowDefault from "FamilyCenterLinkRow" /* 16436 */;
+import FamilyCenterEmptyDefault from "FamilyCenterEmpty" /* 16436 */;
+import FamilyCenterLinkRowDefault from "FamilyCenterLinkRow" /* 16437 */;
 import react from "react" /* 19 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8215 */;
 import Fragment from "Fragment" /* 21 */;
@@ -55,13 +55,13 @@ function FamilyCenterAcceptedLinkRow(otherUser) {
       onPress: function handleDisconnect() {
           const obj = ModalActionCreatorsDefault;
           const obj2 = { otherUser: str };
-          obj.pushLazy(asyncRequire(16439, dependencyMap.paths), obj2);
+          obj.pushLazy(asyncRequire(16440, dependencyMap.paths), obj2);
         },
       style: tmp.actionButton,
       children: closure_7(Icon, obj4)
     };
     obj3 = { name: str1 };
-    obj4 = { size: str(1187).Icon.Sizes.SMALL, disableColor: true, source: tmp5(16441) };
+    obj4 = { size: str(1187).Icon.Sizes.SMALL, disableColor: true, source: tmp5(16442) };
     Icon = tmp9(1187).Icon;
     tmp4Result = tmp4(tmp7, obj2);
   }

@@ -1,10 +1,10 @@
-// Module ID: 13355
-// Function ID: 13356
+// Module ID: 13356
+// Function ID: 13357
 // Name: DoubleTapToReactActionSheet
-// Dependencies: [5, 32, 19, 17, 5045, 6884, 1071, 1391, 21, 5044, 1380, 575, 1655, 5254, 5605, 504, 5645, 4869, 4990, 9550, 1414, 7489, 1257, 6381, 9557, 1708, 5258, 7547, 5635, 1112, 13247, 13356, 5642, 2]
+// Dependencies: [5, 32, 19, 17, 5045, 6884, 1071, 1391, 21, 5044, 1380, 575, 1655, 5254, 5605, 504, 5645, 4869, 4990, 9550, 1414, 7489, 1257, 6381, 9557, 1708, 5258, 7547, 5635, 1112, 13248, 13357, 5642, 2]
 // Exports: default
 
-// Module 13355 (DoubleTapToReactActionSheet)
+// Module 13356 (DoubleTapToReactActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

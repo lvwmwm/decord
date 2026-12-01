@@ -1,9 +1,9 @@
-// Module ID: 19028
-// Function ID: 19029
+// Module ID: 19029
+// Function ID: 19030
 // Name: SmartSearchTip
-// Dependencies: [19, 17, 21, 5044, 575, 5635, 1112, 4470, 14938, 1187, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 5635, 1112, 4470, 14939, 1187, 2]
 
-// Module 19028 (SmartSearchTip)
+// Module 19029 (SmartSearchTip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
@@ -83,7 +83,7 @@ const memoResult = react.memo(function SmartSearchTip(citations) {
           return hasOwnProperty(Avatar, obj, user.id);
         })
     };
-    const AvatarPile = tmp5(14938).AvatarPile;
+    const AvatarPile = tmp5(14939).AvatarPile;
     substr = memo.slice(0, 3);
     tmp4Result = tmp4(AvatarPile, obj6);
   }

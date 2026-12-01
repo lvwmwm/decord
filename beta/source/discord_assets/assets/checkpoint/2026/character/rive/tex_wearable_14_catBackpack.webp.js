@@ -1,8 +1,8 @@
-// Module ID: 12845
-// Function ID: 12846
+// Module ID: 12846
+// Function ID: 12847
 // Dependencies: [2]
 
-// Module 12845
+// Module 12846
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_wearable_14_catBackpack.webp.js");

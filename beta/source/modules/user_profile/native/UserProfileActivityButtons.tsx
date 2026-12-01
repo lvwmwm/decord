@@ -1,10 +1,10 @@
-// Module ID: 14942
-// Function ID: 14943
+// Module ID: 14943
+// Function ID: 14944
 // Name: UserProfileActivityButtons
-// Dependencies: [5, 19, 4892, 4893, 7463, 5665, 4915, 7656, 4976, 4986, 4947, 7655, 5692, 1071, 7633, 21, 5044, 575, 6380, 4965, 563, 14943, 6834, 14944, 8402, 5642, 1112, 7173, 5258, 6131, 12300, 11379, 1187, 8846, 12283, 5723, 14945, 9524, 5221, 7835, 8451, 6179, 1414, 7748, 8110, 8761, 12285, 1381, 7813, 2]
+// Dependencies: [5, 19, 4892, 4893, 7463, 5665, 4915, 7656, 4976, 4986, 4947, 7655, 5692, 1071, 7633, 21, 5044, 575, 6380, 4965, 563, 14944, 6834, 14945, 8402, 5642, 1112, 7173, 5258, 6131, 12300, 11379, 1187, 8846, 12283, 5723, 14946, 9524, 5221, 7835, 8451, 6179, 1414, 7748, 8110, 8761, 12285, 1381, 7813, 2]
 // Exports: ConnectPlatformButton, CustomActivityButton, JoinActivityButton, JoinGameActivityButton, PlayOnSpotifyButton, VoiceChannelButtons, WatchActivityButton
 
-// Module 14942 (UserProfileActivityButtons)
+// Module 14943 (UserProfileActivityButtons)
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -22,9 +22,9 @@ import StageChannelModalActionCreators from "StageChannelModalActionCreators" /*
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8451 */;
 import isStreamingDefault from "isStreaming" /* 9524 */;
 import GamesActionCreatorsDefault from "GamesActionCreators" /* 12300 */;
-import getActivityChannelIdDefault from "getActivityChannelId" /* 14943 */;
-import getActivityJoinability from "getActivityJoinability" /* 14944 */;
-import getStreamURLDefault from "getStreamURL" /* 14945 */;
+import getActivityChannelIdDefault from "getActivityChannelId" /* 14944 */;
+import getActivityJoinability from "getActivityJoinability" /* 14945 */;
+import getStreamURLDefault from "getStreamURL" /* 14946 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;

@@ -1,13 +1,13 @@
-// Module ID: 18863
-// Function ID: 18864
+// Module ID: 18864
+// Function ID: 18865
 // Name: ConjureSetupAskBar
-// Dependencies: [19, 17, 21, 5044, 575, 18731, 18525, 5635, 1112, 4246, 5642, 7945, 7248, 2]
+// Dependencies: [19, 17, 21, 5044, 575, 18732, 18526, 5635, 1112, 4246, 5642, 7945, 7248, 2]
 // Exports: default
 
-// Module 18863 (ConjureSetupAskBar)
+// Module 18864 (ConjureSetupAskBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 18731 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 18732 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
@@ -44,7 +44,7 @@ export default function ConjureSetupAskBar(projectId) {
   const obj = { style: tmp.bar, children: items2 };
   const obj2 = { style: tmp.label, children: items1 };
   const obj3 = { variant: "body-sm/semibold", color: "text-default", children: intl.string(ask(4246).DLw3tf) };
-  const tmp3 = ask(18525);
+  const tmp3 = ask(18526);
   const Text = projectId(5635).Text;
   intl = projectId(1112).intl;
   items1 = [closure_5(Text, obj3), ];

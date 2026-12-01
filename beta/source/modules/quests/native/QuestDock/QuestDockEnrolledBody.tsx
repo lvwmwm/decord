@@ -1,22 +1,22 @@
-// Module ID: 16805
-// Function ID: 16806
+// Module ID: 16806
+// Function ID: 16807
 // Name: QuestDockEnrolledBody
-// Dependencies: [5, 19, 17, 8376, 16693, 6872, 16695, 21, 5044, 575, 16699, 16696, 8621, 16689, 16732, 6875, 16728, 16727, 16730, 16729, 1630, 8391, 2]
+// Dependencies: [5, 19, 17, 8376, 16694, 6872, 16696, 21, 5044, 575, 16700, 16697, 8621, 16690, 16733, 6875, 16729, 16728, 16731, 16730, 1630, 8391, 2]
 
-// Module 16805 (QuestDockEnrolledBody)
+// Module 16806 (QuestDockEnrolledBody)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
 import QuestTypes from "QuestTypes" /* 6875 */;
-import QuestBottomSheet from "QuestBottomSheet" /* 16727 */;
-import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 16728 */;
-import QuestBottomSheetFooterDefault from "QuestBottomSheetFooter" /* 16730 */;
+import QuestBottomSheet from "QuestBottomSheet" /* 16728 */;
+import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 16729 */;
+import QuestBottomSheetFooterDefault from "QuestBottomSheetFooter" /* 16731 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import QuestStore from "QuestStore" /* 8376 */;
-import QuestDockStore from "QuestDockStore" /* 16693 */;
+import QuestDockStore from "QuestDockStore" /* 16694 */;
 import QuestConstants from "QuestConstants" /* 6872 */;
-import QuestDockConstants from "QuestDockConstants" /* 16695 */;
+import QuestDockConstants from "QuestDockConstants" /* 16696 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5044 */;
 import size from "module_2" /* 2 */;
@@ -209,10 +209,10 @@ const memoResult = react.memo(function QuestDockEnrolledBody() {
   let items2;
   let minExpandedContentHeight;
   let tmp5Result;
-  let obj = minExpandedContentHeight(16729);
+  let obj = minExpandedContentHeight(16730);
   const questDockQuest = obj.useQuestDockQuest();
   const tmp2 = closure_15();
-  minExpandedContentHeight = react.useContext(minExpandedContentHeight(16696).QuestDockGestureContext).minExpandedContentHeight;
+  minExpandedContentHeight = react.useContext(minExpandedContentHeight(16697).QuestDockGestureContext).minExpandedContentHeight;
   const items = [minExpandedContentHeight];
   const bottom = useSafeAreaInsetsDefault().bottom;
   const items1 = [minExpandedContentHeight];

@@ -1,15 +1,15 @@
-// Module ID: 17166
-// Function ID: 17167
+// Module ID: 17167
+// Function ID: 17168
 // Name: HexagonCampaignAppIconSection
-// Dependencies: [19, 17, 5069, 21, 5044, 575, 5074, 16068, 6875, 5070, 5106, 1112, 4664, 5608, 5635, 16106, 5105, 16099, 16100, 16626, 7048, 7255, 16102, 2]
+// Dependencies: [19, 17, 5069, 21, 5044, 575, 5074, 16069, 6875, 5070, 5106, 1112, 4664, 5608, 5635, 16107, 5105, 16100, 16101, 16627, 7048, 7255, 16103, 2]
 // Exports: default
 
-// Module 17166 (HexagonCampaignAppIconSection)
+// Module 17167 (HexagonCampaignAppIconSection)
 import nativeDefault from "native" /* 575 */;
 import _modDef4664 from "module_4664" /* 4664 */;
 import AppIconTypes from "AppIconTypes" /* 5070 */;
-import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16100 */;
-import AppIconDefault from "AppIcon" /* 16626 */;
+import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16101 */;
+import AppIconDefault from "AppIcon" /* 16627 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5069 */;
@@ -66,9 +66,9 @@ export default function HexagonCampaignAppIconSection(isPending) {
   const tmp = closure_11();
   let obj = onSelect(5074);
   const hexagonCampaignPerkAvailability = obj.useHexagonCampaignPerkAvailability(constants.APP_ICON, "HexagonCampaignAppIconSection");
-  const useTrackHexagonCampaignContentViewed = onSelect(16068).useTrackHexagonCampaignContentViewed;
-  onSelect(16068);
-  const trackHexagonCampaignContentViewed = useTrackHexagonCampaignContentViewed(onSelect(6875).QuestContent.APP_ICON_SETTINGS, onSelect(16068).HexagonCampaignContentSurface.APP_ICON_PICKER, true);
+  const useTrackHexagonCampaignContentViewed = onSelect(16069).useTrackHexagonCampaignContentViewed;
+  onSelect(16069);
+  const trackHexagonCampaignContentViewed = useTrackHexagonCampaignContentViewed(onSelect(6875).QuestContent.APP_ICON_SETTINGS, onSelect(16069).HexagonCampaignContentSurface.APP_ICON_PICKER, true);
   const tmp8 = currentAppIcon === onSelect(5070).LimitedTimeAppIconIds.HEXAGON;
   const obj2 = onSelect(5106);
   const radioA11yNative = obj2.useRadioA11yNative({ selected: tmp8, busy: flag });
@@ -86,11 +86,11 @@ export default function HexagonCampaignAppIconSection(isPending) {
   const tmp4 = constants;
   if (tmp15Result) {
     const obj7 = { perk: tmp4.APP_ICON };
-    tmp15Result = tmp15(tmp10(16106), obj7);
+    tmp15Result = tmp15(tmp10(16107), obj7);
   }
   items[1] = tmp15Result;
   items1 = [closure_10(closure_4, obj5), ];
-  const obj8 = { theme: onSelect(16099).ThemeTypes.DARK, children: closure_10(tmp17, obj9) };
+  const obj8 = { theme: onSelect(16100).ThemeTypes.DARK, children: closure_10(tmp17, obj9) };
   const ThemeContextProvider = tmp2(5105).ThemeContextProvider;
   obj9 = {
     onPress() {

@@ -1,9 +1,9 @@
-// Module ID: 19763
-// Function ID: 19764
+// Module ID: 19764
+// Function ID: 19765
 // Name: GuildRoomManager
 // Dependencies: [502, 8426, 7476, 8449, 8424, 2]
 
-// Module 19763 (GuildRoomManager)
+// Module 19764 (GuildRoomManager)
 import GuildRoomActionCreators from "GuildRoomActionCreators" /* 8424 */;
 import GuildRoomsExperiment from "GuildRoomsExperiment" /* 8449 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

@@ -1,10 +1,10 @@
-// Module ID: 20160
-// Function ID: 20161
+// Module ID: 20161
+// Function ID: 20162
 // Name: GuildSettingsModalBans
-// Dependencies: [32, 19, 17, 4915, 4976, 1388, 8576, 1071, 21, 5044, 575, 504, 4869, 5608, 6125, 6989, 6992, 8575, 6145, 1187, 6157, 1112, 7539, 5725, 7544, 7396, 20161, 7407, 11606, 7412, 5618, 2]
+// Dependencies: [32, 19, 17, 4915, 4976, 1388, 8576, 1071, 21, 5044, 575, 504, 4869, 5608, 6125, 6989, 6992, 8575, 6145, 1187, 6157, 1112, 7539, 5725, 7544, 7396, 20162, 7407, 11606, 7412, 5618, 2]
 // Exports: default
 
-// Module 20160 (GuildSettingsModalBans)
+// Module 20161 (GuildSettingsModalBans)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;

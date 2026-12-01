@@ -1,9 +1,9 @@
-// Module ID: 16614
-// Function ID: 16615
+// Module ID: 16615
+// Function ID: 16616
 // Name: QuestHomeOrbShopRewardCardAssetTile
 // Dependencies: [32, 19, 17, 1073, 21, 11213, 575, 5044, 9418, 38, 2114, 5731, 9419, 9420, 9432, 9467, 11236, 1074, 11237, 9469, 11171, 11173, 11214, 6323, 5041, 5608, 2]
 
-// Module 16614 (QuestHomeOrbShopRewardCardAssetTile)
+// Module 16615 (QuestHomeOrbShopRewardCardAssetTile)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;

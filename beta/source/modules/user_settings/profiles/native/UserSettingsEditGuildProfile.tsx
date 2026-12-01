@@ -1,10 +1,10 @@
-// Module ID: 16182
-// Function ID: 16183
+// Module ID: 16183
+// Function ID: 16184
 // Name: UserSettingsEditGuildProfile
-// Dependencies: [19, 17, 6377, 1388, 21, 5044, 575, 6380, 6381, 504, 16071, 9440, 6310, 16183, 6145, 7053, 9803, 5258, 16185, 2121, 16186, 2]
+// Dependencies: [19, 17, 6377, 1388, 21, 5044, 575, 6380, 6381, 504, 16072, 9440, 6310, 16184, 6145, 7053, 9803, 5258, 16186, 2121, 16187, 2]
 // Exports: default
 
-// Module 16182 (UserSettingsEditGuildProfile)
+// Module 16183 (UserSettingsEditGuildProfile)
 import nativeDefault from "native" /* 575 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6310 */;
 import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 9440 */;
@@ -67,7 +67,7 @@ export default function UserSettingsEditGuildProfile(arg0) {
   let obj = stateFromStores(504);
   const items = [UserStore];
   stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
-  const tmp7 = guild(16071)();
+  const tmp7 = guild(16072)();
   guild = tmp7.guild;
   ({ resetPending: c2, handleSubmit: c3 } = tmp7);
   let obj2 = stateFromStores(504);
@@ -129,12 +129,12 @@ export default function UserSettingsEditGuildProfile(arg0) {
       items3 = [showGuildSelector, ];
       const _HermesInternal = HermesInternal;
       const obj7 = { currentUser: stateFromStores, header };
-      const tmp2Result2 = tmp2(16186);
+      const tmp2Result2 = tmp2(16187);
       items3[1] = tmp11(tmp2Result2, obj7, "" + stateFromStores.id + "-" + guild.id);
       return tmp15(AnalyticsLocationProvider, obj6);
     }
   }
   const obj8 = { children: items4 };
-  items4 = [header, closure_7(tmp2(16183), {})];
+  items4 = [header, closure_7(tmp2(16184), {})];
   return closure_9(closure_8, obj8);
 };

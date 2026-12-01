@@ -1,14 +1,14 @@
-// Module ID: 16238
-// Function ID: 16239
+// Module ID: 16239
+// Function ID: 16240
 // Name: AccountAgeGroupAdultSetting
-// Dependencies: [9556, 6826, 5706, 16194, 11972, 1112, 2]
+// Dependencies: [9556, 6826, 5706, 16195, 11972, 1112, 2]
 
-// Module 16238 (AccountAgeGroupAdultSetting)
+// Module 16239 (AccountAgeGroupAdultSetting)
 import intl2 from "intl" /* 1112 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5706 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 6826 */;
 import SettingsConstants from "SettingsConstants" /* 9556 */;
-import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16194 */;
+import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16195 */;
 import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 

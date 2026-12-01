@@ -1,10 +1,10 @@
-// Module ID: 15046
-// Function ID: 15047
+// Module ID: 15047
+// Function ID: 15048
 // Name: UserProfilePrivacyNotice
 // Dependencies: [32, 19, 17, 1071, 4890, 21, 5044, 575, 1196, 1112, 8212, 4869, 4877, 9562, 5635, 8110, 5748, 6153, 7248, 2]
 // Exports: default, useIsPrivacyNoticeVisible
 
-// Module 15046 (UserProfilePrivacyNotice)
+// Module 15047 (UserProfilePrivacyNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

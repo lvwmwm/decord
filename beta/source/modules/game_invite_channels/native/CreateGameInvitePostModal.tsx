@@ -1,10 +1,10 @@
-// Module ID: 13818
-// Function ID: 13819
+// Module ID: 13819
+// Function ID: 13820
 // Name: CreateGameInvitePostModal
-// Dependencies: [32, 19, 17, 4893, 8352, 21, 5044, 575, 6380, 504, 7198, 13817, 5619, 13819, 6127, 5258, 11709, 2121, 1112, 6153, 7248, 5635, 4182, 7441, 12472, 6141, 6145, 7550, 5622, 12990, 5642, 2]
+// Dependencies: [32, 19, 17, 4893, 8352, 21, 5044, 575, 6380, 504, 7198, 13818, 5619, 13820, 6127, 5258, 11709, 2121, 1112, 6153, 7248, 5635, 4182, 7441, 12472, 6141, 6145, 7550, 5622, 12991, 5642, 2]
 // Exports: default
 
-// Module 13818 (CreateGameInvitePostModal)
+// Module 13819 (CreateGameInvitePostModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1112 */;
@@ -82,7 +82,7 @@ function CreateGameInvitePostContent(parentChannel) {
     set = new Set(first.map((id) => id.id));
     return set;
   }, items);
-  let obj = parentChannel(13819);
+  let obj = parentChannel(13820);
   let obj2 = {
     parentChannel,
     description: tmp5,
@@ -189,7 +189,7 @@ function CreateGameInvitePostContent(parentChannel) {
   let tmp15Result4 = null;
   const LayerScope = tmp9(5622).LayerScope;
   if (isSlowmodeEnabled) {
-    const obj16 = { style: tmp.slowmodeRow, children: closure_8(tmp2(12990), obj17) };
+    const obj16 = { style: tmp.slowmodeRow, children: closure_8(tmp2(12991), obj17) };
     obj17 = { channel: parentChannel, hasTypingText: false, slowmodeType: SlowmodeType.CreateThread };
     tmp15Result4 = tmp15(tmp14, obj16);
   }
