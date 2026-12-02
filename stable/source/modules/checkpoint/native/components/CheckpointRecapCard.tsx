@@ -1,37 +1,33 @@
-// Module ID: 14534
-// Function ID: 14535
+// Module ID: 12784
+// Function ID: 12785
 // Name: CheckpointRecapCard
-// Dependencies: [19, 17, 21, 575, 14481, 5306, 14268, 6391, 6733, 14281, 2]
+// Dependencies: [19, 17, 21, 575, 10116, 10119, 12540, 5993, 6335, 1653, 12508, 12512, 2]
 // Exports: default
 
-// Module 14534 (CheckpointRecapCard)
+// Module 12784 (CheckpointRecapCard)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import CheckpointCharacterAccessibilityUtils from "CheckpointCharacterAccessibilityUtils" /* 6733 */;
-import CheckpointStepHeaderRefContextDefault from "CheckpointStepHeaderRefContext" /* 14268 */;
-import CheckpointCardFrameDefault from "CheckpointCardFrame" /* 14281 */;
+import CheckpointCharacterAccessibilityUtils from "CheckpointCharacterAccessibilityUtils" /* 6335 */;
+import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 10116 */;
+import useCheckpointCompositeRevealStyleDefault from "useCheckpointCompositeRevealStyle" /* 10119 */;
+import CheckpointStepHeaderRefContextDefault from "CheckpointStepHeaderRefContext" /* 12540 */;
 import react from "react" /* 19 */;
-import CheckpointStatNumber from "CheckpointStatNumber" /* 14481 */;
-import createStyles from "createStyles" /* 5306 */;
 import size from "module_2" /* 2 */;
 
-let items;
-let rect1;
-const View = react_native.View;
+let tmp;
+const _modDef1653 = tmp(1653);
+const CheckpointCardFrameDefault = tmp(12508);
+const CheckpointShareCardYearDefault = tmp(12512);
+let View = react_native.View;
 const jsx = Fragment.jsx;
 const rect = { size: 240, top: nativeDefault.space.PX_16, left: -20 };
-const checkpointStatNumberWidth = CheckpointStatNumber.getCheckpointStatNumberWidth(2026, 64);
-let obj = { year: rect1 };
-rect1 = { position: "absolute", left: 178 - checkpointStatNumberWidth / 2, top: 22.5, transform: items };
-items = [{ rotate: "90deg" }];
-let closure_7 = createStyles.createStyles(obj);
 const result = size.fileFinishedImporting("modules/checkpoint/native/components/CheckpointRecapCard.tsx");
 
 export default function CheckpointRecapCard(character) {
   let maxHeight;
   let maxScale;
-  let obj7;
+  let obj8;
   character = character.character;
   ({ maxHeight, maxScale } = character);
   if (maxScale === undefined) {
@@ -41,19 +37,21 @@ export default function CheckpointRecapCard(character) {
   if (flag === undefined) {
     flag = false;
   }
+  const tmp = importDefault;
+  const tmp3 = useCheckpointCharacterImagesDefault(character, 240);
   let obj = react;
-  const tmp = closure_7();
   let bound = maxScale;
+  const tmp4 = useCheckpointCompositeRevealStyleDefault(tmp3);
   const context = react.useContext(CheckpointStepHeaderRefContextDefault);
   if (null != maxHeight) {
     const _Math = Math;
     const _Math2 = Math;
     bound = Math.min(Math.max(maxHeight / 268, 0.75), maxScale);
   }
-  const obj2 = character(6391);
+  const obj2 = character(5993);
   const characterCardColorPalette = obj2.getCharacterCardColorPalette(character);
   const items = [character];
-  const obj3 = character(6391);
+  const obj3 = character(5993);
   const primaryBackgroundColor = obj3.getCardColors(characterCardColorPalette).primaryBackgroundColor;
   const memo = obj.useMemo(() => {
     let checkpointCharacterAccessibilityLabel = null;
@@ -63,19 +61,24 @@ export default function CheckpointRecapCard(character) {
     }
     return checkpointCharacterAccessibilityLabel;
   }, items);
+  View = _modDef1653.View;
+  ({ path: character(12512).YEAR_PATH, x: 200 - character(12512).YEAR_WIDTH, color: primaryBackgroundColor });
   CheckpointCardFrameDefault;
-  const tmp12 = <tmp2Result character={character} cardColorPalette={characterCardColorPalette} canvasWidth={200} canvasHeight={268} scale={bound} clydeSize={28} characterLayout={rect}>{null}</tmp2Result>;
-  const tmp11 = View;
-  const tmp9 = jsx;
+  CheckpointShareCardYearDefault;
+  const tmp13 = <View style={tmp4}>{null}</View>;
+  const tmp10 = jsx;
+  const tmp14 = View;
   if (null == memo) {
-    obj7 = { accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: tmp12 };
-    const obj6 = { accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: tmp12 };
+    obj8 = { accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: tmp13 };
+    const obj7 = { accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: tmp13 };
   } else {
-    let tmp13;
+    let tmp15;
     if (flag) {
-      tmp13 = context;
+      tmp15 = context;
     }
-    obj7 = { ref: tmp13, accessible: true, accessibilityRole: "image", accessibilityLabel: memo, children: tmp12 };
+    obj8 = { ref: tmp15, accessible: true, accessibilityRole: "image", accessibilityLabel: memo, children: tmp13 };
   }
-  return tmp9(tmp11, obj7);
+  return tmp10(tmp14, obj8);
 };
+export const CARD_WIDTH = 200;
+export const CARD_HEIGHT = 268;

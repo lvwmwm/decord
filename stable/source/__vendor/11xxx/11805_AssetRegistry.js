@@ -1,10 +1,10 @@
 // Module ID: 11805
 // Function ID: 11806
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1118]
 
 // Module 11805 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1118 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images", width: 216, height: 115, scales: [1], hash: "a0ba9708fbdcdba7719ed1fe5e516890", name: "gift_box", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/explicit_media_redaction/assets", width: 86, height: 100, scales: [1, 2, 3], hash: "a7ccb6b54d1f9e097b1427e3e452e7f9", name: "safety_shield", type: "png" });

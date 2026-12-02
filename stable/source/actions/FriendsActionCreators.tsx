@@ -1,16 +1,16 @@
-// Module ID: 20391
-// Function ID: 20392
+// Module ID: 19660
+// Function ID: 19661
 // Name: FriendsActionCreators
-// Dependencies: [1072, 572, 1099, 19601, 2]
+// Dependencies: [1071, 572, 1098, 18877, 2]
 
-// Module 20391 (FriendsActionCreators)
+// Module 19660 (FriendsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Constants from "Constants" /* 1072 */;
-import router_utils from "router_utils" /* 1099 */;
+import Constants from "Constants" /* 1071 */;
+import router_utils from "router_utils" /* 1098 */;
 import size from "module_2" /* 2 */;
 
 let tmp5;
-const trackFriendListClickedDefault = tmp5(19601);
+const trackFriendListClickedDefault = tmp5(18877);
 const Routes = Constants.Routes;
 let obj = {
   transitionToSection(PENDING, arg1) {

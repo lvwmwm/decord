@@ -1,14 +1,14 @@
-// Module ID: 12149
-// Function ID: 12150
-// Dependencies: [2, 12150, 12151, 12152, 12155, 12252, 12253]
+// Module ID: 10283
+// Function ID: 10284
+// Dependencies: [2, 10284, 10285, 10286, 10289, 10323, 10324]
 
-// Module 12149
-import createCompactNumberFormat from "createCompactNumberFormat" /* 12150 */;
-import resolvedDisplayField from "resolvedDisplayField" /* 12151 */;
-import resolvedValues from "resolvedValues" /* 12152 */;
-import schemas from "schemas" /* 12155 */;
-import types from "types" /* 12252 */;
-import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 12253 */;
+// Module 10283
+import createCompactNumberFormat from "createCompactNumberFormat" /* 10284 */;
+import resolvedDisplayField from "resolvedDisplayField" /* 10285 */;
+import resolvedValues from "resolvedValues" /* 10286 */;
+import schemas from "schemas" /* 10289 */;
+import types from "types" /* 10323 */;
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 10324 */;
 import size from "module_2" /* 2 */;
 
 const resolvedValuesFromUserApplicationIdentityProfileDefault = resolvedValuesFromUserApplicationIdentityProfile;

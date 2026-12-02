@@ -1,9 +1,9 @@
-// Module ID: 15321
-// Function ID: 15322
+// Module ID: 14058
+// Function ID: 14059
 // Name: WalletBalanceStore
 // Dependencies: [504, 572, 2]
 
-// Module 15321 (WalletBalanceStore)
+// Module 14058 (WalletBalanceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

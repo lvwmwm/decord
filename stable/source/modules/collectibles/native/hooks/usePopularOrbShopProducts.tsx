@@ -1,12 +1,12 @@
-// Module ID: 17611
-// Function ID: 17612
+// Module ID: 16397
+// Function ID: 16398
 // Name: usePopularOrbShopProducts
-// Dependencies: [5, 32, 19, 1074, 1089, 1077, 17612, 17613, 1078, 10457, 17614, 2]
+// Dependencies: [5, 32, 19, 1073, 1088, 1076, 16398, 16399, 1077, 9897, 16400, 2]
 // Exports: usePopularOrbShopProducts
 
-// Module 17611 (usePopularOrbShopProducts)
-import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1074 */;
-import DurationsDefault from "Durations" /* 1089 */;
+// Module 16397 (usePopularOrbShopProducts)
+import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
+import DurationsDefault from "Durations" /* 1088 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

@@ -1,13 +1,13 @@
-// Module ID: 18473
-// Function ID: 18474
+// Module ID: 17283
+// Function ID: 17284
 // Name: PremiumProfileCustomizationTryItOutSetting
-// Dependencies: [9202, 1072, 12408, 1113, 18474, 2]
+// Dependencies: [8712, 1071, 11942, 1112, 17284, 2]
 
-// Module 18473 (PremiumProfileCustomizationTryItOutSetting)
-import Constants from "Constants" /* 1072 */;
-import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 9202 */;
-import SettingBuilders from "SettingBuilders" /* 12408 */;
+// Module 17283 (PremiumProfileCustomizationTryItOutSetting)
+import Constants from "Constants" /* 1071 */;
+import intl2 from "intl" /* 1112 */;
+import SettingsConstants from "SettingsConstants" /* 8712 */;
+import SettingBuilders from "SettingBuilders" /* 11942 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

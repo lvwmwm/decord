@@ -1,35 +1,35 @@
-// Module ID: 15004
-// Function ID: 15005
+// Module ID: 13596
+// Function ID: 13597
 // Name: RedesignContactSyncModal
-// Dependencies: [5, 32, 19, 17, 1388, 2120, 14996, 14997, 1072, 6892, 21, 5306, 575, 5882, 14995, 5919, 1113, 14999, 15005, 1630, 1502, 504, 15003, 1380, 1092, 1256, 5542, 15006, 2121, 8192, 10271, 15007, 15008, 15012, 15015, 15016, 15017, 15018, 15020, 1264, 7493, 15022, 15023, 7490, 2]
+// Dependencies: [5, 32, 19, 17, 1386, 2118, 13588, 13589, 1071, 6496, 21, 4913, 575, 5467, 13587, 5504, 1112, 13591, 13597, 1628, 1500, 504, 13595, 1378, 1091, 1255, 5127, 13598, 2119, 7795, 9659, 13599, 13600, 13604, 13607, 13608, 13609, 13610, 13612, 1263, 7095, 13614, 13615, 7092, 2]
 // Exports: ContactSyncOnboardingModal
 
-// Module 15004 (RedesignContactSyncModal)
+// Module 13596 (RedesignContactSyncModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Constants from "Constants" /* 1072 */;
-import intl3 from "intl" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1264 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5542 */;
-import NavigatorConstants from "NavigatorConstants" /* 5882 */;
-import Text_Text from "Text/Text" /* 5919 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6892 */;
-import NavigatorHeader from "NavigatorHeader" /* 7493 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14995 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 14999 */;
-import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 15005 */;
+import Constants from "Constants" /* 1071 */;
+import intl3 from "intl" /* 1112 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1263 */;
+import PlatformUtils from "PlatformUtils" /* 1378 */;
+import asyncRequire from "asyncRequire" /* 2119 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
+import NavigatorConstants from "NavigatorConstants" /* 5467 */;
+import Text_Text from "Text/Text" /* 5504 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6496 */;
+import NavigatorHeader from "NavigatorHeader" /* 7095 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13587 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13591 */;
+import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13597 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
-import AppStateStore from "AppStateStore" /* 2120 */;
-import ContactSyncModalStore from "ContactSyncModalStore" /* 14996 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 14997 */;
+import UserStore from "UserStore" /* 1386 */;
+import AppStateStore from "AppStateStore" /* 2118 */;
+import ContactSyncModalStore from "ContactSyncModalStore" /* 13588 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13589 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5306 */;
+import createStyles from "createStyles" /* 4913 */;
 import size from "module_2" /* 2 */;
 
 let c3, dependencyMap, navigation;
@@ -207,7 +207,7 @@ function ContactSyncLandingScreen(openSettingsSheet) {
   const items3 = [stateFromStores1];
   const effect = obj3.useEffect(() => {
     const obj = PlatformUtils;
-    const isAndroidResult = obj.isAndroid() && stateFromStores1 === tmp(1092).AppStates.ACTIVE;
+    const isAndroidResult = obj.isAndroid() && stateFromStores1 === tmp(1091).AppStates.ACTIVE;
     if (isAndroidResult) {
       const tmpResult = ContactSyncModalActionCreators;
       const result = tmpResult.refreshContactSyncPermissionStatus();
@@ -221,7 +221,7 @@ function ContactSyncLandingScreen(openSettingsSheet) {
       const obj = AnalyticsUtilsDefault;
       obj.track(AnalyticEvents.OPEN_POPOUT, obj2);
       const obj3 = ActionSheetActionCreatorsDefault;
-      obj3.openLazy(asyncRequire(15006, dependencyMap.paths), "Contact Sync Info Settings");
+      obj3.openLazy(asyncRequire(13598, dependencyMap.paths), "Contact Sync Info Settings");
     }
   }, items4);
   const items5 = [onNext, onComplete];
@@ -340,13 +340,13 @@ function ContactSyncNameInputScreen(navigateToLandingPage) {
   let onNext;
   navigateToLandingPage = navigateToLandingPage.navigateToLandingPage;
   const tmp = closure_19();
-  let obj = navigation(1502);
+  let obj = navigation(1500);
   navigation = obj.useNavigation();
   [loading, dependencyMap] = react.useState(false);
   const tmp5 = closure_10();
   const name = tmp5.name;
   ({ isNameFromContactBook, error } = tmp5);
-  loading(15015)(navigation, navigateToLandingPage);
+  loading(13607)(navigation, navigateToLandingPage);
   const useCallback = react.useCallback;
   let closure_0 = onNext(function*(arg0, value) {
     let obj2;
@@ -429,7 +429,7 @@ function ContactSyncNameInputScreen(navigateToLandingPage) {
   obj3 = { onNext, error, loading, initialName: str, prefilledFromContactBook: tmp12 };
   str = name;
   const tmp10 = View;
-  tmp11 = loading(15017);
+  tmp11 = loading(13609);
   if (name == null) {
     str = "";
   }

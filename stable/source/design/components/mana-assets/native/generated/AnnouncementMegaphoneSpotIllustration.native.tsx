@@ -1,26 +1,26 @@
-// Module ID: 20678
-// Function ID: 20679
+// Module ID: 19963
+// Function ID: 19964
 // Name: AnnouncementMegaphoneSpotIllustration
-// Dependencies: [19, 21, 20679, 20680, 20681, 7755, 6010, 2]
+// Dependencies: [19, 21, 19964, 19965, 19966, 7357, 5600, 2]
 // Exports: AnnouncementMegaphoneSpotIllustration
 
-// Module 20678 (AnnouncementMegaphoneSpotIllustration)
+// Module 19963 (AnnouncementMegaphoneSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7755 */;
-import _modDef20679 from "module_20679" /* 20679 */;
-import _modDef20680 from "module_20680" /* 20680 */;
-import _modDef20681 from "module_20681" /* 20681 */;
+import react_native from "react-native" /* 7357 */;
+import _modDef19964 from "module_19964" /* 19964 */;
+import _modDef19965 from "module_19965" /* 19965 */;
+import _modDef19966 from "module_19966" /* 19966 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20679 };
+let obj2 = { uri: _modDef19964 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20680 };
+let obj3 = { uri: _modDef19965 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20681 };
-({ uri: _modDef20681 });
+obj[3] = { uri: _modDef19966 };
+({ uri: _modDef19966 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AnnouncementMegaphoneSpotIllustration.native.tsx");
 

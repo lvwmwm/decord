@@ -1,15 +1,15 @@
-// Module ID: 15151
-// Function ID: 15152
+// Module ID: 13881
+// Function ID: 13882
 // Name: closeFrame
-// Dependencies: [7019, 15152, 5967, 15153, 7349, 2]
+// Dependencies: [6623, 13882, 5557, 13883, 6953, 2]
 // Exports: default
 
-// Module 15151 (closeFrame)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5967 */;
-import leaveFrame from "leaveFrame" /* 7349 */;
-import closeFramePopoutDefault from "closeFramePopout" /* 15152 */;
-import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 15153 */;
-import FramesStore from "FramesStore" /* 7019 */;
+// Module 13881 (closeFrame)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5557 */;
+import leaveFrame from "leaveFrame" /* 6953 */;
+import closeFramePopoutDefault from "closeFramePopout" /* 13882 */;
+import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 13883 */;
+import FramesStore from "FramesStore" /* 6623 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/closeFrame.tsx");

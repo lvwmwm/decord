@@ -1,12 +1,12 @@
-// Module ID: 15149
-// Function ID: 15150
+// Module ID: 13879
+// Function ID: 13880
 // Name: openAppChannelToChat
-// Dependencies: [6053, 9068, 2]
+// Dependencies: [5646, 8578, 2]
 // Exports: default
 
-// Module 15149 (openAppChannelToChat)
-import transitionToChannel from "transitionToChannel" /* 6053 */;
-import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9068 */;
+// Module 13879 (openAppChannelToChat)
+import transitionToChannel from "transitionToChannel" /* 5646 */;
+import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 8578 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_channels/native/openAppChannelToChat.tsx");

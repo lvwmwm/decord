@@ -1,14 +1,14 @@
-// Module ID: 18585
-// Function ID: 18586
+// Module ID: 17395
+// Function ID: 17396
 // Name: AllowGameFriendDMsSetting
-// Dependencies: [9202, 12408, 1113, 5131, 18586, 2]
+// Dependencies: [8712, 11942, 1112, 4738, 17396, 2]
 
-// Module 18585 (AllowGameFriendDMsSetting)
-import intl2 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5131 */;
-import SettingsConstants from "SettingsConstants" /* 9202 */;
-import useIsAllowGameFriendDMsSettingVisible from "useIsAllowGameFriendDMsSettingVisible" /* 18586 */;
-import SettingBuilders from "SettingBuilders" /* 12408 */;
+// Module 17395 (AllowGameFriendDMsSetting)
+import intl2 from "intl" /* 1112 */;
+import UserSettings from "UserSettings" /* 4738 */;
+import SettingsConstants from "SettingsConstants" /* 8712 */;
+import useIsAllowGameFriendDMsSettingVisible from "useIsAllowGameFriendDMsSettingVisible" /* 17396 */;
+import SettingBuilders from "SettingBuilders" /* 11942 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

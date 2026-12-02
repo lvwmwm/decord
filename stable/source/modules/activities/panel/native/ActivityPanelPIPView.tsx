@@ -1,29 +1,29 @@
-// Module ID: 19932
-// Function ID: 19933
+// Module ID: 19198
+// Function ID: 19199
 // Name: ActivityPanelPIPView
-// Dependencies: [19, 17, 5307, 12906, 5155, 5154, 5949, 19783, 1072, 11986, 12708, 21, 1187, 5306, 575, 1630, 504, 1496, 19928, 11989, 1655, 19933, 5367, 1708, 5538, 5929, 19934, 19935, 1113, 5588, 5227, 19930, 12850, 2]
+// Dependencies: [19, 17, 4914, 10845, 4762, 4761, 5539, 19049, 1071, 11756, 10779, 21, 1186, 4913, 575, 1628, 504, 1494, 19194, 11759, 1653, 19199, 4974, 1706, 5123, 5514, 19200, 19201, 1112, 5173, 4834, 19196, 10788, 2]
 // Exports: useBaseActivityPanelPIPView
 
-// Module 19932 (ActivityPanelPIPView)
+// Module 19198 (ActivityPanelPIPView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Constants from "Constants" /* 1072 */;
-import intl2 from "intl" /* 1113 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11986 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11989 */;
-import Constants2 from "Constants" /* 12708 */;
-import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19783 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19930 */;
+import Constants from "Constants" /* 1071 */;
+import intl2 from "intl" /* 1112 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1628 */;
+import Constants2 from "Constants" /* 10779 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11756 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11759 */;
+import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19049 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19196 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5307 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 12906 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5154 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5949 */;
-import native from "native" /* 1187 */;
-import createStyles_mod from "createStyles" /* 5306 */;
+import AccessibilityStore from "AccessibilityStore" /* 4914 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 10845 */;
+import ChannelStore from "ChannelStore" /* 4762 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4761 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5539 */;
+import native from "native" /* 1186 */;
+import createStyles_mod from "createStyles" /* 4913 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -34,7 +34,7 @@ let map1;
 let obj2;
 let obj3;
 let unpackModuleId;
-const f121686 = () => {
+const f117112 = () => {
   let num;
   const _Math = Math;
   if (right != null) {
@@ -369,10 +369,10 @@ const memoResult = react.memo(function ActivityPanelPIPView(transitionState) {
   const items2 = [memo];
   const tmpResult2 = tmp(504);
   stateFromStores1 = tmpResult2.useStateFromStores(items2, () => ChannelStore.getChannel(c2));
-  const tmp8 = transitionCleanUp(1630)();
+  const tmp8 = transitionCleanUp(1628)();
   let closure_0 = tmp8;
   const items3 = [tmp8.right];
-  memo = activity.useMemo(f121686, items3);
+  memo = activity.useMemo(f117112, items3);
   const items4 = [activity, stateFromStores1, memo, stateFromStores, transitionCleanUp, transitionState];
   return activity.useMemo(() => <BaseActivityPanelPIPView transitionState={transitionState} transitionCleanUp={transitionCleanUp} pipOrientationLockState={stateFromStores} hasActivity={null != activity} context={ActivityPanelStateContextDefault}>{null}</BaseActivityPanelPIPView>, items4);
 });
@@ -384,7 +384,7 @@ export function useBaseActivityPanelPIPView() {
   let items;
   const tmp = useSafeAreaInsetsDefault();
   let closure_0 = tmp;
-  const obj = { landscapeSafeAreasConfig: react.useMemo(f121686, items) };
+  const obj = { landscapeSafeAreasConfig: react.useMemo(f117112, items) };
   items = [tmp.right];
   return obj;
 }

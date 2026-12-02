@@ -1,11 +1,11 @@
-// Module ID: 12898
-// Function ID: 12899
+// Module ID: 10837
+// Function ID: 10838
 // Name: allowPopups
-// Dependencies: [2145, 2]
+// Dependencies: [2144, 2]
 // Exports: allowPopups
 
-// Module 12898 (allowPopups)
-import Constants from "Constants" /* 2145 */;
+// Module 10837 (allowPopups)
+import Constants from "Constants" /* 2144 */;
 import size from "module_2" /* 2 */;
 
 const set = Constants.APPLICATIONS_WITH_ALLOWED_POPUPS;

@@ -1,11 +1,11 @@
-// Module ID: 18676
-// Function ID: 18677
+// Module ID: 17486
+// Function ID: 17487
 // Name: usePasswordRegistrationStep
-// Dependencies: [5, 32, 19, 18652, 7783, 18677, 1113, 18664, 2]
+// Dependencies: [5, 32, 19, 17462, 7385, 17487, 1112, 17474, 2]
 // Exports: usePasswordRegistrationStep
 
-// Module 18676 (usePasswordRegistrationStep)
-import RegistrationUIStore from "RegistrationUIStore" /* 18652 */;
+// Module 17486 (usePasswordRegistrationStep)
+import RegistrationUIStore from "RegistrationUIStore" /* 17462 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

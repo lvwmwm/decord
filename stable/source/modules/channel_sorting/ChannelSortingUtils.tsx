@@ -1,14 +1,14 @@
-// Module ID: 15167
-// Function ID: 15168
+// Module ID: 13895
+// Function ID: 13896
 // Name: ChannelSortingUtils
-// Dependencies: [5159, 1072, 14834, 7876, 2]
+// Dependencies: [4766, 1071, 13292, 7478, 2]
 // Exports: areTypesInSameSection, getChannelPlacementUpdates, getDropData, getSectionSiblings
 
-// Module 15167 (ChannelSortingUtils)
-import getFlattedChannelListDefault from "getFlattedChannelList" /* 7876 */;
-import DragAndDropUtilsDefault from "DragAndDropUtils" /* 14834 */;
-import ChannelRecord from "ChannelRecord" /* 5159 */;
-import Constants from "Constants" /* 1072 */;
+// Module 13895 (ChannelSortingUtils)
+import getFlattedChannelListDefault from "getFlattedChannelList" /* 7478 */;
+import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13292 */;
+import ChannelRecord from "ChannelRecord" /* 4766 */;
+import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

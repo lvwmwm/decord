@@ -1,19 +1,19 @@
-// Module ID: 18114
-// Function ID: 18115
+// Module ID: 16907
+// Function ID: 16908
 // Name: InAppNotificationsSetting
-// Dependencies: [9202, 1072, 5131, 11021, 1113, 3029, 1256, 12408, 16904, 18115, 2]
+// Dependencies: [8712, 1071, 4738, 11114, 1112, 3152, 1255, 11942, 15672, 16908, 2]
 
-// Module 18114 (InAppNotificationsSetting)
-import Constants from "Constants" /* 1072 */;
-import intl2 from "intl" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import _modDef3029 from "module_3029" /* 3029 */;
-import UserSettings from "UserSettings" /* 5131 */;
-import SettingsConstants from "SettingsConstants" /* 9202 */;
-import FocusModeUtils from "FocusModeUtils" /* 11021 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16904 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 18115 */;
-import SettingBuilders_mod from "SettingBuilders" /* 12408 */;
+// Module 16907 (InAppNotificationsSetting)
+import Constants from "Constants" /* 1071 */;
+import intl2 from "intl" /* 1112 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
+import _modDef3152 from "module_3152" /* 3152 */;
+import UserSettings from "UserSettings" /* 4738 */;
+import SettingsConstants from "SettingsConstants" /* 8712 */;
+import FocusModeUtils from "FocusModeUtils" /* 11114 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 15672 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 16908 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11942 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
@@ -45,8 +45,8 @@ let obj2 = {
     let stringResult;
     const obj = FocusModeUtils;
     if (obj.useFocusModeEnabled()) {
-      const intl = tmp(1113).intl;
-      stringResult = intl.string(tmp(1113).t.cIRG0s);
+      const intl = tmp(1112).intl;
+      stringResult = intl.string(tmp(1112).t.cIRG0s);
     }
     return stringResult;
   },
@@ -64,7 +64,7 @@ const createToggle2 = SettingBuilders.createToggle;
 const obj3 = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3029.sH5mu9);
+    return intl.string(_modDef3152.sH5mu9);
   },
   useDescription: function useRedesignInAppNotificationsDescription() {
     let stringResult;
@@ -75,7 +75,7 @@ const obj3 = {
     if (focusModeEnabled) {
       stringResult = string(intl2.t.cIRG0s);
     } else {
-      stringResult = string(_modDef3029["T/zMdV"]);
+      stringResult = string(_modDef3152["T/zMdV"]);
     }
     return stringResult;
   },

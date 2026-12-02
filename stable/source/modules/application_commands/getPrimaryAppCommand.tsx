@@ -1,18 +1,18 @@
-// Module ID: 12764
-// Function ID: 12765
+// Module ID: 10698
+// Function ID: 10699
 // Name: getPrimaryAppCommand
-// Dependencies: [5, 19, 5155, 11406, 2119, 11412, 11410, 5943, 2]
+// Dependencies: [5, 19, 4762, 10441, 2117, 10449, 10445, 5528, 2]
 // Exports: default, isPrimaryAppCommandUsableInAppDM, useGetPrimaryAppCommand, useIsPrimaryAppCommandUsableInAppDM, useQueryForPrimaryAppCommand
 
-// Module 12764 (getPrimaryAppCommand)
-import Server from "Server" /* 2119 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 5943 */;
-import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 11410 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 11412 */;
+// Module 10698 (getPrimaryAppCommand)
+import Server from "Server" /* 2117 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 5528 */;
+import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 10445 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10449 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 11406 */;
+import ChannelStore from "ChannelStore" /* 4762 */;
+import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10441 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

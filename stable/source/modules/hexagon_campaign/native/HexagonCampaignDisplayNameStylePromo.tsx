@@ -1,18 +1,18 @@
-// Module ID: 17102
-// Function ID: 17103
+// Module ID: 15882
+// Function ID: 15883
 // Name: HexagonCampaignDisplayNameStylePromo
-// Dependencies: [19, 17, 21, 5306, 575, 5367, 17103, 17104, 5919, 1113, 4516, 17106, 2]
+// Dependencies: [19, 17, 21, 4913, 575, 4974, 15883, 15884, 5504, 1112, 4597, 15886, 2]
 // Exports: default
 
-// Module 17102 (HexagonCampaignDisplayNameStylePromo)
+// Module 15882 (HexagonCampaignDisplayNameStylePromo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5919 */;
-import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 17104 */;
-import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 17106 */;
+import Text_Text from "Text/Text" /* 5504 */;
+import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 15884 */;
+import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 15886 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5306 */;
+import createStyles from "createStyles" /* 4913 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -57,9 +57,9 @@ export default function HexagonCampaignDisplayNameStylePromo(showLearnMore) {
           return React3(Text, obj, arg1);
         }
     };
-    formatResult = intl.format(tmp6(4516).eb99JA, obj3);
+    formatResult = intl.format(tmp6(4597).eb99JA, obj3);
   } else {
-    formatResult = intl.string(tmp6(4516).WyZOg3);
+    formatResult = intl.string(tmp6(4597).WyZOg3);
   }
   items[1] = closure_4(Text, { variant: "footnote/medium", color: "text-default", lineClamp: 1, children: formatResult });
   return closure_4(ThemeContextProvider, obj);

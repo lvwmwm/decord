@@ -1,11 +1,11 @@
-// Module ID: 13812
-// Function ID: 13813
+// Module ID: 12908
+// Function ID: 12909
 // Name: subscribeToWindowDimensions
-// Dependencies: [1497, 2]
+// Dependencies: [1495, 2]
 // Exports: default
 
-// Module 13812 (subscribeToWindowDimensions)
-import DimensionsStore from "DimensionsStore" /* 1497 */;
+// Module 12908 (subscribeToWindowDimensions)
+import DimensionsStore from "DimensionsStore" /* 1495 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/screen/subscribeToWindowDimensions.native.tsx");

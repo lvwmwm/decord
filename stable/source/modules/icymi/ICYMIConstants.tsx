@@ -1,10 +1,10 @@
-// Module ID: 19288
-// Function ID: 19289
+// Module ID: 18105
+// Function ID: 18106
 // Name: ICYMIConstants
-// Dependencies: [1089, 2]
+// Dependencies: [1088, 2]
 
-// Module 19288 (ICYMIConstants)
-import DurationsDefault from "Durations" /* 1089 */;
+// Module 18105 (ICYMIConstants)
+import DurationsDefault from "Durations" /* 1088 */;
 import size from "module_2" /* 2 */;
 
 const result = 15 * DurationsDefault.Millis.MINUTE;

@@ -1,26 +1,26 @@
-// Module ID: 19380
-// Function ID: 19381
+// Module ID: 18197
+// Function ID: 18198
 // Name: GuildRoleSubscriptionPurchasePage
-// Dependencies: [19, 17, 1192, 5155, 5177, 1072, 21, 5306, 575, 5919, 1113, 1187, 12975, 17833, 17835, 17836, 563, 19381, 5944, 19383, 19384, 19385, 8033, 6010, 7720, 19386, 6327, 19388, 19389, 6002, 19390, 2]
+// Dependencies: [19, 17, 1191, 4762, 4784, 1071, 21, 4913, 575, 5504, 1112, 1186, 10933, 16627, 16629, 16630, 563, 18198, 5529, 18200, 18201, 18202, 7636, 5600, 7322, 18203, 5929, 18205, 18206, 5592, 18207, 2]
 // Exports: default
 
-// Module 19380 (GuildRoleSubscriptionPurchasePage)
+// Module 18197 (GuildRoleSubscriptionPurchasePage)
 import nativeDefault from "native" /* 575 */;
-import intl6 from "intl" /* 1113 */;
-import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5919 */;
-import LinkingDefault from "Linking" /* 6002 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 8033 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12975 */;
-import GuildRoleSubscriptionPurchasePreviewCardDefault from "GuildRoleSubscriptionPurchasePreviewCard" /* 19390 */;
+import intl6 from "intl" /* 1112 */;
+import native from "native" /* 1186 */;
+import Text_Text from "Text/Text" /* 5504 */;
+import LinkingDefault from "Linking" /* 5592 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 7636 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10933 */;
+import GuildRoleSubscriptionPurchasePreviewCardDefault from "GuildRoleSubscriptionPurchasePreviewCard" /* 18207 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5177 */;
-import Constants from "Constants" /* 1072 */;
+import ThemeStore from "ThemeStore" /* 1191 */;
+import ChannelStore from "ChannelStore" /* 4762 */;
+import GuildStore from "GuildStore" /* 4784 */;
+import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5306 */;
+import createStyles_mod from "createStyles" /* 4913 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

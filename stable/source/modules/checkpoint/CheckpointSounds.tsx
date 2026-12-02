@@ -1,21 +1,22 @@
-// Module ID: 14294
-// Function ID: 14295
+// Module ID: 12525
+// Function ID: 12526
 // Name: CheckpointSounds
-// Dependencies: [14295, 14296, 14297, 14298, 14299, 6735, 2]
+// Dependencies: [12526, 12527, 12528, 12529, 12530, 12531, 6338, 2]
 // Exports: getCheckpointRouteSounds, scheduleCheckpointRouteSounds
 
-// Module 14294 (CheckpointSounds)
-import CheckpointNavigation from "CheckpointNavigation" /* 6735 */;
-import _modDef14295 from "module_14295" /* 14295 */;
-import _modDef14296 from "module_14296" /* 14296 */;
-import _modDef14297 from "module_14297" /* 14297 */;
-import _modDef14298 from "module_14298" /* 14298 */;
-import _modDef14299 from "module_14299" /* 14299 */;
+// Module 12525 (CheckpointSounds)
+import CheckpointNavigation from "CheckpointNavigation" /* 6338 */;
+import _modDef12526 from "module_12526" /* 12526 */;
+import _modDef12527 from "module_12527" /* 12527 */;
+import _modDef12528 from "module_12528" /* 12528 */;
+import _modDef12529 from "module_12529" /* 12529 */;
+import _modDef12530 from "module_12530" /* 12530 */;
+import _modDef12531 from "module_12531" /* 12531 */;
 import size from "module_2" /* 2 */;
 
 let source;
 
-let items = [_modDef14295, _modDef14296, _modDef14297, _modDef14298, _modDef14299];
+let items = [_modDef12526, _modDef12527, _modDef12528, _modDef12529, _modDef12530, _modDef12531];
 const result = size.fileFinishedImporting("modules/checkpoint/CheckpointSounds.tsx");
 
 export const CHECKPOINT_ROUTE_SOUNDS = items;
@@ -30,19 +31,21 @@ export function getCheckpointRouteSounds(arg0) {
   }
   if (previousRoute === CheckpointNavigation.CheckpointRoute.FINALIZE_CHARACTER) {
     if (route === CheckpointNavigation.CheckpointRoute.SUMMARY) {
-      return [];
+      const items = [{ source: _modDef12528, delayMs: 0 }];
+      const obj = { source: _modDef12528, delayMs: 0 };
+      return items;
     }
   }
-  const items = [];
+  const items1 = [];
   if (route === CheckpointNavigation.CheckpointRoute.INTRODUCTION) {
-    const push3 = items.push;
-    const obj = { source: _modDef14295, delayMs: 0 };
-    push3(obj);
-    const push4 = items.push;
-    const obj2 = { source: _modDef14296, delayMs: 2800 };
-    push4(obj2);
+    const push3 = items1.push;
+    const obj2 = { source: _modDef12526, delayMs: 0 };
+    push3(obj2);
+    const push4 = items1.push;
+    const obj3 = { source: _modDef12527, delayMs: 2800 };
+    push4(obj3);
   } else {
-    let tmp4 = previousRoute !== tmp(6735).CheckpointRoute.HOME;
+    let tmp4 = previousRoute !== tmp(6338).CheckpointRoute.HOME;
     if (tmp4) {
       const tmpResult = CheckpointNavigation;
       tmp4 = null == tmpResult.getCheckpointRoutePresentation(previousRoute).statsScreen;
@@ -50,15 +53,15 @@ export function getCheckpointRouteSounds(arg0) {
     if (tmp4) {
       const tmpResult4 = CheckpointNavigation;
       if (null != tmpResult4.getCheckpointRoutePresentation(route).statsScreen) {
-        const push2 = items.push;
-        const obj3 = { source: _modDef14297, delayMs: 0 };
-        push2(obj3);
+        const push2 = items1.push;
+        const obj4 = { source: _modDef12529, delayMs: 0 };
+        push2(obj4);
       }
     }
     const tmpResult5 = CheckpointNavigation;
     let tmp7 = null != tmpResult5.getCheckpointRoutePresentation(previousRoute).statsScreen;
     if (tmp7) {
-      let tmp8 = route !== tmp(6735).CheckpointRoute.HOME;
+      let tmp8 = route !== tmp(6338).CheckpointRoute.HOME;
       if (tmp8) {
         const tmpResult6 = CheckpointNavigation;
         tmp8 = null == tmpResult6.getCheckpointRoutePresentation(route).statsScreen;
@@ -66,12 +69,12 @@ export function getCheckpointRouteSounds(arg0) {
       tmp7 = tmp8;
     }
     if (tmp7) {
-      const push = items.push;
-      const obj4 = { source: _modDef14298, delayMs: 0 };
-      push(obj4);
+      const push = items1.push;
+      const obj5 = { source: _modDef12530, delayMs: 0 };
+      push(obj5);
     }
   }
-  return items;
+  return items1;
 }
 export function scheduleCheckpointRouteSounds(arr, arg1) {
   let closure_0 = arg1;

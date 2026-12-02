@@ -1,13 +1,13 @@
-// Module ID: 18399
-// Function ID: 18400
+// Module ID: 17203
+// Function ID: 17204
 // Name: InternalBuildActiveSetting
-// Dependencies: [16846, 17374, 12408, 18195, 2]
+// Dependencies: [15647, 16156, 11942, 16990, 2]
 
-// Module 18399 (InternalBuildActiveSetting)
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 17374 */;
-import MobilePhoneSettingsIcon from "MobilePhoneSettingsIcon" /* 18195 */;
-import MobileNativeUpdateStore from "MobileNativeUpdateStore" /* 16846 */;
-import SettingBuilders from "SettingBuilders" /* 12408 */;
+// Module 17203 (InternalBuildActiveSetting)
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16156 */;
+import MobilePhoneSettingsIcon from "MobilePhoneSettingsIcon" /* 16990 */;
+import MobileNativeUpdateStore from "MobileNativeUpdateStore" /* 15647 */;
+import SettingBuilders from "SettingBuilders" /* 11942 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

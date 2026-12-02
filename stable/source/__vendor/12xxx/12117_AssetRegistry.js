@@ -1,10 +1,10 @@
 // Module ID: 12117
 // Function ID: 12118
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1118]
 
 // Module 12117 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1118 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "78e18d727d8c0a3ff78e647d73ffb0be", name: "QuoteIcon", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/badge", width: 24, height: 24, scales: [2, 3], hash: "bfaa24ee9d14df63fd4c31531ca2dc70", name: "ic_badge_staff", type: "png" });

@@ -1,13 +1,13 @@
-// Module ID: 17705
-// Function ID: 17706
+// Module ID: 16492
+// Function ID: 16493
 // Name: useYouBarTotalHeight
-// Dependencies: [17703, 17702, 17706, 2]
+// Dependencies: [16490, 16489, 16493, 2]
 // Exports: useYouBarTotalHeight
 
-// Module 17705 (useYouBarTotalHeight)
-import useYouBarMargins from "useYouBarMargins" /* 17702 */;
-import YouBarConstants from "YouBarConstants" /* 17703 */;
-import useConnectionBannerHeight from "useConnectionBannerHeight" /* 17706 */;
+// Module 16492 (useYouBarTotalHeight)
+import useYouBarMargins from "useYouBarMargins" /* 16489 */;
+import YouBarConstants from "YouBarConstants" /* 16490 */;
+import useConnectionBannerHeight from "useConnectionBannerHeight" /* 16493 */;
 import size from "module_2" /* 2 */;
 
 const YOU_BAR_HEIGHT = YouBarConstants.YOU_BAR_HEIGHT;

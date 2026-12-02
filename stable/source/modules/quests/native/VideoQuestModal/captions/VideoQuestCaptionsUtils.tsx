@@ -1,10 +1,10 @@
-// Module ID: 17754
-// Function ID: 17755
+// Module ID: 16545
+// Function ID: 16546
 // Name: VideoQuestCaptionsUtils
 // Dependencies: [2]
 // Exports: findActiveCaption
 
-// Module 17754 (VideoQuestCaptionsUtils)
+// Module 16545 (VideoQuestCaptionsUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/VideoQuestModal/captions/VideoQuestCaptionsUtils.tsx");

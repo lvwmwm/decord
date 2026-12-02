@@ -1,8 +1,8 @@
-// Module ID: 13671
-// Function ID: 13672
+// Module ID: 18533
+// Function ID: 18534
 // Dependencies: [2]
 
-// Module 13671
+// Module 18533
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BunnyIllocon-1x.png.js");

@@ -1,13 +1,13 @@
-// Module ID: 13005
-// Function ID: 13006
+// Module ID: 10971
+// Function ID: 10972
 // Name: useIsVideoBackgroundEnabled
-// Dependencies: [6241, 13006, 1380, 2]
+// Dependencies: [5835, 10972, 1378, 2]
 // Exports: default
 
-// Module 13005 (useIsVideoBackgroundEnabled)
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import VirtualBackgroundsIosExperimentDefault from "VirtualBackgroundsIosExperiment" /* 6241 */;
-import useIsVideoBackgroundSupportedDefault from "useIsVideoBackgroundSupported" /* 13006 */;
+// Module 10971 (useIsVideoBackgroundEnabled)
+import PlatformUtils from "PlatformUtils" /* 1378 */;
+import VirtualBackgroundsIosExperimentDefault from "VirtualBackgroundsIosExperiment" /* 5835 */;
+import useIsVideoBackgroundSupportedDefault from "useIsVideoBackgroundSupported" /* 10972 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/video_backgrounds/useIsVideoBackgroundEnabled.tsx");

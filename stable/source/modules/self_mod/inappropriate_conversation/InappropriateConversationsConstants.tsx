@@ -1,9 +1,9 @@
-// Module ID: 12315
-// Function ID: 12316
+// Module ID: 11841
+// Function ID: 11842
 // Name: InappropriateConversationsConstants
 // Dependencies: [2]
 
-// Module 12315 (InappropriateConversationsConstants)
+// Module 11841 (InappropriateConversationsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/self_mod/inappropriate_conversation/InappropriateConversationsConstants.tsx");

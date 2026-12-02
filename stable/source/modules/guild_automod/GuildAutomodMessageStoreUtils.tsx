@@ -1,11 +1,11 @@
-// Module ID: 16269
-// Function ID: 16270
+// Module ID: 15055
+// Function ID: 15056
 // Name: GuildAutomodMessageStoreUtils
-// Dependencies: [1094, 2]
+// Dependencies: [1093, 2]
 // Exports: isNotAutomodEmbed
 
-// Module 16269 (GuildAutomodMessageStoreUtils)
-import MessageEmbedTypes from "MessageEmbedTypes" /* 1094 */;
+// Module 15055 (GuildAutomodMessageStoreUtils)
+import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_automod/GuildAutomodMessageStoreUtils.tsx");

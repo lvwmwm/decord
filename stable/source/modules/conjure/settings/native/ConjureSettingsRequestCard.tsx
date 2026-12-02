@@ -1,16 +1,16 @@
-// Module ID: 13642
-// Function ID: 13643
+// Module ID: 18504
+// Function ID: 18505
 // Name: ConjureSettingsRequestCard
-// Dependencies: [19, 21, 5306, 575, 13643, 5542, 13196, 13213, 5919, 1113, 4131, 13224, 5926, 2]
+// Dependencies: [19, 21, 4913, 575, 18505, 5127, 18297, 18318, 5504, 1112, 4190, 18325, 5511, 2]
 // Exports: default
 
-// Module 13642 (ConjureSettingsRequestCard)
+// Module 18504 (ConjureSettingsRequestCard)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5542 */;
-import ConjureSettingsSheet from "ConjureSettingsSheet" /* 13196 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5127 */;
+import ConjureSettingsSheet from "ConjureSettingsSheet" /* 18297 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5306 */;
+import createStyles from "createStyles" /* 4913 */;
 import size from "module_2" /* 2 */;
 
 const ConjureSettingsSheetDefault = ConjureSettingsSheet;

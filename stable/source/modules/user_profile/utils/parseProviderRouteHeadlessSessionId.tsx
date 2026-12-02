@@ -1,11 +1,11 @@
-// Module ID: 15729
-// Function ID: 15730
+// Module ID: 14482
+// Function ID: 14483
 // Name: parseProviderRouteHeadlessSessionId
-// Dependencies: [32, 7087, 2]
+// Dependencies: [32, 6691, 2]
 // Exports: default
 
-// Module 15729 (parseProviderRouteHeadlessSessionId)
-import PlatformsDefault from "Platforms" /* 7087 */;
+// Module 14482 (parseProviderRouteHeadlessSessionId)
+import PlatformsDefault from "Platforms" /* 6691 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

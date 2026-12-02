@@ -1,20 +1,20 @@
-// Module ID: 20248
-// Function ID: 20249
+// Module ID: 19518
+// Function ID: 19519
 // Name: ActivityFeedbackActionSheet
-// Dependencies: [19, 2145, 1072, 12598, 21, 1256, 20249, 12619, 1113, 12601, 6004, 20250, 2]
+// Dependencies: [19, 2144, 1071, 10558, 21, 1255, 19519, 10579, 1112, 10561, 5594, 19520, 2]
 // Exports: default
 
-// Module 20248 (ActivityFeedbackActionSheet)
+// Module 19518 (ActivityFeedbackActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import Constants from "Constants" /* 1072 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import Constants2 from "Constants" /* 2145 */;
-import ToastUtils from "ToastUtils" /* 6004 */;
-import Constants3 from "Constants" /* 12598 */;
-import FeedbackUtils from "FeedbackUtils" /* 12601 */;
-import FeedbackActionSheetDefault from "FeedbackActionSheet" /* 12619 */;
-import getActivityReportOptionsDefault from "getActivityReportOptions" /* 20249 */;
-import trackActivityProblemDefault from "trackActivityProblem" /* 20250 */;
+import Constants from "Constants" /* 1071 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
+import Constants2 from "Constants" /* 2144 */;
+import ToastUtils from "ToastUtils" /* 5594 */;
+import Constants3 from "Constants" /* 10558 */;
+import FeedbackUtils from "FeedbackUtils" /* 10561 */;
+import FeedbackActionSheetDefault from "FeedbackActionSheet" /* 10579 */;
+import getActivityReportOptionsDefault from "getActivityReportOptions" /* 19519 */;
+import trackActivityProblemDefault from "trackActivityProblem" /* 19520 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -39,11 +39,11 @@ export default function ActivityFeedbackActionSheet(activityApplication) {
   }
   const tmp2 = getActivityReportOptionsDefault(true, true === prop);
   FeedbackActionSheetDefault;
-  const intl = activityApplication(1113).intl;
+  const intl = activityApplication(1112).intl;
   let obj2 = { applicationName: activityApplication.name };
-  const intl2 = activityApplication(1113).intl;
-  const intl3 = activityApplication(1113).intl;
-  return <tmp3 headerLabel={intl.formatToPlainString(activityApplication(1113).t.QXYwoD, obj2)} showHeaderCloseButton ratingsBodyLabel={intl2.string(activityApplication(1113).t["9hk2KF"])} reasonsHeaderLabel={intl3.string(activityApplication(1113).t.g1q5fr)} reasons={tmp2} feedbackReasons={items} otherKey={ActivityFeedbackReasons.OTHER} trackOpen={function trackOpen() {
+  const intl2 = activityApplication(1112).intl;
+  const intl3 = activityApplication(1112).intl;
+  return <tmp3 headerLabel={intl.formatToPlainString(activityApplication(1112).t.QXYwoD, obj2)} showHeaderCloseButton ratingsBodyLabel={intl2.string(activityApplication(1112).t["9hk2KF"])} reasonsHeaderLabel={intl3.string(activityApplication(1112).t.g1q5fr)} reasons={tmp2} feedbackReasons={items} otherKey={ActivityFeedbackReasons.OTHER} trackOpen={function trackOpen() {
     const obj = AnalyticsUtilsDefault;
     const obj2 = { type: "Activity Feedback Sheet", application_id: activityApplication.id, application_name: activityApplication.name, game_id: activityApplication.id, source: "Activity End" };
     obj.track(AnalyticEvents.OPEN_POPOUT, obj2);

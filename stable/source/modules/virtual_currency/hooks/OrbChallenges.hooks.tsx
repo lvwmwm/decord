@@ -1,12 +1,12 @@
-// Module ID: 17533
-// Function ID: 17534
-// Dependencies: [19, 16244, 504, 16246, 2]
+// Module ID: 16315
+// Function ID: 16316
+// Dependencies: [19, 15030, 504, 15032, 2]
 // Exports: useFetchOrbChallenges, useOrbChallengeUnreadState
 
-// Module 17533
-import OrbChallengeActionCreators from "OrbChallengeActionCreators" /* 16246 */;
+// Module 16315
+import OrbChallengeActionCreators from "OrbChallengeActionCreators" /* 15032 */;
 import react from "react" /* 19 */;
-import OrbChallengesStore from "OrbChallengesStore" /* 16244 */;
+import OrbChallengesStore from "OrbChallengesStore" /* 15030 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

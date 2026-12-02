@@ -1,16 +1,16 @@
-// Module ID: 18703
-// Function ID: 18704
+// Module ID: 17513
+// Function ID: 17514
 // Name: handleRegisterErrorRedirection
-// Dependencies: [18653, 1072, 1092, 7783, 18651, 18661, 2]
+// Dependencies: [17463, 1071, 1091, 7385, 17461, 17471, 2]
 // Exports: default
 
-// Module 18703 (handleRegisterErrorRedirection)
-import Constants from "Constants" /* 1072 */;
-import ConstantsIOS from "ConstantsIOS" /* 1092 */;
-import getErrorDefault from "getError" /* 7783 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18651 */;
-import RegistrationUtils from "RegistrationUtils" /* 18661 */;
-import RegistrationConstants from "RegistrationConstants" /* 18653 */;
+// Module 17513 (handleRegisterErrorRedirection)
+import Constants from "Constants" /* 1071 */;
+import ConstantsIOS from "ConstantsIOS" /* 1091 */;
+import getErrorDefault from "getError" /* 7385 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 17461 */;
+import RegistrationUtils from "RegistrationUtils" /* 17471 */;
+import RegistrationConstants from "RegistrationConstants" /* 17463 */;
 import size from "module_2" /* 2 */;
 
 let c3;

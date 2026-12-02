@@ -1,9 +1,9 @@
-// Module ID: 20166
-// Function ID: 20167
+// Module ID: 19438
+// Function ID: 19439
 // Name: logThirdPartyImportsDone
 // Dependencies: [3, 2]
 
-// Module 20166 (logThirdPartyImportsDone)
+// Module 19438 (logThirdPartyImportsDone)
 import LoggerDefault from "Logger" /* 3 */;
 import size from "module_2" /* 2 */;
 

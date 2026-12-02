@@ -1,23 +1,23 @@
-// Module ID: 16993
-// Function ID: 16994
+// Module ID: 15762
+// Function ID: 15763
 // Name: conjureBackgroundFramePlatform
-// Dependencies: [7019, 5949, 7020, 16994, 12745, 16995, 13359, 5967, 6053, 2]
+// Dependencies: [6623, 5539, 6624, 15763, 10627, 15764, 15766, 5557, 5646, 2]
 
-// Module 16993 (conjureBackgroundFramePlatform)
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5949 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5967 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 12745 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 13359 */;
-import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 16994 */;
-import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 16995 */;
-import FramesStore from "FramesStore" /* 7019 */;
-import FramesConstants from "FramesConstants" /* 7020 */;
+// Module 15762 (conjureBackgroundFramePlatform)
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5539 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5557 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10627 */;
+import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 15763 */;
+import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 15764 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 15766 */;
+import FramesStore from "FramesStore" /* 6623 */;
+import FramesConstants from "FramesConstants" /* 6624 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
 let metroRequire;
 let tmp;
-const transitionToChannel = tmp(6053);
+const transitionToChannel = tmp(5646);
 const ActivityPanelModes = ActivityPanelConstants.ActivityPanelModes;
 ({ asLaunched: hasOwnProperty, FrameLayoutModes: metroRequire } = FramesConstants);
 let obj = {

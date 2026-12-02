@@ -1,14 +1,14 @@
-// Module ID: 13224
-// Function ID: 13225
+// Module ID: 18325
+// Function ID: 18326
 // Name: ConjureNativeLinkedText
-// Dependencies: [19, 21, 13225, 13234, 5919, 2]
+// Dependencies: [19, 21, 18326, 18335, 5504, 2]
 // Exports: conjureLinkedNodes, default
 
-// Module 13224 (ConjureNativeLinkedText)
+// Module 18325 (ConjureNativeLinkedText)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5919 */;
-import conjureMarkup from "conjureMarkup" /* 13225 */;
-import conjureLinkifyBareDomains from "conjureLinkifyBareDomains" /* 13234 */;
+import Text_Text from "Text/Text" /* 5504 */;
+import conjureMarkup from "conjureMarkup" /* 18326 */;
+import conjureLinkifyBareDomains from "conjureLinkifyBareDomains" /* 18335 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,25 +1,25 @@
-// Module ID: 20784
-// Function ID: 20785
+// Module ID: 20069
+// Function ID: 20070
 // Name: GuildSettingsRoleSubscriptionTierTemplateSelection
-// Dependencies: [32, 19, 17, 17855, 20735, 1072, 21, 575, 5306, 5919, 7888, 20785, 563, 17835, 17836, 13545, 20791, 1630, 1502, 1256, 6057, 20744, 10901, 1113, 7493, 6328, 1264, 20731, 1187, 2]
+// Dependencies: [32, 19, 17, 16649, 20020, 1071, 21, 575, 4913, 5504, 7490, 20070, 563, 16629, 16630, 13081, 20076, 1628, 1500, 1255, 5650, 20029, 11247, 1112, 7095, 5930, 1263, 20016, 1186, 2]
 // Exports: default
 
-// Module 20784 (GuildSettingsRoleSubscriptionTierTemplateSelection)
+// Module 20069 (GuildSettingsRoleSubscriptionTierTemplateSelection)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1256 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6057 */;
-import NavigatorHeader from "NavigatorHeader" /* 7493 */;
-import GroupListingsFetchContext from "GroupListingsFetchContext" /* 17836 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20735 */;
-import GuildRoleSubscriptionsActionCreatorExtrasAll from "GuildRoleSubscriptionsActionCreatorExtras" /* 20744 */;
-import GuildRoleSubscriptionTierTemplatePreviewCardDefault from "GuildRoleSubscriptionTierTemplatePreviewCard" /* 20785 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5650 */;
+import NavigatorHeader from "NavigatorHeader" /* 7095 */;
+import GroupListingsFetchContext from "GroupListingsFetchContext" /* 16630 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 20020 */;
+import GuildRoleSubscriptionsActionCreatorExtrasAll from "GuildRoleSubscriptionsActionCreatorExtras" /* 20029 */;
+import GuildRoleSubscriptionTierTemplatePreviewCardDefault from "GuildRoleSubscriptionTierTemplatePreviewCard" /* 20070 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildRoleSubscriptionTierTemplatesStore from "GuildRoleSubscriptionTierTemplatesStore" /* 17855 */;
-import Constants from "Constants" /* 1072 */;
+import GuildRoleSubscriptionTierTemplatesStore from "GuildRoleSubscriptionTierTemplatesStore" /* 16649 */;
+import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5306 */;
+import createStyles_mod from "createStyles" /* 4913 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -55,7 +55,7 @@ function TierTemplatesRenderer(groupListingId) {
   } else if (null != error) {
     let obj = { variant: "body-xs/normal", color: "text-feedback-critical", children: items };
     items = ["Error: ", error.message];
-    tmp3 = closure_14(guildId(5919).Text, obj);
+    tmp3 = closure_14(guildId(5504).Text, obj);
   } else {
     tmp3 = null;
     if (null != templates) {
@@ -74,14 +74,14 @@ function TierTemplatesRenderer(groupListingId) {
                   return closure_1_13(closure_1_8, obj);
                 },
           decelerationRate: "fast",
-          snapToInterval: guildId(20785).CARD_WIDTH + PX_16,
+          snapToInterval: guildId(20070).CARD_WIDTH + PX_16,
           renderItem(template) {
                   const obj = { template: template.item, priceTiers: tiers, guildId, groupListingId, editGroupId: guildId };
                   return map1(GuildRoleSubscriptionTierTemplatePreviewCardDefault, obj);
                 }
         };
         obj4 = { paddingLeft: PX_16, paddingRight: PX_16 };
-        const FlashList = guildId(7888).FlashList;
+        const FlashList = guildId(7490).FlashList;
         tmp3 = closure_13(FlashList, obj3);
       }
     }

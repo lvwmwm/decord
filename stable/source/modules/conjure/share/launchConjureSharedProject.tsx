@@ -1,11 +1,11 @@
-// Module ID: 13783
-// Function ID: 13784
+// Module ID: 12279
+// Function ID: 12280
 // Name: launchConjureSharedProject
-// Dependencies: [12759, 2]
+// Dependencies: [10693, 2]
 // Exports: default
 
-// Module 13783 (launchConjureSharedProject)
-import openFrameDefault from "openFrame" /* 12759 */;
+// Module 12279 (launchConjureSharedProject)
+import openFrameDefault from "openFrame" /* 10693 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/share/launchConjureSharedProject.tsx");

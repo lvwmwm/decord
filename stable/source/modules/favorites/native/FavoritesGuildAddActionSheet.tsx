@@ -1,14 +1,14 @@
-// Module ID: 18873
-// Function ID: 18874
+// Module ID: 17683
+// Function ID: 17684
 // Name: FavoritesGuildAddActionSheet
-// Dependencies: [19, 21, 5542, 18874, 10945, 10947, 15156, 7951, 7913, 1113, 7953, 3679, 13999, 18875, 2]
+// Dependencies: [19, 21, 5127, 17684, 11225, 11227, 13886, 7553, 7515, 1112, 7555, 3802, 13713, 17685, 2]
 // Exports: openFavoritesGuildAddActionSheet
 
-// Module 18873 (FavoritesGuildAddActionSheet)
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5542 */;
-import openFavoritesGuildLimitUpsellDefault from "openFavoritesGuildLimitUpsell" /* 10947 */;
-import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 15156 */;
-import FavoritesGuildAddCategoryActionSheet from "FavoritesGuildAddCategoryActionSheet" /* 18874 */;
+// Module 17683 (FavoritesGuildAddActionSheet)
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5127 */;
+import openFavoritesGuildLimitUpsellDefault from "openFavoritesGuildLimitUpsell" /* 11227 */;
+import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 13886 */;
+import FavoritesGuildAddCategoryActionSheet from "FavoritesGuildAddCategoryActionSheet" /* 17684 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

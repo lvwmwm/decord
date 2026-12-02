@@ -1,13 +1,13 @@
-// Module ID: 18086
-// Function ID: 18087
+// Module ID: 16879
+// Function ID: 16880
 // Name: DisplayMediaLinksSetting
-// Dependencies: [9202, 12408, 1113, 5131, 2]
+// Dependencies: [8712, 11942, 1112, 4738, 2]
 
-// Module 18086 (DisplayMediaLinksSetting)
-import intl2 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5131 */;
-import SettingsConstants from "SettingsConstants" /* 9202 */;
-import SettingBuilders from "SettingBuilders" /* 12408 */;
+// Module 16879 (DisplayMediaLinksSetting)
+import intl2 from "intl" /* 1112 */;
+import UserSettings from "UserSettings" /* 4738 */;
+import SettingsConstants from "SettingsConstants" /* 8712 */;
+import SettingBuilders from "SettingBuilders" /* 11942 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

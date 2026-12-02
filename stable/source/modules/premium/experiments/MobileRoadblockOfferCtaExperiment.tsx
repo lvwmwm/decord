@@ -1,11 +1,11 @@
-// Module ID: 15668
-// Function ID: 15669
+// Module ID: 14421
+// Function ID: 14422
 // Name: MobileRoadblockOfferCtaExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1450, 2]
 // Exports: getMobileRoadblockOfferCtaEnabled
 
-// Module 15668 (MobileRoadblockOfferCtaExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 14421 (MobileRoadblockOfferCtaExperiment)
+import ApexExperiment from "ApexExperiment" /* 1450 */;
 import size from "module_2" /* 2 */;
 
 const config = ApexExperiment.createApexExperiment({ kind: "user", name: "2026-09-mobile-roadblock-offer-cta", defaultConfig: false, variations: { 0: false, 1: true } });

@@ -1,16 +1,16 @@
-// Module ID: 19546
-// Function ID: 19547
+// Module ID: 18822
+// Function ID: 18823
 // Name: useSearchMessagesLoadingState
-// Dependencies: [7037, 14756, 9066, 19477, 504, 14749, 2]
+// Dependencies: [6641, 13217, 8576, 18753, 504, 13210, 2]
 // Exports: useSearchMessagesLoadingState
 
-// Module 19546 (useSearchMessagesLoadingState)
+// Module 18822 (useSearchMessagesLoadingState)
 import get_initialized from "get initialized" /* 504 */;
-import SearchConstants from "SearchConstants" /* 9066 */;
-import SearchUtils from "SearchUtils" /* 14749 */;
-import usePlaceholderStyles from "usePlaceholderStyles" /* 19477 */;
-import SearchMessageStore from "SearchMessageStore" /* 7037 */;
-import SearchQueryStore from "SearchQueryStore" /* 14756 */;
+import SearchConstants from "SearchConstants" /* 8576 */;
+import SearchUtils from "SearchUtils" /* 13210 */;
+import usePlaceholderStyles from "usePlaceholderStyles" /* 18753 */;
+import SearchMessageStore from "SearchMessageStore" /* 6641 */;
+import SearchQueryStore from "SearchQueryStore" /* 13217 */;
 import size from "module_2" /* 2 */;
 
 let closure_4 = SearchConstants.SEARCH_TABS_TO_SEARCH_QUERY_LIMITS;

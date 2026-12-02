@@ -1,11 +1,11 @@
-// Module ID: 12695
-// Function ID: 12696
+// Module ID: 12188
+// Function ID: 12189
 // Name: getIsAskToJoin
-// Dependencies: [1072, 2]
+// Dependencies: [1071, 2]
 // Exports: getIsAskToJoin
 
-// Module 12695 (getIsAskToJoin)
-import Constants from "Constants" /* 1072 */;
+// Module 12188 (getIsAskToJoin)
+import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 const ActivityActionTypes = Constants.ActivityActionTypes;

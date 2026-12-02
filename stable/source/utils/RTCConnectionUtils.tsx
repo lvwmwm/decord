@@ -1,11 +1,11 @@
-// Module ID: 13082
-// Function ID: 13083
+// Module ID: 11067
+// Function ID: 11068
 // Name: RTCConnectionUtils
-// Dependencies: [1072, 1113, 2]
+// Dependencies: [1071, 1112, 2]
 
-// Module 13082 (RTCConnectionUtils)
-import intl11 from "intl" /* 1113 */;
-import Constants from "Constants" /* 1072 */;
+// Module 11067 (RTCConnectionUtils)
+import intl11 from "intl" /* 1112 */;
+import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 let c2;

@@ -1,13 +1,13 @@
-// Module ID: 12988
-// Function ID: 12989
+// Module ID: 10946
+// Function ID: 10947
 // Name: canUseStreamSetting
-// Dependencies: [1390, 2174, 9235, 2]
+// Dependencies: [1388, 2173, 8743, 2]
 // Exports: default
 
-// Module 12988 (canUseStreamSetting)
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2174 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 9235 */;
+// Module 10946 (canUseStreamSetting)
+import PremiumConstants from "PremiumConstants" /* 1388 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2173 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8743 */;
 import size from "module_2" /* 2 */;
 
 const StreamQualities = PremiumConstants.StreamQualities;

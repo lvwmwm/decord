@@ -1,14 +1,14 @@
-// Module ID: 18294
-// Function ID: 18295
+// Module ID: 17091
+// Function ID: 17092
 // Name: ClipboardCheckIcon
-// Dependencies: [19, 21, 575, 6009, 18295, 2]
+// Dependencies: [19, 21, 575, 5599, 17092, 2]
 // Exports: ClipboardCheckIcon
 
-// Module 18294 (ClipboardCheckIcon)
+// Module 17091 (ClipboardCheckIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6009 */;
-import AssetRegistry from "AssetRegistry" /* 18295 */;
+import BaseIconImage2 from "BaseIconImage" /* 5599 */;
+import AssetRegistry from "AssetRegistry" /* 17092 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

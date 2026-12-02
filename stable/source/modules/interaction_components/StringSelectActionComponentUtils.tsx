@@ -1,12 +1,12 @@
-// Module ID: 14125
-// Function ID: 14126
+// Module ID: 12349
+// Function ID: 12350
 // Name: StringSelectActionComponentUtils
-// Dependencies: [12372, 2119, 2]
+// Dependencies: [11904, 2117, 2]
 // Exports: getInitialStringSelectOptions
 
-// Module 14125 (StringSelectActionComponentUtils)
-import Server from "Server" /* 2119 */;
-import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 12372 */;
+// Module 12349 (StringSelectActionComponentUtils)
+import Server from "Server" /* 2117 */;
+import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 11904 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/interaction_components/StringSelectActionComponentUtils.tsx");

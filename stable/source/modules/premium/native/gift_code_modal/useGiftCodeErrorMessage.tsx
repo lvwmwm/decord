@@ -1,13 +1,13 @@
-// Module ID: 12386
-// Function ID: 12387
+// Module ID: 11918
+// Function ID: 11919
 // Name: useGiftCodeErrorMessage
-// Dependencies: [32, 8500, 12378, 504, 12385, 1113, 12384, 6745, 2]
+// Dependencies: [32, 8090, 11910, 504, 11916, 1112, 6347, 2]
 // Exports: default
 
-// Module 12386 (useGiftCodeErrorMessage)
+// Module 11918 (useGiftCodeErrorMessage)
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8500 */;
-import GiftCodeStore from "GiftCodeStore" /* 12378 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8090 */;
+import GiftCodeStore from "GiftCodeStore" /* 11910 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -39,7 +39,7 @@ export default function useGiftCodeErrorMessage(arg0, id) {
     return getPurchase(skuId);
   });
   if (result) {
-    const tmpResult = require("useGiftSubscriptionAgreement");
+    const tmpResult = require("GiftSubscriptionCodeUtils");
     result = tmpResult.needsGiftSubscriptionAgreement(first);
   }
   let userId;

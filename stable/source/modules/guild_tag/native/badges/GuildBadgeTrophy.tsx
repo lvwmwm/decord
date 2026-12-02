@@ -1,12 +1,12 @@
-// Module ID: 16388
-// Function ID: 16389
+// Module ID: 15173
+// Function ID: 15174
 // Name: GuildBadgeTrophy
-// Dependencies: [19, 21, 16359, 8263, 2]
+// Dependencies: [19, 21, 15144, 7865, 2]
 // Exports: GuildBadgeTrophy
 
-// Module 16388 (GuildBadgeTrophy)
-import inlineStyles from "inlineStyles" /* 8263 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 16359 */;
+// Module 15173 (GuildBadgeTrophy)
+import inlineStyles from "inlineStyles" /* 7865 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15144 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

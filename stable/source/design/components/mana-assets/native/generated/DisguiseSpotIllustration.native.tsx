@@ -1,26 +1,26 @@
-// Module ID: 20152
-// Function ID: 20153
+// Module ID: 19424
+// Function ID: 19425
 // Name: DisguiseSpotIllustration
-// Dependencies: [19, 21, 20153, 20154, 20155, 7755, 6010, 2]
+// Dependencies: [19, 21, 19425, 19426, 19427, 7357, 5600, 2]
 // Exports: DisguiseSpotIllustration
 
-// Module 20152 (DisguiseSpotIllustration)
+// Module 19424 (DisguiseSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7755 */;
-import _modDef20153 from "module_20153" /* 20153 */;
-import _modDef20154 from "module_20154" /* 20154 */;
-import _modDef20155 from "module_20155" /* 20155 */;
+import react_native from "react-native" /* 7357 */;
+import _modDef19425 from "module_19425" /* 19425 */;
+import _modDef19426 from "module_19426" /* 19426 */;
+import _modDef19427 from "module_19427" /* 19427 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20153 };
+let obj2 = { uri: _modDef19425 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20154 };
+let obj3 = { uri: _modDef19426 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20155 };
-({ uri: _modDef20155 });
+obj[3] = { uri: _modDef19427 };
+({ uri: _modDef19427 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DisguiseSpotIllustration.native.tsx");
 

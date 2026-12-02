@@ -1,9 +1,9 @@
-// Module ID: 20173
-// Function ID: 20174
+// Module ID: 19445
+// Function ID: 19446
 // Name: ExistingUserAgeGateConstants
 // Dependencies: [2]
 
-// Module 20173 (ExistingUserAgeGateConstants)
+// Module 19445 (ExistingUserAgeGateConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/age_gate/native/ExistingUserAgeGateConstants.tsx");

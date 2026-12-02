@@ -1,14 +1,14 @@
-// Module ID: 17574
-// Function ID: 17575
+// Module ID: 16359
+// Function ID: 16360
 // Name: ClosedCaptionsOutlineIcon
-// Dependencies: [19, 21, 575, 6009, 17575, 2]
+// Dependencies: [19, 21, 575, 5599, 16360, 2]
 // Exports: ClosedCaptionsOutlineIcon
 
-// Module 17574 (ClosedCaptionsOutlineIcon)
+// Module 16359 (ClosedCaptionsOutlineIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6009 */;
-import AssetRegistry from "AssetRegistry" /* 17575 */;
+import BaseIconImage2 from "BaseIconImage" /* 5599 */;
+import AssetRegistry from "AssetRegistry" /* 16360 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

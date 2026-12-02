@@ -1,18 +1,18 @@
-// Module ID: 15622
-// Function ID: 15623
+// Module ID: 14368
+// Function ID: 14369
 // Name: ChannelOverflowMenu
-// Dependencies: [19, 1072, 21, 7260, 9148, 15623, 7420, 1113, 15624, 2]
+// Dependencies: [19, 1071, 21, 6865, 8658, 14369, 7022, 1112, 14370, 2]
 // Exports: default, useHasChannelOverflowMenu
 
-// Module 15622 (ChannelOverflowMenu)
+// Module 14368 (ChannelOverflowMenu)
 import Fragment from "Fragment" /* 21 */;
-import Constants from "Constants" /* 1072 */;
-import intl2 from "intl" /* 1113 */;
-import ConjureUtils from "ConjureUtils" /* 7260 */;
-import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7420 */;
-import ContextMenu from "ContextMenu" /* 9148 */;
-import IconActionButtonDefault from "IconActionButton" /* 15623 */;
-import useAppChannelOverflowMenuItemsDefault from "useAppChannelOverflowMenuItems" /* 15624 */;
+import Constants from "Constants" /* 1071 */;
+import intl2 from "intl" /* 1112 */;
+import ConjureUtils from "ConjureUtils" /* 6865 */;
+import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7022 */;
+import ContextMenu from "ContextMenu" /* 8658 */;
+import IconActionButtonDefault from "IconActionButton" /* 14369 */;
+import useAppChannelOverflowMenuItemsDefault from "useAppChannelOverflowMenuItems" /* 14370 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

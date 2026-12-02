@@ -1,12 +1,12 @@
-// Module ID: 15475
-// Function ID: 15476
+// Module ID: 14219
+// Function ID: 14220
 // Name: useCanOpenBadgeDirectoryFromProfile
-// Dependencies: [10078, 10076, 2]
+// Dependencies: [13961, 13959, 2]
 // Exports: useCanOpenBadgeDirectoryFromProfile
 
-// Module 15475 (useCanOpenBadgeDirectoryFromProfile)
-import BadgeDirectoryUpdatesExperiment from "BadgeDirectoryUpdatesExperiment" /* 10076 */;
-import BadgeManagementExperiment from "BadgeManagementExperiment" /* 10078 */;
+// Module 14219 (useCanOpenBadgeDirectoryFromProfile)
+import BadgeDirectoryUpdatesExperiment from "BadgeDirectoryUpdatesExperiment" /* 13959 */;
+import BadgeManagementExperiment from "BadgeManagementExperiment" /* 13961 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/badges/native/useCanOpenBadgeDirectoryFromProfile.tsx");

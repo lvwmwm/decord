@@ -1,8 +1,8 @@
-// Module ID: 16083
-// Function ID: 16084
+// Module ID: 14864
+// Function ID: 14865
 // Dependencies: [2]
 
-// Module 16083
+// Module 14864
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ServerChannelsAbstractUI-1x.png.js");

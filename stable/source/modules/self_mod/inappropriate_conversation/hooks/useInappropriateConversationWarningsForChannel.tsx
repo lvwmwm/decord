@@ -1,11 +1,11 @@
-// Module ID: 12030
-// Function ID: 12031
+// Module ID: 11793
+// Function ID: 11794
 // Name: useInappropriateConversationWarningsForChannel
-// Dependencies: [10896, 504, 2]
+// Dependencies: [11789, 504, 2]
 // Exports: useInappropriateConversationWarningsForChannel
 
-// Module 12030 (useInappropriateConversationWarningsForChannel)
-import ChannelSafetyWarningsStore2 from "ChannelSafetyWarningsStore" /* 10896 */;
+// Module 11793 (useInappropriateConversationWarningsForChannel)
+import ChannelSafetyWarningsStore2 from "ChannelSafetyWarningsStore" /* 11789 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,19 +1,19 @@
-// Module ID: 17396
-// Function ID: 17397
+// Module ID: 16178
+// Function ID: 16179
 // Name: FamilyCenterSetting
-// Dependencies: [19, 1072, 21, 17397, 17398, 8160, 575, 1113, 2701, 12408, 7436, 17401, 2]
+// Dependencies: [19, 1071, 21, 16179, 16180, 7763, 575, 1112, 2824, 11942, 7038, 16183, 2]
 
-// Module 17396 (FamilyCenterSetting)
+// Module 16178 (FamilyCenterSetting)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Constants from "Constants" /* 1072 */;
-import intl2 from "intl" /* 1113 */;
-import _modDef2701 from "module_2701" /* 2701 */;
-import GroupIcon from "GroupIcon" /* 7436 */;
-import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 17397 */;
-import useParentalConsentWarning from "useParentalConsentWarning" /* 17398 */;
+import Constants from "Constants" /* 1071 */;
+import intl2 from "intl" /* 1112 */;
+import _modDef2824 from "module_2824" /* 2824 */;
+import GroupIcon from "GroupIcon" /* 7038 */;
+import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 16179 */;
+import useParentalConsentWarning from "useParentalConsentWarning" /* 16180 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 12408 */;
+import SettingBuilders from "SettingBuilders" /* 11942 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -23,7 +23,7 @@ const jsx = Fragment.jsx;
 let obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef2701.RZqaJn);
+    return intl.string(_modDef2824.RZqaJn);
   },
   parent: null,
   IconComponent: GroupIcon.GroupIcon,
@@ -45,9 +45,9 @@ let obj = {
       if (null != daysRemaining) {
         tmp6 = null;
         if (daysRemaining >= 0) {
-          const WarningIcon = tmp(8160).WarningIcon;
-          const intl = tmp(1113).intl;
-          tmp6 = <WarningIcon size="sm" color={nativeDefault.colors.ICON_FEEDBACK_WARNING} accessible accessibilityLabel={intl.string(_modDef2701.wucWfE)} />;
+          const WarningIcon = tmp(7763).WarningIcon;
+          const intl = tmp(1112).intl;
+          tmp6 = <WarningIcon size="sm" color={nativeDefault.colors.ICON_FEEDBACK_WARNING} accessible accessibilityLabel={intl.string(_modDef2824.wucWfE)} />;
         }
       }
     }

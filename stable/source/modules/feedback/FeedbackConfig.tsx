@@ -1,13 +1,13 @@
-// Module ID: 20242
-// Function ID: 20243
+// Module ID: 19512
+// Function ID: 19513
 // Name: FeedbackConfig
-// Dependencies: [6061, 12598, 8447, 20243, 2]
+// Dependencies: [5654, 10558, 8038, 19513, 2]
 
-// Module 20242 (FeedbackConfig)
-import HotspotStore from "HotspotStore" /* 8447 */;
-import SearchResultsFeedbackExperiment from "SearchResultsFeedbackExperiment" /* 20243 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 6061 */;
-import Constants from "Constants" /* 12598 */;
+// Module 19512 (FeedbackConfig)
+import HotspotStore from "HotspotStore" /* 8038 */;
+import SearchResultsFeedbackExperiment from "SearchResultsFeedbackExperiment" /* 19513 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5654 */;
+import Constants from "Constants" /* 10558 */;
 import size from "module_2" /* 2 */;
 
 let FeedbackGroup;

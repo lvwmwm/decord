@@ -1,11 +1,11 @@
-// Module ID: 11036
-// Function ID: 11037
+// Module ID: 10891
+// Function ID: 10892
 // Name: getSoundsForPack
-// Dependencies: [11035, 2]
+// Dependencies: [10890, 2]
 // Exports: default
 
-// Module 11036 (getSoundsForPack)
-import Constants from "Constants" /* 11035 */;
+// Module 10891 (getSoundsForPack)
+import Constants from "Constants" /* 10890 */;
 import size from "module_2" /* 2 */;
 
 const Soundpacks = Constants.Soundpacks;

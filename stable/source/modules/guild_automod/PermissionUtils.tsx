@@ -1,14 +1,14 @@
-// Module ID: 19707
-// Function ID: 19708
+// Module ID: 18592
+// Function ID: 18593
 // Name: guild_automod/PermissionUtils
-// Dependencies: [5177, 5238, 14168, 1072, 504, 2]
+// Dependencies: [4784, 4845, 12404, 1071, 504, 2]
 // Exports: canCurrentUserManageAutomod, canCurrentUserManageMessageFilters, hasMentionRaidLimitAccess, useCanCurrentUserManageAutomod, useHasMentionRaidLimitAccess, useIsUndeletableMentionSpamRule, useIsUserProfileRuleEnabled
 
-// Module 19707 (guild_automod/PermissionUtils)
-import Constants2 from "Constants" /* 14168 */;
-import GuildStore from "GuildStore" /* 5177 */;
-import PermissionStore from "PermissionStore" /* 5238 */;
-import Constants from "Constants" /* 1072 */;
+// Module 18592 (guild_automod/PermissionUtils)
+import Constants2 from "Constants" /* 12404 */;
+import GuildStore from "GuildStore" /* 4784 */;
+import PermissionStore from "PermissionStore" /* 4845 */;
+import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

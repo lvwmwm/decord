@@ -1,14 +1,14 @@
-// Module ID: 19131
-// Function ID: 19132
+// Module ID: 17943
+// Function ID: 17944
 // Name: HomeDrawerAddServerRow
-// Dependencies: [19, 21, 19088, 5919, 1113, 2]
+// Dependencies: [19, 21, 17898, 5504, 1112, 2]
 // Exports: HomeDrawerAddServerRowExpandedChildren
 
-// Module 19131 (HomeDrawerAddServerRow)
+// Module 17943 (HomeDrawerAddServerRow)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5919 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 19088 */;
+import intl2 from "intl" /* 1112 */;
+import Text_Text from "Text/Text" /* 5504 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 17898 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,11 +1,11 @@
-// Module ID: 17477
-// Function ID: 17478
+// Module ID: 16259
+// Function ID: 16260
 // Name: shouldWarnConnectedAccountTwoWay
-// Dependencies: [1072, 2]
+// Dependencies: [1071, 2]
 // Exports: default
 
-// Module 17477 (shouldWarnConnectedAccountTwoWay)
-import Constants from "Constants" /* 1072 */;
+// Module 16259 (shouldWarnConnectedAccountTwoWay)
+import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 const items = [, , , ];

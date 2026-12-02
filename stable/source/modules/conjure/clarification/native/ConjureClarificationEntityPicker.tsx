@@ -1,24 +1,25 @@
-// Module ID: 13742
-// Function ID: 13743
+// Module ID: 18607
+// Function ID: 18608
 // Name: ConjureClarificationEntityPicker
-// Dependencies: [19, 5236, 5177, 21, 13192, 7746, 7443, 13573, 7720, 5542, 13743, 13586, 13744, 13216, 13745, 504, 7260, 11964, 1113, 4131, 13240, 2]
+// Dependencies: [19, 4843, 4784, 21, 18308, 7348, 7045, 18437, 7322, 5127, 12297, 18450, 18608, 18321, 18609, 504, 6865, 11736, 1112, 4190, 18340, 2]
 // Exports: default
 
-// Module 13742 (ConjureClarificationEntityPicker)
+// Module 18607 (ConjureClarificationEntityPicker)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1113 */;
-import _modDef4131 from "module_4131" /* 4131 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5542 */;
-import ConjureUtils from "ConjureUtils" /* 7260 */;
-import TableRow2 from "TableRow" /* 7443 */;
-import TableRowGroup2 from "TableRowGroup" /* 7746 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11964 */;
-import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 13240 */;
-import ConjureClarification from "ConjureClarification" /* 13573 */;
-import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 13586 */;
+import intl2 from "intl" /* 1112 */;
+import _modDef4190 from "module_4190" /* 4190 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5127 */;
+import ConjureUtils from "ConjureUtils" /* 6865 */;
+import TableRow2 from "TableRow" /* 7045 */;
+import TableRowGroup2 from "TableRowGroup" /* 7348 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11736 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 12297 */;
+import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 18340 */;
+import ConjureClarification from "ConjureClarification" /* 18437 */;
+import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 18450 */;
 import react from "react" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5236 */;
-import GuildStore from "GuildStore" /* 5177 */;
+import GuildChannelStore from "GuildChannelStore" /* 4843 */;
+import GuildStore from "GuildStore" /* 4784 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,14 +32,16 @@ function ServerPicker(onChange) {
   ({ question: require, value } = onChange);
   importDefault = value;
   onChange = onChange.onChange;
+  let found;
   const tmp = require;
+  let tmp2 = onChange;
   ({ disabled, fallback } = onChange);
   let obj = require("useConjureProjects");
   const conjureEligibleGuilds = obj.useConjureEligibleGuilds("ConjureClarificationEntityPicker");
   if (0 === conjureEligibleGuilds.length) {
     return fallback;
   } else {
-    const found = conjureEligibleGuilds.find((id) => {
+    found = conjureEligibleGuilds.find((id) => {
       const first = importDefault[0];
       let id1;
       id = id.id;
@@ -55,12 +58,12 @@ function ServerPicker(onChange) {
       name = first.name;
     }
     if (name == null) {
-      const tmpResult = tmp(onChange[7]);
+      const tmpResult = tmp(tmp2[7]);
       name = tmpResult.clarificationPickerPlaceholder("server", false);
     }
     let tmp8Result;
     if (null != found) {
-      const obj4 = { guild: found, size: tmp(onChange[8]).GuildIconSizes.SMALL_32 };
+      const obj4 = { guild: found, size: tmp(tmp2[8]).GuildIconSizes.SMALL_32 };
       const tmp6 = require("GuildIcon");
       tmp8Result = tmp8(tmp6, obj4);
     }
@@ -87,7 +90,7 @@ function ProjectPicker(arg0) {
       name = first.name;
     }
     if (name == null) {
-      const tmp4Result = tmp4(13573);
+      const tmp4Result = tmp4(18437);
       name = tmp4Result.clarificationPickerPlaceholder("project", false);
     }
     let obj = { hasIcons: false, children: null };
@@ -180,7 +183,7 @@ function GuildEntityPicker(value) {
                                       guild: GuildStore.getGuild(tmp),
                                       channels: result,
                                       selectedChannel: found,
-                                      noChannelOptionLabel: intl.string(_modDef4131["jtBVV+"]),
+                                      noChannelOptionLabel: intl.string(_modDef4190["jtBVV+"]),
                                       onSelect(stateFromStores1) {
                                                       let items;
                                                       const tmp = closure_1_2;

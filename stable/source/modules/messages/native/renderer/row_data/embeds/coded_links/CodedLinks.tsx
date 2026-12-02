@@ -1,41 +1,42 @@
-// Module ID: 15553
-// Function ID: 15554
+// Module ID: 14299
+// Function ID: 14300
 // Name: CodedLinks
-// Dependencies: [32, 5239, 5177, 1388, 8795, 14551, 6045, 15554, 15559, 15573, 15575, 15565, 15577, 15570, 12417, 14106, 12436, 15578, 15581, 15582, 15584, 15586, 12442, 12533, 15587, 1255, 2]
+// Dependencies: [32, 4846, 4784, 1386, 8391, 12807, 5635, 14300, 14305, 14319, 14321, 14311, 14323, 14316, 11951, 12328, 11970, 14324, 14327, 14328, 14330, 14331, 8899, 12056, 14332, 1254, 2]
 // Exports: createCodedLinkEmbeds
 
-// Module 15553 (CodedLinks)
-import GlobalUtils from "GlobalUtils" /* 1255 */;
-import CodedLink from "CodedLink" /* 6045 */;
-import ApplicationCodedLink from "ApplicationCodedLink" /* 8795 */;
-import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 12417 */;
-import storefrontCodedLink from "storefrontCodedLink" /* 12436 */;
-import conjureProjectLink from "conjureProjectLink" /* 12442 */;
-import LinkedGameOrgInvitesExperiment from "LinkedGameOrgInvitesExperiment" /* 12533 */;
-import ExperimentEmbed from "ExperimentEmbed" /* 14106 */;
-import createAppMessageEmbed from "createAppMessageEmbed" /* 14551 */;
-import createActivityMessageEmbed from "createActivityMessageEmbed" /* 15554 */;
-import InviteEmbed from "InviteEmbed" /* 15559 */;
-import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 15565 */;
-import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 15570 */;
-import GuildTemplateEmbed from "GuildTemplateEmbed" /* 15573 */;
-import BuildOverrideEmbed from "BuildOverrideEmbed" /* 15575 */;
-import VoiceChannelLinkEmbed from "VoiceChannelLinkEmbed" /* 15577 */;
-import createSocialLayerStorefrontMultiSkuEmbed2 from "createSocialLayerStorefrontMultiSkuEmbed" /* 15578 */;
-import createSocialLayerStorefrontProductDetailsEmbed2 from "createSocialLayerStorefrontProductDetailsEmbed" /* 15581 */;
-import QuestEmbed from "QuestEmbed" /* 15582 */;
-import UserProfileEmbed from "UserProfileEmbed" /* 15584 */;
-import createConjureProjectLinkEmbedDefault from "createConjureProjectLinkEmbed" /* 15586 */;
-import GameOrganizationInviteEmbed from "GameOrganizationInviteEmbed" /* 15587 */;
+// Module 14299 (CodedLinks)
+import GlobalUtils from "GlobalUtils" /* 1254 */;
+import CodedLink from "CodedLink" /* 5635 */;
+import ApplicationCodedLink from "ApplicationCodedLink" /* 8391 */;
+import conjureProjectLink from "conjureProjectLink" /* 8899 */;
+import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 11951 */;
+import storefrontCodedLink from "storefrontCodedLink" /* 11970 */;
+import LinkedGameOrgInvitesExperiment from "LinkedGameOrgInvitesExperiment" /* 12056 */;
+import ExperimentEmbed from "ExperimentEmbed" /* 12328 */;
+import createAppMessageEmbed from "createAppMessageEmbed" /* 12807 */;
+import createActivityMessageEmbed from "createActivityMessageEmbed" /* 14300 */;
+import InviteEmbed from "InviteEmbed" /* 14305 */;
+import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 14311 */;
+import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 14316 */;
+import GuildTemplateEmbed from "GuildTemplateEmbed" /* 14319 */;
+import BuildOverrideEmbed from "BuildOverrideEmbed" /* 14321 */;
+import VoiceChannelLinkEmbed from "VoiceChannelLinkEmbed" /* 14323 */;
+import createSocialLayerStorefrontMultiSkuEmbed2 from "createSocialLayerStorefrontMultiSkuEmbed" /* 14324 */;
+import createSocialLayerStorefrontProductDetailsEmbed2 from "createSocialLayerStorefrontProductDetailsEmbed" /* 14327 */;
+import QuestEmbed from "QuestEmbed" /* 14328 */;
+import UserProfileEmbed from "UserProfileEmbed" /* 14330 */;
+import createConjureProjectLinkEmbedDefault from "createConjureProjectLinkEmbed" /* 14331 */;
+import GameOrganizationInviteEmbed from "GameOrganizationInviteEmbed" /* 14332 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import LurkingStore from "LurkingStore" /* 5239 */;
-import GuildStore from "GuildStore" /* 5177 */;
-import UserStore from "UserStore" /* 1388 */;
+import LurkingStore from "LurkingStore" /* 4846 */;
+import GuildStore from "GuildStore" /* 4784 */;
+import UserStore from "UserStore" /* 1386 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/CodedLinks.tsx");
 
 export function createCodedLinkEmbeds(message, message2, channel, forcedTheme) {
+  let closure_1 = channel;
   const theme = forcedTheme;
   if (null != message.author) {
     if (0 !== message2.codedLinks.length) {
@@ -62,7 +63,7 @@ export function createCodedLinkEmbeds(message, message2, channel, forcedTheme) {
                 return null;
               } else {
                 const applicationId = applicationCodedLinkData.applicationId;
-                const obj2 = { appId: applicationId, channel: tmp49, message, theme };
+                const obj2 = { appId: applicationId, channel: tmp47, message, theme };
                 const tmpResult24 = createAppMessageEmbed;
                 const appLinkGateResult = tmpResult24.getAppLinkGateResult(obj2);
                 if ("unavailable" === appLinkGateResult.state) {
@@ -105,12 +106,12 @@ export function createCodedLinkEmbeds(message, message2, channel, forcedTheme) {
         } else if (CodedLink.CodedLinkType.MANUAL_BUILD_OVERRIDE === type) {
           currentUser = UserStore.getCurrentUser();
           let isStaffResult;
-          const obj20 = UserStore;
+          const obj21 = UserStore;
           if (currentUser != null) {
             isStaffResult = currentUser.isStaff();
           }
           if (!isStaffResult) {
-            const currentUser1 = obj20.getCurrentUser();
+            const currentUser1 = obj21.getCurrentUser();
             let isStaffPersonalResult;
             if (currentUser1 != null) {
               isStaffPersonalResult = currentUser1.isStaffPersonal();
@@ -119,7 +120,7 @@ export function createCodedLinkEmbeds(message, message2, channel, forcedTheme) {
           }
           if (!isStaffResult) {
             isStaffResult = null != GuildStore.getGuild("943265993613008967") && !LurkingStore.isLurking("943265993613008967");
-            const tmp41 = null != GuildStore.getGuild("943265993613008967") && !LurkingStore.isLurking("943265993613008967");
+            const tmp39 = null != GuildStore.getGuild("943265993613008967") && !LurkingStore.isLurking("943265993613008967");
           }
           let buildOverrideEmbed = null;
           if (isStaffResult) {
@@ -160,25 +161,20 @@ export function createCodedLinkEmbeds(message, message2, channel, forcedTheme) {
                         if (CodedLink.CodedLinkType.GAME_SERVER_SHARE !== type) {
                           if (CodedLink.CodedLinkType.USER_WISHLIST !== type) {
                             if (CodedLink.CodedLinkType.USER_PROFILE === type) {
-                              let guild_id;
-                              const createUserProfileEmbed = UserProfileEmbed.createUserProfileEmbed;
-                              UserProfileEmbed;
-                              if (channel != null) {
-                                guild_id = channel.guild_id;
-                              }
-                              return createUserProfileEmbed(code, guild_id, theme);
+                              const tmpResult37 = UserProfileEmbed;
+                              return tmpResult37.createUserProfileEmbed(code, channel, theme);
                             } else if (CodedLink.CodedLinkType.CONJURE_PROJECT === type) {
                               const tmp9 = createConjureProjectLinkEmbedDefault;
                               const tmpResult38 = conjureProjectLink;
                               const result = tmpResult38.conjureProjectLinkTicket(url);
-                              let guild_id1;
+                              let guild_id;
                               if (channel != null) {
-                                guild_id1 = tmp12.guild_id;
+                                guild_id = tmp12.guild_id;
                               }
-                              if (guild_id1 == null) {
-                                guild_id1 = null;
+                              if (guild_id == null) {
+                                guild_id = null;
                               }
-                              const obj7 = { guildId: guild_id1, channelId: id };
+                              const obj7 = { guildId: guild_id, channelId: id };
                               id = undefined;
                               if (channel != null) {
                                 id = tmp12.id;

@@ -1,43 +1,43 @@
-// Module ID: 15433
-// Function ID: 15434
+// Module ID: 14170
+// Function ID: 14171
 // Name: UserSettingsPremiumGifting
-// Dependencies: [32, 19, 17, 8547, 8530, 1072, 1390, 21, 5306, 575, 7746, 9582, 1502, 1630, 504, 12, 6745, 9585, 10510, 11673, 8480, 9987, 8533, 9587, 8552, 7809, 7813, 10954, 6010, 15434, 5919, 1113, 15435, 15441, 15454, 15457, 15459, 9718, 7815, 2797, 15460, 7418, 2]
+// Dependencies: [32, 19, 17, 8137, 2178, 8120, 1071, 1388, 21, 4913, 575, 7348, 9102, 1500, 1628, 504, 14171, 12, 6347, 9105, 9946, 8070, 14173, 14174, 9376, 8123, 9107, 8142, 7411, 7415, 10510, 5600, 14175, 5504, 1112, 14176, 14182, 2888, 14186, 14198, 14201, 14203, 9242, 7417, 2920, 14204, 7020, 2]
 // Exports: default
 
-// Module 15433 (UserSettingsPremiumGifting)
+// Module 14170 (UserSettingsPremiumGifting)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 6745 */;
-import TableRowGroup from "TableRowGroup" /* 7746 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7809 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7813 */;
-import BadgeId from "BadgeId" /* 8480 */;
-import EntitlementActionCreators from "EntitlementActionCreators" /* 8533 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8552 */;
-import BillingActionCreatorsDefault from "BillingActionCreators" /* 9587 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10954 */;
-import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 15435 */;
-import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 15441 */;
-import _slicedToArray_mod from "_slicedToArray" /* 32 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 6347 */;
+import TableRowGroup from "TableRowGroup" /* 7348 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7411 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7415 */;
+import EntitlementActionCreators from "EntitlementActionCreators" /* 8123 */;
+import BillingActionCreatorsDefault from "BillingActionCreators" /* 9107 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10510 */;
+import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14171 */;
+import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14176 */;
+import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14186 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8547 */;
-import EntitlementStore from "EntitlementStore" /* 8530 */;
-import Constants from "Constants" /* 1072 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8137 */;
+import SubscriptionStore from "SubscriptionStore" /* 2178 */;
+import EntitlementStore from "EntitlementStore" /* 8120 */;
+import Constants from "Constants" /* 1071 */;
+import PremiumConstants from "PremiumConstants" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5306 */;
+import createStyles_mod from "createStyles" /* 4913 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require;
+let _require, entitlementIds, subscriptions;
 
 let StyleSheet;
 let c10;
-let c9;
 let closure_12;
 let closure_14;
 let closure_15;
+let closure_16;
 let hasOwnProperty;
 let map1;
 let metroRequire;
@@ -45,19 +45,18 @@ let obj2;
 let obj3;
 let unpackModuleId;
 function GiftingSectionTitle(title) {
-  return map1(TableRowGroup.TableRowGroupTitle, { title: title.title });
+  return gesture(TableRowGroup.TableRowGroupTitle, { title: title.title });
 }
-let _slicedToArray = _slicedToArray_mod;
 ({ View: hasOwnProperty, ScrollView: metroRequire, StyleSheet } = react_native);
-({ UserSettingsSections: c9, AnalyticsPages: c10 } = Constants);
-({ PremiumTypes: unpackModuleId, SubscriptionPlans: closure_12 } = PremiumConstants);
-({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = Fragment);
+({ UserSettingsSections: c10, AnalyticsPages: unpackModuleId } = Constants);
+({ PremiumTypes: closure_12, SubscriptionPlans: map1 } = PremiumConstants);
+({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = Fragment);
 let createStyles = createStyles_mod;
 let obj = { scrollView: obj2, giftingSettingsContainer: { flex: 1 }, inventorySectionWrapper: { flex: 1 }, giftPurchaseSectionWrapper: { flex: 1, paddingTop: 36, paddingBottom: 16 }, emptyGiftLinks: obj3, emptyImage: { marginRight: 18 }, emptyGiftHeader: { lineHeight: 20 }, emptyGiftDescription: { flex: 1 }, emptyGiftInformation: { marginTop: 8 }, titleWrapper: { paddingTop: 28, paddingBottom: 8 }, cardText: { lineHeight: 18 }, tierCard: { marginTop: 16 }, giftPurchaseButton: { marginTop: 8, height: 40 }, buttonWrapper: { marginTop: 16 }, loading: { marginTop: 32 }, warningMargins: { marginHorizontal: 16 } };
 obj2 = { paddingHorizontal: nativeDefault.modules.mobile.GIFTING_SETTINGS_PADDING_HORIZONTAL };
 createStyles = createStyles.createStyles;
 obj3 = { flex: 1, flexDirection: "row", alignItems: "center", paddingVertical: 16, borderWidth: StyleSheet.hairlineWidth, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
-let closure_16 = createStyles(obj);
+let closure_17 = createStyles(obj);
 let result = size.fileFinishedImporting("modules/user_settings/premium/native/UserSettingsPremiumGifting.tsx");
 
 export default function UserSettingsPremiumGifting(ref) {
@@ -65,19 +64,19 @@ export default function UserSettingsPremiumGifting(ref) {
   let activeOutboundPromotions;
   let analyticsLocation;
   let badgeById;
-  let c3;
   let c5;
+  let c7;
   let claimedEndedOutboundPromotions;
   let closure_0;
   let giftable;
   let intl;
   let intl2;
-  let intl3;
   let intl4;
   let intl5;
   let intl6;
   let intl7;
   let intl8;
+  let intl9;
   let items10;
   let items11;
   let items12;
@@ -86,245 +85,305 @@ export default function UserSettingsPremiumGifting(ref) {
   let items15;
   let items16;
   let items17;
-  let items5;
+  let items18;
+  let items19;
+  let items20;
   let items7;
-  let items8;
   let items9;
-  let obj10;
-  let obj15;
-  let obj25;
-  let obj28;
-  let obj34;
-  let obj42;
+  let obj11;
+  let obj16;
+  let obj26;
+  let obj29;
+  let obj32;
+  let obj38;
+  let obj46;
   let promotionsLoaded;
   let recipientUserId;
-  let tmp13;
-  let tmp17Result8;
+  let tmp16;
+  let tmp20Result12;
+  let tmp36;
   ({ recipientUserId, analyticsLocation } = ref);
   if (analyticsLocation === undefined) {
     let obj = { page: constants2.GIFTING_SETTINGS };
-    let tmp = constants2;
     analyticsLocation = obj;
   }
   _require = undefined;
   let stateFromStoresArray;
-  let memo;
-  _slicedToArray = undefined;
-  let enabled;
+  let stateFromStoresArray1;
+  let memo2;
   c5 = undefined;
-  const tmp2 = closure_16();
-  stateFromStoresArray(memo[11])();
+  c7 = undefined;
+  const tmp2 = closure_17();
+  stateFromStoresArray(stateFromStoresArray1[12])();
   let obj2 = require("useNavigation");
   _require = obj2.useNavigation();
-  const bottom = stateFromStoresArray(memo[13])().bottom;
+  const bottom = stateFromStoresArray(stateFromStoresArray1[14])().bottom;
   let obj3 = require("get initialized");
   const items = [EntitlementStore];
   stateFromStoresArray = obj3.useStateFromStoresArray(items, () => giftable.getGiftable());
-  const items1 = [stateFromStoresArray];
-  memo = enabled.useMemo(() => {
+  let obj4 = require("get initialized");
+  const items1 = [SubscriptionStore];
+  stateFromStoresArray1 = obj4.useStateFromStoresArray(items1, () => {
+    const getGiftedSubscriptions = closure_0(stateFromStoresArray1[16]).getGiftedSubscriptions;
+    const _Object = Object;
+    closure_0(stateFromStoresArray1[16]);
+    subscriptions = subscriptions.getSubscriptions();
+    if (subscriptions == null) {
+      subscriptions = {};
+    }
+    return getGiftedSubscriptions(values(subscriptions));
+  });
+  const items2 = [stateFromStoresArray1];
+  const memo = memo2.useMemo(() => {
+    const obj = GiftedSubscriptionUtils;
+    return obj.getPendingGiftSubscriptionGrants(stateFromStoresArray1);
+  }, items2);
+  const items3 = [stateFromStoresArray1];
+  const memo1 = memo2.useMemo(() => {
     let obj = _modDef12;
-    return obj.groupBy(stateFromStoresArray, (skuId) => {
-      const obj = closure_1_0(memo[16]);
+    return obj.sortBy(stateFromStoresArray1, (subscription) => {
+      let num = 1;
+      const obj = closure_1_0(stateFromStoresArray1[16]);
+      if ("pending" === obj.getGiftedSubscriptionRowState(subscription).kind) {
+        num = 0;
+      }
+      return num;
+    });
+  }, items3);
+  const items4 = [stateFromStoresArray, memo];
+  memo2 = memo2.useMemo(() => {
+    let obj = _modDef12;
+    return obj.groupBy(stateFromStoresArray.filter((id) => {
+      entitlementIds = entitlementIds.entitlementIds;
+      return !entitlementIds.has(id.id);
+    }), (skuId) => {
+      const obj = closure_1_0(stateFromStoresArray1[18]);
       return obj.makeComboId(skuId.skuId, skuId.subscriptionPlanId, skuId.giftStyle);
     });
-  }, items1);
-  let obj4 = require("BlockedPaymentsCountryExperiment");
-  const isPaymentsBlocked = obj4.useIsPaymentsBlocked();
-  const obj5 = require("PromotionsHooks");
-  const outboundPromotions = obj5.useOutboundPromotions();
-  ({ activeOutboundPromotions, claimedEndedOutboundPromotions, claimedOutboundPromotionCodeMap: c3, promotionsLoaded } = outboundPromotions);
-  const GiftingBadgeExperiment = require("GiftingBadgeExperiment").GiftingBadgeExperiment;
-  enabled = GiftingBadgeExperiment.useConfig({ location: "gift_inventory" }).enabled;
-  const items2 = [BadgeDirectoryStore];
-  const obj6 = require("get initialized");
-  const stateFromStores = obj6.useStateFromStores(items2, () => badgeById.getBadgeById(closure_0(memo[20]).BadgeId.GIFTING));
-  [tmp13, c5] = enabled.useState(false);
-  _slicedToArray(enabled.useState(false), 2);
-  const obj7 = require("useSubscriptionPlansLoaded");
-  const subscriptionPlansLoaded = obj7.useSubscriptionPlansLoaded();
-  const effect = enabled.useEffect(() => {
+  }, items4);
+  const obj5 = require("BlockedPaymentsCountryExperiment");
+  const isPaymentsBlocked = obj5.useIsPaymentsBlocked();
+  const obj6 = require("PromotionsHooks");
+  const outboundPromotions = obj6.useOutboundPromotions();
+  ({ activeOutboundPromotions, claimedEndedOutboundPromotions, claimedOutboundPromotionCodeMap: c5, promotionsLoaded } = outboundPromotions);
+  const items5 = [c7];
+  const obj7 = require("get initialized");
+  const stateFromStores = obj7.useStateFromStores(items5, () => badgeById.getBadgeById(closure_0(stateFromStoresArray1[21]).BadgeId.GIFTING));
+  stateFromStoresArray(stateFromStoresArray1[22])(stateFromStoresArray1);
+  const tmp14 = stateFromStoresArray(stateFromStoresArray1[23])();
+  const succeeded = tmp14.succeeded;
+  const loaded = tmp14.loaded;
+  [tmp16, c7] = memo(memo2.useState(false), 2);
+  memo(memo2.useState(false), 2);
+  const obj8 = require("useSubscriptionPlansLoaded");
+  const subscriptionPlansLoaded = obj8.useSubscriptionPlansLoaded();
+  const effect = memo2.useEffect(() => {
     const obj = EntitlementActionCreators;
     const giftableEntitlements = obj.fetchGiftableEntitlements();
-    giftableEntitlements.then(() => closure_1_5(true));
+    giftableEntitlements.then(() => _undefined2(true));
     const obj2 = BillingActionCreatorsDefault;
-    obj2.init();
+    obj2.init({ shouldFetchSubscriptions: false });
   }, []);
-  const items3 = [enabled];
-  const effect1 = enabled.useEffect(() => {
-    const tmp = enabled;
-    if (tmp) {
-      const obj = BadgeDirectoryActionCreators;
-      const badge = obj.fetchBadge(BadgeId.BadgeId.GIFTING);
-    }
-  }, items3);
-  const obj8 = { paddingBottom: bottom + stateFromStoresArray(memo[9]).space.PX_16 };
+  const effect1 = memo2.useEffect(() => {
+    const obj = closure_0(stateFromStoresArray1[27]);
+    const badge = obj.fetchBadge(closure_0(stateFromStoresArray1[21]).BadgeId.GIFTING);
+  }, []);
+  const obj9 = { paddingBottom: bottom + stateFromStoresArray(stateFromStoresArray1[10]).space.PX_16 };
   if (isPaymentsBlocked) {
-    const obj9 = { style: tmp2.giftingSettingsContainer, children: closure_13(closure_6, obj10) };
-    obj10 = { ref: ref.ref, contentInset: { top: 40 }, contentContainerStyle: obj8, style: tmp2.scrollView, children: closure_13(stateFromStoresArray(memo[37]), {}) };
-    tmp17Result8 = closure_13(c5, obj9);
+    const obj10 = { style: tmp2.giftingSettingsContainer, children: closure_14(succeeded, obj11) };
+    obj11 = { ref: ref.ref, contentInset: { top: 40 }, contentContainerStyle: obj9, style: tmp2.scrollView, children: closure_14(stateFromStoresArray(stateFromStoresArray1[42]), {}) };
+    tmp20Result12 = closure_14(c5, obj10);
   } else {
-    const obj11 = { style: tmp2.giftingSettingsContainer, children: null };
-    const items4 = [closure_13(tmp3(memo[38]), {}), ];
-    const obj12 = { ref: ref.ref, style: tmp2.scrollView, contentContainerStyle: obj8, children: null };
-    const tmp20 = closure_6;
-    if (enabled) {
-      enabled = null != stateFromStores;
+    const obj12 = { style: tmp2.giftingSettingsContainer, children: null };
+    const items6 = [closure_14(stateFromStoresArray(stateFromStoresArray1[43]), {}), ];
+    const obj13 = { ref: ref.ref, style: tmp2.scrollView, contentContainerStyle: obj9, children: null };
+    let tmp20Result = null != stateFromStores;
+    const tmp23 = succeeded;
+    if (tmp20Result) {
+      const obj14 = { children: items7 };
+      const obj15 = { style: tmp2.titleWrapper, children: closure_14(GiftingSectionTitle, obj16) };
+      obj16 = { title: intl.string(stateFromStoresArray(stateFromStoresArray1[44]).sFokBp) };
+      intl = tmp6(tmp4[34]).intl;
+      items7 = [closure_14(c5, obj15), ];
+      const obj17 = { analyticsLocation };
+      items7[1] = closure_14(stateFromStoresArray(stateFromStoresArray1[45]), obj17);
+      tmp20Result = tmp20(closure_16, obj14);
     }
-    if (enabled) {
-      const obj13 = { children: items5 };
-      const obj14 = { style: tmp2.titleWrapper, children: closure_13(GiftingSectionTitle, obj15) };
-      obj15 = { title: intl.string(stateFromStoresArray(memo[39]).sFokBp) };
-      intl = tmp6(tmp4[31]).intl;
-      items5 = [closure_13(c5, obj14), ];
-      const obj16 = { analyticsLocation };
-      items5[1] = closure_13(stateFromStoresArray(memo[40]), obj16);
-      enabled = tmp17(closure_15, obj13);
-    }
-    const items6 = [enabled, , ];
-    if (tmp13) {
-      if (promotionsLoaded) {
-        let tmp19Result;
-        if (subscriptionPlansLoaded) {
-          const _Object = Object;
-          const keys = Object.keys(memo);
-          if (0 === keys.length) {
-            if (0 === activeOutboundPromotions.length) {
-              let tmp17Result;
-              if (0 === claimedEndedOutboundPromotions.length) {
-                const obj17 = { style: tmp2.emptyGiftLinks, children: items7 };
-                const obj18 = { style: tmp2.emptyImage, source: stateFromStoresArray(memo[29]) };
-                const tmp3Result = stateFromStoresArray(memo[28]);
-                items7 = [closure_13(tmp3Result, obj18), ];
-                const obj19 = { style: tmp2.emptyGiftDescription, accessible: true, children: items8 };
-                const obj20 = { style: tmp2.emptyGiftHeader, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl3.string(require("intl").t.B1qgZn) };
-                const Text = tmp6(tmp4[30]).Text;
-                intl3 = tmp6(tmp4[31]).intl;
-                items8 = [closure_13(Text, obj20), ];
-                const obj21 = { style: tmp2.emptyGiftInformation, variant: "body-sm/medium", color: "text-default", children: intl4.string(require("intl").t["OV/u0n"]) };
-                const Text2 = tmp6(tmp4[30]).Text;
-                intl4 = tmp6(tmp4[31]).intl;
-                items8[1] = closure_13(Text2, obj21);
-                items7[1] = closure_14(c5, obj19);
-                tmp17Result = tmp17(tmp18, obj17);
+    const items8 = [tmp20Result, , ];
+    if (tmp16) {
+      if (loaded) {
+        if (promotionsLoaded) {
+          let tmp22Result;
+          if (subscriptionPlansLoaded) {
+            let _Object = Object;
+            const keys = Object.keys(memo2);
+            let num = 0;
+            if (0 === keys.length) {
+              if (0 === stateFromStoresArray1.length) {
+                if (0 === activeOutboundPromotions.length) {
+                  let tmp20Result7;
+                  if (0 === claimedEndedOutboundPromotions.length) {
+                    const obj18 = { style: tmp2.emptyGiftLinks, children: items9 };
+                    const obj19 = { style: tmp2.emptyImage, source: stateFromStoresArray(stateFromStoresArray1[32]) };
+                    const tmp3Result = stateFromStoresArray(stateFromStoresArray1[31]);
+                    items9 = [closure_14(tmp3Result, obj19), ];
+                    const obj20 = { style: tmp2.emptyGiftDescription, accessible: true, children: items10 };
+                    const obj21 = { style: tmp2.emptyGiftHeader, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl4.string(require("intl").t.B1qgZn) };
+                    const Text = tmp6(tmp4[33]).Text;
+                    intl4 = tmp6(tmp4[34]).intl;
+                    items10 = [closure_14(Text, obj21), ];
+                    const obj22 = { style: tmp2.emptyGiftInformation, variant: "body-sm/medium", color: "text-default", children: intl5.string(require("intl").t["OV/u0n"]) };
+                    const Text2 = tmp6(tmp4[33]).Text;
+                    intl5 = tmp6(tmp4[34]).intl;
+                    items10[1] = closure_14(Text2, obj22);
+                    items9[1] = closure_15(c5, obj20);
+                    tmp20Result7 = tmp20(tmp21, obj18);
+                  }
+                  tmp22Result = tmp20Result7;
+                }
               }
-              tmp19Result = tmp17Result;
             }
+            let tmp20Result8 = null;
+            const obj23 = { style: tmp2.inventorySectionWrapper, children: items12 };
+            if (activeOutboundPromotions.length + claimedEndedOutboundPromotions.length > 0) {
+              const obj24 = { children: items11 };
+              const obj25 = { style: tmp2.titleWrapper, children: closure_14(GiftingSectionTitle, obj26) };
+              obj26 = { title: intl9.string(require("intl").t.wFsj3B) };
+              intl9 = tmp6(tmp4[34]).intl;
+              items11 = [
+                closure_14(c5, obj25),
+                claimedEndedOutboundPromotions.map((code) => {
+                              const outboundPromotion = code.promotion;
+                              return closure_1_14(stateFromStoresArray(stateFromStoresArray1[35]), { outboundPromotion, code: code.code }, outboundPromotion.id);
+                            }),
+                activeOutboundPromotions.map((outboundPromotion) => {
+                              const obj = { outboundPromotion, code: c5[outboundPromotion.id] };
+                              return gesture(OutboundPromotionCardDefault, obj, outboundPromotion.id);
+                            })
+              ];
+              tmp20Result8 = tmp20(closure_16, obj24);
+            }
+            items12 = [tmp20Result8, , ];
+            let tmp20Result9 = null;
+            if (memo1.length > 0) {
+              const obj27 = { children: items13 };
+              const obj28 = { style: tmp2.titleWrapper, children: closure_14(GiftingSectionTitle, obj29) };
+              obj29 = { title: intl2.string(require("intl").t.trSpHX) };
+              intl2 = tmp6(tmp4[34]).intl;
+              items13 = [
+                closure_14(c5, obj28),
+                memo1.map((subscription) => {
+                              const obj = { subscription };
+                              return closure_1_14(stateFromStoresArray(stateFromStoresArray1[36]), obj, subscription.id);
+                            })
+              ];
+              tmp20Result9 = tmp20(closure_16, obj27);
+            }
+            items12[1] = tmp20Result9;
+            let tmp20Result10 = null;
+            if (keys.length > 0) {
+              let LO0a0F;
+              const obj30 = { style: tmp2.titleWrapper, children: closure_14(tmp36, obj32) };
+              const intl3 = tmp6(tmp4[34]).intl;
+              const string = intl3.string;
+              const tmp35 = closure_16;
+              tmp36 = GiftingSectionTitle;
+              if (stateFromStoresArray1.length > 0) {
+                LO0a0F = tmp3(tmp4[37]).LO0a0F;
+              } else {
+                LO0a0F = tmp6(tmp4[34]).t["9KeUbY"];
+              }
+              const obj31 = { children: items14 };
+              obj32 = { title: string(LO0a0F) };
+              items14 = [
+                closure_14(c5, obj30),
+                keys.map((item) => {
+                              let giftStyle;
+                              let skuId;
+                              let subscriptionPlanId;
+                              const obj = GiftCodeUtils;
+                              ({ skuId, subscriptionPlanId, giftStyle } = obj.parseComboId(item));
+                              const obj2 = { skuId, subscriptionPlanId, entitlements: memo2[item], giftStyle, pendingGiftSubscriptionCodes: memo.giftCodes, canRevokeGiftCodes: succeeded };
+                              obj.parseComboId(item);
+                              return gesture(EntitlementGiftGroupCardDefault, obj2, item);
+                            })
+              ];
+              tmp20Result10 = tmp20(tmp35, obj31);
+            }
+            items12[2] = tmp20Result10;
+            tmp20Result7 = tmp20(tmp21, obj23);
           }
-          let tmp17Result5 = null;
-          const obj22 = { style: tmp2.inventorySectionWrapper, children: items10 };
-          if (activeOutboundPromotions.length + claimedEndedOutboundPromotions.length > 0) {
-            const obj23 = { children: items9 };
-            const obj24 = { style: tmp2.titleWrapper, children: closure_13(GiftingSectionTitle, obj25) };
-            obj25 = { title: intl8.string(require("intl").t.wFsj3B) };
-            intl8 = tmp6(tmp4[31]).intl;
-            items9 = [
-              closure_13(c5, obj24),
-              claimedEndedOutboundPromotions.map((code) => {
-                          const outboundPromotion = code.promotion;
-                          return closure_1_13(stateFromStoresArray(memo[32]), { outboundPromotion, code: code.code }, outboundPromotion.id);
-                        }),
-              activeOutboundPromotions.map((outboundPromotion) => {
-                          const obj = { outboundPromotion, code: c3[outboundPromotion.id] };
-                          return map1(OutboundPromotionCardDefault, obj, outboundPromotion.id);
-                        })
-            ];
-            tmp17Result5 = tmp17(closure_15, obj23);
+          const obj33 = { children: tmp22Result };
+          items8[1] = closure_14(c5, obj33);
+          let tmp20Result11 = null;
+          if (subscriptionPlansLoaded) {
+            const obj34 = { style: tmp2.giftPurchaseSectionWrapper, children: items15 };
+            function handleLearnMorePremiumClick() {
+              const obj = UserSettingsModalActionCreatorsDefault;
+              obj.setSection(constants.PREMIUM_GIFTING);
+              const obj2 = UserSettingsUtils;
+              const obj3 = { destinationPane: constants.PREMIUM_GIFTING };
+              const result = obj2.trackUserSettingsPaneViewed(obj3);
+              closure_0.push(constants.PREMIUM);
+            }
+            function handleLearnMoreNitroBasicClick() {
+              const obj = UserSettingsModalActionCreatorsDefault;
+              obj.setSection(constants.PREMIUM_GIFTING);
+              const obj2 = UserSettingsUtils;
+              const obj3 = { destinationPane: constants.PREMIUM_GIFTING };
+              const result = obj2.trackUserSettingsPaneViewed(obj3);
+              const obj4 = { premiumFeatureCardOrder: PremiumFeaturesCards.PremiumFeatureCardOrder.TIER_0_LEADING };
+              closure_0.push(constants.PREMIUM, obj4);
+            }
+            const obj35 = { title: intl6.string(require("intl").t["55Ccy0"]) };
+            intl6 = tmp6(tmp4[34]).intl;
+            items15 = [closure_14(GiftingSectionTitle, obj35), , , ];
+            const obj36 = { premiumType: closure_12.TIER_2, style: tmp2.tierCard, children: items16 };
+            const obj37 = { style: tmp2.cardText, variant: "body-sm/medium", color: "text-default", children: intl7.format(require("intl").t.thORji, obj38) };
+            const tmp3Result3 = stateFromStoresArray(stateFromStoresArray1[39]);
+            const Text3 = tmp6(tmp4[33]).Text;
+            intl7 = tmp6(tmp4[34]).intl;
+            obj38 = { onClick: handleLearnMorePremiumClick };
+            items16 = [closure_14(Text3, obj37), ];
+            const obj39 = { style: tmp2.buttonWrapper, children: items17 };
+            const obj40 = { recipientUserId, style: tmp2.giftPurchaseButton, variant: "active", planId: closure_13.PREMIUM_YEAR_TIER_2, analyticsLocation };
+            items17 = [closure_14(stateFromStoresArray(stateFromStoresArray1[40]), obj40), ];
+            const obj41 = { recipientUserId, style: tmp2.giftPurchaseButton, variant: "secondary", planId: closure_13.PREMIUM_MONTH_TIER_2, analyticsLocation };
+            items17[1] = closure_14(stateFromStoresArray(stateFromStoresArray1[40]), obj41);
+            items16[1] = closure_15(c5, obj39);
+            items15[1] = closure_15(tmp3Result3, obj36);
+            const obj42 = { style: tmp2.warningMargins };
+            items15[2] = closure_14(stateFromStoresArray(stateFromStoresArray1[41]), obj42);
+            const obj43 = { children: items20 };
+            const obj44 = { premiumType: closure_12.TIER_0, style: tmp2.tierCard, children: items18 };
+            const obj45 = { style: tmp2.cardText, variant: "body-sm/medium", color: "text-default", children: intl8.format(require("intl").t.NmpnsP, obj46) };
+            const tmp3Result4 = stateFromStoresArray(stateFromStoresArray1[39]);
+            const Text4 = tmp6(tmp4[33]).Text;
+            intl8 = tmp6(tmp4[34]).intl;
+            obj46 = { onClick: handleLearnMoreNitroBasicClick };
+            items18 = [closure_14(Text4, obj45), ];
+            const obj47 = { style: tmp2.buttonWrapper, children: items19 };
+            const obj48 = { recipientUserId, style: tmp2.giftPurchaseButton, variant: "active", planId: closure_13.PREMIUM_YEAR_TIER_0, analyticsLocation };
+            items19 = [closure_14(stateFromStoresArray(stateFromStoresArray1[40]), obj48), ];
+            const obj49 = { recipientUserId, style: tmp2.giftPurchaseButton, variant: "secondary", planId: closure_13.PREMIUM_MONTH_TIER_0, analyticsLocation };
+            items19[1] = closure_14(stateFromStoresArray(stateFromStoresArray1[40]), obj49);
+            items18[1] = closure_15(c5, obj47);
+            items20 = [closure_15(tmp3Result4, obj44), ];
+            const obj50 = { style: tmp2.warningMargins };
+            items20[1] = closure_14(stateFromStoresArray(stateFromStoresArray1[41]), obj50);
+            items15[3] = closure_15(closure_16, obj43);
+            tmp20Result11 = tmp20(tmp21, obj34);
           }
-          items10 = [tmp17Result5, ];
-          let tmp17Result6 = null;
-          if (keys.length > 0) {
-            const obj26 = { children: items11 };
-            const obj27 = { style: tmp2.titleWrapper, children: closure_13(GiftingSectionTitle, obj28) };
-            obj28 = { title: intl2.string(require("intl").t["9KeUbY"]) };
-            intl2 = tmp6(tmp4[31]).intl;
-            items11 = [
-              closure_13(c5, obj27),
-              keys.map((item) => {
-                          let giftStyle;
-                          let skuId;
-                          let subscriptionPlanId;
-                          const obj = GiftCodeUtils;
-                          ({ skuId, subscriptionPlanId, giftStyle } = obj.parseComboId(item));
-                          const obj2 = { skuId, subscriptionPlanId, entitlements: memo[item], giftStyle };
-                          obj.parseComboId(item);
-                          return map1(EntitlementGiftGroupCardDefault, obj2, item);
-                        })
-            ];
-            tmp17Result6 = tmp17(closure_15, obj26);
-          }
-          items10[1] = tmp17Result6;
-          tmp17Result = tmp17(tmp18, obj22);
+          items8[2] = tmp20Result11;
+          obj13.children = items8;
+          items6[1] = closure_15(tmp23, obj13);
+          obj12.children = items6;
+          tmp20Result12 = tmp20(tmp21, obj12);
         }
-        const obj29 = { children: tmp19Result };
-        items6[1] = closure_13(c5, obj29);
-        let tmp17Result7 = null;
-        if (subscriptionPlansLoaded) {
-          const obj30 = { style: tmp2.giftPurchaseSectionWrapper, children: items12 };
-          function handleLearnMorePremiumClick() {
-            const obj = UserSettingsModalActionCreatorsDefault;
-            obj.setSection(constants.PREMIUM_GIFTING);
-            const obj2 = UserSettingsUtils;
-            const obj3 = { destinationPane: constants.PREMIUM_GIFTING };
-            const result = obj2.trackUserSettingsPaneViewed(obj3);
-            closure_0.push(constants.PREMIUM);
-          }
-          function handleLearnMoreNitroBasicClick() {
-            const obj = UserSettingsModalActionCreatorsDefault;
-            obj.setSection(constants.PREMIUM_GIFTING);
-            const obj2 = UserSettingsUtils;
-            const obj3 = { destinationPane: constants.PREMIUM_GIFTING };
-            const result = obj2.trackUserSettingsPaneViewed(obj3);
-            const obj4 = { premiumFeatureCardOrder: PremiumFeaturesCards.PremiumFeatureCardOrder.TIER_0_LEADING };
-            closure_0.push(constants.PREMIUM, obj4);
-          }
-          const obj31 = { title: intl5.string(require("intl").t["55Ccy0"]) };
-          intl5 = tmp6(tmp4[31]).intl;
-          items12 = [closure_13(GiftingSectionTitle, obj31), , , ];
-          const obj32 = { premiumType: closure_11.TIER_2, style: tmp2.tierCard, children: items13 };
-          const obj33 = { style: tmp2.cardText, variant: "body-sm/medium", color: "text-default", children: intl6.format(require("intl").t.thORji, obj34) };
-          const tmp3Result3 = stateFromStoresArray(memo[34]);
-          const Text3 = tmp6(tmp4[30]).Text;
-          intl6 = tmp6(tmp4[31]).intl;
-          obj34 = { onClick: handleLearnMorePremiumClick };
-          items13 = [closure_13(Text3, obj33), ];
-          const obj35 = { style: tmp2.buttonWrapper, children: items14 };
-          const obj36 = { recipientUserId, style: tmp2.giftPurchaseButton, variant: "active", planId: closure_12.PREMIUM_YEAR_TIER_2, analyticsLocation };
-          items14 = [closure_13(tmp3(memo[35]), obj36), ];
-          const obj37 = { recipientUserId, style: tmp2.giftPurchaseButton, variant: "secondary", planId: closure_12.PREMIUM_MONTH_TIER_2, analyticsLocation };
-          items14[1] = closure_13(stateFromStoresArray(memo[35]), obj37);
-          items13[1] = closure_14(c5, obj35);
-          items12[1] = closure_14(tmp3Result3, obj32);
-          const obj38 = { style: tmp2.warningMargins };
-          items12[2] = closure_13(stateFromStoresArray(memo[36]), obj38);
-          const obj39 = { children: items17 };
-          const obj40 = { premiumType: closure_11.TIER_0, style: tmp2.tierCard, children: items15 };
-          const obj41 = { style: tmp2.cardText, variant: "body-sm/medium", color: "text-default", children: intl7.format(require("intl").t.NmpnsP, obj42) };
-          const tmp3Result4 = stateFromStoresArray(memo[34]);
-          const Text4 = tmp6(tmp4[30]).Text;
-          intl7 = tmp6(tmp4[31]).intl;
-          obj42 = { onClick: handleLearnMoreNitroBasicClick };
-          items15 = [closure_13(Text4, obj41), ];
-          const obj43 = { style: tmp2.buttonWrapper, children: items16 };
-          const obj44 = { recipientUserId, style: tmp2.giftPurchaseButton, variant: "active", planId: closure_12.PREMIUM_YEAR_TIER_0, analyticsLocation };
-          items16 = [closure_13(tmp3(memo[35]), obj44), ];
-          const obj45 = { recipientUserId, style: tmp2.giftPurchaseButton, variant: "secondary", planId: closure_12.PREMIUM_MONTH_TIER_0, analyticsLocation };
-          items16[1] = closure_13(stateFromStoresArray(memo[35]), obj45);
-          items15[1] = closure_14(c5, obj43);
-          items17 = [closure_14(tmp3Result4, obj40), ];
-          const obj46 = { style: tmp2.warningMargins };
-          items17[1] = closure_13(stateFromStoresArray(memo[36]), obj46);
-          items12[3] = closure_14(closure_15, obj39);
-          tmp17Result7 = tmp17(tmp18, obj30);
-        }
-        items6[2] = tmp17Result7;
-        obj12.children = items6;
-        items4[1] = closure_14(tmp20, obj12);
-        obj11.children = items4;
-        tmp17Result8 = tmp17(tmp18, obj11);
       }
     }
-    const obj47 = { style: tmp2.loading };
-    tmp19Result = tmp19(tmp6(tmp4[41]).ActivityIndicator, obj47);
+    const obj51 = { style: tmp2.loading };
+    tmp22Result = tmp22(tmp6(tmp4[46]).ActivityIndicator, obj51);
   }
-  return tmp17Result8;
+  return tmp20Result12;
 };

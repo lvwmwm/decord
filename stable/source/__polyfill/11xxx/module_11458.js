@@ -1,103 +1,61 @@
 // Module ID: 11458
 // Function ID: 11459
-// Dependencies: [41, 42, 11430]
+// Dependencies: [41, 42]
 
 // Module 11458
-import findMostLikelyADYear from "findMostLikelyADYear" /* 11430 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
 
-const regExp = new RegExp("([^\\d]|^)([0-3]{0,1}[0-9]{1})[\\/\\.\\-]([0-3]{0,1}[0-9]{1})(?:[\\/\\.\\-]([0-9]{4}|[0-9]{2}))?(\\W|$)", "i");
-class SlashDateFormatParser {
-  constructor(arg0) {
-    const self = this;
-    _classCallCheck(this, SlashDateFormatParser);
-    let num = 2;
-    if (arg0) {
-      num = 3;
-    }
-    self.groupNumberMonth = num;
-    let num2 = 3;
-    if (arg0) {
-      num2 = 2;
-    }
-    self.groupNumberDay = num2;
+let start;
+
+const regExp = new RegExp("^\\s*(?:\\(?(?:GMT|UTC)\\s?)?([+-])(\\d{1,2})(?::?(\\d{2}))?\\)?", "i");
+class ExtractTimezoneOffsetRefiner {
+  constructor() {
+    _classCallCheck(this, ExtractTimezoneOffsetRefiner);
   }
 }
 const entry = {
-  key: "pattern",
-  value: function pattern() {
-    return regExp;
-  }
-};
-let items = [
-  entry,
-  {
-    key: "extract",
-    value: function extract(text, index) {
-      let tmp6;
-      let tmp7;
-      const sum = index.index + index[1].length;
-      const diff = index.index + index[0].length - index[5].length;
-      if (sum > 0) {
+  key: "refine",
+  value: function refine(arg0, arr) {
+    let text = arg0;
+    const item = arr.forEach((start) => {
+      text = start;
+      start = start.start;
+      if (!start.isCertain("timezoneOffset")) {
         const str = text.text;
-        str.substring(0, sum);
-      }
-      if (diff < text.text.length) {
-        const str4 = text.text;
-        str4.substring(diff);
-      }
-      const str7 = text.text;
-      const str8 = str7.substring(sum, diff);
-      if (!str8.match(/^\d\.\d$/)) {
-        if (!str8.match(/^\d\.\d{1,2}\.\d{1,2}\s*$/)) {
-          const self = this;
-          const parsingResult = text.createParsingResult(sum, str8);
+        const match = regExp.exec(str.substring(start.index + start.text.length));
+        const obj = text;
+        if (match) {
+          obj.debug(() => {
+            console.log("Extracting timezone: '" + match[0] + "' into : " + closure_0);
+          });
           const _parseInt = parseInt;
-          const parsed = parseInt(index[this.groupNumberMonth]);
+          let str2 = match[3];
+          const result = 60 * parseInt(match[2]);
           const _parseInt2 = parseInt;
-          const parsed1 = parseInt(index[this.groupNumberDay]);
-          if (parsed < 1) {
-            tmp6 = parsed1;
-            tmp7 = parsed;
-            if (parsed > 12) {
-              if (parsed1 >= 1) {
-                if (parsed1 <= 12) {
-                  if (parsed <= 31) {
-                    const items = [parsed, parsed1];
-                    [tmp6, tmp7] = items;
-                  }
-                }
-              }
-              return null;
-            }
-          } else {
-            tmp6 = parsed1;
-            tmp7 = parsed;
+          if (!str2) {
+            str2 = "0";
           }
-          if (tmp6 >= 1) {
-            if (tmp6 <= 31) {
-              const start3 = parsingResult.start;
-              start3.assign("day", tmp6);
-              const start4 = parsingResult.start;
-              start4.assign("month", tmp7);
-              if (index[4]) {
-                const _parseInt3 = parseInt;
-                const parsed2 = parseInt(index[4]);
-                const start2 = parsingResult.start;
-                start2.assign("year", findMostLikelyADYear.findMostLikelyADYear(parsed2));
-              } else {
-                const start = parsingResult.start;
-                start.imply("year", findMostLikelyADYear.findYearClosestToRef(text.refDate, tmp6, tmp7));
-              }
-              return parsingResult.addTag("parser/SlashDateFormatParser");
+          const sum = result + _parseInt2(str2);
+          if (sum <= 840) {
+            let tmp7 = sum;
+            if ("-" === match[1]) {
+              tmp7 = -sum;
             }
+            if (null != start.end) {
+              const end = start.end;
+              end.assign("timezoneOffset", tmp7);
+            }
+            const start2 = start.start;
+            start2.assign("timezoneOffset", tmp7);
+            start.text = start.text + match[0];
           }
-          return null;
         }
       }
-    }
+    });
+    return arr;
   }
-];
+};
+const items = [entry];
 
-export default _createClass(SlashDateFormatParser, items);
+export default _createClass(ExtractTimezoneOffsetRefiner, items);

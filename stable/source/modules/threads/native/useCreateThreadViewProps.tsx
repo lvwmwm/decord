@@ -1,12 +1,12 @@
-// Module ID: 12019
-// Function ID: 12020
+// Module ID: 11782
+// Function ID: 11783
 // Name: useCreateThreadViewProps
-// Dependencies: [5155, 11155, 563, 2]
+// Dependencies: [4762, 11250, 563, 2]
 // Exports: default
 
-// Module 12019 (useCreateThreadViewProps)
-import useGetThreadDraftSettingsDefault from "useGetThreadDraftSettings" /* 11155 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
+// Module 11782 (useCreateThreadViewProps)
+import useGetThreadDraftSettingsDefault from "useGetThreadDraftSettings" /* 11250 */;
+import ChannelStore from "ChannelStore" /* 4762 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

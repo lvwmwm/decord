@@ -1,11 +1,11 @@
-// Module ID: 18477
-// Function ID: 18478
+// Module ID: 17287
+// Function ID: 17288
 // Name: useShopOrientationLock
-// Dependencies: [19, 15272, 2]
+// Dependencies: [19, 13769, 2]
 // Exports: useShopOrientationLock
 
-// Module 18477 (useShopOrientationLock)
-import applyOrientationLock from "applyOrientationLock" /* 15272 */;
+// Module 17287 (useShopOrientationLock)
+import applyOrientationLock from "applyOrientationLock" /* 13769 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

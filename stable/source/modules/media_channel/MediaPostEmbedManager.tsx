@@ -1,19 +1,19 @@
-// Module ID: 20803
-// Function ID: 20804
+// Module ID: 20088
+// Function ID: 20089
 // Name: MediaPostEmbedManager
-// Dependencies: [5210, 502, 5218, 12374, 1072, 1094, 6349, 1406, 13797, 7882, 20317, 2]
+// Dependencies: [4817, 502, 4825, 11906, 1071, 1093, 5951, 1404, 12416, 7484, 19586, 2]
 
-// Module 20803 (MediaPostEmbedManager)
-import Constants from "Constants" /* 1072 */;
-import FlagUtils from "FlagUtils" /* 1406 */;
-import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 6349 */;
-import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 12374 */;
-import MediaChannelActionCreators from "MediaChannelActionCreators" /* 13797 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20317 */;
-import GatedChannelStore from "GatedChannelStore" /* 5210 */;
+// Module 20088 (MediaPostEmbedManager)
+import Constants from "Constants" /* 1071 */;
+import FlagUtils from "FlagUtils" /* 1404 */;
+import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 5951 */;
+import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 11906 */;
+import MediaChannelActionCreators from "MediaChannelActionCreators" /* 12416 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 19586 */;
+import GatedChannelStore from "GatedChannelStore" /* 4817 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5218 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7882 */;
+import GuildMemberStore from "GuildMemberStore" /* 4825 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7484 */;
 import size from "module_2" /* 2 */;
 
 let first_message, id, isMember;

@@ -1,11 +1,11 @@
-// Module ID: 19874
-// Function ID: 19875
+// Module ID: 19139
+// Function ID: 19140
 // Name: useSimpleGuildDefaultColors
-// Dependencies: [5306, 575, 2]
+// Dependencies: [4913, 575, 2]
 
-// Module 19874 (useSimpleGuildDefaultColors)
+// Module 19139 (useSimpleGuildDefaultColors)
 import nativeDefault from "native" /* 575 */;
-import createStyles_mod from "createStyles" /* 5306 */;
+import createStyles_mod from "createStyles" /* 4913 */;
 import size from "module_2" /* 2 */;
 
 let createStyles = createStyles_mod;

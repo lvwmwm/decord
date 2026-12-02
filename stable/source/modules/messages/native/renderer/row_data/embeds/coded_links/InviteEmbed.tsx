@@ -1,23 +1,23 @@
-// Module ID: 15559
-// Function ID: 15560
+// Module ID: 14305
+// Function ID: 14306
 // Name: InviteEmbed
-// Dependencies: [6042, 1388, 1072, 8842, 15560, 8841, 15562, 15564, 15565, 15570, 15572, 11888, 11889, 2]
+// Dependencies: [5632, 1386, 1071, 8438, 14306, 8437, 14308, 14310, 14311, 14316, 14318, 10415, 10416, 2]
 // Exports: createInviteEmbed
 
-// Module 15559 (InviteEmbed)
-import InviteTypeUtils from "InviteTypeUtils" /* 8841 */;
-import Constants2 from "Constants" /* 8842 */;
-import VoiceChannelListInviteExperiment from "VoiceChannelListInviteExperiment" /* 11888 */;
-import VoiceChannelListInviteEmbed from "VoiceChannelListInviteEmbed" /* 11889 */;
-import GuildInvite from "GuildInvite" /* 15560 */;
-import GroupDMInvite from "GroupDMInvite" /* 15562 */;
-import FriendInvite from "FriendInvite" /* 15564 */;
-import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 15565 */;
-import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 15570 */;
-import GuildProfileInvite from "GuildProfileInvite" /* 15572 */;
-import InviteStore from "InviteStore" /* 6042 */;
-import UserStore from "UserStore" /* 1388 */;
-import Constants from "Constants" /* 1072 */;
+// Module 14305 (InviteEmbed)
+import InviteTypeUtils from "InviteTypeUtils" /* 8437 */;
+import Constants2 from "Constants" /* 8438 */;
+import VoiceChannelListInviteExperiment from "VoiceChannelListInviteExperiment" /* 10415 */;
+import VoiceChannelListInviteEmbed from "VoiceChannelListInviteEmbed" /* 10416 */;
+import GuildInvite from "GuildInvite" /* 14306 */;
+import GroupDMInvite from "GroupDMInvite" /* 14308 */;
+import FriendInvite from "FriendInvite" /* 14310 */;
+import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 14311 */;
+import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 14316 */;
+import GuildProfileInvite from "GuildProfileInvite" /* 14318 */;
+import InviteStore from "InviteStore" /* 5632 */;
+import UserStore from "UserStore" /* 1386 */;
+import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

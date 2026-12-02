@@ -1,14 +1,14 @@
-// Module ID: 17414
-// Function ID: 17415
+// Module ID: 16196
+// Function ID: 16197
 // Name: QrCodeIcon
-// Dependencies: [19, 21, 575, 6009, 15897, 2]
+// Dependencies: [19, 21, 575, 5599, 14664, 2]
 // Exports: QrCodeIcon
 
-// Module 17414 (QrCodeIcon)
+// Module 16196 (QrCodeIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6009 */;
-import AssetRegistry from "AssetRegistry" /* 15897 */;
+import BaseIconImage2 from "BaseIconImage" /* 5599 */;
+import AssetRegistry from "AssetRegistry" /* 14664 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

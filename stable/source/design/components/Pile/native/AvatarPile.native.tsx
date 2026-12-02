@@ -1,14 +1,14 @@
-// Module ID: 15747
-// Function ID: 15748
+// Module ID: 14499
+// Function ID: 14500
 // Name: AvatarPile
-// Dependencies: [19, 21, 15748, 14949, 13789, 9503, 14950, 2]
+// Dependencies: [19, 21, 14500, 10131, 12289, 9023, 10132, 2]
 // Exports: AvatarPile
 
-// Module 15747 (AvatarPile)
-import ClipView from "ClipView" /* 9503 */;
-import ListUtils from "ListUtils" /* 13789 */;
-import Pile2 from "Pile" /* 14949 */;
-import CutoutableAvatarImage from "CutoutableAvatarImage" /* 15748 */;
+// Module 14499 (AvatarPile)
+import ClipView from "ClipView" /* 9023 */;
+import Pile2 from "Pile" /* 10131 */;
+import ListUtils from "ListUtils" /* 12289 */;
+import CutoutableAvatarImage from "CutoutableAvatarImage" /* 14500 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -16,7 +16,7 @@ import size from "module_2" /* 2 */;
 let c3;
 let closure_4;
 let tmp2;
-const PileOverflow = tmp2(14950);
+const PileOverflow = tmp2(10132);
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
 const result = size.fileFinishedImporting("design/components/Pile/native/AvatarPile.native.tsx");
 

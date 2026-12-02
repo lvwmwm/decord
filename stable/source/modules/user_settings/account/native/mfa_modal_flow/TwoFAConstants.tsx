@@ -1,10 +1,10 @@
-// Module ID: 17285
-// Function ID: 17286
+// Module ID: 16067
+// Function ID: 16068
 // Name: TwoFAConstants
-// Dependencies: [1072, 2]
+// Dependencies: [1071, 2]
 
-// Module 17285 (TwoFAConstants)
-import Constants from "Constants" /* 1072 */;
+// Module 16067 (TwoFAConstants)
+import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticsSections = Constants.AnalyticsSections;

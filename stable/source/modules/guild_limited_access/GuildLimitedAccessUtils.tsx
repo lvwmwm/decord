@@ -1,11 +1,11 @@
-// Module ID: 20160
-// Function ID: 20161
+// Module ID: 19432
+// Function ID: 19433
 // Name: GuildLimitedAccessUtils
-// Dependencies: [1072, 2]
+// Dependencies: [1071, 2]
 // Exports: isLimitedAccessErrorCode
 
-// Module 20160 (GuildLimitedAccessUtils)
-import Constants from "Constants" /* 1072 */;
+// Module 19432 (GuildLimitedAccessUtils)
+import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 const AbortCodes = Constants.AbortCodes;

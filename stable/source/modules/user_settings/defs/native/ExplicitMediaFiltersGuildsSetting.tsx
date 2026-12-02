@@ -1,19 +1,19 @@
-// Module ID: 17362
-// Function ID: 17363
+// Module ID: 16144
+// Function ID: 16145
 // Name: ExplicitMediaFiltersGuildsSetting
-// Dependencies: [9202, 12029, 17348, 17357, 8853, 8641, 1113, 17358, 1196, 12408, 2]
+// Dependencies: [8712, 10197, 16130, 16139, 8448, 8231, 1112, 16140, 1195, 11942, 2]
 
-// Module 17362 (ExplicitMediaFiltersGuildsSetting)
-import intl4 from "intl" /* 1113 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8641 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8853 */;
-import SettingsConstants from "SettingsConstants" /* 9202 */;
-import useUserIsTeen from "useUserIsTeen" /* 12029 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17348 */;
-import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 17357 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17358 */;
-import SettingBuilders from "SettingBuilders" /* 12408 */;
+// Module 16144 (ExplicitMediaFiltersGuildsSetting)
+import intl4 from "intl" /* 1112 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
+import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8231 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8448 */;
+import SettingsConstants from "SettingsConstants" /* 8712 */;
+import useUserIsTeen from "useUserIsTeen" /* 10197 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16130 */;
+import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 16139 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16140 */;
+import SettingBuilders from "SettingBuilders" /* 11942 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

@@ -1,19 +1,19 @@
-// Module ID: 19343
-// Function ID: 19344
+// Module ID: 18160
+// Function ID: 18161
 // Name: ContentInventoryEntryContainer
-// Dependencies: [19, 17, 1388, 21, 19289, 575, 1380, 10217, 8476, 504, 7428, 19328, 1187, 2]
+// Dependencies: [19, 17, 1386, 21, 18106, 575, 1378, 10043, 8067, 504, 7030, 18145, 1186, 2]
 // Exports: default
 
-// Module 19343 (ContentInventoryEntryContainer)
+// Module 18160 (ContentInventoryEntryContainer)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 8476 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 10217 */;
+import PlatformUtils from "PlatformUtils" /* 1378 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 8067 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 10043 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1386 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 19289 */;
+import createICYMIStyles from "createICYMIStyles" /* 18106 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

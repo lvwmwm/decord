@@ -1,24 +1,24 @@
-// Module ID: 20082
-// Function ID: 20083
+// Module ID: 19354
+// Function ID: 19355
 // Name: VoicePanelFloatingCTAContainer
-// Dependencies: [32, 19, 5155, 11985, 11988, 1083, 21, 13525, 575, 5306, 6327, 8108, 5367, 11984, 19967, 9561, 563, 19964, 20083, 1655, 14679, 10576, 5929, 10568, 2]
+// Dependencies: [32, 19, 4762, 11755, 11758, 1082, 21, 13065, 575, 4913, 5929, 7711, 4974, 11754, 19239, 9081, 563, 19236, 19355, 1653, 13140, 10093, 5514, 11617, 2]
 // Exports: getFloatingCTATotalViewHeight, renderVoicePanelFloatingCTA
 
-// Module 20082 (VoicePanelFloatingCTAContainer)
+// Module 19354 (VoicePanelFloatingCTAContainer)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Constants from "Constants" /* 1083 */;
-import native from "native" /* 5367 */;
-import Stack_Stack from "Stack/Stack" /* 6327 */;
-import RowButton2 from "RowButton" /* 8108 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11985 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11988 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13525 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 19964 */;
+import Constants from "Constants" /* 1082 */;
+import native from "native" /* 4974 */;
+import Stack_Stack from "Stack/Stack" /* 5929 */;
+import RowButton2 from "RowButton" /* 7711 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11755 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11758 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13065 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 19236 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import createStyles from "createStyles" /* 5306 */;
+import ChannelStore from "ChannelStore" /* 4762 */;
+import createStyles from "createStyles" /* 4913 */;
 import size from "module_2" /* 2 */;
 
 let rect;

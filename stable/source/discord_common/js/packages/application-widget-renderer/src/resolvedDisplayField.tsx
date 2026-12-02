@@ -1,12 +1,12 @@
-// Module ID: 12151
-// Function ID: 12152
+// Module ID: 10285
+// Function ID: 10286
 // Name: resolvedDisplayField
-// Dependencies: [12152, 12153, 2]
+// Dependencies: [10286, 10287, 2]
 // Exports: decimalToClampedPercentage, resolveProgressPercentage, resolveSingleStringOrSkeleton, resolveStatComponentValues, resolveTextComponentValues
 
-// Module 12151 (resolvedDisplayField)
-import resolvedValues from "resolvedValues" /* 12152 */;
-import ApplicationWidgetFieldPresentationType from "ApplicationWidgetFieldPresentationType" /* 12153 */;
+// Module 10285 (resolvedDisplayField)
+import resolvedValues from "resolvedValues" /* 10286 */;
+import ApplicationWidgetFieldPresentationType from "ApplicationWidgetFieldPresentationType" /* 10287 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("../discord_common/js/packages/application-widget-renderer/src/resolvedDisplayField.tsx");

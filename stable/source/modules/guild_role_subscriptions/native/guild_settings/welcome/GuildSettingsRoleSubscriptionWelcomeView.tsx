@@ -1,30 +1,30 @@
-// Module ID: 20662
-// Function ID: 20663
+// Module ID: 19947
+// Function ID: 19948
 // Name: GuildSettingsRoleSubscriptionWelcomeView
-// Dependencies: [32, 19, 17, 17828, 1072, 20663, 21, 5306, 575, 13553, 1113, 20664, 5919, 20665, 1502, 5542, 20667, 2121, 20667, 8106, 5926, 1187, 7623, 20673, 20686, 20711, 20714, 20719, 20720, 1503, 6328, 1264, 5882, 20661, 6004, 7415, 20721, 2]
+// Dependencies: [32, 19, 17, 16622, 1071, 19948, 21, 4913, 575, 13089, 1112, 19949, 5504, 19950, 1500, 5127, 19952, 2119, 19952, 7709, 5511, 1186, 7225, 19958, 19971, 19996, 19999, 20004, 20005, 1501, 5930, 1263, 5467, 19946, 5594, 7017, 20006, 2]
 // Exports: default
 
-// Module 20662 (GuildSettingsRoleSubscriptionWelcomeView)
+// Module 19947 (GuildSettingsRoleSubscriptionWelcomeView)
 import nativeDefault from "native" /* 575 */;
-import Constants from "Constants" /* 1072 */;
-import intl5 from "intl" /* 1113 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5542 */;
-import NavigatorConstants from "NavigatorConstants" /* 5882 */;
-import Text_Text from "Text/Text" /* 5919 */;
-import ErrorBlockDefault from "ErrorBlock" /* 13553 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17828 */;
-import CreatorMonetizationEligibilityConstants from "CreatorMonetizationEligibilityConstants" /* 20663 */;
-import WarningNoticeDefault from "WarningNotice" /* 20664 */;
-import EligibilityActionSheet from "EligibilityActionSheet" /* 20667 */;
-import HowItWorksSectionDefault from "HowItWorksSection" /* 20673 */;
-import CreatorBenefitsSectionDefault from "CreatorBenefitsSection" /* 20686 */;
-import CreatorHighlightSectionDefault from "CreatorHighlightSection" /* 20711 */;
+import Constants from "Constants" /* 1071 */;
+import intl5 from "intl" /* 1112 */;
+import asyncRequire from "asyncRequire" /* 2119 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
+import NavigatorConstants from "NavigatorConstants" /* 5467 */;
+import Text_Text from "Text/Text" /* 5504 */;
+import ErrorBlockDefault from "ErrorBlock" /* 13089 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 16622 */;
+import CreatorMonetizationEligibilityConstants from "CreatorMonetizationEligibilityConstants" /* 19948 */;
+import WarningNoticeDefault from "WarningNotice" /* 19949 */;
+import EligibilityActionSheet from "EligibilityActionSheet" /* 19952 */;
+import HowItWorksSectionDefault from "HowItWorksSection" /* 19958 */;
+import CreatorBenefitsSectionDefault from "CreatorBenefitsSection" /* 19971 */;
+import CreatorHighlightSectionDefault from "CreatorHighlightSection" /* 19996 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5306 */;
+import createStyles_mod from "createStyles" /* 4913 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -152,7 +152,7 @@ function StartEarningButton(isTermsAccepted) {
         navigation.push(constants.SECURITY);
       }
     };
-    const tmp2 = asyncRequire(20667, dependencyMap.paths);
+    const tmp2 = asyncRequire(19952, dependencyMap.paths);
     return openLazy(tmp2, EligibilityActionSheet.ELIGIBILITY_ACTION_SHEET_KEY, obj);
   }, items1);
   const obj2 = {
