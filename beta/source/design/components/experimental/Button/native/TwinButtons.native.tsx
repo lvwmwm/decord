@@ -1,16 +1,16 @@
-// Module ID: 8493
-// Function ID: 8494
+// Module ID: 8550
+// Function ID: 8551
 // Name: TwinButtons
-// Dependencies: [19, 17, 21, 5044, 575, 5650, 5642, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5707, 5699, 2]
 // Exports: TwinButtons
 
-// Module 8493 (TwinButtons)
+// Module 8550 (TwinButtons)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
+import components_Button_Button from "components/Button/Button" /* 5699 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

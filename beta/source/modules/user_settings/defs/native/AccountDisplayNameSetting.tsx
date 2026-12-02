@@ -1,15 +1,15 @@
-// Module ID: 16223
-// Function ID: 16224
+// Module ID: 16280
+// Function ID: 16281
 // Name: AccountDisplayNameSetting
-// Dependencies: [1388, 9556, 1071, 504, 11972, 1112, 16037, 2]
+// Dependencies: [1388, 9613, 1071, 504, 12029, 1112, 16094, 2]
 
-// Module 16223 (AccountDisplayNameSetting)
+// Module 16280 (AccountDisplayNameSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
+import SettingsConstants from "SettingsConstants" /* 9613 */;
 import UserStore from "UserStore" /* 1388 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import SettingBuilders from "SettingBuilders" /* 12029 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

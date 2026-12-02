@@ -1,12 +1,12 @@
-// Module ID: 8966
-// Function ID: 8967
+// Module ID: 9023
+// Function ID: 9024
 // Name: ForwardStaffToNonStaffWarningModal
-// Dependencies: [21, 6053, 1112, 2]
+// Dependencies: [21, 6110, 1112, 2]
 // Exports: default
 
-// Module 8966 (ForwardStaffToNonStaffWarningModal)
+// Module 9023 (ForwardStaffToNonStaffWarningModal)
 import intl5 from "intl" /* 1112 */;
-import AlertModal2 from "AlertModal" /* 6053 */;
+import AlertModal2 from "AlertModal" /* 6110 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

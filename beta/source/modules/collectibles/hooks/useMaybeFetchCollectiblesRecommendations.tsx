@@ -1,14 +1,14 @@
-// Module ID: 16064
-// Function ID: 16065
+// Module ID: 16121
+// Function ID: 16122
 // Name: useMaybeFetchCollectiblesRecommendations
-// Dependencies: [19, 1388, 14471, 504, 16065, 2]
+// Dependencies: [19, 1388, 14528, 504, 16122, 2]
 // Exports: default
 
-// Module 16064 (useMaybeFetchCollectiblesRecommendations)
+// Module 16121 (useMaybeFetchCollectiblesRecommendations)
 import react from "react" /* 19 */;
-import CollectiblesRecommendationActionCreators from "CollectiblesRecommendationActionCreators" /* 16065 */;
+import CollectiblesRecommendationActionCreators from "CollectiblesRecommendationActionCreators" /* 16122 */;
 import UserStore from "UserStore" /* 1388 */;
-import CollectiblesRecommendationStore from "CollectiblesRecommendationStore" /* 14471 */;
+import CollectiblesRecommendationStore from "CollectiblesRecommendationStore" /* 14528 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;

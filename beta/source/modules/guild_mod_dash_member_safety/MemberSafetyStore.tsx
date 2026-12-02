@@ -1,21 +1,21 @@
-// Module ID: 8270
-// Function ID: 8271
+// Module ID: 8327
+// Function ID: 8328
 // Name: MemberSafetyStore
-// Dependencies: [32, 502, 4956, 4915, 1388, 8271, 1071, 1256, 11, 8276, 8277, 8273, 504, 572, 2]
+// Dependencies: [32, 502, 5013, 4972, 1388, 8328, 1071, 1256, 11, 8333, 8334, 8330, 504, 572, 2]
 
-// Module 8270 (MemberSafetyStore)
+// Module 8327 (MemberSafetyStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import GuildMemberSafetyPageStore from "GuildMemberSafetyPageStore" /* 8271 */;
-import MemberSafetyElasticSearchQueryTypes from "MemberSafetyElasticSearchQueryTypes" /* 8273 */;
-import MemberSafetyStoreSupplemental from "MemberSafetyStoreSupplemental" /* 8276 */;
-import MemberSafetySupplementalUtils from "MemberSafetySupplementalUtils" /* 8277 */;
+import GuildMemberSafetyPageStore from "GuildMemberSafetyPageStore" /* 8328 */;
+import MemberSafetyElasticSearchQueryTypes from "MemberSafetyElasticSearchQueryTypes" /* 8330 */;
+import MemberSafetyStoreSupplemental from "MemberSafetyStoreSupplemental" /* 8333 */;
+import MemberSafetySupplementalUtils from "MemberSafetySupplementalUtils" /* 8334 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildMemberStore from "GuildMemberStore" /* 5013 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 

@@ -1,20 +1,20 @@
-// Module ID: 19947
-// Function ID: 19948
+// Module ID: 20004
+// Function ID: 20005
 // Name: GuildSettingsAutoModeration
-// Dependencies: [32, 19, 19948, 19950, 1071, 21, 5044, 575, 19952, 1112, 1502, 19957, 19965, 8089, 6116, 5635, 2189, 7048, 6141, 5618, 2]
+// Dependencies: [32, 19, 20005, 20007, 1071, 21, 5101, 575, 20009, 1112, 1502, 20014, 20022, 8146, 6173, 5692, 2189, 7105, 6198, 5675, 2]
 // Exports: default
 
-// Module 19947 (GuildSettingsAutoModeration)
+// Module 20004 (GuildSettingsAutoModeration)
 import nativeDefault from "native" /* 575 */;
-import TableRowGroup2 from "TableRowGroup" /* 6141 */;
-import GuildSettingsAutomodRuleStore from "GuildSettingsAutomodRuleStore" /* 19950 */;
-import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 19952 */;
+import TableRowGroup2 from "TableRowGroup" /* 6198 */;
+import GuildSettingsAutomodRuleStore from "GuildSettingsAutomodRuleStore" /* 20007 */;
+import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20009 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AutomodStore from "AutomodStore" /* 19948 */;
+import AutomodStore from "AutomodStore" /* 20005 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,21 +1,21 @@
-// Module ID: 10232
-// Function ID: 10233
+// Module ID: 10289
+// Function ID: 10290
 // Name: useEmbeddedAppCSP
-// Dependencies: [5, 7682, 504, 7684, 7683, 5685, 2]
+// Dependencies: [5, 7739, 504, 7741, 7740, 5742, 2]
 // Exports: default
 
-// Module 10232 (useEmbeddedAppCSP)
-import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7683 */;
-import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7684 */;
+// Module 10289 (useEmbeddedAppCSP)
+import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7740 */;
+import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7741 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7682 */;
+import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7739 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
 
 let tmp;
-const getURLForApplication = tmp(5685);
+const getURLForApplication = tmp(5742);
 let obj = {
   getQueryId(arg0) {
     let combined = null;

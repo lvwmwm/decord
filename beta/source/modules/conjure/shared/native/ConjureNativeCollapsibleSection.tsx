@@ -1,16 +1,16 @@
-// Module ID: 18797
-// Function ID: 18798
+// Module ID: 18853
+// Function ID: 18854
 // Name: ConjureNativeCollapsibleSection
-// Dependencies: [19, 17, 21, 5044, 575, 5635, 9818, 7559, 8491, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5692, 9875, 7616, 8548, 2]
 // Exports: ConjureNativeCollapsibleMeta, default
 
-// Module 18797 (ConjureNativeCollapsibleSection)
+// Module 18853 (ConjureNativeCollapsibleSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5635 */;
+import Text_Text from "Text/Text" /* 5692 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -61,10 +61,10 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
   ({ hideLabel, children } = showHeader);
   const tmp = closure_6();
   if (flag3) {
-    ChevronSmallRightIcon = tmp2(9818).ChevronSmallDownIcon;
+    ChevronSmallRightIcon = tmp2(9875).ChevronSmallDownIcon;
     tmp4 = tmp2;
   } else {
-    ChevronSmallRightIcon = tmp2(7559).ChevronSmallRightIcon;
+    ChevronSmallRightIcon = tmp2(7616).ChevronSmallRightIcon;
     tmp4 = tmp2;
   }
   let tmp6Result = null;
@@ -72,7 +72,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
   if (flag) {
     const obj2 = { style: tmp.header, children: items };
     const obj3 = { variant: "body-sm/medium", color: "text-subtle", children: title };
-    items = [React3(tmp4(5635).Text, obj3), ];
+    items = [React3(tmp4(5692).Text, obj3), ];
     const obj4 = { style: tmp.headerTrailing, children: items1 };
     items1 = [meta, ];
     let tmp9Result = null;
@@ -81,7 +81,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
       if (null != onToggleExpanded) {
         const obj5 = { scaleAmountInPx: 4, hitSlop: PX_8, accessibilityState: obj6, accessibilityLabel: showLabel, onPress: onToggleExpanded, children: React3(ChevronSmallRightIcon, obj7) };
         obj6 = { expanded: flag3 };
-        const PressableScale = tmp4(8491).PressableScale;
+        const PressableScale = tmp4(8548).PressableScale;
         if (flag3) {
           showLabel = hideLabel;
         }

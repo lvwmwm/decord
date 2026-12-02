@@ -1,28 +1,28 @@
-// Module ID: 19530
-// Function ID: 19531
+// Module ID: 19586
+// Function ID: 19587
 // Name: VoicePanelAnimatedActivityCard
-// Dependencies: [32, 19, 4892, 10024, 4893, 11792, 11790, 1071, 2146, 10193, 21, 5044, 575, 11791, 18463, 504, 19531, 10041, 7516, 10194, 6380, 6381, 9754, 5689, 1655, 1708, 6943, 5304, 2147, 1496, 10015, 19532, 10202, 19533, 19534, 19538, 5105, 2]
+// Dependencies: [32, 19, 4949, 10081, 4950, 11849, 11847, 1071, 2146, 10250, 21, 5101, 575, 11848, 18519, 504, 19587, 10098, 7573, 10251, 6437, 6438, 9811, 5746, 1655, 1708, 7000, 5361, 2147, 1496, 10072, 19588, 10259, 19589, 19590, 19594, 5162, 2]
 
-// Module 19530 (VoicePanelAnimatedActivityCard)
+// Module 19586 (VoicePanelAnimatedActivityCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useWindowDimensions from "useWindowDimensions" /* 1496 */;
 import _mod1708 from "module_1708" /* 1708 */;
 import Constants2 from "Constants" /* 2146 */;
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2147 */;
-import native from "native" /* 5105 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
-import fetchShelf from "fetchShelf" /* 10041 */;
-import Constants3 from "Constants" /* 10193 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11790 */;
+import native from "native" /* 5162 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
+import fetchShelf from "fetchShelf" /* 10098 */;
+import Constants3 from "Constants" /* 10250 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11847 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10024 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11792 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10081 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11849 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

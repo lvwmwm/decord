@@ -1,20 +1,20 @@
-// Module ID: 18387
-// Function ID: 18388
+// Module ID: 18443
+// Function ID: 18444
 // Name: NewContentPill
-// Dependencies: [32, 19, 17, 4915, 8914, 21, 5044, 575, 9421, 7053, 504, 5253, 8918, 8923, 1655, 5645, 1505, 6153, 17414, 5635, 1112, 5051, 2]
+// Dependencies: [32, 19, 17, 4972, 8971, 21, 5101, 575, 9478, 7110, 504, 5310, 8975, 8980, 1655, 5702, 1505, 6210, 17470, 5692, 1112, 5108, 2]
 // Exports: default
 
-// Module 18387 (NewContentPill)
+// Module 18443 (NewContentPill)
 import nativeDefault from "native" /* 575 */;
-import GuildIcon from "GuildIcon" /* 7053 */;
-import ClipView from "ClipView" /* 9421 */;
+import GuildIcon from "GuildIcon" /* 7110 */;
+import ClipView from "ClipView" /* 9478 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import ICYMIStore from "ICYMIStore" /* 8914 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import ICYMIStore from "ICYMIStore" /* 8971 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;

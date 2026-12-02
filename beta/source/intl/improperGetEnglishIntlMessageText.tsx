@@ -1,10 +1,10 @@
-// Module ID: 19754
-// Function ID: 19755
+// Module ID: 19810
+// Function ID: 19811
 // Name: improperGetEnglishIntlMessageText
 // Dependencies: [1112, 1152, 2]
 // Exports: improperGetEnglishIntlMessageText
 
-// Module 19754 (improperGetEnglishIntlMessageText)
+// Module 19810 (improperGetEnglishIntlMessageText)
 import intl from "intl" /* 1112 */;
 import _mod1152 from "module_1152" /* 1152 */;
 import size from "module_2" /* 2 */;

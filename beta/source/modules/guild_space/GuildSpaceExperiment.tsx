@@ -1,10 +1,10 @@
-// Module ID: 7588
-// Function ID: 7589
+// Module ID: 7645
+// Function ID: 7646
 // Name: GuildSpaceExperiment
 // Dependencies: [1071, 1452, 2]
 // Exports: getGuildSpaceExperimentEnabled, useGuildSpaceExperimentEnabled
 
-// Module 7588 (GuildSpaceExperiment)
+// Module 7645 (GuildSpaceExperiment)
 import Constants from "Constants" /* 1071 */;
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;

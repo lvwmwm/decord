@@ -1,12 +1,12 @@
-// Module ID: 19060
-// Function ID: 19061
+// Module ID: 19116
+// Function ID: 19117
 // Name: useFileOrLinkImageDimensions
-// Dependencies: [19, 9020, 2]
+// Dependencies: [19, 9077, 2]
 // Exports: useFileOrLinkImageDimensions
 
-// Module 19060 (useFileOrLinkImageDimensions)
+// Module 19116 (useFileOrLinkImageDimensions)
 import react from "react" /* 19 */;
-import SearchConstants from "SearchConstants" /* 9020 */;
+import SearchConstants from "SearchConstants" /* 9077 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2;

@@ -1,15 +1,15 @@
-// Module ID: 9071
-// Function ID: 9072
+// Module ID: 9128
+// Function ID: 9129
 // Name: UID
-// Dependencies: [6118, 5623, 2]
+// Dependencies: [6175, 5680, 2]
 // Exports: UID, uid, useUID
 
-// Module 9071 (UID)
-import reactDefault from "react" /* 5623 */;
-import uniqueIdDefault from "uniqueId" /* 6118 */;
+// Module 9128 (UID)
+import reactDefault from "react" /* 5680 */;
+import uniqueIdDefault from "uniqueId" /* 6175 */;
 import size from "module_2" /* 2 */;
 
-const f95348 = () => uniqueIdDefault("uid_");
+const f95555 = () => uniqueIdDefault("uid_");
 const result = size.fileFinishedImporting("modules/core/web/UID.tsx");
 
 export function uid() {
@@ -20,8 +20,8 @@ export function uid() {
   return uniqueIdDefault(str);
 }
 export function useUID() {
-  return reactDefault(f95348);
+  return reactDefault(f95555);
 }
 export function UID(children) {
-  return children.children(reactDefault(f95348));
+  return children.children(reactDefault(f95555));
 }

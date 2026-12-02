@@ -1,24 +1,24 @@
-// Module ID: 19305
-// Function ID: 19306
+// Module ID: 19361
+// Function ID: 19362
 // Name: GiftingPromotionCoachmark
-// Dependencies: [19, 17, 5045, 9163, 1071, 4890, 21, 5044, 575, 504, 11164, 11153, 11165, 6832, 5258, 6380, 6381, 11115, 5272, 5731, 11176, 5635, 5642, 11309, 1112, 2]
+// Dependencies: [19, 17, 5102, 9220, 1071, 4947, 21, 5101, 575, 504, 11221, 11210, 11222, 6889, 5315, 6437, 6438, 11172, 5329, 5788, 11233, 5692, 5699, 11366, 1112, 2]
 // Exports: default
 
-// Module 19305 (GiftingPromotionCoachmark)
+// Module 19361 (GiftingPromotionCoachmark)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
-import usePreviousDefault from "usePrevious" /* 6832 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 11115 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
+import usePreviousDefault from "usePrevious" /* 6889 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 11172 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import PromotionsStore from "PromotionsStore" /* 9163 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import PromotionsStore from "PromotionsStore" /* 9220 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -74,20 +74,20 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
   const items = [analyticsLocations];
   const stateFromStores = obj.useStateFromStores(items, () => analyticsLocations.useReducedMotion);
   let asset;
-  const useThemeAndReducedMotionAwareAssetUrl = markAsDismissed(11164).useThemeAndReducedMotionAwareAssetUrl;
-  markAsDismissed(11164);
+  const useThemeAndReducedMotionAwareAssetUrl = markAsDismissed(11221).useThemeAndReducedMotionAwareAssetUrl;
+  markAsDismissed(11221);
   if (coachmarkComponent != null) {
     asset = coachmarkComponent.asset;
   }
   const themeAndReducedMotionAwareAssetUrl = useThemeAndReducedMotionAwareAssetUrl(asset);
-  const GiftPromotionReminderExperiment = tmp2(11153).GiftPromotionReminderExperiment;
+  const GiftPromotionReminderExperiment = tmp2(11210).GiftPromotionReminderExperiment;
   let enabled = GiftPromotionReminderExperiment.useConfig({ location: "GiftingPromotionCoachmarkActionSheet" }).enabled;
   const items1 = [PromotionsStore];
   const tmp2Result = tmp2(504);
   const stateFromStores1 = tmp2Result.useStateFromStores(items1, () => giftPromotion.getGiftPromotion());
   let endDate;
-  const useTickingFormattedLimitedOfferTimeLeft = tmp2(11165).useTickingFormattedLimitedOfferTimeLeft;
-  tmp2(11165);
+  const useTickingFormattedLimitedOfferTimeLeft = tmp2(11222).useTickingFormattedLimitedOfferTimeLeft;
+  tmp2(11222);
   if (stateFromStores1 != null) {
     endDate = stateFromStores1.endDate;
   }
@@ -129,11 +129,11 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
     };
     obj3 = { style: tmp.container, children: items4 };
     let tmp21Result = null != themeAndReducedMotionAwareAssetUrl;
-    const BottomSheet = tmp2(5272).BottomSheet;
+    const BottomSheet = tmp2(5329).BottomSheet;
     if (tmp21Result) {
       let obj4 = { source: obj5, style: tmp.imageShared, enableAnimation: !stateFromStores };
       obj5 = { uri: themeAndReducedMotionAwareAssetUrl };
-      tmp21Result = tmp21(tmp13(5731), obj4);
+      tmp21Result = tmp21(tmp13(5788), obj4);
     }
     items4 = [tmp21Result, , , ];
     if (enabled) {
@@ -141,19 +141,19 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
     }
     if (enabled) {
       const obj6 = { text: tickingFormattedLimitedOfferTimeLeft, style: tmp.countdownBadge };
-      enabled = tmp21(tmp13(11176), obj6);
+      enabled = tmp21(tmp13(11233), obj6);
     }
     items4[1] = enabled;
     const obj7 = { style: tmp.textContainer, children: items5 };
     const obj8 = { style: tmp.text, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: coachmarkComponent.header };
-    items5 = [closure_11(tmp2(5635).Heading, obj8), ];
+    items5 = [closure_11(tmp2(5692).Heading, obj8), ];
     const obj9 = { style: tmp.text, variant: "body-md/normal", color: "text-default", children: coachmarkComponent.body };
-    items5[1] = closure_11(tmp2(5635).Text, obj9);
+    items5[1] = closure_11(tmp2(5692).Text, obj9);
     items4[2] = closure_12(closure_4, obj7);
     const obj10 = { grow: true, icon: closure_11(GiftIcon, obj11), text: intl.string(tmp2(1112).t.Ve9Ge6), onPress: tmp19 };
-    const Button = tmp2(5642).Button;
+    const Button = tmp2(5699).Button;
     obj11 = { size: "sm", color: nativeDefault.colors.WHITE };
-    GiftIcon = tmp2(11309).GiftIcon;
+    GiftIcon = tmp2(11366).GiftIcon;
     intl = tmp2(1112).intl;
     items4[3] = closure_11(Button, obj10);
     tmp21Result2 = tmp21(BottomSheet, obj2);

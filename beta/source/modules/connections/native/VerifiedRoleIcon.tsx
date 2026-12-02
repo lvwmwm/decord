@@ -1,26 +1,26 @@
-// Module ID: 7553
-// Function ID: 7554
+// Module ID: 7610
+// Function ID: 7611
 // Name: VerifiedRoleIcon
-// Dependencies: [19, 17, 1071, 21, 575, 5044, 7554, 7537, 7555, 5740, 2]
+// Dependencies: [19, 17, 1071, 21, 575, 5101, 7611, 7594, 7612, 5797, 2]
 // Exports: default
 
-// Module 7553 (VerifiedRoleIcon)
+// Module 7610 (VerifiedRoleIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useRoleIconProps2 from "useRoleIconProps" /* 7537 */;
-import getHigherContrastColor from "getHigherContrastColor" /* 7554 */;
-import RoleIconDefault from "RoleIcon" /* 7555 */;
+import useRoleIconProps2 from "useRoleIconProps" /* 7594 */;
+import getHigherContrastColor from "getHigherContrastColor" /* 7611 */;
+import RoleIconDefault from "RoleIcon" /* 7612 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
 let obj2;
 let tmp3;
-const LinkIcon = tmp3(5740);
+const LinkIcon = tmp3(5797);
 const View = react_native.View;
 ({ DEFAULT_ROLE_COLOR_HEX: closure_4, EMPTY_STRING_SNOWFLAKE_ID: hasOwnProperty } = Constants);
 const jsx = Fragment.jsx;

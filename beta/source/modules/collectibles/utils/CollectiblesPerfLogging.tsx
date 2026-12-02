@@ -1,10 +1,10 @@
-// Module ID: 6365
-// Function ID: 6366
+// Module ID: 6422
+// Function ID: 6423
 // Name: CollectiblesPerfLogging
 // Dependencies: [1071, 1257, 2]
 // Exports: trackShopPerf
 
-// Module 6365 (CollectiblesPerfLogging)
+// Module 6422 (CollectiblesPerfLogging)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import size from "module_2" /* 2 */;

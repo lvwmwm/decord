@@ -1,17 +1,17 @@
-// Module ID: 20382
-// Function ID: 20383
+// Module ID: 20440
+// Function ID: 20441
 // Name: GlobalDiscoveryServersUtils
-// Dependencies: [5, 2190, 8577, 1071, 1112, 1256, 8936, 1257, 1270, 2]
+// Dependencies: [5, 2190, 8634, 1071, 1112, 1256, 8993, 1257, 1270, 2]
 // Exports: fromDiscoverableGuildSearchResult, fromDiscoverableGuildServer, getCategoryIdFromServerTab, getGlobalDiscoveryServersBannerDescription, getGlobalDiscoveryServersBannerTitle, getGlobalDiscoveryServersTabSectionTitle, getGlobalDiscoveryServersTabTitle, getLanguageCodeFallback, isStaleFeaturedGuilds, makeAnalyticsID, navigateToGuild
 
-// Module 20382 (GlobalDiscoveryServersUtils)
+// Module 20440 (GlobalDiscoveryServersUtils)
 import Constants from "Constants" /* 1071 */;
 import intl8 from "intl" /* 1112 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import v1 from "v1" /* 1270 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 8577 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 8634 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -259,7 +259,7 @@ export function fromDiscoverableGuildServer(id) {
   return obj;
 }
 export function fromDiscoverableGuildSearchResult(id) {
-  obj = { id: id.id, name: id.name, description: id.description, splash: id.splash, banner: id.banner, icon: id.icon, features: new Set(id.features), presenceCount: null, memberCount: null, premiumSubscriptionCount: "isArray", preferredLocale: "color", discoverySplash: true, emojis: [] };
+  obj = { id: id.id, name: id.name, description: id.description, splash: id.splash, banner: id.banner, icon: id.icon, features: new Set(id.features), presenceCount: null, memberCount: null, premiumSubscriptionCount: "isArray", preferredLocale: "colors", discoverySplash: "<string:1376324216>", emojis: [] };
   ({ approximate_presence_count: obj.presenceCount, approximate_member_count: obj.memberCount, discovery_splash: obj.discoverySplash } = id);
   new Set(id.features);
   return obj;

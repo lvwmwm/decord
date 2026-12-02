@@ -1,9 +1,9 @@
-// Module ID: 5668
-// Function ID: 5669
+// Module ID: 5725
+// Function ID: 5726
 // Name: ConversationConstants
 // Dependencies: [2]
 
-// Module 5668 (ConversationConstants)
+// Module 5725 (ConversationConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conversations/ConversationConstants.tsx");

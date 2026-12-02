@@ -1,14 +1,14 @@
-// Module ID: 7586
-// Function ID: 7587
+// Module ID: 7643
+// Function ID: 7644
 // Name: canUseGuildSpace
-// Dependencies: [4915, 4976, 1071, 504, 7587, 7588, 2]
+// Dependencies: [4972, 5033, 1071, 504, 7644, 7645, 2]
 // Exports: canUseGuildSpace, isGuildSpaceAdmin, isGuildSpaceVisible, isGuildSpaceVisibleToMembers, useCanUseGuildSpace, useIsGuildSpaceAdmin
 
-// Module 7586 (canUseGuildSpace)
+// Module 7643 (canUseGuildSpace)
 import Constants from "Constants" /* 1071 */;
-import GuildSpaceTypes from "GuildSpaceTypes" /* 7587 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import GuildSpaceTypes from "GuildSpaceTypes" /* 7644 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

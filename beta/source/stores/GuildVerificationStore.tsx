@@ -1,17 +1,17 @@
-// Module ID: 6800
-// Function ID: 6801
+// Module ID: 6857
+// Function ID: 6858
 // Name: GuildVerificationStore
-// Dependencies: [4911, 4956, 4950, 4915, 1388, 1071, 4962, 1406, 572, 11, 504, 2]
+// Dependencies: [4968, 5013, 5007, 4972, 1388, 1071, 5019, 1406, 572, 11, 504, 2]
 
-// Module 6800 (GuildVerificationStore)
+// Module 6857 (GuildVerificationStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildRecord from "GuildRecord" /* 4911 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 4962 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildRecord from "GuildRecord" /* 4968 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5019 */;
+import GuildMemberStore from "GuildMemberStore" /* 5013 */;
+import GuildRoleStore from "GuildRoleStore" /* 5007 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

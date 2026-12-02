@@ -1,20 +1,20 @@
-// Module ID: 11551
-// Function ID: 11552
+// Module ID: 11608
+// Function ID: 11609
 // Name: useChannelMoveAction
-// Dependencies: [7469, 4915, 4976, 4986, 5077, 6168, 1388, 11552, 1071, 504, 4918, 11553, 11555, 11554, 5660, 1112, 2]
+// Dependencies: [7526, 4972, 5033, 5043, 5134, 6225, 1388, 11609, 1071, 504, 4975, 11610, 11612, 11611, 5717, 1112, 2]
 // Exports: default
 
-// Module 11551 (useChannelMoveAction)
+// Module 11608 (useChannelMoveAction)
 import Constants from "Constants" /* 1071 */;
-import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 11553 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7469 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 11610 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7526 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;
 import UserStore from "UserStore" /* 1388 */;
-import getChannelListRecord from "getChannelListRecord" /* 11552 */;
+import getChannelListRecord from "getChannelListRecord" /* 11609 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -66,7 +66,7 @@ export default function useChannelMoveAction(getGuildId) {
   ({ categories, listChannel, guild } = stateFromStoresObject);
   const isBlocked = stateFromStoresObject.isBlocked;
   let isCategoryResult = listChannel.isCategory();
-  const tmpResult4 = tmp(11555);
+  const tmpResult4 = tmp(11612);
   const categoryKey = tmpResult4.getCategoryKey(listChannel.parent_id, categories);
   const tmp7 = GuildStore;
   const tmp8 = PermissionStore;
@@ -74,7 +74,7 @@ export default function useChannelMoveAction(getGuildId) {
     let _categories = categories._categories;
     found = _categories.filter((channel) => channel.channel.id !== NULL_STRING_CHANNEL_ID);
   } else {
-    const tmpResult5 = tmp(11555);
+    const tmpResult5 = tmp(11612);
     found = tmpResult5.getSectionSiblings(listChannel, categories);
   }
   let tmp12 = null;

@@ -1,16 +1,16 @@
-// Module ID: 14263
-// Function ID: 14264
+// Module ID: 14320
+// Function ID: 14321
 // Name: GameProfileCommunitiesLocaleFilterActionSheet
-// Dependencies: [19, 21, 5044, 575, 1630, 14264, 1112, 7547, 7508, 5276, 6141, 7182, 2]
+// Dependencies: [19, 21, 5101, 575, 1630, 14321, 1112, 7604, 7565, 5333, 6198, 7239, 2]
 // Exports: default
 
-// Module 14263 (GameProfileCommunitiesLocaleFilterActionSheet)
+// Module 14320 (GameProfileCommunitiesLocaleFilterActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import useGameProfileCommunitiesLocaleOptionsDefault from "useGameProfileCommunitiesLocaleOptions" /* 14264 */;
+import useGameProfileCommunitiesLocaleOptionsDefault from "useGameProfileCommunitiesLocaleOptions" /* 14321 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

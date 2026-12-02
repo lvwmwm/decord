@@ -1,14 +1,14 @@
-// Module ID: 12183
-// Function ID: 12184
+// Module ID: 12240
+// Function ID: 12241
 // Name: FeedbackModalSadDesaturated
-// Dependencies: [19, 21, 8568, 12184, 12185, 12186, 5051, 5731, 2]
+// Dependencies: [19, 21, 8625, 12241, 12242, 12243, 5108, 5788, 2]
 // Exports: FeedbackModalSadDesaturated, getFeedbackModalSadDesaturatedSource, useFeedbackModalSadDesaturatedSource
 
-// Module 12183 (FeedbackModalSadDesaturated)
+// Module 12240 (FeedbackModalSadDesaturated)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 5051 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import _mod8568 from "module_8568" /* 8568 */;
+import shared from "shared" /* 5108 */;
+import FastImageDefault from "FastImage" /* 5788 */;
+import _mod8625 from "module_8625" /* 8625 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/FeedbackModalSadDesaturated.tsx");
 
 export function getFeedbackModalSadDesaturatedSource(theme) {
-  const obj = _mod8568;
+  const obj = _mod8625;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useFeedbackModalSadDesaturatedSource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod8568;
+  const obj2 = _mod8625;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function FeedbackModalSadDesaturated(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod8568;
+  const obj2 = _mod8625;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

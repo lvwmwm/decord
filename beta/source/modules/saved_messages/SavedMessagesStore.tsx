@@ -1,15 +1,15 @@
-// Module ID: 11728
-// Function ID: 11729
+// Module ID: 11785
+// Function ID: 11786
 // Name: SavedMessagesStore
-// Dependencies: [1388, 4971, 11724, 6394, 504, 572, 2]
+// Dependencies: [1388, 5028, 11781, 6451, 504, 572, 2]
 // Exports: getComparator
 
-// Module 11728 (SavedMessagesStore)
+// Module 11785 (SavedMessagesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SecondaryIndexMap from "SecondaryIndexMap" /* 4971 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6394 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 11724 */;
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5028 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6451 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 11781 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
@@ -130,9 +130,9 @@ const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap((saveData) => 
   saveData = saveData.saveData;
   const items = [SavedMessagesTypes.SavedMessageSortTypes.ALL, ];
   if (null != saveData.dueAt) {
-    BOOKMARK = tmp(11724).SavedMessageSortTypes.REMINDER;
+    BOOKMARK = tmp(11781).SavedMessageSortTypes.REMINDER;
   } else {
-    BOOKMARK = tmp(11724).SavedMessageSortTypes.BOOKMARK;
+    BOOKMARK = tmp(11781).SavedMessageSortTypes.BOOKMARK;
   }
   items[1] = BOOKMARK;
   return items;

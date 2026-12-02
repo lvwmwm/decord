@@ -1,14 +1,14 @@
-// Module ID: 13624
-// Function ID: 13625
+// Module ID: 13681
+// Function ID: 13682
 // Name: SegmentedControlPages
-// Dependencies: [32, 19, 17, 21, 1655, 1708, 13625, 1380, 5304, 6110, 6078, 2]
+// Dependencies: [32, 19, 17, 21, 1655, 1708, 13682, 1380, 5361, 6167, 6135, 2]
 // Exports: SegmentedControlPages
 
-// Module 13624 (SegmentedControlPages)
+// Module 13681 (SegmentedControlPages)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import react_native2 from "react-native" /* 6110 */;
+import react_native2 from "react-native" /* 6167 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import module_1655 from "module_1655" /* 1655 */;
@@ -49,7 +49,7 @@ function SegmentedControlPage(reportedPageIndex) {
   let tmp6;
   let tmp7;
   let tmp9;
-  const f105006 = () => {
+  const f105216 = () => {
     let tmp2 = index >= activePageRangeStart.get();
     const tmp = index;
     if (tmp2) {
@@ -184,8 +184,8 @@ function SegmentedControlPage(reportedPageIndex) {
   SegmentedControlPagesNativeTsx17.__workletHash = 15945321321692;
   SegmentedControlPagesNativeTsx17.__initData = tmp27;
   const animatedStyle = tmp2Result5.useAnimatedStyle(SegmentedControlPagesNativeTsx17);
-  [tmp31, tmp32] = activePageRangeEnd(obj3.useState(f105006), 2);
-  activePageRangeEnd(obj3.useState(f105006), 2);
+  [tmp31, tmp32] = activePageRangeEnd(obj3.useState(f105216), 2);
+  activePageRangeEnd(obj3.useState(f105216), 2);
   const items11 = [closure_24, activePageRangeStart, activePageRangeEnd];
   c0 = undefined;
   c1 = undefined;

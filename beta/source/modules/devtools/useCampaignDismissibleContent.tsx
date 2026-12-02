@@ -1,12 +1,12 @@
-// Module ID: 17360
-// Function ID: 17361
+// Module ID: 17417
+// Function ID: 17418
 // Name: useCampaignDismissibleContent
-// Dependencies: [32, 5, 19, 1232, 1388, 4884, 4874, 5703, 504, 9213, 2]
+// Dependencies: [32, 5, 19, 1232, 1388, 4941, 4931, 5760, 504, 9270, 2]
 // Exports: default
 
-// Module 17360 (useCampaignDismissibleContent)
-import DismissibleContentTypes from "DismissibleContentTypes" /* 4884 */;
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9213 */;
+// Module 17417 (useCampaignDismissibleContent)
+import DismissibleContentTypes from "DismissibleContentTypes" /* 4941 */;
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9270 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -375,7 +375,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
       if (obj.isSnowflakeBoundDismissibleContent(content)) {
         const obj2 = { content, label: tmp, status: campaignPromotionDismissalStatus(tmp2, tmp7) };
         tmp7 = undefined;
-        campaignPromotionDismissalStatus = tmp3(9213).campaignPromotionDismissalStatus;
+        campaignPromotionDismissalStatus = tmp3(9270).campaignPromotionDismissalStatus;
         CampaignDevToolsUtils;
         if (closure_1 != null) {
           tmp7 = closure_1.recurringDismissibleContentStates[content];

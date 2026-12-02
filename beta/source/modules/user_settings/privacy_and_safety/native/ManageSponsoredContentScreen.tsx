@@ -1,10 +1,10 @@
-// Module ID: 17580
-// Function ID: 17581
+// Module ID: 17636
+// Function ID: 17637
 // Name: ManageSponsoredContentScreen
-// Dependencies: [19, 17, 1071, 21, 1196, 2289, 4869, 7550, 1112, 5044, 575, 6141, 2189, 2]
+// Dependencies: [19, 17, 1071, 21, 1196, 2289, 4926, 7607, 1112, 5101, 575, 6198, 2189, 2]
 // Exports: default
 
-// Module 17580 (ManageSponsoredContentScreen)
+// Module 17636 (ManageSponsoredContentScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,11 +12,11 @@ import intl3 from "intl" /* 1112 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
 import _modDef2289 from "module_2289" /* 2289 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import TableRowGroup3 from "TableRowGroup" /* 6141 */;
+import UserSettings from "UserSettings" /* 4926 */;
+import TableRowGroup3 from "TableRowGroup" /* 6198 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -29,7 +29,7 @@ function AdTopicRow(adTopic) {
   let string;
   let tmp4;
   adTopic = adTopic.adTopic;
-  let AdTopicOptOuts = adTopic(4869).AdTopicOptOuts;
+  let AdTopicOptOuts = adTopic(4926).AdTopicOptOuts;
   const setting = AdTopicOptOuts.useSetting();
   const hasItem = setting.includes(adTopic);
   const tmp2 = obj[adTopic];
@@ -50,7 +50,7 @@ function AdTopicRow(adTopic) {
       AdTopicOptOuts2.updateSetting(items);
     }
   };
-  const TableSwitchRow = adTopic(7550).TableSwitchRow;
+  const TableSwitchRow = adTopic(7607).TableSwitchRow;
   intl = adTopic(1112).intl;
   const intl2 = adTopic(1112).intl;
   string = intl2.string;

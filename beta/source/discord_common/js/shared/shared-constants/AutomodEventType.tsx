@@ -1,9 +1,9 @@
-// Module ID: 12533
-// Function ID: 12534
+// Module ID: 12590
+// Function ID: 12591
 // Name: AutomodEventType
 // Dependencies: [2]
 
-// Module 12533 (AutomodEventType)
+// Module 12590 (AutomodEventType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AutomodEventType.tsx");

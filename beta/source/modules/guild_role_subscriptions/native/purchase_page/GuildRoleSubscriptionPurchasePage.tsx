@@ -1,26 +1,26 @@
-// Module ID: 18410
-// Function ID: 18411
+// Module ID: 18466
+// Function ID: 18467
 // Name: GuildRoleSubscriptionPurchasePage
-// Dependencies: [19, 17, 1192, 4893, 4915, 1071, 21, 5044, 575, 5635, 1112, 1187, 10348, 16837, 16839, 16840, 563, 18411, 5660, 18413, 18414, 18415, 7097, 5731, 7053, 18416, 6116, 18418, 18419, 5723, 18420, 2]
+// Dependencies: [19, 17, 1192, 4950, 4972, 1071, 21, 5101, 575, 5692, 1112, 1187, 10405, 16894, 16896, 16897, 563, 18467, 5717, 18469, 18470, 18471, 7154, 5788, 7110, 18472, 6173, 18474, 18475, 5780, 18476, 2]
 // Exports: default
 
-// Module 18410 (GuildRoleSubscriptionPurchasePage)
+// Module 18466 (GuildRoleSubscriptionPurchasePage)
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import LinkingDefault from "Linking" /* 5723 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7097 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10348 */;
-import GuildRoleSubscriptionPurchasePreviewCardDefault from "GuildRoleSubscriptionPurchasePreviewCard" /* 18420 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import LinkingDefault from "Linking" /* 5780 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 7154 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10405 */;
+import GuildRoleSubscriptionPurchasePreviewCardDefault from "GuildRoleSubscriptionPurchasePreviewCard" /* 18476 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,14 +1,14 @@
-// Module ID: 17510
-// Function ID: 17511
+// Module ID: 17566
+// Function ID: 17567
 // Name: useOpenDeepLinkedProduct
-// Dependencies: [19, 6355, 504, 11610, 6323, 5258, 11272, 2]
+// Dependencies: [19, 6412, 504, 11667, 6380, 5315, 11329, 2]
 // Exports: default
 
-// Module 17510 (useOpenDeepLinkedProduct)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6323 */;
+// Module 17566 (useOpenDeepLinkedProduct)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6380 */;
 import react_mod from "react" /* 19 */;
-import CollectiblesShopStore from "CollectiblesShopStore" /* 6355 */;
+import CollectiblesShopStore from "CollectiblesShopStore" /* 6412 */;
 import size from "module_2" /* 2 */;
 
 let react = react_mod;
@@ -51,7 +51,7 @@ export default function useOpenDeepLinkedProduct(analyticsLocations) {
         const obj = ActionSheetActionCreatorsDefault;
         obj.hideActionSheet();
         const obj2 = { product, initialVariantIndex: num, analyticsLocations, shopAnalyticsContext };
-        const tmp8Result = tmp8(11272);
+        const tmp8Result = tmp8(11329);
         const result = tmp8Result.openProductDetailsActionSheet(obj2);
       }
     }

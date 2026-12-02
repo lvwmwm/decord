@@ -1,21 +1,21 @@
-// Module ID: 11687
-// Function ID: 11688
+// Module ID: 11744
+// Function ID: 11745
 // Name: PremiumGiftPurchaseButton
-// Dependencies: [19, 17, 6384, 9163, 1071, 21, 5044, 575, 5619, 1502, 11144, 9280, 504, 9167, 11163, 6139, 9230, 11116, 11621, 1112, 11164, 11166, 2912, 9625, 11177, 11158, 6381, 5635, 2189, 5642, 5229, 2]
+// Dependencies: [19, 17, 6441, 9220, 1071, 21, 5101, 575, 5676, 1502, 11201, 9337, 504, 9224, 11220, 6196, 9287, 11173, 11678, 1112, 11221, 11223, 2931, 9682, 11234, 11215, 6438, 5692, 2189, 5699, 5286, 2]
 // Exports: default
 
-// Module 11687 (PremiumGiftPurchaseButton)
+// Module 11744 (PremiumGiftPurchaseButton)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ChatInputUtils from "ChatInputUtils" /* 5229 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5619 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 9230 */;
+import ChatInputUtils from "ChatInputUtils" /* 5286 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5676 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 9287 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6384 */;
-import PromotionsStore from "PromotionsStore" /* 9163 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6441 */;
+import PromotionsStore from "PromotionsStore" /* 9220 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault, marketingComponentBySurface;
@@ -26,11 +26,11 @@ let closure_4;
 let hasOwnProperty;
 let tmp;
 const HelpdeskUtilsDefault = tmp(2189);
-const _modDef2912 = tmp(2912);
-const AnalyticsLocationDefault = tmp(6381);
-const useShouldShowGiftingPromotionDecoDefault = tmp(11163);
-const PremiumGiftPromotionDetailsDefault = tmp(11166);
-const GiftingBadgeProgressBannerDefault = tmp(11177);
+const _modDef2931 = tmp(2931);
+const AnalyticsLocationDefault = tmp(6438);
+const useShouldShowGiftingPromotionDecoDefault = tmp(11220);
+const PremiumGiftPromotionDetailsDefault = tmp(11223);
+const GiftingBadgeProgressBannerDefault = tmp(11234);
 let react = react_mod;
 ({ Pressable: closure_4, View: hasOwnProperty } = react_native);
 let HelpdeskArticles = Constants.HelpdeskArticles;
@@ -88,13 +88,13 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
   let tmp4 = defaultSelection;
   let obj = defaultSelection(1502);
   importDefault = obj.useNavigation();
-  let obj2 = defaultSelection(11144);
+  let obj2 = defaultSelection(11201);
   const nativeGiftContext = obj2.useNativeGiftContext();
   ({ onPurchase: c2, isPurchasing, allRewards: c3, claimableRewards } = nativeGiftContext);
   const selectedGiftingPromotionReward = nativeGiftContext.selectedGiftingPromotionReward;
   const setSelectedGiftingPromotionReward = nativeGiftContext.setSelectedGiftingPromotionReward;
   ({ setCurrentAnalyticsStep: c7, productId } = nativeGiftContext);
-  const obj3 = defaultSelection(9280);
+  const obj3 = defaultSelection(9337);
   const canPurchaseIAP = obj3.useCanPurchaseIAP(productId);
   let items = [c7];
   const obj4 = defaultSelection(504);
@@ -128,7 +128,7 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
       setSelectedGiftingPromotionReward(claimableRewards[0]);
     }
   }, items2);
-  const tmp4Result4 = tmp4(11621);
+  const tmp4Result4 = tmp4(11678);
   const product = tmp4Result4.useFetchCollectiblesProduct(selectedGiftingPromotionReward).product;
   const tmp14 = null != product && product.items.length > 0;
   const intl = tmp4(1112).intl;
@@ -143,14 +143,14 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
   if (tmp10 && null == selectedGiftingPromotionReward) {
     str = "primary";
   }
-  tmp4(11164);
+  tmp4(11221);
   if (stateFromStores != null) {
     const asset = stateFromStores.asset;
   }
   const obj5 = { style: tmp3.container, children: null };
   if (tmp10 && null == selectedGiftingPromotionReward) {
     if (null != claimableRewards && claimableRewards.length > 0) {
-      const obj6 = { style: tmp3.promoDetails, imageUrl: tmp17, title: intl4.string(_modDef2912["7yaXr8"]), subtitle: intl5.string(_modDef2912.QojGXK) };
+      const obj6 = { style: tmp3.promoDetails, imageUrl: tmp17, title: intl4.string(_modDef2931["7yaXr8"]), subtitle: intl5.string(_modDef2931.QojGXK) };
       const tmpResult = PremiumGiftPromotionDetailsDefault;
       intl4 = tmp4(1112).intl;
       intl5 = tmp4(1112).intl;
@@ -160,7 +160,7 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
     let tmp30 = !tmp11;
     if (tmp30) {
       const obj7 = { variant: "body-sm/normal", children: format(hYoGUM, obj8) };
-      const Text = tmp4(5635).Text;
+      const Text = tmp4(5692).Text;
       const intl6 = tmp4(1112).intl;
       format = intl6.format;
       obj8 = { paidURL: tmpResult3.getArticleURL(HelpdeskArticles.PAID_TERMS) };
@@ -171,7 +171,7 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
     items3[1] = tmp30;
     const obj9 = { loading: isPurchasing, variant: str, text: stringResult, disabled: tmp34, onPress };
     tmp34 = !canPurchaseIAP;
-    const Button = tmp4(5642).Button;
+    const Button = tmp4(5699).Button;
     const tmp33 = closure_9;
     if (canPurchaseIAP) {
       tmp34 = isPurchasing;
@@ -191,7 +191,7 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
               const navigate = navigation.navigate;
               const obj2 = { defaultHighlightedReward: defaultSelection, allRewards: items, claimableRewards: items1, onSelect };
               items = c3;
-              const REWARD_SELECT = tmp(11116).PremiumGiftScreens.REWARD_SELECT;
+              const REWARD_SELECT = tmp(11173).PremiumGiftScreens.REWARD_SELECT;
               if (c3 == null) {
                 items = [];
               }
@@ -231,7 +231,7 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
                     const navigate = navigation.navigate;
                     const obj = { defaultHighlightedReward: tmp, allRewards: items, claimableRewards: items1, onSelect };
                     items = c3;
-                    const REWARD_SELECT = tmp4(11116).PremiumGiftScreens.REWARD_SELECT;
+                    const REWARD_SELECT = tmp4(11173).PremiumGiftScreens.REWARD_SELECT;
                     if (c3 == null) {
                       items = [];
                     }
@@ -254,17 +254,17 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
         if (!(null != claimableRewards && 1 === claimableRewards.length)) {
           const intl2 = tmp4(1112).intl;
           const obj11 = { rewardName: product.name };
-          formatToPlainStringResult = intl2.formatToPlainString(_modDef2912.qbJihM, obj11);
+          formatToPlainStringResult = intl2.formatToPlainString(_modDef2931.qbJihM, obj11);
         }
         const obj12 = { style: tmp3.previewDetails, product, title: intl3.string(tmp4(1112).t.Rh4oem), subtitle: name };
-        const PremiumGiftPromotionCollectibleRewardDetails = tmp4(11166).PremiumGiftPromotionCollectibleRewardDetails;
+        const PremiumGiftPromotionCollectibleRewardDetails = tmp4(11223).PremiumGiftPromotionCollectibleRewardDetails;
         intl3 = tmp4(1112).intl;
         name = undefined;
         if (product != null) {
           name = product.name;
         }
-        items5 = [closure_9(PremiumGiftPromotionCollectibleRewardDetails, obj12), !tmp9 && closure_9(tmp4(9625).PencilIcon, { size: "sm" })];
-        !(null != claimableRewards && 1 === claimableRewards.length) && closure_9(tmp4(9625).PencilIcon, { size: "sm" });
+        items5 = [closure_9(PremiumGiftPromotionCollectibleRewardDetails, obj12), !tmp9 && closure_9(tmp4(9682).PencilIcon, { size: "sm" })];
+        !(null != claimableRewards && 1 === claimableRewards.length) && closure_9(tmp4(9682).PencilIcon, { size: "sm" });
         tmp21Result = tmp18(tmp23, obj10);
       }
     }
@@ -278,7 +278,7 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
     if (str2 == null) {
       str2 = "";
     }
-    tmp4Result6 = tmp4(11158);
+    tmp4Result6 = tmp4(11215);
     tmp21Result = tmp21(tmpResult4, obj13);
   }
 };

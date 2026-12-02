@@ -1,24 +1,24 @@
-// Module ID: 13051
-// Function ID: 13052
+// Module ID: 13108
+// Function ID: 13109
 // Name: PortalKeyboardBottomSheet
-// Dependencies: [32, 19, 17, 10276, 21, 1380, 5044, 575, 8491, 5274, 1655, 13052, 5105, 5604, 13053, 504, 5276, 5260, 6964, 1708, 2020, 5605, 5608, 1630, 1496, 5236, 5216, 6107, 9580, 5618, 2]
+// Dependencies: [32, 19, 17, 10333, 21, 1380, 5101, 575, 8548, 5331, 1655, 13109, 5162, 5661, 13110, 504, 5333, 5317, 7021, 1708, 2020, 5662, 5665, 1630, 1496, 5293, 5273, 6164, 9637, 5675, 2]
 // Exports: default
 
-// Module 13051 (PortalKeyboardBottomSheet)
+// Module 13108 (PortalKeyboardBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef1655 from "module_1655" /* 1655 */;
-import HapticUtils from "HapticUtils" /* 5260 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5274 */;
-import BottomSheetModal from "BottomSheetModal" /* 5276 */;
-import isChannelFocused from "isChannelFocused" /* 6964 */;
-import native from "native" /* 8491 */;
+import HapticUtils from "HapticUtils" /* 5317 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5331 */;
+import BottomSheetModal from "BottomSheetModal" /* 5333 */;
+import isChannelFocused from "isChannelFocused" /* 7021 */;
+import native from "native" /* 8548 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import NativeMenuStore from "NativeMenuStore" /* 10276 */;
+import NativeMenuStore from "NativeMenuStore" /* 10333 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let Platform;

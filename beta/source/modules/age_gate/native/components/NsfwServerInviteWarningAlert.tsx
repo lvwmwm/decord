@@ -1,14 +1,14 @@
-// Module ID: 12163
-// Function ID: 12164
+// Module ID: 12220
+// Function ID: 12221
 // Name: NsfwServerInviteWarningAlert
-// Dependencies: [19, 21, 6053, 12164, 7871, 6829, 6053, 1112, 1265, 6049, 2]
+// Dependencies: [19, 21, 6110, 12221, 7928, 6886, 6110, 1112, 1265, 6106, 2]
 // Exports: showNsfwServerInviteWarningAlert
 
-// Module 12163 (NsfwServerInviteWarningAlert)
+// Module 12220 (NsfwServerInviteWarningAlert)
 import Fragment from "Fragment" /* 21 */;
-import useAlertStore from "useAlertStore" /* 6049 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6829 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7871 */;
+import useAlertStore from "useAlertStore" /* 6106 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6886 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7928 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

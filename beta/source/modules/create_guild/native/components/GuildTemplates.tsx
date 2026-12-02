@@ -1,26 +1,26 @@
-// Module ID: 13714
-// Function ID: 13715
+// Module ID: 13771
+// Function ID: 13772
 // Name: GuildTemplates
-// Dependencies: [32, 19, 17, 13711, 7336, 1071, 21, 5044, 5598, 575, 5635, 1112, 1502, 1630, 5642, 13686, 1257, 13281, 13715, 7481, 6141, 2]
+// Dependencies: [32, 19, 17, 13768, 7393, 1071, 21, 5101, 5655, 575, 5692, 1112, 1502, 1630, 5699, 13743, 1257, 13338, 13772, 7538, 6198, 2]
 // Exports: default
 
-// Module 13714 (GuildTemplates)
+// Module 13771 (GuildTemplates)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import NavigatorConstants from "NavigatorConstants" /* 5598 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import ListSelectionItemDefault from "ListSelectionItem" /* 13281 */;
-import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13686 */;
-import CreateGuildIcons from "CreateGuildIcons" /* 13715 */;
+import NavigatorConstants from "NavigatorConstants" /* 5655 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import ListSelectionItemDefault from "ListSelectionItem" /* 13338 */;
+import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13743 */;
+import CreateGuildIcons from "CreateGuildIcons" /* 13772 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CreateGuildConstants_mod from "create_guild/CreateGuildConstants" /* 13711 */;
-import CreateGuildConstants_mod2 from "CreateGuildConstants" /* 7336 */;
+import CreateGuildConstants_mod from "create_guild/CreateGuildConstants" /* 13768 */;
+import CreateGuildConstants_mod2 from "CreateGuildConstants" /* 7393 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -88,7 +88,7 @@ function GuildTemplatesJoinFooter(trigger) {
   items1 = [tmp.footerSafeAreaContainer, { paddingBottom: bottom }];
   obj3 = { style: tmp.footerContainer, children: items2 };
   let obj4 = { style: tmp.footerTitle, accessibilityRole: "header", variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl3.string(tmp2(1112).t["N+Mi/U"]) };
-  const Text = tmp2(5635).Text;
+  const Text = tmp2(5692).Text;
   intl3 = tmp2(1112).intl;
   items2 = [closure_14(Text, obj4), ];
   const obj5 = {
@@ -109,7 +109,7 @@ function GuildTemplatesJoinFooter(trigger) {
       closure_2.push(constants.JOIN_SERVER, {});
     }
   };
-  items2[1] = closure_14(tmp2(5642).Button, obj5);
+  items2[1] = closure_14(tmp2(5699).Button, obj5);
   return closure_14(closure_5, obj2);
 }
 function GuildTemplatesItem(guildTemplate) {

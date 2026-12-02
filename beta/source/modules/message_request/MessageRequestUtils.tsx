@@ -1,13 +1,13 @@
-// Module ID: 6975
-// Function ID: 6976
+// Module ID: 7032
+// Function ID: 7033
 // Name: MessageRequestUtils
-// Dependencies: [6947, 6948, 11, 2]
+// Dependencies: [7004, 7005, 11, 2]
 // Exports: filterOutMessageRequestsAndSpam, filterOutMessageRequestsAndSpamById, isMessageRequestOrSpamRequest, shouldShowMessageRequests
 
-// Module 6975 (MessageRequestUtils)
+// Module 7032 (MessageRequestUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import MessageRequestStore from "MessageRequestStore" /* 6947 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 6948 */;
+import MessageRequestStore from "MessageRequestStore" /* 7004 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 7005 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/message_request/MessageRequestUtils.tsx");

@@ -1,14 +1,14 @@
-// Module ID: 9707
-// Function ID: 9708
+// Module ID: 9764
+// Function ID: 9765
 // Name: UserSquareIcon
-// Dependencies: [19, 21, 575, 5730, 9708, 2]
+// Dependencies: [19, 21, 575, 5787, 9765, 2]
 // Exports: UserSquareIcon
 
-// Module 9707 (UserSquareIcon)
+// Module 9764 (UserSquareIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 9708 */;
+import BaseIconImage2 from "BaseIconImage" /* 5787 */;
+import AssetRegistry from "AssetRegistry" /* 9765 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

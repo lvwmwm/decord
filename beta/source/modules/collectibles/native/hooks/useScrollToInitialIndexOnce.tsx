@@ -1,10 +1,10 @@
-// Module ID: 17512
-// Function ID: 17513
+// Module ID: 17568
+// Function ID: 17569
 // Name: react
 // Dependencies: [19, 2]
 // Exports: useScrollToInitialIndexOnce
 
-// Module 17512 (react)
+// Module 17568 (react)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

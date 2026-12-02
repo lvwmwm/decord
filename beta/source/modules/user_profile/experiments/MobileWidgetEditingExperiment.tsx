@@ -1,10 +1,10 @@
-// Module ID: 14998
-// Function ID: 14999
+// Module ID: 15055
+// Function ID: 15056
 // Name: MobileWidgetEditingExperiment
 // Dependencies: [1452, 2]
 // Exports: useIsMobileWidgetEditingEnabled
 
-// Module 14998 (MobileWidgetEditingExperiment)
+// Module 15055 (MobileWidgetEditingExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 15598
-// Function ID: 15599
+// Module ID: 15655
+// Function ID: 15656
 // Name: Tooltip
-// Dependencies: [19, 17, 1071, 21, 5044, 575, 1256, 5635, 1187, 2]
+// Dependencies: [19, 17, 1071, 21, 5101, 575, 1256, 5692, 1187, 2]
 // Exports: default
 
-// Module 15598 (Tooltip)
+// Module 15655 (Tooltip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

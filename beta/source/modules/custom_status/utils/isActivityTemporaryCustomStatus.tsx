@@ -1,11 +1,11 @@
-// Module ID: 17811
-// Function ID: 17812
+// Module ID: 17867
+// Function ID: 17868
 // Name: isActivityTemporaryCustomStatus
-// Dependencies: [6016, 2]
+// Dependencies: [6073, 2]
 // Exports: isActivityTemporaryCustomStatus
 
-// Module 17811 (isActivityTemporaryCustomStatus)
-import ActivityTypes from "ActivityTypes" /* 6016 */;
+// Module 17867 (isActivityTemporaryCustomStatus)
+import ActivityTypes from "ActivityTypes" /* 6073 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/custom_status/utils/isActivityTemporaryCustomStatus.tsx");

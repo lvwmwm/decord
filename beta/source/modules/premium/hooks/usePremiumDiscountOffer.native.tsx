@@ -1,10 +1,10 @@
-// Module ID: 9159
-// Function ID: 9160
+// Module ID: 9216
+// Function ID: 9217
 // Name: usePremiumDiscountOffer
-// Dependencies: [2, 9160]
+// Dependencies: [2, 9217]
 
-// Module 9159 (usePremiumDiscountOffer)
-import hooks_usePremiumDiscountOffer from "hooks/usePremiumDiscountOffer" /* 9160 */;
+// Module 9216 (usePremiumDiscountOffer)
+import hooks_usePremiumDiscountOffer from "hooks/usePremiumDiscountOffer" /* 9217 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/hooks/usePremiumDiscountOffer.native.tsx");

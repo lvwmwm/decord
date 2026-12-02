@@ -1,9 +1,9 @@
-// Module ID: 17394
-// Function ID: 17395
+// Module ID: 17451
+// Function ID: 17452
 // Name: PhoenixSwitchEntrypointExperiment
 // Dependencies: [1452, 2]
 
-// Module 17394 (PhoenixSwitchEntrypointExperiment)
+// Module 17451 (PhoenixSwitchEntrypointExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

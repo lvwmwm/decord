@@ -1,18 +1,18 @@
-// Module ID: 15946
-// Function ID: 15947
+// Module ID: 16003
+// Function ID: 16004
 // Name: commands/activities
-// Dependencies: [5, 5798, 1071, 7873, 15882, 5782, 15907, 7645, 10430, 7639, 6940, 7678, 8139, 7874, 10048, 5794, 2]
+// Dependencies: [5, 5855, 1071, 7930, 15939, 5839, 15964, 7702, 10487, 7696, 6997, 7735, 8196, 7931, 10105, 5851, 2]
 
-// Module 15946 (commands/activities)
-import OAuth2Scopes from "OAuth2Scopes" /* 5782 */;
-import RPCErrorDefault from "RPCError" /* 7645 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
-import validateOpenInviteDialog from "validateOpenInviteDialog" /* 15907 */;
+// Module 16003 (commands/activities)
+import OAuth2Scopes from "OAuth2Scopes" /* 5839 */;
+import RPCErrorDefault from "RPCError" /* 7702 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 7930 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10487 */;
+import validateOpenInviteDialog from "validateOpenInviteDialog" /* 15964 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import Constants_mod from "Constants" /* 5798 */;
+import Constants_mod from "Constants" /* 5855 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15882 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15939 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c4;
@@ -49,7 +49,7 @@ let obj2 = {
     } else {
       const obj3 = { source: constants.ACTIVITY_INVITE, targetApplicationId: id };
       id = socket.application.id;
-      const showInstantInviteActionSheet = tmp(10430).showInstantInviteActionSheet;
+      const showInstantInviteActionSheet = tmp(10487).showInstantInviteActionSheet;
       instant_invite_InstantInviteUtils;
       const result1 = showInstantInviteActionSheet(tmp4, obj3);
     }

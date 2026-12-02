@@ -1,15 +1,15 @@
-// Module ID: 16940
-// Function ID: 16941
+// Module ID: 16997
+// Function ID: 16998
 // Name: CircleMinusIcon
-// Dependencies: [19, 17, 21, 575, 5730, 16941, 16942, 2]
+// Dependencies: [19, 17, 21, 575, 5787, 16998, 16999, 2]
 // Exports: CircleMinusIcon
 
-// Module 16940 (CircleMinusIcon)
+// Module 16997 (CircleMinusIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage3 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 16941 */;
-import AssetRegistry2 from "AssetRegistry" /* 16942 */;
+import BaseIconImage3 from "BaseIconImage" /* 5787 */;
+import AssetRegistry from "AssetRegistry" /* 16998 */;
+import AssetRegistry2 from "AssetRegistry" /* 16999 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

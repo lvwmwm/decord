@@ -1,8 +1,8 @@
-// Module ID: 6451
-// Function ID: 6452
+// Module ID: 6508
+// Function ID: 6509
 // Dependencies: [2]
 
-// Module 6451
+// Module 6508
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/base/chrome.png.js");

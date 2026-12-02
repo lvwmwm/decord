@@ -1,14 +1,14 @@
-// Module ID: 6994
-// Function ID: 6995
+// Module ID: 7051
+// Function ID: 7052
 // Name: openQuarantineModeInfoModal
-// Dependencies: [19, 17, 21, 5229, 6048, 6995, 2121, 2]
+// Dependencies: [19, 17, 21, 5286, 6105, 7052, 2121, 2]
 // Exports: default
 
-// Module 6994 (openQuarantineModeInfoModal)
+// Module 7051 (openQuarantineModeInfoModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import ChatInputUtils from "ChatInputUtils" /* 5229 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
+import ChatInputUtils from "ChatInputUtils" /* 5286 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6105 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

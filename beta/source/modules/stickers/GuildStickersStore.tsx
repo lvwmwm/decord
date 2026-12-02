@@ -1,16 +1,16 @@
-// Module ID: 6929
-// Function ID: 6930
+// Module ID: 6986
+// Function ID: 6987
 // Name: GuildStickersStore
-// Dependencies: [32, 4909, 4916, 4915, 6781, 4990, 4919, 2]
+// Dependencies: [32, 4966, 4973, 4972, 6838, 5047, 4976, 2]
 
-// Module 6929 (GuildStickersStore)
-import js_shim_PlainRecord from "js_shim/PlainRecord" /* 4909 */;
-import LibdiscoreStore2 from "LibdiscoreStore" /* 4916 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 4919 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 4990 */;
-import StickersTypes from "StickersTypes" /* 6781 */;
+// Module 6986 (GuildStickersStore)
+import js_shim_PlainRecord from "js_shim/PlainRecord" /* 4966 */;
+import LibdiscoreStore2 from "LibdiscoreStore" /* 4973 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 4976 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5047 */;
+import StickersTypes from "StickersTypes" /* 6838 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import size from "module_2" /* 2 */;
 
 let map, set;
@@ -34,12 +34,12 @@ function deriveStickerMetadata(arg0, tags) {
   let trimmed;
   let trimmed1;
   const items = [];
-  let obj = { type: items(6781).StickerMetadataTypes.STICKER_NAME, value: trimmed.toLocaleLowerCase() };
+  let obj = { type: items(6838).StickerMetadataTypes.STICKER_NAME, value: trimmed.toLocaleLowerCase() };
   const str2 = tags.name;
   trimmed = str2.trim();
   items.push(obj);
   if (null != tags.tags) {
-    const obj2 = { type: items(6781).StickerMetadataTypes.TAG, value: trimmed1.toLocaleLowerCase() };
+    const obj2 = { type: items(6838).StickerMetadataTypes.TAG, value: trimmed1.toLocaleLowerCase() };
     trimmed1 = str.trim();
     items.push(obj2);
     const guild = GuildStore.getGuild(arg0);
@@ -50,7 +50,7 @@ function deriveStickerMetadata(arg0, tags) {
       const tmp5 = null != toLocaleLowerCaseResult && "" !== toLocaleLowerCaseResult;
       if (tmp5) {
         const push = items.push;
-        const obj3 = { type: items(6781).StickerMetadataTypes.GUILD_NAME, value: toLocaleLowerCaseResult };
+        const obj3 = { type: items(6838).StickerMetadataTypes.GUILD_NAME, value: toLocaleLowerCaseResult };
         push(obj3);
       }
     }
@@ -58,7 +58,7 @@ function deriveStickerMetadata(arg0, tags) {
     const byName = obj5.getByName(str);
     if (null != byName) {
       const push2 = items.push;
-      const obj4 = { type: items(6781).StickerMetadataTypes.CORRELATED_EMOJI, value: byName.surrogates };
+      const obj4 = { type: items(6838).StickerMetadataTypes.CORRELATED_EMOJI, value: byName.surrogates };
       push2(obj4);
       byName.forEachDiversity((surrogates) => {
         const obj = { type: StickersTypes.StickerMetadataTypes.CORRELATED_EMOJI, value: surrogates.surrogates };

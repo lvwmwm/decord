@@ -1,11 +1,11 @@
-// Module ID: 19969
-// Function ID: 19970
+// Module ID: 20026
+// Function ID: 20027
 // Name: DefaultKeywordListTriggerFields
-// Dependencies: [19, 12531, 21, 6141, 1112, 19970, 7182, 19971, 2]
+// Dependencies: [19, 12588, 21, 6198, 1112, 20027, 7239, 20028, 2]
 // Exports: default
 
-// Module 19969 (DefaultKeywordListTriggerFields)
-import Constants from "Constants" /* 12531 */;
+// Module 20026 (DefaultKeywordListTriggerFields)
+import Constants from "Constants" /* 12588 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -48,7 +48,7 @@ export default function DefaultKeywordListTriggerFields(rule) {
           const tmp4 = arg0;
           if (tmp4) {
             const items = [];
-            items[HermesBuiltin.arraySpread(items, filter((arg0) => arg0 !== items), 0)] = tmp2;
+            items[HermesBuiltin.arraySpread(items, filter((arg0) => arg0 !== closure_0), 0)] = tmp2;
             found = items;
           } else {
             found = filter((arg0) => arg0 !== closure_0);

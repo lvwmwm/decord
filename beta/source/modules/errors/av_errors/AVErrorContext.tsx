@@ -1,16 +1,16 @@
-// Module ID: 20388
-// Function ID: 20389
+// Module ID: 20446
+// Function ID: 20447
 // Name: AVErrorContext
-// Dependencies: [2133, 5852, 4947, 8405, 5869, 6817, 2]
+// Dependencies: [2133, 5909, 5004, 8462, 5926, 6874, 2]
 // Exports: getCommonErrorContext, getStreamErrorContext, getVoiceChannelErrorContext
 
-// Module 20388 (AVErrorContext)
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5869 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
+// Module 20446 (AVErrorContext)
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5926 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 6874 */;
 import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8405 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8462 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/errors/av_errors/AVErrorContext.tsx");

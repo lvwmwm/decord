@@ -1,10 +1,10 @@
-// Module ID: 12622
-// Function ID: 12623
+// Module ID: 12679
+// Function ID: 12680
 // Name: getSoundboardEmojiUrl
 // Dependencies: [1414, 2]
 // Exports: default
 
-// Module 12622 (getSoundboardEmojiUrl)
+// Module 12679 (getSoundboardEmojiUrl)
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import size from "module_2" /* 2 */;
 

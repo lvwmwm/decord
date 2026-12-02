@@ -1,19 +1,19 @@
-// Module ID: 18724
-// Function ID: 18725
+// Module ID: 18780
+// Function ID: 18781
 // Name: ConjureContextBoundaryRow
-// Dependencies: [19, 17, 21, 5044, 575, 18519, 12118, 5635, 6049, 6053, 1112, 4246, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 18575, 12175, 5692, 6106, 6110, 1112, 4284, 2]
 // Exports: default
 
-// Module 18724 (ConjureContextBoundaryRow)
+// Module 18780 (ConjureContextBoundaryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import useAlertStore from "useAlertStore" /* 6049 */;
-import AlertModal2 from "AlertModal" /* 6053 */;
+import _modDef4284 from "module_4284" /* 4284 */;
+import useAlertStore from "useAlertStore" /* 6106 */;
+import AlertModal2 from "AlertModal" /* 6110 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -50,7 +50,7 @@ export default function ConjureContextBoundaryRow(arg0) {
   let action;
   ({ projectId, contextSwitch } = arg0);
   const tmp = closure_7();
-  let obj = action(18519);
+  let obj = action(18575);
   const conjureContextSwitchRow = obj.useConjureContextSwitchRow(projectId, contextSwitch);
   if (null == conjureContextSwitchRow) {
     return null;
@@ -62,10 +62,10 @@ export default function ConjureContextBoundaryRow(arg0) {
     items = [closure_4(View, obj4), , ];
     const obj5 = { style: tmp.contextLabel, accessible: true, accessibilityRole: "header", children: items1 };
     const obj6 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    const ChatPlusIcon = tmp2(12118).ChatPlusIcon;
+    const ChatPlusIcon = tmp2(12175).ChatPlusIcon;
     items1 = [closure_4(ChatPlusIcon, obj6), ];
     const obj7 = { variant: "body-xs/semibold", color: "text-default", children: conjureContextSwitchRow.label };
-    items1[1] = closure_4(action(5635).Text, obj7);
+    items1[1] = closure_4(action(5692).Text, obj7);
     items[1] = closure_5(View, obj5);
     const obj8 = { style: tmp.contextLine };
     items[2] = closure_4(View, obj8);
@@ -74,11 +74,11 @@ export default function ConjureContextBoundaryRow(arg0) {
     items3 = [conjureContextSwitchRow.body, ];
     let tmp8Result = null;
     const obj9 = { style: tmp.contextText, accessibilityLiveRegion: "polite", children: items5 };
-    const Text2 = tmp2(5635).Text;
+    const Text2 = tmp2(5692).Text;
     if (null != action) {
       const tmp5 = closure_6;
       let str = "text-link";
-      const Text = tmp2(5635).Text;
+      const Text = tmp2(5692).Text;
       if (action.disabled) {
         str = "text-muted";
       }
@@ -100,13 +100,13 @@ export default function ConjureContextBoundaryRow(arg0) {
               const onPress = action.onPress;
               if (action.confirm) {
                 const openAlert = useAlertStore.openAlert;
-                const obj = { title: intl.string(_modDef4246["i+xjZM"]), content: intl2.string(_modDef4246.fMBZmD), actions: hasOwnProperty(metroRequire, obj2) };
+                const obj = { title: intl.string(_modDef4284["i+xjZM"]), content: intl2.string(_modDef4284.fMBZmD), actions: hasOwnProperty(metroRequire, obj2) };
                 useAlertStore;
                 const AlertModal = AlertModal2.AlertModal;
                 intl = intl5.intl;
                 intl2 = intl5.intl;
                 obj2 = { children: items };
-                const obj3 = { variant: "destructive", text: intl3.string(_modDef4246.i5f3Uo), onPress };
+                const obj3 = { variant: "destructive", text: intl3.string(_modDef4284.i5f3Uo), onPress };
                 const AlertActionButton = AlertModal2.AlertActionButton;
                 intl3 = intl5.intl;
                 items = [React3(AlertActionButton, obj3), ];
@@ -132,7 +132,7 @@ export default function ConjureContextBoundaryRow(arg0) {
     let tmp10Result = null;
     if (null != conjureContextSwitchRow.note) {
       const obj14 = { variant: "body-xs/normal", color: "text-muted", style: tmp.contextCentered, children: conjureContextSwitchRow.note };
-      tmp10Result = tmp10(tmp2(5635).Text, obj14);
+      tmp10Result = tmp10(tmp2(5692).Text, obj14);
     }
     items5[1] = tmp10Result;
     items2[1] = closure_5(View, obj9);

@@ -1,13 +1,13 @@
-// Module ID: 5769
-// Function ID: 5770
+// Module ID: 5826
+// Function ID: 5827
 // Name: ExperimentManager
-// Dependencies: [5661, 5662, 572, 2]
+// Dependencies: [5718, 5719, 572, 2]
 // Exports: overrideBucket, registerGuildExperiment, registerUserExperiment, trackExposureToExperiment
 
-// Module 5769 (ExperimentManager)
+// Module 5826 (ExperimentManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ExperimentStore2 from "ExperimentStore" /* 5661 */;
-import ExperimentConstants from "ExperimentConstants" /* 5662 */;
+import ExperimentStore2 from "ExperimentStore" /* 5718 */;
+import ExperimentConstants from "ExperimentConstants" /* 5719 */;
 import size from "module_2" /* 2 */;
 
 const ExperimentStore = ExperimentStore2;

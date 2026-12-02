@@ -1,26 +1,26 @@
-// Module ID: 19310
-// Function ID: 19311
+// Module ID: 19366
+// Function ID: 19367
 // Name: PremiumDiscountOfferActionSheetContent
-// Dependencies: [19, 17, 1390, 21, 5044, 575, 12418, 1112, 14732, 7141, 8130, 2175, 17337, 5635, 17341, 5642, 9638, 2]
+// Dependencies: [19, 17, 1390, 21, 5101, 575, 12475, 1112, 14789, 7198, 8187, 2175, 17394, 5692, 17398, 5699, 9695, 2]
 
-// Module 19310 (PremiumDiscountOfferActionSheetContent)
+// Module 19366 (PremiumDiscountOfferActionSheetContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1112 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import PremiumUtils from "PremiumUtils" /* 2175 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import FolderIcon from "FolderIcon" /* 7141 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8130 */;
-import NitroWheelIcon2 from "NitroWheelIcon" /* 9638 */;
-import UserIcon from "UserIcon" /* 12418 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 14732 */;
-import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 17337 */;
-import PremiumPerksListDefault from "PremiumPerksList" /* 17341 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import components_Button_Button from "components/Button/Button" /* 5699 */;
+import FolderIcon from "FolderIcon" /* 7198 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8187 */;
+import NitroWheelIcon2 from "NitroWheelIcon" /* 9695 */;
+import UserIcon from "UserIcon" /* 12475 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 14789 */;
+import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 17394 */;
+import PremiumPerksListDefault from "PremiumPerksList" /* 17398 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

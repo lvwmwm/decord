@@ -1,9 +1,9 @@
-// Module ID: 15179
-// Function ID: 15180
+// Module ID: 15236
+// Function ID: 15237
 // Name: WidgetRecord
 // Dependencies: [1408, 2]
 
-// Module 15179 (WidgetRecord)
+// Module 15236 (WidgetRecord)
 import Record from "Record" /* 1408 */;
 import size_mod from "module_2" /* 2 */;
 

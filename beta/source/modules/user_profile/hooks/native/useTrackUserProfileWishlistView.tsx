@@ -1,12 +1,12 @@
-// Module ID: 15067
-// Function ID: 15068
+// Module ID: 15124
+// Function ID: 15125
 // Name: useTrackUserProfileWishlistView
-// Dependencies: [19, 11118, 504, 2]
+// Dependencies: [19, 11175, 504, 2]
 // Exports: default
 
-// Module 15067 (useTrackUserProfileWishlistView)
+// Module 15124 (useTrackUserProfileWishlistView)
 import react from "react" /* 19 */;
-import WishlistStore from "WishlistStore" /* 11118 */;
+import WishlistStore from "WishlistStore" /* 11175 */;
 import size from "module_2" /* 2 */;
 
 let c2;

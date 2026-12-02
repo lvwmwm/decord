@@ -1,13 +1,13 @@
-// Module ID: 7618
-// Function ID: 7619
+// Module ID: 7675
+// Function ID: 7676
 // Name: GuildRoleSubscriptionSettingUtils
-// Dependencies: [4911, 4976, 1388, 1071, 504, 7619, 7611, 2]
+// Dependencies: [4968, 5033, 1388, 1071, 504, 7676, 7668, 2]
 // Exports: canManageGuildRoleSubscriptions, canSeeGuildRoleSubscriptionSettings, canSeeGuildRoleSubscriptionSettingsContent, getGuildRoleSubscriptionSettingsVisibility, useCanManageGuildRoleSubscriptions, useCanSeeGuildRoleSubscriptionSettings
 
-// Module 7618 (GuildRoleSubscriptionSettingUtils)
-import GuildRecord from "GuildRecord" /* 4911 */;
-import CreatorMonetizationEligibilityExperimentUtils from "CreatorMonetizationEligibilityExperimentUtils" /* 7619 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+// Module 7675 (GuildRoleSubscriptionSettingUtils)
+import GuildRecord from "GuildRecord" /* 4968 */;
+import CreatorMonetizationEligibilityExperimentUtils from "CreatorMonetizationEligibilityExperimentUtils" /* 7676 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -17,7 +17,7 @@ let _require;
 
 let hasOwnProperty;
 let metroRequire;
-const f91824 = () => {
+const f92031 = () => {
   const canResult = null != guild && PermissionStore.can(metroRequire.ADMINISTRATOR, tmp);
   return canResult;
 };
@@ -70,7 +70,7 @@ function useGuildRoleSubscriptionSettingsVisibility(stateFromStores) {
   const obj = require("get initialized");
   const items = [PermissionStore];
   const items1 = [stateFromStores];
-  stateFromStores = obj.useStateFromStores(items, f91824, items1);
+  stateFromStores = obj.useStateFromStores(items, f92031, items1);
   const items2 = [UserStore];
   const obj2 = require("get initialized");
   const stateFromStores1 = obj2.useStateFromStores(items2, () => {
@@ -165,7 +165,7 @@ export function useCanManageGuildRoleSubscriptions(guild) {
   const items = [PermissionStore];
   const items1 = [guild];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f91824, items1);
+  return obj.useStateFromStores(items, f92031, items1);
 }
 export function canManageGuildRoleSubscriptions(stateFromStores) {
   const canResult = null != stateFromStores && PermissionStore.can(metroRequire.ADMINISTRATOR, stateFromStores);

@@ -1,9 +1,9 @@
-// Module ID: 4903
-// Function ID: 4904
+// Module ID: 4960
+// Function ID: 4961
 // Name: ForumLayout
 // Dependencies: [2]
 
-// Module 4903 (ForumLayout)
+// Module 4960 (ForumLayout)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set([0, 1, 2]) };

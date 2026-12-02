@@ -1,10 +1,10 @@
-// Module ID: 16608
-// Function ID: 16609
+// Module ID: 16665
+// Function ID: 16666
 // Name: BountiesShopCarouselExperiment
 // Dependencies: [1452, 2]
 // Exports: getBountiesEntryPointButtonVariant
 
-// Module 16608 (BountiesShopCarouselExperiment)
+// Module 16665 (BountiesShopCarouselExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

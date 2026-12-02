@@ -1,20 +1,20 @@
-// Module ID: 11230
-// Function ID: 11231
+// Module ID: 11287
+// Function ID: 11288
 // Name: WishlistButton
-// Dependencies: [5, 32, 19, 17, 502, 1388, 1073, 1082, 21, 1655, 5648, 5044, 575, 5105, 7294, 5051, 5058, 5726, 1112, 5254, 1708, 5645, 5646, 11231, 9790, 504, 11221, 11225, 11233, 11220, 2]
+// Dependencies: [5, 32, 19, 17, 502, 1388, 1073, 1082, 21, 1655, 5705, 5101, 575, 5162, 7351, 5108, 5115, 5783, 1112, 5311, 1708, 5702, 5703, 11288, 9847, 504, 11278, 11282, 11290, 11277, 2]
 // Exports: default
 
-// Module 11230 (WishlistButton)
+// Module 11287 (WishlistButton)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Constants from "Constants" /* 1082 */;
 import intl3 from "intl" /* 1112 */;
 import _mod1655 from "module_1655" /* 1655 */;
-import native from "native" /* 5105 */;
-import ButtonConstants from "ButtonConstants" /* 5648 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
-import CollectiblesWishlistUtils from "CollectiblesWishlistUtils" /* 11220 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 11233 */;
+import native from "native" /* 5162 */;
+import ButtonConstants from "ButtonConstants" /* 5705 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
+import CollectiblesWishlistUtils from "CollectiblesWishlistUtils" /* 11277 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 11290 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -22,7 +22,7 @@ import react_native from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let constants2, set;

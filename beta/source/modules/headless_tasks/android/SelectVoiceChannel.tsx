@@ -1,15 +1,15 @@
-// Module ID: 20498
-// Function ID: 20499
+// Module ID: 20556
+// Function ID: 20557
 // Name: SelectVoiceChannel
-// Dependencies: [4893, 5852, 20491, 6798, 8451, 6127, 2]
+// Dependencies: [4950, 5909, 20549, 6855, 8508, 6184, 2]
 
-// Module 20498 (SelectVoiceChannel)
-import transitionToChannel from "transitionToChannel" /* 6127 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6798 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8451 */;
-import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 20491 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+// Module 20556 (SelectVoiceChannel)
+import transitionToChannel from "transitionToChannel" /* 6184 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6855 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8508 */;
+import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 20549 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/headless_tasks/android/SelectVoiceChannel.tsx");

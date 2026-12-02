@@ -1,9 +1,9 @@
-// Module ID: 8852
-// Function ID: 8853
+// Module ID: 8909
+// Function ID: 8910
 // Name: PortalViewNativeComponent
 // Dependencies: [106, 65, 2]
 
-// Module 8852 (PortalViewNativeComponent)
+// Module 8909 (PortalViewNativeComponent)
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

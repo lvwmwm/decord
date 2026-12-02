@@ -1,9 +1,9 @@
-// Module ID: 16853
-// Function ID: 16854
+// Module ID: 16910
+// Function ID: 16911
 // Name: GuildRoleSubscriptionEditStore
 // Dependencies: [560, 1264, 2]
 
-// Module 16853 (GuildRoleSubscriptionEditStore)
+// Module 16910 (GuildRoleSubscriptionEditStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

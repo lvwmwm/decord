@@ -1,14 +1,14 @@
-// Module ID: 18689
-// Function ID: 18690
+// Module ID: 18745
+// Function ID: 18746
 // Name: useConjureTipContext
-// Dependencies: [1388, 7711, 11471, 504, 18690, 18691, 18688, 18692, 7720, 18669, 18693, 2]
+// Dependencies: [1388, 7768, 11528, 504, 18746, 18747, 18744, 18748, 7777, 18725, 18749, 2]
 // Exports: default
 
-// Module 18689 (useConjureTipContext)
-import conjureTipImpressions from "conjureTipImpressions" /* 18688 */;
-import conjureTipDismissals from "conjureTipDismissals" /* 18693 */;
+// Module 18745 (useConjureTipContext)
+import conjureTipImpressions from "conjureTipImpressions" /* 18744 */;
+import conjureTipDismissals from "conjureTipDismissals" /* 18749 */;
 import UserStore from "UserStore" /* 1388 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7711 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7768 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

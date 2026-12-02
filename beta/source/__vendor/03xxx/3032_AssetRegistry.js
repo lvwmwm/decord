@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1118 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9vdmVybGF5L3dlYi92Mw==", scales: [1], hash: "1eca05ed99fdc762c7b06605b50163ed", name: "ko.messages.1eca05ed99fdc762c7b06605b50163ed.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/nitro_sounds", scales: [1], hash: "62261e37527847d0abcbf6dc84e3c3cd", name: "NitroSounds.compiled.messages", type: "jsona" });

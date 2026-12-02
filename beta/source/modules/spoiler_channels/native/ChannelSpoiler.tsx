@@ -1,26 +1,26 @@
-// Module ID: 11789
-// Function ID: 11790
+// Module ID: 11846
+// Function ID: 11847
 // Name: ChannelSpoiler
-// Dependencies: [32, 19, 17, 6934, 4893, 4915, 11790, 21, 5044, 575, 504, 5660, 11791, 6130, 6992, 5221, 7097, 5635, 1112, 6116, 7068, 6153, 11788, 6829, 2]
+// Dependencies: [32, 19, 17, 6991, 4950, 4972, 11847, 21, 5101, 575, 504, 5717, 11848, 6187, 7049, 5278, 7154, 5692, 1112, 6173, 7125, 6210, 11845, 6886, 2]
 // Exports: default
 
-// Module 11789 (ChannelSpoiler)
+// Module 11846 (ChannelSpoiler)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import RootNavigationRef from "RootNavigationRef" /* 5221 */;
-import useChannelNameDefault from "useChannelName" /* 5660 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6130 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 7068 */;
-import GatedContentDefault from "GatedContent" /* 11788 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11790 */;
+import RootNavigationRef from "RootNavigationRef" /* 5278 */;
+import useChannelNameDefault from "useChannelName" /* 5717 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6187 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 7049 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 7125 */;
+import GatedContentDefault from "GatedContent" /* 11845 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11847 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6991 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -75,7 +75,7 @@ export default function ChannelSpoiler(channelId) {
     isVocalResult = stateFromStores1.isVocal();
   }
   dependencyMap = isVocalResult;
-  setControlsMode = obj4.useContext(tmp7(11791)).setControlsMode;
+  setControlsMode = obj4.useContext(tmp7(11848)).setControlsMode;
   const items2 = [, , , ];
   ({ guildId: arr3[0], channelId: arr3[1] } = channelId);
   items2[2] = setControlsMode;
@@ -108,14 +108,14 @@ export default function ChannelSpoiler(channelId) {
     }
   }, items3);
   if (null != stateFromStores1) {
-    const tmpResult = tmp(7097);
+    const tmpResult = tmp(7154);
     channelIconComponent = tmpResult.getChannelIconComponent(stateFromStores1);
   }
   if (null != channelIconComponent) {
     let obj3 = { style: { flexDirection: "row", alignItems: "center", gap: 4, flexShrink: 1 }, children: items4 };
     items4 = [closure_10(channelIconComponent, { size: "lg", color: "mobile-text-heading-primary" }), ];
     const obj5 = { variant: "heading-xxl/semibold", color: "mobile-text-heading-primary", lineClamp: 1, style: { flexShrink: 1 }, children: tmp8 };
-    items4[1] = closure_10(tmp(5635).Text, obj5);
+    items4[1] = closure_10(tmp(5692).Text, obj5);
     stringResult = closure_11(View, obj3);
   } else {
     const intl = tmp(1112).intl;
@@ -132,14 +132,14 @@ export default function ChannelSpoiler(channelId) {
     if ("" !== str.trim()) {
       const obj6 = { spacing: 4, style: tmp4.subtitleContainer, children: items5 };
       const obj7 = { style: tmp4.subtitleMeasure, pointerEvents: "none", children: closure_10(Text2, obj8) };
-      const Stack = tmp(6116).Stack;
+      const Stack = tmp(6173).Stack;
       obj8 = { variant: "body-md/medium", maxFontSizeMultiplier: 2, onTextLayout: callback1, children: tmp7Result.parseTopic(stateFromStores1.topic, true, obj9) };
-      Text2 = tmp(5635).Text;
+      Text2 = tmp(5692).Text;
       obj9 = { channelId: stateFromStores1.id };
       tmp7Result = MarkupUtilsDefault;
       items5 = [closure_10(View, obj7), , , ];
       const obj10 = { color: "text-muted", variant: "body-md/medium", style: tmp4.subtitle, maxFontSizeMultiplier: 2, lineClamp: 3, children: tmp7Result3.parseTopic(stateFromStores1.topic, true, obj11) };
-      const Text3 = tmp(5635).Text;
+      const Text3 = tmp(5692).Text;
       obj11 = { channelId: stateFromStores1.id };
       tmp7Result3 = MarkupUtilsDefault;
       items5[1] = closure_10(Text3, obj10);
@@ -148,9 +148,9 @@ export default function ChannelSpoiler(channelId) {
       const tmp26 = View;
       if (first) {
         const obj12 = { onPress: callback2, accessibilityRole: "button", children: closure_10(Text, obj13) };
-        const PressableHighlight = tmp(6153).PressableHighlight;
+        const PressableHighlight = tmp(6210).PressableHighlight;
         obj13 = { variant: "body-sm/medium", color: "text-brand", style: { textDecorationLine: "underline" }, children: intl2.string(tmp(1112).t["/QvRak"]) };
-        Text = tmp(5635).Text;
+        Text = tmp(5692).Text;
         intl2 = tmp(1112).intl;
         tmp25Result = tmp25(PressableHighlight, obj12);
       }
@@ -161,7 +161,7 @@ export default function ChannelSpoiler(channelId) {
     }
   }
   const obj15 = {
-    modalType: tmp(6829).NsfwSpaceWarningModalType.SPOILER_CHANNEL,
+    modalType: tmp(6886).NsfwSpaceWarningModalType.SPOILER_CHANNEL,
     onAgree: function handleAgree() {
       const obj = GuildActionCreatorsDefault;
       obj.spoilerAgree(channelId.channelId);

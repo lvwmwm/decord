@@ -1,13 +1,13 @@
-// Module ID: 7275
-// Function ID: 7276
+// Module ID: 7332
+// Function ID: 7333
 // Name: TextInput/TextInput
-// Dependencies: [109, 19, 21, 5107, 7276, 7282, 7277, 2]
+// Dependencies: [109, 19, 21, 5164, 7333, 7339, 7334, 2]
 // Exports: TextInput
 
-// Module 7275 (TextInput/TextInput)
+// Module 7332 (TextInput/TextInput)
 import Fragment from "Fragment" /* 21 */;
-import useFieldLabelA11yNative from "useFieldLabelA11yNative" /* 5107 */;
-import getRequiredFieldA11yName from "getRequiredFieldA11yName" /* 7277 */;
+import useFieldLabelA11yNative from "useFieldLabelA11yNative" /* 5164 */;
+import getRequiredFieldA11yName from "getRequiredFieldA11yName" /* 7334 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -35,9 +35,9 @@ export function TextInput(ref) {
     }
     status = str;
   }
-  const Input = tmp2(7276).Input;
+  const Input = tmp2(7333).Input;
   const merged1 = Object.assign(merged);
-  const TextField = tmp2(7282).TextField;
+  const TextField = tmp2(7339).TextField;
   const merged2 = Object.assign(merged);
   const merged3 = Object.assign(tmp5);
   const tmp2Result = getRequiredFieldA11yName;

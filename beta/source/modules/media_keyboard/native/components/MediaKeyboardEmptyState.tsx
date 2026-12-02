@@ -1,24 +1,24 @@
-// Module ID: 11112
-// Function ID: 11113
+// Module ID: 11169
+// Function ID: 11170
 // Name: MediaKeyboardEmptyState
-// Dependencies: [19, 17, 7873, 21, 5044, 575, 5731, 5635, 5642, 10456, 1112, 11113, 11107, 11114, 2]
+// Dependencies: [19, 17, 7930, 21, 5101, 575, 5788, 5692, 5699, 10513, 1112, 11170, 11164, 11171, 2]
 // Exports: getMediaEmptyStateComponentOrNull
 
-// Module 11112 (MediaKeyboardEmptyState)
+// Module 11169 (MediaKeyboardEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
-import SettingsIcon from "SettingsIcon" /* 10456 */;
-import CameraIcon from "CameraIcon" /* 11107 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11113 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11114 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import components_Button_Button from "components/Button/Button" /* 5699 */;
+import FastImageDefault from "FastImage" /* 5788 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 7930 */;
+import SettingsIcon from "SettingsIcon" /* 10513 */;
+import CameraIcon from "CameraIcon" /* 11164 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11170 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11171 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

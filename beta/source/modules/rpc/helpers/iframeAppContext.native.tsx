@@ -1,10 +1,10 @@
-// Module ID: 15903
-// Function ID: 15904
+// Module ID: 15960
+// Function ID: 15961
 // Name: iframeAppContext
 // Dependencies: [1071, 2]
 // Exports: getAppContextForIframeId
 
-// Module 15903 (iframeAppContext)
+// Module 15960 (iframeAppContext)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

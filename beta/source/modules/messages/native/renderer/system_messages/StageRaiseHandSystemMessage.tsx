@@ -1,18 +1,18 @@
-// Module ID: 14417
-// Function ID: 14418
+// Module ID: 14474
+// Function ID: 14475
 // Name: StageRaiseHandSystemMessage
-// Dependencies: [6813, 4893, 4976, 1071, 1112, 2189, 12010, 11, 6804, 14381, 14382, 2]
+// Dependencies: [6870, 4950, 5033, 1071, 1112, 2189, 12067, 11, 6861, 14438, 14439, 2]
 // Exports: createStageRaiseHandSystemMessage
 
-// Module 14417 (StageRaiseHandSystemMessage)
+// Module 14474 (StageRaiseHandSystemMessage)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl5 from "intl" /* 1112 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14381 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6813 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12067 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14438 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6870 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -61,7 +61,7 @@ export function createStageRaiseHandSystemMessage(message) {
     if (participant != null) {
       rtsState = participant.rtsState;
     }
-    canResult = rtsState === tmp(6804).RequestToSpeakStates.REQUESTED_TO_SPEAK;
+    canResult = rtsState === tmp(6861).RequestToSpeakStates.REQUESTED_TO_SPEAK;
   }
   if (canResult) {
     canResult = toISOStringResult === toISOStringResult1;
@@ -84,6 +84,6 @@ export function createStageRaiseHandSystemMessage(message) {
       tmp10 = obj5;
     }
   }
-  const merged = Object.assign(tmp6(14382)(message));
+  const merged = Object.assign(tmp6(14439)(message));
   return obj3;
 }

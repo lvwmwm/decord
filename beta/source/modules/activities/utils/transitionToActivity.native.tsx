@@ -1,23 +1,23 @@
-// Module ID: 10009
-// Function ID: 10010
+// Module ID: 10066
+// Function ID: 10067
 // Name: transitionToActivity
-// Dependencies: [10010, 4892, 5670, 10011, 4965, 5220, 10016, 5691, 12307, 6130, 6943, 5258, 10048, 2]
+// Dependencies: [10067, 4949, 5727, 10068, 5022, 5277, 10073, 5748, 12364, 6187, 7000, 5315, 10105, 2]
 // Exports: default
 
-// Module 10009 (transitionToActivity)
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4965 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5670 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 5691 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6130 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 6943 */;
-import ChannelCallStore from "ChannelCallStore" /* 10010 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 10011 */;
-import ChannelCallModalDefault from "ChannelCallModal" /* 10016 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10048 */;
-import openChannelCallModalForChannelIdDefault from "openChannelCallModalForChannelId" /* 12307 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+// Module 10066 (transitionToActivity)
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5022 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5277 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5727 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 5748 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6187 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 7000 */;
+import ChannelCallStore from "ChannelCallStore" /* 10067 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 10068 */;
+import ChannelCallModalDefault from "ChannelCallModal" /* 10073 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10105 */;
+import openChannelCallModalForChannelIdDefault from "openChannelCallModalForChannelId" /* 12364 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
 import size from "module_2" /* 2 */;
 
 const setVoiceChatDrawerState = ChannelCallStore.setVoiceChatDrawerState;

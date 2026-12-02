@@ -1,14 +1,14 @@
-// Module ID: 8368
-// Function ID: 8369
+// Module ID: 8425
+// Function ID: 8426
 // Name: Task
-// Dependencies: [8369, 6880, 8370, 8371, 2]
+// Dependencies: [8426, 6937, 8427, 8428, 2]
 // Exports: questTaskConfigFromServer, questTaskConfigV2FromServer
 
-// Module 8368 (Task)
-import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6880 */;
-import QuestTaskConfigTypes from "QuestTaskConfigTypes" /* 8369 */;
-import v2_Video from "v2/Video" /* 8370 */;
-import QuestTaskJoinOperator from "QuestTaskJoinOperator" /* 8371 */;
+// Module 8425 (Task)
+import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6937 */;
+import QuestTaskConfigTypes from "QuestTaskConfigTypes" /* 8426 */;
+import v2_Video from "v2/Video" /* 8427 */;
+import QuestTaskJoinOperator from "QuestTaskJoinOperator" /* 8428 */;
 import size from "module_2" /* 2 */;
 
 function _firstPartyTasksFromServer(tasks) {

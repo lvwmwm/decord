@@ -1,24 +1,24 @@
-// Module ID: 13810
-// Function ID: 13811
+// Module ID: 13867
+// Function ID: 13868
 // Name: ThreadBrowserHooks
-// Dependencies: [32, 19, 13811, 4893, 4976, 6933, 6952, 8116, 4978, 1082, 8187, 504, 12, 1256, 11, 8115, 9032, 2]
+// Dependencies: [32, 19, 13868, 4950, 5033, 6990, 7009, 8173, 5035, 1082, 8244, 504, 12, 1256, 11, 8172, 9089, 2]
 // Exports: useActiveGuildThreads, useActiveThreadIds, useActiveThreads, useArchivedThreads, useTrackThreadBrowserTab
 
-// Module 13810 (ThreadBrowserHooks)
+// Module 13867 (ThreadBrowserHooks)
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1082 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8115 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9032 */;
-import ReportToModChannelStore from "ReportToModChannelStore" /* 13811 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8172 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9089 */;
+import ReportToModChannelStore from "ReportToModChannelStore" /* 13868 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import ReadStateStore from "ReadStateStore" /* 6933 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6952 */;
-import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8116 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 4978 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
+import ReadStateStore from "ReadStateStore" /* 6990 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 7009 */;
+import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8173 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5035 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

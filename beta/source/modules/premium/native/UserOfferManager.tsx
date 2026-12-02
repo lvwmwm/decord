@@ -1,16 +1,16 @@
-// Module ID: 19913
-// Function ID: 19914
+// Module ID: 19970
+// Function ID: 19971
 // Name: UserOfferManager
-// Dependencies: [1388, 9140, 1082, 7476, 9268, 2110, 9316, 2]
+// Dependencies: [1388, 9197, 1082, 7533, 9325, 2110, 9373, 2]
 
-// Module 19913 (UserOfferManager)
+// Module 19970 (UserOfferManager)
 import Constants from "Constants" /* 1082 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
-import ACOMExperiments from "ACOMExperiments" /* 9268 */;
-import UserOfferActionCreators from "UserOfferActionCreators" /* 9316 */;
+import ACOMExperiments from "ACOMExperiments" /* 9325 */;
+import UserOfferActionCreators from "UserOfferActionCreators" /* 9373 */;
 import UserStore from "UserStore" /* 1388 */;
-import UserOfferStore from "UserOfferStore" /* 9140 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import UserOfferStore from "UserOfferStore" /* 9197 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;

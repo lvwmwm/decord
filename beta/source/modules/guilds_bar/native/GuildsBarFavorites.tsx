@@ -1,21 +1,21 @@
-// Module ID: 18115
-// Function ID: 18116
+// Module ID: 18171
+// Function ID: 18172
 // Name: GuildsBarFavorites
-// Dependencies: [19, 4896, 1071, 21, 18099, 10744, 504, 18116, 18102, 18052, 17878, 1112, 18117, 9769, 575, 2]
+// Dependencies: [19, 4953, 1071, 21, 18155, 10801, 504, 18172, 18158, 18108, 17934, 1112, 18173, 9826, 575, 2]
 
-// Module 18115 (GuildsBarFavorites)
+// Module 18171 (GuildsBarFavorites)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import StarIcon2 from "StarIcon" /* 9769 */;
-import FavoritesHooks from "FavoritesHooks" /* 10744 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18099 */;
-import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /* 18102 */;
-import useFavoritesGuildUnreadsDefault from "useFavoritesGuildUnreads" /* 18116 */;
+import StarIcon2 from "StarIcon" /* 9826 */;
+import FavoritesHooks from "FavoritesHooks" /* 10801 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18155 */;
+import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /* 18158 */;
+import useFavoritesGuildUnreadsDefault from "useFavoritesGuildUnreads" /* 18172 */;
 import react from "react" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 4896 */;
+import FavoriteStore from "FavoriteStore" /* 4953 */;
 import size from "module_2" /* 2 */;
 
 const GuildsBarAnimatedItemWrapperDefault = GuildsBarAnimatedItemWrapper;

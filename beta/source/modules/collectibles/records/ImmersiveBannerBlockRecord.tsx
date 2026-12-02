@@ -1,10 +1,10 @@
-// Module ID: 6351
-// Function ID: 6352
+// Module ID: 6408
+// Function ID: 6409
 // Name: ImmersiveBannerBlockRecord
-// Dependencies: [5702, 2]
+// Dependencies: [5759, 2]
 
-// Module 6351 (ImmersiveBannerBlockRecord)
-import ShopBlockType from "ShopBlockType" /* 5702 */;
+// Module 6408 (ImmersiveBannerBlockRecord)
+import ShopBlockType from "ShopBlockType" /* 5759 */;
 import size from "module_2" /* 2 */;
 
 class ImmersiveBannerBlockRecord {

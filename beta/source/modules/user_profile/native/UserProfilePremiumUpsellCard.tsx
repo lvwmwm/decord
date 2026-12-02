@@ -1,21 +1,21 @@
-// Module ID: 16182
-// Function ID: 16183
+// Module ID: 16239
+// Function ID: 16240
 // Name: UserProfilePremiumUpsellCard
-// Dependencies: [19, 1071, 21, 6381, 5044, 16113, 5635, 1502, 7348, 1112, 9136, 6380, 9102, 9696, 1630, 2]
+// Dependencies: [19, 1071, 21, 6438, 5101, 16170, 5692, 1502, 7405, 1112, 9193, 6437, 9159, 9753, 1630, 2]
 // Exports: UserProfilePremiumUpsellCard
 
-// Module 16182 (UserProfilePremiumUpsellCard)
+// Module 16239 (UserProfilePremiumUpsellCard)
 import Fragment from "Fragment" /* 21 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7348 */;
-import openPremiumModalDefault from "openPremiumModal" /* 9102 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9696 */;
-import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16113 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7405 */;
+import openPremiumModalDefault from "openPremiumModal" /* 9159 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9753 */;
+import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16170 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -54,7 +54,7 @@ function GetNitroCard(style) {
   let analyticsLocations;
   let tmp = analyticsLocations;
   style = style.style;
-  let obj = analyticsLocations(9136);
+  let obj = analyticsLocations(9193);
   let nitroTrialCtaOverride = obj.useNitroTrialCtaOverride();
   analyticsLocations = useAnalyticsLocationsDefault(items).analyticsLocations;
   items = [analyticsLocations];

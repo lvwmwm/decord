@@ -1,17 +1,17 @@
-// Module ID: 17851
-// Function ID: 17852
+// Module ID: 17907
+// Function ID: 17908
 // Name: useFavoritesGuildCategoryFullNotice
-// Dependencies: [4896, 4906, 1071, 504, 10744, 4918, 1112, 3858, 2]
+// Dependencies: [4953, 4963, 1071, 504, 10801, 4975, 1112, 3877, 2]
 // Exports: default
 
-// Module 17851 (useFavoritesGuildCategoryFullNotice)
+// Module 17907 (useFavoritesGuildCategoryFullNotice)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import _modDef3858 from "module_3858" /* 3858 */;
-import FavoritesUtils from "FavoritesUtils" /* 4918 */;
-import FavoritesHooks from "FavoritesHooks" /* 10744 */;
-import FavoriteStore from "FavoriteStore" /* 4896 */;
-import FavoritesConstants from "FavoritesConstants" /* 4906 */;
+import _modDef3877 from "module_3877" /* 3877 */;
+import FavoritesUtils from "FavoritesUtils" /* 4975 */;
+import FavoritesHooks from "FavoritesHooks" /* 10801 */;
+import FavoriteStore from "FavoriteStore" /* 4953 */;
+import FavoritesConstants from "FavoritesConstants" /* 4963 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -43,7 +43,7 @@ export default function useFavoritesGuildCategoryFullNotice(getGuildId, str) {
             const formatted = str.toLowerCase();
             tmp6 = null;
             if (formatted === hasOwnProperty.toLowerCase()) {
-              const obj2 = { label: intl.string(_modDef3858.WsUrMD), tooltip: intl2.string(_modDef3858.dW9Kov) };
+              const obj2 = { label: intl.string(_modDef3877.WsUrMD), tooltip: intl2.string(_modDef3877.dW9Kov) };
               intl = tmp(1112).intl;
               intl2 = tmp(1112).intl;
               tmp6 = obj2;

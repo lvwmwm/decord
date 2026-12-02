@@ -1,25 +1,25 @@
-// Module ID: 10871
-// Function ID: 10872
+// Module ID: 10928
+// Function ID: 10929
 // Name: AutocompleteOptions
-// Dependencies: [8183, 8184, 7175, 6928, 4893, 4956, 4915, 1071, 7074, 7075, 10872, 1391, 12, 10092, 6870, 4869, 8953, 8957, 10873, 10874, 10833, 10834, 1414, 1112, 2]
+// Dependencies: [8240, 8241, 7232, 6985, 4950, 5013, 4972, 1071, 7131, 7132, 10929, 1391, 12, 10149, 6927, 4926, 9010, 9014, 10930, 10931, 10890, 10891, 1414, 1112, 2]
 // Exports: getAutocompleteOptions
 
-// Module 10871 (AutocompleteOptions)
+// Module 10928 (AutocompleteOptions)
 import intl2 from "intl" /* 1112 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6870 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7074 */;
-import executeCommandDefault from "executeCommand" /* 10092 */;
-import StickersActionCreators from "StickersActionCreators" /* 10833 */;
-import channel_text_area_ChannelAutocompleteConstants from "channel_text_area/ChannelAutocompleteConstants" /* 10872 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8183 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8184 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 7175 */;
-import StickersStore from "StickersStore" /* 6928 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6927 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7131 */;
+import executeCommandDefault from "executeCommand" /* 10149 */;
+import StickersActionCreators from "StickersActionCreators" /* 10890 */;
+import channel_text_area_ChannelAutocompleteConstants from "channel_text_area/ChannelAutocompleteConstants" /* 10929 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8240 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8241 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 7232 */;
+import StickersStore from "StickersStore" /* 6985 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildMemberStore from "GuildMemberStore" /* 5013 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 7075 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 7132 */;
 import EmojiConstants from "EmojiConstants" /* 1391 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;

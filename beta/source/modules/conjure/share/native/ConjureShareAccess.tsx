@@ -1,21 +1,21 @@
-// Module ID: 18581
-// Function ID: 18582
+// Module ID: 18637
+// Function ID: 18638
 // Name: ConjureShareAccess
-// Dependencies: [19, 17, 21, 5044, 575, 5258, 18521, 2121, 18521, 6141, 18582, 6145, 1112, 4246, 6116, 5635, 5642, 18585, 7539, 5725, 6156, 5740, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5315, 18577, 2121, 18577, 6198, 18638, 6202, 1112, 4284, 6173, 5692, 5699, 18641, 7596, 5782, 6213, 5797, 2]
 // Exports: default
 
-// Module 18581 (ConjureShareAccess)
+// Module 18637 (ConjureShareAccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import ToastUtils from "ToastUtils" /* 5725 */;
-import ClipboardUtils from "ClipboardUtils" /* 7539 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 18521 */;
-import buildConjureProjectLinkDefault from "buildConjureProjectLink" /* 18585 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import ToastUtils from "ToastUtils" /* 5782 */;
+import ClipboardUtils from "ClipboardUtils" /* 7596 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 18577 */;
+import buildConjureProjectLinkDefault from "buildConjureProjectLink" /* 18641 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -115,7 +115,7 @@ export default function ConjureShareAccess(arg0) {
         return ref.current(AUTO_DISMISS);
       }
     };
-    const tmp2 = asyncRequire(18521, dependencyMap.paths);
+    const tmp2 = asyncRequire(18577, dependencyMap.paths);
     openLazy(tmp2, ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, obj, "stack");
   }, items1);
   if ("public" === mode) {

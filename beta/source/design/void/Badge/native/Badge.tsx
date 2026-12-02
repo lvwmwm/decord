@@ -1,17 +1,17 @@
-// Module ID: 15621
-// Function ID: 15622
+// Module ID: 15678
+// Function ID: 15679
 // Name: void/Badge/Badge
-// Dependencies: [19, 17, 2190, 1189, 21, 5044, 575, 504, 5635, 2027, 2]
+// Dependencies: [19, 17, 2190, 1189, 21, 5101, 575, 504, 5692, 2027, 2]
 // Exports: MaskedBadge
 
-// Module 15621 (void/Badge/Badge)
+// Module 15678 (void/Badge/Badge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
 import BadgeConstants from "BadgeConstants" /* 1189 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;

@@ -1,40 +1,40 @@
-// Module ID: 9809
-// Function ID: 9810
+// Module ID: 9866
+// Function ID: 9867
 // Name: UserProfilePrimaryInfo
-// Dependencies: [32, 19, 17, 6384, 1388, 6138, 7558, 1071, 8581, 6386, 21, 575, 5044, 1380, 9810, 9811, 8634, 6153, 9818, 5635, 9820, 5221, 9854, 1112, 9856, 6139, 5731, 9857, 8110, 5726, 9504, 9859, 9863, 6875, 9421, 9864, 9865, 504, 9867, 6382, 9868, 9869, 9872, 13871, 1496, 9457, 13801, 8580, 8723, 5100, 2]
+// Dependencies: [32, 19, 17, 6441, 1388, 6195, 7615, 1071, 8638, 6443, 21, 575, 5101, 1380, 9867, 9868, 8691, 6210, 9875, 5692, 9877, 5278, 9911, 1112, 9913, 6196, 5788, 9914, 8167, 5783, 9561, 9916, 9920, 6932, 9478, 9921, 9922, 504, 9924, 6439, 9925, 9926, 9929, 13928, 1496, 9514, 13858, 8637, 8780, 5157, 2]
 // Exports: default
 
-// Module 9809 (UserProfilePrimaryInfo)
+// Module 9866 (UserProfilePrimaryInfo)
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
-import Constants3 from "Constants" /* 6138 */;
-import BadgeId from "BadgeId" /* 6139 */;
-import Constants4 from "Constants" /* 6386 */;
-import QuestTypes from "QuestTypes" /* 6875 */;
-import openUserSettings from "openUserSettings" /* 8110 */;
-import GuildTagUtils from "GuildTagUtils" /* 8580 */;
-import GuildTagConstants from "GuildTagConstants" /* 8581 */;
-import BotTagDefault from "BotTag" /* 8634 */;
-import GuildTagDefault from "GuildTag" /* 8723 */;
-import ClipView from "ClipView" /* 9421 */;
-import useBadges from "useBadges" /* 9504 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9810 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9859 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 9868 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 9869 */;
-import BadgeUtils from "BadgeUtils" /* 9872 */;
+import UserUtilsDefault from "UserUtils" /* 5157 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
+import Constants3 from "Constants" /* 6195 */;
+import BadgeId from "BadgeId" /* 6196 */;
+import Constants4 from "Constants" /* 6443 */;
+import QuestTypes from "QuestTypes" /* 6932 */;
+import openUserSettings from "openUserSettings" /* 8167 */;
+import GuildTagUtils from "GuildTagUtils" /* 8637 */;
+import GuildTagConstants from "GuildTagConstants" /* 8638 */;
+import BotTagDefault from "BotTag" /* 8691 */;
+import GuildTagDefault from "GuildTag" /* 8780 */;
+import ClipView from "ClipView" /* 9478 */;
+import useBadges from "useBadges" /* 9561 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9867 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9916 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9920 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 9925 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 9926 */;
+import BadgeUtils from "BadgeUtils" /* 9929 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6384 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6441 */;
 import UserStore from "UserStore" /* 1388 */;
-import Constants from "Constants" /* 7558 */;
+import Constants from "Constants" /* 7615 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -103,7 +103,7 @@ class DisplayName {
     if (null == onPress) {
       let tmp5 = closure_16;
       const obj = { children: items };
-      let obj3 = { userId: user.id, guildId, userName: name, variant: headingVariant, effectDisplayType: user(9811).EffectDisplayType.STATIC, lineClamp: 2, pendingDisplayNameStyles, defaultColor: "mobile-text-heading-primary", accessibilityRole: displayNameAccessibilityRole, style: null, containerStyle: null };
+      let obj3 = { userId: user.id, guildId, userName: name, variant: headingVariant, effectDisplayType: user(9868).EffectDisplayType.STATIC, lineClamp: 2, pendingDisplayNameStyles, defaultColor: "mobile-text-heading-primary", accessibilityRole: displayNameAccessibilityRole, style: null, containerStyle: null };
       ({ displayNameText: obj2.style, displayNameText: obj2.containerStyle } = tmp);
       const tmp10 = UsernameWithEffectsDefault;
       items = [closure_15(tmp10, obj3), renderBotTag()];
@@ -111,15 +111,15 @@ class DisplayName {
     } else {
       let tmp12 = closure_16;
       const obj7 = { onPress, accessibilityRole: "button", accessibilityLabel: name, accessibilityHint, style: tmp.displayName, children: items1 };
-      const PressableOpacity = user(6153).PressableOpacity;
-      const obj8 = { userId: user.id, guildId, userName: name, variant: headingVariant, effectDisplayType: user(9811).EffectDisplayType.STATIC, lineClamp: 2, pendingDisplayNameStyles, defaultColor: "mobile-text-heading-primary", accessibilityRole: displayNameAccessibilityRole, style: null, containerStyle: null };
+      const PressableOpacity = user(6210).PressableOpacity;
+      const obj8 = { userId: user.id, guildId, userName: name, variant: headingVariant, effectDisplayType: user(9868).EffectDisplayType.STATIC, lineClamp: 2, pendingDisplayNameStyles, defaultColor: "mobile-text-heading-primary", accessibilityRole: displayNameAccessibilityRole, style: null, containerStyle: null };
       ({ displayNameText: obj4.style, displayNameText: obj4.containerStyle } = tmp);
       const tmp17 = UsernameWithEffectsDefault;
       items1 = [closure_15(tmp17, obj8), renderBotTag(), ];
       const tmp13 = user;
       const tmp15 = closure_15;
       if (showChevron) {
-        showChevron = tmp15(tmp13(9818).ChevronSmallDownIcon, { size: "sm", color: "icon-muted" });
+        showChevron = tmp15(tmp13(9875).ChevronSmallDownIcon, { size: "sm", color: "icon-muted" });
       }
       items1[2] = showChevron;
       tmp12Result = tmp12(PressableOpacity, obj7);
@@ -174,7 +174,7 @@ class UserTagAndPronouns {
           const tmp6 = require;
           if (null != onPressUserTag) {
             const obj3 = { onPress: tmp11, accessibilityRole: "button", accessibilityLabel: userTag, accessibilityHint: userTagAccessibilityHint, children: tmp10 };
-            tmp5Result = tmp5(tmp6(6153).PressableOpacity, obj3);
+            tmp5Result = tmp5(tmp6(6210).PressableOpacity, obj3);
           } else {
             const obj = { children: tmp10 };
             tmp5Result = tmp5(metroRequire, obj);
@@ -403,7 +403,7 @@ function UnreadDotCutoutLayer(showDot) {
   const obj = { style: tmp.cutoutLayer, cutouts: memo, onLayout: callback, pointerEvents: "none", children: closure_15(closure_6, obj2) };
   obj2 = { style: items1 };
   items1 = [tmp.cutoutLayerFill, style];
-  const tmp6 = first(9421);
+  const tmp6 = first(9478);
   return closure_15(tmp6, obj);
 }
 class ProfileBadgeRows {

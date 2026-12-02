@@ -1,17 +1,17 @@
-// Module ID: 18301
-// Function ID: 18302
+// Module ID: 18357
+// Function ID: 18358
 // Name: ForYouSuggestedFriendsSectionHeader
-// Dependencies: [19, 17, 21, 5044, 575, 5635, 1112, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5692, 1112, 2]
 // Exports: default
 
-// Module 18301 (ForYouSuggestedFriendsSectionHeader)
+// Module 18357 (ForYouSuggestedFriendsSectionHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
+import Text_Text from "Text/Text" /* 5692 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

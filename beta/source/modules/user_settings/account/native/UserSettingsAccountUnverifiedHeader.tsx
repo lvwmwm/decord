@@ -1,19 +1,19 @@
-// Module ID: 7354
-// Function ID: 7355
+// Module ID: 7411
+// Function ID: 7412
 // Name: UserSettingsAccountUnverifiedHeader
-// Dependencies: [19, 1388, 21, 5044, 575, 7189, 1112, 504, 6153, 5635, 2]
+// Dependencies: [19, 1388, 21, 5101, 575, 7246, 1112, 504, 6210, 5692, 2]
 // Exports: default
 
-// Module 7354 (UserSettingsAccountUnverifiedHeader)
+// Module 7411 (UserSettingsAccountUnverifiedHeader)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 7189 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 7246 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -69,7 +69,7 @@ export default function UserSettingsAccountUnverifiedHeader() {
   let tmp5 = null;
   if (null != tmp4) {
     const obj2 = { accessibilityRole: "button", style: tmp.accountWarning, onPress: handleOpenEmailVerification, children: items1 };
-    const PressableOpacity = tmp2(6153).PressableOpacity;
+    const PressableOpacity = tmp2(6210).PressableOpacity;
     const obj3 = { style: tmp.accountWarningText, variant: "body-xs/semibold", color: "text-overlay-light", children: tmp4.title };
     items1 = [React3(Text_Text.Text, obj3), ];
     const obj4 = { style: tmp.accountWarningButton, variant: "body-xs/medium", color: "text-overlay-light", children: tmp4.button };

@@ -1,19 +1,19 @@
-// Module ID: 19460
-// Function ID: 19461
+// Module ID: 19516
+// Function ID: 19517
 // Name: PlayableFrameBanner
-// Dependencies: [19, 16691, 21, 575, 5044, 1630, 504, 9930, 9932, 6879, 8394, 6875, 16574, 16573, 2]
+// Dependencies: [19, 16748, 21, 575, 5101, 1630, 504, 9987, 9989, 6936, 8451, 6932, 16631, 16630, 2]
 // Exports: default
 
-// Module 19460 (PlayableFrameBanner)
+// Module 19516 (PlayableFrameBanner)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import QuestTypes from "QuestTypes" /* 6875 */;
-import AdCreativeType from "AdCreativeType" /* 6879 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9932 */;
+import QuestTypes from "QuestTypes" /* 6932 */;
+import AdCreativeType from "AdCreativeType" /* 6936 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8451 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9989 */;
 import react from "react" /* 19 */;
-import PlayableStore from "PlayableStore" /* 16691 */;
-import createStyles from "createStyles" /* 5044 */;
+import PlayableStore from "PlayableStore" /* 16748 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

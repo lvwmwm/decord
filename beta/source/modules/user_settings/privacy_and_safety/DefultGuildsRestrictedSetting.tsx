@@ -1,11 +1,11 @@
-// Module ID: 17590
-// Function ID: 17591
+// Module ID: 17646
+// Function ID: 17647
 // Name: DefultGuildsRestrictedSetting
-// Dependencies: [4869, 2]
+// Dependencies: [4926, 2]
 // Exports: useDefaultGuildsRestricted
 
-// Module 17590 (DefultGuildsRestrictedSetting)
-import UserSettings from "UserSettings" /* 4869 */;
+// Module 17646 (DefultGuildsRestrictedSetting)
+import UserSettings from "UserSettings" /* 4926 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/privacy_and_safety/DefultGuildsRestrictedSetting.tsx");

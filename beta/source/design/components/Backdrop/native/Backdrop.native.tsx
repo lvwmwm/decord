@@ -1,19 +1,19 @@
-// Module ID: 5610
-// Function ID: 5611
+// Module ID: 5667
+// Function ID: 5668
 // Name: Backdrop
-// Dependencies: [19, 17, 21, 5044, 575, 1112, 5105, 1630, 1655, 5611, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 1112, 5162, 1630, 1655, 5668, 2]
 // Exports: Backdrop
 
-// Module 5610 (Backdrop)
+// Module 5667 (Backdrop)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
 import _modDef1655 from "module_1655" /* 1655 */;
-import native from "native" /* 5105 */;
+import native from "native" /* 5162 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -23,7 +23,7 @@ let hasOwnProperty;
 let obj2;
 let obj3;
 let tmp6;
-const VisualEffectViewAnimatedDefault = tmp6(5611);
+const VisualEffectViewAnimatedDefault = tmp6(5668);
 ({ Pressable: c3, StyleSheet } = react_native);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let closure_6 = {};

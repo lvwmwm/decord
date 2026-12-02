@@ -1,18 +1,18 @@
-// Module ID: 16740
-// Function ID: 16741
+// Module ID: 16797
+// Function ID: 16798
 // Name: QuestProgressIndicator
-// Dependencies: [19, 17, 5045, 21, 1655, 7947, 5044, 575, 504, 5254, 6153, 1112, 5629, 16661, 13844, 2]
+// Dependencies: [19, 17, 5102, 21, 1655, 8004, 5101, 575, 504, 5311, 6210, 1112, 5686, 16718, 13901, 2]
 
-// Module 16740 (QuestProgressIndicator)
+// Module 16797 (QuestProgressIndicator)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import timing_timing from "timing/timing" /* 5254 */;
-import inlineStyles from "inlineStyles" /* 7947 */;
+import timing_timing from "timing/timing" /* 5311 */;
+import inlineStyles from "inlineStyles" /* 8004 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1655 from "module_1655" /* 1655 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let set;

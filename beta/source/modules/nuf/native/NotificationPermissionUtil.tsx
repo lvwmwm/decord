@@ -1,30 +1,30 @@
-// Module ID: 13393
-// Function ID: 13394
+// Module ID: 13450
+// Function ID: 13451
 // Name: NotificationPermissionUtil
-// Dependencies: [32, 5, 19, 17, 502, 13391, 13392, 1071, 7873, 7880, 1257, 1243, 10283, 13394, 13399, 13400, 504, 2]
+// Dependencies: [32, 5, 19, 17, 502, 13448, 13449, 1071, 7930, 7937, 1257, 1243, 10340, 13451, 13456, 13457, 504, 2]
 // Exports: enableProvisionalPushNotification, requestAndroidNotificationPermission, requestPushNotificationPermission, useCanSeePushNotificationNudge, useShouldShowPushNotificationNudgeByPromptType, useShowReactivationPrompt
 
-// Module 13393 (NotificationPermissionUtil)
+// Module 13450 (NotificationPermissionUtil)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
-import react_nativeDefault from "react-native" /* 7880 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13392 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13394 */;
-import RegionalTeenUtils from "RegionalTeenUtils" /* 13400 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 7930 */;
+import react_nativeDefault from "react-native" /* 7937 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13449 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13451 */;
+import RegionalTeenUtils from "RegionalTeenUtils" /* 13457 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13391 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13448 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c4, closure_3, closure_4;
 
 let metroImportDefault;
 let metroRequire;
-const f104538 = () => state.authorizationStatus;
+const f104748 = () => state.authorizationStatus;
 let obj = function _requestAndroidNotificationPermission() {
   let Version;
   let token;
@@ -388,7 +388,7 @@ export function useCanSeePushNotificationNudge() {
   const isTeenInStrictCountry = obj.useIsTeenInStrictCountry();
   const items = [PushNotificationPermissionStore];
   const obj2 = get_initialized;
-  const stateFromStores = obj2.useStateFromStores(items, f104538);
+  const stateFromStores = obj2.useStateFromStores(items, f104748);
   [tmp4, require] = react.useState(false);
   _slicedToArray(react.useState(false), 2);
   const effect = react.useEffect(() => {
@@ -423,7 +423,7 @@ export function useShouldShowPushNotificationNudgeByPromptType(CHANNEL_BANNER) {
   const isTeenInStrictCountry = obj.useIsTeenInStrictCountry();
   const items = [PushNotificationPermissionStore];
   const obj2 = get_initialized;
-  const stateFromStores = obj2.useStateFromStores(items, f104538);
+  const stateFromStores = obj2.useStateFromStores(items, f104748);
   [tmp7, require] = react.useState(false);
   _slicedToArray(react.useState(false), 2);
   const effect = react.useEffect(() => {

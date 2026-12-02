@@ -1,20 +1,20 @@
-// Module ID: 16691
-// Function ID: 16692
+// Module ID: 16748
+// Function ID: 16749
 // Name: PlayableStore
-// Dependencies: [6937, 2120, 1071, 5670, 6938, 6963, 1091, 16692, 6879, 504, 572, 2]
+// Dependencies: [6994, 2120, 1071, 5727, 6995, 7020, 1091, 16749, 6936, 504, 572, 2]
 
-// Module 16691 (PlayableStore)
+// Module 16748 (PlayableStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5670 */;
-import AdCreativeType from "AdCreativeType" /* 6879 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 6963 */;
-import PlayableAnalytics from "PlayableAnalytics" /* 16692 */;
-import FramesStore from "FramesStore" /* 6937 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5727 */;
+import AdCreativeType from "AdCreativeType" /* 6936 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 7020 */;
+import PlayableAnalytics from "PlayableAnalytics" /* 16749 */;
+import FramesStore from "FramesStore" /* 6994 */;
 import AppStateStore from "AppStateStore" /* 2120 */;
-import FramesConstants from "FramesConstants" /* 6938 */;
+import FramesConstants from "FramesConstants" /* 6995 */;
 import size from "module_2" /* 2 */;
 
 let _null;

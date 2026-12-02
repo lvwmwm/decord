@@ -1,9 +1,9 @@
-// Module ID: 6827
-// Function ID: 6828
+// Module ID: 6884
+// Function ID: 6885
 // Name: AgeVerificationStore
 // Dependencies: [1388, 510, 504, 572, 2]
 
-// Module 6827 (AgeVerificationStore)
+// Module 6884 (AgeVerificationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

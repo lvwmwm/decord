@@ -1,11 +1,11 @@
-// Module ID: 12023
-// Function ID: 12024
+// Module ID: 12080
+// Function ID: 12081
 // Name: ChannelLatestMessageLoadingStatsManager
-// Dependencies: [1071, 8177, 2]
+// Dependencies: [1071, 8234, 2]
 
-// Module 12023 (ChannelLatestMessageLoadingStatsManager)
+// Module 12080 (ChannelLatestMessageLoadingStatsManager)
 import Constants from "Constants" /* 1071 */;
-import Clickstream from "Clickstream" /* 8177 */;
+import Clickstream from "Clickstream" /* 8234 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

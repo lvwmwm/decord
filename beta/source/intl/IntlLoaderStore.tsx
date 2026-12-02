@@ -1,13 +1,13 @@
 // Module ID: 2191
 // Function ID: 2192
 // Name: IntlLoaderStore
-// Dependencies: [5, 2028, 1259, 1112, 2192, 1152, 4794, 4825, 2170, 1243, 2]
+// Dependencies: [5, 2028, 1259, 1112, 2192, 1152, 4851, 4882, 2170, 1243, 2]
 // Exports: setAppLocale, subscribeToIntlLoadingSuccess, useLocaleData
 
 // Module 2191 (IntlLoaderStore)
 import intl2 from "intl" /* 1112 */;
-import formatjs from "formatjs" /* 4794 */;
-import moment from "moment" /* 4825 */;
+import formatjs from "formatjs" /* 4851 */;
+import moment from "moment" /* 4882 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_2028 from "module_2028" /* 2028 */;
 import module_1259 from "module_1259" /* 1259 */;
@@ -337,7 +337,7 @@ const withEqualityFn = module_1259.createWithEqualityFn((arg0, arg1) => {
     isLoading: false,
     inProgressLocale: "y",
     error: "backgroundColor",
-    localeData: "channel",
+    localeData: "padding",
     setLoadingStarted(inProgressLocale) {
       obj = { isLoading: true, inProgressLocale };
       return closure_0(obj);

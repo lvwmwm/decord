@@ -1,12 +1,12 @@
-// Module ID: 7019
-// Function ID: 7020
+// Module ID: 7076
+// Function ID: 7077
 // Name: SpellcheckUtils
-// Dependencies: [5, 5848, 4855, 1380, 7020, 2]
+// Dependencies: [5, 5905, 4912, 1380, 7077, 2]
 // Exports: addResultListener, clearCachedMisspelling, getCachedMisspelling, getCorrections, isMisspelled, isSupported, isSupportedInPopouts, replaceWithCorrection, setAppLocale, setEnabled, setLearnedWords
 
-// Module 7019 (SpellcheckUtils)
-import DiscordNativeDefault from "DiscordNative" /* 4855 */;
-import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5848 */;
+// Module 7076 (SpellcheckUtils)
+import DiscordNativeDefault from "DiscordNative" /* 4912 */;
+import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5905 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;

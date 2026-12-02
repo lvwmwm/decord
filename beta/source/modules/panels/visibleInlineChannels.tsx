@@ -1,10 +1,10 @@
-// Module ID: 6982
-// Function ID: 6983
+// Module ID: 7039
+// Function ID: 7040
 // Name: visibleInlineChannels
 // Dependencies: [2]
 // Exports: isChannelVisibleInline, registerVisibleInlineChannel, unregisterVisibleInlineChannel
 
-// Module 6982 (visibleInlineChannels)
+// Module 7039 (visibleInlineChannels)
 import size from "module_2" /* 2 */;
 
 let set;

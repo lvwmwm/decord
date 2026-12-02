@@ -1,10 +1,10 @@
-// Module ID: 10112
-// Function ID: 10113
+// Module ID: 10169
+// Function ID: 10170
 // Name: installApplicationOnDemandIfNeeded
-// Dependencies: [5, 2144, 2166, 1071, 10101, 6972, 5659, 6014, 5229, 10113, 2]
+// Dependencies: [5, 2144, 2166, 1071, 10158, 7029, 5716, 6071, 5286, 10170, 2]
 // Exports: installApplicationOnDemandIfNeeded
 
-// Module 10112 (installApplicationOnDemandIfNeeded)
+// Module 10169 (installApplicationOnDemandIfNeeded)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2144 */;

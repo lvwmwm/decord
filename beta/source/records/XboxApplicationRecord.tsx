@@ -1,10 +1,10 @@
-// Module ID: 15251
-// Function ID: 15252
+// Module ID: 15308
+// Function ID: 15309
 // Name: XboxApplicationRecord
-// Dependencies: [2144, 6179, 2]
+// Dependencies: [2144, 6236, 2]
 
-// Module 15251 (XboxApplicationRecord)
-import PlatformsDefault from "Platforms" /* 6179 */;
+// Module 15308 (XboxApplicationRecord)
+import PlatformsDefault from "Platforms" /* 6236 */;
 import ApplicationRecord from "ApplicationRecord" /* 2144 */;
 import size from "module_2" /* 2 */;
 

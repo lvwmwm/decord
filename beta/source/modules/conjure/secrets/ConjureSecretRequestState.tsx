@@ -1,13 +1,13 @@
-// Module ID: 18663
-// Function ID: 18664
+// Module ID: 18719
+// Function ID: 18720
 // Name: ConjureSecretRequestState
-// Dependencies: [32, 19, 1112, 4246, 7661, 2]
+// Dependencies: [32, 19, 1112, 4284, 7718, 2]
 // Exports: markMcpSecretRequestSaved, secretRequestStatuses, unmarkMcpSecretRequestSaved, useSecretRequestStatusChanged
 
-// Module 18663 (ConjureSecretRequestState)
+// Module 18719 (ConjureSecretRequestState)
 import intl3 from "intl" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import conjureChatTurns from "conjureChatTurns" /* 7661 */;
+import _modDef4284 from "module_4284" /* 4284 */;
+import conjureChatTurns from "conjureChatTurns" /* 7718 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -18,10 +18,10 @@ function isSecretsSavedMessage(content) {
   const str = content.content;
   const trimmed = str.trim();
   const intl = intl3.intl;
-  let tmp5 = trimmed === intl.string(_modDef4246.UGqnoV);
+  let tmp5 = trimmed === intl.string(_modDef4284.UGqnoV);
   if (!tmp5) {
     const intl2 = intl3.intl;
-    tmp5 = trimmed === intl2.string(_modDef4246.sMQt5O);
+    tmp5 = trimmed === intl2.string(_modDef4284.sMQt5O);
   }
   return tmp5;
 }

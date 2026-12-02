@@ -1,15 +1,15 @@
-// Module ID: 8851
-// Function ID: 8852
+// Module ID: 8908
+// Function ID: 8909
 // Name: MediaModalPortal
-// Dependencies: [19, 17, 21, 5044, 1380, 8852, 7330, 8853, 2]
+// Dependencies: [19, 17, 21, 5101, 1380, 8909, 7387, 8910, 2]
 // Exports: createPortalControls, isPortalExpired, markPortalAlive
 
-// Module 8851 (MediaModalPortal)
+// Module 8908 (MediaModalPortal)
 import Fragment from "Fragment" /* 21 */;
-import PortalViewNativeComponentDefault from "PortalViewNativeComponent" /* 8852 */;
+import PortalViewNativeComponentDefault from "PortalViewNativeComponent" /* 8909 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
@@ -43,7 +43,7 @@ const memoResult = react.memo(function MediaModalPortal(paused) {
   ({ onLoad: dependencyMap, portal } = paused);
   ({ style, pointerEvents } = paused);
   let tmp = closure_5();
-  const tmp2 = muted(7330)(() => {
+  const tmp2 = muted(7387)(() => {
     let tmp;
     if (dependencyMap != null) {
       tmp = dependencyMap();

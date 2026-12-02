@@ -1,16 +1,16 @@
-// Module ID: 6120
-// Function ID: 6121
+// Module ID: 6177
+// Function ID: 6178
 // Name: CustomMarkup
-// Dependencies: [6121, 6122, 7072, 7068, 2070, 7073, 2]
+// Dependencies: [6178, 6179, 7129, 7125, 2070, 7130, 2]
 // Exports: createWidgetMessageRules, getNotifCenterV2MessagePreviewParser, getParser, getParserWithoutLinks, getWidgetMessageRules
 
-// Module 6120 (CustomMarkup)
+// Module 6177 (CustomMarkup)
 import _modDef2070 from "module_2070" /* 2070 */;
-import MarkupTypes from "MarkupTypes" /* 6121 */;
-import MarkupReactRules from "MarkupReactRules" /* 6122 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 7068 */;
-import combineMarkupRulesDefault from "combineMarkupRules" /* 7072 */;
-import MarkupRulesDefault from "MarkupRules" /* 7073 */;
+import MarkupTypes from "MarkupTypes" /* 6178 */;
+import MarkupReactRules from "MarkupReactRules" /* 6179 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 7125 */;
+import combineMarkupRulesDefault from "combineMarkupRules" /* 7129 */;
+import MarkupRulesDefault from "MarkupRules" /* 7130 */;
 import size from "module_2" /* 2 */;
 
 const MarkupReactRulesDefault = MarkupReactRules;

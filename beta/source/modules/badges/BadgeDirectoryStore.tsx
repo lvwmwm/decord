@@ -1,17 +1,17 @@
-// Module ID: 6384
-// Function ID: 6385
+// Module ID: 6441
+// Function ID: 6442
 // Name: BadgeDirectoryStore
-// Dependencies: [1388, 1088, 1456, 6385, 559, 6389, 504, 572, 2]
+// Dependencies: [1388, 1088, 1456, 6442, 559, 6446, 504, 572, 2]
 // Exports: getObtainedAtFromBadge, getSingleRequirementThreshold
 
-// Module 6384 (BadgeDirectoryStore)
+// Module 6441 (BadgeDirectoryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import LRUCacheDefault from "LRUCache" /* 1456 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 6385 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 6389 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 6442 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 6446 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
@@ -205,7 +205,7 @@ let obj = {
     let badges;
     let closure_129_0;
     let userId;
-    const f90249 = (badge_id) => {
+    const f90456 = (badge_id) => {
       const acks = _undefined.acks;
       const value = acks.get(badge_id.badge_id);
       let value2 = null;
@@ -240,10 +240,10 @@ let obj = {
       map1 = new Map();
     }
     c1 = peekResult;
-    peekResult.badges = new Map(badges.map(f90249));
+    peekResult.badges = new Map(badges.map(f90456));
     peekResult.catalogFetched = true;
     peekResult.fetchError = false;
-    new Map(badges.map(f90249));
+    new Map(badges.map(f90456));
     peekResult.fetchedAt = Date.now();
     const result = obj.set(userId, peekResult);
   },

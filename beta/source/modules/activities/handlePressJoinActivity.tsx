@@ -1,22 +1,22 @@
-// Module ID: 10201
-// Function ID: 10202
+// Module ID: 10258
+// Function ID: 10259
 // Name: handlePressJoinActivity
-// Dependencies: [5, 2144, 4893, 4915, 4976, 1388, 5692, 4892, 10196, 10128, 6047, 1112, 6972, 6834, 10039, 10198, 2]
+// Dependencies: [5, 2144, 4950, 4972, 5033, 1388, 5749, 4949, 10253, 10185, 6104, 1112, 7029, 6891, 10096, 10255, 2]
 // Exports: maybeJoinEmbeddedActivity
 
-// Module 10201 (handlePressJoinActivity)
+// Module 10258 (handlePressJoinActivity)
 import intl11 from "intl" /* 1112 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
-import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 10128 */;
-import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 10196 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6104 */;
+import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 10185 */;
+import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 10253 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2144 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
 import UserStore from "UserStore" /* 1388 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import VoiceStateStore from "VoiceStateStore" /* 5749 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
 import size from "module_2" /* 2 */;
 
 let application, currentUser;

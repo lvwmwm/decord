@@ -1,31 +1,31 @@
-// Module ID: 17779
-// Function ID: 17780
+// Module ID: 17835
+// Function ID: 17836
 // Name: MessagesItemChannelContent
-// Dependencies: [19, 17, 6933, 6169, 21, 5044, 575, 1187, 9078, 7290, 10674, 11500, 5066, 5253, 504, 16945, 2170, 6984, 17780, 11, 5660, 17781, 5608, 9810, 9811, 5635, 8723, 8634, 10640, 5705, 11365, 1112, 17783, 2]
+// Dependencies: [19, 17, 6990, 6226, 21, 5101, 575, 1187, 9135, 7347, 10731, 11557, 5123, 5310, 504, 17002, 2170, 7041, 17836, 11, 5717, 17837, 5665, 9867, 9868, 5692, 8780, 8691, 10697, 5762, 11422, 1112, 17839, 2]
 
-// Module 17779 (MessagesItemChannelContent)
+// Module 17835 (MessagesItemChannelContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
 import _modDef2170 from "module_2170" /* 2170 */;
-import useThemeDefault from "useTheme" /* 5253 */;
-import useChannelNameDefault from "useChannelName" /* 5660 */;
-import ReadStateConstants from "ReadStateConstants" /* 6169 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 6984 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7290 */;
-import BotTagDefault from "BotTag" /* 8634 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9078 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9810 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10674 */;
-import ActivityStatusDefault from "ActivityStatus" /* 11365 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 11500 */;
-import useMessagePreviewsDefault from "useMessagePreviews" /* 16945 */;
-import usePrivateChannelWaveDefault from "usePrivateChannelWave" /* 17781 */;
+import useThemeDefault from "useTheme" /* 5310 */;
+import useChannelNameDefault from "useChannelName" /* 5717 */;
+import ReadStateConstants from "ReadStateConstants" /* 6226 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 7041 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7347 */;
+import BotTagDefault from "BotTag" /* 8691 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9135 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9867 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10731 */;
+import ActivityStatusDefault from "ActivityStatus" /* 11422 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 11557 */;
+import useMessagePreviewsDefault from "useMessagePreviews" /* 17002 */;
+import usePrivateChannelWaveDefault from "usePrivateChannelWave" /* 17837 */;
 import react from "react" /* 19 */;
-import ReadStateStore from "ReadStateStore" /* 6933 */;
+import ReadStateStore from "ReadStateStore" /* 6990 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -151,7 +151,7 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
   ({ channelSelected, muted, ignored, blocked, hasUnreadMessages, hasNameplate } = channel);
   ({ favorite, hasActivity, resolvedUnreadSetting } = channel);
   let tmp5 = hasUnreadMessages;
-  const obj = channel(5066);
+  const obj = channel(5123);
   const isThemeLightResult = obj.isThemeLight(useThemeDefault());
   if (hasUnreadMessages) {
     tmp5 = resolvedUnreadSetting === UnreadSetting.ALL_MESSAGES;
@@ -169,10 +169,10 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
     obj3.diff(tmp11.timestamp, "hours") < 1 || !hasActivity || hasUnreadMessages;
   }
   if (tmp12) {
-    tmp12 = !tmp3(6984)(channel.id);
+    tmp12 = !tmp3(7041)(channel.id);
   }
-  const useRelativeTimestamp = channel(17780).useRelativeTimestamp;
-  channel(17780);
+  const useRelativeTimestamp = channel(17836).useRelativeTimestamp;
+  channel(17836);
   let id = stateFromStores;
   const extractTimestamp = SnowflakeUtilsDefault.extractTimestamp;
   SnowflakeUtilsDefault;
@@ -192,7 +192,7 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
   const obj5 = { style: tmp8.content, children: null };
   const obj6 = { style: tmp8.channelNameAndAccessories, children: null };
   const obj7 = { style: tmp8.channelNameAndBadge, children: null };
-  tmpResult4 = channel(5608);
+  tmpResult4 = channel(5665);
   if (channel.isDM()) {
     if (null != channel.recipients) {
       let tmp25Result;
@@ -200,7 +200,7 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
       if (channel.recipients.length > 0) {
         const obj8 = { userId: channel.recipients[0], userName: tmp18, effectDisplayType: channelSelected ? EffectDisplayType.STATIC : EffectDisplayType.PLAIN };
         const tmp3Result4 = UsernameWithEffectsDefault;
-        EffectDisplayType = tmp(9811).EffectDisplayType;
+        EffectDisplayType = tmp(9868).EffectDisplayType;
         const merged = Object.assign(obj4);
         tmp25Result = tmp25(tmp3Result4, obj8);
         tmp22 = tmp25;
@@ -209,7 +209,7 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
       let tmp22Result = null;
       if (tmp17) {
         const obj9 = { userId: channel.recipients[0], disabledTooltip: true };
-        tmp22Result = tmp22(tmp3(8723), obj9);
+        tmp22Result = tmp22(tmp3(8780), obj9);
       }
       items2[1] = tmp22Result;
       let tmp22Result5 = null;
@@ -269,7 +269,7 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
         const obj18 = { style: items7, variant: "body-xs/medium", lineClamp: 1, children: relativeTimestamp };
         items7 = [, ];
         ({ channelText: arr8[0], timestamp: arr8[1] } = tmp9);
-        tmp22Result6 = tmp22(tmp(5635).Text, obj18);
+        tmp22Result6 = tmp22(tmp(5692).Text, obj18);
       }
       items6[1] = tmp22Result6;
       items3[1] = tmp22(View, obj11);
@@ -284,9 +284,9 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
       const obj19 = { style: contentPadded, children: tmp22Result7 };
       if (tmp12) {
         let str6 = "text-muted";
-        const obj20 = { message: tmp11, channel, color: str7, layout: channel(5705).ChannelListLayoutTypes.COZY_DRAWER_SMOL, muted };
+        const obj20 = { message: tmp11, channel, color: str7, layout: channel(5762).ChannelListLayoutTypes.COZY_DRAWER_SMOL, muted };
         str7 = "text-muted";
-        const ChannelRowPreview = tmp(10640).ChannelRowPreview;
+        const ChannelRowPreview = tmp(10697).ChannelRowPreview;
         if (!((muted || ignored || blocked) && !channelSelected)) {
           if (channelSelected) {
             str6 = "mobile-text-heading-primary";
@@ -306,7 +306,7 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
         tmp22Result7 = null;
         if (isChangelogChannelDefault(channel.id)) {
           const obj22 = { variant: "body-xs/medium", style: tmp9.channelText, lineClamp: 1, children: intl.string(channel(1112).t.FL5T01) };
-          const Text2 = tmp(5635).Text;
+          const Text2 = tmp(5692).Text;
           intl = tmp(1112).intl;
           tmp22Result7 = tmp22(Text2, obj22);
         }
@@ -318,7 +318,7 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
       const tmp43 = closure_8;
       if (waveShouldShow) {
         const obj23 = { wavePressed, hasNameplate };
-        tmp22Result8 = tmp22(tmp3(17783), obj23);
+        tmp22Result8 = tmp22(tmp3(17839), obj23);
       }
       const obj24 = { children: items9 };
       items9[1] = tmp22Result8;
@@ -327,7 +327,7 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
   }
   tmp22 = closure_6;
   const obj25 = { children: tmp18 };
-  const Text = tmp(5635).Text;
+  const Text = tmp(5692).Text;
   const merged1 = Object.assign(obj4);
   tmp25Result = closure_6(Text, obj25);
 });

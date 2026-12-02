@@ -1,15 +1,15 @@
-// Module ID: 16780
-// Function ID: 16781
+// Module ID: 16837
+// Function ID: 16838
 // Name: MobileQuestPreviewContainer
-// Dependencies: [17, 21, 5044, 575, 5635, 2]
+// Dependencies: [17, 21, 5101, 575, 5692, 2]
 // Exports: default
 
-// Module 16780 (MobileQuestPreviewContainer)
+// Module 16837 (MobileQuestPreviewContainer)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5635 */;
+import Text_Text from "Text/Text" /* 5692 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c3;

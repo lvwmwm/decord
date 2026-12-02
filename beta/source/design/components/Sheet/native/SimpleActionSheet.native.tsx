@@ -1,10 +1,10 @@
-// Module ID: 7546
-// Function ID: 7547
+// Module ID: 7603
+// Function ID: 7604
 // Name: SimpleActionSheet
-// Dependencies: [19, 21, 7547, 7508, 7548, 7549, 2]
+// Dependencies: [19, 21, 7604, 7565, 7605, 7606, 2]
 
-// Module 7546 (SimpleActionSheet)
-import ActionSheet2 from "ActionSheet" /* 7547 */;
+// Module 7603 (SimpleActionSheet)
+import ActionSheet2 from "ActionSheet" /* 7604 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -14,9 +14,9 @@ const require = globalThis.__r;
 let c2;
 let c3;
 let tmp2;
-const BottomSheetTitleHeader2 = tmp2(7508);
-const ActionSheetCloseButton = tmp2(7548);
-const ActionSheetRow2 = tmp2(7549);
+const BottomSheetTitleHeader2 = tmp2(7565);
+const ActionSheetCloseButton = tmp2(7605);
+const ActionSheetRow2 = tmp2(7606);
 class SimpleActionSheet {
   constructor(hasIcons) {
     let header;

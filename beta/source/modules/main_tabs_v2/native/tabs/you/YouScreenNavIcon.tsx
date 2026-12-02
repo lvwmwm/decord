@@ -1,19 +1,19 @@
-// Module ID: 14283
-// Function ID: 14284
+// Module ID: 14340
+// Function ID: 14341
 // Name: YouScreenNavIcon
-// Dependencies: [19, 17, 21, 14284, 575, 9421, 5044, 14285, 1112, 8491, 5211, 5635, 2]
+// Dependencies: [19, 17, 21, 14341, 575, 9478, 5101, 14342, 1112, 8548, 5268, 5692, 2]
 
-// Module 14283 (YouScreenNavIcon)
+// Module 14340 (YouScreenNavIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import mergeProps from "mergeProps" /* 5211 */;
-import ClipView from "ClipView" /* 9421 */;
-import getIconSize from "getIconSize" /* 14284 */;
-import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 14285 */;
+import mergeProps from "mergeProps" /* 5268 */;
+import ClipView from "ClipView" /* 9478 */;
+import getIconSize from "getIconSize" /* 14341 */;
+import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 14342 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 const ClipViewDefault = ClipView;
@@ -84,11 +84,11 @@ const memoResult = react.memo(function YouScreenNavIcon(arg0) {
     tmp13 = obj6;
   }
   const obj7 = { ref: tmpResult.mergeRefs(ref, containerRef), style: tmp4.container, accessibilityRole: "button", accessibilityLabel, accessibilityValue: tmp13, onPress, hitSlop: nativeDefault.space.PX_8, testID, children: items2 };
-  const PressableScale = tmp(8491).PressableScale;
+  const PressableScale = tmp(8548).PressableScale;
   items2 = [tmp7, ];
   const obj8 = { style: tmp4.label, variant: "body-xs/semibold", color: "text-default", maxFontSizeMultiplier: 2, lineClamp: 1, children: label };
   tmpResult = mergeProps;
-  const Text = tmp(5635).Text;
+  const Text = tmp(5692).Text;
   const tmp14 = hasOwnProperty;
   const tmp15 = React3;
   if (label == null) {

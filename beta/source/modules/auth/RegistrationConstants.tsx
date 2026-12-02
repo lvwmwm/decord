@@ -1,10 +1,10 @@
-// Module ID: 17673
-// Function ID: 17674
+// Module ID: 17729
+// Function ID: 17730
 // Name: RegistrationConstants
 // Dependencies: [1091, 2]
 // Exports: authStateToRegisterTransitionStep
 
-// Module 17673 (RegistrationConstants)
+// Module 17729 (RegistrationConstants)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import size from "module_2" /* 2 */;
 

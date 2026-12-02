@@ -1,25 +1,25 @@
-// Module ID: 18143
-// Function ID: 18144
+// Module ID: 18199
+// Function ID: 18200
 // Name: HomeDrawerDM
-// Dependencies: [19, 17, 4897, 4986, 6168, 1388, 1082, 21, 5044, 504, 5660, 18144, 16945, 11746, 11507, 5635, 10640, 5705, 18111, 5226, 5223, 2]
+// Dependencies: [19, 17, 4954, 5043, 6225, 1388, 1082, 21, 5101, 504, 5717, 18200, 17002, 11803, 11564, 5692, 10697, 5762, 18167, 5283, 5280, 2]
 // Exports: default
 
-// Module 18143 (HomeDrawerDM)
+// Module 18199 (HomeDrawerDM)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1082 */;
-import ChannelRecord from "ChannelRecord" /* 4897 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 5226 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import useChannelName from "useChannelName" /* 5660 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5705 */;
-import ChannelRowPreview2 from "ChannelRowPreview" /* 10640 */;
-import useMessagePreviewsDefault from "useMessagePreviews" /* 16945 */;
+import ChannelRecord from "ChannelRecord" /* 4954 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 5283 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import useChannelName from "useChannelName" /* 5717 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5762 */;
+import ChannelRowPreview2 from "ChannelRowPreview" /* 10697 */;
+import useMessagePreviewsDefault from "useMessagePreviews" /* 17002 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -52,7 +52,7 @@ function HomeDrawerDMExpandedChildren(channel) {
     }
     return tmp2;
   });
-  const obj3 = channel(18144);
+  const obj3 = channel(18200);
   let tmp3 = useMessagePreviewsDefault(channel, { unread: obj3.useBaseChannelUnreadBadgeState(channel, false).unread });
   let closure_4 = tmp3;
   const items2 = [UserGuildSettingsStore];
@@ -97,9 +97,9 @@ function HomeDrawerDMExpandedChildren(channel) {
         isTemporary = tmp.isTemporary;
       }
       if (isTemporary) {
-        BellSlashIcon = tmp5(11746).BellZIcon;
+        BellSlashIcon = tmp5(11803).BellZIcon;
       } else {
-        BellSlashIcon = tmp5(11507).BellSlashIcon;
+        BellSlashIcon = tmp5(11564).BellSlashIcon;
       }
       tmp3 = BellSlashIcon;
     } else {
@@ -121,7 +121,7 @@ function HomeDrawerDMExpandedChildren(channel) {
     }
     return tmp2;
   }, items5);
-  return closure_10(channel(18111).HomeDrawerSharedItem, { title, subtitle });
+  return closure_10(channel(18167).HomeDrawerSharedItem, { title, subtitle });
 }
 const View = react_native.View;
 const isMultiUserDM = ChannelRecord.isMultiUserDM;

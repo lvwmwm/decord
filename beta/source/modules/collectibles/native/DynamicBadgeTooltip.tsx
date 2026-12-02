@@ -1,14 +1,14 @@
-// Module ID: 11278
-// Function ID: 11279
+// Module ID: 11335
+// Function ID: 11336
 // Name: DynamicBadgeTooltip
-// Dependencies: [32, 19, 21, 1112, 9570, 6153, 2]
+// Dependencies: [32, 19, 21, 1112, 9627, 6210, 2]
 // Exports: DynamicBadgeTooltip
 
-// Module 11278 (DynamicBadgeTooltip)
+// Module 11335 (DynamicBadgeTooltip)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
-import Pressables from "Pressables" /* 6153 */;
-import useTooltip from "useTooltip" /* 9570 */;
+import Pressables from "Pressables" /* 6210 */;
+import useTooltip from "useTooltip" /* 9627 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

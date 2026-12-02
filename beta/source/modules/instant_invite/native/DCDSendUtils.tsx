@@ -1,12 +1,12 @@
-// Module ID: 8415
-// Function ID: 8416
+// Module ID: 8472
+// Function ID: 8473
 // Name: DCDSendUtils
-// Dependencies: [5, 17, 8416, 1380, 2]
+// Dependencies: [5, 17, 8473, 1380, 2]
 // Exports: canOpenUrlScheme, canSendMail, canSendSMS, sendMail, sendSMS
 
-// Module 8415 (DCDSendUtils)
+// Module 8472 (DCDSendUtils)
 import react_native from "react-native" /* 17 */;
-import react_nativeDefault from "react-native" /* 8416 */;
+import react_nativeDefault from "react-native" /* 8473 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// Module ID: 14748
-// Function ID: 14749
+// Module ID: 14805
+// Function ID: 14806
 // Name: conjurePreviewGameCapture
-// Dependencies: [5, 6935, 14749, 14750, 14751, 1493, 2]
+// Dependencies: [5, 6992, 14806, 14807, 14808, 1493, 2]
 // Exports: hasConjurePreviewGameCapture, readConjurePreviewGameCapture
 
-// Module 14748 (conjurePreviewGameCapture)
-import conjureMediaTickets from "conjureMediaTickets" /* 14751 */;
+// Module 14805 (conjurePreviewGameCapture)
+import conjureMediaTickets from "conjureMediaTickets" /* 14808 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14749 */;
-import ConjureGameCapturesStore from "ConjureGameCapturesStore" /* 14750 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14806 */;
+import ConjureGameCapturesStore from "ConjureGameCapturesStore" /* 14807 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, c4, c6;

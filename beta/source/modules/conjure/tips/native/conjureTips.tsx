@@ -1,12 +1,12 @@
-// Module ID: 18695
-// Function ID: 18696
+// Module ID: 18751
+// Function ID: 18752
 // Name: conjureTips
-// Dependencies: [18696, 18702, 18703, 2]
+// Dependencies: [18752, 18758, 18759, 2]
 
-// Module 18695 (conjureTips)
-import ConjureBotPermissionsTip from "ConjureBotPermissionsTip" /* 18696 */;
-import ConjureLiveBehindTip from "ConjureLiveBehindTip" /* 18702 */;
-import ConjureIdeasIntroTip from "ConjureIdeasIntroTip" /* 18703 */;
+// Module 18751 (conjureTips)
+import ConjureBotPermissionsTip from "ConjureBotPermissionsTip" /* 18752 */;
+import ConjureLiveBehindTip from "ConjureLiveBehindTip" /* 18758 */;
+import ConjureIdeasIntroTip from "ConjureIdeasIntroTip" /* 18759 */;
 import size from "module_2" /* 2 */;
 
 const items = [ConjureBotPermissionsTip.CONJURE_BOT_PERMISSIONS_TIP, ConjureLiveBehindTip.CONJURE_LIVE_BEHIND_TIP, ConjureIdeasIntroTip.CONJURE_IDEAS_INTRO_TIP];

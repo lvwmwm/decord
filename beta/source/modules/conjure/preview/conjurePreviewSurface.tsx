@@ -1,14 +1,14 @@
-// Module ID: 7678
-// Function ID: 7679
+// Module ID: 7735
+// Function ID: 7736
 // Name: conjurePreviewSurface
-// Dependencies: [6937, 6938, 5688, 7679, 2]
+// Dependencies: [6994, 6995, 5745, 7736, 2]
 // Exports: getConjureBuilderPreviewFrame, getConjureBuilderPreviewFrames, getConjureBuilderPreviewOverlayFrame, getConjurePreviewGuildId, getConjurePreviewSurface, isConjurePreviewOverlayFrame, isConjurePreviewSurface
 
-// Module 7678 (conjurePreviewSurface)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7679 */;
-import FramesStore from "FramesStore" /* 6937 */;
-import FramesConstants from "FramesConstants" /* 6938 */;
+// Module 7735 (conjurePreviewSurface)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5745 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7736 */;
+import FramesStore from "FramesStore" /* 6994 */;
+import FramesConstants from "FramesConstants" /* 6995 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ let c3;
 let closure_4;
 let hasOwnProperty;
 let metroRequire;
-const f92093 = (item) => null != item;
+const f92300 = (item) => null != item;
 ({ getFrameHostWindowKey: c3, isLaunched: closure_4, makeFrameId: hasOwnProperty, OVERLAY_SURFACE: metroRequire } = FramesConstants);
 let c7 = "0";
 const CONJURE_PREVIEW_SURFACE = { type: EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL, channelId: "0" };
@@ -92,7 +92,7 @@ export function getConjureBuilderPreviewFrames(arg0) {
     }
     return getFrame(tmp2(tmp3, obj2));
   });
-  return mapped.filter(f92093);
+  return mapped.filter(f92300);
 }
 export function getConjureBuilderPreviewFrame(prop) {
   _require = prop;
@@ -115,7 +115,7 @@ export function getConjureBuilderPreviewFrame(prop) {
     }
     return getFrame(tmp2(tmp3, obj2));
   });
-  const found = mapped.filter(f92093);
+  const found = mapped.filter(f92300);
   let found1 = found.find(closure_4);
   if (found1 == null) {
     found1 = found[0];

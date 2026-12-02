@@ -1,18 +1,18 @@
-// Module ID: 17122
-// Function ID: 17123
+// Module ID: 17179
+// Function ID: 17180
 // Name: IOSNativePhoneIntegrationSetting
-// Dependencies: [9556, 17123, 1380, 1112, 4869, 11972, 15862, 3208, 17118, 2]
+// Dependencies: [9613, 17180, 1380, 1112, 4926, 12029, 15919, 3227, 17175, 2]
 
-// Module 17122 (IOSNativePhoneIntegrationSetting)
+// Module 17179 (IOSNativePhoneIntegrationSetting)
 import intl2 from "intl" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import _modDef3208 from "module_3208" /* 3208 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 15862 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17118 */;
-import CallKitMetricCollectionExperimentDefault from "CallKitMetricCollectionExperiment" /* 17123 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11972 */;
+import _modDef3227 from "module_3227" /* 3227 */;
+import UserSettings from "UserSettings" /* 4926 */;
+import SettingsConstants from "SettingsConstants" /* 9613 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 15919 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17175 */;
+import CallKitMetricCollectionExperimentDefault from "CallKitMetricCollectionExperiment" /* 17180 */;
+import SettingBuilders_mod from "SettingBuilders" /* 12029 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
@@ -48,7 +48,7 @@ SettingBuilders = SettingBuilders_mod;
 let obj3 = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3208["eled/j"]);
+    return intl.string(_modDef3227["eled/j"]);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {

@@ -1,21 +1,21 @@
-// Module ID: 12151
-// Function ID: 12152
+// Module ID: 12208
+// Function ID: 12209
 // Name: MarkupReactCommandRule
-// Dependencies: [19, 4893, 1501, 7074, 7075, 21, 5696, 5221, 5258, 1628, 6048, 1112, 1187, 12152, 5725, 7539, 4869, 11083, 7544, 12154, 5635, 5229, 12156, 7179, 2]
+// Dependencies: [19, 4950, 1501, 7131, 7132, 21, 5753, 5278, 5315, 1628, 6105, 1112, 1187, 12209, 5782, 7596, 4926, 11140, 7601, 12211, 5692, 5286, 12213, 7236, 2]
 // Exports: default
 
-// Module 12151 (MarkupReactCommandRule)
+// Module 12208 (MarkupReactCommandRule)
 import Fragment from "Fragment" /* 21 */;
 import KeyboardTypes from "KeyboardTypes" /* 1628 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
-import ToastUtils from "ToastUtils" /* 5725 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7074 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 7075 */;
-import ClipboardUtils from "ClipboardUtils" /* 7539 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12156 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5753 */;
+import ToastUtils from "ToastUtils" /* 5782 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7131 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 7132 */;
+import ClipboardUtils from "ClipboardUtils" /* 7596 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12213 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;
 import size from "module_2" /* 2 */;
 
@@ -175,10 +175,10 @@ export default function MarkupReactCommandRule(node) {
   let style;
   node = node.node;
   ({ output, state, style } = node);
-  let closure_1 = null != react.useContext(node(12154).AppLauncherContext);
+  let closure_1 = null != react.useContext(node(12211).AppLauncherContext);
   dependencyMap = closure_6();
-  const Text = node(5635).Text;
-  let obj2 = node(7179);
+  const Text = node(5692).Text;
+  let obj2 = node(7236);
   const items = ["/", obj2.smartOutput(node, output, state)];
   return <Text style={style} variant="body-md/semibold" onPress={function onPress() {
     let str;

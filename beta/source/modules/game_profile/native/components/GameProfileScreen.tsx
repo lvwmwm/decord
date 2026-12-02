@@ -1,24 +1,24 @@
-// Module ID: 8751
-// Function ID: 8752
+// Module ID: 8808
+// Function ID: 8809
 // Name: GameProfileScreen
-// Dependencies: [32, 19, 17, 8752, 21, 5044, 575, 5642, 1112, 8725, 8753, 5723, 8755, 8720, 7177, 1655, 8750, 8763, 5254, 1708, 8764, 8769, 8786, 5258, 8788, 5272, 5276, 8789, 8787, 8791, 14257, 14267, 14268, 5607, 2]
+// Dependencies: [32, 19, 17, 8809, 21, 5101, 575, 5699, 1112, 8782, 8810, 5780, 8812, 8777, 7234, 1655, 8807, 8820, 5311, 1708, 8821, 8826, 8843, 5315, 8845, 5329, 5333, 8846, 8844, 8848, 14314, 14324, 14325, 5664, 2]
 // Exports: default
 
-// Module 8751 (GameProfileScreen)
+// Module 8808 (GameProfileScreen)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5258 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8750 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
-import getGameProfileStoreWebsiteDataDefault from "getGameProfileStoreWebsiteData" /* 8769 */;
-import GameProfileStoreLinksActionSheet from "GameProfileStoreLinksActionSheet" /* 8788 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5315 */;
+import components_Button_Button from "components/Button/Button" /* 5699 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8807 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8812 */;
+import getGameProfileStoreWebsiteDataDefault from "getGameProfileStoreWebsiteData" /* 8826 */;
+import GameProfileStoreLinksActionSheet from "GameProfileStoreLinksActionSheet" /* 8845 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GameProfileStore from "GameProfileStore" /* 8752 */;
+import GameProfileStore from "GameProfileStore" /* 8809 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const GameProfileStoreLinksActionSheetDefault = GameProfileStoreLinksActionSheet;

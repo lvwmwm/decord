@@ -1,20 +1,20 @@
-// Module ID: 9126
-// Function ID: 9127
+// Module ID: 9183
+// Function ID: 9184
 // Name: PremiumPlanActionSheetHeader
-// Dependencies: [19, 17, 1390, 9127, 21, 5044, 9128, 9129, 2175, 5599, 1091, 5731, 9130, 9131, 9132, 9133, 9148, 9149, 9150, 2]
+// Dependencies: [19, 17, 1390, 9184, 21, 5101, 9185, 9186, 2175, 5656, 1091, 5788, 9187, 9188, 9189, 9190, 9205, 9206, 9207, 2]
 // Exports: default
 
-// Module 9126 (PremiumPlanActionSheetHeader)
+// Module 9183 (PremiumPlanActionSheetHeader)
 import react_native from "react-native" /* 17 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PremiumUtils from "PremiumUtils" /* 2175 */;
-import LinearGradientDefault from "LinearGradient" /* 5599 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import ColorConstants from "ColorConstants" /* 9127 */;
+import LinearGradientDefault from "LinearGradient" /* 5656 */;
+import FastImageDefault from "FastImage" /* 5788 */;
+import ColorConstants from "ColorConstants" /* 9184 */;
 import react from "react" /* 19 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const PremiumUtilsDefault = PremiumUtils;
@@ -71,12 +71,12 @@ export default function PremiumPlanActionSheetHeader(arg0) {
   const tmp14 = LinearGradientDefault;
   tmp6Result = PremiumUtils;
   if (TIER_0.TIER_0 === premiumType) {
-    tmp17Result = tmp13(9128);
+    tmp17Result = tmp13(9185);
   } else {
     tmp17Result = null;
     if (TIER_0.TIER_1 !== premiumType) {
       if (TIER_0.TIER_2 === premiumType) {
-        tmp17Result = tmp13(9129);
+        tmp17Result = tmp13(9186);
       }
     }
   }
@@ -85,12 +85,12 @@ export default function PremiumPlanActionSheetHeader(arg0) {
     const tmp13Result7 = FastImageDefault;
     const tmp17 = metroImportDefault;
     if (TIER_0.TIER_0 === premiumType) {
-      tmp13Result8 = tmp13(9128);
+      tmp13Result8 = tmp13(9185);
     } else {
       tmp13Result8 = null;
       if (TIER_0.TIER_1 !== premiumType) {
         if (TIER_0.TIER_2 === premiumType) {
-          tmp13Result8 = tmp13(9129);
+          tmp13Result8 = tmp13(9186);
         }
       }
     }
@@ -102,33 +102,33 @@ export default function PremiumPlanActionSheetHeader(arg0) {
   const tmp13Result9 = FastImageDefault;
   const tmp20 = View;
   if (TIER_0.TIER_0 === premiumType) {
-    tmp13Result10 = tmp13(9130);
+    tmp13Result10 = tmp13(9187);
   } else if (TIER_0.TIER_1 === premiumType) {
-    tmp13Result10 = tmp13(9131);
+    tmp13Result10 = tmp13(9188);
   } else if (TIER_0.TIER_2 === premiumType) {
-    tmp13Result10 = tmp13(9132);
+    tmp13Result10 = tmp13(9189);
   }
   items1 = [metroImportDefault(tmp13Result9, { source: tmp13Result10, resizeMode: "contain" }), , ];
   let tmp21Result = null;
   if (tmp2) {
     const obj5 = { style: tmp.discountPill, trialOffer, premiumType, useWhiteBackground: true, hideTrialCountdown: true };
-    tmp21Result = tmp21(tmp6(9133).PremiumPill, obj5);
+    tmp21Result = tmp21(tmp6(9190).PremiumPill, obj5);
   }
   items1[1] = tmp21Result;
   let tmp21Result2 = null;
   if (tmp10) {
     const obj6 = { style: tmp.discountPill, discountOffer, premiumType, shouldShowDiscountUpsell: true, useWhiteBackground: true };
-    tmp21Result2 = tmp21(tmp6(9133).PremiumPill, obj6);
+    tmp21Result2 = tmp21(tmp6(9190).PremiumPill, obj6);
   }
   items1[2] = tmp21Result2;
   items[1] = metroImportAll(tmp20, obj4);
   const tmp13Result11 = FastImageDefault;
   if (TIER_0.TIER_0 === premiumType) {
-    tmp13Result12 = tmp13(9148);
+    tmp13Result12 = tmp13(9205);
   } else if (TIER_0.TIER_1 === premiumType) {
-    tmp13Result12 = tmp13(9149);
+    tmp13Result12 = tmp13(9206);
   } else if (TIER_0.TIER_2 === premiumType) {
-    tmp13Result12 = tmp13(9150);
+    tmp13Result12 = tmp13(9207);
   }
   const obj7 = { source: tmp13Result12, style: null, resizeMode: "contain" };
   const items2 = [tmp.imgWumpus, ];

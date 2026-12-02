@@ -1,23 +1,23 @@
-// Module ID: 19688
-// Function ID: 19689
+// Module ID: 19744
+// Function ID: 19745
 // Name: AudioSessionModeManager
-// Dependencies: [17, 4892, 6854, 6814, 502, 4893, 2133, 4947, 5692, 2120, 1071, 1380, 19689, 7476, 2]
+// Dependencies: [17, 4949, 6911, 6871, 502, 4950, 2133, 5004, 5749, 2120, 1071, 1380, 19745, 7533, 2]
 
-// Module 19688 (AudioSessionModeManager)
+// Module 19744 (AudioSessionModeManager)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import VoicePermissionManager from "VoicePermissionManager" /* 19689 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6854 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import VoicePermissionManager from "VoicePermissionManager" /* 19745 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6911 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
 import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
+import VoiceStateStore from "VoiceStateStore" /* 5749 */;
 import AppStateStore from "AppStateStore" /* 2120 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 
 let map;

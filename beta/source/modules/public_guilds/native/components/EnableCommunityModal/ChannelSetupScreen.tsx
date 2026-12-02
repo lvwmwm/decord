@@ -1,21 +1,21 @@
-// Module ID: 20187
-// Function ID: 20188
+// Module ID: 20245
+// Function ID: 20246
 // Name: ChannelSetupScreen
-// Dependencies: [19, 17, 8576, 4893, 4974, 4986, 1388, 8578, 1071, 21, 5608, 575, 20176, 504, 5660, 1112, 20177, 5258, 8501, 2121, 8575, 20174, 5635, 5731, 6116, 6141, 6145, 2]
+// Dependencies: [19, 17, 8633, 4950, 5031, 5043, 1388, 8635, 1071, 21, 5665, 575, 20234, 504, 5717, 1112, 20235, 5315, 8558, 2121, 8632, 20232, 5692, 5788, 6173, 6198, 6202, 2]
 // Exports: default
 
-// Module 20187 (ChannelSetupScreen)
+// Module 20245 (ChannelSetupScreen)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl13 from "intl" /* 1112 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 4974 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import PublicGuildsConstants from "PublicGuildsConstants" /* 8578 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 5031 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import PublicGuildsConstants from "PublicGuildsConstants" /* 8635 */;
 import react from "react" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 8576 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 8633 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -56,9 +56,9 @@ export default function ChannelSetupScreen() {
   let rulesChannel;
   let tmp = react;
   const ref = react.useRef(null);
-  let obj = guild(5608);
+  let obj = guild(5665);
   const token = obj.useToken(callback(575).modules.mobile.TABLE_ROW_PADDING);
-  let obj2 = guild(20176);
+  let obj2 = guild(20234);
   const enableCommunitySharedStyles = obj2.useEnableCommunitySharedStyles();
   let obj3 = guild(504);
   let items = [GuildSettingsStore];
@@ -83,7 +83,7 @@ export default function ChannelSetupScreen() {
     return obj;
   });
   ({ rulesChannel, publicUpdatesChannel } = stateFromStoresObject);
-  let stringResult = callback(5660)(rulesChannel, true);
+  let stringResult = callback(5717)(rulesChannel, true);
   if (stringResult == null) {
     let PoWNfe;
     let intl = tmp3(1112).intl;
@@ -99,7 +99,7 @@ export default function ChannelSetupScreen() {
     }
     stringResult = string(PoWNfe);
   }
-  let tmp12 = tmp5(5660)(publicUpdatesChannel, true);
+  let tmp12 = tmp5(5717)(publicUpdatesChannel, true);
   if (tmp12 == null) {
     let stringResult1;
     let prop;
@@ -116,7 +116,7 @@ export default function ChannelSetupScreen() {
     tmp12 = stringResult1;
   }
   let id;
-  const tmp16 = callback(20177)();
+  const tmp16 = callback(20235)();
   const useCallback = tmp.useCallback;
   if (guild != null) {
     id = guild.id;
@@ -176,7 +176,7 @@ export default function ChannelSetupScreen() {
       hasIcons: false
     };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(8501, dependencyMap.paths);
+    const tmp2 = asyncRequire(8558, dependencyMap.paths);
     intl = intl13.intl;
     let obj2 = { value: null, label: intl2.string(intl13.t.PoWNfe) };
     intl2 = intl13.intl;
@@ -215,7 +215,7 @@ export default function ChannelSetupScreen() {
       hasIcons: false
     };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(8501, dependencyMap.paths);
+    const tmp2 = asyncRequire(8558, dependencyMap.paths);
     intl = intl13.intl;
     let obj2 = { value: null, label: intl2.string(intl13.t.PoWNfe) };
     intl2 = intl13.intl;
@@ -229,34 +229,34 @@ export default function ChannelSetupScreen() {
     }
     openLazy(tmp2, "SelectUpdatesChannel", obj);
   }, items4);
-  const obj5 = { headerRef: ref, disableNextStep: false, currentStep: guild(20174).EnableCommunityModalSteps.STEP_2, children: items6 };
-  const EnableCommunityModalScreen = tmp3(20174).EnableCommunityModalScreen;
+  const obj5 = { headerRef: ref, disableNextStep: false, currentStep: guild(20232).EnableCommunityModalSteps.STEP_2, children: items6 };
+  const EnableCommunityModalScreen = tmp3(20232).EnableCommunityModalScreen;
   const obj6 = { style: enableCommunitySharedStyles.content, children: items5 };
   const obj7 = { ref, accessibilityRole: "header", variant: "body-md/semibold", color: "text-subtle", children: intl4.formatToPlainString(guild(1112).t.tInpJj, { number: 2, total: 3 }) };
-  const Text = tmp3(5635).Text;
+  const Text = tmp3(5692).Text;
   intl4 = tmp3(1112).intl;
   items5 = [closure_13(Text, obj7), , , ];
   const obj8 = { resizeMode: "contain", source: tmp16.channelSetup };
-  items5[1] = closure_13(callback(5731), obj8);
+  items5[1] = closure_13(callback(5788), obj8);
   const obj9 = { style: enableCommunitySharedStyles.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl5.string(guild(1112).t.YtXpEh) };
-  const Heading = tmp3(5635).Heading;
+  const Heading = tmp3(5692).Heading;
   intl5 = tmp3(1112).intl;
   items5[2] = closure_13(Heading, obj9);
   const obj10 = { style: enableCommunitySharedStyles.description, variant: "body-md/medium", color: "text-subtle", children: intl6.string(guild(1112).t["J/fYR8"]) };
-  const Text2 = tmp3(5635).Text;
+  const Text2 = tmp3(5692).Text;
   intl6 = tmp3(1112).intl;
   items5[3] = closure_13(Text2, obj10);
   items6 = [closure_14(View, obj6), ];
   const obj11 = { spacing: 24, style: { paddingHorizontal: token }, children: items7 };
-  const Stack = tmp3(6116).Stack;
+  const Stack = tmp3(6173).Stack;
   const obj12 = { helperText: intl7.string(guild(1112).t["+Af+Vw"]), hasIcons: false, children: closure_13(TableRow, obj13) };
-  const TableRowGroup = tmp3(6141).TableRowGroup;
+  const TableRowGroup = tmp3(6198).TableRowGroup;
   intl7 = tmp3(1112).intl;
-  obj13 = { label: intl8.string(guild(1112).t.dYrhCO), trailing: closure_13(guild(6145).TableRow.TrailingText, { text: stringResult }), arrow: true, onPress: callback2 };
-  TableRow = tmp3(6145).TableRow;
+  obj13 = { label: intl8.string(guild(1112).t.dYrhCO), trailing: closure_13(guild(6202).TableRow.TrailingText, { text: stringResult }), arrow: true, onPress: callback2 };
+  TableRow = tmp3(6202).TableRow;
   intl8 = tmp3(1112).intl;
   items7 = [closure_13(TableRowGroup, obj12), ];
-  const TableRowGroup2 = tmp3(6141).TableRowGroup;
+  const TableRowGroup2 = tmp3(6198).TableRowGroup;
   const intl9 = tmp3(1112).intl;
   const items8 = [intl9.string(guild(1112).t.ZFeonu), ];
   let prop2;
@@ -279,8 +279,8 @@ export default function ChannelSetupScreen() {
   }
   items8[1] = tmp23Result;
   const obj15 = { helperText: closure_14(closure_15, { children: items8 }), hasIcons: false, children: closure_13(TableRow2, obj16) };
-  obj16 = { label: intl11.string(guild(1112).t.vAyDGU), subLabel: intl12.string(guild(1112).t.zdWNET), trailing: closure_13(guild(6145).TableRow.TrailingText, { text: tmp12 }), arrow: true, onPress: callback3 };
-  TableRow2 = tmp3(6145).TableRow;
+  obj16 = { label: intl11.string(guild(1112).t.vAyDGU), subLabel: intl12.string(guild(1112).t.zdWNET), trailing: closure_13(guild(6202).TableRow.TrailingText, { text: tmp12 }), arrow: true, onPress: callback3 };
+  TableRow2 = tmp3(6202).TableRow;
   intl11 = tmp3(1112).intl;
   intl12 = tmp3(1112).intl;
   items7[1] = closure_13(TableRowGroup2, obj15);

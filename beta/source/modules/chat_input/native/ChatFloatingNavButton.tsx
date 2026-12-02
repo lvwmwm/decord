@@ -1,19 +1,19 @@
-// Module ID: 13234
-// Function ID: 13235
+// Module ID: 13291
+// Function ID: 13292
 // Name: ChatFloatingNavButton
-// Dependencies: [19, 17, 21, 5044, 575, 1655, 5608, 5645, 5646, 5731, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 1655, 5665, 5702, 5703, 5788, 2]
 // Exports: default
 
-// Module 13234 (ChatFloatingNavButton)
+// Module 13291 (ChatFloatingNavButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1655 from "module_1655" /* 1655 */;
-import useToken from "useToken" /* 5608 */;
-import spring_spring from "spring/spring" /* 5645 */;
-import springPresets from "springPresets" /* 5646 */;
+import useToken from "useToken" /* 5665 */;
+import spring_spring from "spring/spring" /* 5702 */;
+import springPresets from "springPresets" /* 5703 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;

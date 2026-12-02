@@ -1,16 +1,16 @@
-// Module ID: 18147
-// Function ID: 18148
+// Module ID: 18203
+// Function ID: 18204
 // Name: GuildsBarSeparator
-// Dependencies: [19, 21, 5044, 575, 5608, 17766, 1655, 7056, 2]
+// Dependencies: [19, 21, 5101, 575, 5665, 17822, 1655, 7113, 2]
 
-// Module 18147 (GuildsBarSeparator)
+// Module 18203 (GuildsBarSeparator)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1655 from "module_1655" /* 1655 */;
-import useToken from "useToken" /* 5608 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 17766 */;
+import useToken from "useToken" /* 5665 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 17822 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj1;
@@ -18,7 +18,7 @@ let obj1;
 let tmp2;
 let tmp3;
 const _modDef1655 = tmp3(1655);
-const NativeViewDefault = tmp2(7056);
+const NativeViewDefault = tmp2(7113);
 function GuildsBarHomeDrawerSeparator(guildItemSize) {
   let tmp5;
   let tmp6;

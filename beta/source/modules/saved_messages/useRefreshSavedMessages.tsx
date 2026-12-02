@@ -1,11 +1,11 @@
-// Module ID: 11730
-// Function ID: 11731
+// Module ID: 11787
+// Function ID: 11788
 // Name: useRefreshSavedMessages
-// Dependencies: [19, 11731, 2]
+// Dependencies: [19, 11788, 2]
 // Exports: default
 
-// Module 11730 (useRefreshSavedMessages)
-import SavedMessagesActions from "SavedMessagesActions" /* 11731 */;
+// Module 11787 (useRefreshSavedMessages)
+import SavedMessagesActions from "SavedMessagesActions" /* 11788 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

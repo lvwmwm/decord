@@ -1,10 +1,10 @@
-// Module ID: 17710
-// Function ID: 17711
+// Module ID: 17766
+// Function ID: 17767
 // Name: isDateValidDateOfBirth
 // Dependencies: [2170, 2]
 // Exports: default
 
-// Module 17710 (isDateValidDateOfBirth)
+// Module 17766 (isDateValidDateOfBirth)
 import _modDef2170 from "module_2170" /* 2170 */;
 import size from "module_2" /* 2 */;
 

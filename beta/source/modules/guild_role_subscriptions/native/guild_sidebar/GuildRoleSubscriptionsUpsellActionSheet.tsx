@@ -1,23 +1,23 @@
-// Module ID: 17986
-// Function ID: 17987
+// Module ID: 18042
+// Function ID: 18043
 // Name: GuildRoleSubscriptionsUpsellActionSheet
-// Dependencies: [19, 17, 1071, 4890, 21, 5044, 5272, 5731, 17987, 5635, 1112, 5642, 8575, 2]
+// Dependencies: [19, 17, 1071, 4947, 21, 5101, 5329, 5788, 18043, 5692, 1112, 5699, 8632, 2]
 // Exports: default
 
-// Module 17986 (GuildRoleSubscriptionsUpsellActionSheet)
+// Module 18042 (GuildRoleSubscriptionsUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1112 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5272 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8575 */;
-import AssetRegistryDefault from "AssetRegistry" /* 17987 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5329 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import components_Button_Button from "components/Button/Button" /* 5699 */;
+import FastImageDefault from "FastImage" /* 5788 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8632 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18043 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

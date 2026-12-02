@@ -1,18 +1,18 @@
-// Module ID: 15843
-// Function ID: 15844
+// Module ID: 15900
+// Function ID: 15901
 // Name: ICYMISessionStore
-// Dependencies: [5661, 1247, 502, 8914, 1270, 15844, 504, 572, 2]
+// Dependencies: [5718, 1247, 502, 8971, 1270, 15901, 504, 572, 2]
 // Exports: resetGlobalState
 
-// Module 15843 (ICYMISessionStore)
+// Module 15900 (ICYMISessionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import v1 from "v1" /* 1270 */;
-import ICYMIAnalytics2 from "ICYMIAnalytics" /* 15844 */;
-import ExperimentStore from "ExperimentStore" /* 5661 */;
+import ICYMIAnalytics2 from "ICYMIAnalytics" /* 15901 */;
+import ExperimentStore from "ExperimentStore" /* 5718 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ICYMIStore from "ICYMIStore" /* 8914 */;
+import ICYMIStore from "ICYMIStore" /* 8971 */;
 import size from "module_2" /* 2 */;
 
 let _null, c9, set;
@@ -147,7 +147,7 @@ class ICYMISession {
       }
       ({ interactionActionTypes: obj.interactionActionTypes, interactionCount: obj.interactionCount, uxVariation } = tmp7);
       if (uxVariation == null) {
-        uxVariation = tmp11(15844).DEFAULT_UX_VARIATION;
+        uxVariation = tmp11(15901).DEFAULT_UX_VARIATION;
       }
       let trackFeedItemDwell1sResult = trackFeedItemDwell1s(obj);
       continue;
@@ -343,7 +343,7 @@ class ICYMISession {
       }
       DEFAULT_UX_VARIATION = tmp2.uxVariation;
       if (DEFAULT_UX_VARIATION == null) {
-        DEFAULT_UX_VARIATION = tmp5(15844).DEFAULT_UX_VARIATION;
+        DEFAULT_UX_VARIATION = tmp5(15901).DEFAULT_UX_VARIATION;
       }
       ({ interactionActionTypes: obj.interactionActionTypes, interactionCount: obj.interactionCount, sessionImpressionIndex: obj.sessionImpressionIndex } = this._activeItems[findIndexResult]);
       trackFeedItemDwelled(obj);

@@ -1,10 +1,10 @@
-// Module ID: 18070
-// Function ID: 18071
+// Module ID: 18126
+// Function ID: 18127
 // Name: InterestGameCover
-// Dependencies: [2, 18045]
+// Dependencies: [2, 18101]
 
-// Module 18070 (InterestGameCover)
-import GameCover from "GameCover" /* 18045 */;
+// Module 18126 (InterestGameCover)
+import GameCover from "GameCover" /* 18101 */;
 import size from "module_2" /* 2 */;
 
 const GameCoverDefault = GameCover;

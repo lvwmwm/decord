@@ -1,13 +1,13 @@
-// Module ID: 5622
-// Function ID: 5623
+// Module ID: 5679
+// Function ID: 5680
 // Name: LayerScope
-// Dependencies: [32, 19, 17, 1071, 21, 5623, 5624, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5680, 5681, 2]
 // Exports: LayerScope
 
-// Module 5622 (LayerScope)
+// Module 5679 (LayerScope)
 import Constants from "Constants" /* 1071 */;
-import reactDefault from "react" /* 5623 */;
-import LayerContext from "LayerContext" /* 5624 */;
+import reactDefault from "react" /* 5680 */;
+import LayerContext from "LayerContext" /* 5681 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -25,7 +25,7 @@ function Layer(zIndex) {
   let closure_3;
   zIndex = zIndex.zIndex;
   _slicedToArray = undefined;
-  const context = react.useContext(zIndex(5624).LayerContext);
+  const context = react.useContext(zIndex(5681).LayerContext);
   dependencyMap = _slicedToArray(react.useState({}), 2)[1];
   _slicedToArray = react.useRef(null);
   const items = [context];

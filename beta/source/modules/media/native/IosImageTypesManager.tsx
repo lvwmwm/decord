@@ -1,9 +1,9 @@
-// Module ID: 8147
-// Function ID: 8148
+// Module ID: 8204
+// Function ID: 8205
 // Name: IosImageTypesManager
 // Dependencies: [32, 3, 2123, 1444, 2]
 
-// Module 8147 (IosImageTypesManager)
+// Module 8204 (IosImageTypesManager)
 import LoggerDefault from "Logger" /* 3 */;
 import react_nativeDefault from "react-native" /* 1444 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

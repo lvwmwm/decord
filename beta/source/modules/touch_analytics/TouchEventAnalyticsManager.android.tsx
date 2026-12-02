@@ -1,11 +1,11 @@
-// Module ID: 16005
-// Function ID: 16006
+// Module ID: 16062
+// Function ID: 16063
 // Name: TouchEventAnalyticsManager
-// Dependencies: [1388, 2125, 16006, 2123, 2]
+// Dependencies: [1388, 2125, 16063, 2123, 2]
 
-// Module 16005 (TouchEventAnalyticsManager)
+// Module 16062 (TouchEventAnalyticsManager)
 import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2125 */;
-import react_nativeDefault from "react-native" /* 16006 */;
+import react_nativeDefault from "react-native" /* 16063 */;
 import UserStore from "UserStore" /* 1388 */;
 import LifecycleManager from "LifecycleManager" /* 2123 */;
 import size from "module_2" /* 2 */;

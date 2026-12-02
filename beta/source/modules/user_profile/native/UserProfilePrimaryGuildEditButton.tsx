@@ -1,18 +1,18 @@
-// Module ID: 16134
-// Function ID: 16135
+// Module ID: 16191
+// Function ID: 16192
 // Name: UserProfilePrimaryGuildEditButton
-// Dependencies: [19, 4915, 8581, 21, 5044, 575, 504, 16135, 14319, 8580, 11956, 1112, 1380, 5635, 16098, 5258, 16136, 2121, 7053, 8723, 2]
+// Dependencies: [19, 4972, 8638, 21, 5101, 575, 504, 16192, 14376, 8637, 12013, 1112, 1380, 5692, 16155, 5315, 16193, 2121, 7110, 8780, 2]
 // Exports: default
 
-// Module 16134 (UserProfilePrimaryGuildEditButton)
+// Module 16191 (UserProfilePrimaryGuildEditButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import GuildTagConstants from "GuildTagConstants" /* 8581 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import GuildTagConstants from "GuildTagConstants" /* 8638 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import createStyles from "createStyles" /* 5044 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -142,7 +142,7 @@ export default function UserProfilePrimaryGuildEditButton(arg0) {
     return <UserProfileEditFormButton label={intl2.string(pendingPrimaryGuildId(handleSelectPrimaryGuild[11]).t["DUD+5n"])} buttonText={name} accessibilityValue={obj5} onPress={function handleOpenSelectPrimaryGuild() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { availableGuilds: userAvailableGuildsWithTags, selectedGuildId: pendingPrimaryGuildId, onSelectGuild: handleSelectPrimaryGuild };
-      obj.openLazy(asyncRequire(16136, dependencyMap.paths), "UserPrimaryGuildListBottomSheet", obj2);
+      obj.openLazy(asyncRequire(16193, dependencyMap.paths), "UserPrimaryGuildListBottomSheet", obj2);
     }} leading={tmp23Result} trailing={tmp23Result2} disabled={disabled} />;
   }
   return null;

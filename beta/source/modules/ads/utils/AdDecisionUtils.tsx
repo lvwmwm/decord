@@ -1,12 +1,12 @@
-// Module ID: 8365
-// Function ID: 8366
+// Module ID: 8422
+// Function ID: 8423
 // Name: AdDecisionUtils
-// Dependencies: [1088, 6879, 2]
+// Dependencies: [1088, 6936, 2]
 // Exports: getDeliveredAdCreativeId, getDeliveredBounty, getDeliveredPlayable, getDeliveredQuestId, isAdDecisionValid, questAdDecisionFromAdDecision, resolveResponseTtl
 
-// Module 8365 (AdDecisionUtils)
+// Module 8422 (AdDecisionUtils)
 import DurationsDefault from "Durations" /* 1088 */;
-import AdCreativeType from "AdCreativeType" /* 6879 */;
+import AdCreativeType from "AdCreativeType" /* 6936 */;
 import size from "module_2" /* 2 */;
 
 const result = 6 * DurationsDefault.Millis.HOUR;

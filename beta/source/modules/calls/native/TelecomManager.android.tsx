@@ -1,35 +1,35 @@
-// Module ID: 19904
-// Function ID: 19905
+// Module ID: 19961
+// Function ID: 19962
 // Name: TelecomManager
-// Dependencies: [5, 17, 10301, 6814, 502, 6941, 4893, 2133, 10601, 5852, 4986, 5101, 1388, 1071, 5856, 3, 15987, 7476, 19905, 6798, 7850, 8451, 5997, 10352, 10356, 1627, 5660, 10300, 2]
+// Dependencies: [5, 17, 10358, 6871, 502, 6998, 4950, 2133, 10658, 5909, 5043, 5158, 1388, 1071, 5913, 3, 16044, 7533, 19962, 6855, 7907, 8508, 6054, 10409, 10413, 1627, 5717, 10357, 2]
 
-// Module 19904 (TelecomManager)
+// Module 19961 (TelecomManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
-import Constants2 from "Constants" /* 5856 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5997 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6798 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 7850 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8451 */;
-import useHasVideoPermission from "useHasVideoPermission" /* 10352 */;
-import useScreenshareUtils from "useScreenshareUtils" /* 10356 */;
-import react_nativeDefault from "react-native" /* 15987 */;
-import react_nativeDefault2 from "react-native" /* 19905 */;
+import Constants2 from "Constants" /* 5913 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 6054 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6855 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 7907 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8508 */;
+import useHasVideoPermission from "useHasVideoPermission" /* 10409 */;
+import useScreenshareUtils from "useScreenshareUtils" /* 10413 */;
+import react_nativeDefault from "react-native" /* 16044 */;
+import react_nativeDefault2 from "react-native" /* 19962 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
-import SoundpackStore from "SoundpackStore" /* 10301 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import SoundpackStore from "SoundpackStore" /* 10358 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 6941 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import CallStore from "CallStore" /* 6998 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
 import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 10601 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
-import StreamerModeStore from "StreamerModeStore" /* 5101 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 10658 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
+import StreamerModeStore from "StreamerModeStore" /* 5158 */;
 import UserStore from "UserStore" /* 1388 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 
 let _require, c4, c5, closure_2, map, set;
@@ -37,7 +37,7 @@ let _require, c4, c5, closure_2, map, set;
 let NativeEventEmitter;
 let closure_4;
 let tmp;
-const SoundUtils = tmp(10300);
+const SoundUtils = tmp(10357);
 ({ DeviceEventEmitter: closure_4, NativeEventEmitter } = react_native);
 const ApplicationStreamStates = Constants.ApplicationStreamStates;
 const MediaEngineContextTypes = Constants2.MediaEngineContextTypes;
@@ -158,7 +158,7 @@ class TelecomManager extends AutomaticLifecycleManager {
                 if (obj3.getOSRequirement()) {
                   if (videoPermission) {
                     obj.info("Starting screen share from Call Bar");
-                    const tmp5Result = tmp5(10356);
+                    const tmp5Result = tmp5(10413);
                     tmp5Result.startStream();
                   } else {
                     obj.warn("Cannot start screen share from Call Bar: user lacks streaming permission in this channel");
@@ -374,8 +374,8 @@ class TelecomManager extends AutomaticLifecycleManager {
       currentCall.info("Reporting incoming call to Telecom:", channelId, "callerName:", channelName);
       self.startRingtone();
       let tmp20 = null;
-      const reportIncomingCall = self(19905).reportIncomingCall;
-      self(19905);
+      const reportIncomingCall = self(19962).reportIncomingCall;
+      self(19962);
       if (null != guildId) {
         tmp20 = { guildId };
         const obj3 = { guildId };
@@ -402,7 +402,7 @@ class TelecomManager extends AutomaticLifecycleManager {
     const self = this;
     let closure_0 = channelId;
     obj.info("Cancelling incoming call:", channelId);
-    obj = self(19905);
+    obj = self(19962);
     const cancelIncomingCallResult = obj.cancelIncomingCall(channelId);
     const nextPromise = cancelIncomingCallResult.then(() => {
       self.clearCall(channelId);
@@ -831,7 +831,7 @@ class TelecomManager extends AutomaticLifecycleManager {
     let obj;
     const self = this;
     obj.info("Ending call:", channelId.channelId);
-    obj = self(19905);
+    obj = self(19962);
     const endCallResult = obj.endCall(channelId.channelId);
     const nextPromise = endCallResult.then((result) => {
       self.clearCall(channelId.channelId);
@@ -986,7 +986,7 @@ class TelecomManager extends AutomaticLifecycleManager {
             const result = self.clearPendingScreenShareOffSync();
             if (null != currentUserActiveStream && currentUserActiveStream.state === ApplicationStreamStates.ACTIVE) {
               obj.info("Syncing Discord -> Call Bar screen share state: true");
-              obj = self(19905);
+              obj = self(19962);
               obj.setScreenShareState(self.currentCall.channelId, true, true);
             } else {
               let channelId = self.currentCall.channelId;

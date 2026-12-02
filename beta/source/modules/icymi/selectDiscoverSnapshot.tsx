@@ -1,11 +1,11 @@
-// Module ID: 8931
-// Function ID: 8932
+// Module ID: 8988
+// Function ID: 8989
 // Name: selectDiscoverSnapshot
-// Dependencies: [32, 8918, 8932, 2]
+// Dependencies: [32, 8975, 8989, 2]
 // Exports: selectDiscoverSnapshot
 
-// Module 8931 (selectDiscoverSnapshot)
-import ICYMITypes from "ICYMITypes" /* 8918 */;
+// Module 8988 (selectDiscoverSnapshot)
+import ICYMITypes from "ICYMITypes" /* 8975 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ export function selectDiscoverSnapshot(items, fn) {
     let tmp8 = tmp7;
     let tmp9 = require;
     if (tmp7.type === ICYMITypes.ICYMIItemTypes.DISCOVER_ITEM) {
-      let tmp9Result = tmp9(8932);
+      let tmp9Result = tmp9(8989);
       let data = tmp8.data;
       let item;
       let parseWaterwheelsCard = tmp9Result.parseWaterwheelsCard;

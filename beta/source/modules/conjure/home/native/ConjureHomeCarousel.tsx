@@ -1,28 +1,28 @@
-// Module ID: 18871
-// Function ID: 18872
+// Module ID: 18927
+// Function ID: 18928
 // Name: ConjureHomeCarousel
-// Dependencies: [19, 17, 5045, 2120, 1071, 21, 575, 7757, 7173, 18872, 13366, 10080, 12279, 5044, 1655, 18874, 5731, 1414, 5635, 16523, 18875, 18883, 504, 1503, 8488, 1112, 4246, 2]
+// Dependencies: [19, 17, 5102, 2120, 1071, 21, 575, 7814, 7230, 18928, 13423, 10137, 12336, 5101, 1655, 18930, 5788, 1414, 5692, 16580, 18931, 18939, 504, 1503, 8545, 1112, 4284, 2]
 
-// Module 18871 (ConjureHomeCarousel)
+// Module 18927 (ConjureHomeCarousel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _mod1655 from "module_1655" /* 1655 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import AppsIcon from "AppsIcon" /* 7173 */;
-import GameControllerIcon from "GameControllerIcon" /* 7757 */;
-import ShieldIcon from "ShieldIcon" /* 10080 */;
-import RobotIcon from "RobotIcon" /* 12279 */;
-import ScreenIcon from "ScreenIcon" /* 13366 */;
-import LocalSvgDefault from "LocalSvg" /* 16523 */;
-import WidgetsIcon from "WidgetsIcon" /* 18872 */;
-import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 18874 */;
-import conjureHomeInspirationArtDefault from "conjureHomeInspirationArt" /* 18875 */;
+import FastImageDefault from "FastImage" /* 5788 */;
+import AppsIcon from "AppsIcon" /* 7230 */;
+import GameControllerIcon from "GameControllerIcon" /* 7814 */;
+import ShieldIcon from "ShieldIcon" /* 10137 */;
+import RobotIcon from "RobotIcon" /* 12336 */;
+import ScreenIcon from "ScreenIcon" /* 13423 */;
+import LocalSvgDefault from "LocalSvg" /* 16580 */;
+import WidgetsIcon from "WidgetsIcon" /* 18928 */;
+import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 18930 */;
+import conjureHomeInspirationArtDefault from "conjureHomeInspirationArt" /* 18931 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import AppStateStore from "AppStateStore" /* 2120 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 const _modDef1655 = _mod1655;
@@ -41,8 +41,8 @@ let size;
 let size1;
 let tmp3;
 const AvatarUtils = tmp3(1414);
-const Text_Text = tmp3(5635);
-const conjureHomeInspirationEntries = tmp3(18883);
+const Text_Text = tmp3(5692);
+const conjureHomeInspirationEntries = tmp3(18939);
 let View = react_native.View;
 const AppStates = Constants.AppStates;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);

@@ -1,13 +1,13 @@
-// Module ID: 16341
-// Function ID: 16342
+// Module ID: 16398
+// Function ID: 16399
 // Name: useExplicitContentSettingsOrDefault
-// Dependencies: [1232, 563, 8208, 8211, 2]
+// Dependencies: [1232, 563, 8265, 8268, 2]
 // Exports: useExplicitContentSettingOrDefault, useGoreContentSettingOrDefault
 
-// Module 16341 (useExplicitContentSettingsOrDefault)
+// Module 16398 (useExplicitContentSettingsOrDefault)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8208 */;
-import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8211 */;
+import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8265 */;
+import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8268 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import size from "module_2" /* 2 */;
 

@@ -1,11 +1,11 @@
-// Module ID: 9508
-// Function ID: 9509
+// Module ID: 9565
+// Function ID: 9566
 // Name: useProfileFrameLayerAsset
-// Dependencies: [5, 32, 19, 17, 7558, 2108, 2025, 9509, 9505, 2]
+// Dependencies: [5, 32, 19, 17, 7615, 2108, 2025, 9566, 9562, 2]
 // Exports: default, isProfileFrameLayerShown, usePreloadLayerImages
 
-// Module 9508 (useProfileFrameLayerAsset)
-import Constants from "Constants" /* 7558 */;
+// Module 9565 (useProfileFrameLayerAsset)
+import Constants from "Constants" /* 7615 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -16,7 +16,7 @@ let c4, c5;
 
 let metroImportDefault;
 let metroRequire;
-const f96301 = (arg0) => {
+const f96511 = (arg0) => {
   closure_0 = arg0;
   size = size.getSize(closure_0, (arg0, arg1) => {
     if (arg0 > 0) {
@@ -43,7 +43,7 @@ function measureProfileFrameLayer(arg0) {
     if (null == value2) {
       const self = this;
       const self2 = this;
-      const promise = new Promise(f96301);
+      const promise = new Promise(f96511);
       const cleanupPromise = promise.finally(() => set.delete(closure_0));
       const result = obj.set(arg0, cleanupPromise);
       value2 = cleanupPromise;
@@ -189,7 +189,7 @@ export default function useProfileFrameLayerAsset(width) {
             if (null == resolved) {
               const self = this;
               const self2 = this;
-              const promise = new Promise(f96301);
+              const promise = new Promise(f96511);
               const cleanupPromise = promise.finally(() => set.delete(closure_0));
               let result = obj.set(tmp, cleanupPromise);
               resolved = cleanupPromise;

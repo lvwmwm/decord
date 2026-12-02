@@ -1,12 +1,12 @@
-// Module ID: 10129
-// Function ID: 10130
+// Module ID: 10186
+// Function ID: 10187
 // Name: selectAndWaitForVoiceChannelJoin
-// Dependencies: [5, 4947, 6798, 2]
+// Dependencies: [5, 5004, 6855, 2]
 // Exports: default
 
-// Module 10129 (selectAndWaitForVoiceChannelJoin)
+// Module 10186 (selectAndWaitForVoiceChannelJoin)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3;

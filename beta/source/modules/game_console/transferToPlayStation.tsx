@@ -1,15 +1,15 @@
-// Module ID: 10516
-// Function ID: 10517
+// Module ID: 10573
+// Function ID: 10574
 // Name: transferToPlayStation
-// Dependencies: [5, 1071, 10517, 10513, 10520, 572, 1286, 10521, 2]
+// Dependencies: [5, 1071, 10574, 10570, 10577, 572, 1286, 10578, 2]
 // Exports: transferToPlayStation
 
-// Module 10516 (transferToPlayStation)
+// Module 10573 (transferToPlayStation)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 10517 */;
-import ConsoleCommands from "ConsoleCommands" /* 10521 */;
+import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 10574 */;
+import ConsoleCommands from "ConsoleCommands" /* 10578 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

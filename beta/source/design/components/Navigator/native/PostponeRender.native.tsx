@@ -1,18 +1,18 @@
-// Module ID: 7394
-// Function ID: 7395
+// Module ID: 7451
+// Function ID: 7452
 // Name: PostponeRender
-// Dependencies: [32, 19, 17, 21, 5044, 575, 5605, 7395, 7396, 7049, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 575, 5662, 7452, 7453, 7106, 2]
 // Exports: PostponeRender
 
-// Module 7394 (PostponeRender)
+// Module 7451 (PostponeRender)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useMountEffectDefault from "useMountEffect" /* 5605 */;
-import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7395 */;
+import useMountEffectDefault from "useMountEffect" /* 5662 */;
+import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7452 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -21,7 +21,7 @@ let StyleSheet;
 let hasOwnProperty;
 let obj2;
 let tmp4;
-const KeyboardAwareViewDefault = tmp4(7049);
+const KeyboardAwareViewDefault = tmp4(7106);
 ({ View: hasOwnProperty, StyleSheet } = react_native);
 const jsx = Fragment.jsx;
 let createStyles = createStyles_mod;
@@ -62,7 +62,7 @@ export function PostponeRender(children) {
     }
   });
   if (first) {
-    children = jsx(first(7396).SceneLoadingIndicator, {});
+    children = jsx(first(7453).SceneLoadingIndicator, {});
   }
   if (!ignoreKeyboard) {
     KeyboardAwareViewDefault;

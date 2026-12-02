@@ -1,26 +1,26 @@
-// Module ID: 18025
-// Function ID: 18026
+// Module ID: 18081
+// Function ID: 18082
 // Name: useWaterwheelsActions
-// Dependencies: [5, 19, 2142, 502, 4915, 13391, 1071, 7873, 5726, 8933, 8936, 1112, 2656, 7813, 18026, 572, 8747, 8721, 8750, 8755, 7748, 6996, 7881, 13399, 5080, 6992, 7126, 8926, 1286, 18027, 6997, 2]
+// Dependencies: [5, 19, 2142, 502, 4972, 13448, 1071, 7930, 5783, 8990, 8993, 1112, 2675, 7870, 18082, 572, 8804, 8778, 8807, 8812, 7805, 7053, 7938, 13456, 5137, 7049, 7183, 8983, 1286, 18083, 7054, 2]
 // Exports: useWaterwheelsActions
 
-// Module 18025 (useWaterwheelsActions)
+// Module 18081 (useWaterwheelsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5080 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
-import react_nativeDefault from "react-native" /* 7881 */;
-import GameActionCreators from "GameActionCreators" /* 8721 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8933 */;
-import NotificationUtilsDefault from "NotificationUtils" /* 13399 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18026 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5137 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 7049 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 7930 */;
+import react_nativeDefault from "react-native" /* 7938 */;
+import GameActionCreators from "GameActionCreators" /* 8778 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8990 */;
+import NotificationUtilsDefault from "NotificationUtils" /* 13456 */;
+import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18082 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GameStore from "GameStore" /* 2142 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13391 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13448 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

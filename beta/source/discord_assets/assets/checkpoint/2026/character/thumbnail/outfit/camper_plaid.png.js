@@ -1,8 +1,8 @@
-// Module ID: 6560
-// Function ID: 6561
+// Module ID: 6617
+// Function ID: 6618
 // Dependencies: [2]
 
-// Module 6560
+// Module 6617
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/camper_plaid.png.js");

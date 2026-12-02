@@ -1,14 +1,14 @@
-// Module ID: 9070
-// Function ID: 9071
+// Module ID: 9127
+// Function ID: 9128
 // Name: ContextMenuState
-// Dependencies: [19, 560, 1264, 1708, 5260, 1655, 2]
+// Dependencies: [19, 560, 1264, 1708, 5317, 1655, 2]
 // Exports: hideContextMenu, resetContextMenuState, showContextMenu, updateContextMenuState, useActiveContextMenu, useContextMenuState, useIsContextMenuActive
 
-// Module 9070 (ContextMenuState)
+// Module 9127 (ContextMenuState)
 import react_native from "react-native" /* 1264 */;
 import _mod1655 from "module_1655" /* 1655 */;
 import _mod1708 from "module_1708" /* 1708 */;
-import HapticUtils from "HapticUtils" /* 5260 */;
+import HapticUtils from "HapticUtils" /* 5317 */;
 import react from "react" /* 19 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;

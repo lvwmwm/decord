@@ -1,19 +1,19 @@
-// Module ID: 17552
-// Function ID: 17553
+// Module ID: 17608
+// Function ID: 17609
 // Name: ShopFlashList
-// Dependencies: [19, 21, 5044, 575, 17512, 7483, 1187, 11606, 1112, 2]
+// Dependencies: [19, 21, 5101, 575, 17568, 7540, 1187, 11663, 1112, 2]
 // Exports: default
 
-// Module 17552 (ShopFlashList)
+// Module 17608 (ShopFlashList)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
-import defaultMVCPConfig from "defaultMVCPConfig" /* 7483 */;
-import NoResults from "NoResults" /* 11606 */;
-import react2 from "react" /* 17512 */;
+import defaultMVCPConfig from "defaultMVCPConfig" /* 7540 */;
+import NoResults from "NoResults" /* 11663 */;
+import react2 from "react" /* 17568 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

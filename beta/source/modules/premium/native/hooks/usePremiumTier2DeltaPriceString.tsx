@@ -1,16 +1,16 @@
-// Module ID: 14024
-// Function ID: 14025
+// Module ID: 14081
+// Function ID: 14082
 // Name: usePremiumTier2DeltaPriceString
-// Dependencies: [19, 9119, 9105, 1390, 9152, 9114, 1380, 6326, 4857, 504, 2]
+// Dependencies: [19, 9176, 9162, 1390, 9209, 9171, 1380, 6383, 4914, 504, 2]
 // Exports: usePremiumTier2DeltaPriceString
 
-// Module 14024 (usePremiumTier2DeltaPriceString)
+// Module 14081 (usePremiumTier2DeltaPriceString)
 import PremiumConstants from "PremiumConstants" /* 1390 */;
-import premium_ProductIds from "premium/ProductIds" /* 9114 */;
-import NativeCheckoutStore from "NativeCheckoutStore" /* 9119 */;
-import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 9152 */;
+import premium_ProductIds from "premium/ProductIds" /* 9171 */;
+import NativeCheckoutStore from "NativeCheckoutStore" /* 9176 */;
+import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 9209 */;
 import react from "react" /* 19 */;
-import IAPStore from "IAPStore" /* 9105 */;
+import IAPStore from "IAPStore" /* 9162 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -88,7 +88,7 @@ export function usePremiumTier2DeltaPriceString(plan, subscription, currencyCode
         const tmp2Result = tmp2(subscription);
         let tmp11 = null;
         if (null != tmp2Result) {
-          tmp11 = tmp4(9114).AppStorePremiumProductIdsToPremiumBundledItems[tmp2Result];
+          tmp11 = tmp4(9171).AppStorePremiumProductIdsToPremiumBundledItems[tmp2Result];
         }
         flag = null != tmp11 && tmp11.basePlanId === plan.basePlanId && tmp11.numPremiumGuild < plan.numPremiumGuild;
       }
@@ -112,7 +112,7 @@ export function usePremiumTier2DeltaPriceString(plan, subscription, currencyCode
             if (addOnPrice.majorUnits > 0) {
               let tmp17 = null;
               if (null != tmp3) {
-                tmp17 = tmp4(9114).AppStorePremiumProductIdsToPremiumBundledItems[tmp3];
+                tmp17 = tmp4(9171).AppStorePremiumProductIdsToPremiumBundledItems[tmp3];
               }
               if (null != tmp3) {
                 if (null != tmp17) {

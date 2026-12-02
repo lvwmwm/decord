@@ -1,12 +1,12 @@
-// Module ID: 10617
-// Function ID: 10618
+// Module ID: 10674
+// Function ID: 10675
 // Name: PopularMusicSystemMessageCopy
-// Dependencies: [10616, 2720, 2]
+// Dependencies: [10673, 2739, 2]
 // Exports: getMobileMusicSystemMessage, getMusicSystemMessage
 
-// Module 10617 (PopularMusicSystemMessageCopy)
-import _modDef2720 from "module_2720" /* 2720 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 10616 */;
+// Module 10674 (PopularMusicSystemMessageCopy)
+import _modDef2739 from "module_2739" /* 2739 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 10673 */;
 import size from "module_2" /* 2 */;
 
 function getMusicSystemMessageFor(trackTitle, name, BlHpAk) {
@@ -29,23 +29,23 @@ function getMusicSystemMessageFor(trackTitle, name, BlHpAk) {
   if (PopularMusicSystemMessageTypes.GuildSpaceMusicEvent.TOP_SONG_CHANGED === event) {
     let Cf11AE;
     if (null != trackTitle.trackTitle) {
-      Cf11AE = _modDef2720.vqPR3w;
+      Cf11AE = _modDef2739.vqPR3w;
     } else {
-      Cf11AE = _modDef2720.Cf11AE;
+      Cf11AE = _modDef2739.Cf11AE;
     }
     return { message: Cf11AE, values: obj };
   } else if (PopularMusicSystemMessageTypes.GuildSpaceMusicEvent.TOP_ARTIST_CHANGED === event) {
     let ygm9YB;
     if (null != trackTitle.artistName) {
-      ygm9YB = _modDef2720.ZbrKrk;
+      ygm9YB = _modDef2739.ZbrKrk;
     } else {
-      ygm9YB = _modDef2720.ygm9YB;
+      ygm9YB = _modDef2739.ygm9YB;
     }
     return { message: ygm9YB, values: obj };
   } else if (PopularMusicSystemMessageTypes.GuildSpaceMusicEvent.TOP_LISTENER_CHANGED === event) {
     let OlxQF3;
     if (null == name) {
-      OlxQF3 = _modDef2720.OlxQF3;
+      OlxQF3 = _modDef2739.OlxQF3;
     } else {
       OlxQF3 = BlHpAk;
     }
@@ -57,8 +57,8 @@ function getMusicSystemMessageFor(trackTitle, name, BlHpAk) {
 const result = size.fileFinishedImporting("modules/guild_space/popular_music/PopularMusicSystemMessageCopy.tsx");
 
 export function getMusicSystemMessage(result, name) {
-  return getMusicSystemMessageFor(result, name, _modDef2720["k41/aX"]);
+  return getMusicSystemMessageFor(result, name, _modDef2739["k41/aX"]);
 }
 export function getMobileMusicSystemMessage(result, name) {
-  return getMusicSystemMessageFor(result, name, _modDef2720.BlHpAk);
+  return getMusicSystemMessageFor(result, name, _modDef2739.BlHpAk);
 }

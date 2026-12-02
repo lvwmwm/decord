@@ -1,9 +1,9 @@
-// Module ID: 10564
-// Function ID: 10565
+// Module ID: 10621
+// Function ID: 10622
 // Name: StageTileTypes
 // Dependencies: [2]
 
-// Module 10564 (StageTileTypes)
+// Module 10621 (StageTileTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/stage_channels/StageTileTypes.tsx");

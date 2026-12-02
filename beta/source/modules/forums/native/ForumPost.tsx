@@ -1,17 +1,17 @@
-// Module ID: 12447
-// Function ID: 12448
+// Module ID: 12504
+// Function ID: 12505
 // Name: ForumPost
-// Dependencies: [19, 4893, 4986, 12448, 21, 12449, 12453, 12464, 504, 38, 11715, 9028, 12469, 12470, 8930, 12478, 4903, 2]
+// Dependencies: [19, 4950, 5043, 12505, 21, 12506, 12510, 12521, 504, 38, 11772, 9085, 12526, 12527, 8987, 12535, 4960, 2]
 // Exports: ForumPostListDisabled
 
-// Module 12447 (ForumPost)
-import ForumChannelStore from "ForumChannelStore" /* 12448 */;
-import ForumPostGridHeaderDefault from "ForumPostGridHeader" /* 12449 */;
-import ForumPostGridBodyDefault from "ForumPostGridBody" /* 12453 */;
-import ForumPostGridFooterDefault from "ForumPostGridFooter" /* 12464 */;
+// Module 12504 (ForumPost)
+import ForumChannelStore from "ForumChannelStore" /* 12505 */;
+import ForumPostGridHeaderDefault from "ForumPostGridHeader" /* 12506 */;
+import ForumPostGridBodyDefault from "ForumPostGridBody" /* 12510 */;
+import ForumPostGridFooterDefault from "ForumPostGridFooter" /* 12521 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -151,15 +151,15 @@ export function ForumPostListDisabled(threadId) {
   const items1 = [ChannelStore];
   const obj2 = threadId(504);
   const stateFromStores1 = obj2.useStateFromStores(items1, () => ChannelStore.getChannel(stateFromStores.parent_id));
-  const obj3 = threadId(11715);
+  const obj3 = threadId(11772);
   const firstForumPostMessage = obj3.useFirstForumPostMessage(stateFromStores);
   ({ firstMessage, loaded } = firstForumPostMessage);
-  threadId(9028);
+  threadId(9085);
   const tmp = threadId;
   const tmp4 = stateFromStores;
   if (loaded) {
-    const obj4 = { style, children: closure_6(tmp4(12470), obj5) };
-    const ForumPostDisabledContainer = tmp(12469).ForumPostDisabledContainer;
+    const obj4 = { style, children: closure_6(tmp4(12527), obj5) };
+    const ForumPostDisabledContainer = tmp(12526).ForumPostDisabledContainer;
     obj5 = { thread: stateFromStores, parentChannel: stateFromStores1, firstMessage, messageContent: tmp10, media: localDeviceMedia, hasUnreads: true, isNew: false, firstMessageLoaded: loaded, isLocalDeviceMedia: true };
     tmp5 = closure_6(ForumPostDisabledContainer, obj4);
   }

@@ -1,13 +1,13 @@
-// Module ID: 10591
-// Function ID: 10592
+// Module ID: 10648
+// Function ID: 10649
 // Name: ThemeContextProvider/RootThemeContextProvider
-// Dependencies: [19, 1082, 21, 5105, 2]
+// Dependencies: [19, 1082, 21, 5162, 2]
 // Exports: DisableCustomTheme, RootThemeContextProvider
 
-// Module 10591 (ThemeContextProvider/RootThemeContextProvider)
+// Module 10648 (ThemeContextProvider/RootThemeContextProvider)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1082 */;
-import native from "native" /* 5105 */;
+import native from "native" /* 5162 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -69,7 +69,7 @@ export function RootThemeContextProvider(theme) {
 }
 export function DisableCustomTheme(children) {
   let themeContext;
-  let obj = themeContext(5105);
+  let obj = themeContext(5162);
   themeContext = obj.useThemeContext();
   const items = [themeContext];
   const memo = react.useMemo(() => {
@@ -79,5 +79,5 @@ export function DisableCustomTheme(children) {
     const merged = Object.assign(themeContext);
     return createThemedContext(obj);
   }, items);
-  return jsx(themeContext(5105).ThemeContext.Provider, { value: memo, children: children.children });
+  return jsx(themeContext(5162).ThemeContext.Provider, { value: memo, children: children.children });
 }

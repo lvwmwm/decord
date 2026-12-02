@@ -1,11 +1,11 @@
-// Module ID: 7795
-// Function ID: 7796
+// Module ID: 7852
+// Function ID: 7853
 // Name: CrunchyrollLinkModalActionCreators
-// Dependencies: [6131, 7796, 2121, 2]
+// Dependencies: [6188, 7853, 2121, 2]
 
-// Module 7795 (CrunchyrollLinkModalActionCreators)
+// Module 7852 (CrunchyrollLinkModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2121 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
 import size from "module_2" /* 2 */;
 
 const USER_SETTINGS_CONNECTIONS_CRUNCHYROLL_LINK_MODAL_KEY = "USER_SETTINGS_CONNECTIONS_CRUNCHYROLL_LINK_MODAL_KEY";
@@ -13,7 +13,7 @@ let obj = {
   showModal(locationStack) {
     const obj = ModalActionCreatorsDefault;
     const obj2 = { locationStack };
-    obj.pushLazy(asyncRequire(7796, dependencyMap.paths), obj2, USER_SETTINGS_CONNECTIONS_CRUNCHYROLL_LINK_MODAL_KEY);
+    obj.pushLazy(asyncRequire(7853, dependencyMap.paths), obj2, USER_SETTINGS_CONNECTIONS_CRUNCHYROLL_LINK_MODAL_KEY);
   },
   hideModal() {
     const obj = ModalActionCreatorsDefault;

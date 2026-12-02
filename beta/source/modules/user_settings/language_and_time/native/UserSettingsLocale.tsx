@@ -1,21 +1,21 @@
-// Module ID: 17052
-// Function ID: 17053
+// Module ID: 17109
+// Function ID: 17110
 // Name: UserSettingsLocale
-// Dependencies: [5, 19, 17, 2191, 2190, 21, 5044, 575, 6019, 504, 7481, 7252, 1112, 7254, 5731, 17053, 2]
+// Dependencies: [5, 19, 17, 2191, 2190, 21, 5101, 575, 6076, 504, 7538, 7309, 1112, 7311, 5788, 17110, 2]
 
-// Module 17052 (UserSettingsLocale)
+// Module 17109 (UserSettingsLocale)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import IntlLoaderStore from "IntlLoaderStore" /* 2191 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import TableRadioRow2 from "TableRadioRow" /* 7254 */;
-import flags from "flags" /* 17053 */;
+import FastImageDefault from "FastImage" /* 5788 */;
+import TableRadioRow2 from "TableRadioRow" /* 7311 */;
+import flags from "flags" /* 17110 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

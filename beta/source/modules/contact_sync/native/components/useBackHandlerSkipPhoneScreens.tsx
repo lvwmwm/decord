@@ -1,13 +1,13 @@
-// Module ID: 13699
-// Function ID: 13700
+// Module ID: 13756
+// Function ID: 13757
 // Name: useBackHandlerSkipPhoneScreens
-// Dependencies: [17, 13681, 7198, 2]
+// Dependencies: [17, 13738, 7255, 2]
 // Exports: default, useBackHandlerMinimizeApp
 
-// Module 13699 (useBackHandlerSkipPhoneScreens)
+// Module 13756 (useBackHandlerSkipPhoneScreens)
 import react_native from "react-native" /* 17 */;
-import useNavigatorBackPressHandler from "useNavigatorBackPressHandler" /* 7198 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13681 */;
+import useNavigatorBackPressHandler from "useNavigatorBackPressHandler" /* 7255 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13738 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

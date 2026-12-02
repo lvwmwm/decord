@@ -1,15 +1,15 @@
-// Module ID: 17047
-// Function ID: 17048
+// Module ID: 17104
+// Function ID: 17105
 // Name: SyncReducedMotionWithDeviceSetting
-// Dependencies: [5045, 9556, 504, 15849, 11972, 1112, 2]
+// Dependencies: [5102, 9613, 504, 15906, 12029, 1112, 2]
 
-// Module 17047 (SyncReducedMotionWithDeviceSetting)
+// Module 17104 (SyncReducedMotionWithDeviceSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1112 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 15849 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import SettingsConstants from "SettingsConstants" /* 9613 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 15906 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import SettingBuilders from "SettingBuilders" /* 12029 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

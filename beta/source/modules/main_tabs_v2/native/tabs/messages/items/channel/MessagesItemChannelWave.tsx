@@ -1,12 +1,12 @@
-// Module ID: 17783
-// Function ID: 17784
+// Module ID: 17839
+// Function ID: 17840
 // Name: MessagesItemChannelWave
-// Dependencies: [19, 21, 5642, 1112, 5635, 2]
+// Dependencies: [19, 21, 5699, 1112, 5692, 2]
 
-// Module 17783 (MessagesItemChannelWave)
+// Module 17839 (MessagesItemChannelWave)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
+import components_Button_Button from "components/Button/Button" /* 5699 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

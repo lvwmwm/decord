@@ -1,16 +1,16 @@
-// Module ID: 17976
-// Function ID: 17977
+// Module ID: 18032
+// Function ID: 18033
 // Name: useVoiceChannelStartTime
-// Dependencies: [19, 5850, 6167, 11925, 1071, 504, 11979, 2]
+// Dependencies: [19, 5907, 6224, 11982, 1071, 504, 12036, 2]
 // Exports: useStartTime
 
-// Module 17976 (useVoiceChannelStartTime)
+// Module 18032 (useVoiceChannelStartTime)
 import Constants from "Constants" /* 1071 */;
-import ChannelInfoActionCreators from "ChannelInfoActionCreators" /* 11979 */;
+import ChannelInfoActionCreators from "ChannelInfoActionCreators" /* 12036 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6167 */;
-import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 11925 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6224 */;
+import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 11982 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

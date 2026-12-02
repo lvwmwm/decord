@@ -1,11 +1,11 @@
-// Module ID: 13884
-// Function ID: 13885
+// Module ID: 13941
+// Function ID: 13942
 // Name: useNextTenureBadge
-// Dependencies: [1390, 9852, 2]
+// Dependencies: [1390, 9909, 2]
 // Exports: useNextTenureBadge
 
-// Module 13884 (useNextTenureBadge)
-import useTenureBadging from "useTenureBadging" /* 9852 */;
+// Module 13941 (useNextTenureBadge)
+import useTenureBadging from "useTenureBadging" /* 9909 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 

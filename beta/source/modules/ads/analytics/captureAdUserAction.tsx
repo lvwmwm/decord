@@ -1,25 +1,25 @@
-// Module ID: 9859
-// Function ID: 9860
+// Module ID: 9916
+// Function ID: 9917
 // Name: captureAdUserAction
-// Dependencies: [5, 8376, 1071, 6879, 8384, 8363, 8394, 8400, 1257, 1270, 1380, 8250, 9860, 8395, 8383, 9863, 2]
+// Dependencies: [5, 8433, 1071, 6936, 8441, 8420, 8451, 8457, 1257, 1270, 1380, 8307, 9917, 8452, 8440, 9920, 2]
 // Exports: captureAdUserAction
 
-// Module 9859 (captureAdUserAction)
+// Module 9916 (captureAdUserAction)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import AdCreativeType from "AdCreativeType" /* 6879 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 8250 */;
-import QuestDataUtils from "QuestDataUtils" /* 8363 */;
-import getQuestLogger from "getQuestLogger" /* 8383 */;
-import AnalyticsActions from "AnalyticsActions" /* 8384 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
-import AdDataUtils from "AdDataUtils" /* 8395 */;
-import QuestHomeSearchSession from "QuestHomeSearchSession" /* 8400 */;
-import BrandSafetyContext from "BrandSafetyContext" /* 9860 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9863 */;
+import AdCreativeType from "AdCreativeType" /* 6936 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 8307 */;
+import QuestDataUtils from "QuestDataUtils" /* 8420 */;
+import getQuestLogger from "getQuestLogger" /* 8440 */;
+import AnalyticsActions from "AnalyticsActions" /* 8441 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8451 */;
+import AdDataUtils from "AdDataUtils" /* 8452 */;
+import QuestHomeSearchSession from "QuestHomeSearchSession" /* 8457 */;
+import BrandSafetyContext from "BrandSafetyContext" /* 9917 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9920 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import QuestStore from "QuestStore" /* 8376 */;
+import QuestStore from "QuestStore" /* 8433 */;
 import size from "module_2" /* 2 */;
 
 let c2, c5, c7, c8, click_id;

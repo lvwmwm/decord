@@ -1,15 +1,15 @@
-// Module ID: 11937
-// Function ID: 11938
+// Module ID: 11994
+// Function ID: 11995
 // Name: GiftCodeStore
-// Dependencies: [11145, 502, 1071, 4888, 2170, 5791, 11938, 504, 572, 2]
+// Dependencies: [11202, 502, 1071, 4945, 2170, 5848, 11995, 504, 572, 2]
 
-// Module 11937 (GiftCodeStore)
+// Module 11994 (GiftCodeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef2170 from "module_2170" /* 2170 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 5791 */;
-import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 11938 */;
-import GiftCodeRecord from "GiftCodeRecord" /* 11145 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 5848 */;
+import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 11995 */;
+import GiftCodeRecord from "GiftCodeRecord" /* 11202 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -22,7 +22,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 function updateGiftCode(giftCode) {
-  const f101404 = () => {
+  const f101614 = () => {
     let closure_0 = code;
     const value = map.get(code);
     const obj = map;
@@ -38,7 +38,7 @@ function updateGiftCode(giftCode) {
           giftCodeStore.emitChange();
         } else if (null != closure_9[code]) {
           const _Math = Math;
-          closure_9[code].start(Math.min(metroRequire, diff), f101404);
+          closure_9[code].start(Math.min(metroRequire, diff), f101614);
         }
       }
     }
@@ -59,7 +59,7 @@ function updateGiftCode(giftCode) {
     if (null != fromServer.expiresAt) {
       const self = this;
       const self2 = this;
-      const timeout = new code(4888).Timeout();
+      const timeout = new code(4945).Timeout();
       closure_9[code] = timeout;
       const value2 = obj2.get(code);
       if (null != value2) {
@@ -76,7 +76,7 @@ function updateGiftCode(giftCode) {
             let obj3 = tmp11[code];
             if (null != obj3) {
               let _Math = Math;
-              obj3.start(Math.min(closure_6, diff), f101404);
+              obj3.start(Math.min(closure_6, diff), f101614);
             }
           }
         }

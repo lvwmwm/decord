@@ -1,14 +1,14 @@
-// Module ID: 5746
-// Function ID: 5747
+// Module ID: 5803
+// Function ID: 5804
 // Name: DownloadIcon
-// Dependencies: [19, 21, 575, 5730, 5747, 2]
+// Dependencies: [19, 21, 575, 5787, 5804, 2]
 // Exports: DownloadIcon
 
-// Module 5746 (DownloadIcon)
+// Module 5803 (DownloadIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 5747 */;
+import BaseIconImage2 from "BaseIconImage" /* 5787 */;
+import AssetRegistry from "AssetRegistry" /* 5804 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

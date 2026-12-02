@@ -1,26 +1,26 @@
-// Module ID: 17633
-// Function ID: 17634
+// Module ID: 17689
+// Function ID: 17690
 // Name: NotifyFriendsOnProfileUpdateSetting
-// Dependencies: [9556, 11972, 1112, 3080, 4869, 17634, 2]
+// Dependencies: [9613, 12029, 1112, 3099, 4926, 17690, 2]
 
-// Module 17633 (NotifyFriendsOnProfileUpdateSetting)
+// Module 17689 (NotifyFriendsOnProfileUpdateSetting)
 import intl2 from "intl" /* 1112 */;
-import _modDef3080 from "module_3080" /* 3080 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
-import NotifyFriendsOnProfileUpdateUtils from "NotifyFriendsOnProfileUpdateUtils" /* 17634 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import _modDef3099 from "module_3099" /* 3099 */;
+import UserSettings from "UserSettings" /* 4926 */;
+import SettingsConstants from "SettingsConstants" /* 9613 */;
+import NotifyFriendsOnProfileUpdateUtils from "NotifyFriendsOnProfileUpdateUtils" /* 17690 */;
+import SettingBuilders from "SettingBuilders" /* 12029 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
 const obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3080.F3llsQ);
+    return intl.string(_modDef3099.F3llsQ);
   },
   useDescription() {
     const intl = intl2.intl;
-    return intl.string(_modDef3080["6goWcz"]);
+    return intl.string(_modDef3099["6goWcz"]);
   },
   parent: MobileUserSettings.DATA_AND_PRIVACY,
   useValue: UserSettings.NotifyFriendsOnProfileUpdate.useSetting,

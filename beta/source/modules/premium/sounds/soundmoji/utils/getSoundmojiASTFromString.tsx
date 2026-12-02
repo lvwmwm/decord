@@ -1,17 +1,17 @@
-// Module ID: 7086
-// Function ID: 7087
+// Module ID: 7143
+// Function ID: 7144
 // Name: getSoundmojiASTFromString
-// Dependencies: [6924, 6392, 1071, 7087, 7088, 7089, 7091, 1414, 2]
+// Dependencies: [6981, 6449, 1071, 7144, 7145, 7146, 7148, 1414, 2]
 // Exports: default, getSoundmojiFromMessage
 
-// Module 7086 (getSoundmojiASTFromString)
+// Module 7143 (getSoundmojiASTFromString)
 import Constants from "Constants" /* 1071 */;
 import AvatarUtils from "AvatarUtils" /* 1414 */;
-import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 7087 */;
-import isSoundValidDefault from "isSoundValid" /* 7088 */;
-import getSoundStringDefault from "getSoundString" /* 7091 */;
-import SoundboardStore from "SoundboardStore" /* 6924 */;
-import MessageStore from "MessageStore" /* 6392 */;
+import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 7144 */;
+import isSoundValidDefault from "isSoundValid" /* 7145 */;
+import getSoundStringDefault from "getSoundString" /* 7148 */;
+import SoundboardStore from "SoundboardStore" /* 6981 */;
+import MessageStore from "MessageStore" /* 6449 */;
 import size from "module_2" /* 2 */;
 
 const MessageStates = Constants.MessageStates;
@@ -34,7 +34,7 @@ export default function getSoundmojiASTFromString(soundId, guildId) {
     const tmp8 = importDefault;
     if (null != messageId) {
       if (null != channelId) {
-        const tmp16 = tmp8(7089)(channelId, messageId, soundId[2], soundboardSounds);
+        const tmp16 = tmp8(7146)(channelId, messageId, soundId[2], soundboardSounds);
         tmp5 = tmp16;
         if (tmp9) {
           tmp5 = tmp16;
@@ -108,7 +108,7 @@ export function getSoundmojiFromMessage(guildId, channelId, messageId, soundId, 
     const tmp8 = importDefault;
     if (null != messageId) {
       if (null != channelId) {
-        const tmp16 = tmp8(7089)(channelId, messageId, soundId, arg4);
+        const tmp16 = tmp8(7146)(channelId, messageId, soundId, arg4);
         if (tmp9) {
           if (null == tmp16) {
             const message = MessageStore.getMessage(channelId, messageId);

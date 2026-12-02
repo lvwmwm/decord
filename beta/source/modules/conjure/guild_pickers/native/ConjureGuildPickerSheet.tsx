@@ -1,19 +1,19 @@
-// Module ID: 18554
-// Function ID: 18555
+// Module ID: 18610
+// Function ID: 18611
 // Name: ConjureGuildPickerSheet
-// Dependencies: [32, 19, 4893, 4915, 21, 6406, 18529, 18530, 7486, 8834, 5258, 12417, 7097, 6156, 12412, 8589, 2]
+// Dependencies: [32, 19, 4950, 4972, 21, 6463, 18585, 18586, 7543, 8891, 5315, 12474, 7154, 6213, 12469, 8646, 2]
 // Exports: default
 
-// Module 18554 (ConjureGuildPickerSheet)
+// Module 18610 (ConjureGuildPickerSheet)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6406 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7097 */;
-import MentionableSelectOptionParts from "MentionableSelectOptionParts" /* 12417 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6463 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 7154 */;
+import MentionableSelectOptionParts from "MentionableSelectOptionParts" /* 12474 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore_mod from "GuildStore" /* 4915 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildStore_mod from "GuildStore" /* 4972 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -29,7 +29,7 @@ export default function ConjureGuildPickerSheet(guildId) {
   let channelFilter;
   let str;
   let title;
-  const f134014 = (id) => ({ id: id.value, label: id.label });
+  const f134254 = (id) => ({ id: id.value, label: id.label });
   guildId = guildId.guildId;
   const type = guildId.type;
   const maxPicks = guildId.maxPicks;
@@ -108,7 +108,7 @@ export default function ConjureGuildPickerSheet(guildId) {
       }
       let tmp8 = null;
       if (null != channelIconWithGuild) {
-        tmp8 = jsx(tmp(6156).TableRowIcon, { source: channelIconWithGuild });
+        tmp8 = jsx(tmp(6213).TableRowIcon, { source: channelIconWithGuild });
       }
       return tmp8;
     }
@@ -132,7 +132,7 @@ export default function ConjureGuildPickerSheet(guildId) {
         } else {
           items = [value];
         }
-        onSubmit(items.map(f134014));
+        onSubmit(items.map(f134254));
         obj = ActionSheetActionCreatorsDefault;
         obj.hideActionSheet();
       } else if (hasItem) {
@@ -144,7 +144,7 @@ export default function ConjureGuildPickerSheet(guildId) {
       }
     },
     submitSelection() {
-      onSubmit(first.map(f134014));
+      onSubmit(first.map(f134254));
       obj = ActionSheetActionCreatorsDefault;
       obj.hideActionSheet();
     },

@@ -1,19 +1,16 @@
-// Module ID: 10399
-// Function ID: 10400
+// Module ID: 10456
+// Function ID: 10457
 // Name: VolumeSlider
-// Dependencies: [19, 17, 5856, 21, 10400, 6005, 10403, 7168, 1112, 2]
+// Dependencies: [19, 17, 5913, 21, 10457, 6062, 10460, 7225, 1112, 2]
 // Exports: default
 
-// Module 10399 (VolumeSlider)
+// Module 10456 (VolumeSlider)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import Constants from "Constants" /* 5856 */;
-import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 6005 */;
-import Slider2 from "Slider" /* 10400 */;
+import Constants from "Constants" /* 5913 */;
+import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 6062 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
-
-const require = globalThis.__r;
 
 function formatVolume(arg0) {
   return "" + Math.round(arg0) + "%";
@@ -21,33 +18,47 @@ function formatVolume(arg0) {
 const View = react_native.View;
 let closure_3 = Constants.MAX_EMBEDDED_VOLUME_PERCEPTUAL;
 const jsx = Fragment.jsx;
-const result = size.fileFinishedImporting("components_native/common/VolumeSlider.tsx");
+let result = size.fileFinishedImporting("components_native/common/VolumeSlider.tsx");
 
-export default function VolumeSlider(maxVolume) {
+export default function VolumeSlider(style) {
   let accessibilityLabel;
-  let obj3;
-  let style;
+  let maxVolume;
+  let showIcons;
   let value;
-  maxVolume = maxVolume.maxVolume;
-  ({ style, value } = maxVolume);
+  ({ value, maxVolume } = style);
+  style = style.style;
   if (maxVolume === undefined) {
     maxVolume = closure_3;
   }
-  ({ onValueChange: require, accessibilityLabel } = maxVolume);
-  ({
-    value: obj3.amplitudeToPerceptual(value),
-    maxValue: maxVolume,
-    onChange(arg0) {
+  let onChange = style.onValueChange;
+  ({ accessibilityLabel, showIcons } = style);
+  if (showIcons === undefined) {
+    showIcons = true;
+  }
+  let flag = style.linear;
+  if (flag === undefined) {
+    flag = false;
+  }
+  let result = value;
+  const Slider = onChange(10457).Slider;
+  if (!flag) {
+    const tmp3Result = onChange(6062);
+    result = tmp3Result.amplitudeToPerceptual(value);
+  }
+  if (!flag) {
+    onChange = (dependencyMap) => {
       const obj = PerceptualVolumeUtils;
-      return require(obj.perceptualToAmplitude(arg0));
-    },
-    formatValue: formatVolume,
-    startIcon: null,
-    endIcon: null,
-    accessibilityLabel
-  });
-  const Slider = Slider2.Slider;
-  obj3 = PerceptualVolumeUtils;
+      return fn(obj.perceptualToAmplitude(dependencyMap));
+    };
+  }
+  let tmpResult = null;
+  if (showIcons) {
+    tmpResult = tmp(tmp3(10460).VoiceXIcon, {});
+  }
+  let tmpResult2 = null;
+  if (showIcons) {
+    tmpResult2 = tmp(tmp3(7225).VoiceNormalIcon, {});
+  }
   if (accessibilityLabel == null) {
     const intl = tmp3(1112).intl;
     accessibilityLabel = intl.string(tmp3(1112).t.xPHVBs);

@@ -1,14 +1,14 @@
-// Module ID: 18465
-// Function ID: 18466
+// Module ID: 18521
+// Function ID: 18522
 // Name: useConjurePreviewMode
-// Dependencies: [32, 19, 502, 6938, 504, 18466, 11469, 14659, 6972, 10087, 7679, 7678, 7692, 5688, 2]
+// Dependencies: [32, 19, 502, 6995, 504, 18522, 11526, 14716, 7029, 10144, 7736, 7735, 7749, 5745, 2]
 // Exports: resolvePreviewAppChannel, useConjurePreviewMode
 
-// Module 18465 (useConjurePreviewMode)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
-import FramesConstants from "FramesConstants" /* 6938 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7678 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7679 */;
+// Module 18521 (useConjurePreviewMode)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5745 */;
+import FramesConstants from "FramesConstants" /* 6995 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7735 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7736 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -275,7 +275,7 @@ export function useConjurePreviewMode(applicationId) {
           tmp13 = tmp14 !== id1;
         }
         if (tmp13) {
-          let tmp5Result = tmp5(7692);
+          let tmp5Result = tmp5(7749);
           let leaveFrameResult = tmp5Result.leaveFrame(tmp3.id);
         }
         continue;

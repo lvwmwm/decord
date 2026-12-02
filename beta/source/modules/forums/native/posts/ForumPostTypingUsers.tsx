@@ -1,17 +1,17 @@
-// Module ID: 12467
-// Function ID: 12468
+// Module ID: 12524
+// Function ID: 12525
 // Name: ForumPostTypingUsers
-// Dependencies: [19, 17, 21, 5044, 575, 9028, 12468, 12469, 1655, 1187, 5635, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 9085, 12525, 12526, 1655, 1187, 5692, 2]
 // Exports: default
 
-// Module 12467 (ForumPostTypingUsers)
+// Module 12524 (ForumPostTypingUsers)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
 import _modDef1655 from "module_1655" /* 1655 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

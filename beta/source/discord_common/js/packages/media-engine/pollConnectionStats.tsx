@@ -1,10 +1,10 @@
-// Module ID: 5879
-// Function ID: 5880
+// Module ID: 5936
+// Function ID: 5937
 // Name: pollConnectionStats
-// Dependencies: [5, 5878, 5880, 2]
+// Dependencies: [5, 5935, 5937, 2]
 // Exports: default
 
-// Module 5879 (pollConnectionStats)
+// Module 5936 (pollConnectionStats)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

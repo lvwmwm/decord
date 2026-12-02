@@ -1,23 +1,23 @@
-// Module ID: 19682
-// Function ID: 19683
+// Module ID: 19738
+// Function ID: 19739
 // Name: AppAnalyticsManager
-// Dependencies: [2141, 2133, 5852, 7655, 6853, 5855, 1071, 1088, 7476, 4888, 6014, 6016, 19101, 8412, 2]
+// Dependencies: [2141, 2133, 5909, 7712, 6910, 5912, 1071, 1088, 7533, 4945, 6071, 6073, 19157, 8469, 2]
 
-// Module 19682 (AppAnalyticsManager)
+// Module 19738 (AppAnalyticsManager)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import Timers from "Timers" /* 4888 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
-import ActivityTypes from "ActivityTypes" /* 6016 */;
-import RobloxSubgameUtils from "RobloxSubgameUtils" /* 8412 */;
-import getGamePlatformDefault from "getGamePlatform" /* 19101 */;
+import Timers from "Timers" /* 4945 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
+import ActivityTypes from "ActivityTypes" /* 6073 */;
+import RobloxSubgameUtils from "RobloxSubgameUtils" /* 8469 */;
+import getGamePlatformDefault from "getGamePlatform" /* 19157 */;
 import RunningGameStore from "RunningGameStore" /* 2141 */;
 import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
-import SpeakingStore from "SpeakingStore" /* 6853 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7712 */;
+import SpeakingStore from "SpeakingStore" /* 6910 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5912 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 
 let map;

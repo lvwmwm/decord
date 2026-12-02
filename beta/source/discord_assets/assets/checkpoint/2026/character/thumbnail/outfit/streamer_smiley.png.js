@@ -1,8 +1,8 @@
-// Module ID: 6556
-// Function ID: 6557
+// Module ID: 6613
+// Function ID: 6614
 // Dependencies: [2]
 
-// Module 6556
+// Module 6613
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/streamer_smiley.png.js");

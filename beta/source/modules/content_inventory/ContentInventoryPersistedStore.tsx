@@ -1,9 +1,9 @@
-// Module ID: 12624
-// Function ID: 12625
+// Module ID: 12681
+// Function ID: 12682
 // Name: ContentInventoryPersistedStore
 // Dependencies: [32, 1088, 504, 572, 2]
 
-// Module 12624 (ContentInventoryPersistedStore)
+// Module 12681 (ContentInventoryPersistedStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

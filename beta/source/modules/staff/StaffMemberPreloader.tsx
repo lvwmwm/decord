@@ -1,13 +1,13 @@
-// Module ID: 19901
-// Function ID: 19902
+// Module ID: 19958
+// Function ID: 19959
 // Name: StaffMemberPreloader
-// Dependencies: [4915, 1388, 19902, 6992, 2]
+// Dependencies: [4972, 1388, 19959, 7049, 2]
 // Exports: preloadStaffMembers
 
-// Module 19901 (StaffMemberPreloader)
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
-import StaffMemberConstants from "StaffMemberConstants" /* 19902 */;
-import GuildStore from "GuildStore" /* 4915 */;
+// Module 19958 (StaffMemberPreloader)
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 7049 */;
+import StaffMemberConstants from "StaffMemberConstants" /* 19959 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 

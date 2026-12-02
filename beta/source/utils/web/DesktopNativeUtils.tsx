@@ -1,17 +1,17 @@
-// Module ID: 7025
-// Function ID: 7026
+// Module ID: 7082
+// Function ID: 7083
 // Name: DesktopNativeUtils
-// Dependencies: [32, 5, 1071, 38, 6785, 1380, 510, 7026, 7027, 4, 7028, 7029, 1381, 1286, 5857, 2]
+// Dependencies: [32, 5, 1071, 38, 6842, 1380, 510, 7083, 7084, 4, 7085, 7086, 1381, 1286, 5914, 2]
 
-// Module 7025 (DesktopNativeUtils)
+// Module 7082 (DesktopNativeUtils)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5857 */;
-import flow_Client from "flow/Client" /* 6785 */;
-import DomainMigrationUtils from "DomainMigrationUtils" /* 7026 */;
-import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 7027 */;
-import IPCEvents from "IPCEvents" /* 7028 */;
+import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5914 */;
+import flow_Client from "flow/Client" /* 6842 */;
+import DomainMigrationUtils from "DomainMigrationUtils" /* 7083 */;
+import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 7084 */;
+import IPCEvents from "IPCEvents" /* 7085 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ const require = globalThis.__r;
 let _require, c10, c9, closeResult, importDefault;
 
 let tmp2;
-const FileExtensionUtils = tmp2(7029);
+const FileExtensionUtils = tmp2(7086);
 function sanitizeFilename(str) {
   try {
     const _decodeURIComponent = decodeURIComponent;
@@ -1036,7 +1036,7 @@ let obj2 = {
     if (null != uri) {
       const tmp = require;
       if (require("PlatformUtils").isPlatformEmbedded) {
-        const tmpResult = tmp(7029);
+        const tmpResult = tmp(7086);
         const decideFileExtensionResult = tmpResult.decideFileExtension(uri, contentType);
         const hasItem = null == decideFileExtensionResult || set2.has(decideFileExtensionResult);
         return hasItem;

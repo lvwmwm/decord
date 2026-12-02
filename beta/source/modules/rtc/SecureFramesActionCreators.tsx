@@ -1,9 +1,9 @@
-// Module ID: 8684
-// Function ID: 8685
+// Module ID: 8741
+// Function ID: 8742
 // Name: SecureFramesActionCreators
 // Dependencies: [572, 2]
 
-// Module 8684 (SecureFramesActionCreators)
+// Module 8741 (SecureFramesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

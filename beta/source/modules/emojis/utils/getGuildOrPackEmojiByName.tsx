@@ -1,11 +1,11 @@
-// Module ID: 8349
-// Function ID: 8350
+// Module ID: 8406
+// Function ID: 8407
 // Name: getGuildOrPackEmojiByName
-// Dependencies: [4993, 2]
+// Dependencies: [5050, 2]
 // Exports: default
 
-// Module 8349 (getGuildOrPackEmojiByName)
-import EmojiTypes from "EmojiTypes" /* 4993 */;
+// Module 8406 (getGuildOrPackEmojiByName)
+import EmojiTypes from "EmojiTypes" /* 5050 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/emojis/utils/getGuildOrPackEmojiByName.tsx");

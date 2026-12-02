@@ -1,27 +1,27 @@
-// Module ID: 10278
-// Function ID: 10279
+// Module ID: 10335
+// Function ID: 10336
 // Name: GlobalStageChannelStatus
-// Dependencies: [5, 32, 19, 17, 5259, 4898, 1071, 21, 5044, 575, 5660, 1112, 504, 5605, 10279, 8087, 10266, 6855, 7871, 6829, 7840, 7836, 1187, 5635, 10284, 5643, 5642, 10268, 10043, 5253, 5066, 10020, 7097, 2]
+// Dependencies: [5, 32, 19, 17, 5316, 4955, 1071, 21, 5101, 575, 5717, 1112, 504, 5662, 10336, 8144, 10323, 6912, 7928, 6886, 7897, 7893, 1187, 5692, 10341, 5700, 5699, 10325, 10100, 5310, 5123, 10077, 7154, 2]
 // Exports: default
 
-// Module 10278 (GlobalStageChannelStatus)
+// Module 10335 (GlobalStageChannelStatus)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1112 */;
-import useMountEffectDefault from "useMountEffect" /* 5605 */;
-import useChannelNameDefault from "useChannelName" /* 5660 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 7840 */;
-import StatusBarDefault from "StatusBar" /* 10020 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 10268 */;
-import PushNotificationDefault from "PushNotification" /* 10279 */;
+import useMountEffectDefault from "useMountEffect" /* 5662 */;
+import useChannelNameDefault from "useChannelName" /* 5717 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 7897 */;
+import StatusBarDefault from "StatusBar" /* 10077 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 10325 */;
+import PushNotificationDefault from "PushNotification" /* 10336 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5259 */;
-import StageInstanceStore from "StageInstanceStore" /* 4898 */;
+import ActionSheetStore from "ActionSheetStore" /* 5316 */;
+import StageInstanceStore from "StageInstanceStore" /* 4955 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, dependencyMap, importDefault;
@@ -175,20 +175,20 @@ class StageChannelRaiseHandAck {
     [tmp10, c3] = _slicedToArray(react.useState(false), 2);
     const tmp9 = _slicedToArray(react.useState(false), 2);
     let id1;
-    const useStageBlockedUsersCount = channel(8087).useStageBlockedUsersCount;
-    const tmp11 = channel(8087);
+    const useStageBlockedUsersCount = channel(8144).useStageBlockedUsersCount;
+    const tmp11 = channel(8144);
     if (channel != null) {
       id1 = channel.id;
     }
     const stageBlockedUsersCount = useStageBlockedUsersCount(id1);
     let id2;
-    const useStageIgnoredUsersCount = tmp6(8087).useStageIgnoredUsersCount;
-    channel(8087);
+    const useStageIgnoredUsersCount = tmp6(8144).useStageIgnoredUsersCount;
+    channel(8144);
     if (channel != null) {
       id2 = channel.id;
     }
     const stageIgnoredUsersCount = useStageIgnoredUsersCount(id2);
-    channel(10266);
+    channel(10323);
     if (channel != null) {
       const id = channel.id;
     }
@@ -206,8 +206,8 @@ class StageChannelRaiseHandAck {
       items3 = [closure_10(View, obj4), , ];
       if (stageBlockedUsersCount > 0) {
         const obj6 = { style: tmp.row, children: closure_10(Text, obj7) };
-        obj7 = { variant: "body-xs/medium", color: "text-overlay-light", children: tmp2(10284)(stageBlockedUsersCount, stageIgnoredUsersCount) };
-        Text = tmp6(5635).Text;
+        obj7 = { variant: "body-xs/medium", color: "text-overlay-light", children: tmp2(10341)(stageBlockedUsersCount, stageIgnoredUsersCount) };
+        Text = tmp6(5692).Text;
         tmp22Result = tmp22(tmp21, obj6);
       } else {
         tmp22Result = null;
@@ -228,7 +228,7 @@ class StageChannelRaiseHandAck {
         text: intl3.string(channel(1112).t["1YDv7a"]),
         grow: true
       };
-      BaseTextButton = tmp6(5643).BaseTextButton;
+      BaseTextButton = tmp6(5700).BaseTextButton;
       intl3 = tmp6(1112).intl;
       items4 = [tmp22(tmp21, obj9), ];
       const obj11 = { style: tmp.buttonWrapper, children: closure_10(Button, obj12) };
@@ -243,7 +243,7 @@ class StageChannelRaiseHandAck {
         disabled: tmp10,
         grow: true
       };
-      Button = tmp6(5642).Button;
+      Button = tmp6(5699).Button;
       intl4 = tmp6(1112).intl;
       items4[1] = closure_10(View, obj11);
       items3[2] = closure_11(View, obj8);
@@ -291,7 +291,7 @@ export default function GlobalStageChannelStatus(arg0) {
     stringResult = intl.string(id(1112).t["/YzI63"]);
   }
   const tmp7 = useIsInvitedToSpeakDefault();
-  let invitedHeaderText = tmp3(10043)(id);
+  let invitedHeaderText = tmp3(10100)(id);
   const items = [StageInstanceStore];
   const items1 = [id];
   const obj = id(504);
@@ -305,7 +305,7 @@ export default function GlobalStageChannelStatus(arg0) {
     let str;
     if (!tmp7) {
       str = "dark-content";
-      id(5066);
+      id(5123);
     }
     if (null != channel) {
       if (null != guild) {
@@ -329,7 +329,7 @@ export default function GlobalStageChannelStatus(arg0) {
           items2 = [closure_10(StatusBarDefault, obj4), , ];
           const obj5 = { style: activeSpeakerIcon, size: id(1187).Icon.Sizes.REFRESH_SMALL_16, source: tmp8Result2.getChannelIconWithGuild(channel, guild) };
           const Icon = tmp8(1187).Icon;
-          tmp8Result2 = id(7097);
+          tmp8Result2 = id(7154);
           items2[1] = closure_10(Icon, obj5);
           let tmp13Result = "" !== str2;
           const LegacyText = tmp8(1187).LegacyText;

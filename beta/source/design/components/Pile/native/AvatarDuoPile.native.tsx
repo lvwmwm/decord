@@ -1,16 +1,16 @@
-// Module ID: 15489
-// Function ID: 15490
+// Module ID: 15546
+// Function ID: 15547
 // Name: AvatarDuoPile
-// Dependencies: [19, 21, 11576, 12390, 9421, 12, 14940, 2]
+// Dependencies: [19, 21, 11633, 12447, 9478, 12, 14997, 2]
 // Exports: AvatarDuoPile
 
-// Module 15489 (AvatarDuoPile)
+// Module 15546 (AvatarDuoPile)
 import _mod12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
-import ClipView from "ClipView" /* 9421 */;
-import Pile2 from "Pile" /* 11576 */;
-import ListUtils from "ListUtils" /* 12390 */;
-import CutoutableAvatarImage from "CutoutableAvatarImage" /* 14940 */;
+import ClipView from "ClipView" /* 9478 */;
+import Pile2 from "Pile" /* 11633 */;
+import ListUtils from "ListUtils" /* 12447 */;
+import CutoutableAvatarImage from "CutoutableAvatarImage" /* 14997 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -37,7 +37,7 @@ export function AvatarDuoPile(size) {
   if (tmp3Result2.isArray(size)) {
     mapped = size.map((item) => CutoutableAvatarImage.AVATAR_SIZE_MAP[item]);
   } else {
-    mapped = tmp3(14940).AVATAR_SIZE_MAP[size];
+    mapped = tmp3(14997).AVATAR_SIZE_MAP[size];
   }
   return tmp2(Pile, obj);
 }

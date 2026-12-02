@@ -1,9 +1,9 @@
-// Module ID: 11159
-// Function ID: 11160
+// Module ID: 11216
+// Function ID: 11217
 // Name: GiftingBadgeCoachmarkAudienceExperiment
 // Dependencies: [1452, 2]
 
-// Module 11159 (GiftingBadgeCoachmarkAudienceExperiment)
+// Module 11216 (GiftingBadgeCoachmarkAudienceExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

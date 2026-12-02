@@ -1,24 +1,24 @@
-// Module ID: 7589
-// Function ID: 7590
+// Module ID: 7646
+// Function ID: 7647
 // Name: SlayerStorefrontUtils
-// Dependencies: [2166, 7590, 2144, 4915, 5077, 7591, 7592, 1071, 1073, 5804, 7593, 12, 7594, 1381, 5783, 504, 7516, 2]
+// Dependencies: [2166, 7647, 2144, 4972, 5134, 7648, 7649, 1071, 1073, 5861, 7650, 12, 7651, 1381, 5840, 504, 7573, 2]
 // Exports: canSeeGameShop, getCardBackgroundImageURL, getCardImageURL, getForwardedSKUShareURL, getForwardedStorefrontEmbedShareURL, getGameItemThumbnailUrl, getHasWishlistOrPopularRecommendations, getMarketingGuildId, getOrderedStorefrontSkuIds, getPrimaryCarouselItemInfo, getRequiredSubscriptionPlanIds, getRewardRequirementPlanTargetingParams, getSocialLayerStorefrontApplicationId, getSocialLayerStorefrontBackgroundImageURL, getSocialLayerStorefrontGuildId, getStorefrontEmbedShareURL, isGameItemSKU, isOnCollectiblesShopGameShopPage, isOnSocialLayerStorefrontPage, isOnSocialLayerStorefrontSkuPage, isOwnsMinSkusRewardRequirement, transformSlayerApplicationStorefrontServer, transformSlayerApplicationStorefrontSummaryServer, transformStorefrontMetadataServer, useGetSocialLayerStorefrontApplicationId, useGetSocialLayerStorefrontGuildIdAndApplication
 
-// Module 7589 (SlayerStorefrontUtils)
+// Module 7646 (SlayerStorefrontUtils)
 import _modDef12 from "module_12" /* 12 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import URLUtilsDefault from "URLUtils" /* 1381 */;
-import _mod5783 from "module_5783" /* 5783 */;
-import StoreUtils from "StoreUtils" /* 5804 */;
-import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7590 */;
-import SocialLayerStorefrontTypes from "SocialLayerStorefrontTypes" /* 7593 */;
-import StorefrontUtils from "StorefrontUtils" /* 7594 */;
+import _mod5840 from "module_5840" /* 5840 */;
+import StoreUtils from "StoreUtils" /* 5861 */;
+import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7647 */;
+import SocialLayerStorefrontTypes from "SocialLayerStorefrontTypes" /* 7650 */;
+import StorefrontUtils from "StorefrontUtils" /* 7651 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
 import ApplicationRecord from "ApplicationRecord" /* 2144 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7591 */;
-import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7592 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7648 */;
+import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7649 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -161,7 +161,7 @@ function getSKUShareURL(guildId, applicationId) {
     const _location2 = location;
     const _location3 = location;
     applicationId = applicationId.applicationId;
-    const obj = _mod5783;
+    const obj = _mod5840;
     const parsed = obj.parse(search);
     const skuId = parsed.skuId;
     ({ tab, applicationId: applicationId2 } = parsed);
@@ -203,7 +203,7 @@ function isOnCollectiblesShopGameShopPage(arr, arg1, arg2, arg3) {
   let applicationId;
   let skuId;
   let tab;
-  const obj = _mod5783;
+  const obj = _mod5840;
   const parsed = obj.parse(arg1);
   ({ tab, applicationId, skuId } = parsed);
   let tmp2 = arr.indexOf(gesture.COLLECTIBLES_SHOP) >= 0;
@@ -660,7 +660,7 @@ export function getHasWishlistOrPopularRecommendations(arr, arg1, arg2) {
 export function isOnSocialLayerStorefrontPage(arr, arg1, arg2, arg3) {
   let applicationId;
   let tab;
-  const obj = _mod5783;
+  const obj = _mod5840;
   const parsed = obj.parse(arg1);
   ({ tab, applicationId } = parsed);
   let tmp2 = arr.indexOf(gesture.COLLECTIBLES_SHOP) >= 0;
@@ -689,7 +689,7 @@ export function isOnSocialLayerStorefrontSkuPage(applicationId) {
   }
   ({ guildId, skuId } = applicationId);
   applicationId = applicationId.applicationId;
-  const obj = _mod5783;
+  const obj = _mod5840;
   const parsed = obj.parse(search);
   ({ tab, applicationId: applicationId2, skuId: skuId2 } = parsed);
   let tmp2 = pathname.indexOf(gesture.COLLECTIBLES_SHOP) >= 0;

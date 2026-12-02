@@ -1,10 +1,10 @@
-// Module ID: 9155
-// Function ID: 9156
+// Module ID: 9212
+// Function ID: 9213
 // Name: GPlayAnalyticsStore
 // Dependencies: [560, 1264, 2]
 // Exports: deleteGPlayAnalytics, setGPlayAnalytics
 
-// Module 9155 (GPlayAnalyticsStore)
+// Module 9212 (GPlayAnalyticsStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

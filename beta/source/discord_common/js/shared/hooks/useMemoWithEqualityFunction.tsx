@@ -1,12 +1,12 @@
-// Module ID: 11218
-// Function ID: 11219
+// Module ID: 11275
+// Function ID: 11276
 // Name: useMemoWithEqualityFunction
-// Dependencies: [19, 11219, 2]
+// Dependencies: [19, 11276, 2]
 // Exports: default
 
-// Module 11218 (useMemoWithEqualityFunction)
+// Module 11275 (useMemoWithEqualityFunction)
 import react from "react" /* 19 */;
-import reactDefault from "react" /* 11219 */;
+import reactDefault from "react" /* 11276 */;
 import size from "module_2" /* 2 */;
 
 const useRef = react.useRef;

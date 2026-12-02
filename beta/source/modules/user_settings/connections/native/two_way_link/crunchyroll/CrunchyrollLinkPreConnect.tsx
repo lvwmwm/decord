@@ -1,17 +1,17 @@
-// Module ID: 7802
-// Function ID: 7803
+// Module ID: 7859
+// Function ID: 7860
 // Name: CrunchyrollLinkPreConnect
-// Dependencies: [19, 7797, 1071, 7803, 21, 5044, 1502, 7765, 7804, 1112, 2]
+// Dependencies: [19, 7854, 1071, 7860, 21, 5101, 1502, 7822, 7861, 1112, 2]
 // Exports: default
 
-// Module 7802 (CrunchyrollLinkPreConnect)
+// Module 7859 (CrunchyrollLinkPreConnect)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import CrunchyrollLinkConstants from "CrunchyrollLinkConstants" /* 7797 */;
-import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 7803 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7804 */;
+import CrunchyrollLinkConstants from "CrunchyrollLinkConstants" /* 7854 */;
+import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 7860 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7861 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -35,7 +35,7 @@ export default function CrunchyrollLinkPreConnect() {
   const callback1 = react.useCallback(() => {
     navigation.push(constants.ERROR);
   }, items1);
-  const TwoWayLinkPreConnect = navigation(7765).TwoWayLinkPreConnect;
+  const TwoWayLinkPreConnect = navigation(7822).TwoWayLinkPreConnect;
   const intl = navigation(1112).intl;
   const intl2 = navigation(1112).intl;
   return <TwoWayLinkPreConnect platformType={PlatformTypes.CRUNCHYROLL} onError={callback1} onNext={callback} img={AssetRegistryDefault} imgStyle={tmp.image} title={intl.string(navigation(1112).t.siPkNp)} body={intl2.string(navigation(1112).t.oS4NEH)} redirectDestination={redirectDestination} />;

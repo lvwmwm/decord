@@ -1,9 +1,9 @@
-// Module ID: 6966
-// Function ID: 6967
+// Module ID: 7023
+// Function ID: 7024
 // Name: VoicePanelStore
 // Dependencies: [1259, 1264, 2]
 
-// Module 6966 (VoicePanelStore)
+// Module 7023 (VoicePanelStore)
 import module_1259 from "module_1259" /* 1259 */;
 import size from "module_2" /* 2 */;
 

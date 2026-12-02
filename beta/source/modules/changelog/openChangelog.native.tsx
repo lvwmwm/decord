@@ -1,14 +1,14 @@
-// Module ID: 19701
-// Function ID: 19702
+// Module ID: 19757
+// Function ID: 19758
 // Name: openChangelog
-// Dependencies: [4946, 5220, 6131, 17181, 2121, 2]
+// Dependencies: [5003, 5277, 6188, 17238, 2121, 2]
 // Exports: openChangelog
 
-// Module 19701 (openChangelog)
+// Module 19757 (openChangelog)
 import asyncRequire from "asyncRequire" /* 2121 */;
-import ChangelogConstants from "ChangelogConstants" /* 4946 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import ChangelogConstants from "ChangelogConstants" /* 5003 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5277 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
 import size from "module_2" /* 2 */;
 
 const CHANGELOG_MODAL_KEY = ChangelogConstants.CHANGELOG_MODAL_KEY;
@@ -26,6 +26,6 @@ export function openChangelog() {
   }
   if (!isModalOpenResult) {
     const obj2 = ModalActionCreatorsDefault;
-    obj2.pushLazy(asyncRequire(17181, dependencyMap.paths), {}, CHANGELOG_MODAL_KEY);
+    obj2.pushLazy(asyncRequire(17238, dependencyMap.paths), {}, CHANGELOG_MODAL_KEY);
   }
 }

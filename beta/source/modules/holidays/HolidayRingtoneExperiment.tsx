@@ -1,9 +1,9 @@
-// Module ID: 19770
-// Function ID: 19771
+// Module ID: 19826
+// Function ID: 19827
 // Name: HolidayRingtoneExperiment
 // Dependencies: [1452, 2]
 
-// Module 19770 (HolidayRingtoneExperiment)
+// Module 19826 (HolidayRingtoneExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

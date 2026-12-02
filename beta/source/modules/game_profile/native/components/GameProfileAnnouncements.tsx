@@ -1,29 +1,29 @@
-// Module ID: 14202
-// Function ID: 14203
+// Module ID: 14259
+// Function ID: 14260
 // Name: GameProfileAnnouncements
-// Dependencies: [19, 17, 8792, 21, 1112, 5044, 575, 14197, 7310, 14196, 14203, 14204, 5635, 5731, 14205, 14207, 4866, 9705, 6380, 14224, 8755, 8750, 14227, 14176, 2]
+// Dependencies: [19, 17, 8849, 21, 1112, 5101, 575, 14254, 7367, 14253, 14260, 14261, 5692, 5788, 14262, 14264, 4923, 9762, 6437, 14281, 8812, 8807, 14284, 14233, 2]
 // Exports: default
 
-// Module 14202 (GameProfileAnnouncements)
+// Module 14259 (GameProfileAnnouncements)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import DateUtils from "DateUtils" /* 4866 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7310 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8750 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
-import GameProfileConstants from "GameProfileConstants" /* 8792 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 14197 */;
-import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 14203 */;
-import AnnouncementMessageUtils from "AnnouncementMessageUtils" /* 14204 */;
-import ImageWithPlaceholder from "ImageWithPlaceholder" /* 14205 */;
-import AnnouncementMarkupDefault from "AnnouncementMarkup" /* 14207 */;
-import navigateToGameAnnouncementDefault from "navigateToGameAnnouncement" /* 14227 */;
+import DateUtils from "DateUtils" /* 4923 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import FastImageDefault from "FastImage" /* 5788 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7367 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8807 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8812 */;
+import GameProfileConstants from "GameProfileConstants" /* 8849 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 14254 */;
+import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 14260 */;
+import AnnouncementMessageUtils from "AnnouncementMessageUtils" /* 14261 */;
+import ImageWithPlaceholder from "ImageWithPlaceholder" /* 14262 */;
+import AnnouncementMarkupDefault from "AnnouncementMarkup" /* 14264 */;
+import navigateToGameAnnouncementDefault from "navigateToGameAnnouncement" /* 14284 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -188,10 +188,10 @@ function EmbedAnnouncementCard(message) {
     if (tmp10Result2) {
       const obj21 = { style: tmp.reactionInfo, children: items6 };
       const obj22 = { size: "xs", color: nativeDefault.colors.TEXT_MUTED };
-      const ReactionIcon = tmp35(9705).ReactionIcon;
+      const ReactionIcon = tmp35(9762).ReactionIcon;
       items6 = [metroImportDefault(ReactionIcon, obj22), ];
       let tmp45 = null != obj15;
-      const Text4 = tmp35(5635).Text;
+      const Text4 = tmp35(5692).Text;
       const reactionCount = message.reactionCount;
       if (tmp45) {
         tmp45 = obj15.locale === tmp35(1112).intl.currentLocale;
@@ -311,10 +311,10 @@ function MessageAnnouncementCard(message) {
   if (tmp7Result) {
     const obj13 = { style: tmp.reactionInfo, children: items3 };
     const obj14 = { size: "xs", color: nativeDefault.colors.TEXT_MUTED };
-    const ReactionIcon = tmp30(9705).ReactionIcon;
+    const ReactionIcon = tmp30(9762).ReactionIcon;
     items3 = [metroImportDefault(ReactionIcon, obj14), ];
     let tmp37 = null != obj15;
-    const Text5 = tmp30(5635).Text;
+    const Text5 = tmp30(5692).Text;
     const reactionCount = message.reactionCount;
     if (tmp37) {
       tmp37 = obj15.locale === tmp30(1112).intl.currentLocale;
@@ -372,7 +372,7 @@ function PollAnnouncementCard(message) {
     };
     obj3 = { style: tmp.cardBody, children: items };
     const obj4 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: poll.question.text };
-    items = [closure_7(message(5635).Text, obj4), , ];
+    items = [closure_7(message(5692).Text, obj4), , ];
     const obj5 = { style: tmp.pollAnswers, children: items1 };
     items1 = [
       substr.map((poll_media) => {
@@ -393,7 +393,7 @@ function PollAnnouncementCard(message) {
     const tmp8 = closure_5;
     if (tmp7Result) {
       let obj = { variant: "body-xs/medium", color: "text-muted", style: tmp.pollMoreOptions, children: intl.format(message(1112).t["mv/nIa"], obj6) };
-      let Text = tmp11(5635).Text;
+      let Text = tmp11(5692).Text;
       intl = tmp11(1112).intl;
       obj6 = { count: diff };
       tmp7Result = tmp7(Text, obj);
@@ -402,7 +402,7 @@ function PollAnnouncementCard(message) {
     items[1] = closure_8(closure_4, obj5);
     const obj7 = { style: tmp.metadataRow, children: closure_7(Text2, obj8) };
     obj8 = { variant: "body-xs/medium", color: "text-muted", children: format(t0FTsH, obj9) };
-    Text2 = tmp11(5635).Text;
+    Text2 = tmp11(5692).Text;
     const intl2 = tmp11(1112).intl;
     format = intl2.format;
     const _Date = Date;
@@ -411,7 +411,7 @@ function PollAnnouncementCard(message) {
     obj9 = { createdAt: date, expiryLabel: tmp11Result.getPollExpiryLabel(poll) };
     t0FTsH = tmp11(1112).t.t0FTsH;
     date = new Date(message.timestamp);
-    tmp11Result = message(14204);
+    tmp11Result = message(14261);
     items[2] = closure_7(closure_4, obj7);
     return closure_7(tmp8, obj2);
   }

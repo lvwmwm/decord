@@ -1,19 +1,19 @@
-// Module ID: 11856
-// Function ID: 11857
+// Module ID: 11913
+// Function ID: 11914
 // Name: StrangerDangerMoreTipsModalActionItems
-// Dependencies: [32, 19, 4986, 1388, 11410, 21, 504, 5100, 11836, 7851, 1112, 7291, 7289, 9077, 6141, 11857, 2]
+// Dependencies: [32, 19, 5043, 1388, 11467, 21, 504, 5157, 11893, 7908, 1112, 7348, 7346, 9134, 6198, 11914, 2]
 // Exports: default
 
-// Module 11856 (StrangerDangerMoreTipsModalActionItems)
+// Module 11913 (StrangerDangerMoreTipsModalActionItems)
 import Fragment2 from "Fragment" /* 21 */;
 import intl5 from "intl" /* 1112 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7851 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 11410 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11836 */;
+import UserUtilsDefault from "UserUtils" /* 5157 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7908 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 11467 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11893 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
@@ -92,9 +92,9 @@ export default function StrangerDangerMoreTipsModalActionItems(channelId) {
       stringResult = intl2.string(intl5.t.naWE6W);
     }
     if (first) {
-      let EyeSlashIcon = tmp11(7291).EyeIcon;
+      let EyeSlashIcon = tmp11(7348).EyeIcon;
     } else {
-      EyeSlashIcon = tmp11(7289).EyeSlashIcon;
+      EyeSlashIcon = tmp11(7346).EyeSlashIcon;
     }
     const items = [obj3, ];
     const intl3 = intl5.intl;

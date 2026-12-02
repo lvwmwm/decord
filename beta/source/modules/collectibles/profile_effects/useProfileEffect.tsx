@@ -1,15 +1,15 @@
-// Module ID: 9478
-// Function ID: 9479
+// Module ID: 9535
+// Function ID: 9536
 // Name: useProfileEffect
-// Dependencies: [19, 6312, 6330, 6318, 504, 6311, 2]
+// Dependencies: [19, 6369, 6387, 6375, 504, 6368, 2]
 // Exports: default
 
-// Module 9478 (useProfileEffect)
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 6318 */;
+// Module 9535 (useProfileEffect)
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6368 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 6375 */;
 import react from "react" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6312 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6330 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6369 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6387 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

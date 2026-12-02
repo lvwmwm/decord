@@ -1,10 +1,10 @@
-// Module ID: 9990
-// Function ID: 9991
+// Module ID: 10047
+// Function ID: 10048
 // Name: IosAttributionSignRequest
 // Dependencies: [5, 1071, 1286, 1243, 2]
 // Exports: fetchIosAttributionSignedPayloads
 
-// Module 9990 (IosAttributionSignRequest)
+// Module 10047 (IosAttributionSignRequest)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

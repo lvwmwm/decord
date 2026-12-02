@@ -1,23 +1,23 @@
-// Module ID: 15931
-// Function ID: 15932
+// Module ID: 15988
+// Function ID: 15989
 // Name: subscriptionHelpers
-// Dependencies: [4892, 14749, 8376, 1071, 2146, 6938, 10193, 7638, 15879, 15880, 10044, 15881, 8391, 2]
+// Dependencies: [4949, 14806, 8433, 1071, 2146, 6995, 10250, 7695, 15936, 15937, 10101, 15938, 8448, 2]
 // Exports: getInitialSubscriptionPayload
 
-// Module 15931 (subscriptionHelpers)
+// Module 15988 (subscriptionHelpers)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 2146 */;
-import FramesConstants from "FramesConstants" /* 6938 */;
-import getSocketFrameDefault from "getSocketFrame" /* 7638 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 8391 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 10044 */;
-import Constants3 from "Constants" /* 10193 */;
-import useThermalState from "useThermalState" /* 15879 */;
-import ThermalStates from "ThermalStates" /* 15880 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 15881 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14749 */;
-import QuestStore from "QuestStore" /* 8376 */;
+import FramesConstants from "FramesConstants" /* 6995 */;
+import getSocketFrameDefault from "getSocketFrame" /* 7695 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 8448 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 10101 */;
+import Constants3 from "Constants" /* 10250 */;
+import useThermalState from "useThermalState" /* 15936 */;
+import ThermalStates from "ThermalStates" /* 15937 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 15938 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14806 */;
+import QuestStore from "QuestStore" /* 8433 */;
 import size from "module_2" /* 2 */;
 
 const RPCEvents = Constants.RPCEvents;

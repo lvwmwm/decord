@@ -1,23 +1,23 @@
-// Module ID: 12339
-// Function ID: 12340
+// Module ID: 12396
+// Function ID: 12397
 // Name: GameOrganizationCantJoinActionSheet
-// Dependencies: [19, 4915, 11927, 21, 5258, 12340, 504, 8602, 2652, 10749, 7508, 1112, 5642, 2]
+// Dependencies: [19, 4972, 11984, 21, 5315, 12397, 504, 8659, 2671, 10806, 7565, 1112, 5699, 2]
 // Exports: default
 
-// Module 12339 (GameOrganizationCantJoinActionSheet)
+// Module 12396 (GameOrganizationCantJoinActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import transitionToGuild from "transitionToGuild" /* 8602 */;
-import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12340 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import transitionToGuild from "transitionToGuild" /* 8659 */;
+import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12397 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11927 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11984 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
 let metroRequire;
 let tmp;
-const _modDef2652 = tmp(2652);
+const _modDef2671 = tmp(2671);
 function hideSheet() {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet(hasOwnProperty);
@@ -55,23 +55,23 @@ export default function GameOrganizationCantJoinActionSheet(arg0) {
       str = "other";
     }
     if (reason === constants.NO_CHARACTERS) {
-      lXyJMS = _modDef2652.lXyJMS;
+      lXyJMS = _modDef2671.lXyJMS;
     } else {
-      lXyJMS = _modDef2652["IIR/NZ"];
+      lXyJMS = _modDef2671["IIR/NZ"];
     }
-    const PromoSheet = tmp5(10749).PromoSheet;
+    const PromoSheet = tmp5(10806).PromoSheet;
     const intl = tmp5(1112).intl;
     const obj3 = { displayNoun: str };
     const intl2 = tmp5(1112).intl;
     const obj4 = { displayNoun: str, guildName: tmp3.linkedGuild.name };
-    const Button = tmp5(5642).Button;
+    const Button = tmp5(5699).Button;
     if (stateFromStores) {
-      const obj5 = { text: intl4.string(_modDef2652.H1wMHV), size: "lg", onPress: tmp7 };
+      const obj5 = { text: intl4.string(_modDef2671.H1wMHV), size: "lg", onPress: tmp7 };
       intl4 = tmp5(1112).intl;
     } else {
       ({ text: intl3.string(guildId(1112).t.cpT0Cq), variant: "secondary", size: "lg", onPress: hideSheet });
       intl3 = tmp5(1112).intl;
     }
-    return <PromoSheet header={null} title={intl.formatToPlainString(_modDef2652.DinVUQ, obj3)} description={intl2.formatToPlainString(lXyJMS, obj4)} actions={null} />;
+    return <PromoSheet header={null} title={intl.formatToPlainString(_modDef2671.DinVUQ, obj3)} description={intl2.formatToPlainString(lXyJMS, obj4)} actions={null} />;
   }
 };

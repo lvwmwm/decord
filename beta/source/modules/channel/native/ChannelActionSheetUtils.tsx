@@ -1,13 +1,13 @@
-// Module ID: 11501
-// Function ID: 11502
+// Module ID: 11558
+// Function ID: 11559
 // Name: ChannelActionSheetUtils
-// Dependencies: [6802, 7539, 5725, 2]
+// Dependencies: [6859, 7596, 5782, 2]
 // Exports: copyGuildChannelOrThreadLink
 
-// Module 11501 (ChannelActionSheetUtils)
-import ToastUtils from "ToastUtils" /* 5725 */;
-import ChannelUtils from "ChannelUtils" /* 6802 */;
-import ClipboardUtils from "ClipboardUtils" /* 7539 */;
+// Module 11558 (ChannelActionSheetUtils)
+import ToastUtils from "ToastUtils" /* 5782 */;
+import ChannelUtils from "ChannelUtils" /* 6859 */;
+import ClipboardUtils from "ClipboardUtils" /* 7596 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel/native/ChannelActionSheetUtils.tsx");

@@ -1,14 +1,14 @@
-// Module ID: 7050
-// Function ID: 7051
+// Module ID: 7107
+// Function ID: 7108
 // Name: useKeyboardAnimatedValue
-// Dependencies: [19, 1655, 1380, 5254, 7051, 2]
+// Dependencies: [19, 1655, 1380, 5311, 7108, 2]
 // Exports: default
 
-// Module 7050 (useKeyboardAnimatedValue)
+// Module 7107 (useKeyboardAnimatedValue)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5254 */;
-import useKeyboardDuration from "useKeyboardDuration" /* 7051 */;
+import timing_timing from "timing/timing" /* 5311 */;
+import useKeyboardDuration from "useKeyboardDuration" /* 7108 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 17593
-// Function ID: 17594
+// Module ID: 17649
+// Function ID: 17650
 // Name: SafetyTermsOfServiceSetting
-// Dependencies: [9556, 1071, 5723, 11972, 1112, 2]
+// Dependencies: [9613, 1071, 5780, 12029, 1112, 2]
 
-// Module 17593 (SafetyTermsOfServiceSetting)
+// Module 17649 (SafetyTermsOfServiceSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import LinkingDefault from "Linking" /* 5723 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import LinkingDefault from "Linking" /* 5780 */;
+import SettingsConstants from "SettingsConstants" /* 9613 */;
+import SettingBuilders from "SettingBuilders" /* 12029 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

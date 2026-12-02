@@ -1,10 +1,10 @@
-// Module ID: 9509
-// Function ID: 9510
+// Module ID: 9566
+// Function ID: 9567
 // Name: ProfileFrameLayerPreloadMobileExperiment
 // Dependencies: [1452, 2]
 // Exports: useIsProfileFrameLayerPreloadEnabled
 
-// Module 9509 (ProfileFrameLayerPreloadMobileExperiment)
+// Module 9566 (ProfileFrameLayerPreloadMobileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

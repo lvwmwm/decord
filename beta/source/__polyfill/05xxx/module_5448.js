@@ -1,97 +1,30 @@
 // Module ID: 5448
 // Function ID: 5449
-// Dependencies: [109, 41, 42, 93, 95, 98, 19, 17, 21, 5447]
+// Dependencies: [5432, 5449, 5423]
+// Exports: useTapGesture
 
 // Module 5448
-import react_native from "react-native" /* 17 */;
-import react2 from "react" /* 19 */;
-import Fragment from "Fragment" /* 21 */;
-import TOUCHABLE_STATEDefault from "TOUCHABLE_STATE" /* 5447 */;
-import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import _classCallCheck from "_classCallCheck" /* 41 */;
-import _createClass from "_createClass" /* 42 */;
-import hasOwnProperty from "_possibleConstructorReturn" /* 93 */;
-import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
-import _inherits from "_inherits" /* 98 */;
+import ComposedGestureName from "ComposedGestureName" /* 5423 */;
+import _mod5432 from "module_5432" /* 5432 */;
+import _mod5449 from "module_5449" /* 5449 */;
 
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    let closure_0 = !valueOf.call(Reflect.construct(Boolean, [], () => {
-
-    }));
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {
+function transformTapProps(shouldCancelWhenOutside) {
+  if (undefined === shouldCancelWhenOutside.shouldCancelWhenOutside) {
+    shouldCancelWhenOutside.shouldCancelWhenOutside = true;
   }
+  return shouldCancelWhenOutside;
 }
-let closure_2 = ["style"];
-const Component = react2.Component;
-const Platform = react_native.Platform;
-const jsx = Fragment.jsx;
-class TouchableNativeFeedback {
-  constructor() {
-    let constructResult;
-    const self = this;
-    _classCallCheck(this, TouchableNativeFeedback);
-    const obj = _getPrototypeOf(TouchableNativeFeedback);
-    const tmp2 = _getPrototypeOf;
-    const tmp3 = hasOwnProperty;
-    if (_isNativeReflectConstruct()) {
-      const _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
-    } else {
-      constructResult = obj(...arguments);
-    }
-    return tmp3(self, constructResult);
-  }
-}
-_inherits(TouchableNativeFeedback, Component);
-const entry = {
-  key: "getExtraButtonProps",
-  value: function getExtraButtonProps() {
-    const obj = { foreground: this.props.useForeground };
-    const background = this.props.background;
-    if (background) {
-      if ("RippleAndroid" === background.type) {
-        ({ borderless: obj.borderless, color: obj.rippleColor } = background);
-      } else if ("ThemeAttrAndroid" === background.type) {
-        obj.borderless = "selectableItemBackgroundBorderless" === background.attribute;
-      }
-      obj.rippleRadius = background.rippleRadius;
-    }
-    return obj;
-  }
-};
-const items = [
-  entry,
-  {
-    key: "render",
-    value: function render() {
-      const self = this;
-      const props = this.props;
-      let style = props.style;
-      if (undefined === style) {
-        style = {};
-      }
-      const tmp = _objectWithoutProperties(props, closure_2);
-      TOUCHABLE_STATEDefault;
-      const merged = Object.assign(tmp);
-      return <tmp2 style={style} extraButtonProps={self.getExtraButtonProps()} />;
-    }
-  }
-];
-const importDefaultResultResult = _createClass(TouchableNativeFeedback, items);
-let obj = { useForeground: true, extraButtonProps: { rippleColor: null } };
-let merged = Object.assign(TOUCHABLE_STATEDefault.defaultProps);
-importDefaultResultResult.defaultProps = obj;
-importDefaultResultResult.SelectableBackground = (rippleRadius) => ({ type: "ThemeAttrAndroid", attribute: "selectableItemBackground", rippleRadius });
-importDefaultResultResult.SelectableBackgroundBorderless = (rippleRadius) => ({ type: "ThemeAttrAndroid", attribute: "selectableItemBackgroundBorderless", rippleRadius });
-importDefaultResultResult.Ripple = (color, borderless, rippleRadius) => ({ type: "RippleAndroid", color, borderless, rippleRadius });
-importDefaultResultResult.canUseNativeForeground = () => Platform.Version >= 23;
+const items = [["maxDistance", "maxDist"], ["maxDuration", "maxDurationMs"], ["maxDelay", "maxDelayMs"]];
+const map = new Map(items);
+let closure_4 = {};
 
-export default importDefaultResultResult;
+export function useTapGesture(tmp82Result) {
+  let tmp = tmp82Result;
+  if (tmp82Result === undefined) {
+    tmp = closure_4;
+  }
+  const obj = _mod5432;
+  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp, map, transformTapProps);
+  const obj2 = _mod5449;
+  return obj2.useGesture(ComposedGestureName.SingleGestureName.Tap, clonedAndRemappedConfig);
+}

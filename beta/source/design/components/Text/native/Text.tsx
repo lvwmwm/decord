@@ -1,25 +1,25 @@
-// Module ID: 5635
-// Function ID: 5636
+// Module ID: 5692
+// Function ID: 5693
 // Name: Text/Text
-// Dependencies: [109, 19, 17, 1082, 21, 1655, 575, 12, 5636, 5637, 5044, 5639, 5640, 1360, 5641, 299, 2]
+// Dependencies: [109, 19, 17, 1082, 21, 1655, 575, 12, 5693, 5694, 5101, 5696, 5697, 1360, 5698, 299, 2]
 // Exports: Heading
 
-// Module 5635 (Text/Text)
+// Module 5692 (Text/Text)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
-import TextVariants from "TextVariants" /* 5636 */;
-import PlainTextExperimentContext from "PlainTextExperimentContext" /* 5639 */;
-import PlainTextEligibility from "PlainTextEligibility" /* 5640 */;
-import _modDef5641 from "module_5641" /* 5641 */;
+import TextVariants from "TextVariants" /* 5693 */;
+import PlainTextExperimentContext from "PlainTextExperimentContext" /* 5696 */;
+import PlainTextEligibility from "PlainTextEligibility" /* 5697 */;
+import _modDef5698 from "module_5698" /* 5698 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import module_1655 from "module_1655" /* 1655 */;
-import useManaTextMigrationHighlight from "useManaTextMigrationHighlight" /* 5637 */;
-import createStyles from "createStyles" /* 5044 */;
+import useManaTextMigrationHighlight from "useManaTextMigrationHighlight" /* 5694 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 class Text {
@@ -92,7 +92,7 @@ class Text {
       StringResult = undefined;
       tmp20 = _objectWithoutProperties(plainTextEligibility, closure_3);
       const tmp21 = jsx;
-      const tmp23 = _modDef5641;
+      const tmp23 = _modDef5698;
       if (null != fontWeight) {
         const _String = String;
         StringResult = String(fontWeight);

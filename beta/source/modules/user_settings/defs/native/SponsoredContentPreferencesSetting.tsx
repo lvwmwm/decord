@@ -1,15 +1,15 @@
-// Module ID: 17577
-// Function ID: 17578
+// Module ID: 17633
+// Function ID: 17634
 // Name: SponsoredContentPreferencesSetting
-// Dependencies: [1071, 11972, 1112, 2289, 14305, 17573, 17578, 2]
+// Dependencies: [1071, 12029, 1112, 2289, 14362, 17629, 17634, 2]
 
-// Module 17577 (SponsoredContentPreferencesSetting)
+// Module 17633 (SponsoredContentPreferencesSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import _modDef2289 from "module_2289" /* 2289 */;
-import QuestsIcon from "QuestsIcon" /* 14305 */;
-import AdTopicOptOutClientExperiment from "AdTopicOptOutClientExperiment" /* 17573 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import QuestsIcon from "QuestsIcon" /* 14362 */;
+import AdTopicOptOutClientExperiment from "AdTopicOptOutClientExperiment" /* 17629 */;
+import SettingBuilders from "SettingBuilders" /* 12029 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

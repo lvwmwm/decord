@@ -1,15 +1,15 @@
-// Module ID: 13806
-// Function ID: 13807
+// Module ID: 13863
+// Function ID: 13864
 // Name: VoicePanelDockScrim
-// Dependencies: [19, 17, 11815, 21, 575, 11814, 5608, 5214, 13228, 2]
+// Dependencies: [19, 17, 11872, 21, 575, 11871, 5665, 5271, 13285, 2]
 
-// Module 13806 (VoicePanelDockScrim)
+// Module 13863 (VoicePanelDockScrim)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5214 */;
-import useToken from "useToken" /* 5608 */;
-import VoicePanelDockLayout from "VoicePanelDockLayout" /* 11814 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11815 */;
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5271 */;
+import useToken from "useToken" /* 5665 */;
+import VoicePanelDockLayout from "VoicePanelDockLayout" /* 11871 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11872 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
@@ -17,7 +17,7 @@ import size from "module_2" /* 2 */;
 let StyleSheet;
 let c3;
 let tmp3;
-const ChatInputScrimGradient2 = tmp3(13228);
+const ChatInputScrimGradient2 = tmp3(13285);
 ({ StyleSheet, View: c3 } = react_native);
 let closure_4 = VoicePanelDockConstants.getVoicePanelDockButtonsTop;
 const jsx = Fragment.jsx;

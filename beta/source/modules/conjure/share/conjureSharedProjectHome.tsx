@@ -1,12 +1,12 @@
-// Module ID: 12008
-// Function ID: 12009
+// Module ID: 12065
+// Function ID: 12066
 // Name: conjureSharedProjectHome
-// Dependencies: [4915, 6936, 2]
+// Dependencies: [4972, 6993, 2]
 // Exports: canLaunchSharedProject, getSharedProjectHomeGuildId
 
-// Module 12008 (conjureSharedProjectHome)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
-import GuildStore from "GuildStore" /* 4915 */;
+// Module 12065 (conjureSharedProjectHome)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 6993 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/share/conjureSharedProjectHome.tsx");

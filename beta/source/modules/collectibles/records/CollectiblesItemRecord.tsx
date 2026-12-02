@@ -1,16 +1,16 @@
-// Module ID: 6316
-// Function ID: 6317
+// Module ID: 6373
+// Function ID: 6374
 // Name: CollectiblesItemRecord
-// Dependencies: [6317, 2112, 6318, 6319, 6320, 1071, 2114, 2]
+// Dependencies: [6374, 2112, 6375, 6376, 6377, 1071, 2114, 2]
 // Exports: createCollectiblesItemsFromServerResponse, transformProductToCollectiblesItem
 
-// Module 6316 (CollectiblesItemRecord)
+// Module 6373 (CollectiblesItemRecord)
 import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 6317 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 6374 */;
 import NameplateRecord from "NameplateRecord" /* 2112 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 6318 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 6319 */;
-import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 6320 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 6375 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 6376 */;
+import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 6377 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

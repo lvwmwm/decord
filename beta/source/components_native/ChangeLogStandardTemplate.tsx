@@ -1,24 +1,24 @@
-// Module ID: 14427
-// Function ID: 14428
+// Module ID: 14484
+// Function ID: 14485
 // Name: ChangeLogStandardTemplate
-// Dependencies: [19, 17, 2190, 1071, 21, 5044, 575, 1187, 563, 14428, 1257, 5723, 2070, 14429, 7068, 7481, 7945, 14242, 1112, 4856, 13319, 13317, 2]
+// Dependencies: [19, 17, 2190, 1071, 21, 5101, 575, 1187, 563, 14485, 1257, 5780, 2070, 14486, 7125, 7538, 8002, 14299, 1112, 4913, 13376, 13374, 2]
 // Exports: changelogRules, getRenderChangelog
 
-// Module 14427 (ChangeLogStandardTemplate)
+// Module 14484 (ChangeLogStandardTemplate)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import _mod2070 from "module_2070" /* 2070 */;
-import getLocalizedLinkDefault from "getLocalizedLink" /* 4856 */;
-import LinkingDefault from "Linking" /* 5723 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 7068 */;
-import ChangeLogUtilsDefault from "ChangeLogUtils" /* 14429 */;
+import getLocalizedLinkDefault from "getLocalizedLink" /* 4913 */;
+import LinkingDefault from "Linking" /* 5780 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 7125 */;
+import ChangeLogUtilsDefault from "ChangeLogUtils" /* 14486 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let video;
@@ -43,7 +43,7 @@ const Link = (arg0) => {
 };
 function LHeading(className) {
   let items;
-  const f130757 = (item) => {
+  const f130993 = (item) => {
     let obj;
     if ("marginTop" === item) {
       obj = { marginTop: 10 };
@@ -68,7 +68,7 @@ function LHeading(className) {
   const tmp2 = unpackModuleId;
   if (null != className.className) {
     const parts = str.split(" ");
-    const mapped = parts.map(f130757);
+    const mapped = parts.map(f130993);
     combined = mapped.concat(tmp5);
   }
   items = [authStore(LegacyText, { accessibilityRole: "header", style: combined, children }), ];
@@ -76,7 +76,7 @@ function LHeading(className) {
   let combined1;
   if (null != className.className) {
     const parts1 = str.split(" ");
-    const mapped1 = parts1.map(f130757);
+    const mapped1 = parts1.map(f130993);
     combined1 = mapped1.concat(tmp7);
   }
   items[1] = authStore(React3, { style: combined1 });
@@ -92,7 +92,7 @@ function LinkInner(target) {
   let obj = target(563);
   const items = [LocaleStore];
   const stateFromStores = obj.useStateFromStores(items, () => locale.locale);
-  let obj2 = target(14428);
+  let obj2 = target(14485);
   const changelog = obj2.useChangelog(changelogId, stateFromStores).changelog;
   const obj3 = {
     accessibilityRole: "link",
@@ -121,7 +121,7 @@ function LinkInner(target) {
       }
       const obj = { change_log_id: "" + date + ":" + num, cta_type: "inline_link", target };
       track(CHANGE_LOG_CTA_CLICKED, obj);
-      const openURL = tmp(5723).openURL;
+      const openURL = tmp(5780).openURL;
       LinkingDefault;
       const obj2 = _mod2070;
       openURL(obj2.sanitizeUrl(target));
@@ -205,47 +205,47 @@ const memoResult1 = react.memo((video) => {
   items1[1] = reactParserFor(defaultRules)(changeLog.body, false);
   items2 = [closure_11(tmp4, obj2), ];
   const obj6 = { bottom: true, style: tmp.footer, children: items3 };
-  const SafeAreaPaddingView = onScroll(7481).SafeAreaPaddingView;
+  const SafeAreaPaddingView = onScroll(7538).SafeAreaPaddingView;
   const obj7 = {
     size: "sm",
     variant: "tertiary",
     accessibilityRole: "link",
-    icon: closure_10(onScroll(14242).XNeutralIcon, { size: "sm", color: "interactive-icon-default" }),
+    icon: closure_10(onScroll(14299).XNeutralIcon, { size: "sm", color: "interactive-icon-default" }),
     accessibilityLabel: intl.string(onScroll(1112).t["/lXfom"]),
     onPress() {
       const obj = LinkingDefault;
       obj.openURL(getLocalizedLinkDefault(constants.TWITTER));
     }
   };
-  const IconButton = onScroll(7945).IconButton;
+  const IconButton = onScroll(8002).IconButton;
   intl = onScroll(1112).intl;
   items3 = [closure_10(IconButton, obj7), , ];
   const obj8 = {
     size: "sm",
     variant: "tertiary",
     accessibilityRole: "link",
-    icon: closure_10(onScroll(13319).FacebookNeutralIcon, { size: "sm", color: "interactive-icon-default" }),
+    icon: closure_10(onScroll(13376).FacebookNeutralIcon, { size: "sm", color: "interactive-icon-default" }),
     accessibilityLabel: intl2.string(onScroll(1112).t["h0or/l"]),
     onPress() {
       const obj = LinkingDefault;
       obj.openURL(constants2.FACEBOOK_URL);
     }
   };
-  const IconButton2 = onScroll(7945).IconButton;
+  const IconButton2 = onScroll(8002).IconButton;
   intl2 = onScroll(1112).intl;
   items3[1] = closure_10(IconButton2, obj8);
   const obj9 = {
     size: "sm",
     variant: "tertiary",
     accessibilityRole: "link",
-    icon: closure_10(onScroll(13317).InstagramNeutralIcon, { size: "sm", color: "interactive-icon-default" }),
+    icon: closure_10(onScroll(13374).InstagramNeutralIcon, { size: "sm", color: "interactive-icon-default" }),
     accessibilityLabel: intl3.string(onScroll(1112).t["5uVPyf"]),
     onPress() {
       const obj = LinkingDefault;
       obj.openURL(constants2.INSTAGRAM_URL);
     }
   };
-  const IconButton3 = onScroll(7945).IconButton;
+  const IconButton3 = onScroll(8002).IconButton;
   intl3 = onScroll(1112).intl;
   items3[2] = closure_10(IconButton3, obj9);
   items2[1] = closure_11(SafeAreaPaddingView, obj6);

@@ -1,10 +1,10 @@
-// Module ID: 7351
-// Function ID: 7352
+// Module ID: 7408
+// Function ID: 7409
 // Name: useSettingNavigationRoute
 // Dependencies: [1503, 2]
 // Exports: useSettingNavigationRoute
 
-// Module 7351 (useSettingNavigationRoute)
+// Module 7408 (useSettingNavigationRoute)
 import Link from "Link" /* 1503 */;
 import size from "module_2" /* 2 */;
 

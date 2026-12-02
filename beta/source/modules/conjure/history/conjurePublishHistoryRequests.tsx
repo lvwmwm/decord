@@ -1,11 +1,11 @@
-// Module ID: 18606
-// Function ID: 18607
+// Module ID: 18662
+// Function ID: 18663
 // Name: conjurePublishHistoryRequests
-// Dependencies: [5, 14755, 2]
+// Dependencies: [5, 14812, 2]
 // Exports: fetchPublishHistory, fetchPublishHistoryNotes
 
-// Module 18606 (conjurePublishHistoryRequests)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 14755 */;
+// Module 18662 (conjurePublishHistoryRequests)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 14812 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

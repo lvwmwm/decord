@@ -1,13 +1,13 @@
-// Module ID: 9195
-// Function ID: 9196
+// Module ID: 9252
+// Function ID: 9253
 // Name: guild_boost_checkout_banner
-// Dependencies: [32, 1197, 9174, 9170, 9171, 2]
+// Dependencies: [32, 1197, 9231, 9227, 9228, 2]
 
-// Module 9195 (guild_boost_checkout_banner)
+// Module 9252 (guild_boost_checkout_banner)
 import _mod1197 from "module_1197" /* 1197 */;
-import localized_string from "localized_string" /* 9170 */;
-import help_article from "help_article" /* 9171 */;
-import theme_aware_asset from "theme_aware_asset" /* 9174 */;
+import localized_string from "localized_string" /* 9227 */;
+import help_article from "help_article" /* 9228 */;
+import theme_aware_asset from "theme_aware_asset" /* 9231 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

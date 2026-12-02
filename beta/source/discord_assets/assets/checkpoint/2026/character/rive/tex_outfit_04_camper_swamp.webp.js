@@ -1,8 +1,8 @@
-// Module ID: 12766
-// Function ID: 12767
+// Module ID: 12823
+// Function ID: 12824
 // Dependencies: [2]
 
-// Module 12766
+// Module 12823
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_04_camper_swamp.webp.js");

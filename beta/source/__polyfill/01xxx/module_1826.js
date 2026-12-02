@@ -592,8 +592,8 @@ let items = [
       let combined;
       let current;
       let items;
-      const f82769 = (item) => !(item && "viewDescriptors" in item);
-      const f82770 = (viewDescriptors) => {
+      const f82919 = (item) => !(item && "viewDescriptors" in item);
+      const f82920 = (viewDescriptors) => {
         let tmp = viewDescriptors;
         if (Array.isArray(viewDescriptors)) {
           let tmp2 = viewDescriptors;
@@ -601,8 +601,8 @@ let items = [
             let mapped;
             const _Array = Array;
             if (Array.isArray(viewDescriptors)) {
-              const found = viewDescriptors.filter(f82769);
-              mapped = found.map(f82770);
+              const found = viewDescriptors.filter(f82919);
+              mapped = found.map(f82920);
             } else {
               viewDescriptors = undefined;
               if (viewDescriptors != null) {
@@ -638,8 +638,8 @@ let items = [
             let mapped;
             let _Array = Array;
             if (Array.isArray(style1)) {
-              let found = style1.filter(f82769);
-              mapped = found.map(f82770);
+              let found = style1.filter(f82919);
+              mapped = found.map(f82920);
             } else {
               let viewDescriptors;
               if (style1 != null) {

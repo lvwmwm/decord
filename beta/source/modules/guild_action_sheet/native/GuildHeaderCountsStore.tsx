@@ -1,16 +1,16 @@
-// Module ID: 15397
-// Function ID: 15398
+// Module ID: 15454
+// Function ID: 15455
 // Name: GuildHeaderCountsStore
-// Dependencies: [7654, 4893, 5665, 1388, 5692, 504, 572, 2]
+// Dependencies: [7711, 4950, 5722, 1388, 5749, 504, 572, 2]
 
-// Module 15397 (GuildHeaderCountsStore)
+// Module 15454 (GuildHeaderCountsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7654 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5665 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7711 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5722 */;
 import UserStore from "UserStore" /* 1388 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import VoiceStateStore from "VoiceStateStore" /* 5749 */;
 import size from "module_2" /* 2 */;
 
 let closure_6;
@@ -63,7 +63,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "fileFinishedImporting", onlineCount: "AnalyticEvents", memberCount: "AnalyticEvents" };
+      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "color", memberCount: "IconComponent" };
     }
     closure_6[guildId].memberCount = count;
   },
@@ -71,7 +71,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "fileFinishedImporting", onlineCount: "AnalyticEvents", memberCount: "AnalyticEvents" };
+      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "color", memberCount: "IconComponent" };
     }
     closure_6[guildId].onlineCount = count;
   },
@@ -79,7 +79,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "fileFinishedImporting", onlineCount: "AnalyticEvents", memberCount: "AnalyticEvents" };
+      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "color", memberCount: "IconComponent" };
     }
     closure_6[guildId].activeChannelsCount = count;
   }

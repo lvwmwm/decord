@@ -1,11 +1,11 @@
-// Module ID: 5040
-// Function ID: 5041
+// Module ID: 5097
+// Function ID: 5098
 // Name: BurstReactionEffectUtils
-// Dependencies: [5041, 12, 2]
+// Dependencies: [5098, 12, 2]
 // Exports: replaceAnimationColors
 
-// Module 5040 (BurstReactionEffectUtils)
-import ColorUtils from "ColorUtils" /* 5041 */;
+// Module 5097 (BurstReactionEffectUtils)
+import ColorUtils from "ColorUtils" /* 5098 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 

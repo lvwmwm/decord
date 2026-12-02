@@ -1,14 +1,14 @@
-// Module ID: 8784
-// Function ID: 8785
+// Module ID: 8841
+// Function ID: 8842
 // Name: XboxNeutralIcon
-// Dependencies: [19, 21, 575, 5730, 8785, 2]
+// Dependencies: [19, 21, 575, 5787, 8842, 2]
 // Exports: XboxNeutralIcon
 
-// Module 8784 (XboxNeutralIcon)
+// Module 8841 (XboxNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 8785 */;
+import BaseIconImage2 from "BaseIconImage" /* 5787 */;
+import AssetRegistry from "AssetRegistry" /* 8842 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

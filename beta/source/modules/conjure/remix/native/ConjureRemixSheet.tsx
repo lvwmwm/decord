@@ -1,24 +1,24 @@
-// Module ID: 11452
-// Function ID: 11453
+// Module ID: 11509
+// Function ID: 11510
 // Name: ConjureRemixSheet
-// Dependencies: [5, 32, 19, 17, 4915, 21, 5044, 575, 11453, 11456, 8488, 11454, 1112, 4246, 11457, 5258, 11466, 6156, 7173, 5725, 11467, 11468, 7547, 7508, 7481, 5635, 5642, 7275, 6936, 6141, 6145, 7053, 7252, 7254, 5744, 11497, 2]
+// Dependencies: [5, 32, 19, 17, 4972, 21, 5101, 575, 11510, 11513, 8545, 11511, 1112, 4284, 11514, 5315, 11523, 6213, 7230, 5782, 11524, 11525, 7604, 7565, 7538, 5692, 5699, 7332, 6993, 6198, 6202, 7110, 7309, 7311, 5801, 11554, 2]
 // Exports: default
 
-// Module 11452 (ConjureRemixSheet)
+// Module 11509 (ConjureRemixSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5258 */;
-import TableRowIcon4 from "TableRowIcon" /* 6156 */;
-import AppsIcon from "AppsIcon" /* 7173 */;
-import ConjureRemix from "ConjureRemix" /* 11454 */;
-import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 11456 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11466 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5315 */;
+import TableRowIcon4 from "TableRowIcon" /* 6213 */;
+import AppsIcon from "AppsIcon" /* 7230 */;
+import ConjureRemix from "ConjureRemix" /* 11511 */;
+import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 11513 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11523 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c0, c3, c4;

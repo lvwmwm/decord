@@ -1,10 +1,10 @@
-// Module ID: 13760
-// Function ID: 13761
+// Module ID: 13817
+// Function ID: 13818
 // Name: AcceptInvite
-// Dependencies: [19, 17, 1071, 21, 5044, 575, 1655, 6146, 1256, 5608, 13761, 13762, 13765, 1414, 1449, 13770, 1496, 5731, 2]
+// Dependencies: [19, 17, 1071, 21, 5101, 575, 1655, 6203, 1256, 5665, 13818, 13819, 13822, 1414, 1449, 13827, 1496, 5788, 2]
 // Exports: default
 
-// Module 13760 (AcceptInvite)
+// Module 13817 (AcceptInvite)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
@@ -12,16 +12,16 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
 import _mod1655 from "module_1655" /* 1655 */;
-import useToken from "useToken" /* 5608 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import Card_Card from "Card/Card" /* 6146 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13761 */;
-import InviteDetailsDefault from "InviteDetails" /* 13762 */;
-import InviteErrorDefault from "InviteError" /* 13765 */;
+import useToken from "useToken" /* 5665 */;
+import FastImageDefault from "FastImage" /* 5788 */;
+import Card_Card from "Card/Card" /* 6203 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13818 */;
+import InviteDetailsDefault from "InviteDetails" /* 13819 */;
+import InviteErrorDefault from "InviteError" /* 13822 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const module_1655 = _mod1655;
@@ -156,7 +156,7 @@ export default function AcceptInvite(invite) {
     splash = guild.splash;
   }
   if (null == splash) {
-    guildSplashSource = tmp3(13770);
+    guildSplashSource = tmp3(13827);
   } else {
     ({ id: obj2.id, splash: obj2.splash } = guild);
     const obj4 = { id: null, splash: null, size: width * obj3.getDevicePixelRatio() };
@@ -168,7 +168,7 @@ export default function AcceptInvite(invite) {
   const obj5 = { style: items, children: items2 };
   items = [tmp2.parentContainer, { height, width }];
   const obj6 = { style: { height, width }, children: metroRequire(FastImageDefault, obj7) };
-  const layout = tmp3(13761)().layout;
+  const layout = tmp3(13818)().layout;
   obj7 = { source: guildSplashSource, style: items1 };
   items1 = [tmp2.imageStyle, { height, width }];
   items2 = [metroRequire(React3, obj6), ];

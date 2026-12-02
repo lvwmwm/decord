@@ -1,12 +1,12 @@
-// Module ID: 10814
-// Function ID: 10815
+// Module ID: 10871
+// Function ID: 10872
 // Name: FavoriteGIFHooks
-// Dependencies: [19, 10815, 12, 2]
+// Dependencies: [19, 10872, 12, 2]
 // Exports: useFavoriteGIFs, useIsFavoriteGIF, useShouldShowTooltipOnFavorite, useSortedFavoriteGIFs
 
-// Module 10814 (FavoriteGIFHooks)
+// Module 10871 (FavoriteGIFHooks)
 import _modDef12 from "module_12" /* 12 */;
-import FrecencyUserSettingsHooks from "FrecencyUserSettingsHooks" /* 10815 */;
+import FrecencyUserSettingsHooks from "FrecencyUserSettingsHooks" /* 10872 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

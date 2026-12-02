@@ -1,10 +1,10 @@
-// Module ID: 19640
-// Function ID: 19641
+// Module ID: 19696
+// Function ID: 19697
 // Name: NativeAppStartup
-// Dependencies: [32, 5, 19641, 19643, 17, 19667, 2191, 4947, 2120, 6795, 19668, 1071, 9, 3, 20452, 1380, 8268, 20453, 10, 20455, 20456, 12328, 504, 1264, 1245, 20457, 2124, 20458, 15987, 572, 20459, 8251, 1243, 20460, 20461, 10279, 510, 1257, 15637, 4939, 8969, 10052, 2192, 1152, 20462, 2121, 8911, 20464, 15834, 8337, 20482, 20483, 20484, 8967, 8264, 8252, 5222, 1192, 5045, 15850, 19358, 19359, 1097, 15634, 6794, 15857, 15871, 6977, 20485, 5304, 6796, 8252, 2]
+// Dependencies: [32, 5, 19697, 19699, 17, 19723, 2191, 5004, 2120, 6852, 19724, 1071, 9, 3, 20510, 1380, 8325, 20511, 10, 20513, 20514, 12385, 504, 1264, 1245, 20515, 2124, 20516, 16044, 572, 20517, 8308, 1243, 20518, 20519, 10336, 510, 1257, 15694, 4996, 9026, 10109, 2192, 1152, 20520, 2121, 8968, 20522, 15891, 8394, 20540, 20541, 20542, 9024, 8321, 8309, 5279, 1192, 5102, 15907, 19414, 19415, 1097, 15691, 6851, 15914, 15928, 7034, 20543, 5361, 6853, 8309, 2]
 // Exports: init, initHeadlessTask
 
-// Module 19640 (NativeAppStartup)
+// Module 19696 (NativeAppStartup)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
@@ -14,22 +14,22 @@ import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import IntlLoaderStore from "IntlLoaderStore" /* 2191 */;
-import DatabaseManagerDefault from "DatabaseManager" /* 4939 */;
-import timeRequireDefault from "timeRequire" /* 8268 */;
-import Future from "Future" /* 10052 */;
-import react_nativeDefault from "react-native" /* 15637 */;
-import DeepLinkEventMapping from "DeepLinkEventMapping" /* 20455 */;
-import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 20456 */;
+import DatabaseManagerDefault from "DatabaseManager" /* 4996 */;
+import timeRequireDefault from "timeRequire" /* 8325 */;
+import Future from "Future" /* 10109 */;
+import react_nativeDefault from "react-native" /* 15694 */;
+import DeepLinkEventMapping from "DeepLinkEventMapping" /* 20513 */;
+import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 20514 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_19641 from "module_19641" /* 19641 */;
-import superagentPatch from "superagentPatch" /* 19643 */;
+import module_19697 from "module_19697" /* 19697 */;
+import superagentPatch from "superagentPatch" /* 19699 */;
 import react_native from "react-native" /* 17 */;
-import logThirdPartyImportsDone from "logThirdPartyImportsDone" /* 19667 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import logThirdPartyImportsDone from "logThirdPartyImportsDone" /* 19723 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
 import AppStateStore from "AppStateStore" /* 2120 */;
-import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6795 */;
-import ManagerRegistry from "ManagerRegistry" /* 19668 */;
+import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6852 */;
+import ManagerRegistry from "ManagerRegistry" /* 19724 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -156,11 +156,11 @@ let obj = function _getInitialURLs() {
 function sharedInit() {
   let _true;
   let closure_1;
-  const f135467 = () => _true(handleNotification[33]);
+  const f135707 = () => _true(handleNotification[33]);
   function handleNotification(arg0) {
     const tmp = c0;
     if (tmp) {
-      timeRequireDefault("receiveNotification", f135467).default(arg0, false);
+      timeRequireDefault("receiveNotification", f135707).default(arg0, false);
       TTITrackerDefault.extraProperties.tapped_notification = true;
     } else {
       closure_1.push(arg0);
@@ -294,7 +294,7 @@ function sharedInit() {
     if (state !== constants.ACTIVE) {
       const tmp4 = c0;
       if (tmp4) {
-        timeRequireDefault("receiveNotification", f135467).default(arg0, false);
+        timeRequireDefault("receiveNotification", f135707).default(arg0, false);
         TTITrackerDefault.extraProperties.tapped_notification = true;
       } else {
         closure_1.push(arg0);

@@ -1,10 +1,10 @@
-// Module ID: 13217
-// Function ID: 13218
+// Module ID: 13274
+// Function ID: 13275
 // Name: MobileMarkdownFormatMenuExperiment
 // Dependencies: [1452, 2]
 // Exports: useIsMobileMarkdownFormatMenuEnabled
 
-// Module 13217 (MobileMarkdownFormatMenuExperiment)
+// Module 13274 (MobileMarkdownFormatMenuExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 9045
-// Function ID: 9046
+// Module ID: 9102
+// Function ID: 9103
 // Name: PaperIcon
-// Dependencies: [19, 21, 575, 5730, 9046, 2]
+// Dependencies: [19, 21, 575, 5787, 9103, 2]
 // Exports: PaperIcon
 
-// Module 9045 (PaperIcon)
+// Module 9102 (PaperIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 9046 */;
+import BaseIconImage2 from "BaseIconImage" /* 5787 */;
+import AssetRegistry from "AssetRegistry" /* 9103 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

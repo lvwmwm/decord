@@ -1,23 +1,23 @@
-// Module ID: 18270
-// Function ID: 18271
+// Module ID: 18326
+// Function ID: 18327
 // Name: ForLaterOpenActionButton
-// Dependencies: [19, 17, 11728, 21, 9421, 14284, 5044, 575, 5253, 5608, 5649, 11724, 5753, 11736, 504, 11723, 1112, 7945, 2]
+// Dependencies: [19, 17, 11785, 21, 9478, 14341, 5101, 575, 5310, 5665, 5706, 11781, 5810, 11793, 504, 11780, 1112, 8002, 2]
 // Exports: default
 
-// Module 18270 (ForLaterOpenActionButton)
+// Module 18326 (ForLaterOpenActionButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useThemeDefault from "useTheme" /* 5253 */;
-import useToken from "useToken" /* 5608 */;
-import ButtonHooks from "ButtonHooks" /* 5649 */;
-import ClipView from "ClipView" /* 9421 */;
-import showForLaterModal from "showForLaterModal" /* 11723 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 11724 */;
-import getIconSize from "getIconSize" /* 14284 */;
+import useThemeDefault from "useTheme" /* 5310 */;
+import useToken from "useToken" /* 5665 */;
+import ButtonHooks from "ButtonHooks" /* 5706 */;
+import ClipView from "ClipView" /* 9478 */;
+import showForLaterModal from "showForLaterModal" /* 11780 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 11781 */;
+import getIconSize from "getIconSize" /* 14341 */;
 import react from "react" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11728 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11785 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -27,7 +27,7 @@ let metroRequire;
 let size;
 let size1;
 let tmp;
-const ClipViewDefault = tmp(9421);
+const ClipViewDefault = tmp(9478);
 function BadgedIcon(arg0) {
   let BookmarkIcon;
   let items;
@@ -45,9 +45,9 @@ function BadgedIcon(arg0) {
   const obj2 = ButtonHooks;
   const iconSizeStyles = obj2.useIconSizeStyles("sm", true, 2);
   if (type === SavedMessagesTypes.SavedMessageSortTypes.REMINDER) {
-    BookmarkIcon = tmp4(5753).ClockIcon;
+    BookmarkIcon = tmp4(5810).ClockIcon;
   } else {
-    BookmarkIcon = tmp4(11736).BookmarkIcon;
+    BookmarkIcon = tmp4(11793).BookmarkIcon;
   }
   const obj3 = { style: items, children: tmp8Result };
   items = [tmp6.container, iconSizeStyles];
@@ -86,7 +86,7 @@ export default function ForLaterActionButton(type) {
   type = type.type;
   const onOpen = type.onOpen;
   const ref = type.ref;
-  const tmp3 = type === type(11724).SavedMessageSortTypes.REMINDER;
+  const tmp3 = type === type(11781).SavedMessageSortTypes.REMINDER;
   dependencyMap = tmp3;
   let obj = type(504);
   const items = [SavedMessagesStore];
@@ -117,6 +117,6 @@ export default function ForLaterActionButton(type) {
   }
   const obj3 = { ref, children: closure_6(IconButton, obj4) };
   obj4 = { variant: "tertiary", size: "sm", icon: closure_6(BadgedIcon, { type, showRedDot: stateFromStores > 0 }), onPress: callback, accessibilityLabel: combined, maxFontSizeMultiplier: 2 };
-  IconButton = tmp(7945).IconButton;
+  IconButton = tmp(8002).IconButton;
   return closure_6(View, obj3);
 };

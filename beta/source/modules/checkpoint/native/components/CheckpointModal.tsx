@@ -1,37 +1,37 @@
-// Module ID: 12639
-// Function ID: 12640
+// Module ID: 12696
+// Function ID: 12697
 // Name: CheckpointModal
-// Dependencies: [5, 32, 19, 17, 4987, 12629, 6397, 12640, 1082, 21, 575, 5258, 12641, 2121, 5044, 12655, 12656, 12657, 12658, 12659, 12660, 12661, 1630, 1496, 504, 12631, 12662, 12663, 6768, 6423, 12664, 12672, 6766, 12674, 8488, 5260, 6131, 12665, 2119, 6406, 6420, 8940, 12637, 12627, 5725, 1112, 12675, 12676, 12677, 5105, 12678, 12858, 12679, 12867, 12868, 12924, 6428, 6429, 12925, 12926, 12871, 12680, 12630, 12941, 12943, 2]
+// Dependencies: [5, 32, 19, 17, 5044, 12686, 6454, 12697, 1082, 21, 575, 5315, 12698, 2121, 5101, 12712, 12713, 12714, 12715, 12716, 12717, 12718, 1630, 1496, 504, 12688, 12719, 12720, 6825, 6480, 12721, 12729, 6823, 12731, 8545, 5317, 6188, 12722, 2119, 6463, 6477, 8997, 12694, 12684, 5782, 1112, 12732, 12733, 12734, 5162, 12735, 12915, 12736, 12924, 12925, 12981, 6485, 6486, 12982, 12983, 12928, 12737, 12687, 12998, 13000, 2]
 // Exports: default
 
-// Module 12639 (CheckpointModal)
+// Module 12696 (CheckpointModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import Server from "Server" /* 2119 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import HapticUtils from "HapticUtils" /* 5260 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6406 */;
-import checkpoint_CheckpointMessageComponentUtils from "checkpoint/CheckpointMessageComponentUtils" /* 6420 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 8940 */;
-import CheckpointStore2 from "CheckpointStore" /* 12629 */;
-import CheckpointAvailability from "CheckpointAvailability" /* 12630 */;
-import CheckpointFlows from "CheckpointFlows" /* 12631 */;
-import CheckpointHeaderButton from "CheckpointHeaderButton" /* 12655 */;
-import CheckpointSounds from "CheckpointSounds" /* 12665 */;
-import CheckpointErrorModalDefault from "CheckpointErrorModal" /* 12941 */;
-import CheckpointUnavailableModalDefault from "CheckpointUnavailableModal" /* 12943 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import HapticUtils from "HapticUtils" /* 5317 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6463 */;
+import checkpoint_CheckpointMessageComponentUtils from "checkpoint/CheckpointMessageComponentUtils" /* 6477 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 8997 */;
+import CheckpointStore2 from "CheckpointStore" /* 12686 */;
+import CheckpointAvailability from "CheckpointAvailability" /* 12687 */;
+import CheckpointFlows from "CheckpointFlows" /* 12688 */;
+import CheckpointHeaderButton from "CheckpointHeaderButton" /* 12712 */;
+import CheckpointSounds from "CheckpointSounds" /* 12722 */;
+import CheckpointErrorModalDefault from "CheckpointErrorModal" /* 12998 */;
+import CheckpointUnavailableModalDefault from "CheckpointUnavailableModal" /* 13000 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import MessageRecord from "MessageRecord" /* 4987 */;
-import CheckpointConstants from "CheckpointConstants" /* 6397 */;
-import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 12640 */;
+import MessageRecord from "MessageRecord" /* 5044 */;
+import CheckpointConstants from "CheckpointConstants" /* 6454 */;
+import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 12697 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const CheckpointStore = CheckpointStore2;
@@ -265,14 +265,14 @@ function CheckpointAvailableModal(source) {
   }
   const tmp = route;
   let tmp2 = dependencyMap;
-  let tmp3 = route(12656)(source.source);
-  let obj = stateFromStores(12657);
+  let tmp3 = route(12713)(source.source);
+  let obj = stateFromStores(12714);
   const fetchCheckpointGames = obj.useFetchCheckpointGames();
-  let obj2 = stateFromStores(12658);
+  let obj2 = stateFromStores(12715);
   const checkpointCloseAnalytics = obj2.useCheckpointCloseAnalytics();
-  route(12659)();
-  const tmp8 = route(12660)();
-  route(12661)();
+  route(12716)();
+  const tmp8 = route(12717)();
+  route(12718)();
   const tmp10 = closure_23();
   const rect = route(1630)();
   ({ width, height } = route(1496)());
@@ -285,19 +285,19 @@ function CheckpointAvailableModal(source) {
   let items = [c9];
   const tmp4Result = stateFromStores(504);
   stateFromStores = tmp4Result.useStateFromStores(items, () => _undefined.stats);
-  const tmp4Result12 = stateFromStores(12631);
+  const tmp4Result12 = stateFromStores(12688);
   const checkpointFlow = tmp4Result12.getCheckpointFlow(stateFromStores);
   const items1 = [c9];
   const tmp4Result13 = stateFromStores(504);
   let stateFromStores1 = tmp4Result13.useStateFromStores(items1, () => _undefined.isCharacterCreatorEnabled);
-  [route, dependencyMap] = tmp(12662)(checkpointFlow);
-  const tmp19 = tmp(12663)(route);
-  const tmp4Result14 = stateFromStores(12658);
+  [route, dependencyMap] = tmp(12719)(checkpointFlow);
+  const tmp19 = tmp(12720)(route);
+  const tmp4Result14 = stateFromStores(12715);
   const checkpointStepAnalytics = tmp4Result14.useCheckpointStepAnalytics(route);
-  const tmp4Result15 = stateFromStores(6768);
+  const tmp4Result15 = stateFromStores(6825);
   const checkpointRoutePresentation = tmp4Result15.getCheckpointRoutePresentation(route);
   ({ characterStage, statsScreen } = checkpointRoutePresentation);
-  let tmp22 = route === tmp4(6768).CheckpointRoute.HOME;
+  let tmp22 = route === tmp4(6825).CheckpointRoute.HOME;
   if (!tmp22) {
     tmp22 = null != statsScreen;
   }
@@ -309,36 +309,36 @@ function CheckpointAvailableModal(source) {
       STATS = constants.CUSTOMIZATION_ROUTE_CHANGE;
     }
   }
-  const INTRODUCTION = tmp4(6768).CheckpointRoute.INTRODUCTION;
-  const tmp4Result16 = stateFromStores(6768);
+  const INTRODUCTION = tmp4(6825).CheckpointRoute.INTRODUCTION;
+  const tmp4Result16 = stateFromStores(6825);
   let result = tmp4Result16.isCheckpointCustomizationRoute(route);
-  const FINALIZE_CHARACTER = tmp4(6768).CheckpointRoute.FINALIZE_CHARACTER;
-  const tmp28 = route === stateFromStores(6768).CheckpointRoute.SUMMARY;
+  const FINALIZE_CHARACTER = tmp4(6825).CheckpointRoute.FINALIZE_CHARACTER;
+  const tmp28 = route === stateFromStores(6825).CheckpointRoute.SUMMARY;
   const items2 = [tmp12];
   const tmp4Result17 = stateFromStores(504);
   stateFromStores2 = tmp4Result17.useStateFromStores(items2, () => _undefined.character);
-  const tmp4Result18 = stateFromStores(6423);
+  const tmp4Result18 = stateFromStores(6480);
   const characterCardColorPalette = tmp4Result18.getCharacterCardColorPalette(stateFromStores2);
-  const tmp4Result19 = stateFromStores(6423);
+  const tmp4Result19 = stateFromStores(6480);
   const cardColors = tmp4Result19.getCardColors(characterCardColorPalette);
   const tmp33 = route === FINALIZE_CHARACTER;
   const tmp32 = tmp28 ? cardColors.primaryBackgroundColor : closure_11;
-  _slicedToArray = tmp(12664)();
-  let tmp34 = tmp(12672)();
-  [tmp36, tmp37] = _slicedToArray(react.useState(stateFromStores(6766).CheckpointCustomizationOption.BASE), 2);
-  _slicedToArray(react.useState(stateFromStores(6766).CheckpointCustomizationOption.BASE), 2);
+  _slicedToArray = tmp(12721)();
+  let tmp34 = tmp(12729)();
+  [tmp36, tmp37] = _slicedToArray(react.useState(stateFromStores(6823).CheckpointCustomizationOption.BASE), 2);
+  _slicedToArray(react.useState(stateFromStores(6823).CheckpointCustomizationOption.BASE), 2);
   if (!tmp33) {
-    const tmp4Result20 = stateFromStores(6766);
+    const tmp4Result20 = stateFromStores(6823);
     let BASE = tmp4Result20.getCustomizationOptionForCharacterStage(characterStage);
     if (BASE == null) {
-      BASE = tmp4(6766).CheckpointCustomizationOption.BASE;
+      BASE = tmp4(6823).CheckpointCustomizationOption.BASE;
     }
   }
-  const tmp40 = stateFromStores(6766).CUSTOMIZATION_OPTION_TO_TRAIT[tmp36];
-  const obj14 = tmp(12674)();
+  const tmp40 = stateFromStores(6823).CUSTOMIZATION_OPTION_TO_TRAIT[tmp36];
+  const obj14 = tmp(12731)();
   const hasItem = obj14.includes(tmp40);
   let tmp43 = result;
-  const tmpResult = tmp(8488);
+  const tmpResult = tmp(8545);
   if (result) {
     tmp43 = !tmp39;
   }
@@ -359,51 +359,51 @@ function CheckpointAvailableModal(source) {
     react = obj12.useRef(0);
     obj3 = { flow: checkpointFlow, stats: stateFromStores, character: stateFromStores2, isCharacterCreatorEnabled: stateFromStores1 };
     let obj4 = { currentRoute: route, direction: 1 };
-    let getAdjacentCheckpointRoute = tmp4(12631).getAdjacentCheckpointRoute;
-    stateFromStores(12631);
+    let getAdjacentCheckpointRoute = tmp4(12688).getAdjacentCheckpointRoute;
+    stateFromStores(12688);
     let merged = Object.assign(obj3);
     const tmp56 = null == getAdjacentCheckpointRoute(obj4);
-    const tmpResult10 = tmp(12675);
+    const tmpResult10 = tmp(12732);
     let obj5 = {
-      onExitPlaying: tmpResult10(tmp(12676)),
+      onExitPlaying: tmpResult10(tmp(12733)),
       onExitFinished() {
           transition(1, { skipThrottle: true, hapticType: null });
         }
     };
-    tmpResult10(tmp(12676));
-    const tmp59 = tmp(12677)(obj5);
+    tmpResult10(tmp(12733));
+    const tmp59 = tmp(12734)(obj5);
     ({ isCharacterExiting, startExit: c9 } = tmp59);
     const handleExitPlaying = tmp59.handleExitPlaying;
     let obj6 = { theme: ThemeTypes.DARK, children: tmp62(transition, obj7) };
     obj7 = { style: tmp10.container, children: items4 };
-    const ThemeContextProvider = tmp4(5105).ThemeContextProvider;
+    const ThemeContextProvider = tmp4(5162).ThemeContextProvider;
     tmp62 = closure_21;
     if (stateFromStores1) {
       let EXIT = characterStage;
-      const tmpResult11 = tmp(12678);
+      const tmpResult11 = tmp(12735);
       if (isCharacterExiting) {
-        EXIT = tmp4(6768).CheckpointCharacterStage.EXIT;
+        EXIT = tmp4(6825).CheckpointCharacterStage.EXIT;
       }
       const obj8 = { stage: EXIT, layout: str, characterBottomInset: sum, hiddenBy: STATS, isActive: !tmp65, onExitPlaying: handleExitPlaying, style: tmp10.layer, children: tmp60Result };
       tmp65 = tmp22 || tmp60Result;
       if (tmp60Result) {
         const obj9 = { layout: str, onCharacterBottomInsetChange: tmp48 };
-        tmp60Result = tmp60(tmp(12858), obj9);
+        tmp60Result = tmp60(tmp(12915), obj9);
       }
       stateFromStores1 = tmp60(tmpResult11, obj8);
     }
     items4 = [stateFromStores1, , , , , , ];
     let prop;
     const obj10 = { visible: tmp22, enter: exit, exit, hiddenScale, style: tmp10.layer, children: closure_20(tmpResult13, obj11) };
-    const tmpResult12 = tmp(12679);
+    const tmpResult12 = tmp(12736);
     const tmp68 = hiddenScale;
-    tmpResult13 = tmp(12867);
+    tmpResult13 = tmp(12924);
     if (tmp28) {
       prop = cardColors.backgroundGradientStartColor;
     }
     obj11 = { gradientStartColor: prop };
     items4[1] = closure_20(tmpResult12, obj10);
-    const obj13 = { visible: tmp22, enter: enter2, exit: exit2, hiddenScale: tmp68, mountAfterDelay: true, style: tmp10.layer, children: closure_20(tmp(12868), obj15) };
+    const obj13 = { visible: tmp22, enter: enter2, exit: exit2, hiddenScale: tmp68, mountAfterDelay: true, style: tmp10.layer, children: closure_20(tmp(12925), obj15) };
     obj15 = {
       route,
       onNextStep: function handleNextStep() {
@@ -413,19 +413,19 @@ function CheckpointAvailableModal(source) {
           transition(-1, { skipThrottle: true, hapticType: null });
         }
     };
-    const tmpResult14 = tmp(12679);
+    const tmpResult14 = tmp(12736);
     items4[2] = closure_20(tmpResult14, obj13);
-    const tmpResult15 = tmp(12924);
+    const tmpResult15 = tmp(12981);
     if (tmp28) {
       clydeLogoImage = cardColors.clydeLogoImage;
     } else {
-      clydeLogoImage = tmp(6428);
+      clydeLogoImage = tmp(6485);
     }
     const obj16 = { logoAnimatedUri: clydeLogoImage, logoStaticUri: clydeLogoStaticImage, color: tmp32 };
     if (tmp28) {
       clydeLogoStaticImage = cardColors.clydeLogoStaticImage;
     } else {
-      clydeLogoStaticImage = tmp(6429);
+      clydeLogoStaticImage = tmp(6486);
     }
     items4[3] = closure_20(tmpResult15, obj16);
     let tmp60Result3 = tmp39;
@@ -434,14 +434,14 @@ function CheckpointAvailableModal(source) {
     }
     if (tmp60Result3) {
       let tmp77 = result;
-      const tmpResult16 = tmp(12679);
+      const tmpResult16 = tmp(12736);
       if (result) {
         tmp77 = !tmp33;
       }
       if (tmp77) {
         tmp77 = !tmp19;
       }
-      const obj17 = { visible: tmp77, enter, exit, style: items5, children: closure_20(tmp(12925), obj19) };
+      const obj17 = { visible: tmp77, enter, exit, style: items5, children: closure_20(tmp(12982), obj19) };
       items5 = [tmp10.landscapeStat, ];
       const obj18 = { marginTop: null, marginLeft: null };
       ({ top: obj29.marginTop, left: obj29.marginLeft } = rect);
@@ -450,7 +450,7 @@ function CheckpointAvailableModal(source) {
       tmp60Result3 = tmp60(tmpResult16, obj17);
     }
     items4[4] = tmp60Result3;
-    const tmpResult17 = tmp(12679);
+    const tmpResult17 = tmp(12736);
     if (result) {
       result = !tmp19;
     }
@@ -482,8 +482,8 @@ function CheckpointAvailableModal(source) {
     if (stateFromStores3) {
       str2 = "no-hide-descendants";
     }
-    obj24 = { activeCustomizationOption: tmp36, isFinalizeRoute: tmp33, isCurrentTraitBlocked: hasItem, isSaving: stateFromStores3, isLandscape: "MobileLandscape" === str, onSelectFinalizeOption: tmp37, onSelectTraitOption: stateFromStores(12637).selectCharacterTrait };
-    tmpResult18 = tmp(12926);
+    obj24 = { activeCustomizationOption: tmp36, isFinalizeRoute: tmp33, isCurrentTraitBlocked: hasItem, isSaving: stateFromStores3, isLandscape: "MobileLandscape" === str, onSelectFinalizeOption: tmp37, onSelectTraitOption: stateFromStores(12694).selectCharacterTrait };
+    tmpResult18 = tmp(12983);
     items4[5] = closure_20(tmpResult17, obj20);
     const obj25 = {
       activeRoute: route,
@@ -515,14 +515,14 @@ function CheckpointAvailableModal(source) {
       onShare: function handleShare() {
           const obj = { character: stateFromStores2, stats: stateFromStores, onForward: handleForward };
           const obj2 = ActionSheetActionCreatorsDefault;
-          obj2.openLazy(asyncRequire(12641, dependencyMap.paths), "CheckpointShare", obj);
+          obj2.openLazy(asyncRequire(12698, dependencyMap.paths), "CheckpointShare", obj);
         },
       isLastRoute: tmp56
     };
-    items4[6] = closure_20(tmp(12871), obj25);
+    items4[6] = closure_20(tmp(12928), obj25);
     const obj26 = { route, children: closure_20(ThemeContextProvider, obj6) };
     closure_20(ThemeContextProvider, obj6);
-    return closure_20(stateFromStores(12680).CheckpointStepFocusProvider, obj26);
+    return closure_20(stateFromStores(12737).CheckpointStepFocusProvider, obj26);
   }
   sum = null;
   if (tmp60Result) {

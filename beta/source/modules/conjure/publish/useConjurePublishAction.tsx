@@ -1,29 +1,29 @@
-// Module ID: 11471
-// Function ID: 11472
+// Module ID: 11528
+// Function ID: 11529
 // Name: useConjurePublishAction
-// Dependencies: [5, 19, 2166, 6164, 4893, 4974, 4915, 4976, 6935, 7707, 1071, 6936, 7603, 7693, 11472, 6972, 7728, 7668, 11473, 1112, 4246, 11488, 11489, 11483, 572, 6135, 11479, 2121, 11494, 7715, 11481, 504, 11487, 11495, 2]
+// Dependencies: [5, 19, 2166, 6221, 4950, 5031, 4972, 5033, 6992, 7764, 1071, 6993, 7660, 7750, 11529, 7029, 7785, 7725, 11530, 1112, 4284, 11545, 11546, 11540, 572, 6192, 11536, 2121, 11551, 7772, 11538, 504, 11544, 11552, 2]
 // Exports: default, isConjureLiveNameOutdated, publishGuildId
 
-// Module 11471 (useConjurePublishAction)
+// Module 11528 (useConjurePublishAction)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import UserActionCreators from "UserActionCreators" /* 6135 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 6972 */;
-import ConjureUtils from "ConjureUtils" /* 7603 */;
-import conjureAppInServer from "conjureAppInServer" /* 7693 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11487 */;
-import conjurePublishAction2 from "conjurePublishAction" /* 11494 */;
+import UserActionCreators from "UserActionCreators" /* 6192 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 6993 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7029 */;
+import ConjureUtils from "ConjureUtils" /* 7660 */;
+import conjureAppInServer from "conjureAppInServer" /* 7750 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11544 */;
+import conjurePublishAction2 from "conjurePublishAction" /* 11551 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
-import UserProfileStore from "UserProfileStore" /* 6164 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildChannelStore from "GuildChannelStore" /* 4974 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 6935 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7707 */;
+import UserProfileStore from "UserProfileStore" /* 6221 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildChannelStore from "GuildChannelStore" /* 5031 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 6992 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7764 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,7 +31,7 @@ let _require;
 
 let closure_12;
 let unpackModuleId;
-const f100276 = () => {
+const f100486 = () => {
 
 };
 function approvalPending(projectId) {
@@ -518,7 +518,7 @@ obj = function _startPublish() {
                       tmp(closure_1_2[25]);
                       const tmpResult3 = tmp(closure_1_2[13]);
                       const profile = fetchProfile(tmpResult3.conjureProductionBotUserId(closure_4), { withMutualGuilds: true });
-                      profile.catch(f100276);
+                      profile.catch(f100486);
                     }
                     const tmpResult4 = tmp(closure_1_2[23]);
                     result = tmpResult4.refreshPublishedProject(tmp4, { isPreview: false });
@@ -960,15 +960,15 @@ obj = function _continuePublish() {
             if (!projectPublishing.isProjectPublishing(closure_0)) {
               if ("consent_then_publish" === tmp53.intent) {
                 const requestConsent = platform.requestConsent;
-                let f139110 = requestConsent;
+                let f139364 = requestConsent;
                 if (requestConsent == null) {
-                  f139110 = (arg0) => closure_2_19(arg0, closure_1_4);
+                  f139364 = (arg0) => closure_2_19(arg0, closure_1_4);
                 }
                 set.add(closure_0);
                 c8 = 2;
                 c9 = 3;
                 c10 = 1;
-                const obj4 = { value: f139110(closure_0), done: false };
+                const obj4 = { value: f139364(closure_0), done: false };
                 return obj4;
               } else {
                 closure_7 = closure_134_18(closure_0, c4);
@@ -1328,7 +1328,7 @@ export default function useConjurePublishAction(arg0, arg1) {
       UserActionCreators;
       const obj2 = conjureAppInServer;
       const profile = fetchProfile(obj2.conjureProductionBotUserId(tmp), { withMutualGuilds: true });
-      profile.catch(f100276);
+      profile.catch(f100486);
     }
   }, items3);
   let application_id;

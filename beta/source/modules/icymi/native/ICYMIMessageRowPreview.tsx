@@ -1,17 +1,17 @@
-// Module ID: 18363
-// Function ID: 18364
+// Module ID: 18419
+// Function ID: 18420
 // Name: ICYMIMessageRowPreview
-// Dependencies: [19, 1071, 21, 8930, 5705, 8227, 5658, 5253, 5044, 575, 4869, 8225, 9081, 8839, 1112, 2]
+// Dependencies: [19, 1071, 21, 8987, 5762, 8284, 5715, 5310, 5101, 575, 4926, 8282, 9138, 8896, 1112, 2]
 
-// Module 18363 (ICYMIMessageRowPreview)
+// Module 18419 (ICYMIMessageRowPreview)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import createStyles from "createStyles" /* 5044 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5705 */;
-import RowGeneratorDefault from "RowGenerator" /* 8225 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8839 */;
+import UserSettings from "UserSettings" /* 4926 */;
+import createStyles from "createStyles" /* 5101 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5762 */;
+import RowGeneratorDefault from "RowGenerator" /* 8282 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8896 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ function ICYMIMessageRowPreview(pointerEvents) {
   if (str === undefined) {
     str = "none";
   }
-  let tmp = messageOptions(5253)();
+  let tmp = messageOptions(5310)();
   let obj = createStyles;
   const obj2 = { seeMoreLabelColor: messageOptions(575).colors.TEXT_DEFAULT };
   dependencyMap = obj.createNativeStyleProperties(obj2)(tmp);
@@ -65,7 +65,7 @@ function ICYMIMessageRowPreview(pointerEvents) {
     messageSizeCacheRef,
     maxHeight
   };
-  return setting2(messageOptions(9081), obj3);
+  return setting2(messageOptions(9138), obj3);
 }
 const MessageEmbedTypes = Constants.MessageEmbedTypes;
 const jsx = Fragment.jsx;
@@ -162,10 +162,10 @@ const memoResult2 = react.memo(function MessageRowPreview(message) {
     }
     return obj;
   }, items);
-  const tmp3 = merged(5658)(message);
+  const tmp3 = merged(5715)(message);
   const merged1 = Object.assign(memo);
   const obj2 = { ignoreMentioned: true, renderReplies: false, renderThreadEmbeds: false, renderReactions: false, gifAutoPlay: true, animateEmoji: true, renderPolls: true, renderForumPostActions: false, renderAttachments: tmp3, renderEmbeds: tmp3, inlineEmbedMedia: tmp3 };
-  const merged2 = Object.assign(message(8227).DEFAULT_OPTIONS);
+  const merged2 = Object.assign(message(8284).DEFAULT_OPTIONS);
   const merged3 = Object.assign(messageOptions);
   return <ICYMIMessageRowPreview messageOptions={obj2} seeMoreLabel="..." />;
 });

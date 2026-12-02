@@ -1,14 +1,14 @@
-// Module ID: 16174
-// Function ID: 16175
+// Module ID: 16231
+// Function ID: 16232
 // Name: useDesaturatedUserColorValue
-// Dependencies: [19, 5045, 504, 6322, 1089, 2]
+// Dependencies: [19, 5102, 504, 6379, 1089, 2]
 // Exports: default
 
-// Module 16174 (useDesaturatedUserColorValue)
+// Module 16231 (useDesaturatedUserColorValue)
 import react from "react" /* 19 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import _modDef6322 from "module_6322" /* 6322 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import _modDef6379 from "module_6379" /* 6379 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,13 +34,13 @@ export default function useDesaturatedUserColorValue(arg0) {
     let h;
     let l;
     let s;
-    const tmp = _modDef6322;
+    const tmp = _modDef6379;
     const obj = utils_ColorUtils;
     const tmpResult = tmp(obj.int2hex(closure_0));
     ({ h, s, l } = tmpResult.toHsl());
     const obj2 = { h, s: s * stateFromStores, l };
     tmpResult.toHsl();
-    const obj4 = _modDef6322(obj2);
+    const obj4 = _modDef6379(obj2);
     const obj3 = { hex: obj4.toHexString(), hsl: obj4.toHslString() };
     return obj3;
   }, items1);

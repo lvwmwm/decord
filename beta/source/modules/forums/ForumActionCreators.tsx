@@ -1,15 +1,15 @@
-// Module ID: 9032
-// Function ID: 9033
+// Module ID: 9089
+// Function ID: 9090
 // Name: ForumActionCreators
-// Dependencies: [5, 1071, 6047, 1112, 572, 1286, 8115, 9033, 9034, 9035, 8117, 2]
+// Dependencies: [5, 1071, 6104, 1112, 572, 1286, 8172, 9090, 9091, 9092, 8174, 2]
 
-// Module 9032 (ForumActionCreators)
+// Module 9089 (ForumActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl3 from "intl" /* 1112 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import AnalyticsFeedItemSeenActionCreators from "AnalyticsFeedItemSeenActionCreators" /* 9033 */;
-import ForumChannelSeenManager from "ForumChannelSeenManager" /* 9034 */;
-import AnalyticsFeedItemSeenManager from "AnalyticsFeedItemSeenManager" /* 9035 */;
+import AnalyticsFeedItemSeenActionCreators from "AnalyticsFeedItemSeenActionCreators" /* 9090 */;
+import ForumChannelSeenManager from "ForumChannelSeenManager" /* 9091 */;
+import AnalyticsFeedItemSeenManager from "AnalyticsFeedItemSeenManager" /* 9092 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

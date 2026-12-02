@@ -1,11 +1,11 @@
-// Module ID: 11527
-// Function ID: 11528
+// Module ID: 11584
+// Function ID: 11585
 // Name: useChannelSafetyWarning
-// Dependencies: [11410, 504, 2]
+// Dependencies: [11467, 504, 2]
 // Exports: useChannelSafetyWarning
 
-// Module 11527 (useChannelSafetyWarning)
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 11410 */;
+// Module 11584 (useChannelSafetyWarning)
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 11467 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

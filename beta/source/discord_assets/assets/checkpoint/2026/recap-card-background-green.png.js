@@ -1,8 +1,8 @@
-// Module ID: 6433
-// Function ID: 6434
+// Module ID: 6490
+// Function ID: 6491
 // Dependencies: [2]
 
-// Module 6433
+// Module 6490
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/recap-card-background-green.png.js");

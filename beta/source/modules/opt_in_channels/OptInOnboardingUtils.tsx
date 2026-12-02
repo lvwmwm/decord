@@ -1,18 +1,18 @@
-// Module ID: 12045
-// Function ID: 12046
+// Module ID: 12102
+// Function ID: 12103
 // Name: OptInOnboardingUtils
-// Dependencies: [1232, 4974, 4956, 6168, 4962, 6976, 1406, 7471, 7461, 1196, 2]
+// Dependencies: [1232, 5031, 5013, 6225, 5019, 7033, 1406, 7528, 7518, 1196, 2]
 // Exports: hasClearedGuildOnboardingNotice, hasNotSetUpChannelOptIn, toggleShowAllChannels
 
-// Module 12045 (OptInOnboardingUtils)
-import GuildMemberConstants from "GuildMemberConstants" /* 4962 */;
-import isOptInEnabled from "isOptInEnabled" /* 6976 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7461 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7471 */;
+// Module 12102 (OptInOnboardingUtils)
+import GuildMemberConstants from "GuildMemberConstants" /* 5019 */;
+import isOptInEnabled from "isOptInEnabled" /* 7033 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7518 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7528 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 4974 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5031 */;
+import GuildMemberStore from "GuildMemberStore" /* 5013 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;
 import size from "module_2" /* 2 */;
 
 let channel, set;

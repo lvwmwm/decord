@@ -1,10 +1,10 @@
-// Module ID: 9232
-// Function ID: 9233
+// Module ID: 9289
+// Function ID: 9290
 // Name: GPlayActionCreators
-// Dependencies: [109, 5, 17, 9155, 502, 9105, 1071, 9106, 1390, 1082, 3, 9114, 7615, 5710, 572, 2187, 559, 1480, 1380, 1257, 6047, 1112, 1286, 4857, 2]
+// Dependencies: [109, 5, 17, 9212, 502, 9162, 1071, 9163, 1390, 1082, 3, 9171, 7672, 5767, 572, 2187, 559, 1480, 1380, 1257, 6104, 1112, 1286, 4914, 2]
 // Exports: downgradeSubscription, ensureSkusLoaded, loadUserCountry, purchase, retainInAppSkus, sendPaymentCompleteAnalytics, subscribe, updatePendingDowngrade, verifyPurchase
 
-// Module 9232 (GPlayActionCreators)
+// Module 9289 (GPlayActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import BackoffDefault from "Backoff" /* 559 */;
@@ -14,15 +14,15 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import NetworkUtilsDefault from "NetworkUtils" /* 1480 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2187 */;
-import BillingUtils from "BillingUtils" /* 4857 */;
-import premium_ProductIds from "premium/ProductIds" /* 9114 */;
+import BillingUtils from "BillingUtils" /* 4914 */;
+import premium_ProductIds from "premium/ProductIds" /* 9171 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 9155 */;
+import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 9212 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import IAPStore from "IAPStore" /* 9105 */;
+import IAPStore from "IAPStore" /* 9162 */;
 import Constants_mod from "Constants" /* 1071 */;
-import Constants_mod2 from "Constants" /* 9106 */;
+import Constants_mod2 from "Constants" /* 9163 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 
@@ -36,7 +36,8 @@ let closure_15;
 let closure_18;
 let closure_19;
 let map1;
-const f95890 = async () => {
+const f96093 = (item) => map.set(item, closure_1);
+const f96099 = async () => {
   closure_0 = [...arguments];
   let c5 = 0;
   let c6 = 0;
@@ -94,7 +95,7 @@ const f95890 = async () => {
           const tmp14 = closure_1;
           if (!tmp14) {
             let tmp23;
-            const tmp20 = closure_1_44;
+            const tmp20 = closure_1_53;
             const tmp21 = closure_2;
             if (null != closure_130_2) {
               tmp23 = { source: tmp22 };
@@ -445,63 +446,248 @@ let obj = function _fetchDesktopSubscriptionSkus() {
   });
   return obj(...arguments);
 };
+function canLoadSkus() {
+  obj = NetworkUtilsDefault;
+  let isOnlineResult = obj.isOnline();
+  if (isOnlineResult) {
+    let isReadyResult;
+    const obj2 = BillingPlatformUtils;
+    if (obj2.isGooglePlayBillingSupported()) {
+      isReadyResult = IAPStore.isReady();
+    } else {
+      isReadyResult = AuthenticationStore.isAuthenticated();
+    }
+    isOnlineResult = isReadyResult;
+  }
+  return isOnlineResult;
+}
+function stopWaitingForInAppSkuRetry() {
+  const tmp = c40;
+  if (tmp) {
+    c40 = false;
+    obj = NetworkUtilsDefault;
+    obj.removeOnlineCallback(resumeInAppSkuRetry);
+    IAPStore.removeChangeListener(resumeInAppSkuRetry);
+  }
+}
+function resumeInAppSkuRetry() {
+  return obj(...arguments);
+}
+obj = function _resumeInAppSkuRetry() {
+  obj = _asyncToGenerator(async (arg0, value) => {
+    if (c2 === 2) {
+      c2 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: "JSON" };
+      }
+    } else {
+      try {
+        c2 = 2;
+        if (0 === c1) {
+          if (arg0 === 1) {
+            c2 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c2 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            let closure_0 = tmp;
+            if (canLoadSkus()) {
+              c1 = 1;
+              c2 = 1;
+              const obj4 = { value: Promise.resolve(), done: false };
+              return obj4;
+            }
+          }
+        } else if (arg0 === 1) {
+          c2 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c2 = 3;
+          obj = { value, done: true };
+          return obj;
+        } else {
+          const tmp6 = closure_128_40 && closure_128_32();
+          if (tmp6) {
+            closure_128_41();
+            closure_128_45();
+          }
+        }
+        c2 = 3;
+        return { value: "JSON", done: "JSON" };
+      } catch (tmp15) {
+        c2 = 3;
+        throw tmp15;
+      }
+    }
+  });
+  return obj(...arguments);
+};
+function hasInAppSkuRetries(arg0) {
+  let hasItem = map1.has(arg0);
+  if (hasItem) {
+    let num = map2.get(arg0);
+    if (num == null) {
+      num = 0;
+    }
+    hasItem = num < 2;
+  }
+  return hasItem;
+}
+function scheduleInAppSkuRetry() {
+  const items = [...set1];
+  if (items.some(hasInAppSkuRetries)) {
+    const tmp10 = c40;
+    if (tmp10) {
+      resumeInAppSkuRetry();
+    } else {
+      const obj2 = closure_39;
+      if (!closure_39.pending) {
+        obj2.fail(retryFailedInAppSkus);
+      }
+    }
+  } else {
+    closure_39.cancel();
+    const tmp3 = c40;
+    if (tmp3) {
+      c40 = false;
+      obj = NetworkUtilsDefault;
+      obj.removeOnlineCallback(resumeInAppSkuRetry);
+      IAPStore.removeChangeListener(resumeInAppSkuRetry);
+    }
+  }
+}
 function retryFailedInAppSkus() {
   let closure_1;
   let product;
   const items = [...set1];
   const found = items.filter((item) => {
-    const hasItem = set2.has(item) && null == product.getProduct(item);
+    let hasItem = set.has(item);
+    if (hasItem) {
+      let num = map2.get(item);
+      if (num == null) {
+        num = 0;
+      }
+      hasItem = num < 2;
+    }
+    if (hasItem) {
+      hasItem = null == product.getProduct(item);
+    }
     return hasItem;
   });
-  const item = set1.forEach((item) => set.delete(item));
-  set1.clear();
-  let tmp3 = found.length > 0;
-  if (tmp3) {
-    obj = NetworkUtilsDefault;
-    let isOnlineResult = obj.isOnline();
+  if (0 !== found.length) {
+    const obj3 = NetworkUtilsDefault;
+    let isOnlineResult = obj3.isOnline();
+    const tmp15 = importDefault;
     if (isOnlineResult) {
       let isReadyResult;
-      const obj2 = found(2187);
-      if (obj2.isGooglePlayBillingSupported()) {
+      obj = found(2187);
+      if (obj.isGooglePlayBillingSupported()) {
         isReadyResult = IAPStore.isReady();
       } else {
         isReadyResult = AuthenticationStore.isAuthenticated();
       }
       isOnlineResult = isReadyResult;
     }
-    tmp3 = isOnlineResult;
-  }
-  if (tmp3) {
-    const promise = importDefaultResultResult1(found);
-    importDefault = promise.then(() => {
-      closure_1_36.succeed();
-      const tmp2 = set1.size > 0 && obj.fails < 5;
-      if (tmp2) {
-        closure_1_36.fail(retryFailedInAppSkus);
-      }
-    }, (code) => {
-      code = undefined;
-      if (code != null) {
-        code = code.code;
-      }
-      if (code === String(constants.BILLING_CLIENT_NOT_READY)) {
-        const item = found.forEach((item) => set.delete(item));
-      } else {
-        let code1;
-        has = has.has;
-        if (code != null) {
-          code1 = code.code;
+    if (isOnlineResult) {
+      const item = found.forEach((item) => {
+        set2.delete(item);
+        set = map2.set;
+        let num = map2.get(item);
+        if (num == null) {
+          num = 0;
         }
-        if (!has(code1)) {
-          const item1 = found.forEach((item) => set2.add(item));
-          const tmp7 = set1.size > 0 && closure_2_36.fails < 5;
-          if (tmp7) {
-            closure_2_36.fail(retryFailedInAppSkus);
+        const result = set(item, num + 1);
+      });
+      const item1 = found.forEach((item) => set.delete(item));
+      const promise = importDefaultResultResult1(found);
+      importDefault = promise.then(() => {
+        const item = found.forEach((item) => set.delete(item));
+        closure_2_39.succeed();
+        const items = [...closure_2_36];
+        if (items.some(hasInAppSkuRetries)) {
+          const tmp11 = c40;
+          if (tmp11) {
+            resumeInAppSkuRetry();
+          } else if (!closure_2_39.pending) {
+            closure_2_39.fail(retryFailedInAppSkus);
+          }
+        } else {
+          closure_2_39.cancel();
+          const tmp4 = c40;
+          if (tmp4) {
+            c40 = false;
+            const obj2 = closure_1(dependencyMap[17]);
+            obj2.removeOnlineCallback(resumeInAppSkuRetry);
+            IAPStore.removeChangeListener(resumeInAppSkuRetry);
           }
         }
+      }, (code) => {
+        let closure_0 = code;
+        code = undefined;
+        if (code != null) {
+          code = code.code;
+        }
+        if (code === String(constants.BILLING_CLIENT_NOT_READY)) {
+          const item = found.forEach((item) => set.delete(item));
+        } else {
+          const item1 = found.forEach((item) => {
+            const hasItem = set2.has(item);
+            set.delete(item);
+            if (hasItem) {
+              set4.add(item);
+              code = undefined;
+              has = has.has;
+              if (code != null) {
+                code = code.code;
+              }
+              if (has(code)) {
+                set3.add(item);
+              }
+            }
+          });
+          const items = [];
+          HermesBuiltin.arraySpread(items, args, 0);
+          if (items.some(hasInAppSkuRetries)) {
+            const tmp12 = c40;
+            if (tmp12) {
+              resumeInAppSkuRetry();
+            } else {
+              const obj2 = closure_2_39;
+              if (!closure_2_39.pending) {
+                obj2.fail(retryFailedInAppSkus);
+              }
+            }
+          } else {
+            closure_2_39.cancel();
+            const tmp5 = c40;
+            if (tmp5) {
+              c40 = false;
+              obj = closure_1(dependencyMap[17]);
+              obj.removeOnlineCallback(resumeInAppSkuRetry);
+              IAPStore.removeChangeListener(resumeInAppSkuRetry);
+            }
+          }
+        }
+      });
+      const item2 = found.forEach(f96093);
+    } else {
+      const tmp6 = c40;
+      if (!tmp6) {
+        c40 = true;
+        const tmp15Result = tmp15(1480);
+        tmp15Result.addOnlineCallback(resumeInAppSkuRetry);
+        IAPStore.addChangeListener(resumeInAppSkuRetry);
       }
-    });
-    const item1 = found.forEach((item) => map.set(item, closure_1));
+    }
   }
 }
 obj = function _loadUserCountry() {
@@ -612,7 +798,7 @@ obj = function _subscribe() {
               const obj6 = { productId: product_id, oldProductId };
               oldProductId = closure_1;
               const tmp10 = message;
-              const tmp9 = closure_135_44;
+              const tmp9 = closure_135_53;
               if (closure_1 == null) {
                 oldProductId = "";
               }
@@ -739,10 +925,10 @@ obj = function _verifyPurchase() {
         } else if (1 === tmp4) {
           c6 = 0;
           closure_6 = closure_5;
-          productId = closure_132_44;
+          productId = closure_132_53;
           const obj6 = { tags: obj7 };
           obj7 = { productId: closure_0.productId };
-          closure_132_44(closure_6, obj6);
+          closure_132_53(closure_6, obj6);
           if (null != gift_info_options) {
             const succeededOnlyFields2 = gift_info_options.succeededOnlyFields;
             closure_5 = closure_132_7(gift_info_options, closure_132_6);
@@ -797,7 +983,7 @@ function captureGPlayBillingException(code, tags) {
   let obj3;
   let obj4;
   code = undefined;
-  const has = set3.has;
+  const has = set4.has;
   if (code != null) {
     code = code.code;
   }
@@ -812,7 +998,7 @@ function captureGPlayBillingException(code, tags) {
     if (true !== hasItem) {
       let hasItem1;
       let code1;
-      const has2 = set2.has;
+      const has2 = set3.has;
       if (code != null) {
         code1 = code.code;
       }
@@ -1019,7 +1205,7 @@ _asyncToGenerator(async (arg0, value) => {
   }
 });
 const loadSubscriptionSkus = "loadSubscriptionSkus";
-const importDefaultResultResult = _asyncToGenerator(f95890);
+const importDefaultResultResult = _asyncToGenerator(f96099);
 _asyncToGenerator(async () => {
   let closure_0 = arg0;
   let c5 = 0;
@@ -1162,7 +1348,7 @@ _asyncToGenerator(async () => {
   return iter;
 });
 const loadInAppSkus = "loadInAppSkus";
-const importDefaultResultResult1 = _asyncToGenerator(f95890);
+const importDefaultResultResult1 = _asyncToGenerator(f96099);
 _asyncToGenerator(async (arg0, value) => {
   if (c0 === 2) {
     c0 = 3;
@@ -1212,19 +1398,23 @@ _asyncToGenerator(async (arg0, value) => {
   }
 });
 const loadSkus = "loadSkus";
-const importDefaultResultResult2 = _asyncToGenerator(f95890);
+const importDefaultResultResult2 = _asyncToGenerator(f96099);
 let tmp11 = new BackoffDefault(5000, 300000, true);
 let closure_29 = tmp11;
 let c30 = 0;
 let c31 = null;
-let items = [, , , ];
-({ BILLING_UNAVAILABLE: arr[0], DEVELOPER_ERROR: arr[1], FEATURE_NOT_SUPPORTED: arr[2], ITEM_UNAVAILABLE: arr[3] } = Constants.GPlayBillingResult);
+let items = [, , , , ];
+({ SERVICE_UNAVAILABLE: arr[0], SERVICE_DISCONNECTED: arr[1], NETWORK_ERROR: arr[2], ERROR: arr[3] } = Constants.GPlayBillingResult);
+items[4] = 5000;
 let set = new Set(items.map(String));
 const map = new Map();
 map1 = new Map();
 const set1 = new Set();
-const tmp16 = new BackoffDefault(1000, 60000);
-let closure_36 = tmp16;
+const set2 = new Set();
+const map2 = new Map();
+let tmp18 = new BackoffDefault(1000, 60000);
+let closure_39 = tmp18;
+let c40 = false;
 _asyncToGenerator(async (arg0, offer_id, arg2) => {
   let trackResult;
   closure_0 = arg0;
@@ -1272,7 +1462,7 @@ _asyncToGenerator(async (arg0, offer_id, arg2) => {
           message = closure_6;
           const obj5 = { tags: obj6 };
           obj6 = { productId: product_id };
-          closure_1_44(message, obj5);
+          closure_1_53(message, obj5);
           succeededOnlyFields = closure_2;
           if (closure_2 == null) {
             succeededOnlyFields = {};
@@ -1419,13 +1609,13 @@ let _require = _asyncToGenerator(async (arg0, value) => {
 });
 let c1 = true;
 const getUserCountry = "getUserCountry";
-const importDefaultResultResult3 = _asyncToGenerator(f95890);
-const items1 = [, , , , ];
+const importDefaultResultResult3 = _asyncToGenerator(f96099);
+let items1 = [, , , , ];
 ({ SERVICE_DISCONNECTED: arr2[0], SERVICE_TIMEOUT: arr2[1], BILLING_UNAVAILABLE: arr2[2], BILLING_CLIENT_NOT_READY: arr2[3], DEVELOPER_ERROR: arr2[4] } = Constants.GPlayBillingResult);
-const set2 = new Set(items1.map(String));
+const set3 = new Set(items1.map(String));
 const items2 = [, , ];
 ({ FEATURE_NOT_SUPPORTED: arr3[0], SERVICE_UNAVAILABLE: arr3[1], NETWORK_ERROR: arr3[2] } = Constants.GPlayBillingResult);
-const set3 = new Set(items2.map(String));
+const set4 = new Set(items2.map(String));
 const weakSet = new WeakSet();
 let result = size.fileFinishedImporting("actions/native/GPlayActionCreators.tsx");
 const loadSubscriptionSkus_export = importDefaultResultResult;
@@ -1467,7 +1657,7 @@ export function ensureSkusLoaded(items) {
         }
         if (isOnlineResult) {
           const tmp13 = (async (arg0, value) => {
-            const f138732 = (item) => null != product.getProduct(item);
+            const f138985 = (item) => null != product.getProduct(item);
             if (c5 === 2) {
               c5 = 3;
               throw new TypeError("Generator functions may not be called on executing generators");
@@ -1505,7 +1695,7 @@ export function ensureSkusLoaded(items) {
                   c3 = 0;
                   c31 = null;
                   const tmp19 = closure_2;
-                  if (closure_129_0.every(f138732)) {
+                  if (closure_129_0.every(f138985)) {
                     closure_1_29.succeed();
                     let closure_30 = 0;
                   } else {
@@ -1520,7 +1710,7 @@ export function ensureSkusLoaded(items) {
                 } else if (arg0 === 2) {
                   c3 = 0;
                   c31 = null;
-                  if (closure_129_0.every(f138732)) {
+                  if (closure_129_0.every(f138985)) {
                     closure_1_29.succeed();
                     closure_30 = 0;
                   } else {
@@ -1534,7 +1724,7 @@ export function ensureSkusLoaded(items) {
                 } else {
                   c3 = 0;
                   c31 = null;
-                  if (closure_129_0.every(f138732)) {
+                  if (closure_129_0.every(f138985)) {
                     closure_1_29.succeed();
                     closure_30 = 0;
                   } else {
@@ -1572,7 +1762,7 @@ export function ensureSkusLoaded(items) {
 }
 export function retainInAppSkus(c0) {
   let allPromises;
-  let product;
+  let args;
   _require = c0;
   let item = c0.forEach((item) => {
     set = map1.set;
@@ -1583,23 +1773,25 @@ export function retainInAppSkus(c0) {
     return set(item, num + 1);
   });
   set = new Set(c0);
-  const items = [...set];
+  let items = [...set];
   const found = items.filter((item) => {
     const hasItem = map.has(item);
-    const tmp2 = !hasItem && null == product.getProduct(item);
+    const tmp2 = !hasItem && !set.has(item) && null == IAPStore.getProduct(item);
     return tmp2;
   });
   let tmp3 = found.length > 0;
   if (tmp3) {
+    let tmp4 = importDefault;
+    let tmp5 = dependencyMap;
     obj = NetworkUtilsDefault;
     let isOnlineResult = obj.isOnline();
     if (isOnlineResult) {
       let isReadyResult;
-      let tmp7 = _require;
-      const obj2 = require("BillingPlatformUtils");
+      let obj2 = require("BillingPlatformUtils");
       if (obj2.isGooglePlayBillingSupported()) {
         isReadyResult = IAPStore.isReady();
       } else {
+        let tmp8 = AuthenticationStore;
         isReadyResult = AuthenticationStore.isAuthenticated();
       }
       isOnlineResult = isReadyResult;
@@ -1607,14 +1799,32 @@ export function retainInAppSkus(c0) {
     tmp3 = isOnlineResult;
   }
   if (tmp3) {
+    let item1 = found.forEach((item) => set.delete(item));
+    let tmp12 = importDefaultResultResult1;
     const promise = importDefaultResultResult1(found);
-    let closure_1 = promise.then(() => {
-      closure_1_36.succeed();
-      const tmp2 = set1.size > 0 && obj.fails < 5;
-      if (tmp2) {
-        closure_1_36.fail(retryFailedInAppSkus);
+    importDefault = promise.then(() => {
+      const item = found.forEach((item) => set.delete(item));
+      closure_2_39.succeed();
+      const items = [...closure_2_36];
+      if (items.some(hasInAppSkuRetries)) {
+        const tmp11 = c40;
+        if (tmp11) {
+          resumeInAppSkuRetry();
+        } else if (!closure_2_39.pending) {
+          closure_2_39.fail(retryFailedInAppSkus);
+        }
+      } else {
+        closure_2_39.cancel();
+        const tmp4 = c40;
+        if (tmp4) {
+          c40 = false;
+          const obj2 = closure_1(dependencyMap[17]);
+          obj2.removeOnlineCallback(resumeInAppSkuRetry);
+          IAPStore.removeChangeListener(resumeInAppSkuRetry);
+        }
       }
     }, (code) => {
+      let closure_0 = code;
       code = undefined;
       if (code != null) {
         code = code.code;
@@ -1622,43 +1832,161 @@ export function retainInAppSkus(c0) {
       if (code === String(constants.BILLING_CLIENT_NOT_READY)) {
         const item = found.forEach((item) => set.delete(item));
       } else {
-        let code1;
-        has = has.has;
-        if (code != null) {
-          code1 = code.code;
-        }
-        if (!has(code1)) {
-          const item1 = found.forEach((item) => set2.add(item));
-          const tmp7 = set1.size > 0 && closure_2_36.fails < 5;
-          if (tmp7) {
-            closure_2_36.fail(retryFailedInAppSkus);
+        const item1 = found.forEach((item) => {
+          const hasItem = set2.has(item);
+          set.delete(item);
+          if (hasItem) {
+            set4.add(item);
+            code = undefined;
+            has = has.has;
+            if (code != null) {
+              code = code.code;
+            }
+            if (has(code)) {
+              set3.add(item);
+            }
+          }
+        });
+        const items = [];
+        HermesBuiltin.arraySpread(items, args, 0);
+        if (items.some(hasInAppSkuRetries)) {
+          const tmp12 = c40;
+          if (tmp12) {
+            resumeInAppSkuRetry();
+          } else {
+            const obj2 = closure_2_39;
+            if (!closure_2_39.pending) {
+              obj2.fail(retryFailedInAppSkus);
+            }
+          }
+        } else {
+          closure_2_39.cancel();
+          const tmp5 = c40;
+          if (tmp5) {
+            c40 = false;
+            obj = closure_1(dependencyMap[17]);
+            obj.removeOnlineCallback(resumeInAppSkuRetry);
+            IAPStore.removeChangeListener(resumeInAppSkuRetry);
           }
         }
       }
     });
-    let item1 = found.forEach((item) => map.set(item, closure_1));
+    const item2 = found.forEach(f96093);
   }
-  const obj3 = {
+  const items1 = [...set1];
+  if (items1.some(hasInAppSkuRetries)) {
+    const tmp23 = c40;
+    if (tmp23) {
+      resumeInAppSkuRetry();
+    } else {
+      let obj4 = closure_39;
+      if (!closure_39.pending) {
+        obj4.fail(retryFailedInAppSkus);
+      }
+    }
+  } else {
+    closure_39.cancel();
+    const tmp16 = c40;
+    if (tmp16) {
+      c40 = false;
+      let obj3 = NetworkUtilsDefault;
+      obj3.removeOnlineCallback(resumeInAppSkuRetry);
+      IAPStore.removeChangeListener(resumeInAppSkuRetry);
+    }
+  }
+  const obj5 = {
     settled: allPromises.then(() => {
 
     }),
     release() {
-      return closure_0.forEach((item) => {
-        let num = map.get(item);
-        if (num == null) {
-          num = 0;
-        }
-        const diff = num - 1;
-        if (0 < diff) {
-          const result = obj.set(item, diff);
-        } else {
-          map.delete(item);
-        }
-      });
+      return closure_1(...arguments);
     }
   };
   allPromises = Promise.all(c0.map((item) => map.get(item)));
-  return obj3;
+  importDefault = _asyncToGenerator(async (arg0, value) => {
+    if (c3 === 2) {
+      c3 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp2 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        let obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: "JSON" };
+      }
+    } else {
+      try {
+        let num = 2;
+        c3 = 2;
+        const tmp3 = c2;
+        if (0 === c2) {
+          if (arg0 === 1) {
+            c3 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c3 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            closure_1 = tmp3;
+            let closure_0 = tmp3;
+            const tmp8 = globalThis;
+            c2 = 1;
+            c3 = 1;
+            const obj4 = { value: Promise.resolve(), done: false };
+            return obj4;
+          }
+        } else if (arg0 === 1) {
+          c3 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c3 = 3;
+          obj = { value, done: true };
+          return obj;
+        } else {
+          const item = closure_129_0.forEach((item) => {
+            let num = map.get(item);
+            if (num == null) {
+              num = 0;
+            }
+            const diff = num - 1;
+            if (0 < diff) {
+              const result = obj.set(item, diff);
+            } else {
+              map.delete(item);
+              set2.delete(item);
+              set4.delete(item);
+              if (set3.delete(item)) {
+                set.delete(item);
+              }
+            }
+            if (0 === map.size) {
+              closure_1_39.succeed();
+            }
+            const items = [...closure_1_36];
+            if (!items.some(closure_1_44)) {
+              closure_1_39.cancel();
+              const tmp15 = c40;
+              if (tmp15) {
+                c40 = false;
+                const obj2 = closure_1_1(closure_1_2[17]);
+                obj2.removeOnlineCallback(closure_1_42);
+                closure_1_12.removeChangeListener(closure_1_42);
+              }
+            }
+          });
+          c3 = 3;
+          return { value: "JSON", done: "JSON" };
+        }
+      } catch (tmp9) {
+        c3 = 3;
+        throw tmp9;
+      }
+    }
+  });
+  return obj5;
 }
 export function loadUserCountry() {
   return obj(...arguments);

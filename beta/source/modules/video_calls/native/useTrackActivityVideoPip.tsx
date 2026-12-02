@@ -1,14 +1,14 @@
-// Module ID: 10256
-// Function ID: 10257
+// Module ID: 10313
+// Function ID: 10314
 // Name: useTrackActivityVideoPip
-// Dependencies: [19, 10024, 1071, 563, 6832, 10195, 1257, 2]
+// Dependencies: [19, 10081, 1071, 563, 6889, 10252, 1257, 2]
 // Exports: default
 
-// Module 10256 (useTrackActivityVideoPip)
+// Module 10313 (useTrackActivityVideoPip)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import react_mod from "react" /* 19 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10024 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10081 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -27,22 +27,22 @@ export default function useTrackActivityPip(arg0) {
   let obj = require("useStateFromStores");
   const items = [ChannelCallLifecycleStore];
   const stateFromStores = obj.useStateFromStores(items, () => pipEnabledWhileFocusedOnActivityOrStream.isPipEnabledWhileFocusedOnActivityOrStream());
-  const tmp2 = stateFromStores(6832)(stateFromStores);
+  const tmp2 = stateFromStores(6889)(stateFromStores);
   dependencyMap = tmp2;
-  const tmp3 = stateFromStores(10195)();
+  const tmp3 = stateFromStores(10252)();
   react = tmp3;
   const items1 = [stateFromStores, tmp2, arg0, tmp3];
   const effect = react.useEffect(() => {
     const tmp = closure_3;
     if (null != closure_3) {
       if (null != closure_2) {
-        if (stateFromStores !== tmp2) {
+        if (stateFromStores !== tmp9) {
           const obj3 = { channel_id: null, guild_id: null, application_id: null, activity_session_id: null };
-          const tmp5 = tmp3 ? AnalyticEvents.ACTIVITY_VIDEO_PIP_SHOWN : AnalyticEvents.ACTIVITY_VIDEO_PIP_HIDDEN;
+          const tmp4 = tmp2 ? AnalyticEvents.ACTIVITY_VIDEO_PIP_SHOWN : AnalyticEvents.ACTIVITY_VIDEO_PIP_HIDDEN;
           ({ id: obj2.channel_id, guild_id: obj2.guild_id } = closure_0);
           ({ applicationId: obj2.application_id, compositeInstanceId: obj2.activity_session_id } = tmp);
           const obj = AnalyticsUtilsDefault;
-          obj.track(tmp5, obj3);
+          obj.track(tmp4, obj3);
         }
       }
     }

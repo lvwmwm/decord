@@ -1,9 +1,9 @@
-// Module ID: 9175
-// Function ID: 9176
+// Module ID: 9232
+// Function ID: 9233
 // Name: tab_gradient_colors
 // Dependencies: [32, 1197, 2]
 
-// Module 9175 (tab_gradient_colors)
+// Module 9232 (tab_gradient_colors)
 import _mod1197 from "module_1197" /* 1197 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;

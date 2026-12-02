@@ -1,12 +1,12 @@
-// Module ID: 7724
-// Function ID: 7725
+// Module ID: 7781
+// Function ID: 7782
 // Name: conjureModelSettingsConnection
-// Dependencies: [572, 7674, 2]
+// Dependencies: [572, 7731, 2]
 // Exports: sendModelSettings
 
-// Module 7724 (conjureModelSettingsConnection)
+// Module 7781 (conjureModelSettingsConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7674 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7731 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

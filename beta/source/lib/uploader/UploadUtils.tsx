@@ -1,14 +1,14 @@
-// Module ID: 8136
-// Function ID: 8137
+// Module ID: 8193
+// Function ID: 8194
 // Name: uploader/UploadUtils
-// Dependencies: [8128, 1286, 8137, 1366, 2]
+// Dependencies: [8185, 1286, 8194, 1366, 2]
 // Exports: calculateProgress, canUploadNatively, doesImageMatchUpload
 
-// Module 8136 (uploader/UploadUtils)
+// Module 8193 (uploader/UploadUtils)
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import shim from "shim" /* 1366 */;
-import UploadPlatform from "UploadPlatform" /* 8128 */;
-import AttachmentFile from "AttachmentFile" /* 8137 */;
+import UploadPlatform from "UploadPlatform" /* 8185 */;
+import AttachmentFile from "AttachmentFile" /* 8194 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/uploader/UploadUtils.tsx");

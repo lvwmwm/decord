@@ -1,10 +1,10 @@
-// Module ID: 6155
-// Function ID: 6156
+// Module ID: 6212
+// Function ID: 6213
 // Name: useIOSPressEffects
-// Dependencies: [19, 1496, 1655, 1380, 5645, 2]
+// Dependencies: [19, 1496, 1655, 1380, 5702, 2]
 // Exports: useIOSPressEffects
 
-// Module 6155 (useIOSPressEffects)
+// Module 6212 (useIOSPressEffects)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

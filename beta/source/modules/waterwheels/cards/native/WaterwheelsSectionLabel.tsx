@@ -1,16 +1,16 @@
-// Module ID: 18033
-// Function ID: 18034
+// Module ID: 18089
+// Function ID: 18090
 // Name: WaterwheelsSectionLabel
-// Dependencies: [19, 17, 21, 5044, 575, 5635, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5692, 2]
 // Exports: default
 
-// Module 18033 (WaterwheelsSectionLabel)
+// Module 18089 (WaterwheelsSectionLabel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5635 */;
+import Text_Text from "Text/Text" /* 5692 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c3;

@@ -1,16 +1,16 @@
-// Module ID: 14938
-// Function ID: 14939
+// Module ID: 14995
+// Function ID: 14996
 // Name: UserProfileActivityVoiceChannelUsers
-// Dependencies: [19, 6015, 21, 6945, 504, 6145, 6808, 1187, 9808, 1112, 2]
+// Dependencies: [19, 6072, 21, 7002, 504, 6202, 6865, 1187, 9865, 1112, 2]
 // Exports: default
 
-// Module 14938 (UserProfileActivityVoiceChannelUsers)
+// Module 14995 (UserProfileActivityVoiceChannelUsers)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
-import UserProfileStackedActionSheetDefault from "UserProfileStackedActionSheet" /* 9808 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6865 */;
+import UserProfileStackedActionSheetDefault from "UserProfileStackedActionSheet" /* 9865 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 6015 */;
+import PresenceStore from "PresenceStore" /* 6072 */;
 import size from "module_2" /* 2 */;
 
 function UserRow(user) {
@@ -23,7 +23,7 @@ function UserRow(user) {
   user = user.user;
   const channel = user.channel;
   ({ onPress, start, end } = user);
-  let obj = user(6945);
+  let obj = user(7002);
   const avatarDecoration = obj.useAvatarDecoration(user, channel.guild_id);
   const items = [PresenceStore];
   const obj2 = user(504);
@@ -32,7 +32,7 @@ function UserRow(user) {
     return obj;
   });
   ({ status, isMobileOnline, isVROnline } = stateFromStoresObject);
-  const TableRow = user(6145).TableRow;
+  const TableRow = user(6202).TableRow;
   const obj4 = NicknameUtilsDefault;
   ({ user, avatarDecoration, size: user(1187).AvatarSizes.REFRESH_MEDIUM_32, guildId: channel.guild_id, status, isMobileOnline, isVROnline, autoStatusCutout: true });
   const Avatar = user(1187).Avatar;

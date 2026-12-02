@@ -1,24 +1,24 @@
-// Module ID: 8498
-// Function ID: 8499
+// Module ID: 8555
+// Function ID: 8556
 // Name: FloatingActionButton
-// Dependencies: [19, 21, 5044, 575, 5648, 1655, 5645, 6149, 2]
+// Dependencies: [19, 21, 5101, 575, 5705, 1655, 5702, 6206, 2]
 // Exports: FloatingActionButton
 
-// Module 8498 (FloatingActionButton)
+// Module 8555 (FloatingActionButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1655 from "module_1655" /* 1655 */;
-import spring_spring from "spring/spring" /* 5645 */;
-import ButtonConstants from "ButtonConstants" /* 5648 */;
+import spring_spring from "spring/spring" /* 5702 */;
+import ButtonConstants from "ButtonConstants" /* 5705 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const _modDef1655 = _mod1655;
 let rect, tmp;
 
 let tmp3;
-const BaseIconButton2 = tmp3(6149);
+const BaseIconButton2 = tmp3(6206);
 const jsx = Fragment.jsx;
 const styles = createStyles.createStyles(() => {
   let obj2;

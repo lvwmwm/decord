@@ -1,14 +1,14 @@
-// Module ID: 17631
-// Function ID: 17632
+// Module ID: 17687
+// Function ID: 17688
 // Name: NotifyFriendsOnCustomStatusUpdateUtils
-// Dependencies: [4989, 1071, 4869, 1257, 2]
+// Dependencies: [5046, 1071, 4926, 1257, 2]
 // Exports: onNotifyFriendsOnCustomStatusUpdateSettingsChanged
 
-// Module 17631 (NotifyFriendsOnCustomStatusUpdateUtils)
+// Module 17687 (NotifyFriendsOnCustomStatusUpdateUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import NotificationConstants from "NotificationConstants" /* 4989 */;
+import UserSettings from "UserSettings" /* 4926 */;
+import NotificationConstants from "NotificationConstants" /* 5046 */;
 import size from "module_2" /* 2 */;
 
 const constants = NotificationConstants.NotificationSettingsUpdateType;

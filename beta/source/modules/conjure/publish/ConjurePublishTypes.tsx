@@ -1,10 +1,10 @@
-// Module ID: 11487
-// Function ID: 11488
+// Module ID: 11544
+// Function ID: 11545
 // Name: ConjurePublishTypes
 // Dependencies: [2]
 // Exports: isConjureLive
 
-// Module 11487 (ConjurePublishTypes)
+// Module 11544 (ConjurePublishTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/ConjurePublishTypes.tsx");

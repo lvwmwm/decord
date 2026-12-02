@@ -1,10 +1,10 @@
-// Module ID: 7869
-// Function ID: 7870
+// Module ID: 7926
+// Function ID: 7927
 // Name: StageInstanceActionCreators
 // Dependencies: [5, 1071, 1286, 2]
 // Exports: endStageInstance, startStageInstance, updateStageInstance
 
-// Module 7869 (StageInstanceActionCreators)
+// Module 7926 (StageInstanceActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

@@ -1,12 +1,12 @@
-// Module ID: 13651
-// Function ID: 13652
+// Module ID: 13708
+// Function ID: 13709
 // Name: ChannelSafeAreaBottom
-// Dependencies: [11811, 13652, 13653, 2]
+// Dependencies: [11868, 13709, 13710, 2]
 
-// Module 13651 (ChannelSafeAreaBottom)
-import ChannelSafeAreaBottomNoopDefault from "ChannelSafeAreaBottomNoop" /* 13652 */;
-import ChannelSafeAreaBottomAnimatedDefault from "ChannelSafeAreaBottomAnimated" /* 13653 */;
-import AnimatedKeyboardExperiment from "AnimatedKeyboardExperiment" /* 11811 */;
+// Module 13708 (ChannelSafeAreaBottom)
+import ChannelSafeAreaBottomNoopDefault from "ChannelSafeAreaBottomNoop" /* 13709 */;
+import ChannelSafeAreaBottomAnimatedDefault from "ChannelSafeAreaBottomAnimated" /* 13710 */;
+import AnimatedKeyboardExperiment from "AnimatedKeyboardExperiment" /* 11868 */;
 import size from "module_2" /* 2 */;
 
 let importDefaultResult;

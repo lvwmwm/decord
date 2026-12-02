@@ -1,14 +1,14 @@
-// Module ID: 11643
-// Function ID: 11644
+// Module ID: 11700
+// Function ID: 11701
 // Name: SimpleLoadingModalUI
-// Dependencies: [19, 17, 21, 5044, 7048, 2]
+// Dependencies: [19, 17, 21, 5101, 7105, 2]
 // Exports: default
 
-// Module 11643 (SimpleLoadingModalUI)
+// Module 11700 (SimpleLoadingModalUI)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c3;

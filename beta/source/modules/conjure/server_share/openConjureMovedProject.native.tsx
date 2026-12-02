@@ -1,15 +1,15 @@
-// Module ID: 18578
-// Function ID: 18579
+// Module ID: 18634
+// Function ID: 18635
 // Name: openConjureMovedProject
-// Dependencies: [11467, 11464, 2020, 5258, 14298, 2]
+// Dependencies: [11524, 11521, 2020, 5315, 14355, 2]
 // Exports: default
 
-// Module 18578 (openConjureMovedProject)
+// Module 18634 (openConjureMovedProject)
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11464 */;
-import conjureProjectLeaveRequests from "conjureProjectLeaveRequests" /* 11467 */;
-import openConjureProject from "openConjureProject" /* 14298 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11521 */;
+import conjureProjectLeaveRequests from "conjureProjectLeaveRequests" /* 11524 */;
+import openConjureProject from "openConjureProject" /* 14355 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/server_share/openConjureMovedProject.native.tsx");

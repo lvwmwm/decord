@@ -1,12 +1,12 @@
-// Module ID: 7314
-// Function ID: 7315
+// Module ID: 7371
+// Function ID: 7372
 // Name: NativeCeremonies
-// Dependencies: [5, 3, 6848, 6844, 1112, 1380, 7315, 7316, 1627, 2]
+// Dependencies: [5, 3, 6905, 6901, 1112, 1380, 7372, 7373, 1627, 2]
 
-// Module 7314 (NativeCeremonies)
+// Module 7371 (NativeCeremonies)
 import LoggerDefault from "Logger" /* 3 */;
 import intl2 from "intl" /* 1112 */;
-import react_nativeDefault from "react-native" /* 6848 */;
+import react_nativeDefault from "react-native" /* 6905 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -219,7 +219,7 @@ obj = {
   },
   registerAndroidCredentialManagerPasskey(setError) {
     let setRegistering;
-    const registerPasskey = setRegistering(6848).registerPasskey;
+    const registerPasskey = setRegistering(6905).registerPasskey;
     setError = undefined;
     setError = setError.setError;
     setRegistering = setError.setRegistering;
@@ -250,7 +250,7 @@ obj = {
   },
   registerAndroidDevicePasskey(setError) {
     let setRegistering;
-    const register = setRegistering(6848).register;
+    const register = setRegistering(6905).register;
     setError = undefined;
     setError = setError.setError;
     setRegistering = setError.setRegistering;
@@ -284,7 +284,7 @@ obj = {
     let setRegistering;
     obj = setError(1380);
     const isAndroidResult = obj.isAndroid();
-    const tmp2 = setRegistering(6848);
+    const tmp2 = setRegistering(6905);
     if (isAndroidResult) {
       const registerPasskey = tmp2.registerPasskey;
       setError = undefined;
@@ -347,7 +347,7 @@ obj = {
     let setRegistering;
     let register = fn;
     if (fn === undefined) {
-      register = setRegistering(6848).register;
+      register = setRegistering(6905).register;
     }
     setError = undefined;
     setError = setError.setError;

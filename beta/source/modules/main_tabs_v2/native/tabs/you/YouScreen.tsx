@@ -1,10 +1,10 @@
-// Module ID: 19136
-// Function ID: 19137
+// Module ID: 19192
+// Function ID: 19193
 // Name: YouScreen
-// Dependencies: [32, 19, 17, 6164, 2190, 16201, 6977, 1388, 18178, 1071, 1073, 4890, 7558, 21, 1655, 10483, 5044, 1360, 575, 671, 5221, 563, 1112, 6153, 16078, 8488, 14858, 6117, 1265, 6163, 1630, 9486, 5253, 14864, 5223, 1496, 4869, 1503, 19137, 1414, 9512, 7310, 14269, 6382, 10044, 9491, 14855, 6381, 9505, 5001, 4877, 9562, 5731, 19138, 12974, 5622, 19146, 19147, 5105, 19148, 9506, 9497, 14861, 1089, 11105, 9471, 19150, 12580, 6310, 11117, 8110, 6311, 9530, 8251, 2]
+// Dependencies: [32, 19, 17, 6221, 2190, 16258, 7034, 1388, 18234, 1071, 1073, 4947, 7615, 21, 1655, 10540, 5101, 1360, 575, 671, 5278, 563, 1112, 6210, 16135, 8545, 14915, 6174, 1265, 6220, 1630, 9543, 5310, 14921, 5280, 1496, 4926, 1503, 19193, 1414, 9569, 7367, 14326, 6439, 10101, 9548, 14912, 6438, 9562, 5058, 4934, 9619, 5788, 19194, 13031, 5679, 19202, 19203, 5162, 19204, 9563, 9554, 14918, 1089, 11162, 9528, 19206, 12637, 6367, 11174, 8167, 6368, 9587, 8308, 2]
 // Exports: default
 
-// Module 19136 (YouScreen)
+// Module 19192 (YouScreen)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -12,25 +12,25 @@ import Constants2 from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl4 from "intl" /* 1112 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
-import RootNavigationRef from "RootNavigationRef" /* 5221 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6310 */;
-import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10483 */;
-import YouBannerDecorations from "YouBannerDecorations" /* 14269 */;
-import BackIconWithBadge from "BackIconWithBadge" /* 16078 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
+import RootNavigationRef from "RootNavigationRef" /* 5278 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6367 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10540 */;
+import YouBannerDecorations from "YouBannerDecorations" /* 14326 */;
+import BackIconWithBadge from "BackIconWithBadge" /* 16135 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileStore from "UserProfileStore" /* 6164 */;
+import UserProfileStore from "UserProfileStore" /* 6221 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16201 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 6977 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16258 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 7034 */;
 import UserStore from "UserStore" /* 1388 */;
-import YouConstants from "YouConstants" /* 18178 */;
-import Constants from "Constants" /* 7558 */;
+import YouConstants from "YouConstants" /* 18234 */;
+import Constants from "Constants" /* 7615 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1655_mod from "module_1655" /* 1655 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let navigation;
@@ -76,7 +76,7 @@ function BackButton(paddingTop) {
   }
   const obj3 = { style: items1, accessibilityRole: "button", accessibilityLabel: formatToPlainStringResult, onPress: handleBackButtonPress, children: closure_21(BackIconWithBadge.CloseIconWithBadgeOnSide, { count: stateFromStores }) };
   items1 = [tmp.backButton, { top: paddingTop }];
-  const PressableOpacity = tmp2(6153).PressableOpacity;
+  const PressableOpacity = tmp2(6210).PressableOpacity;
   return closure_21(PressableOpacity, obj3);
 }
 function UnconnectedYouScreen(isCard) {

@@ -1,18 +1,18 @@
-// Module ID: 7670
-// Function ID: 7671
+// Module ID: 7727
+// Function ID: 7728
 // Name: conjureUnread
-// Dependencies: [19, 1232, 6933, 6935, 6169, 572, 11, 504, 7671, 2]
+// Dependencies: [19, 1232, 6990, 6992, 6226, 572, 11, 504, 7728, 2]
 // Exports: ackConjureProject, getConjureProjectMentionCount, isConjureProjectUnread, useAckConjureProjectOnLeave, useAckConjureProjectWhileViewing, useConjureProjectBadge, useConjureUnreadSummary
 
-// Module 7670 (conjureUnread)
+// Module 7727 (conjureUnread)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ReadStateConstants from "ReadStateConstants" /* 6169 */;
-import conjureProjectMute from "conjureProjectMute" /* 7671 */;
+import ReadStateConstants from "ReadStateConstants" /* 6226 */;
+import conjureProjectMute from "conjureProjectMute" /* 7728 */;
 import react from "react" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import ReadStateStore from "ReadStateStore" /* 6933 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+import ReadStateStore from "ReadStateStore" /* 6990 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

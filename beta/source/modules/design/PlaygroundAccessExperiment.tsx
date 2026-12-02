@@ -1,10 +1,10 @@
-// Module ID: 11543
-// Function ID: 11544
+// Module ID: 11600
+// Function ID: 11601
 // Name: PlaygroundAccessExperiment
 // Dependencies: [1388, 1452, 504, 2]
 // Exports: getHasPlaygroundAccess, getPlaygroundAccessExperiment, useHasPlaygroundAccess, usePlaygroundAccessExperiment
 
-// Module 11543 (PlaygroundAccessExperiment)
+// Module 11600 (PlaygroundAccessExperiment)
 import get_initialized from "get initialized" /* 504 */;
 import UserStore from "UserStore" /* 1388 */;
 import ApexExperiment from "ApexExperiment" /* 1452 */;

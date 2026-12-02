@@ -1,9 +1,9 @@
-// Module ID: 8390
-// Function ID: 8391
+// Module ID: 8447
+// Function ID: 8448
 // Name: QuestUtmStore
 // Dependencies: [560, 2]
 
-// Module 8390 (QuestUtmStore)
+// Module 8447 (QuestUtmStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -11,9 +11,9 @@ let obj = module_560.create((arg0) => {
   const state = arg0;
   obj = {
     utmSourceCurrent: "isArray",
-    utmMediumCurrent: "fileFinishedImporting",
-    utmCampaignCurrent: "Array",
-    utmContentCurrent: "AnalyticEvents",
+    utmMediumCurrent: "fill",
+    utmCampaignCurrent: "jsxs",
+    utmContentCurrent: "window",
     setUtmCurrentContext(utmSourceCurrent) {
       obj = { utmSourceCurrent: utmSourceCurrent.utmSourceCurrent, utmMediumCurrent: utmSourceCurrent.utmMediumCurrent, utmCampaignCurrent: utmSourceCurrent.utmCampaignCurrent, utmContentCurrent: utmSourceCurrent.utmContentCurrent };
       return state(obj);

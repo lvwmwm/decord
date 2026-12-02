@@ -1,16 +1,16 @@
-// Module ID: 12679
-// Function ID: 12680
+// Module ID: 12736
+// Function ID: 12737
 // Name: CheckpointFadeLayer
-// Dependencies: [32, 19, 5045, 21, 1655, 504, 6832, 7329, 12680, 5254, 2]
+// Dependencies: [32, 19, 5102, 21, 1655, 504, 6889, 7386, 12737, 5311, 2]
 // Exports: default
 
-// Module 12679 (CheckpointFadeLayer)
+// Module 12736 (CheckpointFadeLayer)
 import Fragment from "Fragment" /* 21 */;
 import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5254 */;
+import timing_timing from "timing/timing" /* 5311 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import size from "module_2" /* 2 */;
 
 let set, set2, tmp5, tmp6;
@@ -92,17 +92,17 @@ export default function CheckpointFadeLayer(visible) {
   const tmp10 = keepMounted(num.useState(visible), 2);
   first1 = tmp10[0];
   closure_12 = tmp10[1];
-  const tmpResult3 = tmp(6832);
+  const tmpResult3 = tmp(6889);
   let currentWhen = tmpResult3.useCurrentWhen({ value: children, shouldUpdate: visible });
   let tmp13 = enter;
-  closure_13 = enter(7329)(() => {
+  closure_13 = enter(7386)(() => {
     closure_10(false);
     if (AccessibilityStore != null) {
       AccessibilityStore();
     }
   });
   closure_14 = num.useCallback(() => closure_12(true), []);
-  context = num.useContext(enter(12680));
+  context = num.useContext(enter(12737));
   const tmp15 = keepMounted(num.useState(null), 2);
   first2 = tmp15[0];
   closure_17 = tmp15[1];
@@ -282,7 +282,7 @@ export default function CheckpointFadeLayer(visible) {
       str2 = "auto";
     }
     obj4 = { value: callback, children: currentWhen };
-    Provider = tmp13(12680).Provider;
+    Provider = tmp13(12737).Provider;
     if (visible) {
       currentWhen = children;
     }

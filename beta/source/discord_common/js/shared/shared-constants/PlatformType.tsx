@@ -1,9 +1,9 @@
-// Module ID: 8759
-// Function ID: 8760
+// Module ID: 8816
+// Function ID: 8817
 // Name: PlatformType
 // Dependencies: [2]
 
-// Module 8759 (PlatformType)
+// Module 8816 (PlatformType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/PlatformType.tsx");

@@ -1,14 +1,14 @@
-// Module ID: 11251
-// Function ID: 11252
+// Module ID: 11308
+// Function ID: 11309
 // Name: CollectiblesTargetedOfferPromotionUtils
-// Dependencies: [11130, 7596, 6324, 6323, 2]
+// Dependencies: [11187, 7653, 6381, 6380, 2]
 // Exports: getTargetedOfferPromotionFlavorModalGradient, getTargetedOfferPromotionFlavorStyleOTPCheckout, getTargetedOfferPromotionForCollectiblesProduct, hasFiatExclusiveTargetedOfferPromotion, isCollectiblesTargetedOfferPromotion
 
-// Module 11251 (CollectiblesTargetedOfferPromotionUtils)
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6323 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 6324 */;
-import StorefrontTypes from "StorefrontTypes" /* 7596 */;
-import StorefrontCollectiblesTypes from "StorefrontCollectiblesTypes" /* 11130 */;
+// Module 11308 (CollectiblesTargetedOfferPromotionUtils)
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6380 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 6381 */;
+import StorefrontTypes from "StorefrontTypes" /* 7653 */;
+import StorefrontCollectiblesTypes from "StorefrontCollectiblesTypes" /* 11187 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/CollectiblesTargetedOfferPromotionUtils.tsx");

@@ -1,20 +1,20 @@
-// Module ID: 9808
-// Function ID: 9809
+// Module ID: 9865
+// Function ID: 9866
 // Name: UserProfileStackedActionSheet
-// Dependencies: [19, 17, 21, 5044, 575, 1630, 7483, 8089, 1380, 5276, 5272, 6153, 1112, 7196, 5635, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 1630, 7540, 8146, 1380, 5333, 5329, 6210, 1112, 7253, 5692, 2]
 // Exports: UserProfileStackedActionSheetList, UserProfileStackedActionSheetSectionList, default
 
-// Module 9808 (UserProfileStackedActionSheet)
+// Module 9865 (UserProfileStackedActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5272 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7196 */;
-import _mod8089 from "module_8089" /* 8089 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5329 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7253 */;
+import _mod8146 from "module_8146" /* 8146 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -62,7 +62,7 @@ export default function UserProfileStackedActionSheet(onBack) {
   let tmp4Result = tmp4Result2;
   if (tmp4Result) {
     const obj3 = { accessibilityRole: "button", accessibilityLabel: intl.string(intl2.t["13/7kX"]), onPress: onBack, children: React3(ArrowLargeLeftIcon.ArrowLargeLeftIcon, { size: "md" }) };
-    const PressableOpacity = tmp5(6153).PressableOpacity;
+    const PressableOpacity = tmp5(6210).PressableOpacity;
     intl = tmp5(1112).intl;
     tmp4Result = tmp4(PressableOpacity, obj3);
   }
@@ -89,7 +89,7 @@ export function UserProfileStackedActionSheetList(data) {
     style: tmp2.list,
     ItemSeparatorComponent() {
       const obj = { style: divider.divider };
-      return React3(_mod8089.FormDivider, obj);
+      return React3(_mod8146.FormDivider, obj);
     },
     contentContainerStyle: items,
     renderItem(index) {
@@ -98,7 +98,7 @@ export function UserProfileStackedActionSheetList(data) {
       return renderItem(obj);
     }
   };
-  const BottomSheetFlashList = data(7483).BottomSheetFlashList;
+  const BottomSheetFlashList = data(7540).BottomSheetFlashList;
   const merged1 = Object.assign(merged);
   items = [tmp2.contentContainer, , ];
   let num = 0;
@@ -126,10 +126,10 @@ export function UserProfileStackedActionSheetSectionList(renderItem) {
     },
     ItemSeparatorComponent() {
       const obj = { style: divider.divider };
-      return React3(_mod8089.FormDivider, obj);
+      return React3(_mod8146.FormDivider, obj);
     }
   };
-  const BottomSheetSectionList = renderItem(5276).BottomSheetSectionList;
+  const BottomSheetSectionList = renderItem(5333).BottomSheetSectionList;
   const merged1 = Object.assign(merged);
   return closure_4(BottomSheetSectionList, obj);
 }

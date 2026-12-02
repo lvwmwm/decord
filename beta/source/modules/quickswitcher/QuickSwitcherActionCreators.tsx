@@ -1,43 +1,43 @@
-// Module ID: 11536
-// Function ID: 11537
+// Module ID: 11593
+// Function ID: 11594
 // Name: QuickSwitcherActionCreators
-// Dependencies: [5, 32, 6871, 11537, 4897, 4893, 2164, 4947, 5077, 8947, 1071, 4900, 1073, 8948, 1257, 7818, 572, 11540, 6127, 8602, 6130, 6798, 7848, 11542, 8750, 8755, 7605, 11543, 6311, 6381, 11544, 11539, 11538, 7574, 7820, 2]
+// Dependencies: [5, 32, 6928, 11594, 4954, 4950, 2164, 5004, 5134, 9004, 1071, 4957, 1073, 9005, 1257, 7875, 572, 11597, 6184, 8659, 6187, 6855, 7905, 11599, 8807, 8812, 7662, 11600, 6368, 6438, 11601, 11596, 11595, 7631, 7877, 2]
 // Exports: hide, search, selectResult, switchToResultInNewTab, toggle, trackOpen
 
-// Module 11536 (QuickSwitcherActionCreators)
+// Module 11593 (QuickSwitcherActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ChannelRecord from "ChannelRecord" /* 4897 */;
-import ChannelConstants from "ChannelConstants" /* 4900 */;
-import transitionToChannel from "transitionToChannel" /* 6127 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6130 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6798 */;
-import InAppNavigationRecord from "InAppNavigationRecord" /* 6871 */;
-import safeTransitionToDefault from "safeTransitionTo" /* 7605 */;
-import ValidationUtilsDefault from "ValidationUtils" /* 7818 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7820 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
-import transitionToGuild from "transitionToGuild" /* 8602 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8750 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
-import _mod8948 from "module_8948" /* 8948 */;
-import ChannelTabRoutes from "ChannelTabRoutes" /* 11538 */;
-import TabsExperiment from "TabsExperiment" /* 11539 */;
-import ChannelTabsActionCreators from "ChannelTabsActionCreators" /* 11540 */;
-import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 11542 */;
-import PlaygroundAccessExperiment from "PlaygroundAccessExperiment" /* 11543 */;
-import showChannelTabLimitToast from "showChannelTabLimitToast" /* 11544 */;
+import ChannelRecord from "ChannelRecord" /* 4954 */;
+import ChannelConstants from "ChannelConstants" /* 4957 */;
+import transitionToChannel from "transitionToChannel" /* 6184 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6187 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6368 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6855 */;
+import InAppNavigationRecord from "InAppNavigationRecord" /* 6928 */;
+import safeTransitionToDefault from "safeTransitionTo" /* 7662 */;
+import ValidationUtilsDefault from "ValidationUtils" /* 7875 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7877 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
+import transitionToGuild from "transitionToGuild" /* 8659 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8807 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8812 */;
+import _mod9005 from "module_9005" /* 9005 */;
+import ChannelTabRoutes from "ChannelTabRoutes" /* 11595 */;
+import TabsExperiment from "TabsExperiment" /* 11596 */;
+import ChannelTabsActionCreators from "ChannelTabsActionCreators" /* 11597 */;
+import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 11599 */;
+import PlaygroundAccessExperiment from "PlaygroundAccessExperiment" /* 11600 */;
+import showChannelTabLimitToast from "showChannelTabLimitToast" /* 11601 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelTabsStore from "ChannelTabsStore" /* 11537 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelTabsStore from "ChannelTabsStore" /* 11594 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2164 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
-import QuickSwitcherStore from "QuickSwitcherStore" /* 8947 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
+import QuickSwitcherStore from "QuickSwitcherStore" /* 9004 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -53,11 +53,11 @@ let closure_18;
 let map1;
 function getQuickSwitcherOptions(str) {
   const charAtResult = str.charAt(0);
-  if (charAtResult === _mod8948.AutocompleterQuerySymbols.USER) {
+  if (charAtResult === _mod9005.AutocompleterQuerySymbols.USER) {
     let items1;
     const charAtResult1 = str.charAt(1);
-    if (charAtResult1 === _mod8948.AutocompleterQuerySymbols.USER) {
-      const items = [str.slice(2), _mod8948.AutocompleterResultTypes.USER_GLOBAL];
+    if (charAtResult1 === _mod9005.AutocompleterQuerySymbols.USER) {
+      const items = [str.slice(2), _mod9005.AutocompleterResultTypes.USER_GLOBAL];
       items1 = items;
     }
     obj = { query: null, queryMode: null };
@@ -89,8 +89,8 @@ function trackClose(QUICKSWITCHER_RESULT_SELECTED, score, QuickSwitcherStore) {
   const maxQueryLength = props.maxQueryLength;
   const guildId = SelectedGuildStore.getGuildId();
   const channelId = SelectedChannelStore.getChannelId(guildId);
-  const obj2 = _mod8948;
-  const tmp6 = results[obj2.findNextSelectedResult(obj2, _mod8948.FindResultDirections.DOWN, -1, results)];
+  const obj2 = _mod9005;
+  const tmp6 = results[obj2.findNextSelectedResult(obj2, _mod9005.FindResultDirections.DOWN, -1, results)];
   const obj3 = ValidationUtilsDefault;
   const isEmailResult = obj3.isEmail(query);
   const obj4 = ValidationUtilsDefault;
@@ -105,7 +105,7 @@ function trackClose(QUICKSWITCHER_RESULT_SELECTED, score, QuickSwitcherStore) {
   if (!tmp11) {
     tmp13 = channelId;
   }
-  const obj6 = { current_channel_id: tmp13, current_channel_static_route: tmp14, current_guild_id: guildId, is_tab_picker: flag, query_mode: queryMode, query_length: query.length, max_query_length: maxQueryLength, is_email_like: isEmailResult, is_phone_like: isPhoneNumberResult, is_username_like: isUserTagLikeResult, query: tmp15, top_result_type: tmp16, top_result_score: score1, num_results_total: QuickSwitcherStore.getResultTotals(), num_results_users: QuickSwitcherStore.getResultTotals(_mod8948.AutocompleterResultTypes.USER), num_results_text_channels: QuickSwitcherStore.getResultTotals(_mod8948.AutocompleterResultTypes.TEXT_CHANNEL), num_results_voice_channels: QuickSwitcherStore.getResultTotals(_mod8948.AutocompleterResultTypes.VOICE_CHANNEL), num_results_guilds: QuickSwitcherStore.getResultTotals(_mod8948.AutocompleterResultTypes.GUILD), num_results_group_dms: QuickSwitcherStore.getResultTotals(_mod8948.AutocompleterResultTypes.GROUP_DM) };
+  const obj6 = { current_channel_id: tmp13, current_channel_static_route: tmp14, current_guild_id: guildId, is_tab_picker: flag, query_mode: queryMode, query_length: query.length, max_query_length: maxQueryLength, is_email_like: isEmailResult, is_phone_like: isPhoneNumberResult, is_username_like: isUserTagLikeResult, query: tmp15, top_result_type: tmp16, top_result_score: score1, num_results_total: QuickSwitcherStore.getResultTotals(), num_results_users: QuickSwitcherStore.getResultTotals(_mod9005.AutocompleterResultTypes.USER), num_results_text_channels: QuickSwitcherStore.getResultTotals(_mod9005.AutocompleterResultTypes.TEXT_CHANNEL), num_results_voice_channels: QuickSwitcherStore.getResultTotals(_mod9005.AutocompleterResultTypes.VOICE_CHANNEL), num_results_guilds: QuickSwitcherStore.getResultTotals(_mod9005.AutocompleterResultTypes.GUILD), num_results_group_dms: QuickSwitcherStore.getResultTotals(_mod9005.AutocompleterResultTypes.GROUP_DM) };
   tmp14 = undefined;
   if (tmp11) {
     tmp14 = channelId;
@@ -126,7 +126,7 @@ function trackClose(QUICKSWITCHER_RESULT_SELECTED, score, QuickSwitcherStore) {
   tmp16 = null;
   if (null != tmp6) {
     let type;
-    if (tmp6.type === _mod8948.AutocompleterResultTypes.IN_APP_NAVIGATION) {
+    if (tmp6.type === _mod9005.AutocompleterResultTypes.IN_APP_NAVIGATION) {
       type = `${tmp6.type}_${tmp6.record.type}`;
     } else {
       type = tmp6.type;
@@ -151,7 +151,7 @@ function trackClose(QUICKSWITCHER_RESULT_SELECTED, score, QuickSwitcherStore) {
     score = score.score;
     if (null != score) {
       let type2;
-      if (score.type === _mod8948.AutocompleterResultTypes.IN_APP_NAVIGATION) {
+      if (score.type === _mod9005.AutocompleterResultTypes.IN_APP_NAVIGATION) {
         type2 = `${score.type}_${score.record.type}`;
       } else {
         type2 = score.type;
@@ -161,14 +161,14 @@ function trackClose(QUICKSWITCHER_RESULT_SELECTED, score, QuickSwitcherStore) {
     obj6.selected_type = tmp21;
     obj6.selected_score = score;
     obj6.selected_index = results.indexOf(score);
-    if (_mod8948.AutocompleterResultTypes.GUILD === type3) {
+    if (_mod9005.AutocompleterResultTypes.GUILD === type3) {
       obj6.selected_guild_id = record.id;
     } else {
-      if (_mod8948.AutocompleterResultTypes.TEXT_CHANNEL !== type3) {
-        if (_mod8948.AutocompleterResultTypes.VOICE_CHANNEL !== type3) {
-          if (_mod8948.AutocompleterResultTypes.GROUP_DM === type3) {
+      if (_mod9005.AutocompleterResultTypes.TEXT_CHANNEL !== type3) {
+        if (_mod9005.AutocompleterResultTypes.VOICE_CHANNEL !== type3) {
+          if (_mod9005.AutocompleterResultTypes.GROUP_DM === type3) {
             obj6.selected_channel_id = record.id;
-          } else if (_mod8948.AutocompleterResultTypes.USER === type3) {
+          } else if (_mod9005.AutocompleterResultTypes.USER === type3) {
             obj6.selected_user_id = record.id;
           }
         }
@@ -243,10 +243,10 @@ function switchToResult(record) {
   obj.dispatch({ type: "QUICKSWITCHER_HIDE" });
   ({ type, record } = record);
   const obj2 = { page: constants2.QUICK_SWITCHER };
-  if (_mod8948.AutocompleterResultTypes.GUILD === type) {
+  if (_mod9005.AutocompleterResultTypes.GUILD === type) {
     const tmp5Result = transitionToGuild;
     tmp5Result.transitionToGuild(record.id, { navigationReplace: true });
-  } else if (_mod8948.AutocompleterResultTypes.TEXT_CHANNEL === type) {
+  } else if (_mod9005.AutocompleterResultTypes.TEXT_CHANNEL === type) {
     const channel = ChannelStore.getChannel(record.id);
     if (null != channel) {
       const id4 = channel.id;
@@ -258,7 +258,7 @@ function switchToResult(record) {
         tmp5Result12.transitionToChannel(id4, obj3);
       }
     }
-  } else if (_mod8948.AutocompleterResultTypes.VOICE_CHANNEL === type) {
+  } else if (_mod9005.AutocompleterResultTypes.VOICE_CHANNEL === type) {
     const channel1 = ChannelStore.getChannel(record.id);
     if (null != channel1) {
       if (flag) {
@@ -279,7 +279,7 @@ function switchToResult(record) {
         tmp5Result15.transitionToChannel(id3, obj5);
       }
     }
-  } else if (_mod8948.AutocompleterResultTypes.USER === type) {
+  } else if (_mod9005.AutocompleterResultTypes.USER === type) {
     const dMFromUserId = ChannelStore.getDMFromUserId(record.id);
     const obj11 = ChannelStore;
     if (null == dMFromUserId) {
@@ -292,7 +292,7 @@ function switchToResult(record) {
     } else {
       ChannelTabsActionCreators;
     }
-  } else if (_mod8948.AutocompleterResultTypes.GROUP_DM === type) {
+  } else if (_mod9005.AutocompleterResultTypes.GROUP_DM === type) {
     const id2 = record.id;
     const obj8 = { navigationReplace: true };
     const tmp5Result17 = ChannelTabsActionCreators;
@@ -302,24 +302,24 @@ function switchToResult(record) {
     }
     const tmp2Result10 = DimensionActionCreatorsDefault;
     tmp2Result10.channelListScrollTo(map1, record.id);
-  } else if (_mod8948.AutocompleterResultTypes.APPLICATION === type) {
+  } else if (_mod9005.AutocompleterResultTypes.APPLICATION === type) {
     const activeLibraryApplication = LibraryApplicationStore.getActiveLibraryApplication(record.id);
     const id = record.id;
     ({ QUICK_SWITCHER, QUICK_SWITCHER: QUICK_SWITCHER2 } = authStore3);
     const resolved = Promise.resolve();
-  } else if (_mod8948.AutocompleterResultTypes.GAME_PROFILE === type) {
+  } else if (_mod9005.AutocompleterResultTypes.GAME_PROFILE === type) {
     const obj9 = { gameId: record.id, gameProfileModalChecks: obj10, source: GameProfileAnalyticUtils.GameProfileSources.QuickSwitcher };
     obj10 = { shouldOpenGameProfile: true, gameId: record.id };
     const openGameProfileModal = GameProfileActionCreatorsDefault.openGameProfileModal;
     GameProfileActionCreatorsDefault;
     openGameProfileModal(obj9);
-  } else if (_mod8948.AutocompleterResultTypes.LINK === type) {
+  } else if (_mod9005.AutocompleterResultTypes.LINK === type) {
     if (null != record.inviteCode) {
       openInviteFromQuickSwitcher(record.inviteCode);
     } else {
       safeTransitionToDefault(record.path, { navigationReplace: true });
     }
-  } else if (_mod8948.AutocompleterResultTypes.IN_APP_NAVIGATION === type) {
+  } else if (_mod9005.AutocompleterResultTypes.IN_APP_NAVIGATION === type) {
     if (record.record.type !== InAppNavigationType.SETTINGS) {
       if (record.record.type === InAppNavigationType.PLAYGROUND) {
         PlaygroundAccessExperiment;
@@ -409,16 +409,16 @@ const ChannelRecordBase = ChannelRecord.ChannelRecordBase;
 const isStaticChannelRoute = ChannelConstants.isStaticChannelRoute;
 const CollectibleShopTab = CollectiblesShopConstants.CollectibleShopTab;
 obj = {};
-obj[_mod8948.AutocompleterQuerySymbols.USER] = _mod8948.AutocompleterResultTypes.USER;
-obj[_mod8948.AutocompleterQuerySymbols.TEXT_CHANNEL] = _mod8948.AutocompleterResultTypes.TEXT_CHANNEL;
-obj[_mod8948.AutocompleterQuerySymbols.VOICE_CHANNEL] = _mod8948.AutocompleterResultTypes.VOICE_CHANNEL;
-obj[_mod8948.AutocompleterQuerySymbols.GUILD] = _mod8948.AutocompleterResultTypes.GUILD;
-obj[_mod8948.AutocompleterQuerySymbols.GAME_PROFILE] = _mod8948.AutocompleterResultTypes.GAME_PROFILE;
+obj[_mod9005.AutocompleterQuerySymbols.USER] = _mod9005.AutocompleterResultTypes.USER;
+obj[_mod9005.AutocompleterQuerySymbols.TEXT_CHANNEL] = _mod9005.AutocompleterResultTypes.TEXT_CHANNEL;
+obj[_mod9005.AutocompleterQuerySymbols.VOICE_CHANNEL] = _mod9005.AutocompleterResultTypes.VOICE_CHANNEL;
+obj[_mod9005.AutocompleterQuerySymbols.GUILD] = _mod9005.AutocompleterResultTypes.GUILD;
+obj[_mod9005.AutocompleterQuerySymbols.GAME_PROFILE] = _mod9005.AutocompleterResultTypes.GAME_PROFILE;
 let closure_21 = freeze(obj);
-const USER = _mod8948.AutocompleterQuerySymbols.USER;
-const TEXT_CHANNEL = _mod8948.AutocompleterQuerySymbols.TEXT_CHANNEL;
-const VOICE_CHANNEL = _mod8948.AutocompleterQuerySymbols.VOICE_CHANNEL;
-const regExp = new RegExp("^" + USER + "|" + TEXT_CHANNEL + "|" + VOICE_CHANNEL + "|\\" + _mod8948.AutocompleterQuerySymbols.GUILD + "|\\" + _mod8948.AutocompleterQuerySymbols.GAME_PROFILE);
+const USER = _mod9005.AutocompleterQuerySymbols.USER;
+const TEXT_CHANNEL = _mod9005.AutocompleterQuerySymbols.TEXT_CHANNEL;
+const VOICE_CHANNEL = _mod9005.AutocompleterQuerySymbols.VOICE_CHANNEL;
+const regExp = new RegExp("^" + USER + "|" + TEXT_CHANNEL + "|" + VOICE_CHANNEL + "|\\" + _mod9005.AutocompleterQuerySymbols.GUILD + "|\\" + _mod9005.AutocompleterQuerySymbols.GAME_PROFILE);
 let items = [, , ];
 ({ SETTINGS: arr[0], PLAYGROUND: arr[1], SHOP_ORBS_TAB: arr[2] } = InAppNavigationType);
 const set = new Set(items);
@@ -504,7 +504,7 @@ export function switchToResultInNewTab(type) {
   type = type.type;
   const tmp3 = _require;
   let tmp4 = prop;
-  if (require("module_8948").AutocompleterResultTypes.TEXT_CHANNEL !== type) {
+  if (require("module_9005").AutocompleterResultTypes.TEXT_CHANNEL !== type) {
     if (tmp3(tmp4[13]).AutocompleterResultTypes.VOICE_CHANNEL !== type) {
       if (tmp3(tmp4[13]).AutocompleterResultTypes.GROUP_DM !== type) {
         if (tmp3(tmp4[13]).AutocompleterResultTypes.DM !== type) {

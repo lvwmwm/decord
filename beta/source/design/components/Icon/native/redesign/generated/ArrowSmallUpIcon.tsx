@@ -1,14 +1,14 @@
-// Module ID: 17414
-// Function ID: 17415
+// Module ID: 17470
+// Function ID: 17471
 // Name: ArrowSmallUpIcon
-// Dependencies: [19, 21, 575, 5730, 17415, 2]
+// Dependencies: [19, 21, 575, 5787, 17471, 2]
 // Exports: ArrowSmallUpIcon
 
-// Module 17414 (ArrowSmallUpIcon)
+// Module 17470 (ArrowSmallUpIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 17415 */;
+import BaseIconImage2 from "BaseIconImage" /* 5787 */;
+import AssetRegistry from "AssetRegistry" /* 17471 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

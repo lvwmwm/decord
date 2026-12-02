@@ -1,12 +1,12 @@
-// Module ID: 16037
-// Function ID: 16038
+// Module ID: 16094
+// Function ID: 16095
 // Name: ProfileCustomizationSettingScreenExperimentWrapper
-// Dependencies: [19, 21, 16038, 16039, 16083, 2]
+// Dependencies: [19, 21, 16095, 16096, 16140, 2]
 // Exports: default
 
-// Module 16037 (ProfileCustomizationSettingScreenExperimentWrapper)
+// Module 16094 (ProfileCustomizationSettingScreenExperimentWrapper)
 import Fragment from "Fragment" /* 21 */;
-import UserProfileMobileEditingRefreshExperiment from "UserProfileMobileEditingRefreshExperiment" /* 16038 */;
+import UserProfileMobileEditingRefreshExperiment from "UserProfileMobileEditingRefreshExperiment" /* 16095 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -15,5 +15,5 @@ const result = size.fileFinishedImporting("modules/user_settings/profiles/native
 
 export default function ProfileCustomizationSettingScreenExperimentWrapper() {
   const obj = UserProfileMobileEditingRefreshExperiment;
-  return jsx(importDefault(obj.useIsUserProfileEditingRefreshEnabled("ProfileCustomizationSettingScreenExperimentWrapper") ? 16039 : 16083), {});
+  return jsx(importDefault(obj.useIsUserProfileEditingRefreshEnabled("ProfileCustomizationSettingScreenExperimentWrapper") ? 16096 : 16140), {});
 };

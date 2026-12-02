@@ -1,8 +1,8 @@
-// Module ID: 6611
-// Function ID: 6612
+// Module ID: 6668
+// Function ID: 6669
 // Dependencies: [2]
 
-// Module 6611
+// Module 6668
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/trash_can_bubblegum.png.js");

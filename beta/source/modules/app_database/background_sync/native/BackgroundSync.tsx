@@ -1,32 +1,32 @@
-// Module ID: 19693
-// Function ID: 19694
+// Module ID: 19749
+// Function ID: 19750
 // Name: background_sync/BackgroundSync
-// Dependencies: [32, 5, 4897, 4893, 6933, 2120, 8255, 1071, 6928, 6884, 4915, 3, 1088, 510, 10780, 1380, 572, 1243, 1257, 4922, 1286, 4923, 11, 12, 8318, 8321, 8319, 17213, 8253, 1256, 8263, 2]
+// Dependencies: [32, 5, 4954, 4950, 6990, 2120, 8312, 1071, 6985, 6941, 4972, 3, 1088, 510, 10837, 1380, 572, 1243, 1257, 4979, 1286, 4980, 11, 12, 8375, 8378, 8376, 17270, 8310, 1256, 8320, 2]
 // Exports: backgroundSync
 
-// Module 19693 (background_sync/BackgroundSync)
+// Module 19749 (background_sync/BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import Storage4 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 4922 */;
-import modules_Messages from "modules/Messages" /* 8253 */;
-import GuildVersionsDefault from "GuildVersions" /* 8318 */;
-import KvCacheVersionDefault from "KvCacheVersion" /* 8319 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 8321 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 4979 */;
+import modules_Messages from "modules/Messages" /* 8310 */;
+import GuildVersionsDefault from "GuildVersions" /* 8375 */;
+import KvCacheVersionDefault from "KvCacheVersion" /* 8376 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 8378 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelRecord from "ChannelRecord" /* 4897 */;
+import ChannelRecord from "ChannelRecord" /* 4954 */;
 import "ChannelStore";
-import ReadStateStore from "ReadStateStore" /* 6933 */;
+import ReadStateStore from "ReadStateStore" /* 6990 */;
 import AppStateStore from "AppStateStore" /* 2120 */;
-import FileSystemStore from "FileSystemStore" /* 8255 */;
+import FileSystemStore from "FileSystemStore" /* 8312 */;
 import Constants from "Constants" /* 1071 */;
-import StickersStore from "StickersStore" /* 6928 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import EmojiStore from "EmojiStore" /* 6884 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import StickersStore from "StickersStore" /* 6985 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import EmojiStore from "EmojiStore" /* 6941 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import size from "module_2" /* 2 */;
 
 let c1, c11, c12, c21, c22, closure_13, config, readStatesByChannel;

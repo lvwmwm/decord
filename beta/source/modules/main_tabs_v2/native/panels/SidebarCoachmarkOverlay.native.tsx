@@ -1,13 +1,13 @@
-// Module ID: 17754
-// Function ID: 17755
+// Module ID: 17810
+// Function ID: 17811
 // Name: SidebarCoachmarkOverlay
-// Dependencies: [32, 19, 17, 1071, 21, 5623, 5624, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5680, 5681, 2]
 // Exports: SidebarCoachmarkOverlay
 
-// Module 17754 (SidebarCoachmarkOverlay)
+// Module 17810 (SidebarCoachmarkOverlay)
 import Constants from "Constants" /* 1071 */;
-import reactDefault from "react" /* 5623 */;
-import LayerContext from "LayerContext" /* 5624 */;
+import reactDefault from "react" /* 5680 */;
+import LayerContext from "LayerContext" /* 5681 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

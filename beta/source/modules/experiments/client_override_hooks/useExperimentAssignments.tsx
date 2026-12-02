@@ -1,13 +1,13 @@
-// Module ID: 12397
-// Function ID: 12398
+// Module ID: 12454
+// Function ID: 12455
 // Name: useExperimentAssignments
-// Dependencies: [32, 5661, 1247, 504, 5769, 2]
+// Dependencies: [32, 5718, 1247, 504, 5826, 2]
 // Exports: getExperimentServerAssignment, useExperimentAssignment, useExperimentServerAssignment
 
-// Module 12397 (useExperimentAssignments)
-import ExperimentManager from "ExperimentManager" /* 5769 */;
+// Module 12454 (useExperimentAssignments)
+import ExperimentManager from "ExperimentManager" /* 5826 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5661 */;
+import ExperimentStore from "ExperimentStore" /* 5718 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// Module ID: 5755
-// Function ID: 5756
+// Module ID: 5812
+// Function ID: 5813
 // Name: BrowserManager
-// Dependencies: [5, 17, 1380, 5756, 5757, 560, 1091, 5723, 1256, 2]
+// Dependencies: [5, 17, 1380, 5813, 5814, 560, 1091, 5780, 1256, 2]
 // Exports: browserManagerClearWebsiteData, browserManagerCloseBrowser, browserManagerOpenUrl, browserManagerSelectBrowser, getBrowserManagerIsChromeInstalled, getBrowserManagerSelectedBrowser, getIsInAppBrowserOpen, openPlayStoreInlineInstall, subscribeToIsInAppBrowserOpen, useBrowserManagerIsChromeInstalled, useBrowserManagerSelectedBrowser, useBrowserManagerSupportsInAppBrowser, useIsInAppBrowserOpen
 
-// Module 5755 (BrowserManager)
+// Module 5812 (BrowserManager)
 import react_native from "react-native" /* 17 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import LinkingDefault from "Linking" /* 5723 */;
-import react_native2 from "react-native" /* 5756 */;
-import react_nativeDefault2 from "react-native" /* 5757 */;
+import LinkingDefault from "Linking" /* 5780 */;
+import react_native2 from "react-native" /* 5813 */;
+import react_nativeDefault2 from "react-native" /* 5814 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import module_560 from "module_560" /* 560 */;

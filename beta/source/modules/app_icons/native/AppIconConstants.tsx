@@ -1,42 +1,42 @@
-// Module ID: 9659
-// Function ID: 9660
+// Module ID: 9716
+// Function ID: 9717
 // Name: AppIconConstants
-// Dependencies: [5069, 5070, 9660, 1112, 9661, 9662, 9663, 9664, 9665, 9666, 9667, 9668, 9669, 9670, 9671, 9672, 9673, 9674, 9675, 9676, 9677, 9678, 9679, 9680, 9681, 9682, 9683, 9684, 5074, 9685, 5072, 4664, 2]
+// Dependencies: [5126, 5127, 9717, 1112, 9718, 9719, 9720, 9721, 9722, 9723, 9724, 9725, 9726, 9727, 9728, 9729, 9730, 9731, 9732, 9733, 9734, 9735, 9736, 9737, 9738, 9739, 9740, 9741, 5131, 9742, 5129, 4702, 2]
 // Exports: getDefaultIcon, getIconById, getIcons, getOfficialAlternateIcons, isIconExpired
 
-// Module 9659 (AppIconConstants)
+// Module 9716 (AppIconConstants)
 import intl25 from "intl" /* 1112 */;
-import _modDef4664 from "module_4664" /* 4664 */;
-import AppIconTypes from "AppIconTypes" /* 5070 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5072 */;
-import HexagonCampaignPerkAvailability from "HexagonCampaignPerkAvailability" /* 5074 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9660 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9661 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 9662 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 9663 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 9664 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 9665 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 9666 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 9667 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 9668 */;
-import AssetRegistryDefault10 from "AssetRegistry" /* 9669 */;
-import AssetRegistryDefault11 from "AssetRegistry" /* 9670 */;
-import AssetRegistryDefault12 from "AssetRegistry" /* 9671 */;
-import AssetRegistryDefault13 from "AssetRegistry" /* 9672 */;
-import AssetRegistryDefault14 from "AssetRegistry" /* 9673 */;
-import AssetRegistryDefault15 from "AssetRegistry" /* 9674 */;
-import AssetRegistryDefault16 from "AssetRegistry" /* 9675 */;
-import AssetRegistryDefault17 from "AssetRegistry" /* 9676 */;
-import AssetRegistryDefault18 from "AssetRegistry" /* 9677 */;
-import AssetRegistryDefault19 from "AssetRegistry" /* 9678 */;
-import AssetRegistryDefault20 from "AssetRegistry" /* 9679 */;
-import AssetRegistryDefault21 from "AssetRegistry" /* 9680 */;
-import AssetRegistryDefault22 from "AssetRegistry" /* 9681 */;
-import AssetRegistryDefault23 from "AssetRegistry" /* 9682 */;
-import AssetRegistryDefault24 from "AssetRegistry" /* 9683 */;
-import AssetRegistryDefault25 from "AssetRegistry" /* 9684 */;
-import AssetRegistryDefault26 from "AssetRegistry" /* 9685 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5069 */;
+import _modDef4702 from "module_4702" /* 4702 */;
+import AppIconTypes from "AppIconTypes" /* 5127 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5129 */;
+import HexagonCampaignPerkAvailability from "HexagonCampaignPerkAvailability" /* 5131 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9717 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9718 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 9719 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 9720 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 9721 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 9722 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 9723 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 9724 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 9725 */;
+import AssetRegistryDefault10 from "AssetRegistry" /* 9726 */;
+import AssetRegistryDefault11 from "AssetRegistry" /* 9727 */;
+import AssetRegistryDefault12 from "AssetRegistry" /* 9728 */;
+import AssetRegistryDefault13 from "AssetRegistry" /* 9729 */;
+import AssetRegistryDefault14 from "AssetRegistry" /* 9730 */;
+import AssetRegistryDefault15 from "AssetRegistry" /* 9731 */;
+import AssetRegistryDefault16 from "AssetRegistry" /* 9732 */;
+import AssetRegistryDefault17 from "AssetRegistry" /* 9733 */;
+import AssetRegistryDefault18 from "AssetRegistry" /* 9734 */;
+import AssetRegistryDefault19 from "AssetRegistry" /* 9735 */;
+import AssetRegistryDefault20 from "AssetRegistry" /* 9736 */;
+import AssetRegistryDefault21 from "AssetRegistry" /* 9737 */;
+import AssetRegistryDefault22 from "AssetRegistry" /* 9738 */;
+import AssetRegistryDefault23 from "AssetRegistry" /* 9739 */;
+import AssetRegistryDefault24 from "AssetRegistry" /* 9740 */;
+import AssetRegistryDefault25 from "AssetRegistry" /* 9741 */;
+import AssetRegistryDefault26 from "AssetRegistry" /* 9742 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5126 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -66,7 +66,7 @@ let intl6;
 let intl7;
 let intl8;
 let intl9;
-const f96534 = (expiresAt) => {
+const f96744 = (expiresAt) => {
   let tmp = null != expiresAt.expiresAt;
   if (tmp) {
     const _Date = Date;
@@ -84,7 +84,7 @@ function getLimitedAlternateIcons() {
   if (obj.getHexagonCampaignPerkAvailabilityForCurrentUser(constants.APP_ICON, "AppIconConstants") === hasOwnProperty.HIDDEN) {
     items1 = [];
   } else {
-    const obj2 = { id: AppIconTypes.LimitedTimeAppIconIds.HEXAGON, iconSource: AssetRegistryDefault26, isPremium: tmp3Result.isHexagonCampaignPerkPremiumOnly(tmp5.APP_ICON), expiresAt, name: intl.string(_modDef4664.JC4Pii) };
+    const obj2 = { id: AppIconTypes.LimitedTimeAppIconIds.HEXAGON, iconSource: AssetRegistryDefault26, isPremium: tmp3Result.isHexagonCampaignPerkPremiumOnly(tmp5.APP_ICON), expiresAt, name: intl.string(_modDef4702.JC4Pii) };
     tmp3Result = HexagonCampaignUtils;
     intl = tmp3(1112).intl;
     items1 = [obj2];
@@ -190,14 +190,14 @@ export function isIconExpired(expiresAt) {
   return tmp;
 }
 export function getOfficialAlternateIcons() {
-  return items.filter(f96534);
+  return items.filter(f96744);
 }
 export { getLimitedAlternateIcons };
 export function getIcons() {
   let intl;
   const obj = { id: AppIconTypes.FreemiumAppIconIds.DEFAULT, iconSource: AssetRegistryDefault, name: intl.string(intl25.t.ANxkLy), isPremium: false };
   intl = intl25.intl;
-  items = [obj, ...items.filter(f96534), ...getLimitedAlternateIcons()];
+  items = [obj, ...items.filter(f96744), ...getLimitedAlternateIcons()];
   return items;
 }
 export function getIconById(currentAppIcon) {
@@ -207,7 +207,7 @@ export function getIconById(currentAppIcon) {
   let tmp = require;
   const obj = { id: AppIconTypes.FreemiumAppIconIds.DEFAULT, iconSource: AssetRegistryDefault, name: intl.string(intl25.t.ANxkLy), isPremium: false };
   intl = intl25.intl;
-  items = [obj, ...items.filter(f96534), ...getLimitedAlternateIcons()];
+  items = [obj, ...items.filter(f96744), ...getLimitedAlternateIcons()];
   let found = items.find((id) => id.id === closure_0);
   if (null == found) {
     const obj2 = { id: AppIconTypes.FreemiumAppIconIds.DEFAULT, iconSource: AssetRegistryDefault, name: intl2.string(intl25.t.ANxkLy), isPremium: false };

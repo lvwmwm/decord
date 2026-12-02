@@ -1,14 +1,14 @@
-// Module ID: 19790
-// Function ID: 19791
+// Module ID: 19846
+// Function ID: 19847
 // Name: FramePanelUtils
-// Dependencies: [6937, 6938, 5670, 504, 2]
+// Dependencies: [6994, 6995, 5727, 504, 2]
 // Exports: isFramePanelFullscreen, useIsActivityPanelFullscreen
 
-// Module 19790 (FramePanelUtils)
+// Module 19846 (FramePanelUtils)
 import get_initialized from "get initialized" /* 504 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5670 */;
-import FramesConstants from "FramesConstants" /* 6938 */;
-import FramesStore from "FramesStore" /* 6937 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5727 */;
+import FramesConstants from "FramesConstants" /* 6995 */;
+import FramesStore from "FramesStore" /* 6994 */;
 import size from "module_2" /* 2 */;
 
 const asLaunched = FramesConstants.asLaunched;

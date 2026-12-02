@@ -1,17 +1,17 @@
-// Module ID: 12935
-// Function ID: 12936
+// Module ID: 12992
+// Function ID: 12993
 // Name: useTraitPickerOptions
-// Dependencies: [19, 1388, 12629, 6445, 6398, 504, 2110, 6766, 6767, 6443, 1112, 2]
+// Dependencies: [19, 1388, 12686, 6502, 6455, 504, 2110, 6823, 6824, 6500, 1112, 2]
 // Exports: getTraitOptionStatus, useTraitPickerOptions
 
-// Module 12935 (useTraitPickerOptions)
+// Module 12992 (useTraitPickerOptions)
 import intl2 from "intl" /* 1112 */;
-import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6398 */;
-import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6445 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6766 */;
+import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6455 */;
+import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6502 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6823 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
-import CheckpointStore from "CheckpointStore" /* 12629 */;
+import CheckpointStore from "CheckpointStore" /* 12686 */;
 import size from "module_2" /* 2 */;
 
 let closure_4, closure_5, earnedCount, totalCount;
@@ -34,11 +34,11 @@ export function getTraitOptionStatus(isSavedOption) {
     if (rarity === CheckpointTraitRarity.CheckpointTraitRarity.NITRO) {
       let UNLOCKED;
       if (!tmp) {
-        UNLOCKED = tmp5(6445).CheckpointTraitOptionStatus.NITRO_LOCKED;
+        UNLOCKED = tmp5(6502).CheckpointTraitOptionStatus.NITRO_LOCKED;
       }
       LOCKED = UNLOCKED;
     }
-    UNLOCKED = tmp5(6445).CheckpointTraitOptionStatus.UNLOCKED;
+    UNLOCKED = tmp5(6502).CheckpointTraitOptionStatus.UNLOCKED;
   }
   return LOCKED;
 }

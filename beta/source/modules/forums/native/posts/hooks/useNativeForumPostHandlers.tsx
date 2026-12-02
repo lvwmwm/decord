@@ -1,31 +1,31 @@
-// Module ID: 10738
-// Function ID: 10739
+// Module ID: 10795
+// Function ID: 10796
 // Name: useNativeForumPostHandlers
-// Dependencies: [19, 5259, 4893, 4986, 1388, 8120, 10739, 1071, 1111, 5626, 38, 5660, 7097, 1381, 8930, 8998, 8805, 1380, 5260, 5261, 8117, 6127, 5229, 10740, 9093, 9090, 2]
+// Dependencies: [19, 5316, 4950, 5043, 1388, 8177, 10796, 1071, 1111, 5683, 38, 5717, 7154, 1381, 8987, 9055, 8862, 1380, 5317, 5318, 8174, 6184, 5286, 10797, 9150, 9147, 2]
 // Exports: default
 
-// Module 10738 (useNativeForumPostHandlers)
+// Module 10795 (useNativeForumPostHandlers)
 import _modDef38 from "module_38" /* 38 */;
 import ThreadConstants from "ThreadConstants" /* 1111 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import ChatInputUtils from "ChatInputUtils" /* 5229 */;
-import HapticUtils from "HapticUtils" /* 5260 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5261 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 5626 */;
-import useChannelName from "useChannelName" /* 5660 */;
-import transitionToChannel from "transitionToChannel" /* 6127 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7097 */;
-import Tracking from "Tracking" /* 8117 */;
-import openMediaModal from "openMediaModal" /* 8805 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 9090 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 9093 */;
+import ChatInputUtils from "ChatInputUtils" /* 5286 */;
+import HapticUtils from "HapticUtils" /* 5317 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5318 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 5683 */;
+import useChannelName from "useChannelName" /* 5717 */;
+import transitionToChannel from "transitionToChannel" /* 6184 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 7154 */;
+import Tracking from "Tracking" /* 8174 */;
+import openMediaModal from "openMediaModal" /* 8862 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 9147 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 9150 */;
 import react from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5259 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import ActionSheetStore from "ActionSheetStore" /* 5316 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
 import UserStore from "UserStore" /* 1388 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8120 */;
-import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 10739 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8177 */;
+import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 10796 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -36,7 +36,7 @@ let closure_14;
 let map1;
 let tmp2;
 let unpackModuleId;
-const showLongPressForumPostActionSheetDefault = tmp2(10740);
+const showLongPressForumPostActionSheetDefault = tmp2(10797);
 ({ AnalyticsObjectTypes: unpackModuleId, AnalyticsPages: closure_12, AnalyticsSections: map1, EMPTY_STRING_SNOWFLAKE_ID: closure_14 } = Constants);
 let closure_15 = ThreadConstants.OpenThreadAnalyticsLocations;
 let size = size_mod;
@@ -48,7 +48,7 @@ export default function useNativeForumPostHandlers(threadId) {
   if (NORMAL === undefined) {
     let tmp = threadId;
     let tmp2 = dependencyMap;
-    NORMAL = threadId(5626).ReactionTypes.NORMAL;
+    NORMAL = threadId(5683).ReactionTypes.NORMAL;
   }
   const items = [threadId];
   const items1 = [threadId];

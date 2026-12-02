@@ -1,23 +1,23 @@
-// Module ID: 13024
-// Function ID: 13025
+// Module ID: 13081
+// Function ID: 13082
 // Name: AppLauncherNativeUtils
-// Dependencies: [19, 4893, 1388, 1501, 1071, 7074, 6014, 5696, 13025, 8185, 2119, 8182, 2109, 10089, 1414, 12154, 9754, 13030, 7516, 5260, 2]
+// Dependencies: [19, 4950, 1388, 1501, 1071, 7131, 6071, 5753, 13082, 8242, 2119, 8239, 2109, 10146, 1414, 12211, 9811, 13087, 7573, 5317, 2]
 // Exports: getAppLauncherIconSource, getInitialOptionValues, handleApplicationCommandSelected, handleApplicationSelected, handleViewAllSelected, useHandleActivityItemSelected, useLogAppLauncherEmptyStateView
 
-// Module 13024 (AppLauncherNativeUtils)
+// Module 13081 (AppLauncherNativeUtils)
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import AssetRegistryDefault from "AssetRegistry" /* 2109 */;
 import Server from "Server" /* 2119 */;
-import HapticUtils from "HapticUtils" /* 5260 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7074 */;
-import ApplicationCommandActionCreatorsAll from "ApplicationCommandActionCreators" /* 8182 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8185 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 10089 */;
-import FrecencySection from "FrecencySection" /* 13025 */;
+import HapticUtils from "HapticUtils" /* 5317 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7131 */;
+import ApplicationCommandActionCreatorsAll from "ApplicationCommandActionCreators" /* 8239 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8242 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 10146 */;
+import FrecencySection from "FrecencySection" /* 13082 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
 import UserStore from "UserStore" /* 1388 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;
 import size from "module_2" /* 2 */;
@@ -54,9 +54,9 @@ export function handleApplicationSelected(entrypoint) {
   const APPLICATION_COMMAND_SECTION_SELECTED = AnalyticEvents.APPLICATION_COMMAND_SECTION_SELECTED;
   AppAnalyticsUtils;
   if (application.id === BuiltInSectionId.BUILT_IN) {
-    APP = tmp(5696).ApplicationCommandTriggerSections.BUILT_IN;
+    APP = tmp(5753).ApplicationCommandTriggerSections.BUILT_IN;
   } else {
-    APP = tmp(5696).ApplicationCommandTriggerSections.APP;
+    APP = tmp(5753).ApplicationCommandTriggerSections.APP;
   }
   id = application.id;
   if (id == null) {

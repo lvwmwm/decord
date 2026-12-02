@@ -1,9 +1,9 @@
-// Module ID: 5760
-// Function ID: 5761
+// Module ID: 5817
+// Function ID: 5818
 // Name: MobileNativeUpdateConstants
 // Dependencies: [2170, 1380, 1381, 1379, 2]
 
-// Module 5760 (MobileNativeUpdateConstants)
+// Module 5817 (MobileNativeUpdateConstants)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import URLUtilsDefault from "URLUtils" /* 1381 */;
 import module_2170 from "module_2170" /* 2170 */;

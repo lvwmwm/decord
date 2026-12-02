@@ -1,16 +1,16 @@
-// Module ID: 10368
-// Function ID: 10369
+// Module ID: 10425
+// Function ID: 10426
 // Name: actions/BoostingActionCreators
-// Dependencies: [5, 10369, 10370, 2180, 1071, 1286, 572, 5793, 2]
+// Dependencies: [5, 10426, 10427, 2180, 1071, 1286, 572, 5850, 2]
 // Exports: applyToGuild, cancelGuildBoostSlot, fetchAppliedBoostsCooldown, fetchAppliedGuildBoostsForGuild, fetchAppliedGuildBoostsForUser, unapplyFromGuild, uncancelGuildBoostSlot
 
-// Module 10368 (actions/BoostingActionCreators)
+// Module 10425 (actions/BoostingActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AppliedGuildBoostRecord from "AppliedGuildBoostRecord" /* 10369 */;
-import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 10370 */;
+import AppliedGuildBoostRecord from "AppliedGuildBoostRecord" /* 10426 */;
+import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 10427 */;
 import SubscriptionStore from "SubscriptionStore" /* 2180 */;
 import size from "module_2" /* 2 */;
 

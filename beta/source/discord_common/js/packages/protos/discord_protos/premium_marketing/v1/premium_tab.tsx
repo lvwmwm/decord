@@ -1,13 +1,13 @@
-// Module ID: 9173
-// Function ID: 9174
+// Module ID: 9230
+// Function ID: 9231
 // Name: premium_tab
-// Dependencies: [32, 1197, 9170, 9174, 9175, 2]
+// Dependencies: [32, 1197, 9227, 9231, 9232, 2]
 
-// Module 9173 (premium_tab)
+// Module 9230 (premium_tab)
 import _mod1197 from "module_1197" /* 1197 */;
-import localized_string from "localized_string" /* 9170 */;
-import theme_aware_asset from "theme_aware_asset" /* 9174 */;
-import tab_gradient_colors from "tab_gradient_colors" /* 9175 */;
+import localized_string from "localized_string" /* 9227 */;
+import theme_aware_asset from "theme_aware_asset" /* 9231 */;
+import tab_gradient_colors from "tab_gradient_colors" /* 9232 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

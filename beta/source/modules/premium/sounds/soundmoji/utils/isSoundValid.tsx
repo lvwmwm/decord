@@ -1,15 +1,15 @@
-// Module ID: 7088
-// Function ID: 7089
+// Module ID: 7145
+// Function ID: 7146
 // Name: isSoundValid
-// Dependencies: [4893, 4976, 1388, 6926, 1082, 2175, 2]
+// Dependencies: [4950, 5033, 1388, 6983, 1082, 2175, 2]
 // Exports: default
 
-// Module 7088 (isSoundValid)
+// Module 7145 (isSoundValid)
 import Constants from "Constants" /* 1082 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
-import SoundboardConstants from "SoundboardConstants" /* 6926 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import SoundboardConstants from "SoundboardConstants" /* 6983 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 

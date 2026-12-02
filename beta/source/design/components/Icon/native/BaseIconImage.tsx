@@ -1,13 +1,13 @@
-// Module ID: 5730
-// Function ID: 5731
+// Module ID: 5787
+// Function ID: 5788
 // Name: BaseIconImage
-// Dependencies: [19, 21, 5608, 5731, 2]
+// Dependencies: [19, 21, 5665, 5788, 2]
 // Exports: BaseIconImage
 
-// Module 5730 (BaseIconImage)
+// Module 5787 (BaseIconImage)
 import Fragment from "Fragment" /* 21 */;
-import useToken from "useToken" /* 5608 */;
-import FastImageDefault from "FastImage" /* 5731 */;
+import useToken from "useToken" /* 5665 */;
+import FastImageDefault from "FastImage" /* 5788 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

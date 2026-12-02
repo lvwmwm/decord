@@ -1,215 +1,93 @@
 // Module ID: 5413
 // Function ID: 5414
-// Dependencies: []
-// Exports: addInsets, gestureToPressableEvent, gestureTouchToPressableEvent, isTouchWithinInset, numberAsInset, viewCenterToPressableEvent
+// Dependencies: [5385, 5394, 5390, 5392, 5364]
+// Exports: updateHandlers
 
 // Module 5413
-function touchDataToPressEvent(arg0, arg1, arg2) {
+import handlerIDToTag from "handlerIDToTag" /* 5364 */;
+import ALLOWED_PROPS from "ALLOWED_PROPS" /* 5385 */;
+import react_nativeDefault from "react-native" /* 5390 */;
+import selectProperties from "selectProperties" /* 5392 */;
 
+const require = globalThis.__r;
+let _require;
+
+
+export function updateHandlers(attachedGestures, prepare, arg2) {
+  let num;
+  _require = attachedGestures;
+  let closure_1 = arg2;
+  prepare.prepare();
+  for (let num = 0; num < arg2.length; num = num + 1) {
+    let tmp2 = attachedGestures.attachedGestures[num];
+    let tmp3 = _require;
+    let tmp4 = attachedGestures;
+    let obj = require("ALLOWED_PROPS");
+    let result = obj.checkGestureCallbacksForWorklets(tmp2);
+    let tmp6 = num;
+    if (arg2[num].handlerTag !== tmp2.handlerTag) {
+      ({ handlerTag: arg2[num].handlerTag, handlerTag: arg2[num].handlers.handlerTag } = tmp2);
+    }
+  }
+  attachedGestures = attachedGestures.attachedGestures;
+  attachedGestures.hasExternalRelations = true;
+  let obj2 = require("ghQueueMicrotask");
+  obj2.ghQueueMicrotask(() => {
+    let arr2;
+    if (attachedGestures.isMounted) {
+      let arr = attachedGestures;
+      if (attachedGestures === tmp.attachedGestures) {
+        let tmp25 = closure_1;
+        let tmp23 = arr.length !== closure_1.length;
+        let num = 0;
+        let tmp24 = tmp23;
+        if (0 < closure_1.length) {
+          do {
+            let tmp3 = attachedGestures[num];
+            arr2 = closure_1;
+            let tmp4 = tmp3.handlers.gestureId !== closure_1[num].handlers.gestureId;
+            let flag = tmp23;
+            let tmp2 = attachedGestures;
+            if (tmp4) {
+              let tmp6 = arr2[num].shouldUseReanimated || tmp3.shouldUseReanimated;
+              tmp4 = tmp6;
+            }
+            if (tmp4) {
+              flag = true;
+            }
+            tmp3.config = arr2[num].config;
+            tmp3.handlers = arr2[num].handlers;
+            let tmp9 = react_nativeDefault;
+            let setGestureHandlerConfig = tmp9.setGestureHandlerConfig;
+            let handlerTag = tmp3.handlerTag;
+            let obj = selectProperties;
+            let result = setGestureHandlerConfig(handlerTag, obj.filterConfig(tmp3.config, ALLOWED_PROPS.ALLOWED_PROPS));
+            let tmp16 = react_nativeDefault;
+            let configureRelations = tmp16.configureRelations;
+            let handlerTag2 = tmp3.handlerTag;
+            let obj2 = ALLOWED_PROPS;
+            let configureRelationsResult = configureRelations(handlerTag2, obj2.extractGestureRelations(tmp3));
+            let obj3 = handlerIDToTag;
+            let registerHandlerResult = obj3.registerHandler(tmp3.handlerTag, tmp3, tmp3.config.testId);
+            num = num + 1;
+            tmp23 = flag;
+            tmp24 = flag;
+            tmp25 = arr2;
+            arr = tmp2;
+          } while (num < arr2.length);
+        }
+        const obj4 = ALLOWED_PROPS;
+        attachedGestures.hasExternalRelations = obj4.hasExternalRelations(tmp25);
+        const tmp26 = attachedGestures;
+        if (attachedGestures.animatedHandlers) {
+          if (tmp24) {
+            const found = arr.filter((shouldUseReanimated) => shouldUseReanimated.shouldUseReanimated);
+            tmp26.animatedHandlers.value = found.map((handlers) => handlers.handlers);
+          }
+        }
+        const obj5 = selectProperties;
+        const result1 = obj5.scheduleFlushOperations();
+      }
+    }
+  });
 }
-
-export const addInsets = (left, left2) => {
-  let num3;
-  let num4;
-  let num5;
-  let num6;
-  let num7;
-  let num8;
-  let num = left.left;
-  if (num == null) {
-    num = 0;
-  }
-  let num2 = left2.left;
-  if (num2 == null) {
-    num2 = 0;
-  }
-  const rect = { left: num + num2, right: num3 + num4, top: num5 + num6, bottom: num7 + num8 };
-  num3 = left.right;
-  if (num3 == null) {
-    num3 = 0;
-  }
-  num4 = left2.right;
-  if (num4 == null) {
-    num4 = 0;
-  }
-  num5 = left.top;
-  if (num5 == null) {
-    num5 = 0;
-  }
-  num6 = left2.top;
-  if (num6 == null) {
-    num6 = 0;
-  }
-  num7 = left.bottom;
-  if (num7 == null) {
-    num7 = 0;
-  }
-  num8 = left2.bottom;
-  if (num8 == null) {
-    num8 = 0;
-  }
-  return rect;
-};
-export const gestureToPressableEvent = (handlerTag) => {
-  let items;
-  let items1;
-  let obj3;
-  const timestamp = Date.now();
-  const obj = { identifier: handlerTag.handlerTag, locationX: handlerTag.x, locationY: handlerTag.y, pageX: handlerTag.absoluteX, pageY: handlerTag.absoluteY, target: 0, timestamp, touches: [], changedTouches: [] };
-  const obj2 = { nativeEvent: obj3 };
-  obj3 = { touches: items, changedTouches: items1, identifier: obj.identifier, locationX: handlerTag.x, locationY: handlerTag.y, pageX: handlerTag.absoluteX, pageY: handlerTag.absoluteY, target: 0, timestamp, force: "Boolean" };
-  items = [obj];
-  items1 = [obj];
-  return obj2;
-};
-export const gestureTouchToPressableEvent = (handlerTag) => {
-  let allTouches1;
-  let changedTouches;
-  let num;
-  let num2;
-  let num3;
-  let num4;
-  const timestamp = Date.now();
-  const nativeEvent = {
-    touches: allTouches1.map((item) => {
-      if (typeof touchDataToPressEvent === "function") {
-        const obj = { identifier: null, locationX: null, locationY: null, pageX: null, pageY: null, target: 0, timestamp: tmp, touches: [], changedTouches: [] };
-        ({ id: obj.identifier, x: obj.locationX, y: obj.locationY, absoluteX: obj.pageX, absoluteY: obj.pageY } = item);
-        return obj;
-      } else {
-        throw new TypeError("Trying to call a non-function");
-      }
-    }),
-    changedTouches: changedTouches.map((item) => {
-      if (typeof touchDataToPressEvent === "function") {
-        const obj = { identifier: null, locationX: null, locationY: null, pageX: null, pageY: null, target: 0, timestamp: tmp, touches: [], changedTouches: [] };
-        ({ id: obj.identifier, x: obj.locationX, y: obj.locationY, absoluteX: obj.pageX, absoluteY: obj.pageY } = item);
-        return obj;
-      } else {
-        throw new TypeError("Trying to call a non-function");
-      }
-    }),
-    identifier: handlerTag.handlerTag,
-    locationX: num,
-    locationY: num2,
-    pageX: num3,
-    pageY: num4,
-    target: 0,
-    timestamp,
-    force: "Boolean"
-  };
-  allTouches1 = handlerTag.allTouches;
-  changedTouches = handlerTag.changedTouches;
-  const allTouches = handlerTag.allTouches;
-  const atResult = allTouches.at(0);
-  num = undefined;
-  if (atResult != null) {
-    num = atResult.x;
-  }
-  if (num == null) {
-    num = -1;
-  }
-  const allTouches2 = handlerTag.allTouches;
-  const atResult1 = allTouches2.at(0);
-  num2 = undefined;
-  if (atResult1 != null) {
-    num2 = atResult1.y;
-  }
-  if (num2 == null) {
-    num2 = -1;
-  }
-  const allTouches3 = handlerTag.allTouches;
-  const atResult2 = allTouches3.at(0);
-  num3 = undefined;
-  if (atResult2 != null) {
-    num3 = atResult2.absoluteX;
-  }
-  if (num3 == null) {
-    num3 = -1;
-  }
-  const allTouches4 = handlerTag.allTouches;
-  const atResult3 = allTouches4.at(0);
-  num4 = undefined;
-  if (atResult3 != null) {
-    num4 = atResult3.absoluteY;
-  }
-  if (num4 == null) {
-    num4 = -1;
-  }
-  return { nativeEvent };
-};
-export const isTouchWithinInset = (width, right, locationX) => {
-  let num;
-  if (locationX != null) {
-    num = locationX.locationX;
-  }
-  if (num == null) {
-    num = 0;
-  }
-  let num2 = right.right;
-  if (num2 == null) {
-    num2 = 0;
-  }
-  let tmp = num < num2 + width.width;
-  if (tmp) {
-    let num3;
-    if (locationX != null) {
-      num3 = locationX.locationY;
-    }
-    if (num3 == null) {
-      num3 = 0;
-    }
-    let num4 = right.bottom;
-    if (num4 == null) {
-      num4 = 0;
-    }
-    tmp = num3 < num4 + width.height;
-  }
-  if (tmp) {
-    let num5;
-    if (locationX != null) {
-      num5 = locationX.locationX;
-    }
-    if (num5 == null) {
-      num5 = 0;
-    }
-    let num6 = right.left;
-    if (num6 == null) {
-      num6 = 0;
-    }
-    tmp = num5 > -num6;
-  }
-  if (tmp) {
-    let num7;
-    if (locationX != null) {
-      num7 = locationX.locationY;
-    }
-    if (num7 == null) {
-      num7 = 0;
-    }
-    let num8 = right.top;
-    if (num8 == null) {
-      num8 = 0;
-    }
-    tmp = num7 > -num8;
-  }
-  return tmp;
-};
-export const numberAsInset = (left) => {
-  const rect = { left, right: left, top: left, bottom: left };
-  return rect;
-};
-export const viewCenterToPressableEvent = (width) => {
-  let items;
-  let items1;
-  let obj3;
-  const timestamp = Date.now();
-  const result = width.width / 2;
-  const result1 = width.height / 2;
-  const obj = { identifier: 0, locationX: result, locationY: result1, pageX: -1, pageY: -1, target: 0, timestamp, touches: [], changedTouches: [] };
-  const obj2 = { nativeEvent: obj3 };
-  obj3 = { touches: items, changedTouches: items1, identifier: 0, locationX: result, locationY: result1, pageX: -1, pageY: -1, target: 0, timestamp, force: "JSON" };
-  items = [obj];
-  items1 = [obj];
-  return obj2;
-};

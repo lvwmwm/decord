@@ -1,14 +1,14 @@
-// Module ID: 18242
-// Function ID: 18243
+// Module ID: 18298
+// Function ID: 18299
 // Name: useSoundboardConfig
-// Dependencies: [19, 4893, 2133, 504, 18243, 10415, 1112, 2]
+// Dependencies: [19, 4950, 2133, 504, 18299, 10472, 1112, 2]
 // Exports: default
 
-// Module 18242 (useSoundboardConfig)
-import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 10415 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18243 */;
+// Module 18298 (useSoundboardConfig)
+import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 10472 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18299 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
 import MediaEngineStore from "MediaEngineStore" /* 2133 */;
 import size from "module_2" /* 2 */;
 
@@ -22,7 +22,7 @@ export default function useSoundboardConfig(arg0, analyticsSource) {
   let closure_0;
   let deaf;
   let stringResult;
-  const f114725 = () => {
+  const f114941 = () => {
     const tmp = canChannelUseSoundboardDefault;
     return tmp(ChannelStore.getChannel(closure_0));
   };
@@ -59,9 +59,9 @@ export default function useSoundboardConfig(arg0, analyticsSource) {
         const result = showSoundboardSoundPickerActionSheet(obj);
       }
     }, items1);
-    const obj2 = { visible: flag, handlePress: callback, disabled: stateFromStores || !react.useMemo(f114725, items2), disabledAccessibilityHint: stringResult };
+    const obj2 = { visible: flag, handlePress: callback, disabled: stateFromStores || !react.useMemo(f114941, items2), disabledAccessibilityHint: stringResult };
     stringResult = undefined;
-    stateFromStores || !react.useMemo(f114725, items2);
+    stateFromStores || !react.useMemo(f114941, items2);
     if (stateFromStores) {
       const intl = tmp(1112).intl;
       stringResult = intl.string(tmp(1112).t.X1lQli);

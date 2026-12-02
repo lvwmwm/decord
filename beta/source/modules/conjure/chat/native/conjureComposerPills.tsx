@@ -1,19 +1,19 @@
-// Module ID: 18866
-// Function ID: 18867
+// Module ID: 18922
+// Function ID: 18923
 // Name: conjureComposerPills
-// Dependencies: [32, 17, 1388, 18540, 10664, 5100, 18710, 1112, 4246, 12443, 2]
+// Dependencies: [32, 17, 1388, 18596, 10721, 5157, 18766, 1112, 4284, 12500, 2]
 // Exports: conjureFilePillIcon, conjurePillNodes, conjurePillText, conjureUserPillLabel, decodeConjurePills, encodeConjurePills
 
-// Module 18866 (conjureComposerPills)
+// Module 18922 (conjureComposerPills)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import UserUtils from "UserUtils" /* 5100 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10664 */;
-import ChatInputParser from "ChatInputParser" /* 12443 */;
+import _modDef4284 from "module_4284" /* 4284 */;
+import UserUtils from "UserUtils" /* 5157 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10721 */;
+import ChatInputParser from "ChatInputParser" /* 12500 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserStore from "UserStore" /* 1388 */;
-import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 18540 */;
+import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 18596 */;
 import size from "module_2" /* 2 */;
 
 let map, set;
@@ -67,7 +67,7 @@ export function conjureUserPillLabel(id) {
 export function decodeConjurePills(draft) {
   map = new Map();
   let obj = {
-    text: draft.replace(map(18710).CONJURE_ANY_MENTION, (raw, arg1, arg2) => {
+    text: draft.replace(map(18766).CONJURE_ANY_MENTION, (raw, arg1, arg2) => {
       let combined;
       let uri;
       if (null != arg1) {
@@ -87,7 +87,7 @@ export function decodeConjurePills(draft) {
         }
         if (combined == null) {
           const intl = intl2.intl;
-          combined = intl.string(_modDef4246.ff9Q4C);
+          combined = intl.string(_modDef4284.ff9Q4C);
         }
       }
       const combined1 = "\u2060" + combined;

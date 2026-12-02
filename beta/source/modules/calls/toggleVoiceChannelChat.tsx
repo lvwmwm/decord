@@ -1,14 +1,14 @@
-// Module ID: 15945
-// Function ID: 15946
+// Module ID: 16002
+// Function ID: 16003
 // Name: toggleVoiceChannelChat
-// Dependencies: [4893, 5852, 6934, 6130, 2]
+// Dependencies: [4950, 5909, 6991, 6187, 2]
 // Exports: toggleVoiceChannelChat
 
-// Module 15945 (toggleVoiceChannelChat)
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6130 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+// Module 16002 (toggleVoiceChannelChat)
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6187 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6991 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/calls/toggleVoiceChannelChat.tsx");

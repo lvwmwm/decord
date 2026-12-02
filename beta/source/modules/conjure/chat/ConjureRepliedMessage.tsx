@@ -1,10 +1,10 @@
-// Module ID: 18680
-// Function ID: 18681
+// Module ID: 18736
+// Function ID: 18737
 // Name: ConjureRepliedMessage
 // Dependencies: [2]
 // Exports: repliedMessagesById
 
-// Module 18680 (ConjureRepliedMessage)
+// Module 18736 (ConjureRepliedMessage)
 import size from "module_2" /* 2 */;
 
 let map, set;

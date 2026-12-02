@@ -1,13 +1,13 @@
-// Module ID: 18696
-// Function ID: 18697
+// Module ID: 18752
+// Function ID: 18753
 // Name: ConjureBotPermissionsTip
-// Dependencies: [5, 19, 21, 11471, 18697, 10080, 1112, 4246, 18701, 2]
+// Dependencies: [5, 19, 21, 11528, 18753, 10137, 1112, 4284, 18757, 2]
 
-// Module 18696 (ConjureBotPermissionsTip)
+// Module 18752 (ConjureBotPermissionsTip)
 import Fragment from "Fragment" /* 21 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import ConjureTipHintDefault from "ConjureTipHint" /* 18697 */;
-import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 18701 */;
+import _modDef4284 from "module_4284" /* 4284 */;
+import ConjureTipHintDefault from "ConjureTipHint" /* 18753 */;
+import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 18757 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ function BotPermissionsHint(projectId) {
   let closure_1;
   let closure_2;
   projectId = projectId.projectId;
-  dependencyMap = react.useContext(projectId(11471).ConjurePublishActionContext);
+  dependencyMap = react.useContext(projectId(11528).ConjurePublishActionContext);
   ConjureTipHintDefault;
   const intl = projectId(1112).intl;
   const format = intl.format;
@@ -27,7 +27,7 @@ function BotPermissionsHint(projectId) {
       return closure_1(...arguments);
     }
   };
-  const v0S9HY8 = _modDef4246["0S9HY8"];
+  const v0S9HY8 = _modDef4284["0S9HY8"];
   importDefault = _asyncToGenerator(async (arg0, value) => {
     let v3;
     if (projectId === 2) {
@@ -76,7 +76,7 @@ function BotPermissionsHint(projectId) {
       }
     }
   });
-  return <tmp icon={projectId(10080).ShieldIcon}>{format(v0S9HY8, obj2)}</tmp>;
+  return <tmp icon={projectId(10137).ShieldIcon}>{format(v0S9HY8, obj2)}</tmp>;
 }
 const jsx = Fragment.jsx;
 let obj = {

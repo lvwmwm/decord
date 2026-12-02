@@ -1,19 +1,19 @@
-// Module ID: 13202
-// Function ID: 13203
+// Module ID: 13259
+// Function ID: 13260
 // Name: ChatInputActionButton
-// Dependencies: [19, 17, 21, 5044, 575, 5608, 6153, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5665, 6210, 2]
 
-// Module 13202 (ChatInputActionButton)
+// Module 13259 (ChatInputActionButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5608 */;
+import useToken from "useToken" /* 5665 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let tmp;
-const Pressables = tmp(6153);
+const Pressables = tmp(6210);
 const StyleSheet = react_native.StyleSheet;
 const jsx = Fragment.jsx;
 let closure_5 = createStyles.createStyles((height, marginHorizontal) => {

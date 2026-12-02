@@ -1,12 +1,12 @@
-// Module ID: 13923
-// Function ID: 13924
+// Module ID: 13980
+// Function ID: 13981
 // Name: useMaybeFetchTieredTenureBadgeData
-// Dependencies: [1388, 504, 9822, 5605, 6310, 2]
+// Dependencies: [1388, 504, 9879, 5662, 6367, 2]
 // Exports: useMaybeFetchTieredTenureBadgeData
 
-// Module 13923 (useMaybeFetchTieredTenureBadgeData)
-import useMountEffectDefault from "useMountEffect" /* 5605 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6310 */;
+// Module 13980 (useMaybeFetchTieredTenureBadgeData)
+import useMountEffectDefault from "useMountEffect" /* 5662 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6367 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 

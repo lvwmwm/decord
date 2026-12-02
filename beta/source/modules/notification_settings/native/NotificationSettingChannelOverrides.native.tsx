@@ -1,23 +1,23 @@
-// Module ID: 20347
-// Function ID: 20348
+// Module ID: 20405
+// Function ID: 20406
 // Name: NotificationSettingChannelOverrides
-// Dependencies: [32, 19, 17, 4897, 7469, 4986, 1388, 1071, 21, 5044, 575, 504, 5619, 7470, 5660, 6989, 1112, 5053, 7406, 6145, 6156, 7097, 11357, 7407, 1187, 11606, 7412, 2]
+// Dependencies: [32, 19, 17, 4954, 7526, 5043, 1388, 1071, 21, 5101, 575, 504, 5676, 7527, 5717, 7046, 1112, 5110, 7463, 6202, 6213, 7154, 11414, 7464, 1187, 11663, 7469, 2]
 
-// Module 20347 (NotificationSettingChannelOverrides)
+// Module 20405 (NotificationSettingChannelOverrides)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import ChannelRecord from "ChannelRecord" /* 4897 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
-import getFlattedChannelListDefault from "getFlattedChannelList" /* 7470 */;
+import ChannelRecord from "ChannelRecord" /* 4954 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5110 */;
+import getFlattedChannelListDefault from "getFlattedChannelList" /* 7527 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7469 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7526 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

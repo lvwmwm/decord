@@ -1,18 +1,18 @@
-// Module ID: 13933
-// Function ID: 13934
+// Module ID: 13990
+// Function ID: 13991
 // Name: Header
-// Dependencies: [19, 17, 21, 5044, 5253, 5731, 1112, 5051, 13934, 13935, 5635, 2]
+// Dependencies: [19, 17, 21, 5101, 5310, 5788, 1112, 5108, 13991, 13992, 5692, 2]
 // Exports: default
 
-// Module 13933 (Header)
+// Module 13990 (Header)
 import react_native from "react-native" /* 17 */;
 import intl3 from "intl" /* 1112 */;
-import shared from "shared" /* 5051 */;
-import useThemeDefault from "useTheme" /* 5253 */;
-import FastImageDefault from "FastImage" /* 5731 */;
+import shared from "shared" /* 5108 */;
+import useThemeDefault from "useTheme" /* 5310 */;
+import FastImageDefault from "FastImage" /* 5788 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -40,13 +40,13 @@ export default function Header(style) {
   const tmp5 = hasOwnProperty;
   const tmp6 = View;
   if (obj3.isThemeDark(tmp4)) {
-    tmp2Result = tmp2(13934);
+    tmp2Result = tmp2(13991);
   } else {
-    tmp2Result = tmp2(13935);
+    tmp2Result = tmp2(13992);
   }
   items1 = [React3(tmp8, obj2), ];
   const obj4 = { style: tmp.headerText, variant: "body-md/medium", color: "mobile-text-heading-primary", children: intl2.string(intl3.t.SD5MJW) };
-  const Text = tmp9(5635).Text;
+  const Text = tmp9(5692).Text;
   intl2 = tmp9(1112).intl;
   items1[1] = React3(Text, obj4);
   return tmp5(tmp6, obj);

@@ -1,21 +1,21 @@
-// Module ID: 8321
-// Function ID: 8322
+// Module ID: 8378
+// Function ID: 8379
 // Name: NonGuildVersions
-// Dependencies: [5, 5077, 3, 8314, 12, 4922, 1088, 2]
+// Dependencies: [5, 5134, 3, 8371, 12, 4979, 1088, 2]
 
-// Module 8321 (NonGuildVersions)
+// Module 8378 (NonGuildVersions)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 4922 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 4979 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
-import isCacheEnabled from "isCacheEnabled" /* 8314 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
+import isCacheEnabled from "isCacheEnabled" /* 8371 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3, guildId;
 
-const f93616 = () => {
+const f93823 = () => {
   let obj = DatabaseDaosDefault;
   const databaseResult = obj.database();
   if (databaseResult != null) {
@@ -54,7 +54,7 @@ class NonGuildVersions {
     if (obj.isCacheEnabled()) {
       const addChangeListener = SelectedGuildStore.addChangeListener;
       let obj2 = _modDef12;
-      addChangeListener(obj2.throttle(f93616, 10 * DurationsDefault.Millis.SECOND));
+      addChangeListener(obj2.throttle(f93823, 10 * DurationsDefault.Millis.SECOND));
     }
     return obj3;
   }
@@ -171,7 +171,7 @@ obj.actions = {
 if (isCacheEnabled.isCacheEnabled()) {
   let addChangeListener = SelectedGuildStore.addChangeListener;
   const importDefaultResult1 = _modDef12;
-  addChangeListener(importDefaultResult1.throttle(f93616, 10 * DurationsDefault.Millis.SECOND));
+  addChangeListener(importDefaultResult1.throttle(f93823, 10 * DurationsDefault.Millis.SECOND));
 }
 let result = size.fileFinishedImporting("modules/app_database/modules/NonGuildVersions.tsx");
 

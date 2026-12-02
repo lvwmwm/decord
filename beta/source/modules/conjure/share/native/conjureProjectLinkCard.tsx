@@ -1,22 +1,22 @@
-// Module ID: 12005
-// Function ID: 12006
+// Module ID: 12062
+// Function ID: 12063
 // Name: conjureProjectLinkCard
-// Dependencies: [109, 5045, 2166, 4893, 1388, 6935, 12004, 12006, 11465, 12007, 12010, 9080, 12011, 2]
+// Dependencies: [109, 5102, 2166, 4950, 1388, 6992, 12061, 12063, 11522, 12064, 12067, 9137, 12068, 2]
 // Exports: conjureProjectLinkCardKey
 
-// Module 12005 (conjureProjectLinkCard)
-import ConjureProjectStore2 from "ConjureProjectStore" /* 6935 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 9080 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12006 */;
-import conjureSharedProjectCoverTargetDefault from "conjureSharedProjectCoverTarget" /* 12007 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
-import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 12011 */;
+// Module 12062 (conjureProjectLinkCard)
+import ConjureProjectStore2 from "ConjureProjectStore" /* 6992 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 9137 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12063 */;
+import conjureSharedProjectCoverTargetDefault from "conjureSharedProjectCoverTarget" /* 12064 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12067 */;
+import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 12068 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
 import UserStore from "UserStore" /* 1388 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12004 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12061 */;
 import size from "module_2" /* 2 */;
 
 const ConjureProjectStore = ConjureProjectStore2;
@@ -90,7 +90,7 @@ function readConjureProjectLinkCard(applicationId, ticket, memo2) {
                 }
                 ticketValid = status.ticketValid || canRemixProject(project);
                 if (ticketValid) {
-                  const tmp11Result = tmp11(11465);
+                  const tmp11Result = tmp11(11522);
                   ticketValid = tmp11Result.isConjureMobileEnabled("ConjureProjectLinkCard");
                 }
                 const tmp16 = conjureSharedProjectCoverTargetDefault(applicationId, project, memo2);

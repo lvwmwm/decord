@@ -1,23 +1,23 @@
-// Module ID: 11565
-// Function ID: 11566
+// Module ID: 11622
+// Function ID: 11623
 // Name: ConjureAppChannelSheetHeader
-// Dependencies: [19, 21, 5044, 6116, 575, 11566, 5635, 11572, 2]
+// Dependencies: [19, 21, 5101, 6173, 575, 11623, 5692, 11629, 2]
 // Exports: default
 
-// Module 11565 (ConjureAppChannelSheetHeader)
+// Module 11622 (ConjureAppChannelSheetHeader)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import Stack_Stack from "Stack/Stack" /* 6116 */;
-import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 11566 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import Stack_Stack from "Stack/Stack" /* 6173 */;
+import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 11623 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c3;
 let closure_4;
 let tmp4;
-const ConjureCreatorBylineDefault = tmp4(11572);
+const ConjureCreatorBylineDefault = tmp4(11629);
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
 let closure_5 = createStyles.createStyles({ details: { flex: 1 } });
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/native/ConjureAppChannelSheetHeader.tsx");

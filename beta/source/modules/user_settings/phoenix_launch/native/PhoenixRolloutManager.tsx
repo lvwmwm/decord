@@ -1,148 +1,229 @@
-// Module ID: 19874
-// Function ID: 19875
+// Module ID: 19930
+// Function ID: 19931
 // Name: PhoenixRolloutManager
-// Dependencies: [5, 502, 3, 17397, 17399, 17398, 17396, 7476, 2]
+// Dependencies: [5, 13452, 502, 3, 17455, 17453, 19931, 7533, 2]
 
-// Module 19874 (PhoenixRolloutManager)
+// Module 19930 (PhoenixRolloutManager)
 import LoggerDefault from "Logger" /* 3 */;
-import react_nativeDefault from "react-native" /* 17397 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 17453 */;
+import LaunchClient from "LaunchClient" /* 17455 */;
+import PhoenixRolloutExperiment from "PhoenixRolloutExperiment" /* 19931 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
+import MultiAccountStore from "MultiAccountStore" /* 13452 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 
-let c2, c4, c5, closure_2, id;
+const PhoenixRolloutExperimentDefault = PhoenixRolloutExperiment;
+let closure_4;
 
-let obj = function _applyPhoenixRollout() {
-  obj = _asyncToGenerator(async (arg0, value) => {
-    let closure_0;
-    let obj4;
-    let obj7;
-    if (c3 === 2) {
-      c3 = 3;
+function withTimeout() {
+  return obj(...arguments);
+}
+let obj = function _withTimeout() {
+  obj = _asyncToGenerator(async function(arg0, value) {
+    let closure_0 = arg0;
+    let closure_1 = value;
+    if (c6 === 2) {
+      c6 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
+    } else if (tmp2 === 3) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj5 = { value, done: true };
-        return obj5;
+        const obj2 = { value, done: true };
+        return obj2;
       } else {
         return { value: "JSON", done: "JSON" };
       }
     } else {
+      let c5;
       try {
-        let tmp;
-        let hasPhoenix;
-        let client;
-        let forcedClient;
-        c3 = 2;
-        if (0 === c2) {
+        let c1;
+        c6 = 2;
+        if (0 === c3) {
           if (arg0 === 1) {
-            c3 = 3;
+            c6 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c3 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
+            c6 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
           } else {
-            let closure_1 = tmp4;
-            tmp = undefined;
-            hasPhoenix = undefined;
-            client = undefined;
-            forcedClient = undefined;
-            if (null != react_nativeDefault) {
-              id = id.getId();
-              if (null != id) {
-                if ("" !== id) {
-                  c2 = 1;
-                  c3 = 1;
-                  const obj8 = { value: obj7.getState(), done: false };
-                  obj7 = react_nativeDefault;
-                  return obj8;
-                }
-              }
-            }
+            let closure_2 = tmp3;
+            closure_0 = closure_1;
+            c1 = undefined;
+            const self = this;
+            const self2 = this;
+            const promise = new Promise((arg0, arg1) => {
+              closure_0 = arg1;
+              const timeout = setTimeout(() => {
+                const error = new Error("" + closure_2_0 + " timed out");
+                return closure_0(error);
+              }, 5000);
+            });
+            c5 = 1;
+            const items = [closure_0, promise];
+            c3 = 2;
+            c6 = 1;
+            const obj4 = { value: Promise.race(items), done: false };
+            return obj4;
           }
-        } else if (1 === c2) {
-          if (arg0 === 1) {
-            c3 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c3 = 3;
-            const obj9 = { value, done: true };
-            return obj9;
-          } else {
-            tmp = value;
-            hasPhoenix = tmp.hasPhoenix;
-            client = tmp.client;
-            const tmp37 = hasPhoenix;
-            if (tmp37) {
-              const obj2 = closure_129_1(closure_129_2[4]);
-              forcedClient = obj2.getConfig({ location: "PhoenixRolloutManager" }).forcedClient;
-              let tmp14 = null != forcedClient;
-              if (tmp14) {
-                const obj3 = closure_129_0(closure_129_2[5]);
-                tmp14 = forcedClient !== obj3.toLaunchClient(client);
-              }
-              if (tmp14) {
-                c2 = 2;
-                c3 = 1;
-                const obj10 = { value: obj4.storeLaunchClient(forcedClient), done: false };
-                obj4 = closure_129_0(closure_129_2[6]);
-                return obj10;
-              }
-            }
-          }
+        } else if (1 === c3) {
+          c5 = 0;
+          const _clearTimeout3 = clearTimeout;
+          clearTimeout(c1);
+          throw closure_4;
         } else if (arg0 === 1) {
-          c3 = 3;
+          c6 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c3 = 3;
+          c5 = 0;
+          const _clearTimeout2 = clearTimeout;
+          clearTimeout(c1);
+          c6 = 3;
+          const obj5 = { value, done: true };
+          return obj5;
+        } else {
+          c5 = 0;
+          const _clearTimeout = clearTimeout;
+          clearTimeout(c1);
+          c6 = 3;
           obj = { value, done: true };
           return obj;
-        } else if (!value) {
-          closure_129_5.error("The launch switch was not stored");
         }
-        c3 = 3;
-        return { value: "JSON", done: "JSON" };
-      } catch (tmp30) {
-        c3 = 3;
-        throw tmp30;
+      } catch (tmp19) {
+        closure_4 = tmp19;
+        if (0 === c5) {
+          c6 = 3;
+          throw tmp19;
+        } else {
+          c3 = 1;
+        }
       }
     }
   });
   return obj(...arguments);
 };
-let closure_5 = new LoggerDefault("PhoenixRolloutManager");
-const tmp2 = new LoggerDefault("PhoenixRolloutManager");
-class PhoenixRolloutManager extends AutomaticLifecycleManager {
-  constructor() {
-    const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
-    applyArgumentsResult.actions = { POST_CONNECTION_OPEN: applyArgumentsResult.handlePostConnectionOpen };
-    return applyArgumentsResult;
-  }
-  handlePostConnectionOpen() {
-    return (async (arg0, value) => {
-      function applyPhoenixRollout() {
-        return closure_1_6(...arguments);
+function refreshAfterFailure() {
+  return obj(...arguments);
+}
+obj = function _refreshAfterFailure() {
+  obj = _asyncToGenerator(async (arg0, value) => {
+    let obj2;
+    if (c5 === 2) {
+      c5 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj3 = { value, done: true };
+        return obj3;
+      } else {
+        return { value: "JSON", done: "JSON" };
       }
+    } else {
+      let c3;
+      try {
+        let closure_0;
+        c5 = 2;
+        if (0 === c4) {
+          if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            let closure_1 = tmp;
+            closure_0 = tmp4;
+            c3 = 1;
+            c4 = 2;
+            c5 = 1;
+            const obj5 = { value: withTimeout(obj2.refreshPhoenixLaunchState(), "getState"), done: false };
+            obj2 = PhoenixLaunchState;
+            return obj5;
+          }
+        } else {
+          if (1 === c4) {
+            c3 = 0;
+            closure_0 = closure_2;
+            closure_129_6.error("Unable to refresh the launch state", closure_0);
+          } else if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c3 = 0;
+            c5 = 3;
+            obj = { value, done: true };
+            return obj;
+          } else {
+            c3 = 0;
+          }
+          c5 = 3;
+          return { value: "JSON", done: "JSON" };
+        }
+      } catch (tmp15) {
+        closure_2 = tmp15;
+        if (0 === c3) {
+          c5 = 3;
+          throw tmp15;
+        } else {
+          c4 = 1;
+        }
+      }
+    }
+  });
+  return obj(...arguments);
+};
+function isCurrentUser(shouldShowWishlistTab) {
+  return AuthenticationStore.getId() === shouldShowWishlistTab;
+}
+function trackClientStarted(id, arg1) {
+  LEGACY = arg1;
+  if (arg1 == null) {
+    LEGACY = LaunchClient.LaunchClient.LEGACY;
+  }
+  let tmp3 = LEGACY === LEGACY;
+  if (tmp3) {
+    obj = PhoenixRolloutExperiment;
+    tmp3 = obj.getPhoenixRolloutConfig(id, PhoenixRolloutManager_str).forcedClient === arg1;
+  }
+  if (tmp3) {
+    const obj2 = PhoenixRolloutExperimentDefault;
+    const config = obj2.getConfig({ location: "client_started" });
+    let closure_0 = id;
+    const users = MultiAccountStore.getUsers();
+    const tmp7 = importDefault;
+    if (users.every((id) => id.id === closure_0)) {
+      const tmp7Result = tmp7(19931);
+      const config1 = tmp7Result.getConfig({ location: "client_started_single_account" });
+    }
+  }
+}
+obj = function _applyReevaluation() {
+  obj = _asyncToGenerator(async (arg0, version) => {
+    version = arg0;
+    let c4 = 0;
+    let c5 = 0;
+    return (async (arg0, value) => {
+      let obj5;
       if (c5 === 2) {
         c5 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
+      } else if (tmp4 === 3) {
         if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
-          const obj2 = { value, done: true };
-          return obj2;
+          return { value, done: true };
         } else {
           return { value: "JSON", done: "JSON" };
         }
       } else {
-        let c3;
         try {
-          let closure_0;
+          let tmp7;
           c5 = 2;
           if (0 === c4) {
             if (arg0 === 1) {
@@ -150,47 +231,319 @@ class PhoenixRolloutManager extends AutomaticLifecycleManager {
               throw value;
             } else if (arg0 === 2) {
               c5 = 3;
-              const obj3 = { value, done: true };
-              return obj3;
+              return { value, done: true };
             } else {
-              let closure_1 = tmp;
-              closure_0 = tmp4;
-              c3 = 1;
-              c4 = 2;
-              c5 = 1;
-              const obj4 = { value: applyPhoenixRollout(), done: false };
-              return obj4;
+              closure_3 = tmp;
+              closure_2 = tmp2;
+              tmp7 = version;
+              if (null != version) {
+                tmp7 = tmp21;
+                if (version > version.version) {
+                  c4 = 1;
+                  c5 = 1;
+                  const obj4 = { value: withTimeout(obj5.resetPhoenixRollout(version), "resetRollout"), done: false };
+                  obj5 = PhoenixLaunchState;
+                  return obj4;
+                }
+              }
             }
-          } else {
-            if (1 === c4) {
-              c3 = 0;
-              closure_0 = closure_2;
-              closure_129_5.error("Unable to apply the Phoenix rollout", closure_0);
-            } else if (arg0 === 1) {
+          } else if (1 === tmp5) {
+            if (arg0 === 1) {
               c5 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c3 = 0;
               c5 = 3;
-              obj = { value, done: true };
-              return obj;
+              return { value, done: true };
+            } else if (value) {
+              tmp7 = { ownerId: null, client: null, version };
+              const obj7 = { ownerId: null, client: null, version };
             } else {
-              c3 = 0;
+              closure_131_6.error("The rollout reset was not stored");
+              c4 = 2;
+              c5 = 1;
+              const obj8 = { value: closure_131_11(), done: false };
+              return obj8;
             }
+          } else if (arg0 === 1) {
             c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            return { value, done: true };
+          } else {
+            tmp7 = version;
+          }
+          c5 = 3;
+          return { value: tmp7, done: true };
+        } catch (tmp17) {
+          c5 = 3;
+          throw tmp17;
+        }
+      }
+    })();
+  });
+  return obj(...arguments);
+};
+obj = function _applyPhoenixRollout() {
+  obj = _asyncToGenerator(async (arg0, value) => {
+    let c0;
+    let c1;
+    let c2;
+    let closure_2;
+    let obj4;
+    let obj9;
+    function applyReevaluation() {
+      return closure_1_15(...arguments);
+    }
+    function hasOwnerLeft(ownerId, c0) {
+      closure_0 = ownerId;
+      closure_1 = c0;
+      obj = users;
+      users = users.getUsers();
+      let someResult = users.some((id) => id.id === closure_1);
+      if (someResult) {
+        const validUsers = obj.getValidUsers();
+        someResult = !validUsers.some((id) => id.id === closure_0);
+      }
+      return someResult;
+    }
+    let closure_0 = arg0;
+    if (1 === c3) {
+      if (arg0 === 1) {
+        let c4 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c4 = 3;
+        const obj5 = { value, done: true };
+        return obj5;
+      } else if (closure_130_13(c0)) {
+        c3 = 2;
+        c4 = 1;
+        const obj6 = { value: closure_130_9(obj9.refreshPhoenixLaunchState(), "getState"), done: false };
+        obj9 = closure_130_0(closure_130_2[5]);
+        return obj6;
+      }
+    } else {
+      let closure_3;
+      if (2 === c3) {
+        if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 3;
+          const obj7 = { value, done: true };
+          return obj7;
+        } else {
+          closure_3 = value;
+          if (null != closure_3) {
+            if (closure_3.hasPhoenix) {
+              if (closure_130_13(c0)) {
+                closure_130_14(c0, c1);
+                c3 = 3;
+                c4 = 1;
+                const obj8 = { value: applyReevaluation(closure_3.rollout, c2), done: false };
+                return obj8;
+              }
+            }
+          }
+        }
+      } else if (3 === c3) {
+        if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 3;
+          const obj10 = { value, done: true };
+          return obj10;
+        } else {
+          let users = value;
+          if (closure_130_13(c0)) {
+            if (users.ownerId === c0) {
+              if (users.client === c1) {
+                c4 = 3;
+                return { value: "JSON", done: "JSON" };
+              }
+            } else if (null != users.ownerId) {
+              if (!hasOwnerLeft(users.ownerId, c0)) {
+                c4 = 3;
+                return { value: "JSON", done: "JSON" };
+              }
+            }
+            let tmp24 = null;
+            if (null != c1) {
+              tmp24 = null;
+              if (c1 !== closure_3.client) {
+                tmp24 = c1;
+              }
+            }
+            let closure_5 = tmp24;
+            c3 = 4;
+            c4 = 1;
+            const obj11 = { value: closure_130_9(obj4.storePhoenixRollout(c0, c1, closure_5), "setRollout"), done: false };
+            obj4 = closure_130_0(closure_130_2[5]);
+            return obj11;
+          }
+        }
+      } else if (4 === c3) {
+        if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 3;
+          const obj12 = { value, done: true };
+          return obj12;
+        } else if (!value) {
+          closure_130_6.error("The rollout owner was not stored");
+          c3 = 5;
+          c4 = 1;
+          const obj13 = { value: closure_130_11(), done: false };
+          return obj13;
+        }
+      } else if (arg0 === 1) {
+        c4 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c4 = 3;
+        obj = { value, done: true };
+        return obj;
+      }
+    }
+    await "JSON";
+    ({ userId: c0, forcedClient: c1, v: c2 } = closure_0);
+    return "formatToPlainString";
+  });
+  return obj(...arguments);
+};
+obj = function _applyAfter() {
+  obj = _asyncToGenerator(async (value, arg1) => {
+    let closure_1 = arg1;
+    let c6 = 0;
+    let c7 = 0;
+    let c5 = 0;
+    return (async (arg0, value) => {
+      function applyPhoenixRollout() {
+        return closure_1_16(...arguments);
+      }
+      if (c7 === 2) {
+        c7 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
+        } else {
+          return { value: "JSON", done: "JSON" };
+        }
+      } else {
+        try {
+          c7 = 2;
+          if (0 === c6) {
+            if (arg0 === 1) {
+              c7 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c7 = 3;
+              return { value, done: true };
+            } else {
+              closure_3 = tmp;
+              closure_2 = tmp10;
+              value = closure_1;
+              c6 = 1;
+              c7 = 1;
+              return { value, done: false };
+            }
+          } else if (1 === c6) {
+            if (arg0 === 1) {
+              c7 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c7 = 3;
+              return { value, done: true };
+            } else {
+              c5 = 1;
+              c6 = 4;
+              c7 = 1;
+              const obj6 = { value: applyPhoenixRollout(value), done: false };
+              return obj6;
+            }
+          } else if (2 === c6) {
+            c5 = 0;
+            closure_1 = closure_4;
+            closure_131_6.error("Unable to apply the Phoenix rollout", closure_1);
+            c6 = 3;
+            c7 = 1;
+            const obj7 = { value: closure_131_11(), done: false };
+            return obj7;
+          } else {
+            if (3 === c6) {
+              if (arg0 === 1) {
+                c7 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c7 = 3;
+                return { value, done: true };
+              }
+            } else if (arg0 === 1) {
+              c7 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 0;
+              c7 = 3;
+              return { value, done: true };
+            } else {
+              c5 = 0;
+            }
+            c7 = 3;
             return { value: "JSON", done: "JSON" };
           }
-        } catch (tmp12) {
-          closure_2 = tmp12;
-          if (0 === c3) {
-            c5 = 3;
-            throw tmp12;
+        } catch (tmp17) {
+          closure_4 = tmp17;
+          if (0 === c5) {
+            c7 = 3;
+            throw tmp17;
           } else {
-            c4 = 1;
+            c6 = 2;
           }
         }
       }
     })();
+  });
+  return obj(...arguments);
+};
+function enqueuePhoenixRollout() {
+  function applyAfter() {
+    return obj(...arguments);
+  }
+  try {
+    const id = AuthenticationStore.getId();
+    if (null != id) {
+      if ("" !== id) {
+        obj = { userId: id };
+        const obj2 = PhoenixRolloutExperiment;
+        const merged = Object.assign(obj2.getPhoenixRolloutConfig(tmp3, PhoenixRolloutManager_str));
+        closure_17 = applyAfter(closure_17, obj);
+        return closure_17;
+      }
+    }
+    return closure_17;
+  } catch (tmp13) {
+    logger.error("Unable to read the Phoenix rollout", tmp13);
+  }
+}
+const tmp2 = new LoggerDefault("PhoenixRolloutManager");
+const logger = tmp2;
+const PhoenixRolloutManager_str = "PhoenixRolloutManager";
+let LEGACY = LaunchClient.LaunchClient.LEGACY;
+let closure_17 = Promise.resolve();
+class PhoenixRolloutManager extends AutomaticLifecycleManager {
+  constructor() {
+    const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
+    applyArgumentsResult.actions = { POST_CONNECTION_OPEN: applyArgumentsResult.handlePostConnectionOpen };
+    return applyArgumentsResult;
+  }
+  handlePostConnectionOpen() {
+    return enqueuePhoenixRollout();
   }
 }
 const prototype = PhoenixRolloutManager.prototype;

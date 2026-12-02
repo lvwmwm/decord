@@ -1,28 +1,28 @@
-// Module ID: 14458
-// Function ID: 14459
+// Module ID: 14515
+// Function ID: 14516
 // Name: transformEmbeds
-// Dependencies: [17, 1071, 8850, 8849, 6778, 14459, 14460, 1380, 8822, 6404, 1112, 1089, 14426, 4866, 8812, 8817, 6826, 14461, 2]
+// Dependencies: [17, 1071, 8907, 8906, 6835, 14516, 14517, 1380, 8879, 6461, 1112, 1089, 14483, 4923, 8869, 8874, 6883, 14518, 2]
 // Exports: default
 
-// Module 14458 (transformEmbeds)
+// Module 14515 (transformEmbeds)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import intl6 from "intl" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import DateUtils from "DateUtils" /* 4866 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6404 */;
-import EmbedUtils from "EmbedUtils" /* 6778 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6826 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8812 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8817 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8849 */;
-import sanitizeMediaDimension from "sanitizeMediaDimension" /* 8850 */;
-import MarkupParsers from "MarkupParsers" /* 14426 */;
-import utils from "utils" /* 14459 */;
-import isConjureProjectLinkEmbedDefault from "isConjureProjectLinkEmbed" /* 14460 */;
-import NativeChatCapabilities from "NativeChatCapabilities" /* 14461 */;
+import DateUtils from "DateUtils" /* 4923 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6461 */;
+import EmbedUtils from "EmbedUtils" /* 6835 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6883 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8869 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8874 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8879 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8906 */;
+import sanitizeMediaDimension from "sanitizeMediaDimension" /* 8907 */;
+import MarkupParsers from "MarkupParsers" /* 14483 */;
+import utils from "utils" /* 14516 */;
+import isConjureProjectLinkEmbedDefault from "isConjureProjectLinkEmbed" /* 14517 */;
+import NativeChatCapabilities from "NativeChatCapabilities" /* 14518 */;
 import size from "module_2" /* 2 */;
 
 let borderLeftColor, type;
@@ -195,7 +195,7 @@ export default function transformEmbeds(arg0) {
                               }
                               ({ proxyURL: proxyURL4, url: url4 } = type.video);
                               let tmp49 = url4;
-                              const isWebPlayerVideoUrl = tmp3(6404).isWebPlayerVideoUrl;
+                              const isWebPlayerVideoUrl = tmp3(6461).isWebPlayerVideoUrl;
                               MediaFormatTesters;
                               if (null != proxyURL4) {
                                 tmp49 = url4;
@@ -252,7 +252,7 @@ export default function transformEmbeds(arg0) {
                       if (null != type.url) {
                         let parseEmbedTitleMarkup;
                         if ("" !== type.url) {
-                          parseEmbedTitleMarkup = tmp3(14426).parseEmbedTitleMarkupWithoutLinks;
+                          parseEmbedTitleMarkup = tmp3(14483).parseEmbedTitleMarkupWithoutLinks;
                         }
                         if (type.type === MessageEmbedTypes.RICH) {
                           let rawTitle;
@@ -364,14 +364,14 @@ export default function transformEmbeds(arg0) {
                             tmp82 = closure_13(mapped2);
                           }
                           const obj12 = { type: ExplicitMediaRedactionModels.ObscuredMediaTypes.Embed, media: type };
-                          const getMediaObscuredReasonFromBitmask = tmp3(8812).getMediaObscuredReasonFromBitmask;
+                          const getMediaObscuredReasonFromBitmask = tmp3(8869).getMediaObscuredReasonFromBitmask;
                           ObscuredMediaUtils;
                           let isMediaScanPendingResult = !closure_10;
                           const mediaObscuredReasonFromBitmask = getMediaObscuredReasonFromBitmask(obj12, closure_9);
                           const tmp87 = closure_9;
                           if (!closure_10) {
                             const obj13 = { type: ExplicitMediaRedactionModels.ObscuredMediaTypes.Embed, media: type };
-                            const isMediaScanPending = tmp3(8812).isMediaScanPending;
+                            const isMediaScanPending = tmp3(8869).isMediaScanPending;
                             ObscuredMediaUtils;
                             isMediaScanPendingResult = isMediaScanPending(obj13, tmp87);
                           }
@@ -422,7 +422,7 @@ export default function transformEmbeds(arg0) {
                         }
                         rawTitle = type.rawTitle;
                       }
-                      parseEmbedTitleMarkup = tmp3(14426).parseEmbedTitleMarkup;
+                      parseEmbedTitleMarkup = tmp3(14483).parseEmbedTitleMarkup;
                     }
                     let tmp27 = null == tmp25;
                     if (!tmp27) {

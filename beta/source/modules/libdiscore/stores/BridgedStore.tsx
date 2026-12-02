@@ -1,11 +1,11 @@
-// Module ID: 4920
-// Function ID: 4921
+// Module ID: 4977
+// Function ID: 4978
 // Name: BridgedStore
-// Dependencies: [4921, 2]
+// Dependencies: [4978, 2]
 // Exports: ensureValidMode
 
-// Module 4920 (BridgedStore)
-import FluxApi from "FluxApi" /* 4921 */;
+// Module 4977 (BridgedStore)
+import FluxApi from "FluxApi" /* 4978 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/libdiscore/stores/BridgedStore.tsx");

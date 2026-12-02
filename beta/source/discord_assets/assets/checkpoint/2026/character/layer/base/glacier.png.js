@@ -1,8 +1,8 @@
-// Module ID: 6459
-// Function ID: 6460
+// Module ID: 6516
+// Function ID: 6517
 // Dependencies: [2]
 
-// Module 6459
+// Module 6516
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/base/glacier.png.js");

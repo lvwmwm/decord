@@ -1,10 +1,10 @@
-// Module ID: 20041
-// Function ID: 20042
+// Module ID: 20098
+// Function ID: 20099
 // Name: GuildSettingsModalTieredExpressionSlots
-// Dependencies: [19, 1071, 21, 6116, 575, 12, 6141, 6145, 1112, 7162, 2]
+// Dependencies: [19, 1071, 21, 6173, 575, 12, 6198, 6202, 1112, 7219, 2]
 // Exports: default
 
-// Module 20041 (GuildSettingsModalTieredExpressionSlots)
+// Module 20098 (GuildSettingsModalTieredExpressionSlots)
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

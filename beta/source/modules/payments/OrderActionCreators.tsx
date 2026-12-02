@@ -1,18 +1,18 @@
-// Module ID: 7601
-// Function ID: 7602
+// Module ID: 7658
+// Function ID: 7659
 // Name: OrderActionCreators
-// Dependencies: [5, 7600, 1071, 3, 5795, 7602, 1112, 2452, 1286, 5809, 2]
+// Dependencies: [5, 7657, 1071, 3, 5852, 7659, 1112, 2471, 1286, 5866, 2]
 // Exports: fetchOrderEntitlementsWithRetry, getOrder, signOrder
 
-// Module 7601 (OrderActionCreators)
+// Module 7658 (OrderActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import _modDef2452 from "module_2452" /* 2452 */;
-import BillingError2 from "BillingError" /* 5795 */;
-import OrderConstants from "OrderConstants" /* 7600 */;
-import OrderSigningErrors from "OrderSigningErrors" /* 7602 */;
+import _modDef2471 from "module_2471" /* 2471 */;
+import BillingError2 from "BillingError" /* 5852 */;
+import OrderConstants from "OrderConstants" /* 7657 */;
+import OrderSigningErrors from "OrderSigningErrors" /* 7659 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ let c11, c12, c7, closure_10, closure_4, error;
 
 let SPENDING_LIMIT_REACHED;
 let SPENDING_LIMIT_WILL_EXCEED;
-const f91760 = (reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED;
+const f91967 = (reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED;
 function isOrderShape(obj) {
   return null != obj && typeof obj === "object" && "id" in obj && "status" in obj;
 }
@@ -46,7 +46,7 @@ function getOrderSigningConstraintsError(status) {
                 const unsatisfied_constraints = body2.unsatisfied_constraints;
                 let someResult;
                 if (unsatisfied_constraints != null) {
-                  someResult = unsatisfied_constraints.some(f91760);
+                  someResult = unsatisfied_constraints.some(f91967);
                 }
                 let orderSigningError = null;
                 if (someResult) {
@@ -642,7 +642,7 @@ class OrderSigningFailedWithConstraintsError extends BillingError {
     unsatisfied_constraints = unsatisfied_constraints.unsatisfied_constraints;
     let someResult;
     if (unsatisfied_constraints != null) {
-      someResult = unsatisfied_constraints.some(f91760);
+      someResult = unsatisfied_constraints.some(f91967);
     }
     let orderSigningError = null;
     if (someResult) {
@@ -695,9 +695,9 @@ class OrderSigningOrderChangedError extends OrderSigningFailedWithConstraintsErr
     const intl = intl2.intl;
     const string = intl.string;
     if (true === someResult) {
-      vfMgld = _modDef2452.vfMgld;
+      vfMgld = _modDef2471.vfMgld;
     } else {
-      vfMgld = _modDef2452["Wq++Jf"];
+      vfMgld = _modDef2471["Wq++Jf"];
     }
     tmp4.message = string(vfMgld);
     return tmp4;

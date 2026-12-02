@@ -1,14 +1,14 @@
-// Module ID: 4969
-// Function ID: 4970
+// Module ID: 5026
+// Function ID: 5027
 // Name: GuildRoleSubscriptionsStore
-// Dependencies: [4970, 4971, 504, 38, 572, 2]
+// Dependencies: [5027, 5028, 504, 38, 572, 2]
 
-// Module 4969 (GuildRoleSubscriptionsStore)
+// Module 5026 (GuildRoleSubscriptionsStore)
 import _modDef38 from "module_38" /* 38 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CreatorMonetizationReviewConstants from "CreatorMonetizationReviewConstants" /* 4970 */;
-import SecondaryIndexMap from "SecondaryIndexMap" /* 4971 */;
+import CreatorMonetizationReviewConstants from "CreatorMonetizationReviewConstants" /* 5027 */;
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5028 */;
 import size from "module_2" /* 2 */;
 
 let closure_10, closure_11, closure_12, closure_7, closure_9;

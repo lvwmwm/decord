@@ -1,12 +1,12 @@
-// Module ID: 5717
-// Function ID: 5718
+// Module ID: 5774
+// Function ID: 5775
 // Name: makeDateFormatter
-// Dependencies: [4869, 1196, 5715, 5718, 2170, 2]
+// Dependencies: [4926, 1196, 5772, 5775, 2170, 2]
 // Exports: default
 
-// Module 5717 (makeDateFormatter)
+// Module 5774 (makeDateFormatter)
 import _modDef2170 from "module_2170" /* 2170 */;
-import SystemDateFormatter from "SystemDateFormatter" /* 5715 */;
+import SystemDateFormatter from "SystemDateFormatter" /* 5772 */;
 import size from "module_2" /* 2 */;
 
 function defaultMeridiem(arg0, arg1, arg2) {
@@ -40,12 +40,12 @@ function getLocaleData() {
   let weekdays;
   let weekdaysMin;
   let weekdaysShort;
-  const f88862 = (arg0, arg1) => {
+  const f89069 = (arg0, arg1) => {
     let closure_0 = arg0;
     const obj = { [closure_1_0]: () => closure_0 };
     return closure_2(obj, arg1);
   };
-  const f88863 = (arg0) => weekdaysMin[arg0];
+  const f89070 = (arg0) => weekdaysMin[arg0];
   let obj = _modDef2170;
   const _config = obj.localeData()._config;
   ({ months, monthsShort, weekdays, weekdaysShort, weekdaysMin, meridiem } = _config);
@@ -60,7 +60,7 @@ function getLocaleData() {
   if (typeof months === "function") {
     const tmpResult = _modDef2170;
     let closure_2 = months.bind(tmpResult.localeData());
-    fn = f88862;
+    fn = f89069;
   } else {
     const _Array = Array;
     let format = months;
@@ -68,14 +68,14 @@ function getLocaleData() {
       format = months.format;
     }
     months = format;
-    fn = f88863;
+    fn = f89070;
   }
   month = "month";
   const obj2 = { months: fn, monthsShort: fn2, weekdays: fn3, weekdaysShort: fn4, weekdaysMin: fn5, meridiem, ordinal, longDateFormat, longFormatters: [], week };
   if (typeof monthsShort === "function") {
     const tmpResult5 = _modDef2170;
     closure_2 = monthsShort.bind(tmpResult5.localeData());
-    fn2 = f88862;
+    fn2 = f89069;
   } else {
     const _Array2 = Array;
     let format2 = monthsShort;
@@ -83,13 +83,13 @@ function getLocaleData() {
       format2 = monthsShort.format;
     }
     monthsShort = format2;
-    fn2 = f88863;
+    fn2 = f89070;
   }
   let day = "day";
   if (typeof weekdays === "function") {
     const tmpResult6 = _modDef2170;
     closure_2 = weekdays.bind(tmpResult6.localeData());
-    fn3 = f88862;
+    fn3 = f89069;
   } else {
     const _Array3 = Array;
     let format3 = weekdays;
@@ -97,13 +97,13 @@ function getLocaleData() {
       format3 = weekdays.format;
     }
     weekdays = format3;
-    fn3 = f88863;
+    fn3 = f89070;
   }
   day = "day";
   if (typeof weekdaysShort === "function") {
     const tmpResult7 = _modDef2170;
     closure_2 = weekdaysShort.bind(tmpResult7.localeData());
-    fn4 = f88862;
+    fn4 = f89069;
   } else {
     const _Array4 = Array;
     let format4 = weekdaysShort;
@@ -111,13 +111,13 @@ function getLocaleData() {
       format4 = weekdaysShort.format;
     }
     weekdaysShort = format4;
-    fn4 = f88863;
+    fn4 = f89070;
   }
   day = "day";
   if (typeof weekdaysMin === "function") {
     const tmpResult8 = _modDef2170;
     closure_2 = weekdaysMin.bind(tmpResult8.localeData());
-    fn5 = f88862;
+    fn5 = f89069;
   } else {
     const _Array5 = Array;
     let format5 = weekdaysMin;
@@ -125,7 +125,7 @@ function getLocaleData() {
       format5 = weekdaysMin.format;
     }
     weekdaysMin = format5;
-    fn5 = f88863;
+    fn5 = f89070;
   }
   if (typeof ordinal === "string") {
     ordinal = (arg0) => ordinal.replace("%d", "" + arg0);

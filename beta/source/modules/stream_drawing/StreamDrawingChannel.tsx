@@ -1,13 +1,13 @@
-// Module ID: 15153
-// Function ID: 15154
+// Module ID: 15210
+// Function ID: 15211
 // Name: StreamDrawingChannel
-// Dependencies: [4893, 4915, 6817, 504, 2]
+// Dependencies: [4950, 4972, 6874, 504, 2]
 // Exports: isStreamDrawingChannelSupported, supportsStreamDrawing, useIsStreamDrawingChannelSupported
 
-// Module 15153 (StreamDrawingChannel)
-import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
+// Module 15210 (StreamDrawingChannel)
+import StreamKeyUtils from "StreamKeyUtils" /* 6874 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/stream_drawing/StreamDrawingChannel.tsx");

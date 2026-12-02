@@ -1,16 +1,16 @@
-// Module ID: 16355
-// Function ID: 16356
+// Module ID: 16412
+// Function ID: 16413
 // Name: useDerivedDMSpamFilterSetting
-// Dependencies: [1388, 4871, 4869, 504, 5706, 5714, 1196, 2]
+// Dependencies: [1388, 4928, 4926, 504, 5763, 5771, 1196, 2]
 // Exports: useDerivedDmSpamFilterSettingValue
 
-// Module 16355 (useDerivedDMSpamFilterSetting)
+// Module 16412 (useDerivedDMSpamFilterSetting)
 import get_initialized from "get initialized" /* 504 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import DMSafetyConstants from "DMSafetyConstants" /* 4871 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5706 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 5714 */;
+import UserSettings from "UserSettings" /* 4926 */;
+import DMSafetyConstants from "DMSafetyConstants" /* 4928 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5763 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 5771 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 

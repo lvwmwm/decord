@@ -1,13 +1,13 @@
-// Module ID: 11555
-// Function ID: 11556
+// Module ID: 11612
+// Function ID: 11613
 // Name: ChannelSortingUtils
-// Dependencies: [4897, 1071, 11556, 7470, 2]
+// Dependencies: [4954, 1071, 11613, 7527, 2]
 // Exports: areTypesInSameSection, getChannelPlacementUpdates, getDropData, getSectionSiblings
 
-// Module 11555 (ChannelSortingUtils)
-import getFlattedChannelListDefault from "getFlattedChannelList" /* 7470 */;
-import DragAndDropUtilsDefault from "DragAndDropUtils" /* 11556 */;
-import ChannelRecord from "ChannelRecord" /* 4897 */;
+// Module 11612 (ChannelSortingUtils)
+import getFlattedChannelListDefault from "getFlattedChannelList" /* 7527 */;
+import DragAndDropUtilsDefault from "DragAndDropUtils" /* 11613 */;
+import ChannelRecord from "ChannelRecord" /* 4954 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

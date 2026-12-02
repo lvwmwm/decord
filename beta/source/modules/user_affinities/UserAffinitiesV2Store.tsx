@@ -1,26 +1,26 @@
-// Module ID: 8324
-// Function ID: 8325
+// Module ID: 8381
+// Function ID: 8382
 // Name: UserAffinitiesV2Store
-// Dependencies: [4986, 8325, 504, 572, 2]
+// Dependencies: [5043, 8382, 504, 572, 2]
 
-// Module 8324 (UserAffinitiesV2Store)
+// Module 8381 (UserAffinitiesV2Store)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserAffinitiesConstants from "UserAffinitiesConstants" /* 8325 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import UserAffinitiesConstants from "UserAffinitiesConstants" /* 8382 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
 import size from "module_2" /* 2 */;
 
 let _null;
 
-const f93625 = (otherUserId) => !blockedOrIgnored.isBlockedOrIgnored(otherUserId.otherUserId);
-const f93626 = (otherUserId) => {
+const f93832 = (otherUserId) => !blockedOrIgnored.isBlockedOrIgnored(otherUserId.otherUserId);
+const f93833 = (otherUserId) => {
   const items = [otherUserId.otherUserId, otherUserId];
   return items;
 };
 function recomputeAffinities() {
   const userAffinities = obj.userAffinities;
-  const found = userAffinities.filter(f93625);
-  map = new Map(found.map(f93626));
+  const found = userAffinities.filter(f93832);
+  map = new Map(found.map(f93833));
   if (null != _null) {
     let value = map.get(_null.otherUserId);
     if (value == null) {
@@ -53,10 +53,10 @@ class UserAffinitiesV2Store extends PersistedStore {
       obj.lastFetched = userAffinities.lastFetched;
       const _Map = Map;
       const userAffinities1 = obj.userAffinities;
-      const found = userAffinities1.filter(f93625);
+      const found = userAffinities1.filter(f93832);
       const self2 = this;
       const self3 = this;
-      map = new Map(found.map(f93626));
+      map = new Map(found.map(f93833));
       if (null != _null) {
         let value = map.get(_null.otherUserId);
         if (value == null) {
@@ -158,8 +158,8 @@ const obj2 = {
     c3 = false;
     obj.userAffinities = affineUsers;
     const userAffinities = obj.userAffinities;
-    const found = userAffinities.filter(f93625);
-    map = new Map(found.map(f93626));
+    const found = userAffinities.filter(f93832);
+    map = new Map(found.map(f93833));
     if (null != _null) {
       let value = map.get(_null.otherUserId);
       if (value == null) {

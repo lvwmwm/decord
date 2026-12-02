@@ -1,10 +1,10 @@
-// Module ID: 5611
-// Function ID: 5612
+// Module ID: 5668
+// Function ID: 5669
 // Name: VisualEffectViewAnimated
-// Dependencies: [1655, 5612, 2]
+// Dependencies: [1655, 5669, 2]
 
-// Module 5611 (VisualEffectViewAnimated)
-import VisualEffectViewDefault from "VisualEffectView" /* 5612 */;
+// Module 5668 (VisualEffectViewAnimated)
+import VisualEffectViewDefault from "VisualEffectView" /* 5669 */;
 import module_1655 from "module_1655" /* 1655 */;
 import size from "module_2" /* 2 */;
 

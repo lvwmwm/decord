@@ -1,13 +1,13 @@
-// Module ID: 9206
-// Function ID: 9207
+// Module ID: 9263
+// Function ID: 9264
 // Name: game_exit_panel
-// Dependencies: [32, 1197, 9170, 9172, 9174, 2]
+// Dependencies: [32, 1197, 9227, 9229, 9231, 2]
 
-// Module 9206 (game_exit_panel)
+// Module 9263 (game_exit_panel)
 import _mod1197 from "module_1197" /* 1197 */;
-import localized_string from "localized_string" /* 9170 */;
-import cta_button from "cta_button" /* 9172 */;
-import theme_aware_asset from "theme_aware_asset" /* 9174 */;
+import localized_string from "localized_string" /* 9227 */;
+import cta_button from "cta_button" /* 9229 */;
+import theme_aware_asset from "theme_aware_asset" /* 9231 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 8075
-// Function ID: 8076
+// Module ID: 8132
+// Function ID: 8133
 // Name: AppStoreAgeSignalAttestation
-// Dependencies: [5, 1388, 1071, 8076, 510, 8077, 1380, 8078, 5828, 2]
+// Dependencies: [5, 1388, 1071, 8133, 510, 8134, 1380, 8135, 5885, 2]
 // Exports: buildIOSClientDataPayload, getAgeSignalIntegrityToken, getAppStoreAgeSignalAssertion, getAppStoreConsentReinstatementProof, warmAgeSignalAttestation
 
-// Module 8075 (AppStoreAgeSignalAttestation)
+// Module 8132 (AppStoreAgeSignalAttestation)
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import TimeUtils from "TimeUtils" /* 5828 */;
-import AppStoreAgeSignalActionCreators from "AppStoreAgeSignalActionCreators" /* 8076 */;
-import react_nativeDefault from "react-native" /* 8077 */;
-import react_nativeDefault2 from "react-native" /* 8078 */;
+import TimeUtils from "TimeUtils" /* 5885 */;
+import AppStoreAgeSignalActionCreators from "AppStoreAgeSignalActionCreators" /* 8133 */;
+import react_nativeDefault from "react-native" /* 8134 */;
+import react_nativeDefault2 from "react-native" /* 8135 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;

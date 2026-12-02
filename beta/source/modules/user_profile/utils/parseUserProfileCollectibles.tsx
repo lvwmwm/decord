@@ -1,10 +1,10 @@
-// Module ID: 6178
-// Function ID: 6179
+// Module ID: 6235
+// Function ID: 6236
 // Name: parseUserProfileCollectibles
 // Dependencies: [2114, 2]
 // Exports: default
 
-// Module 6178 (parseUserProfileCollectibles)
+// Module 6235 (parseUserProfileCollectibles)
 import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ export default function parseUserProfileCollectibles(collectibles) {
     collectibles1 = collectibles.collectibles;
   }
   if (null == collectibles1) {
-    return { collectibles: "fileFinishedImporting", profileEffect: "AnalyticEvents", profileFrame: "AnalyticEvents" };
+    return { collectibles: "t", profileEffect: "color", profileFrame: "IconComponent" };
   } else {
     const items = [];
     collectibles = collectibles.collectibles;

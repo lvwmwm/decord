@@ -1,223 +1,197 @@
 // Module ID: 5600
 // Function ID: 5601
-// Dependencies: [109, 41, 42, 93, 95, 98, 19, 17, 21, 5601]
+// Dependencies: [5583, 5584, 5571]
 
 // Module 5600
-import _modDef5601 from "module_5601" /* 5601 */;
-import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import _classCallCheck from "_classCallCheck" /* 41 */;
-import _createClass from "_createClass" /* 42 */;
-import metroRequire from "_possibleConstructorReturn" /* 93 */;
-import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
-import _inherits from "_inherits" /* 98 */;
-import react_mod from "react" /* 19 */;
-import react_native from "react-native" /* 17 */;
-import Fragment from "Fragment" /* 21 */;
+import ErrorMessages from "ErrorMessages" /* 5571 */;
+import _createClassDefault from "_createClass" /* 5584 */;
+import _classCallCheck from "_classCallCheck" /* 5583 */;
 
-let Component;
-let c10;
-let c9;
-let closure_12;
-let map1;
-let metroImportAll;
-let unpackModuleId;
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    let closure_0 = !valueOf.call(Reflect.construct(Boolean, [], () => {
+let size;
 
-    }));
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {
+class ViewabilityHelper {
+  constructor(viewabilityConfig, viewableIndicesChanged) {
+    _classCallCheck(this, ViewabilityHelper);
+    this.possiblyViewableIndices = [];
+    this.hasInteracted = false;
+    this.viewableIndices = [];
+    this.lastReportedViewableIndices = [];
+    this.timers = new Set();
+    this.viewabilityConfig = viewabilityConfig;
+    this.viewableIndicesChanged = viewableIndicesChanged;
+    new Set();
   }
 }
-let closure_3 = ["children", "colors", "end", "locations", "useAngle", "angleCenter", "angle", "start", "style"];
-let react = react_mod;
-({ createRef: metroImportAll, Component } = react);
-react = react_mod;
-({ processColor: c9, StyleSheet: c10, View: unpackModuleId } = react_native);
-({ jsx: closure_12, jsxs: map1 } = Fragment);
-function convertPoint(arg0, arg1) {
-
-}
-class LinearGradient {
-  constructor() {
-    let constructResult;
-    const self = this;
-    const items = [...arguments];
-    _classCallCheck(this, LinearGradient);
-    const items1 = [...items];
-    const obj = _getPrototypeOf(LinearGradient);
-    const tmp2 = _getPrototypeOf;
-    const tmp3 = metroRequire;
-    if (_isNativeReflectConstruct()) {
-      const _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, items1, tmp2(self).constructor);
-    } else {
-      constructResult = obj.apply(self, items1);
-    }
-    const tmp3Result = tmp3(self, constructResult);
-    tmp3Result.gradientRef = metroImportAll();
-    return tmp3Result;
-  }
-}
-_inherits(LinearGradient, Component);
 const entry = {
-  key: "setNativeProps",
-  value: function setNativeProps(arg0) {
-    const current = this.gradientRef.current;
-    current.setNativeProps(arg0);
+  key: "dispose",
+  value: function dispose() {
+    const timers = this.timers;
+    const item = timers.forEach(clearTimeout);
   }
 };
-let items = [
+const items = [
   entry,
   {
-    key: "render",
-    value: function render() {
-      let angle;
-      let angleCenter;
-      let children;
-      let colors;
-      let end;
-      let locations;
-      let mapped;
-      let start;
-      let style;
-      let useAngle;
-      const props = this.props;
-      ({ colors, end, locations, angleCenter, start, style } = props);
-      ({ children, useAngle, angle } = props);
-      const tmp = _objectWithoutProperties(props, closure_3);
-      const tmp2 = colors && locations && colors.length !== locations.length;
-      if (tmp2) {
-        const _console = console;
-        console.warn("LinearGradient colors and locations props should be arrays of the same length");
+    key: "updateViewableItems",
+    value: function updateViewableItems(arg0, arg1, arg2, arg3, arg4, possiblyViewableIndices) {
+      const self = this;
+      let closure_1 = arg0;
+      let closure_2 = arg1;
+      let closure_3 = arg2;
+      let closure_4 = arg3;
+      let closure_5 = arg4;
+      if (undefined !== possiblyViewableIndices) {
+        self.possiblyViewableIndices = possiblyViewableIndices;
       }
-      const tmp5 = authStore.flatten(style) || {};
-      let tmp6 = tmp5.borderRadius || 0;
-      const borderTopLeftRadius = tmp5.borderTopLeftRadius;
-      let tmp7 = tmp6;
-      if (typeof borderTopLeftRadius === "number") {
-        tmp7 = borderTopLeftRadius;
+      let viewabilityConfig = self.viewabilityConfig;
+      let prop;
+      if (viewabilityConfig != null) {
+        prop = viewabilityConfig.itemVisiblePercentThreshold;
       }
-      const items = [tmp7, , , , , , , ];
-      const borderTopLeftRadius2 = tmp5.borderTopLeftRadius;
-      let tmp8 = tmp6;
-      if (typeof borderTopLeftRadius2 === "number") {
-        tmp8 = borderTopLeftRadius2;
-      }
-      items[1] = tmp8;
-      const borderTopRightRadius = tmp5.borderTopRightRadius;
-      let tmp9 = tmp6;
-      if (typeof borderTopRightRadius === "number") {
-        tmp9 = borderTopRightRadius;
-      }
-      items[2] = tmp9;
-      const borderTopRightRadius2 = tmp5.borderTopRightRadius;
-      let tmp10 = tmp6;
-      if (typeof borderTopRightRadius2 === "number") {
-        tmp10 = borderTopRightRadius2;
-      }
-      items[3] = tmp10;
-      const borderBottomRightRadius = tmp5.borderBottomRightRadius;
-      let tmp11 = tmp6;
-      if (typeof borderBottomRightRadius === "number") {
-        tmp11 = borderBottomRightRadius;
-      }
-      items[4] = tmp11;
-      const borderBottomRightRadius2 = tmp5.borderBottomRightRadius;
-      let tmp12 = tmp6;
-      if (typeof borderBottomRightRadius2 === "number") {
-        tmp12 = borderBottomRightRadius2;
-      }
-      items[5] = tmp12;
-      const borderBottomLeftRadius = tmp5.borderBottomLeftRadius;
-      let tmp13 = tmp6;
-      if (typeof borderBottomLeftRadius === "number") {
-        tmp13 = borderBottomLeftRadius;
-      }
-      items[6] = tmp13;
-      const borderBottomLeftRadius2 = tmp5.borderBottomLeftRadius;
-      if (typeof borderBottomLeftRadius2 === "number") {
-        tmp6 = borderBottomLeftRadius2;
-      }
-      items[7] = tmp6;
-      const obj = { ref: this.gradientRef, style };
-      const merged = Object.assign(tmp);
-      const obj2 = { style: { position: "absolute", top: 0, left: 0, bottom: 0, right: 0 }, colors: mapped, startPoint: null, endPoint: null, locations: null, useAngle: null, angleCenter: null, angle: null, borderRadii: null };
-      mapped = colors;
-      const tmp14 = map1;
-      const tmp15 = unpackModuleId;
-      const tmp17 = authStore2;
-      const tmp18 = _modDef5601;
-      if (!global.RN$Bridgeless) {
-        mapped = colors.map(React4);
-      }
-      if (typeof convertPoint === "function") {
-        const _Array = Array;
-        let tmp23 = start;
-        if (Array.isArray(start)) {
-          const _console2 = console;
-          const _HermesInternal = HermesInternal;
-          console.warn("LinearGradient '" + "start" + "' property should be an object with fields 'x' and 'y', Array type is deprecated.");
-          const point = { x: null, y: null };
-          [obj3.x, obj3.y] = start;
-          tmp23 = point;
+      if (null !== prop) {
+        let viewabilityConfig2 = self.viewabilityConfig;
+        let prop1;
+        if (viewabilityConfig2 != null) {
+          prop1 = viewabilityConfig2.itemVisiblePercentThreshold;
         }
-        obj2.startPoint = tmp23;
-        if (typeof convertPoint === "function") {
-          const _Array2 = Array;
-          let tmp25 = end;
-          if (Array.isArray(end)) {
-            const _console3 = console;
-            const _HermesInternal2 = HermesInternal;
-            console.warn("LinearGradient '" + "end" + "' property should be an object with fields 'x' and 'y', Array type is deprecated.");
-            const point1 = { x: null, y: null };
-            [obj4.x, obj4.y] = end;
-            tmp25 = point1;
+        if (undefined !== prop1) {
+          const viewabilityConfig3 = self.viewabilityConfig;
+          let prop2;
+          if (viewabilityConfig3 != null) {
+            prop2 = viewabilityConfig3.viewAreaCoveragePercentThreshold;
           }
-          obj2.endPoint = tmp25;
-          let substr = null;
-          if (locations) {
-            substr = locations.slice(0, colors.length);
-          }
-          obj2.locations = substr;
-          obj2.useAngle = useAngle;
-          if (typeof convertPoint === "function") {
-            const _Array3 = Array;
-            let tmp28 = angleCenter;
-            if (Array.isArray(angleCenter)) {
-              const _console4 = console;
-              const _HermesInternal3 = HermesInternal;
-              console.warn("LinearGradient '" + "angleCenter" + "' property should be an object with fields 'x' and 'y', Array type is deprecated.");
-              const point2 = { x: null, y: null };
-              [obj5.x, obj5.y] = angleCenter;
-              tmp28 = point2;
+          if (null !== prop2) {
+            const viewabilityConfig4 = self.viewabilityConfig;
+            let prop3;
+            if (viewabilityConfig4 != null) {
+              prop3 = viewabilityConfig4.viewAreaCoveragePercentThreshold;
             }
-            obj2.angleCenter = tmp28;
-            obj2.angle = angle;
-            obj2.borderRadii = items;
-            const items1 = [tmp17(tmp18, obj2), children];
-            obj.children = items1;
-            return tmp14(tmp15, obj);
-          } else {
-            throw new TypeError("Trying to call a non-function");
+            if (undefined !== prop3) {
+              const _Error = Error;
+              const self2 = this;
+              const self3 = this;
+              const error = new Error(ErrorMessages.ErrorMessages.multipleViewabilityThresholdTypesNotSupported);
+              throw error;
+            }
           }
-        } else {
-          throw new TypeError("Trying to call a non-function");
         }
+      }
+      const viewabilityConfig5 = self.viewabilityConfig;
+      let waitForInteraction;
+      if (viewabilityConfig5 != null) {
+        waitForInteraction = viewabilityConfig5.waitForInteraction;
+      }
+      if (!waitForInteraction) {
+        const prop4 = self.possiblyViewableIndices;
+        const found = prop4.filter((item) => {
+          const viewabilityConfig = self.viewabilityConfig;
+          let prop;
+          const isItemViewable = self.isItemViewable;
+          const tmp = self;
+          const tmp2 = closure_1;
+          const tmp3 = closure_2;
+          const tmp4 = closure_3;
+          const tmp5 = closure_4;
+          if (viewabilityConfig != null) {
+            prop = viewabilityConfig.viewAreaCoveragePercentThreshold;
+          }
+          const viewabilityConfig2 = tmp.viewabilityConfig;
+          let prop1;
+          if (viewabilityConfig2 != null) {
+            prop1 = viewabilityConfig2.itemVisiblePercentThreshold;
+          }
+          return isItemViewable(item, tmp2, tmp3, tmp4, tmp5, prop, prop1, closure_5);
+        });
+        self.viewableIndices = found;
+        const viewabilityConfig6 = self.viewabilityConfig;
+        let num;
+        if (viewabilityConfig6 != null) {
+          num = viewabilityConfig6.minimumViewTime;
+        }
+        if (num == null) {
+          num = 250;
+        }
+        if (num > 0) {
+          const _setTimeout = setTimeout;
+          const timerId = setTimeout(() => {
+            const timers = self.timers;
+            timers.delete(timerId);
+            const result = self.checkViewableIndicesChanges(found);
+          }, num);
+          let timers = self.timers;
+          timers.add(timerId);
+        } else {
+          let result = self.checkViewableIndicesChanges(found);
+        }
+      }
+    }
+  },
+  {
+    key: "checkViewableIndicesChanges",
+    value: function checkViewableIndicesChanges(found) {
+      const self = this;
+      found = found.filter((item) => {
+        const viewableIndices = self.viewableIndices;
+        return viewableIndices.includes(item);
+      });
+      const found1 = found.filter((item) => {
+        const lastReportedViewableIndices = self.lastReportedViewableIndices;
+        return !lastReportedViewableIndices.includes(item);
+      });
+      const prop = this.lastReportedViewableIndices;
+      const found2 = prop.filter((item) => !found.includes(item));
+      const tmp = found1.length > 0 || found2.length > 0;
+      if (tmp) {
+        self.lastReportedViewableIndices = found;
+        const result = self.viewableIndicesChanged(found, found1, found2);
+      }
+    }
+  },
+  {
+    key: "clearLastReportedViewableIndices",
+    value: function clearLastReportedViewableIndices() {
+      this.lastReportedViewableIndices = [];
+    }
+  },
+  {
+    key: "isItemViewable",
+    value: function isItemViewable(item, arg1, arg2, arg3, width, prop, prop1, fn) {
+      size = fn(item);
+      if (undefined === size) {
+        return false;
       } else {
-        throw new TypeError("Trying to call a non-function");
+        const diff = (arg1 ? size.x : size.y) - arg2;
+        const tmp3 = arg1 ? size.width : size.height;
+        if (arg1) {
+          width = width.width;
+        } else {
+          width = width.height - arg3;
+        }
+        const _Math = Math;
+        const _Math2 = Math;
+        const bound = Math.min(diff + tmp3, width);
+        const diff1 = bound - Math.max(diff, 0);
+        if (diff1 === tmp3) {
+          return true;
+        } else if (0 === diff1) {
+          return false;
+        } else {
+          let result;
+          const tmp13 = null != prop ? diff1 / width : diff1 / tmp3;
+          if (null != prop) {
+            result = 0.01 * prop;
+          } else {
+            let num2 = prop1;
+            if (prop1 == null) {
+              num2 = 0;
+            }
+            result = 0.01 * num2;
+          }
+          return tmp13 >= result;
+        }
       }
     }
   }
 ];
-const importDefaultResultResult = _createClass(LinearGradient, items);
-importDefaultResultResult.defaultProps = { start: { x: 0.5, y: 0 }, end: { x: 0.5, y: 1 } };
 
-export default importDefaultResultResult;
+export default _createClassDefault(ViewabilityHelper, items);

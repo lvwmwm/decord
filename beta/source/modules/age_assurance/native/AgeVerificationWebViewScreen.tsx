@@ -1,22 +1,22 @@
-// Module ID: 7896
-// Function ID: 7897
+// Module ID: 7953
+// Function ID: 7954
 // Name: AgeVerificationWebViewScreen
-// Dependencies: [32, 19, 17, 6828, 7872, 21, 3, 5044, 575, 5220, 6826, 7885, 5723, 7897, 1112, 3500, 1380, 7048, 2]
+// Dependencies: [32, 19, 17, 6885, 7929, 21, 3, 5101, 575, 5277, 6883, 7942, 5780, 7954, 1112, 3519, 1380, 7105, 2]
 // Exports: default
 
-// Module 7896 (AgeVerificationWebViewScreen)
+// Module 7953 (AgeVerificationWebViewScreen)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
-import LinkingDefault from "Linking" /* 5723 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 6828 */;
-import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 7885 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5277 */;
+import LinkingDefault from "Linking" /* 5780 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 6885 */;
+import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 7942 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AgeVerificationIncodeWebViewConstants from "AgeVerificationIncodeWebViewConstants" /* 7872 */;
+import AgeVerificationIncodeWebViewConstants from "AgeVerificationIncodeWebViewConstants" /* 7929 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let incode_parameters;
@@ -30,7 +30,7 @@ let obj3;
 let rect;
 let tmp;
 let unpackModuleId;
-const AgeVerificationUtils = tmp(6826);
+const AgeVerificationUtils = tmp(6883);
 let react = react_mod;
 const View = react_native.View;
 let closure_6 = AgeVerificationConstants.AGE_VERIFICATION_MODAL_KEY;

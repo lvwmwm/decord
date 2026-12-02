@@ -1,13 +1,13 @@
-// Module ID: 18177
-// Function ID: 18178
+// Module ID: 18233
+// Function ID: 18234
 // Name: showYouAccountActionSheet
-// Dependencies: [18178, 5258, 18179, 2121, 2]
+// Dependencies: [18234, 5315, 18235, 2121, 2]
 // Exports: showYouAccountActionSheet
 
-// Module 18177 (showYouAccountActionSheet)
+// Module 18233 (showYouAccountActionSheet)
 import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import YouConstants from "YouConstants" /* 18178 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import YouConstants from "YouConstants" /* 18234 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = YouConstants.YOU_ACCOUNT_ACTION_SHEET_KEY;
@@ -23,5 +23,5 @@ export function showYouAccountActionSheet() {
     flag2 = true;
   }
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(18179, dependencyMap.paths), closure_3, { statusOnly: flag, disableHapticOnOpen: flag2 });
+  obj.openLazy(asyncRequire(18235, dependencyMap.paths), closure_3, { statusOnly: flag, disableHapticOnOpen: flag2 });
 }

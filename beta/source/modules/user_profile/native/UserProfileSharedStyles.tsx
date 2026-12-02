@@ -1,13 +1,13 @@
-// Module ID: 9488
-// Function ID: 9489
+// Module ID: 9545
+// Function ID: 9546
 // Name: UserProfileSharedStyles
-// Dependencies: [7558, 5044, 575, 2]
+// Dependencies: [7615, 5101, 575, 2]
 // Exports: default, useUserProfileCardRadius
 
-// Module 9488 (UserProfileSharedStyles)
+// Module 9545 (UserProfileSharedStyles)
 import nativeDefault from "native" /* 575 */;
-import Constants from "Constants" /* 7558 */;
-import createStyles from "createStyles" /* 5044 */;
+import Constants from "Constants" /* 7615 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c2;

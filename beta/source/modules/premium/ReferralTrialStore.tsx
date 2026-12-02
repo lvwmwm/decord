@@ -1,14 +1,14 @@
-// Module ID: 9142
-// Function ID: 9143
+// Module ID: 9199
+// Function ID: 9200
 // Name: ReferralTrialStore
-// Dependencies: [1388, 1071, 9143, 1087, 504, 572, 2]
+// Dependencies: [1388, 1071, 9200, 1087, 504, 572, 2]
 
-// Module 9142 (ReferralTrialStore)
+// Module 9199 (ReferralTrialStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
-import ReferralTrialActionCreators from "ReferralTrialActionCreators" /* 9143 */;
+import ReferralTrialActionCreators from "ReferralTrialActionCreators" /* 9200 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 

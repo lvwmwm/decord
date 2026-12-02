@@ -1,21 +1,21 @@
-// Module ID: 8791
-// Function ID: 8792
+// Module ID: 8848
+// Function ID: 8849
 // Name: GameProfileView
-// Dependencies: [19, 17, 8792, 21, 5044, 575, 6380, 6381, 8793, 8794, 8803, 14177, 14178, 14192, 14195, 14199, 14202, 14228, 14231, 14234, 14254, 14255, 2]
+// Dependencies: [19, 17, 8849, 21, 5101, 575, 6437, 6438, 8850, 8851, 8860, 14234, 14235, 14249, 14252, 14256, 14259, 14285, 14288, 14291, 14311, 14312, 2]
 // Exports: default
 
-// Module 8791 (GameProfileView)
+// Module 8848 (GameProfileView)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 6380 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
-import GameProfileConstants from "GameProfileConstants" /* 8792 */;
-import useGameProfileInvite from "useGameProfileInvite" /* 8793 */;
-import GameProfileHeaderDefault from "GameProfileHeader" /* 8794 */;
-import GameProfileMediaDefault from "GameProfileMedia" /* 8803 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 6437 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
+import GameProfileConstants from "GameProfileConstants" /* 8849 */;
+import useGameProfileInvite from "useGameProfileInvite" /* 8850 */;
+import GameProfileHeaderDefault from "GameProfileHeader" /* 8851 */;
+import GameProfileMediaDefault from "GameProfileMedia" /* 8860 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
@@ -26,17 +26,17 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const GameProfileStoreLinksDefault = tmp2(14177);
-const GameProfileReviewsDefault = tmp2(14178);
-const GameProfileSummaryDefault = tmp2(14192);
-const GameProfileLinkAccountDefault = tmp2(14195);
-const GameProfileCommunityDefault = tmp2(14199);
-const GameProfileAnnouncementsDefault = tmp2(14202);
-const GameProfileShopCarouselDefault = tmp2(14228);
-const GameProfileSimilarGamesDefault = tmp2(14231);
-const GameProfileDetailsDefault = tmp2(14234);
-const GameProfileGameClaimCtaDefault = tmp2(14254);
-const GameProfileReportButtonDefault = tmp2(14255);
+const GameProfileStoreLinksDefault = tmp2(14234);
+const GameProfileReviewsDefault = tmp2(14235);
+const GameProfileSummaryDefault = tmp2(14249);
+const GameProfileLinkAccountDefault = tmp2(14252);
+const GameProfileCommunityDefault = tmp2(14256);
+const GameProfileAnnouncementsDefault = tmp2(14259);
+const GameProfileShopCarouselDefault = tmp2(14285);
+const GameProfileSimilarGamesDefault = tmp2(14288);
+const GameProfileDetailsDefault = tmp2(14291);
+const GameProfileGameClaimCtaDefault = tmp2(14311);
+const GameProfileReportButtonDefault = tmp2(14312);
 const View = react_native.View;
 const MOBILE_GAME_PROFILE_MAX_WIDTH = GameProfileConstants.MOBILE_GAME_PROFILE_MAX_WIDTH;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);

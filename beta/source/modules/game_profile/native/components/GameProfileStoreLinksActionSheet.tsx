@@ -1,24 +1,24 @@
-// Module ID: 8788
-// Function ID: 8789
+// Module ID: 8845
+// Function ID: 8846
 // Name: GameProfileStoreLinksActionSheet
-// Dependencies: [19, 17, 21, 5044, 575, 8753, 5723, 1630, 7547, 5276, 5635, 1112, 5642, 5258, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 8810, 5780, 1630, 7604, 5333, 5692, 1112, 5699, 5315, 2]
 // Exports: default
 
-// Module 8788 (GameProfileStoreLinksActionSheet)
+// Module 8845 (GameProfileStoreLinksActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import BottomSheetModal from "BottomSheetModal" /* 5276 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import LinkingDefault from "Linking" /* 5723 */;
-import ActionSheet2 from "ActionSheet" /* 7547 */;
-import useOpenExternalUrlFromGameProfileDefault from "useOpenExternalUrlFromGameProfile" /* 8753 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import BottomSheetModal from "BottomSheetModal" /* 5333 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import components_Button_Button from "components/Button/Button" /* 5699 */;
+import LinkingDefault from "Linking" /* 5780 */;
+import ActionSheet2 from "ActionSheet" /* 7604 */;
+import useOpenExternalUrlFromGameProfileDefault from "useOpenExternalUrlFromGameProfile" /* 8810 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

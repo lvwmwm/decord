@@ -1,8 +1,8 @@
-// Module ID: 6742
-// Function ID: 6743
+// Module ID: 6799
+// Function ID: 6800
 // Dependencies: [2]
 
-// Module 6742
+// Module 6799
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/aura/prism.png.js");

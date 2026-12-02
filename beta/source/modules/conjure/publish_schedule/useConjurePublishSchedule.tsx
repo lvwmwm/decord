@@ -1,13 +1,13 @@
-// Module ID: 18558
-// Function ID: 18559
+// Module ID: 18614
+// Function ID: 18615
 // Name: useConjurePublishSchedule
-// Dependencies: [5, 32, 19, 7694, 504, 14758, 1112, 4246, 14759, 2]
+// Dependencies: [5, 32, 19, 7751, 504, 14815, 1112, 4284, 14816, 2]
 // Exports: default
 
-// Module 18558 (useConjurePublishSchedule)
+// Module 18614 (useConjurePublishSchedule)
 import intl3 from "intl" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import ConjureConnectionStore2 from "ConjureConnectionStore" /* 7694 */;
+import _modDef4284 from "module_4284" /* 4284 */;
+import ConjureConnectionStore2 from "ConjureConnectionStore" /* 7751 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -83,7 +83,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
         nextPromise.catch(() => {
           if (ref.current.value === closure_1) {
             const intl = intl3.intl;
-            closure_8(intl.string(_modDef4246.n25haz));
+            closure_8(intl.string(_modDef4284.n25haz));
             closure_4(false);
           }
         });

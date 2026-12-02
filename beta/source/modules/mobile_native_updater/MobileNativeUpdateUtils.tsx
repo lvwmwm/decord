@@ -1,15 +1,15 @@
-// Module ID: 15322
-// Function ID: 15323
+// Module ID: 15379
+// Function ID: 15380
 // Name: MobileNativeUpdateUtils
-// Dependencies: [5, 5760, 3, 1286, 5723, 1380, 1091, 2]
+// Dependencies: [5, 5817, 3, 1286, 5780, 1380, 1091, 2]
 // Exports: checkForNewerBuild, openBuildInstaller
 
-// Module 15322 (MobileNativeUpdateUtils)
+// Module 15379 (MobileNativeUpdateUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import Linking from "Linking" /* 5723 */;
-import MobileNativeUpdateConstants from "MobileNativeUpdateConstants" /* 5760 */;
+import Linking from "Linking" /* 5780 */;
+import MobileNativeUpdateConstants from "MobileNativeUpdateConstants" /* 5817 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

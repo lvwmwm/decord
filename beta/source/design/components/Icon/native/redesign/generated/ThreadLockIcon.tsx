@@ -1,14 +1,14 @@
-// Module ID: 7139
-// Function ID: 7140
+// Module ID: 7196
+// Function ID: 7197
 // Name: ThreadLockIcon
-// Dependencies: [19, 21, 575, 5730, 7098, 2]
+// Dependencies: [19, 21, 575, 5787, 7155, 2]
 // Exports: ThreadLockIcon
 
-// Module 7139 (ThreadLockIcon)
+// Module 7196 (ThreadLockIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 7098 */;
+import BaseIconImage2 from "BaseIconImage" /* 5787 */;
+import AssetRegistry from "AssetRegistry" /* 7155 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

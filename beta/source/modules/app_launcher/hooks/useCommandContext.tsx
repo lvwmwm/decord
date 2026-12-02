@@ -1,12 +1,12 @@
-// Module ID: 12479
-// Function ID: 12480
+// Module ID: 12536
+// Function ID: 12537
 // Name: useCommandContext
-// Dependencies: [19, 4915, 2]
+// Dependencies: [19, 4972, 2]
 // Exports: getCommandContext, useCommandContext
 
-// Module 12479 (useCommandContext)
+// Module 12536 (useCommandContext)
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import size from "module_2" /* 2 */;
 
 let react = react_mod;

@@ -1,23 +1,23 @@
-// Module ID: 13067
-// Function ID: 13068
+// Module ID: 13124
+// Function ID: 13125
 // Name: LearnMoreAboutAppsSection
-// Dependencies: [19, 17, 1071, 21, 5044, 575, 5723, 2189, 1112, 13068, 10091, 5635, 6153, 2]
+// Dependencies: [19, 17, 1071, 21, 5101, 575, 5780, 2189, 1112, 13125, 10148, 5692, 6210, 2]
 // Exports: default
 
-// Module 13067 (LearnMoreAboutAppsSection)
+// Module 13124 (LearnMoreAboutAppsSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1112 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import LinkingDefault from "Linking" /* 5723 */;
-import Pressables from "Pressables" /* 6153 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 10091 */;
-import TrackSectionHeaderDefault from "TrackSectionHeader" /* 13068 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import LinkingDefault from "Linking" /* 5780 */;
+import Pressables from "Pressables" /* 6210 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 10148 */;
+import TrackSectionHeaderDefault from "TrackSectionHeader" /* 13125 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

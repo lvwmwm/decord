@@ -1,10 +1,10 @@
-// Module ID: 16140
-// Function ID: 16141
+// Module ID: 16197
+// Function ID: 16198
 // Name: TryItOutPresets
-// Dependencies: [1398, 1399, 1112, 16141, 16142, 16143, 16144, 16145, 16146, 16147, 16148, 16149, 16150, 16151, 16152, 16153, 16154, 16155, 16156, 16157, 16158, 16159, 16160, 2]
+// Dependencies: [1398, 1399, 1112, 16198, 16199, 16200, 16201, 16202, 16203, 16204, 16205, 16206, 16207, 16208, 16209, 16210, 16211, 16212, 16213, 16214, 16215, 16216, 16217, 2]
 // Exports: getRandomTryItOutPreset, getTryItOutPresetConfig
 
-// Module 16140 (TryItOutPresets)
+// Module 16197 (TryItOutPresets)
 import intl2 from "intl" /* 1112 */;
 import DisplayNameFont from "DisplayNameFont" /* 1398 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1399 */;
@@ -17,18 +17,18 @@ function getName() {
   return intl.string(intl2.t["TFc+iF"]);
 }
 function getHeaderSrc() {
-  return require("module_16141").default;
+  return require("module_16198").default;
 }
 function getPreviewThumbnailSrc() {
-  return require("module_16142").default;
+  return require("module_16199").default;
 }
 function getBannerSrc(arg0) {
   let _default;
   const tmp3 = arg0;
   if (tmp3) {
-    _default = tmp(16143).default;
+    _default = tmp(16200).default;
   } else {
-    _default = tmp(16144).default;
+    _default = tmp(16201).default;
   }
   return _default;
 }
@@ -51,18 +51,18 @@ const obj5 = {
     return intl.string(intl2.t["4g+5bq"]);
   },
   getHeaderSrc() {
-    return require("module_16145").default;
+    return require("module_16202").default;
   },
   getPreviewThumbnailSrc() {
-    return require("module_16146").default;
+    return require("module_16203").default;
   },
   getBannerSrc(arg0) {
     let _default;
     const tmp3 = arg0;
     if (tmp3) {
-      _default = tmp(16147).default;
+      _default = tmp(16204).default;
     } else {
-      _default = tmp(16148).default;
+      _default = tmp(16205).default;
     }
     return _default;
   },
@@ -84,18 +84,18 @@ const obj7 = {
     return intl.string(intl2.t.ycg1xj);
   },
   getHeaderSrc() {
-    return require("module_16149").default;
+    return require("module_16206").default;
   },
   getPreviewThumbnailSrc() {
-    return require("module_16150").default;
+    return require("module_16207").default;
   },
   getBannerSrc(arg0) {
     let _default;
     const tmp3 = arg0;
     if (tmp3) {
-      _default = tmp(16151).default;
+      _default = tmp(16208).default;
     } else {
-      _default = tmp(16152).default;
+      _default = tmp(16209).default;
     }
     return _default;
   },
@@ -117,18 +117,18 @@ const obj9 = {
     return intl.string(intl2.t["9WLHvr"]);
   },
   getHeaderSrc() {
-    return require("module_16153").default;
+    return require("module_16210").default;
   },
   getPreviewThumbnailSrc() {
-    return require("module_16154").default;
+    return require("module_16211").default;
   },
   getBannerSrc(arg0) {
     let _default;
     const tmp3 = arg0;
     if (tmp3) {
-      _default = tmp(16155).default;
+      _default = tmp(16212).default;
     } else {
-      _default = tmp(16156).default;
+      _default = tmp(16213).default;
     }
     return _default;
   },
@@ -150,18 +150,18 @@ const obj11 = {
     return intl.string(intl2.t.UdNuqi);
   },
   getHeaderSrc() {
-    return require("module_16157").default;
+    return require("module_16214").default;
   },
   getPreviewThumbnailSrc() {
-    return require("module_16158").default;
+    return require("module_16215").default;
   },
   getBannerSrc(arg0) {
     let _default;
     const tmp3 = arg0;
     if (tmp3) {
-      _default = tmp(16159).default;
+      _default = tmp(16216).default;
     } else {
-      _default = tmp(16160).default;
+      _default = tmp(16217).default;
     }
     return _default;
   },

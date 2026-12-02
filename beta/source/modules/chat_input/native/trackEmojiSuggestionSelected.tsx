@@ -1,12 +1,12 @@
-// Module ID: 9724
-// Function ID: 9725
+// Module ID: 9781
+// Function ID: 9782
 // Name: trackEmojiSuggestionSelected
-// Dependencies: [1071, 6014, 2]
+// Dependencies: [1071, 6071, 2]
 // Exports: default
 
-// Module 9724 (trackEmojiSuggestionSelected)
+// Module 9781 (trackEmojiSuggestionSelected)
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6071 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

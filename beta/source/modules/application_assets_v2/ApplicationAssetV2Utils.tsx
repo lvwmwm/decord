@@ -1,10 +1,10 @@
-// Module ID: 14677
-// Function ID: 14678
+// Module ID: 14734
+// Function ID: 14735
 // Name: ApplicationAssetV2Utils
 // Dependencies: [1286, 1449, 2]
 // Exports: getApplicationAssetUrl
 
-// Module 14677 (ApplicationAssetV2Utils)
+// Module 14734 (ApplicationAssetV2Utils)
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
 import size from "module_2" /* 2 */;

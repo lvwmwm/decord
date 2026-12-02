@@ -1,12 +1,12 @@
-// Module ID: 9186
-// Function ID: 9187
+// Module ID: 9243
+// Function ID: 9244
 // Name: gift_reminder_coachmark
-// Dependencies: [32, 1197, 9174, 9170, 2]
+// Dependencies: [32, 1197, 9231, 9227, 2]
 
-// Module 9186 (gift_reminder_coachmark)
+// Module 9243 (gift_reminder_coachmark)
 import _mod1197 from "module_1197" /* 1197 */;
-import localized_string from "localized_string" /* 9170 */;
-import theme_aware_asset from "theme_aware_asset" /* 9174 */;
+import localized_string from "localized_string" /* 9227 */;
+import theme_aware_asset from "theme_aware_asset" /* 9231 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,12 @@
-// Module ID: 18601
-// Function ID: 18602
+// Module ID: 18657
+// Function ID: 18658
 // Name: useUsesPreviewApp
-// Dependencies: [6935, 504, 6936, 2]
+// Dependencies: [6992, 504, 6993, 2]
 // Exports: default
 
-// Module 18601 (useUsesPreviewApp)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+// Module 18657 (useUsesPreviewApp)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 6993 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// Module ID: 12543
-// Function ID: 12544
+// Module ID: 12600
+// Function ID: 12601
 // Name: MediaChannelActionCreators
-// Dependencies: [5, 1071, 572, 1286, 5793, 2]
+// Dependencies: [5, 1071, 572, 1286, 5850, 2]
 // Exports: dismissMediaPostSharePrompt, fetchMediaPostEmbed, unfurlEmbedUrl
 
-// Module 12543 (MediaChannelActionCreators)
+// Module 12600 (MediaChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;

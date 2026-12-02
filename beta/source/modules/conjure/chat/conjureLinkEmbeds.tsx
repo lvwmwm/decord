@@ -1,12 +1,12 @@
-// Module ID: 14769
-// Function ID: 14770
+// Module ID: 14826
+// Function ID: 14827
 // Name: conjureLinkEmbeds
-// Dependencies: [5, 32, 19, 1381, 12543, 2]
+// Dependencies: [5, 32, 19, 1381, 12600, 2]
 // Exports: readyConjureLinkEmbeds, resetConjureLinkEmbedsForTests, useConjureLinkPrefetch
 
-// Module 14769 (conjureLinkEmbeds)
+// Module 14826 (conjureLinkEmbeds)
 import URLUtilsDefault from "URLUtils" /* 1381 */;
-import MediaChannelActionCreators from "MediaChannelActionCreators" /* 12543 */;
+import MediaChannelActionCreators from "MediaChannelActionCreators" /* 12600 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -14,7 +14,7 @@ import size from "module_2" /* 2 */;
 
 let c0, c1, c11, c12, set2;
 
-const f107364 = (item) => {
+const f107574 = (item) => {
   obj = /^https?:\/\//i;
   return obj.test(item);
 };
@@ -28,7 +28,7 @@ function conjureLinkUrls(arr) {
     const self = this;
     const self2 = this;
     const items = [];
-    set = new Set(match.filter(f107364));
+    set = new Set(match.filter(f107574));
     HermesBuiltin.arraySpread(items, set, 0);
     return items.slice(0, 4);
   } else {
@@ -284,7 +284,7 @@ export function readyConjureLinkEmbeds(trimmed) {
     const self = this;
     const self2 = this;
     const items = [];
-    set = new Set(match.filter(f107364));
+    set = new Set(match.filter(f107574));
     HermesBuiltin.arraySpread(items, set, 0);
     substr = items.slice(0, 4);
   } else {
@@ -315,7 +315,7 @@ export function useConjureLinkPrefetch(arg0) {
       const _Set = Set;
       const self = this;
       const self2 = this;
-      set = new Set(match.filter(f107364));
+      set = new Set(match.filter(f107574));
       const items = [];
       const tmp6 = set;
       HermesBuiltin.arraySpread(items, set, 0);

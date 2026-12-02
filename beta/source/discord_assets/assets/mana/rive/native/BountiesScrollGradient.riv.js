@@ -1,8 +1,8 @@
-// Module ID: 5172
-// Function ID: 5173
+// Module ID: 5229
+// Function ID: 5230
 // Dependencies: [2]
 
-// Module 5172
+// Module 5229
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/BountiesScrollGradient.riv.js");

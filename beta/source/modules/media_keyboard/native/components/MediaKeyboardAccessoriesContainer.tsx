@@ -1,16 +1,16 @@
-// Module ID: 18648
-// Function ID: 18649
+// Module ID: 18704
+// Function ID: 18705
 // Name: MediaKeyboardAccessoriesContainer
-// Dependencies: [19, 17, 10276, 21, 1380, 5044, 1655, 504, 2]
+// Dependencies: [19, 17, 10333, 21, 1380, 5101, 1655, 504, 2]
 // Exports: default
 
-// Module 18648 (MediaKeyboardAccessoriesContainer)
+// Module 18704 (MediaKeyboardAccessoriesContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 10276 */;
+import NativeMenuStore from "NativeMenuStore" /* 10333 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

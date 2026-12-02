@@ -1,17 +1,17 @@
-// Module ID: 18537
-// Function ID: 18538
+// Module ID: 18593
+// Function ID: 18594
 // Name: conjureFileMentions
 // Dependencies: [19, 2070, 2]
 // Exports: conjureFileMentionIds, createConjureFileMentionRule, filterConjureFileCandidates, hasConjureFileMentions, withoutInlineFileMentions
 
-// Module 18537 (conjureFileMentions)
+// Module 18593 (conjureFileMentions)
 import _modDef2070 from "module_2070" /* 2070 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let set;
 
-const f115739 = (arg0) => arg0[1];
+const f115955 = (arg0) => arg0[1];
 let c2 = "<file:(\\d{16}-[a-z0-9]{6})>";
 let regExp = new RegExp("<file:(\\d{16}-[a-z0-9]{6})>", "g");
 const regExp1 = new RegExp("<file:(\\d{16}-[a-z0-9]{6})>");
@@ -24,8 +24,8 @@ export function hasConjureFileMentions(arg0) {
   return regExp1.test(arg0);
 }
 export function conjureFileMentionIds(str) {
-  const items = [...new Set(Array.from(str.matchAll(regExp), f115739))];
-  new Set(Array.from(str.matchAll(regExp), f115739));
+  const items = [...new Set(Array.from(str.matchAll(regExp), f115955))];
+  new Set(Array.from(str.matchAll(regExp), f115955));
   return items;
 }
 export function filterConjureFileCandidates(arr, text) {
@@ -61,7 +61,7 @@ export function withoutInlineFileMentions(attachments, content) {
       const self = this;
       const self2 = this;
       const items = [];
-      set = new Set(Array.from(content.matchAll(regExp), f115739));
+      set = new Set(Array.from(content.matchAll(regExp), f115955));
       HermesBuiltin.arraySpread(items, set, 0);
       const self3 = this;
       const self4 = this;

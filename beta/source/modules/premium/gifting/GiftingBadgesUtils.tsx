@@ -1,15 +1,15 @@
-// Module ID: 11158
-// Function ID: 11159
+// Module ID: 11215
+// Function ID: 11216
 // Name: GiftingBadgesUtils
-// Dependencies: [19, 6384, 1388, 1112, 2944, 11159, 504, 5076, 4877, 6139, 6389, 2]
+// Dependencies: [19, 6441, 1388, 1112, 2963, 11216, 504, 5133, 4934, 6196, 6446, 2]
 // Exports: getGiftingBadgeAccessibilityLabel, getGiftingBadgeProgressPercent, getGiftingBadgeTierIconUrl, useGiftingBadgeCoachmarkVariant
 
-// Module 11158 (GiftingBadgesUtils)
+// Module 11215 (GiftingBadgesUtils)
 import intl2 from "intl" /* 1112 */;
-import _modDef2944 from "module_2944" /* 2944 */;
-import BadgeId from "BadgeId" /* 6139 */;
-import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 6384 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 6389 */;
+import _modDef2963 from "module_2963" /* 2963 */;
+import BadgeId from "BadgeId" /* 6196 */;
+import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 6441 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 6446 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
@@ -31,7 +31,7 @@ export function getGiftingBadgeAccessibilityLabel(name) {
     str = "";
   }
   const intl = intl2.intl;
-  return "" + str + ", " + intl.formatToPlainString(_modDef2944.qvx9E4, { count });
+  return "" + str + ", " + intl.formatToPlainString(_modDef2963.qvx9E4, { count });
 }
 export function getGiftingBadgeProgressPercent(badgeProgress, currentTier, nextTier) {
   let num3;

@@ -1,12 +1,12 @@
-// Module ID: 8766
-// Function ID: 8767
+// Module ID: 8823
+// Function ID: 8824
 // Name: useSteamWebsiteUrl
-// Dependencies: [2142, 1071, 504, 8767, 8765, 2154, 2]
+// Dependencies: [2142, 1071, 504, 8824, 8822, 2154, 2]
 // Exports: buildSteamStoreUrl, useSteamWebsiteUrl
 
-// Module 8766 (useSteamWebsiteUrl)
+// Module 8823 (useSteamWebsiteUrl)
 import Constants from "Constants" /* 1071 */;
-import SteamReleaseStatus from "SteamReleaseStatus" /* 8767 */;
+import SteamReleaseStatus from "SteamReleaseStatus" /* 8824 */;
 import GameStore from "GameStore" /* 2142 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 18211
-// Function ID: 18212
+// Module ID: 18267
+// Function ID: 18268
 // Name: useMeasureDockGlowOffset
 // Dependencies: [32, 19, 2]
 // Exports: default, getDockGlowHotSpot
 
-// Module 18211 (useMeasureDockGlowOffset)
+// Module 18267 (useMeasureDockGlowOffset)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;

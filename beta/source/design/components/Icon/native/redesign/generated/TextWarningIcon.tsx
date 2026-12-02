@@ -1,14 +1,14 @@
-// Module ID: 7143
-// Function ID: 7144
+// Module ID: 7200
+// Function ID: 7201
 // Name: TextWarningIcon
-// Dependencies: [19, 21, 575, 5730, 7113, 2]
+// Dependencies: [19, 21, 575, 5787, 7170, 2]
 // Exports: TextWarningIcon
 
-// Module 7143 (TextWarningIcon)
+// Module 7200 (TextWarningIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 7113 */;
+import BaseIconImage2 from "BaseIconImage" /* 5787 */;
+import AssetRegistry from "AssetRegistry" /* 7170 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

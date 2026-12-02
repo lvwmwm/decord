@@ -1,16 +1,16 @@
-// Module ID: 14780
-// Function ID: 14781
+// Module ID: 14837
+// Function ID: 14838
 // Name: searchSounds
-// Dependencies: [6884, 1071, 551, 1257, 4990, 6989, 10406, 2]
+// Dependencies: [6941, 1071, 551, 1257, 5047, 7046, 10463, 2]
 // Exports: searchSounds, trackSearchResultViewed, trackSearchStart
 
-// Module 14780 (searchSounds)
+// Module 14837 (searchSounds)
 import debounceDefault from "debounce" /* 551 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 4990 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6989 */;
-import SoundboardUtils from "SoundboardUtils" /* 10406 */;
-import EmojiStore from "EmojiStore" /* 6884 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5047 */;
+import fuzzysearchDefault from "fuzzysearch" /* 7046 */;
+import SoundboardUtils from "SoundboardUtils" /* 10463 */;
+import EmojiStore from "EmojiStore" /* 6941 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

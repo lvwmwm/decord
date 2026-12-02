@@ -1,14 +1,14 @@
-// Module ID: 10234
-// Function ID: 10235
+// Module ID: 10291
+// Function ID: 10292
 // Name: useStableSafeAreaInsets
-// Dependencies: [32, 19, 1499, 1380, 1642, 1630, 10235, 2]
+// Dependencies: [32, 19, 1499, 1380, 1642, 1630, 10292, 2]
 // Exports: default, getStableSafeAreaInsets
 
-// Module 10234 (useStableSafeAreaInsets)
+// Module 10291 (useStableSafeAreaInsets)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1499 */;
 import react_nativeDefault from "react-native" /* 1642 */;
-import subscribeToSafeAreaInsetsDefault from "subscribeToSafeAreaInsets" /* 10235 */;
+import subscribeToSafeAreaInsetsDefault from "subscribeToSafeAreaInsets" /* 10292 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

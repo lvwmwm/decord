@@ -1,24 +1,24 @@
-// Module ID: 9471
-// Function ID: 9472
+// Module ID: 9528
+// Function ID: 9529
 // Name: ProfileEffect
-// Dependencies: [32, 19, 17, 5045, 2120, 21, 5044, 1496, 9472, 9473, 9474, 9476, 504, 1091, 9477, 9475, 5731, 9478, 2]
+// Dependencies: [32, 19, 17, 5102, 2120, 21, 5101, 1496, 9529, 9530, 9531, 9533, 504, 1091, 9534, 9532, 5788, 9535, 2]
 // Exports: default, usePreloadProfileEffect
 
-// Module 9471 (ProfileEffect)
+// Module 9528 (ProfileEffect)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import utils from "utils" /* 9472 */;
-import profile_effects_constants from "profile_effects/constants" /* 9473 */;
-import ProfileEffectUtils from "ProfileEffectUtils" /* 9474 */;
-import ProfileEffectLayerDefault from "ProfileEffectLayer" /* 9477 */;
-import useProfileEffectDefault from "useProfileEffect" /* 9478 */;
+import utils from "utils" /* 9529 */;
+import profile_effects_constants from "profile_effects/constants" /* 9530 */;
+import ProfileEffectUtils from "ProfileEffectUtils" /* 9531 */;
+import ProfileEffectLayerDefault from "ProfileEffectLayer" /* 9534 */;
+import useProfileEffectDefault from "useProfileEffect" /* 9535 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import AppStateStore from "AppStateStore" /* 2120 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -78,7 +78,7 @@ function StaticEffect(useThumbnail) {
     const obj2 = { style: tmp.profileEffects, pointerEvents: "none", onLayout: callback };
   } else {
     obj3 = { style: tmp.profileEffects, pointerEvents: "none", onLayout: callback, children: null };
-    tmp4(5731);
+    tmp4(5788);
     if (useThumbnail) {
       reducedMotionSrc = thumbnailUrlOverride;
     }

@@ -1,12 +1,12 @@
-// Module ID: 5621
-// Function ID: 5622
+// Module ID: 5678
+// Function ID: 5679
 // Name: BottomSheetRotationResync
-// Dependencies: [19, 5276, 1655, 5304, 5275, 2]
+// Dependencies: [19, 5333, 1655, 5361, 5332, 2]
 // Exports: BottomSheetRotationResync
 
-// Module 5621 (BottomSheetRotationResync)
-import BottomSheetSnapPoints from "BottomSheetSnapPoints" /* 5275 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
+// Module 5678 (BottomSheetRotationResync)
+import BottomSheetSnapPoints from "BottomSheetSnapPoints" /* 5332 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

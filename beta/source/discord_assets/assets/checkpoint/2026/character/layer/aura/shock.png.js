@@ -1,8 +1,8 @@
-// Module ID: 6743
-// Function ID: 6744
+// Module ID: 6800
+// Function ID: 6801
 // Dependencies: [2]
 
-// Module 6743
+// Module 6800
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/aura/shock.png.js");

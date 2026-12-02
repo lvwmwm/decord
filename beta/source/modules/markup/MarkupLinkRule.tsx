@@ -1,17 +1,17 @@
-// Module ID: 7076
-// Function ID: 7077
+// Module ID: 7133
+// Function ID: 7134
 // Name: MarkupLinkRule
-// Dependencies: [32, 1456, 5789, 6121, 1256, 5762, 1381, 7077, 2070, 12, 2]
+// Dependencies: [32, 1456, 5846, 6178, 1256, 5819, 1381, 7134, 2070, 12, 2]
 
-// Module 7076 (MarkupLinkRule)
+// Module 7133 (MarkupLinkRule)
 import _modDef12 from "module_12" /* 12 */;
 import URLUtilsDefault from "URLUtils" /* 1381 */;
 import LRUCacheDefault from "LRUCache" /* 1456 */;
 import _modDef2070 from "module_2070" /* 2070 */;
-import findCodedLinks from "findCodedLinks" /* 5762 */;
-import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5789 */;
-import MarkupTypes from "MarkupTypes" /* 6121 */;
-import _modDef7077 from "module_7077" /* 7077 */;
+import findCodedLinks from "findCodedLinks" /* 5819 */;
+import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5846 */;
+import MarkupTypes from "MarkupTypes" /* 6178 */;
+import _modDef7134 from "module_7134" /* 7134 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -66,28 +66,28 @@ function getRawText(content) {
     let type = nextResult.type;
     let tmp3 = require;
     if (MarkupTypes.AST_KEY.TEXT !== type) {
-      if (tmp3(6121).AST_KEY.INLINE_CODE !== type) {
-        if (tmp3(6121).AST_KEY.CUSTOM_EMOJI === type) {
+      if (tmp3(6178).AST_KEY.INLINE_CODE !== type) {
+        if (tmp3(6178).AST_KEY.CUSTOM_EMOJI === type) {
           str = `${tmp2.name}`;
-        } else if (tmp3(6121).AST_KEY.EMOJI === type) {
+        } else if (tmp3(6178).AST_KEY.EMOJI === type) {
           str = `${tmp2.name}${tmp2.surrogate}`;
-        } else if (tmp3(6121).AST_KEY.LINE_BREAK === type) {
+        } else if (tmp3(6178).AST_KEY.LINE_BREAK === type) {
           str = `${tmp2.name}${tmp2.surrogate}
   `;
         } else {
-          if (tmp3(6121).AST_KEY.STRONG !== type) {
-            if (tmp3(6121).AST_KEY.ITALICS !== type) {
-              if (tmp3(6121).AST_KEY.UNDERLINE !== type) {
-                if (tmp3(6121).AST_KEY.STRIKETHROUGH !== type) {
-                  if (tmp3(6121).AST_KEY.SPOILER !== type) {
-                    if (tmp3(6121).AST_KEY.TIMESTAMP === type) {
+          if (tmp3(6178).AST_KEY.STRONG !== type) {
+            if (tmp3(6178).AST_KEY.ITALICS !== type) {
+              if (tmp3(6178).AST_KEY.UNDERLINE !== type) {
+                if (tmp3(6178).AST_KEY.STRIKETHROUGH !== type) {
+                  if (tmp3(6178).AST_KEY.SPOILER !== type) {
+                    if (tmp3(6178).AST_KEY.TIMESTAMP === type) {
                       str = `${tmp2.name}${tmp2.surrogate}
   <timestamp>`;
                     } else {
-                      if (tmp3(6121).AST_KEY.BLOCK_QUOTE !== type) {
-                        if (tmp3(6121).AST_KEY.LIST !== type) {
-                          if (tmp3(6121).AST_KEY.HEADING !== type) {
-                            if (tmp3(6121).AST_KEY.SUBTEXT !== type) {
+                      if (tmp3(6178).AST_KEY.BLOCK_QUOTE !== type) {
+                        if (tmp3(6178).AST_KEY.LIST !== type) {
+                          if (tmp3(6178).AST_KEY.HEADING !== type) {
+                            if (tmp3(6178).AST_KEY.SUBTEXT !== type) {
                               let tmp3Result = tmp3(1256);
                               let assertNeverResult = tmp3Result.assertNever(tmp2.type);
                             }
@@ -179,7 +179,7 @@ function punycodeLink(assetURL) {
           const error1 = new Error("no hostname");
           throw error1;
         }
-        const obj = _modDef7077;
+        const obj = _modDef7134;
         const str6 = uRL.hostname;
         uRL.hostname = obj.toASCII(str6.toLowerCase());
         uRL.username = "";

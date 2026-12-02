@@ -1,14 +1,14 @@
-// Module ID: 19451
-// Function ID: 19452
+// Module ID: 19507
+// Function ID: 19508
 // Name: FramePanelUI
-// Dependencies: [19, 21, 19452, 19453, 19461, 19428, 19450, 2]
+// Dependencies: [19, 21, 19508, 19509, 19517, 19484, 19506, 2]
 // Exports: default
 
-// Module 19451 (FramePanelUI)
+// Module 19507 (FramePanelUI)
 import Fragment from "Fragment" /* 21 */;
-import ActivityPanelUI from "ActivityPanelUI" /* 19428 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 19450 */;
-import FramePanelSystemUIManagerDefault from "FramePanelSystemUIManager" /* 19461 */;
+import ActivityPanelUI from "ActivityPanelUI" /* 19484 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 19506 */;
+import FramePanelSystemUIManagerDefault from "FramePanelSystemUIManager" /* 19517 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -17,9 +17,9 @@ function renderActivityOrPIP(arg0, arg1, transitionState, transitionCleanUp) {
   const tmp = jsx;
   const tmp2 = importDefault;
   if ("pip" === arg1) {
-    tmp4 = 19452;
+    tmp4 = 19508;
   } else {
-    tmp4 = 19453;
+    tmp4 = 19509;
   }
   const obj = { transitionState, transitionCleanUp };
   return tmp(tmp2(tmp4), obj, arg0);

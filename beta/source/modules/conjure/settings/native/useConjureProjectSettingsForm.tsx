@@ -1,25 +1,25 @@
-// Module ID: 18515
-// Function ID: 18516
+// Module ID: 18571
+// Function ID: 18572
 // Name: useConjureProjectSettingsForm
-// Dependencies: [5, 32, 19, 17, 4950, 1071, 21, 5044, 575, 504, 6936, 5258, 1112, 4246, 7547, 5635, 7508, 8509, 7407, 6141, 7182, 18516, 18489, 18504, 18506, 6145, 18521, 2121, 18521, 18522, 15466, 18523, 18525, 2]
+// Dependencies: [5, 32, 19, 17, 5007, 1071, 21, 5101, 575, 504, 6993, 5315, 1112, 4284, 7604, 5692, 7565, 8566, 7464, 6198, 7239, 18572, 18545, 18560, 18562, 6202, 18577, 2121, 18577, 18578, 15523, 18579, 18581, 2]
 // Exports: default
 
-// Module 18515 (useConjureProjectSettingsForm)
+// Module 18571 (useConjureProjectSettingsForm)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl15 from "intl" /* 1112 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 18521 */;
+import _modDef4284 from "module_4284" /* 4284 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 6993 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 18577 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
+import GuildRoleStore from "GuildRoleStore" /* 5007 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -125,13 +125,13 @@ function ConjureCollaboratorRolesSheet(guildId) {
   let intl = guildId(onSave[12]).intl;
   let formatToPlainString = intl.formatToPlainString;
   let obj2 = { count: first.size, max: guildId(onSave[10]).MAX_PROJECT_COLLABORATOR_ROLES };
-  const g5I05P = require("module_4246").g5I05P;
+  const g5I05P = require("module_4284").g5I05P;
   let formatToPlainStringResult = formatToPlainString(g5I05P, obj2);
-  let obj3 = { startExpanded: true, keyboardShouldPersistTaps: "handled", dismissAccessibilityLabel: intl2.string(require("module_4246").un99lK), footer: closure_9(closure_6, obj4), header: closure_9(BottomSheetTitleHeader, obj5), children: items4 };
+  let obj3 = { startExpanded: true, keyboardShouldPersistTaps: "handled", dismissAccessibilityLabel: intl2.string(require("module_4284").un99lK), footer: closure_9(closure_6, obj4), header: closure_9(BottomSheetTitleHeader, obj5), children: items4 };
   const ActionSheet = guildId(onSave[14]).ActionSheet;
   intl2 = guildId(onSave[12]).intl;
   obj4 = { style: tmp.roleListFooter, children: closure_9(guildId(onSave[15]).Text, { variant: "body-xs/normal", color: "text-muted", children: formatToPlainStringResult }) };
-  obj5 = { title: intl3.string(require("module_4246")["pO3+p5"]), trailing: closure_9(ActionSheetHeaderPressableText, obj6) };
+  obj5 = { title: intl3.string(require("module_4284")["pO3+p5"]), trailing: closure_9(ActionSheetHeaderPressableText, obj6) };
   BottomSheetTitleHeader = guildId(onSave[16]).BottomSheetTitleHeader;
   intl3 = guildId(onSave[12]).intl;
   obj6 = { label: intl4.string(guildId(onSave[12]).t.i4jeWR), onPress: callback };
@@ -195,7 +195,7 @@ function ConjureCollaboratorRolesSheet(guildId) {
             const intl = guildId(onSave[12]).intl;
             const formatToPlainString = intl.formatToPlainString;
             const obj4 = { max: guildId(onSave[10]).MAX_PROJECT_COLLABORATOR_ROLES };
-            const prop = require("module_4246")["dH7+/Z"];
+            const prop = require("module_4284")["dH7+/Z"];
             formatToPlainStringResult = formatToPlainString(prop, obj4);
           }
           return closure_1_9(TableCheckboxRow, obj2, children.id);
@@ -344,7 +344,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
     let mapped;
     const tmp = showsManageServerDefault;
     if (tmp) {
-      let obj = { id: "anyone_with_manage_server", label: intl.string(_modDef4246.Ukbq9W) };
+      let obj = { id: "anyone_with_manage_server", label: intl.string(_modDef4284.Ukbq9W) };
       intl = intl15.intl;
       const items = [obj];
       mapped = items;
@@ -483,7 +483,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
               const openLazy = ActionSheetActionCreatorsDefault.openLazy;
               ActionSheetActionCreatorsDefault;
               const obj = { options: sharingOptions, value, onChange };
-              const tmp2 = asyncRequire(18521, dependencyMap.paths);
+              const tmp2 = asyncRequire(18577, dependencyMap.paths);
               return openLazy(tmp2, ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, obj, "stack");
             }
       };

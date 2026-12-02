@@ -1,8 +1,8 @@
-// Module ID: 6750
-// Function ID: 6751
+// Module ID: 6807
+// Function ID: 6808
 // Dependencies: [2]
 
-// Module 6750
+// Module 6807
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/aura/bubbles.png.js");

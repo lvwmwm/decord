@@ -1,16 +1,16 @@
-// Module ID: 14184
-// Function ID: 14185
+// Module ID: 14241
+// Function ID: 14242
 // Name: useGameProfileOpenCritic
-// Dependencies: [14185, 1112, 14186, 14187, 14188, 14189, 2]
+// Dependencies: [14242, 1112, 14243, 14244, 14245, 14246, 2]
 // Exports: getOpenCriticCircleRatingColor, getOpenCriticTierImage, getOpenCriticTierText
 
-// Module 14184 (useGameProfileOpenCritic)
+// Module 14241 (useGameProfileOpenCritic)
 import intl5 from "intl" /* 1112 */;
-import OpenCriticTier from "OpenCriticTier" /* 14185 */;
-import _modDef14186 from "module_14186" /* 14186 */;
-import _modDef14187 from "module_14187" /* 14187 */;
-import _modDef14188 from "module_14188" /* 14188 */;
-import _modDef14189 from "module_14189" /* 14189 */;
+import OpenCriticTier from "OpenCriticTier" /* 14242 */;
+import _modDef14243 from "module_14243" /* 14243 */;
+import _modDef14244 from "module_14244" /* 14244 */;
+import _modDef14245 from "module_14245" /* 14245 */;
+import _modDef14246 from "module_14246" /* 14246 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_profile/hooks/useGameProfileOpenCritic.tsx");
@@ -32,13 +32,13 @@ export function getOpenCriticTierText(tier) {
 }
 export function getOpenCriticTierImage(tier) {
   if (OpenCriticTier.OpenCriticTier.MIGHTY === tier) {
-    return _modDef14186;
+    return _modDef14243;
   } else if (OpenCriticTier.OpenCriticTier.STRONG === tier) {
-    return _modDef14187;
+    return _modDef14244;
   } else if (OpenCriticTier.OpenCriticTier.FAIR === tier) {
-    return _modDef14188;
+    return _modDef14245;
   } else if (OpenCriticTier.OpenCriticTier.WEAK === tier) {
-    return _modDef14189;
+    return _modDef14246;
   }
 }
 export function getOpenCriticCircleRatingColor(tier) {

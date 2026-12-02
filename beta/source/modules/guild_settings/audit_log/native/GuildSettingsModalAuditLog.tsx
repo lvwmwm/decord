@@ -1,27 +1,27 @@
-// Module ID: 19985
-// Function ID: 19986
+// Module ID: 20042
+// Function ID: 20043
 // Name: GuildSettingsModalAuditLog
-// Dependencies: [32, 19, 17, 4893, 4915, 4947, 1388, 19986, 1071, 21, 5044, 575, 1502, 504, 19988, 5100, 1112, 7544, 19990, 20000, 7752, 19991, 7048, 6145, 5635, 6157, 1187, 20001, 7483, 5618, 2]
+// Dependencies: [32, 19, 17, 4950, 4972, 5004, 1388, 20043, 1071, 21, 5101, 575, 1502, 504, 20045, 5157, 1112, 7601, 20047, 20057, 7809, 20048, 7105, 6202, 5692, 6214, 1187, 20058, 7540, 5675, 2]
 // Exports: default
 
-// Module 19985 (GuildSettingsModalAuditLog)
+// Module 20042 (GuildSettingsModalAuditLog)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7544 */;
-import AuditLogUtilsAll from "AuditLogUtils" /* 19988 */;
-import AuditLogActionCreators from "AuditLogActionCreators" /* 19991 */;
-import AuditLogDefault from "AuditLog" /* 20000 */;
+import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7601 */;
+import AuditLogUtilsAll from "AuditLogUtils" /* 20045 */;
+import AuditLogActionCreators from "AuditLogActionCreators" /* 20048 */;
+import AuditLogDefault from "AuditLog" /* 20057 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
 import UserStore from "UserStore" /* 1388 */;
-import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 19986 */;
+import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20043 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

@@ -1,15 +1,15 @@
-// Module ID: 11628
-// Function ID: 11629
+// Module ID: 11685
+// Function ID: 11686
 // Name: Modal
-// Dependencies: [19, 21, 1630, 7192, 7358, 7356, 2]
+// Dependencies: [19, 21, 1630, 7249, 7415, 7413, 2]
 // Exports: Modal
 
-// Module 11628 (Modal)
+// Module 11685 (Modal)
 import Fragment from "Fragment" /* 21 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import NavigatorHeader from "NavigatorHeader" /* 7192 */;
-import Navigator2 from "Navigator" /* 7356 */;
-import react2 from "react" /* 7358 */;
+import NavigatorHeader from "NavigatorHeader" /* 7249 */;
+import Navigator2 from "Navigator" /* 7413 */;
+import react2 from "react" /* 7415 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

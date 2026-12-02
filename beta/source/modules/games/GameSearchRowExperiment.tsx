@@ -1,9 +1,9 @@
-// Module ID: 13363
-// Function ID: 13364
+// Module ID: 13420
+// Function ID: 13421
 // Name: GameSearchRowExperiment
 // Dependencies: [1452, 2]
 
-// Module 13363 (GameSearchRowExperiment)
+// Module 13420 (GameSearchRowExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

@@ -1,23 +1,23 @@
-// Module ID: 19681
-// Function ID: 19682
+// Module ID: 19737
+// Function ID: 19738
 // Name: AgeVerificationManager
-// Dependencies: [6953, 4893, 6392, 4947, 1388, 1071, 3, 1093, 12596, 8084, 8246, 11715, 7476, 6826, 6783, 2]
+// Dependencies: [7010, 4950, 6449, 5004, 1388, 1071, 3, 1093, 12653, 8141, 8303, 11772, 7533, 6883, 6840, 2]
 
-// Module 19681 (AgeVerificationManager)
+// Module 19737 (AgeVerificationManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import UserStore2 from "UserStore" /* 1388 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6783 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6826 */;
-import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8084 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
-import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12596 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 6953 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import MessageStore from "MessageStore" /* 6392 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6840 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6883 */;
+import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8141 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 8303 */;
+import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12653 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 7010 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import MessageStore from "MessageStore" /* 6449 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 
 const UserStore = UserStore2;

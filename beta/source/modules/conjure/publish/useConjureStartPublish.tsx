@@ -1,18 +1,18 @@
-// Module ID: 18479
-// Function ID: 18480
+// Module ID: 18535
+// Function ID: 18536
 // Name: useConjureStartPublish
-// Dependencies: [5, 19, 6935, 7707, 11471, 18480, 18481, 18483, 2]
+// Dependencies: [5, 19, 6992, 7764, 11528, 18536, 18537, 18539, 2]
 // Exports: default
 
-// Module 18479 (useConjureStartPublish)
-import useConjurePublishAction from "useConjurePublishAction" /* 11471 */;
-import conjurePublishReview from "conjurePublishReview" /* 18480 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 18481 */;
-import openConjurePublishReview from "openConjurePublishReview" /* 18483 */;
+// Module 18535 (useConjureStartPublish)
+import useConjurePublishAction from "useConjurePublishAction" /* 11528 */;
+import conjurePublishReview from "conjurePublishReview" /* 18536 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 18537 */;
+import openConjurePublishReview from "openConjurePublishReview" /* 18539 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7707 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7764 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,12 +1,12 @@
-// Module ID: 9314
-// Function ID: 9315
+// Module ID: 9371
+// Function ID: 9372
 // Name: TestModeUtils
-// Dependencies: [5687, 5686, 504, 2]
+// Dependencies: [5744, 5743, 504, 2]
 // Exports: isAnyApplicationInTestMode, isTestModeForApplication, useIsTestModeForApplication
 
-// Module 9314 (TestModeUtils)
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5687 */;
-import TestModeStore from "TestModeStore" /* 5686 */;
+// Module 9371 (TestModeUtils)
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5744 */;
+import TestModeStore from "TestModeStore" /* 5743 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

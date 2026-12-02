@@ -1,10 +1,10 @@
-// Module ID: 5271
-// Function ID: 5272
+// Module ID: 5328
+// Function ID: 5329
 // Name: getDeviceSpecificString
 // Dependencies: [1112, 1627, 2]
 // Exports: getDeviceSpecificString
 
-// Module 5271 (getDeviceSpecificString)
+// Module 5328 (getDeviceSpecificString)
 import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
 import size from "module_2" /* 2 */;
 

@@ -268,7 +268,7 @@ class FeedbackWidget {
                 let fileName1;
                 uri1 = undefined;
                 if (self._hasScreenshot()) {
-                  obj10.setState({ filename: "fileFinishedImporting", attachment: "AnalyticEvents", attachmentUri: "AnalyticEvents" });
+                  obj10.setState({ filename: "t", attachment: "color", attachmentUri: "IconComponent" });
                 } else {
                   imagePicker = obj10.props.imagePicker;
                   if (imagePicker) {

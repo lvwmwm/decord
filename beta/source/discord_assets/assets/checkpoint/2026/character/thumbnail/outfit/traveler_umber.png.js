@@ -1,8 +1,8 @@
-// Module ID: 6550
-// Function ID: 6551
+// Module ID: 6607
+// Function ID: 6608
 // Dependencies: [2]
 
-// Module 6550
+// Module 6607
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/traveler_umber.png.js");

@@ -1,10 +1,10 @@
-// Module ID: 10359
-// Function ID: 10360
+// Module ID: 10416
+// Function ID: 10417
 // Name: requestSafeIdleCallback
 // Dependencies: [1372, 2]
 // Exports: requestSafeIdleCallback, setOriginWindow
 
-// Module 10359 (requestSafeIdleCallback)
+// Module 10416 (requestSafeIdleCallback)
 import GlobalUtils from "utils/GlobalUtils" /* 1372 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// Module ID: 19263
-// Function ID: 19264
+// Module ID: 19319
+// Function ID: 19320
 // Name: MessageRequestsPreviewScreen
-// Dependencies: [19, 6933, 1071, 21, 13434, 8967, 10594, 19264, 11783, 2]
+// Dependencies: [19, 6990, 1071, 21, 13491, 9024, 10651, 19320, 11840, 2]
 // Exports: default
 
-// Module 19263 (MessageRequestsPreviewScreen)
+// Module 19319 (MessageRequestsPreviewScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import MessageManagerDefault from "MessageManager" /* 8967 */;
+import MessageManagerDefault from "MessageManager" /* 9024 */;
 import react from "react" /* 19 */;
-import ReadStateStore from "ReadStateStore" /* 6933 */;
+import ReadStateStore from "ReadStateStore" /* 6990 */;
 import size from "module_2" /* 2 */;
 
 const ME = Constants.ME;
@@ -20,7 +20,7 @@ export default function MessageRequestsScreen(route) {
   let tmp5Result;
   const channelId = route.route.params.channelId;
   const ref = react.useRef(null);
-  let obj = channelId(13434);
+  let obj = channelId(13491);
   const items = [channelId];
   const isMessageRequestRestrictedViewer = obj.useIsMessageRequestRestrictedViewer();
   const effect = react.useEffect(() => {
@@ -28,13 +28,13 @@ export default function MessageRequestsScreen(route) {
     const obj2 = { channelId, messageId: ReadStateStore.lastMessageId(channelId) };
     const messages = obj.fetchMessages(obj2);
   }, items);
-  const ChannelContainer = channelId(10594).ChannelContainer;
+  const ChannelContainer = channelId(10651).ChannelContainer;
   if (isMessageRequestRestrictedViewer) {
     const obj3 = { channelId };
-    tmp5Result = tmp5(tmp7(19264), obj3);
+    tmp5Result = tmp5(tmp7(19320), obj3);
   } else {
     const obj4 = { guildId: tmp6, channelId, chatInputRef: ref, HACK_fixModalInteraction: true, screenIndex: "message-request" };
-    tmp5Result = tmp5(tmp7(11783), obj4);
+    tmp5Result = tmp5(tmp7(11840), obj4);
   }
   return <ChannelContainer guildId={ME} channelId={channelId}>{tmp5Result}</ChannelContainer>;
 };

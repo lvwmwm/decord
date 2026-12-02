@@ -1,14 +1,14 @@
-// Module ID: 10854
-// Function ID: 10855
+// Module ID: 10911
+// Function ID: 10912
 // Name: openStickersPremiumUpsellAlert
-// Dependencies: [5, 19, 1071, 21, 1257, 7615, 5807, 6048, 10855, 2121, 2]
+// Dependencies: [5, 19, 1071, 21, 1257, 7672, 5864, 6105, 10912, 2121, 2]
 // Exports: default
 
-// Module 10854 (openStickersPremiumUpsellAlert)
+// Module 10911 (openStickersPremiumUpsellAlert)
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5807 */;
-import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7615 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5864 */;
+import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7672 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;

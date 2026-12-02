@@ -1,13 +1,13 @@
-// Module ID: 13862
-// Function ID: 13863
+// Module ID: 13919
+// Function ID: 13920
 // Name: useBadgeColor
-// Dependencies: [5, 32, 19, 575, 1456, 5164, 13863, 2025, 2]
+// Dependencies: [5, 32, 19, 575, 1456, 5221, 13920, 2025, 2]
 // Exports: useBadgeColor
 
-// Module 13862 (useBadgeColor)
+// Module 13919 (useBadgeColor)
 import nativeDefault from "native" /* 575 */;
 import LRUCacheDefault from "LRUCache" /* 1456 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5164 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5221 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

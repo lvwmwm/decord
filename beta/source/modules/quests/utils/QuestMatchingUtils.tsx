@@ -1,20 +1,20 @@
-// Module ID: 9994
-// Function ID: 9995
+// Module ID: 10051
+// Function ID: 10052
 // Name: QuestMatchingUtils
-// Dependencies: [32, 2166, 7657, 6872, 2146, 7769, 8391, 8382, 8389, 9995, 2]
+// Dependencies: [32, 2166, 7714, 6929, 2146, 7826, 8448, 8439, 8446, 10052, 2]
 // Exports: getActivityQuestForApplicationId, getEligibleQuestsForApplicationId, getQuestApplicationIdsForRunningGame, getQuestByApplicationId, getQuestsFromActivities
 
-// Module 9994 (QuestMatchingUtils)
+// Module 10051 (QuestMatchingUtils)
 import Constants from "Constants" /* 2146 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7769 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 8382 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 8389 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 8391 */;
-import getApplicationIdsForGameDefault from "getApplicationIdsForGame" /* 9995 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7826 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 8439 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 8446 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 8448 */;
+import getApplicationIdsForGameDefault from "getApplicationIdsForGame" /* 10052 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
-import SocialSdkApplicationStore from "SocialSdkApplicationStore" /* 7657 */;
-import QuestConstants from "QuestConstants" /* 6872 */;
+import SocialSdkApplicationStore from "SocialSdkApplicationStore" /* 7714 */;
+import QuestConstants from "QuestConstants" /* 6929 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -26,7 +26,7 @@ function questMatchesActivity(application_id, id) {
     const tmp3 = application_id.application_id === closure_9 || application_id.platform === ActivityGamePlatforms.ActivityGamePlatforms.XBOX;
     if (!tmp3) {
       let tmp10;
-      const tmp9 = application_id.platform === ActivityGamePlatforms.ActivityGamePlatforms.PLAYSTATION_4 || application_id.platform === tmp7(7769).ActivityGamePlatforms.PLAYSTATION_5;
+      const tmp9 = application_id.platform === ActivityGamePlatforms.ActivityGamePlatforms.PLAYSTATION_4 || application_id.platform === tmp7(7826).ActivityGamePlatforms.PLAYSTATION_5;
       if (!tmp9) {
         tmp10 = null != id && id.id === metroImportDefault && application_id.application_id === metroImportAll;
         if (!tmp10) {

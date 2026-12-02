@@ -1,14 +1,14 @@
-// Module ID: 13561
-// Function ID: 13562
+// Module ID: 13618
+// Function ID: 13619
 // Name: useGuildPowerupsWarningConfig
-// Dependencies: [19, 13562, 10371, 504, 1112, 2880, 2]
+// Dependencies: [19, 13619, 10428, 504, 1112, 2899, 2]
 // Exports: default
 
-// Module 13561 (useGuildPowerupsWarningConfig)
+// Module 13618 (useGuildPowerupsWarningConfig)
 import intl3 from "intl" /* 1112 */;
-import _modDef2880 from "module_2880" /* 2880 */;
+import _modDef2899 from "module_2899" /* 2899 */;
 import react_mod from "react" /* 19 */;
-import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13562 */;
+import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13619 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -57,12 +57,12 @@ export default function useGuildPowerupsWarningConfig(arg0, arg1) {
     if (react <= 0) {
       obj = { shouldShow: false, title: "", description: "", requiredBoostCount: 0 };
     } else {
-      obj = { shouldShow: true, title: intl.string(_modDef2880.n5hQhc), description: formatToPlainString(iAaAiG, obj2), requiredBoostCount: react };
+      obj = { shouldShow: true, title: intl.string(_modDef2899.n5hQhc), description: formatToPlainString(iAaAiG, obj2), requiredBoostCount: react };
       intl = intl3.intl;
       const intl2 = intl3.intl;
       formatToPlainString = intl2.formatToPlainString;
       obj2 = { boostCount: react, perksString: closure_1.join(", ") };
-      iAaAiG = _modDef2880.iAaAiG;
+      iAaAiG = _modDef2899.iAaAiG;
     }
     return obj;
   }, items3);

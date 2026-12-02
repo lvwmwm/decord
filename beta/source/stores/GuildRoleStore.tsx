@@ -1,17 +1,17 @@
-// Module ID: 4950
-// Function ID: 4951
+// Module ID: 5007
+// Function ID: 5008
 // Name: GuildRoleStore
-// Dependencies: [4908, 4916, 4911, 4951, 1083, 4952, 4954, 4919, 2]
+// Dependencies: [4965, 4973, 4968, 5008, 1083, 5009, 5011, 4976, 2]
 
-// Module 4950 (GuildRoleStore)
+// Module 5007 (GuildRoleStore)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PlainRecord from "PlainRecord" /* 4908 */;
-import GuildRecord from "GuildRecord" /* 4911 */;
-import LibdiscoreStore2 from "LibdiscoreStore" /* 4916 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 4919 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 4951 */;
-import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 4952 */;
-import GuildRoleUtilsAll from "GuildRoleUtils" /* 4954 */;
+import PlainRecord from "PlainRecord" /* 4965 */;
+import GuildRecord from "GuildRecord" /* 4968 */;
+import LibdiscoreStore2 from "LibdiscoreStore" /* 4973 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 4976 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5008 */;
+import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5009 */;
+import GuildRoleUtilsAll from "GuildRoleUtils" /* 5011 */;
 import size from "module_2" /* 2 */;
 
 let set;

@@ -1,26 +1,26 @@
-// Module ID: 18421
-// Function ID: 18422
+// Module ID: 18477
+// Function ID: 18478
 // Name: GuildRoleSubscriptionPurchaseCard
-// Dependencies: [32, 19, 17, 21, 5044, 575, 1630, 16852, 18416, 5272, 5635, 1187, 18422, 5276, 1112, 16862, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 575, 1630, 16909, 18472, 5329, 5692, 1187, 18478, 5333, 1112, 16919, 2]
 // Exports: default
 
-// Module 18421 (GuildRoleSubscriptionPurchaseCard)
+// Module 18477 (GuildRoleSubscriptionPurchaseCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5272 */;
-import BottomSheetModal from "BottomSheetModal" /* 5276 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 16852 */;
-import GuildRoleSubscriptionCard from "GuildRoleSubscriptionCard" /* 16862 */;
-import Elements from "Elements" /* 18416 */;
-import SubscribeButtonDefault from "SubscribeButton" /* 18422 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5329 */;
+import BottomSheetModal from "BottomSheetModal" /* 5333 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 16909 */;
+import GuildRoleSubscriptionCard from "GuildRoleSubscriptionCard" /* 16919 */;
+import Elements from "Elements" /* 18472 */;
+import SubscribeButtonDefault from "SubscribeButton" /* 18478 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;

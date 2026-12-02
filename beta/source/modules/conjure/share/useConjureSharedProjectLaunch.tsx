@@ -1,15 +1,15 @@
-// Module ID: 12386
-// Function ID: 12387
+// Module ID: 12443
+// Function ID: 12444
 // Name: useConjureSharedProjectLaunch
-// Dependencies: [5, 32, 19, 4915, 504, 12008, 12381, 2]
+// Dependencies: [5, 32, 19, 4972, 504, 12065, 12438, 2]
 // Exports: default
 
-// Module 12386 (useConjureSharedProjectLaunch)
-import conjureSharedProjectHome from "conjureSharedProjectHome" /* 12008 */;
+// Module 12443 (useConjureSharedProjectLaunch)
+import conjureSharedProjectHome from "conjureSharedProjectHome" /* 12065 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

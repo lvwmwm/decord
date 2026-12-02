@@ -1,13 +1,13 @@
-// Module ID: 10607
-// Function ID: 10608
+// Module ID: 10664
+// Function ID: 10665
 // Name: ChannelVisibilityUtils
-// Dependencies: [6953, 4947, 5077, 2]
+// Dependencies: [7010, 5004, 5134, 2]
 // Exports: isChannelCurrentlyVisible
 
-// Module 10607 (ChannelVisibilityUtils)
-import ChannelSectionStore from "ChannelSectionStore" /* 6953 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+// Module 10664 (ChannelVisibilityUtils)
+import ChannelSectionStore from "ChannelSectionStore" /* 7010 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel/ChannelVisibilityUtils.tsx");

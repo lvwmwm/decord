@@ -1,8 +1,8 @@
-// Module ID: 6729
-// Function ID: 6730
+// Module ID: 6786
+// Function ID: 6787
 // Dependencies: [2]
 
-// Module 6729
+// Module 6786
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/wearable/magical_staff.png.js");

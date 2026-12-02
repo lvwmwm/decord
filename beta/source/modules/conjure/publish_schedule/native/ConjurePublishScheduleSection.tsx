@@ -1,13 +1,13 @@
-// Module ID: 18557
-// Function ID: 18558
+// Module ID: 18613
+// Function ID: 18614
 // Name: ConjurePublishScheduleSection
-// Dependencies: [19, 21, 18558, 6116, 575, 5635, 1112, 4246, 18559, 5642, 6053, 2]
+// Dependencies: [19, 21, 18614, 6173, 575, 5692, 1112, 4284, 18615, 5699, 6110, 2]
 // Exports: default
 
-// Module 18557 (ConjurePublishScheduleSection)
+// Module 18613 (ConjurePublishScheduleSection)
 import intl6 from "intl" /* 1112 */;
-import AlertModal from "AlertModal" /* 6053 */;
-import useConjurePublishScheduleDefault from "useConjurePublishSchedule" /* 18558 */;
+import AlertModal from "AlertModal" /* 6110 */;
+import useConjurePublishScheduleDefault from "useConjurePublishSchedule" /* 18614 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -19,7 +19,7 @@ let closure_4;
 let hasOwnProperty;
 let tmp;
 const nativeDefault = tmp(575);
-const _modDef4246 = tmp(4246);
+const _modDef4284 = tmp(4284);
 ({ jsx: c3, jsxs: closure_4, Fragment: hasOwnProperty } = Fragment);
 let result = size.fileFinishedImporting("modules/conjure/publish_schedule/native/ConjurePublishScheduleSection.tsx");
 
@@ -51,15 +51,15 @@ export default function ConjurePublishScheduleSection(projectId) {
       }
     }
     let obj = { spacing: nativeDefault.space.PX_16, children: items };
-    const Stack = projectId(6116).Stack;
-    const obj2 = { variant: "heading-sm/semibold", children: intl.string(_modDef4246.ptzKKH) };
-    const Heading = projectId(5635).Heading;
+    const Stack = projectId(6173).Stack;
+    const obj2 = { variant: "heading-sm/semibold", children: intl.string(_modDef4284.ptzKKH) };
+    const Heading = projectId(5692).Heading;
     intl = projectId(1112).intl;
     items = [closure_3(Heading, obj2), , , , , ];
     let tmp8Result = null;
     if (tmp3.loading) {
-      const obj3 = { variant: "body-sm/normal", accessibilityLiveRegion: "polite", children: intl2.string(_modDef4246["71yzD9"]) };
-      const Text = tmp7(5635).Text;
+      const obj3 = { variant: "body-sm/normal", accessibilityLiveRegion: "polite", children: intl2.string(_modDef4284["71yzD9"]) };
+      const Text = tmp7(5692).Text;
       intl2 = tmp7(1112).intl;
       tmp8Result = tmp8(Text, obj3);
     }
@@ -69,13 +69,13 @@ export default function ConjurePublishScheduleSection(projectId) {
       tmp6Result = null;
       if (null != tmp3.saved) {
         const obj4 = { children: items1 };
-        const obj5 = { variant: "body-sm/normal", color: "text-subtle", children: intl3.string(_modDef4246.ubcNP7) };
-        const Text2 = tmp7(5635).Text;
+        const obj5 = { variant: "body-sm/normal", color: "text-subtle", children: intl3.string(_modDef4284.ubcNP7) };
+        const Text2 = tmp7(5692).Text;
         intl3 = tmp7(1112).intl;
         items1 = [closure_3(Text2, obj5), ];
         const obj6 = { spacing: nativeDefault.space.PX_8, children: items2 };
-        const Stack2 = tmp7(6116).Stack;
-        const tmp7Result = projectId(18559);
+        const Stack2 = tmp7(6173).Stack;
+        const tmp7Result = projectId(18615);
         const result = tmp7Result.publishScheduleDetails(tmp3.saved);
         items2 = [
           result.map((children, index) => {
@@ -86,7 +86,7 @@ export default function ConjurePublishScheduleSection(projectId) {
         ];
         const obj7 = {
           variant: "secondary",
-          text: intl4.string(_modDef4246.J7ZMMf),
+          text: intl4.string(_modDef4284.J7ZMMf),
           disabled: tmp3.deleting,
           onPress: function confirmDelete() {
                   let intl;
@@ -94,14 +94,14 @@ export default function ConjurePublishScheduleSection(projectId) {
                   let intl3;
                   const tmp = AlertModal;
                   const showConfirmModal = tmp.showConfirmModal;
-                  const obj = { key: "ConjureDeletePublishSchedule-" + projectId, title: intl.string(_modDef4246["Tw/KaB"]), content: intl2.string(_modDef4246.qr1iIe), confirmText: intl3.string(_modDef4246.J7ZMMf), variant: "destructive", onConfirm: remove.remove };
+                  const obj = { key: "ConjureDeletePublishSchedule-" + projectId, title: intl.string(_modDef4284["Tw/KaB"]), content: intl2.string(_modDef4284.qr1iIe), confirmText: intl3.string(_modDef4284.J7ZMMf), variant: "destructive", onConfirm: remove.remove };
                   intl = intl6.intl;
                   intl2 = intl6.intl;
                   intl3 = intl6.intl;
                   showConfirmModal(obj);
                 }
         };
-        const Button = tmp7(5642).Button;
+        const Button = tmp7(5699).Button;
         intl4 = tmp7(1112).intl;
         items2[1] = closure_3(Button, obj7);
         items1[1] = closure_4(Stack2, obj6);
@@ -112,21 +112,21 @@ export default function ConjurePublishScheduleSection(projectId) {
     let tmp8Result4 = null;
     if (null != tmp3.error) {
       const obj8 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", accessibilityLiveRegion: "assertive", children: tmp3.error };
-      tmp8Result4 = tmp8(tmp7(5635).Text, obj8);
+      tmp8Result4 = tmp8(tmp7(5692).Text, obj8);
     }
     items[3] = tmp8Result4;
     let tmp8Result5 = null;
     if (null != tmp3.status) {
       const obj9 = { variant: "body-sm/normal", accessibilityLiveRegion: "polite", children: tmp3.status };
-      tmp8Result5 = tmp8(tmp7(5635).Text, obj9);
+      tmp8Result5 = tmp8(tmp7(5692).Text, obj9);
     }
     items[4] = tmp8Result5;
     let tmp8Result6 = null;
     if (!tmp3.loading) {
       tmp8Result6 = null;
       if (null != tmp3.error) {
-        const obj10 = { variant: "secondary", text: intl5.string(_modDef4246.iLTcFU), onPress: tmp3.retry };
-        const Button2 = tmp7(5642).Button;
+        const obj10 = { variant: "secondary", text: intl5.string(_modDef4284.iLTcFU), onPress: tmp3.retry };
+        const Button2 = tmp7(5699).Button;
         intl5 = tmp7(1112).intl;
         tmp8Result6 = tmp8(Button2, obj10);
       }

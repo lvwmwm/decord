@@ -1,10 +1,10 @@
-// Module ID: 6364
-// Function ID: 6365
+// Module ID: 6421
+// Function ID: 6422
 // Name: EntitlementActionCreators
-// Dependencies: [5, 1071, 572, 1286, 5804, 2]
+// Dependencies: [5, 1071, 572, 1286, 5861, 2]
 // Exports: fetchGiftableEntitlements, fetchUserEntitlements, fetchUserEntitlementsForApplication
 
-// Module 6364 (EntitlementActionCreators)
+// Module 6421 (EntitlementActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

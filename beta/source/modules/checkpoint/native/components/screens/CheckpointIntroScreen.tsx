@@ -1,18 +1,18 @@
-// Module ID: 12858
-// Function ID: 12859
+// Module ID: 12915
+// Function ID: 12916
 // Name: CheckpointIntroScreen
-// Dependencies: [32, 19, 17, 5045, 6397, 21, 575, 5044, 1630, 12859, 504, 1655, 5254, 12860, 1496, 12861, 12863, 12862, 1112, 3496, 2]
+// Dependencies: [32, 19, 17, 5102, 6454, 21, 575, 5101, 1630, 12916, 504, 1655, 5311, 12917, 1496, 12918, 12920, 12919, 1112, 3515, 2]
 // Exports: default
 
-// Module 12858 (CheckpointIntroScreen)
+// Module 12915 (CheckpointIntroScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import CheckpointConstants from "CheckpointConstants" /* 6397 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import CheckpointConstants from "CheckpointConstants" /* 6454 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -62,7 +62,7 @@ export default function CheckpointIntroScreen(onCharacterBottomInsetChange) {
   let tmp18;
   let tmp19;
   let useReducedMotion;
-  const f103243 = () => useReducedMotion.useReducedMotion;
+  const f103453 = () => useReducedMotion.useReducedMotion;
   const _require = onCharacterBottomInsetChange.onCharacterBottomInsetChange;
   let landscapeContainer;
   let ref;
@@ -78,8 +78,8 @@ export default function CheckpointIntroScreen(onCharacterBottomInsetChange) {
   const tmp8 = landscapeContainer(ref[9])();
   let obj = require("get initialized");
   let items = [AccessibilityStore];
-  [tmp11, c3] = react.useState(obj.useStateFromStores(items, f103243));
-  _slicedToArray(react.useState(obj.useStateFromStores(items, f103243)), 2);
+  [tmp11, c3] = react.useState(obj.useStateFromStores(items, f103453));
+  _slicedToArray(react.useState(obj.useStateFromStores(items, f103453)), 2);
   const effect = react.useEffect(() => {
     const timeout = setTimeout(() => closure_1_3(true), closure_1_9);
     return () => clearTimeout(closure_0);

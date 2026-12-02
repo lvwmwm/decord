@@ -1,24 +1,24 @@
-// Module ID: 16226
-// Function ID: 16227
+// Module ID: 16283
+// Function ID: 16284
 // Name: AccountAgeGroupSetting
-// Dependencies: [17, 9556, 1071, 21, 5044, 575, 12165, 16227, 16234, 4877, 6145, 11972, 1112, 16235, 16195, 16236, 2]
+// Dependencies: [17, 9613, 1071, 21, 5101, 575, 12222, 16284, 16291, 4934, 6202, 12029, 1112, 16292, 16252, 16293, 2]
 
-// Module 16226 (AccountAgeGroupSetting)
+// Module 16283 (AccountAgeGroupSetting)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import dismissible_content from "dismissible_content" /* 4877 */;
-import TableRow from "TableRow" /* 6145 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
-import useAgeGroupPresentation from "useAgeGroupPresentation" /* 12165 */;
-import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16195 */;
-import AgeNoticeLazy from "AgeNoticeLazy" /* 16227 */;
-import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16234 */;
+import dismissible_content from "dismissible_content" /* 4934 */;
+import TableRow from "TableRow" /* 6202 */;
+import SettingsConstants from "SettingsConstants" /* 9613 */;
+import useAgeGroupPresentation from "useAgeGroupPresentation" /* 12222 */;
+import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16252 */;
+import AgeNoticeLazy from "AgeNoticeLazy" /* 16284 */;
+import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16291 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
-import DismissibleBadgeUtils from "DismissibleBadgeUtils" /* 16235 */;
+import createStyles from "createStyles" /* 5101 */;
+import SettingBuilders from "SettingBuilders" /* 12029 */;
+import DismissibleBadgeUtils from "DismissibleBadgeUtils" /* 16292 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

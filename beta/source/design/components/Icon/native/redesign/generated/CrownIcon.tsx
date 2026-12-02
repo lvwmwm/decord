@@ -1,14 +1,14 @@
-// Module ID: 11386
-// Function ID: 11387
+// Module ID: 11443
+// Function ID: 11444
 // Name: CrownIcon
-// Dependencies: [19, 21, 575, 5730, 11387, 2]
+// Dependencies: [19, 21, 575, 5787, 11444, 2]
 // Exports: CrownIcon
 
-// Module 11386 (CrownIcon)
+// Module 11443 (CrownIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 11387 */;
+import BaseIconImage2 from "BaseIconImage" /* 5787 */;
+import AssetRegistry from "AssetRegistry" /* 11444 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 4956
-// Function ID: 4957
+// Module ID: 5013
+// Function ID: 5014
 // Name: GuildMemberStore
-// Dependencies: [4957, 4949, 502, 4893, 4950, 4915, 4962, 3, 4963, 4954, 1406, 11, 2106, 2107, 1396, 4964, 1256, 2118, 12, 4965, 504, 572, 2]
+// Dependencies: [5014, 5006, 502, 4950, 5007, 4972, 5019, 3, 5020, 5011, 1406, 11, 2106, 2107, 1396, 5021, 1256, 2118, 12, 5022, 504, 572, 2]
 // Exports: getCommunicationDisabledUserKey, getGuildIdFromCommunicationDisabledUserKey, getUserCommunicationDisabledVersion, getUserIdFromCommunicationDisabledUserKey
 
-// Module 4956 (GuildMemberStore)
+// Module 5013 (GuildMemberStore)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
@@ -15,24 +15,24 @@ import FlagUtils from "FlagUtils" /* 1406 */;
 import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2106 */;
 import mappers from "mappers" /* 2107 */;
 import isActivityParticipantValidGuildMemberDefault from "isActivityParticipantValidGuildMember" /* 2118 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 4954 */;
-import useCommunicationDisabledNoticeStore from "useCommunicationDisabledNoticeStore" /* 4957 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 4962 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 4963 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 4964 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4965 */;
-import ImpersonateStore from "ImpersonateStore" /* 4949 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 5011 */;
+import useCommunicationDisabledNoticeStore from "useCommunicationDisabledNoticeStore" /* 5014 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5019 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5020 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5021 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5022 */;
+import ImpersonateStore from "ImpersonateStore" /* 5006 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildRoleStore from "GuildRoleStore" /* 5007 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import size from "module_2" /* 2 */;
 
 let closure_12, closure_14, hasOwnProperty;
 
-const f87553 = (member) => member.member;
-const f87556 = (item) => null != item;
-const f87558 = (item) => {
+const f87760 = (member) => member.member;
+const f87763 = (item) => null != item;
+const f87765 = (item) => {
   mergeMessageResolvedMembers(item);
 };
 function trackCommunicationDisabled(guildId, tmp10Result) {
@@ -46,7 +46,7 @@ function trackCommunicationDisabled(guildId, tmp10Result) {
       const joined = items.join("-");
       let result = closure_15[joined] !== tmp10Result.communicationDisabledUntil;
       if (result) {
-        tmp10Result = tmp10(4963);
+        tmp10Result = tmp10(5020);
         result = tmp10Result.isMemberCommunicationDisabled(tmp10Result);
       }
       if (result) {
@@ -108,7 +108,7 @@ function computeDerivedMemberState(unsafeMutableRoles, roles) {
   let tmp3;
   let tmp4;
   if (0 === roles.length) {
-    return { colorString: null, colorStrings: null, colorRoleId: "assign", hoistRoleId: "window", iconRoleId: "x", highestRoleId: "isArray" };
+    return { colorString: null, colorStrings: null, colorRoleId: "backgroundColor", hoistRoleId: "ref", iconRoleId: "View", highestRoleId: "isArray" };
   } else {
     const iter = roles[Symbol.iterator]();
     while (iter !== undefined) {
@@ -555,7 +555,7 @@ function handleIncomingMessage(arg0) {
       }
       let tmp4 = null != members && null != guild_id;
       if (tmp4) {
-        obj = { id: guild_id, members: mapped.filter(f87556) };
+        obj = { id: guild_id, members: mapped.filter(f87763) };
         const _Object = Object;
         const entries = Object.entries(resolved.members);
         mapped = entries.map((item) => {
@@ -590,7 +590,7 @@ function handleIncomingMessage(arg0) {
   let tmp3 = null != members && null != guildId;
   if (tmp3) {
     const _Object = Object;
-    obj = { id: guildId, members: mapped.filter(f87556) };
+    obj = { id: guildId, members: mapped.filter(f87763) };
     const entries = Object.entries(resolved.members);
     mapped = entries.map((item) => {
       let tmp;
@@ -644,7 +644,7 @@ function mergeMessageResolvedMembers(channel_id) {
       }
       let tmp4 = null != members && null != guild_id;
       if (tmp4) {
-        obj = { id: guild_id, members: mapped.filter(f87556) };
+        obj = { id: guild_id, members: mapped.filter(f87763) };
         const _Object = Object;
         const entries = Object.entries(resolved.members);
         mapped = entries.map((item) => {
@@ -678,7 +678,7 @@ function mergeMessageResolvedMembers(channel_id) {
   }
   const tmp5 = null != members && null != guild_id;
   if (tmp5) {
-    obj = { id: guild_id, members: mapped.filter(f87556) };
+    obj = { id: guild_id, members: mapped.filter(f87763) };
     let _Object = Object;
     let entries = Object.entries(resolved.members);
     mapped = entries.map((item) => {
@@ -703,7 +703,7 @@ function mergeMessageResolvedMembers(channel_id) {
 }
 function handleLoadMessages(messages) {
   messages = messages.messages;
-  const item = messages.forEach(f87558);
+  const item = messages.forEach(f87765);
 }
 function handleLoadSearchResults(data) {
   data = data.data;
@@ -716,7 +716,7 @@ function handleLoadSearchResults(data) {
       });
     });
   });
-  const item1 = items.forEach(f87558);
+  const item1 = items.forEach(f87765);
 }
 let closure_3 = useCommunicationDisabledNoticeStore.clearCommunicationDisabledNotice;
 const GuildMemberFlags = GuildMemberConstants.GuildMemberFlags;
@@ -986,7 +986,7 @@ obj = {
         const item = activity_instances.forEach((participants) => {
           let found;
           participants = participants.participants;
-          obj = { id, members: found.map(f87553) };
+          obj = { id, members: found.map(f87760) };
           found = participants.filter(isActivityParticipantValidGuildMemberDefault);
           buildMembers(obj);
         });
@@ -1783,7 +1783,7 @@ obj = {
     let tmp3 = null != embeddedActivityLocationGuildId;
     if (tmp3) {
       const participants = instance.participants;
-      const obj2 = { id: embeddedActivityLocationGuildId, members: found.map(f87553) };
+      const obj2 = { id: embeddedActivityLocationGuildId, members: found.map(f87760) };
       found = participants.filter(isActivityParticipantValidGuildMemberDefault);
       tmp3 = buildMembers(obj2);
     }
@@ -1804,7 +1804,7 @@ obj = {
     let tmp4 = null != members && null != guild_id;
     if (tmp4) {
       const _Object = Object;
-      obj = { id: guild_id, members: mapped.filter(f87556) };
+      obj = { id: guild_id, members: mapped.filter(f87763) };
       const entries = Object.entries(resolved.members);
       mapped = entries.map((item) => {
         let tmp;

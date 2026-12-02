@@ -1,26 +1,26 @@
-// Module ID: 13259
-// Function ID: 13260
+// Module ID: 13316
+// Function ID: 13317
 // Name: GuildDirectorySearch
-// Dependencies: [32, 19, 17, 4915, 13260, 1071, 21, 5044, 575, 5731, 13263, 5635, 1112, 1187, 504, 13264, 13265, 1630, 13292, 13293, 7483, 7192, 13295, 13273, 13257, 1257, 2]
+// Dependencies: [32, 19, 17, 4972, 13317, 1071, 21, 5101, 575, 5788, 13320, 5692, 1112, 1187, 504, 13321, 13322, 1630, 13349, 13350, 7540, 7249, 13352, 13330, 13314, 1257, 2]
 // Exports: default
 
-// Module 13259 (GuildDirectorySearch)
+// Module 13316 (GuildDirectorySearch)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13257 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13263 */;
-import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13265 */;
-import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13273 */;
+import FastImageDefault from "FastImage" /* 5788 */;
+import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13314 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13320 */;
+import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13322 */;
+import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13330 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13260 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13317 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -65,7 +65,7 @@ function EmptyState(channel) {
   let obj = channel(504);
   const items = [GuildStore];
   importDefault = obj.useStateFromStores(items, () => GuildStore.getGuild(channel.getGuildId()));
-  let obj2 = channel(13264);
+  let obj2 = channel(13321);
   const canCreateOrAddGuildInDirectory = obj2.useCanCreateOrAddGuildInDirectory(channel);
   const intl = channel(1112).intl;
   if (canCreateOrAddGuildInDirectory) {
@@ -85,11 +85,11 @@ function EmptyState(channel) {
   const tmp6 = FastImageDefault;
   items1 = [closure_10(tmp6, obj5), , ];
   const obj6 = { style: tmp.emptyStateTitle, variant: "body-sm/semibold", color: "mobile-text-heading-primary", children: intl2.string(channel(1112).t["6HXiuE"]) };
-  const Text = tmp2(5635).Text;
+  const Text = tmp2(5692).Text;
   intl2 = tmp2(1112).intl;
   items1[1] = closure_10(Text, obj6);
   const obj7 = { style: tmp.emptyStateText, variant: "body-sm/medium", color: "text-default", children: formatResult };
-  items1[2] = closure_10(channel(5635).Text, obj7);
+  items1[2] = closure_10(channel(5692).Text, obj7);
   return closure_11(View, obj4);
 }
 const View = react_native.View;

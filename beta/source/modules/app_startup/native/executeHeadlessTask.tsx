@@ -1,10 +1,10 @@
-// Module ID: 20487
-// Function ID: 20488
+// Module ID: 20545
+// Function ID: 20546
 // Name: executeHeadlessTask
-// Dependencies: [5, 17, 502, 19640, 1071, 3, 1243, 10358, 15, 9, 15147, 1257, 1265, 19738, 4888, 2]
+// Dependencies: [5, 17, 502, 19696, 1071, 3, 1243, 10415, 15, 9, 15204, 1257, 1265, 19794, 4945, 2]
 // Exports: default
 
-// Module 20487 (executeHeadlessTask)
+// Module 20545 (executeHeadlessTask)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import fast_connect from "fast_connect" /* 15 */;
@@ -12,11 +12,11 @@ import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10358 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15147 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10415 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15204 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NativeAppStartup from "NativeAppStartup" /* 19640 */;
+import NativeAppStartup from "NativeAppStartup" /* 19696 */;
 import size from "module_2" /* 2 */;
 
 let closure_10, closure_7, closure_8, duration_ms, value2;

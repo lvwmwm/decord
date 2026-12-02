@@ -1,12 +1,12 @@
-// Module ID: 10701
-// Function ID: 10702
+// Module ID: 10758
+// Function ID: 10759
 // Name: getLogMetadata
-// Dependencies: [1379, 5001, 2]
+// Dependencies: [1379, 5058, 2]
 // Exports: default
 
-// Module 10701 (getLogMetadata)
+// Module 10758 (getLogMetadata)
 import react_nativeAll from "react-native" /* 1379 */;
-import DeviceUtils from "DeviceUtils" /* 5001 */;
+import DeviceUtils from "DeviceUtils" /* 5058 */;
 import size from "module_2" /* 2 */;
 
 let constants;

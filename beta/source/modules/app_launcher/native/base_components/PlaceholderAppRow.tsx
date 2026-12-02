@@ -1,17 +1,17 @@
-// Module ID: 13062
-// Function ID: 13063
+// Module ID: 13119
+// Function ID: 13120
 // Name: PlaceholderAppRow
-// Dependencies: [19, 17, 21, 5044, 575, 13027, 6145, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 13084, 6202, 2]
 // Exports: default
 
-// Module 13062 (PlaceholderAppRow)
+// Module 13119 (PlaceholderAppRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import TableRow2 from "TableRow" /* 6145 */;
-import react2 from "react" /* 13027 */;
+import TableRow2 from "TableRow" /* 6202 */;
+import react2 from "react" /* 13084 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;

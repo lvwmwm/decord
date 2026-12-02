@@ -1,15 +1,15 @@
-// Module ID: 16224
-// Function ID: 16225
+// Module ID: 16281
+// Function ID: 16282
 // Name: AccountEmailSetting
-// Dependencies: [1388, 9556, 504, 7189, 11972, 1112, 2]
+// Dependencies: [1388, 9613, 504, 7246, 12029, 1112, 2]
 
-// Module 16224 (AccountEmailSetting)
+// Module 16281 (AccountEmailSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1112 */;
-import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 7189 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
+import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 7246 */;
+import SettingsConstants from "SettingsConstants" /* 9613 */;
 import UserStore from "UserStore" /* 1388 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import SettingBuilders from "SettingBuilders" /* 12029 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;

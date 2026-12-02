@@ -1,21 +1,21 @@
-// Module ID: 14945
-// Function ID: 14946
+// Module ID: 15002
+// Function ID: 15003
 // Name: getActivityJoinability
-// Dependencies: [1071, 12296, 12292, 10088, 5688, 10196, 10039, 8403, 14544, 1380, 12289, 12290, 12291, 2]
+// Dependencies: [1071, 12353, 12349, 10145, 5745, 10253, 10096, 8460, 14601, 1380, 12346, 12347, 12348, 2]
 // Exports: default
 
-// Module 14945 (getActivityJoinability)
+// Module 15002 (getActivityJoinability)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
-import hasFlagDefault from "hasFlag" /* 8403 */;
-import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 10039 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 10088 */;
-import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 10196 */;
-import _slicedToArray from "_slicedToArray" /* 12289 */;
-import hasPartySize from "hasPartySize" /* 12290 */;
-import getIsInParty from "getIsInParty" /* 12292 */;
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12296 */;
-import isActivityJoinableOnCurrentPlatformDefault from "isActivityJoinableOnCurrentPlatform" /* 14544 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5745 */;
+import hasFlagDefault from "hasFlag" /* 8460 */;
+import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 10096 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 10145 */;
+import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 10253 */;
+import _slicedToArray from "_slicedToArray" /* 12346 */;
+import hasPartySize from "hasPartySize" /* 12347 */;
+import getIsInParty from "getIsInParty" /* 12349 */;
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12353 */;
+import isActivityJoinableOnCurrentPlatformDefault from "isActivityJoinableOnCurrentPlatform" /* 14601 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -68,7 +68,7 @@ export default function getActivityJoinability(arg0) {
           const frameSurfaces = obj11.getFrameSurfaces(application);
           const tmp57 = require;
           if (frameSurfaces.has(EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL)) {
-            const tmp57Result = tmp57(10088);
+            const tmp57Result = tmp57(10145);
             if (!tmp57Result.canOpenFrame(application)) {
               const voiceStateForUser = VoiceStateStore.getVoiceStateForUser(user.id);
               let channelId1;
@@ -131,7 +131,7 @@ export default function getActivityJoinability(arg0) {
       const obj8 = hasPartySize;
       const tmp40 = require;
       if (obj8.hasPartySize(partySize)) {
-        const tmp40Result = tmp40(12291);
+        const tmp40Result = tmp40(12348);
         if (!tmp40Result.isPartyFull(partySize)) {
           const tmp43 = importDefault;
           const tmp44 = constants;
@@ -140,7 +140,7 @@ export default function getActivityJoinability(arg0) {
               return obj.CAN_JOIN;
             }
           }
-          if (tmp43(8403)(activity, tmp44.PARTY_PRIVACY_VOICE_CHANNEL)) {
+          if (tmp43(8460)(activity, tmp44.PARTY_PRIVACY_VOICE_CHANNEL)) {
             const channel1 = ChannelStore.getChannel(SelectedChannelStore.getVoiceChannelId());
             if (null != channel1) {
               if (VoiceStateStore.isInChannel(channel1.id, user.id)) {

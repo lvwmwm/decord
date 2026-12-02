@@ -1,21 +1,21 @@
-// Module ID: 8253
-// Function ID: 8254
+// Module ID: 8310
+// Function ID: 8311
 // Name: modules/Messages
-// Dependencies: [5, 32, 5850, 4893, 8254, 3, 6786, 4922, 8260, 8263, 4923, 11, 2]
+// Dependencies: [5, 32, 5907, 4950, 8311, 3, 6843, 4979, 8317, 8320, 4980, 11, 2]
 // Exports: isLikelyNotDelta
 
-// Module 8253 (modules/Messages)
+// Module 8310 (modules/Messages)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 4922 */;
-import _mod4923 from "module_4923" /* 4923 */;
-import requireSortedDescending from "requireSortedDescending" /* 6786 */;
-import isReadableChannel from "isReadableChannel" /* 8260 */;
-import KvMessage2 from "KvMessage" /* 8263 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 4979 */;
+import _mod4980 from "module_4980" /* 4980 */;
+import requireSortedDescending from "requireSortedDescending" /* 6843 */;
+import isReadableChannel from "isReadableChannel" /* 8317 */;
+import KvMessage2 from "KvMessage" /* 8320 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import SaveableChannelsStore from "SaveableChannelsStore" /* 8254 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import SaveableChannelsStore from "SaveableChannelsStore" /* 8311 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, dependencyMap, importDefault;
@@ -351,7 +351,7 @@ class Messages {
     const put = messagesTransactionResult.put;
     const KvMessage = KvMessage2.KvMessage;
     const fromMessageResult = KvMessage.fromMessage(guildId, channel_id, item10009, result);
-    put(guildId, channel_id, fromMessageResult, _mod4923.ConflictOptions.Skip);
+    put(guildId, channel_id, fromMessageResult, _mod4980.ConflictOptions.Skip);
   }
   upsertOne(guildId, channelId, message, database) {
     const obj = DatabaseDaosDefault;
@@ -360,7 +360,7 @@ class Messages {
     const put = messagesTransactionResult.put;
     const KvMessage = KvMessage2.KvMessage;
     const fromMessageResult = KvMessage.fromMessage(guildId, channelId, message, result);
-    put(guildId, channelId, fromMessageResult, _mod4923.ConflictOptions.Replace);
+    put(guildId, channelId, fromMessageResult, _mod4980.ConflictOptions.Replace);
     messagesTransactionResult.trimChannel(guildId, channelId, SaveableChannelsStore.saveLimit(channelId));
   }
   upsertMany(guild_id, channelId, messages, database) {

@@ -1,14 +1,14 @@
-// Module ID: 14774
-// Function ID: 14775
+// Module ID: 14831
+// Function ID: 14832
 // Name: isGuildSpaceEmbeddedActivity
-// Dependencies: [4893, 4892, 7769, 4965, 1092, 2]
+// Dependencies: [4950, 4949, 7826, 5022, 1092, 2]
 // Exports: default
 
-// Module 14774 (isGuildSpaceEmbeddedActivity)
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4965 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7769 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+// Module 14831 (isGuildSpaceEmbeddedActivity)
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5022 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7826 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/isGuildSpaceEmbeddedActivity.tsx");

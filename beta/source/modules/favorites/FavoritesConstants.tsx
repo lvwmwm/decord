@@ -1,10 +1,10 @@
-// Module ID: 4906
-// Function ID: 4907
+// Module ID: 4963
+// Function ID: 4964
 // Name: FavoritesConstants
-// Dependencies: [4907, 2]
+// Dependencies: [4964, 2]
 
-// Module 4906 (FavoritesConstants)
-import GuildRecordUtils from "GuildRecordUtils" /* 4907 */;
+// Module 4963 (FavoritesConstants)
+import GuildRecordUtils from "GuildRecordUtils" /* 4964 */;
 import size from "module_2" /* 2 */;
 
 const constructFromPartialGuildRecord = GuildRecordUtils.constructFromPartialGuildRecord;

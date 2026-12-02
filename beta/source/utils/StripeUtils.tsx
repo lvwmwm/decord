@@ -1,10 +1,10 @@
-// Module ID: 5822
-// Function ID: 5823
+// Module ID: 5879
+// Function ID: 5880
 // Name: StripeUtils
-// Dependencies: [5, 32, 2190, 1071, 3, 5823, 1243, 5824, 1286, 504, 2]
+// Dependencies: [5, 32, 2190, 1071, 3, 5880, 1243, 5881, 1286, 504, 2]
 // Exports: authenticatePaymentIntentForPaymentId, getPendingPaymentChallenge, getStripeClientMode, getStripeElementLocale, parseBillingAddressInfoToStripeBillingDetails, parseStripePaymentMethod, useStripeLocale, validateExpiry
 
-// Module 5822 (StripeUtils)
+// Module 5879 (StripeUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initialized from "get initialized" /* 504 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -66,7 +66,7 @@ function getStripe(payment_gateway_merchant_account_id) {
   } else {
     const tmp3 = _require;
     let tmp4 = dependencyMap;
-    let obj2 = require("module_5824");
+    let obj2 = require("module_5881");
     let closure_1 = obj2.loadStripe(tmp);
     const tmp6 = (async (arg0, value) => {
       if (c5 === 2) {

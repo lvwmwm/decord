@@ -1,16 +1,16 @@
-// Module ID: 13782
-// Function ID: 13783
+// Module ID: 13839
+// Function ID: 13840
 // Name: HubEmailConnectionWaitlist
-// Dependencies: [19, 17, 1071, 21, 5044, 575, 1502, 7752, 1112, 5731, 13783, 1187, 5635, 5642, 2]
+// Dependencies: [19, 17, 1071, 21, 5101, 575, 1502, 7809, 1112, 5788, 13840, 1187, 5692, 5699, 2]
 // Exports: default
 
-// Module 13782 (HubEmailConnectionWaitlist)
+// Module 13839 (HubEmailConnectionWaitlist)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -53,20 +53,20 @@ export default function HubEmailConnectionWaitlist(onClose) {
     navigation.setOptions(obj);
   }, items);
   const obj2 = { style: tmp.container, children: items1 };
-  const obj3 = { source: navigation(13783), style: tmp.header };
-  const tmp4 = navigation(5731);
+  const obj3 = { source: navigation(13840), style: tmp.header };
+  const tmp4 = navigation(5788);
   items1 = [closure_5(tmp4, obj3), , , ];
   const obj4 = { style: tmp.title, accessibilityRole: "header", children: intl.string(onClose(1112).t.OaloU5) };
   const LegacyText = onClose(1187).LegacyText;
   intl = onClose(1112).intl;
   items1[1] = closure_5(LegacyText, obj4);
   const obj5 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: intl2.format(onClose(1112).t.Rs7MXJ, { school }) };
-  const Text = onClose(5635).Text;
+  const Text = onClose(5692).Text;
   intl2 = onClose(1112).intl;
   items1[2] = closure_5(Text, obj5);
   const obj6 = { style: tmp.redesignButton, children: closure_5(Button, obj7) };
   obj7 = { size: "lg", text: intl3.string(onClose(1112).t.i4jeWR), onPress: onClose };
-  Button = onClose(5642).Button;
+  Button = onClose(5699).Button;
   intl3 = onClose(1112).intl;
   items1[3] = closure_5(View, obj6);
   return closure_6(View, obj2);

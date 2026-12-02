@@ -1,16 +1,16 @@
-// Module ID: 13594
-// Function ID: 13595
+// Module ID: 13651
+// Function ID: 13652
 // Name: ProgressCircle
-// Dependencies: [19, 17, 21, 5044, 5105, 575, 7947, 2]
+// Dependencies: [19, 17, 21, 5101, 5162, 575, 8004, 2]
 
-// Module 13594 (ProgressCircle)
+// Module 13651 (ProgressCircle)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5105 */;
-import inlineStyles from "inlineStyles" /* 7947 */;
+import native from "native" /* 5162 */;
+import inlineStyles from "inlineStyles" /* 8004 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const inlineStylesDefault = inlineStyles;

@@ -1,9 +1,9 @@
-// Module ID: 16648
-// Function ID: 16649
+// Module ID: 16705
+// Function ID: 16706
 // Name: OrbsArcadeNativeConstants
 // Dependencies: [2]
 
-// Module 16648 (OrbsArcadeNativeConstants)
+// Module 16705 (OrbsArcadeNativeConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/orbs_arcade/native/OrbsArcadeNativeConstants.tsx");

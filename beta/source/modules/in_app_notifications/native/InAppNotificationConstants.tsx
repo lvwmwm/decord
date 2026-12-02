@@ -1,9 +1,9 @@
-// Module ID: 10629
-// Function ID: 10630
+// Module ID: 10686
+// Function ID: 10687
 // Name: InAppNotificationConstants
 // Dependencies: [575, 1655, 2]
 
-// Module 10629 (InAppNotificationConstants)
+// Module 10686 (InAppNotificationConstants)
 import nativeDefault from "native" /* 575 */;
 import _mod1655 from "module_1655" /* 1655 */;
 import size from "module_2" /* 2 */;

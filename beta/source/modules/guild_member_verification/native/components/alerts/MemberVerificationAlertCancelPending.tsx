@@ -1,11 +1,11 @@
-// Module ID: 7005
-// Function ID: 7006
+// Module ID: 7062
+// Function ID: 7063
 // Name: MemberVerificationAlertCancelPending
-// Dependencies: [19, 21, 7006, 7002, 1112, 5642, 2]
+// Dependencies: [19, 21, 7063, 7059, 1112, 5699, 2]
 // Exports: default
 
-// Module 7005 (MemberVerificationAlertCancelPending)
-import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 7006 */;
+// Module 7062 (MemberVerificationAlertCancelPending)
+import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 7063 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -38,14 +38,14 @@ export default function MemberVerificationAlertCancelPending(guildId) {
     const result = obj.removeGuildJoinRequest(guildId);
   }, items);
   let obj = { header: intl.string(guildId(1112).t.KYiN1Q), subtitle: subtitleText, buttons: tmp8(tmp9, obj2) };
-  const tmp5 = onClose(7002);
+  const tmp5 = onClose(7059);
   const merged1 = Object.assign(merged);
   intl = guildId(1112).intl;
   if (subtitleText == null) {
     const intl2 = tmp7(1112).intl;
     subtitleText = intl2.string(tmp7(1112).t.nQHxqm);
   }
-  const Button = tmp7(5642).Button;
+  const Button = tmp7(5699).Button;
   tmp8 = closure_6;
   tmp9 = closure_5;
   if (confirmText == null) {
@@ -55,7 +55,7 @@ export default function MemberVerificationAlertCancelPending(guildId) {
   obj2 = { children: items1 };
   items1 = [closure_4(Button, { variant: "destructive", text: confirmText, onPress: callback }), ];
   const obj3 = { text: intl4.string(guildId(1112).t.bANR0R), variant: "secondary", onPress: onClose };
-  const Button2 = tmp7(5642).Button;
+  const Button2 = tmp7(5699).Button;
   intl4 = tmp7(1112).intl;
   items1[1] = closure_4(Button2, obj3);
   return closure_4(tmp5, obj);

@@ -1,14 +1,14 @@
-// Module ID: 14776
-// Function ID: 14777
+// Module ID: 14833
+// Function ID: 14834
 // Name: GuildMemberSubscriptions
-// Dependencies: [1088, 4888, 11, 3, 12, 2]
+// Dependencies: [1088, 4945, 11, 3, 12, 2]
 
-// Module 14776 (GuildMemberSubscriptions)
+// Module 14833 (GuildMemberSubscriptions)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import Timers from "Timers" /* 4888 */;
+import Timers from "Timers" /* 4945 */;
 import size from "module_2" /* 2 */;
 
 const MINUTE = DurationsDefault.Millis.MINUTE;

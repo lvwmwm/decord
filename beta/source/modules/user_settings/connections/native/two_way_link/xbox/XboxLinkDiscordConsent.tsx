@@ -1,14 +1,14 @@
-// Module ID: 7767
-// Function ID: 7768
+// Module ID: 7824
+// Function ID: 7825
 // Name: XboxLinkDiscordConsent
-// Dependencies: [19, 7751, 1071, 7768, 21, 1502, 7770, 7771, 2]
+// Dependencies: [19, 7808, 1071, 7825, 21, 1502, 7827, 7828, 2]
 // Exports: default
 
-// Module 7767 (XboxLinkDiscordConsent)
+// Module 7824 (XboxLinkDiscordConsent)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import XboxLinkConstants from "XboxLinkConstants" /* 7751 */;
-import GameConsoleConstants from "GameConsoleConstants" /* 7768 */;
+import XboxLinkConstants from "XboxLinkConstants" /* 7808 */;
+import GameConsoleConstants from "GameConsoleConstants" /* 7825 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -35,6 +35,6 @@ export default function XboxLinkDiscordConsent(arg0) {
   const callback1 = react.useCallback(() => {
     navigation.push(XboxLinkModalScenes.ERROR);
   }, items1);
-  const TwoWayLinkDiscordConsent = navigation(7770).TwoWayLinkDiscordConsent;
-  return <TwoWayLinkDiscordConsent platformType={PlatformTypes.XBOX} callbackCode={callbackCode} callbackState={callbackState} clientId={navigation(7771).ConsoleOAuthApplications.XBOX_APPLICATION_ID} scopes={XBOX_CLIENT_SCOPES} onNext={callback} onError={callback1} />;
+  const TwoWayLinkDiscordConsent = navigation(7827).TwoWayLinkDiscordConsent;
+  return <TwoWayLinkDiscordConsent platformType={PlatformTypes.XBOX} callbackCode={callbackCode} callbackState={callbackState} clientId={navigation(7828).ConsoleOAuthApplications.XBOX_APPLICATION_ID} scopes={XBOX_CLIENT_SCOPES} onNext={callback} onError={callback1} />;
 };

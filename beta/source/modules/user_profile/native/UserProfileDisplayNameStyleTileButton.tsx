@@ -1,18 +1,18 @@
-// Module ID: 16166
-// Function ID: 16167
+// Module ID: 16223
+// Function ID: 16224
 // Name: UserProfileDisplayNameStyleTileButton
-// Dependencies: [19, 17, 5045, 6377, 21, 5044, 575, 504, 6376, 4869, 6153, 1112, 16167, 9810, 9811, 6157, 2]
+// Dependencies: [19, 17, 5102, 6434, 21, 5101, 575, 504, 6433, 4926, 6210, 1112, 16224, 9867, 9868, 6214, 2]
 // Exports: default
 
-// Module 16166 (UserProfileDisplayNameStyleTileButton)
+// Module 16223 (UserProfileDisplayNameStyleTileButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 6376 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 6433 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6434 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -54,13 +54,13 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
   let obj2 = user(504);
   const items1 = [AccessibilityStore];
   const stateFromStores = obj2.useStateFromStores(items1, () => useReducedMotion.useReducedMotion);
-  const GifAutoPlay = user(4869).GifAutoPlay;
+  const GifAutoPlay = user(4926).GifAutoPlay;
   const setting = GifAutoPlay.useSetting();
   const obj3 = { accessibilityRole: "button", accessibilityLabel: intl.string(user(1112).t.lsjENp), accessibilityValue: obj4, accessibilityHint: intl2.string(user(1112).t["4lAcxv"]), onPress, style: tmp.button, children: null };
-  const PressableHighlight = user(6153).PressableHighlight;
+  const PressableHighlight = user(6210).PressableHighlight;
   intl = user(1112).intl;
   obj4 = { text: obj5.getDisplayNameStyleAccessibleValue(displayNameStyles) };
-  obj5 = user(16167);
+  obj5 = user(16224);
   intl2 = user(1112).intl;
   const obj6 = { style: tmp.previewContainer, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
   const obj7 = { userId: user.id, userName: displayName, pendingDisplayNameStyles: displayNameStyles, ignoreDisabledStylesSetting: true, effectDisplayType: null, variant: "heading-xl/semibold", defaultColor: "text-muted", lineClamp: 1 };
@@ -69,13 +69,13 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
   if (!stateFromStores) {
     let STATIC;
     if (setting) {
-      STATIC = tmp2(9811).EffectDisplayType.ANIMATED;
+      STATIC = tmp2(9868).EffectDisplayType.ANIMATED;
     }
     obj7.effectDisplayType = STATIC;
     obj6.children = closure_6(tmp10, obj7);
-    const items2 = [closure_6(tmp9, obj6), closure_6(user(6157).TableRowArrow, {})];
+    const items2 = [closure_6(tmp9, obj6), closure_6(user(6214).TableRowArrow, {})];
     obj3.children = items2;
     return tmp7(PressableHighlight, obj3);
   }
-  STATIC = tmp2(9811).EffectDisplayType.STATIC;
+  STATIC = tmp2(9868).EffectDisplayType.STATIC;
 };

@@ -1,13 +1,13 @@
-// Module ID: 18683
-// Function ID: 18684
+// Module ID: 18739
+// Function ID: 18740
 // Name: ConjureDither
-// Dependencies: [19, 17, 21, 18684, 7947, 1655, 2]
+// Dependencies: [19, 17, 21, 18740, 8004, 1655, 2]
 // Exports: default
 
-// Module 18683 (ConjureDither)
+// Module 18739 (ConjureDither)
 import _modDef1655 from "module_1655" /* 1655 */;
-import inlineStyles from "inlineStyles" /* 7947 */;
-import _mod18684 from "module_18684" /* 18684 */;
+import inlineStyles from "inlineStyles" /* 8004 */;
+import _mod18740 from "module_18740" /* 18740 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -50,7 +50,7 @@ function BandPicture(width) {
     width: state(height[3]).TILE,
     height: state(height[3]).TILE,
     children: arr.map((item) => {
-      size = { x: item.x, y: item.y, width: _mod18684.CELL, height: _mod18684.CELL, rx: _mod18684.CORNER, fill: react, fillOpacity };
+      size = { x: item.x, y: item.y, width: _mod18740.CELL, height: _mod18740.CELL, rx: _mod18740.CORNER, fill: react, fillOpacity };
       const Rect = inlineStyles.Rect;
       return metroRequire(Rect, size, "" + item.x + "-" + item.y);
     })
@@ -77,12 +77,12 @@ function BandPicture(width) {
     const RadialGradient = inlineStyles.RadialGradient;
     const obj2 = { offset: isoStop(blobReachResult, obj4.blobReach(peak.peak, peak.radius, bound)), stopColor: "#fff", stopOpacity: 1 };
     const Stop = inlineStyles.Stop;
-    isoStop = _mod18684.isoStop;
-    _mod18684;
+    isoStop = _mod18740.isoStop;
+    _mod18740;
     ({ peak, radius } = peak);
-    const obj3 = _mod18684;
-    blobReachResult = obj3.blobReach(peak, radius, closure_5 + _mod18684.FADE_HALF);
-    obj4 = _mod18684;
+    const obj3 = _mod18740;
+    blobReachResult = obj3.blobReach(peak, radius, closure_5 + _mod18740.FADE_HALF);
+    obj4 = _mod18740;
     items = [metroRequire(Stop, obj2), metroRequire(inlineStyles.Stop, { offset: 1, stopColor: "#fff", stopOpacity: 0 })];
     return metroImportDefault(RadialGradient, obj, index);
   });
@@ -103,7 +103,7 @@ function BandPicture(width) {
     let ay;
     let x0;
     let y0;
-    const obj = _mod18684;
+    const obj = _mod18740;
     const blobReachResult = obj.blobReach(peak.peak, peak.radius, bound);
     if (blobReachResult <= 0) {
       return null;

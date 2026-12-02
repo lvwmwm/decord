@@ -1,12 +1,12 @@
-// Module ID: 13476
-// Function ID: 13477
+// Module ID: 13533
+// Function ID: 13534
 // Name: openGuildPowerupsModal
-// Dependencies: [6131, 13477, 2121, 2]
+// Dependencies: [6188, 13534, 2121, 2]
 // Exports: default
 
-// Module 13476 (openGuildPowerupsModal)
+// Module 13533 (openGuildPowerupsModal)
 import asyncRequire from "asyncRequire" /* 2121 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
 import size from "module_2" /* 2 */;
 
 let c3 = 0;
@@ -25,5 +25,5 @@ export default function openGuildPowerupsModal(navigationParams) {
     tmp2 = obj;
   }
   const obj2 = ModalActionCreatorsDefault;
-  obj2.pushLazy(asyncRequire(13477, dependencyMap.paths), tmp2, "guild_powerups_modal_key", navigationParams);
+  obj2.pushLazy(asyncRequire(13534, dependencyMap.paths), tmp2, "guild_powerups_modal_key", navigationParams);
 };

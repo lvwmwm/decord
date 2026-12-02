@@ -1,27 +1,27 @@
-// Module ID: 5105
-// Function ID: 5106
+// Module ID: 5162
+// Function ID: 5163
 // Name: native
-// Dependencies: [2, 5053, 5106, 5107, 5058, 5059, 5054, 5060, 5109, 5110, 5061, 5062, 5063, 5064, 5111, 5067, 5161, 5207]
+// Dependencies: [2, 5110, 5163, 5164, 5115, 5116, 5111, 5117, 5166, 5167, 5118, 5119, 5120, 5121, 5168, 5124, 5218, 5264]
 
-// Module 5105 (native)
-import AccessibilityAnnouncer from "AccessibilityAnnouncer" /* 5053 */;
-import AccessibilityAnnouncerLiveRegion from "AccessibilityAnnouncerLiveRegion" /* 5054 */;
-import react from "react" /* 5058 */;
-import ThemeUtils from "ThemeUtils" /* 5060 */;
-import ThemeContext from "ThemeContext" /* 5061 */;
-import ThemeContextProvider from "ThemeContextProvider" /* 5062 */;
-import ThemeContextProvider_ThemeTypes from "ThemeContextProvider/ThemeTypes" /* 5063 */;
-import ThemeContextFlags from "ThemeContextFlags" /* 5064 */;
-import shared_Colors from "shared/Colors" /* 5067 */;
-import react_native from "react-native" /* 5106 */;
-import useFieldLabelA11yNative from "useFieldLabelA11yNative" /* 5107 */;
-import MotionTypes from "MotionTypes" /* 5109 */;
-import TransitionGroup_TransitionGroup from "TransitionGroup/TransitionGroup" /* 5110 */;
-import _mod5111 from "module_5111" /* 5111 */;
-import ManaContext from "ManaContext" /* 5161 */;
-import GraphicTypes from "GraphicTypes" /* 5207 */;
+// Module 5162 (native)
+import AccessibilityAnnouncer from "AccessibilityAnnouncer" /* 5110 */;
+import AccessibilityAnnouncerLiveRegion from "AccessibilityAnnouncerLiveRegion" /* 5111 */;
+import react from "react" /* 5115 */;
+import ThemeUtils from "ThemeUtils" /* 5117 */;
+import ThemeContext from "ThemeContext" /* 5118 */;
+import ThemeContextProvider from "ThemeContextProvider" /* 5119 */;
+import ThemeContextProvider_ThemeTypes from "ThemeContextProvider/ThemeTypes" /* 5120 */;
+import ThemeContextFlags from "ThemeContextFlags" /* 5121 */;
+import shared_Colors from "shared/Colors" /* 5124 */;
+import react_native from "react-native" /* 5163 */;
+import useFieldLabelA11yNative from "useFieldLabelA11yNative" /* 5164 */;
+import MotionTypes from "MotionTypes" /* 5166 */;
+import TransitionGroup_TransitionGroup from "TransitionGroup/TransitionGroup" /* 5167 */;
+import _mod5168 from "module_5168" /* 5168 */;
+import ManaContext from "ManaContext" /* 5218 */;
+import GraphicTypes from "GraphicTypes" /* 5264 */;
 import size from "module_2" /* 2 */;
-import AccessibilityConstants from "AccessibilityPreferencesContext/AccessibilityConstants" /* 5059 */;
+import AccessibilityConstants from "AccessibilityPreferencesContext/AccessibilityConstants" /* 5116 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/native.tsx");
 for (const key10018 in AccessibilityAnnouncer) {
@@ -76,8 +76,8 @@ for (const key10067 in ThemeContextFlags) {
   exports[key10067] = ThemeContextFlags[key10067];
   continue;
 }
-for (const key10071 in _mod5111) {
-  exports[key10071] = _mod5111[key10071];
+for (const key10071 in _mod5168) {
+  exports[key10071] = _mod5168[key10071];
   continue;
 }
 for (const key10075 in shared_Colors) {

@@ -1,18 +1,18 @@
-// Module ID: 14430
-// Function ID: 14431
+// Module ID: 14487
+// Function ID: 14488
 // Name: utils/ChangeLogUtils
-// Dependencies: [19, 17, 21, 5044, 575, 6869, 6120, 5635, 14431, 7179, 14432, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 6926, 6177, 5692, 14488, 7236, 14489, 2]
 
-// Module 14430 (utils/ChangeLogUtils)
+// Module 14487 (utils/ChangeLogUtils)
 import react_native from "react-native" /* 17 */;
 import Fragment2 from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import LegacyTokens from "LegacyTokens" /* 6869 */;
-import ChangelogInlineImageDefault from "ChangelogInlineImage" /* 14432 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import LegacyTokens from "LegacyTokens" /* 6926 */;
+import ChangelogInlineImageDefault from "ChangelogInlineImage" /* 14489 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5044 */;
-import CustomMarkup from "CustomMarkup" /* 6120 */;
+import createStyles_mod from "createStyles" /* 5101 */;
+import CustomMarkup from "CustomMarkup" /* 6177 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,7 +21,7 @@ let closure_4, dependencyMap, item, length;
 let obj2;
 let obj3;
 let tmp2;
-const MarkupRulesUtils = tmp2(7179);
+const MarkupRulesUtils = tmp2(7236);
 function ChangeLogLink(arg0) {
   let node;
   let output;
@@ -100,15 +100,15 @@ function ChangeLogParagraph(state) {
     Paragraph = components.Paragraph;
   }
   if (Paragraph == null) {
-    Paragraph = output(5635).Text;
+    Paragraph = output(5692).Text;
   }
   let tmp6 = dependencyMap;
-  const obj = output(14431);
+  const obj = output(14488);
   const result = obj.splitParagraphAtImages(node.content);
   const tmp5 = output;
   if (true !== state.changelogImagesDisabled) {
     let tmp7;
-    const tmp5Result = tmp5(14431);
+    const tmp5Result = tmp5(14488);
     if (tmp5Result.hasImageSegment(result)) {
       tmp7 = <View key={state.key}>{result.map((type, index) => {
         let tmp6;

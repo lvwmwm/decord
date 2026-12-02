@@ -1,12 +1,12 @@
-// Module ID: 5984
-// Function ID: 5985
+// Module ID: 6041
+// Function ID: 6042
 // Name: DeviceState
-// Dependencies: [5985, 2, 5986]
+// Dependencies: [6042, 2, 6043]
 // Exports: logDeviceState
 
-// Module 5984 (DeviceState)
-import device_DeviceState from "device/DeviceState" /* 5985 */;
-import constants_DeviceState from "constants/DeviceState" /* 5986 */;
+// Module 6041 (DeviceState)
+import device_DeviceState from "device/DeviceState" /* 6042 */;
+import constants_DeviceState from "constants/DeviceState" /* 6043 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/device/DeviceState.tsx");

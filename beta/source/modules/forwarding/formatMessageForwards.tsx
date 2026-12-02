@@ -1,21 +1,21 @@
-// Module ID: 14378
-// Function ID: 14379
+// Module ID: 14435
+// Function ID: 14436
 // Name: formatMessageForwards
-// Dependencies: [11930, 4893, 4915, 4976, 4986, 1388, 1414, 1112, 5658, 4866, 11, 5660, 2]
+// Dependencies: [11987, 4950, 4972, 5033, 5043, 1388, 1414, 1112, 5715, 4923, 11, 5717, 2]
 // Exports: maybeCreateSingleForwardForMessage
 
-// Module 14378 (formatMessageForwards)
+// Module 14435 (formatMessageForwards)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl4 from "intl" /* 1112 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import DateUtils from "DateUtils" /* 4866 */;
-import isForwardMessageDefault from "isForwardMessage" /* 5658 */;
-import useChannelName from "useChannelName" /* 5660 */;
-import BasicGuildStore from "BasicGuildStore" /* 11930 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import DateUtils from "DateUtils" /* 4923 */;
+import isForwardMessageDefault from "isForwardMessage" /* 5715 */;
+import useChannelName from "useChannelName" /* 5717 */;
+import BasicGuildStore from "BasicGuildStore" /* 11987 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 

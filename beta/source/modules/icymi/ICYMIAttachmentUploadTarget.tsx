@@ -1,10 +1,10 @@
-// Module ID: 8162
-// Function ID: 8163
+// Module ID: 8219
+// Function ID: 8220
 // Name: ICYMIAttachmentUploadTarget
-// Dependencies: [1071, 8129, 2]
+// Dependencies: [1071, 8186, 2]
 
-// Module 8162 (ICYMIAttachmentUploadTarget)
-import UploadUtils from "UploadUtils" /* 8129 */;
+// Module 8219 (ICYMIAttachmentUploadTarget)
+import UploadUtils from "UploadUtils" /* 8186 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

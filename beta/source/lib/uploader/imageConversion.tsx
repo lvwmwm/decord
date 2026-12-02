@@ -1,13 +1,13 @@
-// Module ID: 8165
-// Function ID: 8166
+// Module ID: 8222
+// Function ID: 8223
 // Name: imageConversion
-// Dependencies: [5, 3, 6403, 8157, 4855, 2]
+// Dependencies: [5, 3, 6460, 8214, 4912, 2]
 // Exports: convertFileToJpeg
 
-// Module 8165 (imageConversion)
+// Module 8222 (imageConversion)
 import LoggerDefault from "Logger" /* 3 */;
-import MediaTypes from "MediaTypes" /* 6403 */;
-import imageFilename from "imageFilename" /* 8157 */;
+import MediaTypes from "MediaTypes" /* 6460 */;
+import imageFilename from "imageFilename" /* 8214 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

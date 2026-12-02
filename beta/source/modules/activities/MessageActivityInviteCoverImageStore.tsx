@@ -1,9 +1,9 @@
-// Module ID: 14550
-// Function ID: 14551
+// Module ID: 14607
+// Function ID: 14608
 // Name: MessageActivityInviteCoverImageStore
 // Dependencies: [1456, 504, 572, 2]
 
-// Module 14550 (MessageActivityInviteCoverImageStore)
+// Module 14607 (MessageActivityInviteCoverImageStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LRUCacheDefault from "LRUCache" /* 1456 */;

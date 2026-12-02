@@ -1,21 +1,21 @@
-// Module ID: 11166
-// Function ID: 11167
+// Module ID: 11223
+// Function ID: 11224
 // Name: PremiumGiftPromotionDetails
-// Dependencies: [19, 17, 5045, 21, 575, 5044, 5635, 504, 5731, 2114, 11167, 2]
+// Dependencies: [19, 17, 5102, 21, 575, 5101, 5692, 504, 5788, 2114, 11224, 2]
 // Exports: PremiumGiftPromotionCollectibleRewardDetails, default
 
-// Module 11166 (PremiumGiftPromotionDetails)
+// Module 11223 (PremiumGiftPromotionDetails)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import SKUPreview from "SKUPreview" /* 11167 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import FastImageDefault from "FastImage" /* 5788 */;
+import SKUPreview from "SKUPreview" /* 11224 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;

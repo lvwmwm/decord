@@ -1,11 +1,11 @@
-// Module ID: 16687
-// Function ID: 16688
+// Module ID: 16744
+// Function ID: 16745
 // Name: QuestHomeOpenTriggerPoint
-// Dependencies: [5662, 9261, 2]
+// Dependencies: [5719, 9318, 2]
 
-// Module 16687 (QuestHomeOpenTriggerPoint)
-import ExperimentConstants from "ExperimentConstants" /* 5662 */;
-import Helpers from "Helpers" /* 9261 */;
+// Module 16744 (QuestHomeOpenTriggerPoint)
+import ExperimentConstants from "ExperimentConstants" /* 5719 */;
+import Helpers from "Helpers" /* 9318 */;
 import size from "module_2" /* 2 */;
 
 const commonTriggerPointConfiguration = new Helpers.CommonTriggerPointConfiguration([], ExperimentConstants.CommonTriggerPoints.QUEST_HOME_OPEN, { location: "open quest home" });

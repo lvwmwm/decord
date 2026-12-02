@@ -1,21 +1,21 @@
-// Module ID: 9140
-// Function ID: 9141
+// Module ID: 9197
+// Function ID: 9198
 // Name: UserOfferStore
-// Dependencies: [9141, 9142, 9146, 9144, 1388, 6360, 2180, 1390, 1082, 12, 504, 9147, 2175, 572, 2]
+// Dependencies: [9198, 9199, 9203, 9201, 1388, 6417, 2180, 1390, 1082, 12, 504, 9204, 2175, 572, 2]
 
-// Module 9140 (UserOfferStore)
+// Module 9197 (UserOfferStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
 import PremiumUtils from "PremiumUtils" /* 2175 */;
-import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 9147 */;
-import DiscountRecord from "DiscountRecord" /* 9141 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 9142 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 9146 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 9144 */;
+import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 9204 */;
+import DiscountRecord from "DiscountRecord" /* 9198 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 9199 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 9203 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 9201 */;
 import UserStore from "UserStore" /* 1388 */;
-import EntitlementStore from "EntitlementStore" /* 6360 */;
+import EntitlementStore from "EntitlementStore" /* 6417 */;
 import SubscriptionStore from "SubscriptionStore" /* 2180 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;

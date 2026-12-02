@@ -1,25 +1,25 @@
-// Module ID: 10067
-// Function ID: 10068
+// Module ID: 10124
+// Function ID: 10125
 // Name: showUploadFileSizeError
-// Dependencies: [1194, 1388, 1071, 5049, 1390, 2110, 10068, 6014, 10069, 10070, 8130, 8138, 9587, 1091, 6381, 1112, 5799, 8129, 6047, 2]
+// Dependencies: [1194, 1388, 1071, 5106, 1390, 2110, 10125, 6071, 10126, 10127, 8187, 8195, 9644, 1091, 6438, 1112, 5856, 8186, 6104, 2]
 // Exports: default
 
-// Module 10067 (showUploadFileSizeError)
+// Module 10124 (showUploadFileSizeError)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl5 from "intl" /* 1112 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
-import MessageConstants from "MessageConstants" /* 5049 */;
-import FileSizeUtils from "FileSizeUtils" /* 5799 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
-import UploadUtils from "UploadUtils" /* 8129 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8130 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 8138 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9587 */;
-import logMessageSendFailure from "logMessageSendFailure" /* 10068 */;
-import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 10069 */;
-import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 10070 */;
+import MessageConstants from "MessageConstants" /* 5106 */;
+import FileSizeUtils from "FileSizeUtils" /* 5856 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6104 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
+import UploadUtils from "UploadUtils" /* 8186 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8187 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 8195 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9644 */;
+import logMessageSendFailure from "logMessageSendFailure" /* 10125 */;
+import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 10126 */;
+import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 10127 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;

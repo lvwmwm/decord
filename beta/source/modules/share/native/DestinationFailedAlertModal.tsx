@@ -1,28 +1,28 @@
-// Module ID: 14131
-// Function ID: 14132
+// Module ID: 14188
+// Function ID: 14189
 // Name: DestinationFailedAlertModal
-// Dependencies: [19, 17, 4893, 4915, 6015, 4986, 1388, 1082, 21, 5044, 575, 5660, 9617, 1187, 5635, 504, 5100, 11575, 6053, 6053, 1112, 2]
+// Dependencies: [19, 17, 4950, 4972, 6072, 5043, 1388, 1082, 21, 5101, 575, 5717, 9674, 1187, 5692, 504, 5157, 11632, 6110, 6110, 1112, 2]
 // Exports: default
 
-// Module 14131 (DestinationFailedAlertModal)
+// Module 14188 (DestinationFailedAlertModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl4 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import useChannelNameDefault from "useChannelName" /* 5660 */;
-import AlertModal2 from "AlertModal" /* 6053 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9617 */;
+import UserUtilsDefault from "UserUtils" /* 5157 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import useChannelNameDefault from "useChannelName" /* 5717 */;
+import AlertModal2 from "AlertModal" /* 6110 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9674 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PresenceStore from "PresenceStore" /* 6015 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import PresenceStore from "PresenceStore" /* 6072 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -71,7 +71,7 @@ function FailedUserRow(user) {
     }
     items2 = [closure_10(Avatar, obj4), ];
     const obj5 = { style: tmp.label, variant: "body-md/medium", lineClamp: 1, ellipsizeMode: "tail", children: stateFromStores };
-    const Text = tmp2(5635).Text;
+    const Text = tmp2(5692).Text;
     if (stateFromStores == null) {
       const obj6 = UserUtilsDefault;
       stateFromStores = obj6.getName(user);
@@ -96,12 +96,12 @@ function FailedChannelRow(channel) {
     return getGuild(guild_id);
   });
   const obj2 = { style: tmp.row, children: items1 };
-  const obj3 = { "aria-label": "", guild: stateFromStores, channel, size: channel(11575).GuildIconWithChannelTypeSizes.SMALL_32 };
+  const obj3 = { "aria-label": "", guild: stateFromStores, channel, size: channel(11632).GuildIconWithChannelTypeSizes.SMALL_32 };
   const tmp3 = useChannelNameDefault(channel);
-  const GuildIconWithChannelType = channel(11575).GuildIconWithChannelType;
+  const GuildIconWithChannelType = channel(11632).GuildIconWithChannelType;
   items1 = [closure_10(GuildIconWithChannelType, obj3), ];
   const obj4 = { style: tmp.label, variant: "body-md/medium", lineClamp: 1, ellipsizeMode: "tail", children: tmp3 };
-  items1[1] = closure_10(channel(5635).Text, obj4);
+  items1[1] = closure_10(channel(5692).Text, obj4);
   return closure_11(View, obj2);
 }
 function FailedDestinationRow(destination) {
@@ -182,17 +182,17 @@ export default function DestinationFailedAlertModal(arg0) {
   if (null != onRetry) {
     const obj3 = { children: items };
     const obj4 = { variant: "primary", onPress: onRetry, text: intl2.string(intl4.t["5911Lb"]) };
-    const AlertActionButton2 = tmp3(6053).AlertActionButton;
+    const AlertActionButton2 = tmp3(6110).AlertActionButton;
     intl2 = tmp3(1112).intl;
     items = [authStore(AlertActionButton2, obj4, "confirm"), ];
     const obj5 = { variant: "secondary", text: intl3.string(intl4.t.WAI6xu) };
-    const AlertActionButton3 = tmp3(6053).AlertActionButton;
+    const AlertActionButton3 = tmp3(6110).AlertActionButton;
     intl3 = tmp3(1112).intl;
     items[1] = authStore(AlertActionButton3, obj5, "cancel");
     tmp2Result = unpackModuleId(authStore2, obj3);
   } else {
     const obj6 = { variant: "primary", text: intl.string(intl4.t.BddRzS) };
-    const AlertActionButton = tmp3(6053).AlertActionButton;
+    const AlertActionButton = tmp3(6110).AlertActionButton;
     intl = tmp3(1112).intl;
     tmp2Result = tmp2(AlertActionButton, obj6, "confirm");
   }

@@ -1,23 +1,23 @@
-// Module ID: 7052
-// Function ID: 7053
+// Module ID: 7109
+// Function ID: 7110
 // Name: MemberVerificationGuildHeader
-// Dependencies: [19, 17, 7037, 21, 5044, 575, 1630, 1655, 5731, 1414, 5599, 7053, 7057, 5635, 1112, 2]
+// Dependencies: [19, 17, 7094, 21, 5101, 575, 1630, 1655, 5788, 1414, 5656, 7110, 7114, 5692, 1112, 2]
 // Exports: MemberVerificationGuildBanner, default
 
-// Module 7052 (MemberVerificationGuildHeader)
+// Module 7109 (MemberVerificationGuildHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
 import _mod1655 from "module_1655" /* 1655 */;
-import LinearGradientDefault from "LinearGradient" /* 5599 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import GuildIcon from "GuildIcon" /* 7053 */;
-import GuildBadgeDefault from "GuildBadge" /* 7057 */;
+import LinearGradientDefault from "LinearGradient" /* 5656 */;
+import FastImageDefault from "FastImage" /* 5788 */;
+import GuildIcon from "GuildIcon" /* 7110 */;
+import GuildBadgeDefault from "GuildBadge" /* 7114 */;
 import react from "react" /* 19 */;
-import MemberVerificationFormConstants from "MemberVerificationFormConstants" /* 7037 */;
+import MemberVerificationFormConstants from "MemberVerificationFormConstants" /* 7094 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 const _modDef1655 = _mod1655;
@@ -140,7 +140,7 @@ export default function MemberVerificationGuildHeader(scrollTop) {
   items5[1] = metroRequire(GuildBadgeDefault, obj6);
   items6 = [metroImportDefault(View, obj4), , ];
   const obj7 = { style: tmp.headerTitle, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: formatResult };
-  const Heading = tmp3(5635).Heading;
+  const Heading = tmp3(5692).Heading;
   const intl = tmp3(1112).intl;
   const format = intl.format;
   const t = tmp3(1112).t;
@@ -154,7 +154,7 @@ export default function MemberVerificationGuildHeader(scrollTop) {
   }
   items6[1] = metroRequire(Heading, obj7);
   const obj10 = { style: tmp.headerDescription, variant: "body-sm/medium", color: "text-default", children: stringResult };
-  const Text = tmp3(5635).Text;
+  const Text = tmp3(5692).Text;
   const intl2 = tmp3(1112).intl;
   const string = intl2.string;
   const t2 = tmp3(1112).t;

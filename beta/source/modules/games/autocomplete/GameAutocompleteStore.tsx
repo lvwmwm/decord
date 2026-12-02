@@ -1,14 +1,14 @@
-// Module ID: 7175
-// Function ID: 7176
+// Module ID: 7232
+// Function ID: 7233
 // Name: GameAutocompleteStore
-// Dependencies: [1088, 1456, 504, 7176, 572, 2]
+// Dependencies: [1088, 1456, 504, 7233, 572, 2]
 
-// Module 7175 (GameAutocompleteStore)
+// Module 7232 (GameAutocompleteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import LRUCacheDefault from "LRUCache" /* 1456 */;
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 7176 */;
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 7233 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -67,7 +67,7 @@ class GameAutocompleteStore extends Store {
       const hasItem = navigation.has(combined);
       let result1 = !hasItem && !set.has(combined);
       if (result1) {
-        const tmpResult = tmp(7176);
+        const tmpResult = tmp(7233);
         result1 = tmpResult.shouldSuppressAutocompleteFetch(result, (arg0) => navigation.peek("" + closure_0 + ":" + arg0));
       }
       return result1;

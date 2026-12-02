@@ -1,10 +1,10 @@
-// Module ID: 9114
-// Function ID: 9115
+// Module ID: 9171
+// Function ID: 9172
 // Name: premium/ProductIds
 // Dependencies: [1390, 1627, 2]
 // Exports: getPlanIdForGift, getProductIdForGift
 
-// Module 9114 (premium/ProductIds)
+// Module 9171 (premium/ProductIds)
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
 import size from "module_2" /* 2 */;

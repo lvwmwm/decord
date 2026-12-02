@@ -1,9 +1,9 @@
-// Module ID: 17361
-// Function ID: 17362
+// Module ID: 17418
+// Function ID: 17419
 // Name: MarketingComponentType
 // Dependencies: [2]
 
-// Module 17361 (MarketingComponentType)
+// Module 17418 (MarketingComponentType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/MarketingComponentType.tsx");

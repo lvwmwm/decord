@@ -1,39 +1,39 @@
-// Module ID: 16533
-// Function ID: 16534
+// Module ID: 16590
+// Function ID: 16591
 // Name: BountiesModalContentScroll
-// Dependencies: [32, 19, 17, 8375, 6872, 16534, 1071, 4890, 21, 1360, 575, 5044, 1655, 1496, 1630, 16535, 9894, 8363, 16530, 5254, 5257, 8384, 9933, 1107, 504, 16538, 16539, 1270, 8394, 16540, 9896, 6879, 6877, 9991, 1708, 16541, 16580, 16544, 13851, 16581, 7483, 16585, 5599, 16586, 5105, 16100, 2]
+// Dependencies: [32, 19, 17, 8432, 6929, 16591, 1071, 4947, 21, 1360, 575, 5101, 1655, 1496, 1630, 16592, 9951, 8420, 16587, 5311, 5314, 8441, 9990, 1107, 504, 16595, 16596, 1270, 8451, 16597, 9953, 6936, 6934, 10048, 1708, 16598, 16637, 16601, 13908, 16638, 7540, 16642, 5656, 16643, 5162, 16157, 2]
 // Exports: default
 
-// Module 16533 (BountiesModalContentScroll)
+// Module 16590 (BountiesModalContentScroll)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import _mod1655 from "module_1655" /* 1655 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
-import native from "native" /* 5105 */;
-import timing_timing from "timing/timing" /* 5254 */;
-import timingPresets from "timingPresets" /* 5257 */;
-import QuestContent from "QuestContent" /* 6877 */;
-import AdCreativeType from "AdCreativeType" /* 6879 */;
-import QuestDataUtils from "QuestDataUtils" /* 8363 */;
-import AnalyticsActions from "AnalyticsActions" /* 8384 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
-import QuestActionCreators from "QuestActionCreators" /* 9896 */;
-import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9933 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9991 */;
-import shared_ThemeTypes from "shared/ThemeTypes" /* 16100 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 16530 */;
-import BountiesScrollVideoItem2 from "BountiesScrollVideoItem" /* 16541 */;
-import BountiesScrollRecapPage from "BountiesScrollRecapPage" /* 16581 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
+import native from "native" /* 5162 */;
+import timing_timing from "timing/timing" /* 5311 */;
+import timingPresets from "timingPresets" /* 5314 */;
+import QuestContent from "QuestContent" /* 6934 */;
+import AdCreativeType from "AdCreativeType" /* 6936 */;
+import QuestDataUtils from "QuestDataUtils" /* 8420 */;
+import AnalyticsActions from "AnalyticsActions" /* 8441 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8451 */;
+import QuestActionCreators from "QuestActionCreators" /* 9953 */;
+import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9990 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 10048 */;
+import shared_ThemeTypes from "shared/ThemeTypes" /* 16157 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 16587 */;
+import BountiesScrollVideoItem2 from "BountiesScrollVideoItem" /* 16598 */;
+import BountiesScrollRecapPage from "BountiesScrollRecapPage" /* 16638 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BountyStore from "BountyStore" /* 8375 */;
-import QuestConstants from "QuestConstants" /* 6872 */;
-import BountiesModalConstants from "BountiesModalConstants" /* 16534 */;
+import BountyStore from "BountyStore" /* 8432 */;
+import QuestConstants from "QuestConstants" /* 6929 */;
+import BountiesModalConstants from "BountiesModalConstants" /* 16591 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "utils/PlatformUtils" /* 1360 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 const _modDef1655 = _mod1655;
@@ -278,9 +278,9 @@ function BountiesModalContentScrollInner(initialBountyId) {
   let obj = react;
   react.useRef(null);
   const tmp5 = initialBountyId;
-  [tmp8, c4] = height(react.useState(initialBountyId(16535).BOUNTIES_MODAL_BASE_FOOTER_HEIGHT), 2);
+  [tmp8, c4] = height(react.useState(initialBountyId(16592).BOUNTIES_MODAL_BASE_FOOTER_HEIGHT), 2);
   _require = tmp8;
-  const tmp7 = height(react.useState(initialBountyId(16535).BOUNTIES_MODAL_BASE_FOOTER_HEIGHT), 2);
+  const tmp7 = height(react.useState(initialBountyId(16592).BOUNTIES_MODAL_BASE_FOOTER_HEIGHT), 2);
   const callback = react.useCallback((nativeEvent) => {
     _undefined(Math.ceil(nativeEvent.nativeEvent.layout.height));
   }, []);
@@ -305,7 +305,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
     size = { top: rect.top, left: Math.floor(rect.left + (diff - result1) / 2), width: Math.floor(result1), height: Math.floor(result) };
     return size;
   }, items);
-  let obj2 = initialBountyId(9894);
+  let obj2 = initialBountyId(9951);
   const questHomeBounties = obj2.useQuestHomeBounties().questHomeBounties;
   const data = height(react.useState(() => {
     let items;
@@ -397,7 +397,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   const items7 = [data];
   const items8 = [data, closure_8];
   const stateFromStores = obj4.useStateFromStores(items7, () => BountyStore.getCompletedBountyCount(first) * adContentId, items8);
-  let obj5 = initialBountyId(16538);
+  let obj5 = initialBountyId(16595);
   const bountyRecurringSwipeUpNux = obj5.useBountyRecurringSwipeUpNux({ isEligible: tmp24 });
   let hasRecurringSwipeUpNux = bountyRecurringSwipeUpNux.hasRecurringSwipeUpNux;
   const dismissRecurringSwipeUpNux = bountyRecurringSwipeUpNux.dismissRecurringSwipeUpNux;
@@ -412,7 +412,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   const items9 = [sum1, result, height3];
   const memo4 = react.useMemo(() => ({ lastBounty, fullRecap: sum1, revealHeight: height3 }), items9);
   const items10 = [data, sum1, stateFromStores > 0, sum];
-  const obj6 = initialBountyId(16539);
+  const obj6 = initialBountyId(16596);
   const handleRecapMomentumEnd = obj6.useBountiesRecapScroll({ listRef: ref, enabled: tmp28, offsets: memo4 }).handleRecapMomentumEnd;
   const memo5 = react.useMemo(() => {
     const mapped = first.map((item, index) => index * slotHeight);
@@ -485,7 +485,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
     callback2();
     callback3(arg0);
   }, items12);
-  const obj10 = initialBountyId(16540);
+  const obj10 = initialBountyId(16597);
   const orbAmount = obj10.useBountiesRecapOrbCount({ scrollY: sharedValue3, lastBountyScrollOffset: result, recapRevealHeight: height3, targetOrbAmount: stateFromStores, enabled: tmp28 });
   const items13 = [data, first3];
   const effect2 = react.useEffect(() => {
@@ -656,7 +656,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   const items28 = [first4, stateFromStores > 0, sharedValue3, result, ];
   const useAnimatedReaction2 = tmp5(1655).useAnimatedReaction;
   tmp5(1655);
-  items28[4] = tmp5(16539).RECAP_SNAP_EPSILON;
+  items28[4] = tmp5(16596).RECAP_SNAP_EPSILON;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -726,7 +726,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   const items36 = [closure_43, stateFromStores > 0, sharedValue3, sum1, ];
   const useAnimatedReaction4 = tmp5(1655).useAnimatedReaction;
   tmp5(1655);
-  items36[4] = tmp5(16539).RECAP_SNAP_EPSILON;
+  items36[4] = tmp5(16596).RECAP_SNAP_EPSILON;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -883,7 +883,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   const items52 = [closure_48, , , , ];
   const useDerivedValue = tmp5(1655).useDerivedValue;
   tmp5(1655);
-  items52[1] = tmp5(16539).getRevealProgress;
+  items52[1] = tmp5(16596).getRevealProgress;
   items52[2] = sharedValue3;
   items52[3] = result;
   items52[4] = height3;
@@ -953,7 +953,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   const items58 = [closure_51, sharedValue3, result, sum, derivedValue, , , , , , ];
   const useAnimatedStyle3 = tmp5(1655).useAnimatedStyle;
   tmp5(1655);
-  items58[5] = tmp5(16539).getRevealProgress;
+  items58[5] = tmp5(16596).getRevealProgress;
   items58[6] = height3;
   items58[7] = tmp5(1655).interpolate;
   items58[8] = 0.05;
@@ -1104,12 +1104,12 @@ function BountiesModalContentScrollInner(initialBountyId) {
     let tmp193 = null;
     if (tmp43) {
       const obj12 = { orbAmount: stateFromStores };
-      tmp193 = callback2(tmp5(16580).BountiesScrollRecapFooter, obj12);
+      tmp193 = callback2(tmp5(16637).BountiesScrollRecapFooter, obj12);
     }
     const obj13 = { value: memo3, children: tmp195(tmp196, obj14) };
     let tmp194Result = null;
     obj14 = { style: tmp.root, children: items70 };
-    const BountyVideoEndAppStoreProvider = tmp5(16544).BountyVideoEndAppStoreProvider;
+    const BountyVideoEndAppStoreProvider = tmp5(16601).BountyVideoEndAppStoreProvider;
     tmp195 = hasRecurringSwipeUpNux;
     tmp196 = questHomeBounties;
     if (stateFromStores > 0) {
@@ -1122,8 +1122,8 @@ function BountiesModalContentScrollInner(initialBountyId) {
       }
       obj16 = {
         adContentId,
-        adCreativeType: tmp5(6879).AdCreativeType.BOUNTY,
-        questContent: tmp5(6877).QuestContent.BOUNTIES_END_INTERSTITIAL,
+        adCreativeType: tmp5(6936).AdCreativeType.BOUNTY,
+        questContent: tmp5(6934).QuestContent.BOUNTIES_END_INTERSTITIAL,
         overrideVisibility: first2,
         sourceQuestContent,
         children() {
@@ -1131,11 +1131,11 @@ function BountiesModalContentScrollInner(initialBountyId) {
               return authStore4(BountiesScrollRecapPage.BountiesScrollRecapPage, obj);
             }
       };
-      QuestContentImpressionTrackerNative = tmp5(13851).QuestContentImpressionTrackerNative;
+      QuestContentImpressionTrackerNative = tmp5(13908).QuestContentImpressionTrackerNative;
       tmp194Result = tmp194(View, obj15);
     }
     items70 = [tmp194Result, , , , , ];
-    const obj17 = { style: memo8, children: callback2(tmp5(7483).AnimatedFlashList, obj18) };
+    const obj17 = { style: memo8, children: callback2(tmp5(7540).AnimatedFlashList, obj18) };
     const View2 = tmp2(1655).View;
     obj18 = {
       ref,
@@ -1163,14 +1163,14 @@ function BountiesModalContentScrollInner(initialBountyId) {
     if (null != tmp16) {
       const obj19 = { metadata: tmp16.metadata, sheetHeight: memo2, revealProgress: sharedValue, onDismiss: callback2, onInstallPress: null, onOverlaySurfaceClick: null, onCarouselScroll: null };
       ({ onInstallPress: obj20.onInstallPress, onOverlaySurfaceClick: obj20.onOverlaySurfaceClick, onCarouselScroll: obj20.onCarouselScroll } = tmp16);
-      tmp194Result4 = tmp194(tmp2(16585), obj19);
+      tmp194Result4 = tmp194(tmp2(16642), obj19);
     }
     items70[2] = tmp194Result4;
     let tmp194Result5 = null;
     if (tmp173) {
       tmp194Result5 = null;
       if (data.length > 1) {
-        const obj21 = { pointerEvents: "none", style: items71, children: callback2(tmp2(5599), obj22) };
+        const obj21 = { pointerEvents: "none", style: items71, children: callback2(tmp2(5656), obj22) };
         items71 = [memo13, animatedStyle4];
         const View3 = tmp2(1655).View;
         obj22 = { colors: first1, style: memo.absoluteFill };
@@ -1188,11 +1188,11 @@ function BountiesModalContentScrollInner(initialBountyId) {
     tmp194Result6 = null;
     if (tmp40) {
       const obj24 = { onPress: callback5 };
-      tmp194Result6 = tmp194(tmp2(16586), obj24);
+      tmp194Result6 = tmp194(tmp2(16643), obj24);
     }
     items70[4] = callback2(View4, obj23);
     const obj25 = { visible: tmp43, onContentLayout: callback, zIndex: height3, opacityStyle: animatedStyle3, children: tmp193 };
-    const tmp2Result = tmp2(16535);
+    const tmp2Result = tmp2(16592);
     items70[5] = callback2(tmp2Result, obj25);
     return callback2(BountyVideoEndAppStoreProvider, obj13);
   }

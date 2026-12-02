@@ -1,13 +1,13 @@
-// Module ID: 18092
-// Function ID: 18093
+// Module ID: 18148
+// Function ID: 18149
 // Name: GuildsBarFolderMenuItems
-// Dependencies: [5, 6165, 1071, 7437, 1112, 15378, 2121, 10456, 18093, 2]
+// Dependencies: [5, 6222, 1071, 7494, 1112, 15435, 2121, 10513, 18149, 2]
 // Exports: getGuildFolderMenuItems
 
-// Module 18092 (GuildsBarFolderMenuItems)
+// Module 18148 (GuildsBarFolderMenuItems)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SortedGuildStore from "SortedGuildStore" /* 6165 */;
+import SortedGuildStore from "SortedGuildStore" /* 6222 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

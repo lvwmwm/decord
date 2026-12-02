@@ -1,13 +1,13 @@
-// Module ID: 14116
-// Function ID: 14117
+// Module ID: 14173
+// Function ID: 14174
 // Name: ForwardMessageFooter
-// Dependencies: [32, 19, 8118, 21, 8941, 8963, 504, 8181, 14117, 1112, 14118, 14119, 5642, 14129, 2]
+// Dependencies: [32, 19, 8175, 21, 8998, 9020, 504, 8238, 14174, 1112, 14175, 14176, 5699, 14186, 2]
 // Exports: ForwardMessageFooter
 
-// Module 14116 (ForwardMessageFooter)
+// Module 14173 (ForwardMessageFooter)
 import Fragment from "Fragment" /* 21 */;
-import DraftStore2 from "DraftStore" /* 8118 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8181 */;
+import DraftStore2 from "DraftStore" /* 8175 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8238 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

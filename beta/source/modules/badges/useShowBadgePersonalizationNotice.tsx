@@ -1,14 +1,14 @@
-// Module ID: 9879
-// Function ID: 9880
+// Module ID: 9936
+// Function ID: 9937
 // Name: useShowBadgePersonalizationNotice
-// Dependencies: [6842, 1071, 504, 9872, 2]
+// Dependencies: [6899, 1071, 504, 9929, 2]
 // Exports: default
 
-// Module 9879 (useShowBadgePersonalizationNotice)
+// Module 9936 (useShowBadgePersonalizationNotice)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import BadgeUtils from "BadgeUtils" /* 9872 */;
-import ConsentStore from "ConsentStore" /* 6842 */;
+import BadgeUtils from "BadgeUtils" /* 9929 */;
+import ConsentStore from "ConsentStore" /* 6899 */;
 import size from "module_2" /* 2 */;
 
 const Consents = Constants.Consents;

@@ -1,16 +1,16 @@
-// Module ID: 10585
-// Function ID: 10586
+// Module ID: 10642
+// Function ID: 10643
 // Name: AudienceGridRow
-// Dependencies: [19, 17, 6801, 21, 5044, 10586, 10587, 2]
+// Dependencies: [19, 17, 6858, 21, 5101, 10643, 10644, 2]
 
-// Module 10585 (AudienceGridRow)
+// Module 10642 (AudienceGridRow)
 import react_native from "react-native" /* 17 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6801 */;
-import BlankAudienceTileDefault from "BlankAudienceTile" /* 10586 */;
-import AudienceTileDefault from "AudienceTile" /* 10587 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6858 */;
+import BlankAudienceTileDefault from "BlankAudienceTile" /* 10643 */;
+import AudienceTileDefault from "AudienceTile" /* 10644 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

@@ -1,13 +1,13 @@
-// Module ID: 17921
-// Function ID: 17922
+// Module ID: 17977
+// Function ID: 17978
 // Name: channel_list_v2/ChannelListUtils
-// Dependencies: [1071, 8288, 6014, 2]
+// Dependencies: [1071, 8345, 6071, 2]
 // Exports: isFavoritesSection, isNamedCategorySection, isRecentsSection, isVoiceChannelsSection, logChannelListEndReached
 
-// Module 17921 (channel_list_v2/ChannelListUtils)
+// Module 17977 (channel_list_v2/ChannelListUtils)
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
-import ChannelListState from "ChannelListState" /* 8288 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6071 */;
+import ChannelListState from "ChannelListState" /* 8345 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

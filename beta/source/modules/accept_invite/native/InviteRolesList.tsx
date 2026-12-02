@@ -1,16 +1,16 @@
-// Module ID: 13764
-// Function ID: 13765
+// Module ID: 13821
+// Function ID: 13822
 // Name: InviteRolesList
-// Dependencies: [19, 17, 21, 5044, 4954, 6116, 5635, 1112, 11443, 2]
+// Dependencies: [19, 17, 21, 5101, 5011, 6173, 5692, 1112, 11500, 2]
 // Exports: default
 
-// Module 13764 (InviteRolesList)
+// Module 13821 (InviteRolesList)
 import react_native from "react-native" /* 17 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 4954 */;
-import RolePillDefault from "RolePill" /* 11443 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 5011 */;
+import RolePillDefault from "RolePill" /* 11500 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -51,9 +51,9 @@ export default function InviteRolesList(invite) {
     tmp2 = null;
     if (0 !== memo.length) {
       let obj = { spacing: 4, style, children: items1 };
-      const Stack = guild(6116).Stack;
+      const Stack = guild(6173).Stack;
       const obj2 = { variant: "body-sm/semibold", color: "text-default", children: intl.string(guild(1112).t.stcSfI) };
-      const Text = guild(5635).Text;
+      const Text = guild(5692).Text;
       intl = guild(1112).intl;
       items1 = [closure_5(Text, obj2), ];
       const obj3 = {

@@ -1,15 +1,15 @@
-// Module ID: 11675
-// Function ID: 11676
+// Module ID: 11732
+// Function ID: 11733
 // Name: WishlistItemCard
-// Dependencies: [19, 1071, 21, 11676, 11678, 11679, 2]
+// Dependencies: [19, 1071, 21, 11733, 11735, 11736, 2]
 // Exports: default
 
-// Module 11675 (WishlistItemCard)
+// Module 11732 (WishlistItemCard)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import CollectiblesWishlistItemCardDefault from "CollectiblesWishlistItemCard" /* 11676 */;
-import PremiumWishlistItemCardDefault from "PremiumWishlistItemCard" /* 11678 */;
-import SocialLayerStorefrontWishlistItemCardDefault from "SocialLayerStorefrontWishlistItemCard" /* 11679 */;
+import CollectiblesWishlistItemCardDefault from "CollectiblesWishlistItemCard" /* 11733 */;
+import PremiumWishlistItemCardDefault from "PremiumWishlistItemCard" /* 11735 */;
+import SocialLayerStorefrontWishlistItemCardDefault from "SocialLayerStorefrontWishlistItemCard" /* 11736 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

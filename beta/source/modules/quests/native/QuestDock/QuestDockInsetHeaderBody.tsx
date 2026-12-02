@@ -1,23 +1,23 @@
-// Module ID: 16809
-// Function ID: 16810
+// Module ID: 16866
+// Function ID: 16867
 // Name: QuestDockInsetHeaderBody
-// Dependencies: [19, 17, 16696, 21, 575, 5044, 13845, 13844, 16693, 1630, 16771, 16768, 5635, 5642, 1187, 2]
+// Dependencies: [19, 17, 16753, 21, 575, 5101, 13902, 13901, 16750, 1630, 16828, 16825, 5692, 5699, 1187, 2]
 // Exports: QuestDockBodyQuestRewardTile, QuestDockBodyRewardTile
 
-// Module 16809 (QuestDockInsetHeaderBody)
+// Module 16866 (QuestDockInsetHeaderBody)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import QuestRewardTileDefault from "QuestRewardTile" /* 13844 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 13845 */;
-import QuestDockHooks from "QuestDockHooks" /* 16693 */;
-import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 16768 */;
-import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 16771 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import QuestRewardTileDefault from "QuestRewardTile" /* 13901 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 13902 */;
+import QuestDockHooks from "QuestDockHooks" /* 16750 */;
+import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 16825 */;
+import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 16828 */;
 import react from "react" /* 19 */;
-import QuestDockConstants from "QuestDockConstants" /* 16696 */;
+import QuestDockConstants from "QuestDockConstants" /* 16753 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -123,7 +123,7 @@ const memoResult = react.memo(function QuestDockInsetHeaderBody(showBonusOrbsGra
   if ("primary" === ctaButtonVariant) {
     const obj14 = { variant: "primary", grow: true, onPress: onCtaPress, loading: ctaLoading, icon: renderCtaIconResult, text: ctaText };
     renderCtaIconResult = undefined;
-    const Button = tmp2(5642).Button;
+    const Button = tmp2(5699).Button;
     if (renderCtaIcon != null) {
       renderCtaIconResult = renderCtaIcon();
     }

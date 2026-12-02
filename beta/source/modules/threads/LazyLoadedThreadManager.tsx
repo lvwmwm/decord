@@ -1,15 +1,15 @@
-// Module ID: 10757
-// Function ID: 10758
+// Module ID: 10814
+// Function ID: 10815
 // Name: LazyLoadedThreadManager
-// Dependencies: [5850, 4897, 4893, 4947, 1071, 4900, 572, 7580, 5082, 5095, 1286, 2]
+// Dependencies: [5907, 4954, 4950, 5004, 1071, 4957, 572, 7637, 5139, 5152, 1286, 2]
 
-// Module 10757 (LazyLoadedThreadManager)
+// Module 10814 (LazyLoadedThreadManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelConstants from "ChannelConstants" /* 4900 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
-import ChannelRecord from "ChannelRecord" /* 4897 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import ChannelConstants from "ChannelConstants" /* 4957 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
+import ChannelRecord from "ChannelRecord" /* 4954 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ let c9;
 let closure_4;
 let hasOwnProperty;
 let metroImportAll;
-const f98406 = () => {
+const f98616 = () => {
   closure_11 = {};
   channelId = channelId.getChannelId();
   const tmp2 = null != channelId && null == channel.getChannel(channelId);
@@ -33,7 +33,7 @@ function initialize() {
   if (!tmp) {
     c12 = true;
     const obj = DispatcherDefault;
-    const subscription = obj.subscribe("CONNECTION_OPEN", f98406);
+    const subscription = obj.subscribe("CONNECTION_OPEN", f98616);
   }
 }
 function dispatchLoadedThread(nextResult, arg1) {
@@ -64,7 +64,7 @@ function loadThread(c1) {
       c12 = true;
       let tmp2 = importDefault;
       let obj = DispatcherDefault;
-      const subscription = obj.subscribe("CONNECTION_OPEN", f98406);
+      const subscription = obj.subscribe("CONNECTION_OPEN", f98616);
     }
     if (GatewayConnectionStore.isConnected()) {
       if (null != closure_11[c1]) {
@@ -81,9 +81,9 @@ function loadThread(c1) {
         const matchPath = require("matchPathCompat").matchPath;
         CHANNEL = constants.CHANNEL;
         require("matchPathCompat");
-        const RouteParam = tmp13(5095).RouteParam;
+        const RouteParam = tmp13(5152).RouteParam;
         guildIdResult = RouteParam.guildId();
-        RouteParam2 = tmp13(5095).RouteParam;
+        RouteParam2 = tmp13(5152).RouteParam;
         importDefault = matchPath(pathname, obj2);
         const HTTP = tmp13(1286).HTTP;
         const get = HTTP.get;
@@ -159,7 +159,7 @@ let obj = {
       let nextResult = iter.next();
       while (iter !== undefined) {
         let tmp10 = nextResult;
-        if (nextResult !== items1(7580).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
+        if (nextResult !== items1(7637).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
           if (!isStaticChannelRoute(tmp10)) {
             if (null == ChannelStore.getChannel(tmp10)) {
               let tmp19 = closure_11[tmp10];

@@ -1,18 +1,18 @@
-// Module ID: 19126
-// Function ID: 19127
+// Module ID: 19182
+// Function ID: 19183
 // Name: SuggestedFriendsScreen
-// Dependencies: [19, 17, 1071, 21, 5044, 575, 6380, 6381, 1257, 17789, 19115, 6134, 19119, 10593, 11356, 11547, 1112, 2]
+// Dependencies: [19, 17, 1071, 21, 5101, 575, 6437, 6438, 1257, 17845, 19171, 6191, 19175, 10650, 11413, 11604, 1112, 2]
 // Exports: default
 
-// Module 19126 (SuggestedFriendsScreen)
+// Module 19182 (SuggestedFriendsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
-import ContactSuggestionRow2 from "ContactSuggestionRow" /* 19119 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6191 */;
+import ContactSuggestionRow2 from "ContactSuggestionRow" /* 19175 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

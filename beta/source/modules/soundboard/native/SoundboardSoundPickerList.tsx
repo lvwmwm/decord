@@ -1,31 +1,31 @@
-// Module ID: 18251
-// Function ID: 18252
+// Module ID: 18307
+// Function ID: 18308
 // Name: SoundboardSoundPickerList
-// Dependencies: [19, 17, 1388, 18246, 21, 5044, 575, 7090, 1112, 9775, 504, 2175, 9653, 9729, 18252, 5650, 12, 7053, 1187, 18259, 10838, 5753, 8800, 9728, 7429, 5635, 2]
+// Dependencies: [19, 17, 1388, 18302, 21, 5101, 575, 7147, 1112, 9832, 504, 2175, 9710, 9786, 18308, 5707, 12, 7110, 1187, 18315, 10895, 5810, 8857, 9785, 7486, 5692, 2]
 
-// Module 18251 (SoundboardSoundPickerList)
+// Module 18307 (SoundboardSoundPickerList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import ClockIcon from "ClockIcon" /* 5753 */;
-import GuildIcon from "GuildIcon" /* 7053 */;
-import SoundboardTypes from "SoundboardTypes" /* 7090 */;
-import FastListDefault from "FastList" /* 7429 */;
-import TrophyIcon from "TrophyIcon" /* 8800 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 9653 */;
-import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 9728 */;
-import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 9729 */;
-import chunkDefault from "chunk" /* 9775 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10838 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18259 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import ClockIcon from "ClockIcon" /* 5810 */;
+import GuildIcon from "GuildIcon" /* 7110 */;
+import SoundboardTypes from "SoundboardTypes" /* 7147 */;
+import FastListDefault from "FastList" /* 7486 */;
+import TrophyIcon from "TrophyIcon" /* 8857 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 9710 */;
+import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 9785 */;
+import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 9786 */;
+import chunkDefault from "chunk" /* 9832 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10895 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18315 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
-import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18246 */;
+import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18302 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -81,7 +81,7 @@ function SoundPickerButtonRow(section) {
   } else {
     let result = !stateFromStores;
     if (result) {
-      const tmp2Result = section(9653);
+      const tmp2Result = section(9710);
       result = tmp2Result.isSoundboardSectionNitroLocked(channel.guild_id, section.category.categoryInfo);
     }
     c3 = result;
@@ -89,7 +89,7 @@ function SoundPickerButtonRow(section) {
     const obj2 = { style: tmp.row, children: items1 };
     const tmp6 = closure_8;
     if (result) {
-      result = closure_7(tmp2(9729).PremiumUpsellGradientBackground, {});
+      result = closure_7(tmp2(9786).PremiumUpsellGradientBackground, {});
     }
     items1 = [result, ];
     const arr3 = section.soundsByRow[row];
@@ -99,7 +99,7 @@ function SoundPickerButtonRow(section) {
         const sound = type.sound;
         const obj = { sound, channel, style: soundButtonNotFirst, isSectionLocked };
         soundButtonNotFirst = null;
-        const SoundButton = tmp(18252).SoundButton;
+        const SoundButton = tmp(18308).SoundButton;
         const tmp7 = metroImportDefault;
         if (index > 0) {
           soundButtonNotFirst = soundButtonNotFirst.soundButtonNotFirst;
@@ -195,7 +195,7 @@ const memoResult = react.memo(function SoundboardSoundPickerListComponent(channe
   }
   const listRef = channel.listRef;
   const currentUser = closure_10();
-  let obj = channel(5650);
+  let obj = channel(5707);
   const fontScale = obj.useFontScale();
   let tmp2 = calculateRowsPerSection(categories, closure_6);
   let tmp3 = getFastListSectionsFromCategories(categories, closure_6, fontScale);

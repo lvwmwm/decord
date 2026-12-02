@@ -1,10 +1,10 @@
-// Module ID: 7072
-// Function ID: 7073
+// Module ID: 7129
+// Function ID: 7130
 // Name: combineMarkupRules
 // Dependencies: [2]
 // Exports: default
 
-// Module 7072 (combineMarkupRules)
+// Module 7129 (combineMarkupRules)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup/combineMarkupRules.tsx");

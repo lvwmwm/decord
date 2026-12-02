@@ -1,10 +1,10 @@
-// Module ID: 10104
-// Function ID: 10105
+// Module ID: 10161
+// Function ID: 10162
 // Name: openFrameInAppChannel
-// Dependencies: [5, 10105, 10106, 2]
+// Dependencies: [5, 10162, 10163, 2]
 // Exports: default
 
-// Module 10104 (openFrameInAppChannel)
+// Module 10161 (openFrameInAppChannel)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

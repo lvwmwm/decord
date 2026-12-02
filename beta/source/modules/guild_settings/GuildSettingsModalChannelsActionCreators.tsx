@@ -1,9 +1,9 @@
-// Module ID: 17887
-// Function ID: 17888
+// Module ID: 17943
+// Function ID: 17944
 // Name: GuildSettingsModalChannelsActionCreators
 // Dependencies: [572, 2]
 
-// Module 17887 (GuildSettingsModalChannelsActionCreators)
+// Module 17943 (GuildSettingsModalChannelsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

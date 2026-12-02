@@ -1,19 +1,19 @@
-// Module ID: 13148
-// Function ID: 13149
+// Module ID: 13205
+// Function ID: 13206
 // Name: AppLauncherTextInputOption
-// Dependencies: [32, 19, 17, 1391, 21, 5044, 7295, 12154, 2119, 9544, 13145, 10091, 1187, 13149, 1380, 13150, 2020, 9538, 2]
+// Dependencies: [32, 19, 17, 1391, 21, 5101, 7352, 12211, 2119, 9601, 13202, 10148, 1187, 13206, 1380, 13207, 2020, 9595, 2]
 // Exports: default
 
-// Module 13148 (AppLauncherTextInputOption)
+// Module 13205 (AppLauncherTextInputOption)
 import react_native from "react-native" /* 17 */;
 import EmojiConstants from "EmojiConstants" /* 1391 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 9538 */;
-import TopEmojisUtils from "TopEmojisUtils" /* 9544 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 9595 */;
+import TopEmojisUtils from "TopEmojisUtils" /* 9601 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

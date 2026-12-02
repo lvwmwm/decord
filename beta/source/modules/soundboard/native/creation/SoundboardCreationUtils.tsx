@@ -1,14 +1,14 @@
-// Module ID: 20045
-// Function ID: 20046
+// Module ID: 20102
+// Function ID: 20103
 // Name: SoundboardCreationUtils
-// Dependencies: [32, 5, 1112, 6048, 10703, 1380, 10704, 20046, 1148, 9495, 10408, 7545, 5258, 20047, 2121, 20049, 2]
+// Dependencies: [32, 5, 1112, 6105, 10760, 1380, 10761, 20103, 1148, 9552, 10465, 7602, 5315, 20104, 2121, 20105, 2]
 // Exports: createSoundboardSound, showAddSoundboardSoundOptions
 
-// Module 20045 (SoundboardCreationUtils)
+// Module 20102 (SoundboardCreationUtils)
 import intl5 from "intl" /* 1112 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6105 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -40,8 +40,8 @@ let obj = function _pickSoundboardSoundFile() {
     let formatToPlainString;
     let intl2;
     let items1;
-    let obj19;
-    let obj7;
+    let obj13;
+    let obj5;
     let prop;
     if (c7 === 2) {
       c7 = 3;
@@ -57,7 +57,7 @@ let obj = function _pickSoundboardSoundFile() {
       }
     } else {
       let c5;
-      let closure_4;
+      let code;
       try {
         let uri;
         let first;
@@ -83,7 +83,7 @@ let obj = function _pickSoundboardSoundFile() {
             first = undefined;
             localUri = undefined;
             closure_3 = undefined;
-            closure_4 = undefined;
+            code = undefined;
             str = undefined;
             closure_6 = undefined;
             closure_7 = undefined;
@@ -91,7 +91,7 @@ let obj = function _pickSoundboardSoundFile() {
             CacheDirPath = undefined;
             const obj4 = { pickMultiple: false, extensions, types: items, iosMode: "import" };
             const handleDocumentSelection = require("FilePickerUtils").handleDocumentSelection;
-            const tmp114 = require("FilePickerUtils");
+            const tmp112 = require("FilePickerUtils");
             items = undefined;
             const obj20 = require("PlatformUtils");
             if (!obj20.isIOS()) {
@@ -99,8 +99,8 @@ let obj = function _pickSoundboardSoundFile() {
             }
             c6 = 1;
             c7 = 1;
-            const obj5 = { value: handleDocumentSelection(obj4), done: false };
-            return obj5;
+            const obj6 = { value: handleDocumentSelection(obj4), done: false };
+            return obj6;
           }
         } else if (1 === c6) {
           if (arg0 === 1) {
@@ -108,8 +108,8 @@ let obj = function _pickSoundboardSoundFile() {
             throw value;
           } else if (arg0 === 2) {
             c7 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
+            const obj7 = { value, done: true };
+            return obj7;
           } else {
             uri = value;
             first = undefined;
@@ -126,10 +126,10 @@ let obj = function _pickSoundboardSoundFile() {
                 uri = first.uri;
               }
               closure_3 = uri;
-              closure_4 = closure_3.lastIndexOf(".");
+              code = closure_3.lastIndexOf(".");
               str = "";
-              if (closure_4 >= 0) {
-                const str2 = closure_3.slice(closure_4 + 1);
+              if (code >= 0) {
+                const str2 = closure_3.slice(code + 1);
                 str = str2.toLowerCase();
               }
               if (closure_131_6.includes(str)) {
@@ -138,7 +138,7 @@ let obj = function _pickSoundboardSoundFile() {
                 const name = first.name;
                 fileName = name;
                 const keepLocalCopy = closure_131_0(closure_131_2[6]).keepLocalCopy;
-                const tmp90 = closure_131_0(closure_131_2[6]);
+                const tmp88 = closure_131_0(closure_131_2[6]);
                 if (name == null) {
                   const _HermesInternal = HermesInternal;
                   fileName = "sound." + str;
@@ -162,113 +162,110 @@ let obj = function _pickSoundboardSoundFile() {
           closure_131_7(intl4.string(closure_131_0(closure_131_2[2]).t["6w+Dyr"]));
           c7 = 3;
           return { value: null, done: true };
-        } else {
-          let code;
-          if (3 === c6) {
-            code = closure_4;
-            c5 = 3;
-            const obj10 = closure_131_1(closure_131_2[8]);
-            CacheDirPath = obj10.getConstants().CacheDirPath;
-            const _decodeURI = decodeURI;
-            const removeFile = closure_131_0(closure_131_2[9]).removeFile;
-            const tmp57 = closure_131_0(closure_131_2[9]);
-            c6 = 7;
-            c7 = 1;
-            const obj12 = { value: removeFile("cache", decodeURIResult.slice(CacheDirPath.length + 1)), done: false };
-            decodeURIResult = decodeURI(localUri.replace(/^file:\/\//, ""));
-            return obj12;
-          } else if (4 === c6) {
-            if (arg0 === 1) {
-              c7 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c5 = 0;
-              c7 = 3;
-              const obj13 = { value, done: true };
-              return obj13;
-            } else {
-              closure_6 = value;
-              closure_7 = closure_131_3(closure_6, 1)[0];
-              if ("success" !== closure_7.status) {
-                const _Error = Error;
-                const self = this;
-                const self2 = this;
-                const error = new Error(closure_7.copyError);
-                throw error;
-              } else {
-                localUri = closure_7.localUri;
-                c5 = 2;
-                c6 = 6;
-                c7 = 1;
-                const obj14 = { value: obj7.loadSoundboardAudioPreview(localUri, closure_131_0(closure_131_2[7]).WAVEFORM_BAR_COUNT), done: false };
-                obj7 = closure_131_0(closure_131_2[7]);
-                return obj14;
-              }
-            }
-          } else {
-            if (5 === c6) {
-              c5 = 0;
-            } else if (6 === c6) {
-              if (arg0 === 1) {
-                c7 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c5 = 0;
-                c7 = 3;
-                const obj15 = { value, done: true };
-                return obj15;
-              } else {
-                preview = value;
-                const obj16 = { uri: localUri, isOgg: closure_131_5.has(str), preview };
-                c5 = 0;
-                c7 = 3;
-                const obj17 = { value: obj16, done: true };
-                return obj17;
-              }
-            } else if (arg0 === 1) {
-              c7 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c5 = 0;
-              c7 = 3;
-              obj = { value, done: true };
-              return obj;
-            } else {
-              c5 = 0;
-            }
-            code = undefined;
-            if (code != null) {
-              code = code.code;
-            }
-            if ("SOUNDBOARD_AUDIO_TOO_LONG" === code) {
-              const obj18 = { title: intl2.string(closure_131_0(closure_131_2[2]).t["/tGlcj"]), body: formatToPlainString(prop, obj19) };
-              const show = closure_131_1(closure_131_2[3]).show;
-              const tmp23 = closure_131_1(closure_131_2[3]);
-              intl2 = closure_131_0(closure_131_2[2]).intl;
-              const intl3 = closure_131_0(closure_131_2[2]).intl;
-              formatToPlainString = intl3.formatToPlainString;
-              obj19 = { limit: closure_131_0(closure_131_2[7]).MAX_SOUNDBOARD_SOURCE_DURATION_MS / 1000 };
-              prop = closure_131_0(closure_131_2[2]).t["e12/z4"];
-              show(obj18);
-            } else {
-              const intl = closure_131_0(closure_131_2[2]).intl;
-              closure_131_7(intl.string(closure_131_0(closure_131_2[2]).t["6w+Dyr"]));
-            }
-            c7 = 3;
-            return { value: null, done: true };
+        } else if (3 === c6) {
+          c5 = 0;
+          code = undefined;
+          if (code != null) {
+            code = code.code;
           }
+          if ("SOUNDBOARD_AUDIO_TOO_LONG" === code) {
+            const obj12 = { title: intl2.string(closure_131_0(closure_131_2[2]).t["/tGlcj"]), body: formatToPlainString(prop, obj13) };
+            const show = closure_131_1(closure_131_2[3]).show;
+            const tmp36 = closure_131_1(closure_131_2[3]);
+            intl2 = closure_131_0(closure_131_2[2]).intl;
+            const intl3 = closure_131_0(closure_131_2[2]).intl;
+            formatToPlainString = intl3.formatToPlainString;
+            obj13 = { limit: closure_131_0(closure_131_2[7]).MAX_SOUNDBOARD_SOURCE_DURATION_MS / 1000 };
+            prop = closure_131_0(closure_131_2[2]).t["e12/z4"];
+            show(obj12);
+          } else {
+            const intl = closure_131_0(closure_131_2[2]).intl;
+            closure_131_7(intl.string(closure_131_0(closure_131_2[2]).t["6w+Dyr"]));
+          }
+          c5 = 3;
+          const obj10 = closure_131_1(closure_131_2[8]);
+          CacheDirPath = obj10.getConstants().CacheDirPath;
+          const _decodeURI = decodeURI;
+          const removeFile = closure_131_0(closure_131_2[9]).removeFile;
+          const tmp55 = closure_131_0(closure_131_2[9]);
+          c6 = 7;
+          c7 = 1;
+          const obj14 = { value: removeFile("cache", decodeURIResult.slice(CacheDirPath.length + 1)), done: false };
+          decodeURIResult = decodeURI(localUri.replace(/^file:\/\//, ""));
+          return obj14;
+        } else if (4 === c6) {
+          if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 0;
+            c7 = 3;
+            const obj15 = { value, done: true };
+            return obj15;
+          } else {
+            closure_6 = value;
+            closure_7 = closure_131_3(closure_6, 1)[0];
+            if ("success" !== closure_7.status) {
+              const _Error = Error;
+              const self = this;
+              const self2 = this;
+              const error = new Error(closure_7.copyError);
+              throw error;
+            } else {
+              localUri = closure_7.localUri;
+              c5 = 2;
+              c6 = 5;
+              c7 = 1;
+              const obj16 = { value: obj5.loadSoundboardAudioPreview(localUri, closure_131_0(closure_131_2[7]).WAVEFORM_BAR_COUNT), done: false };
+              obj5 = closure_131_0(closure_131_2[7]);
+              return obj16;
+            }
+          }
+        } else if (5 === c6) {
+          if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 0;
+            c7 = 3;
+            const obj17 = { value, done: true };
+            return obj17;
+          } else {
+            preview = value;
+            const obj18 = { uri: localUri, isOgg: closure_131_5.has(str), preview };
+            c5 = 0;
+            c7 = 3;
+            const obj19 = { value: obj18, done: true };
+            return obj19;
+          }
+        } else {
+          if (6 === c6) {
+            c5 = 0;
+          } else if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 0;
+            c7 = 3;
+            obj = { value, done: true };
+            return obj;
+          } else {
+            c5 = 0;
+          }
+          c7 = 3;
+          return { value: null, done: true };
         }
-      } catch (tmp96) {
-        closure_4 = tmp96;
+      } catch (tmp94) {
+        code = tmp94;
         if (0 === c5) {
           c7 = 3;
-          throw tmp96;
+          throw tmp94;
         } else if (1 === c5) {
           c6 = 2;
         } else if (2 === c5) {
           c6 = 3;
         } else {
-          c6 = 5;
+          c6 = 6;
         }
       }
     }
@@ -457,7 +454,7 @@ export function showAddSoundboardSoundOptions(guildId) {
     onPress() {
       obj = ActionSheetActionCreatorsDefault;
       const obj2 = { guildId, analyticsSource: "guild_settings_record" };
-      return obj.openLazy(asyncRequire(20047, dependencyMap.paths), "SoundboardRecordSoundActionSheet", obj2);
+      return obj.openLazy(asyncRequire(20104, dependencyMap.paths), "SoundboardRecordSoundActionSheet", obj2);
     }
   };
   intl2 = require("intl").intl;

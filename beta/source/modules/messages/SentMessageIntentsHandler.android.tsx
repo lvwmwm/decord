@@ -1,9 +1,9 @@
-// Module ID: 14368
-// Function ID: 14369
+// Module ID: 14425
+// Function ID: 14426
 // Name: SentMessageIntentsHandler
 // Dependencies: [2]
 
-// Module 14368 (SentMessageIntentsHandler)
+// Module 14425 (SentMessageIntentsHandler)
 import size from "module_2" /* 2 */;
 
 const obj = {

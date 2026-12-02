@@ -1,20 +1,20 @@
-// Module ID: 17178
-// Function ID: 17179
+// Module ID: 17235
+// Function ID: 17236
 // Name: UploadIntlDataSetting
-// Dependencies: [5, 17, 1071, 21, 560, 1264, 1379, 1116, 1151, 1112, 1380, 1286, 5726, 5748, 11972, 12436, 16358, 2]
+// Dependencies: [5, 17, 1071, 21, 560, 1264, 1379, 1116, 1151, 1112, 1380, 1286, 5783, 5805, 12029, 12493, 16415, 2]
 
-// Module 17178 (UploadIntlDataSetting)
+// Module 17235 (UploadIntlDataSetting)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
 import AssetRegistry from "AssetRegistry" /* 1151 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import FileUpIcon from "FileUpIcon" /* 12436 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16358 */;
+import FileUpIcon from "FileUpIcon" /* 12493 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16415 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import module_560 from "module_560" /* 560 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import SettingBuilders from "SettingBuilders" /* 12029 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;

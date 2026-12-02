@@ -1,14 +1,14 @@
-// Module ID: 11885
-// Function ID: 11886
+// Module ID: 11942
+// Function ID: 11943
 // Name: PinotLazy
-// Dependencies: [2, 11886, 11888, 11896, 11906, 11908]
+// Dependencies: [2, 11943, 11945, 11953, 11963, 11965]
 
-// Module 11885 (PinotLazy)
-import useIsPinotChannelLabelVisible from "useIsPinotChannelLabelVisible" /* 11886 */;
-import usePinotMemberNotice from "usePinotMemberNotice" /* 11888 */;
-import PinotChannelLabel from "PinotChannelLabel" /* 11896 */;
-import PinotMemberNoticeBar from "PinotMemberNoticeBar" /* 11906 */;
-import PinotMemberNoticeHeaderArrow from "PinotMemberNoticeHeaderArrow" /* 11908 */;
+// Module 11942 (PinotLazy)
+import useIsPinotChannelLabelVisible from "useIsPinotChannelLabelVisible" /* 11943 */;
+import usePinotMemberNotice from "usePinotMemberNotice" /* 11945 */;
+import PinotChannelLabel from "PinotChannelLabel" /* 11953 */;
+import PinotMemberNoticeBar from "PinotMemberNoticeBar" /* 11963 */;
+import PinotMemberNoticeHeaderArrow from "PinotMemberNoticeHeaderArrow" /* 11965 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/pinot/native/PinotLazy.tsx");

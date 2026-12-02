@@ -1,10 +1,10 @@
-// Module ID: 5719
-// Function ID: 5720
+// Module ID: 5776
+// Function ID: 5777
 // Name: openURL
-// Dependencies: [5, 5720, 7819, 2121, 2]
+// Dependencies: [5, 5777, 7876, 2121, 2]
 // Exports: default
 
-// Module 5719 (openURL)
+// Module 5776 (openURL)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

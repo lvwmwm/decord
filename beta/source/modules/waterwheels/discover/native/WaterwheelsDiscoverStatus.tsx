@@ -1,19 +1,19 @@
-// Module ID: 18050
-// Function ID: 18051
+// Module ID: 18106
+// Function ID: 18107
 // Name: WaterwheelsDiscoverStatus
-// Dependencies: [19, 17, 21, 5044, 575, 5635, 1112, 2656, 5642, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5692, 1112, 2675, 5699, 2]
 // Exports: WaterwheelsDiscoverRefreshError, default
 
-// Module 18050 (WaterwheelsDiscoverStatus)
+// Module 18106 (WaterwheelsDiscoverStatus)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import _modDef2656 from "module_2656" /* 2656 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
+import _modDef2675 from "module_2675" /* 2675 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import components_Button_Button from "components/Button/Button" /* 5699 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -60,7 +60,7 @@ export default function WaterwheelsDiscoverStatus(onRetry) {
   }, items);
   if ("loading" === status) {
     const obj2 = { style: tmp.container, accessibilityLiveRegion: "polite", children: hasOwnProperty(Text2, obj3) };
-    obj3 = { variant: "body-md/medium", color: "text-subtle", style: tmp.centered, children: intl3.string(_modDef2656["71GnER"]) };
+    obj3 = { variant: "body-md/medium", color: "text-subtle", style: tmp.centered, children: intl3.string(_modDef2675["71GnER"]) };
     Text2 = Text_Text.Text;
     intl3 = intl5.intl;
     tmp12Result = hasOwnProperty(View, obj2);
@@ -72,7 +72,7 @@ export default function WaterwheelsDiscoverStatus(onRetry) {
     const Heading = Text_Text.Heading;
     const intl4 = intl5.intl;
     string = intl4.string;
-    const tmp19 = _modDef2656;
+    const tmp19 = _modDef2675;
     if ("empty" === status) {
       vtx6nV = tmp19.gv4HTM;
       tmp4 = tmp18;
@@ -83,15 +83,15 @@ export default function WaterwheelsDiscoverStatus(onRetry) {
     items1 = [hasOwnProperty(Heading, obj6), ];
     let tmp14Result = null;
     if ("empty" === status) {
-      const obj = { variant: "body-sm/normal", color: "text-subtle", style: tmp.centered, children: intl.string(tmp4(2656)["9KIqrW"]) };
-      const Text = tmp15(5635).Text;
+      const obj = { variant: "body-sm/normal", color: "text-subtle", style: tmp.centered, children: intl.string(tmp4(2675)["9KIqrW"]) };
+      const Text = tmp15(5692).Text;
       intl = tmp15(1112).intl;
       tmp14Result = tmp14(Text, obj);
     }
     items1[1] = tmp14Result;
     items2 = [metroRequire(View, obj5), ];
-    const obj7 = { size: "sm", variant: "secondary", text: intl2.string(tmp4(2656).DClDU4), onPress: onRetry, disabled: tmp3 };
-    const Button = tmp15(5642).Button;
+    const obj7 = { size: "sm", variant: "secondary", text: intl2.string(tmp4(2675).DClDU4), onPress: onRetry, disabled: tmp3 };
+    const Button = tmp15(5699).Button;
     intl2 = tmp15(1112).intl;
     items2[1] = hasOwnProperty(Button, obj7);
     tmp12Result = tmp12(tmp13, obj4);
@@ -147,11 +147,11 @@ export function WaterwheelsDiscoverRefreshError(retryAfterAt) {
     }
     return () => clearTimeout(closure_1);
   }, items1), callback);
-  const obj2 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.bannerText, children: intl.string(_modDef2656["4O8kV0"]) };
+  const obj2 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.bannerText, children: intl.string(_modDef2675["4O8kV0"]) };
   const Text = Text_Text.Text;
   intl = intl5.intl;
   items2 = [hasOwnProperty(Text, obj2), ];
-  const obj3 = { size: "sm", variant: "secondary", text: intl2.string(_modDef2656.DClDU4), onPress: onRetry, disabled: syncExternalStore };
+  const obj3 = { size: "sm", variant: "secondary", text: intl2.string(_modDef2675.DClDU4), onPress: onRetry, disabled: syncExternalStore };
   const Button = components_Button_Button.Button;
   intl2 = intl5.intl;
   items2[1] = hasOwnProperty(Button, obj3);

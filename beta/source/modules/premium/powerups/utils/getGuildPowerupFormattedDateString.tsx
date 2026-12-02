@@ -1,10 +1,10 @@
-// Module ID: 13497
-// Function ID: 13498
+// Module ID: 13554
+// Function ID: 13555
 // Name: getGuildPowerupFormattedDateString
 // Dependencies: [2190, 2]
 // Exports: default
 
-// Module 13497 (getGuildPowerupFormattedDateString)
+// Module 13554 (getGuildPowerupFormattedDateString)
 import LocaleStore from "LocaleStore" /* 2190 */;
 import size from "module_2" /* 2 */;
 

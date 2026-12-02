@@ -1,15 +1,15 @@
-// Module ID: 13132
-// Function ID: 13133
+// Module ID: 13189
+// Function ID: 13190
 // Name: ApplicationCommandValidationUtils
-// Dependencies: [7074, 5696, 10093, 1112, 13133, 2]
+// Dependencies: [7131, 5753, 10150, 1112, 13190, 2]
 // Exports: getValidationResults
 
-// Module 13132 (ApplicationCommandValidationUtils)
+// Module 13189 (ApplicationCommandValidationUtils)
 import intl3 from "intl" /* 1112 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7074 */;
-import ApplicationCommandOptionUtils from "ApplicationCommandOptionUtils" /* 10093 */;
-import ApplicationCommandValidatorsDefault from "ApplicationCommandValidators" /* 13133 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5753 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7131 */;
+import ApplicationCommandOptionUtils from "ApplicationCommandOptionUtils" /* 10150 */;
+import ApplicationCommandValidatorsDefault from "ApplicationCommandValidators" /* 13190 */;
 import size from "module_2" /* 2 */;
 
 function validateOptionContent(allowEmptyValues) {

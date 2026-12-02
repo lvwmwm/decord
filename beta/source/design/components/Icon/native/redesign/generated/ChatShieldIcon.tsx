@@ -1,14 +1,14 @@
-// Module ID: 18900
-// Function ID: 18901
+// Module ID: 18956
+// Function ID: 18957
 // Name: ChatShieldIcon
-// Dependencies: [19, 21, 575, 5730, 18901, 2]
+// Dependencies: [19, 21, 575, 5787, 18957, 2]
 // Exports: ChatShieldIcon
 
-// Module 18900 (ChatShieldIcon)
+// Module 18956 (ChatShieldIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 18901 */;
+import BaseIconImage2 from "BaseIconImage" /* 5787 */;
+import AssetRegistry from "AssetRegistry" /* 18957 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

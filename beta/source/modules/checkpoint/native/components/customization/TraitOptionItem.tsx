@@ -1,22 +1,22 @@
-// Module ID: 12929
-// Function ID: 12930
+// Module ID: 12986
+// Function ID: 12987
 // Name: TraitOptionItem
-// Dependencies: [17, 6397, 21, 575, 6766, 5044, 6398, 9638, 7947, 6445, 5731, 5106, 2]
+// Dependencies: [17, 6454, 21, 575, 6823, 5101, 6455, 9695, 8004, 6502, 5788, 5163, 2]
 // Exports: default
 
-// Module 12929 (TraitOptionItem)
+// Module 12986 (TraitOptionItem)
 import nativeDefault from "native" /* 575 */;
-import react_native from "react-native" /* 5106 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6398 */;
-import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6445 */;
-import inlineStyles from "inlineStyles" /* 7947 */;
+import react_native from "react-native" /* 5163 */;
+import FastImageDefault from "FastImage" /* 5788 */;
+import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6455 */;
+import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6502 */;
+import inlineStyles from "inlineStyles" /* 8004 */;
 import react_native2 from "react-native" /* 17 */;
-import CheckpointConstants from "CheckpointConstants" /* 6397 */;
+import CheckpointConstants from "CheckpointConstants" /* 6454 */;
 import Fragment from "Fragment" /* 21 */;
 import "CheckpointCustomizationUtils";
-import CheckpointCustomizationUtils_mod from "CheckpointCustomizationUtils" /* 6766 */;
-import createStyles from "createStyles" /* 5044 */;
+import CheckpointCustomizationUtils_mod from "CheckpointCustomizationUtils" /* 6823 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const inlineStylesDefault = inlineStyles;
@@ -32,7 +32,7 @@ let metroImportDefault;
 let metroRequire;
 let obj4;
 let tmp2;
-const NitroWheelIcon = tmp2(9638);
+const NitroWheelIcon = tmp2(9695);
 function RarityIndicator(rarity) {
   let tmp4Result;
   rarity = rarity.rarity;
@@ -120,14 +120,14 @@ function AssetShape(arg0) {
   num = 1;
   const Polygon = inlineStyles.Polygon;
   if (isSelected) {
-    num = tmp14(6766).TRAIT_OPTION_STROKE_WIDTH;
+    num = tmp14(6823).TRAIT_OPTION_STROKE_WIDTH;
   }
   items1[1] = metroImportAll(Polygon, obj5);
   let tmp13Result = !isNoneOption;
   if (tmp13Result) {
     const _HermesInternal = HermesInternal;
     const obj6 = { points: obj2[size], fill: "url(#" + checkpointTraitGradient + ")" };
-    const Polygon2 = tmp14(7947).Polygon;
+    const Polygon2 = tmp14(8004).Polygon;
     tmp13Result = tmp13(Polygon2, obj6);
   }
   items1[2] = tmp13Result;

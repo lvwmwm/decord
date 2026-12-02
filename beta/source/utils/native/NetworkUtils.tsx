@@ -65,8 +65,8 @@ const obj2 = {
       c7 = obj.addEventListener(notifyListeners);
     }
   },
-  removeOnlineCallback(_handleNetworkOnline) {
-    const index = closure_4.indexOf(_handleNetworkOnline);
+  removeOnlineCallback(resumeInAppSkuRetry) {
+    const index = closure_4.indexOf(resumeInAppSkuRetry);
     if (-1 !== index) {
       closure_4.splice(index, 1);
       const tmp5 = null != _null && 0 === arr.length && 0 === closure_5.length && 0 === closure_6.length;

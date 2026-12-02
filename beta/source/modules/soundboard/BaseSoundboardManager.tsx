@@ -1,9 +1,9 @@
-// Module ID: 15995
-// Function ID: 15996
+// Module ID: 16052
+// Function ID: 16053
 // Name: BaseSoundboardManager
 // Dependencies: [502, 2133, 2123, 572, 2]
 
-// Module 15995 (BaseSoundboardManager)
+// Module 16052 (BaseSoundboardManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2133 */;

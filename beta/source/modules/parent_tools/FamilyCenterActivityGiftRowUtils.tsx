@@ -1,14 +1,14 @@
-// Module ID: 16420
-// Function ID: 16421
+// Module ID: 16477
+// Function ID: 16478
 // Name: FamilyCenterActivityGiftRowUtils
-// Dependencies: [1112, 2170, 6326, 2848, 2]
+// Dependencies: [1112, 2170, 6383, 2867, 2]
 // Exports: formatGiftDate, getGiftRowDisplayInfo, getGiftSubtext
 
-// Module 16420 (FamilyCenterActivityGiftRowUtils)
+// Module 16477 (FamilyCenterActivityGiftRowUtils)
 import intl3 from "intl" /* 1112 */;
 import _modDef2170 from "module_2170" /* 2170 */;
-import _modDef2848 from "module_2848" /* 2848 */;
-import PriceUtils from "PriceUtils" /* 6326 */;
+import _modDef2867 from "module_2867" /* 2867 */;
+import PriceUtils from "PriceUtils" /* 6383 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterActivityGiftRowUtils.tsx");
@@ -44,12 +44,12 @@ export function getGiftSubtext(claimed) {
     if (null != gifterName) {
       const intl = intl3.intl;
       const obj2 = { price: formatPriceResult, username: gifterName };
-      formatToPlainStringResult = intl.formatToPlainString(_modDef2848["o44n/1"], obj2);
+      formatToPlainStringResult = intl.formatToPlainString(_modDef2867["o44n/1"], obj2);
     }
     const items = [formatToPlainStringResult, ];
     const intl2 = intl3.intl;
     const formatToPlainString = intl2.formatToPlainString;
-    const tmp11 = _modDef2848;
+    const tmp11 = _modDef2867;
     if (claimed) {
       const kDyllq = tmp11.kDyllq;
       if (claimedAt == null) {

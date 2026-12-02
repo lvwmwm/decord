@@ -1,13 +1,13 @@
-// Module ID: 11410
-// Function ID: 11411
+// Module ID: 11467
+// Function ID: 11468
 // Name: ChannelSafetyWarningsStore
-// Dependencies: [4893, 1088, 504, 572, 2]
+// Dependencies: [4950, 1088, 504, 572, 2]
 
-// Module 11410 (ChannelSafetyWarningsStore)
+// Module 11467 (ChannelSafetyWarningsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

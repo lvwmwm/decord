@@ -1,15 +1,15 @@
-// Module ID: 14429
-// Function ID: 14430
+// Module ID: 14486
+// Function ID: 14487
 // Name: ChangeLogUtils
-// Dependencies: [2070, 14430, 7080, 7094, 7095, 7068, 2]
+// Dependencies: [2070, 14487, 7137, 7151, 7152, 7125, 2]
 // Exports: renderChangelogMessageMarkup
 
-// Module 14429 (ChangeLogUtils)
+// Module 14486 (ChangeLogUtils)
 import _modDef2070 from "module_2070" /* 2070 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 7068 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 7080 */;
-import MarkupListRuleDefault from "MarkupListRule" /* 7094 */;
-import MarkupSubtextRuleDefault from "MarkupSubtextRule" /* 7095 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 7125 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 7137 */;
+import MarkupListRuleDefault from "MarkupListRule" /* 7151 */;
+import MarkupSubtextRuleDefault from "MarkupSubtextRule" /* 7152 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -69,12 +69,12 @@ function defaultRules(arg0) {
   if (null != require("utils/ChangeLogUtils").customRules.strong) {
     let strong;
     let obj2 = {};
-    const merged1 = Object.assign(tmp(14430).baseRules.strong);
+    const merged1 = Object.assign(tmp(14487).baseRules.strong);
     if (typeof require("utils/ChangeLogUtils").customRules.strong === "function") {
-      const customRules = tmp(14430).customRules;
+      const customRules = tmp(14487).customRules;
       strong = customRules.strong(arg0);
     } else {
-      strong = tmp(14430).customRules.strong;
+      strong = tmp(14487).customRules.strong;
     }
     const obj3 = { strong: obj2 };
     const merged2 = Object.assign(strong);
@@ -86,28 +86,28 @@ function defaultRules(arg0) {
   obj5 = {};
   const merged4 = Object.assign(image);
   if (typeof require("utils/ChangeLogUtils").customRules.image === "function") {
-    const customRules2 = tmp(14430).customRules;
+    const customRules2 = tmp(14487).customRules;
     image = customRules2.image(arg0);
   } else {
-    image = tmp(14430).customRules.image;
+    image = tmp(14487).customRules.image;
   }
   const merged5 = Object.assign(image);
   obj6 = {};
   const merged6 = Object.assign(link);
   if (typeof require("utils/ChangeLogUtils").customRules.link === "function") {
-    const customRules3 = tmp(14430).customRules;
+    const customRules3 = tmp(14487).customRules;
     link = customRules3.link(arg0);
   } else {
-    link = tmp(14430).customRules.link;
+    link = tmp(14487).customRules.link;
   }
   const merged7 = Object.assign(link);
   obj7 = {};
   const merged8 = Object.assign(list);
   if (typeof require("utils/ChangeLogUtils").customRules.list === "function") {
-    const customRules4 = tmp(14430).customRules;
+    const customRules4 = tmp(14487).customRules;
     list = customRules4.list(arg0);
   } else {
-    list = tmp(14430).customRules.list;
+    list = tmp(14487).customRules.list;
   }
   const merged9 = Object.assign(list);
   obj9 = { parse };
@@ -115,37 +115,37 @@ function defaultRules(arg0) {
   const merged10 = Object.assign(lheading);
   _require = true;
   if (typeof require("utils/ChangeLogUtils").customRules.lheading === "function") {
-    const customRules5 = tmp(14430).customRules;
+    const customRules5 = tmp(14487).customRules;
     lheading = customRules5.lheading(arg0);
   } else {
-    lheading = tmp(14430).customRules.lheading;
+    lheading = tmp(14487).customRules.lheading;
   }
   const merged11 = Object.assign(lheading);
   obj10 = {};
   const merged12 = Object.assign(heading);
   if (typeof require("utils/ChangeLogUtils").customRules.heading === "function") {
-    const customRules6 = tmp(14430).customRules;
+    const customRules6 = tmp(14487).customRules;
     heading = customRules6.heading(arg0);
   } else {
-    heading = tmp(14430).customRules.heading;
+    heading = tmp(14487).customRules.heading;
   }
   const merged13 = Object.assign(heading);
   obj11 = {};
   const merged14 = Object.assign(blockQuote);
   if (typeof require("utils/ChangeLogUtils").customRules.blockQuote === "function") {
-    const customRules7 = tmp(14430).customRules;
+    const customRules7 = tmp(14487).customRules;
     blockQuote = customRules7.blockQuote(arg0);
   } else {
-    blockQuote = tmp(14430).customRules.blockQuote;
+    blockQuote = tmp(14487).customRules.blockQuote;
   }
   const merged15 = Object.assign(blockQuote);
   obj12 = {};
   const merged16 = Object.assign(paragraph);
   if (typeof require("utils/ChangeLogUtils").customRules.paragraph === "function") {
-    const customRules8 = tmp(14430).customRules;
+    const customRules8 = tmp(14487).customRules;
     paragraph = customRules8.paragraph(arg0);
   } else {
-    paragraph = tmp(14430).customRules.paragraph;
+    paragraph = tmp(14487).customRules.paragraph;
   }
   const merged17 = Object.assign(paragraph);
   return obj;
@@ -174,10 +174,10 @@ let obj = {
     _require = false;
     let tmp3 = _require;
     if (typeof require("utils/ChangeLogUtils").customRules.lheading === "function") {
-      const customRules = tmp3(14430).customRules;
+      const customRules = tmp3(14487).customRules;
       lheading = customRules.lheading(arg0);
     } else {
-      lheading = tmp3(14430).customRules.lheading;
+      lheading = tmp3(14487).customRules.lheading;
     }
     const obj3 = { lheading: obj2 };
     const merged2 = Object.assign(lheading);

@@ -1,12 +1,12 @@
-// Module ID: 11801
-// Function ID: 11802
+// Module ID: 11858
+// Function ID: 11859
 // Name: VoicePanelPIPStateContext
-// Dependencies: [19, 7430, 2]
+// Dependencies: [19, 7487, 2]
 // Exports: usePIPState
 
-// Module 11801 (VoicePanelPIPStateContext)
+// Module 11858 (VoicePanelPIPStateContext)
 import react from "react" /* 19 */;
-import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7430 */;
+import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7487 */;
 import size_mod from "module_2" /* 2 */;
 
 let ReanimatedHelperTypes;

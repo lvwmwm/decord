@@ -1,9 +1,9 @@
-// Module ID: 5964
-// Function ID: 5965
+// Module ID: 6021
+// Function ID: 6022
 // Name: VoiceQualityScoringExperiment
 // Dependencies: [1452, 2]
 
-// Module 5964 (VoiceQualityScoringExperiment)
+// Module 6021 (VoiceQualityScoringExperiment)
 import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// Module ID: 12882
-// Function ID: 12883
+// Module ID: 12939
+// Function ID: 12940
 // Name: TextWritingAnimation
-// Dependencies: [32, 19, 17, 5045, 21, 5044, 12680, 504, 12862, 2]
+// Dependencies: [32, 19, 17, 5102, 21, 5101, 12737, 504, 12919, 2]
 // Exports: default
 
-// Module 12882 (TextWritingAnimation)
+// Module 12939 (TextWritingAnimation)
 import react_native from "react-native" /* 17 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let closure_1;

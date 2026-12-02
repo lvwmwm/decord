@@ -1,19 +1,19 @@
-// Module ID: 14072
-// Function ID: 14073
+// Module ID: 14129
+// Function ID: 14130
 // Name: useConjureAppChannelSoundButton
-// Dependencies: [19, 6937, 6938, 7603, 5688, 14073, 504, 14074, 10403, 7168, 1112, 4246, 5726, 9998, 2]
+// Dependencies: [19, 6994, 6995, 7660, 5745, 14130, 504, 14131, 10460, 7225, 1112, 4284, 5783, 10055, 2]
 // Exports: default
 
-// Module 14072 (useConjureAppChannelSoundButton)
+// Module 14129 (useConjureAppChannelSoundButton)
 import intl2 from "intl" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
-import FramesConstants from "FramesConstants" /* 6938 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9998 */;
-import VoiceXIcon from "VoiceXIcon" /* 10403 */;
+import _modDef4284 from "module_4284" /* 4284 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5745 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
+import FramesConstants from "FramesConstants" /* 6995 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10055 */;
+import VoiceXIcon from "VoiceXIcon" /* 10460 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 6937 */;
+import FramesStore from "FramesStore" /* 6994 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -75,7 +75,7 @@ export default function useConjureAppChannelSoundButton(application_id, arg1) {
           onPress() {
                   let intl;
                   if (stateFromStores) {
-                    const obj = { text: intl.string(_modDef4246.W8Q9fy), icon: VoiceXIcon.VoiceXIcon };
+                    const obj = { text: intl.string(_modDef4284.W8Q9fy), icon: VoiceXIcon.VoiceXIcon };
                     const open = ToastActionCreatorsDefault.open;
                     ToastActionCreatorsDefault;
                     intl = intl2.intl;

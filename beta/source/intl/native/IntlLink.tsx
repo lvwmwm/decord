@@ -1,16 +1,16 @@
-// Module ID: 10007
-// Function ID: 10008
+// Module ID: 10064
+// Function ID: 10065
 // Name: IntlLink
-// Dependencies: [19, 21, 5044, 575, 5058, 5723, 2070, 1187, 2]
+// Dependencies: [19, 21, 5101, 575, 5115, 5780, 2070, 1187, 2]
 // Exports: IntlLink
 
-// Module 10007 (IntlLink)
+// Module 10064 (IntlLink)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2070 from "module_2070" /* 2070 */;
-import LinkingDefault from "Linking" /* 5723 */;
+import LinkingDefault from "Linking" /* 5780 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -34,7 +34,7 @@ export function IntlLink(target) {
   target = target.target;
   const children = target.children;
   const tmp = target;
-  const tmp3 = closure_5(react.useContext(target(5058).AccessibilityPreferencesContext).alwaysShowLinkDecorations);
+  const tmp3 = closure_5(react.useContext(target(5115).AccessibilityPreferencesContext).alwaysShowLinkDecorations);
   if (typeof target === "string") {
     fn = function y() {
       const openURL = LinkingDefault.openURL;

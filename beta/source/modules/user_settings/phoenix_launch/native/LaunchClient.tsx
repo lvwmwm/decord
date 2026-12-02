@@ -1,10 +1,10 @@
-// Module ID: 17398
-// Function ID: 17399
+// Module ID: 17455
+// Function ID: 17456
 // Name: LaunchClient
 // Dependencies: [2]
 // Exports: toLaunchClient
 
-// Module 17398 (LaunchClient)
+// Module 17455 (LaunchClient)
 import size from "module_2" /* 2 */;
 
 const LaunchClient = { PHOENIX: "phoenix", LEGACY: "legacy" };

@@ -1,23 +1,23 @@
-// Module ID: 19556
-// Function ID: 19557
+// Module ID: 19612
+// Function ID: 19613
 // Name: VoicePanelDismissableContent
-// Dependencies: [32, 19, 6934, 11792, 5694, 21, 19557, 2121, 11791, 1655, 1708, 4877, 11077, 11078, 2]
+// Dependencies: [32, 19, 6991, 11849, 5751, 21, 19613, 2121, 11848, 1655, 1708, 4934, 11134, 11135, 2]
 
-// Module 19556 (VoicePanelDismissableContent)
+// Module 19612 (VoicePanelDismissableContent)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
-import CallConstants from "CallConstants" /* 5694 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11792 */;
+import CallConstants from "CallConstants" /* 5751 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11848 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11849 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6991 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const SelectedDismissibleContentDefault = tmp(11077);
+const SelectedDismissibleContentDefault = tmp(11134);
 function VoiceControlsNuxActionSheetImporter() {
-  return asyncRequire(19557, dependencyMap.paths);
+  return asyncRequire(19613, dependencyMap.paths);
 }
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const isActivityParticipant = CallConstants.isActivityParticipant;
@@ -93,7 +93,7 @@ const memoResult = react.memo(function VoicePanelDismissibleContent() {
   VoicePanelDismissableContentTsx2.__initData = tmp13;
   const animatedReaction = useAnimatedReaction(VoicePanelDismissableContentTsx1, VoicePanelDismissableContentTsx2);
   if (first) {
-    const items5 = [channelId(4877).DismissibleContent.ACTIVITIES_MOBILE_PIP_FAB_NUX];
+    const items5 = [channelId(4934).DismissibleContent.ACTIVITIES_MOBILE_PIP_FAB_NUX];
     items6 = items5;
   } else {
     items6 = [];

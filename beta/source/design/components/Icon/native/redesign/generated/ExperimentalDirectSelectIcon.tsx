@@ -1,14 +1,14 @@
-// Module ID: 18623
-// Function ID: 18624
+// Module ID: 18679
+// Function ID: 18680
 // Name: ExperimentalDirectSelectIcon
-// Dependencies: [19, 21, 575, 5730, 18624, 2]
+// Dependencies: [19, 21, 575, 5787, 18680, 2]
 // Exports: ExperimentalDirectSelectIcon
 
-// Module 18623 (ExperimentalDirectSelectIcon)
+// Module 18679 (ExperimentalDirectSelectIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 18624 */;
+import BaseIconImage2 from "BaseIconImage" /* 5787 */;
+import AssetRegistry from "AssetRegistry" /* 18680 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

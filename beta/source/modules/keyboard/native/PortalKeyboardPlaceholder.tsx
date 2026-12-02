@@ -1,9 +1,9 @@
-// Module ID: 13218
-// Function ID: 13219
+// Module ID: 13275
+// Function ID: 13276
 // Name: PortalKeyboardPlaceholder
-// Dependencies: [19, 17, 21, 5044, 1380, 575, 1628, 1630, 7310, 1496, 5620, 9014, 5231, 2023, 2]
+// Dependencies: [19, 17, 21, 5101, 1380, 575, 1628, 1630, 7367, 1496, 5677, 9071, 5288, 2023, 2]
 
-// Module 13218 (PortalKeyboardPlaceholder)
+// Module 13275 (PortalKeyboardPlaceholder)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
@@ -11,13 +11,13 @@ import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
 import KeyboardTypes from "KeyboardTypes" /* 1628 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
 import useSystemKeyboardHeightDefault from "useSystemKeyboardHeight" /* 2023 */;
-import useKeyboardTypeDefault from "useKeyboardType" /* 5231 */;
-import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 5620 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7310 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9014 */;
+import useKeyboardTypeDefault from "useKeyboardType" /* 5288 */;
+import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 5677 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7367 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9071 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c3;

@@ -1,10 +1,10 @@
-// Module ID: 12064
-// Function ID: 12065
+// Module ID: 12121
+// Function ID: 12122
 // Name: ConnectionsRoleActionCreators
-// Dependencies: [5, 1071, 1286, 572, 7488, 2]
+// Dependencies: [5, 1071, 1286, 572, 7545, 2]
 // Exports: fetchRoleConnectionsConfiguration, fetchUserApplicationRoleConnections, putRoleConnectionsConfigurations
 
-// Module 12064 (ConnectionsRoleActionCreators)
+// Module 12121 (ConnectionsRoleActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

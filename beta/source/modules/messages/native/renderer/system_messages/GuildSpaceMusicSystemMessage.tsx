@@ -1,23 +1,23 @@
-// Module ID: 14455
-// Function ID: 14456
+// Module ID: 14512
+// Function ID: 14513
 // Name: GuildSpaceMusicSystemMessage
-// Dependencies: [4893, 6857, 1388, 5044, 575, 10616, 10617, 6808, 12010, 1112, 14381, 8822, 10312, 14382, 2]
+// Dependencies: [4950, 6914, 1388, 5101, 575, 10673, 10674, 6865, 12067, 1112, 14438, 8879, 10369, 14439, 2]
 // Exports: createGuildSpaceMusicSystemMessage
 
-// Module 14455 (GuildSpaceMusicSystemMessage)
+// Module 14512 (GuildSpaceMusicSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10312 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 10616 */;
-import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 10617 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14381 */;
-import createCommonMessageDefault from "createCommonMessage" /* 14382 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6857 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6865 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8879 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10369 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 10673 */;
+import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 10674 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12067 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14438 */;
+import createCommonMessageDefault from "createCommonMessage" /* 14439 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6914 */;
 import UserStore from "UserStore" /* 1388 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let obj = { iconTintColor: nativeDefault.colors.ICON_MUTED };

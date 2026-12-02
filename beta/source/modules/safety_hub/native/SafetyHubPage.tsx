@@ -1,35 +1,35 @@
-// Module ID: 16252
-// Function ID: 16253
+// Module ID: 16309
+// Function ID: 16310
 // Name: SafetyHubPage
-// Dependencies: [19, 17, 502, 7913, 7887, 1071, 21, 6840, 12553, 8084, 7942, 1112, 504, 3596, 5635, 16253, 1401, 16254, 5044, 575, 16255, 12593, 12551, 16249, 5605, 12550, 1257, 5812, 5817, 5258, 16256, 2121, 16257, 16259, 2]
+// Dependencies: [19, 17, 502, 7970, 7944, 1071, 21, 6897, 12610, 8141, 7999, 1112, 504, 3615, 5692, 16310, 1401, 16311, 5101, 575, 16312, 12650, 12608, 16306, 5662, 12607, 1257, 5869, 5874, 5315, 16313, 2121, 16314, 16316, 2]
 // Exports: default
 
-// Module 16252 (SafetyHubPage)
+// Module 16309 (SafetyHubPage)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
-import _modDef3596 from "module_3596" /* 3596 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5812 */;
-import MetricEvents from "MetricEvents" /* 5817 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6840 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7887 */;
-import InlineNotice6 from "InlineNotice" /* 7942 */;
-import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8084 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12550 */;
-import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12553 */;
-import useAvailableAgeVerificationMethods from "useAvailableAgeVerificationMethods" /* 16253 */;
-import useShouldShowInitialGoogleWalletBanner from "useShouldShowInitialGoogleWalletBanner" /* 16254 */;
+import _modDef3615 from "module_3615" /* 3615 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5869 */;
+import MetricEvents from "MetricEvents" /* 5874 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6897 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7944 */;
+import InlineNotice6 from "InlineNotice" /* 7999 */;
+import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8141 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12607 */;
+import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12610 */;
+import useAvailableAgeVerificationMethods from "useAvailableAgeVerificationMethods" /* 16310 */;
+import useShouldShowInitialGoogleWalletBanner from "useShouldShowInitialGoogleWalletBanner" /* 16311 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SafetyHubStore from "SafetyHubStore" /* 7913 */;
+import SafetyHubStore from "SafetyHubStore" /* 7970 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -97,7 +97,7 @@ function ManualOrAutomatedReviewBanner() {
   let obj2;
   let obj3;
   _require = closure_24();
-  let obj = { type: "critical", message: intl.format(_modDef3596.vPoM8y, obj2), role: "alert", action: obj3 };
+  let obj = { type: "critical", message: intl.format(_modDef3615.vPoM8y, obj2), role: "alert", action: obj3 };
   const InlineNotice = require("InlineNotice").InlineNotice;
   intl = require("intl").intl;
   obj2 = {
@@ -131,7 +131,7 @@ function ManualReviewBanner() {
       }
     }
     const obj2 = { type: "critical", message: intl.string(intl7.t.VTgFYh), role: "alert", action: obj3 };
-    const InlineNotice = tmp(7942).InlineNotice;
+    const InlineNotice = tmp(7999).InlineNotice;
     intl = tmp(1112).intl;
     obj3 = { text: intl2.string(intl7.t.NkTGsC), onPress: handleManualReviewClick };
     intl2 = tmp(1112).intl;
@@ -162,7 +162,7 @@ function AutomatedUnderageAppealStatus() {
     tmp9 = tmp20;
   } else if (stateFromStores === AgeCheckStatus.SUCCESS) {
     const obj2 = { type: "success", message: intl6.format(intl7.t.hyh4ls, obj3), role: "status" };
-    const InlineNotice5 = tmp(7942).InlineNotice;
+    const InlineNotice5 = tmp(7999).InlineNotice;
     intl6 = tmp(1112).intl;
     obj3 = {
       loginHook(children) {
@@ -181,24 +181,24 @@ function AutomatedUnderageAppealStatus() {
     tmp9 = map1(InlineNotice5, obj2);
   } else if (stateFromStores === AgeCheckStatus.VERIFIED) {
     const obj4 = { type: "success", message: intl4.string(intl7.t["2Qe65J"]), role: "status", action: obj5 };
-    const InlineNotice4 = tmp(7942).InlineNotice;
+    const InlineNotice4 = tmp(7999).InlineNotice;
     intl4 = tmp(1112).intl;
     obj5 = { text: intl5.string(intl7.t["2jvQ6K"]), onPress: handleLogInClick };
     intl5 = tmp(1112).intl;
     tmp9 = map1(InlineNotice4, obj4);
   } else if (stateFromStores === AgeCheckStatus.VERIFIED_OTHER_VIOLATIONS_REMAIN) {
     const obj6 = { type: "success", message: intl3.string(intl7.t.Ie7p1Q), role: "status" };
-    const InlineNotice3 = tmp(7942).InlineNotice;
+    const InlineNotice3 = tmp(7999).InlineNotice;
     intl3 = tmp(1112).intl;
     tmp9 = map1(InlineNotice3, obj6);
   } else if (stateFromStores === AgeCheckStatus.ERROR) {
     const obj7 = { type: "critical", message: intl2.string(intl7.t["4sILBU"]), role: "alert" };
-    const InlineNotice2 = tmp(7942).InlineNotice;
+    const InlineNotice2 = tmp(7999).InlineNotice;
     intl2 = tmp(1112).intl;
     tmp9 = map1(InlineNotice2, obj7);
   } else if (stateFromStores === AgeCheckStatus.FAILURE) {
     const obj8 = { type: "critical", message: intl.string(intl7.t["40R63o"]), role: "alert" };
-    const InlineNotice = tmp(7942).InlineNotice;
+    const InlineNotice = tmp(7999).InlineNotice;
     intl = tmp(1112).intl;
     tmp9 = map1(InlineNotice, obj8);
   } else if (stateFromStores === AgeCheckStatus.UNDERAGE) {
@@ -265,7 +265,7 @@ export default function SafetyHubPage(visible) {
     if (tmp) {
       if (null != safetyHubFetchError) {
         const obj2 = ActionSheetActionCreatorsDefault;
-        obj2.openLazy(asyncRequire(16256, dependencyMap.paths), "SafetyHubErrorActionSheet", {});
+        obj2.openLazy(asyncRequire(16313, dependencyMap.paths), "SafetyHubErrorActionSheet", {});
       }
     }
     const obj = ActionSheetActionCreatorsDefault;

@@ -1,23 +1,23 @@
-// Module ID: 12097
-// Function ID: 12098
+// Module ID: 12154
+// Function ID: 12155
 // Name: useMemberListAction
-// Dependencies: [32, 19, 17, 4893, 4976, 4986, 1388, 10732, 1071, 21, 5044, 563, 12098, 12099, 8528, 12102, 12106, 7406, 12108, 12117, 12118, 1112, 10550, 10551, 5076, 4877, 12120, 12125, 10456, 12126, 2020, 10430, 6116, 8091, 12130, 12132, 2652, 2]
+// Dependencies: [32, 19, 17, 4950, 5033, 5043, 1388, 10789, 1071, 21, 5101, 563, 12155, 12156, 8585, 12159, 12163, 7463, 12165, 12174, 12175, 1112, 10607, 10608, 5133, 4934, 12177, 12182, 10513, 12183, 2020, 10487, 6173, 8148, 12187, 12189, 2671, 2]
 // Exports: default
 
-// Module 12097 (useMemberListAction)
+// Module 12154 (useMemberListAction)
 import react_native from "react-native" /* 17 */;
-import UsersFastListConstants from "UsersFastListConstants" /* 10732 */;
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12098 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12108 */;
+import UsersFastListConstants from "UsersFastListConstants" /* 10789 */;
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12155 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12165 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

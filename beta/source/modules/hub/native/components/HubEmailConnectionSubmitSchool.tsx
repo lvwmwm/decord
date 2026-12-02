@@ -1,26 +1,26 @@
-// Module ID: 13784
-// Function ID: 13785
+// Module ID: 13841
+// Function ID: 13842
 // Name: HubEmailConnectionSubmitSchool
-// Dependencies: [5, 32, 19, 17, 13763, 1071, 21, 5044, 575, 1502, 5619, 13777, 5793, 13771, 1187, 1112, 5635, 7274, 5642, 2]
+// Dependencies: [5, 32, 19, 17, 13820, 1071, 21, 5101, 575, 1502, 5676, 13834, 5850, 13828, 1187, 1112, 5692, 7331, 5699, 2]
 // Exports: default
 
-// Module 13784 (HubEmailConnectionSubmitSchool)
+// Module 13841 (HubEmailConnectionSubmitSchool)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
 import useNavigation from "useNavigation" /* 1502 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5619 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FreeFormInputGroupDefault from "FreeFormInputGroup" /* 7274 */;
-import HubConstants from "HubConstants" /* 13763 */;
-import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13771 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5676 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import FreeFormInputGroupDefault from "FreeFormInputGroup" /* 7331 */;
+import HubConstants from "HubConstants" /* 13820 */;
+import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13828 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c5, closure_2, dependencyMap;
@@ -233,7 +233,7 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
       return obj(...arguments);
     }
   };
-  Button = tmp2(5642).Button;
+  Button = tmp2(5699).Button;
   intl5 = tmp2(1112).intl;
   items2[2] = closure_9(first1, obj12);
   return closure_9(HubEmailConnectionScreen, obj10);

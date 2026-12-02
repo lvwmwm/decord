@@ -1,12 +1,12 @@
-// Module ID: 8826
-// Function ID: 8827
+// Module ID: 8883
+// Function ID: 8884
 // Name: LocalInteractionComponentStateStore
-// Dependencies: [8827, 504, 572, 2]
+// Dependencies: [8884, 504, 572, 2]
 
-// Module 8826 (LocalInteractionComponentStateStore)
+// Module 8883 (LocalInteractionComponentStateStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LimitedMapDefault from "LimitedMap" /* 8827 */;
+import LimitedMapDefault from "LimitedMap" /* 8884 */;
 import size from "module_2" /* 2 */;
 
 let map;

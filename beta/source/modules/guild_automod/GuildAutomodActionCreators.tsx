@@ -1,21 +1,21 @@
-// Module ID: 12536
-// Function ID: 12537
+// Module ID: 12593
+// Function ID: 12594
 // Name: GuildAutomodActionCreators
-// Dependencies: [5, 4950, 4915, 4976, 1071, 12537, 1256, 11, 1286, 12530, 6014, 8243, 572, 2]
+// Dependencies: [5, 5007, 4972, 5033, 1071, 12594, 1256, 11, 1286, 12587, 6071, 8300, 572, 2]
 // Exports: clearMentionRaidDetected, createAutomodRule, deleteAutomodRule, executeAlertAction, fetchAutomodRules, removeMentionRaidRestrictionWithFeedback, updateAutomodRule, validateAutomodRule
 
-// Module 12536 (GuildAutomodActionCreators)
+// Module 12593 (GuildAutomodActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
-import AutomodFeedback from "AutomodFeedback" /* 8243 */;
-import DataUtils from "DataUtils" /* 12537 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
+import AutomodFeedback from "AutomodFeedback" /* 8300 */;
+import DataUtils from "DataUtils" /* 12594 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import GuildRoleStore from "GuildRoleStore" /* 5007 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

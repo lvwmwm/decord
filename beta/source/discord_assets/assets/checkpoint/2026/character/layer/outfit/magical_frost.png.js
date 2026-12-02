@@ -1,8 +1,8 @@
-// Module ID: 6643
-// Function ID: 6644
+// Module ID: 6700
+// Function ID: 6701
 // Dependencies: [2]
 
-// Module 6643
+// Module 6700
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/magical_frost.png.js");

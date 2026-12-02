@@ -1,21 +1,21 @@
-// Module ID: 19198
-// Function ID: 19199
+// Module ID: 19254
+// Function ID: 19255
 // Name: ChannelSettingsPermissionsList
-// Dependencies: [32, 19, 17, 4893, 4956, 4950, 1388, 1071, 21, 5044, 575, 504, 6989, 1502, 1630, 7406, 7848, 4981, 6145, 10799, 2119, 11438, 7407, 1112, 7412, 1187, 11606, 2]
+// Dependencies: [32, 19, 17, 4950, 5013, 5007, 1388, 1071, 21, 5101, 575, 504, 7046, 1502, 1630, 7463, 7905, 5038, 6202, 10856, 2119, 11495, 7464, 1112, 7469, 1187, 11663, 2]
 
-// Module 19198 (ChannelSettingsPermissionsList)
+// Module 19254 (ChannelSettingsPermissionsList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Server from "Server" /* 2119 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildMemberStore from "GuildMemberStore" /* 5013 */;
+import GuildRoleStore from "GuildRoleStore" /* 5007 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let navigation, user;

@@ -1,21 +1,21 @@
-// Module ID: 9060
-// Function ID: 9061
+// Module ID: 9117
+// Function ID: 9118
 // Name: ConversationNavigatorHeader
-// Dependencies: [19, 17, 4893, 21, 5044, 575, 504, 5660, 9005, 5608, 1360, 1112, 9061, 2]
+// Dependencies: [19, 17, 4950, 21, 5101, 575, 504, 5717, 9062, 5665, 1360, 1112, 9118, 2]
 // Exports: conversationNavigatorFocusHeaderOptions, conversationNavigatorListHeaderOptions
 
-// Module 9060 (ConversationNavigatorHeader)
+// Module 9117 (ConversationNavigatorHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import useToken from "useToken" /* 5608 */;
-import useChannelNameDefault from "useChannelName" /* 5660 */;
-import HeaderShared from "HeaderShared" /* 9005 */;
-import ConversationNavigatorMoreMenuDefault from "ConversationNavigatorMoreMenu" /* 9061 */;
+import useToken from "useToken" /* 5665 */;
+import useChannelNameDefault from "useChannelName" /* 5717 */;
+import HeaderShared from "HeaderShared" /* 9062 */;
+import ConversationNavigatorMoreMenuDefault from "ConversationNavigatorMoreMenu" /* 9118 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import createStyles from "createStyles" /* 5044 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -36,7 +36,7 @@ function ConversationNavigatorHeader(channelId) {
   const obj = channelId(504);
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
   const tmp3 = useChannelNameDefault(stateFromStores, true);
-  const GenericHeaderTitle = channelId(9005).GenericHeaderTitle;
+  const GenericHeaderTitle = channelId(9062).GenericHeaderTitle;
   return <tmp5 style={tmp.container}>{null}</tmp5>;
 }
 function HeaderWithBorder(shouldHandleSafeArea) {

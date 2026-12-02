@@ -1,10 +1,10 @@
-// Module ID: 8926
-// Function ID: 8927
+// Module ID: 8983
+// Function ID: 8984
 // Name: _asyncToGenerator
 // Dependencies: [5, 2]
 // Exports: withDiscoverRequestDeadline
 
-// Module 8926 (_asyncToGenerator)
+// Module 8983 (_asyncToGenerator)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -19,7 +19,7 @@ let obj = function _withDiscoverRequestDeadline() {
     let c6 = 0;
     let c5 = 0;
     return (async function(arg0, value) {
-      const f138587 = function(arg0, arg1) {
+      const f138840 = function(arg0, arg1) {
         function observeRequest() {
           return obj(...arguments);
         }
@@ -85,8 +85,8 @@ let obj = function _withDiscoverRequestDeadline() {
               let self2 = this;
               c3 = 2;
               c6 = 1;
-              let obj4 = { value: new Promise(f138587), done: false };
-              const promise = new Promise(f138587);
+              let obj4 = { value: new Promise(f138840), done: false };
+              const promise = new Promise(f138840);
               return obj4;
             }
           } else if (1 === tmp3) {

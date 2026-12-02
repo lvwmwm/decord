@@ -1,12 +1,12 @@
-// Module ID: 17655
-// Function ID: 17656
+// Module ID: 17711
+// Function ID: 17712
 // Name: RedesignSettingsReactionsChoiceScreen
-// Dependencies: [19, 21, 1502, 1112, 3208, 11972, 17642, 17648, 2]
+// Dependencies: [19, 21, 1502, 1112, 3227, 12029, 17698, 17704, 2]
 
-// Module 17655 (RedesignSettingsReactionsChoiceScreen)
+// Module 17711 (RedesignSettingsReactionsChoiceScreen)
 import Fragment from "Fragment" /* 21 */;
-import _modDef3208 from "module_3208" /* 3208 */;
-import EffectiveNotifSettingsLayoutDefault from "EffectiveNotifSettingsLayout" /* 17648 */;
+import _modDef3227 from "module_3227" /* 3227 */;
+import EffectiveNotifSettingsLayoutDefault from "EffectiveNotifSettingsLayout" /* 17704 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -18,7 +18,7 @@ const memoResult = react.memo(function RedesignSettingsReactionsChoiceScreen() {
   let obj = stackNavigation(1502);
   stackNavigation = obj.useStackNavigation();
   const intl = stackNavigation(1112).intl;
-  const stringResult = intl.string(_modDef3208.XIPvOz);
+  const stringResult = intl.string(_modDef3227.XIPvOz);
   importDefault = stringResult;
   let items = [stackNavigation, stringResult];
   const layoutEffect = react.useLayoutEffect(() => {

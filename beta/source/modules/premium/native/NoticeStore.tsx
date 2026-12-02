@@ -1,16 +1,16 @@
-// Module ID: 15221
-// Function ID: 15222
+// Module ID: 15278
+// Function ID: 15279
 // Name: NoticeStore
-// Dependencies: [9140, 1390, 1071, 510, 2170, 504, 572, 2]
+// Dependencies: [9197, 1390, 1071, 510, 2170, 504, 572, 2]
 
-// Module 15221 (NoticeStore)
+// Module 15278 (NoticeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage4 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import _modDef2170 from "module_2170" /* 2170 */;
-import UserOfferStore from "UserOfferStore" /* 9140 */;
+import UserOfferStore from "UserOfferStore" /* 9197 */;
 import size from "module_2" /* 2 */;
 
 function clearDismissUntil(arg0) {

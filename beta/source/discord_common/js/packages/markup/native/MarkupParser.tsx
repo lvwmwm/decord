@@ -1,11 +1,11 @@
-// Module ID: 7070
-// Function ID: 7071
+// Module ID: 7127
+// Function ID: 7128
 // Name: MarkupParser
-// Dependencies: [7071, 2070, 2]
+// Dependencies: [7128, 2070, 2]
 
-// Module 7070 (MarkupParser)
+// Module 7127 (MarkupParser)
 import _modDef2070 from "module_2070" /* 2070 */;
-import MarkupASTUtils from "MarkupASTUtils" /* 7071 */;
+import MarkupASTUtils from "MarkupASTUtils" /* 7128 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;

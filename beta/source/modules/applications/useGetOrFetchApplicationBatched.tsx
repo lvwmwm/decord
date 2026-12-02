@@ -1,11 +1,11 @@
-// Module ID: 12053
-// Function ID: 12054
+// Module ID: 12110
+// Function ID: 12111
 // Name: useGetOrFetchApplicationBatched
-// Dependencies: [19, 2166, 4888, 12, 6972, 504, 2]
+// Dependencies: [19, 2166, 4945, 12, 7029, 504, 2]
 // Exports: useGetOrFetchApplicationBatched, useRequestApplication
 
-// Module 12053 (useGetOrFetchApplicationBatched)
-import Timers from "Timers" /* 4888 */;
+// Module 12110 (useGetOrFetchApplicationBatched)
+import Timers from "Timers" /* 4945 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
 import size from "module_2" /* 2 */;

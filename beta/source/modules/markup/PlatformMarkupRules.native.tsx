@@ -1,21 +1,21 @@
-// Module ID: 7096
-// Function ID: 7097
+// Module ID: 7153
+// Function ID: 7154
 // Name: PlatformMarkupRules
-// Dependencies: [17, 7097, 7174, 2153, 1112, 4990, 2070, 7178, 7080, 1414, 7081, 7084, 2]
+// Dependencies: [17, 7154, 7231, 2153, 1112, 5047, 2070, 7235, 7137, 1414, 7138, 7141, 2]
 // Exports: decorateWithIcon, hydrateGameMention
 
-// Module 7096 (PlatformMarkupRules)
+// Module 7153 (PlatformMarkupRules)
 import react_native from "react-native" /* 17 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
 import _modDef2070 from "module_2070" /* 2070 */;
 import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2153 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 4990 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 7080 */;
-import MarkupChannelMentionRuleDefault from "MarkupChannelMentionRule" /* 7081 */;
-import MarkupAttachmentLinkRuleDefault from "MarkupAttachmentLinkRule" /* 7084 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7097 */;
-import useGameMentionData from "useGameMentionData" /* 7174 */;
-import MarkupInvisibleUnicode from "MarkupInvisibleUnicode" /* 7178 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5047 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 7137 */;
+import MarkupChannelMentionRuleDefault from "MarkupChannelMentionRule" /* 7138 */;
+import MarkupAttachmentLinkRuleDefault from "MarkupAttachmentLinkRule" /* 7141 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 7154 */;
+import useGameMentionData from "useGameMentionData" /* 7231 */;
+import MarkupInvisibleUnicode from "MarkupInvisibleUnicode" /* 7235 */;
 import size from "module_2" /* 2 */;
 
 let resolveAssetSource;
@@ -23,7 +23,7 @@ let resolveAssetSource;
 let obj2;
 let obj3;
 let obj4;
-const f91048 = (type) => {
+const f91255 = (type) => {
   let uri;
   let tmp = type;
   if ("channel" === type.type) {
@@ -114,7 +114,7 @@ let obj = {
             const items = [content];
             arr2 = items;
           }
-          mapped = arr2.map(f91048);
+          mapped = arr2.map(f91255);
         }
       }
       const inContent = parsed.inContent;
@@ -128,7 +128,7 @@ let obj = {
             const items1 = [inContent];
             arr4 = items1;
           }
-          mapped1 = arr4.map(f91048);
+          mapped1 = arr4.map(f91255);
         }
       }
       return obj;
@@ -175,7 +175,7 @@ let obj = {
             const items = [content];
             arr2 = items;
           }
-          mapped = arr2.map(f91048);
+          mapped = arr2.map(f91255);
         }
       }
       const inContent = parsed.inContent;
@@ -189,7 +189,7 @@ let obj = {
             const items1 = [inContent];
             arr4 = items1;
           }
-          mapped1 = arr4.map(f91048);
+          mapped1 = arr4.map(f91255);
         }
       }
       return obj;
@@ -214,7 +214,7 @@ let obj = {
             const items = [content];
             arr2 = items;
           }
-          mapped = arr2.map(f91048);
+          mapped = arr2.map(f91255);
         }
       }
       const inContent = parsed.inContent;
@@ -228,7 +228,7 @@ let obj = {
             const items1 = [inContent];
             arr4 = items1;
           }
-          mapped1 = arr4.map(f91048);
+          mapped1 = arr4.map(f91255);
         }
       }
       return obj;
@@ -306,7 +306,7 @@ export function decorateWithIcon(content) {
         const items = [content];
         arr2 = items;
       }
-      mapped = arr2.map(f91048);
+      mapped = arr2.map(f91255);
     }
   }
   return mapped;

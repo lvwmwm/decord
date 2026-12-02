@@ -1,8 +1,8 @@
-// Module ID: 17459
-// Function ID: 17460
+// Module ID: 17515
+// Function ID: 17516
 // Dependencies: [2]
 
-// Module 17459
+// Module 17515
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/AvatarCapExample-2x.png.js");

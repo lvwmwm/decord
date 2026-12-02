@@ -1,19 +1,19 @@
-// Module ID: 12989
-// Function ID: 12990
+// Module ID: 13046
+// Function ID: 13047
 // Name: CustomTypingIndicatorAnimatedEmoji
-// Dependencies: [32, 19, 2120, 1071, 21, 5044, 5058, 12990, 1655, 504, 1401, 5254, 7489, 1414, 2]
+// Dependencies: [32, 19, 2120, 1071, 21, 5101, 5115, 13047, 1655, 504, 1401, 5311, 7546, 1414, 2]
 // Exports: default
 
-// Module 12989 (CustomTypingIndicatorAnimatedEmoji)
+// Module 13046 (CustomTypingIndicatorAnimatedEmoji)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import user from "user" /* 1401 */;
 import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5254 */;
+import timing_timing from "timing/timing" /* 5311 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AppStateStore from "AppStateStore" /* 2120 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let set, set2, set3;

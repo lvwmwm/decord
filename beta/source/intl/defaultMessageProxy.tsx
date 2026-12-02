@@ -1,20 +1,20 @@
-// Module ID: 15626
-// Function ID: 15627
+// Module ID: 15683
+// Function ID: 15684
 // Name: defaultMessageProxy
-// Dependencies: [1152, 1115, 15627, 15629, 2]
+// Dependencies: [1152, 1115, 15684, 15686, 2]
 
-// Module 15626 (defaultMessageProxy)
-import _modDef15629 from "module_15629" /* 15629 */;
+// Module 15683 (defaultMessageProxy)
+import _modDef15686 from "module_15686" /* 15686 */;
 import module_1152_mod from "module_1152" /* 1152 */;
 import "module_1115";
-import messagesProxy from "module_15627" /* 15627 */;
+import messagesProxy from "module_15684" /* 15684 */;
 import size from "module_2" /* 2 */;
 
 let module_1152 = module_1152_mod;
 const chainMessagesObjects = module_1152.chainMessagesObjects;
 module_1152 = module_1152_mod;
 const chainMessagesObjects2 = module_1152.chainMessagesObjects;
-const chainMessagesObjectsResult = chainMessagesObjects(messagesProxy, chainMessagesObjects2(messagesProxy, _modDef15629));
+const chainMessagesObjectsResult = chainMessagesObjects(messagesProxy, chainMessagesObjects2(messagesProxy, _modDef15686));
 const result = size.fileFinishedImporting("intl/defaultMessageProxy.tsx");
 
 export const _defaultMessages = chainMessagesObjectsResult;

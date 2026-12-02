@@ -1,10 +1,10 @@
-// Module ID: 11902
-// Function ID: 11903
+// Module ID: 11959
+// Function ID: 11960
 // Name: PinotDraft
 // Dependencies: [2]
 // Exports: draftFromFeature, eligibleChannelIds, isDraftDirty, patchBodyForDraft
 
-// Module 11902 (PinotDraft)
+// Module 11959 (PinotDraft)
 import size from "module_2" /* 2 */;
 
 let eligible;
@@ -13,11 +13,11 @@ const result = size.fileFinishedImporting("modules/pinot/PinotDraft.tsx");
 
 export function draftFromFeature(enabled) {
   let found;
-  const f101293 = (channelId) => channelId.channelId;
+  const f101503 = (channelId) => channelId.channelId;
   const channels = enabled.channels;
-  const obj = { enabled: enabled.enabled, includedChannelIds: new Set(found.map(f101293)) };
+  const obj = { enabled: enabled.enabled, includedChannelIds: new Set(found.map(f101503)) };
   found = channels.filter((included) => included.included);
-  new Set(found.map(f101293));
+  new Set(found.map(f101503));
   return obj;
 }
 export function isDraftDirty(enabled, enabled2) {

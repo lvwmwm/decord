@@ -1,26 +1,26 @@
-// Module ID: 18261
-// Function ID: 18262
+// Module ID: 18317
+// Function ID: 18318
 // Name: SoundboardSoundPickerCategories
-// Dependencies: [19, 17, 18245, 1388, 1071, 21, 5044, 575, 7090, 7053, 1112, 10838, 5753, 18259, 8800, 6153, 1187, 7162, 5304, 5260, 5261, 504, 2175, 9653, 1630, 5236, 10483, 7483, 2]
+// Dependencies: [19, 17, 18301, 1388, 1071, 21, 5101, 575, 7147, 7110, 1112, 10895, 5810, 18315, 8857, 6210, 1187, 7219, 5361, 5317, 5318, 504, 2175, 9710, 1630, 5293, 10540, 7540, 2]
 
-// Module 18261 (SoundboardSoundPickerCategories)
+// Module 18317 (SoundboardSoundPickerCategories)
 import nativeDefault from "native" /* 575 */;
-import HapticUtils from "HapticUtils" /* 5260 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5261 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
-import GuildIconDefault from "GuildIcon" /* 7053 */;
-import SoundboardTypes from "SoundboardTypes" /* 7090 */;
-import LockIcon from "LockIcon" /* 7162 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 9653 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10838 */;
-import ExpressionPickerStore from "ExpressionPickerStore" /* 18245 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18259 */;
+import HapticUtils from "HapticUtils" /* 5317 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5318 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
+import GuildIconDefault from "GuildIcon" /* 7110 */;
+import SoundboardTypes from "SoundboardTypes" /* 7147 */;
+import LockIcon from "LockIcon" /* 7219 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 9710 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10895 */;
+import ExpressionPickerStore from "ExpressionPickerStore" /* 18301 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18315 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let nativeEvent;
@@ -76,7 +76,7 @@ function SoundCategoryItem(style) {
     const intl3 = tmp2(1112).intl;
     name = intl3.string(tmp2(1112).t["+cGVV6"]);
     const obj = { style: tmp.keyboardItem };
-    tmp7 = authStore(tmp2(5753).ClockIcon, obj);
+    tmp7 = authStore(tmp2(5810).ClockIcon, obj);
     tmp6 = null;
     tmp14Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.DEFAULTS === type) {
@@ -101,7 +101,7 @@ function SoundCategoryItem(style) {
       const obj3 = { guildName: category.categoryInfo.guild.name };
       name = intl5.formatToPlainString(tmp2(1112).t.GXs41w, obj3);
       const obj4 = { style: tmp.keyboardItem };
-      tmp7 = authStore(tmp2(8800).TrophyIcon, obj4);
+      tmp7 = authStore(tmp2(8857).TrophyIcon, obj4);
       tmp6 = null;
       tmp14Result = null;
     }
@@ -116,7 +116,7 @@ function SoundCategoryItem(style) {
   };
   obj6 = { style: items, children: items1 };
   items = [tmp.item, style];
-  const PressableOpacity = tmp2(6153).PressableOpacity;
+  const PressableOpacity = tmp2(6210).PressableOpacity;
   tmp15 = unpackModuleId;
   if (tmp14Result == null) {
     tmp14Result = tmp7;

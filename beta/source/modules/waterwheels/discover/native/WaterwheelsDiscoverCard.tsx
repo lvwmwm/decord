@@ -1,31 +1,31 @@
-// Module ID: 18043
-// Function ID: 18044
+// Module ID: 18099
+// Function ID: 18100
 // Name: WaterwheelsDiscoverCard
-// Dependencies: [32, 19, 17, 2142, 4915, 1071, 21, 575, 5044, 4907, 504, 18044, 5650, 8933, 5731, 5635, 8736, 7559, 1112, 2656, 5642, 18033, 11447, 5599, 8799, 18045, 6160, 14312, 17763, 7757, 18032, 18031, 2]
+// Dependencies: [32, 19, 17, 2142, 4972, 1071, 21, 575, 5101, 4964, 504, 18100, 5707, 8990, 5788, 5692, 8793, 7616, 1112, 2675, 5699, 18089, 11504, 5656, 8856, 18101, 6217, 14369, 17819, 7814, 18088, 18087, 2]
 // Exports: default
 
-// Module 18043 (WaterwheelsDiscoverCard)
+// Module 18099 (WaterwheelsDiscoverCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1112 */;
-import _modDef2656 from "module_2656" /* 2656 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 4907 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import GameControllerIcon2 from "GameControllerIcon" /* 7757 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8933 */;
-import useChannelListWidthDefault from "useChannelListWidth" /* 17763 */;
-import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18031 */;
-import WaterwheelsPostCardDefault from "WaterwheelsPostCard" /* 18032 */;
-import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18033 */;
-import selectDiscoverServerAction from "selectDiscoverServerAction" /* 18044 */;
+import _modDef2675 from "module_2675" /* 2675 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 4964 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import FastImageDefault from "FastImage" /* 5788 */;
+import GameControllerIcon2 from "GameControllerIcon" /* 7814 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8990 */;
+import useChannelListWidthDefault from "useChannelListWidth" /* 17819 */;
+import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18087 */;
+import WaterwheelsPostCardDefault from "WaterwheelsPostCard" /* 18088 */;
+import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18089 */;
+import selectDiscoverServerAction from "selectDiscoverServerAction" /* 18100 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GameStore from "GameStore" /* 2142 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -96,7 +96,7 @@ function ServerIdentity(server) {
     flag = false;
   }
   const onAction = server.onAction;
-  let obj = server(5650);
+  let obj = server(5707);
   const fontScale = obj.useFontScale();
   const tmp4 = closure_17();
   const guildId = server.guildId;
@@ -107,7 +107,7 @@ function ServerIdentity(server) {
     const obj = selectDiscoverServerAction;
     return obj.selectDiscoverServerAction(GuildStore.getGuild(guildId));
   }, items1);
-  const OPEN_GUILD = server(8933).WaterwheelsActionType.OPEN_GUILD;
+  const OPEN_GUILD = server(8990).WaterwheelsActionType.OPEN_GUILD;
   set = new Set();
   if (server.verified) {
     set.add(GuildFeatures.VERIFIED);
@@ -119,7 +119,7 @@ function ServerIdentity(server) {
   if (0 !== set.size) {
     const obj3 = { id: null, name: null, icon: null, features: set };
     ({ guildId: obj5.id, name: obj5.name } = server);
-    const tmpResult = server(4907);
+    const tmpResult = server(4964);
     result = tmpResult.constructFromPartialGuildRecord(obj3);
   }
   const tmp11 = closure_18(fontScale, flag);
@@ -127,7 +127,7 @@ function ServerIdentity(server) {
   if (null != server.iconUrl) {
     const items2 = [tmp4.icon, ];
     let iconCompact2 = flag;
-    const tmp19 = onAction(5731);
+    const tmp19 = onAction(5788);
     if (flag) {
       iconCompact2 = tmp4.iconCompact;
     }
@@ -151,7 +151,7 @@ function ServerIdentity(server) {
   const items4 = [tmp14Result4, ];
   const obj8 = { style: tmp4.identityCopy, children: items6 };
   const obj9 = { style: tmp4.nameRow, children: items5 };
-  const tmpResult2 = server(5635);
+  const tmpResult2 = server(5692);
   if (flag) {
     const obj10 = { variant: "body-sm/semibold", color: "text-strong", lineClamp: 1, style: tmp4.name, children: server.name };
     tmp14Result = tmp14(tmpResult2.Text, obj10);
@@ -163,13 +163,13 @@ function ServerIdentity(server) {
   let tmp14Result5 = null;
   if (null != result) {
     const obj12 = { guild: result, style: tmp4.badge };
-    tmp14Result5 = tmp14(onAction(8736), obj12);
+    tmp14Result5 = tmp14(onAction(8793), obj12);
   }
   items5[1] = tmp14Result5;
   let tmp14Result6 = null;
   if (stateFromStores === OPEN_GUILD) {
     const obj13 = { size: "xxs", color: onAction(575).colors.ICON_MUTED };
-    const ChevronSmallRightIcon = tmp(7559).ChevronSmallRightIcon;
+    const ChevronSmallRightIcon = tmp(7616).ChevronSmallRightIcon;
     tmp14Result6 = tmp14(ChevronSmallRightIcon, obj13);
   }
   items5[2] = tmp14Result6;
@@ -180,7 +180,7 @@ function ServerIdentity(server) {
   const obj16 = { style: tmp4.dot };
   items7[0] = tmp14(closure_7, obj16);
   const obj17 = { variant: "body-xs/medium", color: "text-subtle", style: tmp4.metaText, children: intl.format(server(1112).t["LC+S+m"], obj18) };
-  const Text = tmp(5635).Text;
+  const Text = tmp(5692).Text;
   intl = tmp(1112).intl;
   obj18 = { membersOnline: server.online };
   items7[1] = tmp14(Text, obj17);
@@ -193,7 +193,7 @@ function ServerIdentity(server) {
     ({ dot: arr10[0], mutedDot: arr10[1] } = tmp4);
     items10 = [tmp14(closure_7, obj20), ];
     const obj21 = { variant: "body-xs/medium", color: "text-subtle", style: tmp4.metaText, children: intl2.format(server(1112).t.zRl6XR, obj22) };
-    const Text2 = tmp(5635).Text;
+    const Text2 = tmp(5692).Text;
     intl2 = tmp(1112).intl;
     obj22 = { count: server.members };
     items10[1] = tmp14(Text2, obj21);
@@ -261,18 +261,18 @@ class ServerActionButton {
       const obj = selectDiscoverServerAction;
       return obj.selectDiscoverServerAction(GuildStore.getGuild(guildId));
     }, items1);
-    const tmp4 = stateFromStores === guildId(8933).WaterwheelsActionType.OPEN_GUILD;
+    const tmp4 = stateFromStores === guildId(8990).WaterwheelsActionType.OPEN_GUILD;
     const intl = guildId(1112).intl;
     const string = intl.string;
     const t = guildId(1112).t;
     const stringResult = string(tmp4 ? t["HO/oXl"] : t.VJlc0S);
     const intl2 = tmp(1112).intl;
     const formatToPlainString = intl2.formatToPlainString;
-    const tmp6 = _modDef2656;
+    const tmp6 = _modDef2675;
     let obj2 = { guild: server.name };
     let str = "sm";
     const formatToPlainStringResult = formatToPlainString(tmp4 ? tmp6.qGeMEE : tmp6.NOfX8z, obj2);
-    const Button = tmp(5642).Button;
+    const Button = tmp(5699).Button;
     const tmp8 = closure_11;
     if (flag) {
       str = "lg";
@@ -361,10 +361,10 @@ function ServerRowCard(server) {
   let tmp14 = null;
   const joined = found.join(", ");
   if (showSectionLabel) {
-    const obj7 = { icon: unpackModuleId(ServerIcon, obj8), text: intl3.string(_modDef2656["2iP+h2"]) };
+    const obj7 = { icon: unpackModuleId(ServerIcon, obj8), text: intl3.string(_modDef2675["2iP+h2"]) };
     obj8 = { size: "sm", color: nativeDefault.colors.ICON_MUTED, accessible: false };
     const tmp17 = WaterwheelsSectionLabelDefault;
-    ServerIcon = tmp9(11447).ServerIcon;
+    ServerIcon = tmp9(11504).ServerIcon;
     intl3 = tmp9(1112).intl;
     tmp14 = unpackModuleId(tmp17, obj7);
   }
@@ -373,7 +373,7 @@ function ServerRowCard(server) {
   const obj10 = {
     accessibilityRole: "button",
     accessibilityLabel: joined,
-    accessibilityHint: intl4.string(_modDef2656.nkweXX),
+    accessibilityHint: intl4.string(_modDef2675.nkweXX),
     onPress: function openProfile() {
       onProfileOpen(server);
     },
@@ -385,7 +385,7 @@ function ServerRowCard(server) {
   if (null != server.bannerUrl) {
     const obj11 = { accessible: false, style: tmp.serverBanner, source: obj12, resizeMode: "cover" };
     obj12 = { uri: server.bannerUrl };
-    tmp20 = unpackModuleId(tmp19(5731), obj11);
+    tmp20 = unpackModuleId(tmp19(5788), obj11);
   }
   items3 = [tmp20, ];
   const items4 = [tmp.serverContent, ];
@@ -422,7 +422,7 @@ function ServerRowCard(server) {
   let tmp23Result = null;
   if (null != result) {
     const obj21 = { guild: result, style: tmp.badge };
-    tmp23Result = tmp23(tmp19(8736), obj21);
+    tmp23Result = tmp23(tmp19(8793), obj21);
   }
   items8[1] = tmp23Result;
   items9 = [authStore2(metroImportDefault, obj19), ];
@@ -435,7 +435,7 @@ function ServerRowCard(server) {
   ({ dot: arr12[0], serverOnlineDot: arr12[1] } = tmp);
   items12 = [tmp23(metroImportDefault, obj24), ];
   const obj25 = { variant: "body-xs/normal", color: "text-subtle", style: tmp.metaText, children: intl5.format(intl7.t["LC+S+m"], obj26) };
-  const Text = tmp9(5635).Text;
+  const Text = tmp9(5692).Text;
   intl5 = tmp9(1112).intl;
   obj26 = { membersOnline: server.online };
   items12[1] = tmp23(Text, obj25);
@@ -446,7 +446,7 @@ function ServerRowCard(server) {
   ({ dot: arr15[0], serverOfflineDot: arr15[1] } = tmp);
   items15 = [tmp23(metroImportDefault, obj28), ];
   const obj29 = { variant: "body-xs/normal", color: "text-subtle", style: tmp.metaText, children: intl6.format(intl7.t.zRl6XR, obj30) };
-  const Text2 = tmp9(5635).Text;
+  const Text2 = tmp9(5692).Text;
   intl6 = tmp9(1112).intl;
   obj30 = { count: server.members };
   items15[1] = tmp23(Text2, obj29);
@@ -458,7 +458,7 @@ function ServerRowCard(server) {
     tmp23Result3 = null;
     if ("" !== server.description) {
       const obj31 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 2, children: server.description };
-      tmp23Result3 = tmp23(tmp9(5635).Text, obj31);
+      tmp23Result3 = tmp23(tmp9(5692).Text, obj31);
     }
   }
   items16[1] = tmp23Result3;
@@ -607,7 +607,7 @@ function GamePoster(game) {
   if (null != game.l30Rank) {
     const intl = tmp2(1112).intl;
     let obj2 = { rank: game.l30Rank };
-    formatToPlainStringResult = intl.formatToPlainString(onAction(2656).mnK52O, obj2);
+    formatToPlainStringResult = intl.formatToPlainString(onAction(2675).mnK52O, obj2);
   }
   const items2 = [game.name, formatToPlainStringResult, game.description];
   const found = items2.filter((item) => null != item);
@@ -615,7 +615,7 @@ function GamePoster(game) {
     style: tmp.poster,
     accessibilityRole: "button",
     accessibilityLabel: found.join(", "),
-    accessibilityHint: intl2.string(onAction(2656).xH6QTw),
+    accessibilityHint: intl2.string(onAction(2675).xH6QTw),
     onPress() {
       let obj2;
       const obj = { type: WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GAME, value: obj2 };
@@ -625,7 +625,7 @@ function GamePoster(game) {
     children: items3
   };
   intl2 = tmp2(1112).intl;
-  const obj4 = { style: tmp.posterClip, children: closure_11(game(18045).GameCoverFromURLs, obj5) };
+  const obj4 = { style: tmp.posterClip, children: closure_11(game(18101).GameCoverFromURLs, obj5) };
   obj5 = { gameId: game.gameId, name: game.name, coverUrl: game.coverUrl, iconGame: stateFromStores, width: 114, aspectRatio: 0.6909090909090909 };
   items3 = [closure_11(closure_7, obj4), , ];
   const obj6 = { pointerEvents: "none", style: tmp.posterBorder };
@@ -636,9 +636,9 @@ function GamePoster(game) {
   const tmp8 = closure_5;
   if (null != game.l30Rank) {
     const obj7 = { style: tmp.posterRank, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_11(Badge, obj8) };
-    obj8 = { type: obj9, variant: "inverted", icon: game(14312).FireIcon };
+    obj8 = { type: obj9, variant: "inverted", icon: game(14369).FireIcon };
     obj9 = { text: intl3.formatToPlainString(game(1112).t.UA6RoE, obj10) };
-    Badge = tmp2(6160).Badge;
+    Badge = tmp2(6217).Badge;
     intl3 = tmp2(1112).intl;
     obj10 = { rank: game.l30Rank };
     tmp9Result = tmp9(tmp10, obj7);

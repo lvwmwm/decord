@@ -1,10 +1,10 @@
-// Module ID: 7080
-// Function ID: 7081
+// Module ID: 7137
+// Function ID: 7138
 // Name: MarkupTextRule
 // Dependencies: [2070, 2]
 // Exports: textMarkupPatternWithExclusions
 
-// Module 7080 (MarkupTextRule)
+// Module 7137 (MarkupTextRule)
 import _modDef2070 from "module_2070" /* 2070 */;
 import size from "module_2" /* 2 */;
 

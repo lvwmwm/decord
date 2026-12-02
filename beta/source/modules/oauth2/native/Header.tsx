@@ -1,21 +1,21 @@
-// Module ID: 14742
-// Function ID: 14743
+// Module ID: 14799
+// Function ID: 14800
 // Name: Header
-// Dependencies: [19, 17, 1071, 21, 5044, 575, 1414, 1187, 5635, 8634, 1406, 1112, 2]
+// Dependencies: [19, 17, 1071, 21, 5101, 575, 1414, 1187, 5692, 8691, 1406, 1112, 2]
 // Exports: default
 
-// Module 14742 (Header)
+// Module 14799 (Header)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1187 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import BotTagDefault from "BotTag" /* 8634 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import BotTagDefault from "BotTag" /* 8691 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -90,7 +90,7 @@ export default function Header(accountScopes) {
   }
   items3[1] = tmp8Result;
   items2[1] = metroRequire(View, obj11);
-  const Text = tmp9(5635).Text;
+  const Text = tmp9(5692).Text;
   if (accountScopes.length > 0) {
     const intl2 = tmp9(1112).intl;
     stringResult = intl2.string(tmp9(1112).t.jFbDnJ);

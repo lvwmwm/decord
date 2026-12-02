@@ -1,21 +1,21 @@
-// Module ID: 16075
-// Function ID: 16076
+// Module ID: 16132
+// Function ID: 16133
 // Name: useProfileEditorExitHandling
-// Dependencies: [5, 32, 19, 9438, 14574, 1081, 9430, 6138, 7339, 14581, 5221, 1503, 1502, 9803, 2]
+// Dependencies: [5, 32, 19, 9495, 14631, 1081, 9487, 6195, 7396, 14638, 5278, 1503, 1502, 9860, 2]
 // Exports: default
 
-// Module 16075 (useProfileEditorExitHandling)
+// Module 16132 (useProfileEditorExitHandling)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import Constants from "Constants" /* 6138 */;
-import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7339 */;
-import MainTabsConstants from "MainTabsConstants" /* 9430 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 9803 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14581 */;
+import Constants from "Constants" /* 6195 */;
+import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7396 */;
+import MainTabsConstants from "MainTabsConstants" /* 9487 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 9860 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14638 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 9438 */;
-import WidgetStore from "WidgetStore" /* 14574 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 9495 */;
+import WidgetStore from "WidgetStore" /* 14631 */;
 import size from "module_2" /* 2 */;
 
 let state;

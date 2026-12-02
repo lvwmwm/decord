@@ -1,18 +1,18 @@
-// Module ID: 15219
-// Function ID: 15220
+// Module ID: 15276
+// Function ID: 15277
 // Name: GuildOfficialMessagesStore
-// Dependencies: [4893, 4956, 4915, 4986, 1388, 1071, 6394, 1406, 504, 572, 2]
+// Dependencies: [4950, 5013, 4972, 5043, 1388, 1071, 6451, 1406, 504, 572, 2]
 
-// Module 15219 (GuildOfficialMessagesStore)
+// Module 15276 (GuildOfficialMessagesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6394 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6451 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildMemberStore from "GuildMemberStore" /* 5013 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
@@ -310,7 +310,7 @@ obj = {
             let tmp6 = null != tmp5;
             if (tmp6) {
               if (null == obj[guildId].messages[message.id]) {
-                const tmp24Result = tmp24(6394);
+                const tmp24Result = tmp24(6451);
                 const messageRecord = tmp24Result.createMessageRecord(message);
                 if (null != obj[guildId]) {
                   obj = {};

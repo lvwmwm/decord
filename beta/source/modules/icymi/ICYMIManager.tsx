@@ -1,20 +1,20 @@
-// Module ID: 16000
-// Function ID: 16001
+// Module ID: 16057
+// Function ID: 16058
 // Name: ICYMIManager
-// Dependencies: [8922, 8924, 1088, 2123, 572, 8927, 2]
+// Dependencies: [8979, 8981, 1088, 2123, 572, 8984, 2]
 
-// Module 16000 (ICYMIManager)
+// Module 16057 (ICYMIManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8924 */;
-import ICYMIExperiment from "ICYMIExperiment" /* 8927 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8981 */;
+import ICYMIExperiment from "ICYMIExperiment" /* 8984 */;
 import LifecycleManager from "LifecycleManager" /* 2123 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
 let tmp;
-const WaterwheelsDiscoverExperiment = tmp(8922);
+const WaterwheelsDiscoverExperiment = tmp(8979);
 let closure_3 = null;
 class ICYMIManager extends LifecycleManager {
   _initialize() {
@@ -27,7 +27,7 @@ class ICYMIManager extends LifecycleManager {
   }
   handlePostConnectionOpen() {
     let timeout;
-    const f109675 = () => {
+    const f109885 = () => {
       let timeout;
       const obj = WaterwheelsDiscoverExperiment;
       if (!obj.getWaterwheelsDiscoverEnabled("ICYMIManager")) {
@@ -39,7 +39,7 @@ class ICYMIManager extends LifecycleManager {
         const _clearTimeout = clearTimeout;
         clearTimeout(timeout);
       }
-      timeout = setTimeout(f109675, 15 * require("Durations").Millis.MINUTE);
+      timeout = setTimeout(f109885, 15 * require("Durations").Millis.MINUTE);
     };
     const tmp = require;
     let obj = ICYMIExperiment;
@@ -55,7 +55,7 @@ class ICYMIManager extends LifecycleManager {
         clearTimeout(timeout);
       }
       const _setTimeout = setTimeout;
-      timeout = setTimeout(f109675, 15 * DurationsDefault.Millis.MINUTE);
+      timeout = setTimeout(f109885, 15 * DurationsDefault.Millis.MINUTE);
       const obj5 = ICYMIActionCreatorsDefault;
       const guildChannelScores = obj5.getGuildChannelScores();
       const obj6 = ICYMIActionCreatorsDefault;

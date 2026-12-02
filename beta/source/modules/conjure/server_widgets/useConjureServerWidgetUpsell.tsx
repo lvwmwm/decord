@@ -1,16 +1,16 @@
-// Module ID: 15000
-// Function ID: 15001
+// Module ID: 15057
+// Function ID: 15058
 // Name: useConjureServerWidgetUpsell
-// Dependencies: [32, 19, 4915, 15001, 510, 15002, 504, 7516, 11563, 14672, 2]
+// Dependencies: [32, 19, 4972, 15058, 510, 15059, 504, 7573, 11620, 14729, 2]
 // Exports: useConjureServerWidgetUpsellDetails, useConjureServerWidgetUpsellOffer
 
-// Module 15000 (useConjureServerWidgetUpsell)
+// Module 15057 (useConjureServerWidgetUpsell)
 import Storage3 from "Storage" /* 510 */;
-import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 15002 */;
+import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 15059 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15001 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15058 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -80,7 +80,7 @@ export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   }, items2);
   const obj4 = require("conjureMessageAuthors");
   const messageAuthorUser = obj4.useMessageAuthorUser(stateFromStores1);
-  const tmp5 = applicationId(14672)(userId, applicationId);
+  const tmp5 = applicationId(14729)(userId, applicationId);
   dependencyMap = tmp5;
   [][0] = tmp5;
   let tmp7 = null;

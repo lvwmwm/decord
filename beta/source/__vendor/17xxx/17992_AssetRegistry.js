@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1118 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/guild_role_subscriptions/native/images", width: 327, height: 285, scales: [2, 3], hash: "21d9af173c2aa764d18866600cd204ee", name: "onboarding_v2_upsell", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 24, scales: [2, 3], hash: "93bf6e0b7b72ade378d3edc898276256", name: "ic_wand", type: "png" });

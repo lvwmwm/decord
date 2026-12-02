@@ -1,9 +1,9 @@
-// Module ID: 15238
-// Function ID: 15239
+// Module ID: 15295
+// Function ID: 15296
 // Name: EmailSettingsStore
 // Dependencies: [504, 572, 2]
 
-// Module 15238 (EmailSettingsStore)
+// Module 15295 (EmailSettingsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

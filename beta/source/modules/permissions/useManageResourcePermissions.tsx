@@ -1,17 +1,17 @@
-// Module ID: 8473
-// Function ID: 8474
+// Module ID: 8530
+// Function ID: 8531
 // Name: useManageResourcePermissions
-// Dependencies: [32, 19, 4976, 1388, 8474, 1082, 1083, 4907, 504, 2]
+// Dependencies: [32, 19, 5033, 1388, 8531, 1082, 1083, 4964, 504, 2]
 // Exports: attachChannelPermissions, getManageResourcePermissions, useManageResourcePermissions
 
-// Module 8473 (useManageResourcePermissions)
+// Module 8530 (useManageResourcePermissions)
 import Constants from "Constants" /* 1082 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
 import UserStore from "UserStore" /* 1388 */;
-import PermissionsConstants from "PermissionsConstants" /* 8474 */;
+import PermissionsConstants from "PermissionsConstants" /* 8531 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

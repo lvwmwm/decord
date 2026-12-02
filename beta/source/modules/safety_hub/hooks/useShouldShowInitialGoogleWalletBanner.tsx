@@ -1,15 +1,15 @@
-// Module ID: 16254
-// Function ID: 16255
+// Module ID: 16311
+// Function ID: 16312
 // Name: useShouldShowInitialGoogleWalletBanner
-// Dependencies: [5, 32, 19, 7913, 7887, 504, 1380, 7886, 7918, 1401, 7921, 2]
+// Dependencies: [5, 32, 19, 7970, 7944, 504, 1380, 7943, 7975, 1401, 7978, 2]
 // Exports: useShouldShowInitialGoogleWalletBanner
 
-// Module 16254 (useShouldShowInitialGoogleWalletBanner)
-import SafetyHubConstants from "SafetyHubConstants" /* 7887 */;
+// Module 16311 (useShouldShowInitialGoogleWalletBanner)
+import SafetyHubConstants from "SafetyHubConstants" /* 7944 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 7913 */;
+import SafetyHubStore from "SafetyHubStore" /* 7970 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

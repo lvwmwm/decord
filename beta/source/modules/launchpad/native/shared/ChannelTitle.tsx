@@ -1,14 +1,14 @@
-// Module ID: 19005
-// Function ID: 19006
+// Module ID: 19061
+// Function ID: 19062
 // Name: ChannelTitle
-// Dependencies: [19, 6169, 21, 5044, 575, 19001, 5635, 2]
+// Dependencies: [19, 6226, 21, 5101, 575, 19057, 5692, 2]
 
-// Module 19005 (ChannelTitle)
+// Module 19061 (ChannelTitle)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ReadStateConstants from "ReadStateConstants" /* 6169 */;
+import ReadStateConstants from "ReadStateConstants" /* 6226 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const UnreadSetting = ReadStateConstants.UnreadSetting;

@@ -1,13 +1,13 @@
-// Module ID: 6039
-// Function ID: 6040
+// Module ID: 6096
+// Function ID: 6097
 // Name: VideoQualityStats
-// Dependencies: [32, 5975, 5983, 5828, 2]
+// Dependencies: [32, 6032, 6040, 5885, 2]
 // Exports: parseCodecType
 
-// Module 6039 (VideoQualityStats)
-import TimeUtils from "TimeUtils" /* 5828 */;
-import Histogram from "Histogram" /* 5975 */;
-import SystemResourcesDefault from "SystemResources" /* 5983 */;
+// Module 6096 (VideoQualityStats)
+import TimeUtils from "TimeUtils" /* 5885 */;
+import Histogram from "Histogram" /* 6032 */;
+import SystemResourcesDefault from "SystemResources" /* 6040 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

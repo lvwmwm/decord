@@ -1,28 +1,28 @@
-// Module ID: 14269
-// Function ID: 14270
+// Module ID: 14326
+// Function ID: 14327
 // Name: YouBannerDecorations
-// Dependencies: [19, 17, 2191, 1388, 4890, 1390, 21, 1360, 575, 5044, 14031, 9139, 5076, 4877, 1112, 504, 6163, 9486, 9490, 5051, 671, 2175, 14270, 14271, 9895, 14273, 14275, 9891, 6875, 14276, 14283, 14305, 14307, 9638, 10456, 14285, 5599, 2]
+// Dependencies: [19, 17, 2191, 1388, 4947, 1390, 21, 1360, 575, 5101, 14088, 9196, 5133, 4934, 1112, 504, 6220, 9543, 9547, 5108, 671, 2175, 14327, 14328, 9952, 14330, 14332, 9948, 6932, 14333, 14340, 14362, 14364, 9695, 10513, 14342, 5656, 2]
 // Exports: getFloatingNavBottomMargin, useHasSettingsBadge
 
-// Module 14269 (YouBannerDecorations)
+// Module 14326 (YouBannerDecorations)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import IntlLoaderStore from "IntlLoaderStore" /* 2191 */;
-import dismissible_content from "dismissible_content" /* 4877 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5076 */;
-import QuestTypes from "QuestTypes" /* 6875 */;
-import useTrialOffer from "useTrialOffer" /* 9139 */;
-import QuestUtils from "QuestUtils" /* 9891 */;
-import PromotionsHooks from "PromotionsHooks" /* 14031 */;
-import Tracking from "Tracking" /* 14275 */;
+import dismissible_content from "dismissible_content" /* 4934 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5133 */;
+import QuestTypes from "QuestTypes" /* 6932 */;
+import useTrialOffer from "useTrialOffer" /* 9196 */;
+import QuestUtils from "QuestUtils" /* 9948 */;
+import PromotionsHooks from "PromotionsHooks" /* 14088 */;
+import Tracking from "Tracking" /* 14332 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -182,11 +182,11 @@ const memoResult = react.memo(function YouBannerDecorations(navigateToSettings) 
     let tmp5 = currentUser;
     if (tmp5) {
       const tmpResult = DismissibleContentUnsafeUtils;
-      tmp5 = !tmpResult.UNSAFE_isDismissibleContentDismissed(tmp(4877).DismissibleContent.TRIAL_FOR_ALL_2026_SETTINGS_BADGE);
+      tmp5 = !tmpResult.UNSAFE_isDismissibleContentDismissed(tmp(4934).DismissibleContent.TRIAL_FOR_ALL_2026_SETTINGS_BADGE);
     }
     if (tmp5) {
       const tmpResult2 = DismissibleContentUnsafeUtils;
-      const result1 = tmpResult2.UNSAFE_markDismissibleContentAsDismissed(tmp(4877).DismissibleContent.TRIAL_FOR_ALL_2026_SETTINGS_BADGE);
+      const result1 = tmpResult2.UNSAFE_markDismissibleContentAsDismissed(tmp(4934).DismissibleContent.TRIAL_FOR_ALL_2026_SETTINGS_BADGE);
     }
   }, items2);
   const items4 = [showBadge, dismissBadge];

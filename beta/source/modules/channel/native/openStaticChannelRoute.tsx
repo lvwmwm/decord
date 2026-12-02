@@ -1,21 +1,21 @@
-// Module ID: 12037
-// Function ID: 12038
+// Module ID: 12094
+// Function ID: 12095
 // Name: openStaticChannelRoute
-// Dependencies: [4956, 4950, 4915, 4900, 1071, 7457, 7453, 6131, 12038, 2121, 7605, 5258, 12052, 12061, 1256, 2]
+// Dependencies: [5013, 5007, 4972, 4957, 1071, 7514, 7510, 6188, 12095, 2121, 7662, 5315, 12109, 12118, 1256, 2]
 // Exports: default
 
-// Module 12037 (openStaticChannelRoute)
+// Module 12094 (openStaticChannelRoute)
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import asyncRequire from "asyncRequire" /* 2121 */;
-import ChannelConstants from "ChannelConstants" /* 4900 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
-import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7453 */;
-import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7457 */;
-import safeTransitionToDefault from "safeTransitionTo" /* 7605 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import ChannelConstants from "ChannelConstants" /* 4957 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
+import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7510 */;
+import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7514 */;
+import safeTransitionToDefault from "safeTransitionTo" /* 7662 */;
+import GuildMemberStore from "GuildMemberStore" /* 5013 */;
+import GuildRoleStore from "GuildRoleStore" /* 5007 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -44,14 +44,14 @@ export default function openStaticChannelRoute(arg0) {
         if (features3.has(metroImportDefault.COMMUNITY)) {
           const obj2 = { guildId, defaultTab: GuildOnboardingTab.BROWSE };
           const obj8 = ModalActionCreatorsDefault;
-          obj8.pushLazy(asyncRequire(12038, dependencyMap.paths), obj2, closure_10);
+          obj8.pushLazy(asyncRequire(12095, dependencyMap.paths), obj2, closure_10);
         }
       } else if ("customize" === staticRoute) {
         const features2 = guild.features;
         if (features2.has(metroImportDefault.COMMUNITY)) {
           const obj4 = { guildId, defaultTab: GuildOnboardingTab.CUSTOMIZE };
           const obj6 = ModalActionCreatorsDefault;
-          obj6.pushLazy(asyncRequire(12038, dependencyMap.paths), obj4, closure_10);
+          obj6.pushLazy(asyncRequire(12095, dependencyMap.paths), obj4, closure_10);
         }
       } else {
         if ("home" !== staticRoute) {
@@ -68,7 +68,7 @@ export default function openStaticChannelRoute(arg0) {
                       const _HermesInternal = HermesInternal;
                       ActionSheetActionCreatorsDefault;
                       const obj5 = { role, guildId };
-                      const tmp10 = asyncRequire(12052, dependencyMap.paths);
+                      const tmp10 = asyncRequire(12109, dependencyMap.paths);
                       openLazy(tmp10, "GuildRoleConnectionsConnectAccountsActionSheet-" + role.id, obj5);
                     }
                   }
@@ -76,7 +76,7 @@ export default function openStaticChannelRoute(arg0) {
               }
               const obj7 = { guildId };
               const obj3 = ModalActionCreatorsDefault;
-              obj3.pushLazy(asyncRequire(12061, dependencyMap.paths), obj7);
+              obj3.pushLazy(asyncRequire(12118, dependencyMap.paths), obj7);
             } else {
               const obj = GlobalUtils;
               obj.assertNever(staticRoute);

@@ -1,32 +1,32 @@
-// Module ID: 10832
-// Function ID: 10833
+// Module ID: 10889
+// Function ID: 10890
 // Name: StickersHooks
-// Dependencies: [5, 32, 19, 4915, 5077, 6165, 1388, 6927, 6928, 1071, 504, 10833, 4869, 6780, 8473, 6781, 10365, 1112, 4981, 10815, 10834, 2]
+// Dependencies: [5, 32, 19, 4972, 5134, 6222, 1388, 6984, 6985, 1071, 504, 10890, 4926, 6837, 8530, 6838, 10422, 1112, 5038, 10872, 10891, 2]
 // Exports: useFavoriteStickerIds, useFavoriteStickers, useFetchStickerPack, useFetchStickerPacks, useFilteredStickerPackCategories, useHasSendableSticker, useLatestFrecentStickerIds, useLatestFrecentStickers, useShouldAnimateSticker, useStickerForRenderableSticker, useStickersGrid
 
-// Module 10832 (StickersHooks)
+// Module 10889 (StickersHooks)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import StickersUtils from "StickersUtils" /* 6780 */;
-import StickersTypes from "StickersTypes" /* 6781 */;
-import FrecencyUserSettingsHooks from "FrecencyUserSettingsHooks" /* 10815 */;
-import StickersActionCreators from "StickersActionCreators" /* 10833 */;
+import UserSettings from "UserSettings" /* 4926 */;
+import StickersUtils from "StickersUtils" /* 6837 */;
+import StickersTypes from "StickersTypes" /* 6838 */;
+import FrecencyUserSettingsHooks from "FrecencyUserSettingsHooks" /* 10872 */;
+import StickersActionCreators from "StickersActionCreators" /* 10890 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
-import SortedGuildStore from "SortedGuildStore" /* 6165 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
+import SortedGuildStore from "SortedGuildStore" /* 6222 */;
 import UserStore from "UserStore" /* 1388 */;
-import StickersPersistedStore from "StickersPersistedStore" /* 6927 */;
-import StickersStore from "StickersStore" /* 6928 */;
+import StickersPersistedStore from "StickersPersistedStore" /* 6984 */;
+import StickersStore from "StickersStore" /* 6985 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, c1, dependencyMap, flattenedGuildIds, rowCount, rowIndex, visibleRowIndex;
 
-const f98586 = () => {
+const f98796 = () => {
   const obj = pack_id(dependencyMap[11]);
   const stickerPacks = obj.fetchStickerPacks();
 };
@@ -208,7 +208,7 @@ let result = size.fileFinishedImporting("modules/stickers/StickersHooks.tsx");
 
 export function useFetchStickerPack(pack_id) {
   _require = pack_id;
-  const effect = react.useEffect(f98586, []);
+  const effect = react.useEffect(f98796, []);
   let obj = require("get initialized");
   const items = [StickersStore];
   const stateFromStores = obj.useStateFromStores(items, () => StickersStore.hasLoadedStickerPacks);
@@ -394,7 +394,7 @@ export function useHasSendableSticker() {
   return true;
 }
 export function useFetchStickerPacks() {
-  const effect = react.useEffect(f98586, []);
+  const effect = react.useEffect(f98796, []);
 }
 export function useFavoriteStickerIds() {
   const obj = FrecencyUserSettingsHooks;
@@ -410,7 +410,7 @@ export function useFavoriteStickerIds() {
 }
 export function useFavoriteStickers() {
   let stickerIds;
-  const obj = stickerIds(10815);
+  const obj = stickerIds(10872);
   const favoriteStickers = obj.useFrecencySettings().favoriteStickers;
   const tmp = stickerIds;
   stickerIds = undefined;
@@ -470,7 +470,7 @@ export function useLatestFrecentStickerIds() {
 }
 export function useLatestFrecentStickers() {
   let keys1;
-  const obj = keys1(10815);
+  const obj = keys1(10872);
   const frecencySettings = obj.useFrecencySettings();
   const tmp = keys1;
   keys1 = closure_13;
@@ -529,7 +529,7 @@ export function useStickerForRenderableSticker(renderableSticker, arg1) {
   let obj3 = require("StickersUtils");
   let isGuildStickerResult = obj3.isGuildSticker(renderableSticker);
   if (!isGuildStickerResult) {
-    const tmpResult = tmp(6780);
+    const tmpResult = tmp(6837);
     isGuildStickerResult = tmpResult.isStandardSticker(renderableSticker);
   }
   obj4 = { hasFetched: tmp7, isReturnable: isGuildStickerResult, renderableSticker, shouldFetch: first, stickersStoreDefinition: stateFromStores };

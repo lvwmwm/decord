@@ -1,18 +1,18 @@
-// Module ID: 11454
-// Function ID: 11455
+// Module ID: 11511
+// Function ID: 11512
 // Name: ConjureRemix
-// Dependencies: [5, 4915, 7694, 6936, 7603, 572, 1112, 4246, 7675, 11455, 10072, 7668, 2]
+// Dependencies: [5, 4972, 7751, 6993, 7660, 572, 1112, 4284, 7732, 11512, 10129, 7725, 2]
 // Exports: conjureCopyChangesType, createConjureRemix, isConjureRemixCreating, isValidCopyName
 
-// Module 11454 (ConjureRemix)
-import _modDef4246 from "module_4246" /* 4246 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7668 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7675 */;
-import conjureRemixConnection from "conjureRemixConnection" /* 11455 */;
+// Module 11511 (ConjureRemix)
+import _modDef4284 from "module_4284" /* 4284 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 6993 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7725 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7732 */;
+import conjureRemixConnection from "conjureRemixConnection" /* 11512 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore_mod from "GuildStore" /* 4915 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7694 */;
+import GuildStore_mod from "GuildStore" /* 4972 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7751 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ function startRemix(id, guildId, arg2, arg3) {
   let name;
   let obj4;
   let shareTicket;
-  const f128449 = () => "rejected";
+  const f128685 = () => "rejected";
   ({ name, copy } = arg2);
   ({ preloadPreview: importDefault, shareTicket, onReserved: dependencyMap } = arg3);
   GuildStore = undefined;
@@ -43,7 +43,7 @@ function startRemix(id, guildId, arg2, arg3) {
     if (metroRequire == null) {
       const obj = conjureRemixConnection;
       const acceptRemixResult = obj.acceptRemix(c4, comma, copy);
-      metroRequire = acceptRemixResult.catch(f128449);
+      metroRequire = acceptRemixResult.catch(f128685);
     }
     return metroRequire;
   }
@@ -166,8 +166,8 @@ function startRemix(id, guildId, arg2, arg3) {
   let tmp = copy;
   const tmp2 = dependencyMap;
   const intl = copy(1112).intl;
-  let closure_3 = intl.string(_modDef4246.Cn8H0Y);
-  let tmp3 = copy(7675);
+  let closure_3 = intl.string(_modDef4284.Cn8H0Y);
+  let tmp3 = copy(7732);
   let tmp4;
   const mintRemixTicket = tmp3.mintRemixTicket;
   id = id.id;
@@ -191,7 +191,7 @@ function startRemix(id, guildId, arg2, arg3) {
     let tmp9 = null;
     if (null != guild) {
       tmp9 = null;
-      const tmpResult = tmp(7603);
+      const tmpResult = tmp(7660);
       if (tmpResult.canStartConjureProject(guild, "ConjureRemix")) {
         tmp9 = guildId;
       }
@@ -199,7 +199,7 @@ function startRemix(id, guildId, arg2, arg3) {
     tmp6 = tmp9;
   }
   closure_11 = tmp6;
-  const tmpResult3 = tmp(10072);
+  const tmpResult3 = tmp(10129);
   nonce = tmpResult3.createNonce();
   let result = map.set(nonce, (id, ws_ticket) => {
     map.delete(nonce);
@@ -211,15 +211,15 @@ function startRemix(id, guildId, arg2, arg3) {
     if (metroRequire == null) {
       const tmp3Result = conjureRemixConnection;
       const acceptRemixResult = tmp3Result.acceptRemix(c4, id, copy);
-      metroRequire = acceptRemixResult.catch(f128449);
+      metroRequire = acceptRemixResult.catch(f128685);
     }
     if (dependencyMap != null) {
       tmp9(id, guildId);
     }
   });
   let obj2 = { name, remix_source_project_id: id.id, remix_share_ticket: shareTicket, nonce };
-  const createRemix = tmp(7668).createRemix;
-  tmp(7668);
+  const createRemix = tmp(7725).createRemix;
+  tmp(7725);
   if (null != tmp6) {
     let obj3 = { guild_id: tmp6 };
     obj4 = obj3;
@@ -248,7 +248,7 @@ function startRemix(id, guildId, arg2, arg3) {
     if (metroRequire == null) {
       const obj2 = conjureRemixConnection;
       const acceptRemixResult = obj2.acceptRemix(c4, id, copy);
-      metroRequire = acceptRemixResult.catch(f128449);
+      metroRequire = acceptRemixResult.catch(f128685);
     }
     return id;
   }, () => {

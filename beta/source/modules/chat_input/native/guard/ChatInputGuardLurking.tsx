@@ -1,21 +1,21 @@
-// Module ID: 13449
-// Function ID: 13450
+// Module ID: 13506
+// Function ID: 13507
 // Name: ChatInputGuardLurking
-// Dependencies: [19, 4977, 4893, 12970, 1071, 21, 504, 1098, 6014, 11768, 10442, 1196, 8936, 6992, 6996, 13441, 1112, 2]
+// Dependencies: [19, 5034, 4950, 13027, 1071, 21, 504, 1098, 6071, 11825, 10499, 1196, 8993, 7049, 7053, 13498, 1112, 2]
 
-// Module 13449 (ChatInputGuardLurking)
+// Module 13506 (ChatInputGuardLurking)
 import Fragment from "Fragment" /* 21 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
-import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6996 */;
-import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 8936 */;
-import HubProgressActionCreators from "HubProgressActionCreators" /* 10442 */;
-import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 11768 */;
-import ChatInputConstants from "ChatInputConstants" /* 12970 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6071 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 7049 */;
+import JoinGuildRefusedError from "JoinGuildRefusedError" /* 7053 */;
+import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 8993 */;
+import HubProgressActionCreators from "HubProgressActionCreators" /* 10499 */;
+import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 11825 */;
+import ChatInputConstants from "ChatInputConstants" /* 13027 */;
 import react from "react" /* 19 */;
-import LurkingStore from "LurkingStore" /* 4977 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import LurkingStore from "LurkingStore" /* 5034 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -99,7 +99,7 @@ const memoResult = react.memo(function ChatInputGuardLurking(channel) {
     type = lurkingSource.type;
   }
   if (type === constants2.DIRECTORY_ENTRY) {
-    guildId(13441);
+    guildId(13498);
     const intl9 = tmp2(1112).intl;
     const intl10 = tmp2(1112).intl;
     const intl11 = tmp2(1112).intl;
@@ -107,7 +107,7 @@ const memoResult = react.memo(function ChatInputGuardLurking(channel) {
   } else {
     let obj9;
     const tmp15 = jsx;
-    const tmp17 = guildId(13441);
+    const tmp17 = guildId(13498);
     if (null != channel.pendingGameProfileReturn) {
       let obj3 = { type: "button-action", message: intl6.string(tmp2(1112).t.G42YmG), buttonSecondaryText: intl7.string(tmp2(1112).t.DjifDP), buttonSecondaryOnPress: null, buttonSecondaryLoading: null, buttonPrimaryText: intl8.string(tmp2(1112).t.RLch70), buttonPrimaryOnPress: callback2 };
       intl6 = tmp2(1112).intl;

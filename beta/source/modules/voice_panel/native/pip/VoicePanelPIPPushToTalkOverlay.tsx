@@ -1,25 +1,25 @@
-// Module ID: 19574
-// Function ID: 19575
+// Module ID: 19630
+// Function ID: 19631
 // Name: VoicePanelPIPPushToTalkOverlay
-// Dependencies: [32, 19, 17, 2133, 11792, 21, 1655, 7056, 1187, 5044, 575, 10290, 11801, 11791, 5645, 19410, 5304, 1708, 19575, 2]
+// Dependencies: [32, 19, 17, 2133, 11849, 21, 1655, 7113, 1187, 5101, 575, 10347, 11858, 11848, 5702, 19466, 5361, 1708, 19631, 2]
 // Exports: default
 
-// Module 19574 (VoicePanelPIPPushToTalkOverlay)
+// Module 19630 (VoicePanelPIPPushToTalkOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
 import _mod1655 from "module_1655" /* 1655 */;
 import _mod1708 from "module_1708" /* 1708 */;
-import spring_spring from "spring/spring" /* 5645 */;
-import NativeViewDefault from "NativeView" /* 7056 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11792 */;
-import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11801 */;
+import spring_spring from "spring/spring" /* 5702 */;
+import NativeViewDefault from "NativeView" /* 7113 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11848 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11849 */;
+import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11858 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2133 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 const module_1655_mod = _mod1655;
@@ -32,9 +32,9 @@ let obj2;
 let size;
 let tmp;
 let tmp4;
-const LegacyBaseButton = tmp(5304);
-const VoicePanelPIPUtils = tmp(19410);
-const AssetRegistryDefault = tmp4(19575);
+const LegacyBaseButton = tmp(5361);
+const VoicePanelPIPUtils = tmp(19466);
+const AssetRegistryDefault = tmp4(19631);
 const StyleSheet = react_native.StyleSheet;
 const PUSH_TO_TALK_PIP_PHYSICS = VoicePanelConstants.PUSH_TO_TALK_PIP_PHYSICS;
 ({ jsx: metroImportDefault, Fragment: metroImportAll, jsxs: c9 } = Fragment);

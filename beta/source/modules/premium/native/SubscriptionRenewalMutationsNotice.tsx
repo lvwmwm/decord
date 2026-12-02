@@ -1,20 +1,20 @@
-// Module ID: 9358
-// Function ID: 9359
+// Module ID: 9415
+// Function ID: 9416
 // Name: SubscriptionRenewalMutationsNotice
-// Dependencies: [19, 17, 2172, 21, 5044, 575, 6869, 1187, 1112, 2175, 2]
+// Dependencies: [19, 17, 2172, 21, 5101, 575, 6926, 1187, 1112, 2175, 2]
 // Exports: default
 
-// Module 9358 (SubscriptionRenewalMutationsNotice)
+// Module 9415 (SubscriptionRenewalMutationsNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
 import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2172 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
-import LegacyTokens from "LegacyTokens" /* 6869 */;
+import LegacyTokens from "LegacyTokens" /* 6926 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

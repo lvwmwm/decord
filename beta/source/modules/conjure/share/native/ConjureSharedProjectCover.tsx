@@ -1,18 +1,18 @@
-// Module ID: 12388
-// Function ID: 12389
+// Module ID: 12445
+// Function ID: 12446
 // Name: ConjureSharedProjectCover
-// Dependencies: [19, 17, 21, 5044, 575, 5731, 11566, 5642, 7799, 1112, 4246, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5788, 11623, 5699, 7856, 1112, 4284, 2]
 // Exports: default
 
-// Module 12388 (ConjureSharedProjectCover)
+// Module 12445 (ConjureSharedProjectCover)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 11566 */;
+import components_Button_Button from "components/Button/Button" /* 5699 */;
+import FastImageDefault from "FastImage" /* 5788 */;
+import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 11623 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -66,13 +66,13 @@ export default function ConjureSharedProjectCover(onPress) {
       let tmp6Result;
       const Button = components_Button_Button.Button;
       if ("launch" === action) {
-        tmp6Result = tmp6(tmp16(7799).PlayIcon, {});
+        tmp6Result = tmp6(tmp16(7856).PlayIcon, {});
       }
       const obj5 = { variant: "primary-overlay", size: "md", icon: tmp6Result, text: stringResult, loading: launching, onPress };
       const intl = tmp16(1112).intl;
       const string = intl.string;
       if ("launch" === action) {
-        stringResult = string(tmp10(4246)["1cF7L4"]);
+        stringResult = string(tmp10(4284)["1cF7L4"]);
       } else {
         stringResult = string(tmp16(1112).t["3xjX0U"]);
       }

@@ -1,18 +1,18 @@
-// Module ID: 17812
-// Function ID: 17813
+// Module ID: 17868
+// Function ID: 17869
 // Name: useActiveChannels
-// Dependencies: [4897, 4893, 4976, 6168, 15208, 1071, 4900, 1256, 2]
+// Dependencies: [4954, 4950, 5033, 6225, 15265, 1071, 4957, 1256, 2]
 // Exports: getActiveTextChannels
 
-// Module 17812 (useActiveChannels)
+// Module 17868 (useActiveChannels)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import ChannelRecord from "ChannelRecord" /* 4897 */;
-import ChannelConstants from "ChannelConstants" /* 4900 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
-import ActiveChannelsStore from "ActiveChannelsStore" /* 15208 */;
+import ChannelRecord from "ChannelRecord" /* 4954 */;
+import ChannelConstants from "ChannelConstants" /* 4957 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;
+import ActiveChannelsStore from "ActiveChannelsStore" /* 15265 */;
 import size from "module_2" /* 2 */;
 
 let set;

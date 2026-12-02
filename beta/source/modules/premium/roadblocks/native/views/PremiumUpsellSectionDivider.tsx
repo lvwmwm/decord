@@ -1,19 +1,19 @@
-// Module ID: 9728
-// Function ID: 9729
+// Module ID: 9785
+// Function ID: 9786
 // Name: PremiumUpsellSectionDivider
-// Dependencies: [19, 17, 9127, 21, 5044, 575, 9729, 5599, 1091, 7162, 2]
+// Dependencies: [19, 17, 9184, 21, 5101, 575, 9786, 5656, 1091, 7219, 2]
 // Exports: default
 
-// Module 9728 (PremiumUpsellSectionDivider)
+// Module 9785 (PremiumUpsellSectionDivider)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import LinearGradientDefault from "LinearGradient" /* 5599 */;
-import ColorConstants from "ColorConstants" /* 9127 */;
-import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 9729 */;
+import LinearGradientDefault from "LinearGradient" /* 5656 */;
+import ColorConstants from "ColorConstants" /* 9184 */;
+import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 9786 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj;
@@ -92,7 +92,7 @@ export default function PremiumUpsellSectionDivider(arg0) {
     obj5 = { style: tmp.lockGradient, start: ConstantsIOS.HorizontalGradient.START, end: ConstantsIOS.HorizontalGradient.END, colors: useTier0UpsellContent ? tmp9.PREMIUM_TIER_0 : tmp9.PREMIUM_TIER_2_TRI_COLOR, children: metroRequire(LockIcon, obj6) };
     tmp7Result = LinearGradientDefault;
     obj6 = { color: nativeDefault.colors.WHITE, style: tmp.lock };
-    LockIcon = tmp5(7162).LockIcon;
+    LockIcon = tmp5(7219).LockIcon;
     tmp4Result = tmp4(tmp3, obj4);
   }
   items[2] = tmp4Result;

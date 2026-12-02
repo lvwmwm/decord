@@ -1,20 +1,20 @@
-// Module ID: 18919
-// Function ID: 18920
+// Module ID: 18975
+// Function ID: 18976
 // Name: ConjureDebugLogsTab
-// Dependencies: [32, 19, 17, 7700, 21, 5044, 575, 18920, 9818, 7559, 5635, 18913, 1112, 4246, 6153, 6146, 1630, 504, 8618, 18921, 8619, 7407, 18923, 18924, 7483, 2]
+// Dependencies: [32, 19, 17, 7757, 21, 5101, 575, 18976, 9875, 7616, 5692, 18969, 1112, 4284, 6210, 6203, 1630, 504, 8675, 18977, 8676, 7464, 18979, 18980, 7540, 2]
 // Exports: default
 
-// Module 18919 (ConjureDebugLogsTab)
+// Module 18975 (ConjureDebugLogsTab)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import ConjureDebugJson from "ConjureDebugJson" /* 18920 */;
-import ConjureDebugLabels from "ConjureDebugLabels" /* 18921 */;
+import _modDef4284 from "module_4284" /* 4284 */;
+import ConjureDebugJson from "ConjureDebugJson" /* 18976 */;
+import ConjureDebugLabels from "ConjureDebugLabels" /* 18977 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureDebugLogStore from "ConjureDebugLogStore" /* 7700 */;
+import ConjureDebugLogStore from "ConjureDebugLogStore" /* 7757 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let item, set;
@@ -68,16 +68,16 @@ let closure_11 = react.memo(function LogRow(entry) {
     str = "text-feedback-critical";
   }
   if (expanded) {
-    ChevronSmallRightIcon = tmp3(9818).ChevronSmallDownIcon;
+    ChevronSmallRightIcon = tmp3(9875).ChevronSmallDownIcon;
     tmp6 = tmp3;
   } else {
-    ChevronSmallRightIcon = tmp3(7559).ChevronSmallRightIcon;
+    ChevronSmallRightIcon = tmp3(7616).ChevronSmallRightIcon;
     tmp6 = tmp3;
   }
   let obj = { style: tmp.row, children: items2 };
   const obj2 = { style: tmp.rowHead, children: items1 };
-  const Text = tmp6(5635).Text;
-  const tmp6Result = tmp6(18913);
+  const Text = tmp6(5692).Text;
+  const tmp6Result = tmp6(18969);
   let ts = tmp6Result.formatClockTime(entry.ts);
   if (ts == null) {
     ts = entry.ts;
@@ -85,7 +85,7 @@ let closure_11 = react.memo(function LogRow(entry) {
   items1 = [closure_7(Text, { variant: "body-xs/normal", color: "text-subtle", children: ts }), , , ];
   const level = entry.level;
   let str2 = "text-feedback-critical";
-  const Text2 = tmp6(5635).Text;
+  const Text2 = tmp6(5692).Text;
   if ("error" !== level) {
     let str3 = "text-muted";
     if ("warn" === level) {
@@ -100,14 +100,14 @@ let closure_11 = react.memo(function LogRow(entry) {
     tmp9Result = null;
     if (null != entry.source) {
       const obj4 = { variant: "footnote/semibold", color: "text-subtle", style: tmp.badge, children: entry.source };
-      tmp9Result = tmp9(tmp6(5635).Text, obj4);
+      tmp9Result = tmp9(tmp6(5692).Text, obj4);
     }
   }
   items1[2] = tmp9Result;
   let tmp9Result4 = null;
   if (null != entry.kind) {
-    const obj5 = { variant: "footnote/semibold", color: "text-feedback-critical", style: tmp.badge, children: intl.string(_modDef4246.TrC9c8) };
-    const Text3 = tmp6(5635).Text;
+    const obj5 = { variant: "footnote/semibold", color: "text-feedback-critical", style: tmp.badge, children: intl.string(_modDef4284.TrC9c8) };
+    const Text3 = tmp6(5692).Text;
     intl = tmp6(1112).intl;
     tmp9Result4 = tmp9(Text3, obj5);
   }
@@ -119,32 +119,32 @@ let closure_11 = react.memo(function LogRow(entry) {
     const tmp14 = closure_9;
     if ("" !== memo.prefix) {
       const obj6 = { variant: "body-xs/normal", color: str, selectable: true, children: memo.prefix };
-      tmp9Result5 = tmp9(tmp6(5635).Text, obj6);
+      tmp9Result5 = tmp9(tmp6(5692).Text, obj6);
     }
     const items3 = [tmp9Result5, , ];
     const obj7 = {
       style: tmp.jsonToggle,
       accessibilityRole: "button",
       accessibilityState: obj8,
-      accessibilityLabel: intl2.string(_modDef4246["9CTzyV"]),
+      accessibilityLabel: intl2.string(_modDef4284["9CTzyV"]),
       onPress() {
           return dependencyMap(importDefault);
         },
       children: items4
     };
     obj8 = { expanded };
-    const PressableOpacity = tmp6(6153).PressableOpacity;
+    const PressableOpacity = tmp6(6210).PressableOpacity;
     intl2 = tmp6(1112).intl;
     const obj9 = { size: "xs", color: nativeDefault.colors.TEXT_MUTED };
     items4 = [closure_7(ChevronSmallRightIcon, obj9), ];
     const items5 = [memo.marker, " ", ];
-    const Text4 = tmp6(5635).Text;
+    const Text4 = tmp6(5692).Text;
     const intl3 = tmp6(1112).intl;
     const formatToPlainString = intl3.formatToPlainString;
     if ("[\u2026]" === memo.marker) {
-      kUhyUv = tmp16(4246).kUhyUv;
+      kUhyUv = tmp16(4284).kUhyUv;
     } else {
-      kUhyUv = tmp16(4246)["N+fphl"];
+      kUhyUv = tmp16(4284)["N+fphl"];
     }
     const obj10 = { variant: "body-xs/medium", color: "text-muted", children: items5 };
     const obj11 = { count: memo.size };
@@ -153,8 +153,8 @@ let closure_11 = react.memo(function LogRow(entry) {
     items3[1] = closure_8(PressableOpacity, obj7);
     let tmp9Result6 = null;
     if (expanded) {
-      const obj12 = { variant: "primary", children: closure_7(tmp6(5635).Text, obj13) };
-      const Card = tmp6(6146).Card;
+      const obj12 = { variant: "primary", children: closure_7(tmp6(5692).Text, obj13) };
+      const Card = tmp6(6203).Card;
       obj13 = { variant: "body-xs/normal", color: str, selectable: true, children: memo.pretty };
       tmp9Result6 = tmp9(Card, obj12);
     }
@@ -163,7 +163,7 @@ let closure_11 = react.memo(function LogRow(entry) {
     tmp9Result7 = tmp7(tmp14, obj14);
   } else {
     const obj15 = { variant: "body-xs/normal", color: str, selectable: true, children: entry.message };
-    tmp9Result7 = tmp9(tmp6(5635).Text, obj15);
+    tmp9Result7 = tmp9(tmp6(5692).Text, obj15);
   }
   items2[1] = tmp9Result7;
   return closure_8(View, obj);

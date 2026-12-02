@@ -1,10 +1,10 @@
-// Module ID: 6329
-// Function ID: 6330
+// Module ID: 6386
+// Function ID: 6387
 // Name: CollectiblesDebugStore
 // Dependencies: [560, 2]
 // Exports: addDebugLog
 
-// Module 6329 (CollectiblesDebugStore)
+// Module 6386 (CollectiblesDebugStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// Module ID: 18272
-// Function ID: 18273
+// Module ID: 18328
+// Function ID: 18329
 // Name: NotificationCenterActionSheet
-// Dependencies: [19, 6978, 1071, 21, 504, 18273, 5258, 11723, 9609, 8110, 7547, 7508, 1112, 7549, 7157, 13403, 8599, 18274, 11736, 11724, 5753, 9622, 10456, 2]
+// Dependencies: [19, 7035, 1071, 21, 504, 18329, 5315, 11780, 9666, 8167, 7604, 7565, 1112, 7606, 7214, 13460, 8656, 18330, 11793, 11781, 5810, 9679, 10513, 2]
 // Exports: default
 
-// Module 18272 (NotificationCenterActionSheet)
+// Module 18328 (NotificationCenterActionSheet)
 import Constants from "Constants" /* 1071 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 11724 */;
-import MentionActionCreatorsDefault from "MentionActionCreators" /* 18273 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 11781 */;
+import MentionActionCreatorsDefault from "MentionActionCreators" /* 18329 */;
 import react_mod from "react" /* 19 */;
-import RecentMentionsStore from "RecentMentionsStore" /* 6978 */;
+import RecentMentionsStore from "RecentMentionsStore" /* 7035 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -84,12 +84,12 @@ export default function NotificationCenterActionSheet() {
     obj2.openUserSettings(obj3);
   }, []);
   let obj2 = { showGradient: true, header: closure_6(BottomSheetTitleHeader, obj3), children: items3 };
-  const ActionSheet = roleFilter(7547).ActionSheet;
+  const ActionSheet = roleFilter(7604).ActionSheet;
   obj3 = { title: intl.string(roleFilter(1112).t.HcoRu0) };
-  BottomSheetTitleHeader = roleFilter(7508).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = roleFilter(7565).BottomSheetTitleHeader;
   intl = roleFilter(1112).intl;
   const obj4 = { hasIcons: true, children: items2 };
-  const Group = roleFilter(7549).ActionSheetRow.Group;
+  const Group = roleFilter(7606).ActionSheetRow.Group;
   const obj5 = {
     onValueChange() {
       const obj = { roleFilter: !roleFilter };
@@ -99,10 +99,10 @@ export default function NotificationCenterActionSheet() {
     label: intl2.string(roleFilter(1112).t.asInft),
     icon: closure_6(Icon, obj6)
   };
-  const ActionSheetSwitchRow = roleFilter(7549).ActionSheetSwitchRow;
+  const ActionSheetSwitchRow = roleFilter(7606).ActionSheetSwitchRow;
   intl2 = roleFilter(1112).intl;
-  obj6 = { IconComponent: roleFilter(7157).AtIcon, source: everyoneFilter(13403) };
-  Icon = roleFilter(7549).ActionSheetRow.Icon;
+  obj6 = { IconComponent: roleFilter(7214).AtIcon, source: everyoneFilter(13460) };
+  Icon = roleFilter(7606).ActionSheetRow.Icon;
   items2 = [closure_6(ActionSheetSwitchRow, obj5), ];
   const obj7 = {
     onValueChange() {
@@ -114,15 +114,15 @@ export default function NotificationCenterActionSheet() {
     subLabel: intl4.string(roleFilter(1112).t.jYgZa4),
     icon: closure_6(Icon2, obj8)
   };
-  const ActionSheetSwitchRow2 = roleFilter(7549).ActionSheetSwitchRow;
+  const ActionSheetSwitchRow2 = roleFilter(7606).ActionSheetSwitchRow;
   intl3 = roleFilter(1112).intl;
   intl4 = roleFilter(1112).intl;
-  obj8 = { IconComponent: roleFilter(8599).BellIcon, source: everyoneFilter(18274) };
-  Icon2 = roleFilter(7549).ActionSheetRow.Icon;
+  obj8 = { IconComponent: roleFilter(8656).BellIcon, source: everyoneFilter(18330) };
+  Icon2 = roleFilter(7606).ActionSheetRow.Icon;
   items2[1] = closure_6(ActionSheetSwitchRow2, obj7);
   items3 = [closure_7(Group, obj4), ];
   const obj9 = { hasIcons: true, children: items4 };
-  const Group2 = roleFilter(7549).ActionSheetRow.Group;
+  const Group2 = roleFilter(7606).ActionSheetRow.Group;
   const obj10 = {
     icon: closure_6(Icon3, obj11),
     label: intl5.string(roleFilter(1112).t["2pAkDA"]),
@@ -131,9 +131,9 @@ export default function NotificationCenterActionSheet() {
     },
     arrow: true
   };
-  const ActionSheetRow = roleFilter(7549).ActionSheetRow;
-  obj11 = { IconComponent: roleFilter(11736).BookmarkIcon };
-  Icon3 = roleFilter(7549).ActionSheetRow.Icon;
+  const ActionSheetRow = roleFilter(7606).ActionSheetRow;
+  obj11 = { IconComponent: roleFilter(11793).BookmarkIcon };
+  Icon3 = roleFilter(7606).ActionSheetRow.Icon;
   intl5 = roleFilter(1112).intl;
   items4 = [closure_6(ActionSheetRow, obj10, "bookmarks"), , , ];
   const obj12 = {
@@ -144,21 +144,21 @@ export default function NotificationCenterActionSheet() {
     },
     arrow: true
   };
-  const ActionSheetRow2 = roleFilter(7549).ActionSheetRow;
-  obj13 = { IconComponent: roleFilter(5753).ClockIcon };
-  Icon4 = roleFilter(7549).ActionSheetRow.Icon;
+  const ActionSheetRow2 = roleFilter(7606).ActionSheetRow;
+  obj13 = { IconComponent: roleFilter(5810).ClockIcon };
+  Icon4 = roleFilter(7606).ActionSheetRow.Icon;
   intl6 = roleFilter(1112).intl;
   items4[1] = closure_6(ActionSheetRow2, obj12, "reminders");
   const obj14 = { icon: closure_6(Icon5, obj15), label: intl7.string(roleFilter(1112).t.SZVs3K), onPress: callback, arrow: true };
-  const ActionSheetRow3 = roleFilter(7549).ActionSheetRow;
-  obj15 = { IconComponent: roleFilter(9622).CalendarPlusIcon };
-  Icon5 = roleFilter(7549).ActionSheetRow.Icon;
+  const ActionSheetRow3 = roleFilter(7606).ActionSheetRow;
+  obj15 = { IconComponent: roleFilter(9679).CalendarPlusIcon };
+  Icon5 = roleFilter(7606).ActionSheetRow.Icon;
   intl7 = roleFilter(1112).intl;
   items4[2] = closure_6(ActionSheetRow3, obj14, "scheduled-messages");
   const obj16 = { icon: closure_6(Icon6, obj17), label: intl8.string(roleFilter(1112).t.h850Ss), onPress: callback1, arrow: true };
-  const ActionSheetRow4 = roleFilter(7549).ActionSheetRow;
-  obj17 = { IconComponent: roleFilter(10456).SettingsIcon };
-  Icon6 = roleFilter(7549).ActionSheetRow.Icon;
+  const ActionSheetRow4 = roleFilter(7606).ActionSheetRow;
+  obj17 = { IconComponent: roleFilter(10513).SettingsIcon };
+  Icon6 = roleFilter(7606).ActionSheetRow.Icon;
   intl8 = roleFilter(1112).intl;
   items4[3] = closure_6(ActionSheetRow4, obj16, "settings");
   items3[1] = closure_7(Group2, obj9);

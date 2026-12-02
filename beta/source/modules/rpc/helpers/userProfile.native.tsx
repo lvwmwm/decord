@@ -1,13 +1,13 @@
-// Module ID: 15934
-// Function ID: 15935
+// Module ID: 15991
+// Function ID: 15992
 // Name: userProfile
-// Dependencies: [5, 5259, 1388, 6134, 6135, 2]
+// Dependencies: [5, 5316, 1388, 6191, 6192, 2]
 // Exports: isAnyUserProfileOpen, openUserProfile
 
-// Module 15934 (userProfile)
-import showUserProfileActionSheet from "showUserProfileActionSheet" /* 6134 */;
+// Module 15991 (userProfile)
+import showUserProfileActionSheet from "showUserProfileActionSheet" /* 6191 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5259 */;
+import ActionSheetStore from "ActionSheetStore" /* 5316 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 

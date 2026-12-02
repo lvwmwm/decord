@@ -1,10 +1,10 @@
-// Module ID: 16468
-// Function ID: 16469
+// Module ID: 16525
+// Function ID: 16526
 // Name: ConnectionsTracking
 // Dependencies: [1071, 1257, 2]
 // Exports: trackEmptyStateCardClicked
 
-// Module 16468 (ConnectionsTracking)
+// Module 16525 (ConnectionsTracking)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import size from "module_2" /* 2 */;

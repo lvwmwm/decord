@@ -1,9 +1,9 @@
-// Module ID: 12488
-// Function ID: 12489
+// Module ID: 12545
+// Function ID: 12546
 // Name: WelcomeCTAConstants
 // Dependencies: [2]
 
-// Module 12488 (WelcomeCTAConstants)
+// Module 12545 (WelcomeCTAConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/welcome_cta/WelcomeCTAConstants.tsx");

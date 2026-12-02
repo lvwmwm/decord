@@ -1,19 +1,19 @@
-// Module ID: 8571
-// Function ID: 8572
+// Module ID: 8628
+// Function ID: 8629
 // Name: AddModerators
-// Dependencies: [32, 19, 17, 4915, 7843, 21, 5044, 575, 1502, 38, 8526, 6810, 2119, 1112, 7192, 7752, 5635, 7942, 8572, 4901, 2]
+// Dependencies: [32, 19, 17, 4972, 7900, 21, 5101, 575, 1502, 38, 8583, 6867, 2119, 1112, 7249, 7809, 5692, 7999, 8629, 4958, 2]
 // Exports: default
 
-// Module 8571 (AddModerators)
+// Module 8628 (AddModerators)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import HeaderActionButton from "HeaderActionButton" /* 7752 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7843 */;
+import HeaderActionButton from "HeaderActionButton" /* 7809 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7900 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let navigation, row;

@@ -1,10 +1,10 @@
-// Module ID: 14459
-// Function ID: 14460
+// Module ID: 14516
+// Function ID: 14517
 // Name: utils
 // Dependencies: [1071, 1406, 2]
 // Exports: isContentInventoryFallbackEmbed
 
-// Module 14459 (utils)
+// Module 14516 (utils)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
 import size from "module_2" /* 2 */;

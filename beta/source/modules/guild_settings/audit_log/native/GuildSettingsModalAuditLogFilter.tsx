@@ -1,26 +1,26 @@
-// Module ID: 19990
-// Function ID: 19991
+// Module ID: 20047
+// Function ID: 20048
 // Name: GuildSettingsModalAuditLogFilter
-// Dependencies: [32, 19, 17, 1388, 19986, 1071, 21, 5044, 575, 1112, 5100, 19988, 5106, 11438, 7255, 1630, 1502, 6989, 19991, 1187, 10548, 19992, 7254, 7407, 11606, 7483, 5618, 2]
+// Dependencies: [32, 19, 17, 1388, 20043, 1071, 21, 5101, 575, 1112, 5157, 20045, 5163, 11495, 7312, 1630, 1502, 7046, 20048, 1187, 10605, 20049, 7311, 7464, 11663, 7540, 5675, 2]
 // Exports: createAuditLogFilterActionData, createAuditLogFilterUserData, default
 
-// Module 19990 (GuildSettingsModalAuditLogFilter)
+// Module 20047 (GuildSettingsModalAuditLogFilter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1112 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import react_native2 from "react-native" /* 5106 */;
-import FormRadio from "FormRadio" /* 7255 */;
-import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 11438 */;
-import AuditLogUtils from "AuditLogUtils" /* 19988 */;
-import AuditLogActionCreators from "AuditLogActionCreators" /* 19991 */;
+import UserUtilsDefault from "UserUtils" /* 5157 */;
+import react_native2 from "react-native" /* 5163 */;
+import FormRadio from "FormRadio" /* 7312 */;
+import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 11495 */;
+import AuditLogUtils from "AuditLogUtils" /* 20045 */;
+import AuditLogActionCreators from "AuditLogActionCreators" /* 20048 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
-import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 19986 */;
+import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20043 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

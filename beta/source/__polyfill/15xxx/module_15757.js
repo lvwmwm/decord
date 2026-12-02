@@ -1,24 +1,25 @@
 // Module ID: 15757
 // Function ID: 15758
-// Dependencies: [15741, 15742, 15758]
+// Dependencies: [1159]
+// Exports: isMissingLocaleDataError
 
 // Module 15757
-import _mod15741 from "module_15741" /* 15741 */;
-import _mod15742 from "module_15742" /* 15742 */;
-import _mod15758 from "module_15758" /* 15758 */;
+import module_1159 from "module_1159" /* 1159 */;
 
-const prop = _mod15741["__core-js_shared__"] || _mod15742("__core-js_shared__", {});
-let versions = prop.versions;
-if (!versions) {
-  const items = [];
-  prop.versions = items;
-  versions = items;
-}
-const push = versions.push;
-let str2 = "global";
-if (_mod15758) {
-  str2 = "pure";
-}
-push({ version: "3.41.0", mode: str2, copyright: "\u00A9 2014-2025 Denis Pushkarev (zloirock.ru)", license: "https://github.com/zloirock/core-js/blob/v3.41.0/LICENSE", source: "https://github.com/zloirock/core-js" });
+module_1159.__extends(function MissingLocaleDataError() {
+  const self = this;
+  let applyResult = null !== Error;
+  const obj = Error;
+  if (applyResult) {
+    applyResult = obj(...arguments);
+  }
+  if (!applyResult) {
+    applyResult = self;
+  }
+  applyResult.type = "MISSING_LOCALE_DATA";
+  return applyResult;
+}, Error);
 
-export default prop;
+export function isMissingLocaleDataError(type) {
+  return "MISSING_LOCALE_DATA" === type.type;
+}

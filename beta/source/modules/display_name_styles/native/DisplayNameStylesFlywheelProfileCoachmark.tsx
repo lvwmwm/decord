@@ -1,17 +1,17 @@
-// Module ID: 19151
-// Function ID: 19152
+// Module ID: 19207
+// Function ID: 19208
 // Name: DisplayNameStylesFlywheelProfileCoachmark
-// Dependencies: [19, 17, 1388, 4890, 21, 5044, 504, 2175, 1112, 3304, 9569, 19152, 2]
+// Dependencies: [19, 17, 1388, 4947, 21, 5101, 504, 2175, 1112, 3323, 9626, 19208, 2]
 // Exports: default
 
-// Module 19151 (DisplayNameStylesFlywheelProfileCoachmark)
+// Module 19207 (DisplayNameStylesFlywheelProfileCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
-import DisplayNameLockeAbstractUI from "DisplayNameLockeAbstractUI" /* 19152 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
+import DisplayNameLockeAbstractUI from "DisplayNameLockeAbstractUI" /* 19208 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -45,7 +45,7 @@ export default function DisplayNameStylesFlywheelProfileCoachmark(visible) {
   const result = obj2.canUsePremiumProfileCustomization(stateFromStores);
   const intl = visible(1112).intl;
   const string = intl.string;
-  const tmp6 = markAsDismissed(3304);
+  const tmp6 = markAsDismissed(3323);
   const tmp4 = markAsDismissed;
   if (result) {
     stringResult = string(tmp6.h6sykk);
@@ -55,7 +55,7 @@ export default function DisplayNameStylesFlywheelProfileCoachmark(visible) {
   dependencyMap = stringResult;
   const intl2 = tmp(1112).intl;
   const string2 = intl2.string;
-  const tmp4Result = tmp4(3304);
+  const tmp4Result = tmp4(3323);
   if (result) {
     string2Result = string2(tmp4Result.TyUdka);
   } else {
@@ -77,7 +77,7 @@ export default function DisplayNameStylesFlywheelProfileCoachmark(visible) {
       return closure_1_7(closure_1_9, {});
     }
   }), items2);
-  const tmpResult = visible(9569);
+  const tmpResult = visible(9626);
   const coachmark = tmpResult.useCoachmark(targetRef, memo);
   return null;
 };

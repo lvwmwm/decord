@@ -1,26 +1,26 @@
-// Module ID: 20011
-// Function ID: 20012
+// Module ID: 20068
+// Function ID: 20069
 // Name: AppMagnifierSpotIllustration
-// Dependencies: [19, 21, 20012, 20013, 20014, 7262, 5731, 2]
+// Dependencies: [19, 21, 20069, 20070, 20071, 7319, 5788, 2]
 // Exports: AppMagnifierSpotIllustration
 
-// Module 20011 (AppMagnifierSpotIllustration)
+// Module 20068 (AppMagnifierSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7262 */;
-import _modDef20012 from "module_20012" /* 20012 */;
-import _modDef20013 from "module_20013" /* 20013 */;
-import _modDef20014 from "module_20014" /* 20014 */;
+import react_native from "react-native" /* 7319 */;
+import _modDef20069 from "module_20069" /* 20069 */;
+import _modDef20070 from "module_20070" /* 20070 */;
+import _modDef20071 from "module_20071" /* 20071 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20012 };
+let obj2 = { uri: _modDef20069 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20013 };
+let obj3 = { uri: _modDef20070 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20014 };
-({ uri: _modDef20014 });
+obj[3] = { uri: _modDef20071 };
+({ uri: _modDef20071 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AppMagnifierSpotIllustration.native.tsx");
 

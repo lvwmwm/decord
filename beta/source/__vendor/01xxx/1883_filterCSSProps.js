@@ -9,10 +9,10 @@ import smellsLikeTimingFunction from "smellsLikeTimingFunction" /* 1763 */;
 
 
 export function filterCSSProps(props) {
-  const f82993 = (arr) => {
+  const f83143 = (arr) => {
     let mapped;
     if (Array.isArray(arr)) {
-      mapped = arr.map(f82993);
+      mapped = arr.map(f83143);
     } else {
       mapped = arr;
       if (mapped) {
@@ -73,7 +73,7 @@ export function filterCSSProps(props) {
     const style = props.style;
     const _Array = Array;
     if (Array.isArray(style)) {
-      mapped = style.map(f82993);
+      mapped = style.map(f83143);
     } else {
       mapped = style;
       if (mapped) {

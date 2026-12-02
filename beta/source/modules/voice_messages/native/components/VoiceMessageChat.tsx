@@ -1,34 +1,35 @@
-// Module ID: 13656
-// Function ID: 13657
+// Module ID: 13713
+// Function ID: 13714
 // Name: VoiceMessageChat
-// Dependencies: [32, 19, 17, 5045, 12968, 12969, 21, 1655, 5044, 575, 1380, 5645, 5646, 5254, 5608, 8156, 5635, 2]
+// Dependencies: [32, 19, 17, 5102, 13025, 13026, 21, 1655, 5101, 575, 1380, 5702, 5703, 5311, 5665, 8213, 5692, 2]
 
-// Module 13656 (VoiceMessageChat)
+// Module 13713 (VoiceMessageChat)
 import nativeDefault from "native" /* 575 */;
 import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5254 */;
-import spring_spring from "spring/spring" /* 5645 */;
-import springPresets from "springPresets" /* 5646 */;
-import utils_TimeUtils from "utils/TimeUtils" /* 8156 */;
-import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 12968 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
+import timing_timing from "timing/timing" /* 5311 */;
+import spring_spring from "spring/spring" /* 5702 */;
+import springPresets from "springPresets" /* 5703 */;
+import utils_TimeUtils from "utils/TimeUtils" /* 8213 */;
+import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 13025 */;
+import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 12969 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 13026 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
 import size_mod from "module_2" /* 2 */;
 
 const module_1655 = _mod1655;
-let _require, dependencyMap, set, set2;
+let set, set2;
 
 let ActivityIndicator;
 let c10;
 let c9;
 let closure_12;
 let closure_14;
+let closure_15;
 let hasOwnProperty;
 let map1;
 let metroImportAll;
@@ -49,7 +50,7 @@ function WaveformBar(value) {
   const require = value;
   let sharedValue1;
   const tmp2 = sharedValue1;
-  const tmp = closure_16();
+  const tmp = closure_17();
   let obj = require("module_1655");
   const sharedValue = obj.useSharedValue(0);
   let obj2 = require("module_1655");
@@ -57,7 +58,7 @@ function WaveformBar(value) {
   let obj3 = require("module_1655");
   const sharedValue2 = obj3.useSharedValue(0);
   let obj4 = require("module_1655");
-  const items = [closure_17, sharedValue, sharedValue1, sharedValue2];
+  const items = [closure_18, sharedValue, sharedValue1, sharedValue2];
   let c0;
   let c1;
   let c2;
@@ -97,17 +98,20 @@ function WaveformBar(value) {
   items4 = [tmp.waveformBar, animatedStyle];
   return closure_13(sharedValue(tmp2[7]).View, obj5);
 }
-function Waveform() {
-  const tmp = closure_16();
-  const tmp2 = useVoiceMessagesUIStore((waveformVersion) => waveformVersion.waveformVersion);
-  const arr = useVoiceMessagesUIStore((waveform) => waveform.waveform);
-  const tmp3 = _slicedToArray(react.useState(0), 2);
-  let closure_0 = tmp3[1];
-  const substr = arr.slice(-tmp3[0]);
+function ScrollingWaveform(waveform) {
+  let _undefined;
+  let c0;
+  let substr;
+  let tmp3;
+  waveform = waveform.waveform;
+  c0 = undefined;
+  const tmp = closure_17();
+  const tmp2 = _slicedToArray(react.useState(0), 2);
+  [tmp3, c0] = tmp2;
   const obj = {
     style: tmp.waveformContainer,
     onLayout: react.useCallback((nativeEvent) => {
-      closure_0(Math.round(nativeEvent.nativeEvent.layout.width / 6) + 2);
+      _undefined(Math.round(nativeEvent.nativeEvent.layout.width / 6) + 2);
     }, []),
     children: substr.map((item) => {
       let tmp;
@@ -116,24 +120,34 @@ function Waveform() {
       return closure_1_13(WaveformBar, { value }, tmp2);
     })
   };
+  substr = waveform.slice(-tmp3);
   return closure_13(closure_5, obj);
 }
-function Duration(animationValue) {
-  let closure_0;
-  let closure_2;
+function VoiceMessageStoreWaveform() {
+  useVoiceMessagesUIStore((waveformVersion) => waveformVersion.waveformVersion);
+  const obj = { waveform: useVoiceMessagesUIStore((waveform) => waveform.waveform) };
+  return map1(ScrollingWaveform, obj);
+}
+function VoiceMessageStoreDuration(animationValue) {
+  let _undefined;
+  let c1;
+  let closure_3;
   let closure_4;
-  let items5;
-  let items7;
-  let str;
-  let tmp17;
-  let tmp18;
+  let closure_5;
+  let first;
   let first1;
+  let tmp13;
+  let tmp3;
+  let useReducedMotion;
+  c1 = undefined;
+  first = undefined;
+  _slicedToArray = undefined;
   react = undefined;
+  closure_5 = undefined;
   animationValue = animationValue.animationValue;
-  let tmp = closure_16();
-  const tmp2 = useVoiceMessagesUIStore((startTimeMillis) => startTimeMillis.startTimeMillis);
-  _require = tmp2;
-  const tmp3 = first1(react.useState(() => {
+  let tmp = useVoiceMessagesUIStore((startTimeMillis) => startTimeMillis.startTimeMillis);
+  let closure_0 = tmp;
+  const tmp2 = _slicedToArray(react.useState(() => {
     let num = 0;
     if (null != closure_0) {
       const _Date = Date;
@@ -141,33 +155,27 @@ function Duration(animationValue) {
     }
     return num;
   }), 2);
-  const first = tmp3[0];
-  dependencyMap = tmp3[1];
-  const tmp5 = first1(react.useState(undefined), 2);
-  first1 = tmp5[0];
-  react = tmp5[1];
-  const tmp7 = useVoiceMessagesUIStore((savedVoiceMessageUploadData) => null != savedVoiceMessageUploadData.savedVoiceMessageUploadData);
-  let closure_5 = tmp7;
-  const tmp8 = _require;
-  let obj = require("useToken");
-  const items = [tmp2, tmp7];
-  const token = obj.useToken(first(575).modules.mobile.VOICE_MESSAGE_DURATION_TEXT_STYLE);
+  [tmp3, c1] = tmp2;
+  [first, _slicedToArray] = react.useState(undefined);
+  const tmp6 = useVoiceMessagesUIStore((savedVoiceMessageUploadData) => null != savedVoiceMessageUploadData.savedVoiceMessageUploadData);
+  react = tmp6;
+  const items = [tmp, tmp6];
   const effect = react.useEffect(() => {
-    const tmp = closure_5;
+    const tmp = closure_4;
     if (tmp) {
-      closure_2(closure_1_8 + closure_1_9);
-      closure_4(constants.ENDED);
+      _undefined(closure_1_8 + closure_1_9);
+      closure_3(constants.ENDED);
     } else {
       const _setInterval = setInterval;
       const interval = setInterval(() => {
         if (null != closure_0) {
           const _Date = Date;
           const diff = Date.now() - tmp;
-          closure_1_2(diff);
+          _undefined(diff);
           if (diff > closure_2_10) {
-            closure_1_4(constants.REALLY_WARN);
+            closure_1_3(constants.REALLY_WARN);
           } else if (diff > closure_2_11) {
-            closure_1_4(constants.WARN);
+            closure_1_3(constants.WARN);
           }
         }
       }, 100);
@@ -176,87 +184,119 @@ function Duration(animationValue) {
       };
     }
   }, items);
+  [first1, closure_5] = react.useState(false);
   const items1 = [first];
-  const memo = react.useMemo(() => {
-    const obj = utils_TimeUtils;
-    return obj.getTimeFormat(first / 1000, { padMinutes: false });
-  }, items1);
-  const tmp14 = first1(react.useState(false), 2);
-  let closure_6 = tmp14[1];
-  const items2 = [first1];
-  const first2 = tmp14[0];
   const effect1 = react.useEffect(() => {
-    const f139620 = (arg0) => !arg0;
-    if (null != first1) {
-      if (first1 !== constants.ENDED) {
+    let flash;
+    const f139874 = (arg0) => !arg0;
+    if (null != flash) {
+      if (flash !== constants.ENDED) {
         let num = 1000;
-        if (!closure_6.useReducedMotion) {
+        if (!useReducedMotion.useReducedMotion) {
           let num2 = 250;
-          if (first1 === tmp4.WARN) {
+          if (flash === tmp4.WARN) {
             num2 = 500;
           }
           num = num2;
         }
-        function flash() {
-          closure_6(f139620);
+        flash = function flash() {
+          closure_5(f139874);
           const timeout = setTimeout(flash, num);
-        }
-        closure_6(f139620);
+        };
+        closure_5(f139874);
         const _setTimeout = setTimeout;
         let timeout = setTimeout(flash, num);
         return () => {
           clearTimeout(closure_0);
         };
       } else {
-        closure_6(true);
+        closure_5(true);
       }
     } else {
-      closure_6(false);
+      closure_5(false);
     }
-  }, items2);
-  const items3 = [closure_21, animationValue];
+  }, items1);
+  const obj = { animationValue, durationMillis: tmp3, isRecordingActive: tmp13, isCritical: first1 };
+  tmp13 = null != tmp;
+  const tmp11 = closure_13;
+  const tmp12 = DurationLabel;
+  if (tmp13) {
+    tmp13 = !tmp6;
+  }
+  return tmp11(tmp12, obj);
+}
+function DurationLabel(durationMillis) {
+  let animationValue;
+  let isCritical;
+  let items3;
+  let items5;
+  let str;
+  let tmp7;
+  let tmp8;
+  durationMillis = durationMillis.durationMillis;
+  const maxDurationMillis = durationMillis.maxDurationMillis;
+  const isRecordingActive = durationMillis.isRecordingActive;
+  ({ animationValue, isCritical } = durationMillis);
+  let tmp = closure_17();
+  let obj = durationMillis(5665);
+  const tmp4 = maxDurationMillis;
+  const items = [durationMillis, maxDurationMillis];
+  const token = obj.useToken(maxDurationMillis(575).modules.mobile.VOICE_MESSAGE_DURATION_TEXT_STYLE);
+  const memo = react.useMemo(() => {
+    const obj = utils_TimeUtils;
+    const timeFormat = obj.getTimeFormat(durationMillis / 1000, { padMinutes: false });
+    let combined = timeFormat;
+    if (null != maxDurationMillis) {
+      const _HermesInternal = HermesInternal;
+      const tmpResult = utils_TimeUtils;
+      combined = "" + timeFormat + " / " + tmpResult.getTimeFormat(tmp4 / 1000, { padMinutes: false });
+    }
+    return combined;
+  }, items);
+  const items1 = [closure_24, animationValue];
   let c0;
-  [tmp17, tmp18] = items3;
-  const obj2 = require("module_1655");
-  const tmp10 = first;
+  [tmp7, tmp8] = items1;
+  const obj2 = durationMillis(1655);
+  const tmp2 = durationMillis;
   class VoiceMessageChatTsx2 {
     constructor() {
       const obj = { opacity: _undefined.get() };
       return obj;
     }
   }
-  const items4 = [tmp18];
-  VoiceMessageChatTsx2.__closure = items4;
+  const items2 = [tmp8];
+  VoiceMessageChatTsx2.__closure = items2;
   VoiceMessageChatTsx2.__workletHash = 7684903526084;
-  VoiceMessageChatTsx2.__initData = tmp17;
+  VoiceMessageChatTsx2.__initData = tmp7;
   const animatedStyle = obj2.useAnimatedStyle(VoiceMessageChatTsx2);
-  const obj3 = { style: items5, children: items7 };
-  items5 = [tmp.durationContainer, animatedStyle];
-  const items6 = [tmp.dot, ];
-  let tmp23 = null != tmp2;
-  const View = tmp10(1655).View;
-  const tmp20 = closure_14;
-  const tmp22 = closure_5;
-  if (tmp23) {
-    tmp23 = !tmp7;
+  const obj3 = { style: items3, children: items5 };
+  items3 = [tmp.durationContainer, animatedStyle];
+  const items4 = [tmp.dot, ];
+  let dotDismissed = !isRecordingActive;
+  const View = tmp4(1655).View;
+  const tmp10 = closure_14;
+  const tmp12 = closure_5;
+  if (!isRecordingActive) {
+    dotDismissed = tmp.dotDismissed;
   }
-  items6[1] = !tmp23 && tmp.dotDismissed;
-  items7 = [closure_13(tmp22, { style: items6 }), ];
+  items4[1] = dotDismissed;
+  items5 = [closure_13(tmp12, { style: items4 }), ];
   const obj4 = { style: tmp.duration, variant: token, color: str, tabularNumbers: true, children: memo };
   str = "text-default";
-  const Text = tmp8(5635).Text;
-  if (first2) {
+  const Text = tmp2(5692).Text;
+  if (isCritical) {
     str = "text-feedback-critical";
   }
-  items7[1] = closure_13(Text, obj4);
-  return tmp20(View, obj3);
+  items5[1] = closure_13(Text, obj4);
+  return tmp10(View, obj3);
 }
+let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 ({ View: hasOwnProperty, ActivityIndicator } = react_native);
 const useVoiceMessagesUIStore = VoiceMessagesUIStore.useVoiceMessagesUIStore;
 ({ VOICE_RECORDING_MAX_DURATION_MILLIS: metroImportAll, VOICE_RECORDING_MAX_DURATION_OFFSET: c9, VOICE_RECORDING_REALLY_WARN_DURATION_MILLIS: c10, VOICE_RECORDING_WARN_DURATION_MILLIS: unpackModuleId, WAVEFORM_WAVE_MAX_VALUE: closure_12 } = VoiceMessageConstants);
-({ jsx: map1, jsxs: closure_14 } = Fragment);
-let closure_15 = module_1655.createAnimatedComponent(ActivityIndicator);
+({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = Fragment);
+let closure_16 = module_1655.createAnimatedComponent(ActivityIndicator);
 let createStyles = createStyles_mod;
 let obj = { container: obj2, loading: { position: "absolute", left: 12 }, dot: size, dotDismissed: { backgroundColor: "transparent" }, waveformContainer: { flex: 1, height: "100%", overflow: "hidden", justifyContent: "flex-end", flexDirection: "row", alignItems: "center" }, waveformBar: obj3, durationContainer: obj4, duration: obj5 };
 obj2 = { height: "100%", flexDirection: "row", alignItems: "center", paddingVertical: nativeDefault.modules.mobile.VOICE_MESSAGE_RECORDING_CONTAINER_PADDING_VERTICAL, paddingHorizontal: nativeDefault.modules.mobile.VOICE_MESSAGE_RECORDING_PILL_PADDING_HORIZONTAL, gap: nativeDefault.modules.mobile.VOICE_MESSAGE_CHAT_GAP, borderRadius: nativeDefault.modules.mobile.VOICE_MESSAGE_RECORDING_PILL_BORDER_RADIUS, backgroundColor: nativeDefault.colors.MOBILE_CHATINPUT_BACKGROUND_DEFAULT, borderWidth: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_ACCESSORY_BORDER_WIDTH, borderColor: nativeDefault.colors.MOBILE_CHATINPUT_BORDER_ACTIVE };
@@ -273,21 +313,24 @@ str = undefined;
 if (PlatformUtils.isAndroid()) {
   str = "center";
 }
-let closure_16 = createStyles(obj);
-let closure_17 = { code: "(function VoiceMessageChatTsx1(){let[animatedHeight,animatedWidth,animatedMargin]=this.__closure;return{height:animatedHeight.get(),width:animatedWidth.get(),marginRight:animatedMargin.get()};})" };
-let closure_20 = { WARN: 0, [0]: "WARN", REALLY_WARN: 1, [1]: "REALLY_WARN", ENDED: 2, [2]: "ENDED" };
-let closure_21 = { code: "(function VoiceMessageChatTsx2(){let[animationValue]=this.__closure;return{opacity:animationValue.get()};})" };
-let closure_23 = { code: "(function VoiceMessageChatTsx3(){let[initialAnimation,isRecording]=this.__closure;return initialAnimation.get()===1&&isRecording;})" };
-let closure_24 = { code: "(function VoiceMessageChatTsx4(result,previous){let[animationValue,withTiming,Easing,loadingOpacity]=this.__closure;if(result&&result!==previous){animationValue.set(withTiming(1,{easing:Easing.quad,duration:200}));loadingOpacity.set(0);}})" };
-let closure_25 = { code: "(function VoiceMessageChatTsx5(){let[backgroundColor]=this.__closure;return{width:'100%',...(backgroundColor!=null?{backgroundColor:backgroundColor.get()}:{})};})" };
-let closure_26 = { code: "(function VoiceMessageChatTsx6(){let[loadingOpacity]=this.__closure;return{opacity:loadingOpacity.get()};})" };
+let closure_17 = createStyles(obj);
+let closure_18 = { code: "(function VoiceMessageChatTsx1(){let[animatedHeight,animatedWidth,animatedMargin]=this.__closure;return{height:animatedHeight.get(),width:animatedWidth.get(),marginRight:animatedMargin.get()};})" };
+let closure_22 = { WARN: 0, [0]: "WARN", REALLY_WARN: 1, [1]: "REALLY_WARN", ENDED: 2, [2]: "ENDED" };
+let closure_24 = { code: "(function VoiceMessageChatTsx2(){let[animationValue]=this.__closure;return{opacity:animationValue.get()};})" };
+let closure_26 = { code: "(function VoiceMessageChatTsx3(){let[initialAnimation,isRecording]=this.__closure;return initialAnimation.get()===1&&isRecording;})" };
+let closure_27 = { code: "(function VoiceMessageChatTsx4(result,previous){let[animationValue,withTiming,Easing,loadingOpacity]=this.__closure;if(result&&result!==previous){animationValue.set(withTiming(1,{easing:Easing.quad,duration:200}));loadingOpacity.set(0);}})" };
+let closure_28 = { code: "(function VoiceMessageChatTsx5(){let[backgroundColor]=this.__closure;return{width:'100%',...(backgroundColor!=null?{backgroundColor:backgroundColor.get()}:{})};})" };
+let closure_29 = { code: "(function VoiceMessageChatTsx6(){let[loadingOpacity]=this.__closure;return{opacity:loadingOpacity.get()};})" };
 const memoResult = react.memo(function VoiceMessageChat(isRecording) {
   let backgroundColor;
   let initialAnimation;
   let items10;
   let items11;
+  let items12;
+  let items13;
   let items9;
   let leftAccessory;
+  let obj9;
   let rightAccessory;
   let tmp10;
   let tmp11;
@@ -302,10 +345,11 @@ const memoResult = react.memo(function VoiceMessageChat(isRecording) {
   let tmp22;
   let tmp23;
   isRecording = isRecording.isRecording;
+  const recording = isRecording.recording;
   let sharedValue;
   ({ initialAnimation, backgroundColor, leftAccessory, rightAccessory } = isRecording);
-  let tmp = closure_16();
-  let obj = isRecording(5608);
+  let tmp = closure_17();
+  let obj = isRecording(5665);
   const token = obj.useToken(sharedValue(575).colors.MOBILE_VOICE_MESSAGE_RECORDING_SPINNER_COLOR);
   let obj2 = isRecording(1655);
   const tmp4 = sharedValue;
@@ -328,7 +372,7 @@ const memoResult = react.memo(function VoiceMessageChat(isRecording) {
   }, items);
   let obj3 = isRecording(1655);
   const sharedValue1 = obj3.useSharedValue(0);
-  const items1 = [closure_23, initialAnimation, isRecording];
+  const items1 = [closure_26, initialAnimation, isRecording];
   let c0;
   let c1;
   [tmp10, tmp11, tmp12] = items1;
@@ -343,9 +387,9 @@ const memoResult = react.memo(function VoiceMessageChat(isRecording) {
   VoiceMessageChatTsx3.__closure = items2;
   VoiceMessageChatTsx3.__workletHash = 4127950941280;
   VoiceMessageChatTsx3.__initData = tmp10;
-  const items3 = [closure_24, sharedValue1, , , ];
+  const items3 = [closure_27, sharedValue1, , , ];
   const useAnimatedReaction = tmp9.useAnimatedReaction;
-  items3[2] = isRecording(5254).withTiming;
+  items3[2] = isRecording(5311).withTiming;
   items3[3] = isRecording(1655).Easing;
   items3[4] = sharedValue;
   c0 = undefined;
@@ -368,7 +412,7 @@ const memoResult = react.memo(function VoiceMessageChat(isRecording) {
   VoiceMessageChatTsx4.__workletHash = 6644508258045;
   VoiceMessageChatTsx4.__initData = tmp13;
   const animatedReaction = useAnimatedReaction(VoiceMessageChatTsx3, VoiceMessageChatTsx4);
-  const items5 = [closure_25, backgroundColor];
+  const items5 = [closure_28, backgroundColor];
   c0 = undefined;
   [tmp19, tmp20] = items5;
   const tmp2Result = isRecording(1655);
@@ -392,7 +436,7 @@ const memoResult = react.memo(function VoiceMessageChat(isRecording) {
   VoiceMessageChatTsx5.__workletHash = 14070656036467;
   VoiceMessageChatTsx5.__initData = tmp19;
   const animatedStyle = tmp2Result.useAnimatedStyle(VoiceMessageChatTsx5);
-  const items7 = [closure_26, sharedValue];
+  const items7 = [closure_29, sharedValue];
   c0 = undefined;
   [tmp22, tmp23] = items7;
   const tmp2Result2 = isRecording(1655);
@@ -411,16 +455,35 @@ const memoResult = react.memo(function VoiceMessageChat(isRecording) {
   items9 = [tmp.container, animatedStyle];
   let tmp26 = null;
   const View = tmp4(1655).View;
-  const tmp25 = closure_14;
   if (!isRecording) {
     const obj5 = { style: items10, color: token, size: "small" };
     items10 = [tmp.loading, animatedStyle1];
-    tmp26 = closure_13(closure_15, obj5);
+    tmp26 = closure_13(closure_16, obj5);
   }
-  items11 = [tmp26, leftAccessory, closure_13(Duration, { animationValue: sharedValue1 }), closure_13(Waveform, {}), rightAccessory];
-  return tmp25(View, obj4);
+  items11 = [tmp26, leftAccessory, , ];
+  const tmp29 = closure_15;
+  if (null != recording) {
+    const obj6 = { children: items12 };
+    const obj7 = { animationValue: sharedValue1, durationMillis: null, maxDurationMillis: null, isRecordingActive: isRecording, isCritical: false };
+    ({ durationMillis: obj11.durationMillis, maxDurationMillis: obj11.maxDurationMillis } = recording);
+    items12 = [closure_13(DurationLabel, obj7), ];
+    const obj8 = { waveform: recording.waveform };
+    items12[1] = closure_13(ScrollingWaveform, obj8);
+    obj9 = obj6;
+  } else {
+    obj9 = { children: items13 };
+    const obj10 = { animationValue: sharedValue1 };
+    items13 = [closure_13(VoiceMessageStoreDuration, obj10), closure_13(VoiceMessageStoreWaveform, {})];
+  }
+  items11[2] = closure_14(tmp29, obj9);
+  items11[3] = rightAccessory;
+  return closure_14(View, obj4);
 });
 size = size_mod;
 let result = size.fileFinishedImporting("modules/voice_messages/native/components/VoiceMessageChat.tsx");
 
 export default memoResult;
+export const WAVE_WIDTH = 2;
+export const WAVE_PADDING = 4;
+export const WAVE_MIN_HEIGHT = 2;
+export const WAVEFORM_SCALE_FACTOR = 1.25;

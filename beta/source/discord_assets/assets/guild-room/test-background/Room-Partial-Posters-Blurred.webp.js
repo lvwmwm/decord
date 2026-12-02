@@ -1,8 +1,8 @@
-// Module ID: 8433
-// Function ID: 8434
+// Module ID: 8490
+// Function ID: 8491
 // Dependencies: [2]
 
-// Module 8433
+// Module 8490
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/guild-room/test-background/Room-Partial-Posters-Blurred.webp.js");

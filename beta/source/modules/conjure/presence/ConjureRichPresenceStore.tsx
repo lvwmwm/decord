@@ -1,26 +1,26 @@
-// Module ID: 7659
-// Function ID: 7660
+// Module ID: 7716
+// Function ID: 7717
 // Name: ConjureRichPresenceStore
-// Dependencies: [32, 5, 109, 502, 6797, 4947, 5077, 7660, 7666, 6935, 4900, 7667, 7576, 7661, 6016, 7668, 2121, 6970, 7694, 504, 572, 2]
+// Dependencies: [32, 5, 109, 502, 6854, 5004, 5134, 7717, 7723, 6992, 4957, 7724, 7633, 7718, 6073, 7725, 2121, 7027, 7751, 504, 572, 2]
 
-// Module 7659 (ConjureRichPresenceStore)
+// Module 7716 (ConjureRichPresenceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelConstants from "ChannelConstants" /* 4900 */;
-import ActivityTypes from "ActivityTypes" /* 6016 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 6970 */;
-import conjureServerProject from "conjureServerProject" /* 7576 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 7667 */;
+import ChannelConstants from "ChannelConstants" /* 4957 */;
+import ActivityTypes from "ActivityTypes" /* 6073 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 7027 */;
+import conjureServerProject from "conjureServerProject" /* 7633 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 7724 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import IdleStore from "IdleStore" /* 6797 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
-import ConjureChatStore from "ConjureChatStore" /* 7660 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7666 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+import IdleStore from "IdleStore" /* 6854 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
+import ConjureChatStore from "ConjureChatStore" /* 7717 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7723 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ function updateActivity(withGracePeriod) {
   let obj8;
   let timeout;
   let timeout2;
-  const f92005 = () => {
+  const f92212 = () => {
     let found;
     let timeout = null;
     if (null != _null) {
@@ -51,7 +51,7 @@ function updateActivity(withGracePeriod) {
         timeout = null;
       }
       const _setTimeout = setTimeout;
-      timeout = setTimeout(f92005, closure_1_14);
+      timeout = setTimeout(f92212, closure_1_14);
       conjureRichPresenceStore.emitChange();
     }
   };
@@ -187,7 +187,7 @@ function updateActivity(withGracePeriod) {
         const tmp19 = require;
         if (null != obj2.conjureServerProjectGuildId(project)) {
           const messages = ConjureChatStore.getMessages(tmp11);
-          const tmp19Result = tmp19(7661);
+          const tmp19Result = tmp19(7718);
           const findOpenTurnResult = tmp19Result.findOpenTurn(messages);
           tmp18 = null;
           if (null != findOpenTurnResult) {
@@ -276,7 +276,7 @@ function updateActivity(withGracePeriod) {
         timeout2 = null;
       }
       let _setTimeout = setTimeout;
-      timeout2 = setTimeout(f92005, c14);
+      timeout2 = setTimeout(f92212, c14);
       flag = true;
     }
   }

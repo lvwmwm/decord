@@ -1,23 +1,23 @@
-// Module ID: 18110
-// Function ID: 18111
+// Module ID: 18166
+// Function ID: 18167
 // Name: HomeDrawerFolderRow
-// Dependencies: [19, 17, 6977, 4915, 6165, 6168, 5692, 1071, 21, 5044, 504, 11507, 5635, 1112, 18111, 5226, 5223, 2]
+// Dependencies: [19, 17, 7034, 4972, 6222, 6225, 5749, 1071, 21, 5101, 504, 11564, 5692, 1112, 18167, 5283, 5280, 2]
 // Exports: default
 
-// Module 18110 (HomeDrawerFolderRow)
+// Module 18166 (HomeDrawerFolderRow)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 11507 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 11564 */;
 import react from "react" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 6977 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import SortedGuildStore from "SortedGuildStore" /* 6165 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 7034 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import SortedGuildStore from "SortedGuildStore" /* 6222 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;
+import VoiceStateStore from "VoiceStateStore" /* 5749 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -258,7 +258,7 @@ export default function HomeDrawerFolderExpandedChildren(folderId) {
     }
     return guildFolderById;
   });
-  const MobileHomeDrawerExperiment = folderId(5226).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = folderId(5283).MobileHomeDrawerExperiment;
   const enableHome = MobileHomeDrawerExperiment.useConfig({ location: "folder-expanded-children" }).enableHome;
   let tmp3 = null;
   if (null != stateFromStores) {

@@ -1,10 +1,10 @@
-// Module ID: 6809
-// Function ID: 6810
+// Module ID: 6866
+// Function ID: 6867
 // Name: sanitizeGuildTextChannelName
 // Dependencies: [2]
 // Exports: default
 
-// Module 6809 (sanitizeGuildTextChannelName)
+// Module 6866 (sanitizeGuildTextChannelName)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel/sanitizeGuildTextChannelName.tsx");

@@ -1,28 +1,28 @@
-// Module ID: 12973
-// Function ID: 12974
+// Module ID: 13030
+// Function ID: 13031
 // Name: TypingIndicator
-// Dependencies: [19, 17, 9091, 5638, 6885, 8352, 11541, 1388, 1071, 21, 12465, 504, 5044, 575, 12974, 12468, 12975, 6808, 1257, 6380, 6381, 12976, 12977, 1655, 5608, 5105, 5645, 5646, 12987, 1187, 5635, 12991, 2]
+// Dependencies: [19, 17, 9148, 5695, 6942, 8409, 11598, 1388, 1071, 21, 12522, 504, 5101, 575, 13031, 12525, 13032, 6865, 1257, 6437, 6438, 13033, 13034, 1655, 5665, 5162, 5702, 5703, 13044, 1187, 5692, 13048, 2]
 // Exports: hasTypingIndicatorContent, useTypingUserIdsForDisplay
 
-// Module 12973 (TypingIndicator)
+// Module 13030 (TypingIndicator)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import native from "native" /* 5105 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
-import SlowmodeStore from "SlowmodeStore" /* 8352 */;
-import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9091 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 12975 */;
-import CustomTypingIndicatorAnalytics from "CustomTypingIndicatorAnalytics" /* 12976 */;
-import openCustomTypingIndicatorAnnounceActionSheet from "openCustomTypingIndicatorAnnounceActionSheet" /* 12977 */;
+import native from "native" /* 5162 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6865 */;
+import SlowmodeStore from "SlowmodeStore" /* 8409 */;
+import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9148 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13032 */;
+import CustomTypingIndicatorAnalytics from "CustomTypingIndicatorAnalytics" /* 13033 */;
+import openCustomTypingIndicatorAnnounceActionSheet from "openCustomTypingIndicatorAnnounceActionSheet" /* 13034 */;
 import react from "react" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5638 */;
-import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6885 */;
-import TypingStore from "TypingStore" /* 11541 */;
+import DevSettingsStore from "DevSettingsStore" /* 5695 */;
+import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6942 */;
+import TypingStore from "TypingStore" /* 11598 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;
@@ -30,8 +30,8 @@ let currentUser;
 let closure_12;
 let closure_14;
 let map1;
-const f103448 = () => DevSettingsStore.get("preview_own_typing_indicator");
-const f103449 = () => {
+const f103658 = () => DevSettingsStore.get("preview_own_typing_indicator");
+const f103659 = () => {
   currentUser = currentUser.getCurrentUser();
   let id;
   if (currentUser != null) {
@@ -315,10 +315,10 @@ const memoResult = react.memo(function TypingIndicator(channel) {
   typingUserIds = obj.useTypingUserIds(id, 4);
   let items = [DevSettingsStore];
   const obj2 = typingUserIds(stateFromStores1[11]);
-  const stateFromStores = obj2.useStateFromStores(items, f103448);
+  const stateFromStores = obj2.useStateFromStores(items, f103658);
   const items1 = [UserStore];
   const obj3 = typingUserIds(stateFromStores1[11]);
-  stateFromStores1 = obj3.useStateFromStores(items1, f103449);
+  stateFromStores1 = obj3.useStateFromStores(items1, f103659);
   const items2 = [stateFromStores, stateFromStores1, typingUserIds];
   const memo = react.useMemo(() => {
     const tmp = stateFromStores;
@@ -366,10 +366,10 @@ export function useTypingUserIdsForDisplay(id, arg1) {
   typingUserIds = obj.useTypingUserIds(id, arg1);
   const items = [DevSettingsStore];
   const obj2 = typingUserIds(stateFromStores1[11]);
-  const stateFromStores = obj2.useStateFromStores(items, f103448);
+  const stateFromStores = obj2.useStateFromStores(items, f103658);
   const items1 = [UserStore];
   const obj3 = typingUserIds(stateFromStores1[11]);
-  stateFromStores1 = obj3.useStateFromStores(items1, f103449);
+  stateFromStores1 = obj3.useStateFromStores(items1, f103659);
   const items2 = [stateFromStores, stateFromStores1, typingUserIds];
   return react.useMemo(() => {
     const tmp = stateFromStores;

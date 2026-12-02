@@ -1,24 +1,24 @@
-// Module ID: 18198
-// Function ID: 18199
+// Module ID: 18254
+// Function ID: 18255
 // Name: ConjureYouBarButton
-// Dependencies: [19, 16699, 21, 5044, 575, 14293, 14277, 1503, 18199, 14286, 11497, 14288, 2]
+// Dependencies: [19, 16756, 21, 5101, 575, 14350, 14334, 1503, 18255, 14343, 11554, 14345, 2]
 
-// Module 18198 (ConjureYouBarButton)
+// Module 18254 (ConjureYouBarButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Link from "Link" /* 1503 */;
-import useConjureWandStatusDefault from "useConjureWandStatus" /* 14277 */;
-import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 14288 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14293 */;
-import YouBarConstants from "YouBarConstants" /* 16699 */;
-import YouBarButtonDefault from "YouBarButton" /* 18199 */;
+import useConjureWandStatusDefault from "useConjureWandStatus" /* 14334 */;
+import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 14345 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14350 */;
+import YouBarConstants from "YouBarConstants" /* 16756 */;
+import YouBarButtonDefault from "YouBarButton" /* 18255 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
 let tmp5;
-const MagicWandIcon2 = tmp5(11497);
+const MagicWandIcon2 = tmp5(11554);
 function confirmUnpin() {
   confirmConjureYouBarPinDefault(false);
 }
@@ -43,7 +43,7 @@ const memoResult = react.memo(function ConjureYouBarButton(hasNameplate) {
   YouBarButtonDefault;
   if (working) {
     const obj3 = { size: YOU_BAR_BUTTON_ICON_SIZE, paused: !isFocused };
-    tmp7Result = tmp7(tmp2(14286), obj3);
+    tmp7Result = tmp7(tmp2(14343), obj3);
   } else {
     const obj4 = { size: "custom", style: tmp.icon, color: str };
     str = undefined;

@@ -1,14 +1,14 @@
-// Module ID: 9872
-// Function ID: 9873
+// Module ID: 9929
+// Function ID: 9930
 // Name: BadgeUtils
-// Dependencies: [6138, 6139, 1112, 6385, 2154, 2]
+// Dependencies: [6195, 6196, 1112, 6442, 2154, 2]
 // Exports: findTier, getAlwaysVisibleCopy, getBadgeUnlockLabel, getDirectoryBadges, getDisplayTier, getLegacyDescriptionByBadgeId, getLegacyIconUrlByBadgeId, getProfileBadgeLabel, getTierRowSubtitle, getUnhideableBadgeIds, groupCustomizableBadges, isBetaBadgeId, isPersonalizationGatedBadge
 
-// Module 9872 (BadgeUtils)
+// Module 9929 (BadgeUtils)
 import intl2 from "intl" /* 1112 */;
-import Constants from "Constants" /* 6138 */;
-import BadgeId from "BadgeId" /* 6139 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 6385 */;
+import Constants from "Constants" /* 6195 */;
+import BadgeId from "BadgeId" /* 6196 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 6442 */;
 import size from "module_2" /* 2 */;
 
 let map;

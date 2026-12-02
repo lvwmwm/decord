@@ -1,13 +1,13 @@
-// Module ID: 11613
-// Function ID: 11614
+// Module ID: 11670
+// Function ID: 11671
 // Name: CollectiblesShopManager
-// Dependencies: [11282, 11611, 11614, 11616, 572, 2]
+// Dependencies: [11339, 11668, 11671, 11673, 572, 2]
 
-// Module 11613 (CollectiblesShopManager)
-import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 11614 */;
-import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 11616 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11282 */;
-import StorefrontProductStore from "StorefrontProductStore" /* 11611 */;
+// Module 11670 (CollectiblesShopManager)
+import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 11671 */;
+import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 11673 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11339 */;
+import StorefrontProductStore from "StorefrontProductStore" /* 11668 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

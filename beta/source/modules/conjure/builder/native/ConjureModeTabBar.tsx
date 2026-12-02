@@ -1,17 +1,17 @@
-// Module ID: 18632
-// Function ID: 18633
+// Module ID: 18688
+// Function ID: 18689
 // Name: ConjureModeTabBar
-// Dependencies: [19, 17, 21, 5044, 575, 5608, 1655, 5645, 1380, 8621, 1112, 5635, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5665, 1655, 5702, 1380, 8678, 1112, 5692, 2]
 // Exports: default
 
-// Module 18632 (ConjureModeTabBar)
+// Module 18688 (ConjureModeTabBar)
 import nativeDefault from "native" /* 575 */;
 import _modDef1655 from "module_1655" /* 1655 */;
-import useStateFromSharedValue from "useStateFromSharedValue" /* 8621 */;
+import useStateFromSharedValue from "useStateFromSharedValue" /* 8678 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -26,8 +26,8 @@ let tmp2;
 const intl2 = tmp2(1112);
 const PlatformUtils = tmp2(1380);
 const _mod1655 = tmp2(1655);
-const Text_Text = tmp2(5635);
-const spring_spring = tmp2(5645);
+const Text_Text = tmp2(5692);
+const spring_spring = tmp2(5702);
 function ConjureModeTab(index) {
   let activeIndex;
   let closure_129_2;

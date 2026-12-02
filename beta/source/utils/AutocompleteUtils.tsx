@@ -1,57 +1,57 @@
-// Module ID: 6870
-// Function ID: 6871
+// Module ID: 6927
+// Function ID: 6928
 // Name: AutocompleteUtils
-// Dependencies: [32, 6871, 6884, 6924, 6927, 6928, 6932, 4978, 4897, 4951, 1407, 4893, 6986, 4974, 4956, 4950, 4915, 6392, 4976, 6015, 4986, 4947, 5077, 1388, 6361, 1071, 6987, 4900, 3, 6988, 4907, 5669, 6989, 2154, 5100, 6990, 6781, 12, 2162, 1256, 6991, 4981, 5660, 1112, 11, 9214, 4869, 7581, 12039, 14779, 4874, 10834, 10408, 7088, 14780, 2]
+// Dependencies: [32, 6928, 6941, 6981, 6984, 6985, 6989, 5035, 4954, 5008, 1407, 4950, 7043, 5031, 5013, 5007, 4972, 6449, 5033, 6072, 5043, 5004, 5134, 1388, 6418, 1071, 7044, 4957, 3, 7045, 4964, 5726, 7046, 2154, 5157, 7047, 6838, 12, 2162, 1256, 7048, 5038, 5717, 1112, 11, 9271, 4926, 7638, 12096, 14836, 4931, 10891, 10465, 7145, 14837, 2]
 // Exports: getBoosterMap, getGameProfileMatchTier
 
-// Module 6870 (AutocompleteUtils)
+// Module 6927 (AutocompleteUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import intl13 from "intl" /* 1112 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import StringUtils from "StringUtils" /* 2154 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4874 */;
-import ChannelConstants from "ChannelConstants" /* 4900 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 4951 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import useChannelName from "useChannelName" /* 5660 */;
-import RegexUtilsDefault from "RegexUtils" /* 5669 */;
-import StickersTypes from "StickersTypes" /* 6781 */;
-import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6987 */;
-import utils_AutocompleteUtils from "utils/AutocompleteUtils" /* 6988 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6989 */;
-import sortByMatchScoreDefault from "sortByMatchScore" /* 6990 */;
-import GuildUtilsDefault from "GuildUtils" /* 6991 */;
-import isSoundValidDefault from "isSoundValid" /* 7088 */;
-import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7581 */;
-import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12039 */;
-import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 14779 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4931 */;
+import ChannelConstants from "ChannelConstants" /* 4957 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5008 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5038 */;
+import UserUtilsDefault from "UserUtils" /* 5157 */;
+import useChannelName from "useChannelName" /* 5717 */;
+import RegexUtilsDefault from "RegexUtils" /* 5726 */;
+import StickersTypes from "StickersTypes" /* 6838 */;
+import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 7044 */;
+import utils_AutocompleteUtils from "utils/AutocompleteUtils" /* 7045 */;
+import fuzzysearchDefault from "fuzzysearch" /* 7046 */;
+import sortByMatchScoreDefault from "sortByMatchScore" /* 7047 */;
+import GuildUtilsDefault from "GuildUtils" /* 7048 */;
+import isSoundValidDefault from "isSoundValid" /* 7145 */;
+import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7638 */;
+import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12096 */;
+import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 14836 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import InAppNavigationRecord from "InAppNavigationRecord" /* 6871 */;
-import EmojiStore from "EmojiStore" /* 6884 */;
-import SoundboardStore from "SoundboardStore" /* 6924 */;
-import StickersPersistedStore from "StickersPersistedStore" /* 6927 */;
-import StickersStore from "StickersStore" /* 6928 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6932 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 4978 */;
-import ChannelRecord from "ChannelRecord" /* 4897 */;
+import InAppNavigationRecord from "InAppNavigationRecord" /* 6928 */;
+import EmojiStore from "EmojiStore" /* 6941 */;
+import SoundboardStore from "SoundboardStore" /* 6981 */;
+import StickersPersistedStore from "StickersPersistedStore" /* 6984 */;
+import StickersStore from "StickersStore" /* 6985 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6989 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5035 */;
+import ChannelRecord from "ChannelRecord" /* 4954 */;
 import UserRecord from "UserRecord" /* 1407 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import FrecencyStore from "FrecencyStore" /* 6986 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 4974 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import MessageStore from "MessageStore" /* 6392 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import PresenceStore from "PresenceStore" /* 6015 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import FrecencyStore from "FrecencyStore" /* 7043 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5031 */;
+import GuildMemberStore from "GuildMemberStore" /* 5013 */;
+import GuildRoleStore from "GuildRoleStore" /* 5007 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import MessageStore from "MessageStore" /* 6449 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
+import PresenceStore from "PresenceStore" /* 6072 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
 import UserStore from "UserStore" /* 1388 */;
-import SKUStore from "SKUStore" /* 6361 */;
+import SKUStore from "SKUStore" /* 6418 */;
 import Constants from "Constants" /* 1071 */;
 import FunctionUtils from "FunctionUtils" /* 2162 */;
 import size from "module_2" /* 2 */;
@@ -73,8 +73,8 @@ let closure_42;
 let hasOwnProperty;
 let map1;
 let metroRequire;
-const f90549 = (author) => author.author.id;
-const f90550 = (author) => user.getUser(author.author.id);
+const f90756 = (author) => author.author.id;
+const f90757 = (author) => user.getUser(author.author.id);
 function NOOP() {
   return true;
 }
@@ -264,21 +264,21 @@ function queryMemberList(allowSnowflake) {
                             if (substr5 !== normalizeResult) {
                               let tmp32 = num < 50;
                               if (num < 50) {
-                                let tmp27 = tmp11(6989)(toLocaleLowerCaseResult, str4) || tmp11(6989)(normalizeResult, str5);
+                                let tmp27 = tmp11(7046)(toLocaleLowerCaseResult, str4) || tmp11(7046)(normalizeResult, str5);
                                 if (!tmp27) {
-                                  let tmp28 = null != str6 && tmp11(6989)(toLocaleLowerCaseResult, str6);
+                                  let tmp28 = null != str6 && tmp11(7046)(toLocaleLowerCaseResult, str6);
                                   tmp27 = tmp28;
                                 }
                                 if (!tmp27) {
-                                  let tmp29 = null != str7 && tmp11(6989)(normalizeResult, str7);
+                                  let tmp29 = null != str7 && tmp11(7046)(normalizeResult, str7);
                                   tmp27 = tmp29;
                                 }
                                 if (!tmp27) {
-                                  let tmp30 = null != str8 && tmp11(6989)(toLocaleLowerCaseResult, str8);
+                                  let tmp30 = null != str8 && tmp11(7046)(toLocaleLowerCaseResult, str8);
                                   tmp27 = tmp30;
                                 }
                                 if (!tmp27) {
-                                  let tmp31 = null != str9 && tmp11(6989)(normalizeResult, str9);
+                                  let tmp31 = null != str9 && tmp11(7046)(normalizeResult, str9);
                                   tmp27 = tmp31;
                                 }
                                 tmp32 = tmp27;
@@ -740,8 +740,8 @@ let obj = {
                   const messages = MessageStore.getMessages(id);
                   const tmp16Result = tmp16(messages.toArray());
                   const reversed = tmp16Result.reverse();
-                  const uniqByResult = reversed.uniqBy(f90549);
-                  const mapped1 = uniqByResult.map(f90550);
+                  const uniqByResult = reversed.uniqBy(f90756);
+                  const mapped1 = uniqByResult.map(f90757);
                   const found = mapped1.filter((isNonUserBot) => {
                     if (null == isNonUserBot) {
                       return false;
@@ -852,8 +852,8 @@ let obj = {
               const messages = MessageStore.getMessages(channelId);
               const tmp14Result = tmp14(messages.toArray());
               const reversed = tmp14Result.reverse();
-              const uniqByResult = reversed.uniqBy(f90549);
-              const mapped = uniqByResult.map(f90550);
+              const uniqByResult = reversed.uniqBy(f90756);
+              const mapped = uniqByResult.map(f90757);
               const found = mapped.filter((isNonUserBot) => {
                 if (null == isNonUserBot) {
                   return false;
@@ -1591,8 +1591,8 @@ let obj = {
         const messages = MessageStore.getMessages(channelId1);
         const tmp6Result = tmp6(messages.toArray());
         const reversed = tmp6Result.reverse();
-        const uniqByResult = reversed.uniqBy(f90549);
-        const mapped = uniqByResult.map(f90550);
+        const uniqByResult = reversed.uniqBy(f90756);
+        const mapped = uniqByResult.map(f90757);
         const found = mapped.filter((isNonUserBot) => {
           if (null == isNonUserBot) {
             return false;
@@ -2150,7 +2150,7 @@ let obj = {
     set = new Set();
     items1 = [];
     let closure_5 = items1;
-    const FrecencyUserSettingsActionCreators = flag(4874).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = flag(4931).FrecencyUserSettingsActionCreators;
     const ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
     function _loop() {
       let obj = closure_6;

@@ -1,13 +1,13 @@
-// Module ID: 12940
-// Function ID: 12941
+// Module ID: 12997
+// Function ID: 12998
 // Name: FinalizeTraitActionSheet
-// Dependencies: [21, 7547, 7508, 1112, 3496, 7252, 5258, 6766, 7254, 2]
+// Dependencies: [21, 7604, 7565, 1112, 3515, 7309, 5315, 6823, 7311, 2]
 // Exports: default
 
-// Module 12940 (FinalizeTraitActionSheet)
+// Module 12997 (FinalizeTraitActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import _modDef3496 from "module_3496" /* 3496 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import _modDef3515 from "module_3515" /* 3515 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -19,13 +19,13 @@ export default function FinalizeTraitActionSheet(onSelectOption) {
   let prop;
   onSelectOption = onSelectOption.onSelectOption;
   const selectedOption = onSelectOption.selectedOption;
-  const ActionSheet = onSelectOption(7547).ActionSheet;
-  let obj2 = { title: intl.string(_modDef3496.Zl5vPW) };
-  const BottomSheetTitleHeader = onSelectOption(7508).BottomSheetTitleHeader;
+  const ActionSheet = onSelectOption(7604).ActionSheet;
+  let obj2 = { title: intl.string(_modDef3515.Zl5vPW) };
+  const BottomSheetTitleHeader = onSelectOption(7565).BottomSheetTitleHeader;
   intl = onSelectOption(1112).intl;
   ({
     hasIcons: false,
-    accessibilityLabel: intl2.string(_modDef3496.Zl5vPW),
+    accessibilityLabel: intl2.string(_modDef3515.Zl5vPW),
     defaultValue: selectedOption,
     onChange(arg0) {
       const obj = ActionSheetActionCreatorsDefault;
@@ -38,8 +38,8 @@ export default function FinalizeTraitActionSheet(onSelectOption) {
       return <TableRadioRow key={arg0} value={arg0} label={obj2.getCustomizationOptionName(arg0)} />;
     })
   });
-  const TableRadioGroup = onSelectOption(7252).TableRadioGroup;
+  const TableRadioGroup = onSelectOption(7309).TableRadioGroup;
   intl2 = onSelectOption(1112).intl;
-  prop = onSelectOption(6766).FINALIZE_MORE_OPTIONS;
+  prop = onSelectOption(6823).FINALIZE_MORE_OPTIONS;
   return <ActionSheet startExpanded header={null}>{null}</ActionSheet>;
 };

@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1118 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/waterwheels", scales: [1], hash: "95353ac019d7df40ffccd5eb142ec831", name: "Waterwheels.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy93YXRlcndoZWVscw==", scales: [1], hash: "621adb77292681810cf423135e6b5be3", name: "hr.messages.621adb77292681810cf423135e6b5be3.compiled.messages", type: "jsona" });

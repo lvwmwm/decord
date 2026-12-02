@@ -1,12 +1,12 @@
-// Module ID: 14587
-// Function ID: 14588
+// Module ID: 14644
+// Function ID: 14645
 // Name: UserProfileWidgetEditOptionsButton
-// Dependencies: [19, 21, 7945, 7746, 575, 1112, 14588, 2]
+// Dependencies: [19, 21, 8002, 7803, 575, 1112, 14645, 2]
 // Exports: default
 
-// Module 14587 (UserProfileWidgetEditOptionsButton)
+// Module 14644 (UserProfileWidgetEditOptionsButton)
 import Fragment from "Fragment" /* 21 */;
-import openUserProfileWidgetEditOptionsActionSheetDefault from "openUserProfileWidgetEditOptionsActionSheet" /* 14588 */;
+import openUserProfileWidgetEditOptionsActionSheetDefault from "openUserProfileWidgetEditOptionsActionSheet" /* 14645 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -16,9 +16,9 @@ const result = size.fileFinishedImporting("modules/user_profile/native/UserProfi
 export default function UserProfileWidgetEditOptionsButton(widget) {
   widget = widget.widget;
   const ref = react.useRef(null);
-  const IconButton = widget(7945).IconButton;
+  const IconButton = widget(8002).IconButton;
   ({ size: "sm", color: ref(575).colors.ICON_DEFAULT });
-  const MoreHorizontalIcon = widget(7746).MoreHorizontalIcon;
+  const MoreHorizontalIcon = widget(7803).MoreHorizontalIcon;
   const intl = widget(1112).intl;
   return <IconButton ref={ref} size="sm" variant="secondary" icon={null} accessibilityLabel={intl.string(widget(1112).t.xpSHSk)} onPress={function onPress() {
     const obj = { widget, returnFocusRef: ref };

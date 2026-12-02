@@ -1,16 +1,16 @@
-// Module ID: 7677
-// Function ID: 7678
+// Module ID: 7734
+// Function ID: 7735
 // Name: prefetchConjurePreviewFrame
-// Dependencies: [7669, 6935, 6938, 7678, 7680, 7686, 2]
+// Dependencies: [7726, 6992, 6995, 7735, 7737, 7743, 2]
 // Exports: prefetchConjurePreviewFrame
 
-// Module 7677 (prefetchConjurePreviewFrame)
-import FramesConstants from "FramesConstants" /* 6938 */;
-import conjurePreviewSurface2 from "conjurePreviewSurface" /* 7678 */;
-import frameLaunchSteps from "frameLaunchSteps" /* 7680 */;
-import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7686 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7669 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+// Module 7734 (prefetchConjurePreviewFrame)
+import FramesConstants from "FramesConstants" /* 6995 */;
+import conjurePreviewSurface2 from "conjurePreviewSurface" /* 7735 */;
+import frameLaunchSteps from "frameLaunchSteps" /* 7737 */;
+import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7743 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7726 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
 import size from "module_2" /* 2 */;
 
 const isLaunched = FramesConstants.isLaunched;

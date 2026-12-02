@@ -1,9 +1,9 @@
-// Module ID: 4904
-// Function ID: 4905
+// Module ID: 4961
+// Function ID: 4962
 // Name: ThreadSearchTagSetting
 // Dependencies: [2]
 
-// Module 4904 (ThreadSearchTagSetting)
+// Module 4961 (ThreadSearchTagSetting)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set(["match_all", "match_some"]) };

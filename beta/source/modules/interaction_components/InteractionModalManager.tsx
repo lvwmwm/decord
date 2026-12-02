@@ -1,17 +1,17 @@
-// Module ID: 19775
-// Function ID: 19776
+// Module ID: 19831
+// Function ID: 19832
 // Name: InteractionModalManager
-// Dependencies: [5, 2166, 8245, 1071, 6401, 19776, 2121, 1257, 4919, 1243, 19777, 15991, 5688, 19780, 7476, 2]
+// Dependencies: [5, 2166, 8302, 1071, 6458, 19832, 2121, 1257, 4976, 1243, 19833, 16048, 5745, 19836, 7533, 2]
 
-// Module 19775 (InteractionModalManager)
+// Module 19831 (InteractionModalManager)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 15991 */;
-import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 19777 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16048 */;
+import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 19833 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2166 */;
-import InteractionStore from "InteractionStore" /* 8245 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import InteractionStore from "InteractionStore" /* 8302 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, data, iFrameModal, interactionDebugContext;

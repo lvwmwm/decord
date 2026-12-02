@@ -1,14 +1,14 @@
-// Module ID: 16808
-// Function ID: 16809
+// Module ID: 16865
+// Function ID: 16866
 // Name: useQuestDockAcceptQuest
-// Dependencies: [5, 19, 8376, 6872, 16730, 563, 16690, 16700, 9894, 16612, 13848, 6875, 8394, 16726, 9896, 16733, 2]
+// Dependencies: [5, 19, 8433, 6929, 16787, 563, 16747, 16757, 9951, 16669, 13905, 6932, 8451, 16783, 9953, 16790, 2]
 // Exports: useQuestDockAcceptQuest
 
-// Module 16808 (useQuestDockAcceptQuest)
-import QuestConstants from "QuestConstants" /* 6872 */;
+// Module 16865 (useQuestDockAcceptQuest)
+import QuestConstants from "QuestConstants" /* 6929 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import QuestStore from "QuestStore" /* 8376 */;
+import QuestStore from "QuestStore" /* 8433 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3;

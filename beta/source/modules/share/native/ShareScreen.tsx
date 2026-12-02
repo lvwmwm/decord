@@ -1,26 +1,26 @@
-// Module ID: 15315
-// Function ID: 15316
+// Module ID: 15372
+// Function ID: 15373
 // Name: ShareScreen
-// Dependencies: [5, 32, 19, 17, 4897, 4893, 4976, 1071, 8944, 8945, 21, 5044, 575, 1112, 15316, 8946, 15317, 15318, 1257, 8967, 6127, 1380, 8693, 10066, 14131, 2121, 6049, 15319, 15320, 7199, 9004, 1627, 11534, 15321, 2]
+// Dependencies: [5, 32, 19, 17, 4954, 4950, 5033, 1071, 9001, 9002, 21, 5101, 575, 1112, 15373, 9003, 15374, 15375, 1257, 9024, 6184, 1380, 8750, 10123, 14188, 2121, 6106, 15376, 15377, 7256, 9061, 1627, 11591, 15378, 2]
 // Exports: default
 
-// Module 15315 (ShareScreen)
+// Module 15372 (ShareScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1112 */;
-import ForwardConstants from "ForwardConstants" /* 8944 */;
-import UserRowConstants from "UserRowConstants" /* 8945 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15319 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15320 */;
+import ForwardConstants from "ForwardConstants" /* 9001 */;
+import UserRowConstants from "UserRowConstants" /* 9002 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15376 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15377 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelRecord from "ChannelRecord" /* 4897 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import ChannelRecord from "ChannelRecord" /* 4954 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let React, attachment_mimetypes, c4, channelId, closure_0, closure_1, closure_4, destination;

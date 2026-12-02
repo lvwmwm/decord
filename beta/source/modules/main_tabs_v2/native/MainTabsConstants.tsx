@@ -1,9 +1,9 @@
-// Module ID: 9430
-// Function ID: 9431
+// Module ID: 9487
+// Function ID: 9488
 // Name: MainTabsConstants
 // Dependencies: [2]
 
-// Module 9430 (MainTabsConstants)
+// Module 9487 (MainTabsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/MainTabsConstants.tsx");

@@ -1,21 +1,21 @@
-// Module ID: 7726
-// Function ID: 7727
+// Module ID: 7783
+// Function ID: 7784
 // Name: ConjurePreviewActionCreators
-// Dependencies: [5, 4897, 6935, 7727, 1071, 7728, 6936, 572, 7692, 14753, 1286, 2]
+// Dependencies: [5, 4954, 6992, 7784, 1071, 7785, 6993, 572, 7749, 14810, 1286, 2]
 // Exports: loadConjurePreviewDm, pauseConjurePreview, reloadConjureAppFrames, reloadConjureProjectFrames, resumeConjurePreview, selectConjureGameCapture, setBuilderPreviewApplicationId, setBuilderPreviewLandscape, setBuilderPreviewMobile, wakeConjurePreview
 
-// Module 7726 (ConjurePreviewActionCreators)
+// Module 7783 (ConjurePreviewActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import ChannelRecord from "ChannelRecord" /* 4897 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
-import leaveFrame from "leaveFrame" /* 7692 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7728 */;
-import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 14753 */;
+import ChannelRecord from "ChannelRecord" /* 4954 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 6993 */;
+import leaveFrame from "leaveFrame" /* 7749 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7785 */;
+import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 14810 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
-import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 7727 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
+import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 7784 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _loadConjurePreviewDm() {
@@ -58,7 +58,7 @@ export function reloadConjureProjectFrames(projectId) {
       if (prop == null) {
         prop = null;
       }
-      const tmp2Result = tmp2(7728);
+      const tmp2Result = tmp2(7785);
       tmp2Result.reloadAppFrames(prop);
     }
   }

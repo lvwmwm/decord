@@ -1,16 +1,16 @@
-// Module ID: 10074
-// Function ID: 10075
+// Module ID: 10131
+// Function ID: 10132
 // Name: ForumExplicitMediaAlert
-// Dependencies: [19, 17, 21, 5044, 575, 6119, 5635, 1112, 5642, 10075, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 6176, 5692, 1112, 5699, 10132, 2]
 // Exports: default
 
-// Module 10074 (ForumExplicitMediaAlert)
+// Module 10131 (ForumExplicitMediaAlert)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ExplicitMediaActionCreators from "ExplicitMediaActionCreators" /* 10075 */;
+import ExplicitMediaActionCreators from "ExplicitMediaActionCreators" /* 10132 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

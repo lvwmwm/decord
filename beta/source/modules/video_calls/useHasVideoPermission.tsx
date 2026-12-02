@@ -1,13 +1,13 @@
-// Module ID: 10352
-// Function ID: 10353
+// Module ID: 10409
+// Function ID: 10410
 // Name: useHasVideoPermission
-// Dependencies: [4915, 4976, 504, 6824, 2]
+// Dependencies: [4972, 5033, 504, 6881, 2]
 // Exports: default, getVideoPermission
 
-// Module 10352 (useHasVideoPermission)
-import StreamPermissionUtils from "StreamPermissionUtils" /* 6824 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+// Module 10409 (useHasVideoPermission)
+import StreamPermissionUtils from "StreamPermissionUtils" /* 6881 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

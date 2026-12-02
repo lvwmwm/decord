@@ -1,20 +1,20 @@
-// Module ID: 16052
-// Function ID: 16053
+// Module ID: 16109
+// Function ID: 16110
 // Name: SaturationValueColorPicker
-// Dependencies: [32, 19, 17, 21, 5044, 575, 1655, 16050, 1708, 5599, 5304, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 575, 1655, 16107, 1708, 5656, 5361, 2]
 // Exports: default
 
-// Module 16052 (SaturationValueColorPicker)
+// Module 16109 (SaturationValueColorPicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1655 from "module_1655" /* 1655 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
-import LinearGradientDefault from "LinearGradient" /* 5599 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 16050 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
+import LinearGradientDefault from "LinearGradient" /* 5656 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 16107 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 const _modDef1655 = _mod1655;
@@ -304,7 +304,7 @@ export default function SaturationValueColorPicker(arg0) {
   ];
   const obj4 = { gesture: panGesture, children: metroRequire(View, obj5) };
   obj5 = { onLayout: callback, hitSlop: { top: result, bottom: result, left: result, right: result }, children: metroRequire(ColorBox, { hue, colorBoxStyle, colorBoxInnerStyle }) };
-  const GestureDetector = tmp8(5304).GestureDetector;
+  const GestureDetector = tmp8(5361).GestureDetector;
   items10 = [metroRequire(GestureDetector, obj4), ];
   const obj6 = { onLayout: callback1, pointerEvents: "box-none", style: items11 };
   items11 = [tmp.selector, animatedStyle, selectorStyle];

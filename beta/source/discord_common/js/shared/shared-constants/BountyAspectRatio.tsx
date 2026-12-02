@@ -1,9 +1,9 @@
-// Module ID: 9904
-// Function ID: 9905
+// Module ID: 9961
+// Function ID: 9962
 // Name: BountyAspectRatio
 // Dependencies: [2]
 
-// Module 9904 (BountyAspectRatio)
+// Module 9961 (BountyAspectRatio)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/BountyAspectRatio.tsx");

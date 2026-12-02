@@ -1,13 +1,13 @@
-// Module ID: 9178
-// Function ID: 9179
+// Module ID: 9235
+// Function ID: 9236
 // Name: mobile_bottom_sheet
-// Dependencies: [32, 1197, 9172, 4877, 9171, 9170, 2]
+// Dependencies: [32, 1197, 9229, 4934, 9228, 9227, 2]
 
-// Module 9178 (mobile_bottom_sheet)
+// Module 9235 (mobile_bottom_sheet)
 import _mod1197 from "module_1197" /* 1197 */;
-import localized_string from "localized_string" /* 9170 */;
-import help_article from "help_article" /* 9171 */;
-import cta_button from "cta_button" /* 9172 */;
+import localized_string from "localized_string" /* 9227 */;
+import help_article from "help_article" /* 9228 */;
+import cta_button from "cta_button" /* 9229 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

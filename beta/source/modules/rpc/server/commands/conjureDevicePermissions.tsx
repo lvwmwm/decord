@@ -1,15 +1,15 @@
-// Module ID: 15939
-// Function ID: 15940
+// Module ID: 15996
+// Function ID: 15997
 // Name: commands/conjureDevicePermissions
-// Dependencies: [5, 5798, 1071, 15882, 15874, 11476, 11474, 2]
+// Dependencies: [5, 5855, 1071, 15939, 15931, 11533, 11531, 2]
 
-// Module 15939 (commands/conjureDevicePermissions)
+// Module 15996 (commands/conjureDevicePermissions)
 import Constants2 from "Constants" /* 1071 */;
-import requestConjureDevicePermissions from "requestConjureDevicePermissions" /* 11474 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 15874 */;
+import requestConjureDevicePermissions from "requestConjureDevicePermissions" /* 11531 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 15931 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import Constants from "Constants" /* 5798 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15882 */;
+import Constants from "Constants" /* 5855 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15939 */;
 import size from "module_2" /* 2 */;
 
 let RPC_AUTHENTICATED_SCOPE;
@@ -34,7 +34,7 @@ const obj3 = {
         return obj.getConjureDevicePermissionStatus(frame.applicationId, item);
       })
     };
-    prop = frame(11476).CONJURE_DEVICE_PERMISSION_NAMES;
+    prop = frame(11533).CONJURE_DEVICE_PERMISSION_NAMES;
     return obj;
   }
 };

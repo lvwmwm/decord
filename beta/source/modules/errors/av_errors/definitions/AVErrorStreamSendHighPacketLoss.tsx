@@ -1,15 +1,15 @@
-// Module ID: 20393
-// Function ID: 20394
+// Module ID: 20451
+// Function ID: 20452
 // Name: AVErrorStreamSendHighPacketLoss
-// Dependencies: [6814, 8405, 6817, 20391, 6036, 20388, 2]
+// Dependencies: [6871, 8462, 6874, 20449, 6093, 20446, 2]
 
-// Module 20393 (AVErrorStreamSendHighPacketLoss)
-import AVError from "AVError" /* 6036 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
-import AVErrorContext from "AVErrorContext" /* 20388 */;
-import AVErrorUtils from "AVErrorUtils" /* 20391 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8405 */;
+// Module 20451 (AVErrorStreamSendHighPacketLoss)
+import AVError from "AVError" /* 6093 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 6874 */;
+import AVErrorContext from "AVErrorContext" /* 20446 */;
+import AVErrorUtils from "AVErrorUtils" /* 20449 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8462 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

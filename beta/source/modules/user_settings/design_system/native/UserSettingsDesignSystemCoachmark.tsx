@@ -1,18 +1,18 @@
-// Module ID: 17458
-// Function ID: 17459
+// Module ID: 17514
+// Function ID: 17515
 // Name: UserSettingsDesignSystemCoachmark
-// Dependencies: [32, 19, 17, 21, 5044, 17456, 17459, 9569, 5642, 5599, 6141, 7550, 7252, 7254, 7481, 5622, 2]
+// Dependencies: [32, 19, 17, 21, 5101, 17512, 17515, 9626, 5699, 5656, 6198, 7607, 7309, 7311, 7538, 5679, 2]
 // Exports: default
 
-// Module 17458 (UserSettingsDesignSystemCoachmark)
-import LayerScope2 from "LayerScope" /* 5622 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
-import _modDef17459 from "module_17459" /* 17459 */;
+// Module 17514 (UserSettingsDesignSystemCoachmark)
+import LayerScope2 from "LayerScope" /* 5679 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7538 */;
+import _modDef17515 from "module_17515" /* 17515 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -100,8 +100,8 @@ function Content() {
       gradientColor: tmp
     };
     str2 = undefined;
-    obj2 = { type: "image", src: { uri: _modDef17459 }, aspectRatio: first5 };
-    ({ uri: _modDef17459 });
+    obj2 = { type: "image", src: { uri: _modDef17515 }, aspectRatio: first5 };
+    ({ uri: _modDef17515 });
     if (first3) {
       str2 = "Button";
     }

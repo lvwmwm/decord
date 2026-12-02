@@ -1,14 +1,14 @@
-// Module ID: 9085
-// Function ID: 9086
+// Module ID: 9142
+// Function ID: 9143
 // Name: ConversationFocusScreen
-// Dependencies: [19, 9042, 21, 1505, 504, 9086, 2]
+// Dependencies: [19, 9099, 21, 1505, 504, 9143, 2]
 // Exports: default
 
-// Module 9085 (ConversationFocusScreen)
+// Module 9142 (ConversationFocusScreen)
 import Fragment from "Fragment" /* 21 */;
-import ConversationFocusViewDefault from "ConversationFocusView" /* 9086 */;
+import ConversationFocusViewDefault from "ConversationFocusView" /* 9143 */;
 import react from "react" /* 19 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 9042 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 9099 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

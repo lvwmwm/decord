@@ -1,19 +1,19 @@
-// Module ID: 11616
-// Function ID: 11617
+// Module ID: 11673
+// Function ID: 11674
 // Name: StorefrontCollectionActionCreators
-// Dependencies: [5, 2190, 11282, 6332, 1071, 11612, 11615, 572, 5804, 5794, 2]
+// Dependencies: [5, 2190, 11339, 6389, 1071, 11669, 11672, 572, 5861, 5851, 2]
 // Exports: maybeFetchCollectionsAfter, maybeFetchCollectionsForApplication, maybeFetchCollectionsForApplicationPage, maybeFetchCollectionsWithProducts
 
-// Module 11616 (StorefrontCollectionActionCreators)
+// Module 11673 (StorefrontCollectionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import StoreUtils from "StoreUtils" /* 5804 */;
-import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 11612 */;
-import StorefrontCacheUtils from "StorefrontCacheUtils" /* 11615 */;
+import StoreUtils from "StoreUtils" /* 5861 */;
+import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 11669 */;
+import StorefrontCacheUtils from "StorefrontCacheUtils" /* 11672 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2190 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11282 */;
-import StorefrontCollectionRecord from "StorefrontCollectionRecord" /* 6332 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11339 */;
+import StorefrontCollectionRecord from "StorefrontCollectionRecord" /* 6389 */;
 import size from "module_2" /* 2 */;
 
 let collectionsAfterFetchState, fetchState, requestKey;
