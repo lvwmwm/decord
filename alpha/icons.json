@@ -335,19 +335,19 @@
         "width": 284,
         "height": 189
     },
-    "asset_gradient": {
-        "file": "app/images/native/guild_settings/overview/asset_gradient.png",
-        "hash": "14f8bd930afc02eff31d9dfb6640a712",
-        "scales": [],
-        "width": 343,
-        "height": 193
-    },
     "asset_nitro_ticket": {
         "file": "app/modules/premium/referral_program/native/images/asset_nitro_ticket.png",
         "hash": "fbbee3b1c0716eaa554a8f9a94badc67",
         "scales": [],
         "width": 200.5,
         "height": 114
+    },
+    "AssistIcon": {
+        "file": "app/design/components/Icon/native/redesign/generated/images/AssistIcon.png",
+        "hash": "f71e161000675e706a1a245daf98a67b",
+        "scales": [],
+        "width": 24,
+        "height": 24
     },
     "AtIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/AtIcon.png",
@@ -2725,6 +2725,13 @@
     "GridSquareIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/GridSquareIcon.png",
         "hash": "74d1abdb8a51df8677242205d5859ee7",
+        "scales": [],
+        "width": 24,
+        "height": 24
+    },
+    "GridVerticalIcon": {
+        "file": "app/design/components/Icon/native/redesign/generated/images/GridVerticalIcon.png",
+        "hash": "433d946df3a84273619fb94ec0c0dc55",
         "scales": [],
         "width": 24,
         "height": 24
@@ -5375,13 +5382,6 @@
         "width": 88,
         "height": 40
     },
-    "img_group_dm_illustration": {
-        "file": "app/images/native/img_group_dm_illustration.png",
-        "hash": "f1700b2911fe15f77c0b1196f4a89711",
-        "scales": [],
-        "width": 275,
-        "height": 150
-    },
     "img_guild_cap_upsell_dark": {
         "file": "app/images/native/premium/upsell/img_guild_cap_upsell_dark.png",
         "hash": "99a0c83db7ec93ecc4f9138bd68cba05",
@@ -5619,20 +5619,6 @@
         "scales": [],
         "width": 98,
         "height": 88
-    },
-    "img_marketing_profiles": {
-        "file": "app/images/native/premium/illustrations/img_marketing_profiles.png",
-        "hash": "8f1d829bee3b017ccff2f53d55809f29",
-        "scales": [],
-        "width": 285,
-        "height": 177
-    },
-    "img_marketing_uploads_light_border": {
-        "file": "app/images/native/premium/illustrations/img_marketing_uploads_light_border.png",
-        "hash": "286d809a177e5dc702067fdd57e25871",
-        "scales": [],
-        "width": 250,
-        "height": 175
     },
     "img_meta_quest_dark": {
         "file": "app/images/platforms/img_meta_quest_dark.png",
@@ -6117,20 +6103,6 @@
         "width": 51,
         "height": 33
     },
-    "img_tier_0_marketing_boosting": {
-        "file": "app/images/native/premium/illustrations/img_tier_0_marketing_boosting.png",
-        "hash": "c300172c07e69fb8041898afe2aa282d",
-        "scales": [],
-        "width": 324,
-        "height": 187
-    },
-    "img_tier_0_marketing_emojis": {
-        "file": "app/images/native/premium/illustrations/img_tier_0_marketing_emojis.png",
-        "hash": "f774e43fd38da2d8b6e5bdabed98e8b8",
-        "scales": [],
-        "width": 314,
-        "height": 195
-    },
     "img_tier_0_mobile": {
         "file": "app/images/native/premium/illustrations/img_tier_0_mobile.png",
         "hash": "acbb98adccf298ebfe7faeca9c938eda",
@@ -6229,34 +6201,6 @@
         "width": 180,
         "height": 160
     },
-    "img_what_you_lose_boost": {
-        "file": "app/images/native/premium/illustrations/img_what_you_lose_boost.png",
-        "hash": "e7c47aa4983bcda8af147e4a2811c93e",
-        "scales": [],
-        "width": 180,
-        "height": 101.5
-    },
-    "img_what_you_lose_emojis": {
-        "file": "app/images/native/premium/illustrations/img_what_you_lose_emojis.png",
-        "hash": "170926482058c89c2a2a9d537ff237a4",
-        "scales": [],
-        "width": 180.5,
-        "height": 88
-    },
-    "img_what_you_lose_hd_video": {
-        "file": "app/images/native/premium/illustrations/img_what_you_lose_hd_video.png",
-        "hash": "9b8bd10d33176958273580b349a5855d",
-        "scales": [],
-        "width": 180,
-        "height": 108.5
-    },
-    "img_what_you_lose_profile": {
-        "file": "app/images/native/premium/illustrations/img_what_you_lose_profile.png",
-        "hash": "ff9dd208f5a022cb1483def98770bc0b",
-        "scales": [],
-        "width": 180,
-        "height": 108
-    },
     "img_what_you_lose_profile_tier1_dark": {
         "file": "app/images/native/premium/illustrations/img_what_you_lose_profile_tier1_dark.png",
         "hash": "2ef493c972c2da0faa0f370d1feb763b",
@@ -6277,13 +6221,6 @@
         "scales": [],
         "width": 180,
         "height": 108
-    },
-    "img_what_you_lose_uploads": {
-        "file": "app/images/native/premium/illustrations/img_what_you_lose_uploads.png",
-        "hash": "db25e5ae76d4f6a3f9af5fda0e269762",
-        "scales": [],
-        "width": 134.5,
-        "height": 82
     },
     "img_wump_trash_dark": {
         "file": "app/images/native/img_wump_trash_dark.png",
@@ -6411,12 +6348,12 @@
         "width": 32,
         "height": 32
     },
-    "invite-bg": {
-        "file": "app/images/native/invite-bg.png",
-        "hash": "313fd6dabf823cbd5c0b9608bb8b54d4",
+    "invite-bg-placeholder": {
+        "file": "app/modules/accept_invite/native/invite-bg-placeholder.png",
+        "hash": "7bc2f28f10c0c58cdb162a4e68c0dba7",
         "scales": [],
-        "width": 192.33333333333334,
-        "height": 416
+        "width": 64,
+        "height": 138
     },
     "it": {
         "file": "discord_common/js/shared/images/flags/it.png",
@@ -7240,6 +7177,13 @@
     "OrbsIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/OrbsIcon.png",
         "hash": "2a494bf31a8fce454d9a34e7b4733430",
+        "scales": [],
+        "width": 24,
+        "height": 24
+    },
+    "PaintbrushThickIcon": {
+        "file": "app/design/components/Icon/native/redesign/generated/images/PaintbrushThickIcon.png",
+        "hash": "73bd29ff00b9a35d756d765a2d726e92",
         "scales": [],
         "width": 24,
         "height": 24
