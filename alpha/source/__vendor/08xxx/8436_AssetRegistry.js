@@ -1,0 +1,10 @@
+// Module ID: 8436
+// Function ID: 8437
+// Name: AssetRegistry
+// Dependencies: [1118]
+
+// Module 8436 (AssetRegistry)
+import AssetRegistry from "AssetRegistry" /* 1118 */;
+
+
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "cf48a47923589f64877ce012e03ba342", name: "SettingsInfoIcon", type: "png" });

@@ -1,22 +1,22 @@
-// Module ID: 9558
-// Function ID: 9559
+// Module ID: 11301
+// Function ID: 11302
 // Name: BurstReactionToggle
-// Dependencies: [19, 17, 5045, 4890, 21, 1655, 504, 5608, 575, 5254, 5645, 5044, 9559, 1112, 9560, 2]
+// Dependencies: [19, 17, 5155, 5000, 21, 1657, 504, 5663, 575, 5698, 5683, 5154, 11302, 1112, 10010, 2]
 // Exports: default
 
-// Module 9558 (BurstReactionToggle)
+// Module 11301 (BurstReactionToggle)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
-import timing_timing from "timing/timing" /* 5254 */;
-import useToken2 from "useToken" /* 5608 */;
-import spring_spring from "spring/spring" /* 5645 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
+import useToken2 from "useToken" /* 5663 */;
+import spring_spring from "spring/spring" /* 5683 */;
+import timing_timing from "timing/timing" /* 5698 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import createStyles from "createStyles" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -27,8 +27,8 @@ let size;
 const Pressable = react_native.Pressable;
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
 const jsx = Fragment.jsx;
-let obj = { duration: 100, easing: Easing.out(_mod1655.Easing.quad) };
-Easing = _mod1655.Easing;
+let obj = { duration: 100, easing: Easing.out(_mod1657.Easing.quad) };
+Easing = _mod1657.Easing;
 let closure_9 = { stiffness: 750, mass: 2.5, damping: 70 };
 let closure_10 = { code: "(function BurstReactionToggleTsx1(){let[reducedMotion,targetBackgroundColor,backgroundColor,rotation]=this.__closure;const _backgroundColor=reducedMotion?targetBackgroundColor:backgroundColor.get();const _rotation=reducedMotion?0:rotation.get();return{backgroundColor:_backgroundColor,transform:[{rotate:_rotation+\"deg\"}]};})" };
 let obj2 = { container: size };
@@ -64,7 +64,7 @@ export default function BurstReactionToggle(arg0) {
   }
   obj = react;
   const ref = react.useRef(null);
-  importDefault = tmp7(9559)(ref);
+  importDefault = tmp7(11302)(ref);
   let num;
   let sharedValue;
   let sharedValue1;
@@ -82,9 +82,9 @@ export default function BurstReactionToggle(arg0) {
   if (isActive) {
     num = 360;
   }
-  const tmp9Result = _mod1655;
+  const tmp9Result = _mod1657;
   sharedValue = tmp9Result.useSharedValue(str);
-  const tmp9Result3 = _mod1655;
+  const tmp9Result3 = _mod1657;
   sharedValue1 = tmp9Result3.useSharedValue(num);
   const items1 = [closure_10, stateFromStores, str, sharedValue, sharedValue1];
   let c0;
@@ -92,7 +92,7 @@ export default function BurstReactionToggle(arg0) {
   let c2;
   let c3;
   [tmp14, tmp15, tmp16, tmp17, tmp18] = items1;
-  const tmp9Result4 = _mod1655;
+  const tmp9Result4 = _mod1657;
   class BurstReactionToggleTsx1 {
     constructor() {
       let items;
@@ -135,7 +135,7 @@ export default function BurstReactionToggle(arg0) {
     stringResult = string(t.buV4av);
   }
   const items4 = [tmp.container, animatedStyle];
-  const View = tmp7(1655).View;
+  const View = tmp7(1657).View;
   return <tmp22 onPress={function handleOnPress() {
     closure_1(ContentDismissActionType.AUTO);
     require();

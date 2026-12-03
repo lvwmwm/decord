@@ -1,18 +1,18 @@
-// Module ID: 11439
-// Function ID: 11440
+// Module ID: 10495
+// Function ID: 10496
 // Name: guild_instant_invites/InstantInviteUtils
-// Dependencies: [5, 4893, 1388, 1071, 1112, 11432, 11440, 8692, 10441, 7539, 5725, 10430, 7820, 5726, 2]
+// Dependencies: [5, 5003, 1388, 1071, 1112, 10487, 10496, 8901, 10498, 7602, 5860, 10499, 7888, 5861, 2]
 // Exports: useInviteActions
 
-// Module 11439 (guild_instant_invites/InstantInviteUtils)
+// Module 10495 (guild_instant_invites/InstantInviteUtils)
 import Constants from "Constants" /* 1071 */;
-import ToastUtils from "ToastUtils" /* 5725 */;
-import ClipboardUtils from "ClipboardUtils" /* 7539 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
-import getInviteURLDefault from "getInviteURL" /* 10441 */;
-import baseRestDefault from "baseRest" /* 11440 */;
+import ToastUtils from "ToastUtils" /* 5860 */;
+import ClipboardUtils from "ClipboardUtils" /* 7602 */;
+import baseRestDefault from "baseRest" /* 10496 */;
+import getInviteURLDefault from "getInviteURL" /* 10498 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10499 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ export function useInviteActions(invite) {
   _asyncToGenerator = isPrivateResult;
   let obj = {
     label: intl.string(invite(1112).t.RDE0Sc),
-    iconSource: onInviteRevoked(11432).share,
+    iconSource: onInviteRevoked(10487).share,
     action() {
       const tmp = baseRestDefault(() => {
         let formatToPlainStringResult;
@@ -77,7 +77,7 @@ export function useInviteActions(invite) {
   const items = [obj, , ];
   let obj2 = {
     label: intl2.string(invite(1112).t.OpuAlK),
-    iconSource: onInviteRevoked(11432).copy,
+    iconSource: onInviteRevoked(10487).copy,
     action() {
       if (c3) {
         const tmpResult = instant_invite_InstantInviteUtils;
@@ -94,7 +94,7 @@ export function useInviteActions(invite) {
   items[1] = obj2;
   let obj3 = {
     label: intl3.string(invite(1112).t.v6Yazx),
-    iconSource: onInviteRevoked(11432).revoke,
+    iconSource: onInviteRevoked(10487).revoke,
     variant: "destructive",
     action() {
       return closure_2(...arguments);
@@ -115,7 +115,7 @@ export function useInviteActions(invite) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -159,7 +159,7 @@ export function useInviteActions(invite) {
             c3 = 0;
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp22) {
         closure_2 = tmp22;

@@ -1,21 +1,21 @@
-// Module ID: 16540
-// Function ID: 16541
+// Module ID: 16763
+// Function ID: 16764
 // Name: BountiesScrollVideoItem
-// Dependencies: [5, 32, 19, 17, 9442, 8375, 6872, 21, 16541, 504, 16542, 13842, 16547, 16549, 16550, 16545, 16553, 13850, 6879, 6877, 16575, 2]
+// Dependencies: [5, 32, 19, 17, 9445, 9625, 6014, 21, 16764, 504, 16765, 14313, 16770, 16772, 16773, 16768, 16776, 14321, 6021, 6019, 16798, 2]
 // Exports: BountiesScrollVideoItem
 
-// Module 16540 (BountiesScrollVideoItem)
+// Module 16763 (BountiesScrollVideoItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import QuestConstants from "QuestConstants" /* 6872 */;
-import QuestContent from "QuestContent" /* 6877 */;
-import AdCreativeType from "AdCreativeType" /* 6879 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 13850 */;
+import QuestConstants from "QuestConstants" /* 6014 */;
+import QuestContent from "QuestContent" /* 6019 */;
+import AdCreativeType from "AdCreativeType" /* 6021 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14321 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VirtualCurrencyStore_mod from "VirtualCurrencyStore" /* 9442 */;
-import BountyStore from "BountyStore" /* 8375 */;
+import VirtualCurrencyStore_mod from "VirtualCurrencyStore" /* 9445 */;
+import BountyStore from "BountyStore" /* 9625 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5;
@@ -58,7 +58,7 @@ function BountiesScrollVideoItemInner(bounty) {
   let tmp23;
   let tmp7;
   let tmp8;
-  const f110766 = () => {
+  const f112775 = () => {
     let currentBalance = null;
     if (isActive) {
       currentBalance = VirtualCurrencyStore.getCurrentBalance();
@@ -136,9 +136,9 @@ function BountiesScrollVideoItemInner(bounty) {
   }, items2);
   [tmp19, tmp20] = isActive(obj.useState(isActive), 2);
   isActive(obj.useState(isActive), 2);
-  [tmp22, tmp23] = isActive(obj.useState(f110766), 2);
+  [tmp22, tmp23] = isActive(obj.useState(f112775), 2);
   VirtualCurrencyStore = tmp23;
-  isActive(obj.useState(f110766), 2);
+  isActive(obj.useState(f112775), 2);
   const first = tmp5(obj.useState(0), 2)[0];
   isActive(obj.useState(0), 2);
   const tmp12 = flushProgress;
@@ -167,7 +167,7 @@ function BountiesScrollVideoItemInner(bounty) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -223,7 +223,7 @@ function BountiesScrollVideoItemInner(bounty) {
             });
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp24) {
         width = tmp24;
@@ -359,14 +359,14 @@ export function BountiesScrollVideoItem(bounty) {
   }
   const obj = {
     adContentId: bounty.id,
-    adCreativeType: bounty(6879).AdCreativeType.BOUNTY,
-    questContent: bounty(6877).QuestContent.VIDEO_MODAL_MOBILE,
+    adCreativeType: bounty(6021).AdCreativeType.BOUNTY,
+    questContent: bounty(6019).QuestContent.VIDEO_MODAL_MOBILE,
     sourceQuestContent,
     overrideVisibility: isActive,
     children() {
       return <BountiesScrollVideoItemInner bounty={bounty} sourceQuestContent={sourceQuestContent} width={dependencyMap} height={_asyncToGenerator} index={_slicedToArray} isActive={isActive} isRecapPageRevealed={flag} isRecapPageOnTop={flag2} isScrollingInBoundsSharedValue={BountyStore} shouldLoadHls={shouldLoadHls} softDownloadCapsEnabled={flag3} isScrollIndicatorEnabled={flag4} />;
     }
   };
-  const BillableAdPlacementImpressionTrackerNative = bounty(13850).BillableAdPlacementImpressionTrackerNative;
+  const BillableAdPlacementImpressionTrackerNative = bounty(14321).BillableAdPlacementImpressionTrackerNative;
   return flag3(BillableAdPlacementImpressionTrackerNative, obj);
 }

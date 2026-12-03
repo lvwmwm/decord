@@ -1,24 +1,25 @@
-// Module ID: 12456
-// Function ID: 12457
+// Module ID: 12194
+// Function ID: 12195
 // Name: ForumPostMedia
-// Dependencies: [32, 19, 17, 1192, 1191, 21, 5044, 575, 5731, 5612, 12457, 8938, 12458, 1380, 8816, 6153, 7871, 6829, 12459, 5051, 4869, 10738, 1495, 2]
+// Dependencies: [32, 19, 17, 1192, 1191, 21, 5154, 575, 5866, 5658, 12195, 8559, 12196, 1380, 8557, 6768, 7939, 5808, 12197, 5161, 4979, 10807, 1494, 1497, 2]
 // Exports: ForumPostGridMedia, ForumPostMediaThumbnail, useSharedMediaProps
 
-// Module 12456 (ForumPostMedia)
+// Module 12194 (ForumPostMedia)
 import nativeDefault from "native" /* 575 */;
 import FormConstants from "FormConstants" /* 1191 */;
-import utils_ImageUtils from "utils/ImageUtils" /* 1495 */;
-import shared from "shared" /* 5051 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5612 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import SpoilerIconDefault from "SpoilerIcon" /* 12457 */;
-import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12459 */;
+import MediaAnimationUtils from "MediaAnimationUtils" /* 1494 */;
+import utils_ImageUtils from "utils/ImageUtils" /* 1497 */;
+import shared from "shared" /* 5161 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5658 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import SpoilerIconDefault from "SpoilerIcon" /* 12195 */;
+import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12197 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +34,7 @@ let obj2;
 let obj3;
 let tmp;
 let unpackModuleId;
-const UserSettings = tmp(4869);
+const UserSettings = tmp(4979);
 function ForumPostMediaAndroid(arg0) {
   let androidStyle;
   let blurTheme;
@@ -108,7 +109,7 @@ function ForumPostMedia(obscureReason) {
   const shouldAgeVerifyForReason = obj.useShouldAgeVerifyForReason(obscureReason.obscureReason);
   if (obscureReason.isMediaPost) {
     let obj2 = {};
-    const tmp19 = ref(12458);
+    const tmp19 = ref(12196);
     const merged = Object.assign(obscureReason);
     tmp6Result = closure_9(tmp19, obj2);
     tmp12 = closure_9;
@@ -127,7 +128,7 @@ function ForumPostMedia(obscureReason) {
     }
   }
   if (null != obscureReason.obscureReason) {
-    const AGE_VERIFICATION_OBSCURABLE_REASONS = tmp3(8816).AGE_VERIFICATION_OBSCURABLE_REASONS;
+    const AGE_VERIFICATION_OBSCURABLE_REASONS = tmp3(8557).AGE_VERIFICATION_OBSCURABLE_REASONS;
     if (AGE_VERIFICATION_OBSCURABLE_REASONS.has(obscureReason.obscureReason)) {
       if (shouldAgeVerifyForReason) {
         const obj5 = { style: items, ref, children: tmp12(require("Pressables").PressableOpacity, obj6) };
@@ -190,30 +191,33 @@ export { ForumPostMediaSpoiler };
 export function useSharedMediaProps(arg0) {
   let channel;
   let media;
-  let str;
   let tmp4;
+  let tmp5;
+  let tmp7;
   ({ channel, media } = arg0);
   const obj = MessageAttachmentUtils;
-  const tmp3 = _slicedToArray(obj.useShouldObscure({ media, channel }), 2);
-  const obj2 = { shouldObscure: tmp3[0], obscureReason: tmp3[1], blurTheme: str, format: tmp4 };
-  str = "light";
-  const obj3 = shared;
-  if (obj3.isThemeDark(ThemeStore.theme)) {
+  [tmp4, tmp5] = obj.useShouldObscure({ media, channel });
+  _slicedToArray(obj.useShouldObscure({ media, channel }), 2);
+  let str = "light";
+  const obj2 = shared;
+  if (obj2.isThemeDark(ThemeStore.theme)) {
     str = "dark";
   }
   const GifAutoPlay = UserSettings.GifAutoPlay;
-  tmp4 = "png";
-  if (GifAutoPlay.useSetting()) {
-    tmp4 = null;
+  const setting = GifAutoPlay.useSetting();
+  const obj3 = { shouldObscure: tmp4, obscureReason: tmp5, blurTheme: str, format: tmp7, gifAutoPlay: setting };
+  tmp7 = "png";
+  if (setting) {
+    tmp7 = null;
   }
-  return obj2;
+  return obj3;
 }
 export function ForumPostMediaThumbnail(firstMessageId) {
+  let c4;
   let channel;
   let containerStyle;
   let embedLeftBorderColor;
   let flag;
-  let format;
   let isLocalDeviceMedia;
   let items2;
   let memo;
@@ -223,8 +227,9 @@ export function ForumPostMediaThumbnail(firstMessageId) {
   const media = firstMessageId.media;
   let isEmbed = firstMessageId.isEmbed;
   react = undefined;
+  let setting;
   ({ embedLeftBorderColor, containerStyle } = firstMessageId);
-  const tmp = closure_14();
+  let tmp = closure_14();
   let obj = { threadId: channel.id };
   const onTapMedia = firstMessageId(media[21])(obj).onTapMedia;
   const obj2 = react;
@@ -235,56 +240,65 @@ export function ForumPostMediaThumbnail(firstMessageId) {
     items = [media];
     onTapMedia(obj);
   }, items);
-  let obj3 = isLocalDeviceMedia(media[18]);
+  const obj3 = isLocalDeviceMedia(media[18]);
   [flag, tmp6] = onTapMedia(obj3.useShouldObscure({ media, channel }), 2);
-  let str = "light";
   const tmp5 = onTapMedia(obj3.useShouldObscure({ media, channel }), 2);
   const obj4 = isLocalDeviceMedia(media[19]);
+  let str = "light";
   const tmp2 = media;
   const tmp4 = isLocalDeviceMedia;
   if (obj4.isThemeDark(ThemeStore.theme)) {
     str = "dark";
   }
   const GifAutoPlay = tmp4(tmp2[20]).GifAutoPlay;
-  let tmp7 = "png";
-  if (GifAutoPlay.useSetting()) {
-    tmp7 = null;
+  setting = GifAutoPlay.useSetting();
+  let tmp8 = "png";
+  if (setting) {
+    tmp8 = null;
   }
-  react = tmp7;
-  const items1 = [tmp7, isLocalDeviceMedia, , , , ];
-  ({ height: arr2[2], src: arr2[3], width: arr2[4], srcIsAnimated: arr2[5] } = media);
-  const obj5 = { iosStyle: tmp.thumbnail, androidStyle: tmp.thumbnail, containerStyle: items2, obscureReason: tmp6, shouldSpoiler: flag, blurTheme: str, source: memo, onPress: callback, isMediaPost: channel.isMediaPost() };
+  react = tmp8;
+  const items1 = [tmp8, setting, isLocalDeviceMedia, , , , ];
+  ({ height: arr2[3], src: arr2[4], width: arr2[5], srcIsAnimated: arr2[6] } = media);
+  let obj5 = { iosStyle: tmp.thumbnail, androidStyle: tmp.thumbnail, containerStyle: items2, obscureReason: tmp6, shouldSpoiler: flag, blurTheme: str, source: memo, onPress: callback, isMediaPost: channel.isMediaPost() };
   items2 = [tmp.thumbnailBorder, , ];
   memo = obj2.useMemo(() => {
-    let tmp8;
-    const obj = { uri: null };
-    if (isLocalDeviceMedia) {
-      obj.uri = media.src;
-      tmp8 = obj;
+    let str;
+    const tmp = isLocalDeviceMedia;
+    if (tmp) {
+      return { uri: media.src };
     } else {
+      let result = setting;
+      if (result) {
+        const obj = MediaAnimationUtils;
+        result = obj.needsAnimatedMediaProxyParam(media.src, media.srcIsAnimated);
+      }
       ({ src: obj2.src, width: obj2.sourceWidth, height: obj2.sourceHeight } = media);
       const _Math = Math;
-      const obj3 = { src: null, sourceWidth: null, sourceHeight: null, targetWidth: Math.ceil(80 * closure_12), targetHeight: Math.ceil(80 * closure_12), format, animated: media.srcIsAnimated };
+      const obj5 = { src: null, sourceWidth: null, sourceHeight: null, targetWidth: Math.ceil(80 * closure_12), targetHeight: Math.ceil(80 * closure_12), format: str, animated: result };
       const getSrcWithWidthAndHeight = utils_ImageUtils.getSrcWithWidthAndHeight;
       utils_ImageUtils;
       const _Math2 = Math;
-      obj.uri = getSrcWithWidthAndHeight(obj3);
-      tmp8 = obj;
+      if (!result) {
+        str = c4;
+      } else {
+        str = "webp";
+        MediaAnimationUtils;
+      }
+      const obj8 = { uri: getSrcWithWidthAndHeight(obj5) };
+      return obj8;
     }
-    return tmp8;
   }, items1);
-  const tmp10 = ForumPostMedia;
-  const tmp9 = closure_9;
+  const tmp10 = closure_9;
+  const tmp11 = ForumPostMedia;
   if (isEmbed) {
     isEmbed = { borderLeftWidth: 2, borderLeftColor: embedLeftBorderColor };
     const obj6 = { borderLeftWidth: 2, borderLeftColor: embedLeftBorderColor };
   }
   items2[1] = isEmbed;
   items2[2] = containerStyle;
-  return tmp9(tmp10, obj5);
+  return tmp10(tmp11, obj5);
 }
 export function ForumPostGridMedia(targetWidth) {
-  let c4;
   let channel;
   let flag;
   let format;
@@ -295,11 +309,12 @@ export function ForumPostGridMedia(targetWidth) {
   targetWidth = targetWidth.targetWidth;
   const targetHeight = targetWidth.targetHeight;
   _slicedToArray = undefined;
-  react = undefined;
+  let setting;
+  let c5;
   let tmp = closure_14();
   let obj = media(targetHeight[18]);
+  [flag, tmp5] = _slicedToArray(obj.useShouldObscure({ media, channel }), 2);
   const tmp4 = _slicedToArray(obj.useShouldObscure({ media, channel }), 2);
-  [flag, tmp5] = tmp4;
   const obj2 = media(targetHeight[19]);
   let str = "light";
   const tmp2 = media;
@@ -308,46 +323,58 @@ export function ForumPostGridMedia(targetWidth) {
     str = "dark";
   }
   const GifAutoPlay = tmp2(tmp3[20]).GifAutoPlay;
-  let tmp6 = "png";
-  if (GifAutoPlay.useSetting()) {
-    tmp6 = null;
+  setting = GifAutoPlay.useSetting();
+  let tmp7 = "png";
+  if (setting) {
+    tmp7 = null;
   }
-  _slicedToArray = tmp6;
+  _slicedToArray = tmp7;
   const isMediaPostResult = channel.isMediaPost();
-  react = isMediaPostResult;
-  const items = [, , , , , , ];
-  ({ src: arr[0], width: arr[1], height: arr[2] } = media);
-  items[3] = targetWidth;
-  items[4] = targetHeight;
-  items[5] = tmp6;
-  items[6] = isMediaPostResult;
-  let obj3 = { containerStyle: tmp.gridMediaContainer, iosStyle: { height: targetHeight, width: targetWidth }, androidStyle: { height: targetHeight, width: targetWidth }, shouldSpoiler: flag, obscureReason: tmp5, blurTheme: str, source: memo, isPortrait: media.height >= media.width, isMediaPost: isMediaPostResult };
-  memo = react.useMemo(() => {
-    let getSrcWithWidthAndHeight;
+  c5 = isMediaPostResult;
+  const items = [, , , , , , , , ];
+  ({ src: arr[0], width: arr[1], height: arr[2], srcIsAnimated: arr[3] } = media);
+  items[4] = targetWidth;
+  items[5] = targetHeight;
+  items[6] = tmp7;
+  items[7] = setting;
+  items[8] = isMediaPostResult;
+  const obj3 = { containerStyle: tmp.gridMediaContainer, iosStyle: { height: targetHeight, width: targetWidth }, androidStyle: { height: targetHeight, width: targetWidth }, shouldSpoiler: flag, obscureReason: tmp5, blurTheme: str, source: memo, isPortrait: media.height >= media.width, isMediaPost: isMediaPostResult };
+  memo = setting.useMemo(() => {
     let getSrcWithWidthAndHeight2;
-    let obj7;
-    let obj8;
-    const tmp = c4;
+    let obj5;
+    let str;
+    const tmp = c5;
     if (tmp) {
       const _Math3 = Math;
       const bound = Math.min(1, targetWidth * closure_13 / media.width, targetHeight * closure_13 / media.height);
-      const obj3 = { uri: getSrcWithWidthAndHeight2(obj7) };
-      ({ src: obj4.src, width: obj4.sourceWidth, height: obj4.sourceHeight } = media);
+      const obj4 = { uri: getSrcWithWidthAndHeight2(obj5) };
+      ({ src: obj6.src, width: obj6.sourceWidth, height: obj6.sourceHeight } = media);
       const _Math4 = Math;
-      obj7 = { src: null, sourceWidth: null, sourceHeight: null, targetWidth: Math.ceil(media.width * bound), targetHeight: Math.ceil(media.height * bound), format };
+      obj5 = { src: null, sourceWidth: null, sourceHeight: null, targetWidth: Math.ceil(media.width * bound), targetHeight: Math.ceil(media.height * bound), format };
       getSrcWithWidthAndHeight2 = utils_ImageUtils.getSrcWithWidthAndHeight;
       utils_ImageUtils;
       const _Math5 = Math;
-      return obj3;
+      return obj4;
     } else {
-      const obj = { uri: getSrcWithWidthAndHeight(obj8) };
+      let result = setting;
+      if (result) {
+        const obj = MediaAnimationUtils;
+        result = obj.needsAnimatedMediaProxyParam(media.src, media.srcIsAnimated);
+      }
       ({ src: obj2.src, width: obj2.sourceWidth, height: obj2.sourceHeight } = media);
       const _Math = Math;
-      obj8 = { src: null, sourceWidth: null, sourceHeight: null, targetWidth: Math.ceil(targetWidth * closure_13), targetHeight: Math.ceil(targetHeight * closure_13), format };
-      getSrcWithWidthAndHeight = utils_ImageUtils.getSrcWithWidthAndHeight;
+      const obj10 = { src: null, sourceWidth: null, sourceHeight: null, targetWidth: Math.ceil(targetWidth * closure_13), targetHeight: Math.ceil(targetHeight * closure_13), format: str, animated: result };
+      const getSrcWithWidthAndHeight = utils_ImageUtils.getSrcWithWidthAndHeight;
       utils_ImageUtils;
       const _Math2 = Math;
-      return obj;
+      if (!result) {
+        str = format;
+      } else {
+        str = "webp";
+        MediaAnimationUtils;
+      }
+      const obj11 = { uri: getSrcWithWidthAndHeight(obj10) };
+      return obj11;
     }
   }, items);
   return closure_9(ForumPostMedia, obj3);

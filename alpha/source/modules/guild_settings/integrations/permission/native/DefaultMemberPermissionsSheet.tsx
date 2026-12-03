@@ -1,13 +1,13 @@
-// Module ID: 20095
-// Function ID: 20096
+// Module ID: 20646
+// Function ID: 20647
 // Name: DefaultMemberPermissionsSheet
-// Dependencies: [19, 4915, 21, 504, 7547, 7508, 1112, 20096, 8186, 2]
+// Dependencies: [19, 5025, 21, 504, 7610, 7554, 1112, 20647, 8209, 2]
 // Exports: default
 
-// Module 20095 (DefaultMemberPermissionsSheet)
+// Module 20646 (DefaultMemberPermissionsSheet)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildStore from "GuildStore" /* 5025 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -24,14 +24,14 @@ export default function DefaultMemberPermissionsSheet(guildId) {
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guildId), items1);
   let tmp4 = null;
   if (null != stateFromStores) {
-    const ActionSheet = tmp(7547).ActionSheet;
+    const ActionSheet = tmp(7610).ActionSheet;
     ({ title: intl.string(guildId(1112).t["4gMlpQ"]) });
-    const BottomSheetTitleHeader = tmp(7508).BottomSheetTitleHeader;
+    const BottomSheetTitleHeader = tmp(7554).BottomSheetTitleHeader;
     intl = tmp(1112).intl;
     ({ guild: stateFromStores, permissions: tmpResult.getRequiredPermissions(defaultMemberPermissions), granted: true });
-    const PermissionItems = tmp(20096).PermissionItems;
+    const PermissionItems = tmp(20647).PermissionItems;
     tmp4 = <ActionSheet header={null}>{null}</ActionSheet>;
-    tmpResult = guildId(8186);
+    tmpResult = guildId(8209);
   }
   return tmp4;
 };

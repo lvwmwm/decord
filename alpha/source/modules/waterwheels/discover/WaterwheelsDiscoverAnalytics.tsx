@@ -1,13 +1,13 @@
-// Module ID: 18036
-// Function ID: 18037
+// Module ID: 18258
+// Function ID: 18259
 // Name: WaterwheelsDiscoverAnalytics
-// Dependencies: [1071, 8933, 1257, 2]
+// Dependencies: [1071, 8895, 1257, 2]
 // Exports: getDiscoverActionParameters
 
-// Module 18036 (WaterwheelsDiscoverAnalytics)
+// Module 18258 (WaterwheelsDiscoverAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8933 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8895 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -127,6 +127,8 @@ export function getDiscoverActionParameters(type, arg1) {
   type = type.type;
   if ("guild_profile" === type) {
     return { actionType: "press_guild_profile", gestureType: "press", targetElement: str, intentType: "navigate", destinationType: "guild_profile", guildId: type.guildId };
+  } else if ("connection_settings" === type) {
+    return { actionType: "press", gestureType: "press", targetElement: str, intentType: "navigate", destinationType: "unknown", guildId: null, connectionProvider: type.provider };
   } else if (WaterwheelsCardTypes.WaterwheelsActionType.JOIN_GUILD === type) {
     return { actionType: "press_join_guild", gestureType: "press", targetElement: str, intentType: "join", destinationType: "guild", guildId: type.value.guild_id };
   } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GUILD === type) {

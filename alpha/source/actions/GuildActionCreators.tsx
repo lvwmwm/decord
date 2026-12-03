@@ -1,9 +1,9 @@
-// Module ID: 6992
-// Function ID: 6993
+// Module ID: 6541
+// Function ID: 6542
 // Name: GuildActionCreators
-// Dependencies: [109, 5, 6993, 502, 6166, 4974, 4915, 4947, 5077, 1388, 1071, 1096, 6047, 1112, 572, 6994, 6996, 1286, 6997, 7451, 2121, 6839, 7562, 7568, 7574, 7605, 14707, 6136, 1265, 4981, 1083, 7865, 4865, 1257, 14777, 1098, 6834, 6850, 2]
+// Dependencies: [109, 5, 6542, 502, 6006, 5084, 5025, 5057, 5187, 1388, 1071, 1096, 5579, 1112, 572, 6543, 6545, 1286, 6546, 7367, 2123, 5819, 7624, 7629, 5336, 7635, 14841, 5824, 1265, 5091, 1083, 7935, 4975, 1257, 14918, 1098, 5814, 5841, 2]
 
-// Module 6992 (GuildActionCreators)
+// Module 6541 (GuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import router_utils from "router_utils" /* 1098 */;
@@ -11,22 +11,22 @@ import intl3 from "intl" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6136 */;
-import AgeGateUtils from "AgeGateUtils" /* 6834 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6850 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 7865 */;
-import LurkerActionCreators from "LurkerActionCreators" /* 14707 */;
-import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 14777 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
+import AgeGateUtils from "AgeGateUtils" /* 5814 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5824 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5841 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 7935 */;
+import LurkerActionCreators from "LurkerActionCreators" /* 14841 */;
+import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 14918 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import BulkBanStore from "BulkBanStore" /* 6993 */;
+import BulkBanStore from "BulkBanStore" /* 6542 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6166 */;
-import GuildChannelStore from "GuildChannelStore" /* 4974 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6006 */;
+import GuildChannelStore from "GuildChannelStore" /* 5084 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -93,7 +93,7 @@ let obj = function _joinGuild() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -425,7 +425,7 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -506,7 +506,7 @@ obj = {
             return obj;
           } else {
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp33) {
           c5 = 3;
@@ -658,7 +658,7 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -697,7 +697,7 @@ obj = {
             } else if (BulkBanStore.consumeCompletedBeforeStarted(closure_128_0, id.getId())) {
               c3 = 0;
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } else {
               const obj8 = { type: "GUILD_BULK_BAN_STARTED", guildId: closure_128_0 };
               obj = c1(c3[14]);
@@ -705,7 +705,7 @@ obj = {
               c3 = 0;
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp22) {
           closure_2 = tmp22;
@@ -746,7 +746,7 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c6;
@@ -1131,7 +1131,7 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1173,7 +1173,7 @@ obj = {
             obj = tmp(c3[14]);
             obj.dispatch(obj8);
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp13) {
           c3 = 3;
@@ -1202,7 +1202,7 @@ obj = {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1246,7 +1246,7 @@ obj = {
             return obj;
           } else {
             guildId = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp8) {
           guildId = 3;
@@ -1275,7 +1275,7 @@ obj = {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1325,7 +1325,7 @@ obj = {
             return obj;
           } else {
             c0 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp10) {
           c0 = 3;
@@ -1349,7 +1349,7 @@ obj = {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1389,7 +1389,7 @@ obj = {
             return obj;
           } else {
             c0 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp4) {
           c0 = 3;
@@ -1431,7 +1431,7 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1463,7 +1463,7 @@ obj = {
             return obj;
           } else {
             c0 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp4) {
           c0 = 3;
@@ -1488,7 +1488,7 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1520,7 +1520,7 @@ obj = {
             return obj;
           } else {
             c0 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp4) {
           c0 = 3;

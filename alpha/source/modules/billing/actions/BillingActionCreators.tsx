@@ -1,23 +1,23 @@
-// Module ID: 5807
-// Function ID: 5808
+// Module ID: 5901
+// Function ID: 5902
 // Name: actions/BillingActionCreators
-// Dependencies: [109, 5, 2178, 2176, 2180, 1071, 2185, 1082, 572, 1286, 5793, 5795, 2170, 2175, 5808, 5819, 4857, 5826, 5827, 1257, 2]
+// Dependencies: [109, 5, 2180, 2178, 2182, 1071, 2187, 1082, 572, 1286, 5825, 5827, 2172, 2177, 5902, 5913, 4967, 5920, 5921, 1257, 2]
 // Exports: cancelPaymentAuthentication, cancelSubscription, changePaymentSource, changeSubscriptionCurrency, clearAndFetchPaymentSourceCreationContext, clearPaymentAuthenticationError, clearRemovePaymentSourceError, clearUpdatePaymentSourceError, createSubscription, deletePaymentSource, deleteRenewalMutation, fetchIpCountryCode, fetchIpLocation, fetchMostRecentSubscription, fetchPaymentSource, fetchPaymentSourceCreationContext, fetchPaymentSources, fetchSubscriptions, fetchWalletInformation, getPerksRelevance, payInvoiceManually, popupBridgeCallback, redeemReactivationOffer, redeemUserDiscountOffer, redirectedPaymentSucceeded, resetPaymentIntentId, resetSubscriptionStore, resubscribeToSubscription, startBrowserCheckout, updatePaymentSource, upgradeSubscription, voidPendingPayment
 
-// Module 5807 (actions/BillingActionCreators)
+// Module 5901 (actions/BillingActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import _modDef2170 from "module_2170" /* 2170 */;
-import PremiumUtils from "PremiumUtils" /* 2175 */;
-import BillingConstants from "BillingConstants" /* 2185 */;
-import BillingSharedActionCreators from "BillingSharedActionCreators" /* 5808 */;
-import BillingPaymentGatewayActionCreators from "BillingPaymentGatewayActionCreators" /* 5819 */;
-import HandleConfirmPaymentRegistry from "HandleConfirmPaymentRegistry" /* 5827 */;
+import _modDef2172 from "module_2172" /* 2172 */;
+import PremiumUtils from "PremiumUtils" /* 2177 */;
+import BillingConstants from "BillingConstants" /* 2187 */;
+import BillingSharedActionCreators from "BillingSharedActionCreators" /* 5902 */;
+import BillingPaymentGatewayActionCreators from "BillingPaymentGatewayActionCreators" /* 5913 */;
+import HandleConfirmPaymentRegistry from "HandleConfirmPaymentRegistry" /* 5921 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import PaymentSourceRecord from "PaymentSourceRecord" /* 2178 */;
-import BillingInfoStore from "BillingInfoStore" /* 2176 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
+import PaymentSourceRecord from "PaymentSourceRecord" /* 2180 */;
+import BillingInfoStore from "BillingInfoStore" /* 2178 */;
+import SubscriptionStore from "SubscriptionStore" /* 2182 */;
 import Constants_mod from "Constants" /* 1071 */;
 import Constants_mod2 from "Constants" /* 1082 */;
 import size from "module_2" /* 2 */;
@@ -49,7 +49,7 @@ let obj = function _deletePaymentSource() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -100,7 +100,7 @@ let obj = function _deletePaymentSource() {
             obj.dispatch(obj10);
             c4 = 0;
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp25) {
           closure_3 = tmp25;
@@ -137,7 +137,7 @@ obj = function _updatePaymentSource() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -196,7 +196,7 @@ obj = function _updatePaymentSource() {
             obj.dispatch(obj13);
             c5 = 0;
             c7 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp25) {
           closure_4 = tmp25;
@@ -224,7 +224,7 @@ obj = function _fetchPaymentSources() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -243,7 +243,7 @@ obj = function _fetchPaymentSources() {
             value = undefined;
             if (BillingInfoStore.isPaymentSourceFetching) {
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } else {
               c3 = 1;
               const HTTP = HTTPUtils.HTTP;
@@ -309,7 +309,7 @@ obj = function _fetchPaymentSource() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -385,7 +385,7 @@ obj = function _fetchWalletInformation() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -488,7 +488,7 @@ obj = function _fetchSubscriptions() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -514,12 +514,12 @@ obj = function _fetchSubscriptions() {
             let tmp30 = null == lastLazyPerkSync;
             const tmp49 = constants2;
             if (!tmp30) {
-              const obj6 = _modDef2170();
+              const obj6 = _modDef2172();
               tmp30 = obj6.diff(lastLazyPerkSync, "hours") >= 1;
             }
             if (tmp30) {
               FULL_RESYNC = tmp49.FULL_RESYNC;
-              lastLazyPerkSync = _modDef2170();
+              lastLazyPerkSync = _modDef2172();
             }
             HTTP = HTTPUtils.HTTP;
             const request = { url: constants.BILLING_SUBSCRIPTIONS, oldFormErrors: true, rejectWithError: false, query: obj4 };
@@ -585,7 +585,7 @@ obj = function _getPerksRelevance() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -634,7 +634,7 @@ obj = function _getPerksRelevance() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         let closure_2 = tmp16;
@@ -651,39 +651,95 @@ obj = function _getPerksRelevance() {
 };
 obj = function _fetchMostRecentSubscription() {
   let constants2;
-  obj = _asyncToGenerator(async () => {
-    let c3;
-    let c4;
-    let c5;
-    let closure_1;
-    let closure_2;
+  let isFetchingMostRecentSubscription;
+  obj = _asyncToGenerator(async (arg0, value) => {
     let obj4;
-    const obj9 = DispatcherDefault;
-    obj9.dispatch({ type: "BILLING_MOST_RECENT_SUBSCRIPTION_FETCH_START" });
-    const HTTP = HTTPUtils.HTTP;
-    const request = { url: constants.BILLING_SUBSCRIPTIONS, query: obj4, oldFormErrors: true, rejectWithError: true };
-    obj4 = { include_inactive: true, limit: 2, exclude_unpaid_statuses: true, subscription_type: constants2.PREMIUM };
-    await HTTP.get(request);
-    const obj5 = closure_129_1(closure_129_2[8]);
-    obj5.dispatch({ type: "BILLING_MOST_RECENT_SUBSCRIPTION_FETCH_FAIL" });
-    const value = await "JSON";
-    let first = null;
-    const dispatch2 = closure_129_1(closure_129_2[8]).dispatch;
-    const tmp35 = closure_129_1(closure_129_2[8]);
-    if (value.body.length > 0) {
-      first = value.body[0];
+    if (c5 === 2) {
+      c5 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      let c3;
+      try {
+        c5 = 2;
+        if (0 === c4) {
+          if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            let closure_1 = tmp;
+            value = undefined;
+            if (!isFetchingMostRecentSubscription.getIsFetchingMostRecentSubscription()) {
+              const obj6 = DispatcherDefault;
+              obj6.dispatch({ type: "BILLING_MOST_RECENT_SUBSCRIPTION_FETCH_START" });
+              c3 = 1;
+              const HTTP = HTTPUtils.HTTP;
+              const request = { url: constants.BILLING_SUBSCRIPTIONS, query: obj4, oldFormErrors: true, rejectWithError: true };
+              obj4 = { include_inactive: true, limit: 2, exclude_unpaid_statuses: true, subscription_type: constants2.PREMIUM };
+              c4 = 2;
+              c5 = 1;
+              const obj7 = { value: HTTP.get(request), done: false };
+              return obj7;
+            }
+          }
+        } else if (1 === c4) {
+          c3 = 0;
+          const obj5 = closure_129_1(closure_129_2[8]);
+          obj5.dispatch({ type: "BILLING_MOST_RECENT_SUBSCRIPTION_FETCH_FAIL" });
+        } else if (arg0 === 1) {
+          c5 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c3 = 0;
+          c5 = 3;
+          const obj8 = { value, done: true };
+          return obj8;
+        } else {
+          let first = null;
+          const dispatch2 = closure_129_1(closure_129_2[8]).dispatch;
+          const tmp42 = closure_129_1(closure_129_2[8]);
+          if (value.body.length > 0) {
+            first = value.body[0];
+          }
+          obj = { type: "BILLING_MOST_RECENT_SUBSCRIPTION_FETCH_SUCCESS", subscription: first };
+          dispatch2(obj);
+          let tmp15 = null;
+          const dispatch = closure_129_1(closure_129_2[8]).dispatch;
+          const tmp13 = closure_129_1(closure_129_2[8]);
+          if (value.body.length > 1) {
+            tmp15 = value.body[1];
+          }
+          const obj9 = { type: "BILLING_PREVIOUS_PREMIUM_SUBSCRIPTION_FETCH_SUCCESS", subscription: tmp15 };
+          dispatch(obj9);
+          c3 = 0;
+          c5 = 3;
+          const obj10 = { value, done: true };
+          return obj10;
+        }
+        c5 = 3;
+        return { value: "JSON", done: null };
+      } catch (tmp32) {
+        let closure_2 = tmp32;
+        if (0 === c3) {
+          c5 = 3;
+          throw tmp32;
+        } else {
+          c4 = 1;
+        }
+      }
     }
-    obj = { type: "BILLING_MOST_RECENT_SUBSCRIPTION_FETCH_SUCCESS", subscription: first };
-    dispatch2(obj);
-    let tmp15 = null;
-    const dispatch = closure_129_1(closure_129_2[8]).dispatch;
-    const tmp13 = closure_129_1(closure_129_2[8]);
-    if (value.body.length > 1) {
-      tmp15 = value.body[1];
-    }
-    const obj8 = { type: "BILLING_PREVIOUS_PREMIUM_SUBSCRIPTION_FETCH_SUCCESS", subscription: tmp15 };
-    dispatch(obj8);
-    return value;
   });
   return obj(...arguments);
 };
@@ -719,7 +775,7 @@ obj = function _createSubscription() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let gift_info_options;
@@ -963,7 +1019,7 @@ obj = function _payInvoiceManually() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1193,7 +1249,7 @@ obj = function _cancelSubscription() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1285,7 +1341,7 @@ obj = function _updateSubscription() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1487,7 +1543,7 @@ obj = function _voidPendingPayment() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -1518,7 +1574,7 @@ obj = function _voidPendingPayment() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp8) {
         c1 = 3;
@@ -1542,7 +1598,7 @@ obj = function _fetchIpCountryCode() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -1653,7 +1709,7 @@ obj = function _fetchIpLocation() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -1776,7 +1832,7 @@ obj = function _redeemReactivationOffer() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1835,7 +1891,7 @@ obj = function _redeemReactivationOffer() {
             obj9.dispatch(obj11);
             c5 = 0;
             c7 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp25) {
           closure_4 = tmp25;
@@ -1868,7 +1924,7 @@ obj = function _redeemUserDiscountOffer() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1917,7 +1973,7 @@ obj = function _redeemUserDiscountOffer() {
             obj.dispatch(obj7);
             c4 = 0;
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp24) {
           closure_3 = tmp24;

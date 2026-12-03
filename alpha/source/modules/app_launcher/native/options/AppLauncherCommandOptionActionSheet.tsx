@@ -1,17 +1,17 @@
-// Module ID: 13141
-// Function ID: 13142
+// Module ID: 12887
+// Function ID: 12888
 // Name: AppLauncherCommandOptionActionSheet
-// Dependencies: [19, 17, 1501, 21, 5044, 575, 5272, 7508, 7548, 5258, 2]
+// Dependencies: [19, 17, 1503, 21, 5154, 575, 7555, 7554, 7611, 5581, 2]
 // Exports: AppLauncherCommandOptionActionSheet
 
-// Module 13141 (AppLauncherCommandOptionActionSheet)
+// Module 12887 (AppLauncherCommandOptionActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1503 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -39,9 +39,9 @@ export function AppLauncherCommandOptionActionSheet(startExpanded) {
   }
   const merged = Object.assign(startExpanded, Object.assign({ option: 0, children: 0, contentContainerStyles: 0, scrollable: 0, startExpanded: 0 }));
   const tmp2 = closure_5();
-  const BottomSheet = merged(5272).BottomSheet;
+  const BottomSheet = merged(7555).BottomSheet;
   const merged1 = Object.assign(merged);
-  const BottomSheetTitleHeader = merged(7508).BottomSheetTitleHeader;
+  const BottomSheetTitleHeader = merged(7554).BottomSheetTitleHeader;
   ({ displayName: obj2.title, displayDescription: obj2.subtitle } = option);
   const items = [tmp2.contentContainer, contentContainerStyles];
   return <BottomSheet key={option.name} backgroundStyles={tmp2.actionSheetBackground} scrollable={scrollable} startExpanded={flag} header={<BottomSheetTitleHeader leading={null} title={null} subtitle={null} />}><View style={items}>{children}</View></BottomSheet>;

@@ -1,32 +1,32 @@
-// Module ID: 11409
-// Function ID: 11410
+// Module ID: 10454
+// Function ID: 10455
 // Name: ChannelLongPressActionSheet
-// Dependencies: [5, 19, 11410, 6851, 4898, 6952, 4897, 7475, 4893, 8287, 4915, 4976, 6933, 4986, 4947, 6168, 1388, 1071, 11411, 21, 7835, 2121, 8451, 1112, 11412, 6134, 5738, 7848, 5660, 10060, 9625, 11414, 5740, 6131, 11426, 3858, 11447, 1098, 9632, 7141, 11449, 10742, 4246, 11450, 5258, 11452, 11464, 11497, 10551, 10430, 11499, 7471, 5221, 7248, 11501, 7943, 11502, 11503, 11505, 10758, 10759, 10761, 7291, 7468, 11507, 8599, 7477, 7472, 11509, 8113, 7140, 11511, 11512, 7164, 7138, 11513, 11514, 6130, 7836, 9792, 8193, 11515, 11516, 10315, 11517, 7289, 6992, 10456, 5744, 8531, 11083, 7539, 5725, 6380, 6381, 10744, 504, 4901, 6976, 9027, 4869, 7053, 1187, 11521, 11528, 11529, 11551, 7603, 11557, 11558, 1452, 10236, 11560, 11465, 7547, 1627, 11574, 7549, 2]
+// Dependencies: [5, 19, 10455, 5842, 5008, 6073, 5007, 7521, 5003, 9684, 5025, 5086, 5347, 5096, 5057, 6008, 1388, 1071, 10456, 21, 7903, 2123, 9016, 1112, 10457, 5723, 5873, 7917, 5768, 9871, 9926, 10459, 5875, 5719, 10481, 3938, 10570, 1098, 9937, 6702, 10572, 10590, 4356, 10591, 5581, 10593, 10607, 10645, 10647, 10499, 10649, 7517, 5331, 6843, 10651, 8001, 10652, 10653, 10655, 10657, 10658, 10660, 6888, 7514, 10662, 9156, 7523, 7518, 10664, 8171, 6701, 10666, 10667, 6725, 6699, 10668, 13585, 5715, 7904, 10940, 8217, 13586, 13587, 13588, 13590, 6886, 6541, 10521, 5879, 9095, 11231, 7602, 5860, 7569, 7596, 10574, 504, 5011, 8985, 9006, 4979, 6611, 1187, 13593, 11345, 13594, 13612, 7638, 13617, 13618, 1453, 13620, 13621, 9618, 7610, 1629, 11346, 7612, 2]
 // Exports: default
 
-// Module 11409 (ChannelLongPressActionSheet)
+// Module 10454 (ChannelLongPressActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 4901 */;
-import ActionSheetRow2 from "ActionSheetRow" /* 7549 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 10236 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 11410 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 11411 */;
+import asyncRequire from "asyncRequire" /* 2123 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5011 */;
+import ActionSheetRow2 from "ActionSheetRow" /* 7612 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10455 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10456 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13620 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 6851 */;
-import StageInstanceStore from "StageInstanceStore" /* 4898 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6952 */;
-import ChannelRecord from "ChannelRecord" /* 4897 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7475 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 8287 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import ReadStateStore from "ReadStateStore" /* 6933 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 5842 */;
+import StageInstanceStore from "StageInstanceStore" /* 5008 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6073 */;
+import ChannelRecord from "ChannelRecord" /* 5007 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7521 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9684 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import ReadStateStore from "ReadStateStore" /* 5347 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -65,7 +65,7 @@ let obj = function _handleVoiceOrStageChannelConnectPress() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -114,7 +114,7 @@ let obj = function _handleVoiceOrStageChannelConnectPress() {
               value.connectAndOpen(guildStageVoice);
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp11) {
           c3 = 3;
@@ -333,7 +333,7 @@ function ChannelLongPressActionSheetConnected(channel) {
     }
     return tmp;
   }, items13);
-  const tmp50 = tmp(tmp2[112])(channel, isConjureChannelCandidate);
+  const tmp50 = tmp(tmp2[112])(channel, isConjureChannelCandidate, onClose);
   let tmp52 = null != tmpResult2Result;
   const useIsConjureMobileEnabled = tmp5(tmp2[113]).useIsConjureMobileEnabled;
   tmp5(tmp2[113]);
@@ -347,18 +347,24 @@ function ChannelLongPressActionSheetConnected(channel) {
   }
   let tmp55 = null;
   if (isConjureMobileEnabled) {
-    let id;
-    if (tmpResult2Result != null) {
-      id = tmpResult2Result.id;
+    tmp55 = null;
+    if (!tmp50.hasEditButton) {
+      let id;
+      if (tmpResult2Result != null) {
+        id = tmpResult2Result.id;
+      }
+      if (id == null) {
+        id = null;
+      }
+      tmp55 = id;
     }
-    if (id == null) {
-      id = null;
-    }
-    tmp55 = id;
   }
   let remixProject = null;
   if (isConjureMobileEnabled) {
-    remixProject = tmp50.remixProject;
+    remixProject = null;
+    if (!tmp50.hasCopyButton) {
+      remixProject = tmp50.remixProject;
+    }
   }
   let tmp58 = null;
   if (stateFromStores10) {
@@ -949,7 +955,7 @@ function ChannelLongPressActionSheetConnected(channel) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -978,7 +984,7 @@ function ChannelLongPressActionSheetConnected(channel) {
                     } else {
                       value.openEndStageModal(closure_128_0);
                       paths = 3;
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     }
                   } catch (tmp9) {
                     paths = 3;
@@ -1170,6 +1176,7 @@ function ChannelLongPressActionSheetConnected(channel) {
     obj58 = {
       showGradient: true,
       startExpanded: tmp5Result30.isMetaQuest(),
+      handleDisabled: null,
       header,
       children: items14.map((buttons) => {
           buttons = buttons.buttons;
@@ -1204,7 +1211,7 @@ function ChannelLongPressActionSheetConnected(channel) {
         })
     };
     ActionSheet = tmp5(tmp2[114]).ActionSheet;
-    header = tmp50.header;
+    ({ hasCover: obj72.handleDisabled, header } = tmp50);
     tmp5Result30 = tmp5(tmp2[115]);
     if (header == null) {
       const obj59 = { icon: tmp25, title: tmpResultResult, subtitle: formatToPlainStringResult };

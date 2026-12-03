@@ -1,19 +1,19 @@
-// Module ID: 19411
-// Function ID: 19412
+// Module ID: 19960
+// Function ID: 19961
 // Name: ConjureAppPictureInPictures
-// Dependencies: [19, 17, 6937, 6938, 21, 5044, 1496, 1630, 19412, 7299, 1655, 19415, 504, 15960, 19416, 19418, 19419, 2]
+// Dependencies: [19, 17, 5349, 5350, 21, 5154, 1498, 1632, 19961, 6896, 1657, 19964, 504, 16163, 19965, 19967, 19968, 2]
 // Exports: default
 
-// Module 19411 (ConjureAppPictureInPictures)
+// Module 19960 (ConjureAppPictureInPictures)
 import react_native from "react-native" /* 17 */;
-import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 15960 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 19415 */;
-import useFloatConjureAppsOffScreenDefault from "useFloatConjureAppsOffScreen" /* 19419 */;
+import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 16163 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 19964 */;
+import useFloatConjureAppsOffScreenDefault from "useFloatConjureAppsOffScreen" /* 19968 */;
 import react_mod from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 6937 */;
-import FramesConstants from "FramesConstants" /* 6938 */;
+import FramesStore from "FramesStore" /* 5349 */;
+import FramesConstants from "FramesConstants" /* 5350 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;

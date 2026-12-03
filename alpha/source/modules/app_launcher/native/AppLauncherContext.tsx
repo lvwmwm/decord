@@ -1,13 +1,13 @@
-// Module ID: 12154
-// Function ID: 12155
+// Module ID: 11961
+// Function ID: 11962
 // Name: AppLauncherContext
-// Dependencies: [19, 1655, 10091, 12155, 2]
+// Dependencies: [19, 1657, 11962, 11963, 2]
 // Exports: useAppLauncherChatInputRefDummy, useAppLauncherContext, useRequiredAppLauncherContext
 
-// Module 12154 (AppLauncherContext)
-import _mod1655 from "module_1655" /* 1655 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 10091 */;
-import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12155 */;
+// Module 11961 (AppLauncherContext)
+import _mod1657 from "module_1657" /* 1657 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11962 */;
+import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 11963 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -70,9 +70,9 @@ export function useAppLauncherContext() {
   let obj;
   let closure_0 = react.useRef(obj.DISMISSED);
   let closure_1 = react.useRef(undefined);
-  obj = _mod1655;
+  obj = _mod1657;
   const sharedValue = obj.useSharedValue(-1);
-  const obj2 = _mod1655;
+  const obj2 = _mod1657;
   const sharedValue1 = obj2.useSharedValue(0);
   const TEXT = AppLauncherTypes.AppLauncherEntrypoint.TEXT;
   const obj3 = useDefaultAppLauncherWidth;

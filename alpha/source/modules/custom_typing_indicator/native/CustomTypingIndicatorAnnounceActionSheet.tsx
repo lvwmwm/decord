@@ -1,22 +1,22 @@
-// Module ID: 12977
-// Function ID: 12978
+// Module ID: 12717
+// Function ID: 12718
 // Name: CustomTypingIndicatorAnnounceActionSheet
-// Dependencies: [32, 19, 17, 1071, 4890, 21, 1401, 1112, 4248, 12974, 5044, 575, 6380, 6381, 4874, 4877, 8110, 5272, 7481, 5607, 12978, 12979, 12980, 12981, 12982, 12983, 12984, 12985, 1187, 5635, 5642, 2]
+// Dependencies: [32, 19, 17, 1071, 5000, 21, 1401, 1112, 4358, 12714, 5154, 575, 7569, 7596, 4984, 4987, 8168, 7555, 7527, 7560, 12718, 12719, 12720, 12721, 12722, 12723, 12724, 12725, 1187, 5672, 5686, 2]
 // Exports: default
 
-// Module 12977 (CustomTypingIndicatorAnnounceActionSheet)
+// Module 12717 (CustomTypingIndicatorAnnounceActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import user from "user" /* 1401 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4874 */;
-import dismissible_content from "dismissible_content" /* 4877 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
-import openUserSettings from "openUserSettings" /* 8110 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4984 */;
+import dismissible_content from "dismissible_content" /* 4987 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
+import openUserSettings from "openUserSettings" /* 8168 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let c9;

@@ -1,10 +1,10 @@
-// Module ID: 9069
-// Function ID: 9070
+// Module ID: 9928
+// Function ID: 9929
 // Name: ContextMenuConstants
-// Dependencies: [1380, 5260, 2]
+// Dependencies: [1380, 5583, 2]
 
-// Module 9069 (ContextMenuConstants)
-import HapticUtils from "HapticUtils" /* 5260 */;
+// Module 9928 (ContextMenuConstants)
+import HapticUtils from "HapticUtils" /* 5583 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 

@@ -1,36 +1,36 @@
-// Module ID: 10681
-// Function ID: 10682
+// Module ID: 10753
+// Function ID: 10754
 // Name: MediaPreviewRightAccessory
-// Dependencies: [19, 17, 5045, 10629, 21, 5044, 575, 7799, 5635, 5608, 1380, 5612, 7148, 7291, 563, 8938, 10682, 10660, 8838, 8811, 1495, 5731, 8812, 8817, 8881, 10683, 1187, 9421, 2]
+// Dependencies: [19, 17, 5155, 10693, 21, 5154, 575, 7866, 5672, 5663, 1380, 5658, 6709, 6888, 563, 8559, 10754, 10732, 8583, 8808, 1497, 5866, 8553, 8558, 8841, 10755, 1187, 8729, 2]
 // Exports: MediaPreviewRightAccessory
 
-// Module 10681 (MediaPreviewRightAccessory)
+// Module 10753 (MediaPreviewRightAccessory)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import utils_ImageUtils from "utils/ImageUtils" /* 1495 */;
-import useToken from "useToken" /* 5608 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import EyeIcon from "EyeIcon" /* 7291 */;
-import PlayIcon from "PlayIcon" /* 7799 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8811 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8812 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8817 */;
-import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8838 */;
-import common_VideoDefault from "common/Video" /* 8881 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8938 */;
-import ClipView from "ClipView" /* 9421 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 10629 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 10660 */;
-import useContentHarmTypes from "useContentHarmTypes" /* 10682 */;
-import StickerDefault from "Sticker" /* 10683 */;
+import utils_ImageUtils from "utils/ImageUtils" /* 1497 */;
+import useToken from "useToken" /* 5663 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import EyeIcon from "EyeIcon" /* 6888 */;
+import PlayIcon from "PlayIcon" /* 7866 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8553 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8558 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8559 */;
+import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8583 */;
+import ClipView from "ClipView" /* 8729 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8808 */;
+import common_VideoDefault from "common/Video" /* 8841 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 10693 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 10732 */;
+import useContentHarmTypes from "useContentHarmTypes" /* 10754 */;
+import StickerDefault from "Sticker" /* 10755 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 const ClipViewDefault = ClipView;
@@ -48,7 +48,7 @@ let obj8;
 let size;
 let size1;
 let tmp4;
-const VisualEffectViewDefault = tmp4(5612);
+const VisualEffectViewDefault = tmp4(5658);
 function VideoBadge() {
   let obj2;
   const tmp = closure_11();
@@ -97,7 +97,7 @@ function ObscuredMediaOverlay(isSpoiler) {
   items[2] = tmp11;
   const obj4 = { style: tmp.spoilerIconContainer, children: tmp14Result };
   if (isObscured) {
-    tmp14Result = tmp14(tmp2(7148).ImageWarningIcon, { size: "sm", color: "white" });
+    tmp14Result = tmp14(tmp2(6709).ImageWarningIcon, { size: "sm", color: "white" });
   } else {
     const obj5 = { style: tmp.spoilerPill, children: metroImportAll(EyeIcon.EyeIcon, { size: "sm", color: "white" }) };
     tmp14Result = tmp14(tmp15, obj5);

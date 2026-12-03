@@ -1,18 +1,18 @@
-// Module ID: 10440
-// Function ID: 10441
+// Module ID: 10508
+// Function ID: 10509
 // Name: UserPlaceholderRow
-// Dependencies: [19, 17, 5045, 21, 5044, 575, 1655, 504, 5254, 5257, 2]
+// Dependencies: [19, 17, 5155, 21, 5154, 575, 1657, 504, 5698, 6599, 2]
 
-// Module 10440 (UserPlaceholderRow)
+// Module 10508 (UserPlaceholderRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5254 */;
-import timingPresets from "timingPresets" /* 5257 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import timing_timing from "timing/timing" /* 5698 */;
+import timingPresets from "timingPresets" /* 6599 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -51,7 +51,7 @@ const memoResult = react.memo(function UserPlaceholderRow(animate) {
   let sharedValue;
   flag = undefined;
   const tmp3 = closure_8(height);
-  let obj = sharedValue(1655);
+  let obj = sharedValue(1657);
   const tmp4 = sharedValue;
   sharedValue = obj.useSharedValue(1);
   let obj2 = sharedValue(504);
@@ -62,10 +62,10 @@ const memoResult = react.memo(function UserPlaceholderRow(animate) {
   const items1 = [flag, sharedValue];
   const effect = react.useEffect(() => {
     if (flag) {
-      const withRepeat = _mod1655.withRepeat;
-      _mod1655;
-      const withSequence = _mod1655.withSequence;
-      _mod1655;
+      const withRepeat = _mod1657.withRepeat;
+      _mod1657;
+      const withSequence = _mod1657.withSequence;
+      _mod1657;
       const obj = { duration: 2 * timingPresets.timingSlowDuration };
       const withTiming = timing_timing.withTiming;
       timing_timing;
@@ -81,7 +81,7 @@ const memoResult = react.memo(function UserPlaceholderRow(animate) {
   const items2 = [closure_9, sharedValue];
   let c0;
   [tmp8, tmp9] = items2;
-  const tmp4Result = tmp4(1655);
+  const tmp4Result = tmp4(1657);
   class UserPlaceholderRowTsx1 {
     constructor() {
       const obj = { opacity: _undefined.get() };
@@ -96,7 +96,7 @@ const memoResult = react.memo(function UserPlaceholderRow(animate) {
   const obj3 = { style: items4, collapsable: false, children: items5 };
   items4 = [tmp3.row, animatedStyle];
   const obj4 = { style: tmp3.placeholderAvatar };
-  View = flag(1655).View;
+  View = flag(1657).View;
   items5 = [closure_6(View, obj4), ];
   const obj5 = { style: tmp3.rowInner, children: closure_6(View, obj6) };
   obj6 = { style: tmp3.rowHeaderWrapper, children: closure_6(View, obj7) };

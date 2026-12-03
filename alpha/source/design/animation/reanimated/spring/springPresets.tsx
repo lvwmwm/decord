@@ -1,19 +1,19 @@
-// Module ID: 5646
-// Function ID: 5647
+// Module ID: 5689
+// Function ID: 5690
 // Name: springPresets
-// Dependencies: [2, 5647, 1655]
+// Dependencies: [2, 5690, 1657]
 
-// Module 5646 (springPresets)
-import _mod1655 from "module_1655" /* 1655 */;
-import SUBTLE_SPRING from "SUBTLE_SPRING" /* 5647 */;
+// Module 5689 (springPresets)
+import _mod1657 from "module_1657" /* 1657 */;
+import SUBTLE_SPRING from "SUBTLE_SPRING" /* 5690 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/animation/reanimated/spring/springPresets.tsx");
 const SUBTLE_SPRING_export = SUBTLE_SPRING.SUBTLE_SPRING;
 
 export { SUBTLE_SPRING_export as SUBTLE_SPRING };
-export const Reanimated3DefaultSpringConfig = _mod1655.Reanimated3DefaultSpringConfig;
-export const Reanimated3DefaultSpringConfigWithDuration = _mod1655.Reanimated3DefaultSpringConfigWithDuration;
+export const Reanimated3DefaultSpringConfig = _mod1657.Reanimated3DefaultSpringConfig;
+export const Reanimated3DefaultSpringConfigWithDuration = _mod1657.Reanimated3DefaultSpringConfigWithDuration;
 export const ON_PRESS_SPRING = { mass: 1, overshootClamping: true, damping: 27, stiffness: 300 };
 export const springSlow = { mass: 1, damping: 30, stiffness: 380 };
 export const springUnclamped = { mass: 0.35, damping: 13, stiffness: 250 };

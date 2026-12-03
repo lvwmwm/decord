@@ -1,16 +1,16 @@
-// Module ID: 17736
-// Function ID: 17737
+// Module ID: 11723
+// Function ID: 11724
 // Name: useAppFrame
-// Dependencies: [17, 5044, 575, 1630, 5223, 5001, 2]
+// Dependencies: [17, 5154, 575, 1632, 5333, 5111, 2]
 // Exports: default
 
-// Module 17736 (useAppFrame)
+// Module 11723 (useAppFrame)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import DeviceUtils from "DeviceUtils" /* 5001 */;
-import useChatLayoutDefault from "useChatLayout" /* 5223 */;
-import createStyles from "createStyles" /* 5044 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
+import DeviceUtils from "DeviceUtils" /* 5111 */;
+import useChatLayoutDefault from "useChatLayout" /* 5333 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const StyleSheet = react_native.StyleSheet;
@@ -36,6 +36,7 @@ export default function useAppFrame() {
   let border;
   let container;
   let content;
+  let num2;
   let obj5;
   let topBorder;
   let obj = arg0;
@@ -60,7 +61,14 @@ export default function useAppFrame() {
   if (flag) {
     flag = rect.right > 0;
   }
-  const obj3 = { insets: rect, hasFrame: flag, styles: obj5 };
+  const obj3 = { insets: rect, hasFrame: flag, topGap: num2, styles: obj5 };
+  num2 = 0;
+  if (flag) {
+    num2 = 0;
+    if (0 === rect.top) {
+      num2 = nativeDefault.space.PX_16;
+    }
+  }
   if (flag) {
     obj5 = { container, content, body, border, topBorder };
     const obj4 = { container, content, body, border, topBorder };

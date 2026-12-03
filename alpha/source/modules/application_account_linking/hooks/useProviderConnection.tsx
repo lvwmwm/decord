@@ -1,14 +1,14 @@
-// Module ID: 7532
-// Function ID: 7533
+// Module ID: 7591
+// Function ID: 7592
 // Name: useProviderConnection
-// Dependencies: [5, 19, 7463, 504, 7533, 2]
+// Dependencies: [5, 19, 7378, 504, 7592, 2]
 // Exports: useProviderConnection
 
-// Module 7532 (useProviderConnection)
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7533 */;
+// Module 7591 (useProviderConnection)
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7592 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7463 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7378 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -48,7 +48,7 @@ export function useProviderConnection(provider_id) {
         const obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;

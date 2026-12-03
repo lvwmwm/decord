@@ -1,11 +1,11 @@
-// Module ID: 12561
-// Function ID: 12562
+// Module ID: 12301
+// Function ID: 12302
 // Name: GoogleWalletExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1453, 2]
 // Exports: isGoogleWalletEnabled, useIsGoogleWalletEnabled
 
-// Module 12561 (GoogleWalletExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 12301 (GoogleWalletExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

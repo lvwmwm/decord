@@ -1,12 +1,12 @@
-// Module ID: 12095
-// Function ID: 12096
+// Module ID: 11890
+// Function ID: 11891
 // Name: GuildSubscriptionsActionCreators
-// Dependencies: [572, 12096, 2]
+// Dependencies: [572, 11891, 2]
 // Exports: subscribeChannel, subscribeChannelDimensions, subscribeGuild, subscribeMembers, subscribeToMemberUpdates, unsubscribeFromMemberUpdates, unsubscribeMembers
 
-// Module 12095 (GuildSubscriptionsActionCreators)
+// Module 11890 (GuildSubscriptionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12096 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 11891 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("actions/GuildSubscriptionsActionCreators.tsx");

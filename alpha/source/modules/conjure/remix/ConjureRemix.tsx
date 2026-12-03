@@ -1,265 +1,241 @@
-// Module ID: 11454
-// Function ID: 11455
+// Module ID: 10595
+// Function ID: 10596
 // Name: ConjureRemix
-// Dependencies: [5, 4915, 7694, 6936, 7603, 572, 1112, 4246, 7675, 11455, 10072, 7668, 2]
+// Dependencies: [5, 5025, 7763, 5339, 7638, 572, 1112, 4356, 10596, 7725, 10597, 7718, 7722, 2]
 // Exports: conjureCopyChangesType, createConjureRemix, isConjureRemixCreating, isValidCopyName
 
-// Module 11454 (ConjureRemix)
-import _modDef4246 from "module_4246" /* 4246 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7668 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7675 */;
-import conjureRemixConnection from "conjureRemixConnection" /* 11455 */;
+// Module 10595 (ConjureRemix)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5339 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7718 */;
+import ConjureCreateErrors from "ConjureCreateErrors" /* 7722 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7725 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore_mod from "GuildStore" /* 4915 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7694 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7763 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
-let c7;
+const require = globalThis.__r;
+let _require, c7, closure_8;
 
 let hasOwnProperty;
 let metroRequire;
-function startRemix(id, guildId, arg2, arg3) {
-  let c4;
+function startRemix(id, guildId, arg2, onReserved) {
+  let closure_7;
   let copy;
   let name;
-  let obj4;
+  let obj3;
   let shareTicket;
-  const f128445 = () => "rejected";
+  _require = id;
   ({ name, copy } = arg2);
-  ({ preloadPreview: importDefault, shareTicket, onReserved: dependencyMap } = arg3);
-  GuildStore = undefined;
+  ({ preloadPreview: dependencyMap, shareTicket } = onReserved);
+  onReserved = onReserved.onReserved;
   let closure_5;
-  let closure_6;
-  map = undefined;
-  let c8;
-  let c9;
-  let closure_11;
+  let closure_12;
   let nonce;
   let promise;
-  function accept(comma) {
-    metroRequire(comma);
-    if (metroRequire == null) {
-      const obj = conjureRemixConnection;
-      const acceptRemixResult = obj.acceptRemix(c4, comma, copy);
-      metroRequire = acceptRemixResult.catch(f128445);
-    }
-    return metroRequire;
-  }
   let value = function _open() {
-    const obj = _asyncToGenerator(async (arg0, value) => {
+    let obj = _asyncToGenerator(async (arg0, value) => {
+      let c2;
       let deleteProjectResult;
-      if (c3 === 2) {
-        c3 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp2 === 3) {
+      function acceptOnOlderServer(id) {
+        if (closure_8 == null) {
+          const acceptRemix = c0(c2[8]).acceptRemix;
+          c0(c2[8]);
+          let tmp;
+          const mintRemixTicket = c0(c2[9]).mintRemixTicket;
+          id = v0.id;
+          c0(c2[9]);
+          if (null != closure_1_3) {
+            tmp = { share_ticket: tmp9 };
+            const obj = { share_ticket: tmp9 };
+          }
+          const acceptRemixResult = acceptRemix(mintRemixTicket(id, tmp), id, closure_1_1);
+          closure_8 = acceptRemixResult.catch(() => "rejected");
+        }
+        return closure_8;
+      }
+      let v0 = 0;
+      await value;
+      if (1 === tmp3) {
         if (arg0 === 1) {
+          let c3 = 3;
           throw value;
         } else if (arg0 === 2) {
-          const obj2 = { value, done: true };
-          return obj2;
-        } else {
-          return { value: "JSON", done: "JSON" };
-        }
-      } else {
-        try {
-          let v0;
-          let closure_1;
-          c3 = 2;
-          if (0 === c2) {
-            if (arg0 === 1) {
-              c3 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c3 = 3;
-              const obj3 = { value, done: true };
-              return obj3;
-            } else {
-              v0 = undefined;
-              closure_1 = undefined;
-              c8 = true;
-              c2 = 1;
-              c3 = 1;
-              const obj5 = { value, done: false };
-              return obj5;
-            }
-          } else if (1 === c2) {
-            if (arg0 === 1) {
-              c3 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c3 = 3;
-              const obj6 = { value, done: true };
-              return obj6;
-            } else {
-              v0 = value;
-              if (null == v0) {
-                const obj7 = { ok: false, message, kept: false };
-                c3 = 3;
-                const obj8 = { value: obj7, done: true };
-                return obj8;
-              } else {
-                c2 = 2;
-                c3 = 1;
-                const obj9 = { value: closure_129_10(v0.id), done: false };
-                return obj9;
-              }
-            }
-          } else if (2 === c2) {
-            if (arg0 === 1) {
-              c3 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c3 = 3;
-              const obj10 = { value, done: true };
-              return obj10;
-            } else {
-              closure_1 = value;
-              if ("unreachable" === closure_1) {
-                let c6 = null;
-                c8 = false;
-                const obj11 = { ok: false, message, kept: true };
-                value = obj11;
-              } else if ("rejected" === closure_1) {
-                if (closure_129_5 != null) {
-                  tmp10();
-                }
-                closure_1_5(v0.id);
-                const obj4 = v0(c2[11]);
-                c2 = 3;
-                c3 = 1;
-                const obj12 = {
-                  value: deleteProjectResult.catch(() => {
-
-                            }),
-                  done: false
-                };
-                deleteProjectResult = obj4.deleteProject(v0.id);
-                return obj12;
-              } else {
-                const obj13 = { ok: true, projectId: v0.id, guildId };
-                value = obj13;
-              }
-              c3 = 3;
-              const obj14 = { value, done: true };
-              return obj14;
-            }
-          } else if (arg0 === 1) {
-            c3 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c3 = 3;
-            const obj15 = { value, done: true };
-            return obj15;
-          } else {
-            value = { ok: false, message, kept: false };
-          }
-        } catch (tmp33) {
           c3 = 3;
-          throw tmp33;
+          const obj6 = { value, done: true };
+          return obj6;
+        } else {
+          v0 = value;
+          if (null == v0) {
+            const obj7 = { ok: false, message: message2, kept: false };
+            c3 = 3;
+            const obj8 = { value: obj7, done: true };
+            return obj8;
+          } else if (true !== v0.remix_accepted) {
+            c2 = 2;
+            c3 = 1;
+            const obj9 = { value: acceptOnOlderServer(v0.id), done: false };
+            return obj9;
+          }
         }
+      } else if (2 === tmp3) {
+        if (arg0 === 1) {
+          c3 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c3 = 3;
+          const obj10 = { value, done: true };
+          return obj10;
+        } else {
+          let closure_1 = value;
+          if ("unreachable" === closure_1) {
+            c8 = null;
+            c10 = false;
+            const obj11 = { ok: false, message, kept: true };
+            c3 = 3;
+            const obj12 = { value: obj11, done: true };
+            return obj12;
+          } else if ("rejected" === closure_1) {
+            if (closure_129_5 != null) {
+              tmp34();
+            }
+            const tmp9 = closure_1_5;
+            closure_1_5(v0.id);
+            const obj4 = v0(c2[11]);
+            c2 = 3;
+            c3 = 1;
+            const obj13 = {
+              value: deleteProjectResult.catch(() => {
+
+                    }),
+              done: false
+            };
+            deleteProjectResult = obj4.deleteProject(v0.id);
+            return obj13;
+          }
+        }
+      } else if (arg0 === 1) {
+        c3 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c3 = 3;
+        const obj14 = { value, done: true };
+        return obj14;
+      } else {
+        value = { ok: false, message, kept: false };
+        c3 = 3;
+        const obj15 = { value, done: true };
+        return obj15;
       }
+      const obj16 = { ok: true, projectId: v0.id, guildId };
+      return obj16;
     });
     return obj(...arguments);
   };
-  let tmp = copy;
-  const tmp2 = dependencyMap;
-  const intl = copy(1112).intl;
-  let closure_3 = intl.string(_modDef4246.Cn8H0Y);
-  let tmp3 = copy(7675);
-  let tmp4;
-  const mintRemixTicket = tmp3.mintRemixTicket;
-  id = id.id;
-  if (null != shareTicket) {
-    value = { share_ticket: shareTicket };
-    tmp4 = value;
-  }
-  const mintRemixTicketResult = mintRemixTicket(id, tmp4);
-  GuildStore = mintRemixTicketResult;
-  mintRemixTicketResult.catch(() => {
-
-  });
-  closure_6 = null;
-  map = null;
-  c8 = false;
-  c9 = false;
-  let tmp6 = null;
+  let tmp = _require;
+  const intl = require("intl").intl;
+  const stringResult = intl.string(copy(4356).Cn8H0Y);
+  let c6 = stringResult;
+  map = stringResult;
+  let c8 = null;
+  let c9 = null;
+  let c10 = false;
+  let c11 = false;
+  let tmp4 = null;
   if (null != guildId) {
-    let tmp7 = GuildStore;
-    const guild = GuildStore.getGuild(guildId);
-    let tmp9 = null;
+    let tmp5 = onReserved;
+    const guild = onReserved.getGuild(guildId);
+    let tmp7 = null;
     if (null != guild) {
-      tmp9 = null;
-      const tmpResult = tmp(7603);
+      let tmpResult = tmp(7638);
+      tmp7 = null;
       if (tmpResult.canStartConjureProject(guild, "ConjureRemix")) {
-        tmp9 = guildId;
+        tmp7 = guildId;
       }
     }
-    tmp6 = tmp9;
+    tmp4 = tmp7;
   }
-  closure_11 = tmp6;
-  const tmpResult3 = tmp(10072);
+  closure_12 = tmp4;
+  const tmpResult3 = tmp(10597);
   nonce = tmpResult3.createNonce();
-  let result = map.set(nonce, (id, ws_ticket) => {
+  let result = map.set(nonce, (projectId, ws_ticket) => {
     map.delete(nonce);
-    c7 = id;
-    set.add(id);
+    c9 = projectId;
+    set.add(projectId);
     const obj = ConjureWorkerTickets;
-    const result = obj.rememberCreatedProjectTicket(id, ws_ticket);
-    metroRequire(id);
-    if (metroRequire == null) {
-      const tmp3Result = conjureRemixConnection;
-      const acceptRemixResult = tmp3Result.acceptRemix(c4, id, copy);
-      metroRequire = acceptRemixResult.catch(f128445);
-    }
-    if (dependencyMap != null) {
-      tmp9(id, guildId);
+    const result = obj.rememberCreatedProjectTicket(projectId, ws_ticket);
+    let closure_0 = projectId;
+    const obj2 = Dispatcher;
+    const obj3 = { type: "CONJURE_REMIX_STARTING_SET", projectId, starting: true };
+    obj2.dispatch(obj3);
+    const timerId = setTimeout(() => {
+      const obj = copy(closure_2_2[5]);
+      const obj2 = { type: "CONJURE_REMIX_STARTING_SET", projectId: id, starting: false };
+      return obj.dispatch(obj2);
+    }, 30000);
+    metroRequire(projectId);
+    if (onReserved != null) {
+      tmp7(projectId, guildId);
     }
   });
-  let obj2 = { name, remix_source_project_id: id.id, remix_share_ticket: shareTicket, nonce };
-  const createRemix = tmp(7668).createRemix;
-  tmp(7668);
-  if (null != tmp6) {
-    let obj3 = { guild_id: tmp6 };
-    obj4 = obj3;
+  value = { name, remix_source_project_id: id.id, remix_share_ticket: shareTicket, remix_copy: copy, nonce };
+  const createRemix = tmp(7718).createRemix;
+  tmp(7718);
+  if (null != tmp4) {
+    let obj2 = { guild_id: tmp4 };
+    obj3 = obj2;
   } else {
-    obj4 = {};
+    obj3 = {};
   }
-  const merged = Object.assign(obj4);
-  const remix = createRemix(obj2);
+  const merged = Object.assign(obj3);
+  const remix = createRemix(value);
   promise = remix.then((id) => {
     map.delete(nonce);
     set.delete(id.id);
     if (null != id.remix_preview) {
-      const obj = ConjureActionCreators;
+      let obj = ConjureActionCreators;
       obj.applyRemixPreview(id.id, id.remix_preview);
-      const tmp6 = c9;
+      const tmp6 = c11;
       if (!tmp6) {
         let tmp7;
-        if (importDefault != null) {
-          tmp7 = importDefault(id);
+        if (dependencyMap != null) {
+          tmp7 = dependencyMap(id);
         }
         closure_5 = tmp7;
       }
     }
-    id = id.id;
-    metroRequire(id);
-    if (metroRequire == null) {
-      const obj2 = conjureRemixConnection;
-      const acceptRemixResult = obj2.acceptRemix(c4, id, copy);
-      metroRequire = acceptRemixResult.catch(f128445);
+    if (null == c9) {
+      id = id.id;
+      let obj2 = Dispatcher;
+      const obj3 = { type: "CONJURE_REMIX_STARTING_SET", projectId: id, starting: true };
+      obj2.dispatch(obj3);
+      const _setTimeout = setTimeout;
+      const timerId = setTimeout(() => {
+        const obj = copy(closure_2_2[5]);
+        const obj2 = { type: "CONJURE_REMIX_STARTING_SET", projectId: id, starting: false };
+        return obj.dispatch(obj2);
+      }, 30000);
     }
+    metroRequire(id.id);
     return id;
-  }, () => {
+  }, (reason) => {
+    let tmp3 = reason instanceof ConjureCreateErrors.ConjureCreateError;
+    if (tmp3) {
+      tmp3 = "project_limit" === reason.reason;
+    }
+    if (tmp3) {
+      const tmpResult = ConjureCreateErrors;
+      const conjureCreateErrorMessage = tmpResult.getConjureCreateErrorMessage(reason);
+    }
     map.delete(nonce);
-    if (null != c7) {
-      set.delete(c7);
-      hasOwnProperty(c7);
+    if (null != c9) {
+      set.delete(c9);
+      hasOwnProperty(c9);
     }
     return null;
   });
-  let obj5 = {
+  let obj4 = {
     guildId,
     name,
     copy,
@@ -267,9 +243,9 @@ function startRemix(id, guildId, arg2, arg3) {
       return obj(...arguments);
     },
     abandon() {
-      const tmp = c8 || c9;
+      const tmp = c10 || c11;
       if (!tmp) {
-        c9 = true;
+        c11 = true;
         promise.then((id) => {
           if (closure_1_5 != null) {
             tmp();
@@ -281,9 +257,8 @@ function startRemix(id, guildId, arg2, arg3) {
       }
     }
   };
-  return obj5;
+  return obj4;
 }
-let GuildStore = GuildStore_mod;
 ({ closeConnection: hasOwnProperty, ensureConnection: metroRequire } = ConjureConnectionStore);
 let map = new Map();
 const set = new Set();
@@ -304,6 +279,7 @@ export function isValidCopyName(str) {
 export function conjureCopyChangesType(install_scope, id) {
   return "guild" === install_scope.install_scope !== (null != id);
 }
+export const CONJURE_REMIX_STARTING_MAX_MS = 30000;
 export function isConjureRemixCreating(projectId) {
   return set.has(projectId);
 }
@@ -328,7 +304,7 @@ export function createConjureRemix(project, arg1, shareTicket) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c6;

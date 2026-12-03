@@ -1,14 +1,14 @@
-// Module ID: 9160
-// Function ID: 9161
-// Name: hooks/usePremiumDiscountOffer
-// Dependencies: [9105, 1390, 9161, 9114, 563, 2]
+// Module ID: 8514
+// Function ID: 8515
+// Name: usePremiumDiscountOffer
+// Dependencies: [5948, 1390, 8515, 8507, 563, 2]
 // Exports: usePremiumDiscountOffer
 
-// Module 9160 (hooks/usePremiumDiscountOffer)
+// Module 8514 (usePremiumDiscountOffer)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import premium_ProductIds from "premium/ProductIds" /* 9114 */;
-import useDiscountOfferDefault from "useDiscountOffer" /* 9161 */;
-import IAPStore from "IAPStore" /* 9105 */;
+import ProductIds from "ProductIds" /* 8507 */;
+import useDiscountOfferDefault from "useDiscountOffer" /* 8515 */;
+import IAPStore from "IAPStore" /* 5948 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 
@@ -18,7 +18,7 @@ let hasOwnProperty;
 const result = size.fileFinishedImporting("modules/premium/hooks/usePremiumDiscountOffer.android.tsx");
 
 export function usePremiumDiscountOffer() {
-  const f95593 = (item) => offerIds.has(item);
+  const f95308 = (item) => offerIds.has(item);
   let obj = useStateFromStores;
   const items = [IAPStore];
   const offerIds = obj.useStateFromStoresObject(items, () => {
@@ -26,21 +26,21 @@ export function usePremiumDiscountOffer() {
     return obj;
   }).offerIds;
   const tmp4 = useDiscountOfferDefault(React3);
-  const values = Object.values(premium_ProductIds.DiscountIdToProductOfferId[React3]);
+  const values = Object.values(ProductIds.DiscountIdToProductOfferId[React3]);
   let tmp5 = null;
   if (0 !== values.length) {
     let tmp6 = null;
-    if (values.every(f95593)) {
+    if (values.every(f95308)) {
       tmp6 = tmp4;
     }
     tmp5 = tmp6;
   }
   const tmp7 = useDiscountOfferDefault(hasOwnProperty);
-  const values2 = Object.values(premium_ProductIds.DiscountIdToProductOfferId[hasOwnProperty]);
+  const values2 = Object.values(ProductIds.DiscountIdToProductOfferId[hasOwnProperty]);
   let tmp8 = null;
   if (0 !== values2.length) {
     let tmp9 = null;
-    if (values2.every(f95593)) {
+    if (values2.every(f95308)) {
       tmp9 = tmp7;
     }
     tmp8 = tmp9;

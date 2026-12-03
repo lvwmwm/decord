@@ -1,18 +1,18 @@
-// Module ID: 5072
-// Function ID: 5073
+// Module ID: 5182
+// Function ID: 5183
 // Name: HexagonCampaignUtils
-// Dependencies: [5069, 1088, 2110, 5070, 1399, 1398, 1394, 1401, 5073, 2]
+// Dependencies: [5179, 1088, 2112, 5180, 1399, 1398, 1394, 1401, 5183, 2]
 // Exports: getHexagonCampaignPerkAvailability, getHexagonCampaignPerkCutoffMs, getHexagonCampaignRestoredDisplayNameStyles, hasHexagonCampaignDisplayNameFont, isEnrolledInHexagonCampaign, isHexagonCampaignAppIcon, isHexagonCampaignClientThemePreset, isHexagonCampaignDisplayNameStyle, isHexagonCampaignHero, isHexagonCampaignOver, isHexagonCampaignPerkExpired, isHexagonCampaignPerkPremiumOnly, isHexagonCampaignTakeoverOver, isWithinHexagonCampaignExpiringSoonWindow
 
-// Module 5072 (HexagonCampaignUtils)
+// Module 5182 (HexagonCampaignUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import PerksStateUtils from "PerksStateUtils" /* 1394 */;
 import DisplayNameFont from "DisplayNameFont" /* 1398 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1399 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
-import AppIconTypes from "AppIconTypes" /* 5070 */;
-import QuestHomeHeroFeatures from "QuestHomeHeroFeatures" /* 5073 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5069 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2112 */;
+import AppIconTypes from "AppIconTypes" /* 5180 */;
+import QuestHomeHeroFeatures from "QuestHomeHeroFeatures" /* 5183 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5179 */;
 import size from "module_2" /* 2 */;
 
 let c10;

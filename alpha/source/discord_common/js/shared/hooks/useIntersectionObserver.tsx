@@ -1,10 +1,10 @@
-// Module ID: 8360
-// Function ID: 8361
+// Module ID: 14997
+// Function ID: 14998
 // Name: useIntersectionObserver
-// Dependencies: [19, 8361, 8362, 2]
+// Dependencies: [19, 14998, 14999, 2]
 // Exports: useIntersectionObserver, useIsVisible
 
-// Module 8360 (useIntersectionObserver)
+// Module 14997 (useIntersectionObserver)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ export function useIntersectionObserver(arg0, arg1) {
   dependencyMap = tmp2;
   let tmp4 = arg1;
   const tmp = closure_5;
-  const tmp3 = flag(8361);
+  const tmp3 = flag(14998);
   if (arg1 == null) {
     tmp4 = closure_7;
   }
@@ -89,7 +89,7 @@ export function useIsVisible(arg0, arg1) {
   let tmp = num;
   const tmp2 = dependencyMap;
   const items = [num];
-  const tmp3 = num(8361)((isIntersecting) => {
+  const tmp3 = num(14998)((isIntersecting) => {
     closure_0(isIntersecting.isIntersecting);
   });
   const tmp4 = closure_4(() => {
@@ -113,7 +113,7 @@ export function useIsVisible(arg0, arg1) {
   let closure_2 = tmp6;
   let tmp8 = tmp4;
   const tmp5 = closure_5;
-  const tmpResult = tmp(8361);
+  const tmpResult = tmp(14998);
   if (tmp4 == null) {
     tmp8 = closure_7;
   }

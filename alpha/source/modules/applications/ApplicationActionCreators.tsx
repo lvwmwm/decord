@@ -1,14 +1,14 @@
-// Module ID: 6972
-// Function ID: 6973
+// Module ID: 7570
+// Function ID: 7571
 // Name: ApplicationActionCreators
-// Dependencies: [5, 6973, 2144, 2166, 1071, 572, 1286, 504, 2]
+// Dependencies: [5, 7571, 2146, 2168, 1071, 572, 1286, 504, 2]
 // Exports: useApplicationWithLoggedOutContext
 
-// Module 6972 (ApplicationActionCreators)
+// Module 7570 (ApplicationActionCreators)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 6973 */;
-import ApplicationRecord from "ApplicationRecord" /* 2144 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7571 */;
+import ApplicationRecord from "ApplicationRecord" /* 2146 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
 import Constants from "Constants" /* 1071 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
@@ -39,7 +39,7 @@ let obj = function _fetchApplication() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -249,7 +249,7 @@ obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -338,7 +338,7 @@ obj = {
             obj11.dispatch(obj10);
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp26) {
           closure_2 = tmp26;
           if (0 === c3) {

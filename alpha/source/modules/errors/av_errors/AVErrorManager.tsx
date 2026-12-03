@@ -1,20 +1,20 @@
-// Module ID: 20384
-// Function ID: 20385
+// Module ID: 20935
+// Function ID: 20936
 // Name: AVErrorManager
-// Dependencies: [109, 6814, 4947, 5692, 10139, 3, 20385, 7476, 6036, 572, 20405, 2]
+// Dependencies: [109, 5732, 5057, 5360, 13997, 3, 20936, 7522, 5558, 572, 20956, 2]
 
-// Module 20384 (AVErrorManager)
+// Module 20935 (AVErrorManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AVError from "AVError" /* 6036 */;
-import ErrorDefinitions from "ErrorDefinitions" /* 20385 */;
-import AVErrorAnalytics from "AVErrorAnalytics" /* 20405 */;
+import AVError from "AVError" /* 5558 */;
+import ErrorDefinitions from "ErrorDefinitions" /* 20936 */;
+import AVErrorAnalytics from "AVErrorAnalytics" /* 20956 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
-import AVErrorStore from "AVErrorStore" /* 10139 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5732 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+import AVErrorStore from "AVErrorStore" /* 13997 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 import size from "module_2" /* 2 */;
 
 let map;

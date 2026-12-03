@@ -1,13 +1,13 @@
-// Module ID: 14854
-// Function ID: 14855
+// Module ID: 15429
+// Function ID: 15430
 // Name: useMaybeTrackProfileFrameViewed
-// Dependencies: [19, 6312, 563, 6383, 2]
+// Dependencies: [19, 8244, 563, 8793, 2]
 // Exports: default
 
-// Module 14854 (useMaybeTrackProfileFrameViewed)
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6383 */;
+// Module 15429 (useMaybeTrackProfileFrameViewed)
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8793 */;
 import react from "react" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6312 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8244 */;
 import size from "module_2" /* 2 */;
 
 let c2;

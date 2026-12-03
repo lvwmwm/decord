@@ -1,71 +1,44 @@
 // Module ID: 1800
 // Function ID: 1801
-// Dependencies: [1801, 1802, 1811, 1812, 1813, 1814, 1815, 1816, 1817, 1818, 1819, 1820, 1821]
+// Dependencies: [1670, 1801]
+// Exports: initSvgCssSupport
 
 // Module 1800
-import SVG_CIRCLE_PROPERTIES_CONFIG from "SVG_CIRCLE_PROPERTIES_CONFIG" /* 1801 */;
-import SVG_COMMON_PROPERTIES_CONFIG from "SVG_COMMON_PROPERTIES_CONFIG" /* 1802 */;
-import SVG_ELLIPSE_PROPERTIES_CONFIG from "SVG_ELLIPSE_PROPERTIES_CONFIG" /* 1811 */;
-import SVG_IMAGE_PROPERTIES_CONFIG from "SVG_IMAGE_PROPERTIES_CONFIG" /* 1812 */;
-import SVG_LINE_PROPERTIES_CONFIG from "SVG_LINE_PROPERTIES_CONFIG" /* 1813 */;
-import SVG_LINEAR_GRADIENT_PROPERTIES_CONFIG from "SVG_LINEAR_GRADIENT_PROPERTIES_CONFIG" /* 1814 */;
-import SVG_PATH_PROPERTIES_CONFIG from "SVG_PATH_PROPERTIES_CONFIG" /* 1815 */;
-import _mod1816 from "module_1816" /* 1816 */;
-import SVG_POLYGON_PROPERTIES_CONFIG from "SVG_POLYGON_PROPERTIES_CONFIG" /* 1817 */;
-import SVG_POLYLINE_PROPERTIES_CONFIG from "SVG_POLYLINE_PROPERTIES_CONFIG" /* 1818 */;
-import SVG_RADIAL_GRADIENT_PROPERTIES_CONFIG from "SVG_RADIAL_GRADIENT_PROPERTIES_CONFIG" /* 1819 */;
-import SVG_RECT_PROPERTIES_CONFIG from "SVG_RECT_PROPERTIES_CONFIG" /* 1820 */;
-import SVG_TEXT_PROPERTIES_CONFIG from "SVG_TEXT_PROPERTIES_CONFIG" /* 1821 */;
+import _mod1670 from "module_1670" /* 1670 */;
+import _mod1801 from "module_1801" /* 1801 */;
 
-for (const key10013 in SVG_CIRCLE_PROPERTIES_CONFIG) {
-  exports[key10013] = SVG_CIRCLE_PROPERTIES_CONFIG[key10013];
-  continue;
-}
-for (const key10017 in SVG_COMMON_PROPERTIES_CONFIG) {
-  exports[key10017] = SVG_COMMON_PROPERTIES_CONFIG[key10017];
-  continue;
-}
-for (const key10021 in SVG_ELLIPSE_PROPERTIES_CONFIG) {
-  exports[key10021] = SVG_ELLIPSE_PROPERTIES_CONFIG[key10021];
-  continue;
-}
-for (const key10025 in SVG_IMAGE_PROPERTIES_CONFIG) {
-  exports[key10025] = SVG_IMAGE_PROPERTIES_CONFIG[key10025];
-  continue;
-}
-for (const key10029 in SVG_LINE_PROPERTIES_CONFIG) {
-  exports[key10029] = SVG_LINE_PROPERTIES_CONFIG[key10029];
-  continue;
-}
-for (const key10033 in SVG_LINEAR_GRADIENT_PROPERTIES_CONFIG) {
-  exports[key10033] = SVG_LINEAR_GRADIENT_PROPERTIES_CONFIG[key10033];
-  continue;
-}
-for (const key10037 in SVG_PATH_PROPERTIES_CONFIG) {
-  exports[key10037] = SVG_PATH_PROPERTIES_CONFIG[key10037];
-  continue;
-}
-for (const key10041 in _mod1816) {
-  exports[key10041] = _mod1816[key10041];
-  continue;
-}
-for (const key10045 in SVG_POLYGON_PROPERTIES_CONFIG) {
-  exports[key10045] = SVG_POLYGON_PROPERTIES_CONFIG[key10045];
-  continue;
-}
-for (const key10049 in SVG_POLYLINE_PROPERTIES_CONFIG) {
-  exports[key10049] = SVG_POLYLINE_PROPERTIES_CONFIG[key10049];
-  continue;
-}
-for (const key10053 in SVG_RADIAL_GRADIENT_PROPERTIES_CONFIG) {
-  exports[key10053] = SVG_RADIAL_GRADIENT_PROPERTIES_CONFIG[key10053];
-  continue;
-}
-for (const key10057 in SVG_RECT_PROPERTIES_CONFIG) {
-  exports[key10057] = SVG_RECT_PROPERTIES_CONFIG[key10057];
-  continue;
-}
-for (const key10061 in SVG_TEXT_PROPERTIES_CONFIG) {
-  exports[key10061] = SVG_TEXT_PROPERTIES_CONFIG[key10061];
-  continue;
+
+export function initSvgCssSupport() {
+  const obj = _mod1670;
+  const result = obj.registerComponentPropsBuilder("RNSVGCircle", _mod1801.SVG_CIRCLE_PROPERTIES_CONFIG);
+  const obj2 = _mod1670;
+  const result1 = obj2.registerComponentPropsBuilder("RNSVGEllipse", _mod1801.SVG_ELLIPSE_PROPERTIES_CONFIG);
+  const obj3 = _mod1670;
+  const result2 = obj3.registerComponentPropsBuilder("RNSVGImage", _mod1801.SVG_IMAGE_PROPERTIES_CONFIG);
+  const obj4 = _mod1670;
+  const result3 = obj4.registerComponentPropsBuilder("RNSVGLine", _mod1801.SVG_LINE_PROPERTIES_CONFIG);
+  const obj5 = _mod1670;
+  const result4 = obj5.registerComponentPropsBuilder("RNSVGLinearGradient", _mod1801.SVG_LINEAR_GRADIENT_PROPERTIES_CONFIG);
+  const obj6 = _mod1670;
+  const result5 = obj6.registerComponentPropsBuilder("RNSVGRadialGradient", _mod1801.SVG_RADIAL_GRADIENT_PROPERTIES_CONFIG);
+  const obj7 = _mod1670;
+  const result6 = obj7.registerComponentPropsBuilder("RNSVGPath", _mod1801.SVG_PATH_PROPERTIES_CONFIG);
+  const obj8 = _mod1670;
+  const result7 = obj8.registerComponentPropsBuilder("RNSVGPattern", _mod1801.SVG_PATTERN_PROPERTIES_CONFIG);
+  const registerComponentPropsBuilder = _mod1670.registerComponentPropsBuilder;
+  _mod1670;
+  const obj9 = _mod1670;
+  const compoundComponentName = obj9.getCompoundComponentName("RNSVGPath", "Polygon");
+  const result8 = registerComponentPropsBuilder(compoundComponentName, _mod1801.SVG_POLYGON_PROPERTIES_CONFIG);
+  const registerComponentPropsBuilder2 = _mod1670.registerComponentPropsBuilder;
+  _mod1670;
+  const obj10 = _mod1670;
+  const compoundComponentName1 = obj10.getCompoundComponentName("RNSVGPath", "Polyline");
+  const result9 = registerComponentPropsBuilder2(compoundComponentName1, _mod1801.SVG_POLYLINE_PROPERTIES_CONFIG);
+  const obj11 = _mod1670;
+  const result10 = obj11.registerComponentPropsBuilder("RNSVGRect", _mod1801.SVG_RECT_PROPERTIES_CONFIG);
+  const obj12 = _mod1670;
+  const result11 = obj12.registerComponentPropsBuilder("RNSVGText", _mod1801.SVG_TEXT_PROPERTIES_CONFIG);
+  const obj13 = _mod1670;
+  const result12 = obj13.registerComponentPropsBuilder(/^RNSVG/, _mod1801.SVG_COMMON_PROPERTIES_CONFIG);
 }

@@ -1,24 +1,24 @@
-// Module ID: 9005
-// Function ID: 9006
+// Module ID: 8976
+// Function ID: 8977
 // Name: HeaderShared
-// Dependencies: [19, 17, 9006, 21, 5044, 575, 5608, 7193, 5635, 6153, 1380, 9007, 9012, 1630, 1503, 9014, 558, 9017, 14095, 1187, 2]
+// Dependencies: [19, 17, 8977, 21, 5154, 575, 5663, 6788, 5672, 6768, 1380, 8978, 8990, 1632, 1505, 8992, 558, 8995, 14447, 1187, 2]
 // Exports: HeaderIconButton, getDefaultChannelStackHeaderProps, getDefaultStackHeaderProps, getRenderBackImage, getRenderHeaderTextButton, getRenderModalBackImage, getRenderModalCloseImage, renderHeader
 
-// Module 9005 (HeaderShared)
+// Module 8976 (HeaderShared)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import useToken2 from "useToken" /* 5608 */;
-import Pressables from "Pressables" /* 6153 */;
-import react_native from "react-native" /* 9006 */;
-import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9012 */;
-import ChannelActionsDefault from "ChannelActions" /* 9017 */;
-import ChannelHeaderDefault from "ChannelHeader" /* 14095 */;
+import useToken2 from "useToken" /* 5663 */;
+import Pressables from "Pressables" /* 6768 */;
+import react_native from "react-native" /* 8977 */;
+import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 8990 */;
+import ChannelActionsDefault from "ChannelActions" /* 8995 */;
+import ChannelHeaderDefault from "ChannelHeader" /* 14447 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ let obj3;
 let obj4;
 let obj5;
 let tmp2;
-const Text_Text = tmp2(5635);
+const Text_Text = tmp2(5672);
 class GenericHeaderTitle {
   constructor(subtitleColor) {
     let children;
@@ -78,7 +78,7 @@ class GenericHeaderTitle {
     }
     const tmp6 = closure_8();
     closure_5 = tmp6;
-    const tmp7 = tmp5(7193)("os-drawn");
+    const tmp7 = tmp5(6788)("os-drawn");
     if (null == subtitle) {
       let renderTitleContainerResult;
       if (null == tmp7) {

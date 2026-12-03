@@ -1,16 +1,16 @@
-// Module ID: 8749
-// Function ID: 8750
+// Module ID: 9294
+// Function ID: 9295
 // Name: useResolveGame
-// Dependencies: [19, 7516, 8720, 2]
+// Dependencies: [19, 7575, 9266, 2]
 // Exports: default
 
-// Module 8749 (useResolveGame)
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7516 */;
+// Module 9294 (useResolveGame)
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7575 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const useGame = tmp(8720);
+const useGame = tmp(9266);
 const result = size.fileFinishedImporting("modules/games/hooks/useResolveGame.tsx");
 
 export default function useResolveGame(arg0) {

@@ -1,20 +1,20 @@
-// Module ID: 10563
-// Function ID: 10564
+// Module ID: 14271
+// Function ID: 14272
 // Name: SpeakerTile
-// Dependencies: [19, 17, 6934, 5694, 21, 5044, 575, 5041, 10564, 1496, 10044, 504, 7835, 10565, 6153, 1112, 9513, 1187, 10567, 10569, 7290, 5635, 2]
+// Dependencies: [19, 17, 5348, 5362, 21, 5154, 575, 5151, 14272, 1498, 9855, 504, 7903, 14273, 6768, 1112, 8781, 1187, 14275, 14277, 6887, 5672, 2]
 // Exports: getSizeStyle, getTileWidthStyle
 
-// Module 10563 (SpeakerTile)
+// Module 14271 (SpeakerTile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import CallConstants from "CallConstants" /* 5694 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7835 */;
-import StageTileTypes from "StageTileTypes" /* 10564 */;
+import CallConstants from "CallConstants" /* 5362 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7903 */;
+import StageTileTypes from "StageTileTypes" /* 14272 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5348 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
-import ColorUtils_mod from "ColorUtils" /* 5041 */;
+import createStyles_mod from "createStyles" /* 5154 */;
+import ColorUtils_mod from "ColorUtils" /* 5151 */;
 import size_mod from "module_2" /* 2 */;
 
 let ColorUtils;

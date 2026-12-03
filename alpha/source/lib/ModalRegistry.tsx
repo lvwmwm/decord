@@ -1,9 +1,9 @@
-// Module ID: 19290
-// Function ID: 19291
+// Module ID: 19839
+// Function ID: 19840
 // Name: ModalRegistry
 // Dependencies: [2]
 
-// Module 19290 (ModalRegistry)
+// Module 19839 (ModalRegistry)
 import size from "module_2" /* 2 */;
 
 let set;

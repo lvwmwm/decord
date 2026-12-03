@@ -1,18 +1,18 @@
-// Module ID: 16076
-// Function ID: 16077
+// Module ID: 16280
+// Function ID: 16281
 // Name: SettingsHeaderBackButton
-// Dependencies: [19, 17, 21, 5044, 575, 6153, 1112, 16077, 2]
+// Dependencies: [19, 17, 21, 5154, 575, 6768, 1112, 16281, 2]
 // Exports: default
 
-// Module 16076 (SettingsHeaderBackButton)
+// Module 16280 (SettingsHeaderBackButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import Pressables from "Pressables" /* 6153 */;
-import BackIconWithBadge from "BackIconWithBadge" /* 16077 */;
+import Pressables from "Pressables" /* 6768 */;
+import BackIconWithBadge from "BackIconWithBadge" /* 16281 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,20 +1,20 @@
-// Module ID: 16288
-// Function ID: 16289
+// Module ID: 16507
+// Function ID: 16508
 // Name: PasskeyInitStep
-// Dependencies: [5, 32, 19, 17, 16191, 1071, 21, 5044, 575, 504, 16289, 5635, 1112, 6864, 7945, 5751, 16281, 6047, 1187, 16293, 5258, 16294, 2121, 9625, 6141, 6145, 16295, 1502, 6844, 7316, 7752, 8089, 2]
+// Dependencies: [5, 32, 19, 17, 16410, 1071, 21, 5154, 575, 504, 16508, 5672, 1112, 6000, 8003, 5886, 16500, 5579, 1187, 16512, 5581, 16513, 2123, 9926, 6850, 6759, 16514, 1504, 5835, 7234, 7819, 8147, 2]
 // Exports: default
 
-// Module 16288 (PasskeyInitStep)
+// Module 16507 (PasskeyInitStep)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import WebAuthnActionCreators from "WebAuthnActionCreators" /* 6844 */;
+import WebAuthnActionCreators from "WebAuthnActionCreators" /* 5835 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import WebAuthnStore from "WebAuthnStore" /* 16191 */;
+import WebAuthnStore from "WebAuthnStore" /* 16410 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, closure_2, deleting, dependencyMap, setDeleting;
@@ -53,9 +53,9 @@ function CredentialList(navigation) {
     let tmp7 = View;
     let obj2 = { style: tmp3.upsellContainer, children: items1 };
     let tmp8 = closure_9;
-    items1 = [closure_9(tmp(16289).PasskeysSpotIllustration, { scale: 0.6 }), ];
+    items1 = [closure_9(tmp(16508).PasskeysSpotIllustration, { scale: 0.6 }), ];
     let obj3 = { variant: "body-md/normal", style: tmp3.upsellText, children: intl2.string(tmp(1112).t.FSNwFW) };
-    const Text = tmp(5635).Text;
+    const Text = tmp(5672).Text;
     intl2 = tmp(1112).intl;
     items1[1] = closure_9(Text, obj3);
     return closure_10(View, obj2);
@@ -104,7 +104,7 @@ function CredentialList(navigation) {
                   let obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 try {
@@ -171,7 +171,7 @@ function CredentialList(navigation) {
                             const obj3 = { value, done: true };
                             return obj3;
                           } else {
-                            return { value: "JSON", done: "JSON" };
+                            return { value: "JSON", done: null };
                           }
                         } else {
                           let c3;
@@ -211,7 +211,7 @@ function CredentialList(navigation) {
                               c3 = 0;
                               setDeleting(false);
                               c4 = 3;
-                              return { value: "JSON", done: "JSON" };
+                              return { value: "JSON", done: null };
                             }
                           } catch (tmp21) {
                             closure_2 = tmp21;
@@ -232,7 +232,7 @@ function CredentialList(navigation) {
                       obj.openLazy(tmp(paths[22])(paths[21], paths.paths), "WEBAUTHN_DELETE_SHEET_KEY", obj8);
                     }
                     setDeleting = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } catch (tmp45) {
                   setDeleting = 3;
@@ -273,7 +273,7 @@ function CredentialList(navigation) {
           return tmp(TableRow, obj, label.id);
         })
     };
-    const TableRowGroup = tmp(6141).TableRowGroup;
+    const TableRowGroup = tmp(6850).TableRowGroup;
     intl = tmp(1112).intl;
     return closure_9(TableRowGroup, obj4);
   }

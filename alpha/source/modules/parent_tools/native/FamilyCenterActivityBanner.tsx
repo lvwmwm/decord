@@ -1,22 +1,22 @@
-// Module ID: 16390
-// Function ID: 16391
+// Module ID: 16613
+// Function ID: 16614
 // Name: FamilyCenterActivityBanner
-// Dependencies: [19, 17, 21, 5044, 8213, 8218, 16391, 575, 12603, 1112, 2848, 5731, 16398, 16399, 5635, 2]
+// Dependencies: [19, 17, 21, 5154, 8238, 12336, 16614, 575, 12335, 1112, 2903, 5866, 16621, 16622, 5672, 2]
 // Exports: default
 
-// Module 16390 (FamilyCenterActivityBanner)
+// Module 16613 (FamilyCenterActivityBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import _modDef2848 from "module_2848" /* 2848 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import useUserLinks from "useUserLinks" /* 8213 */;
-import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8218 */;
-import useAgeSpecificText3 from "useAgeSpecificText" /* 12603 */;
+import _modDef2903 from "module_2903" /* 2903 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import useUserLinks from "useUserLinks" /* 8238 */;
+import useAgeSpecificText3 from "useAgeSpecificText" /* 12335 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12336 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -25,13 +25,13 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const FamilyCenterBannerButton = tmp2(16391);
+const FamilyCenterBannerButton = tmp2(16614);
 function FamilyCenterActivityBannerButton() {
   let tmp2Result;
   const tmp = closure_6();
   const obj = useUserLinks;
   const hasActiveLinks = obj.useHasActiveLinks();
-  const tmp5 = useIsInAdultAgeGroupDefault();
+  const tmp5 = useIsParentExperienceDefault();
   let tmp7Result = null;
   const obj2 = useUserLinks;
   if (!obj2.useHasMaxConnections()) {
@@ -60,24 +60,24 @@ const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCen
 
 export default function FamilyCenterActivityBanner() {
   let items;
-  const tmp3 = useIsInAdultAgeGroupDefault();
+  const tmp3 = useIsParentExperienceDefault();
   const tmp4 = closure_8();
   const obj = useUserLinks;
   const hasMaxConnections = obj.useHasMaxConnections();
   const useAgeSpecificText = useAgeSpecificText3.useAgeSpecificText;
   useAgeSpecificText3;
   const intl = intl5.intl;
-  const stringResult = intl.string(_modDef2848["T7GyW+"]);
+  const stringResult = intl.string(_modDef2903["T7GyW+"]);
   const intl2 = intl5.intl;
-  const ageSpecificText = useAgeSpecificText(stringResult, intl2.string(_modDef2848.goKE2b));
+  const ageSpecificText = useAgeSpecificText(stringResult, intl2.string(_modDef2903.goKE2b));
   const useAgeSpecificText2 = useAgeSpecificText3.useAgeSpecificText;
   useAgeSpecificText3;
   const intl3 = intl5.intl;
-  const formatResult = intl3.format(_modDef2848.MXjDSv, { articleLink: "https://support.discord.com/hc/articles/14155060633623" });
+  const formatResult = intl3.format(_modDef2903.MXjDSv, { articleLink: "https://support.discord.com/hc/articles/14155060633623" });
   const intl4 = intl5.intl;
   const obj2 = { style: tmp4.container, children: items };
-  const ageSpecificText2 = useAgeSpecificText2(formatResult, intl4.format(_modDef2848.EMCf6j, { articleLink: "https://support.discord.com/hc/articles/14155043715735" }));
-  const obj3 = { source: importDefault(tmp3 ? 16398 : 16399), style: tmp4.art };
+  const ageSpecificText2 = useAgeSpecificText2(formatResult, intl4.format(_modDef2903.EMCf6j, { articleLink: "https://support.discord.com/hc/articles/14155043715735" }));
+  const obj3 = { source: importDefault(tmp3 ? 16621 : 16622), style: tmp4.art };
   const tmp16 = FastImageDefault;
   items = [React3(tmp16, obj3), , , ];
   const obj4 = { style: tmp4.header, variant: "heading-lg/semibold", children: ageSpecificText };

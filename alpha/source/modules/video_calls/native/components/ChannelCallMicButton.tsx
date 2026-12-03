@@ -1,16 +1,16 @@
-// Module ID: 10503
-// Function ID: 10504
+// Module ID: 14217
+// Function ID: 14218
 // Name: ChannelCallMicButton
-// Dependencies: [19, 5853, 21, 10407, 504, 10504, 10505, 10034, 1112, 10508, 10509, 575, 2]
+// Dependencies: [19, 5358, 21, 13170, 504, 13169, 14218, 9845, 1112, 14219, 14220, 575, 2]
 // Exports: ChannelCallMicButton
 
-// Module 10503 (ChannelCallMicButton)
+// Module 14217 (ChannelCallMicButton)
 import Fragment from "Fragment" /* 21 */;
-import CallBarActionAll from "CallBarAction" /* 10034 */;
-import useMuteStatesDefault from "useMuteStates" /* 10407 */;
-import VoicePanelRiveMicButton from "VoicePanelRiveMicButton" /* 10505 */;
+import CallBarActionAll from "CallBarAction" /* 9845 */;
+import useMuteStatesDefault from "useMuteStates" /* 13170 */;
+import VoicePanelRiveMicButton from "VoicePanelRiveMicButton" /* 14218 */;
 import react from "react" /* 19 */;
-import GameConsoleStore from "GameConsoleStore" /* 5853 */;
+import GameConsoleStore from "GameConsoleStore" /* 5358 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -32,13 +32,13 @@ export function ChannelCallMicButton(disableTint) {
   const items = [GameConsoleStore];
   const obj = mute(504);
   const stateFromStores = obj.useStateFromStores(items, () => null != awaitingRemoteSessionInfo.getAwaitingRemoteSessionInfo());
-  const obj2 = mute(10504);
+  const obj2 = mute(13169);
   const muteHandler = obj2.createMuteHandler(tmp3, stateFromStores);
   mute = muteHandler.mute;
   const items1 = [mute];
   const onPress = muteHandler.onPress;
   const memo = react.useMemo(() => jsx(VoicePanelRiveMicButton.VoicePanelRiveMicButton, { muted: mute }), items1);
-  const obj3 = { appearsDisabled: stateFromStores, accessibilityLabel: intl.string(mute(1112).t.B3zz0G), onPress, source: importDefault(mute ? 10508 : 10509), isActive: flag, isSmallSize, lottieComponent: memo, tintColor: RED_400 };
+  const obj3 = { appearsDisabled: stateFromStores, accessibilityLabel: intl.string(mute(1112).t.B3zz0G), onPress, source: importDefault(mute ? 14219 : 14220), isActive: flag, isSmallSize, lottieComponent: memo, tintColor: RED_400 };
   const ToggledActionButton = CallBarActionAll.ToggledActionButton;
   intl = mute(1112).intl;
   const tmp7 = jsx;

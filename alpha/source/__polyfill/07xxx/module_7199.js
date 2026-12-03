@@ -1,80 +1,321 @@
 // Module ID: 7199
 // Function ID: 7200
-// Dependencies: [7200, 7201, 7202, 7203, 7204, 7205, 7206, 7207, 7216, 7219, 7220, 7221, 7222, 7228, 7238, 7236, 7234, 7239, 7227, 7235, 7240, 7241, 7242, 7243, 7244, 7217, 7245, 7246, 7247, 7218, 7223]
+// Dependencies: [7182, 7139, 19, 7200, 7136, 7201]
+// Exports: useBenchmark
 
 // Module 7199
-import AssetRegistryDefault from "AssetRegistry" /* 7200 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 7201 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 7202 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 7203 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 7204 */;
-import _mod7205 from "module_7205" /* 7205 */;
-import _mod7206 from "module_7206" /* 7206 */;
-import Badge from "Badge" /* 7207 */;
-import _mod7216 from "module_7216" /* 7216 */;
-import PlatformPressable from "PlatformPressable" /* 7217 */;
-import Text from "Text" /* 7218 */;
-import _mod7219 from "module_7219" /* 7219 */;
-import react_native from "react-native" /* 7220 */;
-import _mod7221 from "module_7221" /* 7221 */;
-import _mod7222 from "module_7222" /* 7222 */;
-import FrameSizeProvider from "FrameSizeProvider" /* 7223 */;
-import react from "react" /* 7227 */;
-import HeaderBackButton from "HeaderBackButton" /* 7228 */;
-import HeaderButton from "HeaderButton" /* 7234 */;
-import HeaderTitle from "HeaderTitle" /* 7235 */;
-import HeaderBackground from "HeaderBackground" /* 7236 */;
-import react2 from "react" /* 7238 */;
-import react3 from "react" /* 7239 */;
-import react4 from "react" /* 7240 */;
-import _mod7241 from "module_7241" /* 7241 */;
-import Label from "Label" /* 7242 */;
-import _slicedToArray from "_slicedToArray" /* 7243 */;
-import MissingIcon from "MissingIcon" /* 7244 */;
-import ResourceSavingView from "ResourceSavingView" /* 7245 */;
-import SafeAreaProviderCompat from "SafeAreaProviderCompat" /* 7246 */;
-import _mod7247 from "module_7247" /* 7247 */;
+import autoScroll from "autoScroll" /* 7200 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 7182 */;
+import _slicedToArray from "_slicedToArray" /* 7139 */;
+import react from "react" /* 19 */;
 
-const items = [AssetRegistryDefault, AssetRegistryDefault2, AssetRegistryDefault3, AssetRegistryDefault4, AssetRegistryDefault5];
-for (const key10025 in _mod7205) {
-  exports[key10025] = _mod7205[key10025];
-  continue;
+let c2, c3, size;
+
+let closure_4;
+let hasOwnProperty;
+let metroImportDefault;
+let metroRequire;
+function getFormattedString(js) {
+  js = js.js;
+  let averageFPS;
+  if (js != null) {
+    averageFPS = js.averageFPS;
+  }
+  const js2 = js.js;
+  let minFPS;
+  if (js2 != null) {
+    minFPS = js2.minFPS;
+  }
+  const js3 = js.js;
+  let maxFPS;
+  if (js3 != null) {
+    maxFPS = js3.maxFPS;
+  }
+  let str = "";
+  const combined = "Results:\n\nJS FPS: Avg: " + averageFPS + " | Min: " + minFPS + " | Max: " + maxFPS + "\n\n";
+  if (js.suggestions.length > 0) {
+    const suggestions = js.suggestions;
+    const mapped = suggestions.map((item, index) => "" + index + 1 + ". " + item);
+    const _HermesInternal = HermesInternal;
+    str = "Suggestions:\n\n" + mapped.join("\n");
+  }
+  return combined + str;
 }
-const Badge_export = Badge.Badge;
-const HeaderBackButton_export = HeaderBackButton.HeaderBackButton;
-const HeaderBackground_export = HeaderBackground.HeaderBackground;
-const HeaderButton_export = HeaderButton.HeaderButton;
-const HeaderTitle_export = HeaderTitle.HeaderTitle;
-const Label_export = Label.Label;
-const MissingIcon_export = MissingIcon.MissingIcon;
-const PlatformPressable_export = PlatformPressable.PlatformPressable;
-const ResourceSavingView_export = ResourceSavingView.ResourceSavingView;
-const SafeAreaProviderCompat_export = SafeAreaProviderCompat.SafeAreaProviderCompat;
-const Text_export = Text.Text;
+function runScrollBenchmark(arg0, arg1, arg2) {
+  return obj(...arguments);
+}
+let obj = function _runScrollBenchmark() {
+  obj = _asyncToGenerator(async (arg0, arg1, arg2) => {
+    const ref = arg0;
+    let closure_1 = arg1;
+    let closure_2 = arg2;
+    let c5 = 0;
+    let c6 = 0;
+    return (async (arg0, value, arg2) => {
+      let tmp;
+      if (c6 === 2) {
+        c6 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          let c4;
+          let diff1;
+          let scrollNow;
+          c6 = 2;
+          if (0 === c5) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              return { value, done: true };
+            } else {
+              closure_4 = tmp4;
+              closure_3 = tmp;
+              let horizontal;
+              c4 = undefined;
+              diff1 = undefined;
+              scrollNow = undefined;
+              if (ref.current) {
+                horizontal = tmp29.current.props.horizontal;
+                let current = tmp29.current;
+                if (current) {
+                  size = current.getWindowSize();
+                  const size2 = current.getChildContainerDimensions();
+                  const diff = size2.width - size.width;
+                  c4 = diff;
+                  diff1 = size2.height - size.height;
+                  scrollNow = function scrollNow(arg0, arg1) {
+                    const current = ref.current;
+                    if (current != null) {
+                      let tmp = arg1;
+                      const scrollToOffset = current.scrollToOffset;
+                      if (closure_1_3) {
+                        tmp = arg0;
+                      }
+                      obj = { offset: tmp, animated: false };
+                      scrollToOffset(obj);
+                    }
+                  };
+                  c5 = 1;
+                  c6 = 1;
+                  const obj5 = autoScroll;
+                  const obj6 = { value: obj5.autoScroll(scrollNow, 0, 0, diff, diff1, closure_2, closure_1), done: false };
+                  return obj6;
+                }
+              }
+            }
+          } else if (1 === c5) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              return { value, done: true };
+            } else {
+              c5 = 2;
+              c6 = 1;
+              const obj2 = closure_132_0(closure_132_1[3]);
+              const obj8 = { value: obj2.autoScroll(scrollNow, c4, diff1, 0, 0, closure_2, closure_1), done: false };
+              return obj8;
+            }
+          } else if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            obj = { value, done: true };
+            return obj;
+          }
+          c6 = 3;
+          return { value: "JSON", done: null };
+        } catch (tmp25) {
+          c6 = 3;
+          throw tmp25;
+        }
+      }
+    })();
+  });
+  return obj(...arguments);
+};
+({ useEffect: closure_4, useState: hasOwnProperty, useCallback: metroRequire, useRef: metroImportDefault } = react);
 
-export const Background = _mod7206.Background;
-export { Badge_export as Badge };
-export const Button = _mod7216.Button;
-export const getDefaultSidebarWidth = _mod7219.getDefaultSidebarWidth;
-export const getDefaultHeaderHeight = react_native.getDefaultHeaderHeight;
-export const getHeaderTitle = _mod7221.getHeaderTitle;
-export const Header = _mod7222.Header;
-export { HeaderBackButton_export as HeaderBackButton };
-export const HeaderBackContext = react2.HeaderBackContext;
-export { HeaderBackground_export as HeaderBackground };
-export { HeaderButton_export as HeaderButton };
-export const HeaderHeightContext = react3.HeaderHeightContext;
-export const HeaderShownContext = react.HeaderShownContext;
-export { HeaderTitle_export as HeaderTitle };
-export const useHeaderHeight = react4.useHeaderHeight;
-export const getLabel = _mod7241.getLabel;
-export { Label_export as Label };
-export const Lazy = _slicedToArray.Lazy;
-export { MissingIcon_export as MissingIcon };
-export { PlatformPressable_export as PlatformPressable };
-export { ResourceSavingView_export as ResourceSavingView };
-export { SafeAreaProviderCompat_export as SafeAreaProviderCompat };
-export const Screen = _mod7247.Screen;
-export { Text_export as Text };
-export const useFrameSize = FrameSizeProvider.useFrameSize;
-export const Assets = items;
+export function useBenchmark(arg0, arg1) {
+  let closure_0 = arg0;
+  let closure_1 = arg1;
+  obj = arg2;
+  if (arg2 === undefined) {
+    obj = {};
+  }
+  let isBenchmarkRunning;
+  let closure_5;
+  let startBenchmark;
+  let tmp = isBenchmarkRunning(closure_5(false), 2);
+  isBenchmarkRunning = tmp[0];
+  let closure_4 = tmp[1];
+  closure_5 = closure_7(null);
+  const items = [arg1, arg0, isBenchmarkRunning, , ];
+  ({ repeatCount: arr[3], speedMultiplier: arr[4] } = obj);
+  startBenchmark = startBenchmark(function() {
+    function runBenchmark() {
+      return closure_0(...arguments);
+    }
+    const tmp = isBenchmarkRunning;
+    if (!tmp) {
+      const tmp3 = closure_1;
+      let self = this;
+      let self2 = this;
+      const cancellable = new closure_0(closure_1[3]).Cancellable();
+      closure_5.current = cancellable;
+      closure_1 = [];
+      const tmp2 = closure_0;
+      if (cancellable.current) {
+        let tmp8 = globalThis;
+        const data = tmp7.current.props.data;
+        let length;
+        const _Number = Number;
+        if (data != null) {
+          length = data.length;
+        }
+        let num = 0;
+        if (_Number(length) <= 0) {
+          const _Error = Error;
+          const self3 = this;
+          const self4 = this;
+          const error = new Error(tmp2(tmp3[4]).ErrorMessages.dataEmptyCannotRunBenchmark);
+          throw error;
+        }
+      }
+      closure_4(true);
+      closure_0 = obj(function*(arg0, value) {
+        function computeSuggestions(current, arr) {
+          current = current.current && current.current.props.data.length < 200;
+          if (current) {
+            arr.push("Data count is low. Try to increase it to a large number (e.g 200) using the 'useDataMultiplier' hook.");
+          }
+        }
+        function generateResult(js, suggestions, isCancelled) {
+          obj = { js, suggestions, interrupted: isCancelled.isCancelled() };
+          return obj;
+        }
+        if (c3 === 2) {
+          c3 = 3;
+          throw new TypeError("Generator functions may not be called on executing generators");
+        } else if (tmp3 === 3) {
+          if (arg0 === 1) {
+            throw value;
+          } else if (arg0 === 2) {
+            const obj2 = { value, done: true };
+            return obj2;
+          } else {
+            return { value: "JSON", done: null };
+          }
+        } else {
+          try {
+            let cancelled;
+            c3 = 2;
+            if (0 === c2) {
+              if (arg0 === 1) {
+                c3 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c3 = 3;
+                const obj3 = { value, done: true };
+                return obj3;
+              } else {
+                cancelled = tmp;
+                closure_1 = undefined;
+                let averageFPS;
+                let closure_3;
+                const self = this;
+                const self2 = this;
+                const jSFPSMonitor = new cancellable(closure_1[5]).JSFPSMonitor();
+                jSFPSMonitor.startTracking();
+                closure_1 = 0;
+                let num8 = closure_2_2.repeatCount;
+                const tmp50 = closure_1;
+                if (!num8) {
+                  num8 = 1;
+                }
+                if (tmp50 >= num8) {
+                  averageFPS = jSFPSMonitor.stopAndGetData();
+                  if (averageFPS.averageFPS < 35) {
+                    const str = "Your average JS FPS is low. This can indicate that your components are doing too much work. Try to optimize your components and reduce re-renders if any";
+                    const arr = closure_1.push("Your average JS FPS is low. This can indicate that your components are doing too much work. Try to optimize your components and reduce re-renders if any");
+                  }
+                  computeSuggestions(cancelled, closure_1);
+                  closure_3 = generateResult(averageFPS, closure_1, cancelled);
+                  if (!cancelled.isCancelled()) {
+                    closure_3.formattedString = getFormattedString(closure_3);
+                  }
+                  closure_2_1(closure_3);
+                  closure_2_4(false);
+                  c3 = 3;
+                  return { value: "JSON", done: null };
+                }
+              }
+            } else if (arg0 === 1) {
+              c3 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c3 = 3;
+              obj = { value, done: true };
+              return obj;
+            } else {
+              closure_1 = closure_1 + 1;
+              let num4 = closure_2_2.repeatCount;
+              if (!num4) {
+                num4 = 1;
+              }
+            }
+            let num11 = closure_2_2.speedMultiplier;
+            const tmp38 = runScrollBenchmark;
+            const tmp39 = cancelled;
+            const tmp40 = cancelled;
+            if (!num11) {
+              num11 = 1;
+            }
+            c2 = 1;
+            c3 = 1;
+            const obj4 = { value: tmp38(tmp39, tmp40, num11), done: false };
+            return obj4;
+          } catch (tmp42) {
+            c3 = 3;
+            throw tmp42;
+          }
+        }
+      });
+      runBenchmark();
+    }
+  }, items);
+  const tmp4 = closure_4(() => {
+    let ref;
+    if (!obj.startManually) {
+      let num = tmp.startDelayInMs;
+      const _setTimeout = setTimeout;
+      if (!num) {
+        num = 3000;
+      }
+      closure_0 = _setTimeout(() => {
+        startBenchmark();
+      }, num);
+      return () => {
+        clearTimeout(closure_0);
+        if (ref.current) {
+          const current = ref.current;
+          current.cancel();
+        }
+      };
+    }
+  }, []);
+  return { startBenchmark, isBenchmarkRunning };
+}
+export { getFormattedString };

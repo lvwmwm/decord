@@ -1,24 +1,24 @@
-// Module ID: 20411
-// Function ID: 20412
+// Module ID: 20962
+// Function ID: 20963
 // Name: NativeIntentsManager
-// Dependencies: [32, 4893, 4915, 4976, 4986, 4947, 1388, 1071, 20412, 20413, 5660, 14512, 1414, 1256, 5100, 7476, 2]
+// Dependencies: [32, 5003, 5025, 5086, 5096, 5057, 1388, 1071, 20963, 20964, 5768, 14639, 1415, 1256, 5210, 7522, 2]
 
-// Module 20411 (NativeIntentsManager)
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import useChannelName from "useChannelName" /* 5660 */;
-import getChannelIcon from "getChannelIcon" /* 14512 */;
-import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 20412 */;
-import IntentsBindingsDefault from "IntentsBindings" /* 20413 */;
+// Module 20962 (NativeIntentsManager)
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import UserUtilsDefault from "UserUtils" /* 5210 */;
+import useChannelName from "useChannelName" /* 5768 */;
+import getChannelIcon from "getChannelIcon" /* 14639 */;
+import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 20963 */;
+import IntentsBindingsDefault from "IntentsBindings" /* 20964 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 import size from "module_2" /* 2 */;
 
 let id;

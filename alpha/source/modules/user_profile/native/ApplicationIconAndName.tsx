@@ -1,21 +1,21 @@
-// Module ID: 13635
-// Function ID: 13636
+// Module ID: 13387
+// Function ID: 13388
 // Name: ApplicationIconAndName
-// Dependencies: [21, 5044, 575, 1187, 5635, 2]
+// Dependencies: [21, 5154, 575, 1187, 5672, 2]
 // Exports: default
 
-// Module 13635 (ApplicationIconAndName)
+// Module 13387 (ApplicationIconAndName)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;
 let closure_4;
 let hasOwnProperty;
 let tmp5;
-const Text_Text = tmp5(5635);
+const Text_Text = tmp5(5672);
 ({ jsx: c3, Fragment: closure_4, jsxs: hasOwnProperty } = Fragment);
 let closure_6 = createStyles.createStyles((width) => {
   const obj = { gameIcon: size };

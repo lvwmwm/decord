@@ -1,11 +1,11 @@
-// Module ID: 9315
-// Function ID: 9316
+// Module ID: 10106
+// Function ID: 10107
 // Name: UserTrialActionCreators
-// Dependencies: [5, 9144, 1071, 1286, 572, 2]
+// Dependencies: [5, 5969, 1071, 1286, 572, 2]
 
-// Module 9315 (UserTrialActionCreators)
+// Module 10106 (UserTrialActionCreators)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 9144 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 5969 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -90,7 +90,7 @@ let obj = {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp24) {
           status = tmp24;
           if (0 === c3) {

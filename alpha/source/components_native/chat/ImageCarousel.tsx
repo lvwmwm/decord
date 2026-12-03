@@ -1,33 +1,33 @@
-// Module ID: 11085
-// Function ID: 11086
+// Module ID: 11233
+// Function ID: 11234
 // Name: ImageCarousel
-// Dependencies: [19, 17, 8118, 8125, 11086, 21, 5044, 575, 1655, 5254, 1187, 5645, 38, 8128, 504, 11087, 1112, 11706, 10483, 5635, 7799, 7291, 6153, 10715, 7304, 1496, 10064, 11089, 8127, 2]
+// Dependencies: [19, 17, 8176, 8183, 11234, 21, 5154, 575, 1657, 5698, 1187, 5683, 38, 6477, 504, 11235, 1112, 11277, 10547, 5672, 7866, 6888, 6768, 10786, 7223, 1498, 9877, 11237, 6476, 2]
 
-// Module 11085 (ImageCarousel)
+// Module 11233 (ImageCarousel)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
-import useWindowDimensions from "useWindowDimensions" /* 1496 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5254 */;
-import spring_spring from "spring/spring" /* 5645 */;
-import Pressables from "Pressables" /* 6153 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7304 */;
-import DraftStore from "DraftStore" /* 8118 */;
-import Upload from "Upload" /* 8127 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10064 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 10715 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11087 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11089 */;
+import useWindowDimensions from "useWindowDimensions" /* 1498 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import spring_spring from "spring/spring" /* 5683 */;
+import timing_timing from "timing/timing" /* 5698 */;
+import Upload from "Upload" /* 6476 */;
+import Pressables from "Pressables" /* 6768 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7223 */;
+import DraftStore from "DraftStore" /* 8176 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9877 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 10786 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11235 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11237 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8125 */;
-import ImageCarouselConstants from "ImageCarouselConstants" /* 11086 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8183 */;
+import ImageCarouselConstants from "ImageCarouselConstants" /* 11234 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1655 = _mod1655;
+const _modDef1657 = _mod1657;
 let current;
 
 let StyleSheet;
@@ -51,15 +51,15 @@ function useTileEntranceAnimatedStyle(itemKey) {
   let tmp6;
   let tmp7;
   let tmp8;
-  let obj = _mod1655;
+  let obj = _mod1657;
   const sharedValue = obj.useSharedValue(0);
   let items = [sharedValue, itemKey];
   const effect = react.useEffect(() => {
     const result = sharedValue.set(1);
   }, items);
   const items1 = [closure_14, , , , ];
-  const useAnimatedStyle = _mod1655.useAnimatedStyle;
-  _mod1655;
+  const useAnimatedStyle = _mod1657.useAnimatedStyle;
+  _mod1657;
   items1[1] = timing_timing.withTiming;
   items1[2] = sharedValue;
   items1[3] = native.STANDARD_EASING;
@@ -299,16 +299,16 @@ class ImageCarouselTile {
     items2[1] = isHighlighted;
     obj4 = { style: items3, children: items4 };
     items3 = [tmp.tileContainer, { width: tmp6, height: diff }, tmp8];
-    View = _modDef1655.View;
+    View = _modDef1657.View;
     size = { uri, isImage, isVideo, width: tmp6, height: diff, maxFileWidth: num2, fileName, borderRadius: nativeDefault.radii.md };
     const tmp14 = AttachmentPreviewDefault;
     items4 = [unpackModuleId(tmp14, size), children];
     items5 = [unpackModuleId(PressableOpacity, obj2), ];
     const obj5 = { accessibilityRole: "button", accessibilityLabel: removeAccessibilityLabel, style: tmp.closeButton, onPress: onRemove, hitSlop: { top: 4, bottom: 4, left: 4, right: 4 }, children: unpackModuleId(View2, obj6) };
-    const PressableOpacity2 = tmp9(6153).PressableOpacity;
+    const PressableOpacity2 = tmp9(6768).PressableOpacity;
     obj6 = { style: items6, children: unpackModuleId(Icon, obj7) };
     items6 = [tmp.closeContainer, tmp8];
-    View2 = _modDef1655.View;
+    View2 = _modDef1657.View;
     obj7 = { source: AssetRegistryDefault, size: native.Icon.Sizes.MEDIUM, color: nativeDefault.unsafe_rawColors.PRIMARY_500, style: tmp.closeButtonIcon };
     Icon = tmp9(1187).Icon;
     items5[1] = unpackModuleId(PressableOpacity2, obj5);

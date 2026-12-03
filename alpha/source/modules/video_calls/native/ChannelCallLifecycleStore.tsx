@@ -1,15 +1,15 @@
-// Module ID: 10024
-// Function ID: 10025
+// Module ID: 9834
+// Function ID: 9835
 // Name: ChannelCallLifecycleStore
-// Dependencies: [4947, 10011, 8911, 1345, 504, 572, 2]
+// Dependencies: [5057, 9815, 8871, 1345, 504, 572, 2]
 
-// Module 10024 (ChannelCallLifecycleStore)
+// Module 9834 (ChannelCallLifecycleStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1345 from "module_1345" /* 1345 */;
-import DeviceOrientation from "DeviceOrientation" /* 8911 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 10011 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import DeviceOrientation from "DeviceOrientation" /* 8871 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 9815 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
 import size_mod from "module_2" /* 2 */;
 
 let voiceChannelId;
@@ -20,12 +20,10 @@ let c5 = false;
 let c6 = false;
 let visible = false;
 let obj = {};
-let size = { x: "t", y: "Symbol", width: "code", height: "accessible", screenOrientation: DeviceOrientation.OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "<string:3951369912>", isInitialized: "<string:1069463633>", isVisible: "house_buildings" };
-const VOICE_CONTROLS_TOGGLE_BUTTON = VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON;
-obj[VOICE_CONTROLS_TOGGLE_BUTTON] = size;
-const size1 = { x: "t", y: "Symbol", width: "code", height: "accessible", screenOrientation: DeviceOrientation.OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "<string:3951369912>", isInitialized: "<string:1069463633>", isVisible: "house_buildings" };
-const CAMERA_PREVIEW_PICTURE_IN_PICTURE = VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE;
-obj[CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
+let size = { x: "t", y: "Symbol", width: "constructor", height: "mode", screenOrientation: DeviceOrientation.OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: null, isInitialized: null, isVisible: null };
+obj[VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON] = size;
+const size1 = { x: "t", y: "Symbol", width: "constructor", height: "mode", screenOrientation: DeviceOrientation.OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: null, isInitialized: null, isVisible: null };
+obj[VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
 let c10 = true;
 const Store = get_initializedDefault.Store;
 class ChannelCallLifecycleStore extends Store {

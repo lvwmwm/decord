@@ -1,23 +1,23 @@
-// Module ID: 19140
-// Function ID: 19141
+// Module ID: 19679
+// Function ID: 19680
 // Name: ConsoleConnectionActionSheet
-// Dependencies: [19, 19141, 1071, 21, 5258, 7784, 7749, 1112, 7547, 7508, 6141, 6145, 6179, 14234, 8784, 2]
+// Dependencies: [19, 19680, 1071, 21, 5581, 7851, 7816, 1112, 7610, 7554, 6850, 6759, 7380, 9481, 9322, 2]
 // Exports: default
 
-// Module 19140 (ConsoleConnectionActionSheet)
+// Module 19679 (ConsoleConnectionActionSheet)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import TableRowGroup2 from "TableRowGroup" /* 6141 */;
-import TableRow3 from "TableRow" /* 6145 */;
-import PlatformsDefault from "Platforms" /* 6179 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7508 */;
-import ActionSheet2 from "ActionSheet" /* 7547 */;
-import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 7749 */;
-import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 7784 */;
-import XboxNeutralIcon from "XboxNeutralIcon" /* 8784 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 14234 */;
-import ConsoleConnectionCoachmarkConstants from "ConsoleConnectionCoachmarkConstants" /* 19141 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import TableRow3 from "TableRow" /* 6759 */;
+import TableRowGroup2 from "TableRowGroup" /* 6850 */;
+import PlatformsDefault from "Platforms" /* 7380 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7554 */;
+import ActionSheet2 from "ActionSheet" /* 7610 */;
+import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 7816 */;
+import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 7851 */;
+import XboxNeutralIcon from "XboxNeutralIcon" /* 9322 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9481 */;
+import ConsoleConnectionCoachmarkConstants from "ConsoleConnectionCoachmarkConstants" /* 19680 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

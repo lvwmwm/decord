@@ -1,14 +1,14 @@
-// Module ID: 4954
-// Function ID: 4955
+// Module ID: 5064
+// Function ID: 5065
 // Name: GuildRoleUtils
-// Dependencies: [11, 1089, 4953, 4952, 2]
+// Dependencies: [11, 1089, 5063, 5062, 2]
 // Exports: doesRoleSortHigher, filterRoleDeletes, inviteRoleToDisplayData, sortGuildRoleRecords, sortInviteRoles
 
-// Module 4954 (GuildRoleUtils)
+// Module 5064 (GuildRoleUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 4952 */;
-import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 4953 */;
+import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5062 */;
+import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5063 */;
 import size from "module_2" /* 2 */;
 
 function compareGuildRoles(guildId, id) {

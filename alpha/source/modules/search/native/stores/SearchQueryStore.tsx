@@ -1,20 +1,20 @@
-// Module ID: 13309
-// Function ID: 13310
+// Module ID: 13057
+// Function ID: 13058
 // Name: SearchQueryStore
-// Dependencies: [4893, 4986, 1388, 9020, 9019, 1071, 5660, 1112, 13302, 13310, 2162, 504, 572, 2]
+// Dependencies: [5003, 5096, 1388, 8998, 8997, 1071, 5768, 1112, 13050, 13058, 2164, 504, 572, 2]
 
-// Module 13309 (SearchQueryStore)
+// Module 13057 (SearchQueryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TrackingConstants from "TrackingConstants" /* 9019 */;
-import SearchUtils from "SearchUtils" /* 13302 */;
-import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 13310 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import TrackingConstants from "TrackingConstants" /* 8997 */;
+import SearchUtils from "SearchUtils" /* 13050 */;
+import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 13058 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
-import SearchConstants from "SearchConstants" /* 9020 */;
+import SearchConstants from "SearchConstants" /* 8998 */;
 import Constants from "Constants" /* 1071 */;
-import FunctionUtils from "FunctionUtils" /* 2162 */;
+import FunctionUtils from "FunctionUtils" /* 2164 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -193,7 +193,7 @@ class SearchQueryStateManager {
       let items1;
       let channelName;
       if (null != channel) {
-        const obj2 = obj(5660);
+        const obj2 = obj(5768);
         channelName = obj2.computeChannelName(channel, UserStore, RelationshipStore);
       }
       if (null == channelName) {
@@ -205,7 +205,7 @@ class SearchQueryStateManager {
         let str = ": ";
         stringResult = intl.string(obj(1112).t.WNpFHa);
         items1 = [obj3];
-        obj4 = obj(13302);
+        obj4 = obj(13050);
       }
       items = items1;
     }

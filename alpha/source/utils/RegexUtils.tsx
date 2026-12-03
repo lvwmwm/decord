@@ -1,9 +1,9 @@
-// Module ID: 5669
-// Function ID: 5670
+// Module ID: 5718
+// Function ID: 5719
 // Name: RegexUtils
 // Dependencies: [2]
 
-// Module 5669 (RegexUtils)
+// Module 5718 (RegexUtils)
 import size from "module_2" /* 2 */;
 
 const obj = {

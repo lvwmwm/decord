@@ -1,18 +1,18 @@
-// Module ID: 19980
-// Function ID: 19981
+// Module ID: 20531
+// Function ID: 20532
 // Name: RuleExemptionRows
-// Dependencies: [19, 4893, 4950, 4986, 1388, 12531, 21, 1112, 504, 5660, 6141, 6145, 8558, 5258, 19981, 2121, 19928, 19983, 2]
+// Dependencies: [19, 5003, 5060, 5096, 1388, 12271, 21, 1112, 504, 5768, 6850, 6759, 9122, 5581, 20532, 2123, 20477, 20534, 2]
 // Exports: default
 
-// Module 19980 (RuleExemptionRows)
+// Module 20531 (RuleExemptionRows)
 import intl5 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import Constants from "Constants" /* 12531 */;
+import asyncRequire from "asyncRequire" /* 2123 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import Constants from "Constants" /* 12271 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildRoleStore from "GuildRoleStore" /* 5060 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -106,7 +106,7 @@ export default function RuleExemptionRows(rule) {
           return onChangeRule(obj);
         }
       };
-      obj.openLazy(asyncRequire(19981, dependencyMap.paths), "AutomodExemptRoles", obj2);
+      obj.openLazy(asyncRequire(20532, dependencyMap.paths), "AutomodExemptRoles", obj2);
     }
   };
   const TableRow = tmp2(tmp3[11]).TableRow;
@@ -133,7 +133,7 @@ export default function RuleExemptionRows(rule) {
               return onChangeRule(obj);
             }
           };
-          obj.openLazy(asyncRequire(19983, dependencyMap.paths), "AutomodExemptChannels", obj2);
+          obj.openLazy(asyncRequire(20534, dependencyMap.paths), "AutomodExemptChannels", obj2);
         }
     };
     const TableRow2 = tmp2(tmp3[11]).TableRow;

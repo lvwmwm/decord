@@ -1,13 +1,13 @@
-// Module ID: 19030
-// Function ID: 19031
+// Module ID: 19570
+// Function ID: 19571
 // Name: MessageSearchResultParser
-// Dependencies: [4987, 9020, 19031, 13302, 19032, 12, 2]
+// Dependencies: [5097, 8998, 19571, 13050, 19572, 12, 2]
 
-// Module 19030 (MessageSearchResultParser)
+// Module 19570 (MessageSearchResultParser)
 import _mod12 from "module_12" /* 12 */;
-import SearchConstants from "SearchConstants" /* 9020 */;
-import CachedSearchResultParser2 from "CachedSearchResultParser" /* 19031 */;
-import MessageRecord from "MessageRecord" /* 4987 */;
+import SearchConstants from "SearchConstants" /* 8998 */;
+import CachedSearchResultParser2 from "CachedSearchResultParser" /* 19571 */;
+import MessageRecord from "MessageRecord" /* 5097 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -16,7 +16,7 @@ let _require, set;
 let closure_3 = SearchConstants.EMBED_TYPES_WITHOUT_DESCRIPTION;
 const CachedSearchResultParser = CachedSearchResultParser2.CachedSearchResultParser;
 class SearchResultMessageParser extends CachedSearchResultParser {
-  constructor(searchQueryString, lineClamp) {
+  constructor(queryString, lineClamp) {
     let closure_0;
     let tmp;
     let tmp3;
@@ -129,7 +129,7 @@ class SearchResultMessageParser extends CachedSearchResultParser {
       return content;
     };
     let obj = require("SearchUtils");
-    const tokenizeQueryResult = obj.tokenizeQuery(searchQueryString);
+    const tokenizeQueryResult = obj.tokenizeQuery(queryString);
     let obj2 = require("SearchUtils");
     const searchQueryFromTokens = obj2.getSearchQueryFromTokens(tokenizeQueryResult);
     let obj3 = require("SearchUtils");

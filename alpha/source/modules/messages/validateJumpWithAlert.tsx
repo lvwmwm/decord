@@ -1,17 +1,17 @@
-// Module ID: 11739
-// Function ID: 11740
+// Module ID: 11368
+// Function ID: 11369
 // Name: validateJumpWithAlert
-// Dependencies: [4893, 4976, 4986, 1071, 6047, 1112, 8282, 2]
+// Dependencies: [5003, 5086, 5096, 1071, 5579, 1112, 9679, 2]
 // Exports: default
 
-// Module 11739 (validateJumpWithAlert)
+// Module 11368 (validateJumpWithAlert)
 import Constants from "Constants" /* 1071 */;
 import intl14 from "intl" /* 1112 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
-import isSpam from "isSpam" /* 8282 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
+import isSpam from "isSpam" /* 9679 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import size from "module_2" /* 2 */;
 
 const Permissions = Constants.Permissions;

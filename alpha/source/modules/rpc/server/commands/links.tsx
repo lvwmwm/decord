@@ -1,30 +1,30 @@
-// Module ID: 15907
-// Function ID: 15908
+// Module ID: 16110
+// Function ID: 16111
 // Name: links
-// Dependencies: [5, 4892, 2166, 5798, 1071, 2146, 15897, 1257, 4965, 1380, 15908, 15874, 15909, 5050, 15910, 5719, 7813, 15911, 7645, 15881, 10223, 10220, 8110, 2152, 15912, 15915, 2]
+// Dependencies: [5, 5002, 2168, 5830, 1071, 2148, 16100, 1257, 5075, 1380, 16111, 16076, 16112, 5160, 16113, 5854, 7880, 16114, 7694, 16083, 14074, 14071, 8168, 2154, 16115, 16118, 2]
 
-// Module 15907 (links)
+// Module 16110 (links)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 4965 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5050 */;
-import RPCErrorDefault from "RPCError" /* 7645 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 10220 */;
-import RPCHelpers from "RPCHelpers" /* 10223 */;
-import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 15874 */;
-import _asyncToGeneratorDefault from "_asyncToGenerator" /* 15897 */;
-import getEmbeddedActivityPopoutWindowKeyDefault from "getEmbeddedActivityPopoutWindowKey" /* 15908 */;
-import internalDeepLinks from "internalDeepLinks" /* 15909 */;
-import fetchIsLinkTrusted2 from "fetchIsLinkTrusted" /* 15910 */;
-import openActivityShareLinkModal2 from "openActivityShareLinkModal" /* 15912 */;
-import getFrameChannelIdDefault from "getFrameChannelId" /* 15915 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5075 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5160 */;
+import RPCErrorDefault from "RPCError" /* 7694 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14071 */;
+import RPCHelpers from "RPCHelpers" /* 14074 */;
+import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 16076 */;
+import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16100 */;
+import getEmbeddedActivityPopoutWindowKeyDefault from "getEmbeddedActivityPopoutWindowKey" /* 16111 */;
+import internalDeepLinks from "internalDeepLinks" /* 16112 */;
+import fetchIsLinkTrusted2 from "fetchIsLinkTrusted" /* 16113 */;
+import openActivityShareLinkModal2 from "openActivityShareLinkModal" /* 16115 */;
+import getFrameChannelIdDefault from "getFrameChannelId" /* 16118 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
-import Constants_mod from "Constants" /* 5798 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
+import Constants_mod from "Constants" /* 5830 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import Constants_mod3 from "Constants" /* 2146 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15881 */;
+import Constants_mod3 from "Constants" /* 2148 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16083 */;
 import size from "module_2" /* 2 */;
 
 let currentEmbeddedActivity, getApplication;
@@ -40,7 +40,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const openUserSettings = tmp(8110);
+const openUserSettings = tmp(8168);
 function trackExternalLink(application, arg1, arg2) {
   const str = new URL(arg1);
   const tmp = "client.vibeyard.tools" === str.hostname && "/link" === str.pathname;
@@ -83,7 +83,7 @@ let obj = function _openExternalLink() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -345,9 +345,9 @@ let obj4 = {
     ({ custom_id: importDefault, message: dependencyMap, link_id: _asyncToGenerator } = socket.args);
     let tmp2 = dependencyMap;
     let tmp = socket;
-    obj = socket(10223);
+    obj = socket(14074);
     let result = obj.validatePostMessageTransport(socket.transport);
-    let obj2 = socket(10223);
+    let obj2 = socket(14074);
     const validateApplicationResult = obj2.validateApplication(socket.application);
     let c4 = validateApplicationResult;
     if (null == validateApplicationResult) {
@@ -357,7 +357,7 @@ let obj4 = {
       const tmp16 = new RPCErrorDefault(obj3, "No application.");
       throw tmp16;
     } else {
-      const tmpResult = tmp(2152);
+      const tmpResult = tmp(2154);
       if (tmpResult.isEmbeddedApplication(socket.application)) {
         const self3 = this;
         const self4 = this;

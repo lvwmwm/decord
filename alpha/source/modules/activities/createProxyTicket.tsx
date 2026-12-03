@@ -1,18 +1,20 @@
-// Module ID: 7689
-// Function ID: 7690
+// Module ID: 7745
+// Function ID: 7746
 // Name: createProxyTicket
-// Dependencies: [5, 502, 1071, 1286, 5685, 5164, 2]
+// Dependencies: [5, 7739, 502, 1071, 7740, 1286, 5353, 5274, 7738, 2]
 // Exports: createProxyTicket, getProxyTicketURL, prefetchProxyTicket, rememberProxyTicket
 
-// Module 7689 (createProxyTicket)
+// Module 7745 (createProxyTicket)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5685 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5353 */;
+import FrameTraceGrantConstants from "FrameTraceGrantConstants" /* 7740 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
+import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7739 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
-let c7, channel_id, closure_5, closure_6, closure_7, set, surface, value2;
+let c7, channel_id, closure_5, closure_6, closure_7, grant, set, surface, value2;
 
 let obj = function _createProxyTicket() {
   obj = _asyncToGenerator(async (arg0, arg1, arg2, arg3) => {
@@ -48,7 +50,7 @@ obj = function _takeProxyTicket() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -133,7 +135,7 @@ obj = function _takeProxyTicket() {
           value = {};
           c9 = 3;
           c10 = 1;
-          const obj12 = { value: closure_135_12(closure_0, closure_1, closure_2), done: false };
+          const obj12 = { value: closure_135_14(closure_0, closure_1, closure_2), done: false };
           return obj12;
         } catch (tmp24) {
           if (0 === c8) {
@@ -163,7 +165,7 @@ obj = function _prefetchProxyTicket() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c6;
@@ -210,8 +212,8 @@ obj = function _prefetchProxyTicket() {
         } else if (1 === c7) {
           c6 = 0;
           closure_2 = closure_5;
-          if (closure_132_6.get(closure_0) === obj5) {
-            closure_132_6.delete(closure_0);
+          if (closure_132_8.get(closure_0) === obj5) {
+            closure_132_8.delete(closure_0);
           }
           throw closure_2;
         } else if (arg0 === 1) {
@@ -265,11 +267,21 @@ obj = function _mintProxyTicket() {
     let closure_1;
     let closure_2;
     function prewarmApplication(arg0) {
-      const tmp = closure_1_14(arg0);
+      const tmp = closure_1_16(arg0);
       if (null != tmp) {
         const _fetch = fetch;
-        obj = closure_1_0(closure_1_2[5]);
-        obj.ignoreErrors(fetch(tmp, { method: "GET", mode: "no-cors", credentials: "omit" }));
+        const ignoreErrors = closure_1_0(closure_1_2[7]).ignoreErrors;
+        closure_1_0(closure_1_2[7]);
+        obj = closure_1_0(closure_1_2[8]);
+        ignoreErrors(fetch(obj.withTraceGrant(tmp), { method: "GET", mode: "no-cors", credentials: "omit" }));
+      }
+    }
+    function getTraceGrantHeaders() {
+      grant = grant.getGrant();
+      if (null != grant) {
+        obj = {};
+        obj[closure_1_7] = grant;
+        return obj;
       }
     }
     let closure_0 = arg0;
@@ -278,10 +290,10 @@ obj = function _mintProxyTicket() {
     let closure_3 = arg3;
     prewarmApplication(closure_0);
     const obj4 = { use_stateless_ticket: true };
-    const tmp11 = closure_0;
-    const tmp14 = closure_3;
+    const tmp12 = closure_0;
+    const tmp15 = closure_3;
     if (null != closure_3) {
-      ({ channelId: obj7.invite_channel_id, messageId: obj7.invite_message_id } = tmp14);
+      ({ channelId: obj7.invite_channel_id, messageId: obj7.invite_message_id } = tmp15);
     }
     if (null != channel_id) {
       obj4.channel_id = channel_id;
@@ -289,8 +301,9 @@ obj = function _mintProxyTicket() {
     if (null != surface) {
       obj4.surface = surface;
     }
+    const tmp4 = getTraceGrantHeaders();
     const HTTP = HTTPUtils.HTTP;
-    const request = { url: Endpoints.APPLICATION_PROXY_TICKET(tmp11), body: obj4, rejectWithError: true };
+    const request = { url: Endpoints.APPLICATION_PROXY_TICKET(tmp12), body: obj4, headers: tmp4, rejectWithError: true };
     const post = HTTP.post;
     await post(request);
     return arg1.body.ticket;
@@ -314,6 +327,7 @@ function getPrewarmURL(arg0) {
   }
 }
 const Endpoints = Constants.Endpoints;
+const TRACE_GRANT_HEADER = FrameTraceGrantConstants.TRACE_GRANT_HEADER;
 const map = new Map();
 let result = size.fileFinishedImporting("modules/activities/createProxyTicket.tsx");
 

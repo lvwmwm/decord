@@ -1,11 +1,11 @@
-// Module ID: 19174
-// Function ID: 19175
+// Module ID: 19713
+// Function ID: 19714
 // Name: removeConjureServerApp
-// Dependencies: [5, 11483, 5726, 1112, 4246, 2]
+// Dependencies: [5, 10625, 5861, 1112, 4356, 2]
 // Exports: default
 
-// Module 19174 (removeConjureServerApp)
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11483 */;
+// Module 19713 (removeConjureServerApp)
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10625 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let obj = function _removeConjureServerApp() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

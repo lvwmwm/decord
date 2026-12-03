@@ -1,19 +1,19 @@
-// Module ID: 7555
-// Function ID: 7556
+// Module ID: 7618
+// Function ID: 7619
 // Name: RoleIcon
-// Dependencies: [19, 17, 21, 1380, 5731, 5635, 2]
+// Dependencies: [19, 17, 21, 1380, 5866, 5672, 2]
 // Exports: default
 
-// Module 7555 (RoleIcon)
+// Module 7618 (RoleIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5731 */;
+import FastImageDefault from "FastImage" /* 5866 */;
 import react from "react" /* 19 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size_mod from "module_2" /* 2 */;
 
 let tmp;
-const Text_Text = tmp(5635);
+const Text_Text = tmp(5672);
 const View = react_native.View;
 const jsx = Fragment.jsx;
 let num = 0.9375;
@@ -50,7 +50,7 @@ export default function RoleIcon(layout) {
   if (isIOSResult) {
     str3 = "system-ui";
   }
-  const obj2 = { fontFamily: str3, fontSize: result, lineHeight: "t", textAlign: "center", width: result1, marginBottom: num2 };
+  const obj2 = { fontFamily: str3, fontSize: result, lineHeight: "fileBytes", textAlign: "center", width: result1, marginBottom: num2 };
   if (isIOSResult) {
     result = size / c6;
   } else {

@@ -1,17 +1,15 @@
-// Module ID: 15057
-// Function ID: 15058
+// Module ID: 15631
+// Function ID: 15632
 // Name: CheckpointTestingOptions
-// Dependencies: [5, 15055, 12634, 3498, 12637, 15058, 1112, 15056, 2]
+// Dependencies: [5, 15629, 12367, 3578, 12370, 15632, 1112, 15630, 2]
 // Exports: getCheckpointTestingOptions
 
-// Module 15057 (CheckpointTestingOptions)
-import intl2 from "intl" /* 1112 */;
-import _modDef3498 from "module_3498" /* 3498 */;
-import openCheckpoint2 from "openCheckpoint" /* 12634 */;
-import CheckpointActionCreators from "CheckpointActionCreators" /* 12637 */;
-import CheckpointMitigationOverrideStore from "CheckpointMitigationOverrideStore" /* 15055 */;
-import CheckpointMockData from "CheckpointMockData" /* 15056 */;
-import CheckpointToastUtils from "CheckpointToastUtils" /* 15058 */;
+// Module 15631 (CheckpointTestingOptions)
+import _modDef3578 from "module_3578" /* 3578 */;
+import openCheckpoint2 from "openCheckpoint" /* 12367 */;
+import CheckpointActionCreators from "CheckpointActionCreators" /* 12370 */;
+import CheckpointMitigationOverrideStore from "CheckpointMitigationOverrideStore" /* 15629 */;
+import CheckpointMockData from "CheckpointMockData" /* 15630 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -28,16 +26,17 @@ function action() {
 }
 let closure_2 = CheckpointMitigationOverrideStore.getCheckpointMitigationMock;
 let c0;
-let obj = { id: "open", label: _modDef3498.yLZjcu, action };
-const items = [obj, , , , , , ];
+let obj = { id: "open", label: _modDef3578.yLZjcu, action };
+const items = [obj, , , , ];
 let obj2 = {
-  id: "reset-all",
-  label: _modDef3498.WM19oT,
+  id: "reset",
+  label: _modDef3578["2DL3aX"],
+  description: _modDef3578.X1JWCe,
   action() {
-    return closure_4(...arguments);
+    return closure_3(...arguments);
   }
 };
-let closure_4 = _asyncToGenerator(async (arg0, value) => {
+let closure_3 = _asyncToGenerator(async (arg0, value) => {
   let obj2;
   if (c2 === 2) {
     c2 = 3;
@@ -49,7 +48,7 @@ let closure_4 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -89,7 +88,7 @@ let closure_4 = _asyncToGenerator(async (arg0, value) => {
           const result1 = showCheckpointTestingToast(string(t.fEptJP), "failure");
         }
         c2 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp8) {
       c2 = 3;
@@ -98,103 +97,22 @@ let closure_4 = _asyncToGenerator(async (arg0, value) => {
   }
 });
 items[1] = obj2;
-let obj3 = {
-  id: "reset-progress",
-  label: _modDef3498.HYMZmZ,
-  action() {
-    const obj = CheckpointActionCreators;
-    const result = obj.resetCheckpointProgress();
-    const showCheckpointTestingToast = CheckpointToastUtils.showCheckpointTestingToast;
-    CheckpointToastUtils;
-    const intl = intl2.intl;
-    const result1 = showCheckpointTestingToast(intl.string(intl2.t.i4jeWR), "success");
-  }
-};
-items[2] = obj3;
-let obj4 = {
-  id: "reset-character",
-  label: _modDef3498.Q9JHSs,
-  action() {
-    return closure_3(...arguments);
-  }
-};
-let closure_3 = _asyncToGenerator(async (arg0, value) => {
-  let obj2;
-  if (c2 === 2) {
-    c2 = 3;
-    throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp2 === 3) {
-    if (arg0 === 1) {
-      throw value;
-    } else if (arg0 === 2) {
-      const obj3 = { value, done: true };
-      return obj3;
-    } else {
-      return { value: "JSON", done: "JSON" };
-    }
-  } else {
-    try {
-      c2 = 2;
-      if (0 === c1) {
-        if (arg0 === 1) {
-          c2 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c2 = 3;
-          const obj4 = { value, done: true };
-          return obj4;
-        } else {
-          let closure_0 = tmp3;
-          c1 = 1;
-          c2 = 1;
-          const obj5 = { value: obj2.resetCheckpointCharacter(), done: false };
-          obj2 = CheckpointActionCreators;
-          return obj5;
-        }
-      } else if (arg0 === 1) {
-        c2 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c2 = 3;
-        const obj = { value, done: true };
-        return obj;
-      } else {
-        const showCheckpointTestingToast = closure_128_0(closure_128_1[5]).showCheckpointTestingToast;
-        const tmp15 = closure_128_0(closure_128_1[5]);
-        const intl = closure_128_0(closure_128_1[6]).intl;
-        const string = intl.string;
-        const t = closure_128_0(closure_128_1[6]).t;
-        if (value) {
-          const result = showCheckpointTestingToast(string(t.i4jeWR), "success");
-        } else {
-          const result1 = showCheckpointTestingToast(string(t.fEptJP), "failure");
-        }
-        c2 = 3;
-        return { value: "JSON", done: "JSON" };
-      }
-    } catch (tmp8) {
-      c2 = 3;
-      throw tmp8;
-    }
-  }
-});
-items[3] = obj4;
-const kPBZ5M = _modDef3498.kPBZ5M;
+const kPBZ5M = _modDef3578.kPBZ5M;
 const FAKE_DATA = CheckpointMockData.CheckpointMocks.FAKE_DATA;
-items[4] = { id: "open-fake-data", label: kPBZ5M, action };
-const UwiUbM = _modDef3498.UwiUbM;
+items[2] = { id: "open-fake-data", label: kPBZ5M, action };
+const UwiUbM = _modDef3578.UwiUbM;
 const GLOBAL_STATS = CheckpointMockData.CheckpointMocks.GLOBAL_STATS;
-items[5] = { id: "open-global-stats", label: UwiUbM, action };
-const BYW9oX = _modDef3498.BYW9oX;
+items[3] = { id: "open-global-stats", label: UwiUbM, action };
+const BYW9oX = _modDef3578.BYW9oX;
 const ZERO_STATS = CheckpointMockData.CheckpointMocks.ZERO_STATS;
-items[6] = { id: "open-zero-stats", label: BYW9oX, action };
+items[4] = { id: "open-zero-stats", label: BYW9oX, action };
 const items1 = [...items];
-const v58TARv = _modDef3498["58TARv"];
+const v58TARv = _modDef3578["58TARv"];
 const UNAVAILABLE = CheckpointMockData.CheckpointMocks.UNAVAILABLE;
-let obj5 = { id: "open-unavailable", label: v58TARv, action };
-const items2 = [obj5];
+let obj3 = { id: "open-unavailable", label: v58TARv, action };
+const items2 = [obj3];
 HermesBuiltin.arraySpread(items1, items2, tmp4);
-let closure_6 = ["reset-all", "reset-progress", "reset-character"];
+let closure_5 = ["reset"];
 let result = size.fileFinishedImporting("modules/checkpoint/testing/CheckpointTestingOptions.tsx");
 
 export const CHECKPOINT_TESTING_OPTIONS = items1;
@@ -202,7 +120,7 @@ export function getCheckpointTestingOptions(mode) {
   if ("off" === mode) {
     return [];
   } else if ("reset_only" === mode) {
-    return items1.filter((id) => closure_1_6.includes(id.id));
+    return items1.filter((id) => closure_1_5.includes(id.id));
   } else if ("all" === mode) {
     return items1;
   }

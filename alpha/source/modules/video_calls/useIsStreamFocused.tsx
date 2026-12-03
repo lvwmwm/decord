@@ -1,12 +1,12 @@
-// Module ID: 10255
-// Function ID: 10256
+// Module ID: 14101
+// Function ID: 14102
 // Name: useIsStreamFocused
-// Dependencies: [6934, 5694, 504, 2]
+// Dependencies: [5348, 5362, 504, 2]
 // Exports: useIsStreamFocused
 
-// Module 10255 (useIsStreamFocused)
-import CallConstants from "CallConstants" /* 5694 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+// Module 14101 (useIsStreamFocused)
+import CallConstants from "CallConstants" /* 5362 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5348 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

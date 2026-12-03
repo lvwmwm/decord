@@ -1,31 +1,31 @@
-// Module ID: 18940
-// Function ID: 18941
+// Module ID: 19480
+// Function ID: 19481
 // Name: AppChannel
-// Dependencies: [19, 17, 18941, 21, 5044, 575, 2023, 5619, 18634, 18942, 15955, 18633, 18635, 7603, 6127, 18638, 15964, 18945, 7726, 18946, 18949, 1112, 6972, 5731, 1414, 11567, 5642, 5688, 18950, 9022, 6969, 18951, 11784, 2]
+// Dependencies: [19, 17, 19481, 21, 5154, 575, 2025, 7255, 19171, 19482, 16158, 19170, 19172, 7638, 5712, 19175, 16167, 19485, 7792, 19486, 19489, 1112, 7570, 5866, 1415, 11553, 5686, 5351, 19490, 9001, 10687, 19491, 11420, 2]
 // Exports: default
 
-// Module 18940 (AppChannel)
+// Module 19480 (AppChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5688 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import transitionToChannel from "transitionToChannel" /* 6127 */;
-import conjureDMAppChannel from "conjureDMAppChannel" /* 6969 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 6972 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7726 */;
-import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9022 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11567 */;
-import useChannelContentGate from "useChannelContentGate" /* 11784 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 18634 */;
-import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 18941 */;
-import FrameSurfaceState from "FrameSurfaceState" /* 18949 */;
-import useAppChannelClosedDefault from "useAppChannelClosed" /* 18950 */;
-import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 18951 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5351 */;
+import transitionToChannel from "transitionToChannel" /* 5712 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7570 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7792 */;
+import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9001 */;
+import conjureDMAppChannel from "conjureDMAppChannel" /* 10687 */;
+import useChannelContentGate from "useChannelContentGate" /* 11420 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11553 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19171 */;
+import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19481 */;
+import FrameSurfaceState from "FrameSurfaceState" /* 19489 */;
+import useAppChannelClosedDefault from "useAppChannelClosed" /* 19490 */;
+import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19491 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -183,7 +183,7 @@ function ClosedAppChannel(arg0) {
     name = data.name;
   }
   obj15 = { text: intl.string(intl6.t.PPYvuv), onPress: onLaunch };
-  Button = tmp2(5642).Button;
+  Button = tmp2(5686).Button;
   intl = tmp2(1112).intl;
   return metroRequire(FrameSurfaceExplanation, obj14);
 }
@@ -250,7 +250,7 @@ export default function ConnectedAppChannel(channel) {
     result = tmpResult2.renderChannelContentGate(channelContentGate);
   } else if (null == application_id) {
     const obj2 = { heading: intl.string(intl6.t.tU5fiM), description: intl2.string(intl6.t.E94mJf) };
-    const FrameSurfaceExplanation = tmp(18949).FrameSurfaceExplanation;
+    const FrameSurfaceExplanation = tmp(19489).FrameSurfaceExplanation;
     intl = tmp(1112).intl;
     intl2 = tmp(1112).intl;
     result = metroRequire(FrameSurfaceExplanation, obj2);

@@ -1,28 +1,28 @@
-// Module ID: 16428
-// Function ID: 16429
+// Module ID: 16651
+// Function ID: 16652
 // Name: FamilyCenterRequestsPage
-// Dependencies: [19, 17, 8215, 11829, 21, 5044, 575, 8213, 8218, 12603, 1112, 2848, 5635, 11864, 7481, 16388, 16429, 16434, 16442, 2]
+// Dependencies: [19, 17, 8240, 11467, 21, 5154, 575, 8238, 12336, 12335, 1112, 2903, 5672, 11511, 7527, 16609, 16652, 16657, 16665, 2]
 // Exports: default
 
-// Module 16428 (FamilyCenterRequestsPage)
+// Module 16651 (FamilyCenterRequestsPage)
 import nativeDefault from "native" /* 575 */;
-import _modDef2848 from "module_2848" /* 2848 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
-import useUserLinks from "useUserLinks" /* 8213 */;
-import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8218 */;
-import Constants from "Constants" /* 11829 */;
-import useHelpLineVisibility from "useHelpLineVisibility" /* 11864 */;
-import useAgeSpecificText from "useAgeSpecificText" /* 12603 */;
-import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16388 */;
-import FamilyCenterLinkingBannerDefault from "FamilyCenterLinkingBanner" /* 16429 */;
-import FamilyCenterAcceptedLinksDefault from "FamilyCenterAcceptedLinks" /* 16434 */;
-import FamilyCenterPendingLinksDefault from "FamilyCenterPendingLinks" /* 16442 */;
+import _modDef2903 from "module_2903" /* 2903 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7527 */;
+import useUserLinks from "useUserLinks" /* 8238 */;
+import Constants from "Constants" /* 11467 */;
+import useHelpLineVisibility from "useHelpLineVisibility" /* 11511 */;
+import useAgeSpecificText from "useAgeSpecificText" /* 12335 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12336 */;
+import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16609 */;
+import FamilyCenterLinkingBannerDefault from "FamilyCenterLinkingBanner" /* 16652 */;
+import FamilyCenterAcceptedLinksDefault from "FamilyCenterAcceptedLinks" /* 16657 */;
+import FamilyCenterPendingLinksDefault from "FamilyCenterPendingLinks" /* 16665 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8215 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8240 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -39,10 +39,10 @@ function FamilyCenterMaxConnectionsBlurb() {
   const tmp = closure_10();
   const obj = useUserLinks;
   const hasMaxConnections = obj.useHasMaxConnections();
-  const tmp6 = useIsInAdultAgeGroupDefault() ? hasOwnProperty : metroRequire;
+  const tmp6 = useIsParentExperienceDefault() ? hasOwnProperty : metroRequire;
   useAgeSpecificText;
   const intl = tmp2(1112).intl;
-  intl.formatToPlainString(_modDef2848["1/PzIj"], { maxConnections: tmp6 });
+  intl.formatToPlainString(_modDef2903["1/PzIj"], { maxConnections: tmp6 });
   const intl2 = tmp2(1112).intl;
   let tmp10 = null;
   if (hasMaxConnections) {
@@ -59,30 +59,35 @@ function FamilyCenterHelpLineInfo() {
   const tmp = closure_12();
   const obj = useHelpLineVisibility;
   const shouldShowHelplineLink = obj.useShouldShowHelplineLink();
-  useHelpLineVisibility;
+  const obj2 = useHelpLineVisibility;
+  const shouldShowThroughlineLink = obj2.useShouldShowThroughlineLink();
+  const tmp7 = useIsParentExperienceDefault();
   if (shouldShowHelplineLink) {
     const intl2 = tmp2(1112).intl;
-    formatResult = intl2.format(_modDef2848["KOwsf/"], { helpLink: "https://support.discord.com/hc/articles/7925648993943-Crisis-Text-Line" });
+    formatResult = intl2.format(tmp6(2903)["KOwsf/"], { helpLink: "https://support.discord.com/hc/articles/7925648993943-Crisis-Text-Line" });
   } else {
     formatResult = null;
-    if (tmp6) {
+    if (shouldShowThroughlineLink) {
       const intl = tmp2(1112).intl;
-      const obj2 = { helpLink: THROUGHLINE_URL };
-      formatResult = intl.format(_modDef2848["6tsC8u"], obj2);
+      const obj3 = { helpLink: THROUGHLINE_URL };
+      formatResult = intl.format(tmp6(2903)["6tsC8u"], obj3);
     }
   }
-  let tmp11 = null;
-  if (null != formatResult) {
-    const obj3 = { style: tmp.container, children: items };
-    const obj4 = { style: tmp.supportHeader, variant: "heading-xs/semibold", children: intl3.string(_modDef2848["7/tVhv"]) };
-    const Text = tmp2(5635).Text;
-    intl3 = tmp2(1112).intl;
-    items = [metroImportAll(Text, obj4), ];
-    const obj5 = { variant: "body-xs/medium", color: "text-muted", children: formatResult };
-    items[1] = metroImportAll(Text_Text.Text, obj5);
-    tmp11 = React4(_false, obj3);
+  let tmp10 = null;
+  if (!tmp7) {
+    tmp10 = null;
+    if (null != formatResult) {
+      const obj4 = { style: tmp.container, children: items };
+      const obj5 = { style: tmp.supportHeader, variant: "heading-xs/semibold", children: intl3.string(_modDef2903["7/tVhv"]) };
+      const Text = tmp2(5672).Text;
+      intl3 = tmp2(1112).intl;
+      items = [metroImportAll(Text, obj5), ];
+      const obj6 = { variant: "body-xs/medium", color: "text-muted", children: formatResult };
+      items[1] = metroImportAll(Text_Text.Text, obj6);
+      tmp10 = React4(_false, obj4);
+    }
   }
-  return tmp11;
+  return tmp10;
 }
 ({ View: c3, ScrollView: closure_4 } = react_native);
 ({ MAX_PARENT_TO_TEEN_ACTIVE_CONNECTIONS: hasOwnProperty, MAX_TEEN_TO_PARENT_ACTIVE_CONNECTIONS: metroRequire } = FamilyCenterConstants);
@@ -99,7 +104,7 @@ createStyles = createStyles.createStyles;
 obj5 = { marginBottom: nativeDefault.space.PX_4 };
 let closure_12 = createStyles(obj3);
 createStyles = createStyles_mod;
-const obj6 = { scrollView: { flex: 1 }, container: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 } };
+let obj6 = { scrollView: { flex: 1 }, container: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 } };
 ({ paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 });
 let closure_14 = createStyles.createStyles(obj6);
 const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCenterRequestsPage.tsx");

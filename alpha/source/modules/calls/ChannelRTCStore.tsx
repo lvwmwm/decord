@@ -1,34 +1,34 @@
-// Module ID: 6934
-// Function ID: 6935
+// Module ID: 5348
+// Function ID: 5349
 // Name: ChannelRTCStore
-// Dependencies: [32, 4892, 2166, 6935, 6937, 5853, 6924, 6854, 6814, 502, 6941, 4893, 6015, 4947, 6853, 1388, 6942, 5692, 5694, 1071, 3, 6943, 12, 38, 6946, 6817, 504, 572, 2]
+// Dependencies: [32, 5002, 2168, 5338, 5349, 5358, 5363, 5990, 5732, 502, 7934, 5003, 5537, 5057, 5989, 1388, 9825, 5360, 5362, 1071, 3, 9824, 12, 38, 11996, 5733, 504, 572, 2]
 
-// Module 6934 (ChannelRTCStore)
+// Module 5348 (ChannelRTCStore)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 6943 */;
-import isConjureApplicationDefault from "isConjureApplication" /* 6946 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9824 */;
+import isConjureApplicationDefault from "isConjureApplication" /* 11996 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
-import FramesStore from "FramesStore" /* 6937 */;
-import GameConsoleStore from "GameConsoleStore" /* 5853 */;
-import SoundboardStore from "SoundboardStore" /* 6924 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6854 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+import FramesStore from "FramesStore" /* 5349 */;
+import GameConsoleStore from "GameConsoleStore" /* 5358 */;
+import SoundboardStore from "SoundboardStore" /* 5363 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 5990 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5732 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 6941 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import PresenceStore from "PresenceStore" /* 6015 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
-import SpeakingStore from "SpeakingStore" /* 6853 */;
+import CallStore from "CallStore" /* 7934 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import PresenceStore from "PresenceStore" /* 5537 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import SpeakingStore from "SpeakingStore" /* 5989 */;
 import UserStore from "UserStore" /* 1388 */;
-import VideoStreamStore from "VideoStreamStore" /* 6942 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
-import CallConstants from "CallConstants" /* 5694 */;
+import VideoStreamStore from "VideoStreamStore" /* 9825 */;
+import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+import CallConstants from "CallConstants" /* 5362 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -41,7 +41,7 @@ let closure_24;
 let closure_25;
 let closure_26;
 let closure_27;
-const f907222 = (updateEmbeddedActivities) => updateEmbeddedActivities.updateEmbeddedActivities();
+const f897952 = (updateEmbeddedActivities) => updateEmbeddedActivities.updateEmbeddedActivities();
 function getParticipants(arg0) {
   let tmp2 = closure_32[arg0];
   if (null == tmp2) {
@@ -55,7 +55,7 @@ function getParticipants(arg0) {
 }
 function updateParticipant(arg0, arr) {
   let closure_0 = arg0;
-  const f90720 = (dependencyMap) => dependencyMap.updateParticipant(f90720);
+  const f89793 = (dependencyMap) => dependencyMap.updateParticipant(f89793);
   return arr.reduce(function(acc, item) {
     let tmp = item;
     let tmp3 = closure_2_32[item];
@@ -67,7 +67,7 @@ function updateParticipant(arg0, arr) {
       tmp3 = tmp7;
     }
     let flag = acc;
-    if (f90720(tmp3)) {
+    if (f89793(tmp3)) {
       obj = tmp2[item];
       if (null == obj) {
         const self3 = this;
@@ -291,7 +291,7 @@ function handleRebuildActiveChannels() {
       tmp3 = tmp7;
     }
     let flag = acc;
-    if (f90720(tmp3)) {
+    if (f89793(tmp3)) {
       obj = tmp2[item];
       if (null == obj) {
         const self3 = this;
@@ -414,7 +414,7 @@ function handleRebuildActiveChannels() {
   }, false);
 }
 function handleEmbeddedActivityChange() {
-  const f90722 = f907222;
+  const f89795 = f897952;
   return closure_30.reduce(function(acc, item) {
     let tmp = item;
     let tmp3 = closure_2_32[item];
@@ -426,7 +426,7 @@ function handleEmbeddedActivityChange() {
       tmp3 = tmp7;
     }
     let flag = acc;
-    if (f90720(tmp3)) {
+    if (f89793(tmp3)) {
       obj = tmp2[item];
       if (null == obj) {
         const self3 = this;
@@ -559,7 +559,7 @@ function handleFrameChange() {
       tmp[item] = tmp5;
       obj = tmp5;
     }
-    const toArrayResult = obj.toArray(f90722(dependencyMap[21]).ChannelRTCParticipantsIndexes.ACTIVITY);
+    const toArrayResult = obj.toArray(f89795(dependencyMap[21]).ChannelRTCParticipantsIndexes.ACTIVITY);
     return toArrayResult.some((type) => type.type === constants.ACTIVITY && null != type.frameId);
   });
   if (!someResult) {
@@ -572,7 +572,7 @@ function handleFrameChange() {
   }
   let reduced = someResult;
   if (reduced) {
-    const f90722 = f907222;
+    const f89795 = f897952;
     reduced = closure_30.reduce(function(acc, item) {
       let tmp = item;
       let tmp3 = closure_2_32[item];
@@ -584,7 +584,7 @@ function handleFrameChange() {
         tmp3 = tmp7;
       }
       let flag = acc;
-      if (f90720(tmp3)) {
+      if (f89793(tmp3)) {
         obj = tmp2[item];
         if (null == obj) {
           const self3 = this;
@@ -710,7 +710,7 @@ function handleFrameChange() {
 }
 function handleSpeaking(userId) {
   userId = userId.userId;
-  const f90724 = (updateParticipantSpeaking) => updateParticipantSpeaking.updateParticipantSpeaking(userId);
+  const f89797 = (updateParticipantSpeaking) => updateParticipantSpeaking.updateParticipantSpeaking(userId);
   return closure_30.reduce(function(acc, item) {
     let tmp = item;
     let tmp3 = closure_2_32[item];
@@ -722,7 +722,7 @@ function handleSpeaking(userId) {
       tmp3 = tmp7;
     }
     let flag = acc;
-    if (f90720(tmp3)) {
+    if (f89793(tmp3)) {
       obj = tmp2[item];
       if (null == obj) {
         const self3 = this;
@@ -846,7 +846,7 @@ function handleSpeaking(userId) {
 }
 function handleUserUpdate(user) {
   const id = user.user.id;
-  const f90720 = (dependencyMap) => dependencyMap.updateParticipant(f90720);
+  const f89793 = (dependencyMap) => dependencyMap.updateParticipant(f89793);
   const arr = closure_30;
   if (closure_30 !== undefined) {
     return arr.reduce(function(acc, item) {
@@ -860,7 +860,7 @@ function handleUserUpdate(user) {
         tmp3 = tmp7;
       }
       let flag = acc;
-      if (f90720(tmp3)) {
+      if (f89793(tmp3)) {
         obj = tmp2[item];
         if (null == obj) {
           const self3 = this;
@@ -985,7 +985,7 @@ function handleUserUpdate(user) {
 }
 function handleCallUpdate(channelId) {
   const items = [channelId.channelId];
-  const f90725 = (rebuild) => rebuild.rebuild();
+  const f89798 = (rebuild) => rebuild.rebuild();
   return items.reduce(function(acc, item) {
     let tmp = item;
     let tmp3 = closure_2_32[item];
@@ -997,7 +997,7 @@ function handleCallUpdate(channelId) {
       tmp3 = tmp7;
     }
     let flag = acc;
-    if (f90720(tmp3)) {
+    if (f89793(tmp3)) {
       obj = tmp2[item];
       if (null == obj) {
         const self3 = this;
@@ -1131,12 +1131,12 @@ function handleChannelDelete(channel) {
 }
 function handleStreamClose(streamKey) {
   let closure_129_0;
-  let f90720;
+  let f89793;
   streamKey = streamKey.streamKey;
-  obj = f90720(6817);
+  obj = f89793(5733);
   const items = [];
   ({ channelId: arr[0], ownerId: closure_129_0 } = obj.decodeStreamKey(streamKey));
-  f90720 = (dependencyMap) => dependencyMap.updateParticipant(f90720);
+  f89793 = (dependencyMap) => dependencyMap.updateParticipant(f89793);
   obj.decodeStreamKey(streamKey);
   return items.reduce(function(acc, item) {
     let tmp = item;
@@ -1149,7 +1149,7 @@ function handleStreamClose(streamKey) {
       tmp3 = tmp7;
     }
     let flag = acc;
-    if (f90720(tmp3)) {
+    if (f89793(tmp3)) {
       obj = tmp2[item];
       if (null == obj) {
         const self3 = this;
@@ -1611,7 +1611,7 @@ let obj2 = {
     const tmp9 = channelId !== currentVoiceChannelId && null != currentVoiceChannelId;
     if (tmp9) {
       const items = [currentVoiceChannelId];
-      const f90727 = (rebuild) => rebuild.rebuild();
+      const f89800 = (rebuild) => rebuild.rebuild();
       flag = items.reduce(function(acc, item) {
         let tmp = item;
         let tmp3 = closure_2_32[item];
@@ -1623,7 +1623,7 @@ let obj2 = {
           tmp3 = tmp7;
         }
         let flag = acc;
-        if (f90720(tmp3)) {
+        if (f89793(tmp3)) {
           obj = tmp2[item];
           if (null == obj) {
             const self3 = this;
@@ -1797,7 +1797,7 @@ let obj2 = {
         return tmp3;
       }
       let arr = closure_30;
-      const f90720 = (dependencyMap) => dependencyMap.updateParticipant(f90720);
+      const f89793 = (dependencyMap) => dependencyMap.updateParticipant(f89793);
       if (closure_30 === undefined) {
         arr = closure_30;
       }
@@ -1812,7 +1812,7 @@ let obj2 = {
           tmp3 = tmp7;
         }
         let flag = acc;
-        if (f90720(tmp3)) {
+        if (f89793(tmp3)) {
           obj = tmp2[item];
           if (null == obj) {
             const self3 = this;
@@ -1944,7 +1944,7 @@ let obj2 = {
           tmp3 = tmp7;
         }
         let flag = acc;
-        if (f90720(tmp3)) {
+        if (f89793(tmp3)) {
           obj = tmp2[item];
           if (null == obj) {
             const self3 = this;
@@ -2108,7 +2108,7 @@ let obj2 = {
     ({ channelId, id } = arg0);
     obj = getParticipants(channelId);
     if (null == id) {
-      const toArrayResult = obj.toArray(obj(6943).ChannelRTCParticipantsIndexes.STREAM);
+      const toArrayResult = obj.toArray(obj(9824).ChannelRTCParticipantsIndexes.STREAM);
       const item = toArrayResult.forEach((user) => {
         if (sidebars(user)) {
           obj.updateParticipant(user.user.id);
@@ -2123,11 +2123,11 @@ let obj2 = {
     }
     const items = [NONE, tmp4];
     tmp5(channelId, items);
-    const obj2 = obj(6817);
+    const obj2 = obj(5733);
     const tmp8 = obj;
     if (obj2.isStreamKey(id)) {
       try {
-        const tmp8Result = tmp8(6817);
+        const tmp8Result = tmp8(5733);
         const ownerId = tmp8Result.decodeStreamKey(id).ownerId;
         const tmp10 = ownerId;
         if (ownerId === AuthenticationStore.getId()) {
@@ -2180,7 +2180,7 @@ let obj2 = {
       const result = obj2.updateParticipantPoppedOut(participantId, true);
       const items1 = [channelId];
       const id = participant.user.id;
-      const f90720 = (dependencyMap) => dependencyMap.updateParticipant(f90720);
+      const f89793 = (dependencyMap) => dependencyMap.updateParticipant(f89793);
       const reduced = items1.reduce(function(acc, item) {
         let tmp = item;
         let tmp3 = closure_2_32[item];
@@ -2192,7 +2192,7 @@ let obj2 = {
           tmp3 = tmp7;
         }
         let flag = acc;
-        if (f90720(tmp3)) {
+        if (f89793(tmp3)) {
           obj = tmp2[item];
           if (null == obj) {
             const self3 = this;
@@ -2333,7 +2333,7 @@ let obj2 = {
     if (tmp9) {
       const items = [channelId];
       const id = participant.user.id;
-      const f90720 = (dependencyMap) => dependencyMap.updateParticipant(f90720);
+      const f89793 = (dependencyMap) => dependencyMap.updateParticipant(f89793);
       const reduced = items.reduce(function(acc, item) {
         let tmp = item;
         let tmp3 = closure_2_32[item];
@@ -2345,7 +2345,7 @@ let obj2 = {
           tmp3 = tmp7;
         }
         let flag = acc;
-        if (f90720(tmp3)) {
+        if (f89793(tmp3)) {
           obj = tmp2[item];
           if (null == obj) {
             const self3 = this;
@@ -2491,7 +2491,7 @@ let obj2 = {
     closure_41[channelId.channelId] = channelId.dismissed;
   },
   STREAM_UPDATE_SELF_HIDDEN: function handleUpdateSelfStreamHidden(channelId) {
-    let f90720;
+    let f89793;
     channelId = channelId.channelId;
     const selfStreamHidden = channelId.selfStreamHidden;
     const id = AuthenticationStore.getId();
@@ -2506,14 +2506,14 @@ let obj2 = {
         tmp8 = items;
       }
       const first = _slicedToArray(tmp8, 1)[0];
-      const obj3 = f90720(6817);
+      const obj3 = f89793(5733);
       const tmp12 = obj3.isStreamKey(first) && first.includes(id);
       if (tmp12) {
         setSelectedParticipantId(channelId, null);
       }
     }
     const items1 = [channelId];
-    f90720 = (dependencyMap) => dependencyMap.updateParticipant(f90720);
+    f89793 = (dependencyMap) => dependencyMap.updateParticipant(f89793);
     const reduced = items1.reduce(function(acc, item) {
       let tmp = item;
       let tmp3 = closure_2_32[item];
@@ -2525,7 +2525,7 @@ let obj2 = {
         tmp3 = tmp7;
       }
       let flag = acc;
-      if (f90720(tmp3)) {
+      if (f89793(tmp3)) {
         obj = tmp2[item];
         if (null == obj) {
           const self3 = this;
@@ -2669,7 +2669,7 @@ let obj2 = {
     let closure_129_0;
     const items = [];
     ({ channelId: arr[0], userId: closure_129_0 } = arg0);
-    const f90720 = (dependencyMap) => dependencyMap.updateParticipant(f90720);
+    const f89793 = (dependencyMap) => dependencyMap.updateParticipant(f89793);
     return items.reduce(function(acc, item) {
       let tmp = item;
       let tmp3 = closure_2_32[item];
@@ -2681,7 +2681,7 @@ let obj2 = {
         tmp3 = tmp7;
       }
       let flag = acc;
-      if (f90720(tmp3)) {
+      if (f89793(tmp3)) {
         obj = tmp2[item];
         if (null == obj) {
           const self3 = this;
@@ -2807,7 +2807,7 @@ let obj2 = {
     let closure_129_0;
     const items = [];
     ({ channelId: arr[0], userId: closure_129_0 } = arg0);
-    const f90720 = (dependencyMap) => dependencyMap.updateParticipant(f90720);
+    const f89793 = (dependencyMap) => dependencyMap.updateParticipant(f89793);
     return items.reduce(function(acc, item) {
       let tmp = item;
       let tmp3 = closure_2_32[item];
@@ -2819,7 +2819,7 @@ let obj2 = {
         tmp3 = tmp7;
       }
       let flag = acc;
-      if (f90720(tmp3)) {
+      if (f89793(tmp3)) {
         obj = tmp2[item];
         if (null == obj) {
           const self3 = this;
@@ -2943,7 +2943,7 @@ let obj2 = {
   },
   AUDIO_SET_LOCAL_VIDEO_DISABLED: function handleMediaEngineSetLocalVideoDisabled(userId) {
     userId = userId.userId;
-    const f90720 = (dependencyMap) => dependencyMap.updateParticipant(f90720);
+    const f89793 = (dependencyMap) => dependencyMap.updateParticipant(f89793);
     const arr = closure_30;
     if (closure_30 !== undefined) {
       return arr.reduce(function(acc, item) {
@@ -2957,7 +2957,7 @@ let obj2 = {
           tmp3 = tmp7;
         }
         let flag = acc;
-        if (f90720(tmp3)) {
+        if (f89793(tmp3)) {
           obj = tmp2[item];
           if (null == obj) {
             const self3 = this;
@@ -3086,7 +3086,7 @@ let obj2 = {
     let closure_129_2;
     ({ senderUserId: closure_129_0, maxResolution: closure_129_1, maxFrameRate: closure_129_2 } = channelId);
     const items = [channelId.channelId];
-    const f90730 = (updateParticipantQuality) => updateParticipantQuality.updateParticipantQuality(closure_1_0, closure_1_1, closure_1_2);
+    const f89803 = (updateParticipantQuality) => updateParticipantQuality.updateParticipantQuality(closure_1_0, closure_1_1, closure_1_2);
     return items.reduce(function(acc, item) {
       let tmp = item;
       let tmp3 = closure_2_32[item];
@@ -3098,7 +3098,7 @@ let obj2 = {
         tmp3 = tmp7;
       }
       let flag = acc;
-      if (f90720(tmp3)) {
+      if (f89793(tmp3)) {
         obj = tmp2[item];
         if (null == obj) {
           const self3 = this;
@@ -3224,12 +3224,12 @@ let obj2 = {
   STREAM_DELETE: handleStreamClose,
   STREAM_WATCH: function handleStreamWatch(streamKey) {
     let closure_129_0;
-    let f90720;
+    let f89793;
     streamKey = streamKey.streamKey;
-    obj = f90720(6817);
+    obj = f89793(5733);
     const items = [];
     ({ channelId: arr[0], ownerId: closure_129_0 } = obj.decodeStreamKey(streamKey));
-    f90720 = (dependencyMap) => dependencyMap.updateParticipant(f90720);
+    f89793 = (dependencyMap) => dependencyMap.updateParticipant(f89793);
     obj.decodeStreamKey(streamKey);
     return items.reduce(function(acc, item) {
       let tmp = item;
@@ -3242,7 +3242,7 @@ let obj2 = {
         tmp3 = tmp7;
       }
       let flag = acc;
-      if (f90720(tmp3)) {
+      if (f89793(tmp3)) {
         obj = tmp2[item];
         if (null == obj) {
           const self3 = this;
@@ -3369,7 +3369,7 @@ let obj2 = {
   GUILD_SOUNDBOARD_SOUND_PLAY_END: handleSpeaking,
   PUSH_TO_TALK_STATE_CHANGE: function handlePushToTalkStateChange() {
     let id;
-    const f90731 = (updateParticipantSpeaking) => updateParticipantSpeaking.updateParticipantSpeaking(id.getId());
+    const f89804 = (updateParticipantSpeaking) => updateParticipantSpeaking.updateParticipantSpeaking(id.getId());
     return closure_30.reduce(function(acc, item) {
       let tmp = item;
       let tmp3 = closure_2_32[item];
@@ -3381,7 +3381,7 @@ let obj2 = {
         tmp3 = tmp7;
       }
       let flag = acc;
-      if (f90720(tmp3)) {
+      if (f89793(tmp3)) {
         obj = tmp2[item];
         if (null == obj) {
           const self3 = this;

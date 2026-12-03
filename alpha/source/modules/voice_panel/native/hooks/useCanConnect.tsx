@@ -1,16 +1,16 @@
-// Module ID: 19507
-// Function ID: 19508
+// Module ID: 20051
+// Function ID: 20052
 // Name: useCanConnect
-// Dependencies: [4893, 4915, 4976, 5692, 1082, 504, 6802, 2]
+// Dependencies: [5003, 5025, 5086, 5360, 1082, 504, 5759, 2]
 // Exports: default
 
-// Module 19507 (useCanConnect)
+// Module 20051 (useCanConnect)
 import Constants from "Constants" /* 1082 */;
-import ChannelUtils from "ChannelUtils" /* 6802 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import ChannelUtils from "ChannelUtils" /* 5759 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import VoiceStateStore from "VoiceStateStore" /* 5360 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

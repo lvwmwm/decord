@@ -1,14 +1,14 @@
-// Module ID: 19157
-// Function ID: 19158
+// Module ID: 19696
+// Function ID: 19697
 // Name: useOwnsAnyBadge
-// Dependencies: [1388, 6384, 504, 6163, 9504, 2]
+// Dependencies: [1388, 8794, 504, 8696, 8778, 2]
 // Exports: default
 
-// Module 19157 (useOwnsAnyBadge)
-import useDisplayProfileDefault from "useDisplayProfile" /* 6163 */;
-import useBadgesDefault from "useBadges" /* 9504 */;
+// Module 19696 (useOwnsAnyBadge)
+import useDisplayProfileDefault from "useDisplayProfile" /* 8696 */;
+import useBadgesDefault from "useBadges" /* 8778 */;
 import UserStore from "UserStore" /* 1388 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6384 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8794 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;

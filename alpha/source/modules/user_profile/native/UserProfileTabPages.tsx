@@ -1,13 +1,13 @@
-// Module ID: 15074
-// Function ID: 15075
+// Module ID: 15648
+// Function ID: 15649
 // Name: UserProfileTabPages
-// Dependencies: [32, 19, 17, 21, 1655, 1496, 1630, 5274, 1708, 13623, 2]
+// Dependencies: [32, 19, 17, 21, 1657, 1498, 1632, 5655, 1710, 13372, 2]
 // Exports: useMeasuredTabItems
 
-// Module 15074 (UserProfileTabPages)
+// Module 15648 (UserProfileTabPages)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5274 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5655 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -351,26 +351,26 @@ const memoResult = react.memo(function UserProfileTabPages(arg0) {
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileTabPages.tsx");
 
 export default memoResult;
-export function useMeasuredTabItems(memo) {
+export function useMeasuredTabItems(items) {
   let items1;
   let ref;
-  _require = memo;
-  let obj = require("module_1655");
+  _require = items;
+  let obj = require("module_1657");
   const sharedValue = obj.useSharedValue([]);
   dependencyMap = react.useRef([]);
-  let items = [sharedValue];
+  items = [sharedValue];
   const callback = react.useCallback((arg0, arg1) => {
     const tmp2 = arg1 <= 0 || ref.current[arg0] === arg1;
     if (!tmp2) {
       ref.current[arg0] = arg1;
-      const items = [];
+      items = [];
       set = sharedValue.set;
       HermesBuiltin.arraySpread(items, ref.current, 0);
       const result = set(items);
     }
   }, items);
   const obj2 = {
-    items: react.useMemo(() => memo.map((children, index) => {
+    items: react.useMemo(() => items.map((children, index) => {
       let closure_0 = index;
       const obj = { page: closure_1_6(closure_1_5, obj2, children.id) };
       const merged = Object.assign(children);
@@ -378,6 +378,6 @@ export function useMeasuredTabItems(memo) {
     }), items1),
     pageHeights: sharedValue
   };
-  items1 = [memo, callback];
+  items1 = [items, callback];
   return obj2;
 }

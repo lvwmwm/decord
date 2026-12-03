@@ -1,9 +1,9 @@
-// Module ID: 13444
-// Function ID: 13445
+// Module ID: 13193
+// Function ID: 13194
 // Name: QuarantineConstants
 // Dependencies: [2]
 
-// Module 13444 (QuarantineConstants)
+// Module 13193 (QuarantineConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quarantine/QuarantineConstants.tsx");

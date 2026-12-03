@@ -1,13 +1,13 @@
-// Module ID: 12299
-// Function ID: 12300
+// Module ID: 11999
+// Function ID: 12000
 // Name: startAuthorizationNoHook
-// Dependencies: [5, 1071, 7515, 5723, 1257, 2]
+// Dependencies: [5, 1071, 7574, 5858, 1257, 2]
 // Exports: startAuthorizationNoHook
 
-// Module 12299 (startAuthorizationNoHook)
+// Module 11999 (startAuthorizationNoHook)
 import Constants from "Constants" /* 1071 */;
-import LinkingDefault from "Linking" /* 5723 */;
-import useAuthorizationApp from "useAuthorizationApp" /* 7515 */;
+import LinkingDefault from "Linking" /* 5858 */;
+import useAuthorizationApp from "useAuthorizationApp" /* 7574 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ let obj = function _startAuthorizationNoHook() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -79,7 +79,7 @@ let obj = function _startAuthorizationNoHook() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp20) {
           closure_4 = tmp20;
           if (0 === c5) {

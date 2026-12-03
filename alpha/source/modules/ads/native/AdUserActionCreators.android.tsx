@@ -1,15 +1,15 @@
-// Module ID: 8398
-// Function ID: 8399
+// Module ID: 9645
+// Function ID: 9646
 // Name: AdUserActionCreators
-// Dependencies: [5, 8396, 1071, 1257, 572, 8399, 2]
+// Dependencies: [5, 9643, 1071, 1257, 572, 9646, 2]
 // Exports: fetchAdUser
 
-// Module 8398 (AdUserActionCreators)
+// Module 9645 (AdUserActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import react_nativeDefault from "react-native" /* 8399 */;
+import react_nativeDefault from "react-native" /* 9646 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AdUserStore from "AdUserStore" /* 8396 */;
+import AdUserStore from "AdUserStore" /* 9643 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ let obj = function _fetchAdUser() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;
@@ -126,7 +126,7 @@ let obj = function _fetchAdUser() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp54) {
           duration_ms = tmp54;
           if (0 === c4) {

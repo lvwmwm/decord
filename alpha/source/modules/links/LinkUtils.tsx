@@ -1,17 +1,17 @@
-// Module ID: 5667
-// Function ID: 5668
+// Module ID: 5716
+// Function ID: 5717
 // Name: LinkUtils
-// Dependencies: [4893, 4915, 4976, 1071, 4900, 5668, 5669, 11, 2]
+// Dependencies: [5003, 5025, 5086, 1071, 5010, 5717, 5718, 11, 2]
 // Exports: canViewChannel, isAccessibleChannelPath, tryParseChannelPath, tryParseConversationIdFromQuery, tryParseDiceRollLink, tryParseEventDetailsPath, tryParseUserProfilePath
 
-// Module 5667 (LinkUtils)
+// Module 5716 (LinkUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import ChannelConstants from "ChannelConstants" /* 4900 */;
-import ConversationConstants from "ConversationConstants" /* 5668 */;
-import RegexUtilsDefault from "RegexUtils" /* 5669 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import ChannelConstants from "ChannelConstants" /* 5010 */;
+import ConversationConstants from "ConversationConstants" /* 5717 */;
+import RegexUtilsDefault from "RegexUtils" /* 5718 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

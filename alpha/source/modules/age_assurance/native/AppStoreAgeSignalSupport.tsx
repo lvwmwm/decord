@@ -1,13 +1,13 @@
-// Module ID: 7920
-// Function ID: 7921
+// Module ID: 7978
+// Function ID: 7979
 // Name: AppStoreAgeSignalSupport
-// Dependencies: [1627, 5001, 1380, 2]
+// Dependencies: [1629, 5111, 1380, 2]
 // Exports: isAppStoreAgeSignalSupported
 
-// Module 7920 (AppStoreAgeSignalSupport)
+// Module 7978 (AppStoreAgeSignalSupport)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
-import DeviceUtils from "DeviceUtils" /* 5001 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1629 */;
+import DeviceUtils from "DeviceUtils" /* 5111 */;
 import size from "module_2" /* 2 */;
 
 let c2 = 26;

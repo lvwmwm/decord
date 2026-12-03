@@ -1,12 +1,12 @@
-// Module ID: 15148
-// Function ID: 15149
+// Module ID: 15307
+// Function ID: 15308
 // Name: LocalPresenceStateManager
-// Dependencies: [7655, 15149, 15150, 2]
+// Dependencies: [7705, 15308, 15309, 2]
 
-// Module 15148 (LocalPresenceStateManager)
-import rateLimitDefault from "rateLimit" /* 15150 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7655 */;
-import StateManager from "StateManager" /* 15149 */;
+// Module 15307 (LocalPresenceStateManager)
+import rateLimitDefault from "rateLimit" /* 15309 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7705 */;
+import StateManager from "StateManager" /* 15308 */;
 import size from "module_2" /* 2 */;
 
 class LocalPresenceStateManager extends StateManager {

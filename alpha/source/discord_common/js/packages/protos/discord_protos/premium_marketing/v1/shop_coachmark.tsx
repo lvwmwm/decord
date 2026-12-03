@@ -1,12 +1,12 @@
-// Module ID: 9203
-// Function ID: 9204
+// Module ID: 9563
+// Function ID: 9564
 // Name: shop_coachmark
-// Dependencies: [32, 1197, 9174, 9170, 2]
+// Dependencies: [32, 1197, 9534, 9530, 2]
 
-// Module 9203 (shop_coachmark)
+// Module 9563 (shop_coachmark)
 import _mod1197 from "module_1197" /* 1197 */;
-import localized_string from "localized_string" /* 9170 */;
-import theme_aware_asset from "theme_aware_asset" /* 9174 */;
+import localized_string from "localized_string" /* 9530 */;
+import theme_aware_asset from "theme_aware_asset" /* 9534 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

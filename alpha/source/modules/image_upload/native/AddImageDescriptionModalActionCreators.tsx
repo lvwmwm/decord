@@ -1,12 +1,12 @@
-// Module ID: 11699
-// Function ID: 11700
+// Module ID: 11268
+// Function ID: 11269
 // Name: AddImageDescriptionModalActionCreators
-// Dependencies: [5258, 6131, 11700, 2121, 2]
+// Dependencies: [5581, 5719, 11269, 2123, 2]
 
-// Module 11699 (AddImageDescriptionModalActionCreators)
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+// Module 11268 (AddImageDescriptionModalActionCreators)
+import asyncRequire from "asyncRequire" /* 2123 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
 import size from "module_2" /* 2 */;
 
 const ADD_IMAGE_DESCRIPTION_MODAL_KEY = "ADD_IMAGE_DESCRIPTION_MODAL_KEY";
@@ -15,7 +15,7 @@ let obj = {
     const obj = ActionSheetActionCreatorsDefault;
     obj.hideActionSheet();
     const obj2 = ModalActionCreatorsDefault;
-    obj2.pushLazy(asyncRequire(11700, dependencyMap.paths), merged, ADD_IMAGE_DESCRIPTION_MODAL_KEY);
+    obj2.pushLazy(asyncRequire(11269, dependencyMap.paths), merged, ADD_IMAGE_DESCRIPTION_MODAL_KEY);
   },
   close() {
     const obj = ModalActionCreatorsDefault;

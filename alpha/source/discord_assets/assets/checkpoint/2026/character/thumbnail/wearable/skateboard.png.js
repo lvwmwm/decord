@@ -1,8 +1,8 @@
-// Module ID: 6717
-// Function ID: 6718
+// Module ID: 6399
+// Function ID: 6400
 // Dependencies: [2]
 
-// Module 6717
+// Module 6399
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/wearable/skateboard.png.js");

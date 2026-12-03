@@ -1,25 +1,25 @@
-// Module ID: 6840
-// Function ID: 6841
+// Module ID: 5820
+// Function ID: 5821
 // Name: AuthenticationActionCreators
-// Dependencies: [5, 6841, 502, 6842, 1071, 6843, 3, 5050, 572, 5221, 1098, 6131, 6136, 1265, 1286, 5793, 6844, 6845, 6846, 510, 1097, 2]
+// Dependencies: [5, 5821, 502, 5822, 1071, 5823, 3, 5160, 572, 5331, 1098, 5719, 5824, 1265, 1286, 5825, 5835, 5836, 5837, 510, 1097, 2]
 
-// Module 6840 (AuthenticationActionCreators)
+// Module 5820 (AuthenticationActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import TokenManagerAll from "TokenManager" /* 1097 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5050 */;
-import RootNavigationRef from "RootNavigationRef" /* 5221 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5793 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6136 */;
-import PromoEmailConsentStore from "PromoEmailConsentStore" /* 6841 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5160 */;
+import RootNavigationRef from "RootNavigationRef" /* 5331 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
+import PromoEmailConsentStore from "PromoEmailConsentStore" /* 5821 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5824 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5825 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConsentStore from "ConsentStore" /* 6842 */;
+import ConsentStore from "ConsentStore" /* 5822 */;
 import Constants from "Constants" /* 1071 */;
-import PushNotificationConstants from "PushNotificationConstants" /* 6843 */;
+import PushNotificationConstants from "PushNotificationConstants" /* 5823 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -32,7 +32,7 @@ let closure_14;
 let closure_15;
 let map1;
 let unpackModuleId;
-const f90469 = (error) => {
+const f90839 = (error) => {
   logger.error("Error while dispatching LOGOUT", error);
   if (DiscordErrors != null) {
     DiscordErrors.softCrash(error);
@@ -52,7 +52,7 @@ function handleLogout(source, CHANNELResult) {
   const merged = Object.assign(undefined);
   const tmp2Result = DispatcherDefault;
   const dispatchResult = tmp2Result.dispatch(obj2);
-  dispatchResult.catch(f90469);
+  dispatchResult.catch(f90839);
   if (null != DEFAULT_LOGGED_OUT) {
     const obj8 = RootNavigationRef;
     const rootNavigationRef = obj8.getRootNavigationRef();
@@ -168,7 +168,7 @@ let obj2 = {
             const merged = Object.assign({ isSwitchingAccount: true });
             const tmp21Result = DispatcherDefault;
             const dispatchResult = tmp21Result.dispatch(obj2);
-            dispatchResult.catch(f90469);
+            dispatchResult.catch(f90839);
           }
           const body3 = body.body;
           let suspended_user_token1;
@@ -234,7 +234,7 @@ let obj2 = {
     ({ isMultiAccount: require, loginInstanceId } = arg0);
     ({ code, ticket, source, giftCodeSKUId, mfaType } = arg0);
     let tmp = dependencyMap;
-    const tmp2 = self(6136);
+    const tmp2 = self(5824);
     const request = { url: closure_9.LOGIN_MFA(mfaType), body, retries: 2, oldFormErrors: true, trackedActionData: obj2, rejectWithError: true };
     const post = tmp2.post;
     body = { code, ticket, login_source: source, gift_code_sku_id: giftCodeSKUId, login_instance_id: loginInstanceId };
@@ -295,7 +295,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -395,7 +395,7 @@ let obj2 = {
               } else {
                 credential = 0;
                 c5 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else if (arg0 === 1) {
               c5 = 3;
@@ -431,7 +431,7 @@ let obj2 = {
     let self = this;
     isMultiAccount = isMultiAccount.isMultiAccount;
     ({ ticket, credential, source, giftCodeSKUId } = isMultiAccount);
-    obj = self(6136);
+    obj = self(5824);
     const request = { url: closure_9.WEBAUTHN_CONDITIONAL_UI_LOGIN, body: { credential, ticket, source, giftCodeSKUId }, retries: 1, trackedActionData: obj2, rejectWithError: true };
     obj2 = { event: isMultiAccount(1265).NetworkActionNames.USER_LOGIN_PASSWORDLESS };
     const postResult = obj.post(request);
@@ -513,7 +513,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -623,7 +623,7 @@ let obj2 = {
     const merged = Object.assign(arg0);
     const tmpResult = DispatcherDefault;
     const dispatchResult = tmpResult.dispatch(obj2);
-    dispatchResult.catch(f90469);
+    dispatchResult.catch(f90839);
   },
   logout(logout_source) {
     let Storage;
@@ -640,7 +640,7 @@ let obj2 = {
     }
     importAll = arg2;
     let tmp2 = dependencyMap;
-    const tmp3 = DEFAULT_LOGGED_OUT(6136);
+    const tmp3 = DEFAULT_LOGGED_OUT(5824);
     const request = { url: closure_9.LOGOUT, body, oldFormErrors: true, trackedActionData: { event: require("discord_common/AnalyticsUtils").NetworkActionNames.USER_LOGOUT, properties: { logout_source } }, rejectWithError: tmp4Result.rejectWithMigratedError() };
     body = { provider: closure_15(), token: Storage.get(closure_10), voip_provider, voip_token: Storage2.get(closure_11) };
     const post = tmp3.post;
@@ -686,7 +686,7 @@ let obj2 = {
     const merged = Object.assign(obj2);
     const tmp3Result = DispatcherDefault;
     const dispatchResult = tmp3Result.dispatch(obj4);
-    dispatchResult.catch(f90469);
+    dispatchResult.catch(f90839);
     const loginTokenResult = this.loginToken(token, true);
     return loginTokenResult.then(() => {
       const tmp = token === AuthenticationStore.getToken();
@@ -780,7 +780,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;
@@ -950,7 +950,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

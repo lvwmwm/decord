@@ -1,12 +1,12 @@
-// Module ID: 13175
-// Function ID: 13176
+// Module ID: 12921
+// Function ID: 12922
 // Name: usePollDurationOptions
-// Dependencies: [12242, 1112, 2]
+// Dependencies: [8352, 1112, 2]
 // Exports: default
 
-// Module 13175 (usePollDurationOptions)
+// Module 12921 (usePollDurationOptions)
 import intl8 from "intl" /* 1112 */;
-import PollsConstants from "PollsConstants" /* 12242 */;
+import PollsConstants from "PollsConstants" /* 8352 */;
 import size from "module_2" /* 2 */;
 
 const PollDurations = PollsConstants.PollDurations;

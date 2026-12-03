@@ -1,14 +1,14 @@
-// Module ID: 10321
-// Function ID: 10322
+// Module ID: 14144
+// Function ID: 14145
 // Name: MicrophoneArrowRightIcon
-// Dependencies: [19, 21, 575, 5730, 10322, 2]
+// Dependencies: [19, 21, 575, 5865, 14145, 2]
 // Exports: MicrophoneArrowRightIcon
 
-// Module 10321 (MicrophoneArrowRightIcon)
+// Module 14144 (MicrophoneArrowRightIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 10322 */;
+import BaseIconImage2 from "BaseIconImage" /* 5865 */;
+import AssetRegistry from "AssetRegistry" /* 14145 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

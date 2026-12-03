@@ -1,16 +1,16 @@
-// Module ID: 12010
-// Function ID: 12011
+// Module ID: 8365
+// Function ID: 8366
 // Name: useAuthorWithProcessedColor
-// Dependencies: [17, 6771, 9080, 2]
+// Dependencies: [17, 6453, 8366, 2]
 // Exports: getMessageAuthorWithProcessedColor, getUserAuthorWithProcessedColor
 
-// Module 12010 (useAuthorWithProcessedColor)
+// Module 8365 (useAuthorWithProcessedColor)
 import react_native from "react-native" /* 17 */;
-import useMessageAuthor from "useMessageAuthor" /* 6771 */;
+import useMessageAuthor from "useMessageAuthor" /* 6453 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const enhanced_role_colors_EnhancedRoleColorUtils = tmp(9080);
+const enhanced_role_colors_EnhancedRoleColorUtils = tmp(8366);
 const processColor = react_native.processColor;
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/useAuthorWithProcessedColor.tsx");
 

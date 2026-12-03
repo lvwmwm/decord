@@ -1,25 +1,25 @@
-// Module ID: 13892
-// Function ID: 13893
+// Module ID: 13805
+// Function ID: 13806
 // Name: ReferralProgramShareActionSheet
-// Dependencies: [5, 32, 19, 17, 1388, 9142, 1071, 21, 5044, 575, 504, 13893, 38, 1256, 11353, 13894, 1112, 5053, 13895, 6380, 6381, 1257, 9143, 5258, 13896, 2121, 5725, 7508, 5635, 5731, 13901, 13902, 11354, 7048, 5642, 5272, 8562, 11356, 2]
+// Dependencies: [5, 32, 19, 17, 1388, 5967, 1071, 21, 5154, 575, 504, 13806, 38, 1256, 10386, 13807, 1112, 5163, 13808, 7569, 7596, 1257, 5968, 5581, 13809, 2123, 5860, 7554, 5672, 5866, 13814, 13815, 10387, 6605, 5686, 7555, 9125, 10389, 2]
 // Exports: default
 
-// Module 13892 (ReferralProgramShareActionSheet)
+// Module 13805 (ReferralProgramShareActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl8 from "intl" /* 1112 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
-import makeUserListPillDataDefault from "makeUserListPillData" /* 11353 */;
-import ReferralProgramShareActionSheetUtils from "ReferralProgramShareActionSheetUtils" /* 13895 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5163 */;
+import makeUserListPillDataDefault from "makeUserListPillData" /* 10386 */;
+import ReferralProgramShareActionSheetUtils from "ReferralProgramShareActionSheetUtils" /* 13808 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 9142 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 5967 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_2, trialCreationResult, v3;
@@ -202,7 +202,7 @@ export default function ReferralProgramShareActionSheet(actionSheetKey) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -252,7 +252,7 @@ export default function ReferralProgramShareActionSheet(actionSheetKey) {
               c3 = 0;
             }
             v3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp16) {
           if (0 === c3) {

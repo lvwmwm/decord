@@ -1,17 +1,17 @@
-// Module ID: 13646
-// Function ID: 13647
+// Module ID: 13398
+// Function ID: 13399
 // Name: ChatPlaceholder
-// Dependencies: [19, 17, 9091, 21, 5044, 575, 1630, 5619, 1496, 7050, 1655, 13647, 13648, 13649, 2]
+// Dependencies: [19, 17, 9833, 21, 5154, 575, 1632, 7255, 1498, 6608, 1657, 13399, 13400, 13401, 2]
 
-// Module 13646 (ChatPlaceholder)
+// Module 13398 (ChatPlaceholder)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9091 */;
-import getChatPlaceholderRowHeightDefault from "getChatPlaceholderRowHeight" /* 13648 */;
-import ChatPlaceholderRowDefault from "ChatPlaceholderRow" /* 13649 */;
+import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9833 */;
+import getChatPlaceholderRowHeightDefault from "getChatPlaceholderRowHeight" /* 13400 */;
+import ChatPlaceholderRowDefault from "ChatPlaceholderRow" /* 13401 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -43,13 +43,13 @@ const memoResult = react.memo(function ChatPlaceholder(screenIndex) {
   _require = tmp2;
   let tmp3 = height;
   let tmp4 = dependencyMap;
-  height = height(1496)().height;
-  const rect = height(1630)();
+  height = height(1498)().height;
+  const rect = height(1632)();
   let sum = rect.top + rect.bottom;
   dependencyMap = sum;
-  let diff = height(5619)({ isKeyboardAwareOnAndroid: false, includeKeyboardHeight: true }).insets.bottom - rect.bottom;
-  const tmp7 = height(7050)(diff);
-  let obj = require("module_1655");
+  let diff = height(7255)({ isKeyboardAwareOnAndroid: false, includeKeyboardHeight: true }).insets.bottom - rect.bottom;
+  const tmp7 = height(6608)(diff);
+  let obj = require("module_1657");
   let items = [closure_7, tmp2, tmp7];
   let c0;
   let c1;
@@ -78,7 +78,7 @@ const memoResult = react.memo(function ChatPlaceholder(screenIndex) {
     return tmp2;
   }, []);
   const items2 = [height, sum, tmp2, callback];
-  const tmp13 = tmp3(13647)({ visible: true, animated: true });
+  const tmp13 = tmp3(13399)({ visible: true, animated: true });
   const memo = callback.useMemo(() => {
     let diff;
     const items = [];
@@ -95,7 +95,7 @@ const memoResult = react.memo(function ChatPlaceholder(screenIndex) {
     return items;
   }, items2);
   const items3 = [tmp.placeholder, animatedStyle, tmp13];
-  return jsx(tmp3(1655).View, { style: items3, pointerEvents: "none", children: memo });
+  return jsx(tmp3(1657).View, { style: items3, pointerEvents: "none", children: memo });
 });
 const result = size.fileFinishedImporting("modules/chat/native/placeholder/ChatPlaceholder.tsx");
 

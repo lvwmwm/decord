@@ -1,9 +1,9 @@
-// Module ID: 5858
-// Function ID: 5859
+// Module ID: 5368
+// Function ID: 5369
 // Name: RTCConnection
-// Dependencies: [5, 5859, 5861, 5862, 5863, 5864, 502, 4893, 4915, 2133, 5852, 5867, 5943, 1388, 5692, 1071, 5944, 5945, 5856, 5946, 559, 5828, 5872, 1243, 3, 5947, 5948, 5949, 1270, 5951, 5958, 5952, 5959, 1480, 1380, 4855, 1381, 572, 2132, 1406, 5961, 14, 5962, 5963, 5964, 5965, 5966, 5967, 5968, 5969, 5970, 1257, 5050, 5971, 5916, 5972, 5974, 5987, 5983, 5988, 5989, 5990, 2175, 5991, 5993, 5994, 5995, 5869, 5996, 6033, 6034, 6036, 6037, 6038, 6040, 6042, 6044, 6046, 6047, 1112, 551, 15095, 1252, 2]
+// Dependencies: [5, 5369, 5379, 5380, 5381, 5382, 502, 5003, 5025, 2135, 5364, 5385, 5460, 1388, 5360, 1071, 5461, 5462, 5366, 5463, 559, 5370, 5390, 1243, 3, 5464, 5465, 5466, 1270, 5468, 5477, 5471, 5478, 1481, 1380, 4965, 1381, 572, 2134, 1406, 5480, 14, 5481, 5482, 5483, 5484, 5485, 5486, 5487, 5488, 5489, 1257, 5160, 5490, 5434, 5491, 5493, 5506, 5502, 5507, 5508, 5509, 2177, 5510, 5512, 5513, 5514, 5387, 5515, 5555, 5556, 5558, 5559, 5560, 5562, 5565, 5567, 5578, 5579, 1112, 551, 5523, 15669, 1252, 2]
 
-// Module 5858 (RTCConnection)
+// Module 5368 (RTCConnection)
 import LoggerDefault from "Logger" /* 3 */;
 import debounceDefault from "debounce" /* 551 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -15,53 +15,54 @@ import v1 from "v1" /* 1270 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import URLUtilsDefault from "URLUtils" /* 1381 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
-import RTCControlSocket from "RTCControlSocket" /* 2132 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5050 */;
-import TimeUtils from "TimeUtils" /* 5828 */;
-import SystemAnalyticsStore from "SystemAnalyticsStore" /* 5863 */;
-import flatRestDefault from "flatRest" /* 5916 */;
-import BrowserConstants from "BrowserConstants" /* 5945 */;
-import WindowVisibilityVideoManager3 from "WindowVisibilityVideoManager" /* 5952 */;
-import RTCConnectionEvent from "RTCConnectionEvent" /* 5961 */;
-import DesktopGeneralPerfExperiment from "DesktopGeneralPerfExperiment" /* 5962 */;
-import ProportionalVadIndicatorExperimentDefault from "ProportionalVadIndicatorExperiment" /* 5963 */;
-import SurfaceDirectRendererExperiment from "SurfaceDirectRendererExperiment" /* 5969 */;
-import LinuxGpuDecodeExperiment from "LinuxGpuDecodeExperiment" /* 5970 */;
-import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5971 */;
-import VoiceQuality from "VoiceQuality" /* 5974 */;
-import SystemResourcesDefault from "SystemResources" /* 5983 */;
-import SystemResponsivenessDefault from "SystemResponsiveness" /* 5987 */;
-import getFrontierTuningConfigIfEligibleDefault from "getFrontierTuningConfigIfEligible" /* 5991 */;
-import ServerLadderExperiment2 from "ServerLadderExperiment" /* 5993 */;
-import AV1BitrateTuningExperiment from "AV1BitrateTuningExperiment" /* 5994 */;
-import NativeMuteManagerDefault from "NativeMuteManager" /* 5996 */;
-import VoiceDurationDefault from "VoiceDuration" /* 6033 */;
-import AVError from "AVError" /* 6036 */;
-import VideoQuality from "VideoQuality" /* 6038 */;
-import VideoHealthManager from "VideoHealthManager" /* 6040 */;
-import ThermalUtilsDefault from "ThermalUtils" /* 6042 */;
-import BandwidthEstimationExperimentDefault from "BandwidthEstimationExperiment" /* 6044 */;
-import DaveMessageValidator from "DaveMessageValidator" /* 6046 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
-import E2eLatencyMeasurementExperiment2 from "E2eLatencyMeasurementExperiment" /* 15095 */;
+import RTCControlSocket from "RTCControlSocket" /* 2134 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5160 */;
+import TimeUtils from "TimeUtils" /* 5370 */;
+import SystemAnalyticsStore from "SystemAnalyticsStore" /* 5381 */;
+import flatRestDefault from "flatRest" /* 5434 */;
+import BrowserConstants from "BrowserConstants" /* 5462 */;
+import WindowVisibilityVideoManager3 from "WindowVisibilityVideoManager" /* 5471 */;
+import RTCConnectionEvent from "RTCConnectionEvent" /* 5480 */;
+import DesktopGeneralPerfExperiment from "DesktopGeneralPerfExperiment" /* 5481 */;
+import ProportionalVadIndicatorExperimentDefault from "ProportionalVadIndicatorExperiment" /* 5482 */;
+import SurfaceDirectRendererExperiment from "SurfaceDirectRendererExperiment" /* 5488 */;
+import LinuxGpuDecodeExperiment from "LinuxGpuDecodeExperiment" /* 5489 */;
+import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5490 */;
+import VoiceQuality from "VoiceQuality" /* 5493 */;
+import SystemResourcesDefault from "SystemResources" /* 5502 */;
+import SystemResponsivenessDefault from "SystemResponsiveness" /* 5506 */;
+import getFrontierTuningConfigIfEligibleDefault from "getFrontierTuningConfigIfEligible" /* 5510 */;
+import ServerLadderExperiment2 from "ServerLadderExperiment" /* 5512 */;
+import AV1BitrateTuningExperiment from "AV1BitrateTuningExperiment" /* 5513 */;
+import NativeMuteManagerDefault from "NativeMuteManager" /* 5515 */;
+import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5523 */;
+import VoiceDurationDefault from "VoiceDuration" /* 5555 */;
+import AVError from "AVError" /* 5558 */;
+import VideoQuality from "VideoQuality" /* 5560 */;
+import VideoHealthManager from "VideoHealthManager" /* 5562 */;
+import ThermalUtilsDefault from "ThermalUtils" /* 5565 */;
+import BandwidthEstimationExperimentDefault from "BandwidthEstimationExperiment" /* 5567 */;
+import DaveMessageValidator from "DaveMessageValidator" /* 5578 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
+import E2eLatencyMeasurementExperiment2 from "E2eLatencyMeasurementExperiment" /* 15669 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DeviceFrecencyStore from "DeviceFrecencyStore" /* 5859 */;
-import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5861 */;
-import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5862 */;
-import AudioRouteStore from "AudioRouteStore" /* 5864 */;
+import DeviceFrecencyStore from "DeviceFrecencyStore" /* 5369 */;
+import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5379 */;
+import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5380 */;
+import AudioRouteStore from "AudioRouteStore" /* 5382 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
-import RTCDebugStore from "RTCDebugStore" /* 5867 */;
-import RTCRegionStore from "RTCRegionStore" /* 5943 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import MediaEngineStore from "MediaEngineStore" /* 2135 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
+import RTCDebugStore from "RTCDebugStore" /* 5385 */;
+import RTCRegionStore from "RTCRegionStore" /* 5460 */;
 import UserStore from "UserStore" /* 1388 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import VoiceStateStore from "VoiceStateStore" /* 5360 */;
 import Constants_mod from "Constants" /* 1071 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5944 */;
-import Constants_mod2 from "Constants" /* 5856 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5872 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5461 */;
+import Constants_mod2 from "Constants" /* 5366 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5390 */;
 import size_mod from "module_2" /* 2 */;
 
 const RTCControlSocketDefault = RTCControlSocket;
@@ -87,14 +88,14 @@ let closure_34;
 let tmp11;
 let tmp8;
 const BackoffDefault = tmp11(559);
-const NetworkUtilsDefault = tmp11(1480);
-const DiscordNativeDefault = tmp11(4855);
-const DaveJoinTimerDefault = tmp11(5947);
-const DaveRecipientTrackerDefault = tmp11(5948);
-const RTCMediaSinkWantsManagerDefault = tmp11(5951);
-const GoLiveQualityManagerDefault = tmp11(5958);
-const setShouldRecordNextConnectionDefault = tmp11(5959);
-const VideoStabilizationExperimentDefault = tmp8(5968);
+const NetworkUtilsDefault = tmp11(1481);
+const DiscordNativeDefault = tmp11(4965);
+const DaveJoinTimerDefault = tmp11(5464);
+const DaveRecipientTrackerDefault = tmp11(5465);
+const RTCMediaSinkWantsManagerDefault = tmp11(5468);
+const GoLiveQualityManagerDefault = tmp11(5477);
+const setShouldRecordNextConnectionDefault = tmp11(5478);
+const VideoStabilizationExperimentDefault = tmp8(5487);
 let obj = function _readAvx512EntropyHistogramSupported() {
   obj = _asyncToGenerator(async () => {
     let c2;
@@ -165,6 +166,7 @@ class RTCConnection extends TypedEventEmitter {
     let streamServerId;
     let tmp;
     let tmp2;
+    let tmp4;
     let tmp6;
     let tmp7;
     let userId;
@@ -246,11 +248,13 @@ class RTCConnection extends TypedEventEmitter {
           const nextResult = iter.next();
           while (iter !== undefined) {
             let tmp8 = AnalyticsUtilsDefault;
-            let obj3 = { media_session_id: obj.getMediaSessionId(), sender_user_id: nextResult.userId, hostname: obj.hostname, sequence_id: obj._voiceQualityPeriodicStatsSequenceId, input_device: obj.getInputDeviceName(), output_device: obj.getOutputDeviceName(), ping_average: Math.round(obj.getAveragePing()) };
+            let obj3 = { media_session_id: obj.getMediaSessionId(), sender_user_id: nextResult.userId, hostname: obj.hostname, sequence_id: obj._voiceQualityPeriodicStatsSequenceId, ping_average: Math.round(obj.getAveragePing()) };
             let track = tmp8.track;
             let VOICE_QUALITY_PERIODIC_STATS = constants.VOICE_QUALITY_PERIODIC_STATS;
             let merged = Object.assign(obj._getAnalyticsProperties());
             ({ silent: obj2.frame_op_silent, normal: obj2.frame_op_normal, merged: obj2.frame_op_merged, expanded: obj2.frame_op_expanded, accelerated: obj2.frame_op_accelerated, preemptiveExpanded: obj2.frame_op_preemptive_expanded, cng: obj2.frame_op_cng, accelerateRate: obj2.accelerate_rate, expandRate: obj2.expand_rate, preemptiveExpandRate: obj2.preemptive_expand_rate, speechExpandRate: obj2.speech_expand_rate, durationMs: obj2.duration_ms } = nextResult);
+            let tmp14 = flatRestDefault;
+            let merged1 = Object.assign(tmp14(obj.getAudioDeviceStates(), ["input_device", "input_device_hardware_id", "output_device", "output_device_hardware_id"]));
             let _Math = Math;
             ({ _pingBadCount: obj2.ping_bad_count, parentMediaSessionId: obj2.parent_media_session_id } = obj);
             let trackResult = track(VOICE_QUALITY_PERIODIC_STATS, obj3);
@@ -261,8 +265,37 @@ class RTCConnection extends TypedEventEmitter {
       }
     };
     obj.getAudioDeviceStates = function getAudioDeviceStates() {
-      obj = { input_device: obj.getInputDeviceName(), input_device_count: Object.keys(MediaEngineStore.getInputDevices()).length, output_device: obj.getOutputDeviceName(), output_device_count: Object.keys(MediaEngineStore.getOutputDevices()).length };
-      return obj;
+      let hardwareId;
+      let hardwareId1;
+      let name1;
+      let tmp6Result;
+      let tmp8;
+      const inputDevices = MediaEngineStore.getInputDevices();
+      const tmp2 = inputDevices[MediaEngineStore.getInputDeviceId(MediaEngineStore)];
+      const outputDevices = MediaEngineStore.getOutputDevices();
+      const tmp4 = outputDevices[MediaEngineStore.getOutputDeviceId(MediaEngineStore)];
+      let name;
+      if (tmp2 != null) {
+        name = tmp2.name;
+      }
+      const obj2 = { input_device: name, input_device_hardware_id: tmp8(hardwareId), input_device_count: Object.keys(MediaEngineStore.getInputDevices()).length, output_device: name1, output_device_hardware_id: tmp6Result(hardwareId1), output_device_count: Object.keys(MediaEngineStore.getOutputDevices()).length };
+      hardwareId = undefined;
+      const tmp6 = importDefault;
+      const tmp7 = dependencyMap;
+      tmp8 = sanitizeAudioDeviceHardwareIdDefault;
+      if (tmp2 != null) {
+        hardwareId = tmp2.hardwareId;
+      }
+      name1 = undefined;
+      if (tmp4 != null) {
+        name1 = tmp4.name;
+      }
+      hardwareId1 = undefined;
+      tmp6Result = tmp6(tmp7[81]);
+      if (tmp4 != null) {
+        hardwareId1 = tmp4.hardwareId;
+      }
+      return obj2;
     };
     obj.getVideoDeviceStates = function getVideoDeviceStates() {
       obj = { camera_device: obj.getVideoDeviceName(), camera_device_count: Object.keys(MediaEngineStore.getVideoDevices()).length };
@@ -338,7 +371,7 @@ class RTCConnection extends TypedEventEmitter {
     obj.voiceVersion = null;
     obj.rtcWorkerVersion = null;
     if (createdTime == null) {
-      const obj4 = obj(5828);
+      const obj4 = obj(5370);
       createdTime = obj4.now();
     }
     obj._createdTime = createdTime;
@@ -348,7 +381,7 @@ class RTCConnection extends TypedEventEmitter {
     new DaveRecipientTrackerDefault();
     VoiceStateStore.addChangeListener(obj._handleDaveVoiceStatesChange);
     obj.state = constants3.AWAITING_ENDPOINT;
-    const stateHistory = new obj(5949).StateHistory(obj.state, obj._createdTime);
+    const stateHistory = new obj(5466).StateHistory(obj.state, obj._createdTime);
     obj.stateHistory = stateHistory;
     obj._socket = null;
     obj._backoff = new BackoffDefault(1000, 10000);
@@ -368,6 +401,7 @@ class RTCConnection extends TypedEventEmitter {
     obj._videoQuality = null;
     obj._videoHealthManager = null;
     obj._sentVideo = false;
+    obj._videoEncoderFallbackSuppressed = false;
     obj._videoDecoderFallbackSuppressed = false;
     obj._outboundLossRate = null;
     obj._connectStartTime = 0;
@@ -426,7 +460,7 @@ class RTCConnection extends TypedEventEmitter {
       obj._localMediaSinkWantsManager = new RTCMediaSinkWantsManagerDefault(userId, type === constants2.GUILD_STAGE_VOICE, tmp31);
       const _localMediaSinkWantsManager = obj._localMediaSinkWantsManager;
       const tmp39 = new RTCMediaSinkWantsManagerDefault(userId, type === constants2.GUILD_STAGE_VOICE, tmp31);
-      _localMediaSinkWantsManager.on(obj(5951).RTCMediaSinkWantsManagerEvent.Update, (localVideoSinkWants) => {
+      _localMediaSinkWantsManager.on(obj(5468).RTCMediaSinkWantsManagerEvent.Update, (localVideoSinkWants) => {
         const tmp2 = obj.state === constants.RTC_CONNECTED && null != tmp._socket;
         if (tmp2) {
           const logger = tmp.logger;
@@ -442,7 +476,7 @@ class RTCConnection extends TypedEventEmitter {
         }
       });
       const _localMediaSinkWantsManager2 = obj._localMediaSinkWantsManager;
-      _localMediaSinkWantsManager2.on(obj(5951).RTCMediaSinkWantsManagerEvent.UserSSRCUpdate, (arg0, arg1, arg2) => {
+      _localMediaSinkWantsManager2.on(obj(5468).RTCMediaSinkWantsManagerEvent.UserSSRCUpdate, (arg0, arg1, arg2) => {
         const _connection = obj._connection;
         if (_connection != null) {
           const user = _connection.createUser(arg0, arg1, arg2);
@@ -454,14 +488,14 @@ class RTCConnection extends TypedEventEmitter {
       obj._goLiveQualityManager = new GoLiveQualityManagerDefault();
       let _goLiveQualityManager = obj._goLiveQualityManager;
       const tmp49 = new GoLiveQualityManagerDefault();
-      _goLiveQualityManager.on(obj(5958).GoLiveQualityManagerEvent.RequestedSSRCsUpdate, (arg0, arg1, arg2) => {
+      _goLiveQualityManager.on(obj(5477).GoLiveQualityManagerEvent.RequestedSSRCsUpdate, (arg0, arg1, arg2) => {
         const _connection = obj._connection;
         if (_connection != null) {
           const user = _connection.createUser(arg0, arg1, arg2);
         }
       });
       const _goLiveQualityManager2 = obj._goLiveQualityManager;
-      _goLiveQualityManager2.on(obj(5958).GoLiveQualityManagerEvent.RequestedStreamsUpdate, (localVideoSinkWants) => {
+      _goLiveQualityManager2.on(obj(5477).GoLiveQualityManagerEvent.RequestedStreamsUpdate, (localVideoSinkWants) => {
         const tmp2 = obj.state === constants.RTC_CONNECTED && null != tmp._socket;
         if (tmp2) {
           const logger = tmp.logger;
@@ -477,11 +511,11 @@ class RTCConnection extends TypedEventEmitter {
         }
       });
     }
-    obj._remoteVideoSinkWants = obj(5951).DEFAULT_WANTS_FULL;
-    const WindowVisibilityVideoManager = tmp24(5952).WindowVisibilityVideoManager;
-    WindowVisibilityVideoManager.on(obj(5952).WindowVisibilityEvent.IncomingVideoEnabledChanged, obj.incomingVideoEnabledChanged);
-    const WindowVisibilityVideoManager2 = tmp24(5952).WindowVisibilityVideoManager;
-    WindowVisibilityVideoManager2.on(obj(5952).WindowVisibilityEvent.WindowVisibilityChanged, obj.windowVisibilityChanged);
+    obj._remoteVideoSinkWants = obj(5468).DEFAULT_WANTS_FULL;
+    const WindowVisibilityVideoManager = tmp24(5471).WindowVisibilityVideoManager;
+    WindowVisibilityVideoManager.on(obj(5471).WindowVisibilityEvent.IncomingVideoEnabledChanged, obj.incomingVideoEnabledChanged);
+    const WindowVisibilityVideoManager2 = tmp24(5471).WindowVisibilityVideoManager;
+    WindowVisibilityVideoManager2.on(obj(5471).WindowVisibilityEvent.WindowVisibilityChanged, obj.windowVisibilityChanged);
     if (RTCDebugStore.shouldRecordNextConnection()) {
       obj._recordingEnabled = true;
       setShouldRecordNextConnectionDefault(false);
@@ -709,9 +743,9 @@ class RTCConnection extends TypedEventEmitter {
     }
     const obj4 = { c: constants12.CONNECTION_DESTROY };
     self.recordEvent(obj4);
-    const WindowVisibilityVideoManager = tmp6(5952).WindowVisibilityVideoManager;
+    const WindowVisibilityVideoManager = tmp6(5471).WindowVisibilityVideoManager;
     WindowVisibilityVideoManager.off(WindowVisibilityVideoManager3.WindowVisibilityEvent.IncomingVideoEnabledChanged, self.incomingVideoEnabledChanged);
-    const WindowVisibilityVideoManager2 = tmp6(5952).WindowVisibilityVideoManager;
+    const WindowVisibilityVideoManager2 = tmp6(5471).WindowVisibilityVideoManager;
     WindowVisibilityVideoManager2.off(WindowVisibilityVideoManager3.WindowVisibilityEvent.WindowVisibilityChanged, self.windowVisibilityChanged);
     self._cancelReconnect();
     self._cleanupSocket();
@@ -1151,14 +1185,14 @@ class RTCConnection extends TypedEventEmitter {
     if (dontEmitVolumeOnlySpeakingEvents) {
       items.push("dont_emit_volume_only_speaking_events");
     }
-    const VoiceQualityScoringExperiment = tmp(5964).VoiceQualityScoringExperiment;
+    const VoiceQualityScoringExperiment = tmp(5483).VoiceQualityScoringExperiment;
     if (VoiceQualityScoringExperiment.getConfig({ location: "_chooseExperiments" }).enabled) {
       items.push("voice_quality_scoring");
     }
     const tmpResult9 = PlatformUtils;
     let enabled = tmpResult9.isWeb();
     if (enabled) {
-      const BrowserTransceiverPaddingRemovalExperiment = tmp(5965).BrowserTransceiverPaddingRemovalExperiment;
+      const BrowserTransceiverPaddingRemovalExperiment = tmp(5484).BrowserTransceiverPaddingRemovalExperiment;
       enabled = BrowserTransceiverPaddingRemovalExperiment.getConfig({ location: "RTCConnection" }).enabled;
     }
     if (enabled) {
@@ -1167,7 +1201,7 @@ class RTCConnection extends TypedEventEmitter {
     const tmpResult10 = PlatformUtils;
     let enabled2 = tmpResult10.isWeb() && self.context === constants7.STREAM;
     if (enabled2) {
-      const WebScreenShareAudioExperiment = tmp(5966).WebScreenShareAudioExperiment;
+      const WebScreenShareAudioExperiment = tmp(5485).WebScreenShareAudioExperiment;
       enabled2 = WebScreenShareAudioExperiment.getConfig({ location: "RTCConnection" }).enabled;
     }
     if (enabled2) {
@@ -1177,7 +1211,7 @@ class RTCConnection extends TypedEventEmitter {
     if (tmpResult11.isWeb()) {
       if (self.context === constants7.STREAM) {
         if (self.isStreamSender()) {
-          const WebStreamingOptimizationsExperiment = tmp(5967).WebStreamingOptimizationsExperiment;
+          const WebStreamingOptimizationsExperiment = tmp(5486).WebStreamingOptimizationsExperiment;
           const config1 = WebStreamingOptimizationsExperiment.getConfig({ location: "RTCConnection" });
           const degradationPreference = config1.degradationPreference;
           const motionContentHint = config1.motionContentHint;
@@ -1416,9 +1450,9 @@ class RTCConnection extends TypedEventEmitter {
     self._secureFramesLastExecutedTransitionId = undefined;
     const _daveJoinTimer = self._daveJoinTimer;
     _daveJoinTimer.socketLost();
-    self._daveRecipientTracker = new self(5948)();
+    self._daveRecipientTracker = new self(5465)();
     self._daveRecipientsActive = false;
-    new self(5948)();
+    new self(5465)();
     if (null != self._connection) {
       const _connection2 = self._connection;
       self._connection = null;
@@ -1580,7 +1614,7 @@ class RTCConnection extends TypedEventEmitter {
         const tmp4 = importDefault;
         if (null != self._voiceDuration) {
           const _voiceDuration = self._voiceDuration;
-          const tmp4Result = tmp4(5916);
+          const tmp4Result = tmp4(5434);
           tmp4ResultResult = tmp4Result(_voiceDuration.getDurationStats(), ["duration_connected_ms", "duration_speaking_ms"]);
         }
         const _Math = Math;
@@ -1678,7 +1712,7 @@ class RTCConnection extends TypedEventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1745,7 +1779,7 @@ class RTCConnection extends TypedEventEmitter {
             track(SPATIAL_AUDIO_SESSION_ENDED, obj);
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp28) {
           c4 = 3;
           throw tmp28;
@@ -2207,7 +2241,7 @@ class RTCConnection extends TypedEventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -2241,7 +2275,7 @@ class RTCConnection extends TypedEventEmitter {
               const result = setAvx512EntropyHistogram(obj.getIsAvx512EntropyHistogramEnabled("RTCConnection"));
             }
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp15) {
           c2 = 3;
@@ -2542,9 +2576,9 @@ class RTCConnection extends TypedEventEmitter {
           if (obj.context === constants4.DEFAULT) {
             const self3 = this;
             const self4 = this;
-            obj._spatialAudioSessionStats = new tmp5(6034)();
+            obj._spatialAudioSessionStats = new tmp5(5556)();
             const _spatialAudioSessionStats2 = obj._spatialAudioSessionStats;
-            const tmp15 = new tmp5(6034)();
+            const tmp15 = new tmp5(5556)();
             const result1 = _spatialAudioSessionStats2.setRemoteAudioSourceCount(obj._getRemoteAudioSourceCount());
             const _spatialAudioSessionStats3 = obj._spatialAudioSessionStats;
             _spatialAudioSessionStats3.start();
@@ -2601,12 +2635,26 @@ class RTCConnection extends TypedEventEmitter {
       logger2.warn("Ignoring connected event from stale RTC connection.");
     });
     connectResult.on(require("BaseConnectionEvent").BaseConnectionEvent.VideoEncoderFallback, (codecs) => {
-      const found = codecs.filter((type) => "video" === type.type);
-      const mapped = found.map((name) => name.name);
-      const logger = self.logger;
-      logger.info("The originally selected video encoder is not working, fallback to the other available encoders: " + mapped.join(","));
-      obj = { codecs };
-      socket.updateSession(obj);
+      const channel = ChannelStore.getChannel(self.channelId);
+      let type;
+      if (channel != null) {
+        type = channel.type;
+      }
+      if (type === constants2.GUILD_STAGE_VOICE) {
+        if (!self._videoEncoderFallbackSuppressed) {
+          const logger2 = tmp.logger;
+          logger2.info("Suppressing video encoder fallback: stage channel");
+          self._videoEncoderFallbackSuppressed = true;
+        }
+      } else {
+        const found = codecs.filter((type) => "video" === type.type);
+        const mapped = found.map((name) => name.name);
+        const logger = tmp.logger;
+        const _HermesInternal = HermesInternal;
+        logger.info("The originally selected video encoder is not working, fallback to the other available encoders: " + mapped.join(","));
+        obj = { codecs };
+        socket.updateSession(obj);
+      }
     });
     connectResult.on(require("BaseConnectionEvent").BaseConnectionEvent.VideoDecoderFallback, (codecs) => {
       const channel = ChannelStore.getChannel(self.channelId);
@@ -2932,7 +2980,7 @@ class RTCConnection extends TypedEventEmitter {
             const self2 = this;
             const self3 = this;
             let tmp = windowLength;
-            const videoHealthManager = new tmp8(6040).VideoHealthManager(windowLength, allowedPoorFpsRatio, fpsThreshold, backoffTimeSec);
+            const videoHealthManager = new tmp8(5562).VideoHealthManager(windowLength, allowedPoorFpsRatio, fpsThreshold, backoffTimeSec);
             self._videoHealthManager = videoHealthManager;
           }
           if (null != self._localMediaSinkWantsManager) {
@@ -3255,7 +3303,7 @@ class RTCConnection extends TypedEventEmitter {
         _daveJoinTimer.clientDisconnected(self._userIds.size);
         const result1 = self._updateDaveRtcMembers();
         if (1 === self._userIds.size) {
-          const tmp32Result = tmp32(5828);
+          const tmp32Result = tmp32(5370);
           self._secureFramesLastBecameAloneTime = tmp32Result.now();
         }
       }
@@ -4059,7 +4107,7 @@ class RTCConnection extends TypedEventEmitter {
     dependencyMap = arg1;
     let logger = this.logger;
     logger.info("Received MLS commit for transition ID " + arg0);
-    obj = _connection(5828);
+    obj = _connection(5370);
     const commitReceivedTime = obj.now();
     _connection = this._connection;
     if (null != _connection) {
@@ -4090,7 +4138,7 @@ class RTCConnection extends TypedEventEmitter {
             logger.warn("Failed to process MLS commit for transition ID " + closure_1);
             const _daveRecipientTracker = obj._daveRecipientTracker;
             _daveRecipientTracker.mlsMessageProcessed(closure_1, false, protocolVersion, []);
-            const tmp22Result = tmp22(5828);
+            const tmp22Result = tmp22(5370);
             self._mlsSessionResetStartTime = tmp22Result.now();
             if (self._flagMLSInvalidCommitWelcome(closure_1)) {
               const result4 = obj._handleSecureFramesInit(protocolVersion);
@@ -4108,7 +4156,7 @@ class RTCConnection extends TypedEventEmitter {
     dependencyMap = arg1;
     const logger = this.logger;
     logger.info("Received MLS welcome for transition ID " + arg0);
-    obj = _connection(5828);
+    obj = _connection(5370);
     const welcomeReceivedTime = obj.now();
     _connection = this._connection;
     if (null != _connection) {
@@ -4136,7 +4184,7 @@ class RTCConnection extends TypedEventEmitter {
           } else {
             const _daveRecipientTracker = obj._daveRecipientTracker;
             _daveRecipientTracker.mlsMessageProcessed(closure_1, false, protocolVersion, []);
-            const tmp20Result = tmp20(5828);
+            const tmp20Result = tmp20(5370);
             self._mlsSessionResetStartTime = tmp20Result.now();
             if (self._flagMLSInvalidCommitWelcome(closure_1)) {
               self._sendMLSKeyPackage();
@@ -4359,24 +4407,6 @@ class RTCConnection extends TypedEventEmitter {
       shouldReportResult = this.shouldReport();
     }
     return shouldReportResult;
-  }
-  getInputDeviceName() {
-    const inputDeviceId = MediaEngineStore.getInputDeviceId();
-    const tmp2 = MediaEngineStore.getInputDevices()[inputDeviceId];
-    let name;
-    if (tmp2 != null) {
-      name = tmp2.name;
-    }
-    return name;
-  }
-  getOutputDeviceName() {
-    const outputDeviceId = MediaEngineStore.getOutputDeviceId();
-    const tmp2 = MediaEngineStore.getOutputDevices()[outputDeviceId];
-    let name;
-    if (tmp2 != null) {
-      name = tmp2.name;
-    }
-    return name;
   }
   getVideoDeviceName() {
     const videoDeviceId = MediaEngineStore.getVideoDeviceId();

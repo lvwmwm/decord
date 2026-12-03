@@ -1,11 +1,11 @@
-// Module ID: 16750
-// Function ID: 16751
+// Module ID: 16973
+// Function ID: 16974
 // Name: VideoQoEMetricsExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1453, 2]
 // Exports: getVideoQoEMetricsConfig
 
-// Module 16750 (VideoQoEMetricsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 16973 (VideoQoEMetricsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2025-09-video-qoe-metrics-tracking", kind: "user", defaultConfig: { externalAnalyticsEnabled: false }, variations: { 0: { externalAnalyticsEnabled: false }, 1: { externalAnalyticsEnabled: true } } };

@@ -1,24 +1,24 @@
-// Module ID: 11805
-// Function ID: 11806
+// Module ID: 11442
+// Function ID: 11443
 // Name: SummaryActionCreators
-// Dependencies: [5, 19, 5850, 4893, 11806, 1071, 1088, 572, 1286, 5793, 12, 11808, 563, 2]
+// Dependencies: [5, 19, 5726, 5003, 11443, 1071, 1088, 572, 1286, 5825, 12, 11445, 563, 2]
 // Exports: deleteSummary, fetchSummaries, setHighlightedSummary, setSelectedSummary, setSummaryFeedback, stopPolling, toggleTopicsBar, updateVisibleMessages, useChannelSummaries, useMaybeFetchChannelAffinitiesAndSummaries
 
-// Module 11805 (SummaryActionCreators)
+// Module 11442 (SummaryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import SummaryStore from "SummaryStore" /* 11806 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import SummaryStore from "SummaryStore" /* 11443 */;
 import size from "module_2" /* 2 */;
 
 let channel, closure_3;
 
-const f101097 = () => connected.isConnected();
+const f101855 = () => connected.isConnected();
 function fetchSummary() {
   return obj(...arguments);
 }
@@ -37,7 +37,7 @@ let obj = function _fetchSummary() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -103,7 +103,7 @@ let obj = function _fetchSummary() {
             dispatch(obj8);
           }
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp34) {
           body = tmp34;
           if (0 === c5) {
@@ -136,7 +136,7 @@ obj = function _fetchSummaries() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -224,7 +224,7 @@ obj = function _fetchSummaries() {
             dispatch(obj9);
           }
           c8 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp42) {
           closure_5 = tmp42;
           if (0 === c6) {
@@ -298,7 +298,7 @@ obj = function _fetchChannelAffinities() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -378,7 +378,7 @@ obj = function _fetchChannelAffinities() {
           const _Date = Date;
           dispatch(obj8);
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp34) {
         closure_3 = tmp34;
@@ -503,7 +503,7 @@ function useChannelSummaries(channelIds) {
   let memo;
   obj = channelIds(memo[12]);
   const items = [GatewayConnectionStore];
-  const stateFromStores = obj.useStateFromStores(items, f101097);
+  const stateFromStores = obj.useStateFromStores(items, f101855);
   const items1 = [channelIds];
   memo = react.useMemo(() => channelIds.join(","), items1);
   const items2 = [memo, stateFromStores];
@@ -524,7 +524,7 @@ function useChannelSummaries(channelIds) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c3;
@@ -559,7 +559,7 @@ function useChannelSummaries(channelIds) {
                   return obj5;
                 } else {
                   c4 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } else if (arg0 === 1) {
                 c4 = 3;
@@ -616,7 +616,7 @@ obj = function _deleteSummary() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -660,7 +660,7 @@ obj = function _deleteSummary() {
             obj.dispatch(obj7);
             c4 = 0;
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp20) {
           closure_3 = tmp20;
@@ -717,7 +717,7 @@ export function useMaybeFetchChannelAffinitiesAndSummaries() {
   let memo;
   const items1 = [GatewayConnectionStore];
   obj = items(memo[12]);
-  const stateFromStores = obj.useStateFromStores(items1, f101097);
+  const stateFromStores = obj.useStateFromStores(items1, f101855);
   const items2 = [items];
   memo = react.useMemo(() => channelIds.join(","), items2);
   const items3 = [memo, stateFromStores];
@@ -738,7 +738,7 @@ export function useMaybeFetchChannelAffinitiesAndSummaries() {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c3;
@@ -773,7 +773,7 @@ export function useMaybeFetchChannelAffinitiesAndSummaries() {
                   return obj5;
                 } else {
                   c4 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } else if (arg0 === 1) {
                 c4 = 3;

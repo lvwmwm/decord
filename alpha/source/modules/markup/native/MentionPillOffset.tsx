@@ -1,9 +1,9 @@
-// Module ID: 10654
-// Function ID: 10655
+// Module ID: 10726
+// Function ID: 10727
 // Name: MentionPillOffset
 // Dependencies: [1380, 2]
 
-// Module 10654 (MentionPillOffset)
+// Module 10726 (MentionPillOffset)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 

@@ -1,22 +1,22 @@
-// Module ID: 20021
-// Function ID: 20022
+// Module ID: 20572
+// Function ID: 20573
 // Name: EmojiRow
-// Dependencies: [32, 19, 17, 4915, 1388, 21, 5044, 575, 1380, 7483, 504, 8473, 9763, 4994, 20022, 5274, 5635, 1187, 6145, 5726, 1112, 5731, 1414, 6808, 5100, 6153, 20024, 2]
+// Dependencies: [32, 19, 17, 5025, 1388, 21, 5154, 575, 1380, 7529, 504, 9038, 10917, 5104, 20573, 5655, 5672, 1187, 6759, 5861, 1112, 5866, 1415, 5767, 5210, 6768, 20575, 2]
 // Exports: EmojiRow
 
-// Module 20021 (EmojiRow)
+// Module 20572 (EmojiRow)
 import nativeDefault from "native" /* 575 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 4994 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5274 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 9763 */;
-import showEmojiOverflowActionSheetDefault from "showEmojiOverflowActionSheet" /* 20022 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5104 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5655 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 10917 */;
+import showEmojiOverflowActionSheetDefault from "showEmojiOverflowActionSheet" /* 20573 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildStore from "GuildStore" /* 5025 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 

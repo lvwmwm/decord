@@ -1,27 +1,27 @@
-// Module ID: 19690
-// Function ID: 19691
+// Module ID: 20236
+// Function ID: 20237
 // Name: AudioSettingsManager
-// Dependencies: [32, 5853, 6924, 502, 2133, 5856, 6004, 11, 1196, 510, 4874, 6003, 12, 15567, 10513, 7476, 2]
+// Dependencies: [32, 5358, 5363, 502, 2135, 5366, 5525, 11, 1196, 510, 4984, 5524, 12, 15769, 14224, 7522, 2]
 
-// Module 19690 (AudioSettingsManager)
+// Module 20236 (AudioSettingsManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Storage2 from "Storage" /* 510 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4874 */;
-import Constants from "Constants" /* 5856 */;
-import AudioSettingsUtils from "AudioSettingsUtils" /* 6003 */;
-import AudioSettingsDefaultVolumes from "AudioSettingsDefaultVolumes" /* 6004 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 10513 */;
-import AudioSettingsPending from "AudioSettingsPending" /* 15567 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4984 */;
+import Constants from "Constants" /* 5366 */;
+import AudioSettingsUtils from "AudioSettingsUtils" /* 5524 */;
+import AudioSettingsDefaultVolumes from "AudioSettingsDefaultVolumes" /* 5525 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14224 */;
+import AudioSettingsPending from "AudioSettingsPending" /* 15769 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GameConsoleStore from "GameConsoleStore" /* 5853 */;
-import SoundboardStore from "SoundboardStore" /* 6924 */;
+import GameConsoleStore from "GameConsoleStore" /* 5358 */;
+import SoundboardStore from "SoundboardStore" /* 5363 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import MediaEngineStore from "MediaEngineStore" /* 2135 */;
 import module_12_mod from "module_12" /* 12 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 import size from "module_2" /* 2 */;
 
-const f119116 = async (arg0) => {
+const f121560 = async (arg0) => {
   let closure_0 = arg0;
   let closure_1 = false;
   let obj = closure_0(closure_2[13]);
@@ -102,7 +102,7 @@ function handleConnectionOpen() {
     let tmp4 = globalThis;
     const _HermesInternal = HermesInternal;
     if (!get("AudioContextSettingsMigrated:" + tmp3)) {
-      const PreloadedUserSettingsActionCreators = tmp(4874).PreloadedUserSettingsActionCreators;
+      const PreloadedUserSettingsActionCreators = tmp(4984).PreloadedUserSettingsActionCreators;
       PreloadedUserSettingsActionCreators.updateAsync("audioContextSettings", async (arg0) => {
         let first;
         let tmp27;
@@ -210,7 +210,7 @@ function handleSetLocalMute(arg0) {
     const result = obj.updatePendingSettings(context, userId, obj2);
     closure_12.cancel();
     const PreloadedUserSettingsActionCreators = UserSettingsProtoActionCreators.PreloadedUserSettingsActionCreators;
-    PreloadedUserSettingsActionCreators.updateAsync("audioContextSettings", f119116, UserSettingsProtoActionCreators.UserSettingsDelay.INFREQUENT_USER_ACTION);
+    PreloadedUserSettingsActionCreators.updateAsync("audioContextSettings", f121560, UserSettingsProtoActionCreators.UserSettingsDelay.INFREQUENT_USER_ACTION);
   }
 }
 function handleSetLocalSoundboardMute(userId) {
@@ -223,7 +223,7 @@ function handleSetLocalSoundboardMute(userId) {
     const result1 = obj.updatePendingSettings(context, userId, obj2);
     closure_12.cancel();
     const PreloadedUserSettingsActionCreators = UserSettingsProtoActionCreators.PreloadedUserSettingsActionCreators;
-    PreloadedUserSettingsActionCreators.updateAsync("audioContextSettings", f119116, UserSettingsProtoActionCreators.UserSettingsDelay.INFREQUENT_USER_ACTION);
+    PreloadedUserSettingsActionCreators.updateAsync("audioContextSettings", f121560, UserSettingsProtoActionCreators.UserSettingsDelay.INFREQUENT_USER_ACTION);
   }
 }
 function handleResetMediaEngineSettings(arg0) {
@@ -253,7 +253,7 @@ function DEFAULT_VOLUME_FOR_CONTEXT(arg0) {
 let module_12 = module_12_mod;
 let closure_12 = module_12.debounce(() => {
   const PreloadedUserSettingsActionCreators = UserSettingsProtoActionCreators.PreloadedUserSettingsActionCreators;
-  PreloadedUserSettingsActionCreators.updateAsync("audioContextSettings", f119116, UserSettingsProtoActionCreators.UserSettingsDelay.INFREQUENT_USER_ACTION);
+  PreloadedUserSettingsActionCreators.updateAsync("audioContextSettings", f121560, UserSettingsProtoActionCreators.UserSettingsDelay.INFREQUENT_USER_ACTION);
 }, 2000);
 module_12 = module_12_mod;
 let closure_13 = module_12.debounce(GameConsoleActionCreators.remoteAudioSettingsUpdate, 500, { maxWait: 500 });

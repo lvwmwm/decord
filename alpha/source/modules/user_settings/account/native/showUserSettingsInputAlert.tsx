@@ -1,14 +1,14 @@
-// Module ID: 16283
-// Function ID: 16284
+// Module ID: 16502
+// Function ID: 16503
 // Name: showUserSettingsInputAlert
-// Dependencies: [19, 21, 6048, 16284, 2121, 1112, 6119, 2]
+// Dependencies: [19, 21, 5580, 16503, 2123, 1112, 5704, 2]
 // Exports: default
 
-// Module 16283 (showUserSettingsInputAlert)
+// Module 16502 (showUserSettingsInputAlert)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
+import asyncRequire from "asyncRequire" /* 2123 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5580 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ export default function showUserSettingsInputAlert(arg0) {
       let onError;
       let onSubmit;
       let onSuccess;
-      const promise = asyncRequire(16284, dependencyMap.paths);
+      const promise = asyncRequire(16503, dependencyMap.paths);
       return promise.then((result) => {
         let closure_0 = result.default;
         return (arg0) => {

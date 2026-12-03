@@ -1,22 +1,22 @@
-// Module ID: 14615
-// Function ID: 14616
+// Module ID: 14749
+// Function ID: 14750
 // Name: UserProfileWidgetSuggestedGames
-// Dependencies: [19, 17, 502, 6138, 21, 575, 5044, 14592, 1112, 14594, 14581, 6110, 14566, 14578, 5053, 6383, 5635, 7945, 10763, 2]
+// Dependencies: [19, 17, 502, 8677, 21, 575, 5154, 14718, 1112, 14720, 14708, 5665, 14692, 14704, 5163, 8793, 5672, 8003, 10424, 2]
 // Exports: default
 
-// Module 14615 (UserProfileWidgetSuggestedGames)
+// Module 14749 (UserProfileWidgetSuggestedGames)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import react_native from "react-native" /* 6110 */;
-import Constants from "Constants" /* 6138 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6383 */;
-import WidgetUtils from "WidgetUtils" /* 14578 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14592 */;
+import react_native from "react-native" /* 5665 */;
+import Constants from "Constants" /* 8677 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8793 */;
+import WidgetUtils from "WidgetUtils" /* 14704 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14718 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let map, set;
@@ -27,7 +27,7 @@ let hasOwnProperty;
 let metroImportAll;
 let obj2;
 let tmp;
-const GameCoverImageDefault = tmp(14594);
+const GameCoverImageDefault = tmp(14720);
 ({ Pressable: closure_4, View: hasOwnProperty } = react_native2);
 let closure_7 = Constants.TrackUserProfileEditActions;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);
@@ -175,7 +175,7 @@ export default function UserProfileWidgetSuggestedGames(widgetType) {
       } else {
         ref2.current = memo.indexOf(gameId);
       }
-      const AccessibilityAnnouncer = tmp(5053).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = tmp(5163).AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
       const intl = tmp(1112).intl;
       announce(intl.string(intl3.t.q0U3DE), "polite");

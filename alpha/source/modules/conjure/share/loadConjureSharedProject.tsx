@@ -1,22 +1,22 @@
-// Module ID: 12012
-// Function ID: 12013
+// Module ID: 11655
+// Function ID: 11656
 // Name: loadConjureSharedProject
-// Dependencies: [5, 2166, 6935, 12004, 1071, 7668, 572, 5788, 559, 6972, 7673, 2]
+// Dependencies: [5, 2168, 5338, 11652, 1071, 7718, 572, 5794, 559, 7570, 7723, 2]
 // Exports: default
 
-// Module 12012 (loadConjureSharedProject)
+// Module 11655 (loadConjureSharedProject)
 import Constants from "Constants" /* 1071 */;
-import conjureProjectLink from "conjureProjectLink" /* 5788 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 6972 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7668 */;
+import conjureProjectLink from "conjureProjectLink" /* 5794 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7570 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7718 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12004 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11652 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
-let c6, c8, c9, map, set;
+let c8, c9, map, map1, set;
 
 function resetSessionLoads() {
   if (null != obj2) {
@@ -32,9 +32,96 @@ function load() {
   return obj(...arguments);
 }
 let obj = function _load() {
+  obj = _asyncToGenerator(async (arg0, arg1, arg2) => {
+    let loading = arg0;
+    let closure_1 = arg1;
+    let closure_2 = arg2;
+    let c4 = 0;
+    let c7 = 0;
+    let c6 = 0;
+    return (async function(arg0, value, arg2) {
+      function attemptLoad() {
+        return closure_1_12(...arguments);
+      }
+      if (c7 === 2) {
+        c7 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp2 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          let finish;
+          c7 = 2;
+          if (0 === c4) {
+            if (arg0 === 1) {
+              c7 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c7 = 3;
+              return { value, done: true };
+            } else {
+              closure_3 = tmp3;
+              finish = function finish() {
+
+              };
+              loading = loading.loading;
+              const self = this;
+              const self2 = this;
+              set = loading.set;
+              const obj5 = conjureProjectLink;
+              const result = obj5.conjureProjectLinkCode(closure_1, closure_2);
+              const promise = new Promise((arg0) => {
+                let closure_1_0 = arg0;
+              });
+              const result1 = set(result, promise);
+              c6 = 1;
+              c4 = 2;
+              c7 = 1;
+              const obj4 = { value: attemptLoad(loading, closure_1, closure_2), done: false };
+              return obj4;
+            }
+          } else if (1 === c4) {
+            c6 = 0;
+            finish();
+            throw closure_5;
+          } else if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 0;
+            finish();
+            c7 = 3;
+            return { value, done: true };
+          } else {
+            c6 = 0;
+            finish();
+            c7 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp15) {
+          closure_5 = tmp15;
+          if (0 === c6) {
+            c7 = 3;
+            throw tmp15;
+          } else {
+            c4 = 1;
+          }
+        }
+      }
+    })();
+  });
+  return obj(...arguments);
+};
+obj = function _attemptLoad() {
   obj = _asyncToGenerator(async function(arg0, value, arg2) {
     function resolveStatus() {
-      return closure_1_12(...arguments);
+      return closure_1_13(...arguments);
     }
     let closure_0 = arg0;
     let closure_1 = value;
@@ -49,7 +136,7 @@ let obj = function _load() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -74,8 +161,6 @@ let obj = function _load() {
             const obj8 = conjureProjectLink;
             const result = obj8.conjureProjectLinkCode(closure_1, closure_2);
             c3 = result;
-            const loading3 = closure_0.loading;
-            loading3.add(result);
             const tmp74 = closure_0;
             const tmp75 = closure_1;
             const tmp76 = closure_2;
@@ -140,11 +225,11 @@ let obj = function _load() {
                 }
                 const backoffs2 = closure_0.backoffs;
                 backoffs2.delete(c3);
-                closure_132_13(c3, closure_4);
+                closure_132_14(c3, closure_4);
               }
             }
             c7 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
           let hasItem;
           if (closure_132_8 != null) {
@@ -161,7 +246,7 @@ let obj = function _load() {
             tmp23 = "loading" !== type;
           }
           if (!tmp23) {
-            closure_132_13(c3, null);
+            closure_132_14(c3, null);
           }
         }
       } catch (tmp68) {
@@ -194,7 +279,7 @@ obj = function _resolveStatus() {
         obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c7;
@@ -367,7 +452,6 @@ let result = size.fileFinishedImporting("modules/conjure/share/loadConjureShared
 
 export default function loadConjureSharedProject(arg0) {
   let obj3;
-  let set1;
   let tmp = arg1;
   if (arg1 === undefined) {
     tmp = null;
@@ -379,42 +463,48 @@ export default function loadConjureSharedProject(arg0) {
   }
   if (!isCurrentSessionResult) {
     resetSessionLoads();
-    obj2 = { session: obj3.currentSession(), loading: set, backoffs: map, ticketOnlyProjectIds: set1 };
-    const _Set = Set;
+    obj2 = { session: obj3.currentSession(), loading: map, backoffs: map1, ticketOnlyProjectIds: set };
+    const _Map = Map;
     const self = this;
     const self2 = this;
     obj3 = ConjureActionCreators;
-    const _Map = Map;
+    const _Map2 = Map;
     const self3 = this;
     const self4 = this;
-    set = new Set();
-    const _Set2 = Set;
+    map = new Map();
+    const _Set = Set;
     const self5 = this;
     const self6 = this;
-    map = new Map();
-    set1 = new Set();
+    map1 = new Map();
+    set = new Set();
   }
-  if (null != obj2.session.userId) {
+  if (null == obj2.session.userId) {
+    return Promise.resolve();
+  } else {
     const obj4 = conjureProjectLink;
     const result = obj4.conjureProjectLinkCode(arg0, tmp);
     const loading = tmp17.loading;
-    if (!loading.has(result)) {
+    const value = loading.get(result);
+    if (null != value) {
+      return value;
+    } else {
       const backoffs = tmp17.backoffs;
-      const value = backoffs.get(result);
+      const value2 = backoffs.get(result);
       let pending;
-      if (value != null) {
-        pending = value.pending;
+      if (value2 != null) {
+        pending = value2.pending;
       }
-      if (true !== pending) {
+      if (true === pending) {
+        return Promise.resolve();
+      } else {
+        let resolved;
         const status = ConjureSharedProjectStore.getStatus(arg0, tmp);
-        let tmp22 = null == status;
-        if (!tmp22) {
-          tmp22 = "ready" === status.type && null == ConjureProjectStore.getProject(status.projectId);
-          const tmp23 = "ready" === status.type && null == ConjureProjectStore.getProject(status.projectId);
+        if (null == status) {
+          resolved = load(tmp17, arg0, tmp);
+        } else {
+          resolved = Promise.resolve();
         }
-        if (tmp22) {
-          load(obj2, arg0, tmp);
-        }
+        return resolved;
       }
     }
   }

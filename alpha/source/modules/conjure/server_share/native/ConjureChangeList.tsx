@@ -1,29 +1,29 @@
-// Module ID: 18851
-// Function ID: 18852
+// Module ID: 19388
+// Function ID: 19389
 // Name: ConjureChangeList
-// Dependencies: [19, 17, 21, 12279, 7173, 17223, 7926, 7757, 10080, 7156, 12418, 11497, 11447, 10456, 5044, 575, 6116, 5635, 1112, 4246, 2]
+// Dependencies: [19, 17, 21, 11869, 6734, 17448, 7984, 7824, 10643, 6717, 12156, 10645, 10570, 10521, 5154, 575, 5671, 5672, 1112, 4356, 2]
 // Exports: default
 
-// Module 18851 (ConjureChangeList)
+// Module 19388 (ConjureChangeList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import Stack_Stack from "Stack/Stack" /* 6116 */;
-import GroupIcon from "GroupIcon" /* 7156 */;
-import AppsIcon from "AppsIcon" /* 7173 */;
-import GameControllerIcon from "GameControllerIcon" /* 7757 */;
-import IdCardIcon from "IdCardIcon" /* 7926 */;
-import ShieldIcon from "ShieldIcon" /* 10080 */;
-import SettingsIcon from "SettingsIcon" /* 10456 */;
-import ServerIcon from "ServerIcon" /* 11447 */;
-import MagicWandIcon from "MagicWandIcon" /* 11497 */;
-import RobotIcon from "RobotIcon" /* 12279 */;
-import UserIcon from "UserIcon" /* 12418 */;
-import BeakerIcon from "BeakerIcon" /* 17223 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import Stack_Stack from "Stack/Stack" /* 5671 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import GroupIcon from "GroupIcon" /* 6717 */;
+import AppsIcon from "AppsIcon" /* 6734 */;
+import GameControllerIcon from "GameControllerIcon" /* 7824 */;
+import IdCardIcon from "IdCardIcon" /* 7984 */;
+import SettingsIcon from "SettingsIcon" /* 10521 */;
+import ServerIcon from "ServerIcon" /* 10570 */;
+import ShieldIcon from "ShieldIcon" /* 10643 */;
+import MagicWandIcon from "MagicWandIcon" /* 10645 */;
+import RobotIcon from "RobotIcon" /* 11869 */;
+import UserIcon from "UserIcon" /* 12156 */;
+import BeakerIcon from "BeakerIcon" /* 17448 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -51,7 +51,7 @@ export default function ConjureChangeList(rows) {
   _require = tmp;
   obj = { spacing: 8, children: items };
   let Stack = require("Stack/Stack").Stack;
-  let obj2 = { variant: "body-md/semibold", color: "text-strong", children: intl.string(_modDef4246["kG/2e8"]) };
+  let obj2 = { variant: "body-md/semibold", color: "text-strong", children: intl.string(_modDef4356["kG/2e8"]) };
   const Text = require("Text/Text").Text;
   intl = require("intl").intl;
   items = [closure_4(Text, obj2), ];

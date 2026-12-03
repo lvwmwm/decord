@@ -1,15 +1,15 @@
-// Module ID: 9566
-// Function ID: 9567
+// Module ID: 9612
+// Function ID: 9613
 // Name: DismissibleContentAvailability
-// Dependencies: [4876, 11, 9565, 5098, 4878, 2]
+// Dependencies: [4986, 11, 9611, 5208, 4988, 2]
 // Exports: canShowScopedDismissibleContent
 
-// Module 9566 (DismissibleContentAvailability)
+// Module 9612 (DismissibleContentAvailability)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import Uint8ArrayUtils from "Uint8ArrayUtils" /* 4876 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 4878 */;
-import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5098 */;
-import DismissibleContentScope from "DismissibleContentScope" /* 9565 */;
+import Uint8ArrayUtils from "Uint8ArrayUtils" /* 4986 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 4988 */;
+import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5208 */;
+import DismissibleContentScope from "DismissibleContentScope" /* 9611 */;
 import size from "module_2" /* 2 */;
 
 function canShowTimeRecurringDismissibleContent(arg0, arg1, cooldownDurationMs, arg3) {

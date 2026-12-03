@@ -1,14 +1,14 @@
-// Module ID: 9790
-// Function ID: 9791
+// Module ID: 8673
+// Function ID: 8674
 // Name: HeartIcon
-// Dependencies: [19, 21, 575, 5730, 9791, 2]
+// Dependencies: [19, 21, 575, 5865, 8674, 2]
 // Exports: HeartIcon
 
-// Module 9790 (HeartIcon)
+// Module 8673 (HeartIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 9791 */;
+import BaseIconImage2 from "BaseIconImage" /* 5865 */;
+import AssetRegistry from "AssetRegistry" /* 8674 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,20 +1,20 @@
-// Module ID: 19817
-// Function ID: 19818
+// Module ID: 20364
+// Function ID: 20365
 // Name: AddAvatarModalActionCreators
-// Dependencies: [19818, 1071, 1257, 7339, 6047, 1112, 11956, 6376, 6131, 19819, 2121, 13707, 2]
+// Dependencies: [20365, 1071, 1257, 7258, 5579, 1112, 8606, 8608, 5719, 20366, 2123, 13461, 2]
 // Exports: handlePressNext, openAddAvatarModal, showSkipAvatarModal
 
-// Module 19817 (AddAvatarModalActionCreators)
+// Module 20364 (AddAvatarModalActionCreators)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 6376 */;
-import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7339 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 11956 */;
-import NUFActionCreators from "NUFActionCreators" /* 13707 */;
-import AddAvatarModalConstants from "AddAvatarModalConstants" /* 19818 */;
+import asyncRequire from "asyncRequire" /* 2123 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
+import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7258 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8606 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8608 */;
+import NUFActionCreators from "NUFActionCreators" /* 13461 */;
+import AddAvatarModalConstants from "AddAvatarModalConstants" /* 20365 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -83,5 +83,5 @@ export function showSkipAvatarModal(arg0) {
 }
 export function openAddAvatarModal() {
   const obj = ModalActionCreatorsDefault;
-  obj.pushLazy(asyncRequire(19819, dependencyMap.paths), {}, ADD_AVATAR_MODAL_KEY);
+  obj.pushLazy(asyncRequire(20366, dependencyMap.paths), {}, ADD_AVATAR_MODAL_KEY);
 }

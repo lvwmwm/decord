@@ -1,16 +1,16 @@
-// Module ID: 19114
-// Function ID: 19115
+// Module ID: 19654
+// Function ID: 19655
 // Name: useUserRowWithSubLabelHeight
-// Dependencies: [5608, 575, 6125, 5650, 11546, 18304, 2]
+// Dependencies: [5663, 575, 5710, 5693, 12798, 18854, 2]
 // Exports: getUserRowWithSubLabelHeight, useUserRowWithSubLabelHeight
 
-// Module 19114 (useUserRowWithSubLabelHeight)
+// Module 19654 (useUserRowWithSubLabelHeight)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5608 */;
-import useFontScale from "useFontScale" /* 5650 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6125 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 11546 */;
-import ActionStatusSubLabel from "ActionStatusSubLabel" /* 18304 */;
+import useToken from "useToken" /* 5663 */;
+import useFontScale from "useFontScale" /* 5693 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5710 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 12798 */;
+import ActionStatusSubLabel from "ActionStatusSubLabel" /* 18854 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/user_list/useUserRowWithSubLabelHeight.tsx");

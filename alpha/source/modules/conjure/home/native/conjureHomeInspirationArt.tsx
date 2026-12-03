@@ -1,16 +1,16 @@
-// Module ID: 18874
-// Function ID: 18875
+// Module ID: 19411
+// Function ID: 19412
 // Name: conjureHomeInspirationArt
-// Dependencies: [18875, 18876, 18877, 18878, 18879, 18880, 18881, 2]
+// Dependencies: [19412, 19413, 19414, 19415, 19416, 19417, 19418, 2]
 
-// Module 18874 (conjureHomeInspirationArt)
-import AssetRegistry from "AssetRegistry" /* 18875 */;
-import AssetRegistry2 from "AssetRegistry" /* 18876 */;
-import AssetRegistry3 from "AssetRegistry" /* 18877 */;
-import AssetRegistry4 from "AssetRegistry" /* 18878 */;
-import AssetRegistry5 from "AssetRegistry" /* 18879 */;
-import AssetRegistry6 from "AssetRegistry" /* 18880 */;
-import AssetRegistry7 from "AssetRegistry" /* 18881 */;
+// Module 19411 (conjureHomeInspirationArt)
+import AssetRegistry from "AssetRegistry" /* 19412 */;
+import AssetRegistry2 from "AssetRegistry" /* 19413 */;
+import AssetRegistry3 from "AssetRegistry" /* 19414 */;
+import AssetRegistry4 from "AssetRegistry" /* 19415 */;
+import AssetRegistry5 from "AssetRegistry" /* 19416 */;
+import AssetRegistry6 from "AssetRegistry" /* 19417 */;
+import AssetRegistry7 from "AssetRegistry" /* 19418 */;
 import size from "module_2" /* 2 */;
 
 const obj = { "server-calendar": AssetRegistry, "cowboy-chat-bot": AssetRegistry2, "library-voice-channel": AssetRegistry3, "flappy-discord": AssetRegistry4, "no-yelling": AssetRegistry5, "what-should-we-play": AssetRegistry6, "kd-tracker": AssetRegistry7 };

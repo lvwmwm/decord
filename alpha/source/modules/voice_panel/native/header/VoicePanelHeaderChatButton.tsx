@@ -1,21 +1,21 @@
-// Module ID: 19512
-// Function ID: 19513
+// Module ID: 20056
+// Function ID: 20057
 // Name: VoicePanelHeaderChatButton
-// Dependencies: [19, 1071, 21, 5044, 575, 1107, 19513, 7056, 19445, 7138, 1112, 2]
+// Dependencies: [19, 1071, 21, 5154, 575, 1107, 20057, 6614, 19994, 6699, 1112, 2]
 // Exports: default
 
-// Module 19512 (VoicePanelHeaderChatButton)
+// Module 20056 (VoicePanelHeaderChatButton)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import intl2 from "intl" /* 1112 */;
-import NativeViewDefault from "NativeView" /* 7056 */;
-import ChatIcon2 from "ChatIcon" /* 7138 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 19445 */;
-import useChatBadgeDefault from "useChatBadge" /* 19513 */;
+import NativeViewDefault from "NativeView" /* 6614 */;
+import ChatIcon2 from "ChatIcon" /* 6699 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 19994 */;
+import useChatBadgeDefault from "useChatBadge" /* 20057 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;

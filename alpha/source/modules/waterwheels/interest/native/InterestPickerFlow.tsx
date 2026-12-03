@@ -1,14 +1,14 @@
-// Module ID: 19842
-// Function ID: 19843
+// Module ID: 20389
+// Function ID: 20390
 // Name: InterestPickerFlow
-// Dependencies: [32, 19, 1071, 21, 19838, 19843, 18057, 1257, 19845, 18059, 1112, 2656, 2]
+// Dependencies: [32, 19, 1071, 21, 20385, 20390, 18282, 1257, 20392, 18284, 1112, 2711, 2]
 // Exports: default
 
-// Module 19842 (InterestPickerFlow)
+// Module 20389 (InterestPickerFlow)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import InterestPickerCatalogs from "InterestPickerCatalogs" /* 18057 */;
+import InterestPickerCatalogs from "InterestPickerCatalogs" /* 18282 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -93,7 +93,7 @@ export default function InterestPickerFlow(arm) {
       performanceContext: obj4,
       onRowSeen: callback,
       title: intl.string(onComplete(tmp2[11])["5MUKTF"]),
-      subtitle: intl2.string(onComplete(tmp2[11])["z/57xV"]),
+      subtitle: intl2.string(onComplete(tmp2[11]).g99NWl),
       minSelection: 1,
       initialSelection: getPicks(),
       onGameToggle(game_id, grid_position, selected) {

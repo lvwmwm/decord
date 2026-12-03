@@ -1,26 +1,26 @@
-// Module ID: 13788
-// Function ID: 13789
+// Module ID: 13544
+// Function ID: 13545
 // Name: HubEmailConnectionGuildSelectSearch
-// Dependencies: [5, 32, 19, 17, 13762, 21, 5044, 575, 5731, 13789, 5635, 1112, 1502, 6989, 1630, 13776, 5793, 7192, 13294, 7483, 1187, 13784, 2]
+// Dependencies: [5, 32, 19, 17, 13516, 21, 5154, 575, 5866, 13545, 5672, 1112, 1504, 6538, 1632, 13532, 5825, 6787, 13041, 7529, 1187, 13540, 2]
 // Exports: default
 
-// Module 13788 (HubEmailConnectionGuildSelectSearch)
+// Module 13544 (HubEmailConnectionGuildSelectSearch)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
-import useNavigation from "useNavigation" /* 1502 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6989 */;
-import HubConstants from "HubConstants" /* 13762 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13789 */;
+import useNavigation from "useNavigation" /* 1504 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6538 */;
+import HubConstants from "HubConstants" /* 13516 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13545 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,9 +33,9 @@ let obj2;
 let obj3;
 let tmp2;
 let tmp9;
-const NavigatorHeader = tmp2(7192);
-const defaultMVCPConfig = tmp2(7483);
-const SearchBarNavDefault = tmp9(13294);
+const NavigatorHeader = tmp2(6787);
+const defaultMVCPConfig = tmp2(7529);
+const SearchBarNavDefault = tmp9(13041);
 function EmptyState() {
   let intl;
   let items;
@@ -148,7 +148,7 @@ export default function HubEmailConnectionGuildSelectSearch(arg0) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             let c3;
@@ -205,7 +205,7 @@ export default function HubEmailConnectionGuildSelectSearch(arg0) {
                 c3 = 0;
                 constants(false);
                 c5 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp42) {
               closure_2 = tmp42;

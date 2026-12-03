@@ -1,10 +1,10 @@
-// Module ID: 7435
-// Function ID: 7436
+// Module ID: 7351
+// Function ID: 7352
 // Name: useSmsAutofill
 // Dependencies: [19, 17, 2]
 // Exports: default
 
-// Module 7435 (useSmsAutofill)
+// Module 7351 (useSmsAutofill)
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;

@@ -1,15 +1,15 @@
-// Module ID: 11481
-// Function ID: 11482
+// Module ID: 10623
+// Function ID: 10624
 // Name: conjurePublishBlockedReason
-// Dependencies: [1112, 4246, 2]
+// Dependencies: [1112, 4356, 2]
 // Exports: getConjurePublishBlockedCopy
 
-// Module 11481 (conjurePublishBlockedReason)
-import intl13 from "intl" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
+// Module 10623 (conjurePublishBlockedReason)
+import intl17 from "intl" /* 1112 */;
+import _modDef4356 from "module_4356" /* 4356 */;
 import size from "module_2" /* 2 */;
 
-const ConjurePublishBlockedReason = { PUBLISH_APPROVAL_REQUIRED: "publish-approval-required", NO_PREVIEW: "no-preview", MISSING_MANAGE_SERVER: "missing-manage-server", MISSING_MANAGE_CHANNELS: "missing-manage-channels" };
+const ConjurePublishBlockedReason = { PUBLISH_APPROVAL_REQUIRED: "publish-approval-required", PUBLISH_ENROLL_APPROVAL_REQUIRED: "publish-enroll-approval-required", NO_PREVIEW: "no-preview", MISSING_MANAGE_SERVER: "missing-manage-server", MISSING_MANAGE_CHANNELS: "missing-manage-channels" };
 const result = size.fileFinishedImporting("modules/conjure/publish/conjurePublishBlockedReason.tsx");
 
 export { ConjurePublishBlockedReason };
@@ -18,6 +18,10 @@ export function getConjurePublishBlockedCopy(reason, message) {
   let intl10;
   let intl11;
   let intl12;
+  let intl13;
+  let intl14;
+  let intl15;
+  let intl16;
   let intl2;
   let intl3;
   let intl4;
@@ -30,31 +34,38 @@ export function getConjurePublishBlockedCopy(reason, message) {
   let str;
   let tmp4;
   if (obj.PUBLISH_APPROVAL_REQUIRED === reason) {
-    const obj2 = { title: intl9.string(_modDef4246["5qiUbF"]), body: intl10.string(_modDef4246["8kdvyn"]), action: intl11.string(_modDef4246.z25acw), cancel: intl12.string(intl13.t["ETE/oC"]) };
-    intl9 = intl13.intl;
-    intl10 = intl13.intl;
-    intl11 = intl13.intl;
-    intl12 = intl13.intl;
+    const obj2 = { title: intl13.string(_modDef4356["5qiUbF"]), body: intl14.string(_modDef4356["8kdvyn"]), action: intl15.string(_modDef4356.z25acw), cancel: intl16.string(intl17.t["ETE/oC"]) };
+    intl13 = intl17.intl;
+    intl14 = intl17.intl;
+    intl15 = intl17.intl;
+    intl16 = intl17.intl;
     return obj2;
-  } else if (obj.NO_PREVIEW === reason) {
-    const obj3 = { title: intl6.string(_modDef4246.ZNGLFE), body: intl7.string(_modDef4246.ffxKGK), action: intl8.string(_modDef4246["/omTNx"]) };
-    intl6 = intl13.intl;
-    intl7 = intl13.intl;
-    intl8 = intl13.intl;
+  } else if (obj.PUBLISH_ENROLL_APPROVAL_REQUIRED === reason) {
+    const obj3 = { title: intl9.string(_modDef4356.UO6m21), body: intl10.string(_modDef4356.THVBXs), action: intl11.string(_modDef4356.z25acw), cancel: intl12.string(intl17.t["ETE/oC"]) };
+    intl9 = intl17.intl;
+    intl10 = intl17.intl;
+    intl11 = intl17.intl;
+    intl12 = intl17.intl;
     return obj3;
+  } else if (obj.NO_PREVIEW === reason) {
+    const obj4 = { title: intl6.string(_modDef4356.ZNGLFE), body: intl7.string(_modDef4356.ffxKGK), action: intl8.string(_modDef4356["/omTNx"]) };
+    intl6 = intl17.intl;
+    intl7 = intl17.intl;
+    intl8 = intl17.intl;
+    return obj4;
   } else {
     let str2 = message;
     if (obj.MISSING_MANAGE_SERVER === reason) {
-      const obj4 = { title: intl4.string(_modDef4246.qpffbI), body: str2, action: intl5.string(intl13.t.BddRzS) };
-      intl4 = intl13.intl;
+      const obj5 = { title: intl4.string(_modDef4356.qpffbI), body: str2, action: intl5.string(intl17.t.BddRzS) };
+      intl4 = intl17.intl;
       if (str2 == null) {
         str2 = "";
       }
       intl5 = tmp6(1112).intl;
-      return obj4;
+      return obj5;
     } else if (obj.MISSING_MANAGE_CHANNELS === reason) {
-      obj = { title: intl.string(_modDef4246.qpffbI), body: str, action: intl2.string(tmp4(4246).dVtQRH), cancel: intl3.string(intl13.t["ETE/oC"]) };
-      intl = intl13.intl;
+      obj = { title: intl.string(_modDef4356.qpffbI), body: str, action: intl2.string(tmp4(4356).dVtQRH), cancel: intl3.string(intl17.t["ETE/oC"]) };
+      intl = intl17.intl;
       str = str2;
       tmp4 = importDefault;
       if (str2 == null) {

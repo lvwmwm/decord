@@ -1,109 +1,79 @@
-// Module ID: 18913
-// Function ID: 18914
+// Module ID: 19450
+// Function ID: 19451
 // Name: ConjurePerfTraceStats
-// Dependencies: [7718, 2]
-// Exports: sumPerfTraceStats
+// Dependencies: [7784, 19451, 2]
+// Exports: perfTraceStats, sumPerfTraceStats
 
-// Module 18913 (ConjurePerfTraceStats)
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7718 */;
+// Module 19450 (ConjurePerfTraceStats)
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7784 */;
+import ConjurePerfTraceCategories from "ConjurePerfTraceCategories" /* 19451 */;
 import size from "module_2" /* 2 */;
 
-let map, set;
+let id, map, set;
 
-function perfTraceStats(trace) {
-  let category;
-  let service;
+const f119254 = (acc, ms) => acc + ms.ms;
+function categoryTotals(item, perfTraceCategorySetResult) {
   let obj = ConjurePerfTraceLayout;
-  const perfSpanSelfTimesResult = obj.perfSpanSelfTimes(trace);
+  const perfSpanSelfTimesResult = obj.perfSpanSelfTimes(item);
   map = new Map();
-  const obj2 = { calls: 0, input: 0, output: 0, cacheRead: 0, cacheWrite: 0, costUsd: 0 };
-  const iter = trace.spans[Symbol.iterator]();
+  const iter = item.spans[Symbol.iterator]();
   const nextResult = iter.next();
   while (iter !== undefined) {
-    let tmp2 = nextResult;
-    let obj5 = ConjurePerfTraceLayout;
-    let describePerfSpanResult = obj5.describePerfSpan(nextResult);
-    ({ service, category } = describePerfSpanResult);
-    set = map.set;
-    let num = map.get(category);
+    let obj4 = ConjurePerfTraceLayout;
+    let categorizeResult = perfTraceCategorySetResult.categorize(nextResult, obj4.describePerfSpan(nextResult).service);
+    let num = perfSpanSelfTimesResult.get(nextResult.id);
     if (num == null) {
       num = 0;
     }
-    let num2 = perfSpanSelfTimesResult.get(tmp2.id);
+    let tmp5 = num;
+    set = map.set;
+    let num2 = map.get(categorizeResult);
     if (num2 == null) {
       num2 = 0;
     }
-    let result = set(category, num + num2);
-    if ("model" === service) {
-      obj2.calls = obj2.calls + 1;
-      obj2.input = obj2.input + numberAttr(tmp2, "in");
-      obj2.output = obj2.output + numberAttr(tmp2, "out");
-      obj2.cacheRead = obj2.cacheRead + numberAttr(tmp2, "cache_read");
-      obj2.cacheWrite = obj2.cacheWrite + numberAttr(tmp2, "cache_write");
-      obj2.costUsd = obj2.costUsd + numberAttr(tmp2, "cost_usd");
-    }
+    let result = set(categorizeResult, num2 + tmp5);
     continue;
   }
-  const PERF_CATEGORIES = ConjurePerfTraceLayout.PERF_CATEGORIES;
-  const mapped = PERF_CATEGORIES.map((category) => {
+  const categories = perfTraceCategorySetResult.categories;
+  return categories.map((id) => {
     let num;
-    const obj = { category, ms: num };
-    num = map.get(category);
+    id = id.id;
+    const obj = { category: id, ms: num };
+    num = map.get(id);
     if (num == null) {
       num = 0;
     }
     return obj;
   });
-  const obj3 = { categories: mapped, busyMs: mapped.reduce((acc, ms) => acc + ms.ms, 0), model: obj2 };
-  return obj3;
-}
-function numberAttr(attrs, cache_read) {
-  attrs = attrs.attrs;
-  let tmp;
-  if (attrs != null) {
-    tmp = attrs[cache_read];
-  }
-  let num = 0;
-  if (typeof tmp === "number") {
-    num = tmp;
-  }
-  return num;
 }
 let result = size.fileFinishedImporting("modules/conjure/debug/perf_trace/ConjurePerfTraceStats.tsx");
 
-export { perfTraceStats };
-export function sumPerfTraceStats(memo) {
-  let PERF_CATEGORIES;
-  const mapped = memo.map(perfTraceStats);
-  let obj = {
-    categories: PERF_CATEGORIES.map((category) => {
-      let closure_0 = category;
-      const f134452 = (categories) => {
-        categories = categories.categories;
-        const found = categories.find((category) => category.category === closure_1_0);
-        let num;
-        if (found != null) {
-          num = found.ms;
-        }
-        if (num == null) {
-          num = 0;
-        }
-        return num;
-      };
-      const obj = { category, ms: mapped.reduce((acc, item) => acc + f134452(item), 0) };
-      return obj;
-    }),
-    busyMs: mapped.reduce((acc, item) => acc + f134452(item), 0),
-    model: { calls: mapped.reduce((acc, item) => acc + f134452(item), 0), input: mapped.reduce((acc, item) => acc + f134452(item), 0), output: mapped.reduce((acc, item) => acc + f134452(item), 0), cacheRead: mapped.reduce((acc, item) => acc + f134452(item), 0), cacheWrite: mapped.reduce((acc, item) => acc + f134452(item), 0), costUsd: mapped.reduce((acc, item) => acc + f134452(item), 0) }
-  };
-  PERF_CATEGORIES = ConjurePerfTraceLayout.PERF_CATEGORIES;
-  const f116833 = (busyMs) => busyMs.busyMs;
-  const f116834 = (model) => model.model.calls;
-  const f116835 = (model) => model.model.input;
-  const f116836 = (model) => model.model.output;
-  const f116837 = (model) => model.model.cacheRead;
-  const f116838 = (model) => model.model.cacheWrite;
-  const f116839 = (model) => model.model.costUsd;
-  ({ calls: mapped.reduce((acc, item) => acc + f134452(item), 0), input: mapped.reduce((acc, item) => acc + f134452(item), 0), output: mapped.reduce((acc, item) => acc + f134452(item), 0), cacheRead: mapped.reduce((acc, item) => acc + f134452(item), 0), cacheWrite: mapped.reduce((acc, item) => acc + f134452(item), 0), costUsd: mapped.reduce((acc, item) => acc + f134452(item), 0) });
+export function perfTraceStats(trace) {
+  const obj = ConjurePerfTraceCategories;
+  const perfTraceCategorySetResult = obj.perfTraceCategorySet(trace);
+  const arr = categoryTotals(trace, perfTraceCategorySetResult);
+  let summaryResult = null;
+  if (null != perfTraceCategorySetResult.summary) {
+    const items = [trace];
+    summaryResult = perfTraceCategorySetResult.summary(items);
+  }
+  const obj2 = { categorySet: perfTraceCategorySetResult, categories: arr, busyMs: arr.reduce(f119254, 0), summary: summaryResult };
+  return obj2;
+}
+export function sumPerfTraceStats(AGENT_CATEGORY_SET, memo) {
+  let closure_0 = AGENT_CATEGORY_SET;
+  const mapped = memo.map((item) => categoryTotals(item, AGENT_CATEGORY_SET));
+  const categories = AGENT_CATEGORY_SET.categories;
+  const mapped1 = categories.map((category, index) => {
+    let closure_0 = index;
+    const obj = { category: category.id, ms: mapped.reduce((acc, item) => acc + item[closure_0].ms, 0) };
+    return obj;
+  });
+  let summaryResult = null;
+  const reduced = mapped.reduce((acc, arr) => acc + arr.reduce(f119254, 0), 0);
+  if (null != AGENT_CATEGORY_SET.summary) {
+    summaryResult = AGENT_CATEGORY_SET.summary(memo);
+  }
+  let obj = { categorySet: AGENT_CATEGORY_SET, categories: mapped1, busyMs: reduced, summary: summaryResult };
   return obj;
 }

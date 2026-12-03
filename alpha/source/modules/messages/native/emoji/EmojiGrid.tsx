@@ -1,18 +1,18 @@
-// Module ID: 9774
-// Function ID: 9775
+// Module ID: 10924
+// Function ID: 10925
 // Name: EmojiGrid
-// Dependencies: [19, 21, 5044, 575, 4994, 1414, 7489, 9759, 9775, 6116, 2]
+// Dependencies: [19, 21, 5154, 575, 5104, 1415, 7535, 10912, 10925, 5671, 2]
 // Exports: EmojiGrid
 
-// Module 9774 (EmojiGrid)
+// Module 10924 (EmojiGrid)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 4994 */;
-import Stack_Stack from "Stack/Stack" /* 6116 */;
-import EmojiDefault from "Emoji" /* 7489 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5104 */;
+import Stack_Stack from "Stack/Stack" /* 5671 */;
+import EmojiDefault from "Emoji" /* 7535 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;
@@ -57,7 +57,7 @@ export function EmojiGrid(numberToShow) {
     num2 = 5;
   }
   let obj = {};
-  const obj2 = doNotDisplayEmojiIds(9759);
+  const obj2 = doNotDisplayEmojiIds(10912);
   const merged = Object.assign(obj2.useSharedMessageEmojiStyles());
   const merged1 = Object.assign(closure_4());
   let emojis;
@@ -71,15 +71,15 @@ export function EmojiGrid(numberToShow) {
   const substr = emojis.slice(0, num + 1);
   const found = substr.filter((id) => !doNotDisplayEmojiIds.includes(id.id));
   const substr1 = found.slice(0, num);
-  const arr4 = obj(9775)(substr1, num2);
-  let Stack = tmp(6116).Stack;
+  const arr4 = obj(10925)(substr1, num2);
+  let Stack = tmp(5671).Stack;
   return <Stack spacing={8} align="center" style={obj.emojiGridContainer}>{arr4.map((arr, index) => {
-    const f127414 = (guildEmoji) => {
+    const f130656 = (guildEmoji) => {
       obj = { guildEmoji };
       return closure_1_3(closure_1_5, obj, guildEmoji.id);
     };
-    obj = { direction: "horizontal", spacing: 32, justify: "center", style: obj.emojiGridRowContainer, children: arr.map(f127414) };
+    obj = { direction: "horizontal", spacing: 32, justify: "center", style: obj.emojiGridRowContainer, children: arr.map(f130656) };
     const Stack = Stack_Stack.Stack;
-    return <Stack key={arg1} direction="horizontal" spacing={32} justify="center" style={obj.emojiGridRowContainer}>{arg0.map(f127414)}</Stack>;
+    return <Stack key={arg1} direction="horizontal" spacing={32} justify="center" style={obj.emojiGridRowContainer}>{arg0.map(f130656)}</Stack>;
   })}</Stack>;
 }

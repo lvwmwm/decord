@@ -1,13 +1,13 @@
-// Module ID: 18491
-// Function ID: 18492
+// Module ID: 13638
+// Function ID: 13639
 // Name: useConjureSharingMode
-// Dependencies: [5, 32, 19, 6935, 1112, 4246, 504, 18492, 18493, 7668, 6936, 2]
+// Dependencies: [5, 32, 19, 5338, 1112, 4356, 504, 13639, 13640, 7718, 5339, 2]
 // Exports: conjureSharingOptions, default
 
-// Module 18491 (useConjureSharingMode)
+// Module 13638 (useConjureSharingMode)
 import intl4 from "intl" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 6935 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5338 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -65,7 +65,7 @@ export default function useConjureSharingMode(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -210,13 +210,13 @@ export function conjureSharingOptions() {
   let intl;
   let intl2;
   let intl3;
-  const obj = { value: "collaborators", label: intl.string(_modDef4246["a/Tlqf"]) };
+  const obj = { value: "collaborators", label: intl.string(_modDef4356["a/Tlqf"]) };
   intl = intl4.intl;
   const items = [obj, , ];
-  const obj2 = { value: "link", label: intl2.string(_modDef4246.e0VakN) };
+  const obj2 = { value: "link", label: intl2.string(_modDef4356.e0VakN) };
   intl2 = intl4.intl;
   items[1] = obj2;
-  const obj3 = { value: "public", label: intl3.string(_modDef4246["98MAcX"]) };
+  const obj3 = { value: "public", label: intl3.string(_modDef4356["98MAcX"]) };
   intl3 = intl4.intl;
   items[2] = obj3;
   return items;

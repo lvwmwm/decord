@@ -1,14 +1,14 @@
-// Module ID: 19479
-// Function ID: 19480
+// Module ID: 20023
+// Function ID: 20024
 // Name: useSelfHasVideo
-// Dependencies: [6934, 502, 2133, 504, 10158, 2]
+// Dependencies: [5348, 502, 2135, 504, 11433, 2]
 // Exports: default
 
-// Module 19479 (useSelfHasVideo)
-import participantHasVideo from "participantHasVideo" /* 10158 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
+// Module 20023 (useSelfHasVideo)
+import participantHasVideo from "participantHasVideo" /* 11433 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5348 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import MediaEngineStore from "MediaEngineStore" /* 2135 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

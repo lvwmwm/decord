@@ -1,8 +1,8 @@
-// Module ID: 12142
-// Function ID: 12143
+// Module ID: 11938
+// Function ID: 11939
 // Dependencies: [2]
 
-// Module 12142
+// Module 11938
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/CharacterFallbackAbstractUI-1x.png.js");

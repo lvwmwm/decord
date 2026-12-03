@@ -1,17 +1,17 @@
-// Module ID: 9722
-// Function ID: 9723
+// Module ID: 10876
+// Function ID: 10877
 // Name: ShinyButton
-// Dependencies: [19, 21, 5044, 575, 5643, 1187, 9723, 2]
+// Dependencies: [19, 21, 5154, 575, 5687, 1187, 10877, 2]
 // Exports: default
 
-// Module 9722 (ShinyButton)
+// Module 10876 (ShinyButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
-import BaseTextButton2 from "BaseTextButton" /* 5643 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9723 */;
+import BaseTextButton2 from "BaseTextButton" /* 5687 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10877 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

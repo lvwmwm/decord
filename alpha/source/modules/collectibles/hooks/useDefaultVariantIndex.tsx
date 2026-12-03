@@ -1,11 +1,11 @@
-// Module ID: 11214
-// Function ID: 11215
+// Module ID: 9423
+// Function ID: 9424
 // Name: useDefaultVariantIndex
-// Dependencies: [6330, 504, 6323, 2]
+// Dependencies: [8260, 504, 8255, 2]
 // Exports: useDefaultVariantIndex
 
-// Module 11214 (useDefaultVariantIndex)
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6330 */;
+// Module 9423 (useDefaultVariantIndex)
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8260 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -22,7 +22,7 @@ export function useDefaultVariantIndex(product) {
   let num = 0;
   if (null != product) {
     num = 0;
-    const tmpResult = tmp(6323);
+    const tmpResult = tmp(8255);
     if (tmpResult.getIsVariantProduct(product)) {
       const _Math = Math;
       const variants = product.variants;

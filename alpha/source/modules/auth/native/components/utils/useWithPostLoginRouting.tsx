@@ -1,11 +1,11 @@
-// Module ID: 7320
-// Function ID: 7321
+// Module ID: 7238
+// Function ID: 7239
 // Name: useWithPostLoginRouting
-// Dependencies: [5, 32, 19, 502, 1071, 504, 1112, 7321, 6840, 2]
+// Dependencies: [5, 32, 19, 502, 1071, 504, 1112, 7239, 5820, 2]
 // Exports: default
 
-// Module 7320 (useWithPostLoginRouting)
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6840 */;
+// Module 7238 (useWithPostLoginRouting)
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5820 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -123,7 +123,7 @@ export default function useWithPostLoginRouting(arg0, handleLogin) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -162,7 +162,7 @@ export default function useWithPostLoginRouting(arg0, handleLogin) {
                 closure_0.pop();
               }
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp16) {
             c4 = 3;

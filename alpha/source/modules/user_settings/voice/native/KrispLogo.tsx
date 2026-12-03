@@ -1,16 +1,16 @@
-// Module ID: 10423
-// Function ID: 10424
+// Module ID: 14208
+// Function ID: 14209
 // Name: KrispLogo
-// Dependencies: [19, 17, 1192, 1071, 21, 2189, 1257, 1112, 5723, 504, 5051, 10424, 10425, 5731, 5635, 2]
+// Dependencies: [19, 17, 1192, 1071, 21, 2191, 1257, 1112, 5858, 504, 5161, 14209, 14210, 5866, 5672, 2]
 // Exports: default
 
-// Module 10423 (KrispLogo)
+// Module 14208 (KrispLogo)
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
-import shared from "shared" /* 5051 */;
-import LinkingDefault from "Linking" /* 5723 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
+import shared from "shared" /* 5161 */;
+import LinkingDefault from "Linking" /* 5858 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
@@ -62,21 +62,21 @@ export default function KrispLogo() {
   const stateFromStores = obj.useStateFromStores(items, () => theme.theme);
   const obj2 = shared;
   if (obj2.isThemeLight(stateFromStores)) {
-    tmp4Result = tmp4(10424);
+    tmp4Result = tmp4(14209);
     tmp6 = tmp4;
   } else {
-    tmp4Result = tmp4(10425);
+    tmp4Result = tmp4(14210);
     tmp6 = tmp4;
   }
   const obj3 = { style: closure_12.detailsView, children: items1 };
   const obj4 = { style: closure_12.logo, source: tmp4Result, accessibilityLabel: intl.string(intl4.t.vFiCSx) };
-  const tmp6Result = tmp6(5731);
+  const tmp6Result = tmp6(5866);
   intl = tmp(1112).intl;
   items1 = [authStore(tmp6Result, obj4), ];
   const obj5 = { accessibilityRole: "link", accessibilityLabel: intl2.string(intl4.t.hvVgAZ), onPress: handleKrispLinkPressed, children: authStore(Text, obj6) };
   intl2 = tmp(1112).intl;
   obj6 = { variant: "body-sm/medium", color: "text-link", children: intl3.string(intl4.t.hvVgAZ) };
-  Text = tmp(5635).Text;
+  Text = tmp(5672).Text;
   intl3 = tmp(1112).intl;
   items1[1] = authStore(React3, obj5);
   return unpackModuleId(_false, obj3);

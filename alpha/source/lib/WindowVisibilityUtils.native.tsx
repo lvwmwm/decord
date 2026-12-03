@@ -1,13 +1,13 @@
-// Module ID: 5956
-// Function ID: 5957
+// Module ID: 5475
+// Function ID: 5476
 // Name: WindowVisibilityUtils
-// Dependencies: [2120, 1071, 5953, 2]
+// Dependencies: [2122, 1071, 5472, 2]
 // Exports: default
 
-// Module 5956 (WindowVisibilityUtils)
+// Module 5475 (WindowVisibilityUtils)
 import Constants from "Constants" /* 1071 */;
-import ExternalPipDefault from "ExternalPip" /* 5953 */;
-import AppStateStore from "AppStateStore" /* 2120 */;
+import ExternalPipDefault from "ExternalPip" /* 5472 */;
+import AppStateStore from "AppStateStore" /* 2122 */;
 import size from "module_2" /* 2 */;
 
 const AppStates = Constants.AppStates;

@@ -1,15 +1,15 @@
-// Module ID: 14341
-// Function ID: 14342
+// Module ID: 14399
+// Function ID: 14400
 // Name: DeleteEventAlert
-// Dependencies: [5, 19, 5776, 21, 5044, 504, 8480, 5258, 6053, 1112, 5635, 2]
+// Dependencies: [5, 19, 5782, 21, 5154, 504, 9045, 5581, 5598, 1112, 5672, 2]
 // Exports: default
 
-// Module 14341 (DeleteEventAlert)
+// Module 14399 (DeleteEventAlert)
 import Fragment from "Fragment" /* 21 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5776 */;
-import createStyles from "createStyles" /* 5044 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5782 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -42,7 +42,7 @@ export default function DeleteEventAlert(eventException) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -91,7 +91,7 @@ export default function DeleteEventAlert(eventException) {
             const obj2 = c1(c2[7]);
             obj2.hideActionSheet();
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp15) {
           c2 = 3;

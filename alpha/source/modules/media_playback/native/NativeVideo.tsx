@@ -1,16 +1,16 @@
-// Module ID: 8885
-// Function ID: 8886
+// Module ID: 8845
+// Function ID: 8846
 // Name: NativeVideo
-// Dependencies: [109, 32, 19, 17, 21, 5044, 81, 8886, 5731, 2]
+// Dependencies: [109, 32, 19, 17, 21, 5154, 81, 8846, 5866, 2]
 // Exports: default
 
-// Module 8885 (NativeVideo)
+// Module 8845 (NativeVideo)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_10, dependencyMap, sum;
@@ -48,7 +48,7 @@ export default function NativeVideo(ref) {
   let tmp21;
   let tmp6;
   let type;
-  const f94663 = (item) => {
+  const f95891 = (item) => {
     let tmp;
     let tmp2;
     [tmp, tmp2] = item;
@@ -95,7 +95,7 @@ export default function NativeVideo(ref) {
   }
   const tmp4Result = str(obj.useState(() => {
     let entries;
-    const obj = { id: String(c10), uri: str, headersKey: json, headers: entries.map(f94663) };
+    const obj = { id: String(c10), uri: str, headersKey: json, headers: entries.map(f95891) };
     c10 = c10 + 1;
     const parsed = JSON.parse(json);
     entries = Object.entries(parsed);
@@ -109,7 +109,7 @@ export default function NativeVideo(ref) {
   }
   if (!tmp15) {
     const _JSON2 = JSON;
-    let obj4 = { id: String(sum), uri: str, headersKey: json, headers: entries.map(f94663) };
+    let obj4 = { id: String(sum), uri: str, headersKey: json, headers: entries.map(f95891) };
     const _String = String;
     sum = closure_10 + 1;
     closure_10 = sum;
@@ -358,7 +358,7 @@ export default function NativeVideo(ref) {
   const tmp24 = closure_9;
   const tmp25 = c7;
   const tmp27 = ref1;
-  const tmp29 = ref1(8886);
+  const tmp29 = ref1(8846);
   if (selectedTextTrack != null) {
     type = selectedTextTrack.type;
   }
@@ -369,7 +369,7 @@ export default function NativeVideo(ref) {
     let obj8 = { accessible: false, style: tmp2.content, source: obj9, resizeMode: str2 };
     obj9 = { uri: obj2.poster };
     str2 = "center";
-    const tmp27Result = tmp27(5731);
+    const tmp27Result = tmp27(5866);
     if ("none" !== obj2.posterResizeMode) {
       let str4 = obj2.posterResizeMode;
       if (str4 == null) {

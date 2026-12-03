@@ -1,13 +1,13 @@
-// Module ID: 11122
-// Function ID: 11123
+// Module ID: 8688
+// Function ID: 8689
 // Name: PremiumWishlistItemRecord
-// Dependencies: [2168, 11120, 1071, 2]
+// Dependencies: [2170, 8686, 1071, 2]
 // Exports: isPremiumWishlistItemRecord
 
-// Module 11122 (PremiumWishlistItemRecord)
+// Module 8688 (PremiumWishlistItemRecord)
 import Constants from "Constants" /* 1071 */;
-import SKURecord from "SKURecord" /* 2168 */;
-import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 11120 */;
+import SKURecord from "SKURecord" /* 2170 */;
+import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 8686 */;
 import size from "module_2" /* 2 */;
 
 const SKUProductLines = Constants.SKUProductLines;

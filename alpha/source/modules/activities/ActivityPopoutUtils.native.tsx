@@ -1,10 +1,10 @@
-// Module ID: 5690
-// Function ID: 5691
+// Module ID: 12007
+// Function ID: 12008
 // Name: ActivityPopoutUtils
 // Dependencies: [2]
 // Exports: shouldOpenActivityInPopoutWindow, wrapPreemptiveActivityPopout
 
-// Module 5690 (ActivityPopoutUtils)
+// Module 12007 (ActivityPopoutUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/ActivityPopoutUtils.native.tsx");

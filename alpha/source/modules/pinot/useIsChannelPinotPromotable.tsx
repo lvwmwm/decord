@@ -1,16 +1,16 @@
-// Module ID: 11887
-// Function ID: 11888
+// Module ID: 11534
+// Function ID: 11535
 // Name: useIsChannelPinotPromotable
-// Dependencies: [4897, 4893, 4950, 4915, 1071, 8554, 504, 8552, 2]
+// Dependencies: [5007, 5003, 5060, 5025, 1071, 9118, 504, 9116, 2]
 // Exports: useIsChannelPinotPromotable, usePinotPromotableChannelId
 
-// Module 11887 (useIsChannelPinotPromotable)
+// Module 11534 (useIsChannelPinotPromotable)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 4897 */;
-import PinotEligibility from "PinotEligibility" /* 8552 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import ChannelRecord from "ChannelRecord" /* 5007 */;
+import PinotEligibility from "PinotEligibility" /* 9116 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildRoleStore from "GuildRoleStore" /* 5060 */;
+import GuildStore from "GuildStore" /* 5025 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

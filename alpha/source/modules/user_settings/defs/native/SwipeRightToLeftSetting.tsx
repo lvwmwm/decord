@@ -1,15 +1,15 @@
-// Module ID: 17103
-// Function ID: 17104
+// Module ID: 17328
+// Function ID: 17329
 // Name: SwipeRightToLeftSetting
-// Dependencies: [9556, 1071, 4869, 1196, 1112, 11972, 17104, 2]
+// Dependencies: [8379, 1071, 4979, 1196, 1112, 11619, 17329, 2]
 
-// Module 17103 (SwipeRightToLeftSetting)
+// Module 17328 (SwipeRightToLeftSetting)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import UserSettings from "UserSettings" /* 4979 */;
+import SettingsConstants from "SettingsConstants" /* 8379 */;
+import SettingBuilders from "SettingBuilders" /* 11619 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

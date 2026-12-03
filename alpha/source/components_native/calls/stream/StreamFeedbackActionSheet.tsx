@@ -1,21 +1,21 @@
-// Module ID: 19742
-// Function ID: 19743
+// Module ID: 20289
+// Function ID: 20290
 // Name: StreamFeedbackActionSheet
-// Dependencies: [19, 502, 1071, 12177, 21, 8401, 504, 1112, 3144, 12180, 19743, 1257, 19625, 19744, 5258, 19745, 2121, 5725, 2]
+// Dependencies: [19, 502, 1071, 11789, 21, 9260, 504, 1112, 3224, 11792, 20290, 1257, 20169, 20291, 5581, 20292, 2123, 5860, 2]
 // Exports: default
 
-// Module 19742 (StreamFeedbackActionSheet)
+// Module 20289 (StreamFeedbackActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import Constants2 from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ToastUtils from "ToastUtils" /* 5725 */;
-import FeedbackUtils from "FeedbackUtils" /* 12180 */;
-import trackStreamProblemDefault from "trackStreamProblem" /* 19625 */;
-import shouldShowLogUploadForCategory from "shouldShowLogUploadForCategory" /* 19744 */;
+import asyncRequire from "asyncRequire" /* 2123 */;
+import ToastUtils from "ToastUtils" /* 5860 */;
+import FeedbackUtils from "FeedbackUtils" /* 11792 */;
+import trackStreamProblemDefault from "trackStreamProblem" /* 20169 */;
+import shouldShowLogUploadForCategory from "shouldShowLogUploadForCategory" /* 20291 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import Constants from "Constants" /* 12177 */;
+import Constants from "Constants" /* 11789 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -44,7 +44,7 @@ export default function StreamFeedbackActionSheet(stream) {
   dependencyMap = undefined;
   const tmp = stream;
   const tmp2 = dependencyMap;
-  let obj = stream(8401);
+  let obj = stream(9260);
   dependencyMap = obj.useGetStreamApplication(stream);
   let obj2 = stream(504);
   const items = [AuthenticationStore];
@@ -58,7 +58,7 @@ export default function StreamFeedbackActionSheet(stream) {
   let obj3 = { value: stateFromStores ? tmp7.STREAMING : tmp7.STREAM_WATCHING, label: string(TVTIT1), problemsHeader: intl5.string(tmp(1112).t["6Y1t5P"]), problemOptions: tmpResult.getStreamFeedbackOptions({ isStreamer: stateFromStores }), freeformConfig: obj4 };
   const intl4 = tmp(1112).intl;
   string = intl4.string;
-  let tmp9 = analyticsData(3144);
+  let tmp9 = analyticsData(3224);
   if (stateFromStores) {
     TVTIT1 = tmp9["0ZBLiZ"];
     tmp10 = tmp8;
@@ -67,14 +67,14 @@ export default function StreamFeedbackActionSheet(stream) {
     tmp10 = tmp8;
   }
   intl5 = tmp(1112).intl;
-  tmpResult = tmp(12180);
+  tmpResult = tmp(11792);
   obj4 = { value: constants2.FREEFORM, label: intl6.string(tmp(1112).t.emlT91) };
   intl6 = tmp(1112).intl;
   let obj5 = {
     headerLabel: stringResult,
     showHeaderCloseButton: true,
     ratingBody: stringResult2,
-    categoriesHeader: intl7.string(tmp10(3144).tq8598),
+    categoriesHeader: intl7.string(tmp10(3224).tq8598),
     optionsTree: items1,
     trackOpen() {
       let id;
@@ -139,8 +139,8 @@ export default function StreamFeedbackActionSheet(stream) {
           if (obj3.shouldShowLogUploadForCategory(rating, category, reason)) {
             const obj7 = { mediaSessionId: null, rtcConnectionId: null };
             ({ media_session_id: obj6.mediaSessionId, rtc_connection_id: obj6.rtcConnectionId } = tmp9);
-            const tmp22Result = tmp22(5258);
-            tmp22Result.openLazy(asyncRequire(19745, dependencyMap.paths), "UploadLogs", obj7);
+            const tmp22Result = tmp22(5581);
+            tmp22Result.openLazy(asyncRequire(20292, dependencyMap.paths), "UploadLogs", obj7);
           }
         }
         const obj4 = ToastUtils;
@@ -148,7 +148,7 @@ export default function StreamFeedbackActionSheet(stream) {
       }
     }
   };
-  const tmp10Result = tmp10(19743);
+  const tmp10Result = tmp10(20290);
   const tmp11 = jsx;
   if (stateFromStores) {
     stringResult2 = stringResult1;

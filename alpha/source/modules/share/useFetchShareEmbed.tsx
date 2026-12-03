@@ -1,10 +1,10 @@
-// Module ID: 15315
-// Function ID: 15316
+// Module ID: 15069
+// Function ID: 15070
 // Name: useFetchShareEmbed
-// Dependencies: [5, 32, 19, 1381, 12543, 1264, 2]
+// Dependencies: [5, 32, 19, 1381, 12283, 1264, 2]
 // Exports: default
 
-// Module 15315 (useFetchShareEmbed)
+// Module 15069 (useFetchShareEmbed)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -39,7 +39,7 @@ export default function useFetchShareEmbed(arg0) {
       let current;
       obj = _asyncToGenerator(async (arg0, value) => {
         let closure_2;
-        const f143357 = () => {
+        const f146079 = () => {
           c3(true);
           if (ref.current === batchUpdates) {
             closure_2(false);
@@ -57,7 +57,7 @@ export default function useFetchShareEmbed(arg0) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             let c3;
@@ -96,7 +96,7 @@ export default function useFetchShareEmbed(arg0) {
               } else if (1 === c4) {
                 c3 = 0;
                 const obj7 = current(closure_2_2[5]);
-                batchUpdates = obj7.batchUpdates(f143357);
+                batchUpdates = obj7.batchUpdates(f146079);
                 throw tmp55;
               } else {
                 if (2 === c4) {
@@ -110,7 +110,7 @@ export default function useFetchShareEmbed(arg0) {
                 } else if (arg0 === 2) {
                   c3 = 0;
                   const obj5 = current(closure_2_2[5]);
-                  obj5.batchUpdates(f143357);
+                  obj5.batchUpdates(f146079);
                   c5 = 3;
                   const obj10 = { value, done: true };
                   return obj10;
@@ -120,14 +120,14 @@ export default function useFetchShareEmbed(arg0) {
                   if (batchUpdates !== c0) {
                     c3 = 0;
                     const obj4 = current(closure_2_2[5]);
-                    obj4.batchUpdates(f143357);
+                    obj4.batchUpdates(f146079);
                     c5 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   } else if (0 === tmp.embeds.length) {
                     tmp(undefined);
                     c3 = 0;
                     const obj2 = current(closure_2_2[5]);
-                    batchUpdates = obj2.batchUpdates(f143357);
+                    batchUpdates = obj2.batchUpdates(f146079);
                     c5 = 3;
                     const obj11 = { value: undefined, done: true };
                     return obj11;
@@ -141,10 +141,10 @@ export default function useFetchShareEmbed(arg0) {
                 c3 = 0;
                 batchUpdates = current(closure_2_2[5]).batchUpdates;
                 const tmp38 = current(closure_2_2[5]);
-                batchUpdates(f143357);
+                batchUpdates(f146079);
               }
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } catch (tmp55) {
               if (0 === c3) {
                 c5 = 3;

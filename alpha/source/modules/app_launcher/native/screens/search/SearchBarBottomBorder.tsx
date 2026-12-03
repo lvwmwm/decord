@@ -1,17 +1,17 @@
-// Module ID: 13068
-// Function ID: 13069
+// Module ID: 12812
+// Function ID: 12813
 // Name: SearchBarBottomBorder
-// Dependencies: [19, 21, 5044, 575, 1655, 5645, 5646, 2]
+// Dependencies: [19, 21, 5154, 575, 1657, 5683, 5689, 2]
 // Exports: usePinnedSearchBarBottomBorder
 
-// Module 13068 (SearchBarBottomBorder)
+// Module 12812 (SearchBarBottomBorder)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import spring_spring from "spring/spring" /* 5645 */;
-import springPresets from "springPresets" /* 5646 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import spring_spring from "spring/spring" /* 5683 */;
+import springPresets from "springPresets" /* 5689 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -35,7 +35,7 @@ export function usePinnedSearchBarBottomBorder(arg0) {
     triggerScrollHeight = 1;
   }
   let tmp = closure_5();
-  let obj = _mod1655;
+  let obj = _mod1657;
   const sharedValue = obj.useSharedValue(0);
   const items = [key, sharedValue];
   const effect = react.useEffect(() => {
@@ -46,8 +46,8 @@ export function usePinnedSearchBarBottomBorder(arg0) {
     const result = sharedValue.set(offset.offset);
   }, items1);
   const items2 = [closure_6, , , , ];
-  const useAnimatedStyle = _mod1655.useAnimatedStyle;
-  _mod1655;
+  const useAnimatedStyle = _mod1657.useAnimatedStyle;
+  _mod1657;
   items2[1] = spring_spring.withSpring;
   items2[2] = sharedValue;
   items2[3] = triggerScrollHeight;

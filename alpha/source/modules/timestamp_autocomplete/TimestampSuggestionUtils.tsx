@@ -1,88 +1,62 @@
-// Module ID: 10874
-// Function ID: 10875
+// Module ID: 11023
+// Function ID: 11024
 // Name: TimestampSuggestionUtils
-// Dependencies: [32, 2190, 2170, 10875, 1112, 2]
+// Dependencies: [32, 2192, 2172, 11024, 1112, 11025, 2]
 // Exports: preloadTimestampParser, queryTimestampSuggestions
 
-// Module 10874 (TimestampSuggestionUtils)
+// Module 11023 (TimestampSuggestionUtils)
 import intl6 from "intl" /* 1112 */;
-import _modDef2170 from "module_2170" /* 2170 */;
-import en2 from "en" /* 10875 */;
+import _modDef2172 from "module_2172" /* 2172 */;
+import TimeParsingUtils from "TimeParsingUtils" /* 11024 */;
+import en from "en" /* 11025 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
+import LocaleStore from "LocaleStore" /* 2192 */;
 import size from "module_2" /* 2 */;
 
-let items = ["h:mm:ssa", "h:mm:ss a", "H:mm:ss", "h:mma", "h:mm a", "H:mm", "HHmm", "ha", "h a", "H", "LT", "LTS"];
-let items1 = [_modDef2170.ISO_8601];
-const items2 = [...items];
+let items = [_modDef2172.ISO_8601];
+let items1 = ["YYYYMMDD", "YYYY-MM-DD", "LL", "L", "MMMM Do YYYY", "MMMM Do YY", "MMMM Do, YYYY", "MMMM Do, YY", "MMMM D YYYY", "MMMM D YY", "MMMM D, YYYY", "MMMM D, YY", "MMMM Do YYYY", "MMMM Do YY", "MMMM Do, YYYY", "MMMM Do, YY", "MMM D YYYY", "MMM D YY", "MMM D, YYYY", "MMM D, YY", "MMM Do YYYY", "MMM Do YY", "MMM Do, YYYY", "MMM Do, YY", "MMMM D", "MMMM Do", "MMM D", "MMM Do", "D MMMM", "Do MMMM", "D MMM", "Do MMM", "dddd", "ddd"];
+const items2 = [
+  ...items1.flatMap((item) => {
+    let closure_0 = item;
+    const TIME_FORMATS = TimeParsingUtils.TIME_FORMATS;
+    return TIME_FORMATS.map((item) => "" + closure_0 + " " + item);
+  }),
+  ...TimeParsingUtils.TIME_FORMATS
+];
 const set = new Set(items2);
-HermesBuiltin.arraySpread(items1, set, 1);
+HermesBuiltin.arraySpread(items, set, 1);
 let result = size.fileFinishedImporting("modules/timestamp_autocomplete/TimestampSuggestionUtils.tsx");
 
 export function preloadTimestampParser() {
-  en2;
+  en;
 }
 export function queryTimestampSuggestions(arg0, cloneResult1) {
   let adjustedTimestamp;
   let intl;
   let invalidResult;
-  let obj11;
-  let obj13;
-  let obj15;
-  let obj17;
-  let obj19;
-  let obj21;
-  let obj23;
-  let obj9;
-  let str20;
-  let tmp19;
+  let obj10;
+  let obj12;
+  let obj14;
+  let obj16;
+  let obj18;
+  let obj20;
+  let obj22;
+  let obj24;
+  let str15;
+  let tmp17;
   let unadjustedDescription;
   let obj = cloneResult1;
   if (cloneResult1 === undefined) {
-    obj = _modDef2170();
+    obj = _modDef2172();
   }
-  let tmp4 = null;
+  let chronoForLocale = null;
   if ("" !== arg0) {
-    let en;
-    const tmp7 = en2;
-    const locale = LocaleStore.locale;
-    if ("en-US" === locale) {
-      en = tmp7.en;
-    } else if ("en-GB" === locale) {
-      en = tmp7.en.GB;
-    } else if ("de" === locale) {
-      en = tmp7.de;
-    } else if ("fr" === locale) {
-      en = tmp7.fr;
-    } else if ("ja" === locale) {
-      en = tmp7.ja;
-    } else if ("nl" === locale) {
-      en = tmp7.nl;
-    } else if ("ru" === locale) {
-      en = tmp7.ru;
-    } else if ("it" === locale) {
-      en = tmp7.it;
-    } else if ("uk" === locale) {
-      en = tmp7.uk;
-    } else if ("zh-CN" === locale) {
-      en = tmp7.zh.hans;
-    } else if ("zh-TW" === locale) {
-      en = tmp7.zh.hant;
-    } else if (locale.startsWith("sv-")) {
-      en = tmp7.sv;
-    } else if (locale.startsWith("pt-")) {
-      en = tmp7.pt;
-    } else {
-      en = null;
-      if (locale.startsWith("es-")) {
-        en = tmp7.es;
-      }
-    }
-    tmp4 = en;
+    const obj2 = TimeParsingUtils;
+    chronoForLocale = obj2.getChronoForLocale(LocaleStore.locale);
   }
   let parsed;
-  if (tmp4 != null) {
-    parsed = tmp4.parse(arg0, obj.toDate());
+  if (chronoForLocale != null) {
+    parsed = chronoForLocale.parse(arg0, obj.toDate());
   }
   if (parsed == null) {
     items = [undefined];
@@ -93,61 +67,61 @@ export function queryTimestampSuggestions(arg0, cloneResult1) {
   if (first != null) {
     start1 = first.start;
   }
-  let tmp13 = null != start1;
-  if (tmp13) {
+  let tmp11 = null != start1;
+  if (tmp11) {
     let end;
     if (first != null) {
       end = first.end;
     }
-    tmp13 = null == end;
+    tmp11 = null == end;
   }
-  if (tmp13) {
-    tmp13 = first.text === arg0;
+  if (tmp11) {
+    tmp11 = first.text === arg0;
   }
-  const obj2 = _modDef2170;
-  if (tmp13) {
+  const obj3 = _modDef2172;
+  if (tmp11) {
     const start = first.start;
-    invalidResult = obj2(start.date());
-    tmp19 = tmp15;
+    invalidResult = obj3(start.date());
+    tmp17 = tmp13;
   } else if ("" === arg0) {
-    invalidResult = obj2.invalid();
-    tmp19 = tmp15;
+    invalidResult = obj3.invalid();
+    tmp17 = tmp13;
   } else {
-    invalidResult = obj2(arg0, items1, true);
-    tmp19 = tmp15;
+    invalidResult = obj3(arg0, items, true);
+    tmp17 = tmp13;
   }
-  let str6 = invalidResult.creationData().format;
+  let str = invalidResult.creationData().format;
   let cloneResult = invalidResult;
-  const tmp21 = "" !== arg0 || invalidResult.isValid();
-  if (!tmp21) {
+  const tmp19 = "" !== arg0 || invalidResult.isValid();
+  if (!tmp19) {
     cloneResult = obj.clone();
-    str6 = "YYYYMMDDHHmmss";
+    str = "YYYYMMDDHHmmss";
   }
-  items1 = [];
+  const items1 = [];
   if (cloneResult.isValid()) {
-    if (tmp13) {
+    if (tmp11) {
       let isCertainResult;
       let hasItem;
       let isCertainResult2;
       let isCertainResult3;
-      let obj6;
-      let obj5 = cloneResult;
-      if (tmp13) {
+      let obj7;
+      let obj6 = cloneResult;
+      if (tmp11) {
         const start2 = first.start;
-        obj5 = cloneResult;
+        obj6 = cloneResult;
         if (!start2.isCertain("hour")) {
           const _Math = Math;
           const result = Math.round(cloneResult.valueOf() / 900000) * 900000;
-          obj5 = tmp19(2170)(result);
+          obj6 = tmp17(2172)(result);
         }
       }
-      if (tmp13) {
+      if (tmp11) {
         const start3 = first.start;
         isCertainResult = start3.isCertain("weekday");
-      } else if (str6 != null) {
-        isCertainResult = str6.includes("d");
+      } else if (str != null) {
+        isCertainResult = str.includes("d");
       }
-      if (tmp13) {
+      if (tmp11) {
         const start4 = first.start;
         let isCertainResult1 = start4.isCertain("day");
         if (!isCertainResult1) {
@@ -159,112 +133,112 @@ export function queryTimestampSuggestions(arg0, cloneResult1) {
           isCertainResult1 = start6.isCertain("year");
         }
         hasItem = isCertainResult1;
-      } else if (str6 != null) {
-        hasItem = str6.includes("D");
+      } else if (str != null) {
+        hasItem = str.includes("D");
       }
-      if (tmp13) {
+      if (tmp11) {
         const start7 = first.start;
         isCertainResult2 = start7.isCertain("year");
-      } else if (str6 != null) {
-        isCertainResult2 = str6.includes("Y");
+      } else if (str != null) {
+        isCertainResult2 = str.includes("Y");
       }
-      if (tmp13) {
+      if (tmp11) {
         const start8 = first.start;
         isCertainResult3 = start8.isCertain("second");
-      } else if (str6 != null) {
-        isCertainResult3 = str6.includes("s");
+      } else if (str != null) {
+        isCertainResult3 = str.includes("s");
       }
-      const str18 = obj5.unix();
-      const str1 = str18.toString();
-      let str19 = "s";
+      const str13 = obj6.unix();
+      const str1 = str13.toString();
+      let str14 = "s";
       if (isCertainResult3) {
-        str19 = "S";
+        str14 = "S";
       }
       if (!hasItem) {
-        let obj7;
+        let obj8;
         if (!isCertainResult) {
-          const obj3 = { timestamp: str1, format: str20 };
-          str20 = "t";
+          const obj4 = { timestamp: str1, format: str15 };
+          str15 = "t";
           const push = items1.push;
           if (isCertainResult3) {
-            str20 = "T";
+            str15 = "T";
           }
-          const obj4 = { mention: obj3, description: intl.string(intl6.t.yHv4oJ) };
+          const obj5 = { mention: obj4, description: intl.string(intl6.t.yHv4oJ) };
           intl = intl6.intl;
-          push(obj4);
+          push(obj5);
           items1.push({});
-          obj6 = { periodType: "day", previousName: intl6.t.ZdDLO0, currentName: intl6.t.mbs4NX, nextName: intl6.t["EqnX/z"] };
+          obj7 = { periodType: "day", previousName: intl6.t.ZdDLO0, currentName: intl6.t.mbs4NX, nextName: intl6.t["EqnX/z"] };
         }
-        if (null == obj6) {
-          obj7 = {};
+        if (null == obj7) {
+          obj8 = {};
         } else {
           let stringResult2;
           let stringResult1;
           cloneResult1 = obj.clone();
-          cloneResult1.subtract(1, obj6.periodType);
-          const cloneResult2 = obj5.clone();
-          cloneResult2.add(1, obj6.periodType);
-          if (obj5.isSame(obj, obj6.periodType)) {
+          cloneResult1.subtract(1, obj7.periodType);
+          const cloneResult2 = obj6.clone();
+          cloneResult2.add(1, obj7.periodType);
+          if (obj6.isSame(obj, obj7.periodType)) {
             const intl4 = intl6.intl;
-            const stringResult = intl4.string(obj6.currentName);
+            const stringResult = intl4.string(obj7.currentName);
             stringResult2 = stringResult;
-            const tmp38 = require;
-            if (obj5.isSameOrBefore(obj)) {
-              const intl5 = tmp38(1112).intl;
-              stringResult1 = intl5.string(obj6.nextName);
+            const tmp36 = require;
+            if (obj6.isSameOrBefore(obj)) {
+              const intl5 = tmp36(1112).intl;
+              stringResult1 = intl5.string(obj7.nextName);
               stringResult2 = stringResult;
             }
-          } else if (obj5.isSame(cloneResult1, obj6.periodType)) {
+          } else if (obj6.isSame(cloneResult1, obj7.periodType)) {
             const intl2 = intl6.intl;
-            stringResult2 = intl2.string(obj6.previousName);
+            stringResult2 = intl2.string(obj7.previousName);
             const intl3 = intl6.intl;
-            stringResult1 = intl3.string(obj6.currentName);
+            stringResult1 = intl3.string(obj7.currentName);
           }
-          let str31;
+          let str17;
           if (null != stringResult1) {
-            const str21 = cloneResult2.unix();
-            str31 = str21.toString();
+            const str16 = cloneResult2.unix();
+            str17 = str16.toString();
           }
-          obj7 = { adjustedTimestamp: str31, adjustedDescription: stringResult1, unadjustedDescription: stringResult2 };
+          obj8 = { adjustedTimestamp: str17, adjustedDescription: stringResult1, unadjustedDescription: stringResult2 };
         }
-        ({ adjustedTimestamp, unadjustedDescription } = obj7);
+        ({ adjustedTimestamp, unadjustedDescription } = obj8);
         if (null != adjustedTimestamp) {
-          const obj8 = { mention: obj9, description: tmp41 };
-          obj9 = { timestamp: adjustedTimestamp, format: str19 };
-          items1.push(obj8);
-          const obj10 = { mention: obj11 };
-          obj11 = { timestamp: adjustedTimestamp, format: "f" };
-          items1.push(obj10);
-          const obj12 = { mention: obj13 };
-          obj13 = { timestamp: adjustedTimestamp, format: "F" };
-          items1.push(obj12);
-          const obj14 = { mention: obj15 };
-          obj15 = { timestamp: adjustedTimestamp, format: "R" };
-          items1.push(obj14);
+          const obj9 = { mention: obj10, description: tmp39 };
+          obj10 = { timestamp: adjustedTimestamp, format: str14 };
+          items1.push(obj9);
+          const obj11 = { mention: obj12 };
+          obj12 = { timestamp: adjustedTimestamp, format: "f" };
+          items1.push(obj11);
+          const obj13 = { mention: obj14 };
+          obj14 = { timestamp: adjustedTimestamp, format: "F" };
+          items1.push(obj13);
+          const obj15 = { mention: obj16 };
+          obj16 = { timestamp: adjustedTimestamp, format: "R" };
+          items1.push(obj15);
           items1.push({});
         }
-        const obj16 = { mention: obj17, description: unadjustedDescription };
-        obj17 = { timestamp: str1, format: str19 };
-        items1.push(obj16);
-        const obj18 = { mention: obj19 };
-        obj19 = { timestamp: str1, format: "f" };
-        items1.push(obj18);
-        const obj20 = { mention: obj21 };
-        obj21 = { timestamp: str1, format: "F" };
-        items1.push(obj20);
-        const obj22 = { mention: obj23 };
-        obj23 = { timestamp: str1, format: "R" };
-        items1.push(obj22);
+        const obj17 = { mention: obj18, description: unadjustedDescription };
+        obj18 = { timestamp: str1, format: str14 };
+        items1.push(obj17);
+        const obj19 = { mention: obj20 };
+        obj20 = { timestamp: str1, format: "f" };
+        items1.push(obj19);
+        const obj21 = { mention: obj22 };
+        obj22 = { timestamp: str1, format: "F" };
+        items1.push(obj21);
+        const obj23 = { mention: obj24 };
+        obj24 = { timestamp: str1, format: "R" };
+        items1.push(obj23);
       }
       if (isCertainResult) {
         if (!hasItem) {
-          obj6 = { periodType: "week", previousName: intl6.t["4uTwgO"], currentName: intl6.t["6YiNaP"], nextName: intl6.t.HE4jqH };
-          const obj24 = { periodType: "week", previousName: intl6.t["4uTwgO"], currentName: intl6.t["6YiNaP"], nextName: intl6.t.HE4jqH };
+          obj7 = { periodType: "week", previousName: intl6.t["4uTwgO"], currentName: intl6.t["6YiNaP"], nextName: intl6.t.HE4jqH };
+          const obj25 = { periodType: "week", previousName: intl6.t["4uTwgO"], currentName: intl6.t["6YiNaP"], nextName: intl6.t.HE4jqH };
         }
       }
       if (!isCertainResult2) {
-        obj6 = { periodType: "year", previousName: intl6.t.R7VMEE, currentName: intl6.t["U8lK/J"], nextName: intl6.t.OppVVE };
-        const obj25 = { periodType: "year", previousName: intl6.t.R7VMEE, currentName: intl6.t["U8lK/J"], nextName: intl6.t.OppVVE };
+        obj7 = { periodType: "year", previousName: intl6.t.R7VMEE, currentName: intl6.t["U8lK/J"], nextName: intl6.t.OppVVE };
+        const obj26 = { periodType: "year", previousName: intl6.t.R7VMEE, currentName: intl6.t["U8lK/J"], nextName: intl6.t.OppVVE };
       }
     }
   }

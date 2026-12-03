@@ -1,15 +1,15 @@
-// Module ID: 17496
-// Function ID: 17497
+// Module ID: 17720
+// Function ID: 17721
 // Name: CollectiblesShopSetting
-// Dependencies: [1071, 11972, 1112, 13111, 17497, 6311, 6381, 2]
+// Dependencies: [1071, 11619, 1112, 12856, 17721, 8243, 7596, 2]
 
-// Module 17496 (CollectiblesShopSetting)
+// Module 17720 (CollectiblesShopSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
-import ShopIcon from "ShopIcon" /* 13111 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8243 */;
+import ShopIcon from "ShopIcon" /* 12856 */;
+import SettingBuilders from "SettingBuilders" /* 11619 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

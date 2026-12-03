@@ -1,12 +1,12 @@
-// Module ID: 12899
-// Function ID: 12900
+// Module ID: 12635
+// Function ID: 12636
 // Name: CheckpointRankTag
-// Dependencies: [19, 21, 12900, 2]
+// Dependencies: [19, 21, 12636, 2]
 // Exports: default
 
-// Module 12899 (CheckpointRankTag)
+// Module 12635 (CheckpointRankTag)
 import Fragment from "Fragment" /* 21 */;
-import CheckpointTagDefault from "CheckpointTag" /* 12900 */;
+import CheckpointTagDefault from "CheckpointTag" /* 12636 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

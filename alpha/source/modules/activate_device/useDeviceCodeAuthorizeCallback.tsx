@@ -1,14 +1,14 @@
-// Module ID: 15294
-// Function ID: 15295
+// Module ID: 15046
+// Function ID: 15047
 // Name: useDeviceCodeAuthorizeCallback
-// Dependencies: [5, 19, 15293, 7533, 7766, 38, 6371, 7739, 2]
+// Dependencies: [5, 19, 15045, 7592, 7833, 38, 7593, 7807, 2]
 // Exports: useDeviceCodeAuthorizeCallback
 
-// Module 15294 (useDeviceCodeAuthorizeCallback)
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7533 */;
-import oauth2_actions from "oauth2/actions" /* 7739 */;
-import TwoWayLinkType from "TwoWayLinkType" /* 7766 */;
-import ActivateDeviceUtils from "ActivateDeviceUtils" /* 15293 */;
+// Module 15046 (useDeviceCodeAuthorizeCallback)
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7592 */;
+import oauth2_actions from "oauth2/actions" /* 7807 */;
+import TwoWayLinkType from "TwoWayLinkType" /* 7833 */;
+import ActivateDeviceUtils from "ActivateDeviceUtils" /* 15045 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -33,7 +33,7 @@ let obj = function _createTwoWayLink() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -193,7 +193,7 @@ let obj = function _createTwoWayLink() {
             } else {
               c8 = 0;
               c10 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else if (arg0 === 1) {
             c10 = 3;
@@ -244,7 +244,7 @@ obj = function _silentlyFinishTwoWayLinkError() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c6;
@@ -281,7 +281,7 @@ obj = function _silentlyFinishTwoWayLinkError() {
             c6 = 0;
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp10) {
         let closure_5 = tmp10;
@@ -316,7 +316,7 @@ export function useDeviceCodeAuthorizeCallback(callback, callback2, callback1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -413,7 +413,7 @@ export function useDeviceCodeAuthorizeCallback(callback, callback2, callback1) {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp31) {
         let closure_4 = tmp31;

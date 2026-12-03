@@ -1,24 +1,24 @@
-// Module ID: 2140
-// Function ID: 2141
+// Module ID: 2142
+// Function ID: 2143
 // Name: ClipsStore
-// Dependencies: [32, 5, 2141, 502, 8132, 1071, 5944, 15492, 4855, 15493, 1406, 15494, 15496, 15497, 504, 572, 2]
+// Dependencies: [32, 5, 2143, 502, 6481, 1071, 5461, 15695, 4965, 15696, 1406, 15697, 15699, 15700, 504, 572, 2]
 
-// Module 2140 (ClipsStore)
+// Module 2142 (ClipsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
-import DiscordNativeDefault from "DiscordNative" /* 4855 */;
-import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 15492 */;
-import clipPOVOverlap from "clipPOVOverlap" /* 15494 */;
-import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 15496 */;
-import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 15497 */;
+import DiscordNativeDefault from "DiscordNative" /* 4965 */;
+import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 15695 */;
+import clipPOVOverlap from "clipPOVOverlap" /* 15697 */;
+import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 15699 */;
+import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 15700 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RunningGameStore from "RunningGameStore" /* 2141 */;
+import RunningGameStore from "RunningGameStore" /* 2143 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ClipsConstants from "ClipsConstants" /* 8132 */;
+import ClipsConstants from "ClipsConstants" /* 6481 */;
 import Constants from "Constants" /* 1071 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5944 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5461 */;
 import size from "module_2" /* 2 */;
 
 let _null, c4, c5, closure_2, revision;
@@ -49,7 +49,7 @@ let obj = function _migrateDefaultStorage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -119,7 +119,7 @@ let obj = function _migrateDefaultStorage() {
           closure_129_54.emitChange();
         }
         c5 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp33) {
         closure_2 = tmp33;
         if (0 === c3) {
@@ -928,8 +928,8 @@ let obj3 = {
   },
   CLIPS_SAVE_CLIP_NO_OP: function handleSaveClipNoOp(reason) {
     reason = reason.reason;
-    const tmp = reason !== map1.BUFFER_WARMING_UP && reason !== map1.BRIDGE_SHUTDOWN;
-    if (!tmp) {
+    const tmp2 = reason !== map1.BUFFER_WARMING_UP && reason !== map1.BRIDGE_SHUTDOWN && reason !== map1.INSUFFICIENT_DISK_SPACE;
+    if (!tmp2) {
       const _Math = Math;
       closure_24 = Math.max(closure_24 - 1, 0);
     }

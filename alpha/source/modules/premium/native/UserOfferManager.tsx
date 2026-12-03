@@ -1,16 +1,16 @@
-// Module ID: 19912
-// Function ID: 19913
+// Module ID: 20460
+// Function ID: 20461
 // Name: UserOfferManager
-// Dependencies: [1388, 9140, 1082, 7476, 9268, 2110, 9316, 2]
+// Dependencies: [1388, 5965, 1082, 7522, 1380, 2112, 8516, 2]
 
-// Module 19912 (UserOfferManager)
+// Module 20460 (UserOfferManager)
 import Constants from "Constants" /* 1082 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
-import ACOMExperiments from "ACOMExperiments" /* 9268 */;
-import UserOfferActionCreators from "UserOfferActionCreators" /* 9316 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2112 */;
+import UserOfferActionCreators from "UserOfferActionCreators" /* 8516 */;
 import UserStore from "UserStore" /* 1388 */;
-import UserOfferStore from "UserOfferStore" /* 9140 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import UserOfferStore from "UserOfferStore" /* 5965 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;
@@ -29,8 +29,8 @@ class UserOfferManager extends AutomaticLifecycleManager {
     applyArgumentsResult.handlePostConnectionOpen = function handlePostConnectionOpen() {
       let tmp4;
       currentUser = currentUser.getCurrentUser();
-      const NitroACOMSubscriptionExperiment = ACOMExperiments.NitroACOMSubscriptionExperiment;
-      if (NitroACOMSubscriptionExperiment.getConfig({ location: "UserOfferManager.handlePostConnectionOpen" }).enabled) {
+      const obj = PlatformUtils;
+      if (obj.isIOS()) {
         tmp4 = { offerId: "t", paymentGatewayOverride: constants.APPLE_ADVANCED_COMMERCE };
       }
       let isPremiumResult = null == currentUser || !currentUser.verified;

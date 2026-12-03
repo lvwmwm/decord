@@ -1,16 +1,16 @@
-// Module ID: 8538
-// Function ID: 8539
+// Module ID: 9102
+// Function ID: 9103
 // Name: useGuildEmbeddedApplications
-// Dependencies: [5, 19, 2166, 1071, 504, 1088, 1256, 6972, 2]
+// Dependencies: [5, 19, 2168, 1071, 504, 1088, 1256, 7570, 2]
 // Exports: useGuildEmbeddedApplications
 
-// Module 8538 (useGuildEmbeddedApplications)
+// Module 9102 (useGuildEmbeddedApplications)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 6972 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7570 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
@@ -61,7 +61,7 @@ let closure_3 = _asyncToGenerator(async (arg0, value, arg2) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -90,7 +90,7 @@ let closure_3 = _asyncToGenerator(async (arg0, value, arg2) => {
         return obj;
       }
       c3 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     } catch (tmp10) {
       c3 = 3;
       throw tmp10;

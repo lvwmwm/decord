@@ -1,16 +1,16 @@
-// Module ID: 9557
-// Function ID: 9558
+// Module ID: 11300
+// Function ID: 11301
 // Name: DoubleTapEmojiUpdatedToast
-// Dependencies: [5045, 1391, 1414, 5274, 5053, 1112, 5726, 2]
+// Dependencies: [5155, 1391, 1415, 5655, 5163, 1112, 5861, 2]
 // Exports: getToastEmojiEntity, showDoubleTapEmojiUpdatedToast
 
-// Module 9557 (DoubleTapEmojiUpdatedToast)
+// Module 11300 (DoubleTapEmojiUpdatedToast)
 import intl3 from "intl" /* 1112 */;
 import EmojiConstants from "EmojiConstants" /* 1391 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5274 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5655 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 import size from "module_2" /* 2 */;
 
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;
@@ -49,7 +49,7 @@ export function showDoubleTapEmojiUpdatedToast(emoji) {
   emoji = emoji.emoji;
   const obj = useIsScreenReaderEnabled;
   if (obj.getIsScreenReaderEnabled()) {
-    const AccessibilityAnnouncer = tmp(5053).AccessibilityAnnouncer;
+    const AccessibilityAnnouncer = tmp(5163).AccessibilityAnnouncer;
     const announce = AccessibilityAnnouncer.announce;
     const intl2 = tmp(1112).intl;
     const obj2 = { emojiName: emoji.name };
@@ -64,7 +64,7 @@ export function showDoubleTapEmojiUpdatedToast(emoji) {
       const useReducedMotion = AccessibilityStore.useReducedMotion;
       const obj5 = { id: emoji.id, animated, size: EMOJI_URL_BASE_SIZE };
       animated = !useReducedMotion;
-      const getEmojiURL = tmp3(1414).getEmojiURL;
+      const getEmojiURL = tmp3(1415).getEmojiURL;
       AvatarUtilsDefault;
       if (!useReducedMotion) {
         animated = emoji.animated;

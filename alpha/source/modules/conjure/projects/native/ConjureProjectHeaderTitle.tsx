@@ -1,20 +1,20 @@
-// Module ID: 18628
-// Function ID: 18629
+// Module ID: 19164
+// Function ID: 19165
 // Name: ConjureProjectHeaderTitle
-// Dependencies: [19, 17, 21, 5044, 575, 6153, 1112, 4246, 14295, 5635, 6160, 2]
+// Dependencies: [19, 17, 21, 5154, 575, 6768, 1112, 4356, 13642, 5672, 6775, 2]
 // Exports: default
 
-// Module 18628 (ConjureProjectHeaderTitle)
+// Module 19164 (ConjureProjectHeaderTitle)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import Pressables from "Pressables" /* 6153 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 14295 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import Pressables from "Pressables" /* 6768 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 13642 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -52,7 +52,7 @@ export default function ConjureProjectHeaderTitle(arg0) {
   let tmp4 = null;
   const obj = { style: tmp.row, children: items };
   if (null != project) {
-    const obj2 = { onPress: onPressIcon, hitSlop, accessibilityRole: "button", accessibilityLabel: intl.string(_modDef4246.FzfmQ8), children: React3(ConjureProjectIconDefault, obj3) };
+    const obj2 = { onPress: onPressIcon, hitSlop, accessibilityRole: "button", accessibilityLabel: intl.string(_modDef4356.FzfmQ8), children: React3(ConjureProjectIconDefault, obj3) };
     const PressableOpacity = Pressables.PressableOpacity;
     intl = intl3.intl;
     obj3 = { project, size: "list" };
@@ -67,8 +67,8 @@ export default function ConjureProjectHeaderTitle(arg0) {
   const tmp10 = React3;
   if (draft) {
     const obj6 = { type: obj7, variant: "secondary" };
-    obj7 = { text: intl2.string(_modDef4246["2+GiMw"]) };
-    const Badge = tmp11(6160).Badge;
+    obj7 = { text: intl2.string(_modDef4356["2+GiMw"]) };
+    const Badge = tmp11(6775).Badge;
     intl2 = tmp11(1112).intl;
     tmp10Result = tmp10(Badge, obj6);
   }

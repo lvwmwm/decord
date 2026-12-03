@@ -1,12 +1,12 @@
-// Module ID: 12077
-// Function ID: 12078
+// Module ID: 11813
+// Function ID: 11814
 // Name: handleContentLinking
-// Dependencies: [5, 5848, 1071, 6131, 7605, 1098, 11805, 12074, 2]
+// Dependencies: [5, 5724, 1071, 5719, 7635, 1098, 11442, 11714, 2]
 // Exports: default
 
-// Module 12077 (handleContentLinking)
+// Module 11813 (handleContentLinking)
 import Constants from "Constants" /* 1071 */;
-import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5848 */;
+import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5724 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ let obj = function _handleContentLinking() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -140,7 +140,7 @@ let obj = function _handleContentLinking() {
                 }
               }
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
             if (safe) {
               messageId = 3;

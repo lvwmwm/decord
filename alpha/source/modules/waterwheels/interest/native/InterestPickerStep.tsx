@@ -1,10 +1,10 @@
-// Module ID: 19840
-// Function ID: 19841
+// Module ID: 20387
+// Function ID: 20388
 // Name: InterestPickerStep
-// Dependencies: [19, 21, 18056, 19841, 19838, 1243, 19842, 2]
+// Dependencies: [19, 21, 18281, 20388, 20385, 1243, 20389, 2]
 // Exports: default
 
-// Module 19840 (InterestPickerStep)
+// Module 20387 (InterestPickerStep)
 import Fragment from "Fragment" /* 21 */;
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import react from "react" /* 19 */;
@@ -22,11 +22,11 @@ export default function InterestPickerStep(navigation) {
   dependencyMap = undefined;
   let onComplete = navigation.route.params.onComplete;
   const tmp = dependencyMap;
-  let obj = navigation(18056);
+  let obj = navigation(18281);
   const interestPickerGameList = obj.useInterestPickerGameList("InterestPickerStep");
-  const tmp4 = onComplete(19841)("InterestPickerStep");
+  const tmp4 = onComplete(20388)("InterestPickerStep");
   dependencyMap = tmp4;
-  let obj2 = navigation(19838);
+  let obj2 = navigation(20385);
   const setPicks = obj2.useInterestPickerPicks().setPicks;
   jsx = setPicks.useRef(false);
   const items = [navigation, onComplete, setPicks];
@@ -55,7 +55,7 @@ export default function InterestPickerStep(navigation) {
   if (null != tmp4) {
     tmp7 = null;
     if (null != interestPickerGameList) {
-      tmp7 = jsx(tmp3(19842), { arm: interestPickerGameList, catalog: tmp4, onComplete });
+      tmp7 = jsx(tmp3(20389), { arm: interestPickerGameList, catalog: tmp4, onComplete });
     }
   }
   return tmp7;

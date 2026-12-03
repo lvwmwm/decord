@@ -1,24 +1,24 @@
-// Module ID: 20050
-// Function ID: 20051
+// Module ID: 20600
+// Function ID: 20601
 // Name: SoundboardSoundEditModalRootScreen
-// Dependencies: [5, 32, 19, 17, 6926, 1391, 21, 5044, 575, 20051, 20052, 9514, 5605, 1148, 9495, 20044, 10408, 5794, 5725, 20053, 7275, 1112, 5635, 6153, 9538, 7489, 1414, 9705, 10400, 5642, 2]
+// Dependencies: [5, 32, 19, 17, 6648, 1391, 21, 5154, 575, 20601, 20602, 8782, 5681, 1148, 8743, 1504, 7247, 20595, 11599, 5826, 5860, 6787, 7819, 1112, 20603, 6872, 5672, 6768, 11297, 7535, 1415, 9415, 14190, 5686, 2]
 // Exports: default
 
-// Module 20050 (SoundboardSoundEditModalRootScreen)
+// Module 20600 (SoundboardSoundEditModalRootScreen)
 import nativeDefault from "native" /* 575 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 9538 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11297 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SoundboardConstants from "SoundboardConstants" /* 6926 */;
+import SoundboardConstants from "SoundboardConstants" /* 6648 */;
 import EmojiConstants from "EmojiConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
-import size_mod from "module_2" /* 2 */;
+import createStyles_mod from "createStyles" /* 5154 */;
+import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let c7, c8;
+let _undefined, c7, c8, navigation;
 
 let c10;
 let c9;
@@ -38,39 +38,34 @@ let react = react_mod;
 ({ EMOJI_URL_BASE_SIZE: c10, EmojiIntention: unpackModuleId } = EmojiConstants);
 ({ jsx: closure_12, jsxs: map1 } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { container: obj2, label: obj3, buttons: obj4, emojiPreview: obj5 };
+let obj = { container: obj2, label: obj3, previewButton: obj4, emojiPreview: obj5 };
 obj2 = { padding: nativeDefault.space.PX_16 };
 createStyles = createStyles.createStyles;
 obj3 = { marginTop: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.PX_8 };
-obj4 = { marginTop: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_16 };
+obj4 = { marginTop: nativeDefault.space.PX_24 };
 obj5 = { backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT, paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12, marginBottom: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.lg, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
 let closure_14 = createStyles(obj);
-let size = size_mod;
 const result = size.fileFinishedImporting("modules/soundboard/native/edit_modal/SoundboardSoundEditModalRootScreen.tsx");
 
 export default function SoundboardSoundEditModalRootScreen(localSource) {
-  let _undefined;
-  let _undefined2;
-  let c10;
+  let Button;
   let c6;
   let closure_5;
   let combined;
   let emojiName;
   let emojiURL;
+  let first;
   let guildId;
   let intl;
   let intl2;
   let intl4;
   let intl5;
-  let intl7;
-  let items;
   let items1;
   let items2;
+  let obj15;
   let sound;
   let str2;
-  let tmp14;
-  let tmp37Result;
-  let tmp46;
+  let tmp41Result;
   let tmp5;
   ({ guildId: require, sound } = localSource);
   localSource = localSource.localSource;
@@ -81,161 +76,18 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
   let first1;
   let first2;
   let closure_9;
-  size = undefined;
   let first3;
+  let closure_11;
   let first4;
-  let closure_13;
+  let first5;
   closure_14 = undefined;
-  let obj = function _handleSave() {
-    let durationMs;
-    let name;
-    let ref;
-    let soundId;
-    let trim;
-    let volume;
-    obj = _asyncToGenerator(async function(arg0, value) {
-      let emojiName;
-      if (c7 === 2) {
-        c7 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          const obj2 = { value, done: true };
-          return obj2;
-        } else {
-          return { value: "JSON", done: "JSON" };
-        }
-      } else {
-        let c5;
-        try {
-          let closure_2;
-          let firstFieldErrorMessage;
-          c7 = 2;
-          if (0 === c6) {
-            if (arg0 === 1) {
-              c7 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c7 = 3;
-              const obj4 = { value, done: true };
-              return obj4;
-            } else {
-              let closure_3 = tmp;
-              closure_2 = tmp4;
-              emojiId = undefined;
-              firstFieldErrorMessage = undefined;
-              _undefined2(true);
-              _undefined(null);
-              c5 = 2;
-              if (null != localSource) {
-                const obj5 = { guildId, name, volume, emojiId: null, emojiName: null, localSource: tmp83, durationMs, trim };
-                ({ emojiId: obj7.emojiId, emojiName: obj7.emojiName } = emojiId);
-                const obj6 = emojiId(closure_2[15]);
-                ref.current = obj6.createSoundboardSound(obj5);
-                c6 = 3;
-                c7 = 1;
-                const obj8 = { value: ref.current, done: false };
-                return obj8;
-              } else {
-                const obj9 = { guildId, soundId: soundId.soundId, name, volume, emojiId, emojiName };
-                const tmp86 = emojiId(closure_2[16]);
-                emojiId = emojiId.emojiId;
-                const updateSound = tmp86.updateSound;
-                const tmp91 = emojiId;
-                if (emojiId == null) {
-                  emojiId = null;
-                }
-                emojiName = tmp91.emojiName ?? null;
-                c6 = 4;
-                c7 = 1;
-                const obj10 = { value: updateSound(obj9), done: false };
-                return obj10;
-              }
-            }
-          } else if (1 === c6) {
-            c5 = 0;
-            const tmp55 = closure_4;
-            if (closure_131_13()) {
-              closure_131_10(false);
-            }
-            throw tmp55;
-          } else if (2 === c6) {
-            c5 = 1;
-            closure_2 = closure_4;
-            const self = this;
-            const self2 = this;
-            const tmp32 = new emojiName(closure_2[17])(closure_2);
-            emojiId = tmp32;
-            firstFieldErrorMessage = emojiId.getFirstFieldErrorMessage("name");
-            if (null != firstFieldErrorMessage) {
-              if (closure_131_13()) {
-                closure_131_6(firstFieldErrorMessage);
-              }
-              c5 = 0;
-              if (closure_131_13()) {
-                closure_131_10(false);
-              }
-              c7 = 3;
-              const obj11 = { value: undefined, done: true };
-              return obj11;
-            }
-            const obj3 = emojiId(closure_2[18]);
-            obj3.presentError(emojiId.getAnyErrorMessage());
-          } else {
-            if (3 === c6) {
-              if (arg0 === 1) {
-                c7 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c5 = 0;
-                if (closure_131_13()) {
-                  closure_131_10(false);
-                }
-                c7 = 3;
-                const obj19 = { value, done: true };
-                return obj19;
-              }
-            } else if (arg0 === 1) {
-              c7 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c5 = 0;
-              if (closure_131_13()) {
-                closure_131_10(false);
-              }
-              c7 = 3;
-              obj = { value, done: true };
-              return obj;
-            }
-            c5 = 0;
-            if (closure_131_13()) {
-              closure_131_10(false);
-            }
-            if (closure_131_13()) {
-              closure_131_3();
-            }
-            c7 = 3;
-            return { value: "JSON", done: "JSON" };
-          }
-        } catch (tmp72) {
-          closure_4 = tmp72;
-          if (0 === c5) {
-            c7 = 3;
-            throw tmp72;
-          } else if (1 === tmp74) {
-            c6 = 1;
-          } else {
-            c6 = 2;
-          }
-        }
-      }
-    });
-    return obj(...arguments);
-  };
+  let closure_15;
+  navigation = undefined;
+  let closure_17;
+  let closure_18;
+  let closure_19;
   let tmp = closure_14();
-  obj = react;
+  let obj = react;
   let str;
   const useState = react.useState;
   if (sound != null) {
@@ -273,13 +125,14 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
   const tmp2Result5 = defaultValue(useState3(obj2), 2);
   first2 = tmp2Result5[0];
   closure_9 = tmp2Result5[1];
-  [tmp14, c10] = defaultValue(obj.useState(false), 2);
-  defaultValue(obj.useState(false), 2);
+  const tmp2Result6 = defaultValue(obj.useState(false), 2);
+  first3 = tmp2Result6[0];
+  closure_11 = tmp2Result6[1];
   const tmp2Result7 = defaultValue(obj.useState(0), 2);
-  first3 = tmp2Result7[0];
+  first4 = tmp2Result7[0];
   let tmp17 = tmp2Result7[1];
   const tmp2Result8 = defaultValue(obj.useState(null), 2);
-  first4 = tmp2Result8[0];
+  first5 = tmp2Result8[0];
   let tmp21 = sound;
   const tmp22 = localSource;
   let tmp20 = tmp2Result8[1];
@@ -290,15 +143,15 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
     soundId = sound.soundId;
   }
   const tmp24Result = tmp24(soundId, first1);
-  closure_13 = tmp21(tmp22[11])();
-  closure_14 = obj.useRef(null);
+  closure_14 = tmp21(tmp22[11])();
+  closure_15 = obj.useRef(null);
   let tmp27 = require;
   let obj3 = require("useMountEffect");
   const unmountEffect = obj3.useUnmountEffect(() => {
     function removeLocalSource(uri) {
       return obj(...arguments);
     }
-    obj = function _removeLocalSource() {
+    let obj = function _removeLocalSource() {
       obj = _asyncToGenerator(async (arg0, value) => {
         let closure_0 = arg0;
         if (c8 === 2) {
@@ -311,7 +164,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           while (true) {
@@ -387,7 +240,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                 c6 = 0;
                 closure_1.return();
                 c8 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
               let _decodeURI = decodeURI;
               decodeURI(closure_0.replace(/^file:\/\//, ""));
@@ -403,7 +256,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
               while (closure_1 !== undefined) {
                 c6 = 2;
                 c5 = tmp22;
-                closure_6 = defaultValue(c5, 2);
+                closure_6 = first(c5, 2);
                 closure_7 = closure_6[0];
                 length = closure_6[1];
                 let _HermesInternal = HermesInternal;
@@ -420,7 +273,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                 }
               }
               c8 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           }
         }
@@ -431,35 +284,205 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
       const tmp = removeLocalSource(localSource.uri);
     }
   });
-  if (null != first4) {
-    first3 = first4.endMs - first4.startMs;
-  }
-  let tmp29 = defaultValue.length >= 2;
-  if (tmp29) {
-    let tmp30 = null == localSource;
-    if (!tmp30) {
-      let tmp31 = first3 > 0;
-      if (tmp31) {
-        let tmp32 = closure_9;
-        let num2 = 1000;
-        tmp31 = first3 <= 1000 * closure_9;
+  let obj4 = require("useNavigation");
+  navigation = obj4.useNavigation();
+  closure_17 = obj.useRef(false);
+  const tmp21Result = tmp21(tmp22[16]);
+  const tmp21ResultResult = tmp21Result(onSaved(function*(arg0, value) {
+    let closure_2;
+    let emojiName;
+    let v2;
+    if (c7 === 2) {
+      c7 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
       }
-      tmp30 = tmp31;
+    } else {
+      let c5;
+      try {
+        let emojiId;
+        let firstFieldErrorMessage;
+        c7 = 2;
+        if (0 === _undefined) {
+          if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c7 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            let closure_3 = tmp;
+            localSource = tmp4;
+            emojiId = undefined;
+            firstFieldErrorMessage = undefined;
+            if (!ref2.current) {
+              ref2.current = true;
+              closure_11(true);
+              _undefined(null);
+              c5 = 2;
+              if (null != localSource) {
+                const obj5 = { guildId: require, name, volume: first1, emojiId: null, emojiName: null, localSource: tmp71, durationMs: first4, trim: first5 };
+                ({ emojiId: obj7.emojiId, emojiName: obj7.emojiName } = first2);
+                const obj6 = emojiId(localSource[17]);
+                ref.current = obj6.createSoundboardSound(obj5);
+                _undefined = 3;
+                c7 = 1;
+                const obj8 = { value: ref.current, done: false };
+                return obj8;
+              } else {
+                const obj9 = { guildId: require, soundId: sound.soundId, name, volume: first1, emojiId, emojiName };
+                const tmp93 = emojiId(localSource[18]);
+                emojiId = first2.emojiId;
+                const updateSound = tmp93.updateSound;
+                const tmp98 = first2;
+                if (emojiId == null) {
+                  emojiId = null;
+                }
+                emojiName = tmp98.emojiName ?? null;
+                _undefined = 4;
+                c7 = 1;
+                const obj10 = { value: updateSound(obj9), done: false };
+                return obj10;
+              }
+            }
+          }
+        } else if (1 === _undefined) {
+          c5 = 0;
+          closure_131_17.current = false;
+          const tmp59 = closure_4;
+          if (closure_131_14()) {
+            closure_131_11(false);
+          }
+          throw tmp59;
+        } else if (2 === _undefined) {
+          c5 = 1;
+          localSource = closure_4;
+          const self = this;
+          const self2 = this;
+          const tmp35 = new emojiName(localSource[19])(localSource);
+          emojiId = tmp35;
+          firstFieldErrorMessage = emojiId.getFirstFieldErrorMessage("name");
+          if (null != firstFieldErrorMessage) {
+            if (closure_131_14()) {
+              closure_131_6(firstFieldErrorMessage);
+            }
+            c5 = 0;
+            closure_131_17.current = false;
+            if (closure_131_14()) {
+              closure_131_11(false);
+            }
+            c7 = 3;
+            const obj11 = { value: undefined, done: true };
+            return obj11;
+          }
+          const obj3 = emojiId(localSource[20]);
+          obj3.presentError(emojiId.getAnyErrorMessage());
+        } else {
+          if (3 === _undefined) {
+            if (arg0 === 1) {
+              c7 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 0;
+              closure_131_17.current = false;
+              if (closure_131_14()) {
+                closure_131_11(false);
+              }
+              c7 = 3;
+              const obj19 = { value, done: true };
+              return obj19;
+            }
+          } else if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 0;
+            closure_131_17.current = false;
+            if (closure_131_14()) {
+              closure_131_11(false);
+            }
+            c7 = 3;
+            const obj = { value, done: true };
+            return obj;
+          }
+          c5 = 0;
+          closure_131_17.current = false;
+          if (closure_131_14()) {
+            closure_131_11(false);
+          }
+          if (closure_131_14()) {
+            closure_131_3();
+          }
+        }
+        c7 = 3;
+        return { value: "JSON", done: null };
+      } catch (tmp83) {
+        closure_4 = tmp83;
+        if (0 === c5) {
+          c7 = 3;
+          throw tmp83;
+        } else if (1 === tmp85) {
+          _undefined = 1;
+        } else {
+          _undefined = 2;
+        }
+      }
     }
-    tmp29 = tmp30;
+  }));
+  closure_18 = tmp21ResultResult;
+  if (null != first5) {
+    first4 = first5.endMs - first5.startMs;
   }
-  let obj4 = { contentContainerStyle: tmp.container, keyboardShouldPersistTaps: "always", children: items };
-  let tmp35 = null;
-  const tmp34 = c6;
+  let tmp32 = defaultValue.length >= 2;
+  if (tmp32) {
+    let tmp33 = null == localSource;
+    if (!tmp33) {
+      let tmp34 = first4 > 0;
+      if (tmp34) {
+        let tmp35 = closure_9;
+        let num2 = 1000;
+        tmp34 = first4 <= 1000 * closure_9;
+      }
+      tmp33 = tmp34;
+    }
+    tmp32 = tmp33;
+  }
+  closure_19 = tmp32;
+  let items = [navigation, first3, tmp32, tmp21ResultResult];
+  const layoutEffect = obj.useLayoutEffect(() => {
+    let onPress;
+    let obj = {
+      headerRight: first3 ? (() => first4(guildId(localSource[21]).HeaderSubmittingIndicator, {})) : (() => {
+        let intl;
+        const obj = { text: intl.string(require("intl").t.bZY171), onPress, disabled: !closure_1_19 };
+        const HeaderActionButton = require("HeaderActionButton").HeaderActionButton;
+        intl = require("intl").intl;
+        return first4(HeaderActionButton, obj);
+      })
+    };
+    navigation.setOptions(obj);
+  }, items);
+  let tmp37 = first5;
+  let obj5 = { contentContainerStyle: tmp.container, keyboardShouldPersistTaps: "always", children: items1 };
+  let tmp39 = null;
+  let tmp38 = c6;
   if (null != localSource) {
-    let tmp36 = first4;
-    let obj5 = { source: localSource, volume: first1, onDurationChange: tmp17, onTrimChange: tmp20 };
-    tmp35 = first4(tmp21(tmp22[19]), obj5);
+    let tmp40 = first4;
+    let obj6 = { source: localSource, volume: first1, onDurationChange: tmp17, onTrimChange: tmp20 };
+    tmp39 = first4(tmp21(tmp22[24]), obj6);
   }
-  items = [tmp35, , , , , , ];
-  let tmp37 = first4;
-  let obj6 = {
-    label: intl.string(tmp27(tmp22[21]).t.NpJGaM),
+  items1 = [tmp39, , , , , , ];
+  let tmp41 = first4;
+  let obj7 = {
+    label: intl.string(tmp27(tmp22[23]).t.NpJGaM),
     maxLength: first2,
     defaultValue,
     onChange(arg0) {
@@ -469,17 +492,17 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
     errorMessage: tmp5,
     clearable: true
   };
-  const TextInput = tmp27(tmp22[20]).TextInput;
-  intl = tmp27(tmp22[21]).intl;
-  items[1] = tmp37(TextInput, obj6);
-  let obj7 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.label, children: intl2.string(tmp27(tmp22[21]).t["3BQmiC"]) };
-  const Text = tmp27(tmp22[22]).Text;
-  intl2 = tmp27(tmp22[21]).intl;
-  items[2] = tmp37(Text, obj7);
-  let obj8 = {
+  const TextInput = tmp27(tmp22[25]).TextInput;
+  intl = tmp27(tmp22[23]).intl;
+  items1[1] = tmp41(TextInput, obj7);
+  let obj8 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.label, children: intl2.string(tmp27(tmp22[23]).t["3BQmiC"]) };
+  const Text = tmp27(tmp22[26]).Text;
+  intl2 = tmp27(tmp22[23]).intl;
+  items1[2] = tmp41(Text, obj8);
+  let obj9 = {
     style: tmp.emojiPreview,
     onPress() {
-      obj = openEmojiPickerActionSheet;
+      let obj = openEmojiPickerActionSheet;
       let obj2 = {
         pickerIntention: unpackModuleId.SOUNDBOARD,
         guildId: require,
@@ -488,51 +511,49 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
             const obj2 = { emojiId: id.id };
             closure_1_9(obj2);
           } else if (null != id.optionallyDiverseSequence) {
-            obj = { emojiName: id.optionallyDiverseSequence };
+            const obj = { emojiName: id.optionallyDiverseSequence };
             closure_1_9(obj);
           }
         }
       };
       return obj.openEmojiPickerActionSheet(obj2);
     },
-    children: items1
+    children: items2
   };
-  const PressableHighlight = tmp27(tmp22[23]).PressableHighlight;
+  const PressableHighlight = tmp27(tmp22[27]).PressableHighlight;
   if (null != tmp23) {
-    let obj9 = { fastImageStyle: { width: 24, height: 24 }, name: str2, src: emojiURL };
+    let obj10 = { fastImageStyle: { width: 24, height: 24 }, name: str2, src: emojiURL };
     str2 = first2.emojiName;
-    const tmp21Result = tmp21(tmp22[25]);
+    const tmp21Result3 = tmp21(tmp22[29]);
     if (str2 == null) {
       str2 = "";
     }
     emojiURL = undefined;
     if (null != first2.emojiId) {
-      let obj10 = { id: first2.emojiId, animated: false, size };
-      let tmp41 = size;
-      const tmp21Result2 = tmp21(tmp22[26]);
-      emojiURL = tmp21Result2.getEmojiURL(obj10);
+      let obj11 = { id: first2.emojiId, animated: false, size: first3 };
+      const tmp21Result4 = tmp21(tmp22[30]);
+      emojiURL = tmp21Result4.getEmojiURL(obj11);
     }
-    tmp37Result = tmp37(tmp21Result, obj9);
+    tmp41Result = tmp41(tmp21Result3, obj10);
   } else {
-    tmp37Result = tmp37(tmp27(tmp22[27]).ReactionIcon, { size: "md", color: "text-subtle" });
+    tmp41Result = tmp41(tmp27(tmp22[31]).ReactionIcon, { size: "md", color: "text-subtle" });
   }
-  items1 = [tmp37Result, ];
-  const Text2 = tmp27(tmp22[22]).Text;
+  items2 = [tmp41Result, ];
+  const Text2 = tmp27(tmp22[26]).Text;
   if (null != tmp23) {
-    let tmp43 = globalThis;
     let _HermesInternal = HermesInternal;
     combined = ":" + tmp23 + ":";
   } else {
-    const intl3 = tmp27(tmp22[21]).intl;
-    combined = intl3.string(tmp27(tmp22[21]).t["59QgaD"]);
+    const intl3 = tmp27(tmp22[23]).intl;
+    combined = intl3.string(tmp27(tmp22[23]).t["59QgaD"]);
   }
-  items1[1] = tmp37(Text2, { variant: "body-md/semibold", color: "input-placeholder-text-default", children: combined });
-  items[3] = closure_13(PressableHighlight, obj8);
-  let obj11 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.label, children: intl4.string(tmp27(tmp22[21]).t["3CJlb1"]) };
-  const Text3 = tmp27(tmp22[22]).Text;
-  intl4 = tmp27(tmp22[21]).intl;
-  items[4] = tmp37(Text3, obj11);
-  const obj12 = {
+  items2[1] = tmp41(Text2, { variant: "body-md/semibold", color: "input-placeholder-text-default", children: combined });
+  items1[3] = tmp37(PressableHighlight, obj9);
+  const obj12 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.label, children: intl4.string(tmp27(tmp22[23]).t["3CJlb1"]) };
+  const Text3 = tmp27(tmp22[26]).Text;
+  intl4 = tmp27(tmp22[23]).intl;
+  items1[4] = tmp41(Text3, obj12);
+  const obj13 = {
     minValue: 0,
     maxValue: 1,
     value: first1,
@@ -540,39 +561,22 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
     formatValue(arg0) {
       return "" + Math.round(100 * arg0) + "%";
     },
-    accessibilityLabel: intl5.string(tmp27(tmp22[21]).t["3CJlb1"])
+    accessibilityLabel: intl5.string(tmp27(tmp22[23]).t["3CJlb1"])
   };
-  const Slider = tmp27(tmp22[28]).Slider;
-  intl5 = tmp27(tmp22[21]).intl;
-  items[5] = tmp37(Slider, obj12);
-  let tmp37Result2 = null;
-  const obj13 = { style: tmp.buttons, children: items2 };
-  const tmp44 = first1;
+  const Slider = tmp27(tmp22[32]).Slider;
+  intl5 = tmp27(tmp22[23]).intl;
+  items1[5] = tmp41(Slider, obj13);
+  let tmp41Result2 = null;
   if (null != sound) {
-    const Button = tmp27(tmp22[29]).Button;
-    const intl6 = tmp27(tmp22[21]).intl;
+    const obj14 = { style: tmp.previewButton, children: tmp41(Button, obj15) };
+    Button = tmp27(tmp22[33]).Button;
+    const intl6 = tmp27(tmp22[23]).intl;
     const string = intl6.string;
     const isPlaying = tmp24Result.isPlaying;
-    const t = tmp27(tmp22[21]).t;
-    const obj14 = { variant: "secondary", text: string(isPlaying ? t.hHBkuG : t.CCRKNz), onPress: tmp24Result.isPlaying ? tmp24Result.stop : tmp24Result.play };
-    tmp37Result2 = tmp37(Button, obj14);
+    const t = tmp27(tmp22[23]).t;
+    obj15 = { variant: "secondary", text: string(isPlaying ? t.hHBkuG : t.CCRKNz), onPress: tmp24Result.isPlaying ? tmp24Result.stop : tmp24Result.play };
+    tmp41Result2 = tmp41(first1, obj14);
   }
-  items2 = [tmp37Result2, ];
-  const obj15 = {
-    text: intl7.string(tmp27(tmp22[21]).t.bZY171),
-    onPress: function handleSave() {
-      return obj(...arguments);
-    },
-    disabled: tmp46,
-    loading: tmp14
-  };
-  const Button2 = tmp27(tmp22[29]).Button;
-  intl7 = tmp27(tmp22[21]).intl;
-  tmp46 = !tmp29;
-  if (tmp29) {
-    tmp46 = tmp14;
-  }
-  items2[1] = tmp37(Button2, obj15);
-  items[6] = closure_13(tmp44, obj13);
-  return closure_13(tmp34, obj4);
+  items1[6] = tmp41Result2;
+  return tmp37(tmp38, obj5);
 };

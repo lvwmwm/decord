@@ -1,14 +1,14 @@
-// Module ID: 17031
-// Function ID: 17032
+// Module ID: 17256
+// Function ID: 17257
 // Name: EmojiRollingOnTheFloorLaughingIcon
-// Dependencies: [19, 21, 575, 5730, 17032, 2]
+// Dependencies: [19, 21, 575, 5865, 17257, 2]
 // Exports: EmojiRollingOnTheFloorLaughingIcon
 
-// Module 17031 (EmojiRollingOnTheFloorLaughingIcon)
+// Module 17256 (EmojiRollingOnTheFloorLaughingIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 17032 */;
+import BaseIconImage2 from "BaseIconImage" /* 5865 */;
+import AssetRegistry from "AssetRegistry" /* 17257 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

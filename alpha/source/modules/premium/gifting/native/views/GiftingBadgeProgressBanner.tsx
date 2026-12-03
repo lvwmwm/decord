@@ -1,19 +1,19 @@
-// Module ID: 11177
-// Function ID: 11178
+// Module ID: 10284
+// Function ID: 10285
 // Name: GiftingBadgeProgressBanner
-// Dependencies: [19, 17, 21, 575, 5044, 6380, 6117, 1265, 11160, 5635, 1112, 2944, 2]
+// Dependencies: [19, 17, 21, 575, 5154, 7569, 5679, 1265, 10276, 5672, 1112, 2999, 2]
 // Exports: default
 
-// Module 11177 (GiftingBadgeProgressBanner)
+// Module 10284 (GiftingBadgeProgressBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import _modDef2944 from "module_2944" /* 2944 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 6117 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
+import _modDef2999 from "module_2999" /* 2999 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5679 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7569 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -61,11 +61,11 @@ export default function GiftingBadgeProgressBanner(arg0) {
   const tmp8 = hasOwnProperty;
   if (tmp10Result) {
     const obj4 = { icon: nextTierIcon, size: PX_40 };
-    tmp10Result = tmp10(tmp2(11160), obj4);
+    tmp10Result = tmp10(tmp2(10276), obj4);
   }
   items2 = [React3(View, obj3), ];
-  const obj5 = { variant: "body-md/semibold", children: intl.formatToPlainString(_modDef2944["0+xfd9"], { giftsRemaining: giftsToNextTier, nextTier: nextTierName }) };
-  const Text = tmp6(5635).Text;
+  const obj5 = { variant: "body-md/semibold", children: intl.formatToPlainString(_modDef2999["0+xfd9"], { giftsRemaining: giftsToNextTier, nextTier: nextTierName }) };
+  const Text = tmp6(5672).Text;
   intl = tmp6(1112).intl;
   items2[1] = React3(Text, obj5);
   return tmp8(View, obj2);

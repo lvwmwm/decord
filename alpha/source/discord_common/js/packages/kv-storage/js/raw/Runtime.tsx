@@ -1,9 +1,9 @@
-// Module ID: 4932
-// Function ID: 4933
+// Module ID: 5042
+// Function ID: 5043
 // Name: Runtime
-// Dependencies: [4, 4924, 2]
+// Dependencies: [4, 5034, 2]
 
-// Module 4932 (Runtime)
+// Module 5042 (Runtime)
 import logger_Logger from "logger/Logger" /* 4 */;
 import size from "module_2" /* 2 */;
 
@@ -108,7 +108,7 @@ class Runtime {
   static initialize() {
     const self = this;
     if (!this.initialized) {
-      const KV_RAW = self(4924).KV_RAW;
+      const KV_RAW = self(5034).KV_RAW;
       const obj = {
         status(handle) {
             return self.onStatus(handle);

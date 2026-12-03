@@ -1,10 +1,10 @@
-// Module ID: 12515
-// Function ID: 12516
+// Module ID: 12255
+// Function ID: 12256
 // Name: ConjureRemoveFromServerForm
-// Dependencies: [5, 19, 21, 12516, 5726, 6116, 5635, 12514, 5642, 1112, 4246, 2]
+// Dependencies: [5, 19, 21, 12256, 5861, 5671, 5672, 12254, 5686, 1112, 4356, 2]
 // Exports: default
 
-// Module 12515 (ConjureRemoveFromServerForm)
+// Module 12255 (ConjureRemoveFromServerForm)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -41,7 +41,7 @@ export default function ConjureRemoveFromServerForm(onRemoved) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -78,7 +78,7 @@ export default function ConjureRemoveFromServerForm(onRemoved) {
               closure_129_0();
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           c3 = 3;

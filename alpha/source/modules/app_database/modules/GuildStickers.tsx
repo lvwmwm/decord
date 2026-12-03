@@ -1,11 +1,11 @@
-// Module ID: 6931
-// Function ID: 6932
+// Module ID: 6071
+// Function ID: 6072
 // Name: GuildStickers
-// Dependencies: [5, 3, 4922, 2]
+// Dependencies: [5, 3, 5032, 2]
 
-// Module 6931 (GuildStickers)
+// Module 6071 (GuildStickers)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 4922 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5032 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -52,7 +52,7 @@ class GuildStickers {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

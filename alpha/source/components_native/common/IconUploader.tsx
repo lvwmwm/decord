@@ -1,22 +1,22 @@
-// Module ID: 11423
-// Function ID: 11424
+// Module ID: 10478
+// Function ID: 10479
 // Name: IconUploader
-// Dependencies: [5, 19, 17, 1071, 21, 5044, 8138, 7053, 1414, 5731, 11424, 6153, 1112, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5154, 6487, 6611, 1415, 5866, 10479, 6768, 1112, 2]
 // Exports: default
 
-// Module 11423 (IconUploader)
+// Module 10478 (IconUploader)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import AvatarUtils from "AvatarUtils" /* 1414 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import Pressables from "Pressables" /* 6153 */;
-import GuildIcon from "GuildIcon" /* 7053 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11424 */;
+import AvatarUtils from "AvatarUtils" /* 1415 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import GuildIcon from "GuildIcon" /* 6611 */;
+import Pressables from "Pressables" /* 6768 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10479 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -71,7 +71,7 @@ export default function IconUploader(disabled) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -118,7 +118,7 @@ export default function IconUploader(disabled) {
             closure_129_2.current = false;
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp21) {
           c3 = 3;
           throw tmp21;

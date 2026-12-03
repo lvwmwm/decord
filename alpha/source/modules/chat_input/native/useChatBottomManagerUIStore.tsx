@@ -1,12 +1,12 @@
-// Module ID: 9091
-// Function ID: 9092
+// Module ID: 9833
+// Function ID: 9834
 // Name: useChatBottomManagerUIStore
-// Dependencies: [510, 560, 5229, 2]
+// Dependencies: [510, 560, 5737, 2]
 // Exports: updateChatInputContainerHeight, updateIsAtBottom, updateShouldShowJumpToPresentButton, updateShowingAutoComplete, updateSmallSuggestionBarHeight, useBestActiveChatInputContainerHeight, useChatInputContainerHeight, useChatIsAtBottom, useChatShowingAutoComplete, useSmallSuggestionBarHeight
 
-// Module 9091 (useChatBottomManagerUIStore)
+// Module 9833 (useChatBottomManagerUIStore)
 import Storage3 from "Storage" /* 510 */;
-import ChatInputUtils from "ChatInputUtils" /* 5229 */;
+import ChatInputUtils from "ChatInputUtils" /* 5737 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -101,7 +101,7 @@ export function useSmallSuggestionBarHeight(arg0) {
   let closure_0 = arg0;
   return obj((smallSuggestionBarHeight) => {
     smallSuggestionBarHeight = smallSuggestionBarHeight.smallSuggestionBarHeight;
-    let num = smallSuggestionBarHeight.get(closure_0);
+    let num = smallSuggestionBarHeight.get(ref);
     if (num == null) {
       num = 0;
     }

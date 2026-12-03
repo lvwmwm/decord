@@ -1,9 +1,9 @@
-// Module ID: 7666
-// Function ID: 7667
+// Module ID: 7716
+// Function ID: 7717
 // Name: ConjurePagesStore
 // Dependencies: [504, 572, 2]
 
-// Module 7666 (ConjurePagesStore)
+// Module 7716 (ConjurePagesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -33,8 +33,8 @@ class ConjurePagesStore extends Store {
     }
     return num;
   }
-  getProjectView(arg0) {
-    let value = map1.get(arg0);
+  getProjectView(projectId) {
+    let value = map1.get(projectId);
     if (value == null) {
       value = closure_0;
     }

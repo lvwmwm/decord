@@ -1,19 +1,21 @@
-// Module ID: 19910
-// Function ID: 19911
+// Module ID: 20458
+// Function ID: 20459
 // Name: FavoriteManager
-// Dependencies: [502, 17939, 1071, 10743, 4918, 7476, 2]
+// Dependencies: [5, 502, 5006, 18161, 1071, 10573, 5028, 7522, 2]
 
-// Module 19910 (FavoriteManager)
+// Module 20458 (FavoriteManager)
 import Constants from "Constants" /* 1071 */;
-import FavoritesUtils from "FavoritesUtils" /* 4918 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10743 */;
+import FavoritesUtils from "FavoritesUtils" /* 5028 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10573 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 17939 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import FavoriteStore from "FavoriteStore" /* 5006 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18161 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 import size from "module_2" /* 2 */;
 
-let c3;
-let closure_4;
+let hasOwnProperty;
+let metroRequire;
 function handleChannelDelete(channel) {
   const id = channel.channel.id;
   const obj = FavoritesActionCreators;
@@ -46,7 +48,7 @@ function handleCategoryExpandAll(guildId) {
   }
 }
 function handleLogout() {
-  React3(_false);
+  metroRequire(hasOwnProperty);
 }
 function handleThreadMembersUpdate(arg0) {
   let addedMembers;
@@ -127,13 +129,64 @@ function handleThreadMemberUpdate(joinTimestamp) {
     result.catch(NOOP);
   }
 }
-({ NO_SUGGESTIONS: c3, setFavoritesGuildSuggestions: closure_4 } = FavoritesGuildSuggestionsStore);
+function handleThreadUpdate() {
+  return obj(...arguments);
+}
+let actions = function _handleThreadUpdate() {
+  const obj = _asyncToGenerator(async (arg0) => {
+    let closure_1;
+    let closure_2;
+    let channel = arg0;
+    let c4 = 0;
+    let c5 = 0;
+    let c3 = 0;
+    const iter = (async (arg0, value) => {
+      let obj2;
+      if (1 === c4) {
+        if (arg0 === 1) {
+          c5 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 3;
+          return { value, done: true };
+        } else if (channel.isArchivedThread()) {
+          if (closure_130_4.isFavorite(channel.id)) {
+            c3 = 1;
+            c4 = 3;
+            c5 = 1;
+            const obj6 = { value: obj2.pruneInactiveFavoriteThreads(), done: false };
+            obj2 = closure_130_0(closure_130_1[5]);
+            return obj6;
+          }
+        }
+      } else if (2 === c4) {
+        c3 = 0;
+      } else if (arg0 === 1) {
+        c5 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c3 = 0;
+        c5 = 3;
+        return { value, done: true };
+      } else {
+        c3 = 0;
+      }
+      await "JSON";
+      channel = channel.channel;
+      return "formatToPlainString";
+    })();
+    iter.next();
+    return iter;
+  });
+  return obj(...arguments);
+};
+({ NO_SUGGESTIONS: hasOwnProperty, setFavoritesGuildSuggestions: metroRequire } = FavoritesGuildSuggestionsStore);
 const NOOP = Constants.NOOP;
 class FavoriteManager extends AutomaticLifecycleManager {
   constructor() {
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
-    const obj = { CHANNEL_DELETE: handleChannelDelete, CATEGORY_COLLAPSE: handleCategoryCollapse, CATEGORY_EXPAND: handleCategoryExpand, CATEGORY_COLLAPSE_ALL: handleCategoryCollapseAll, CATEGORY_EXPAND_ALL: handleCategoryExpandAll, LOGOUT: handleLogout, THREAD_CREATE: handleThreadCreate, THREAD_MEMBERS_UPDATE: handleThreadMembersUpdate, THREAD_MEMBER_UPDATE: handleThreadMemberUpdate };
-    applyArgumentsResult.actions = obj;
+    actions = { CHANNEL_DELETE: handleChannelDelete, CATEGORY_COLLAPSE: handleCategoryCollapse, CATEGORY_EXPAND: handleCategoryExpand, CATEGORY_COLLAPSE_ALL: handleCategoryCollapseAll, CATEGORY_EXPAND_ALL: handleCategoryExpandAll, LOGOUT: handleLogout, THREAD_CREATE: handleThreadCreate, THREAD_MEMBERS_UPDATE: handleThreadMembersUpdate, THREAD_MEMBER_UPDATE: handleThreadMemberUpdate, THREAD_UPDATE: handleThreadUpdate };
+    applyArgumentsResult.actions = actions;
     return applyArgumentsResult;
   }
 }

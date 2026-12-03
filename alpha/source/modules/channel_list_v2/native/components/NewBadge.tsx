@@ -1,24 +1,24 @@
-// Module ID: 13252
-// Function ID: 13253
+// Module ID: 12999
+// Function ID: 13000
 // Name: NewBadge
-// Dependencies: [19, 17, 21, 5044, 1380, 575, 5051, 9015, 5253, 5635, 1112, 2]
+// Dependencies: [19, 17, 21, 5154, 1380, 575, 5161, 8993, 5958, 5672, 1112, 2]
 // Exports: default
 
-// Module 13252 (NewBadge)
+// Module 12999 (NewBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import useThemeDefault from "useTheme" /* 5253 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9015 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import useThemeDefault from "useTheme" /* 5958 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 8993 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const shared = tmp(5051);
+const shared = tmp(5161);
 const View = react_native.View;
 const jsx = Fragment.jsx;
 let closure_5 = createStyles.createStyles((arg0, arg1) => {

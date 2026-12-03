@@ -1,13 +1,13 @@
-// Module ID: 18495
-// Function ID: 18496
+// Module ID: 19043
+// Function ID: 19044
 // Name: conjureProjectNameError
-// Dependencies: [1112, 4246, 6936, 2]
+// Dependencies: [1112, 4356, 5339, 2]
 // Exports: conjureProjectNameError
 
-// Module 18495 (conjureProjectNameError)
+// Module 19043 (conjureProjectNameError)
 import intl3 from "intl" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5339 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/settings/conjureProjectNameError.tsx");
@@ -16,7 +16,7 @@ export function conjureProjectNameError(trimmed) {
   let stringResult;
   if ("" === trimmed) {
     const intl2 = intl3.intl;
-    stringResult = intl2.string(_modDef4246.l669D8);
+    stringResult = intl2.string(_modDef4356.l669D8);
   } else {
     stringResult = null;
     if (trimmed.length < ConjureProjectTypes.MIN_PROJECT_NAME_LENGTH) {

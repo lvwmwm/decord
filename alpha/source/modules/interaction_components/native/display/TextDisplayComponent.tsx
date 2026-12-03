@@ -1,20 +1,20 @@
-// Module ID: 12432
-// Function ID: 12433
+// Module ID: 12170
+// Function ID: 12171
 // Name: TextDisplayComponent
-// Dependencies: [32, 19, 5045, 4893, 4947, 8824, 21, 8825, 38, 7068, 8819, 504, 4869, 8854, 12433, 12167, 12078, 2]
+// Dependencies: [32, 19, 5155, 5003, 5057, 8569, 21, 8570, 38, 6627, 8480, 504, 4979, 8814, 12171, 11741, 11872, 2]
 // Exports: default
 
-// Module 12432 (TextDisplayComponent)
+// Module 12170 (TextDisplayComponent)
 import Fragment from "Fragment" /* 21 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 7068 */;
-import renderMessageMarkup from "renderMessageMarkup" /* 8819 */;
-import InteractionComponentConstants from "InteractionComponentConstants" /* 8824 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 12167 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6627 */;
+import renderMessageMarkup from "renderMessageMarkup" /* 8480 */;
+import InteractionComponentConstants from "InteractionComponentConstants" /* 8569 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 11741 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
 import size from "module_2" /* 2 */;
 
 let closure_8 = InteractionComponentConstants.TEXT_DISPLAY_COMPONENT_MARKDOWN_RENDER_OPTIONS;
@@ -25,7 +25,7 @@ export default function TextDisplayComponent(type) {
   let renderOptions;
   let tmp6;
   let tmp7;
-  const f102653 = () => {
+  const f103512 = () => {
     const items = [, ];
     ({ roleStyle: arr[0], alwaysShowLinkDecorations: arr[1] } = AccessibilityStore);
     return items;
@@ -51,8 +51,8 @@ export default function TextDisplayComponent(type) {
   }, items);
   let obj2 = type(content[11]);
   const items1 = [AccessibilityStore];
-  [tmp6, tmp7] = channelId(obj2.useStateFromStoresArray(items1, f102653), 2);
-  channelId(obj2.useStateFromStoresArray(items1, f102653), 2);
+  [tmp6, tmp7] = channelId(obj2.useStateFromStoresArray(items1, f103512), 2);
+  channelId(obj2.useStateFromStoresArray(items1, f103512), 2);
   const AnimateEmoji = type(content[12]).AnimateEmoji;
   const setting = AnimateEmoji.useSetting();
   let obj3 = type(content[11]);

@@ -1,20 +1,22 @@
-// Module ID: 17754
-// Function ID: 17755
+// Module ID: 17976
+// Function ID: 17977
 // Name: YouBarStackNavigator
-// Dependencies: [19, 17, 4947, 5077, 9430, 21, 9048, 17755, 18267, 18315, 504, 18388, 8927, 7356, 5622, 2]
+// Dependencies: [19, 17, 5057, 5187, 10211, 21, 10465, 5154, 17977, 18817, 18865, 504, 18938, 8889, 11723, 7271, 7563, 2]
 
-// Module 17754 (YouBarStackNavigator)
-import MainTabsConstants from "MainTabsConstants" /* 9430 */;
-import Notifications from "Notifications" /* 18267 */;
+// Module 17976 (YouBarStackNavigator)
+import MainTabsConstants from "MainTabsConstants" /* 10211 */;
+import Notifications from "Notifications" /* 18817 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 9048 */;
+import NativeStackView from "NativeStackView" /* 10465 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
+let dependencyMap;
 
 let c10;
 let c9;
@@ -34,6 +36,13 @@ function getICYMIComponent() {
 const YouBarNavigatorScreens = MainTabsConstants.YouBarNavigatorScreens;
 ({ jsx: c9, Fragment: c10, jsxs: unpackModuleId } = Fragment);
 let Navigator = NativeStackView.createNativeStackNavigator();
+let closure_13 = createStyles.createStyles((marginTop) => {
+  let obj2;
+  const obj = { container: obj2, screen: { marginTop } };
+  obj2 = { top: -marginTop };
+  const merged = Object.assign(absoluteFillObject.absoluteFillObject);
+  return obj;
+});
 const memoResult = react.memo(function YouBarStackNavigator() {
   let LayerScope;
   let Screen;
@@ -45,11 +54,12 @@ const memoResult = react.memo(function YouBarStackNavigator() {
   let items2;
   let obj5;
   let obj6;
-  let obj = react;
-  const ref = react.useRef(undefined);
+  let screen;
+  let obj = accessibilityNativeStackOptions;
+  const ref = accessibilityNativeStackOptions.useRef(undefined);
   let tmp2 = current;
-  const tmp3 = accessibilityNativeStackOptions;
-  let obj2 = current(accessibilityNativeStackOptions[10]);
+  const tmp3 = dependencyMap;
+  let obj2 = current(504);
   let items = [SelectedGuildStore];
   const stateFromStores = obj2.useStateFromStores(items, () => guildId.getGuildId());
   const tmp5 = null == ref.current && null != stateFromStores;
@@ -59,15 +69,17 @@ const memoResult = react.memo(function YouBarStackNavigator() {
     ref.current = obj3;
   }
   current = ref.current;
-  iCYMIEnabled(tmp3[11])();
-  const tmp2Result = tmp2(tmp3[12]);
+  iCYMIEnabled(18938)();
+  const tmp2Result = tmp2(8889);
   iCYMIEnabled = tmp2Result.useICYMIEnabled("TabsNavigator");
-  const tmp2Result2 = tmp2(tmp3[13]);
+  const tmp10 = closure_13(iCYMIEnabled(11723)().topGap);
+  dependencyMap = tmp10;
+  const tmp2Result2 = tmp2(7271);
   accessibilityNativeStackOptions = tmp2Result2.useAccessibilityNativeStackOptions();
-  const items1 = [accessibilityNativeStackOptions];
-  let obj4 = { style: absoluteFillObject.absoluteFillObject, children: closure_9(LayerScope, obj5) };
+  const items1 = [accessibilityNativeStackOptions, tmp10];
+  let obj4 = { style: tmp10.container, children: closure_9(LayerScope, obj5) };
   const memo = obj.useMemo(() => {
-    const obj = { headerShown: false, gestureEnabled: true, fullScreenGestureEnabled: true };
+    const obj = { headerShown: false, gestureEnabled: true, fullScreenGestureEnabled: true, contentStyle: screen.screen };
     const merged = Object.assign(accessibilityNativeStackOptions);
     return obj;
   }, items1);
@@ -118,7 +130,7 @@ const memoResult = react.memo(function YouBarStackNavigator() {
     }, items2)
   };
   items2 = [current, iCYMIEnabled, accessibilityNativeStackOptions];
-  LayerScope = tmp2(tmp3[14]).LayerScope;
+  LayerScope = tmp2(7563).LayerScope;
   Navigator = Navigator.Navigator;
   return closure_9(closure_5, obj4);
 });

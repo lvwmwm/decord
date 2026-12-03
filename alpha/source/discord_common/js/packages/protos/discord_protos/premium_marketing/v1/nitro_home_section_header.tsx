@@ -1,12 +1,12 @@
-// Module ID: 9210
-// Function ID: 9211
+// Module ID: 9570
+// Function ID: 9571
 // Name: nitro_home_section_header
-// Dependencies: [32, 1197, 9170, 9171, 2]
+// Dependencies: [32, 1197, 9530, 9531, 2]
 
-// Module 9210 (nitro_home_section_header)
+// Module 9570 (nitro_home_section_header)
 import _mod1197 from "module_1197" /* 1197 */;
-import localized_string from "localized_string" /* 9170 */;
-import help_article from "help_article" /* 9171 */;
+import localized_string from "localized_string" /* 9530 */;
+import help_article from "help_article" /* 9531 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// Module ID: 9043
-// Function ID: 9044
+// Module ID: 11717
+// Function ID: 11718
 // Name: TopicalNavigationSurveyStore
 // Dependencies: [504, 572, 2]
 
-// Module 9043 (TopicalNavigationSurveyStore)
+// Module 11717 (TopicalNavigationSurveyStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

@@ -1,12 +1,12 @@
-// Module ID: 9913
-// Function ID: 9914
+// Module ID: 9748
+// Function ID: 9749
 // Name: QuestOrbMultiplierUtils
-// Dependencies: [2175, 1394, 1401, 2]
+// Dependencies: [2177, 1394, 1401, 2]
 // Exports: getQuestOrbMultiplierSource, shouldReceiveQuestOrbMultiplier
 
-// Module 9913 (QuestOrbMultiplierUtils)
+// Module 9748 (QuestOrbMultiplierUtils)
 import PerksStateUtils from "PerksStateUtils" /* 1394 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2177 */;
 import size from "module_2" /* 2 */;
 
 let obj = { UPSELL: "UPSELL", NITRO: "NITRO", XBOX_GAME_PASS: "XBOX_GAME_PASS", INELIGIBLE: "INELIGIBLE" };

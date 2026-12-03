@@ -1,21 +1,21 @@
-// Module ID: 19677
-// Function ID: 19678
+// Module ID: 20223
+// Function ID: 20224
 // Name: ExistingUserAgeGate
-// Dependencies: [5, 32, 19, 17, 4887, 1096, 19673, 1071, 21, 5044, 1502, 504, 1257, 1112, 2189, 38, 17687, 6131, 2170, 17709, 7481, 5635, 19678, 5642, 2]
+// Dependencies: [5, 32, 19, 17, 4997, 1096, 20219, 1071, 21, 5154, 1504, 504, 1257, 1112, 2191, 38, 17909, 5719, 2172, 17931, 7527, 5672, 20224, 5686, 2]
 // Exports: default
 
-// Module 19677 (ExistingUserAgeGate)
+// Module 20223 (ExistingUserAgeGate)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ExistingUserAgeGateConstants from "ExistingUserAgeGateConstants" /* 19673 */;
+import ExistingUserAgeGateConstants from "ExistingUserAgeGateConstants" /* 20219 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 4887 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 4997 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -77,7 +77,7 @@ export default function ExistingUserAgeGate(source) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -178,7 +178,7 @@ export default function ExistingUserAgeGate(source) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -221,7 +221,7 @@ export default function ExistingUserAgeGate(source) {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp9) {
           c0 = 3;
           throw tmp9;

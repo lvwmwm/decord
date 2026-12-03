@@ -1,18 +1,18 @@
-// Module ID: 11733
-// Function ID: 11734
+// Module ID: 11362
+// Function ID: 11363
 // Name: ForLaterMessageCard
-// Dependencies: [5, 19, 17, 4976, 1071, 21, 5044, 575, 6146, 7279, 5635, 1112, 7945, 5752, 11734, 11738, 6131, 1257, 11724, 2170, 11739, 11740, 504, 11748, 9616, 9618, 2]
+// Dependencies: [5, 19, 17, 5086, 1071, 21, 5154, 575, 6761, 6876, 5672, 1112, 8003, 5887, 11363, 11367, 5719, 1257, 11353, 2172, 11368, 11369, 504, 11377, 9913, 9915, 2]
 
-// Module 11733 (ForLaterMessageCard)
+// Module 11362 (ForLaterMessageCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import SavedMessageHelpers from "SavedMessageHelpers" /* 11734 */;
+import SavedMessageHelpers from "SavedMessageHelpers" /* 11363 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1, c2;
@@ -24,7 +24,7 @@ let metroImportDefault;
 let obj2;
 let tmp6;
 let unpackModuleId;
-const AssetRegistryDefault = tmp6(5752);
+const AssetRegistryDefault = tmp6(5887);
 class ForLaterDeletedMessageCard {
   constructor(savedMessage) {
     let IconButton;
@@ -38,12 +38,12 @@ class ForLaterDeletedMessageCard {
     let obj = { variant: "primary", border: "subtle", shadow: "none", style: items, children: items1 };
     items = [, ];
     ({ card: arr[0], deletedCard: arr[1] } = tmp);
-    const Card = savedMessage(6146).Card;
+    const Card = savedMessage(6761).Card;
     const obj2 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    const CircleErrorIcon = savedMessage(7279).CircleErrorIcon;
+    const CircleErrorIcon = savedMessage(6876).CircleErrorIcon;
     items1 = [closure_10(CircleErrorIcon, obj2), , ];
     const obj3 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", style: tmp.deletedText, children: stringResult };
-    const Text = savedMessage(5635).Text;
+    const Text = savedMessage(5672).Text;
     const tmp2 = closure_11;
     if (null != savedMessage.saveData.dueAt) {
       const intl2 = tmp3(1112).intl;
@@ -54,7 +54,7 @@ class ForLaterDeletedMessageCard {
     }
     items1[1] = closure_10(Text, obj3);
     const obj4 = { style: tmp.deletedActionButton, children: closure_10(IconButton, obj5) };
-    IconButton = tmp3(7945).IconButton;
+    IconButton = tmp3(8003).IconButton;
     const intl3 = tmp3(1112).intl;
     const string = intl3.string;
     const tmp8 = View;
@@ -108,7 +108,7 @@ const memoResult = react.memo(function ForLaterMessageCard(savedMessage) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -144,7 +144,7 @@ const memoResult = react.memo(function ForLaterMessageCard(savedMessage) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -195,7 +195,7 @@ const memoResult = react.memo(function ForLaterMessageCard(savedMessage) {
                       }
                       track(FOR_LATER_SAVED_MESSAGE_JUMP, obj7);
                       c2 = 3;
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     }
                   } catch (tmp25) {
                     c2 = 3;
@@ -221,7 +221,7 @@ const memoResult = react.memo(function ForLaterMessageCard(savedMessage) {
           return obj;
         }
         c0 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp7) {
         c0 = 3;
         throw tmp7;

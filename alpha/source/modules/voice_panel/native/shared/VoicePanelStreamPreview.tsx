@@ -1,21 +1,21 @@
-// Module ID: 14947
-// Function ID: 14948
+// Module ID: 15520
+// Function ID: 15521
 // Name: VoicePanelStreamPreview
-// Dependencies: [19, 17, 6814, 502, 21, 1655, 5642, 5044, 575, 10579, 504, 6817, 5254, 5731, 5635, 1112, 2]
+// Dependencies: [19, 17, 5732, 502, 21, 1657, 5686, 5154, 575, 14286, 504, 5733, 5698, 5866, 5672, 1112, 2]
 // Exports: VoicePanelStreamPreview
 
-// Module 14947 (VoicePanelStreamPreview)
+// Module 15520 (VoicePanelStreamPreview)
 import nativeDefault from "native" /* 575 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 10579 */;
+import components_Button_Button from "components/Button/Button" /* 5686 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5733 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14286 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5732 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1655_mod from "module_1655" /* 1655 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import module_1657_mod from "module_1657" /* 1657 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let Pressable;
@@ -27,13 +27,13 @@ let obj2;
 let obj3;
 let size;
 let tmp2;
-const FastImageDefault = tmp2(5731);
+const FastImageDefault = tmp2(5866);
 ({ StyleSheet: c3, View: closure_4, Pressable } = react_native);
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
-let module_1655 = module_1655_mod;
-let closure_9 = module_1655.createAnimatedComponent(Pressable);
-module_1655 = module_1655_mod;
-let closure_10 = module_1655.createAnimatedComponent(components_Button_Button.Button);
+let module_1657 = module_1657_mod;
+let closure_9 = module_1657.createAnimatedComponent(Pressable);
+module_1657 = module_1657_mod;
+let closure_10 = module_1657.createAnimatedComponent(components_Button_Button.Button);
 let closure_11 = { duration: 200 };
 let createStyles = createStyles_mod;
 let obj = { roundedCard: size, streamPreviewImage: { position: "absolute", width: "100%", height: "100%", opacity: 0.5 }, ownStreamTextContainer: obj2, ownStreamText: obj3 };
@@ -97,9 +97,9 @@ export function VoicePanelStreamPreview(stream) {
     return tmp2;
   }, items1);
   const items2 = [closure_13, mode, , ];
-  const useAnimatedStyle = stream(1655).useAnimatedStyle;
-  stream(1655);
-  items2[2] = stream(5254).withTiming;
+  const useAnimatedStyle = stream(1657).useAnimatedStyle;
+  stream(1657);
+  items2[2] = stream(5698).withTiming;
   items2[3] = closure_11;
   let c0;
   let c1;
@@ -137,20 +137,20 @@ export function VoicePanelStreamPreview(stream) {
   let tmp19 = null;
   if (null != previewUrl) {
     const obj3 = { layout, style: tmp.streamPreviewImage, children: closure_7(FastImageDefault, obj4) };
-    const View = module_1655.View;
+    const View = module_1657.View;
     obj4 = { source: obj5, style: absoluteFill.absoluteFill, resizeMode: "cover" };
     obj5 = { uri: previewUrl };
     tmp19 = closure_7(View, obj3);
   }
   items4 = [tmp19, ];
   const obj6 = { layout, children: closure_7(View3, obj7) };
-  const View2 = module_1655.View;
+  const View2 = module_1657.View;
   obj7 = { style: animatedStyle, children: tmp22Result };
-  View3 = module_1655.View;
+  View3 = module_1657.View;
   if (stateFromStores) {
     const obj8 = { style: tmp.ownStreamTextContainer, children: closure_7(Text, obj9) };
     obj9 = { variant: "body-sm/semibold", color: "text-overlay-light", style: tmp.ownStreamText, children: intl2.string(stream(1112).t["ro/HN8"]) };
-    Text = tmp8(5635).Text;
+    Text = tmp8(5672).Text;
     intl2 = tmp8(1112).intl;
     tmp22Result = tmp22(closure_4, obj8);
   } else {

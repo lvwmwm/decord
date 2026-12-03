@@ -1,21 +1,21 @@
-// Module ID: 16814
-// Function ID: 16815
+// Module ID: 17038
+// Function ID: 17039
 // Name: QuestDockBountySmokeLayer
-// Dependencies: [32, 19, 17, 5045, 21, 1380, 16815, 16816, 1496, 1630, 16694, 5731, 504, 16797, 8881, 16817, 16785, 16818, 2]
+// Dependencies: [32, 19, 17, 5155, 21, 1380, 17039, 17040, 1498, 1632, 16917, 5866, 504, 17020, 8841, 17041, 17008, 17042, 2]
 // Exports: getQuestDockBountySmokeCollapsedPlaceholderUrl, useSmokeArtSize
 
-// Module 16814 (QuestDockBountySmokeLayer)
+// Module 17038 (QuestDockBountySmokeLayer)
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import QuestDockUtils from "QuestDockUtils" /* 16694 */;
-import reactDefault from "react" /* 16785 */;
-import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 16797 */;
-import _modDef16815 from "module_16815" /* 16815 */;
-import _modDef16816 from "module_16816" /* 16816 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import QuestDockUtils from "QuestDockUtils" /* 16917 */;
+import reactDefault from "react" /* 17008 */;
+import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17020 */;
+import _modDef17039 from "module_17039" /* 17039 */;
+import _modDef17040 from "module_17040" /* 17040 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -27,11 +27,11 @@ let metroImportAll;
 let metroImportDefault;
 let obj3;
 let tmp4;
-const _modDef16817 = tmp4(16817);
+const _modDef17041 = tmp4(17041);
 function QuestDockBountySmokePlaceholder() {
   let obj2;
   const obj = { source: obj2, style: StyleSheet.absoluteFillObject, resizeMode: "cover", accessible: false, importantForAccessibility: "no-hide-descendants" };
-  obj2 = { uri: _modDef16816 };
+  obj2 = { uri: _modDef17040 };
   const tmp = FastImageDefault;
   return metroImportDefault(tmp, obj);
 }
@@ -71,8 +71,8 @@ function QuestDockBountySmokeLayerIOS(paused) {
   const tmp16 = closure_8;
   if (!stateFromStores) {
     const obj3 = { style: tmp7 ? video.video : video.hiddenVideo, source: obj4, resizeMode: "cover", paused: flag, muted: true, disableFocus: true, preventsDisplaySleepDuringVideoPlayback: false, importantForAccessibility: "no-hide-descendants", onReadyForDisplay: callback, onError: tmp14 };
-    obj4 = { uri: _modDef16817 };
-    const VideoComponent = tmp(8881).VideoComponent;
+    obj4 = { uri: _modDef17041 };
+    const VideoComponent = tmp(8841).VideoComponent;
     const tmp18 = closure_7;
     if (!flag) {
       flag = !tmp5;
@@ -141,7 +141,7 @@ function QuestDockBountySmokeLayerAndroidAnimated(paused) {
   if (!stateFromStores) {
     tmp4Result = null;
     if (tmp11) {
-      tmp4Result = tmp4(16818);
+      tmp4Result = tmp4(17042);
     }
   }
   const tmp6Result = tmp6(react.useState(tmp4Result), 2);
@@ -175,7 +175,7 @@ function QuestDockBountySmokeLayerAndroidAnimated(paused) {
   if (tmp28Result) {
     const obj3 = { style: video.video, source: obj4, resizeMode: "cover", paused: flag, muted: true, disableFocus: true, preventsDisplaySleepDuringVideoPlayback: false, importantForAccessibility: "no-hide-descendants", onLoad: callback, onError: tmp24 };
     obj4 = { uri: tmp4Result };
-    const VideoComponent = tmp(8881).VideoComponent;
+    const VideoComponent = tmp(8841).VideoComponent;
     const tmp28 = closure_7;
     if (!flag) {
       flag = !tmp5;
@@ -186,7 +186,7 @@ function QuestDockBountySmokeLayerAndroidAnimated(paused) {
   let tmp30 = !tmp8;
   if (tmp30) {
     const obj5 = { source: obj6, style: StyleSheet.absoluteFillObject, resizeMode: "cover", accessible: false, importantForAccessibility: "no-hide-descendants" };
-    obj6 = { uri: _modDef16815 };
+    obj6 = { uri: _modDef17039 };
     const tmp4Result2 = FastImageDefault;
     tmp30 = closure_7(tmp4Result2, obj5);
   }
@@ -238,9 +238,9 @@ export function getQuestDockBountySmokeCollapsedPlaceholderUrl() {
   let tmp2Result;
   const obj = PlatformUtils;
   if (obj.isAndroid()) {
-    tmp2Result = tmp2(16815);
+    tmp2Result = tmp2(17039);
   } else {
-    tmp2Result = tmp2(16816);
+    tmp2Result = tmp2(17040);
   }
   return tmp2Result;
 }

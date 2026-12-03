@@ -1,15 +1,15 @@
-// Module ID: 12638
-// Function ID: 12639
+// Module ID: 12371
+// Function ID: 12372
 // Name: useCheckpointGuildsBarEntrypoint
-// Dependencies: [32, 4890, 5076, 4877, 6770, 9562, 2]
+// Dependencies: [32, 5000, 5186, 4987, 6452, 9608, 2]
 // Exports: dismissCheckpointIntro, useCheckpointGuildsBarEntrypoint
 
-// Module 12638 (useCheckpointGuildsBarEntrypoint)
-import dismissible_content from "dismissible_content" /* 4877 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5076 */;
-import CheckpointExperiments from "CheckpointExperiments" /* 6770 */;
-import useSelectedDismissibleContent2 from "useSelectedDismissibleContent" /* 9562 */;
+// Module 12371 (useCheckpointGuildsBarEntrypoint)
+import dismissible_content from "dismissible_content" /* 4987 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5186 */;
+import CheckpointExperiments from "CheckpointExperiments" /* 6452 */;
+import useSelectedDismissibleContent2 from "useSelectedDismissibleContent" /* 9608 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

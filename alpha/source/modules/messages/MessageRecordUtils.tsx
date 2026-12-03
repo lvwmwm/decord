@@ -1,24 +1,24 @@
-// Module ID: 6394
-// Function ID: 6395
+// Module ID: 6078
+// Function ID: 6079
 // Name: MessageRecordUtils
-// Dependencies: [6395, 4987, 1407, 502, 4986, 1388, 1071, 6396, 5762, 6771, 11, 6776, 5791, 6777, 2170, 6778, 6780, 2]
+// Dependencies: [6079, 5097, 1407, 502, 5096, 1388, 1071, 6080, 5769, 6453, 11, 6458, 5898, 6459, 2172, 6460, 6462, 2]
 // Exports: canEditMessageWithStickers, hasEphemeralAppearance, updateMessageRecord, updateServerMessage
 
-// Module 6394 (MessageRecordUtils)
+// Module 6078 (MessageRecordUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import _modDef2170 from "module_2170" /* 2170 */;
-import findCodedLinksDefault from "findCodedLinks" /* 5762 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 5791 */;
-import useMessageAuthor from "useMessageAuthor" /* 6771 */;
-import isMessageMentioned from "isMessageMentioned" /* 6776 */;
-import transformMessagPollDefault from "transformMessagPoll" /* 6777 */;
-import EmbedUtils from "EmbedUtils" /* 6778 */;
-import StickersUtils from "StickersUtils" /* 6780 */;
-import InteractionRecord from "InteractionRecord" /* 6395 */;
-import MessageRecord_mod from "MessageRecord" /* 4987 */;
+import _modDef2172 from "module_2172" /* 2172 */;
+import findCodedLinksDefault from "findCodedLinks" /* 5769 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 5898 */;
+import useMessageAuthor from "useMessageAuthor" /* 6453 */;
+import isMessageMentioned from "isMessageMentioned" /* 6458 */;
+import transformMessagPollDefault from "transformMessagPoll" /* 6459 */;
+import EmbedUtils from "EmbedUtils" /* 6460 */;
+import StickersUtils from "StickersUtils" /* 6462 */;
+import InteractionRecord from "InteractionRecord" /* 6079 */;
+import MessageRecord_mod from "MessageRecord" /* 5097 */;
 import UserRecord from "UserRecord" /* 1407 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -32,11 +32,11 @@ let closure_4;
 let hasOwnProperty;
 let map1;
 let unpackModuleId;
-const f90287 = (item) => {
+const f91560 = (item) => {
   const obj = EmbedUtils;
   return obj.sanitizeEmbed(message2.channel_id, message2.id, item);
 };
-const f90289 = (item) => {
+const f91562 = (item) => {
   const obj = {};
   const merged = Object.assign(item);
   if (null != obj.count_details) {
@@ -59,7 +59,7 @@ const f90289 = (item) => {
   }
   return obj;
 };
-const f90290 = (message) => {
+const f91563 = (message) => {
   const obj = { message: createMinimalMessageRecord(message.message), moderator_report: message.moderator_report };
   const tmp = new closure_1_4(obj);
   return tmp;
@@ -91,7 +91,7 @@ function createMinimalMessageRecord(timestamp) {
     items = [];
   } else {
     const embeds = timestamp.embeds;
-    const mapped = embeds.map(f90287);
+    const mapped = embeds.map(f91560);
     const obj2 = require("EmbedUtils");
     items = obj2.mergeEmbedsOnURL(mapped);
   }
@@ -258,13 +258,13 @@ function createMessageRecord(message, arg1) {
       const _Date = Date;
       const self5 = this;
       self2 = this;
-      const tmp42 = _modDef2170;
+      const tmp42 = _modDef2172;
       const date = new Date(call.ended_timestamp);
       tmp42Result = tmp42(date);
     }
     let durationResult = null;
     if (null != tmp42Result) {
-      const obj11 = _modDef2170;
+      const obj11 = _modDef2172;
       durationResult = obj11.duration(tmp42Result.diff(tmp38));
     }
     tmp39 = { participants: call.participants, endedTimestamp: tmp42Result, duration: durationResult };
@@ -274,7 +274,7 @@ function createMessageRecord(message, arg1) {
     items = [];
   } else {
     const message_snapshots = message.message_snapshots;
-    items = message_snapshots.map(f90290);
+    items = message_snapshots.map(f91563);
   }
   if (reactions == null) {
     reactions = message.reactions;
@@ -335,7 +335,7 @@ function createMessageRecord(message, arg1) {
     mapped1 = [];
   }
   HermesBuiltin.arraySpread(items2, mapped1, tmp49);
-  items1 = items2.map(f90289);
+  items1 = items2.map(f91562);
 }
 function isCurrentReactionType(count_details) {
   count_details = count_details.count_details;
@@ -396,13 +396,13 @@ export function updateMessageRecord(message, message2) {
           const _Date = Date;
           const self = this;
           let self2 = this;
-          const tmp4 = _modDef2170;
+          const tmp4 = _modDef2172;
           const date = new Date(call.ended_timestamp);
           tmp = tmp4(date);
         }
         let durationResult = null;
         if (null != tmp) {
-          let obj = _modDef2170;
+          let obj = _modDef2172;
           durationResult = obj.duration(tmp.diff(tmp43));
         }
         tmp11 = { participants: call.participants, endedTimestamp: tmp, duration: durationResult };
@@ -436,7 +436,7 @@ export function updateMessageRecord(message, message2) {
         items = [];
       } else {
         const embeds = message2.embeds;
-        const mapped = embeds.map(f90287);
+        const mapped = embeds.map(f91560);
         const obj7 = require("EmbedUtils");
         items = obj7.mergeEmbedsOnURL(mapped);
       }
@@ -450,7 +450,7 @@ export function updateMessageRecord(message, message2) {
         items1 = [];
       } else {
         const message_snapshots = message2.message_snapshots;
-        items1 = message_snapshots.map(f90290);
+        items1 = message_snapshots.map(f91563);
       }
       set2Result = set2("messageSnapshots", items1);
     }
@@ -500,7 +500,7 @@ export function updateMessageRecord(message, message2) {
         let num = 0;
         const arraySpreadResult = HermesBuiltin.arraySpread(items3, reactions.filter(isCurrentReactionType), 0);
         HermesBuiltin.arraySpread(items3, [], arraySpreadResult);
-        items2 = items3.map(f90289);
+        items2 = items3.map(f91562);
       }
       set5Result = set5("reactions", items2);
     }

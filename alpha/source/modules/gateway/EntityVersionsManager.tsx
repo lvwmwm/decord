@@ -1,21 +1,21 @@
-// Module ID: 19732
-// Function ID: 19733
+// Module ID: 20279
+// Function ID: 20280
 // Name: EntityVersionsManager
-// Dependencies: [6884, 6928, 4893, 4950, 4915, 5850, 3, 7476, 572, 504, 8316, 1252, 11, 2]
+// Dependencies: [6026, 6067, 5003, 5060, 5025, 5726, 3, 7522, 572, 504, 9703, 1252, 11, 2]
 
-// Module 19732 (EntityVersionsManager)
+// Module 20279 (EntityVersionsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildsRequiringDeletedIdsSyncDefault from "GuildsRequiringDeletedIdsSync" /* 8316 */;
-import EmojiStore from "EmojiStore" /* 6884 */;
-import StickersStore from "StickersStore" /* 6928 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import GuildsRequiringDeletedIdsSyncDefault from "GuildsRequiringDeletedIdsSync" /* 9703 */;
+import EmojiStore from "EmojiStore" /* 6026 */;
+import StickersStore from "StickersStore" /* 6067 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildRoleStore from "GuildRoleStore" /* 5060 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, set, set2, set3, socket, sortedRoles;
@@ -44,7 +44,7 @@ function handleDeletedEntityIds(guild_id) {
         let obj3;
         if (!set.has(id)) {
           const obj2 = { type: "CHANNEL_DELETE", channel: obj3 };
-          obj3 = { guild_id: guild_id2, id, parent_id: "t" };
+          obj3 = { guild_id: guild_id2, id, parent_id: "fileBytes" };
           const obj = guild_id(closure_2_1[8]);
           obj.dispatch(obj2);
         }

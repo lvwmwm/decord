@@ -1,12 +1,12 @@
-// Module ID: 15353
-// Function ID: 15354
+// Module ID: 15113
+// Function ID: 15114
 // Name: GuildBadgeSound
-// Dependencies: [19, 21, 15334, 7947, 2]
+// Dependencies: [19, 21, 15094, 8005, 2]
 // Exports: GuildBadgeSound
 
-// Module 15353 (GuildBadgeSound)
-import inlineStyles from "inlineStyles" /* 7947 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15334 */;
+// Module 15113 (GuildBadgeSound)
+import inlineStyles from "inlineStyles" /* 8005 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15094 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

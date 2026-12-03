@@ -1,18 +1,18 @@
-// Module ID: 16546
-// Function ID: 16547
+// Module ID: 16769
+// Function ID: 16770
 // Name: useBountyPauseAppStoreSheet
-// Dependencies: [19, 6872, 1071, 9900, 9930, 16544, 1107, 6877, 8394, 9932, 8384, 6879, 9986, 16541, 2]
+// Dependencies: [19, 6014, 1071, 9735, 9765, 16767, 1107, 6019, 9641, 9767, 9630, 6021, 9790, 16764, 2]
 // Exports: useBountyPauseAppStoreSheet
 
-// Module 16546 (useBountyPauseAppStoreSheet)
+// Module 16769 (useBountyPauseAppStoreSheet)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import QuestConstants from "QuestConstants" /* 6872 */;
-import AdCreativeType from "AdCreativeType" /* 6879 */;
-import AnalyticsActions from "AnalyticsActions" /* 8384 */;
-import trackAppStoreOverlaySurfaceClicked from "trackAppStoreOverlaySurfaceClicked" /* 9986 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 16541 */;
-import QuestCustomAppStoreOverlayUtils from "QuestCustomAppStoreOverlayUtils" /* 16544 */;
+import QuestConstants from "QuestConstants" /* 6014 */;
+import AdCreativeType from "AdCreativeType" /* 6021 */;
+import AnalyticsActions from "AnalyticsActions" /* 9630 */;
+import trackAppStoreOverlaySurfaceClicked from "trackAppStoreOverlaySurfaceClicked" /* 9790 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 16764 */;
+import QuestCustomAppStoreOverlayUtils from "QuestCustomAppStoreOverlayUtils" /* 16767 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -137,7 +137,7 @@ export function useBountyPauseAppStoreSheet(bounty) {
         const tmp3 = require;
         if (arg0 === AdsVideoTypes.PlaybackTriggerSource.USER_INTERACTION) {
           if (null != c5) {
-            if (tmp5 === tmp3(9900).BountiesMobileQuestBarCtrVariant.FIRST_TAP_APP_STORE_OVERLAY) {
+            if (tmp5 === tmp3(9735).BountiesMobileQuestBarCtrVariant.FIRST_TAP_APP_STORE_OVERLAY) {
               if (!ref.current) {
                 tmp9.current = true;
                 const promise = callback1();

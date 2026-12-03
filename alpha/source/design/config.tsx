@@ -1,10 +1,10 @@
-// Module ID: 7393
-// Function ID: 7394
+// Module ID: 7308
+// Function ID: 7309
 // Name: config
 // Dependencies: [2]
 // Exports: setDesignConfig
 
-// Module 7393 (config)
+// Module 7308 (config)
 import size from "module_2" /* 2 */;
 
 const designConfig = {

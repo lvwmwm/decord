@@ -1,23 +1,23 @@
-// Module ID: 14601
-// Function ID: 14602
+// Module ID: 14727
+// Function ID: 14728
 // Name: UserProfileWidgetGameTags
-// Dependencies: [19, 17, 502, 6138, 21, 7294, 575, 6125, 5044, 5635, 1112, 7248, 14566, 14578, 5053, 6383, 6110, 14602, 2]
+// Dependencies: [19, 17, 502, 8677, 21, 6891, 575, 5710, 5154, 5672, 1112, 6843, 14692, 14704, 5163, 8793, 5665, 14728, 2]
 
-// Module 14601 (UserProfileWidgetGameTags)
+// Module 14727 (UserProfileWidgetGameTags)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5053 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import Constants from "Constants" /* 6138 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6383 */;
-import IconSize from "IconSize" /* 7294 */;
-import WidgetUtils from "WidgetUtils" /* 14578 */;
-import openUserProfileAddTagActionSheetDefault from "openUserProfileAddTagActionSheet" /* 14602 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5163 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import IconSize from "IconSize" /* 6891 */;
+import Constants from "Constants" /* 8677 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8793 */;
+import WidgetUtils from "WidgetUtils" /* 14704 */;
+import openUserProfileAddTagActionSheetDefault from "openUserProfileAddTagActionSheet" /* 14728 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -60,7 +60,7 @@ function GameTag(removeButtonRef) {
     obj5 = { tag: metadata.getText() };
     GCn1ne = tmp8(1112).t.GCn1ne;
     obj6 = { size: tmp5, color: nativeDefault.colors.ICON_MUTED };
-    XSmallIcon = tmp8(7248).XSmallIcon;
+    XSmallIcon = tmp8(6843).XSmallIcon;
     tmp4Result = tmp4(React3, obj4);
   }
   items[2] = tmp4Result;

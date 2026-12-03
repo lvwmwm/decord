@@ -1,26 +1,26 @@
-// Module ID: 19102
-// Function ID: 19103
+// Module ID: 19642
+// Function ID: 19643
 // Name: FriendsScreen
-// Dependencies: [19, 17, 8323, 4986, 21, 5044, 575, 1502, 6380, 6381, 1630, 504, 19103, 2020, 6134, 19104, 19107, 18306, 5742, 1112, 6145, 11547, 16717, 5642, 11351, 12580, 2]
+// Dependencies: [19, 17, 9710, 5096, 21, 5154, 575, 1504, 7569, 7596, 1632, 504, 19643, 2022, 5723, 19644, 19647, 18856, 5877, 1112, 6759, 13077, 16940, 5686, 10382, 11955, 2]
 // Exports: default
 
-// Module 19102 (FriendsScreen)
+// Module 19642 (FriendsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1112 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import SendMessageIcon from "SendMessageIcon" /* 5742 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
-import TableRow2 from "TableRow" /* 6145 */;
-import NoResultsDefault from "NoResults" /* 11547 */;
-import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 16717 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18306 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2022 */;
+import components_Button_Button from "components/Button/Button" /* 5686 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5723 */;
+import SendMessageIcon from "SendMessageIcon" /* 5877 */;
+import TableRow2 from "TableRow" /* 6759 */;
+import NoResultsDefault from "NoResults" /* 13077 */;
+import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 16940 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18856 */;
 import react from "react" /* 19 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 8323 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9710 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

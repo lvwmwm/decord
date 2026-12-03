@@ -1,10 +1,10 @@
-// Module ID: 10082
-// Function ID: 10083
+// Module ID: 11837
+// Function ID: 11838
 // Name: ExplicitMediaRedactionActionCreators
 // Dependencies: [1071, 1286, 2]
 // Exports: reportFailedSendFalsePositive, reportFalsePositive, sendMessagesForScanning, sendMultiChannelMessagesForScanning
 
-// Module 10082 (ExplicitMediaRedactionActionCreators)
+// Module 11837 (ExplicitMediaRedactionActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import size from "module_2" /* 2 */;

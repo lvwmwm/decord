@@ -1,20 +1,20 @@
-// Module ID: 18867
-// Function ID: 18868
+// Module ID: 19404
+// Function ID: 19405
 // Name: useConjureMentionCandidates
-// Dependencies: [19, 502, 4956, 4915, 1388, 6935, 1071, 504, 12389, 6936, 6991, 18709, 11, 4981, 2]
+// Dependencies: [19, 502, 5066, 5025, 1388, 5338, 1071, 504, 14859, 5339, 6540, 19246, 11, 5091, 2]
 // Exports: default
 
-// Module 18867 (useConjureMentionCandidates)
+// Module 19404 (useConjureMentionCandidates)
 import Constants from "Constants" /* 1071 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
-import GuildUtilsDefault from "GuildUtils" /* 6991 */;
-import conjureMentions from "conjureMentions" /* 18709 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
+import GuildUtilsDefault from "GuildUtils" /* 6540 */;
+import conjureMentions from "conjureMentions" /* 19246 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import GuildStore from "GuildStore" /* 5025 */;
 import UserStore from "UserStore" /* 1388 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,16 +1,16 @@
-// Module ID: 13149
-// Function ID: 13150
+// Module ID: 12895
+// Function ID: 12896
 // Name: ChatInputExpressionButton
-// Dependencies: [19, 21, 5044, 575, 5608, 6153, 1112, 1187, 11708, 9706, 2]
+// Dependencies: [19, 21, 5154, 575, 5663, 6768, 1112, 1187, 11279, 9416, 2]
 
-// Module 13149 (ChatInputExpressionButton)
+// Module 12895 (ChatInputExpressionButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import useToken from "useToken" /* 5608 */;
-import Pressables from "Pressables" /* 6153 */;
+import useToken from "useToken" /* 5663 */;
+import Pressables from "Pressables" /* 6768 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -51,7 +51,7 @@ const memoResult = react.memo(function ExpressionButton(active) {
     tmp12 = bound;
   }
   const intl = tmp(1112).intl;
-  ({ size: token1, style: tmp7.expressionButtonIconTint, source: tmp3(showKeyboardIcon ? 11708 : 9706) });
+  ({ size: token1, style: tmp7.expressionButtonIconTint, source: tmp3(showKeyboardIcon ? 11279 : 9416) });
   const Icon = tmp(1187).Icon;
   return <PressableOpacity ref={react.useRef(null)} style={items1} hitSlop={tmp12} accessibilityRole="button" accessibilityLabel={intl.string(intl2.t.iZ7Mz9)} accessibilityState={{ expanded: flag }} onPress={callback}>{null}</PressableOpacity>;
 });

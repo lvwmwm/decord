@@ -1,31 +1,31 @@
-// Module ID: 18498
-// Function ID: 18499
+// Module ID: 19046
+// Function ID: 19047
 // Name: ConjurePublishReviewDetails
-// Dependencies: [19, 17, 21, 13365, 7168, 7173, 6936, 12279, 18223, 18499, 10080, 18501, 5044, 575, 5726, 7172, 12483, 1112, 4246, 18503, 18505, 7275, 7441, 5731, 5635, 18509, 18479, 18510, 5106, 6153, 7183, 6160, 2]
+// Dependencies: [19, 17, 21, 9479, 6729, 6734, 5339, 11869, 18773, 19047, 10643, 13633, 5154, 575, 5861, 6733, 12223, 1112, 4356, 19049, 19051, 6872, 7357, 5866, 5672, 19055, 19031, 19056, 5216, 6768, 6778, 6775, 2]
 // Exports: default
 
-// Module 18498 (ConjurePublishReviewDetails)
+// Module 19046 (ConjurePublishReviewDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl7 from "intl" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import react_native2 from "react-native" /* 5106 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import Pressables from "Pressables" /* 6153 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 7168 */;
-import AppsLockIcon2 from "AppsLockIcon" /* 7172 */;
-import AppsIcon from "AppsIcon" /* 7173 */;
-import FormCheckbox from "FormCheckbox" /* 7183 */;
-import ShieldIcon from "ShieldIcon" /* 10080 */;
-import RobotIcon from "RobotIcon" /* 12279 */;
-import ScreenIcon from "ScreenIcon" /* 13365 */;
-import ActivitiesIcon from "ActivitiesIcon" /* 18223 */;
-import BadgeIcon from "BadgeIcon" /* 18499 */;
-import WindowTopIcon from "WindowTopIcon" /* 18501 */;
+import intl8 from "intl" /* 1112 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import react_native2 from "react-native" /* 5216 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5339 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6729 */;
+import AppsLockIcon2 from "AppsLockIcon" /* 6733 */;
+import AppsIcon from "AppsIcon" /* 6734 */;
+import Pressables from "Pressables" /* 6768 */;
+import FormCheckbox from "FormCheckbox" /* 6778 */;
+import ScreenIcon from "ScreenIcon" /* 9479 */;
+import ShieldIcon from "ShieldIcon" /* 10643 */;
+import RobotIcon from "RobotIcon" /* 11869 */;
+import WindowTopIcon from "WindowTopIcon" /* 13633 */;
+import ActivitiesIcon from "ActivitiesIcon" /* 18773 */;
+import BadgeIcon from "BadgeIcon" /* 19047 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -37,7 +37,7 @@ let obj6;
 let obj7;
 let size;
 let tmp7;
-const Badge_Badge = tmp7(6160);
+const Badge_Badge = tmp7(6775);
 function RowSection(rows) {
   let items;
   rows = rows.rows;
@@ -74,9 +74,9 @@ function PrivateCheckbox(appChannelsPrivate) {
   };
   const PressableOpacity = Pressables.PressableOpacity;
   items = [React3(FormCheckbox.FormCheckbox, { checked: isPrivate }), ];
-  const obj3 = { variant: "body-sm/medium", color: "text-muted", children: intl.string(_modDef4246.RSyIc9) };
+  const obj3 = { variant: "body-sm/medium", color: "text-muted", children: intl.string(_modDef4356.RSyIc9) };
   const Text = Text_Text.Text;
-  intl = intl7.intl;
+  intl = intl8.intl;
   items[1] = React3(Text, obj3);
   return metroRequire(PressableOpacity, obj2);
 }
@@ -138,6 +138,7 @@ const result = size.fileFinishedImporting("modules/conjure/publish/native/Conjur
 
 export default function ConjurePublishReviewDetails(review) {
   let appChannelsPrivate;
+  let botPermissions;
   let devicePermissions;
   let identity;
   let intl;
@@ -146,6 +147,7 @@ export default function ConjurePublishReviewDetails(review) {
   let intl4;
   let intl5;
   let intl6;
+  let intl7;
   let items3;
   let nameError;
   let obj8;
@@ -199,8 +201,8 @@ export default function ConjurePublishReviewDetails(review) {
   }
   let tmp5 = null;
   if (true === shared) {
-    obj = { label: intl.string(appChannelsPrivate(4246).Td1mlg), checked: null, onToggle: null };
-    const Checkbox = appChannelsPrivate(12483).Checkbox;
+    obj = { label: intl.string(appChannelsPrivate(4356).Td1mlg), checked: null, onToggle: null };
+    const Checkbox = appChannelsPrivate(12223).Checkbox;
     intl = appChannelsPrivate(1112).intl;
     const tmp9 = appChannelsPrivate;
     ({ isPrivate: obj.checked, setPrivate: obj.onToggle } = appChannelsPrivate);
@@ -209,9 +211,9 @@ export default function ConjurePublishReviewDetails(review) {
   let tmp12 = null;
   if (review.managedCopy) {
     obj2 = { projectId: review.projectId };
-    tmp12 = closure_4(appChannelsPrivate(18503), obj2);
+    tmp12 = closure_4(appChannelsPrivate(19049), obj2);
   }
-  const items = [tmp12, , , , , , , ];
+  const items = [tmp12, , , , , , , , ];
   const obj3 = { children: null };
   if (review.editable) {
     const obj4 = {
@@ -229,15 +231,15 @@ export default function ConjurePublishReviewDetails(review) {
         },
       onConjure: onConjureIcon
     };
-    const items1 = [closure_4(appChannelsPrivate(18505).ConjureAppIconTile, obj4), , ];
-    const obj5 = { label: intl2.string(appChannelsPrivate(4246).knevPu), value: null, onChange: null, maxLength: appChannelsPrivate(6936).MAX_PROJECT_NAME_LENGTH, disabled: null, errorMessage: nameError };
-    const TextInput = appChannelsPrivate(7275).TextInput;
+    const items1 = [closure_4(appChannelsPrivate(19051).ConjureAppIconTile, obj4), , ];
+    const obj5 = { label: intl2.string(appChannelsPrivate(4356).knevPu), value: null, onChange: null, maxLength: appChannelsPrivate(5339).MAX_PROJECT_NAME_LENGTH, disabled: null, errorMessage: nameError };
+    const TextInput = appChannelsPrivate(6872).TextInput;
     intl2 = appChannelsPrivate(1112).intl;
     ({ name: obj10.value, setName: obj10.onChange } = review);
     ({ saving: obj10.disabled, nameError } = review);
     items1[1] = closure_4(TextInput, obj5);
-    const obj6 = { label: intl3.string(appChannelsPrivate(4246).ynaGa1), placeholder: intl4.string(appChannelsPrivate(4246)["I+3UTL"]), value: null, onChange: null, maxLength: appChannelsPrivate(6936).MAX_APP_DESCRIPTION_LENGTH, disabled: review.saving };
-    const TextArea = tmp28(7441).TextArea;
+    const obj6 = { label: intl3.string(appChannelsPrivate(4356).ynaGa1), placeholder: intl4.string(appChannelsPrivate(4356)["I+3UTL"]), value: null, onChange: null, maxLength: appChannelsPrivate(5339).MAX_APP_DESCRIPTION_LENGTH, disabled: review.saving };
+    const TextArea = tmp28(7357).TextArea;
     intl3 = tmp28(1112).intl;
     intl4 = tmp28(1112).intl;
     ({ description: obj11.value, setDescription: obj11.onChange } = identity);
@@ -251,18 +253,18 @@ export default function ConjurePublishReviewDetails(review) {
     if (null != identity.iconURL) {
       const obj7 = { source: obj8, style: tmp.readOnlyIcon, resizeMode: "cover" };
       obj8 = { uri: identity.iconURL };
-      tmp16 = closure_4(appChannelsPrivate(5731), obj7);
+      tmp16 = closure_4(appChannelsPrivate(5866), obj7);
     }
     const items2 = [tmp16, ];
     tmp21 = closure_4;
     const obj13 = { variant: "body-md/semibold", color: "text-strong", lineClamp: 1, children: review.name };
     const obj9 = { style: tmp.readOnlyText, children: items3 };
-    items3 = [closure_4(appChannelsPrivate(5635).Text, obj13), ];
+    items3 = [closure_4(appChannelsPrivate(5672).Text, obj13), ];
     let tmp21Result = null;
     const tmp20 = View;
     if ("" !== identity.description) {
       const obj14 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 3, children: identity.description };
-      tmp21Result = tmp21(tmp22(5635).Text, obj14);
+      tmp21Result = tmp21(tmp22(5672).Text, obj14);
     }
     items3[1] = tmp21Result;
     items2[1] = closure_6(tmp20, obj9);
@@ -275,7 +277,7 @@ export default function ConjurePublishReviewDetails(review) {
   if (null != review.placement) {
     const obj15 = { placement: null, disabled: null };
     ({ placement: obj12.placement, saving: obj12.disabled } = review);
-    tmp21Result2 = tmp21(appChannelsPrivate(18509), obj15);
+    tmp21Result2 = tmp21(appChannelsPrivate(19055), obj15);
   }
   items[2] = tmp21Result2;
   let tmp33 = null;
@@ -283,18 +285,27 @@ export default function ConjurePublishReviewDetails(review) {
     tmp33 = tmp5;
   }
   items[3] = tmp33;
-  const obj16 = { title: intl5.string(appChannelsPrivate(4246).BqNMms), rows: mapped };
+  const obj16 = { title: intl5.string(appChannelsPrivate(4356).BqNMms), rows: mapped };
   intl5 = tmp26(1112).intl;
   items[4] = tmp21(RowSection, obj16);
   let tmp36 = null;
-  const tmp34 = RowSection;
   if (null == review.placement) {
     tmp36 = tmp5;
   }
-  const obj31 = { children: items };
+  const obj17 = { children: items };
   items[5] = tmp36;
-  const obj32 = {
-    title: intl6.string(appChannelsPrivate(4246).LnqeFd),
+  const obj33 = {
+    title: intl6.string(appChannelsPrivate(4356).BQlj3j),
+    rows: botPermissions.map((label) => {
+      obj = { icon: appChannelsPrivate(dependencyMap[10]).ShieldIcon, label };
+      return closure_1_4(ContentRow, obj, label);
+    })
+  };
+  intl6 = tmp26(1112).intl;
+  botPermissions = review.botPermissions;
+  items[6] = tmp21(RowSection, obj33);
+  const obj34 = {
+    title: intl7.string(appChannelsPrivate(4356).LnqeFd),
     rows: devicePermissions.map((item) => {
       let intl;
       obj = { icon: closure_1_7[item], label: intl.string(appChannelsPrivate(dependencyMap[26]).CONJURE_REVIEW_PERMISSION_LABELS[item]) };
@@ -302,10 +313,10 @@ export default function ConjurePublishReviewDetails(review) {
       return closure_1_4(ContentRow, obj, item);
     })
   };
-  intl6 = tmp26(1112).intl;
+  intl7 = tmp26(1112).intl;
   devicePermissions = review.devicePermissions;
-  items[6] = tmp21(tmp34, obj32);
-  const obj33 = { remix: review.remix, disabled: review.saving };
-  items[7] = tmp21(appChannelsPrivate(18510), obj33);
-  return closure_6(closure_5, obj31);
+  items[7] = tmp21(RowSection, obj34);
+  const obj35 = { remix: review.remix, disabled: review.saving };
+  items[8] = tmp21(appChannelsPrivate(19056), obj35);
+  return closure_6(closure_5, obj17);
 };

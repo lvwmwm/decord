@@ -1,13 +1,16 @@
-// Module ID: 5259
-// Function ID: 5260
+// Module ID: 5582
+// Function ID: 5583
 // Name: ActionSheetStore
 // Dependencies: [504, 572, 2]
 
-// Module 5259 (ActionSheetStore)
+// Module 5582 (ActionSheetStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
+function handleHideAllActionSheets() {
+  array = [];
+}
 let array = new Array();
 let zIndex;
 const QuickSwitcher = "QuickSwitcher";
@@ -165,9 +168,7 @@ let obj = {
     }
     array = array.filter((key) => key.key !== closure_0);
   },
-  HIDE_ALL_ACTION_SHEETS: function handleHideAllActionSheets() {
-    array = [];
-  },
+  HIDE_ALL_ACTION_SHEETS: handleHideAllActionSheets,
   HIDE_ACTION_SHEET_QUICK_SWITCHER: function handleHideActionSheetQuickSwitcher() {
     let closure_0 = QuickSwitcher;
     if (null == QuickSwitcher) {
@@ -185,6 +186,14 @@ let obj = {
       return false;
     } else {
       array = found;
+    }
+  },
+  LOGOUT: handleHideAllActionSheets,
+  CONNECTION_CLOSED: function handleConnectionClosed(code) {
+    if (4004 !== code.code) {
+      return false;
+    } else {
+      array = [];
     }
   }
 };

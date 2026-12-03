@@ -1,16 +1,16 @@
-// Module ID: 18901
-// Function ID: 18902
+// Module ID: 19437
+// Function ID: 19438
 // Name: ConjureTemplateWizard
-// Dependencies: [5, 7694, 1112, 4246, 18902, 7603, 2]
+// Dependencies: [5, 7763, 1112, 4356, 19438, 7638, 2]
 // Exports: canLeaveConjureWizardQuestion, conjureTemplateWizardGuilds, conjureTemplateWizardSteps, conjureWizardIntro, conjureWizardQuestions, conjureWizardServerCopy, conjureWizardServerStep, formatConjureWizardAnswers, isConjureWizardComplete, latestConjureIntake, startConjureTemplateWizard
 
-// Module 18901 (ConjureTemplateWizard)
+// Module 19437 (ConjureTemplateWizard)
 import intl3 from "intl" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import ConjureUtils from "ConjureUtils" /* 7603 */;
-import conjureTemplateIntakeRequests from "conjureTemplateIntakeRequests" /* 18902 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import ConjureUtils from "ConjureUtils" /* 7638 */;
+import conjureTemplateIntakeRequests from "conjureTemplateIntakeRequests" /* 19438 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7694 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7763 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, name;
@@ -21,7 +21,7 @@ function conjureTemplateStartMessage(templateName) {
   const intl = intl3.intl;
   const formatToPlainString = intl.formatToPlainString;
   obj = { templateName, locale: intl3.intl.currentLocale };
-  const prop = _modDef4246["/qSx7+"];
+  const prop = _modDef4356["/qSx7+"];
   return formatToPlainString(prop, obj);
 }
 let obj = function _startConjureTemplateWizard() {
@@ -41,7 +41,7 @@ let obj = function _startConjureTemplateWizard() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -205,7 +205,7 @@ export function conjureWizardServerCopy(stateFromStores1) {
     server = stateFromStores1.server;
   }
   if (server == null) {
-    obj = { title: intl.string(_modDef4246.vcxYIA), hint: intl2.string(_modDef4246.auUHPZ) };
+    obj = { title: intl.string(_modDef4356.vcxYIA), hint: intl2.string(_modDef4356.auUHPZ) };
     intl = intl3.intl;
     intl2 = intl3.intl;
     server = obj;

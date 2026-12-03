@@ -1,16 +1,17 @@
-// Module ID: 14999
-// Function ID: 15000
+// Module ID: 15570
+// Function ID: 15571
 // Name: useConjureServerWidgetUpsell
-// Dependencies: [32, 19, 4915, 15000, 510, 15001, 504, 7516, 11563, 14671, 2]
+// Dependencies: [32, 19, 5025, 15571, 510, 15572, 15578, 504, 7575, 11656, 14805, 2]
 // Exports: useConjureServerWidgetUpsellDetails, useConjureServerWidgetUpsellOffer
 
-// Module 14999 (useConjureServerWidgetUpsell)
+// Module 15570 (useConjureServerWidgetUpsell)
 import Storage3 from "Storage" /* 510 */;
-import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 15001 */;
+import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 15572 */;
+import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 15578 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15000 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15571 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -24,7 +25,8 @@ export function useConjureServerWidgetUpsellOffer(userId) {
   let guildId;
   let closure_0 = userId;
   const arr = useConjureServerWidgetOffersDefault();
-  let tmp = guildId(react.useState(() => {
+  let tmp = useIsWidgetLimitReachedDefault();
+  const tmp2 = guildId(react.useState(() => {
     const Storage = Storage3.Storage;
     const value = Storage.get(conjureServerWidgetUpsellDismissals);
     let items;
@@ -37,7 +39,7 @@ export function useConjureServerWidgetUpsellOffer(userId) {
     }
     return items;
   }), 2);
-  [importDefault, dependencyMap] = tmp;
+  [importDefault, dependencyMap] = tmp2;
   const found = arr.find((guildId) => !importDefault.includes(guildId.guildId));
   guildId = undefined;
   if (found != null) {
@@ -47,15 +49,18 @@ export function useConjureServerWidgetUpsellOffer(userId) {
     first = found.widgets[0];
   }
   let items = [userId, guildId];
-  let tmp6 = null;
-  if (null != guildId) {
-    tmp6 = null;
-    if (null != first) {
-      let obj = { guildId, widget: first, dismiss: tmp5 };
-      tmp6 = obj;
+  let tmp7 = null;
+  if (!tmp) {
+    tmp7 = null;
+    if (null != guildId) {
+      tmp7 = null;
+      if (null != first) {
+        let obj = { guildId, widget: first, dismiss: tmp6 };
+        tmp7 = obj;
+      }
     }
   }
-  return tmp6;
+  return tmp7;
 }
 export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   let closure_2;
@@ -80,7 +85,7 @@ export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   }, items2);
   const obj4 = require("conjureMessageAuthors");
   const messageAuthorUser = obj4.useMessageAuthorUser(stateFromStores1);
-  const tmp5 = applicationId(14671)(userId, applicationId);
+  const tmp5 = applicationId(14805)(userId, applicationId);
   dependencyMap = tmp5;
   [][0] = tmp5;
   let tmp7 = null;

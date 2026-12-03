@@ -1,14 +1,14 @@
-// Module ID: 11368
-// Function ID: 11369
+// Module ID: 10405
+// Function ID: 10406
 // Name: useUserVoiceActivity
-// Dependencies: [4893, 4976, 5692, 1082, 504, 2]
+// Dependencies: [5003, 5086, 5360, 1082, 504, 2]
 // Exports: canViewUserVoiceChannel, default, getUserVoiceState
 
-// Module 11368 (useUserVoiceActivity)
+// Module 10405 (useUserVoiceActivity)
 import Constants from "Constants" /* 1082 */;
-import ChannelStore_mod from "ChannelStore" /* 4893 */;
-import PermissionStore_mod from "PermissionStore" /* 4976 */;
-import VoiceStateStore_mod from "VoiceStateStore" /* 5692 */;
+import ChannelStore_mod from "ChannelStore" /* 5003 */;
+import PermissionStore_mod from "PermissionStore" /* 5086 */;
+import VoiceStateStore_mod from "VoiceStateStore" /* 5360 */;
 import size from "module_2" /* 2 */;
 
 function getVisibleUserVoiceActivity(arg0, arg1) {
@@ -92,7 +92,7 @@ let PermissionStore = PermissionStore_mod;
 let VoiceStateStore = VoiceStateStore_mod;
 const Permissions = Constants.Permissions;
 let closure_6 = { ChannelStore, PermissionStore, VoiceStateStore };
-let closure_7 = Object.freeze({ voiceState: "find", voiceChannel: "AnalyticEvents" });
+let closure_7 = Object.freeze({ voiceState: "useEffect", voiceChannel: "color" });
 const result = size.fileFinishedImporting("modules/activity_status/useUserVoiceActivity.tsx");
 
 export default function useUserVoiceActivity(userId) {

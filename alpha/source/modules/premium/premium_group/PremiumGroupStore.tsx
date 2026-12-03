@@ -1,15 +1,15 @@
-// Module ID: 13958
-// Function ID: 13959
+// Module ID: 13878
+// Function ID: 13879
 // Name: PremiumGroupStore
-// Dependencies: [2180, 2188, 1071, 13959, 504, 572, 2]
+// Dependencies: [2182, 2190, 1071, 13879, 504, 572, 2]
 
-// Module 13958 (PremiumGroupStore)
+// Module 13878 (PremiumGroupStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumGroupActionCreators from "PremiumGroupActionCreators" /* 13959 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
-import PremiumGroupConstants from "PremiumGroupConstants" /* 2188 */;
+import PremiumGroupActionCreators from "PremiumGroupActionCreators" /* 13879 */;
+import SubscriptionStore from "SubscriptionStore" /* 2182 */;
+import PremiumGroupConstants from "PremiumGroupConstants" /* 2190 */;
 import size from "module_2" /* 2 */;
 
 let closure_6;

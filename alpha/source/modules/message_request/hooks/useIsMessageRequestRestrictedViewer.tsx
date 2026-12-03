@@ -1,13 +1,13 @@
-// Module ID: 13433
-// Function ID: 13434
+// Module ID: 13182
+// Function ID: 13183
 // Name: useIsMessageRequestRestrictedViewer
-// Dependencies: [6826, 5706, 5714, 2]
+// Dependencies: [5798, 5811, 8233, 2]
 // Exports: useIsMessageRequestRestrictedViewer
 
-// Module 13433 (useIsMessageRequestRestrictedViewer)
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5706 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 5714 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6826 */;
+// Module 13182 (useIsMessageRequestRestrictedViewer)
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5798 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5811 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8233 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/message_request/hooks/useIsMessageRequestRestrictedViewer.tsx");

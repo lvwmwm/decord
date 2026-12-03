@@ -1,13 +1,13 @@
-// Module ID: 14512
-// Function ID: 14513
+// Module ID: 14639
+// Function ID: 14640
 // Name: getChannelIcon
-// Dependencies: [32, 1388, 1071, 1256, 1414, 2]
+// Dependencies: [32, 1388, 1071, 1256, 1415, 2]
 // Exports: getChannelIconSource, getChannelIconURL
 
-// Module 14512 (getChannelIcon)
+// Module 14639 (getChannelIcon)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;

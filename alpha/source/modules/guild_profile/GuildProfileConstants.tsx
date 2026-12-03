@@ -1,9 +1,9 @@
-// Module ID: 8727
-// Function ID: 8728
+// Module ID: 9272
+// Function ID: 9273
 // Name: GuildProfileConstants
 // Dependencies: [2]
 
-// Module 8727 (GuildProfileConstants)
+// Module 9272 (GuildProfileConstants)
 import size from "module_2" /* 2 */;
 
 const obj = { BOULDER: "Boulder", CASCADE: "Cascade", THUNDER: "Thunder", SOUL: "Soul", MARSH: "Marsh", VOLCANO: "Volcano", EARTH: "Earth", ZEPHYR: "Zephyr", RISING: "Rising" };

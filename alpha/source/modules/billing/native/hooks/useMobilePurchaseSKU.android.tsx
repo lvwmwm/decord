@@ -1,15 +1,15 @@
-// Module ID: 11588
-// Function ID: 11589
+// Module ID: 10338
+// Function ID: 10339
 // Name: useMobilePurchaseSKU
-// Dependencies: [5, 19, 9119, 1388, 1071, 9106, 3, 9154, 5623, 1257, 572, 9124, 4857, 2154, 9312, 1270, 9157, 2]
+// Dependencies: [5, 19, 5934, 1388, 1071, 5949, 3, 10256, 6622, 1257, 572, 5944, 4967, 2156, 10104, 1270, 10095, 2]
 // Exports: default
 
-// Module 11588 (useMobilePurchaseSKU)
+// Module 10338 (useMobilePurchaseSKU)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 9106 */;
-import NativeCheckoutStore from "NativeCheckoutStore" /* 9119 */;
+import NativeCheckoutStore from "NativeCheckoutStore" /* 5934 */;
+import Constants2 from "Constants" /* 5949 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
@@ -139,7 +139,7 @@ export default function useMobilePurchaseSKU(skuId) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -180,7 +180,7 @@ export default function useMobilePurchaseSKU(skuId) {
               }
               closure_1_8();
               v3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else if (1 === c5) {
             c4 = 0;
@@ -260,7 +260,7 @@ export default function useMobilePurchaseSKU(skuId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -420,7 +420,7 @@ export default function useMobilePurchaseSKU(skuId) {
           }
           c4 = 0;
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
         const obj18 = { productId: closure_130_1, skuId: closure_130_0, isOneTimePurchase: true, analyticsLoadId: closure_130_3, analyticsLocations: closure_130_2, analyticsData: closure_130_4, isGift: closure_130_19, giftInfoOptions: options, googleOfferId: closure_130_17, onPurchaseError: closure_130_22 };
         options = undefined;

@@ -1,22 +1,22 @@
-// Module ID: 10631
-// Function ID: 10632
+// Module ID: 10695
+// Function ID: 10696
 // Name: GuildAntiRaidHooks
-// Dependencies: [1232, 4915, 4976, 5077, 1388, 10597, 10599, 1071, 563, 11, 10598, 1083, 4981, 10632, 2]
+// Dependencies: [1232, 5025, 5086, 5187, 1388, 10674, 8433, 1071, 563, 11, 8432, 1083, 5091, 10696, 2]
 // Exports: getDisabledActions, shouldShowRaidInAppNotification, shouldShowRaidNotificationNagbar, useDisabledActions, useFirstGuildIncidentId, useGuildIncidentsState, useShowAntiRaidInGuildNotifSettings
 
-// Module 10631 (GuildAntiRaidHooks)
+// Module 10695 (GuildAntiRaidHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
-import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 10598 */;
-import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 10599 */;
-import GuildAntiRaidPermissionsUtils from "GuildAntiRaidPermissionsUtils" /* 10632 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
+import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8432 */;
+import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 8433 */;
+import GuildAntiRaidPermissionsUtils from "GuildAntiRaidPermissionsUtils" /* 10696 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
 import UserStore from "UserStore" /* 1388 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10597 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 10674 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -43,7 +43,7 @@ function getFirstGuildIncidentId(guildId) {
         let tmp20 = require;
         let obj6 = GuildAntiRaidUtils;
         if (obj6.hasDetectedActivity(tmp19)) {
-          let tmp20Result = tmp20(10598);
+          let tmp20Result = tmp20(8432);
           if (!tmp20Result.isUnderLockdown(tmp19)) {
             let tmp13 = BigFlagUtilsAll;
             let hasAny = tmp13.hasAny;
@@ -56,7 +56,7 @@ function getFirstGuildIncidentId(guildId) {
             }
           }
         } else {
-          let tmp20Result2 = tmp20(10598);
+          let tmp20Result2 = tmp20(8432);
         }
       }
     }
@@ -95,7 +95,7 @@ export function useFirstGuildIncidentId() {
       let tmp17 = tmp16;
       if (null != tmp16) {
         let tmp19 = stateFromStores1;
-        let obj7 = stateFromStores1(10598);
+        let obj7 = stateFromStores1(8432);
         if (obj7.hasDetectedActivity(tmp17)) {
           let tmp11 = BigFlagUtilsAll;
           let hasAny = tmp11.hasAny;
@@ -107,7 +107,7 @@ export function useFirstGuildIncidentId() {
             return id;
           }
         } else {
-          let tmp19Result = tmp19(10598);
+          let tmp19Result = tmp19(8432);
         }
       }
     }
@@ -147,7 +147,7 @@ export function useGuildIncidentsState(id) {
   const obj3 = { shouldShowIncidentActions: stateFromStores, incidentData: stateFromStores1, isUnderLockdown: isUnderLockdownResult };
   isUnderLockdownResult = null != stateFromStores1;
   if (isUnderLockdownResult) {
-    const tmpResult = tmp(10598);
+    const tmpResult = tmp(8432);
     isUnderLockdownResult = tmpResult.isUnderLockdown(stateFromStores1);
   }
   return obj3;

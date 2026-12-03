@@ -1,18 +1,18 @@
-// Module ID: 14667
-// Function ID: 14668
+// Module ID: 14801
+// Function ID: 14802
 // Name: UserProfileApplicationWidgetTopContainedLayout
-// Dependencies: [19, 17, 21, 5044, 575, 14619, 14662, 5731, 14663, 2]
+// Dependencies: [19, 17, 21, 5154, 575, 14753, 14796, 5866, 14797, 2]
 // Exports: default
 
-// Module 14667 (UserProfileApplicationWidgetTopContainedLayout)
+// Module 14801 (UserProfileApplicationWidgetTopContainedLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import _mod14619 from "module_14619" /* 14619 */;
-import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 14662 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import _mod14753 from "module_14753" /* 14753 */;
+import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 14796 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -24,7 +24,7 @@ let size1;
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { contentRow: obj2, text: obj3, imageContainer: size, image: { width: "100%", height: "100%" }, imageSkeleton: size1 };
+let obj = { contentRow: obj2, text: obj3, imageContainer: size, image: { width: "100%", height: "100%" }, imageSkeleton: size1, compactImage: { marginBottom: 0 } };
 obj2 = { flexDirection: "row", gap: nativeDefault.space.PX_12, alignItems: "center" };
 createStyles = createStyles.createStyles;
 obj3 = { flex: 1, gap: nativeDefault.space.PX_4 };
@@ -35,6 +35,7 @@ size = size_mod;
 const result = size.fileFinishedImporting("modules/application_widget/native/UserProfileApplicationWidgetTopContainedLayout.tsx");
 
 export default function UserProfileApplicationWidgetTopContainedLayout(header) {
+  let compact;
   let items2;
   let items3;
   let numberFormat;
@@ -43,37 +44,56 @@ export default function UserProfileApplicationWidgetTopContainedLayout(header) {
   let resolveFieldValue;
   let tmp12Result;
   let topConfig;
-  ({ topConfig, resolveFieldValue, numberFormat } = header);
+  ({ topConfig, resolveFieldValue, numberFormat, compact } = header);
   header = header.header;
+  if (compact === undefined) {
+    compact = false;
+  }
+  let flag = header.disableInteraction;
+  if (flag === undefined) {
+    flag = false;
+  }
   const tmp = closure_6();
-  const obj = _mod14619;
+  const obj = _mod14753;
   const textComponentValues = obj.resolveTextComponentValues(topConfig.components.title, resolveFieldValue, numberFormat, true);
-  const obj2 = _mod14619;
+  const obj2 = _mod14753;
   const textComponentValues1 = obj2.resolveTextComponentValues(topConfig.components.subtitle_1, resolveFieldValue, numberFormat);
-  const obj3 = _mod14619;
+  const obj3 = _mod14753;
   const textComponentValues2 = obj3.resolveTextComponentValues(topConfig.components.subtitle_2, resolveFieldValue, numberFormat);
   const contained_image = topConfig.components.contained_image;
   let image;
-  const obj4 = _mod14619;
+  const obj4 = _mod14753;
   const textComponentValues3 = obj4.resolveTextComponentValues(topConfig.components.subtitle_3, resolveFieldValue, numberFormat);
   if (contained_image != null) {
     image = contained_image.fields.image;
   }
-  const items = [_mod14619.ResolvedValueType.MEDIA];
+  const items = [_mod14753.ResolvedValueType.MEDIA];
   const fieldValue = resolveFieldValue(image, items);
   const items1 = [header, ];
   const obj5 = { style: tmp.contentRow, children: items3 };
   const obj6 = { style: tmp.text, children: items2 };
-  items2 = [React3(UserProfileApplicationWidgetFieldUtils.FieldText, { field: textComponentValues, variant: "body-lg/medium", color: "text-default" }), React3(UserProfileApplicationWidgetFieldUtils.FieldText, { field: textComponentValues1, variant: "body-sm/normal", color: "text-muted" }), React3(UserProfileApplicationWidgetFieldUtils.FieldText, { field: textComponentValues2, variant: "body-sm/normal", color: "text-muted" }), React3(UserProfileApplicationWidgetFieldUtils.FieldText, { field: textComponentValues3, variant: "body-sm/normal", color: "text-muted" })];
+  items2 = [React3(UserProfileApplicationWidgetFieldUtils.FieldText, { field: textComponentValues, variant: "body-lg/medium", color: "text-default", disableInteraction: flag }), React3(UserProfileApplicationWidgetFieldUtils.FieldText, { field: textComponentValues1, variant: "body-sm/normal", color: "text-muted", disableInteraction: flag }), React3(UserProfileApplicationWidgetFieldUtils.FieldText, { field: textComponentValues2, variant: "body-sm/normal", color: "text-muted", disableInteraction: flag }), React3(UserProfileApplicationWidgetFieldUtils.FieldText, { field: textComponentValues3, variant: "body-sm/normal", color: "text-muted", disableInteraction: flag })];
   items3 = [hasOwnProperty(View, obj6), ];
   if (null != fieldValue) {
-    const obj7 = { style: tmp.imageContainer, children: React3(FastImageDefault, obj8) };
+    const items4 = [tmp.imageContainer, ];
+    if (compact) {
+      compact = tmp.compactImage;
+    }
+    items4[1] = compact;
+    const obj7 = { style: items4, children: React3(FastImageDefault, obj8) };
     obj8 = { source: obj9, style: tmp.image, resizeMode: "contain" };
     obj9 = { uri: fieldValue.media.url };
     tmp12Result = tmp12(tmp11, obj7);
   } else {
-    const obj10 = { style: tmp.imageSkeleton };
-    tmp12Result = tmp12(tmp2(14663).ImageSkeleton, obj10);
+    const items5 = [tmp.imageSkeleton, ];
+    let compactImage = compact;
+    const ImageSkeleton = tmp2(14797).ImageSkeleton;
+    if (compact) {
+      compactImage = tmp.compactImage;
+    }
+    const obj10 = { style: items5 };
+    items5[1] = compactImage;
+    tmp12Result = tmp12(ImageSkeleton, obj10);
   }
   const obj11 = { children: items1 };
   items3[1] = tmp12Result;

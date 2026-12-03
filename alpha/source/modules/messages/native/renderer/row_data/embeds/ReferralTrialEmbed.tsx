@@ -1,30 +1,30 @@
-// Module ID: 14442
-// Function ID: 14443
+// Module ID: 8519
+// Function ID: 8520
 // Name: ReferralTrialEmbed
-// Dependencies: [4893, 1388, 2180, 9140, 9105, 1071, 1390, 5044, 575, 9114, 8822, 9245, 1112, 14443, 5100, 2175, 9139, 13924, 2189, 1627, 9639, 2]
+// Dependencies: [5003, 1388, 2182, 5965, 5948, 1071, 1390, 5154, 575, 8507, 8341, 8520, 1112, 8521, 5210, 2177, 5964, 8509, 2191, 1629, 8504, 2]
 // Exports: createReferralTrialEmbedRedeemable
 
-// Module 14442 (ReferralTrialEmbed)
+// Module 8519 (ReferralTrialEmbed)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl12 from "intl" /* 1112 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
-import PremiumUtils from "PremiumUtils" /* 2175 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
-import createStyles from "createStyles" /* 5044 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
-import useTrialOffer from "useTrialOffer" /* 9139 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9245 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9639 */;
-import ReferralProgramUtils from "ReferralProgramUtils" /* 13924 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 14443 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1629 */;
+import PremiumUtils from "PremiumUtils" /* 2177 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
+import createStyles from "createStyles" /* 5154 */;
+import UserUtilsDefault from "UserUtils" /* 5210 */;
+import useTrialOffer from "useTrialOffer" /* 5964 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8341 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8504 */;
+import ReferralProgramUtils from "ReferralProgramUtils" /* 8509 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8520 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 8521 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 import UserStore from "UserStore" /* 1388 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
-import UserOfferStore from "UserOfferStore" /* 9140 */;
-import IAPStore from "IAPStore" /* 9105 */;
+import SubscriptionStore from "SubscriptionStore" /* 2182 */;
+import UserOfferStore from "UserOfferStore" /* 5965 */;
+import IAPStore from "IAPStore" /* 5948 */;
 import size from "module_2" /* 2 */;
 
 const PremiumUtilsDefault = PremiumUtils;
@@ -66,7 +66,7 @@ export function createReferralTrialEmbedRedeemable(message, theme, id, relevantU
     const channel = ChannelStore.getChannel(message.getChannelId());
     if (null != channel) {
       if (channel.isDM()) {
-        const obj = { backgroundColor, borderColor: backgroundColor, thumbnailCornerRadius: 3, headerLogoUrl: tmp46Result.getAssetUriForEmbed(AssetRegistryDefault), headerText: stringResult.toLocaleLowerCase(), headerColor: headerTextColor, thumbnailUrl: tmp46Result7.getAssetUriForEmbed(AssetRegistryDefault3) };
+        const obj = { backgroundColor, borderColor: backgroundColor, thumbnailCornerRadius: 3, headerLogoUrl: tmp46Result.getAssetUriForEmbed(AssetRegistryDefault2), headerText: stringResult.toLocaleLowerCase(), headerColor: headerTextColor, thumbnailUrl: tmp46Result7.getAssetUriForEmbed(AssetRegistryDefault3) };
         tmp46Result = renderer_EmbedUtils;
         const intl = tmp46(1112).intl;
         stringResult = intl.string(intl12.t.gtNqJQ);
@@ -106,7 +106,7 @@ export function createReferralTrialEmbedRedeemable(message, theme, id, relevantU
               const userTrialOffer = UserOfferStore.getUserTrialOffer(closure_9);
               const offerIds = IAPStore.getOfferIds();
               const _Object = Object;
-              const values = Object.values(tmp46(9114).TrialIdToProductOfferId[closure_9]);
+              const values = Object.values(tmp46(8507).TrialIdToProductOfferId[closure_9]);
               let id1;
               const id2 = relevantUserTrialOffer.id;
               const everyResult = values.every((item) => set.has(item));
@@ -165,7 +165,7 @@ export function createReferralTrialEmbedRedeemable(message, theme, id, relevantU
                   const merged1 = Object.assign(obj);
                   let tmp35 = obj9;
                   if (!result && !tmp11 && (id2 === id1 && everyResult) && id !== id) {
-                    const obj10 = { footerText: replaced, footerTextColor, canBeAccepted: !result && !tmp11 && (id2 === id1 && everyResult) && id !== id, acceptLabelText: intl8.string(intl12.t.bXTClc), acceptLabelColor, acceptLabelIconUrl: tmp46Result11.getAssetUriForEmbed(AssetRegistryDefault2) };
+                    const obj10 = { footerText: replaced, footerTextColor, canBeAccepted: !result && !tmp11 && (id2 === id1 && everyResult) && id !== id, acceptLabelText: intl8.string(intl12.t.bXTClc), acceptLabelColor, acceptLabelIconUrl: tmp46Result11.getAssetUriForEmbed(AssetRegistryDefault) };
                     const merged2 = Object.assign(obj9);
                     intl8 = tmp46(1112).intl;
                     tmp35 = obj10;

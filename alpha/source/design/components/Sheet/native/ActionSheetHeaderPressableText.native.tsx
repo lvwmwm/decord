@@ -1,13 +1,13 @@
-// Module ID: 8509
-// Function ID: 8510
+// Module ID: 9073
+// Function ID: 9074
 // Name: ActionSheetHeaderPressableText
-// Dependencies: [21, 5044, 6153, 5635, 2]
+// Dependencies: [21, 5154, 6768, 5672, 2]
 // Exports: ActionSheetHeaderPressableText
 
-// Module 8509 (ActionSheetHeaderPressableText)
+// Module 9073 (ActionSheetHeaderPressableText)
 import Fragment from "Fragment" /* 21 */;
-import Pressables from "Pressables" /* 6153 */;
-import createStyles from "createStyles" /* 5044 */;
+import Pressables from "Pressables" /* 6768 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

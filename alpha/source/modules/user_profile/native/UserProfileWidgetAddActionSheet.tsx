@@ -1,31 +1,37 @@
-// Module ID: 15024
-// Function ID: 15025
+// Module ID: 15598
+// Function ID: 15599
 // Name: UserProfileWidgetAddActionSheet
-// Dependencies: [32, 19, 17, 21, 5044, 575, 5635, 1112, 1630, 5276, 15020, 15011, 15021, 11465, 15022, 5258, 7516, 6145, 13104, 4246, 15007, 6141, 15025, 15026, 15001, 8618, 7547, 7508, 13620, 13623, 2]
+// Dependencies: [32, 19, 17, 21, 5154, 575, 5672, 1112, 1632, 6898, 15594, 15585, 15595, 9618, 15596, 5581, 7575, 6759, 12849, 4356, 15581, 6850, 15578, 15599, 15600, 15572, 9173, 7610, 7554, 14706, 13369, 13372, 2]
 // Exports: default
 
-// Module 15024 (UserProfileWidgetAddActionSheet)
+// Module 15598 (UserProfileWidgetAddActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import BottomSheetModal from "BottomSheetModal" /* 5276 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 11465 */;
-import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 15001 */;
-import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 15007 */;
-import UserProfileWidgetOptionAddButtonDefault from "UserProfileWidgetOptionAddButton" /* 15011 */;
-import useAddProfileWidgetDefault from "useAddProfileWidget" /* 15020 */;
-import ConjureCustomWidget from "ConjureCustomWidget" /* 15021 */;
-import UserProfileWidgetOptionConjureButtonDefault from "UserProfileWidgetOptionConjureButton" /* 15022 */;
-import useStableAddableWidgetsDefault from "useStableAddableWidgets" /* 15025 */;
-import UserProfileAddableWidgetCategories from "UserProfileAddableWidgetCategories" /* 15026 */;
+import intl6 from "intl" /* 1112 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import TableRowGroup2 from "TableRowGroup" /* 6850 */;
+import BottomSheetModal from "BottomSheetModal" /* 6898 */;
+import SegmentedControlState from "SegmentedControlState" /* 9173 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9618 */;
+import Tabs from "Tabs" /* 13369 */;
+import SegmentedControlPages from "SegmentedControlPages" /* 13372 */;
+import UserWidgetLimits from "UserWidgetLimits" /* 14706 */;
+import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 15572 */;
+import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 15578 */;
+import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 15581 */;
+import UserProfileWidgetOptionAddButtonDefault from "UserProfileWidgetOptionAddButton" /* 15585 */;
+import useAddProfileWidgetDefault from "useAddProfileWidget" /* 15594 */;
+import ConjureCustomWidget from "ConjureCustomWidget" /* 15595 */;
+import UserProfileWidgetOptionConjureButtonDefault from "UserProfileWidgetOptionConjureButton" /* 15596 */;
+import useStableAddableWidgetsDefault from "useStableAddableWidgets" /* 15599 */;
+import UserProfileAddableWidgetCategories from "UserProfileAddableWidgetCategories" /* 15600 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -44,9 +50,9 @@ function WidgetCategoryEmptyState(tabName) {
   tabName = tabName.tabName;
   const tmp = closure_9();
   const obj = { style: tmp.emptyState, children: metroRequire(Text, obj2) };
-  obj2 = { variant: "body-md/medium", color: "text-subtle", style: tmp.emptyStateText, children: intl.formatToPlainString(intl5.t.mcdIFp, { tabName }) };
+  obj2 = { variant: "body-md/medium", color: "text-subtle", style: tmp.emptyStateText, children: intl.formatToPlainString(intl6.t.mcdIFp, { tabName }) };
   Text = Text_Text.Text;
-  intl = intl5.intl;
+  intl = intl6.intl;
   return metroRequire(View, obj);
 }
 function WidgetOptionsScrollView(children) {
@@ -123,7 +129,7 @@ function ServerWidgetOptionRow(widget) {
   let intl;
   let obj3;
   widget = widget.widget;
-  const obj = widget(7516);
+  const obj = widget(7575);
   const getOrFetchApplication = obj.useGetOrFetchApplication(widget.applicationId);
   let str;
   if (getOrFetchApplication != null) {
@@ -135,14 +141,14 @@ function ServerWidgetOptionRow(widget) {
   const obj2 = {
     icon: closure_6(Icon, obj3),
     label: str,
-    subLabel: intl.formatToPlainString(_modDef4246.ZZywee, { applicationName: str }),
+    subLabel: intl.formatToPlainString(_modDef4356.ZZywee, { applicationName: str }),
     onPress() {
       return turnOnConjureServerWidgetDefault(widget.applicationId, hideSheet);
     }
   };
-  const TableRow = tmp(6145).TableRow;
-  obj3 = { IconComponent: widget(13104).CirclePlusIcon };
-  Icon = tmp(6145).TableRow.Icon;
+  const TableRow = tmp(6759).TableRow;
+  obj3 = { IconComponent: widget(12849).CirclePlusIcon };
+  Icon = tmp(6759).TableRow.Icon;
   intl = tmp(1112).intl;
   return closure_6(TableRow, obj2);
 }
@@ -167,7 +173,7 @@ function ServerWidgetsOptionsPage(offers) {
               return closure_1_6(closure_1_16, obj, widget.getUniqueKey());
             })
           };
-          const TableRowGroup = require("TableRowGroup").TableRowGroup;
+          const TableRowGroup = TableRowGroup2.TableRowGroup;
           return closure_1_6(TableRowGroup, obj, guildId);
         })
     };
@@ -190,51 +196,57 @@ const result = size.fileFinishedImporting("modules/user_profile/native/UserProfi
 
 export default function UserProfileWidgetAddActionSheet() {
   let BottomSheetTitleHeader;
+  let PnKwcR;
+  let Text;
   let applicationWidgets;
-  let closure_0;
   let closure_1;
   let first;
-  let first1;
+  let formatToPlainString;
   let interestsWidgets;
   let intl4;
   let items1;
   let items3;
   let items4;
+  let obj10;
+  let obj11;
+  let obj14;
   let obj6;
   let obj8;
-  let obj9;
-  let tmp11;
+  let tmp12;
+  let tmp20Result;
+  let tmp7;
   const tmp2 = closure_9();
   let obj = react;
-  [first, _require] = react.useState(0);
-  const tmp7 = useStableAddableWidgetsDefault();
-  importDefault = tmp7;
-  const items = [tmp7];
+  const tmp5 = useIsWidgetLimitReachedDefault();
+  [tmp7, require] = react.useState(0);
+  _slicedToArray(react.useState(0), 2);
+  const tmp8 = useStableAddableWidgetsDefault();
+  importDefault = tmp8;
+  const items = [tmp8];
   const memo = react.useMemo(() => {
     const obj = UserProfileAddableWidgetCategories;
     return obj.partitionAddableWidgets(closure_1);
   }, items);
   ({ interestsWidgets, applicationWidgets } = memo);
   const arr2 = useConjureServerWidgetOffersDefault();
-  [first1, tmp11] = react.useState(false);
-  const tmp12 = arr2.length > 0 && !first1;
-  if (tmp12) {
-    tmp11(true);
+  [first, tmp12] = react.useState(false);
+  const tmp13 = arr2.length > 0 && !first;
+  if (tmp13) {
+    tmp12(true);
   }
-  const intl = require("intl").intl;
-  const stringResult = intl.string(require("intl").t.NpchGq);
-  const intl2 = require("intl").intl;
-  const stringResult1 = intl2.string(require("intl").t.EKR8Ps);
-  const intl3 = require("intl").intl;
-  const stringResult2 = intl3.string(_modDef4246.OUrOHL);
-  const obj2 = { pageWidth: first, items: items1 };
-  const useSegmentedControlState = require("SegmentedControlState").useSegmentedControlState;
-  const tmp18 = require("SegmentedControlState");
+  const intl = intl6.intl;
+  const stringResult = intl.string(intl6.t.NpchGq);
+  const intl2 = intl6.intl;
+  const stringResult1 = intl2.string(intl6.t.EKR8Ps);
+  const intl3 = intl6.intl;
+  const stringResult2 = intl3.string(_modDef4356.OUrOHL);
+  const obj2 = { pageWidth: tmp7, items: items1 };
+  const useSegmentedControlState = SegmentedControlState.useSegmentedControlState;
   items1 = [{ id: "interests", label: stringResult, page: closure_6(InterestsOptionsPage, { widgets: interestsWidgets, tabName: stringResult }) }, ];
   ({ id: "interests", label: stringResult, page: closure_6(InterestsOptionsPage, { widgets: interestsWidgets, tabName: stringResult }) });
   items1[1] = { id: "gameStats", label: stringResult1, page: closure_6(GameStatsOptionsPage, { widgets: applicationWidgets, tabName: stringResult1 }) };
   ({ id: "gameStats", label: stringResult1, page: closure_6(GameStatsOptionsPage, { widgets: applicationWidgets, tabName: stringResult1 }) });
-  if (first1) {
+  if (first) {
     const obj5 = { id: "fromYourServers", label: stringResult2, page: closure_6(ServerWidgetsOptionsPage, obj6) };
     const items2 = [obj5];
     items3 = items2;
@@ -245,17 +257,30 @@ export default function UserProfileWidgetAddActionSheet() {
   HermesBuiltin.arraySpread(items1, items3, 2);
   const segmentedControlState = useSegmentedControlState(obj2);
   const callback = obj.useCallback((nativeEvent) => {
-    closure_0(nativeEvent.nativeEvent.layout.width);
+    require(nativeEvent.nativeEvent.layout.width);
   }, []);
-  const obj7 = { header: closure_6(BottomSheetTitleHeader, obj8), scrollable: true, startExpanded: true, children: closure_7(View, obj9) };
-  const ActionSheet = tmp14(7547).ActionSheet;
-  obj8 = { title: intl4.string(require("intl").t["grUgR+"]) };
-  BottomSheetTitleHeader = tmp14(7508).BottomSheetTitleHeader;
-  intl4 = tmp14(1112).intl;
-  obj9 = { style: tmp2.container, onLayout: callback, children: items4 };
-  items4 = [, ];
-  const obj10 = { style: tmp2.tabs, children: closure_6(require("Tabs").Tabs, { state: segmentedControlState }) };
-  items4[0] = closure_6(View, obj10);
-  items4[1] = closure_6(require("SegmentedControlPages").SegmentedControlPages, { state: segmentedControlState, bounces: false });
+  const obj7 = { header: closure_6(BottomSheetTitleHeader, obj8), scrollable: true, startExpanded: true, children: tmp20Result };
+  const ActionSheet = tmp15(7610).ActionSheet;
+  obj8 = { title: intl4.string(intl6.t["grUgR+"]) };
+  BottomSheetTitleHeader = tmp15(7554).BottomSheetTitleHeader;
+  intl4 = tmp15(1112).intl;
+  if (tmp5) {
+    const obj9 = { style: tmp2.emptyState, children: closure_6(Text, obj10) };
+    obj10 = { variant: "body-md/medium", color: "text-subtle", style: tmp2.emptyStateText, children: formatToPlainString(PnKwcR, obj11) };
+    Text = tmp15(5672).Text;
+    const intl5 = tmp15(1112).intl;
+    formatToPlainString = intl5.formatToPlainString;
+    obj11 = { maxWidgets: UserWidgetLimits.USER_WIDGETS_MAX_LENGTH };
+    PnKwcR = tmp15(1112).t.PnKwcR;
+    tmp20Result = tmp20(View, obj9);
+  } else {
+    const obj12 = { style: tmp2.container, onLayout: callback, children: items4 };
+    const obj13 = { style: tmp2.tabs, children: closure_6(Tabs.Tabs, obj14) };
+    obj14 = { state: segmentedControlState };
+    items4 = [closure_6(View, obj13), ];
+    const obj15 = { state: segmentedControlState, bounces: false };
+    items4[1] = closure_6(SegmentedControlPages.SegmentedControlPages, obj15);
+    tmp20Result = closure_7(View, obj12);
+  }
   return closure_6(ActionSheet, obj7);
 };

@@ -1,9 +1,9 @@
-// Module ID: 13297
-// Function ID: 13298
+// Module ID: 13044
+// Function ID: 13045
 // Name: SmartSearchConstants
 // Dependencies: [1088, 2]
 
-// Module 13297 (SmartSearchConstants)
+// Module 13044 (SmartSearchConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 import size from "module_2" /* 2 */;
 
@@ -24,4 +24,6 @@ export const SUGGESTED_SEARCH_CHANNEL_KEY_DELIMITER = "|";
 export const SUGGESTED_SEARCHES_RETRY_MIN_MS = MINUTE;
 export const SUGGESTED_SEARCHES_RETRY_MAX_MS = result1;
 export const SUGGESTED_SEARCHES_WINDOW_SIZE = 3;
+export const SMART_SEARCH_RESULTS_SUGGESTIONS_COUNT = 4;
+export const SMART_SEARCH_PLACEHOLDER_OPACITY = 0.06;
 export const SUGGESTED_SEARCH_COMPACT_LABEL_HEIGHT = 40;

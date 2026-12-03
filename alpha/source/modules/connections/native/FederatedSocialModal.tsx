@@ -1,24 +1,23 @@
-// Module ID: 7811
-// Function ID: 7812
+// Module ID: 7878
+// Function ID: 7879
 // Name: FederatedSocialModal
-// Dependencies: [5, 32, 19, 1071, 21, 5044, 6179, 1112, 7533, 5723, 7812, 7481, 5635, 7274, 1187, 5642, 7192, 7356, 2]
+// Dependencies: [5, 32, 19, 21, 5154, 7380, 1112, 7592, 5858, 7879, 7527, 5672, 6871, 1187, 5686, 6787, 7271, 2]
 // Exports: default
 
-// Module 7811 (FederatedSocialModal)
-import Constants from "Constants" /* 1071 */;
-import PlatformsDefault from "Platforms" /* 6179 */;
+// Module 7878 (FederatedSocialModal)
+import PlatformsDefault from "Platforms" /* 7380 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _location, _require, c4, c5, closure_2;
 
-let metroImportAll;
 let metroImportDefault;
+let metroRequire;
 function FederatedSocialModalScreen(onClose) {
   let closure_5;
   let intl2;
@@ -48,7 +47,7 @@ function FederatedSocialModalScreen(onClose) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -73,14 +72,14 @@ function FederatedSocialModalScreen(onClose) {
               c4 = 2;
               c5 = 1;
               const obj5 = { value: obj6.authorize(platformType, obj4), done: false };
-              obj6 = tmp(closure_2[8]);
+              obj6 = tmp(closure_2[7]);
               return obj5;
             }
           } else {
             if (1 === c4) {
               c3 = 0;
-              const intl = _location(closure_2[7]).intl;
-              closure_129_5(intl.string(_location(closure_2[7]).t["7wbPNl"]));
+              const intl = _location(closure_2[6]).intl;
+              closure_129_5(intl.string(_location(closure_2[6]).t["7wbPNl"]));
               closure_129_6(false);
             } else if (arg0 === 1) {
               c5 = 3;
@@ -103,20 +102,20 @@ function FederatedSocialModalScreen(onClose) {
                 const error = new Error();
                 throw error;
               } else {
-                obj = tmp(closure_2[9]);
-                obj.openURLExternally(body.url, constants.SAFARI);
+                obj = tmp(closure_2[8]);
+                obj.openURLExternally(body.url);
                 closure_129_3();
                 c3 = 0;
               }
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
-        } catch (tmp26) {
-          closure_2 = tmp26;
+        } catch (tmp25) {
+          closure_2 = tmp25;
           if (0 === c3) {
             c5 = 3;
-            throw tmp26;
+            throw tmp25;
           } else {
             c4 = 1;
           }
@@ -125,7 +124,7 @@ function FederatedSocialModalScreen(onClose) {
     });
     return obj(...arguments);
   };
-  const tmp = closure_9();
+  const tmp = closure_8();
   const tmp2 = first(react.useState(""), 2);
   first = tmp2[0];
   const tmp4 = tmp2[1];
@@ -158,21 +157,20 @@ function FederatedSocialModalScreen(onClose) {
   let obj5 = { variant: "body-md/normal", color: "text-default", style: tmp.description, children: intl2.formatToPlainString(require("intl").t["7TByKh"], { serviceName: name }) };
   const Text = require("Text/Text").Text;
   intl2 = require("intl").intl;
-  items = [obj(Text, obj5), , ];
+  items = [closure_6(Text, obj5), , ];
   let obj6 = { autoFocus: true, style: tmp.input, label: intl3.string(require("intl").t.tZ9QFR), placeholder: exampleHandle, error: first1, returnKeyType: "done", onChangeText: tmp4, onSubmitEditing: tryHandle, clearButtonVisibility: require("native").ClearButtonVisibility.WITH_CONTENT, autoCapitalize: "none", autoComplete: "off", autoCorrect: false };
-  const tmp9Result = tmp9(platformType[13]);
+  const tmp9Result = tmp9(platformType[12]);
   intl3 = require("intl").intl;
-  items[1] = obj(tmp9Result, obj6);
+  items[1] = closure_6(tmp9Result, obj6);
   let obj7 = { loading: first2, disabled: !validateHandleResult, text: intl4.string(require("intl").t.PDTjLN), onPress: tryHandle };
   const Button = require("components/Button/Button").Button;
   intl4 = require("intl").intl;
-  items[2] = obj(Button, obj7);
-  return closure_8(SafeAreaPaddingView, obj4);
+  items[2] = closure_6(Button, obj7);
+  return obj(SafeAreaPaddingView, obj4);
 }
 let react = react_mod;
-const WebBrowserType = Constants.WebBrowserType;
-({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
-let closure_9 = createStyles.createStyles({ container: { padding: 16 }, description: { textAlign: "center" }, input: { paddingHorizontal: 0, paddingVertical: 0, marginVertical: 16 } });
+({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
+let closure_8 = createStyles.createStyles({ container: { padding: 16 }, description: { textAlign: "center" }, input: { paddingHorizontal: 0, paddingVertical: 0, marginVertical: 16 } });
 const result = size.fileFinishedImporting("modules/connections/native/FederatedSocialModal.tsx");
 
 export default function FederatedSocialModal(platformType) {
@@ -197,10 +195,10 @@ export default function FederatedSocialModal(platformType) {
     render() {
       const obj = {};
       const merged = Object.assign(platformType);
-      return metroImportDefault(FederatedSocialModalScreen, obj);
+      return metroRequire(FederatedSocialModalScreen, obj);
     }
   };
   intl2 = require("intl").intl;
   obj4 = require("NavigatorHeader");
-  return closure_7(require("Navigator").Navigator, { initialRouteName: "root", screens: obj2 });
+  return closure_6(require("Navigator").Navigator, { initialRouteName: "root", screens: obj2 });
 };

@@ -1,16 +1,16 @@
-// Module ID: 8721
-// Function ID: 8722
+// Module ID: 9267
+// Function ID: 9268
 // Name: GameActionCreators
-// Dependencies: [5, 2142, 1071, 1286, 572, 4888, 12, 2]
+// Dependencies: [5, 2144, 1071, 1286, 572, 4998, 12, 2]
 // Exports: fetchGamesWithSupplementalData
 
-// Module 8721 (GameActionCreators)
+// Module 9267 (GameActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import Timers from "Timers" /* 4888 */;
+import Timers from "Timers" /* 4998 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GameStore from "GameStore" /* 2142 */;
+import GameStore from "GameStore" /* 2144 */;
 import size from "module_2" /* 2 */;
 
 let c1;
@@ -32,7 +32,7 @@ let obj = function _requestGames() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -82,7 +82,7 @@ let obj = function _requestGames() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp18) {
         if (0 === c3) {
@@ -159,7 +159,7 @@ let closure_0 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -189,7 +189,7 @@ let closure_0 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp9) {
       c1 = 3;

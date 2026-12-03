@@ -1,16 +1,16 @@
-// Module ID: 16121
-// Function ID: 16122
+// Module ID: 16381
+// Function ID: 16382
 // Name: useProfileEffectSections
-// Dependencies: [32, 19, 6312, 6330, 563, 6324, 1112, 14469, 2]
+// Dependencies: [32, 19, 8244, 8260, 563, 8256, 1112, 14595, 2]
 // Exports: default
 
-// Module 16121 (useProfileEffectSections)
+// Module 16381 (useProfileEffectSections)
 import react from "react" /* 19 */;
 import intl4 from "intl" /* 1112 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 6324 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8256 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6312 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6330 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8244 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8260 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, premium_purchase;
@@ -80,7 +80,7 @@ export default function useProfileEffectSections() {
     items1[2] = obj4;
     return items1.filter((items) => items.items.length > 0);
   }, items2);
-  return first(14469)(tmp5, obj.PREVIEW);
+  return first(14595)(tmp5, obj.PREVIEW);
 };
 export { Section };
 export const NONE_ITEM = obj2;

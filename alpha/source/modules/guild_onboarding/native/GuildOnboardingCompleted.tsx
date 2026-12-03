@@ -1,22 +1,22 @@
-// Module ID: 7534
-// Function ID: 7535
+// Module ID: 7597
+// Function ID: 7598
 // Name: GuildOnboardingCompleted
-// Dependencies: [19, 17, 5045, 4950, 4915, 1388, 7456, 21, 5044, 575, 1502, 504, 7486, 5105, 7535, 1414, 2024, 1256, 5274, 1655, 5254, 5731, 7481, 5635, 1112, 1187, 7536, 7053, 2170, 7561, 5642, 2]
+// Dependencies: [19, 17, 5155, 5060, 5025, 1388, 7371, 21, 5154, 575, 1504, 504, 7532, 5215, 7598, 1415, 2026, 1256, 5655, 1657, 5698, 5866, 7527, 5672, 1112, 1187, 7599, 6611, 2172, 7623, 5686, 2]
 // Exports: default
 
-// Module 7534 (GuildOnboardingCompleted)
+// Module 7597 (GuildOnboardingCompleted)
 import nativeDefault from "native" /* 575 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import UserProfileRolesCard from "UserProfileRolesCard" /* 7536 */;
+import UserProfileRolesCard from "UserProfileRolesCard" /* 7599 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import GuildRoleStore from "GuildRoleStore" /* 5060 */;
+import GuildStore from "GuildStore" /* 5025 */;
 import UserStore from "UserStore" /* 1388 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7456 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7371 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let duration, navigation;

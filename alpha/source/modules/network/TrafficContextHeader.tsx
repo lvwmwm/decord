@@ -1,0 +1,17 @@
+// Module ID: 20190
+// Function ID: 20191
+// Name: TrafficContextHeader
+// Dependencies: [20191, 2]
+// Exports: getTrafficContextHeaderValue
+
+// Module 20190 (TrafficContextHeader)
+import TrafficContextTestExperiment2 from "TrafficContextTestExperiment" /* 20191 */;
+import size from "module_2" /* 2 */;
+
+const result = size.fileFinishedImporting("modules/network/TrafficContextHeader.tsx");
+
+export const TRAFFIC_CONTEXT_HEADER = "X-Discord-TC";
+export function getTrafficContextHeaderValue() {
+  const TrafficContextTestExperiment = TrafficContextTestExperiment2.TrafficContextTestExperiment;
+  return TrafficContextTestExperiment.getConfig({ location: "api_request_tc" }, { autoTrackExposure: false }).tc;
+}

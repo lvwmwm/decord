@@ -1,23 +1,23 @@
-// Module ID: 18257
-// Function ID: 18258
+// Module ID: 18807
+// Function ID: 18808
 // Name: SoundboardSoundPreviewActionSheet
-// Dependencies: [32, 19, 17, 4893, 1388, 6924, 1071, 21, 5044, 575, 1380, 18255, 504, 10408, 10406, 1257, 7547, 1112, 7489, 12622, 5635, 5642, 7162, 7799, 10661, 5731, 8109, 9769, 9767, 2]
+// Dependencies: [32, 19, 17, 5003, 1388, 5363, 1071, 21, 5154, 575, 1380, 18805, 504, 11599, 14194, 1257, 7610, 1112, 7535, 12355, 5672, 6850, 6759, 9780, 9778, 10733, 5686, 6723, 7866, 2]
 // Exports: default
 
-// Module 18257 (SoundboardSoundPreviewActionSheet)
+// Module 18807 (SoundboardSoundPreviewActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import SoundboardUtils from "SoundboardUtils" /* 10406 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 10408 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11599 */;
+import SoundboardUtils from "SoundboardUtils" /* 14194 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 import UserStore from "UserStore" /* 1388 */;
-import SoundboardStore from "SoundboardStore" /* 6924 */;
+import SoundboardStore from "SoundboardStore" /* 5363 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -39,7 +39,7 @@ const View = react_native.View;
 ({ AnalyticEvents: c9, AnalyticsObjects: c10 } = Constants);
 ({ jsx: unpackModuleId, jsxs: closure_12 } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { soundPresentation: obj2, soundPresentationPlaying: obj3, emoji: size, emojiFastImage: { width: 128, height: 128 }, emojiText: { fontSize: num, lineHeight: 74 }, text: obj4, buttonContainer: obj5, star: size1, primaryIcon: size2 };
+let obj = { soundPresentation: obj2, soundPresentationPlaying: obj3, emoji: size, emojiFastImage: { width: 128, height: 128 }, emojiText: { fontSize: num, lineHeight: 74 }, text: obj4, buttonContainer: obj5, icon: size1, primaryIcon: size2 };
 obj2 = { borderWidth: 2, borderColor: "transparent", borderRadius: nativeDefault.radii.lg, paddingBottom: nativeDefault.space.PX_16 };
 createStyles = createStyles.createStyles;
 obj3 = { borderColor: nativeDefault.colors.REDESIGN_INPUT_CONTROL_SELECTED };
@@ -49,7 +49,7 @@ if (PlatformUtils.isIOS()) {
   num = 60;
 }
 obj4 = { marginTop: nativeDefault.space.PX_16, alignSelf: "center" };
-obj5 = { gap: nativeDefault.space.PX_8, marginTop: nativeDefault.space.PX_24 };
+obj5 = { marginTop: nativeDefault.space.PX_24 };
 size1 = { width: 16, height: 16, tintColor: nativeDefault.colors.TEXT_DEFAULT };
 size2 = { width: 16, height: 16, tintColor: nativeDefault.colors.CONTROL_PRIMARY_TEXT_DEFAULT };
 let closure_13 = createStyles(obj);
@@ -57,30 +57,31 @@ size = size_mod;
 const result = size.fileFinishedImporting("modules/soundboard/native/SoundboardSoundPreviewActionSheet.tsx");
 
 export default function SoundboardSoundPreviewActionSheet(analyticsSource) {
+  let Button;
   let PlayIcon;
   let StarOutlineIcon;
   let _undefined;
   let c5;
   let channel;
   let intl;
-  let intl2;
+  let intl3;
+  let intl4;
   let isLocked;
   let items10;
   let items11;
   let items12;
   let items14;
   let lockedAccessibilityHint;
-  let obj13;
+  let obj12;
+  let obj15;
   let obj18;
+  let obj19;
   let obj20;
   let onLockedPress;
   let sound;
   let str;
-  let string;
-  let string2Result;
-  let t;
+  let stringResult;
   let tmp10;
-  let tmp15Result;
   let tmp19;
   ({ channel, sound } = analyticsSource);
   analyticsSource = analyticsSource.analyticsSource;
@@ -187,58 +188,51 @@ export default function SoundboardSoundPreviewActionSheet(analyticsSource) {
   items11 = [, ];
   ({ emoji: arr12[0], emojiText: arr12[1] } = tmp);
   str = sound.emojiName;
-  const tmp21 = analyticsSource(id[18]);
+  const tmp20 = analyticsSource(id[18]);
   if (str == null) {
     str = "";
   }
-  items12 = [closure_11(tmp21, obj9), ];
+  items12 = [closure_11(tmp20, obj9), ];
   const obj10 = { style: tmp.text, variant: "heading-lg/semibold", children: sound.name };
   items12[1] = closure_11(sound(id[20]).Text, obj10);
-  const items13 = [tmp16(c5, obj7), ];
-  const obj11 = { style: tmp.buttonContainer, children: items14 };
-  const Button = tmp2(tmp3[21]).Button;
+  const items13 = [tmp16(c5, obj7), , ];
+  const TableRowGroup = tmp2(tmp3[21]).TableRowGroup;
+  const TableRow = tmp2(tmp3[22]).TableRow;
+  if (stateFromStores1) {
+    StarOutlineIcon = tmp2(tmp3[23]).StarIcon;
+  } else {
+    StarOutlineIcon = tmp2(tmp3[24]).StarOutlineIcon;
+  }
+  const obj11 = { icon: closure_11(StarOutlineIcon, obj12), label: stringResult, onPress: callback };
+  obj12 = { style: tmp.icon };
+  const intl2 = tmp2(tmp3[17]).intl;
+  const string = intl2.string;
+  const t = tmp2(tmp3[17]).t;
+  if (stateFromStores1) {
+    stringResult = string(t.eFWBML);
+  } else {
+    stringResult = string(t.GljgLJ);
+  }
+  const obj13 = { hasIcons: true, children: items14 };
+  items14 = [closure_11(TableRow, obj11), ];
+  const obj14 = { label: intl3.string(sound(id[17]).t.SKNnqq), icon: closure_11(sound(id[25]).WaveformIcon, obj15), onPress: callback1 };
+  const TableRow2 = tmp2(tmp3[22]).TableRow;
+  intl3 = tmp2(tmp3[17]).intl;
+  obj15 = { style: tmp.icon };
+  items14[1] = closure_11(TableRow2, obj14);
+  items13[1] = closure_12(TableRowGroup, obj13);
+  const obj16 = { style: tmp.buttonContainer, children: closure_11(Button, obj19) };
+  Button = tmp2(tmp3[26]).Button;
   if (isLocked) {
-    PlayIcon = tmp2(tmp3[22]).LockIcon;
+    PlayIcon = tmp2(tmp3[27]).LockIcon;
   } else {
-    PlayIcon = tmp2(tmp3[23]).PlayIcon;
+    PlayIcon = tmp2(tmp3[28]).PlayIcon;
   }
-  const obj12 = { variant: "primary", icon: closure_11(PlayIcon, obj13), text: intl2.string(sound(id[17]).t.RscU7I), disabled: isLocked, accessibilityHint: lockedAccessibilityHint, onPress: callback2, onPressDisabled: onLockedPress };
-  obj13 = { style: tmp.primaryIcon };
-  intl2 = tmp2(tmp3[17]).intl;
-  items14 = [closure_11(Button, obj12), , ];
-  const Button2 = tmp2(tmp3[21]).Button;
-  if (tmp10) {
-    const obj14 = { style: tmp.star };
-    tmp15Result = tmp15(tmp2(tmp3[24]).WaveformIcon, obj14);
-  } else {
-    const obj15 = { style: tmp.star, source: analyticsSource(id[26]) };
-    const tmp20Result = analyticsSource(id[25]);
-    tmp15Result = tmp15(tmp20Result, obj15);
-  }
-  const obj16 = { variant: "secondary", icon: tmp15Result, text: string(tmp10 ? t.diasud : t.Kd4uxG), onPress: callback1 };
-  const intl3 = tmp2(tmp3[17]).intl;
-  string = intl3.string;
-  t = tmp2(tmp3[17]).t;
-  items14[1] = closure_11(Button2, obj16);
-  const Button3 = tmp2(tmp3[21]).Button;
-  if (stateFromStores1) {
-    StarOutlineIcon = tmp2(tmp3[27]).StarIcon;
-  } else {
-    StarOutlineIcon = tmp2(tmp3[28]).StarOutlineIcon;
-  }
-  const obj17 = { variant: "secondary", icon: closure_11(StarOutlineIcon, obj18), text: string2Result, onPress: callback };
-  obj18 = { style: tmp.star };
-  const intl4 = tmp2(tmp3[17]).intl;
-  const string2 = intl4.string;
-  const t2 = tmp2(tmp3[17]).t;
-  if (stateFromStores1) {
-    string2Result = string2(t2.aBUcp3);
-  } else {
-    string2Result = string2(t2.yZFibY);
-  }
-  const obj19 = { startExpanded: true, children: closure_12(c5, obj20) };
-  obj20 = { children: items13 };
-  items14[2] = closure_11(Button3, obj17);
-  items13[1] = closure_12(c5, obj11);
-  return closure_11(ActionSheet, obj19);
+  const obj17 = { startExpanded: true, children: closure_12(c5, obj18) };
+  obj18 = { children: items13 };
+  obj19 = { variant: "primary", icon: closure_11(PlayIcon, obj20), text: intl4.string(sound(id[17]).t.RscU7I), disabled: isLocked, accessibilityHint: lockedAccessibilityHint, onPress: callback2, onPressDisabled: onLockedPress };
+  obj20 = { style: tmp.primaryIcon };
+  intl4 = tmp2(tmp3[17]).intl;
+  items13[2] = closure_11(c5, obj16);
+  return closure_11(ActionSheet, obj17);
 };

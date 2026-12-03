@@ -1,13 +1,13 @@
-// Module ID: 20396
-// Function ID: 20397
+// Module ID: 20947
+// Function ID: 20948
 // Name: AVErrorStreamFailedToStart
-// Dependencies: [1071, 6036, 20387, 6817, 2]
+// Dependencies: [1071, 5558, 20938, 5733, 2]
 
-// Module 20396 (AVErrorStreamFailedToStart)
+// Module 20947 (AVErrorStreamFailedToStart)
 import Constants from "Constants" /* 1071 */;
-import AVError from "AVError" /* 6036 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
-import AVErrorContext from "AVErrorContext" /* 20387 */;
+import AVError from "AVError" /* 5558 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5733 */;
+import AVErrorContext from "AVErrorContext" /* 20938 */;
 import size from "module_2" /* 2 */;
 
 const ApplicationStreamStates = Constants.ApplicationStreamStates;

@@ -1,21 +1,21 @@
-// Module ID: 6799
-// Function ID: 6800
+// Module ID: 5983
+// Function ID: 5984
 // Name: SelectedChannelActionCreatorsAdditional
-// Dependencies: [4893, 4915, 6800, 4976, 4947, 5077, 1388, 5692, 6801, 6802, 6810, 5725, 6811, 6812, 5258, 6861, 2121, 6007, 14843, 1270, 572, 2]
+// Dependencies: [5003, 5025, 5984, 5086, 5057, 5187, 1388, 5360, 5985, 5759, 5986, 5860, 5758, 5987, 5581, 5997, 2123, 5528, 14985, 1270, 572, 2]
 // Exports: getChannelSelectionOrigin, selectVoiceChannelAdditional
 
-// Module 6799 (SelectedChannelActionCreatorsAdditional)
+// Module 5983 (SelectedChannelActionCreatorsAdditional)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import v1 from "v1" /* 1270 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6801 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6800 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 5985 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 5984 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
 import UserStore from "UserStore" /* 1388 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
+import VoiceStateStore from "VoiceStateStore" /* 5360 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

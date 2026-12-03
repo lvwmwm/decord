@@ -1,20 +1,20 @@
-// Module ID: 18812
-// Function ID: 18813
+// Module ID: 19349
+// Function ID: 19350
 // Name: useConjurePlanBotPreviewItems
-// Dependencies: [19, 2166, 4897, 1407, 1388, 6935, 1071, 504, 6135, 6394, 10098, 6401, 18813, 1112, 4246, 5100, 2]
+// Dependencies: [19, 2168, 5007, 1407, 1388, 5338, 1071, 504, 7760, 6078, 11022, 6085, 19350, 1112, 4356, 5210, 2]
 // Exports: useConjurePlanBotExchanges, useConjurePlanBotPreviewItems, useConjurePlanCommandExchanges
 
-// Module 18812 (useConjurePlanBotPreviewItems)
+// Module 19349 (useConjurePlanBotPreviewItems)
 import intl4 from "intl" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import ChannelRecord from "ChannelRecord" /* 4897 */;
-import UserActionCreators from "UserActionCreators" /* 6135 */;
-import conjurePlanBot from "conjurePlanBot" /* 18813 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import ChannelRecord from "ChannelRecord" /* 5007 */;
+import UserActionCreators from "UserActionCreators" /* 7760 */;
+import conjurePlanBot from "conjurePlanBot" /* 19350 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
 import UserRecord from "UserRecord" /* 1407 */;
 import UserStore from "UserStore" /* 1388 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -96,7 +96,7 @@ export function useConjurePlanBotExchanges(proposal) {
       if (null == conjurePlanBotInteraction) {
         items = [];
       } else {
-        const obj = { message: intl.string(_modDef4246.J7qggf), reply: intl2.string(_modDef4246.nqYtiy), event: intl3.string(_modDef4246["05lU9W"]) };
+        const obj = { message: intl.string(_modDef4356.J7qggf), reply: intl2.string(_modDef4356.nqYtiy), event: intl3.string(_modDef4356["05lU9W"]) };
         const getConjurePlanBotExchanges = conjurePlanBot.getConjurePlanBotExchanges;
         conjurePlanBot;
         intl = intl4.intl;
@@ -122,7 +122,7 @@ export function useConjurePlanCommandExchanges(proposal) {
       const getConjurePlanBotExchanges = conjurePlanBot.getConjurePlanBotExchanges;
       conjurePlanBot;
       const merged = Object.assign(tmp);
-      const obj2 = { message: intl.string(_modDef4246.J7qggf), reply: intl2.string(_modDef4246.nqYtiy), event: intl3.string(_modDef4246["05lU9W"]) };
+      const obj2 = { message: intl.string(_modDef4356.J7qggf), reply: intl2.string(_modDef4356.nqYtiy), event: intl3.string(_modDef4356["05lU9W"]) };
       intl = tmp2(1112).intl;
       intl2 = tmp2(1112).intl;
       intl3 = tmp2(1112).intl;
@@ -180,7 +180,7 @@ export function useConjurePlanBotPreviewItems(projectId, exchanges) {
   }
   if (name == null) {
     let intl = tmp(tmp2[13]).intl;
-    name = intl.string(require("module_4246").JEYq8M);
+    name = intl.string(require("module_4356").JEYq8M);
   }
   const items4 = [tmp3];
   const items5 = [prop];
@@ -204,7 +204,7 @@ export function useConjurePlanBotPreviewItems(projectId, exchanges) {
     obj6 = stateFromStores3;
   }
   let intl2 = tmp(tmp2[13]).intl;
-  const tmp14Result = tmp14("31338", intl2.string(require("module_4246")["9iAOsw"]), { discriminator: "0003" });
+  const tmp14Result = tmp14("31338", intl2.string(require("module_4356")["9iAOsw"]), { discriminator: "0003" });
   let closure_5 = tmp14Result;
   const tmpResult4 = tmp(tmp2[15]);
   let str = tmpResult4.getName(stateFromStores);
@@ -330,7 +330,7 @@ export function useConjurePlanBotPreviewItems(projectId, exchanges) {
             if (null != closure_5) {
               let tmp6 = exchanges;
               let obj = { bot: tmp4, currentUser: tmp, viewer: tmp3, member: tmp5 };
-              let obj2 = { targetMessage: intl.string(_modDef4246["y+QYes"]), memberMessage: intl2.string(_modDef4246.BUTRDc) };
+              let obj2 = { targetMessage: intl.string(_modDef4356["y+QYes"]), memberMessage: intl2.string(_modDef4356.BUTRDc) };
               let tmp7 = require;
               let tmp8 = dependencyMap;
               intl = intl4.intl;

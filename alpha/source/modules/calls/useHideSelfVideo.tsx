@@ -1,15 +1,15 @@
-// Module ID: 19620
-// Function ID: 19621
+// Module ID: 20164
+// Function ID: 20165
 // Name: useHideSelfVideo
-// Dependencies: [502, 2133, 1071, 5856, 504, 5997, 2]
+// Dependencies: [502, 2135, 1071, 5366, 504, 5516, 2]
 // Exports: default
 
-// Module 19620 (useHideSelfVideo)
+// Module 20164 (useHideSelfVideo)
 import Constants2 from "Constants" /* 1071 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5997 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5516 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import Constants from "Constants" /* 5856 */;
+import MediaEngineStore from "MediaEngineStore" /* 2135 */;
+import Constants from "Constants" /* 5366 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

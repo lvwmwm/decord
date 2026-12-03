@@ -1,10 +1,10 @@
-// Module ID: 8716
-// Function ID: 8717
+// Module ID: 9259
+// Function ID: 9260
 // Name: useDisplayNameFontsAvailable
 // Dependencies: [5, 19, 17, 1149, 2]
 // Exports: useDisplayNameFontsAvailable
 
-// Module 8716 (useDisplayNameFontsAvailable)
+// Module 9259 (useDisplayNameFontsAvailable)
 import react_native from "react-native" /* 17 */;
 import react from "react" /* 19 */;
 import react_nativeDefault from "react-native" /* 1149 */;
@@ -53,7 +53,7 @@ let obj = function _load() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c2;
@@ -112,7 +112,7 @@ let obj = function _load() {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp17) {
           if (0 === c2) {
             c4 = 3;

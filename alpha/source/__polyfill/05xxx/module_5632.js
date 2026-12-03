@@ -1,38 +1,50 @@
 // Module ID: 5632
 // Function ID: 5633
-// Dependencies: [106, 65, 114]
+// Dependencies: [17, 26, 106, 65, 114]
 
 // Module 5632
+import _mod26 from "module_26" /* 26 */;
 import renderElement from "renderElement" /* 114 */;
+import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 
+let codegenNativeCommands;
+let codegenNativeComponent;
 let obj2;
-let obj3;
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "LottieAnimationView", bubblingEventTypes: obj2, validAttributes: obj3 };
-obj2 = { topAnimationFinish: { phasedRegistrationNames: { captured: "onAnimationFinishCapture", bubbled: "onAnimationFinish" } }, topAnimationFailure: { phasedRegistrationNames: { captured: "onAnimationFailureCapture", bubbled: "onAnimationFailure" } }, topAnimationLoaded: { phasedRegistrationNames: { captured: "onAnimationLoadedCapture", bubbled: "onAnimationLoaded" } } };
-obj3 = { resizeMode: true, renderMode: true, sourceName: true, sourceJson: true, sourceURL: true, sourceDotLottieURI: true, imageAssetsFolder: true, progress: true, speed: true, loop: true, autoPlay: true, enableMergePathsAndroidForKitKatAndAbove: true, enableSafeModeAndroid: true, hardwareAccelerationAndroid: true, cacheComposition: true, colorFilters: true, dummy: true, textFiltersAndroid: true, textFiltersIOS: true };
-const merged = Object.assign(DynamicallyInjectedByGestureHandler.ConditionallyIgnoredEventHandlers({ onAnimationFinish: true, onAnimationFailure: true, onAnimationLoaded: true }));
-const obj4 = {
-  play(arg0, arg1, arg2) {
-    const items = [arg1, arg2];
+({ codegenNativeCommands, codegenNativeComponent } = react_native);
+const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSSearchBar", directEventTypes: { topSearchFocus: { registrationName: "onSearchFocus" }, topSearchBlur: { registrationName: "onSearchBlur" }, topSearchButtonPress: { registrationName: "onSearchButtonPress" }, topCancelButtonPress: { registrationName: "onCancelButtonPress" }, topChangeText: { registrationName: "onChangeText" }, topClose: { registrationName: "onClose" }, topOpen: { registrationName: "onOpen" } }, validAttributes: obj2 };
+obj2 = { hideWhenScrolling: true, autoCapitalize: true, placeholder: true, placement: true, allowToolbarIntegration: true, obscureBackground: true, hideNavigationBar: true, cancelButtonText: true, barTintColor: _mod26.colorAttribute, tintColor: _mod26.colorAttribute, textColor: _mod26.colorAttribute, autoFocus: true, disableBackButtonOverride: true, inputType: true, hintTextColor: _mod26.colorAttribute, headerIconColor: _mod26.colorAttribute, shouldShowHintSearchIcon: true };
+const merged = Object.assign(DynamicallyInjectedByGestureHandler.ConditionallyIgnoredEventHandlers({ onSearchFocus: true, onSearchBlur: true, onSearchButtonPress: true, onCancelButtonPress: true, onChangeText: true, onClose: true, onOpen: true }));
+const obj3 = {
+  blur(arg0) {
     const obj = renderElement;
-    obj.dispatchCommand(arg0, "play", items);
+    obj.dispatchCommand(arg0, "blur", []);
   },
-  reset(arg0) {
+  focus(arg0) {
     const obj = renderElement;
-    obj.dispatchCommand(arg0, "reset", []);
+    obj.dispatchCommand(arg0, "focus", []);
   },
-  pause(arg0) {
+  clearText(arg0) {
     const obj = renderElement;
-    obj.dispatchCommand(arg0, "pause", []);
+    obj.dispatchCommand(arg0, "clearText", []);
   },
-  resume(arg0) {
+  toggleCancelButton(arg0, arg1) {
+    const items = [arg1];
     const obj = renderElement;
-    obj.dispatchCommand(arg0, "resume", []);
+    obj.dispatchCommand(arg0, "toggleCancelButton", items);
+  },
+  setText(arg0, arg1) {
+    const items = [arg1];
+    const obj = renderElement;
+    obj.dispatchCommand(arg0, "setText", items);
+  },
+  cancelSearch(arg0) {
+    const obj = renderElement;
+    obj.dispatchCommand(arg0, "cancelSearch", []);
   }
 };
 
-export default module_65.get("LottieAnimationView", () => obj);
+export default module_65.get("RNSSearchBar", () => obj);
 export { __INTERNAL_VIEW_CONFIG };
-export const Commands = obj4;
+export const Commands = obj3;

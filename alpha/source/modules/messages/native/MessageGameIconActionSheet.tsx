@@ -1,18 +1,18 @@
-// Module ID: 12408
-// Function ID: 12409
+// Module ID: 12146
+// Function ID: 12147
 // Name: MessageGameIconActionSheet
-// Dependencies: [19, 17, 2166, 1071, 21, 5044, 1380, 575, 504, 5272, 1187, 5635, 1112, 2189, 2]
+// Dependencies: [19, 17, 2168, 1071, 21, 5154, 1380, 575, 504, 7555, 1187, 5672, 1112, 2191, 2]
 // Exports: default
 
-// Module 12408 (MessageGameIconActionSheet)
+// Module 12146 (MessageGameIconActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -51,7 +51,7 @@ export default function MessageGameIconActionSheet(applicationId) {
   if (null != stateFromStores) {
     const obj2 = { style: tmp.contentWrapper, children: closure_7(View, obj3) };
     obj3 = { style: tmp.gameDescriptionWrapperOuter, children: items1 };
-    const BottomSheet = tmp2(5272).BottomSheet;
+    const BottomSheet = tmp2(7555).BottomSheet;
     let str;
     const obj4 = { style: tmp.gameIcon, resizeMode: "contain", source: obj6, disableColor: true };
     const Icon = tmp2(1187).Icon;
@@ -66,9 +66,9 @@ export default function MessageGameIconActionSheet(applicationId) {
     items1 = [closure_6(Icon, obj4), ];
     const obj7 = { style: tmp.gameDescriptionWrapper, children: items2 };
     const obj8 = { style: tmp.timestamp, variant: "body-xs/medium", color: "text-muted", children: messageTimestamp };
-    items2 = [closure_6(applicationId(5635).Text, obj8), ];
+    items2 = [closure_6(applicationId(5672).Text, obj8), ];
     const obj9 = { variant: "body-sm/medium", children: items3 };
-    const Text = tmp2(5635).Text;
+    const Text = tmp2(5672).Text;
     const intl = tmp2(1112).intl;
     const obj10 = { applicationName: stateFromStores.name };
     items3 = [intl.format(applicationId(1112).t.J3s8JP, obj10), " ", ];

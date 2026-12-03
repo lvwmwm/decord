@@ -1,11 +1,11 @@
-// Module ID: 11472
-// Function ID: 11473
+// Module ID: 10614
+// Function ID: 10615
 // Name: ConjureInstallTarget
-// Dependencies: [5, 7668, 2]
+// Dependencies: [5, 7718, 2]
 // Exports: conjureInstallGuildId, repairConjureGuildHints
 
-// Module 11472 (ConjureInstallTarget)
-import ConjureActionCreators from "ConjureActionCreators" /* 7668 */;
+// Module 10614 (ConjureInstallTarget)
+import ConjureActionCreators from "ConjureActionCreators" /* 7718 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let obj = function _repairConjureGuildHints() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -70,7 +70,7 @@ let obj = function _repairConjureGuildHints() {
             return { value, done: true };
           }
           c2 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp9) {
           c2 = 3;
           throw tmp9;
@@ -82,14 +82,14 @@ let obj = function _repairConjureGuildHints() {
 };
 const result = size.fileFinishedImporting("modules/conjure/publish/ConjureInstallTarget.tsx");
 
-export function conjureInstallGuildId(project, guildId) {
+export function conjureInstallGuildId(project, arg1) {
   let install_scope;
   if (project != null) {
     install_scope = project.install_scope;
   }
-  let guild_id = guildId;
+  let guild_id = arg1;
   if ("guild" === install_scope) {
-    guild_id = guildId;
+    guild_id = arg1;
     if (null != project.guild_id) {
       guild_id = project.guild_id;
     }

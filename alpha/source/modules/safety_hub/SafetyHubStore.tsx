@@ -1,14 +1,14 @@
-// Module ID: 7913
-// Function ID: 7914
+// Module ID: 7971
+// Function ID: 7972
 // Name: SafetyHubStore
-// Dependencies: [7887, 7888, 7914, 504, 572, 2]
+// Dependencies: [7945, 7946, 7972, 504, 572, 2]
 
-// Module 7913 (SafetyHubStore)
+// Module 7971 (SafetyHubStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SafetyHubModels from "SafetyHubModels" /* 7888 */;
-import createAggregatorDefault from "createAggregator" /* 7914 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7887 */;
+import SafetyHubModels from "SafetyHubModels" /* 7946 */;
+import createAggregatorDefault from "createAggregator" /* 7972 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7945 */;
 import size from "module_2" /* 2 */;
 
 let closure_6;

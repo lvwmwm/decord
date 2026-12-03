@@ -1,10 +1,10 @@
-// Module ID: 8132
-// Function ID: 8133
+// Module ID: 6481
+// Function ID: 6482
 // Name: ClipsConstants
 // Dependencies: [1088, 3, 2]
 // Exports: CLIP_NAME_TEMPLATE, getClipCropAspectRatio, getClipCropBounds, getDefaultImageTrackWidthFraction, snapTrackRotationDeg
 
-// Module 8132 (ClipsConstants)
+// Module 6481 (ClipsConstants)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import size from "module_2" /* 2 */;
@@ -22,6 +22,7 @@ obj[MINUTE] = "MINUTES_1";
 result1 = 2 * DurationsDefault.Millis.MINUTE;
 obj[result1] = "MINUTES_2";
 const result2 = 6 * DurationsDefault.Millis.SECOND;
+const MINUTE2 = DurationsDefault.Millis.MINUTE;
 const tmp5 = new LoggerDefault("Clips");
 const result3 = 60 * DurationsDefault.Millis.SECOND;
 const obj2 = { ORIGINAL: "original", PORTRAIT_9_16: "9:16", LANDSCAPE_16_9: "16:9" };
@@ -40,6 +41,7 @@ export const ClipsUserEducationType = { Error: 0, [0]: "Error", Disabled: 1, [1]
 export const DEFAULT_SAVE_CLIP_KEYBIND = "alt+c";
 export const DEFAULT_SAVE_SCREENSHOT_KEYBIND = "f12";
 export const CLIPS_TOAST_DURATION = result2;
+export const CLIPS_REMINDER_DURATION_MS = MINUTE2;
 export const ClipsLogger = tmp5;
 export const CURRENT_CLIP_METADATA_VERSION = 6;
 export const CLIPS_HARDWARE_CLASSIFICATION_VERSION = 3;
@@ -73,6 +75,7 @@ export const MAX_CLIPS_BITRATE_PERCENT = 100;
 export const DEFAULT_CLIPS_BITRATE_PERCENT = 75;
 export const BYTES_PER_GB = 1073741824;
 export const MAX_TRANSIENT_STORAGE_BYTES = 16106127360;
+export const AUTOCLIP_MIN_FREE_SPACE_GB = 5;
 export const TRANSIENT_AUTOCLIP_DIRNAME = ".autoclip-cache";
 export const CLIP_NAME_MIN_CHAR_LENGTH = 0;
 export const ClipsTrackSuffixes = { ALL: ":all", APPLICATION: ":application", VOICE: ":voice", SOUNDBOARD: ":soundboard" };
@@ -80,7 +83,7 @@ export const ClipSignalTypes = { MANUAL: "manual", DISTRIBUTED: "distributed", S
 export const AutoclipsCapability = { LAUGHTER: 1, [1]: "LAUGHTER", SHOUTING: 2, [2]: "SHOUTING", GAME_EVENTS: 4, [4]: "GAME_EVENTS" };
 export const ClipsHardwareClassification = { UNKNOWN: "unknown", BELOW_MINIMUM: "below_minimum", MEETS_MINIMUM: "meets_minimum", MEETS_AUTO_ENABLE: "meets_auto_enable" };
 export const ClipsEnabledSettingsSource = { UNSET: "unset", DEFAULT: "default", USER: "user" };
-export const ClipsSaveNoOpReason = { MAX_CONCURRENT_SAVES: "max_concurrent_saves", NO_ELIGIBLE_SOURCE: "no_eligible_source", MODULE_NOT_LOADED: "module_not_loaded", BUFFER_WARMING_UP: "buffer_warming_up", BRIDGE_SHUTDOWN: "bridge_shutdown", RECORDING_NOT_READY: "recording_not_ready" };
+export const ClipsSaveNoOpReason = { MAX_CONCURRENT_SAVES: "max_concurrent_saves", NO_ELIGIBLE_SOURCE: "no_eligible_source", MODULE_NOT_LOADED: "module_not_loaded", BUFFER_WARMING_UP: "buffer_warming_up", BRIDGE_SHUTDOWN: "bridge_shutdown", RECORDING_NOT_READY: "recording_not_ready", INSUFFICIENT_DISK_SPACE: "insufficient_disk_space" };
 export const Emotion = { ANGER: "anger", CALM: "calm", DISGUST: "disgust", FEAR: "fear", HAPPY: "happy", NEUTRAL: "neutral", SAD: "sad", SURPRISED: "surprised" };
 export const ClipCropPreset = obj2;
 export function getClipCropAspectRatio(arg0) {

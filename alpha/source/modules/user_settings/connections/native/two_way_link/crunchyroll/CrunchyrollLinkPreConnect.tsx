@@ -1,17 +1,17 @@
-// Module ID: 7802
-// Function ID: 7803
+// Module ID: 7869
+// Function ID: 7870
 // Name: CrunchyrollLinkPreConnect
-// Dependencies: [19, 7797, 1071, 7803, 21, 5044, 1502, 7765, 7804, 1112, 2]
+// Dependencies: [19, 7864, 1071, 7870, 21, 5154, 1504, 7832, 7871, 1112, 2]
 // Exports: default
 
-// Module 7802 (CrunchyrollLinkPreConnect)
+// Module 7869 (CrunchyrollLinkPreConnect)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import CrunchyrollLinkConstants from "CrunchyrollLinkConstants" /* 7797 */;
-import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 7803 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7804 */;
+import CrunchyrollLinkConstants from "CrunchyrollLinkConstants" /* 7864 */;
+import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 7870 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7871 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -25,7 +25,7 @@ const result = size.fileFinishedImporting("modules/user_settings/connections/nat
 
 export default function CrunchyrollLinkPreConnect() {
   const tmp = closure_8();
-  const obj = navigation(1502);
+  const obj = navigation(1504);
   navigation = obj.useNavigation();
   const items = [navigation];
   const items1 = [navigation];
@@ -35,7 +35,7 @@ export default function CrunchyrollLinkPreConnect() {
   const callback1 = react.useCallback(() => {
     navigation.push(constants.ERROR);
   }, items1);
-  const TwoWayLinkPreConnect = navigation(7765).TwoWayLinkPreConnect;
+  const TwoWayLinkPreConnect = navigation(7832).TwoWayLinkPreConnect;
   const intl = navigation(1112).intl;
   const intl2 = navigation(1112).intl;
   return <TwoWayLinkPreConnect platformType={PlatformTypes.CRUNCHYROLL} onError={callback1} onNext={callback} img={AssetRegistryDefault} imgStyle={tmp.image} title={intl.string(navigation(1112).t.siPkNp)} body={intl2.string(navigation(1112).t.oS4NEH)} redirectDestination={redirectDestination} />;

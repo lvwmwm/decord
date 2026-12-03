@@ -1,18 +1,18 @@
-// Module ID: 18408
-// Function ID: 18409
+// Module ID: 18958
+// Function ID: 18959
 // Name: UnavailableNotice
-// Dependencies: [19, 17, 21, 5044, 575, 5731, 17986, 5635, 2]
+// Dependencies: [19, 17, 21, 5154, 575, 5866, 18208, 5672, 2]
 // Exports: default
 
-// Module 18408 (UnavailableNotice)
+// Module 18958 (UnavailableNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import AssetRegistryDefault from "AssetRegistry" /* 17986 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18208 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

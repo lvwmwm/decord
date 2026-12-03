@@ -1,16 +1,16 @@
-// Module ID: 7739
-// Function ID: 7740
+// Module ID: 7807
+// Function ID: 7808
 // Name: oauth2/actions
-// Dependencies: [5, 4893, 4947, 1071, 1286, 6840, 1080, 2]
+// Dependencies: [5, 5003, 5057, 1071, 1286, 5820, 1080, 2]
 // Exports: acceptWhitelist, authorize, fetchAuthorization, fetchChannels, finishUserCode, finishUserCodeTwoWayLinkError, logoutWithRedirect, startSamsungAuthorization, verifyUserCode
 
-// Module 7739 (oauth2/actions)
+// Module 7807 (oauth2/actions)
 import utils_PathUtils from "utils/PathUtils" /* 1080 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6840 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5820 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -79,7 +79,7 @@ let obj = function _authorize() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -190,7 +190,7 @@ obj = function _fetchAuthorization() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -274,7 +274,7 @@ obj = function _startSamsungAuthorization() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -305,7 +305,7 @@ obj = function _startSamsungAuthorization() {
             return { value, done: true };
           } else {
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp4) {
           c5 = 3;

@@ -1,11 +1,11 @@
-// Module ID: 11545
-// Function ID: 11546
+// Module ID: 13608
+// Function ID: 13609
 // Name: useAutocompleter
-// Dependencies: [32, 19, 5623, 8948, 2]
+// Dependencies: [32, 19, 6622, 8918, 2]
 // Exports: default
 
-// Module 11545 (useAutocompleter)
-import _modDef8948 from "module_8948" /* 8948 */;
+// Module 13608 (useAutocompleter)
+import _modDef8918 from "module_8918" /* 8918 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -25,8 +25,8 @@ export default function useAutocompleter(searchOptions) {
   _slicedToArray = undefined;
   let tmp = _slicedToArray(react.useState({ results: [], query: "" }), 2);
   [tmp2, c1] = tmp;
-  const tmp3 = searchOptions(5623)(() => {
-    let obj = new _modDef8948((results, query) => {
+  const tmp3 = searchOptions(6622)(() => {
+    let obj = new _modDef8918((results, query) => {
       const obj = { results, query };
       closure_1_1(obj);
     });
@@ -48,13 +48,13 @@ export default function useAutocompleter(searchOptions) {
     search: react.useCallback((arg0) => {
       let query;
       let resultTypes;
-      const f139118 = (item) => resultTypes2.has(item);
+      const f142268 = (item) => resultTypes2.has(item);
       ({ query, resultTypes } = arg0);
       let tmp = null != options.resultTypes;
       if (tmp) {
         const resultTypes2 = obj.resultTypes;
-        tmp = resultTypes.length === resultTypes2.size && resultTypes.every(f139118);
-        resultTypes.length === resultTypes2.size && resultTypes.every(f139118);
+        tmp = resultTypes.length === resultTypes2.size && resultTypes.every(f142268);
+        resultTypes.length === resultTypes2.size && resultTypes.every(f142268);
       }
       if (!tmp) {
         options.setResultTypes(resultTypes);

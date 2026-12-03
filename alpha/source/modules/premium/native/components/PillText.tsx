@@ -1,16 +1,16 @@
-// Module ID: 9398
-// Function ID: 9399
+// Module ID: 10190
+// Function ID: 10191
 // Name: PillText
-// Dependencies: [1071, 21, 5044, 575, 9399, 5599, 5635, 2]
+// Dependencies: [1071, 21, 5154, 575, 10191, 5699, 5672, 2]
 // Exports: default
 
-// Module 9398 (PillText)
+// Module 10190 (PillText)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import LinearGradientDefault from "LinearGradient" /* 5599 */;
-import usePremiumPrimaryGradientColorsDefault from "usePremiumPrimaryGradientColors" /* 9399 */;
-import createStyles from "createStyles" /* 5044 */;
+import LinearGradientDefault from "LinearGradient" /* 5699 */;
+import usePremiumPrimaryGradientColorsDefault from "usePremiumPrimaryGradientColors" /* 10191 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

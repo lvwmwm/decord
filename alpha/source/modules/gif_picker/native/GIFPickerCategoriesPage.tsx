@@ -1,19 +1,19 @@
-// Module ID: 10827
-// Function ID: 10828
+// Module ID: 10967
+// Function ID: 10968
 // Name: GIFPickerCategoriesPage
-// Dependencies: [19, 17, 10809, 21, 5044, 10813, 575, 10806, 504, 10810, 10828, 9746, 7419, 7412, 5620, 1112, 2]
+// Dependencies: [19, 17, 10949, 21, 5154, 10953, 575, 10862, 504, 10950, 10968, 10899, 7335, 7328, 6607, 1112, 2]
 
-// Module 10827 (GIFPickerCategoriesPage)
+// Module 10967 (GIFPickerCategoriesPage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7419 */;
-import GIFPickerActionCreators from "GIFPickerActionCreators" /* 10810 */;
-import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 10813 */;
-import GIFPickerCategoryViewDefault from "GIFPickerCategoryView" /* 10828 */;
+import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7335 */;
+import GIFPickerActionCreators from "GIFPickerActionCreators" /* 10950 */;
+import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 10953 */;
+import GIFPickerCategoryViewDefault from "GIFPickerCategoryView" /* 10968 */;
 import react from "react" /* 19 */;
-import GIFPickerViewStore from "GIFPickerViewStore" /* 10809 */;
-import createStyles from "createStyles" /* 5044 */;
+import GIFPickerViewStore from "GIFPickerViewStore" /* 10949 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

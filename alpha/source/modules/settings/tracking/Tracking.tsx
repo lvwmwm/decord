@@ -1,13 +1,13 @@
-// Module ID: 16206
-// Function ID: 16207
+// Module ID: 16425
+// Function ID: 16426
 // Name: Tracking
-// Dependencies: [1071, 1257, 7353, 2]
+// Dependencies: [1071, 1257, 7268, 2]
 // Exports: trackSettingSearchInputFocused, trackSettingSearchResultPress
 
-// Module 16206 (Tracking)
+// Module 16425 (Tracking)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import SettingSearchSessionAnalyticsManagerDefault from "SettingSearchSessionAnalyticsManager" /* 7353 */;
+import SettingSearchSessionAnalyticsManagerDefault from "SettingSearchSessionAnalyticsManager" /* 7268 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

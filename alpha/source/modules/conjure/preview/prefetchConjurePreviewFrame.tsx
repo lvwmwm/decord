@@ -1,22 +1,28 @@
-// Module ID: 7677
-// Function ID: 7678
+// Module ID: 7727
+// Function ID: 7728
 // Name: prefetchConjurePreviewFrame
-// Dependencies: [7669, 6935, 6938, 7678, 7680, 7686, 2]
+// Dependencies: [7716, 7719, 5338, 7728, 5350, 7731, 7732, 7733, 7742, 2]
 // Exports: prefetchConjurePreviewFrame
 
-// Module 7677 (prefetchConjurePreviewFrame)
-import FramesConstants from "FramesConstants" /* 6938 */;
-import conjurePreviewSurface2 from "conjurePreviewSurface" /* 7678 */;
-import frameLaunchSteps from "frameLaunchSteps" /* 7680 */;
-import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7686 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7669 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+// Module 7727 (prefetchConjurePreviewFrame)
+import FramesConstants from "FramesConstants" /* 5350 */;
+import conjurePreviewSurface2 from "conjurePreviewSurface" /* 7731 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7732 */;
+import frameLaunchSteps from "frameLaunchSteps" /* 7733 */;
+import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7742 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7716 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7719 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7728 */;
 import size from "module_2" /* 2 */;
 
 const isLaunched = FramesConstants.isLaunched;
-const result = size.fileFinishedImporting("modules/conjure/preview/prefetchConjurePreviewFrame.tsx");
+let result = size.fileFinishedImporting("modules/conjure/preview/prefetchConjurePreviewFrame.tsx");
 
 export function prefetchConjurePreviewFrame(projectId, arg1) {
+  let appChannel;
+  let frameSurface;
+  let view;
   let obj = arg1;
   if (arg1 === undefined) {
     obj = {};
@@ -32,24 +38,70 @@ export function prefetchConjurePreviewFrame(projectId, arg1) {
     prop = project.preview_application_id;
   }
   if (null != prop) {
-    const obj6 = conjurePreviewSurface2;
-    if (!isLaunched(obj6.getConjureBuilderPreviewFrame(prop))) {
-      if (!flag) {
-        let integrationStatus = obj2.getIntegrationStatus(projectId);
-        if (integrationStatus == null) {
-          integrationStatus = ConjureLastIntegrationStatusStore.getIntegrationStatus(projectId);
+    const obj5 = conjurePreviewSurface2;
+    if (!isLaunched(obj5.getConjureBuilderPreviewFrame(prop))) {
+      let integrationStatus = obj2.getIntegrationStatus(projectId);
+      if (integrationStatus == null) {
+        integrationStatus = ConjureLastIntegrationStatusStore.getIntegrationStatus(projectId);
+      }
+      if (flag) {
+        const publishStatus = ConjurePublishStatusStore.getPublishStatus(projectId);
+        let items;
+        if (publishStatus != null) {
+          const views = publishStatus.views;
+          if (views != null) {
+            items = views.views;
+          }
         }
+        if (items == null) {
+          items = [];
+        }
+        const resolvePreviewFrameTarget = conjurePreviewFrameSurfaces.resolvePreviewFrameTarget;
+        const tmp26Result = conjurePreviewFrameSurfaces;
+        const previewSelection = ConjurePagesStore.getProjectView(projectId).previewSelection;
+        let prop1;
+        const builderPreviewFrameSurfaceOptions = conjurePreviewFrameSurfaces.builderPreviewFrameSurfaceOptions;
+        conjurePreviewFrameSurfaces;
+        if (project != null) {
+          prop1 = project.preview_supported_surfaces;
+        }
+        const result = builderPreviewFrameSurfaceOptions(prop1, items);
+        let previewAppChannels;
+        if (publishStatus != null) {
+          previewAppChannels = publishStatus.previewAppChannels;
+        }
+        if (previewAppChannels == null) {
+          let preview_app_channels;
+          if (integrationStatus != null) {
+            preview_app_channels = integrationStatus.preview_app_channels;
+          }
+          previewAppChannels = preview_app_channels;
+        }
+        if (previewAppChannels == null) {
+          previewAppChannels = [];
+        }
+        const previewFrameTarget = resolvePreviewFrameTarget(previewSelection, result, previewAppChannels, items);
+        ({ view, frameSurface, appChannel } = previewFrameTarget);
+        const getConjurePreviewSurface = conjurePreviewSurface2.getConjurePreviewSurface;
+        conjurePreviewSurface2;
+        let id;
+        const tmp26Result7 = conjurePreviewSurface2;
+        const conjurePreviewGuildId = tmp26Result7.getConjurePreviewGuildId(project);
+        if (view != null) {
+          id = view.id;
+        }
+        if (id == null) {
+          id = appChannel;
+        }
+        const conjurePreviewSurface = getConjurePreviewSurface(conjurePreviewGuildId, frameSurface, id);
+        const tmp26Result8 = frameLaunchSteps;
+        tmp26Result8.prefetchFrameLaunch(FrameLaunchTimingTypes.LaunchTrigger.CONJURE_PREVIEW_PREFETCH, prop, conjurePreviewSurface);
+      } else {
         let preview_ready;
         if (integrationStatus != null) {
           preview_ready = integrationStatus.preview_ready;
         }
       }
-      const tmp10Result = conjurePreviewSurface2;
-      const conjurePreviewGuildId = tmp10Result.getConjurePreviewGuildId(project);
-      const tmp10Result3 = conjurePreviewSurface2;
-      const conjurePreviewSurface = tmp10Result3.getConjurePreviewSurface(conjurePreviewGuildId);
-      const tmp10Result4 = frameLaunchSteps;
-      tmp10Result4.prefetchFrameLaunch(FrameLaunchTimingTypes.LaunchTrigger.CONJURE_PREVIEW_PREFETCH, prop, conjurePreviewSurface);
     }
   }
 }

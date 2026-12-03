@@ -1,15 +1,15 @@
-// Module ID: 11619
-// Function ID: 11620
+// Module ID: 14575
+// Function ID: 14576
 // Name: OrbCheckoutModalContext
-// Dependencies: [19, 9120, 21, 1270, 11620, 7598, 2]
+// Dependencies: [19, 5935, 21, 1270, 14576, 7663, 2]
 // Exports: OrbCheckoutModalContextProvider, useOrbCheckoutModalContext, useOrbCheckoutModalContextProvider
 
-// Module 11619 (OrbCheckoutModalContext)
+// Module 14575 (OrbCheckoutModalContext)
 import Fragment from "Fragment" /* 21 */;
-import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7598 */;
-import OrbCheckoutHooks from "OrbCheckoutHooks" /* 11620 */;
+import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7663 */;
+import OrbCheckoutHooks from "OrbCheckoutHooks" /* 14576 */;
 import react from "react" /* 19 */;
-import OrderRecord from "OrderRecord" /* 9120 */;
+import OrderRecord from "OrderRecord" /* 5935 */;
 import v1_mod from "v1" /* 1270 */;
 import size from "module_2" /* 2 */;
 
@@ -28,18 +28,19 @@ let obj = {
   analyticsSourceLocation: null,
   isRedeeming: null,
   isCreatingOrder: null,
-  orbRedemptionError: false,
-  orbCheckoutErrorMessage: null,
-  orbProductContext: true,
+  orbRedemptionError: null,
+  orbCheckoutErrorMessage: false,
+  blockingConstraintReasonCode: null,
+  orbProductContext: "extend",
   orbChargeAmount: null,
-  isOrdersCheckout: 500,
+  isOrdersCheckout: null,
   onRedeemVirtualCurrency() {
 
   }
 };
 v1 = v1_mod;
 let closure_6 = createContext(obj);
-let result = size.fileFinishedImporting("modules/virtual_currency/checkout/OrbCheckoutModalContext.tsx");
+const result = size.fileFinishedImporting("modules/virtual_currency/checkout/OrbCheckoutModalContext.tsx");
 
 export function useOrbCheckoutModalContextProvider(arg0) {
   let isOrdersCheckout;
@@ -100,6 +101,7 @@ export function OrbCheckoutModalContextProvider(skuId) {
   let invoicePreview;
   orbProductContext = undefined;
   let orbPriceAmount;
+  let blockingConstraintReasonCode;
   let orbCheckoutErrorMessage;
   let flag3 = flag;
   const children = skuId.children;
@@ -157,22 +159,41 @@ export function OrbCheckoutModalContextProvider(skuId) {
       tmp7 = orbPriceAmount;
     }
   }
-  const items2 = [flag, orbRedemptionError, createOrderError, obj3];
-  const tmp4Result2 = analyticsLocations(() => {
+  const items2 = [flag, obj3];
+  const tmp4Result3 = analyticsLocations(() => {
+    let tmp = null;
+    if (flag) {
+      blockingConstraintReasonCode = undefined;
+      const obj = obj3;
+      if (obj3 != null) {
+        blockingConstraintReasonCode = obj.getBlockingConstraintReasonCode();
+      }
+      if (blockingConstraintReasonCode == null) {
+        blockingConstraintReasonCode = null;
+      }
+      tmp = blockingConstraintReasonCode;
+    }
+    return tmp;
+  }, items2);
+  blockingConstraintReasonCode = tmp4Result3;
+  const items3 = [flag, orbRedemptionError, createOrderError, tmp4Result3];
+  const tmp4Result4 = analyticsLocations(() => {
     const tmp = flag;
     if (tmp) {
-      let result = null;
-      const obj = obj3;
-      if (null != obj3) {
-        result = obj.firstUnsatisfiedConstraintReasonCode();
-      }
-      let tmp8 = createOrderError;
-      const resolveOrbCheckoutErrorMessage = OrbCheckoutUtils.resolveOrbCheckoutErrorMessage;
-      OrbCheckoutUtils;
+      let tmp3 = createOrderError;
       if (createOrderError == null) {
-        tmp8 = orbRedemptionError;
+        tmp3 = orbRedemptionError;
       }
-      return resolveOrbCheckoutErrorMessage(tmp8, result);
+      if (null == tmp3) {
+        let orbConstraintMessage;
+        if (null != blockingConstraintReasonCode) {
+          const obj2 = OrbCheckoutUtils;
+          orbConstraintMessage = obj2.getOrbConstraintMessage(tmp5);
+        }
+        return orbConstraintMessage;
+      }
+      const obj = OrbCheckoutUtils;
+      orbConstraintMessage = obj.resolveOrbCheckoutErrorMessage(tmp3, blockingConstraintReasonCode);
     } else {
       let message = null;
       if (null != orbRedemptionError) {
@@ -180,19 +201,19 @@ export function OrbCheckoutModalContextProvider(skuId) {
       }
       return message;
     }
-  }, items2);
-  orbCheckoutErrorMessage = tmp4Result2;
-  const items3 = [skuId, skuProductLine, skuApplicationId, loadId, analyticsLocations, analyticsSourceLocation, tmp4Result, tmp7, flag, onRedeemVirtualCurrency, isRedeeming, flag2, orbRedemptionError, tmp4Result2];
+  }, items3);
+  orbCheckoutErrorMessage = tmp4Result4;
+  const items4 = [skuId, skuProductLine, skuApplicationId, loadId, analyticsLocations, analyticsSourceLocation, tmp4Result, tmp7, flag, onRedeemVirtualCurrency, isRedeeming, flag2, orbRedemptionError, tmp4Result4, tmp4Result3];
   const obj4 = {
     value: analyticsLocations(() => {
       let items;
-      const obj = { skuId, skuProductLine, skuApplicationId, loadId, analyticsLocations: items, analyticsSourceLocation, orbProductContext, orbChargeAmount: orbPriceAmount, isOrdersCheckout: flag, onRedeemVirtualCurrency, isRedeeming, isCreatingOrder: flag2, orbRedemptionError, orbCheckoutErrorMessage };
+      const obj = { skuId, skuProductLine, skuApplicationId, loadId, analyticsLocations: items, analyticsSourceLocation, orbProductContext, orbChargeAmount: orbPriceAmount, isOrdersCheckout: flag, onRedeemVirtualCurrency, isRedeeming, isCreatingOrder: flag2, orbRedemptionError, orbCheckoutErrorMessage, blockingConstraintReasonCode };
       items = analyticsLocations;
       if (analyticsLocations == null) {
         items = [];
       }
       return obj;
-    }, items3),
+    }, items4),
     children
   };
   return flag(flag2.Provider, obj4);

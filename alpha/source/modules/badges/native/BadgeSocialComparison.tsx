@@ -1,24 +1,24 @@
-// Module ID: 13865
-// Function ID: 13866
+// Module ID: 13789
+// Function ID: 13790
 // Name: BadgeSocialComparison
-// Dependencies: [19, 17, 1388, 6384, 21, 5044, 575, 6139, 13866, 1112, 2154, 9858, 5635, 5731, 13867, 1655, 504, 9872, 2]
+// Dependencies: [19, 17, 1388, 8794, 21, 5154, 575, 8678, 13790, 1112, 2156, 13782, 5672, 5866, 13791, 1657, 504, 13762, 2]
 // Exports: default
 
-// Module 13865 (BadgeSocialComparison)
+// Module 13789 (BadgeSocialComparison)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef1655 from "module_1655" /* 1655 */;
-import StringUtils from "StringUtils" /* 2154 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import BadgeId from "BadgeId" /* 6139 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 9858 */;
-import BadgeUtils from "BadgeUtils" /* 9872 */;
+import _modDef1657 from "module_1657" /* 1657 */;
+import StringUtils from "StringUtils" /* 2156 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import BadgeId from "BadgeId" /* 8678 */;
+import BadgeUtils from "BadgeUtils" /* 13762 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 13782 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6384 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8794 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -33,9 +33,9 @@ function getActivityStatCount(badge) {
   const tmp3 = badge_id === BadgeId.BadgeId.GAME_VARIETY || badge_id === BadgeId.BadgeId.STREAMING || badge_id === BadgeId.BadgeId.GAME_TIME;
   if (tmp3) {
     if (badge.badge_id === BadgeId.BadgeId.GAME_VARIETY) {
-      let HOURS = tmp(13866).BadgeUnit.GAMES;
+      let HOURS = tmp(13790).BadgeUnit.GAMES;
     } else {
-      HOURS = tmp(13866).BadgeUnit.HOURS;
+      HOURS = tmp(13790).BadgeUnit.HOURS;
     }
     const stats = badge.stats;
     let value;
@@ -81,12 +81,12 @@ function EligibleBadgeSocialComparison(arg0) {
   ({ contentOpacity, viewerTier, displayedTier } = arg0);
   const tmp = closure_8();
   let tmp3 = dependencyMap;
-  let obj = displayedUserId(13867);
+  let obj = displayedUserId(13791);
   const badgeSocialComparisonMobileEnabled = obj.useBadgeSocialComparisonMobileEnabled({ location: "BadgeSocialComparisonMobile" });
   const items = [closure_11, contentOpacity];
   let c0;
   [tmp5, tmp6] = items;
-  const obj2 = displayedUserId(1655);
+  const obj2 = displayedUserId(1657);
   class BadgeSocialComparisonTsx1 {
     constructor() {
       const obj = { opacity: _undefined.get() };
@@ -113,12 +113,12 @@ function EligibleBadgeSocialComparison(arg0) {
     tmp13Result = null;
     if (tmp9) {
       const badge_id = badge.badge_id;
-      const tmp11 = badge_id === displayedUserId(6139).BadgeId.GAME_VARIETY || badge_id === displayedUserId(6139).BadgeId.STREAMING || badge_id === displayedUserId(6139).BadgeId.GAME_TIME;
+      const tmp11 = badge_id === displayedUserId(8678).BadgeId.GAME_VARIETY || badge_id === displayedUserId(8678).BadgeId.STREAMING || badge_id === displayedUserId(8678).BadgeId.GAME_TIME;
       if (!tmp11) {
         const obj3 = { style: items6, pointerEvents: str, "aria-hidden": !isContentShown, children: tmp15(tmp16, obj4) };
         items6 = [tmp.wrapper, animatedStyle];
         str = "none";
-        View = _modDef1655.View;
+        View = _modDef1657.View;
         if (isContentShown) {
           str = "auto";
         }
@@ -172,7 +172,7 @@ let createStyles = createStyles_mod;
 let obj = { wrapper: obj2, comparison: obj3, card: obj4, label: { width: "100%", alignItems: "center" }, metric: { textAlign: "center" }, user: obj5, username: { flexShrink: 1, minWidth: 0 }, avatar: size };
 obj2 = { marginBottom: -nativeDefault.space.PX_12 };
 createStyles = createStyles.createStyles;
-obj3 = { flexDirection: "row", gap: nativeDefault.space.PX_12, marginHorizontal: nativeDefault.space.PX_8 };
+obj3 = { flexDirection: "row", gap: nativeDefault.space.PX_12 };
 obj4 = { flex: 1, minWidth: 0, alignItems: "center", gap: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
 obj5 = { flexDirection: "row", alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_4, maxWidth: "100%", minWidth: 0 };
 size = { width: 16, height: 16, borderRadius: nativeDefault.radii.round };

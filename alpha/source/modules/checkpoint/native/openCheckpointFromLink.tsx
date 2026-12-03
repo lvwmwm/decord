@@ -1,12 +1,12 @@
-// Module ID: 15489
-// Function ID: 15490
+// Module ID: 15252
+// Function ID: 15253
 // Name: openCheckpointFromLink
-// Dependencies: [5848, 6770, 12634, 2]
+// Dependencies: [5724, 6452, 12367, 2]
 // Exports: openCheckpointFromLink
 
-// Module 15489 (openCheckpointFromLink)
-import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5848 */;
-import CheckpointExperiments from "CheckpointExperiments" /* 6770 */;
+// Module 15252 (openCheckpointFromLink)
+import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5724 */;
+import CheckpointExperiments from "CheckpointExperiments" /* 6452 */;
 import size from "module_2" /* 2 */;
 
 const addPostConnectionCallback = PostConnectionCallbackStore.addPostConnectionCallback;

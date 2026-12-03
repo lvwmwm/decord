@@ -1,17 +1,17 @@
-// Module ID: 19966
-// Function ID: 19967
+// Module ID: 20517
+// Function ID: 20518
 // Name: TriggerFields
-// Dependencies: [19, 21, 19950, 5635, 1112, 19967, 19968, 19972, 19976, 2]
+// Dependencies: [19, 21, 20501, 5672, 1112, 20518, 20519, 20523, 20527, 2]
 // Exports: default
 
-// Module 19966 (TriggerFields)
+// Module 20517 (TriggerFields)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
-import AutomodRuleUtils from "AutomodRuleUtils" /* 19950 */;
-import MentionSpamTriggerFieldsDefault from "MentionSpamTriggerFields" /* 19967 */;
-import DefaultKeywordListTriggerFieldsDefault from "DefaultKeywordListTriggerFields" /* 19968 */;
-import ApplicationTriggerFieldsDefault from "ApplicationTriggerFields" /* 19972 */;
-import KeywordFilterTriggerFieldsDefault from "KeywordFilterTriggerFields" /* 19976 */;
+import AutomodRuleUtils from "AutomodRuleUtils" /* 20501 */;
+import MentionSpamTriggerFieldsDefault from "MentionSpamTriggerFields" /* 20518 */;
+import DefaultKeywordListTriggerFieldsDefault from "DefaultKeywordListTriggerFields" /* 20519 */;
+import ApplicationTriggerFieldsDefault from "ApplicationTriggerFields" /* 20523 */;
+import KeywordFilterTriggerFieldsDefault from "KeywordFilterTriggerFields" /* 20527 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ export default function TriggerFields(onValidityChange) {
   onValidityChange = onValidityChange.onValidityChange;
   const obj = AutomodRuleUtils;
   if (obj.isRuleMLSpamFilter(rule)) {
-    const Text = tmp(5635).Text;
+    const Text = tmp(5672).Text;
     const intl = tmp(1112).intl;
     tmp3 = <Text variant="body-md/normal" color="text-default">{intl.string(intl2.t["1YgPj/"])}</Text>;
   } else {

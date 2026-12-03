@@ -1,37 +1,37 @@
-// Module ID: 14853
-// Function ID: 14854
+// Module ID: 15428
+// Function ID: 15429
 // Name: UserProfileActionSheet
-// Dependencies: [32, 19, 17, 4893, 4956, 1388, 6377, 7558, 1071, 5273, 21, 5044, 5276, 1655, 1630, 504, 6163, 6380, 6381, 8725, 4869, 6382, 10044, 9491, 14854, 14855, 14856, 9506, 9497, 9478, 9486, 14857, 1496, 5598, 9505, 5253, 5608, 575, 14852, 14858, 6135, 4945, 6310, 1257, 5221, 5223, 14859, 5258, 1502, 6134, 5272, 1187, 11606, 1112, 5105, 14860, 1380, 14861, 8110, 14862, 14865, 14971, 9471, 5607, 15089, 1196, 2]
+// Dependencies: [32, 19, 17, 5003, 5066, 1388, 8602, 7620, 1071, 7556, 21, 5154, 6898, 1657, 1632, 504, 8696, 7569, 7596, 8612, 4979, 8792, 9855, 8775, 15429, 15430, 13719, 8740, 8745, 8725, 8771, 15431, 1498, 6845, 8739, 5958, 5663, 575, 15427, 15432, 7760, 5055, 8693, 1257, 5331, 5333, 15433, 5581, 1504, 5723, 7555, 1187, 11313, 1112, 5215, 15434, 1380, 15435, 8168, 15436, 15439, 15542, 8718, 7560, 15663, 1196, 2]
 
-// Module 14853 (UserProfileActionSheet)
+// Module 15428 (UserProfileActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import isChangelogUserDefault from "isChangelogUser" /* 4945 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 5273 */;
-import BottomSheetModal from "BottomSheetModal" /* 5276 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
-import UserActionCreators from "UserActionCreators" /* 6135 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6310 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
-import Constants2 from "Constants" /* 7558 */;
-import openUserSettings from "openUserSettings" /* 8110 */;
-import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 9497 */;
-import scaleProfileFrameDefault from "scaleProfileFrame" /* 9505 */;
-import ProfileFrameDefault from "ProfileFrame" /* 9506 */;
-import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 14858 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import isChangelogUserDefault from "isChangelogUser" /* 5055 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5723 */;
+import BottomSheetModal from "BottomSheetModal" /* 6898 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7556 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
+import Constants2 from "Constants" /* 7620 */;
+import UserActionCreators from "UserActionCreators" /* 7760 */;
+import openUserSettings from "openUserSettings" /* 8168 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8693 */;
+import scaleProfileFrameDefault from "scaleProfileFrame" /* 8739 */;
+import ProfileFrameDefault from "ProfileFrame" /* 8740 */;
+import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8745 */;
+import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 15432 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
 import UserStore from "UserStore" /* 1388 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8602 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1655 = _mod1655;
+const _modDef1657 = _mod1657;
 let constants, navigation, num, obj1, set;
 
 let closure_12;
@@ -52,7 +52,7 @@ function UseAnimatedPosition(animatedPosition) {
   const items = [closure_19, animatedPosition2];
   let c0;
   [tmp, tmp2] = items;
-  const obj2 = _mod1655;
+  const obj2 = _mod1657;
   class UserProfileActionSheetTsx1 {
     constructor() {
       return closure_0.get();
@@ -91,11 +91,11 @@ function ActionSheetAlignedView(arg0) {
   let tmp8;
   ({ animatedPosition, animatedIndex, safeAreaTop, children } = arg0);
   let items = [closure_22, animatedPosition, safeAreaTop, , , ];
-  const useAnimatedStyle = _mod1655.useAnimatedStyle;
-  _mod1655;
-  items[3] = _mod1655.interpolate;
+  const useAnimatedStyle = _mod1657.useAnimatedStyle;
+  _mod1657;
+  items[3] = _mod1657.interpolate;
   items[4] = animatedIndex;
-  items[5] = _mod1655.Extrapolation;
+  items[5] = _mod1657.Extrapolation;
   let c0;
   let c1;
   let c2;
@@ -120,7 +120,7 @@ function ActionSheetAlignedView(arg0) {
   const animatedStyle = useAnimatedStyle(UserProfileActionSheetTsx3);
   let obj = { style: items2, pointerEvents: "box-none", children };
   items2 = [hasOwnProperty.absoluteFill, animatedStyle];
-  return authStore3(_modDef1655.View, obj);
+  return authStore3(_modDef1657.View, obj);
 }
 ({ StyleSheet: hasOwnProperty, View: metroRequire } = react_native);
 const UserProfileThemeTypes = Constants2.UserProfileThemeTypes;

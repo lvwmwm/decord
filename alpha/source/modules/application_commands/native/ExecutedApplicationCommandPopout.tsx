@@ -1,41 +1,41 @@
-// Module ID: 12172
-// Function ID: 12173
+// Module ID: 11784
+// Function ID: 11785
 // Name: ExecutedApplicationCommandPopout
-// Dependencies: [19, 17, 5045, 4893, 4950, 4915, 6392, 4986, 1388, 10049, 7074, 1071, 1501, 7075, 21, 5044, 575, 2119, 1187, 5258, 6134, 5100, 5635, 5660, 1112, 6380, 504, 6772, 8715, 9080, 5731, 1417, 6146, 12173, 5725, 6145, 1628, 5696, 6116, 6141, 6381, 8830, 5272, 2]
+// Dependencies: [19, 17, 5155, 5003, 5060, 5025, 6076, 5096, 1388, 9860, 6633, 1071, 1503, 6634, 21, 5154, 575, 2121, 1187, 5581, 5723, 5210, 5672, 5768, 1112, 7569, 504, 6454, 9258, 8366, 5866, 1418, 6761, 11785, 5860, 6759, 1630, 8210, 5671, 6850, 7596, 8574, 7555, 2]
 // Exports: default
 
-// Module 12172 (ExecutedApplicationCommandPopout)
+// Module 11784 (ExecutedApplicationCommandPopout)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;
-import KeyboardTypes from "KeyboardTypes" /* 1628 */;
-import Server from "Server" /* 2119 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import useChannelName from "useChannelName" /* 5660 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
-import ToastUtils from "ToastUtils" /* 5725 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7074 */;
-import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8830 */;
-import react_nativeDefault from "react-native" /* 12173 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1503 */;
+import KeyboardTypes from "KeyboardTypes" /* 1630 */;
+import Server from "Server" /* 2121 */;
+import UserUtilsDefault from "UserUtils" /* 5210 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5723 */;
+import useChannelName from "useChannelName" /* 5768 */;
+import ToastUtils from "ToastUtils" /* 5860 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6633 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8210 */;
+import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8574 */;
+import react_nativeDefault from "react-native" /* 11785 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import MessageStore from "MessageStore" /* 6392 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildRoleStore from "GuildRoleStore" /* 5060 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import MessageStore from "MessageStore" /* 6076 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10049 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9860 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 7075 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6634 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_16;
@@ -81,8 +81,8 @@ function getCommandOptionComponents(option) {
     const _HermesInternal = HermesInternal;
     combined = " " + name_localized;
   }
-  if (iter.type !== iter(2119).ApplicationCommandOptionType.SUB_COMMAND) {
-    if (iter.type !== iter(2119).ApplicationCommandOptionType.SUB_COMMAND_GROUP) {
+  if (iter.type !== iter(2121).ApplicationCommandOptionType.SUB_COMMAND) {
+    if (iter.type !== iter(2121).ApplicationCommandOptionType.SUB_COMMAND_GROUP) {
       if (null != iter.value) {
         let userComponent;
         function getUserComponent(user, styles) {
@@ -114,14 +114,14 @@ function getCommandOptionComponents(option) {
           return authStore5(Text_Text.Text, obj, "optionValue-" + iter.name);
         }
         const type = iter.type;
-        if (iter(2119).ApplicationCommandOptionType.USER === type) {
+        if (iter(2121).ApplicationCommandOptionType.USER === type) {
           const str5 = iter.value;
           const user = UserStore.getUser(str5.toString());
           userComponent = null;
           if (null != user) {
             userComponent = getUserComponent(user, styles);
           }
-        } else if (iter(2119).ApplicationCommandOptionType.CHANNEL === type) {
+        } else if (iter(2121).ApplicationCommandOptionType.CHANNEL === type) {
           const str3 = iter.value;
           const channel1 = ChannelStore.getChannel(str3.toString());
           userComponent = null;
@@ -129,7 +129,7 @@ function getCommandOptionComponents(option) {
             let obj = { style: styles.commandOptionMentionText, children: items1 };
             items1 = [closure_19, ];
             let LegacyText = tmp6(1187).LegacyText;
-            const tmp6Result = iter(5660);
+            const tmp6Result = iter(5768);
             items1[1] = tmp6Result.computeChannelName(channel1, UserStore, RelationshipStore);
             const _HermesInternal3 = HermesInternal;
             userComponent = closure_23(LegacyText, obj, "optionValue-" + iter.name);
@@ -141,7 +141,7 @@ function getCommandOptionComponents(option) {
             items = [closure_21, role.name];
             return sidebars(native.LegacyText, obj, "optionValue-" + iter.name);
           }
-          if (iter(2119).ApplicationCommandOptionType.ROLE === type) {
+          if (iter(2121).ApplicationCommandOptionType.ROLE === type) {
             const value = iter.value;
             let role;
             if (null != guild) {
@@ -151,7 +151,7 @@ function getCommandOptionComponents(option) {
             if (null != role) {
               userComponent = getRoleComponent(role);
             }
-          } else if (iter(2119).ApplicationCommandOptionType.MENTIONABLE === type) {
+          } else if (iter(2121).ApplicationCommandOptionType.MENTIONABLE === type) {
             const str2 = iter.value;
             const str1 = str2.toString();
             let role1;
@@ -169,7 +169,7 @@ function getCommandOptionComponents(option) {
             }
           } else {
             userComponent = null;
-            if (iter(2119).ApplicationCommandOptionType.ATTACHMENT === type) {
+            if (iter(2121).ApplicationCommandOptionType.ATTACHMENT === type) {
               const intl = tmp6(1112).intl;
               userComponent = getCommandValueText(intl.string(tmp6(1112).t.nONJVc));
             }
@@ -736,8 +736,8 @@ export default function ExecutedCommandPopout(channelId) {
   const stateFromStores = obj.useStateFromStores(items, () => MessageStore.getMessage(channelId, messageId));
   const items1 = [channelId, messageId, ];
   let interactionData;
-  const tmp5 = messageId(6380);
-  const analyticsLocations = tmp5(messageId(6381).EXECUTED_COMMAND).analyticsLocations;
+  const tmp5 = messageId(7569);
+  const analyticsLocations = tmp5(messageId(7596).EXECUTED_COMMAND).analyticsLocations;
   const useEffect = react.useEffect;
   if (stateFromStores != null) {
     interactionData = stateFromStores.interactionData;
@@ -770,10 +770,10 @@ export default function ExecutedCommandPopout(channelId) {
     }
   }, items1);
   const obj2 = { value: analyticsLocations, children: closure_22(BottomSheet, obj3) };
-  const AnalyticsLocationProvider = tmp2(6380).AnalyticsLocationProvider;
+  const AnalyticsLocationProvider = tmp2(7569).AnalyticsLocationProvider;
   let interactionData1;
   obj3 = { startExpanded: true, bodyStyles: tmp.container, children: tmp9Result };
-  BottomSheet = tmp2(5272).BottomSheet;
+  BottomSheet = tmp2(7555).BottomSheet;
   if (stateFromStores != null) {
     interactionData1 = stateFromStores.interactionData;
   }

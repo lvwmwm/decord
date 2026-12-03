@@ -1,21 +1,21 @@
-// Module ID: 7250
-// Function ID: 7251
+// Module ID: 6846
+// Function ID: 6847
 // Name: ChangeEmailCollectReasons
-// Dependencies: [19, 17, 1388, 7251, 1071, 21, 5044, 575, 504, 1502, 1257, 1091, 7252, 7254, 7256, 5635, 1112, 5642, 2]
+// Dependencies: [19, 17, 1388, 6847, 1071, 21, 5154, 575, 504, 1504, 1257, 1091, 6848, 6851, 6853, 5672, 1112, 5686, 2]
 // Exports: default
 
-// Module 7250 (ChangeEmailCollectReasons)
+// Module 6846 (ChangeEmailCollectReasons)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import TableRadioGroup2 from "TableRadioGroup" /* 7252 */;
+import TableRadioGroup2 from "TableRadioGroup" /* 6848 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1388 */;
-import VerificationConstants from "VerificationConstants" /* 7251 */;
+import VerificationConstants from "VerificationConstants" /* 6847 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

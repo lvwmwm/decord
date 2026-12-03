@@ -1,11 +1,11 @@
-// Module ID: 19234
-// Function ID: 19235
+// Module ID: 19773
+// Function ID: 19774
 // Name: useSearchLayoutInsetTop
-// Dependencies: [1630, 2]
+// Dependencies: [1632, 2]
 // Exports: default
 
-// Module 19234 (useSearchLayoutInsetTop)
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+// Module 19773 (useSearchLayoutInsetTop)
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/search/native/hooks/useSearchLayoutInsetTop.tsx");

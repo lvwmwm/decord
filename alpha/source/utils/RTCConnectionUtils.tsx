@@ -1,9 +1,9 @@
-// Module ID: 10557
-// Function ID: 10558
+// Module ID: 14265
+// Function ID: 14266
 // Name: RTCConnectionUtils
 // Dependencies: [1071, 1112, 2]
 
-// Module 10557 (RTCConnectionUtils)
+// Module 14265 (RTCConnectionUtils)
 import intl11 from "intl" /* 1112 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

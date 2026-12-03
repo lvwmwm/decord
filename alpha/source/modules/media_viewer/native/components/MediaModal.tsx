@@ -1,32 +1,32 @@
-// Module ID: 8871
-// Function ID: 8872
+// Module ID: 8831
+// Function ID: 8832
 // Name: MediaModal
-// Dependencies: [19, 17, 8872, 2120, 1071, 21, 8806, 8873, 8808, 504, 1380, 8811, 8851, 8878, 8880, 8881, 2020, 8911, 5260, 5261, 5258, 8913, 2121, 14131, 8809, 14150, 14152, 14157, 14161, 14162, 2]
+// Dependencies: [19, 17, 8832, 2122, 1071, 21, 8803, 8833, 8805, 504, 1380, 8808, 8811, 8838, 8840, 8841, 2022, 8871, 5583, 5584, 5581, 8873, 2123, 14483, 8806, 14502, 14504, 14509, 14513, 14514, 2]
 // Exports: default
 
-// Module 8871 (MediaModal)
+// Module 8831 (MediaModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import HapticUtils from "HapticUtils" /* 5260 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5261 */;
-import useVideoControls from "useVideoControls" /* 8808 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8811 */;
-import MediaModalPortal from "MediaModalPortal" /* 8851 */;
-import MediaModalTiktok from "MediaModalTiktok" /* 8878 */;
-import MediaModalWebVideoFile from "MediaModalWebVideoFile" /* 8880 */;
-import common_Video from "common/Video" /* 8881 */;
-import MediaModalOverlayDefault from "MediaModalOverlay" /* 14131 */;
-import MediaModalYoutubeDefault from "MediaModalYoutube" /* 14150 */;
-import MediaModalWebEmbedDefault from "MediaModalWebEmbed" /* 14152 */;
-import MediaModalVideoDefault from "MediaModalVideo" /* 14157 */;
-import MediaModalImageDefault from "MediaModalImage" /* 14161 */;
+import asyncRequire from "asyncRequire" /* 2123 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import HapticUtils from "HapticUtils" /* 5583 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5584 */;
+import useVideoControls from "useVideoControls" /* 8805 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8808 */;
+import MediaModalPortal from "MediaModalPortal" /* 8811 */;
+import MediaModalTiktok from "MediaModalTiktok" /* 8838 */;
+import MediaModalWebVideoFile from "MediaModalWebVideoFile" /* 8840 */;
+import common_Video from "common/Video" /* 8841 */;
+import MediaModalOverlayDefault from "MediaModalOverlay" /* 14483 */;
+import MediaModalYoutubeDefault from "MediaModalYoutube" /* 14502 */;
+import MediaModalWebEmbedDefault from "MediaModalWebEmbed" /* 14504 */;
+import MediaModalVideoDefault from "MediaModalVideo" /* 14509 */;
+import MediaModalImageDefault from "MediaModalImage" /* 14513 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AppFreezeStore from "AppFreezeStore" /* 8872 */;
-import AppStateStore from "AppStateStore" /* 2120 */;
+import AppFreezeStore from "AppFreezeStore" /* 8832 */;
+import AppStateStore from "AppStateStore" /* 2122 */;
 import size_mod from "module_2" /* 2 */;
 
 const MediaModalPortalDefault = MediaModalPortal;
@@ -152,7 +152,7 @@ export default function MediaModal(initialIndex) {
         portalControls = tmpResult5.createWebFileVideoControls();
       } else {
         const tmpResult6 = common_Video;
-        portalControls = tmpResult6.createVideoControls(tmp(8808).setPausedState);
+        portalControls = tmpResult6.createVideoControls(tmp(8805).setPausedState);
       }
       tmp5.current[combined] = portalControls;
       return portalControls;
@@ -210,7 +210,7 @@ export default function MediaModal(initialIndex) {
         const result = tmp2Result.triggerHapticFeedback(haptics_HapticFeedbackTypesDefault.IMPACT_LIGHT);
         const obj2 = { source: selectedMediaSource, disableDownload, shareable: tmp };
         const obj3 = ActionSheetActionCreatorsDefault;
-        obj3.openLazy(asyncRequire(8913, tmp3.paths), "MediaShareActionSheet", obj2);
+        obj3.openLazy(asyncRequire(8873, tmp3.paths), "MediaShareActionSheet", obj2);
       }
     }
   }, items5);

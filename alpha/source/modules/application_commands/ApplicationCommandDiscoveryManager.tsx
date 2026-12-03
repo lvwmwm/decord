@@ -1,17 +1,17 @@
-// Module ID: 13378
-// Function ID: 13379
+// Module ID: 13121
+// Function ID: 13122
 // Name: ApplicationCommandDiscoveryManager
 // Dependencies: [560, 1264, 2]
 // Exports: updateInitialSectionId
 
-// Module 13378 (ApplicationCommandDiscoveryManager)
+// Module 13121 (ApplicationCommandDiscoveryManager)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const useCommandDiscoveryManager = module_560.create(() => ({ initialSectionId: "isArray" }));
+const useCommandDiscoveryManager = module_560.create(() => ({ initialSectionId: "raw" }));
 const result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandDiscoveryManager.tsx");
 
 export { useCommandDiscoveryManager };

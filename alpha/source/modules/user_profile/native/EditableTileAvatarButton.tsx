@@ -1,23 +1,23 @@
-// Module ID: 16175
-// Function ID: 16176
+// Module ID: 16341
+// Function ID: 16342
 // Name: EditableTileAvatarButton
-// Dependencies: [19, 5045, 6377, 21, 504, 4869, 9503, 1187, 1414, 16174, 1112, 16166, 16061, 2]
+// Dependencies: [19, 5155, 8602, 21, 504, 4979, 8611, 1187, 1415, 16340, 1112, 16335, 16263, 2]
 // Exports: TryItOutEditableTileAvatarButton
 
-// Module 16175 (EditableTileAvatarButton)
+// Module 16341 (EditableTileAvatarButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
-import AvatarUtils from "AvatarUtils" /* 1414 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 9503 */;
-import SpinAnimationDefault from "SpinAnimation" /* 16061 */;
-import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16166 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16174 */;
+import AvatarUtils from "AvatarUtils" /* 1415 */;
+import UserSettings from "UserSettings" /* 4979 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8611 */;
+import SpinAnimationDefault from "SpinAnimation" /* 16263 */;
+import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16335 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16340 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8602 */;
 import size from "module_2" /* 2 */;
 
 class EditableTileAvatarButtonBase {

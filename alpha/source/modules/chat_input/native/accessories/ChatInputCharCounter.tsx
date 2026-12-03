@@ -1,20 +1,20 @@
-// Module ID: 13416
-// Function ID: 13417
+// Module ID: 13164
+// Function ID: 13165
 // Name: ChatInputCharCounter
-// Dependencies: [32, 19, 1388, 1071, 1390, 21, 5044, 575, 504, 2175, 9641, 9587, 5726, 1112, 6153, 5635, 9638, 2]
+// Dependencies: [32, 19, 1388, 1071, 1390, 21, 5154, 575, 504, 2177, 9873, 9884, 5861, 1112, 6768, 5672, 8651, 2]
 
-// Module 13416 (ChatInputCharCounter)
+// Module 13164 (ChatInputCharCounter)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9587 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9884 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
-import react from "react" /* 19 */;
+import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -25,6 +25,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let _slicedToArray = _slicedToArray_mod;
+let react = react_mod;
 ({ MAX_MESSAGE_LENGTH: metroRequire, UpsellTypes: metroImportDefault } = Constants);
 const PremiumUpsellTypes = PremiumConstants.PremiumUpsellTypes;
 ({ jsx: c9, jsxs: c10 } = Fragment);
@@ -35,9 +36,8 @@ class ChatCounter {
   constructor(ref) {
     let analyticsLocations;
     let c3;
-    let c6;
+    let c4;
     let currentUser;
-    let first;
     let items2;
     let items3;
     let items4;
@@ -45,42 +45,39 @@ class ChatCounter {
     let items6;
     let maxLength;
     let style;
-    let tmp11;
-    let tmp16Result;
+    let tmp14Result;
+    let tmp7;
     ({ style, analyticsLocations } = ref);
-    first = undefined;
-    currentUser = undefined;
-    c6 = undefined;
+    _slicedToArray = undefined;
+    react = undefined;
     ref = ref.ref;
     let tmp = closure_11();
     let obj = analyticsLocations(504);
-    const items = [currentUser];
+    const items = [UserStore];
     const stateFromStores = obj.useStateFromStores(items, () => {
       const obj = stateFromStores(maxLength[9]);
       return obj.canUseIncreasedMessageLength(currentUser.getCurrentUser());
     });
-    const tmp5 = stateFromStores(9641)();
+    const tmp5 = stateFromStores(9873)();
     dependencyMap = tmp5;
-    let result = tmp5 / 10;
-    _slicedToArray = result;
-    [first, currentUser] = first.useState(tmp7 - 1);
-    [tmp11, c6] = _slicedToArray(first.useState(false), 2);
-    const tmp10 = _slicedToArray(first.useState(false), 2);
-    const imperativeHandle = first.useImperativeHandle(ref, () => ({
+    [tmp7, c3] = _slicedToArray(react.useState(0), 2);
+    const diff = tmp7 - tmp5;
+    const tmp6 = _slicedToArray(react.useState(0), 2);
+    react = diff;
+    const imperativeHandle = react.useImperativeHandle(ref, () => ({
       onMessageLengthChanged(length) {
-        currentUser(Math.max(-closure_1_3 - 1, length - maxLength));
-        closure_1_6(length > c6);
+        closure_1_3(length);
       }
     }));
-    const items1 = [analyticsLocations, stateFromStores, tmp5, first];
-    const callback = first.useCallback(() => {
+    const items1 = [analyticsLocations, stateFromStores, tmp5, diff];
+    const callback = react.useCallback(() => {
       let intl;
       let intl2;
       let obj4;
       let obj6;
       const tmp = stateFromStores;
       if (tmp) {
-        if (first > 0) {
+        if (c4 > 0) {
           const obj2 = { text: intl.string(intl3.t.YSRIqa) };
           const open = ToastActionCreatorsDefault.open;
           ToastActionCreatorsDefault;
@@ -101,46 +98,47 @@ class ChatCounter {
         const result = obj.handleShowUpsellAlert(obj5);
       }
     }, items1);
-    if (first > 0) {
-      const tmp19 = closure_10;
+    if (diff > 0) {
       let obj2 = { onPress: callback, style: items2, children: items3 };
       items2 = [tmp.container, style];
-      const PressableOpacity3 = tmp2(6153).PressableOpacity;
-      let obj3 = { color: "text-feedback-critical", lineClamp: 1, variant: "footnote/semibold", children: "-" + first };
+      const PressableOpacity3 = tmp2(6768).PressableOpacity;
+      let obj3 = { color: "text-feedback-critical", lineClamp: 1, variant: "footnote/semibold", children: "-" + diff };
+      const tmp19 = globalThis;
       const _HermesInternal = HermesInternal;
-      const Text = tmp2(5635).Text;
+      const Text = tmp2(5672).Text;
       items3 = [closure_9(Text, obj3), ];
-      let tmp20Result = null;
-      const tmp20 = closure_9;
+      let tmp18Result = null;
+      const tmp17 = closure_10;
+      const tmp18 = closure_9;
       if (!stateFromStores) {
-        tmp20Result = tmp20(tmp2(9638).NitroWheelIcon, { size: "xs", color: "icon-muted" });
+        tmp18Result = tmp18(tmp2(8651).NitroWheelIcon, { size: "xs", color: "icon-muted" });
       }
-      items3[1] = tmp20Result;
-      tmp16Result = tmp19(PressableOpacity3, obj2);
-    } else if (first >= -result) {
+      items3[1] = tmp18Result;
+      tmp14Result = tmp17(PressableOpacity3, obj2);
+    } else if (diff >= -tmp5 / 10) {
       let obj4 = { onPress: callback, style: items4, children: items5 };
       items4 = [tmp.container, style];
-      const PressableOpacity2 = tmp2(6153).PressableOpacity;
-      let obj5 = { color: "text-default", lineClamp: 1, variant: "footnote/semibold", children: -first };
-      items5 = [closure_9(tmp2(5635).Text, obj5), ];
-      let tmp17Result = null;
-      const tmp16 = closure_10;
-      const tmp17 = closure_9;
-      if (tmp11) {
-        tmp17Result = tmp17(tmp2(9638).NitroWheelIcon, { size: "xs", color: "icon-muted" });
+      const PressableOpacity2 = tmp2(6768).PressableOpacity;
+      let obj5 = { color: "text-default", lineClamp: 1, variant: "footnote/semibold", children: -diff };
+      items5 = [closure_9(tmp2(5672).Text, obj5), ];
+      let tmp15Result = null;
+      const tmp14 = closure_10;
+      const tmp15 = closure_9;
+      if (tmp7 > closure_6) {
+        tmp15Result = tmp15(tmp2(8651).NitroWheelIcon, { size: "xs", color: "icon-muted" });
       }
-      items5[1] = tmp17Result;
-      tmp16Result = tmp16(PressableOpacity2, obj4);
+      items5[1] = tmp15Result;
+      tmp14Result = tmp14(PressableOpacity2, obj4);
     } else {
-      tmp16Result = null;
-      if (tmp11) {
-        let obj6 = { onPress: callback, style: items6, children: closure_9(tmp2(9638).NitroWheelIcon, { size: "xs", color: "icon-muted" }) };
+      tmp14Result = null;
+      if (tmp7 > closure_6) {
+        let obj6 = { onPress: callback, style: items6, children: closure_9(tmp2(8651).NitroWheelIcon, { size: "xs", color: "icon-muted" }) };
         items6 = [tmp.container, style];
-        const PressableOpacity = tmp2(6153).PressableOpacity;
-        tmp16Result = closure_9(PressableOpacity, obj6);
+        const PressableOpacity = tmp2(6768).PressableOpacity;
+        tmp14Result = closure_9(PressableOpacity, obj6);
       }
     }
-    return tmp16Result;
+    return tmp14Result;
   }
 }
 ChatCounter.displayName = "ChatInputCharCounter";

@@ -1,18 +1,18 @@
-// Module ID: 5612
-// Function ID: 5613
+// Module ID: 5658
+// Function ID: 5659
 // Name: VisualEffectView
-// Dependencies: [19, 17, 5613, 1071, 21, 1380, 5614, 5608, 575, 5617, 2]
+// Dependencies: [19, 17, 5659, 1071, 21, 1380, 5660, 5663, 575, 5664, 2]
 // Exports: default, isBlurDisabled, isBlurThemeLight, normalizeBlurTheme
 
-// Module 5612 (VisualEffectView)
+// Module 5658 (VisualEffectView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import useToken from "useToken" /* 5608 */;
-import VEVOOStore from "VEVOOStore" /* 5613 */;
-import VisualEffectViewIOS from "VisualEffectViewIOS" /* 5614 */;
-import VisualEffectViewAndroid from "VisualEffectViewAndroid" /* 5617 */;
+import VEVOOStore from "VEVOOStore" /* 5659 */;
+import VisualEffectViewIOS from "VisualEffectViewIOS" /* 5660 */;
+import useToken from "useToken" /* 5663 */;
+import VisualEffectViewAndroid from "VisualEffectViewAndroid" /* 5664 */;
 import react from "react" /* 19 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
@@ -100,7 +100,7 @@ export default function VisualEffectView(blurAmount) {
     let tmp18 = null == android_blurTargetViewNativeId;
     if (!tmp18) {
       if (android_softwareBlurDisabled) {
-        android_softwareBlurDisabled = !tmp6(5617).MODERN_ANDROID_BLURRING_AVAILABLE;
+        android_softwareBlurDisabled = !tmp6(5664).MODERN_ANDROID_BLURRING_AVAILABLE;
       }
       tmp18 = true === android_softwareBlurDisabled;
     }

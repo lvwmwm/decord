@@ -1,10 +1,10 @@
-// Module ID: 10703
-// Function ID: 10704
+// Module ID: 10774
+// Function ID: 10775
 // Name: FilePickerUtils
-// Dependencies: [5, 1071, 10704, 1380, 6048, 1112, 6014, 2]
+// Dependencies: [5, 1071, 10775, 1380, 5580, 1112, 5535, 2]
 // Exports: handleDocumentSelection
 
-// Module 10703 (FilePickerUtils)
+// Module 10774 (FilePickerUtils)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -68,7 +68,7 @@ let obj = function _handleDocumentSelection() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;
@@ -151,7 +151,7 @@ let obj = function _handleDocumentSelection() {
             if (obj4.isErrorWithCode(code)) {
               if (code.code === closure_130_0(closure_130_2[2]).errorCodes.OPERATION_CANCELED) {
                 c6 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             }
             const _JSON = JSON;
@@ -167,7 +167,7 @@ let obj = function _handleDocumentSelection() {
             intl4 = closure_130_0(closure_130_2[5]).intl;
             show2(obj12);
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } else if (arg0 === 1) {
             c6 = 3;
             throw value;

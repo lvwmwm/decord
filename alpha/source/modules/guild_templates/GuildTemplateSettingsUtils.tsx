@@ -1,17 +1,17 @@
-// Module ID: 20157
-// Function ID: 20158
+// Module ID: 20708
+// Function ID: 20709
 // Name: GuildTemplateSettingsUtils
-// Dependencies: [5, 32, 19, 4893, 4976, 8248, 1071, 504, 7866, 5793, 2]
+// Dependencies: [5, 32, 19, 5003, 5086, 5974, 1071, 504, 7936, 5825, 2]
 // Exports: isGuildTemplateNameValid, useCanViewAllChannels, useGuildTemplate
 
-// Module 20157 (GuildTemplateSettingsUtils)
+// Module 20708 (GuildTemplateSettingsUtils)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 8248 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 5974 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -61,7 +61,7 @@ export function useGuildTemplate(guildId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c4;
@@ -107,7 +107,7 @@ export function useGuildTemplate(guildId) {
               }
               closure_1(closure_0);
               c6 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp26) {
             closure_3 = tmp26;

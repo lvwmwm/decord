@@ -1,22 +1,22 @@
-// Module ID: 12038
-// Function ID: 12039
+// Module ID: 11677
+// Function ID: 11678
 // Name: ChannelsAndRolesModal
-// Dependencies: [32, 19, 17, 4915, 7457, 21, 5044, 575, 563, 12039, 8618, 1112, 8619, 12040, 12046, 11419, 2]
+// Dependencies: [32, 19, 17, 5025, 7372, 21, 5154, 575, 563, 11678, 9173, 1112, 9174, 11679, 11685, 10464, 2]
 // Exports: default
 
-// Module 12038 (ChannelsAndRolesModal)
+// Module 11677 (ChannelsAndRolesModal)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7457 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 11419 */;
-import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12039 */;
+import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7372 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10464 */;
+import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 11678 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildStore from "GuildStore" /* 5025 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

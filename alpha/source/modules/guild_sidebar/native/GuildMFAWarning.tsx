@@ -1,23 +1,23 @@
-// Module ID: 17936
-// Function ID: 17937
+// Module ID: 18158
+// Function ID: 18159
 // Name: GuildMFAWarning
-// Dependencies: [5, 19, 1071, 21, 5044, 575, 6125, 2189, 2121, 5723, 6153, 5731, 17937, 5635, 1112, 1187, 2]
+// Dependencies: [5, 19, 1071, 21, 5154, 575, 5710, 2191, 2123, 5858, 6768, 5866, 18159, 5672, 1112, 1187, 2]
 // Exports: default, getScaledGuildMFAWarningHeight
 
-// Module 17936 (GuildMFAWarning)
+// Module 18158 (GuildMFAWarning)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6125 */;
-import Pressables from "Pressables" /* 6153 */;
-import AssetRegistryDefault from "AssetRegistry" /* 17937 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5710 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import Pressables from "Pressables" /* 6768 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18159 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -45,7 +45,7 @@ let obj = function _handlePress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -79,7 +79,7 @@ let obj = function _handlePress() {
           obj = closure_129_1(closure_129_2[9]);
           obj.openURL(articleURL.getArticleURL(closure_129_4.SETTING_UP_TWO_FACTOR));
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         c3 = 3;

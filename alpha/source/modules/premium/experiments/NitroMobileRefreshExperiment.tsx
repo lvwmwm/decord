@@ -1,11 +1,11 @@
-// Module ID: 13928
-// Function ID: 13929
+// Module ID: 13840
+// Function ID: 13841
 // Name: NitroMobileRefreshExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1453, 2]
 // Exports: useIsNitroMobileRefreshEnabled
 
-// Module 13928 (NitroMobileRefreshExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 13840 (NitroMobileRefreshExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-11-nitro-mobile-refresh", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

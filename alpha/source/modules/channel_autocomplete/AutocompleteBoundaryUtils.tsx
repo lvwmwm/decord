@@ -1,12 +1,12 @@
-// Module ID: 8347
-// Function ID: 8348
+// Module ID: 8537
+// Function ID: 8538
 // Name: AutocompleteBoundaryUtils
-// Dependencies: [7075, 1071, 2]
+// Dependencies: [6634, 1071, 2]
 // Exports: boundAutocompleteWord
 
-// Module 8347 (AutocompleteBoundaryUtils)
+// Module 8537 (AutocompleteBoundaryUtils)
 import Constants from "Constants" /* 1071 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 7075 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6634 */;
 import size from "module_2" /* 2 */;
 
 let CHANNEL_SENTINEL;

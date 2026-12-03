@@ -1,13 +1,13 @@
-// Module ID: 16134
-// Function ID: 16135
+// Module ID: 16293
+// Function ID: 16294
 // Name: useUserAvailableGuildsWithTags
-// Dependencies: [4956, 4915, 504, 8580, 2]
+// Dependencies: [5066, 5025, 504, 8607, 2]
 // Exports: useUserAvailableGuildsWithTags
 
-// Module 16134 (useUserAvailableGuildsWithTags)
+// Module 16293 (useUserAvailableGuildsWithTags)
 import get_initialized from "get initialized" /* 504 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import GuildStore from "GuildStore" /* 5025 */;
 import size from "module_2" /* 2 */;
 
 let guildsArray, selfMember;

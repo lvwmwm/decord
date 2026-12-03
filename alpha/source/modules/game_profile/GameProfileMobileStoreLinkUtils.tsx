@@ -1,12 +1,12 @@
-// Module ID: 14182
-// Function ID: 14183
+// Module ID: 9353
+// Function ID: 9354
 // Name: GameProfileMobileStoreLinkUtils
-// Dependencies: [8765, 1090, 2]
+// Dependencies: [9303, 1090, 2]
 // Exports: getMobileStoreLink
 
-// Module 14182 (GameProfileMobileStoreLinkUtils)
+// Module 9353 (GameProfileMobileStoreLinkUtils)
 import ApplicationDistributors from "ApplicationDistributors" /* 1090 */;
-import ThirdPartyGameApplicationWebsiteCategory from "ThirdPartyGameApplicationWebsiteCategory" /* 8765 */;
+import ThirdPartyGameApplicationWebsiteCategory from "ThirdPartyGameApplicationWebsiteCategory" /* 9303 */;
 import size from "module_2" /* 2 */;
 
 let websiteHostnames;

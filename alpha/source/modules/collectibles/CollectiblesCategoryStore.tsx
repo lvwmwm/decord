@@ -1,23 +1,23 @@
-// Module ID: 6312
-// Function ID: 6313
+// Module ID: 8244
+// Function ID: 8245
 // Name: CollectiblesCategoryStore
-// Dependencies: [2190, 6313, 1088, 559, 572, 12, 6324, 504, 2]
+// Dependencies: [2192, 8245, 1088, 559, 572, 12, 8256, 504, 2]
 
-// Module 6312 (CollectiblesCategoryStore)
+// Module 8244 (CollectiblesCategoryStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 6324 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
-import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 6313 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8256 */;
+import LocaleStore from "LocaleStore" /* 2192 */;
+import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8245 */;
 import size from "module_2" /* 2 */;
 
 let closure_12, closure_13, closure_14, closure_9;
 
 function updateCategoriesAndProducts(map) {
-  const f89977 = (storeListingId) => {
+  const f94967 = (storeListingId) => {
     const items = [storeListingId.storeListingId, storeListingId];
     return items;
   };
@@ -42,8 +42,8 @@ function updateCategoriesAndProducts(map) {
   closure_9 = map1;
   const obj2 = CollectiblesUtils;
   const productsFromCategories1 = obj2.getProductsFromCategories(closure_14, false);
-  closure_11 = [...new Map(productsFromCategories1.map(f89977)).values()];
-  map2 = new Map(productsFromCategories1.map(f89977));
+  closure_11 = [...new Map(productsFromCategories1.map(f94967)).values()];
+  map2 = new Map(productsFromCategories1.map(f94967));
 }
 function reset() {
   closure_14 = map;
@@ -94,11 +94,11 @@ class CollectiblesCategoryStore extends Store {
     }
     return tmp;
   }
-  isProductFetchBackedOff(arg0) {
-    let tmp = null != arg0;
+  isProductFetchBackedOff(item) {
+    let tmp = null != item;
     if (tmp) {
       let pending;
-      if (closure_12[arg0] != null) {
+      if (closure_12[item] != null) {
         pending = tmp3.pending;
       }
       tmp = true === pending;

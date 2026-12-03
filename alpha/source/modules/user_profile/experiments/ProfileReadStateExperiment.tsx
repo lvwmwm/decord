@@ -1,14 +1,14 @@
-// Module ID: 15036
-// Function ID: 15037
+// Module ID: 15610
+// Function ID: 15611
 // Name: ProfileReadStateExperiment
-// Dependencies: [1247, 1388, 1452, 504, 2]
+// Dependencies: [1247, 1388, 1453, 504, 2]
 // Exports: ProfileReadStateExposure, useProfileReadStateConfigPeek
 
-// Module 15036 (ProfileReadStateExperiment)
+// Module 15610 (ProfileReadStateExperiment)
 import get_initialized from "get initialized" /* 504 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import UserStore from "UserStore" /* 1388 */;
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 function getProfileReadStateConfigPeek() {

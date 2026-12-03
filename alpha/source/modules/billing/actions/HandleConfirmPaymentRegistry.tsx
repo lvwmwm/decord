@@ -1,13 +1,13 @@
-// Module ID: 5827
-// Function ID: 5828
+// Module ID: 5921
+// Function ID: 5922
 // Name: HandleConfirmPaymentRegistry
-// Dependencies: [5, 1071, 1082, 5808, 5822, 1286, 2]
+// Dependencies: [5, 1071, 1082, 5902, 5916, 1286, 2]
 // Exports: getIsStripeDirectConfirmationPaymentSource, getIsStripeRedirectedPaymentSource
 
-// Module 5827 (HandleConfirmPaymentRegistry)
+// Module 5921 (HandleConfirmPaymentRegistry)
 import Constants2 from "Constants" /* 1082 */;
-import BillingSharedActionCreators from "BillingSharedActionCreators" /* 5808 */;
-import StripeUtilsAll from "StripeUtils" /* 5822 */;
+import BillingSharedActionCreators from "BillingSharedActionCreators" /* 5902 */;
+import StripeUtilsAll from "StripeUtils" /* 5916 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -253,7 +253,7 @@ class StripePaymentConfirmationHandler extends PaymentConfirmationHandler {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -304,7 +304,7 @@ class StripePaymentConfirmationHandler extends PaymentConfirmationHandler {
             closure_1 = value;
             closure_129_3.performRedirect(closure_1);
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp20) {
           c3 = 3;
@@ -355,7 +355,7 @@ class StripePaymentConfirmationHandler extends PaymentConfirmationHandler {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

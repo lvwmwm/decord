@@ -1,23 +1,23 @@
-// Module ID: 16796
-// Function ID: 16797
+// Module ID: 17019
+// Function ID: 17020
 // Name: QuestDockBountyIllustration
-// Dependencies: [19, 17, 5045, 6872, 16695, 21, 5044, 16797, 16692, 504, 5731, 16798, 5105, 9900, 2]
+// Dependencies: [19, 17, 5155, 6014, 16918, 21, 5154, 17020, 16915, 504, 5866, 17021, 5215, 9735, 2]
 
-// Module 16796 (QuestDockBountyIllustration)
+// Module 17019 (QuestDockBountyIllustration)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import native from "native" /* 5105 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import QuestConstants from "QuestConstants" /* 6872 */;
-import BountiesMobileQuestBarExperiment2 from "BountiesMobileQuestBarExperiment" /* 9900 */;
-import QuestDockHooks from "QuestDockHooks" /* 16692 */;
-import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 16797 */;
-import _modDef16798 from "module_16798" /* 16798 */;
+import native from "native" /* 5215 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import QuestConstants from "QuestConstants" /* 6014 */;
+import BountiesMobileQuestBarExperiment2 from "BountiesMobileQuestBarExperiment" /* 9735 */;
+import QuestDockHooks from "QuestDockHooks" /* 16915 */;
+import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17020 */;
+import _modDef17021 from "module_17021" /* 17021 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import QuestDockConstants from "QuestDockConstants" /* 16695 */;
-import createStyles from "createStyles" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import QuestDockConstants from "QuestDockConstants" /* 16918 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let current;
@@ -97,7 +97,7 @@ function QuestDock3DOrbsIllustration() {
   const obj2 = QuestDockHooks;
   let tmp6 = tmp5 && !obj2.useIsQuestDockExpanded();
   const obj3 = { source: obj4, style: tmp.fill, resizeMode: "contain", enableAnimation: !stateFromStores, paused: !tmp6, accessible: false };
-  obj4 = { uri: _modDef16798 };
+  obj4 = { uri: _modDef17021 };
   const tmp4Result = FastImageDefault;
   const tmp7 = jsx;
   if (tmp6) {

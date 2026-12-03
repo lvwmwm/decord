@@ -1,16 +1,16 @@
-// Module ID: 10427
-// Function ID: 10428
+// Module ID: 14212
+// Function ID: 14213
 // Name: VideoBackgroundOptions
-// Dependencies: [19, 6009, 21, 5044, 575, 6020, 1112, 6156, 9077, 10428, 5731, 2]
+// Dependencies: [19, 5530, 21, 5154, 575, 5542, 1112, 6771, 11503, 14213, 5866, 2]
 // Exports: fromVideoBackgroundRadioValue, parseVideoBackgroundRadioValue, toVideoBackgroundRadioValue, useVideoBackgroundRadioOptions
 
-// Module 10427 (VideoBackgroundOptions)
+// Module 14212 (VideoBackgroundOptions)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import VideoBackgroundConstants from "VideoBackgroundConstants" /* 6009 */;
-import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 6020 */;
+import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5530 */;
+import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5542 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

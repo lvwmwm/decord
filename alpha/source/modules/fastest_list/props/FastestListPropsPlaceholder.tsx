@@ -1,9 +1,9 @@
-// Module ID: 7419
-// Function ID: 7420
+// Module ID: 7335
+// Function ID: 7336
 // Name: FastestListPropsPlaceholder
 // Dependencies: [2]
 
-// Module 7419 (FastestListPropsPlaceholder)
+// Module 7335 (FastestListPropsPlaceholder)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/fastest_list/props/FastestListPropsPlaceholder.tsx");

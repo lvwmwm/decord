@@ -1,19 +1,19 @@
-// Module ID: 18004
-// Function ID: 18005
+// Module ID: 18226
+// Function ID: 18227
 // Name: useGuildActionRows
-// Dependencies: [32, 7582, 8294, 1071, 13345, 7622, 7608, 7620, 7589, 7581, 563, 7603, 7584, 13244, 7623, 7586, 12039, 6976, 13509, 17961, 7627, 7626, 18005, 9562, 4877, 2]
+// Dependencies: [32, 7668, 9691, 1071, 13090, 7666, 7642, 7664, 7654, 7667, 563, 7638, 7670, 12991, 7672, 10431, 11678, 8985, 13257, 18183, 7676, 7675, 18227, 9608, 4987, 2]
 // Exports: default
 
-// Module 18004 (useGuildActionRows)
+// Module 18226 (useGuildActionRows)
 import Constants from "Constants" /* 1071 */;
-import useIsNewMemberDefault from "useIsNewMember" /* 7584 */;
-import GuildSidebarConstants from "GuildSidebarConstants" /* 8294 */;
-import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12039 */;
-import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13345 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13509 */;
-import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 17961 */;
+import useIsNewMemberDefault from "useIsNewMember" /* 7670 */;
+import GuildSidebarConstants from "GuildSidebarConstants" /* 9691 */;
+import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 11678 */;
+import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13090 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13257 */;
+import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 18183 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7582 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7668 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -76,7 +76,7 @@ export default function useGuildActionRows(id) {
     if (isGameServerTabAlwaysOnEnabled) {
       let items2;
       if (!hasItem3) {
-        items2 = [tmp3(4877).DismissibleContent.EMPTY_GAME_SERVER_TAB];
+        items2 = [tmp3(4987).DismissibleContent.EMPTY_GAME_SERVER_TAB];
       }
       const items3 = [];
       const first = _slicedToArray(tmp27(items2, { bypassAutoDismiss: true }), 1)[0];

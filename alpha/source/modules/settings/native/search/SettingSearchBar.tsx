@@ -1,19 +1,19 @@
-// Module ID: 16212
-// Function ID: 16213
+// Module ID: 16431
+// Function ID: 16432
 // Name: SettingSearchBar
-// Dependencies: [19, 17, 16200, 21, 5044, 575, 2020, 16206, 7407, 2]
+// Dependencies: [19, 17, 16419, 21, 5154, 575, 2022, 16425, 7323, 2]
 // Exports: default
 
-// Module 16212 (SettingSearchBar)
+// Module 16431 (SettingSearchBar)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
-import SearchBar2 from "SearchBar" /* 7407 */;
-import Tracking from "Tracking" /* 16206 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2022 */;
+import SearchBar2 from "SearchBar" /* 7323 */;
+import Tracking from "Tracking" /* 16425 */;
 import react from "react" /* 19 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16200 */;
-import createStyles from "createStyles" /* 5044 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16419 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

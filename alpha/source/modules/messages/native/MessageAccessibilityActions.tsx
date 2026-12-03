@@ -1,15 +1,15 @@
-// Module ID: 12616
-// Function ID: 12617
+// Module ID: 8372
+// Function ID: 8373
 // Name: MessageAccessibilityActions
-// Dependencies: [4869, 9550, 1112, 9553, 12215, 2]
+// Dependencies: [4979, 8373, 1112, 8376, 8380, 2]
 // Exports: createMessageAccessibilityActions, getMessageAccessibilityActionFromLabel
 
-// Module 12616 (MessageAccessibilityActions)
+// Module 8372 (MessageAccessibilityActions)
 import intl10 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 9550 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 9553 */;
-import canReplyToMessage from "canReplyToMessage" /* 12215 */;
+import UserSettings from "UserSettings" /* 4979 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8373 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 8376 */;
+import canReplyToMessage from "canReplyToMessage" /* 8380 */;
 import size from "module_2" /* 2 */;
 
 const MessageAccessibilityAction = { VIEW_PROFILE: "view_profile", ADD_REACTION: "add_reaction", ADD_QUICK_REACTION: "add_quick_reaction", REPLY: "reply", MESSAGE_ACTIONS_MENU: "message_actions_menu", EDIT_GDM: "edit_gdm", OPEN_PINS: "open_pins", JUMP_TO_MESSAGE: "jump_to_message" };
@@ -75,7 +75,7 @@ export function createMessageAccessibilityActions(message, channel) {
       const push = items.push;
       intl = tmp10(1112).intl;
       push(obj);
-      const DoubleTapReactionEmoji = tmp10(4869).DoubleTapReactionEmoji;
+      const DoubleTapReactionEmoji = tmp10(4979).DoubleTapReactionEmoji;
       const setting = DoubleTapReactionEmoji.getSetting();
       let disableDoubleTap;
       if (setting != null) {

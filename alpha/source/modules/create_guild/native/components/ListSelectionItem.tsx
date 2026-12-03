@@ -1,12 +1,12 @@
-// Module ID: 13280
-// Function ID: 13281
+// Module ID: 13027
+// Function ID: 13028
 // Name: ListSelectionItem
-// Dependencies: [19, 21, 6145, 2]
+// Dependencies: [19, 21, 6759, 2]
 // Exports: default
 
-// Module 13280 (ListSelectionItem)
+// Module 13027 (ListSelectionItem)
 import Fragment from "Fragment" /* 21 */;
-import TableRow2 from "TableRow" /* 6145 */;
+import TableRow2 from "TableRow" /* 6759 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

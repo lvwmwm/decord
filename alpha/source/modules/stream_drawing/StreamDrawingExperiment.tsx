@@ -1,15 +1,16 @@
-// Module ID: 15153
-// Function ID: 15154
+// Module ID: 15313
+// Function ID: 15314
 // Name: StreamDrawingExperiment
-// Dependencies: [4893, 4915, 1071, 1452, 504, 15152, 2]
+// Dependencies: [5003, 5025, 5364, 1071, 1453, 504, 15311, 2]
 // Exports: getIsStreamDrawingEnabled, useIsStreamDrawingEnabled
 
-// Module 15153 (StreamDrawingExperiment)
+// Module 15313 (StreamDrawingExperiment)
 import Constants from "Constants" /* 1071 */;
-import StreamDrawingChannel from "StreamDrawingChannel" /* 15152 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import ApexExperiment_mod from "ApexExperiment" /* 1452 */;
+import StreamDrawingChannel from "StreamDrawingChannel" /* 15311 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
+import ApexExperiment_mod from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -32,25 +33,25 @@ export function useIsStreamDrawingEnabled(arg0, location) {
   let supported;
   _require = arg0;
   let obj = require("get initialized");
-  const items = [ChannelStore, GuildStore];
+  const items = [ChannelStore, GuildStore, RTCConnectionStore];
   const items1 = [arg0];
   const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
-    let getGuild;
-    let guild_id1;
+    let guild;
     let supportsStreamDrawing;
     const channel = ChannelStore.getChannel(closure_0);
     let guild_id;
     if (channel != null) {
       guild_id = channel.guild_id;
     }
-    const obj = { guildId: guild_id, supported: supportsStreamDrawing(channel, getGuild(guild_id1)) };
-    guild_id1 = undefined;
+    let guild_id1;
+    const obj = { guildId: guild_id, supported: supportsStreamDrawing(channel, guild, RTCConnectionStore.getRTCConnection()) };
     supportsStreamDrawing = StreamDrawingChannel.supportsStreamDrawing;
-    getGuild = GuildStore.getGuild;
+    const getGuild = GuildStore.getGuild;
     StreamDrawingChannel;
     if (channel != null) {
       guild_id1 = channel.guild_id;
     }
+    guild = getGuild(guild_id1);
     return obj;
   }, items1);
   ({ guildId, supported } = stateFromStoresObject);

@@ -1,13 +1,13 @@
-// Module ID: 6109
-// Function ID: 6110
+// Module ID: 5654
+// Function ID: 5655
 // Name: AccessibilityFocusLockManager
-// Dependencies: [3, 2123, 5274, 6051, 2]
+// Dependencies: [3, 2125, 5655, 5596, 2]
 
-// Module 6109 (AccessibilityFocusLockManager)
+// Module 5654 (AccessibilityFocusLockManager)
 import LoggerDefault from "Logger" /* 3 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5274 */;
-import react_nativeDefault from "react-native" /* 6051 */;
-import LifecycleManager from "LifecycleManager" /* 2123 */;
+import react_nativeDefault from "react-native" /* 5596 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5655 */;
+import LifecycleManager from "LifecycleManager" /* 2125 */;
 import size from "module_2" /* 2 */;
 
 const _false = new LoggerDefault("AccessibilityFocusLockManager");
@@ -50,7 +50,7 @@ class AccessibilityFocusLockManager extends LifecycleManager {
       }
     }
     if (self._focusLockEnabled) {
-      let obj = item10014(6051);
+      let obj = item10014(5596);
       obj.disableFocusLock();
       self._focusLockEnabled = false;
     }

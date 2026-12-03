@@ -1,14 +1,14 @@
-// Module ID: 17400
-// Function ID: 17401
+// Module ID: 17624
+// Function ID: 17625
 // Name: switchToPhoenix
-// Dependencies: [5, 17, 3, 17395, 5726, 1112, 17397, 1380, 6047, 4730, 2]
+// Dependencies: [5, 17, 3, 17620, 5861, 1112, 17622, 1380, 5579, 4836, 2]
 // Exports: cancelSwitchToPhoenix, default
 
-// Module 17400 (switchToPhoenix)
+// Module 17624 (switchToPhoenix)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 17395 */;
-import LaunchClient from "LaunchClient" /* 17397 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 17620 */;
+import LaunchClient from "LaunchClient" /* 17622 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ let obj = function _storeOrToast() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -111,7 +111,7 @@ obj = function _switchToPhoenix() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -154,7 +154,7 @@ obj = function _switchToPhoenix() {
             }
           }
           c2 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp23) {
         c2 = 3;
@@ -176,7 +176,7 @@ obj = function _cancelSwitchToPhoenix() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -204,7 +204,7 @@ obj = function _cancelSwitchToPhoenix() {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp7) {
         c0 = 3;

@@ -1,13 +1,13 @@
-// Module ID: 9205
-// Function ID: 9206
+// Module ID: 9565
+// Function ID: 9566
 // Name: collection_page_marketing_block
-// Dependencies: [32, 1197, 9170, 9174, 9172, 2]
+// Dependencies: [32, 1197, 9530, 9534, 9532, 2]
 
-// Module 9205 (collection_page_marketing_block)
+// Module 9565 (collection_page_marketing_block)
 import _mod1197 from "module_1197" /* 1197 */;
-import localized_string from "localized_string" /* 9170 */;
-import cta_button from "cta_button" /* 9172 */;
-import theme_aware_asset from "theme_aware_asset" /* 9174 */;
+import localized_string from "localized_string" /* 9530 */;
+import cta_button from "cta_button" /* 9532 */;
+import theme_aware_asset from "theme_aware_asset" /* 9534 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

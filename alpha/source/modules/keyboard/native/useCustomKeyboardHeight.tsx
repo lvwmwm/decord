@@ -1,12 +1,12 @@
-// Module ID: 5620
-// Function ID: 5621
+// Module ID: 6607
+// Function ID: 6608
 // Name: useCustomKeyboardHeight
-// Dependencies: [1499, 1500, 2]
+// Dependencies: [1501, 1502, 2]
 // Exports: default, getCustomKeyboardHeight
 
-// Module 5620 (useCustomKeyboardHeight)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1499 */;
-import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1500 */;
+// Module 6607 (useCustomKeyboardHeight)
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1501 */;
+import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1502 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/keyboard/native/useCustomKeyboardHeight.tsx");

@@ -1,17 +1,17 @@
-// Module ID: 8747
-// Function ID: 8748
+// Module ID: 9292
+// Function ID: 9293
 // Name: useShouldOpenGameProfileModal
-// Dependencies: [19, 2142, 1071, 1257, 1406, 8748, 5673, 8749, 38, 2]
+// Dependencies: [19, 2144, 1071, 1257, 1406, 9293, 6740, 9294, 38, 2]
 // Exports: default, gameIdIsAcceptable, gameIsAcceptable, isGameDisabled, trackEntryPoint
 
-// Module 8747 (useShouldOpenGameProfileModal)
+// Module 9292 (useShouldOpenGameProfileModal)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import FlagUtilsAll from "FlagUtils" /* 1406 */;
-import GameFlags from "GameFlags" /* 8748 */;
+import GameFlags from "GameFlags" /* 9293 */;
 import react from "react" /* 19 */;
-import GameStore from "GameStore" /* 2142 */;
+import GameStore from "GameStore" /* 2144 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -81,7 +81,7 @@ export default function useShouldOpenGameProfileModal(applicationId) {
           items1.push(obj.Disabled);
         }
         tmp14 = items1;
-        const tmp21Result = tmp21(5673);
+        const tmp21Result = tmp21(6740);
         if (tmp21Result.isAgeRestrictedContentClassification(gameRecord.contentClassification)) {
           items1.push(obj.NSFW);
           tmp14 = items1;
@@ -121,7 +121,7 @@ export function gameIsAcceptable(gameFlags) {
       items1.push(obj.Disabled);
     }
     arr = items1;
-    const tmp8Result = tmp8(5673);
+    const tmp8Result = tmp8(6740);
     if (tmp8Result.isAgeRestrictedContentClassification(gameFlags.contentClassification)) {
       items1.push(obj.NSFW);
       arr = items1;
@@ -143,7 +143,7 @@ export function gameIdIsAcceptable(arg0) {
       items1.push(obj.Disabled);
     }
     arr = items1;
-    const tmp9Result = tmp9(5673);
+    const tmp9Result = tmp9(6740);
     if (tmp9Result.isAgeRestrictedContentClassification(game.contentClassification)) {
       items1.push(obj.NSFW);
       arr = items1;

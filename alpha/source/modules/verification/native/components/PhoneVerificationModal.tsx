@@ -1,17 +1,17 @@
-// Module ID: 7399
-// Function ID: 7400
+// Module ID: 7315
+// Function ID: 7316
 // Name: PhoneVerificationModal
-// Dependencies: [5, 19, 1071, 7400, 21, 7192, 7401, 7402, 6131, 1265, 7434, 7350, 7356, 1112, 2]
+// Dependencies: [5, 19, 1071, 7316, 21, 6787, 7317, 7318, 5719, 1265, 7350, 7265, 7271, 1112, 2]
 // Exports: default
 
-// Module 7399 (PhoneVerificationModal)
+// Module 7315 (PhoneVerificationModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import UserSettingsConfirmPasswordDefault from "UserSettingsConfirmPassword" /* 7350 */;
-import PhoneConstants from "PhoneConstants" /* 7400 */;
-import AddPhoneDefault from "AddPhone" /* 7401 */;
-import PhoneActionCreatorsDefault from "PhoneActionCreators" /* 7402 */;
-import VerifyPhoneDefault from "VerifyPhone" /* 7434 */;
+import UserSettingsConfirmPasswordDefault from "UserSettingsConfirmPassword" /* 7265 */;
+import PhoneConstants from "PhoneConstants" /* 7316 */;
+import AddPhoneDefault from "AddPhone" /* 7317 */;
+import PhoneActionCreatorsDefault from "PhoneActionCreators" /* 7318 */;
+import VerifyPhoneDefault from "VerifyPhone" /* 7350 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -153,7 +153,7 @@ export default function PhoneVerificationModal(onClose) {
               } else if (arg0 === 2) {
                 return { value, done: true };
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {

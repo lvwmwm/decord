@@ -1,17 +1,17 @@
-// Module ID: 11692
-// Function ID: 11693
+// Module ID: 13722
+// Function ID: 13723
 // Name: PremiumGiftingPromotionSuccessActions
-// Dependencies: [19, 17, 21, 5044, 575, 11144, 1502, 11621, 11116, 9411, 11166, 1112, 2912, 5642, 2]
+// Dependencies: [19, 17, 21, 5154, 575, 10251, 1504, 11597, 10249, 10201, 10282, 1112, 2967, 5686, 2]
 // Exports: default
 
-// Module 11692 (PremiumGiftingPromotionSuccessActions)
+// Module 13722 (PremiumGiftingPromotionSuccessActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 9411 */;
-import PremiumGiftModal from "PremiumGiftModal" /* 11116 */;
+import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10201 */;
+import PremiumGiftModal from "PremiumGiftModal" /* 10249 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -39,6 +39,7 @@ export default function PremiumGiftingPromotionSuccessActions(purchase) {
   let name;
   let onClose;
   navigation = undefined;
+  react = undefined;
   let onCancel;
   purchase = purchase.purchase;
   const tmp = closure_7();
@@ -46,56 +47,59 @@ export default function PremiumGiftingPromotionSuccessActions(purchase) {
   let obj = onClose(navigation[5]);
   const nativeGiftContext = obj.useNativeGiftContext();
   onClose = nativeGiftContext.onClose;
-  const prePurchaseGiftingBadgeProgress = nativeGiftContext.prePurchaseGiftingBadgeProgress;
-  let obj2 = onClose(navigation[6]);
-  navigation = obj2.useNavigation();
-  let obj3 = onClose(navigation[7]);
-  const fetchCollectiblesProduct = obj3.useFetchCollectiblesProduct(purchase.skuId);
+  let prop = null;
+  if (nativeGiftContext.canShowGiftingBadgePostPurchase) {
+    prop = nativeGiftContext.prePurchaseGiftingBadgeProgress;
+  }
+  const tmp2Result = tmp2(navigation[6]);
+  navigation = tmp2Result.useNavigation();
+  const tmp2Result2 = tmp2(navigation[7]);
+  const fetchCollectiblesProduct = tmp2Result2.useFetchCollectiblesProduct(purchase.skuId);
   const product = fetchCollectiblesProduct.product;
   react = product;
-  let tmp12Result = null != product;
+  let tmp13Result = null != product;
   const isFetching = fetchCollectiblesProduct.isFetching;
-  if (tmp12Result) {
-    tmp12Result = product.items.length > 0;
+  if (tmp13Result) {
+    tmp13Result = product.items.length > 0;
   }
-  const items = [prePurchaseGiftingBadgeProgress, navigation];
+  const items = [prop, navigation];
   onCancel = react.useCallback(() => {
-    if (null != prePurchaseGiftingBadgeProgress) {
+    if (null != prop) {
       const obj = { currentProgress: tmp };
       navigation.navigate(PremiumGiftModal.PremiumGiftScreens.GIFTING_BADGE, obj);
     }
   }, items);
-  const items1 = [product, onClose, onCancel, prePurchaseGiftingBadgeProgress, navigation];
-  const obj4 = { style: tmp.container, children: items2 };
+  const items1 = [product, onClose, onCancel, prop, navigation];
+  let obj2 = { style: tmp.container, children: items2 };
   const callback1 = react.useCallback(() => {
     if (null != c3) {
       const obj3 = { product: tmp, onCancel };
       const obj2 = ProductPurchaseSuccessActionCreatorsDefault;
       obj2.open(obj3);
-    } else if (null != prePurchaseGiftingBadgeProgress) {
+    } else if (null != prop) {
       const obj = { currentProgress: tmp2 };
       navigation.navigate(PremiumGiftModal.PremiumGiftScreens.GIFTING_BADGE, obj);
     } else {
       onClose();
     }
   }, items1);
-  const tmp10 = closure_6;
-  const tmp11 = onCancel;
-  if (tmp12Result) {
-    const obj5 = { style: tmp.promoDetails, product, title: intl.string(prePurchaseGiftingBadgeProgress(navigation[12]).XeLTZl), subtitle: name };
+  const tmp11 = closure_6;
+  const tmp12 = onCancel;
+  if (tmp13Result) {
+    let obj3 = { style: tmp.promoDetails, product, title: intl.string(prop(tmp3[12]).XeLTZl), subtitle: name };
     const PremiumGiftPromotionCollectibleRewardDetails = tmp2(tmp3[10]).PremiumGiftPromotionCollectibleRewardDetails;
     intl = tmp2(tmp3[11]).intl;
     name = undefined;
-    const tmp12 = closure_5;
+    const tmp13 = closure_5;
     if (product != null) {
       name = product.name;
     }
-    tmp12Result = tmp12(PremiumGiftPromotionCollectibleRewardDetails, obj5);
+    tmp13Result = tmp13(PremiumGiftPromotionCollectibleRewardDetails, obj3);
   }
-  items2 = [tmp12Result, ];
-  const obj6 = { grow: true, text: intl2.string(tmp2(navigation[11]).t.kMYVwv), loading: isFetching, onPress: callback1 };
+  items2 = [tmp13Result, ];
+  const obj4 = { grow: true, text: intl2.string(tmp2(navigation[11]).t.kMYVwv), loading: isFetching, onPress: callback1 };
   const Button = tmp2(tmp3[13]).Button;
   intl2 = tmp2(tmp3[11]).intl;
-  items2[1] = closure_5(Button, obj6);
-  return tmp10(tmp11, obj4);
+  items2[1] = closure_5(Button, obj4);
+  return tmp11(tmp12, obj2);
 };

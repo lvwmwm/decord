@@ -1,14 +1,14 @@
-// Module ID: 5729
-// Function ID: 5730
+// Module ID: 5864
+// Function ID: 5865
 // Name: FriendsIcon
-// Dependencies: [19, 21, 575, 5730, 5733, 2]
+// Dependencies: [19, 21, 575, 5865, 5868, 2]
 // Exports: FriendsIcon
 
-// Module 5729 (FriendsIcon)
+// Module 5864 (FriendsIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 5733 */;
+import BaseIconImage2 from "BaseIconImage" /* 5865 */;
+import AssetRegistry from "AssetRegistry" /* 5868 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

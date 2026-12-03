@@ -1,13 +1,13 @@
-// Module ID: 16088
-// Function ID: 16089
+// Module ID: 16290
+// Function ID: 16291
 // Name: useScrollToUserProfileEditFormSection
-// Dependencies: [19, 5045, 9438, 504, 2]
+// Dependencies: [19, 5155, 10216, 504, 2]
 // Exports: default
 
-// Module 16088 (useScrollToUserProfileEditFormSection)
+// Module 16290 (useScrollToUserProfileEditFormSection)
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 9438 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10216 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

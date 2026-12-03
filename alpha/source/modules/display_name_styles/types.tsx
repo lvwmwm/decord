@@ -1,9 +1,9 @@
-// Module ID: 9811
-// Function ID: 9812
+// Module ID: 10241
+// Function ID: 10242
 // Name: types
 // Dependencies: [2]
 
-// Module 9811 (types)
+// Module 10241 (types)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/display_name_styles/types.tsx");

@@ -1,22 +1,22 @@
-// Module ID: 6163
-// Function ID: 6164
+// Module ID: 8696
+// Function ID: 8697
 // Name: useDisplayProfile
-// Dependencies: [19, 1388, 6164, 504, 6310, 2162, 6375, 2]
+// Dependencies: [19, 1388, 7750, 504, 8693, 2164, 8697, 2]
 // Exports: default, getDisplayProfile, useDisplayProfileWithFetchEffect
 
-// Module 6163 (useDisplayProfile)
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6310 */;
-import DisplayProfileDefault from "DisplayProfile" /* 6375 */;
+// Module 8696 (useDisplayProfile)
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8693 */;
+import DisplayProfileDefault from "DisplayProfile" /* 8697 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
-import UserProfileStore from "UserProfileStore" /* 6164 */;
-import FunctionUtils from "FunctionUtils" /* 2162 */;
+import UserProfileStore from "UserProfileStore" /* 7750 */;
+import FunctionUtils from "FunctionUtils" /* 2164 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f89902 = () => {
+const f95610 = () => {
   let obj;
   let obj2;
   let tmp2 = null;
@@ -52,7 +52,7 @@ export default function useDisplayProfile(arg0, arg1) {
   let closure_1 = arg1;
   const items = [UserStore, UserProfileStore];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f89902);
+  return obj.useStateFromStores(items, f95610);
 };
 export function useDisplayProfileWithFetchEffect(arg0, guildId) {
   let closure_0;
@@ -64,7 +64,7 @@ export function useDisplayProfileWithFetchEffect(arg0, guildId) {
   _require = arg0;
   const obj = require("get initialized");
   const items1 = [UserStore, UserProfileStore];
-  return obj.useStateFromStores(items1, f89902);
+  return obj.useStateFromStores(items1, f95610);
 }
 export function getDisplayProfile(id1, guildId) {
   let obj;

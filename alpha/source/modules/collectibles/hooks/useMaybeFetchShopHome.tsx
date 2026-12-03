@@ -1,17 +1,17 @@
-// Module ID: 17501
-// Function ID: 17502
+// Module ID: 17725
+// Function ID: 17726
 // Name: useMaybeFetchShopHome
-// Dependencies: [32, 19, 5661, 6312, 5701, 1073, 504, 6358, 6311, 17502, 2]
+// Dependencies: [32, 19, 5570, 8244, 8286, 1073, 504, 8290, 8243, 17726, 2]
 // Exports: useMaybeFetchCollectiblesShopHome
 
-// Module 17501 (useMaybeFetchShopHome)
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
-import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 6358 */;
+// Module 17725 (useMaybeFetchShopHome)
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8243 */;
+import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8290 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ExperimentStore from "ExperimentStore" /* 5661 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6312 */;
-import CollectiblesShopHomeStore from "CollectiblesShopHomeStore" /* 5701 */;
+import ExperimentStore from "ExperimentStore" /* 5570 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8244 */;
+import CollectiblesShopHomeStore from "CollectiblesShopHomeStore" /* 8286 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import size from "module_2" /* 2 */;
 

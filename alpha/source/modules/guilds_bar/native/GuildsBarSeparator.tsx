@@ -1,24 +1,24 @@
-// Module ID: 18146
-// Function ID: 18147
+// Module ID: 18696
+// Function ID: 18697
 // Name: GuildsBarSeparator
-// Dependencies: [19, 21, 5044, 575, 5608, 17765, 1655, 7056, 2]
+// Dependencies: [19, 21, 5154, 575, 5663, 17987, 1657, 6614, 2]
 
-// Module 18146 (GuildsBarSeparator)
+// Module 18696 (GuildsBarSeparator)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import useToken from "useToken" /* 5608 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 17765 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import useToken from "useToken" /* 5663 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 17987 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj1;
 
 let tmp2;
 let tmp3;
-const _modDef1655 = tmp3(1655);
-const NativeViewDefault = tmp2(7056);
+const _modDef1657 = tmp3(1657);
+const NativeViewDefault = tmp2(6614);
 function GuildsBarHomeDrawerSeparator(guildItemSize) {
   let tmp5;
   let tmp6;
@@ -35,7 +35,7 @@ function GuildsBarHomeDrawerSeparator(guildItemSize) {
   let c1;
   let c2;
   [tmp5, tmp6, tmp7, tmp8] = items;
-  const obj3 = _mod1655;
+  const obj3 = _mod1657;
   class GuildsBarSeparatorTsx1 {
     constructor() {
       obj = { backgroundColor: closure_0, transform: null };
@@ -52,7 +52,7 @@ function GuildsBarHomeDrawerSeparator(guildItemSize) {
   GuildsBarSeparatorTsx1.__initData = tmp5;
   const animatedStyle = obj3.useAnimatedStyle(GuildsBarSeparatorTsx1);
   const items2 = [tmp.separator, animatedStyle];
-  return jsx(_modDef1655.View, { style: items2 });
+  return jsx(_modDef1657.View, { style: items2 });
 }
 const jsx = Fragment.jsx;
 let closure_4 = createStyles.createStyles((width) => {

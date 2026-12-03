@@ -1,8 +1,8 @@
-// Module ID: 20249
-// Function ID: 20250
+// Module ID: 20800
+// Function ID: 20801
 // Dependencies: [2]
 
-// Module 20249
+// Module 20800
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/AvatarGraggleExample-3x.png.js");

@@ -1,11 +1,11 @@
-// Module ID: 18615
-// Function ID: 18616
+// Module ID: 19151
+// Function ID: 19152
 // Name: useConjureConnectActions
-// Dependencies: [5, 32, 19, 18591, 18590, 7813, 1112, 4246, 2]
+// Dependencies: [5, 32, 19, 19127, 19126, 7880, 1112, 4356, 2]
 // Exports: useConjureConnectActions
 
-// Module 18615 (useConjureConnectActions)
-import conjureExternalConnections from "conjureExternalConnections" /* 18591 */;
+// Module 19151 (useConjureConnectActions)
+import conjureExternalConnections from "conjureExternalConnections" /* 19127 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -50,7 +50,7 @@ export function useConjureConnectActions(projectId, presentError) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -102,7 +102,7 @@ export function useConjureConnectActions(projectId, presentError) {
                   obj.handleClick(obj8);
                 }
                 c3 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp33) {
               c3 = 3;

@@ -1,14 +1,14 @@
-// Module ID: 8800
-// Function ID: 8801
+// Module ID: 9338
+// Function ID: 9339
 // Name: TrophyIcon
-// Dependencies: [19, 21, 575, 5730, 8801, 2]
+// Dependencies: [19, 21, 575, 5865, 8548, 2]
 // Exports: TrophyIcon
 
-// Module 8800 (TrophyIcon)
+// Module 9338 (TrophyIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 8801 */;
+import BaseIconImage2 from "BaseIconImage" /* 5865 */;
+import AssetRegistry from "AssetRegistry" /* 8548 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

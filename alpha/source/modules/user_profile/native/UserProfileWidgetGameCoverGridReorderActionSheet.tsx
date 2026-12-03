@@ -1,21 +1,21 @@
-// Module ID: 14605
-// Function ID: 14606
+// Module ID: 14738
+// Function ID: 14739
 // Name: UserProfileWidgetGameCoverGridReorderActionSheet
-// Dependencies: [19, 17, 502, 21, 5044, 575, 14592, 14594, 5304, 6148, 504, 14574, 6172, 14578, 14583, 1655, 14604, 1112, 14606, 14566, 2]
+// Dependencies: [19, 17, 502, 21, 5154, 575, 14718, 14720, 6926, 6763, 504, 14700, 7752, 14704, 14710, 1657, 14739, 1112, 14740, 14692, 2]
 // Exports: default
 
-// Module 14605 (UserProfileWidgetGameCoverGridReorderActionSheet)
+// Module 14738 (UserProfileWidgetGameCoverGridReorderActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
-import DragHandle from "DragHandle" /* 6148 */;
-import WidgetUtils from "WidgetUtils" /* 14578 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14592 */;
-import GameCoverImageDefault from "GameCoverImage" /* 14594 */;
+import DragHandle from "DragHandle" /* 6763 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6926 */;
+import WidgetUtils from "WidgetUtils" /* 14704 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14718 */;
+import GameCoverImageDefault from "GameCoverImage" /* 14720 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -98,16 +98,16 @@ export default function UserProfileWidgetGameCoverGridReorderActionSheet(widgetT
   const animatedRef = obj2.useAnimatedRef();
   const items2 = [widgetType];
   const items3 = [coverWidth];
-  const callback = react.useCallback((arr) => {
+  const callback = react.useCallback((items) => {
     const obj = WidgetUtils;
-    return obj.setGameOrderInWidget(widgetType, arr);
+    return obj.setGameOrderInWidget(widgetType, items);
   }, items2);
   const callback1 = react.useCallback((gameId, handleGesture) => {
     const obj = { gameId, coverWidth, handleGesture };
     return metroRequire(closure_10, obj);
   }, items3);
   const obj3 = { dismissAccessibilityLabel: intl.string(widgetType(coverWidth[17]).t.rnh54p), returnFocusRef, scrollRef: animatedRef, children: closure_6(tmp13, obj4) };
-  const tmp12 = require("UserProfileReorderActionSheet");
+  const tmp12 = require("UserProfileGridReorderActionSheet");
   intl = widgetType(coverWidth[17]).intl;
   obj4 = { ref, onLayout, children: isMeasured };
   tmp13 = View;

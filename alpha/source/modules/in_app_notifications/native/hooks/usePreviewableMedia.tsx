@@ -1,22 +1,22 @@
-// Module ID: 10660
-// Function ID: 10661
+// Module ID: 10732
+// Function ID: 10733
 // Name: usePreviewableMedia
-// Dependencies: [19, 17, 1071, 21, 5044, 5608, 575, 7947, 9948, 10661, 6404, 10663, 5658, 2]
+// Dependencies: [19, 17, 1071, 21, 5154, 5663, 575, 8005, 9342, 10733, 5764, 10735, 6534, 2]
 // Exports: usePreviewableMedia
 
-// Module 10660 (usePreviewableMedia)
+// Module 10732 (usePreviewableMedia)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5608 */;
-import isForwardMessageDefault from "isForwardMessage" /* 5658 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6404 */;
-import inlineStyles from "inlineStyles" /* 7947 */;
-import CirclePlayIcon from "CirclePlayIcon" /* 9948 */;
-import WaveformIcon from "WaveformIcon" /* 10661 */;
+import useToken from "useToken" /* 5663 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5764 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6534 */;
+import inlineStyles from "inlineStyles" /* 8005 */;
+import CirclePlayIcon from "CirclePlayIcon" /* 9342 */;
+import WaveformIcon from "WaveformIcon" /* 10733 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 const inlineStylesDefault = inlineStyles;
@@ -88,7 +88,7 @@ function getBasePreviewableMedia(arg0) {
           }
           let push3Result = push3(obj3);
         } else {
-          let tmp8Result = tmp8(6404);
+          let tmp8Result = tmp8(5764);
           if (tmp8Result.isVideoFile(tmp7)) {
             let obj4 = { id: "" + tmp6.id + "-" + obj.VIDEO, type: obj.VIDEO, media: tmp6, parentType: str6 };
             let _HermesInternal3 = HermesInternal;
@@ -99,7 +99,7 @@ function getBasePreviewableMedia(arg0) {
             }
             let push2Result = push2(obj4);
           } else {
-            let tmp8Result2 = tmp8(6404);
+            let tmp8Result2 = tmp8(5764);
             let push = items.push;
             let obj5 = { id: null, type: null, media: null, icon: null, parentType: null };
             let id = tmp6.id;
@@ -109,7 +109,7 @@ function getBasePreviewableMedia(arg0) {
               obj5.id = "" + id + "-" + tmp13.AUDIO;
               obj5.type = tmp13.AUDIO;
               obj5.media = tmp6;
-              obj5.icon = metroImportDefault(tmp8(9948).CirclePlayIcon, { size: "lg", color: "background-brand", secondaryColor: "white" });
+              obj5.icon = metroImportDefault(tmp8(9342).CirclePlayIcon, { size: "lg", color: "background-brand", secondaryColor: "white" });
               let str5 = null;
               if (isForward) {
                 str5 = "forward";
@@ -122,7 +122,7 @@ function getBasePreviewableMedia(arg0) {
               obj5.type = tmp13.FILE;
               obj5.media = tmp6;
               let obj6 = { size: "lg", color: nativeDefault.colors.ICON_SUBTLE };
-              let FileIcon = tmp8(10663).FileIcon;
+              let FileIcon = tmp8(10735).FileIcon;
               obj5.icon = metroImportDefault(FileIcon, obj6);
               let str4 = null;
               if (isForward) {

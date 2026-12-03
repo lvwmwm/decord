@@ -1,33 +1,35 @@
-// Module ID: 11494
-// Function ID: 11495
+// Module ID: 10638
+// Function ID: 10639
 // Name: conjurePublishAction
-// Dependencies: [11487, 1112, 4246, 11469, 2]
+// Dependencies: [10629, 1112, 4356, 7761, 10611, 2]
 // Exports: conjurePublishButtonState
 
-// Module 11494 (conjurePublishAction)
+// Module 10638 (conjurePublishAction)
 import intl4 from "intl" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 11469 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11487 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7761 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 10611 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10629 */;
 import size from "module_2" /* 2 */;
 
 function resolveConjurePublishAction(input) {
   let appChannelName;
   let appChannelPending;
   let botInGuild;
+  let installScope;
   let integrationStatus;
   let intl2;
   let preview_ready;
   let prop;
   let prop1;
+  let prop3;
   let status;
   let str4;
-  let tmp26;
   let tmp27;
-  let tmp31;
+  let tmp28;
+  let tmp32;
   let usesAppChannels;
-  ({ integrationStatus, status } = input);
-  const installScope = input.installScope;
+  ({ installScope, integrationStatus, status } = input);
   if (status == null) {
     status = { publishState: "not_live", surface: null, previewAppChannels: [] };
     const obj = { publishState: "not_live", surface: null, previewAppChannels: [] };
@@ -69,7 +71,7 @@ function resolveConjurePublishAction(input) {
     if (false === tmp12) {
       const intl = intl4.intl;
       const format = intl.format;
-      const N4NkyR = _modDef4246.N4NkyR;
+      const N4NkyR = _modDef4356.N4NkyR;
       if (str3 == null) {
         str3 = "";
       }
@@ -77,62 +79,67 @@ function resolveConjurePublishAction(input) {
       formatResult = format(N4NkyR, obj5);
     }
   }
-  const obj6 = { installScope, previewReady: true === preview_ready, integrationInstalled: prop, botPermissionsChanged: true === prop1 };
-  preview_ready = undefined;
-  const requiresPermissionReview = conjurePreviewModes.requiresPermissionReview;
-  conjurePreviewModes;
-  if (integrationStatus != null) {
-    preview_ready = integrationStatus.preview_ready;
+  const obj6 = conjureBotPermissions;
+  const result = obj6.approvesConjureProjectPermissions(integrationStatus);
+  let result1 = !result;
+  if (result1) {
+    const obj7 = { installScope, previewReady: true === preview_ready, integrationInstalled: prop, botPermissionsChanged: true === prop1 };
+    preview_ready = undefined;
+    const requiresPermissionReview = conjurePreviewModes.requiresPermissionReview;
+    conjurePreviewModes;
+    if (integrationStatus != null) {
+      preview_ready = integrationStatus.preview_ready;
+    }
+    prop = undefined;
+    if (integrationStatus != null) {
+      prop = integrationStatus.integration_installed;
+    }
+    if (prop == null) {
+      prop = null;
+    }
+    prop1 = undefined;
+    if (integrationStatus != null) {
+      prop1 = integrationStatus.bot_permissions_changed;
+    }
+    result1 = requiresPermissionReview(obj7);
   }
-  prop = undefined;
-  if (integrationStatus != null) {
-    prop = integrationStatus.integration_installed;
-  }
-  if (prop == null) {
-    prop = null;
-  }
-  prop1 = undefined;
-  if (integrationStatus != null) {
-    prop1 = integrationStatus.bot_permissions_changed;
-  }
-  let result = requiresPermissionReview(obj6);
-  const obj7 = { label: intl2.string(_modDef4246["120EFN"]), intent: str4, permissionsChanged: result, isUpdate: "live_outdated" === tmp.publishState && !tmp9, upToDate: tmp26, disabledReason: formatResult, confirmReason: tmp27, missingSurface: tmp31 };
+  const obj8 = { label: intl2.string(_modDef4356["120EFN"]), intent: str4, permissionsChanged: result1, isUpdate: "live_outdated" === tmp.publishState && !tmp9, upToDate: tmp27, disabledReason: formatResult, confirmReason: tmp28, missingSurface: tmp32, pendingBotPermissions: prop3 };
   intl2 = tmp17(1112).intl;
   str4 = "publish";
-  if (result) {
+  if (result1) {
     str4 = "consent_then_publish";
   }
-  if (result) {
+  if (result1) {
     let prop2;
     if (integrationStatus != null) {
       prop2 = integrationStatus.bot_permissions_changed;
     }
-    result = true === prop2;
+    result1 = true === prop2;
   }
-  tmp27 = null;
-  tmp26 = ("live_current" === tmp.publishState || "live_auto_synced" === tmp.publishState) && !tmp9;
+  tmp28 = null;
+  tmp27 = ("live_current" === tmp.publishState || "live_auto_synced" === tmp.publishState) && !tmp9;
   if (null == formatResult) {
     let str6 = input.guildName;
     let format2Result = null;
     if ("guild" === input.installScope) {
       format2Result = null;
-      if (tmp29) {
+      if (tmp30) {
         format2Result = null;
-        if (false === tmp28) {
+        if (false === tmp29) {
           const intl3 = tmp17(1112).intl;
           const format2 = intl3.format;
-          const eHYXFg = _modDef4246.eHYXFg;
+          const eHYXFg = _modDef4356.eHYXFg;
           if (str6 == null) {
             str6 = "";
           }
-          const obj8 = { server: str6 };
-          format2Result = format2(eHYXFg, obj8);
+          const obj9 = { server: str6 };
+          format2Result = format2(eHYXFg, obj9);
         }
       }
     }
-    tmp27 = format2Result;
+    tmp28 = format2Result;
   }
-  tmp31 = null;
+  tmp32 = null;
   if (tmp9) {
     let str9 = "bot";
     if ("activity" === tmp.surface) {
@@ -141,9 +148,13 @@ function resolveConjurePublishAction(input) {
         str9 = "channel";
       }
     }
-    tmp31 = str9;
+    tmp32 = str9;
   }
-  return obj7;
+  prop3 = null;
+  if ("guild" === installScope) {
+    prop3 = input.allowableBotPermissions;
+  }
+  return obj8;
 }
 let result = size.fileFinishedImporting("modules/conjure/publish/conjurePublishAction.tsx");
 
@@ -167,14 +178,17 @@ export function conjurePublishButtonState(memo, canPublish) {
               str2 = "action_needed";
               if (!tmp3) {
                 str2 = "action_needed";
-                if (!canPublish.awaitingApproval) {
+                if (null == tmp4) {
                   str2 = "action_needed";
-                  if (!canPublish.ownerInstallMissing) {
-                    let str3 = "up_to_date";
-                    if ("live_auto_synced" === publishState) {
-                      str3 = "auto_synced";
+                  if (!canPublish.awaitingApproval) {
+                    str2 = "action_needed";
+                    if (!canPublish.ownerInstallMissing) {
+                      let str3 = "up_to_date";
+                      if ("live_auto_synced" === publishState) {
+                        str3 = "auto_synced";
+                      }
+                      str2 = str3;
                     }
-                    str2 = str3;
                   }
                 }
               }

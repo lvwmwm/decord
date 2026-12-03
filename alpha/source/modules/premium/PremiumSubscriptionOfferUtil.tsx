@@ -1,22 +1,22 @@
-// Module ID: 9373
-// Function ID: 9374
+// Module ID: 8512
+// Function ID: 8513
 // Name: PremiumSubscriptionOfferUtil
-// Dependencies: [32, 19, 2180, 1390, 9137, 9374, 9160, 504, 2170, 9161, 9316, 2119, 9375, 2]
+// Dependencies: [32, 19, 2182, 1390, 5962, 8513, 8514, 504, 2172, 8515, 8516, 2121, 8518, 2]
 // Exports: renewalInvoiceChurnDiscountInfo, useActiveDiscountInfo, useFetchChurnUserDiscountOffer, useIsInPremiumOfferExperience, useIsNUXEligible, useShouldFetchChurnOffer
 
-// Module 9373 (PremiumSubscriptionOfferUtil)
+// Module 8512 (PremiumSubscriptionOfferUtil)
 import get_initialized from "get initialized" /* 504 */;
-import Server from "Server" /* 2119 */;
-import _modDef2170 from "module_2170" /* 2170 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 9137 */;
-import hooks_usePremiumDiscountOffer from "hooks/usePremiumDiscountOffer" /* 9160 */;
-import useDiscountOfferDefault from "useDiscountOffer" /* 9161 */;
-import UserOfferActionCreators from "UserOfferActionCreators" /* 9316 */;
-import PremiumSubscriptionTrialUtil from "PremiumSubscriptionTrialUtil" /* 9374 */;
-import ReverseTrialUtils from "ReverseTrialUtils" /* 9375 */;
+import Server from "Server" /* 2121 */;
+import _modDef2172 from "module_2172" /* 2172 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 5962 */;
+import PremiumSubscriptionTrialUtil from "PremiumSubscriptionTrialUtil" /* 8513 */;
+import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8514 */;
+import useDiscountOfferDefault from "useDiscountOffer" /* 8515 */;
+import UserOfferActionCreators from "UserOfferActionCreators" /* 8516 */;
+import ReverseTrialUtils from "ReverseTrialUtils" /* 8518 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
+import SubscriptionStore from "SubscriptionStore" /* 2182 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 
@@ -36,7 +36,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let unpackModuleId;
-const f96094 = () => SubscriptionStore.getPremiumTypeSubscription();
+const f95297 = () => SubscriptionStore.getPremiumTypeSubscription();
 function getDiscountInfo(active_discount_id) {
   if (authStore !== active_discount_id) {
     if (authStore2 !== active_discount_id) {
@@ -79,7 +79,7 @@ function getDiscountInfo(active_discount_id) {
 function useHasDiscountApplied() {
   const items = [SubscriptionStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f96094);
+  const stateFromStores = obj.useStateFromStores(items, f95297);
   let prop;
   if (stateFromStores != null) {
     const metadata = stateFromStores.metadata;
@@ -90,9 +90,9 @@ function useHasDiscountApplied() {
   let tmp4 = null != prop;
   if (tmp4) {
     const _Date = Date;
-    const tmp6 = _modDef2170;
+    const tmp6 = _modDef2172;
     const tmp6Result = tmp6(Date.now());
-    tmp4 = tmp6Result <= _modDef2170(prop);
+    tmp4 = tmp6Result <= _modDef2172(prop);
   }
   return tmp4;
 }
@@ -103,11 +103,11 @@ export function useIsInPremiumOfferExperience() {
   const premiumTrialOffer = obj.usePremiumTrialOffer();
   const obj2 = PremiumSubscriptionTrialUtil;
   const hasActiveTrial = obj2.useHasActiveTrial();
-  hooks_usePremiumDiscountOffer;
+  usePremiumDiscountOffer;
   if (typeof useHasDiscountApplied === "function") {
     const items = [SubscriptionStore];
     const tmpResult = get_initialized;
-    const stateFromStores = tmpResult.useStateFromStores(items, f96094);
+    const stateFromStores = tmpResult.useStateFromStores(items, f95297);
     let prop;
     if (stateFromStores != null) {
       const metadata = stateFromStores.metadata;
@@ -118,9 +118,9 @@ export function useIsInPremiumOfferExperience() {
     let tmp11 = null != prop;
     if (tmp11) {
       const _Date = Date;
-      const tmp13 = _modDef2170;
+      const tmp13 = _modDef2172;
       const tmp13Result = tmp13(Date.now());
-      tmp11 = tmp13Result <= _modDef2170(prop);
+      tmp11 = tmp13Result <= _modDef2172(prop);
     }
     return null != premiumTrialOffer || hasActiveTrial || null != tmp6 || tmp11;
   } else {
@@ -211,7 +211,7 @@ export function useShouldFetchChurnOffer() {
   if (typeof useHasDiscountApplied === "function") {
     const items1 = [tmp3];
     const tmpResult = get_initialized;
-    const stateFromStores1 = tmpResult.useStateFromStores(items1, f96094);
+    const stateFromStores1 = tmpResult.useStateFromStores(items1, f95297);
     let prop;
     if (stateFromStores1 != null) {
       const metadata = stateFromStores1.metadata;
@@ -222,9 +222,9 @@ export function useShouldFetchChurnOffer() {
     let tmp8 = null != prop;
     if (tmp8) {
       const _Date = Date;
-      const tmp10 = _modDef2170;
+      const tmp10 = _modDef2172;
       const tmp10Result = tmp10(Date.now());
-      tmp8 = tmp10Result <= _modDef2170(prop);
+      tmp8 = tmp10Result <= _modDef2172(prop);
     }
     let tmp13 = null !== stateFromStores && stateFromStores.hasPremiumNitroMonthly && !tmp8;
     if (tmp13) {

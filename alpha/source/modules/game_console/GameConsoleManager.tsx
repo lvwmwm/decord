@@ -1,28 +1,28 @@
-// Module ID: 19757
-// Function ID: 19758
+// Module ID: 20304
+// Function ID: 20305
 // Name: GameConsoleManager
-// Dependencies: [5, 502, 2133, 5852, 5854, 5692, 5853, 7768, 5856, 3, 38, 5997, 10511, 7476, 4888, 10513, 1256, 6047, 1112, 19758, 10517, 2]
+// Dependencies: [5, 502, 2135, 5364, 5359, 5360, 5358, 7835, 5366, 3, 38, 5516, 14222, 7522, 4998, 14224, 1256, 5579, 1112, 20305, 14228, 2]
 
-// Module 19757 (GameConsoleManager)
+// Module 20304 (GameConsoleManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import intl3 from "intl" /* 1112 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import Timers from "Timers" /* 4888 */;
-import Constants from "Constants" /* 5856 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5997 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 10513 */;
-import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 10517 */;
-import _modDef19758 from "module_19758" /* 19758 */;
+import Timers from "Timers" /* 4998 */;
+import Constants from "Constants" /* 5366 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5516 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14224 */;
+import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 14228 */;
+import _modDef20305 from "module_20305" /* 20305 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
-import SessionsStore from "SessionsStore" /* 5854 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
-import GameConsoleStore from "GameConsoleStore" /* 5853 */;
-import GameConsoleConstants from "GameConsoleConstants" /* 7768 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import MediaEngineStore from "MediaEngineStore" /* 2135 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
+import SessionsStore from "SessionsStore" /* 5359 */;
+import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+import GameConsoleStore from "GameConsoleStore" /* 5358 */;
+import GameConsoleConstants from "GameConsoleConstants" /* 7835 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, channelId, sessionById, sessionId;
@@ -47,7 +47,7 @@ let obj = function _syncLocalState() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -86,7 +86,7 @@ let obj = function _syncLocalState() {
           obj2.toggleSelfDeaf({ syncRemote: false });
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp15) {
         c4 = 3;
         throw tmp15;
@@ -270,7 +270,7 @@ class GameConsoleManager extends AutomaticLifecycleManager {
               str2 = "";
             }
             let device = getDevice(type, str2);
-            const tmp8 = _modDef19758;
+            const tmp8 = _modDef20305;
             if (device == null) {
               obj = { id: "id", platform: intl.string(intl3.t["UQMV/E"]), name: intl2.string(intl3.t["UQMV/E"]) };
               intl = intl3.intl;
@@ -282,7 +282,7 @@ class GameConsoleManager extends AutomaticLifecycleManager {
               const obj4 = { title: null, body: null, errorCodeMessage: null, reconnectPlatformType: type1 };
               ({ title: obj2.title, body: obj2.body, errorCodeMessage: obj2.errorCodeMessage } = tmp8Result);
               type1 = undefined;
-              const showSelfDismissableAlert = tmp6(10517).showSelfDismissableAlert;
+              const showSelfDismissableAlert = tmp6(14228).showSelfDismissableAlert;
               GameConsoleAlertUtilsDefault;
               if (tmp8Result.isAccountLinkError) {
                 type1 = awaitingRemoteSessionInfo.type;

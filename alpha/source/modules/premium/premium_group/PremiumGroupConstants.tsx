@@ -1,14 +1,14 @@
-// Module ID: 2188
-// Function ID: 2189
+// Module ID: 2190
+// Function ID: 2191
 // Name: PremiumGroupConstants
-// Dependencies: [1071, 2189, 1112, 3692, 2]
+// Dependencies: [1071, 2191, 1112, 3772, 2]
 // Exports: getPremiumGroupCountryName, getPremiumGroupProductName
 
-// Module 2188 (PremiumGroupConstants)
+// Module 2190 (PremiumGroupConstants)
 import intl2 from "intl" /* 1112 */;
-import _modDef3692 from "module_3692" /* 3692 */;
+import _modDef3772 from "module_3772" /* 3772 */;
 import Constants from "Constants" /* 1071 */;
-import HelpdeskUtils from "HelpdeskUtils" /* 2189 */;
+import HelpdeskUtils from "HelpdeskUtils" /* 2191 */;
 import size from "module_2" /* 2 */;
 
 let HelpdeskArticles;
@@ -22,12 +22,11 @@ const result = size.fileFinishedImporting("modules/premium/premium_group/Premium
 export const TOTAL_PREMIUM_GROUP_MEMBER_SEATS = 5;
 export const TOTAL_PREMIUM_GROUP_USERS = 6;
 export const PREMIUM_GROUP_COOLDOWN_MONTHS = 12;
-export const PREMIUM_GROUP_ANNOUNCEMENT_MODAL_PROMOTION_KEY = "2026-07-premium-group-announcement-modal";
 export const HELP_CENTER_LINK = articleURL;
 export const CANNOT_INVITE_STATUSES = items;
 export function getPremiumGroupProductName() {
   const intl = intl2.intl;
-  return intl.string(_modDef3692.aFBQ3d);
+  return intl.string(_modDef3772.aFBQ3d);
 }
 export function getPremiumGroupCountryName() {
   const intl = intl2.intl;

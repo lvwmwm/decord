@@ -1,43 +1,66 @@
-// Module ID: 18468
-// Function ID: 18469
+// Module ID: 19019
+// Function ID: 19020
 // Name: useConjurePreviewAddBotPrompt
-// Dependencies: [5, 32, 19, 7706, 504, 11471, 14756, 2]
+// Dependencies: [5, 32, 19, 5338, 7775, 504, 7761, 10613, 14904, 19020, 14895, 2]
 // Exports: useConjurePreviewAddBotPrompt
 
-// Module 18468 (useConjurePreviewAddBotPrompt)
-import conjurePreviewAddBotPromptConnection from "conjurePreviewAddBotPromptConnection" /* 14756 */;
+// Module 19019 (useConjurePreviewAddBotPrompt)
+import conjureBotPermissions from "conjureBotPermissions" /* 7761 */;
+import conjurePreviewAddBotPromptConnection from "conjurePreviewAddBotPromptConnection" /* 14895 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import react_mod from "react" /* 19 */;
-import ConjurePreviewAddBotPromptStore from "ConjurePreviewAddBotPromptStore" /* 7706 */;
+import react from "react" /* 19 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+import ConjurePreviewAddBotPromptStore from "ConjurePreviewAddBotPromptStore" /* 7775 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c4, closure_2, dependencyMap;
+let _require, c4, c5, closure_6;
 
-let react = react_mod;
 let result = size.fileFinishedImporting("modules/conjure/preview_add_bot_prompt/useConjurePreviewAddBotPrompt.tsx");
 
 export function useConjurePreviewAddBotPrompt(projectId, guildId) {
   let adding;
-  let closure_4;
   let id;
+  let stateFromStores;
   _require = projectId;
-  dependencyMap = guildId;
+  let closure_1 = guildId;
   let obj = require("get initialized");
-  const items = [id];
+  let items = [id];
   const items1 = [projectId];
-  const stateFromStores = obj.useStateFromStores(items, () => {
+  stateFromStores = obj.useStateFromStores(items, () => {
     let _prompt = null;
     if (null != projectId) {
       _prompt = ConjurePreviewAddBotPromptStore.getPrompt(tmp);
     }
     return _prompt;
   }, items1);
-  let obj2 = react;
-  let tmp2 = adding(react.useState(false), 2);
-  adding = tmp2[0];
-  react = tmp2[1];
+  let obj2 = require("get initialized");
+  const items2 = [closure_6];
+  const items3 = [projectId];
+  const stateFromStores1 = obj2.useStateFromStores(items2, () => {
+    let result = null;
+    if (null != projectId) {
+      const obj = conjureBotPermissions;
+      result = obj.conjurePendingBotPermissions(ConjureProjectStore.getIntegrationStatus(tmp));
+    }
+    return result;
+  }, items3);
+  let obj3 = adding;
+  const items4 = [stateFromStores1];
+  const memo = adding.useMemo(() => {
+    let items;
+    if (null == stateFromStores1) {
+      items = [];
+    } else {
+      const obj = conjureBotPermissions;
+      items = obj.conjureBotPermissionNames(tmp);
+    }
+    return items;
+  }, items4);
+  const tmp4 = memo(adding.useState(false), 2);
+  adding = tmp4[0];
+  closure_6 = tmp4[1];
   id = undefined;
   if (stateFromStores != null) {
     id = stateFromStores.id;
@@ -45,82 +68,144 @@ export function useConjurePreviewAddBotPrompt(projectId, guildId) {
   if (id == null) {
     id = null;
   }
-  const items2 = [id, guildId, projectId];
-  const onAddBot = obj2.useCallback(stateFromStores(function*(arg0, value) {
-    let c1;
+  const items5 = [id, guildId, projectId];
+  const onAddBot = obj3.useCallback(stateFromStores1(function*(arg0, value) {
+    let _prompt;
     let closure_0;
-    if (c4 === 2) {
-      c4 = 3;
+    let closure_1;
+    let closure_2;
+    let obj10;
+    let obj4;
+    if (c5 === 2) {
+      c5 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp3 === 3) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
+        const obj2 = { value, done: true };
+        return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
       try {
-        c4 = 2;
-        if (0 === guildId) {
+        c5 = 2;
+        if (0 === c4) {
           if (arg0 === 1) {
-            c4 = 3;
+            c5 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c4 = 3;
-            const obj5 = { value, done: true };
-            return obj5;
-          } else if (null != tmp) {
-            if (null != id) {
-              v3(true);
-              c3 = 1;
-              const obj4 = tmp(guildId[5]);
-              guildId = 2;
-              c4 = 1;
-              const obj6 = { value: obj4.requestConjureInstallConsent(tmp, guildId), done: false };
-              return obj6;
+            c5 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            projectId = undefined;
+            if (null != projectId) {
+              if (null != id) {
+                closure_6(true);
+                c3 = 1;
+                const integrationStatus = closure_1_6.getIntegrationStatus(projectId);
+                const obj14 = projectId(stateFromStores[6]);
+                if (obj14.approvesConjureProjectPermissions(integrationStatus)) {
+                  let prop;
+                  if (integrationStatus != null) {
+                    prop = integrationStatus.integration_installed;
+                  }
+                  if (true !== prop) {
+                    c4 = 3;
+                    c5 = 1;
+                    const obj5 = { value: obj10.requestConjurePreviewBot(projectId), done: false };
+                    obj10 = projectId(stateFromStores[8]);
+                    return obj5;
+                  } else {
+                    const obj6 = projectId(stateFromStores[6]);
+                    projectId = obj6.conjurePendingBotPermissions(closure_1_6.getIntegrationStatus(closure_129_0));
+                    if (null != projectId) {
+                      c4 = 4;
+                      c5 = 1;
+                      const obj9 = { value: tmp(stateFromStores[9])(closure_129_0, projectId), done: false };
+                      return obj9;
+                    }
+                  }
+                } else {
+                  c4 = 2;
+                  c5 = 1;
+                  const obj11 = { value: obj4.requestConjureInstallConsent(projectId, tmp), done: false };
+                  obj4 = projectId(stateFromStores[7]);
+                  return obj11;
+                }
+              }
             }
+            c5 = 3;
+            return { value: "JSON", done: null };
           }
-        } else if (1 === tmp4) {
+        } else if (1 === c4) {
           c3 = 0;
-          closure_128_4(false);
-          throw closure_2;
+          closure_129_6(false);
+          throw stateFromStores;
+        } else if (2 === c4) {
+          if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c3 = 0;
+            closure_129_6(false);
+            c5 = 3;
+            const obj12 = { value, done: true };
+            return obj12;
+          }
+        } else if (3 === c4) {
+          if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c3 = 0;
+            closure_129_6(false);
+            c5 = 3;
+            const obj13 = { value, done: true };
+            return obj13;
+          }
         } else if (arg0 === 1) {
-          c4 = 3;
+          c5 = 3;
           throw value;
         } else if (arg0 === 2) {
           c3 = 0;
-          closure_128_4(false);
-          c4 = 3;
-          const obj7 = { value, done: true };
-          return obj7;
-        } else {
-          c3 = 0;
-          closure_128_4(false);
-          const obj = tmp(guildId[6]);
-          if (obj.conjurePreviewBotAdded(closure_128_0)) {
-            const obj2 = tmp(guildId[6]);
-            const result = obj2.answerConjurePreviewAddBotPrompt(closure_128_0, closure_128_5, "added");
-          }
+          closure_129_6(false);
+          c5 = 3;
+          const obj = { value, done: true };
+          return obj;
         }
-        c4 = 3;
-        return { value: "JSON", done: "JSON" };
-      } catch (tmp34) {
-        closure_2 = tmp34;
+        c3 = 0;
+        closure_129_6(false);
+        const obj7 = projectId(stateFromStores[10]);
+        let result = obj7.conjurePreviewBotAdded(closure_129_0);
+        if (result) {
+          _prompt = _prompt.getPrompt(closure_129_0);
+          id = undefined;
+          if (_prompt != null) {
+            id = _prompt.id;
+          }
+          result = id === closure_129_7;
+        }
+        if (result) {
+          const obj8 = projectId(stateFromStores[10]);
+          const result1 = obj8.answerConjurePreviewAddBotPrompt(closure_129_0, closure_129_7, "added");
+        }
+      } catch (tmp52) {
+        stateFromStores = tmp52;
         if (0 === c3) {
-          c4 = 3;
-          throw tmp34;
+          c5 = 3;
+          throw tmp52;
         } else {
-          guildId = 1;
+          c4 = 1;
         }
       }
     }
-  }), items2);
-  const items3 = [id, projectId];
-  const callback1 = obj2.useCallback(() => {
+  }), items5);
+  const items6 = [id, projectId];
+  const callback1 = obj3.useCallback(() => {
     let tmp2 = null != projectId;
     const tmp = projectId;
     if (tmp2) {
@@ -130,14 +215,14 @@ export function useConjurePreviewAddBotPrompt(projectId, guildId) {
       const obj = conjurePreviewAddBotPromptConnection;
       const result = obj.answerConjurePreviewAddBotPrompt(tmp, id, "skipped");
     }
-  }, items3);
-  const items4 = [stateFromStores, adding, onAddBot, callback1];
-  return obj2.useMemo(() => {
+  }, items6);
+  const items7 = [stateFromStores, memo, adding, onAddBot, callback1];
+  return obj3.useMemo(() => {
     let tmp2 = null;
     if (null != stateFromStores) {
-      tmp2 = { prompt: tmp, adding, onAddBot, onSkip: callback1 };
-      const obj = { prompt: tmp, adding, onAddBot, onSkip: callback1 };
+      tmp2 = { prompt: tmp, permissions: memo, adding, onAddBot, onDismiss: callback1 };
+      const obj = { prompt: tmp, permissions: memo, adding, onAddBot, onDismiss: callback1 };
     }
     return tmp2;
-  }, items4);
+  }, items7);
 }

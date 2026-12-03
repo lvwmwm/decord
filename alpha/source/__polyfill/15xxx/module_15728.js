@@ -1,37 +1,19 @@
 // Module ID: 15728
 // Function ID: 15729
-// Dependencies: [15643, 15729]
-// Exports: getSupportedNumberingSystems
+// Dependencies: [15714]
 
 // Module 15728
-const require = globalThis.__r;
-let _require;
+import _mod15714 from "module_15714" /* 15714 */;
 
 
-export function getSupportedNumberingSystems(locale) {
-  _require = locale;
-  const numberingSystemNames = require("numberingSystemNames").numberingSystemNames;
-  return numberingSystemNames.filter((item) => {
-    function isSupportedNumberingSystem(item, arg1) {
-      let str = arg1;
-      if (undefined === arg1) {
-        str = "en";
-      }
-      try {
-        const concat = "".concat;
-        const createMemoizedNumberFormat = locale(closure_1_1[0]).createMemoizedNumberFormat;
-        const combined = "".concat(str, "-u-nu-");
-        const memoizedNumberFormat = createMemoizedNumberFormat(combined.concat(item));
-        const obj3 = memoizedNumberFormat;
-        if (memoizedNumberFormat.resolvedOptions().numberingSystem !== item) {
-          if ("123" === obj3.format(123)) {
-            return false;
-          }
-        }
-        return true;
-      } catch (err) {
-      }
+export default (arg0, arg1) => {
+  const tmp = _mod15714(arg0, arg1);
+  let prerelease = null;
+  if (tmp) {
+    prerelease = null;
+    if (tmp.prerelease.length) {
+      prerelease = tmp.prerelease;
     }
-    return isSupportedNumberingSystem(item, locale);
-  });
-}
+  }
+  return prerelease;
+};

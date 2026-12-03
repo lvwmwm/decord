@@ -1,14 +1,14 @@
-// Module ID: 8455
-// Function ID: 8456
+// Module ID: 9020
+// Function ID: 9021
 // Name: NUFChannelsActionSheet
-// Dependencies: [19, 4890, 21, 5258, 5272, 8456, 8457, 1112, 2]
+// Dependencies: [19, 5000, 21, 5581, 7555, 9021, 9022, 1112, 2]
 // Exports: default
 
-// Module 8455 (NUFChannelsActionSheet)
+// Module 9020 (NUFChannelsActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import NUFTemplateV2Default from "NUFTemplateV2" /* 8456 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import NUFTemplateV2Default from "NUFTemplateV2" /* 9021 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ export default function NUFChannelsActionSheet(markAsDismissed) {
       tmp2(ContentDismissActionType.UNKNOWN);
     }
   }, items);
-  const BottomSheet = markAsDismissed(5272).BottomSheet;
+  const BottomSheet = markAsDismissed(7555).BottomSheet;
   ({ illustration: null, title: intl.string(markAsDismissed(1112).t.Ay9424), description: intl2.string(markAsDismissed(1112).t.mufH2P), CTALabel: intl3.string(markAsDismissed(1112).t.BddRzS), onCTAPress: callback });
   const tmp2 = NUFTemplateV2Default;
   intl = markAsDismissed(1112).intl;

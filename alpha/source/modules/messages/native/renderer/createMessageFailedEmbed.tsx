@@ -1,16 +1,16 @@
-// Module ID: 14461
-// Function ID: 14462
+// Module ID: 8596
+// Function ID: 8597
 // Name: createMessageFailedEmbed
-// Dependencies: [8226, 1071, 8822, 14462, 1112, 9732, 8134, 2]
+// Dependencies: [8309, 1071, 8341, 8597, 1112, 8598, 6483, 2]
 // Exports: createAutomodBlockedMessageEmbed, default
 
-// Module 14461 (createMessageFailedEmbed)
+// Module 8596 (createMessageFailedEmbed)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8226 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9732 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14462 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8309 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8341 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8597 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8598 */;
 import size from "module_2" /* 2 */;
 
 const MessageFailureState = RowGeneratorConstants.MessageFailureState;
@@ -31,7 +31,7 @@ export default function createMessageFailedEmbed(useAttachmentUploadPreview) {
   if (null != uploaderFile) {
     let obj3;
     if (useAttachmentUploadPreview.useAttachmentUploadPreview) {
-      const obj2 = { type: MessageEmbedTypes.TEXT, messageSendError: intl3.string(intl4.t.lBLP4u), failureState: MessageFailureState.UNSPECIFIED, disableBackgroundColor: true, bodyTextColor: colors.failedMessageBodyTextColor, iconURL: obj6.getAssetUriForEmbed(AssetRegistryDefault) };
+      const obj2 = { type: MessageEmbedTypes.TEXT, messageSendError: intl3.string(intl4.t.lBLP4u), failureState: MessageFailureState.UNSPECIFIED, disableBackgroundColor: true, bodyTextColor: colors.failedMessageBodyTextColor, iconURL: obj6.getAssetUriForEmbed(AssetRegistryDefault2) };
       intl3 = intl4.intl;
       obj3 = obj2;
       obj6 = renderer_EmbedUtils;
@@ -43,7 +43,7 @@ export default function createMessageFailedEmbed(useAttachmentUploadPreview) {
       const tmp6 = require;
       if (0 !== uploaderFile.currentSize) {
         const _HermesInternal = HermesInternal;
-        const tmp6Result = tmp6(8134);
+        const tmp6Result = tmp6(6483);
         str = " (" + tmp6Result.sizeString(uploaderFile.currentSize) + ")";
       }
     }
@@ -56,7 +56,7 @@ export default function createMessageFailedEmbed(useAttachmentUploadPreview) {
 };
 export function createAutomodBlockedMessageEmbed(errorMessage) {
   let obj2;
-  const obj = { type: MessageEmbedTypes.TEXT, messageSendError: errorMessage.errorMessage, failureState: MessageFailureState.AUTO_MODERATION_BLOCKED_MESSAGE, disableBackgroundColor: true, bodyTextColor: errorMessage.colors.automodBlockedBodyTextColor, iconURL: obj2.getAssetUriForEmbed(AssetRegistryDefault2) };
+  const obj = { type: MessageEmbedTypes.TEXT, messageSendError: errorMessage.errorMessage, failureState: MessageFailureState.AUTO_MODERATION_BLOCKED_MESSAGE, disableBackgroundColor: true, bodyTextColor: errorMessage.colors.automodBlockedBodyTextColor, iconURL: obj2.getAssetUriForEmbed(AssetRegistryDefault) };
   obj2 = renderer_EmbedUtils;
   return obj;
 }

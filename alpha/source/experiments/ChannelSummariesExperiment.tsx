@@ -1,14 +1,14 @@
-// Module ID: 11808
-// Function ID: 11809
+// Module ID: 11445
+// Function ID: 11446
 // Name: ChannelSummariesExperiment
-// Dependencies: [4911, 4915, 1071, 4900, 4918, 563, 2]
+// Dependencies: [5021, 5025, 1071, 5010, 5028, 563, 2]
 // Exports: canGuildUseConversationSummaries, channelEligibleForSummaries, useChannelSummariesExperiment, useGuildEligibleForSummaries
 
-// Module 11808 (ChannelSummariesExperiment)
-import ChannelConstants from "ChannelConstants" /* 4900 */;
-import GuildRecord from "GuildRecord" /* 4911 */;
-import FavoritesUtils from "FavoritesUtils" /* 4918 */;
-import GuildStore from "GuildStore" /* 4915 */;
+// Module 11445 (ChannelSummariesExperiment)
+import ChannelConstants from "ChannelConstants" /* 5010 */;
+import GuildRecord from "GuildRecord" /* 5021 */;
+import FavoritesUtils from "FavoritesUtils" /* 5028 */;
+import GuildStore from "GuildStore" /* 5025 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

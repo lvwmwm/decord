@@ -1,13 +1,13 @@
-// Module ID: 14469
-// Function ID: 14470
+// Module ID: 14595
+// Function ID: 14596
 // Name: useRecommendedCollectiblesSections
-// Dependencies: [19, 14470, 5623, 14471, 2]
+// Dependencies: [19, 14596, 6622, 14597, 2]
 // Exports: default
 
-// Module 14469 (useRecommendedCollectiblesSections)
+// Module 14595 (useRecommendedCollectiblesSections)
 import react from "react" /* 19 */;
-import reactDefault from "react" /* 5623 */;
-import CollectiblesRecommendationStore from "CollectiblesRecommendationStore" /* 14470 */;
+import reactDefault from "react" /* 6622 */;
+import CollectiblesRecommendationStore from "CollectiblesRecommendationStore" /* 14596 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault, recommendations;

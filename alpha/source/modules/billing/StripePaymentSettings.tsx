@@ -1,9 +1,9 @@
-// Module ID: 5823
-// Function ID: 5824
+// Module ID: 5917
+// Function ID: 5918
 // Name: StripePaymentSettings
 // Dependencies: [16, 2]
 
-// Module 5823 (StripePaymentSettings)
+// Module 5917 (StripePaymentSettings)
 import checkEnv from "checkEnv" /* 16 */;
 import size from "module_2" /* 2 */;
 

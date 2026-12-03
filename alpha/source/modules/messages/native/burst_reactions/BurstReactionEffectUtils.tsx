@@ -1,13 +1,13 @@
-// Module ID: 5002
-// Function ID: 5003
+// Module ID: 5112
+// Function ID: 5113
 // Name: burst_reactions/BurstReactionEffectUtils
-// Dependencies: [5, 32, 19, 17, 4994, 5003, 2025, 1380, 5040, 1116, 2]
+// Dependencies: [5, 32, 19, 17, 5104, 5113, 2027, 1380, 5150, 1116, 2]
 // Exports: useBurstReactionAnimationSource, useSuperReactionAnimationSourceFromLocalImage
 
-// Module 5002 (burst_reactions/BurstReactionEffectUtils)
+// Module 5112 (burst_reactions/BurstReactionEffectUtils)
 import react_native from "react-native" /* 17 */;
-import EmojiUtils from "EmojiUtils" /* 4994 */;
-import getBurstAnimation from "getBurstAnimation" /* 5003 */;
+import EmojiUtils from "EmojiUtils" /* 5104 */;
+import getBurstAnimation from "getBurstAnimation" /* 5113 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -36,7 +36,7 @@ let obj = function _generateAnimationSource() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c9;
@@ -224,7 +224,7 @@ obj = function _generateAnimationSourceFromLocalImage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -386,7 +386,7 @@ export function useBurstReactionAnimationSource(channelId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -422,7 +422,7 @@ export function useBurstReactionAnimationSource(channelId) {
               closure_1_4(closure_0);
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } catch (tmp17) {
             c3 = 3;
             throw tmp17;
@@ -463,7 +463,7 @@ export function useSuperReactionAnimationSourceFromLocalImage(animationSource) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -496,7 +496,7 @@ export function useSuperReactionAnimationSourceFromLocalImage(animationSource) {
               animationSource = value;
               c2(animationSource);
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp13) {
             c3 = 3;

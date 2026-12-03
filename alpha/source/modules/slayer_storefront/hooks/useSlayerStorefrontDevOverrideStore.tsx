@@ -1,9 +1,9 @@
-// Module ID: 11141
-// Function ID: 11142
+// Module ID: 8706
+// Function ID: 8707
 // Name: useSlayerStorefrontDevOverrideStore
 // Dependencies: [560, 2]
 
-// Module 11141 (useSlayerStorefrontDevOverrideStore)
+// Module 8706 (useSlayerStorefrontDevOverrideStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

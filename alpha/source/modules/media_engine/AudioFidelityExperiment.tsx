@@ -1,12 +1,12 @@
-// Module ID: 15508
-// Function ID: 15509
+// Module ID: 15711
+// Function ID: 15712
 // Name: AudioFidelityExperiment
-// Dependencies: [1452, 1256, 2]
+// Dependencies: [1453, 1256, 2]
 // Exports: getAudioFidelityExperimentConfig, getVoiceFidelityCaps
 
-// Module 15508 (AudioFidelityExperiment)
+// Module 15711 (AudioFidelityExperiment)
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,33 +1,33 @@
-// Module ID: 13243
-// Function ID: 13244
+// Module ID: 12990
+// Function ID: 12991
 // Name: MemberActionChatInputBanner
-// Dependencies: [32, 19, 17, 5045, 6884, 4893, 4956, 1071, 1391, 21, 5044, 575, 563, 5660, 5635, 1112, 1187, 12324, 5731, 1414, 4990, 13244, 7583, 1655, 5254, 13245, 6153, 1098, 13242, 7581, 2]
+// Dependencies: [32, 19, 17, 5155, 6026, 5003, 5066, 1071, 1391, 21, 5154, 575, 563, 5768, 5672, 1112, 1187, 12063, 5866, 1415, 5100, 12991, 7669, 1657, 5698, 12992, 6768, 1098, 12989, 7667, 2]
 
-// Module 13243 (MemberActionChatInputBanner)
+// Module 12990 (MemberActionChatInputBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
 import EmojiConstants from "EmojiConstants" /* 1391 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 4990 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import useChannelNameDefault from "useChannelName" /* 5660 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import Pressables from "Pressables" /* 6153 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12324 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13242 */;
-import MemberActionUtils from "MemberActionUtils" /* 13244 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 13245 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5100 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import useChannelNameDefault from "useChannelName" /* 5768 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import Pressables from "Pressables" /* 6768 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12063 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12989 */;
+import MemberActionUtils from "MemberActionUtils" /* 12991 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 12992 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import EmojiStore from "EmojiStore" /* 6884 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import EmojiStore from "EmojiStore" /* 6026 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -41,7 +41,7 @@ let obj3;
 let size;
 let size1;
 let tmp;
-const GuildOnboardingHomeTypes = tmp(7583);
+const GuildOnboardingHomeTypes = tmp(7669);
 function ActionChannelInfo(action) {
   let MkzlDL;
   let format;
@@ -55,7 +55,7 @@ function ActionChannelInfo(action) {
   const obj = action(563);
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(action.channelId));
   const tmp4 = useChannelNameDefault(stateFromStores, true);
-  const Text = action(5635).Text;
+  const Text = action(5672).Text;
   const tmp5 = closure_12;
   if (null == stateFromStores) {
     const obj2 = { variant: "footnote/normal", color: "text-default", children: format(MkzlDL, obj3) };
@@ -121,7 +121,7 @@ function ChannelActionEmoji(emoji) {
       const tmp5Result6 = UnicodeEmojisDefault;
       if (null != getByName(tmp5Result6.convertSurrogateToName(name, false))) {
         const obj6 = { style: tmp.textEmoji, variant: "heading-lg/medium", children: name };
-        tmp2Result = tmp2(tmp3(5635).Text, obj6);
+        tmp2Result = tmp2(tmp3(5672).Text, obj6);
       }
     }
   }
@@ -349,7 +349,7 @@ function MemberActionChatInputBanner(channel) {
     if (tmp49Result) {
       let obj4 = { style: items9, children: renderAction() };
       items9 = [tmp.animatedContainer, animatedStyle];
-      const View = require("module_1655").View;
+      const View = require("module_1657").View;
       tmp49Result = tmp49(View, obj4);
     }
     items8[1] = tmp49Result;
@@ -405,7 +405,7 @@ function MemberActionChatInputBanner(channel) {
         items10 = [closure_12(tmp50, obj6), ];
         let obj7 = { style: items11, children: renderNextAction() };
         items11 = [tmp.animatedContainer, animatedStyle2];
-        const View2 = require("module_1655").View;
+        const View2 = require("module_1657").View;
         items10[1] = closure_12(View2, obj7);
         tmp47Result = tmp47(tmp48, obj5);
       }
@@ -431,7 +431,7 @@ let closure_18 = { code: "(function MemberActionChatInputBannerTsx1(){let[useRed
 let closure_19 = { code: "(function MemberActionChatInputBannerTsx2(){let[useReducedMotion,nextHeight,withDelay,isViewAction,completed,withTiming,DECELERATED_EASING]=this.__closure;if(useReducedMotion){return{height:nextHeight.get()};}return{height:withDelay(!isViewAction&&completed?1200:0,withTiming(nextHeight.get(),{duration:400,easing:DECELERATED_EASING}))};})" };
 const memoResult = react.memo(function MemberActionChatInputBannerGuarded(channel) {
   channel = channel.channel;
-  const obj = channel(7581);
+  const obj = channel(7667);
   const canSeeOnboardingHome = obj.useCanSeeOnboardingHome(channel.guild_id);
   const items = [GuildMemberStore];
   const obj2 = channel(563);
@@ -444,7 +444,7 @@ const memoResult = react.memo(function MemberActionChatInputBannerGuarded(channe
     return true === isPending;
   });
   let tmp3 = null;
-  const obj3 = channel(13244);
+  const obj3 = channel(12991);
   if (!obj3.useAllActionsCompleted(channel.guild_id)) {
     tmp3 = null;
     if (!stateFromStores) {

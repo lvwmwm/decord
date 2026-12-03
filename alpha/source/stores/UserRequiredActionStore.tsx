@@ -1,9 +1,9 @@
-// Module ID: 4887
-// Function ID: 4888
+// Module ID: 4997
+// Function ID: 4998
 // Name: UserRequiredActionStore
 // Dependencies: [504, 572, 2]
 
-// Module 4887 (UserRequiredActionStore)
+// Module 4997 (UserRequiredActionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

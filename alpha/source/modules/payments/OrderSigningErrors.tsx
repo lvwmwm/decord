@@ -1,21 +1,21 @@
-// Module ID: 7602
-// Function ID: 7603
+// Module ID: 5946
+// Function ID: 5947
 // Name: OrderSigningErrors
-// Dependencies: [7600, 5761, 5795, 2]
+// Dependencies: [5941, 5896, 5827, 2]
 // Exports: getOrderSigningError
 
-// Module 7602 (OrderSigningErrors)
-import PaymentConstants from "PaymentConstants" /* 5761 */;
-import BillingErrorDefault from "BillingError" /* 5795 */;
-import OrderConstants from "OrderConstants" /* 7600 */;
+// Module 5946 (OrderSigningErrors)
+import BillingErrorDefault from "BillingError" /* 5827 */;
+import PaymentConstants from "PaymentConstants" /* 5896 */;
+import OrderConstants from "OrderConstants" /* 5941 */;
 import size from "module_2" /* 2 */;
 
 const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;
 const OrderClientErrorCode = PaymentConstants.OrderClientErrorCode;
 const result = size.fileFinishedImporting("modules/payments/OrderSigningErrors.tsx");
 
-export function getOrderSigningError(body2) {
-  const unsatisfied_constraints = body2.unsatisfied_constraints;
+export function getOrderSigningError(unsatisfied_constraints) {
+  unsatisfied_constraints = unsatisfied_constraints.unsatisfied_constraints;
   let someResult;
   if (unsatisfied_constraints != null) {
     someResult = unsatisfied_constraints.some((reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED);
@@ -27,7 +27,7 @@ export function getOrderSigningError(body2) {
     const tmp82 = new tmp8("", BillingErrorDefault.ErrorCodes.BILLING_PURCHASE_BLOCKED_BY_RESTRICTION);
     return tmp82;
   } else {
-    const error = body2.error;
+    const error = unsatisfied_constraints.error;
     let tmp2 = null;
     if (null != error) {
       tmp2 = null;

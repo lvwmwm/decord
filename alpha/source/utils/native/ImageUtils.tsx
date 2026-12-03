@@ -1,21 +1,22 @@
-// Module ID: 1495
-// Function ID: 1496
+// Module ID: 1497
+// Function ID: 1498
 // Name: utils/ImageUtils
-// Dependencies: [32, 17, 1071, 1450, 1496, 1490, 1451, 2024, 12, 1417, 1414, 2025, 2]
+// Dependencies: [32, 17, 1071, 1451, 1498, 1491, 1452, 2026, 12, 1494, 1418, 1415, 2027, 2]
 // Exports: getMobileOptimizedSrc, getPaletteForAvatarMobile
 
-// Module 1495 (utils/ImageUtils)
+// Module 1497 (utils/ImageUtils)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import AvatarUtils from "AvatarUtils" /* 1414 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
-import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1450 */;
-import AttachmentImageLadder from "AttachmentImageLadder" /* 1451 */;
-import _modDef1490 from "module_1490" /* 1490 */;
-import useWindowDimensions from "useWindowDimensions" /* 1496 */;
-import react_nativeDefault from "react-native" /* 2024 */;
-import react_nativeDefault2 from "react-native" /* 2025 */;
+import AvatarUtils from "AvatarUtils" /* 1415 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
+import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1451 */;
+import AttachmentImageLadder from "AttachmentImageLadder" /* 1452 */;
+import _modDef1491 from "module_1491" /* 1491 */;
+import MediaAnimationUtils from "MediaAnimationUtils" /* 1494 */;
+import useWindowDimensions from "useWindowDimensions" /* 1498 */;
+import react_nativeDefault from "react-native" /* 2026 */;
+import react_nativeDefault2 from "react-native" /* 2027 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -55,7 +56,7 @@ function getSrcWithWidthAndHeight(animated) {
   let tmp5 = dependencyMap;
   [tmp2, tmp3] = _slicedToArray(src.split("?"), 2);
   const tmp = _slicedToArray(src.split("?"), 2);
-  let obj = _modDef1490;
+  let obj = _modDef1491;
   const parsed = obj.parse(tmp3);
   delete tmp6[""];
   const items = [tmp2, parsed];
@@ -94,22 +95,35 @@ function getSrcWithWidthAndHeight(animated) {
   let text = tmp8;
   const tmp4Result = _modDef12;
   if (!tmp4Result.isEmpty(tmp9)) {
-    _modDef1490;
+    _modDef1491;
     text = `${tmp8}?${obj5.stringify(tmp9)}`;
   }
   return text;
 }
-function getMobileOptimizedSrc(proxy_url, width, height, png) {
+function getMobileOptimizedSrc(animatedMediaUrl, width, height, png, arg4) {
+  let str;
   let tmp = png;
   if (png === undefined) {
     tmp = null;
   }
+  let obj = arg4;
+  if (arg4 === undefined) {
+    obj = {};
+  }
+  let flag = obj.animated;
+  if (flag === undefined) {
+    flag = false;
+  }
+  let flag2 = obj.srcIsAnimated;
+  if (flag2 === undefined) {
+    flag2 = false;
+  }
   let num = 1;
-  if (re6.test(proxy_url)) {
+  if (re6.test(animatedMediaUrl)) {
     num = 0.3;
   }
-  const obj = useWindowDimensions;
-  size = obj.getWindowDimensions();
+  const obj2 = useWindowDimensions;
+  size = obj2.getWindowDimensions();
   const result = PixelRatio.getPixelSizeForLayoutSize(size.width) * num;
   const bound = Math.min(width > height ? result / width : PixelRatio.getPixelSizeForLayoutSize(size.height / 2) * num / height, 1);
   let rounded1 = height;
@@ -120,8 +134,19 @@ function getMobileOptimizedSrc(proxy_url, width, height, png) {
     const _Math2 = Math;
     rounded1 = Math.ceil(height * bound);
   }
-  const obj2 = { src: proxy_url, sourceWidth: width, sourceHeight: height, targetWidth: rounded, targetHeight: rounded1, format: tmp };
-  return getSrcWithWidthAndHeight(obj2);
+  if (flag) {
+    const tmp2Result = MediaAnimationUtils;
+    flag = tmp2Result.needsAnimatedMediaProxyParam(animatedMediaUrl, flag2);
+  }
+  const obj3 = { src: animatedMediaUrl, sourceWidth: width, sourceHeight: height, targetWidth: rounded, targetHeight: rounded1, format: str, animated: flag };
+  const tmp8 = getSrcWithWidthAndHeight;
+  if (!flag) {
+    str = tmp;
+  } else {
+    str = "webp";
+    MediaAnimationUtils;
+  }
+  return tmp8(obj3);
 }
 function getPaletteForAvatarMobile(automodAvatarURL) {
   const ensureAvatarSource = utils_AvatarUtils.ensureAvatarSource;

@@ -1,31 +1,31 @@
-// Module ID: 11102
-// Function ID: 11103
+// Module ID: 11250
+// Function ID: 11251
 // Name: MediaKeyboardItem
-// Dependencies: [19, 17, 8125, 11103, 21, 1655, 5044, 575, 5041, 1187, 10844, 5635, 504, 8136, 11104, 1112, 8156, 8138, 11105, 11106, 5254, 1496, 11107, 7154, 9619, 2]
+// Dependencies: [19, 17, 8183, 11251, 21, 1657, 5154, 575, 5151, 1187, 10984, 5672, 504, 6485, 11252, 1112, 6519, 6487, 11253, 11254, 5698, 1498, 11255, 6715, 9920, 2]
 // Exports: isAttachFilesNode, isMediaCameraNode, isSpecialMediaGridNode, isViewAllPhotosNode
 
-// Module 11102 (MediaKeyboardItem)
+// Module 11250 (MediaKeyboardItem)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5254 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import ImageIcon from "ImageIcon" /* 7154 */;
-import AttachmentIcon from "AttachmentIcon" /* 9619 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10844 */;
-import CameraIcon from "CameraIcon" /* 11107 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import timing_timing from "timing/timing" /* 5698 */;
+import ImageIcon from "ImageIcon" /* 6715 */;
+import AttachmentIcon from "AttachmentIcon" /* 9920 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10984 */;
+import CameraIcon from "CameraIcon" /* 11255 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8125 */;
-import DeviceConstants from "DeviceConstants" /* 11103 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8183 */;
+import DeviceConstants from "DeviceConstants" /* 11251 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
-import ColorUtils_mod from "ColorUtils" /* 5041 */;
+import createStyles_mod from "createStyles" /* 5154 */;
+import ColorUtils_mod from "ColorUtils" /* 5151 */;
 import size_mod from "module_2" /* 2 */;
 
-const module_1655 = _mod1655;
+const module_1657 = _mod1657;
 let constants;
 
 let ColorUtils;
@@ -296,19 +296,19 @@ function MediaKeyboardSpecialButton(arg0) {
   ({ size, disabled, index, totalNumItems, numItemsPerRow } = arg0);
   ({ onPress, accessibilityLabel, children } = arg0);
   let tmp = closure_12();
-  let obj = _mod1655;
+  let obj = _mod1657;
   const sharedValue = obj.useSharedValue(0);
   ({ backgroundColor, pressedBackgroundColor } = closure_16());
   const tmp3 = closure_16();
-  const tmp4 = _mod1655;
+  const tmp4 = _mod1657;
   let items = [closure_17, , , , , , ];
   const useAnimatedStyle = tmp4.useAnimatedStyle;
   items[1] = timing_timing.withTiming;
-  items[2] = _mod1655.interpolateColor;
+  items[2] = _mod1657.interpolateColor;
   items[3] = sharedValue;
   items[4] = backgroundColor;
   items[5] = pressedBackgroundColor;
-  items[6] = _mod1655.Easing;
+  items[6] = _mod1657.Easing;
   let c0;
   let c1;
   let c2;
@@ -409,7 +409,7 @@ function MediaKeyboardSpecialButton(arg0) {
 const StyleSheet = react_native.StyleSheet;
 ({ ALAssetsType: metroImportDefault, DeviceMediaType: metroImportAll } = DeviceConstants);
 ({ jsx: c9, jsxs: c10 } = Fragment);
-let closure_11 = module_1655.createAnimatedComponent(Pressable);
+let closure_11 = module_1657.createAnimatedComponent(Pressable);
 let createStyles = createStyles_mod;
 let obj = { container: { flexDirection: "row", paddingHorizontal: 12, alignItems: "center" }, image: obj2, imageContainer: obj3, labelContainer: rect, mediaKeyboardItemLabelContainer: { right: 10 }, icon: size, checkIcon: size1, checkIconContainer: size2, selectedOverlay: obj4, specialButton: { flexDirection: "column", justifyContent: "center", alignItems: "center", gap: 8 }, disabled: { opacity: 0.4 }, imageDisabled: { opacity: 0.2 } };
 obj2 = { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };

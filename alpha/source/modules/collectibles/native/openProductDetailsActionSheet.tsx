@@ -1,14 +1,14 @@
-// Module ID: 11272
-// Function ID: 11273
+// Module ID: 8618
+// Function ID: 8619
 // Name: openProductDetailsActionSheet
-// Dependencies: [6323, 6311, 5258, 11273, 2121, 2]
+// Dependencies: [8255, 8243, 5581, 8619, 2123, 2]
 // Exports: openProductDetailsActionSheet, openProductDetailsActionSheetForSku
 
-// Module 11272 (openProductDetailsActionSheet)
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6323 */;
+// Module 8618 (openProductDetailsActionSheet)
+import asyncRequire from "asyncRequire" /* 2123 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8243 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8255 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "Shop Product Preview";
@@ -45,7 +45,7 @@ export function openProductDetailsActionSheet(arg0, stack) {
   tmpResult.productDetailsOpened(skuId);
   const obj2 = { product, initialVariantIndex: num, analyticsLocations, shopAnalyticsContext };
   const obj3 = ActionSheetActionCreatorsDefault;
-  obj3.openLazy(asyncRequire(11273, tmp2.paths), c3, obj2, stack);
+  obj3.openLazy(asyncRequire(8619, tmp2.paths), c3, obj2, stack);
 }
 export function openProductDetailsActionSheetForSku(skuId, stack) {
   let analyticsLocations;
@@ -58,5 +58,5 @@ export function openProductDetailsActionSheetForSku(skuId, stack) {
   obj.productDetailsOpened(skuId);
   const obj2 = ActionSheetActionCreatorsDefault;
   const obj3 = { skuId, initialVariantIndex, analyticsLocations, shopAnalyticsContext, stageCollectibleChangeForEditProfile };
-  obj2.openLazy(asyncRequire(11273, dependencyMap.paths), c3, obj3, stack);
+  obj2.openLazy(asyncRequire(8619, dependencyMap.paths), c3, obj3, stack);
 }

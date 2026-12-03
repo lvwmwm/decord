@@ -1,12 +1,12 @@
-// Module ID: 12079
-// Function ID: 12080
+// Module ID: 11873
+// Function ID: 11874
 // Name: openPlaintextFilePreview
-// Dependencies: [6131, 12080, 2121, 2]
+// Dependencies: [5719, 11874, 2123, 2]
 // Exports: openPlaintextFilePreview
 
-// Module 12079 (openPlaintextFilePreview)
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+// Module 11873 (openPlaintextFilePreview)
+import asyncRequire from "asyncRequire" /* 2123 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
 import size from "module_2" /* 2 */;
 
 const PlaintextFilePreview = "PlaintextFilePreview";
@@ -15,5 +15,5 @@ const result = size.fileFinishedImporting("modules/media/native/openPlaintextFil
 export const PLAINTEXT_FILE_PREVIEW_MODAL_KEY = "PlaintextFilePreview";
 export function openPlaintextFilePreview(merged) {
   const obj = ModalActionCreatorsDefault;
-  return obj.pushLazy(asyncRequire(12080, dependencyMap.paths), merged, PlaintextFilePreview);
+  return obj.pushLazy(asyncRequire(11874, dependencyMap.paths), merged, PlaintextFilePreview);
 }

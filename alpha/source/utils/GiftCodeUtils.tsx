@@ -1,23 +1,24 @@
-// Module ID: 5791
-// Function ID: 5792
+// Module ID: 5898
+// Function ID: 5899
 // Name: GiftCodeUtils
-// Dependencies: [5, 32, 5792, 1388, 1071, 1390, 5669, 5803, 5804, 1257, 4865, 5836, 1112, 5837, 1256, 504, 2175, 2]
+// Dependencies: [5, 32, 5899, 1388, 1071, 1390, 5718, 5563, 5900, 1257, 4975, 5922, 1112, 5923, 1256, 504, 5924, 2177, 2]
 // Exports: cleanCode, findGiftCodes, firstLibraryApplicationForGiftCode, getBodyText, getButtonText, getErrorMessage, getGiftCodeURL, getGiftExperience, getHeaderText, getStep, getSubscriptionGiftStartHeaderText, getSubscriptionGiftSuccessText, isGiftCodeEmbed, makeComboId, parseComboId, processGiftCodeInput, resolveGiftCode, shouldShowCustomGiftExperience, trackGiftCodeCopy, trackStep, useGetGiftCode
 
-// Module 5791 (GiftCodeUtils)
+// Module 5898 (GiftCodeUtils)
 import intl12 from "intl" /* 1112 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PremiumUtils from "PremiumUtils" /* 2175 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5803 */;
-import getAnalyticsDataForSKUDefault from "getAnalyticsDataForSKU" /* 5836 */;
+import PremiumUtils from "PremiumUtils" /* 2177 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5563 */;
+import getAnalyticsDataForSKUDefault from "getAnalyticsDataForSKU" /* 5922 */;
+import GiftSubscriptionCodeUtils from "GiftSubscriptionCodeUtils" /* 5924 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import PremiumPaymentModalStore from "PremiumPaymentModalStore" /* 5792 */;
+import PremiumPaymentModalStore from "PremiumPaymentModalStore" /* 5899 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
-import RegexUtils from "RegexUtils" /* 5669 */;
+import RegexUtils from "RegexUtils" /* 5718 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -32,7 +33,7 @@ let map1;
 let metroImportAll;
 let metroImportDefault;
 let unpackModuleId;
-const f89044 = () => "[abcdefghjkmnpqrstuvwxyzABCDEFGHJKMNPQRSTUVWXYZ23456789]{" + c0 + "}";
+const f90906 = () => "[abcdefghjkmnpqrstuvwxyzABCDEFGHJKMNPQRSTUVWXYZ23456789]{" + c0 + "}";
 let obj = function _resolveGiftCode() {
   obj = _asyncToGenerator(async (gift_code) => {
     let closure_1 = arg1;
@@ -50,7 +51,7 @@ let obj = function _resolveGiftCode() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -216,16 +217,16 @@ const items3 = [
 const regExp1 = new RegExp("(?: |^|https?://)(?:" + items3.join("|") + ")(/|(/)?\\?code=)([a-z0-9-]+)", "gi");
 const ArrayResult = Array(4);
 const fillResult = ArrayResult.fill(undefined);
-let mapped = fillResult.map(f89044);
+let mapped = fillResult.map(f90906);
 const items4 = [mapped.join("-?"), , , ];
 const ArrayResult1 = Array(6);
 const fillResult1 = ArrayResult1.fill(undefined);
-const mapped1 = fillResult1.map(f89044);
+const mapped1 = fillResult1.map(f90906);
 items4[1] = mapped1.join("-?");
 let c0 = 5;
 const ArrayResult2 = Array(3);
 const fillResult2 = ArrayResult2.fill(undefined);
-const mapped2 = fillResult2.map(f89044);
+const mapped2 = fillResult2.map(f90906);
 items4[2] = mapped2.join("-?");
 items4[3] = "[a-zA-Z]{4}-?[0-9a-zA-Z]{4}-?[a-zA-Z]{4}";
 const regExp2 = new RegExp("^(WUMP-?)?(" + items4.join("|") + ")$");
@@ -618,7 +619,7 @@ export function getBodyText(arg0) {
   } else if (constants3.SUCCESS === step) {
     let otherwiseResult;
     if (null != subscriptionPlan) {
-      const str = subscriptionPlan(5837);
+      const str = subscriptionPlan(5923);
       const match = str.match(subscriptionPlan);
       const obj3 = { interval: constants6.MONTH, premiumSubscriptionType: closure_13.TIER_2 };
       const obj4 = { interval: constants6.YEAR, premiumSubscriptionType: closure_13.TIER_2 };
@@ -764,13 +765,14 @@ export function useGetGiftCode(arg0, arg1) {
 export function trackStep(giftCode) {
   let customMessage;
   let emojiName;
+  let obj2;
   let productLine;
   let soundId;
   let step;
   let tmp3;
   giftCode = giftCode.giftCode;
   ({ step, customMessage, emojiName, soundId, productLine } = giftCode);
-  obj = { to_step: step, has_custom_message: null != giftCode.giftStyle, is_custom_message_edited: tmp3, gift_style: null, gift_code: null, emoji_name: emojiName, sound_id: soundId, product_line: productLine };
+  obj = { to_step: step, has_custom_message: null != giftCode.giftStyle, is_custom_message_edited: tmp3, gift_style: null, gift_code: null, emoji_name: emojiName, sound_id: soundId, product_line: productLine, is_recurring_gift: obj2.getIsRecurringGiftForAnalytics(giftCode) };
   tmp3 = null != giftCode.giftStyle;
   const track = AnalyticsUtilsDefault.track;
   const GIFT_ACCEPT_STEP = metroImportAll.GIFT_ACCEPT_STEP;
@@ -780,6 +782,7 @@ export function trackStep(giftCode) {
     tmp3 = customMessage !== intl.string(intl12.t.ZkOo1U);
   }
   ({ giftStyle: obj.gift_style, code: obj.gift_code } = giftCode);
+  obj2 = GiftSubscriptionCodeUtils;
   track(GIFT_ACCEPT_STEP, obj);
 }
 export { getGiftCodeRedeemError };

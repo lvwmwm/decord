@@ -1,27 +1,27 @@
-// Module ID: 6802
-// Function ID: 6803
+// Module ID: 5759
+// Function ID: 5760
 // Name: ChannelUtils
-// Dependencies: [4897, 4893, 4974, 4976, 4947, 5855, 1071, 1390, 4981, 1083, 2119, 6803, 6804, 1112, 5100, 6805, 11, 2, 6809]
+// Dependencies: [5007, 5003, 5084, 5086, 5057, 5365, 1071, 1390, 5091, 1083, 2121, 5760, 5761, 1112, 5210, 5762, 11, 2, 5796]
 // Exports: channelTypeString, computeSummarizedVoiceStates, computeSummarizedVoiceUsers, denyChannelAccessForNonPaidUsers, getBitrateLimit, getChannelAnalyticsPage, getChannelLinkToCopy, getChannelPermalink, getChannelThreadPermalink, getMentionIconType, getPrivateChannelUserTagsString, isAnyVoiceStateStage, isChannelFull, permissionOverwriteForRole, permissionOverwriteForUser, permissionOverwritesForAnnouncement, permissionOverwritesForRoles, previousTextChannelRouteForGuild
 
-// Module 6802 (ChannelUtils)
+// Module 5759 (ChannelUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import intl14 from "intl" /* 1112 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
-import Server from "Server" /* 2119 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import ChannelListUtils from "ChannelListUtils" /* 6803 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6804 */;
-import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 6805 */;
-import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 6809 */;
-import ChannelRecord from "ChannelRecord" /* 4897 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildChannelStore from "GuildChannelStore" /* 4974 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
+import Server from "Server" /* 2121 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
+import UserUtilsDefault from "UserUtils" /* 5210 */;
+import ChannelListUtils from "ChannelListUtils" /* 5760 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5761 */;
+import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 5762 */;
+import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 5796 */;
+import ChannelRecord from "ChannelRecord" /* 5007 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildChannelStore from "GuildChannelStore" /* 5084 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5365 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

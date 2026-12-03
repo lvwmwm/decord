@@ -1,17 +1,17 @@
-// Module ID: 6892
-// Function ID: 6893
+// Module ID: 6034
+// Function ID: 6035
 // Name: EmojiTermsImporter
-// Dependencies: [5, 1116, 6893, 6894, 6895, 6896, 6897, 6898, 6899, 6900, 6901, 6902, 6903, 6904, 6905, 6906, 6907, 6908, 6909, 6910, 6911, 6912, 6913, 6914, 6915, 6916, 6917, 6918, 6919, 6920, 6921, 2]
+// Dependencies: [5, 1116, 6035, 6036, 6037, 6038, 6039, 6040, 6041, 6042, 6043, 6044, 6045, 6046, 6047, 6048, 6049, 6050, 6051, 6052, 6053, 6054, 6055, 6056, 6057, 6058, 6059, 6060, 6061, 6062, 6063, 2]
 
-// Module 6892 (EmojiTermsImporter)
+// Module 6034 (EmojiTermsImporter)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import "AssetRegistry";
-import AssetRegistry_mod from "AssetRegistry" /* 6921 */;
+import AssetRegistry_mod from "AssetRegistry" /* 6063 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3;
 
-const f90634 = async (arg0, value) => {
+const f91491 = async (arg0, value) => {
   let closure_0;
   let obj3;
   if (c3 === 2) {
@@ -24,7 +24,7 @@ const f90634 = async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -68,7 +68,7 @@ const f90634 = async (arg0, value) => {
     }
   }
 };
-let obj = { bg: _asyncToGenerator(f90634), cs: _asyncToGenerator(f90634), da: _asyncToGenerator(f90634), de: _asyncToGenerator(f90634), el: _asyncToGenerator(f90634), "en-US": _asyncToGenerator(f90634), "es-ES": _asyncToGenerator(f90634), "es-419": _asyncToGenerator(f90634), fi: _asyncToGenerator(f90634), fr: _asyncToGenerator(f90634), hr: _asyncToGenerator(f90634), hu: _asyncToGenerator(f90634), it: _asyncToGenerator(f90634), ja: _asyncToGenerator(f90634), ko: _asyncToGenerator(f90634), lt: _asyncToGenerator(f90634), nl: _asyncToGenerator(f90634), no: _asyncToGenerator(f90634), pl: _asyncToGenerator(f90634), "pt-BR": _asyncToGenerator(f90634), ro: _asyncToGenerator(f90634), ru: _asyncToGenerator(f90634), "sv-SE": _asyncToGenerator(f90634), th: _asyncToGenerator(f90634), tr: _asyncToGenerator(f90634), uk: _asyncToGenerator(f90634), vi: _asyncToGenerator(f90634), "zh-CN": _asyncToGenerator(f90634), hi: _asyncToGenerator(f90634) };
+let obj = { bg: _asyncToGenerator(f91491), cs: _asyncToGenerator(f91491), da: _asyncToGenerator(f91491), de: _asyncToGenerator(f91491), el: _asyncToGenerator(f91491), "en-US": _asyncToGenerator(f91491), "es-ES": _asyncToGenerator(f91491), "es-419": _asyncToGenerator(f91491), fi: _asyncToGenerator(f91491), fr: _asyncToGenerator(f91491), hr: _asyncToGenerator(f91491), hu: _asyncToGenerator(f91491), it: _asyncToGenerator(f91491), ja: _asyncToGenerator(f91491), ko: _asyncToGenerator(f91491), lt: _asyncToGenerator(f91491), nl: _asyncToGenerator(f91491), no: _asyncToGenerator(f91491), pl: _asyncToGenerator(f91491), "pt-BR": _asyncToGenerator(f91491), ro: _asyncToGenerator(f91491), ru: _asyncToGenerator(f91491), "sv-SE": _asyncToGenerator(f91491), th: _asyncToGenerator(f91491), tr: _asyncToGenerator(f91491), uk: _asyncToGenerator(f91491), vi: _asyncToGenerator(f91491), "zh-CN": _asyncToGenerator(f91491), hi: _asyncToGenerator(f91491) };
 let AssetRegistry = AssetRegistry_mod;
 const result = size.fileFinishedImporting("modules/emoji_terms/EmojiTermsImporter.native.js");
 

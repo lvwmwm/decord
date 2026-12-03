@@ -1,13 +1,13 @@
-// Module ID: 2166
-// Function ID: 2167
+// Module ID: 2168
+// Function ID: 2169
 // Name: ApplicationStore
-// Dependencies: [32, 2144, 504, 572, 2]
+// Dependencies: [32, 2146, 504, 572, 2]
 
-// Module 2166 (ApplicationStore)
+// Module 2168 (ApplicationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ApplicationRecord from "ApplicationRecord" /* 2144 */;
+import ApplicationRecord from "ApplicationRecord" /* 2146 */;
 import size from "module_2" /* 2 */;
 
 let attachments;

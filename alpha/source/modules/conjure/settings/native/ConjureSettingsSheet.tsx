@@ -1,21 +1,21 @@
-// Module ID: 18513
-// Function ID: 18514
+// Module ID: 19058
+// Function ID: 19059
 // Name: ConjureSettingsSheet
-// Dependencies: [5, 32, 19, 17, 7694, 7704, 6935, 21, 4246, 5044, 575, 5258, 8488, 504, 18514, 18527, 18554, 5642, 1112, 7547, 7508, 18532, 7548, 5635, 7481, 6116, 18556, 18559, 18566, 7048, 8618, 13620, 8619, 2]
+// Dependencies: [5, 32, 19, 17, 7763, 7773, 5338, 21, 4356, 5154, 575, 5581, 8765, 504, 19059, 19071, 19098, 19100, 5686, 1112, 7610, 7554, 19076, 7611, 5672, 7527, 5671, 19101, 19104, 19111, 19112, 6605, 9173, 13369, 9174, 2]
 
-// Module 18513 (ConjureSettingsSheet)
+// Module 19058 (ConjureSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5258 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5581 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7694 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7704 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 6935 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7763 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7773 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5338 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -62,8 +62,9 @@ class ConjureSettingsSheet {
     let onSaved;
     let ref;
     let scopeKeys;
-    let tmp38Result;
-    let tmp42;
+    let tmp40Result;
+    let tmp43;
+    let tmp44;
     projectId = projectId.projectId;
     let ref1;
     let stateFromStores1;
@@ -72,13 +73,14 @@ class ConjureSettingsSheet {
     react = undefined;
     let closure_6;
     let closure_7;
+    let closure_8;
     let isScoped;
     let loaded;
-    let closure_10;
+    let closure_11;
     let memo;
-    let closure_12;
+    let closure_13;
     let found;
-    let closure_14;
+    let closure_15;
     let canSave;
     const tmp = ref1;
     let tmp2 = stateFromStores1;
@@ -87,7 +89,7 @@ class ConjureSettingsSheet {
     const height = tmp3.height;
     let num = 0;
     ({ ref, onLayout } = tmp3);
-    let tmp4 = closure_16;
+    let tmp4 = canSave;
     if (undefined !== height) {
       num = height;
     }
@@ -95,11 +97,11 @@ class ConjureSettingsSheet {
     obj = react;
     ref1 = react.useRef(null);
     const obj2 = projectId(tmp2[13]);
-    let items = [memo];
+    let items = [closure_11];
     const items1 = [projectId];
     const stateFromStores = obj2.useStateFromStores(items, () => ConjureProjectStore.getProject(projectId), items1);
     let obj3 = projectId(tmp2[13]);
-    const items2 = [isScoped];
+    const items2 = [closure_8];
     const items3 = [projectId];
     stateFromStores1 = obj3.useStateFromStores(items2, () => {
       const modelSettings = ConjureModelSettingsStore.getModelSettings(projectId);
@@ -115,12 +117,13 @@ class ConjureSettingsSheet {
     let tmp11 = null != stateFromStores;
     const stateFromStores2 = obj4.useStateFromStores(items4, () => "open" === ConjureConnectionStore.getConnState(projectId), items5);
     if (tmp11) {
-      tmp11 = closure_10(stateFromStores);
+      let tmp12 = loaded;
+      tmp11 = loaded(stateFromStores);
     }
     _asyncToGenerator = tmp11;
     let tmp13 = null != stateFromStores;
     if (tmp13) {
-      tmp13 = loaded(stateFromStores);
+      tmp13 = isScoped(stateFromStores);
     }
     _slicedToArray = tmp13;
     let guild_id;
@@ -137,14 +140,18 @@ class ConjureSettingsSheet {
     const tmp18 = tmp(tmp2[15])({ projectId, scopeKeys, note, notifyAgent, onSaved, isPreview });
     closure_6 = tmp18;
     let tmp19 = tmp(tmp2[16])(projectId, tmp13);
-    closure_7 = tmp20;
+    const tmp20 = tmp(tmp2[17])(projectId);
+    closure_7 = tmp21;
+    closure_8 = tmp22;
     isScoped = tmp18.isScoped;
     loaded = tmp18.loaded;
     if (loaded) {
-      loaded = tmp18.valueCount > 0 || 0 === tmp18.secretCount;
+      let tmp23 = tmp18.valueCount > 0 || 0 === tmp18.secretCount;
+      loaded = tmp23;
     }
-    closure_10 = tmp22;
-    const items6 = [tmp13, tmp20, stateFromStores1, tmp11, loaded, tmp22];
+    let tmp24 = tmp18.secretCount > 0;
+    closure_11 = tmp24;
+    const items6 = [tmp13, null != tmp20, tmp22, stateFromStores1, tmp11, loaded, tmp24];
     memo = obj.useMemo(() => {
       const items = [];
       const tmp2 = closure_3 || closure_4;
@@ -155,16 +162,20 @@ class ConjureSettingsSheet {
       if (tmp4) {
         items.push("app");
       }
-      const tmp6 = closure_10;
+      const tmp6 = closure_11;
       if (tmp6) {
         items.push("secrets");
       }
-      const tmp8 = stateFromStores1;
+      const tmp8 = closure_7;
       if (tmp8) {
+        items.push("permissions");
+      }
+      const tmp10 = stateFromStores1;
+      if (tmp10) {
         items.push("model");
       }
-      const tmp10 = closure_7;
-      if (tmp10) {
+      const tmp12 = closure_8;
+      if (tmp12) {
         items.push("linked");
       }
       if (closure_3) {
@@ -172,10 +183,9 @@ class ConjureSettingsSheet {
       }
       return items;
     }, items6);
-    let tmp23 = _slicedToArray(obj.useState(null), 2);
-    let tmp24 = tmp23[1];
-    closure_12 = tmp24;
-    const items7 = [tmp23[0], initialTab];
+    const tmp25 = _slicedToArray(obj.useState(null), 2);
+    closure_13 = tmp26;
+    const items7 = [tmp25[0], initialTab];
     found = items7.find((item) => {
       const hasItem = null != item && memo.includes(item);
       return hasItem;
@@ -183,7 +193,7 @@ class ConjureSettingsSheet {
     if (found == null) {
       found = memo[0];
     }
-    closure_14 = tmp26;
+    closure_15 = tmp28;
     let hasItem = tmp11 || isScoped;
     if (!hasItem) {
       let str = "app";
@@ -196,8 +206,9 @@ class ConjureSettingsSheet {
     canSave = tmp18.canSave;
     if (!canSave) {
       canSave = !isScoped && tmp11 && tmpResultResult.canSave;
+      const tmp30 = !isScoped && tmp11 && tmpResultResult.canSave;
     }
-    const items8 = [tmp18, canSave, tmp11, tmpResultResult, tmp26, isScoped, found, memo];
+    const items8 = [tmp18, canSave, tmp11, tmpResultResult, tmp11 && tmpResultResult.saving || tmp18.saving, isScoped, found, memo];
     const callback = obj.useCallback(_asyncToGenerator(async (arg0, value) => {
       let closure_1;
       if (c3 === 2) {
@@ -210,7 +221,7 @@ class ConjureSettingsSheet {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -232,7 +243,7 @@ class ConjureSettingsSheet {
               closure_3 = undefined;
               const tmp46 = canSave;
               if (tmp46) {
-                const tmp19 = closure_14;
+                const tmp19 = closure_15;
                 if (!tmp19) {
                   let validateResult = null;
                   if (canSave.canSave) {
@@ -258,7 +269,7 @@ class ConjureSettingsSheet {
                     const tmp23 = isScoped;
                     if (!tmp23) {
                       let str2 = "app";
-                      const tmp24 = closure_12;
+                      const tmp24 = closure_13;
                       if ("secretFields" === validateResult) {
                         str2 = "secrets";
                       }
@@ -290,12 +301,12 @@ class ConjureSettingsSheet {
               }
             }
             if (null != closure_2) {
-              closure_129_12(closure_2);
+              closure_129_13(closure_2);
             } else {
               let str = "secrets";
-              if ("secrets" !== closure_129_13) {
-                const tmp43 = closure_129_12;
-                if (closure_129_11.includes("app")) {
+              if ("secrets" !== closure_129_14) {
+                const tmp43 = closure_129_13;
+                if (closure_129_12.includes("app")) {
                   str = "app";
                 }
                 tmp43(str);
@@ -303,46 +314,46 @@ class ConjureSettingsSheet {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp31) {
           c3 = 3;
           throw tmp31;
         }
       }
     }), items8);
-    const Button = tmp7(tmp2[17]).Button;
-    const intl = tmp7(tmp2[18]).intl;
+    const Button = tmp7(tmp2[18]).Button;
+    const intl = tmp7(tmp2[19]).intl;
     const string = intl.string;
     if (isScoped) {
       A7dQd9 = tmp(tmp2[8]).A7dQd9;
     } else {
-      A7dQd9 = tmp7(tmp2[18]).t["R3BPH+"];
+      A7dQd9 = tmp7(tmp2[19]).t["R3BPH+"];
     }
     const obj6 = { text: string(A7dQd9), variant: "primary", loading: tmp11 && tmpResultResult.saving || tmp18.saving, disabled: !canSave, onPress: callback };
-    const tmp30Result = closure_12(Button, obj6);
-    const obj7 = { ref: ref1, startExpanded: true, keyboardShouldPersistTaps: "always", dismissAccessibilityLabel: intl2.string(tmp(tmp2[8]).bA4VU5), header: closure_12(BottomSheetTitleHeader, obj8), footer: tmp38Result, children: tmp41(tmp42, obj14) };
-    const ActionSheet = tmp7(tmp2[19]).ActionSheet;
-    intl2 = tmp7(tmp2[18]).intl;
-    BottomSheetTitleHeader = tmp7(tmp2[20]).BottomSheetTitleHeader;
+    const tmp32Result = memo(Button, obj6);
+    const obj7 = { ref: ref1, startExpanded: true, keyboardShouldPersistTaps: "always", dismissAccessibilityLabel: intl2.string(tmp(tmp2[8]).bA4VU5), header: memo(BottomSheetTitleHeader, obj8), footer: tmp40Result, children: tmp43(tmp44, obj14) };
+    const ActionSheet = tmp7(tmp2[20]).ActionSheet;
+    intl2 = tmp7(tmp2[19]).intl;
+    BottomSheetTitleHeader = tmp7(tmp2[21]).BottomSheetTitleHeader;
     if (isScoped) {
       let name;
-      const conjureSetupTitle = tmp7(tmp2[21]).conjureSetupTitle;
-      projectId(tmp2[21]);
+      const conjureSetupTitle = tmp7(tmp2[22]).conjureSetupTitle;
+      projectId(tmp2[22]);
       if (stateFromStores != null) {
         name = stateFromStores.name;
       }
       conjureSetupTitleResult = conjureSetupTitle(name);
     } else {
-      const intl3 = tmp7(tmp2[18]).intl;
+      const intl3 = tmp7(tmp2[19]).intl;
       conjureSetupTitleResult = intl3.string(tmp(tmp2[8]).I2XSKe);
     }
-    obj8 = { title: conjureSetupTitleResult, subtitle: formatToPlainStringResult, trailing: closure_12(projectId(tmp2[22]).ActionSheetCloseButton, obj9) };
+    obj8 = { title: conjureSetupTitleResult, subtitle: formatToPlainStringResult, trailing: memo(projectId(tmp2[23]).ActionSheetCloseButton, obj9) };
     formatToPlainStringResult = undefined;
     if (null != tmp18.progress) {
-      const intl4 = tmp7(tmp2[18]).intl;
+      const intl4 = tmp7(tmp2[19]).intl;
       formatToPlainStringResult = intl4.formatToPlainString(tmp(tmp2[8]).hoevP8, tmp18.progress);
     }
-    tmp38Result = undefined;
+    tmp40Result = undefined;
     obj9 = {
       onPress() {
         const current = ref1.current;
@@ -354,67 +365,69 @@ class ConjureSettingsSheet {
       }
     };
     if (isScoped) {
-      let tmp30Result6 = null;
+      let tmp32Result7 = null;
       const obj10 = { style: tmp4Result.footer, ref, onLayout, children: items9 };
-      const tmp38 = found;
-      const tmp39 = closure_6;
+      const tmp40 = closure_13;
+      const tmp41 = closure_6;
       if (null != tmp18.status) {
         let str3 = "text-muted";
-        const Text = tmp7(tmp2[23]).Text;
+        const Text = tmp7(tmp2[24]).Text;
         if (tmp18.statusIsError) {
           str3 = "text-feedback-critical";
         }
         ({ status: obj11.accessibilityLabel, status: obj11.children } = tmp18);
-        const obj12 = { variant: "body-xs/normal", color: str3, lineClamp: projectId(tmp2[21]).SETUP_STATUS_MAX_LINES, accessibilityLabel: null, accessibilityLiveRegion: "polite", children: null };
-        tmp30Result6 = tmp30(Text, obj12);
+        const obj12 = { variant: "body-xs/normal", color: str3, lineClamp: projectId(tmp2[22]).SETUP_STATUS_MAX_LINES, accessibilityLabel: null, accessibilityLiveRegion: "polite", children: null };
+        tmp32Result7 = tmp32(Text, obj12);
       }
-      items9 = [tmp30Result6, ];
-      const obj13 = { bottom: true, children: tmp30Result };
-      items9[1] = closure_12(projectId(tmp2[24]).SafeAreaPaddingView, obj13);
-      tmp38Result = tmp38(tmp39, obj10);
+      items9 = [tmp32Result7, ];
+      const obj13 = { bottom: true, children: tmp32Result };
+      items9[1] = memo(projectId(tmp2[25]).SafeAreaPaddingView, obj13);
+      tmp40Result = tmp40(tmp41, obj10);
     }
-    let tmp30Result7 = null;
+    tmp43 = closure_13;
+    let tmp32Result8 = null;
     obj14 = { style: tmp4Result.container, children: items10 };
-    tmp42 = closure_6;
+    tmp44 = closure_6;
     if (!isScoped) {
-      tmp30Result7 = null;
+      tmp32Result8 = null;
       if (memo.length > 1) {
-        tmp30Result7 = null;
+        tmp32Result8 = null;
         if (null != found) {
-          const obj15 = { tabs: memo, selected: found, onSelect: tmp24 };
-          tmp30Result7 = tmp30(SettingsTabStrip, obj15, memo.join(","));
+          let tmp46 = SettingsTabStrip;
+          const obj15 = { tabs: memo, selected: found, onSelect: tmp25[1] };
+          tmp32Result8 = tmp32(SettingsTabStrip, obj15, memo.join(","));
         }
       }
     }
-    items10 = [tmp30Result7, , , , , , , , ];
+    items10 = [tmp32Result8, , , , , , , , , ];
     if (isScoped) {
       fields = tmp18.fields;
     } else {
       fields = null;
     }
     items10[1] = fields;
-    let tmp41Result = null;
+    let tmp43Result = null;
     if (!isScoped) {
-      tmp41Result = null;
+      tmp43Result = null;
       if ("project" === found) {
         const obj16 = { spacing: tmp(tmp2[10]).space.PX_24, children: items11 };
-        const Stack = tmp7(tmp2[25]).Stack;
+        const Stack = tmp7(tmp2[26]).Stack;
         items11 = [tmpResultResult.fields, ];
         const obj17 = { projectId, canEdit: tmp13 };
-        items11[1] = closure_12(tmp(tmp2[26]), obj17, projectId);
-        tmp41Result = tmp41(Stack, obj16);
+        items11[1] = memo(tmp(tmp2[27]), obj17, projectId);
+        tmp43Result = tmp43(Stack, obj16);
       }
     }
-    items10[2] = tmp41Result;
-    let tmp30Result8 = null;
+    items10[2] = tmp43Result;
+    let tmp32Result9 = null;
     if (!isScoped) {
-      tmp30Result8 = null;
+      tmp32Result9 = null;
       if ("linked" === found) {
         const obj18 = { linkedApps: tmp19, onOpenSettings: openLinkedAppSettings };
-        tmp30Result8 = tmp30(tmp(tmp2[27]), obj18);
+        tmp32Result9 = tmp32(tmp(tmp2[28]), obj18);
       }
     }
-    items10[3] = tmp30Result8;
+    items10[3] = tmp32Result9;
     let experimentalFields = null;
     if (!isScoped) {
       experimentalFields = null;
@@ -431,45 +444,56 @@ class ConjureSettingsSheet {
       }
     }
     items10[5] = secretFields;
-    let tmp30Result9 = null;
+    let tmp32Result10 = null;
     if (!isScoped) {
-      tmp30Result9 = null;
+      tmp32Result10 = null;
+      if ("permissions" === found) {
+        tmp32Result10 = null;
+        if (null != tmp20) {
+          const obj19 = { permissions: tmp20 };
+          tmp32Result10 = tmp32(tmp(tmp2[29]), obj19);
+        }
+      }
+    }
+    items10[6] = tmp32Result10;
+    let tmp32Result11 = null;
+    if (!isScoped) {
+      tmp32Result11 = null;
       if ("model" === found) {
-        const obj19 = { projectId };
-        tmp30Result9 = tmp30(tmp7(tmp2[28]).ConjureModelSettingsContent, obj19);
+        const obj20 = { projectId };
+        tmp32Result11 = tmp32(tmp7(tmp2[30]).ConjureModelSettingsContent, obj20);
       }
     }
-    items10[6] = tmp30Result9;
-    let tmp52 = null;
+    items10[7] = tmp32Result11;
+    let tmp55 = null;
     if (!isScoped) {
-      tmp52 = null;
+      tmp55 = null;
       if (null == found) {
-        let tmp30Result10;
+        let tmp32Result12;
         if (stateFromStores2) {
-          const obj34 = { variant: "body-sm/normal", color: "text-muted", children: intl5.string(tmp(tmp2[8]).lJJayk) };
-          const Text2 = tmp7(tmp2[23]).Text;
-          intl5 = tmp7(tmp2[18]).intl;
-          tmp30Result10 = tmp30(Text2, obj34);
+          const obj36 = { variant: "body-sm/normal", color: "text-muted", children: intl5.string(tmp(tmp2[8]).lJJayk) };
+          const Text2 = tmp7(tmp2[24]).Text;
+          intl5 = tmp7(tmp2[19]).intl;
+          tmp32Result12 = tmp32(Text2, obj36);
         } else {
-          tmp30Result10 = tmp30(tmp7(tmp2[29]).ActivityIndicator, {});
+          tmp32Result12 = tmp32(tmp7(tmp2[31]).ActivityIndicator, {});
         }
-        tmp52 = tmp30Result10;
+        tmp55 = tmp32Result12;
       }
     }
-    items10[7] = tmp52;
-    let tmp54 = null;
+    items10[8] = tmp55;
+    let tmp57 = null;
     if (!isScoped) {
-      tmp54 = null;
+      tmp57 = null;
       if (hasItem) {
-        if ("linked" !== found) {
-          tmp54 = tmp30Result;
-        } else {
-          tmp54 = null;
+        if ("linked" === found) {
+          tmp57 = null;
         }
+        tmp57 = tmp32Result;
       }
     }
-    items10[8] = tmp54;
-    return closure_12(ActionSheet, obj7);
+    items10[9] = tmp57;
+    return memo(ActionSheet, obj7);
   }
 }
 function SettingsTabStrip(tabs) {
@@ -493,10 +517,10 @@ function SettingsTabStrip(tabs) {
   const memo = react.useMemo(() => tabs.map((id) => {
     let intl;
     obj = { id, label: intl.string(closure_1_15[id]), page: null };
-    intl = tabs(index[18]).intl;
+    intl = tabs(index[19]).intl;
     return obj;
   }), items);
-  const tmp5 = tabs(tmp[30]);
+  const tmp5 = tabs(tmp[32]);
   obj = {
     items: memo,
     pageWidth: num,
@@ -521,10 +545,10 @@ function SettingsTabStrip(tabs) {
   const tmp10 = View;
   if (tabs.length > 3) {
     const obj3 = { state: segmentedControlState };
-    tmp9Result = tmp9(tmp4(tmp[31]).Tabs, obj3);
+    tmp9Result = tmp9(tmp4(tmp[33]).Tabs, obj3);
   } else {
     const obj4 = { state: segmentedControlState };
-    tmp9Result = tmp9(tmp4(tmp[32]).SegmentedControl, obj4);
+    tmp9Result = tmp9(tmp4(tmp[34]).SegmentedControl, obj4);
   }
   return closure_12(tmp10, obj2);
 }
@@ -537,7 +561,7 @@ let ConjureProjectStore = ConjureProjectStore_mod;
 ConjureProjectStore = ConjureProjectStore_mod;
 ({ jsx: closure_12, jsxs: map1 } = Fragment);
 const ConjureSettingsSheet_str = "ConjureSettingsSheet";
-let obj = { project: _modDef4246.W0eQfN, app: _modDef4246.lFaJYF, secrets: _modDef4246.vDpCPU, model: _modDef4246.Rs3qc9, linked: _modDef4246.fBEHdq, experimental: _modDef4246["0Pe9uw"] };
+let obj = { project: _modDef4356.W0eQfN, app: _modDef4356.lFaJYF, secrets: _modDef4356.vDpCPU, permissions: _modDef4356.mfJiDj, model: _modDef4356.Rs3qc9, linked: _modDef4356.fBEHdq, experimental: _modDef4356["0Pe9uw"] };
 let closure_16 = createStyles.createStyles((paddingBottom) => {
   obj = { container: { gap: nativeDefault.space.PX_16, paddingBottom }, footer: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 } };
   ({ gap: nativeDefault.space.PX_16, paddingBottom });

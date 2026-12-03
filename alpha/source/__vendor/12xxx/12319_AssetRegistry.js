@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1118 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 24, scales: [2, 3], hash: "bfdee99a2657953916a7daf26b2934fa", name: "camera_upload", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/safety_hub/images", width: 258, height: 235, scales: [1], hash: "67aa3a4595e9ab08ffca5da7eba4c713", name: "check-with-stars", type: "png" });

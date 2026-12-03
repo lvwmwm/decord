@@ -1,8 +1,8 @@
-// Module ID: 6418
-// Function ID: 6419
+// Module ID: 6100
+// Function ID: 6101
 // Dependencies: [2]
 
-// Module 6418
+// Module 6100
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/card-cat.png.js");

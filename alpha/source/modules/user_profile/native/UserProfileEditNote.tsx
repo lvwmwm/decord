@@ -1,18 +1,18 @@
-// Module ID: 14969
-// Function ID: 14970
+// Module ID: 15540
+// Function ID: 15541
 // Name: UserProfileEditNote
-// Dependencies: [32, 19, 17, 1071, 21, 5044, 1502, 14965, 14970, 7192, 9803, 7752, 1112, 5635, 7441, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5154, 1504, 15537, 15541, 6787, 14537, 7819, 1112, 5672, 7357, 2]
 // Exports: default
 
-// Module 14969 (UserProfileEditNote)
+// Module 15540 (UserProfileEditNote)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import NavigatorHeader from "NavigatorHeader" /* 7192 */;
-import NoteActionCreatorsDefault from "NoteActionCreators" /* 14970 */;
+import NavigatorHeader from "NavigatorHeader" /* 6787 */;
+import NoteActionCreatorsDefault from "NoteActionCreators" /* 15541 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -89,7 +89,6 @@ export default function UserProfileEditNote(userId) {
             str = "";
           }
           const obj = {
-            location: "UserProfileEditNote",
             hasUnsavedChanges: str !== closure_6,
             onReset() {
               let str = closure_1_5;

@@ -1,15 +1,15 @@
-// Module ID: 11574
-// Function ID: 11575
+// Module ID: 11346
+// Function ID: 11347
 // Name: ActionSheetIconHeader
-// Dependencies: [19, 17, 21, 5044, 5635, 2]
+// Dependencies: [19, 17, 21, 5154, 5672, 2]
 // Exports: ActionSheetIconHeader
 
-// Module 11574 (ActionSheetIconHeader)
+// Module 11346 (ActionSheetIconHeader)
 import react_native from "react-native" /* 17 */;
-import Text_Text from "Text/Text" /* 5635 */;
+import Text_Text from "Text/Text" /* 5672 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let c3;

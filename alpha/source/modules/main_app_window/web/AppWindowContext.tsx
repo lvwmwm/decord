@@ -1,19 +1,19 @@
-// Module ID: 7030
-// Function ID: 7031
+// Module ID: 6584
+// Function ID: 6585
 // Name: AppWindowContext
-// Dependencies: [32, 19, 6958, 1071, 21, 1107, 6959, 2157, 7031, 2]
+// Dependencies: [32, 19, 6585, 1071, 21, 1107, 6586, 2159, 6587, 2]
 // Exports: AppWindowContextProvider, getAppWindowContextValue, getCurrentlyInteractingAppContext, getCurrentlyInteractingAppWindowContext, getFocusedOrLastFocusedAppWindowContext, getWindowDispatchForElement, getWindowDispatchForEvent, useAppContext, useRenderWindow, useWindowDispatch
 
-// Module 7030 (AppWindowContext)
+// Module 6584 (AppWindowContext)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import DOMUtils from "DOMUtils" /* 2157 */;
-import WindowInteractingUtils from "WindowInteractingUtils" /* 7031 */;
+import DOMUtils from "DOMUtils" /* 2159 */;
+import WindowInteractingUtils from "WindowInteractingUtils" /* 6587 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import WindowStore from "WindowStore" /* 6958 */;
-import WindowIdUtils_mod from "WindowIdUtils" /* 6959 */;
+import WindowStore from "WindowStore" /* 6585 */;
+import WindowIdUtils_mod from "WindowIdUtils" /* 6586 */;
 import size from "module_2" /* 2 */;
 
 let WindowIdUtils;

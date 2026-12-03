@@ -1,23 +1,23 @@
-// Module ID: 10679
-// Function ID: 10680
+// Module ID: 10751
+// Function ID: 10752
 // Name: MessageNotificationHeader
-// Dependencies: [19, 17, 5045, 4986, 1388, 21, 5044, 575, 5635, 5660, 1092, 7138, 7140, 7097, 504, 2]
+// Dependencies: [19, 17, 5155, 5096, 1388, 21, 5154, 575, 5672, 5768, 1092, 6699, 6701, 6658, 504, 2]
 // Exports: SimpleNotificationHeader, default
 
-// Module 10679 (MessageNotificationHeader)
+// Module 10751 (MessageNotificationHeader)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import useChannelName from "useChannelName" /* 5660 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7097 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import useChannelName from "useChannelName" /* 5768 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6658 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -49,11 +49,11 @@ function LocationText(channel) {
         if (null != parentChannel) {
           let ThreadIcon;
           if (parentChannel.type === ChannelTypes.ChannelTypes.GUILD_FORUM) {
-            ThreadIcon = tmp3(7138).ChatIcon;
+            ThreadIcon = tmp3(6699).ChatIcon;
           }
           simpleChannelIconComponent = ThreadIcon;
         }
-        ThreadIcon = tmp3(7140).ThreadIcon;
+        ThreadIcon = tmp3(6701).ThreadIcon;
       } else {
         const tmp3Result = utils_ChannelUtils;
         simpleChannelIconComponent = tmp3Result.getSimpleChannelIconComponent(tmp);
@@ -190,7 +190,7 @@ export default function MessageNotificationHeader(locationTextColor) {
   if (tmp17Result) {
     const obj5 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, style: items1, children: author.nick };
     items1 = [tmp.primaryText, tmp6];
-    tmp17Result = tmp17(tmp2(5635).Text, obj5);
+    tmp17Result = tmp17(tmp2(5672).Text, obj5);
   }
   items2 = [tmp17Result, ];
   let tmp17Result2 = null != tmp10;

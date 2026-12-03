@@ -1,18 +1,18 @@
-// Module ID: 13053
-// Function ID: 13054
+// Module ID: 12796
+// Function ID: 12797
 // Name: AppLauncherNavigator
-// Dependencies: [109, 19, 1501, 1071, 21, 9048, 5044, 575, 6380, 6381, 1503, 6114, 5231, 1628, 7356, 6014, 13054, 13096, 13128, 13170, 12154, 2]
+// Dependencies: [109, 19, 1503, 1071, 21, 10465, 5154, 575, 7569, 7596, 1505, 5669, 5739, 1630, 7271, 5535, 12797, 12841, 12874, 12916, 11961, 2]
 
-// Module 13053 (AppLauncherNavigator)
+// Module 12796 (AppLauncherNavigator)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1503 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 9048 */;
-import createStyles from "createStyles" /* 5044 */;
+import NativeStackView from "NativeStackView" /* 10465 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let c9;

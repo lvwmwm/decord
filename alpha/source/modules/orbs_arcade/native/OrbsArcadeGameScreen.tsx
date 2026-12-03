@@ -1,23 +1,23 @@
-// Module ID: 19278
-// Function ID: 19279
+// Module ID: 19828
+// Function ID: 19829
 // Name: OrbsArcadeGameScreen
-// Dependencies: [19, 17, 6937, 16643, 1071, 5670, 19279, 6938, 21, 5044, 575, 16644, 16654, 1630, 504, 1503, 18635, 7692, 16653, 5105, 10249, 18638, 15964, 19280, 19281, 2]
+// Dependencies: [19, 17, 5349, 16866, 1071, 5352, 19818, 5350, 21, 5154, 575, 16867, 16877, 1632, 504, 1505, 19172, 7748, 16876, 5215, 13407, 19175, 16167, 19829, 19830, 2]
 // Exports: default
 
-// Module 19278 (OrbsArcadeGameScreen)
+// Module 19828 (OrbsArcadeGameScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Link from "Link" /* 1503 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5670 */;
-import leaveFrame from "leaveFrame" /* 7692 */;
-import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19279 */;
+import Link from "Link" /* 1505 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5352 */;
+import leaveFrame from "leaveFrame" /* 7748 */;
+import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19818 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 6937 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 16643 */;
-import FramesConstants from "FramesConstants" /* 6938 */;
+import FramesStore from "FramesStore" /* 5349 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 16866 */;
+import FramesConstants from "FramesConstants" /* 5350 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let set;

@@ -1,15 +1,15 @@
-// Module ID: 19564
-// Function ID: 19565
+// Module ID: 20108
+// Function ID: 20109
 // Name: VoicePanelDockPIPWatchPromptStore
-// Dependencies: [6814, 502, 4947, 6817, 504, 572, 2]
+// Dependencies: [5732, 502, 5057, 5733, 504, 572, 2]
 
-// Module 19564 (VoicePanelDockPIPWatchPromptStore)
+// Module 20108 (VoicePanelDockPIPWatchPromptStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6817 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5733 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5732 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
 import size from "module_2" /* 2 */;
 
 function markWatched(ownerId) {

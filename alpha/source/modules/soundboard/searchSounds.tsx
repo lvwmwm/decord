@@ -1,21 +1,23 @@
-// Module ID: 14779
-// Function ID: 14780
+// Module ID: 14921
+// Function ID: 14922
 // Name: searchSounds
-// Dependencies: [6884, 1071, 551, 1257, 4990, 6989, 10406, 2]
+// Dependencies: [6026, 1071, 551, 1257, 6651, 5100, 6538, 14194, 2]
 // Exports: searchSounds, trackSearchResultViewed, trackSearchStart
 
-// Module 14779 (searchSounds)
+// Module 14921 (searchSounds)
 import debounceDefault from "debounce" /* 551 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 4990 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6989 */;
-import SoundboardUtils from "SoundboardUtils" /* 10406 */;
-import EmojiStore from "EmojiStore" /* 6884 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5100 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6538 */;
+import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6651 */;
+import EmojiStore from "EmojiStore" /* 6026 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
+let tmp8;
+const SoundboardUtils = tmp8(14194);
 function trackSearchStart(location_stack, channel_id) {
   const obj = AnalyticsUtilsDefault;
   const obj2 = { channel_id, search_type: hasOwnProperty.SOUNDBOARD, location_stack };
@@ -49,8 +51,9 @@ export function searchSounds(arg0, availableSounds, stateFromStores, channel, ar
     tmp(tmp2, id);
     soundId = soundId.soundId;
     const toLocaleLowerCaseResult = closure_0.toLocaleLowerCase();
-    const name = soundId.name;
-    const toLocaleLowerCaseResult1 = name.toLocaleLowerCase();
+    const obj = NitroPremiumSoundUtils;
+    const soundboardSoundName = obj.getSoundboardSoundName(soundId);
+    const toLocaleLowerCaseResult1 = soundboardSoundName.toLocaleLowerCase();
     let customEmojiById = null;
     const tmp7 = stateFromStores;
     if (null != soundId.emojiId) {
@@ -58,13 +61,13 @@ export function searchSounds(arg0, availableSounds, stateFromStores, channel, ar
     }
     let result = null;
     if (null != soundId.emojiName) {
-      const obj2 = UnicodeEmojisDefault;
-      result = obj2.convertSurrogateToName(soundId.emojiName, false);
+      const obj4 = UnicodeEmojisDefault;
+      result = obj4.convertSurrogateToName(soundId.emojiName, false);
     }
     let byName = null;
     if (null != result) {
-      const obj3 = UnicodeEmojisDefault;
-      byName = obj3.getByName(result);
+      const obj5 = UnicodeEmojisDefault;
+      byName = obj5.getByName(result);
     }
     if (null != customEmojiById) {
       const items = [customEmojiById.name];
@@ -102,20 +105,18 @@ export function searchSounds(arg0, availableSounds, stateFromStores, channel, ar
     if (names.some((item) => item.endsWith(toLocaleLowerCaseResult))) {
       sum4 = sum3 + 3;
     }
-    const name2 = soundId.name;
     let sum5 = sum4;
-    const tmp22 = fuzzysearchDefault;
-    if (tmp22(toLocaleLowerCaseResult, name2.toLocaleLowerCase())) {
+    if (fuzzysearchDefault(toLocaleLowerCaseResult, toLocaleLowerCaseResult1)) {
       sum5 = sum4 + 2;
     }
     let sum6 = sum5;
-    if (names.some((item) => stateFromStores(channel[5])(toLocaleLowerCaseResult, item))) {
+    if (names.some((item) => stateFromStores(channel[6])(toLocaleLowerCaseResult, item))) {
       sum6 = sum5 + 1;
     }
     let result1 = sum6 > 0;
     if (0 < sum6) {
-      const obj4 = SoundboardUtils;
-      result1 = obj4.canUseSoundboardSound(tmp7, soundId, tmp3);
+      const tmp8Result = SoundboardUtils;
+      result1 = tmp8Result.canUseSoundboardSound(tmp7, soundId, tmp3);
     }
     let sum7 = sum6;
     if (result1) {

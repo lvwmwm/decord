@@ -1,24 +1,24 @@
-// Module ID: 17642
-// Function ID: 17643
+// Module ID: 17866
+// Function ID: 17867
 // Name: SystemNotifPermissionLayout
-// Dependencies: [5, 32, 19, 13390, 17643, 1071, 7873, 13391, 21, 3208, 5044, 575, 13399, 17112, 504, 1380, 1257, 13392, 10283, 6116, 6146, 11507, 5635, 1112, 5642, 17646, 7880, 13393, 17647, 2]
+// Dependencies: [5, 32, 19, 13133, 17867, 1071, 6488, 13138, 21, 3288, 5154, 575, 13147, 17337, 504, 1380, 1257, 13139, 13137, 5671, 6761, 10662, 5672, 1112, 5686, 17870, 6502, 13140, 17871, 2]
 // Exports: default
 
-// Module 17642 (SystemNotifPermissionLayout)
+// Module 17866 (SystemNotifPermissionLayout)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import _modDef3208 from "module_3208" /* 3208 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13392 */;
+import _modDef3288 from "module_3288" /* 3288 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6488 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13139 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13390 */;
-import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 17643 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13133 */;
+import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 17867 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13391 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13138 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,7 +37,7 @@ let obj6;
 let size;
 let tmp;
 let unpackModuleId;
-const react_nativeDefault = tmp(10283);
+const react_nativeDefault = tmp(13137);
 function SystemNotifPermissionHeader() {
   let BellSlashIcon;
   let Button;
@@ -162,8 +162,8 @@ function SystemNotifPermissionHeader() {
 let closure_10 = NativePermissionConstants.NotificationAuthorizationStatus;
 ({ EventActionLocation: unpackModuleId, EventActionType: closure_12, NotificationNudgeAnalyticsAction: map1, NotificationNudgeSurface: closure_14 } = NotificationPermissionConstants);
 ({ jsx: closure_15, jsxs: closure_16 } = Fragment);
-let obj = { "111_realtime": _modDef3208.dF4FmA, "222_social": _modDef3208.tgF0IR, "333_server": _modDef3208.rwJXCw, "444_other": _modDef3208["8gfmjs"] };
-let obj2 = { "111_realtime": _modDef3208.CPpRtR, "222_social": _modDef3208.UbGSlJ, "333_server": _modDef3208.Jweb0a, "444_other": _modDef3208.XJ1gEw };
+let obj = { "111_realtime": _modDef3288.dF4FmA, "222_social": _modDef3288.tgF0IR, "333_server": _modDef3288.rwJXCw, "444_other": _modDef3288["8gfmjs"] };
+let obj2 = { "111_realtime": _modDef3288.CPpRtR, "222_social": _modDef3288.UbGSlJ, "333_server": _modDef3288.Jweb0a, "444_other": _modDef3288.XJ1gEw };
 const redux = react.createContext(undefined);
 let createStyles = createStyles_mod;
 let obj3 = { container: obj4, card: obj5, iconCircle: size, centeredText: { textAlign: "center" }, button: obj6 };
@@ -207,7 +207,7 @@ export default function SystemNotifPermissionLayout(node) {
             obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c2;
@@ -260,11 +260,11 @@ export default function SystemNotifPermissionLayout(node) {
                 } else {
                   c2 = 0;
                   c4 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               }
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp24) {
             if (0 === c2) {

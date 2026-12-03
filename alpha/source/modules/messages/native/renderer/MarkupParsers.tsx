@@ -1,24 +1,24 @@
-// Module ID: 14425
-// Function ID: 14426
+// Module ID: 8461
+// Function ID: 8462
 // Name: MarkupParsers
-// Dependencies: [1071, 1088, 1456, 7068, 7180, 14207, 14426, 8819, 14211, 1243, 2]
+// Dependencies: [1071, 1088, 1457, 6627, 6754, 8462, 8466, 8480, 8483, 1243, 2]
 // Exports: parseEmbedDescriptionMarkup, parseEmbedTitleMarkup, parseEmbedTitleMarkupWithoutLinks, parseMessageMarkup, parsePollMarkup
 
-// Module 14425 (MarkupParsers)
+// Module 8461 (MarkupParsers)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 7068 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 7180 */;
-import renderMessageMarkup from "renderMessageMarkup" /* 8819 */;
-import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 14207 */;
-import parseNativeMarkupDefault from "parseNativeMarkup" /* 14211 */;
-import LRUCache_mod from "LRUCache" /* 1456 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6627 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 6754 */;
+import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8462 */;
+import renderMessageMarkup from "renderMessageMarkup" /* 8480 */;
+import parseNativeMarkupDefault from "parseNativeMarkup" /* 8483 */;
+import LRUCache_mod from "LRUCache" /* 1457 */;
 import size from "module_2" /* 2 */;
 
 let LRUCache;
 let tmp;
-const ChangeLogStandardTemplate = tmp(14426);
+const ChangeLogStandardTemplate = tmp(8466);
 const MessageTypes = Constants.MessageTypes;
 let obj = { max: Infinity, maxAge: 15 * DurationsDefault.Millis.MINUTE, updateAgeOnGet: true };
 const tmp2 = new LRUCache(obj);

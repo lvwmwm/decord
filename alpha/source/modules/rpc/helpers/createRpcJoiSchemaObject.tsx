@@ -1,10 +1,10 @@
-// Module ID: 10220
-// Function ID: 10221
+// Module ID: 14071
+// Function ID: 14072
 // Name: createRpcJoiSchemaObject
 // Dependencies: [2]
 // Exports: default
 
-// Module 10220 (createRpcJoiSchemaObject)
+// Module 14071 (createRpcJoiSchemaObject)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rpc/helpers/createRpcJoiSchemaObject.tsx");

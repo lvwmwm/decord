@@ -1,21 +1,21 @@
-// Module ID: 16037
-// Function ID: 16038
+// Module ID: 16239
+// Function ID: 16240
 // Name: UserProfileMobileEditingRefreshExperiment
-// Dependencies: [1452, 2]
-// Exports: useIsUserProfileEditingRefreshEnabled
+// Dependencies: [1453, 2]
+// Exports: useUserProfileEditingRefreshConfig
 
-// Module 16037 (UserProfileMobileEditingRefreshExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 16239 (UserProfileMobileEditingRefreshExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
-let obj = { name: "2026-11-user-profile-mobile-editing-refresh", kind: "user", defaultConfig: { enabled: false }, variations: obj2 };
-obj2 = { 1: null };
-obj2[1] = { enabled: true };
+let obj = { name: "2026-11-user-profile-mobile-editing-refresh", kind: "user", defaultConfig: { enabled: false, defaultSection: "content" }, variations: obj2 };
+obj2 = { 1: null, 2: { enabled: true, defaultSection: "content" } };
+obj2[2] = { enabled: true, defaultSection: "styles" };
 let closure_0 = ApexExperiment.createApexExperiment(obj);
 const result = size.fileFinishedImporting("modules/user_profile/experiments/UserProfileMobileEditingRefreshExperiment.tsx");
 
-export function useIsUserProfileEditingRefreshEnabled(ProfileCustomizationSettingScreenExperimentWrapper) {
+export function useUserProfileEditingRefreshConfig(ProfileCustomizationSettingScreenExperimentWrapper) {
   const obj = { location: ProfileCustomizationSettingScreenExperimentWrapper };
-  return closure_0.useConfig(obj).enabled;
+  return closure_0.useConfig(obj);
 }

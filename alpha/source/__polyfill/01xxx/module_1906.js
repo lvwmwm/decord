@@ -1,17 +1,13 @@
 // Module ID: 1906
 // Function ID: 1907
 // Dependencies: [1907]
-// Exports: useDerivedValue
+// Exports: useComposedEventHandler
 
 // Module 1906
-import useDerivedValueCommon from "useDerivedValueCommon" /* 1907 */;
+import useComposedEventHandlerCommon from "useComposedEventHandlerCommon" /* 1907 */;
 
 
-export function useDerivedValue(pnpm_indexTsx1, items2) {
-  let __closure = pnpm_indexTsx1.__closure;
-  if (__closure == null) {
-    __closure = [];
-  }
-  const obj = useDerivedValueCommon;
-  return obj.useDerivedValueBase(pnpm_indexTsx1, undefined, __closure);
+export function useComposedEventHandler(tmp8Result4) {
+  const obj = useComposedEventHandlerCommon;
+  return obj.useComposedEventHandlerBase(tmp8Result4, undefined);
 }

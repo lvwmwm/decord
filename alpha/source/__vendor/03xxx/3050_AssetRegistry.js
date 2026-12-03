@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1118 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9hY3Rpdml0eV9wcml2YWN5", scales: [1], hash: "074db2b33d510bf0d5cc01ab80f399f7", name: "cs.messages.074db2b33d510bf0d5cc01ab80f399f7.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3dlYg==", scales: [1], hash: "3b53560948ae190101923675d124eb5a", name: "ko.messages.3b53560948ae190101923675d124eb5a.compiled.messages", type: "jsona" });

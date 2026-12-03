@@ -1,12 +1,12 @@
-// Module ID: 12976
-// Function ID: 12977
+// Module ID: 12716
+// Function ID: 12717
 // Name: openCustomTypingIndicatorAnnounceActionSheet
-// Dependencies: [5258, 12977, 2121, 2]
+// Dependencies: [5581, 12717, 2123, 2]
 // Exports: openCustomTypingIndicatorAnnounceActionSheet
 
-// Module 12976 (openCustomTypingIndicatorAnnounceActionSheet)
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
+// Module 12716 (openCustomTypingIndicatorAnnounceActionSheet)
+import asyncRequire from "asyncRequire" /* 2123 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
 import size from "module_2" /* 2 */;
 
 const CustomTypingIndicatorAnnounceActionSheet = "CustomTypingIndicatorAnnounceActionSheet";
@@ -21,5 +21,5 @@ export function openCustomTypingIndicatorAnnounceActionSheet(analyticsLocations)
       return obj.hideActionSheet(CustomTypingIndicatorAnnounceActionSheet);
     }
   };
-  obj.openLazy(asyncRequire(12977, dependencyMap.paths), CustomTypingIndicatorAnnounceActionSheet, obj2);
+  obj.openLazy(asyncRequire(12717, dependencyMap.paths), CustomTypingIndicatorAnnounceActionSheet, obj2);
 }

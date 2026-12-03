@@ -1,13 +1,13 @@
-// Module ID: 8215
-// Function ID: 8216
+// Module ID: 8240
+// Function ID: 8241
 // Name: FamilyCenterConstants
-// Dependencies: [1088, 1080, 1112, 2848, 2]
+// Dependencies: [1088, 1080, 1112, 2903, 2]
 // Exports: ACCEPTED_LINK_REQUEST_TIMESTAMP_FORMATTER, FAMILY_CENTER_REQUEST_QR_CODE_URL, PENDING_LINK_REQUEST_TIMESTAMP_FORMATTER
 
-// Module 8215 (FamilyCenterConstants)
+// Module 8240 (FamilyCenterConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl3 from "intl" /* 1112 */;
-import _modDef2848 from "module_2848" /* 2848 */;
+import _modDef2903 from "module_2903" /* 2903 */;
 import PathUtils from "utils/PathUtils" /* 1080 */;
 import size from "module_2" /* 2 */;
 
@@ -21,13 +21,13 @@ const items = [
     priority: 100,
     tooltipHeader() {
       const intl = intl3.intl;
-      return intl.string(_modDef2848.kvTgWP);
+      return intl.string(_modDef2903.kvTgWP);
     },
     tooltipDescription(arg0) {
       let stringResult;
       const intl = intl3.intl;
       const string = intl.string;
-      const tmp = _modDef2848;
+      const tmp = _modDef2903;
       const tmp2 = arg0;
       if (tmp2) {
         stringResult = string(tmp.w4wmnb);
@@ -39,13 +39,13 @@ const items = [
     sectionHeader(count) {
       const intl = intl3.intl;
       const obj = { count };
-      return intl.formatToPlainString(_modDef2848["4T3zWT"], obj);
+      return intl.formatToPlainString(_modDef2903["4T3zWT"], obj);
     },
     sectionDescription(arg0) {
       let stringResult;
       const intl = intl3.intl;
       const string = intl.string;
-      const tmp = _modDef2848;
+      const tmp = _modDef2903;
       const tmp2 = arg0;
       if (tmp2) {
         stringResult = string(tmp.w4wmnb);
@@ -57,7 +57,7 @@ const items = [
     timestampFormatter() {
       let intl;
       let intl2;
-      const obj = { today: intl.string(_modDef2848.fLBUx7), yesterday: intl2.string(_modDef2848.cHHgxI), days: _modDef2848.qvKjp8 };
+      const obj = { today: intl.string(_modDef2903.fLBUx7), yesterday: intl2.string(_modDef2903.cHHgxI), days: _modDef2903.qvKjp8 };
       intl = intl3.intl;
       intl2 = intl3.intl;
       return obj;
@@ -71,13 +71,13 @@ const items2 = [
     priority: 200,
     tooltipHeader() {
       const intl = intl3.intl;
-      return intl.string(_modDef2848.D7Sngz);
+      return intl.string(_modDef2903.D7Sngz);
     },
     tooltipDescription(arg0) {
       let stringResult;
       const intl = intl3.intl;
       const string = intl.string;
-      const tmp = _modDef2848;
+      const tmp = _modDef2903;
       const tmp2 = arg0;
       if (tmp2) {
         stringResult = string(tmp.aiAhnQ);
@@ -89,13 +89,13 @@ const items2 = [
     sectionHeader(count) {
       const intl = intl3.intl;
       const obj = { count };
-      return intl.formatToPlainString(_modDef2848["0GE4Ni"], obj);
+      return intl.formatToPlainString(_modDef2903["0GE4Ni"], obj);
     },
     sectionDescription(arg0) {
       let stringResult;
       const intl = intl3.intl;
       const string = intl.string;
-      const tmp = _modDef2848;
+      const tmp = _modDef2903;
       const tmp2 = arg0;
       if (tmp2) {
         stringResult = string(tmp.aiAhnQ);
@@ -107,7 +107,7 @@ const items2 = [
     timestampFormatter() {
       let intl;
       let intl2;
-      const obj = { today: intl.string(_modDef2848.IHd5cZ), yesterday: intl2.string(_modDef2848.wOsfxv), days: _modDef2848.oCk8c4 };
+      const obj = { today: intl.string(_modDef2903.IHd5cZ), yesterday: intl2.string(_modDef2903.wOsfxv), days: _modDef2903.oCk8c4 };
       intl = intl3.intl;
       intl2 = intl3.intl;
       return obj;
@@ -121,13 +121,13 @@ const items3 = [
     priority: 300,
     tooltipHeader() {
       const intl = intl3.intl;
-      return intl.string(_modDef2848.kIcKAj);
+      return intl.string(_modDef2903.kIcKAj);
     },
     tooltipDescription(arg0) {
       let stringResult;
       const intl = intl3.intl;
       const string = intl.string;
-      const tmp = _modDef2848;
+      const tmp = _modDef2903;
       const tmp2 = arg0;
       if (tmp2) {
         stringResult = string(tmp.BkVb1X);
@@ -139,13 +139,13 @@ const items3 = [
     sectionHeader(count) {
       const intl = intl3.intl;
       const obj = { count };
-      return intl.formatToPlainString(_modDef2848["TEvo+H"], obj);
+      return intl.formatToPlainString(_modDef2903["TEvo+H"], obj);
     },
     sectionDescription(arg0) {
       let stringResult;
       const intl = intl3.intl;
       const string = intl.string;
-      const tmp = _modDef2848;
+      const tmp = _modDef2903;
       const tmp2 = arg0;
       if (tmp2) {
         stringResult = string(tmp.BkVb1X);
@@ -157,7 +157,7 @@ const items3 = [
     timestampFormatter() {
       let intl;
       let intl2;
-      const obj = { today: intl.string(_modDef2848.JUHIYZ), yesterday: intl2.string(_modDef2848.GiswUW), days: _modDef2848["fwQgE/"] };
+      const obj = { today: intl.string(_modDef2903.JUHIYZ), yesterday: intl2.string(_modDef2903.GiswUW), days: _modDef2903["fwQgE/"] };
       intl = intl3.intl;
       intl2 = intl3.intl;
       return obj;
@@ -171,13 +171,13 @@ const items4 = [
     priority: 400,
     tooltipHeader() {
       const intl = intl3.intl;
-      return intl.string(_modDef2848.uav9Bh);
+      return intl.string(_modDef2903.uav9Bh);
     },
     tooltipDescription(arg0) {
       let stringResult;
       const intl = intl3.intl;
       const string = intl.string;
-      const tmp = _modDef2848;
+      const tmp = _modDef2903;
       const tmp2 = arg0;
       if (tmp2) {
         stringResult = string(tmp.LVNgTD);
@@ -189,13 +189,13 @@ const items4 = [
     sectionHeader(count) {
       const intl = intl3.intl;
       const obj = { count };
-      return intl.formatToPlainString(_modDef2848["7feG7T"], obj);
+      return intl.formatToPlainString(_modDef2903["7feG7T"], obj);
     },
     sectionDescription(arg0) {
       let stringResult;
       const intl = intl3.intl;
       const string = intl.string;
-      const tmp = _modDef2848;
+      const tmp = _modDef2903;
       const tmp2 = arg0;
       if (tmp2) {
         stringResult = string(tmp.LVNgTD);
@@ -213,13 +213,13 @@ const items5 = [
     priority: 500,
     tooltipHeader() {
       const intl = intl3.intl;
-      return intl.string(_modDef2848.CcrbCw);
+      return intl.string(_modDef2903.CcrbCw);
     },
     tooltipDescription(arg0) {
       let stringResult;
       const intl = intl3.intl;
       const string = intl.string;
-      const tmp = _modDef2848;
+      const tmp = _modDef2903;
       const tmp2 = arg0;
       if (tmp2) {
         stringResult = string(tmp.BLgIrk);
@@ -231,13 +231,13 @@ const items5 = [
     sectionHeader(count) {
       const intl = intl3.intl;
       const obj = { count };
-      return intl.formatToPlainString(_modDef2848.rcPInc, obj);
+      return intl.formatToPlainString(_modDef2903.rcPInc, obj);
     },
     sectionDescription(arg0) {
       let stringResult;
       const intl = intl3.intl;
       const string = intl.string;
-      const tmp = _modDef2848;
+      const tmp = _modDef2903;
       const tmp2 = arg0;
       if (tmp2) {
         stringResult = string(tmp.BLgIrk);
@@ -255,20 +255,20 @@ const items6 = [
     priority: 175,
     tooltipHeader() {
       const intl = intl3.intl;
-      return intl.string(_modDef2848.eo4Fxh);
+      return intl.string(_modDef2903.eo4Fxh);
     },
     tooltipDescription() {
       const intl = intl3.intl;
-      return intl.string(_modDef2848["O/AElu"]);
+      return intl.string(_modDef2903["O/AElu"]);
     },
     sectionHeader(count) {
       const intl = intl3.intl;
       const obj = { count };
-      return intl.formatToPlainString(_modDef2848.eGFWUd, obj);
+      return intl.formatToPlainString(_modDef2903.eGFWUd, obj);
     },
     sectionDescription() {
       const intl = intl3.intl;
-      return intl.string(_modDef2848["O/AElu"]);
+      return intl.string(_modDef2903["O/AElu"]);
     }
   }
 ];
@@ -279,13 +279,13 @@ const items7 = [
     priority: 150,
     tooltipHeader() {
       const intl = intl3.intl;
-      return intl.string(_modDef2848.NMYKsh);
+      return intl.string(_modDef2903.NMYKsh);
     },
     tooltipDescription(arg0) {
       let stringResult;
       const intl = intl3.intl;
       const string = intl.string;
-      const tmp = _modDef2848;
+      const tmp = _modDef2903;
       const tmp2 = arg0;
       if (tmp2) {
         stringResult = string(tmp.cqIdqZ);
@@ -297,13 +297,13 @@ const items7 = [
     sectionHeader(amount) {
       const intl = intl3.intl;
       const obj = { amount };
-      return intl.formatToPlainString(_modDef2848.FPViWL, obj);
+      return intl.formatToPlainString(_modDef2903.FPViWL, obj);
     },
     sectionDescription(arg0) {
       let stringResult;
       const intl = intl3.intl;
       const string = intl.string;
-      const tmp = _modDef2848;
+      const tmp = _modDef2903;
       const tmp2 = arg0;
       if (tmp2) {
         stringResult = string(tmp.cqIdqZ);
@@ -321,20 +321,20 @@ const items8 = [
     priority: 600,
     tooltipHeader() {
       const intl = intl3.intl;
-      return intl.string(_modDef2848.ULUspo);
+      return intl.string(_modDef2903.ULUspo);
     },
     tooltipDescription() {
       const intl = intl3.intl;
-      return intl.string(_modDef2848.nH8vlc);
+      return intl.string(_modDef2903.nH8vlc);
     },
     sectionHeader(amount) {
       const intl = intl3.intl;
       const obj = { amount };
-      return intl.formatToPlainString(_modDef2848["0R6I/b"], obj);
+      return intl.formatToPlainString(_modDef2903["0R6I/b"], obj);
     },
     sectionDescription() {
       const intl = intl3.intl;
-      return intl.string(_modDef2848.nH8vlc);
+      return intl.string(_modDef2903.nH8vlc);
     }
   }
 ];
@@ -348,18 +348,18 @@ const map = new Map(items1);
 const obj6 = {
   header() {
     const intl = intl3.intl;
-    return intl.string(_modDef2848.nGX8Co);
+    return intl.string(_modDef2903.nGX8Co);
   },
   description() {
     const intl = intl3.intl;
-    return intl.string(_modDef2848.Uss2dn);
+    return intl.string(_modDef2903.Uss2dn);
   },
   icon: obj2.X
 };
 const obj7 = {
   header() {
     const intl = intl3.intl;
-    return intl.string(_modDef2848.tu0MRv);
+    return intl.string(_modDef2903.tu0MRv);
   },
   description(email) {
     let formatToPlainStringResult;
@@ -367,10 +367,10 @@ const obj7 = {
     if (null != email) {
       const intl2 = intl3.intl;
       const obj = { email };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef2848.xNEkdx, obj);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef2903.xNEkdx, obj);
     } else {
       const intl = intl3.intl;
-      formatToPlainStringResult = intl.string(_modDef2848.Xyjnwn);
+      formatToPlainStringResult = intl.string(_modDef2903.Xyjnwn);
     }
     return formatToPlainStringResult;
   },
@@ -382,7 +382,7 @@ const obj8 = {
     isAdult = isAdult.isAdult;
     const intl = intl3.intl;
     const string = intl.string;
-    const tmp = _modDef2848;
+    const tmp = _modDef2903;
     if (isAdult) {
       stringResult = string(tmp.bS5x94);
     } else {
@@ -395,7 +395,7 @@ const obj8 = {
     isAdult = isAdult.isAdult;
     const intl = intl3.intl;
     const format = intl.format;
-    const tmp = _modDef2848;
+    const tmp = _modDef2903;
     if (isAdult) {
       formatResult = format(tmp.GKzqWi, { link: "https://support.discord.com/hc/articles/14155043715735" });
     } else {
@@ -408,11 +408,11 @@ const obj8 = {
 const obj9 = {
   header() {
     const intl = intl3.intl;
-    return intl.string(_modDef2848.W9JLJh);
+    return intl.string(_modDef2903.W9JLJh);
   },
   description() {
     const intl = intl3.intl;
-    return intl.format(_modDef2848.On5iRI, { link: "https://support.discord.com/hc/requests/new?ticket_form_id=360000029731" });
+    return intl.format(_modDef2903.On5iRI, { link: "https://support.discord.com/hc/requests/new?ticket_form_id=360000029731" });
   },
   icon: obj2.X
 };
@@ -451,7 +451,7 @@ export const CONNECT_GUARDIAN_BOTTOM_SHEET_KEY = "ConnectGuardianBottomSheet";
 export const PENDING_LINK_REQUEST_TIMESTAMP_FORMATTER = () => {
   let intl;
   let intl2;
-  const time = { seconds: intl.string(_modDef2848.CJdoee), minutes: _modDef2848.InzMn3, hours: _modDef2848.ErkYCI, yesterday: intl2.string(_modDef2848.GvfssA), days: _modDef2848.pWig18, date: _modDef2848.MP3khg };
+  const time = { seconds: intl.string(_modDef2903.CJdoee), minutes: _modDef2903.InzMn3, hours: _modDef2903.ErkYCI, yesterday: intl2.string(_modDef2903.GvfssA), days: _modDef2903.pWig18, date: _modDef2903.MP3khg };
   intl = intl3.intl;
   intl2 = intl3.intl;
   return time;
@@ -459,7 +459,7 @@ export const PENDING_LINK_REQUEST_TIMESTAMP_FORMATTER = () => {
 export const ACCEPTED_LINK_REQUEST_TIMESTAMP_FORMATTER = () => {
   let intl;
   let intl2;
-  const time = { seconds: intl.string(_modDef2848.Bqsamd), minutes: _modDef2848.kX3wJg, hours: _modDef2848.J18GbG, yesterday: intl2.string(_modDef2848.Ln9zMn), days: _modDef2848.WRtySz, date: _modDef2848.Y3ZYtM };
+  const time = { seconds: intl.string(_modDef2903.Bqsamd), minutes: _modDef2903.kX3wJg, hours: _modDef2903.J18GbG, yesterday: intl2.string(_modDef2903.Ln9zMn), days: _modDef2903.WRtySz, date: _modDef2903.Y3ZYtM };
   intl = intl3.intl;
   intl2 = intl3.intl;
   return time;

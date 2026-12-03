@@ -1,9 +1,9 @@
-// Module ID: 4895
-// Function ID: 4896
+// Module ID: 5005
+// Function ID: 5006
 // Name: GuildMembershipStore
 // Dependencies: [504, 572, 2]
 
-// Module 4895 (GuildMembershipStore)
+// Module 5005 (GuildMembershipStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Dispatcher2 from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -53,10 +53,10 @@ class GuildMembershipStore extends Store {
     new Set(items);
   }
   handleCacheLoaded(guilds) {
-    const f87419 = (id) => id.id;
+    const f89225 = (id) => id.id;
     guilds = guilds.guilds;
-    this.guildIds = new Set(guilds.map(f87419));
-    new Set(guilds.map(f87419));
+    this.guildIds = new Set(guilds.map(f89225));
+    new Set(guilds.map(f89225));
   }
   handleCacheLoadedLazy(guilds) {
     guilds = guilds.guilds;

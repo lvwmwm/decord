@@ -1,19 +1,19 @@
-// Module ID: 10762
-// Function ID: 10763
+// Module ID: 10661
+// Function ID: 10662
 // Name: markUnread
-// Dependencies: [5, 4978, 4893, 6392, 6933, 1388, 1071, 3, 11, 8115, 1286, 2]
+// Dependencies: [5, 5088, 5003, 6076, 5347, 1388, 1071, 3, 11, 8173, 1286, 2]
 // Exports: default
 
-// Module 10762 (markUnread)
+// Module 10661 (markUnread)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
-import ReadStateStore from "ReadStateStore" /* 6933 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8115 */;
+import ReadStateStore from "ReadStateStore" /* 5347 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8173 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 4978 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import MessageStore from "MessageStore" /* 6392 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5088 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import MessageStore from "MessageStore" /* 6076 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
@@ -37,7 +37,7 @@ let obj = function _markUnread() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -104,7 +104,7 @@ let obj = function _markUnread() {
                 post(request);
               }
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else if (1 === mention_count) {
             if (arg0 === 1) {

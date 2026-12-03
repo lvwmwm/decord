@@ -1,9 +1,9 @@
-// Module ID: 5681
-// Function ID: 5682
+// Module ID: 6748
+// Function ID: 6749
 // Name: ContentRatingIGDBTheme
 // Dependencies: [2]
 
-// Module 5681 (ContentRatingIGDBTheme)
+// Module 6748 (ContentRatingIGDBTheme)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]), ADULT_THEMES: new Set([21]) };

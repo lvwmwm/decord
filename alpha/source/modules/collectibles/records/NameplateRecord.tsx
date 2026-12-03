@@ -1,12 +1,12 @@
-// Module ID: 2112
-// Function ID: 2113
+// Module ID: 2114
+// Function ID: 2115
 // Name: NameplateRecord
-// Dependencies: [2113, 2114, 2]
+// Dependencies: [2115, 2116, 2]
 // Exports: isNameplateRecord
 
-// Module 2112 (NameplateRecord)
-import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
-import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2113 */;
+// Module 2114 (NameplateRecord)
+import CollectiblesItemType from "CollectiblesItemType" /* 2116 */;
+import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2115 */;
 import size from "module_2" /* 2 */;
 
 class NameplateRecord extends BaseCollectiblesItemRecord {

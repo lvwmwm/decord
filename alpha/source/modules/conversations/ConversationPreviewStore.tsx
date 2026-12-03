@@ -1,20 +1,20 @@
-// Module ID: 8307
-// Function ID: 8308
+// Module ID: 8335
+// Function ID: 8336
 // Name: ConversationPreviewStore
-// Dependencies: [32, 502, 4893, 4986, 1388, 5668, 1456, 8306, 8305, 6394, 504, 572, 2]
+// Dependencies: [32, 502, 5003, 5096, 1388, 5717, 1457, 8334, 8333, 6078, 504, 572, 2]
 
-// Module 8307 (ConversationPreviewStore)
+// Module 8335 (ConversationPreviewStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LRUCacheDefault from "LRUCache" /* 1456 */;
-import ConversationConstants from "ConversationConstants" /* 5668 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6394 */;
-import ConversationMessageCacheUtils from "ConversationMessageCacheUtils" /* 8305 */;
-import ConversationsUtils from "ConversationsUtils" /* 8306 */;
+import LRUCacheDefault from "LRUCache" /* 1457 */;
+import ConversationConstants from "ConversationConstants" /* 5717 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6078 */;
+import ConversationMessageCacheUtils from "ConversationMessageCacheUtils" /* 8333 */;
+import ConversationsUtils from "ConversationsUtils" /* 8334 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
@@ -51,7 +51,7 @@ function handleReaction(messageId) {
         if (flag2) {
           const messageByMessageId2 = peekResult.messageByMessageId;
           const result = messageByMessageId2.set(messageId, applyReactionResult);
-          const tmp5Result = tmp5(8305);
+          const tmp5Result = tmp5(8333);
           const result1 = tmp5Result.replaceHydratedMessage(peekResult, messageId, applyReactionResult);
           flag2 = true;
         }
@@ -355,7 +355,7 @@ let obj2 = {
             if (flag2) {
               const messageByMessageId2 = peekResult.messageByMessageId;
               const result = messageByMessageId2.set(id, updateMessageRecordResult);
-              const tmp7Result = tmp7(8305);
+              const tmp7Result = tmp7(8333);
               const result1 = tmp7Result.replaceHydratedMessage(peekResult, id, updateMessageRecordResult);
               flag2 = true;
             }

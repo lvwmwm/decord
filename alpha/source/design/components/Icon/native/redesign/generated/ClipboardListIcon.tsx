@@ -1,14 +1,14 @@
-// Module ID: 7003
-// Function ID: 7004
+// Module ID: 6558
+// Function ID: 6559
 // Name: ClipboardListIcon
-// Dependencies: [19, 21, 575, 5730, 7004, 2]
+// Dependencies: [19, 21, 575, 5865, 6559, 2]
 // Exports: ClipboardListIcon
 
-// Module 7003 (ClipboardListIcon)
+// Module 6558 (ClipboardListIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 7004 */;
+import BaseIconImage2 from "BaseIconImage" /* 5865 */;
+import AssetRegistry from "AssetRegistry" /* 6559 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

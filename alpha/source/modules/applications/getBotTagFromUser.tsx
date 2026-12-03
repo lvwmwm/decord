@@ -1,10 +1,10 @@
-// Module ID: 11388
-// Function ID: 11389
+// Module ID: 10429
+// Function ID: 10430
 // Name: getBotTagFromUser
 // Dependencies: [1365, 2]
 // Exports: getBotTagTypeFromUser
 
-// Module 11388 (getBotTagFromUser)
+// Module 10429 (getBotTagFromUser)
 import ApplicationConstants from "ApplicationConstants" /* 1365 */;
 import size from "module_2" /* 2 */;
 

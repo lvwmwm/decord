@@ -1,30 +1,30 @@
-// Module ID: 18024
-// Function ID: 18025
+// Module ID: 18246
+// Function ID: 18247
 // Name: useWaterwheelsActions
-// Dependencies: [5, 19, 2142, 502, 4915, 13390, 1071, 7873, 5726, 8933, 8936, 1112, 2656, 7813, 18025, 572, 8747, 8721, 8750, 8755, 7748, 6996, 7881, 13398, 5080, 6992, 7126, 8926, 1286, 18026, 6997, 2]
+// Dependencies: [5, 19, 2144, 502, 5025, 13133, 1071, 6488, 5861, 8895, 8898, 1112, 2711, 7880, 18247, 572, 9292, 9267, 9295, 9300, 7815, 6545, 6503, 13146, 5190, 6541, 6687, 8888, 1286, 18248, 6546, 2]
 // Exports: useWaterwheelsActions
 
-// Module 18024 (useWaterwheelsActions)
+// Module 18246 (useWaterwheelsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5080 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
-import react_nativeDefault from "react-native" /* 7881 */;
-import GameActionCreators from "GameActionCreators" /* 8721 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8933 */;
-import NotificationUtilsDefault from "NotificationUtils" /* 13398 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18025 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5190 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6488 */;
+import react_nativeDefault from "react-native" /* 6503 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6541 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8895 */;
+import GameActionCreators from "GameActionCreators" /* 9267 */;
+import NotificationUtilsDefault from "NotificationUtils" /* 13146 */;
+import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18247 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GameStore from "GameStore" /* 2142 */;
+import GameStore from "GameStore" /* 2144 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13390 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13133 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
-let application_status, assert, body2, c0, c1, c5, c6, cause, closure_11, closure_4, closure_6, closure_8, game, gamesWithSupplementalData, shouldOpenGameProfile, type, value2;
+let application_status, assert, body2, c0, c1, c5, c6, cause, closure_4, closure_6, closure_7, closure_8, game, gamesWithSupplementalData, shouldOpenGameProfile, type, value2;
 
 let AbortCodes;
 let PlatformTypes;
@@ -38,25 +38,24 @@ function openWaterwheelsGame() {
   return obj(...arguments);
 }
 let obj = function _openWaterwheelsGame() {
-  obj = _asyncToGenerator(async (gameId, arg1) => {
-    let closure_5;
+  obj = _asyncToGenerator(async (gameId, arg1, presentation) => {
     let closure_1 = arg1;
-    let c12 = 0;
     let c13 = 0;
-    let c10 = 0;
-    return (async (arg0, value) => {
+    let c14 = 0;
+    let c11 = 0;
+    return (async (arg0, value, arg2) => {
       let obj6;
       function isOpenable() {
         game = game.getGame(closure_1_0);
         let tmp2 = null != game;
         if (tmp2) {
-          obj = closure_0(value[16]);
+          obj = closure_0(presentation[16]);
           tmp2 = !obj.isGameDisabled(game);
         }
         return tmp2;
       }
-      if (c13 === 2) {
-        c13 = 3;
+      if (c14 === 2) {
+        c14 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
       } else if (tmp3 === 3) {
         if (arg0 === 1) {
@@ -64,37 +63,37 @@ let obj = function _openWaterwheelsGame() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
-          c13 = 2;
-          switch (c12) {
+          c14 = 2;
+          switch (c13) {
             case 0:
             {
               if (arg0 === 1) {
-                c13 = 3;
+                c14 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c13 = 3;
+                c14 = 3;
                 return { value, done: true };
               } else {
-                closure_6 = tmp;
+                closure_7 = tmp;
                 value = undefined;
                 shouldOpenGameProfile = undefined;
                 const obj24 = WaterwheelsDiscoverJoinAttribution;
                 assert = obj24.captureDiscoverJoinAttribution(AuthenticationStore, () => {
 
                 }, DispatcherDefault);
-                c10 = 3;
+                c11 = 3;
                 gamesWithSupplementalData = game;
-                const tmp230 = gameId;
+                const tmp231 = gameId;
                 if (null == game.getGame(gameId)) {
-                  const items = [tmp230];
+                  const items = [tmp231];
                   const obj19 = GameActionCreators;
                   gamesWithSupplementalData = obj19.fetchGamesWithSupplementalData(items);
-                  c12 = 4;
-                  c13 = 1;
+                  c13 = 4;
+                  c14 = 1;
                   return { value: gamesWithSupplementalData, done: false };
                 } else {
                   gamesWithSupplementalData = assert.isValid();
@@ -102,10 +101,10 @@ let obj = function _openWaterwheelsGame() {
                     shouldOpenGameProfile = isOpenable();
                     gamesWithSupplementalData = shouldOpenGameProfile;
                     if (gamesWithSupplementalData) {
-                      const obj5 = { gameId, gameProfileModalChecks: obj6, source: closure_134_0(closure_134_2[19]).GameProfileSources.GameSheet };
+                      const obj5 = { gameId, gameProfileModalChecks: obj6, source: closure_135_0(closure_135_2[19]).GameProfileSources.GameSheet, presentation };
                       obj6 = { gameId, shouldOpenGameProfile };
-                      const openGameProfileModal = closure_134_1(closure_134_2[18]).openGameProfileModal;
-                      closure_134_1(closure_134_2[18]);
+                      const openGameProfileModal = closure_135_1(closure_135_2[18]).openGameProfileModal;
+                      closure_135_1(closure_135_2[18]);
                       openGameProfileModal(obj5);
                       gamesWithSupplementalData = assert;
                       if (assert.isValid()) {
@@ -115,7 +114,7 @@ let obj = function _openWaterwheelsGame() {
                       gamesWithSupplementalData = { outcome: "failed", reason: "other" };
                       value = gamesWithSupplementalData;
                     }
-                    c10 = 14;
+                    c11 = 14;
                     gamesWithSupplementalData = value;
                     let outcome;
                     if (value != null) {
@@ -123,39 +122,39 @@ let obj = function _openWaterwheelsGame() {
                     }
                     const isValidResult = "failed" === outcome && assert.isValid();
                     if (isValidResult) {
-                      gamesWithSupplementalData = closure_134_14;
-                      const intl4 = closure_134_0(closure_134_2[11]).intl;
-                      closure_134_14(intl4.string(closure_134_0(closure_134_2[11]).t.F8FvUy));
+                      gamesWithSupplementalData = closure_135_14;
+                      const intl4 = closure_135_0(closure_135_2[11]).intl;
+                      closure_135_14(intl4.string(closure_135_0(closure_135_2[11]).t.F8FvUy));
                     }
-                    c10 = 17;
+                    c11 = 17;
                     const isValidResult1 = null != value && assert.isValid();
                     if (isValidResult1) {
                       gamesWithSupplementalData = undefined;
                       if (closure_1 != null) {
-                        gamesWithSupplementalData = tmp190(value);
+                        gamesWithSupplementalData = tmp191(value);
                       }
-                      c12 = 23;
-                      c13 = 1;
+                      c13 = 23;
+                      c14 = 1;
                       return { value: gamesWithSupplementalData, done: false };
                     } else {
-                      c10 = 0;
+                      c11 = 0;
                       gamesWithSupplementalData = assert;
                       assert.dispose();
-                      c13 = 3;
-                      return { value: "JSON", done: "JSON" };
+                      c14 = 3;
+                      return { value: "JSON", done: null };
                     }
                   } else {
-                    c10 = 9;
+                    c11 = 9;
                     gamesWithSupplementalData = undefined;
                     if (value != null) {
                       gamesWithSupplementalData = value.outcome;
                     }
                     gamesWithSupplementalData = "failed" === gamesWithSupplementalData && assert.isValid();
                     if (gamesWithSupplementalData) {
-                      const intl3 = closure_134_0(closure_134_2[11]).intl;
-                      gamesWithSupplementalData = closure_134_14(intl3.string(closure_134_0(closure_134_2[11]).t.F8FvUy));
+                      const intl3 = closure_135_0(closure_135_2[11]).intl;
+                      gamesWithSupplementalData = closure_135_14(intl3.string(closure_135_0(closure_135_2[11]).t.F8FvUy));
                     }
-                    c10 = 12;
+                    c11 = 12;
                     gamesWithSupplementalData = null != value && assert.isValid();
                     if (gamesWithSupplementalData) {
                       gamesWithSupplementalData = closure_1 == null;
@@ -164,14 +163,14 @@ let obj = function _openWaterwheelsGame() {
                         gamesWithSupplementalData = value;
                         tmp157Result = tmp157(value);
                       }
-                      c12 = 16;
-                      c13 = 1;
+                      c13 = 16;
+                      c14 = 1;
                       return { value: tmp157Result, done: false };
                     } else {
-                      c10 = 0;
+                      c11 = 0;
                       gamesWithSupplementalData = assert.dispose();
-                      c13 = 3;
-                      return { value: "JSON", done: "JSON" };
+                      c14 = 3;
+                      return { value: "JSON", done: null };
                     }
                   }
                 }
@@ -180,8 +179,8 @@ let obj = function _openWaterwheelsGame() {
             }
             case 1:
             {
-              closure_8 = closure_11;
-              c10 = 2;
+              closure_9 = closure_12;
+              c11 = 2;
               gamesWithSupplementalData = value;
               let outcome1;
               if (value != null) {
@@ -189,35 +188,35 @@ let obj = function _openWaterwheelsGame() {
               }
               const isValidResult2 = "failed" === outcome1 && assert.isValid();
               if (isValidResult2) {
-                gamesWithSupplementalData = closure_134_14;
-                const intl2 = closure_134_0(closure_134_2[11]).intl;
-                closure_134_14(intl2.string(closure_134_0(closure_134_2[11]).t.F8FvUy));
+                gamesWithSupplementalData = closure_135_14;
+                const intl2 = closure_135_0(closure_135_2[11]).intl;
+                closure_135_14(intl2.string(closure_135_0(closure_135_2[11]).t.F8FvUy));
               }
-              c10 = 21;
+              c11 = 21;
               const isValidResult3 = null != value && assert.isValid();
               if (isValidResult3) {
                 gamesWithSupplementalData = undefined;
                 if (closure_1 != null) {
                   gamesWithSupplementalData = tmp136(value);
                 }
-                c12 = 29;
-                c13 = 1;
+                c13 = 29;
+                c14 = 1;
                 return { value: gamesWithSupplementalData, done: false };
               } else {
-                c10 = 0;
+                c11 = 0;
                 gamesWithSupplementalData = assert;
                 assert.dispose();
-                throw closure_8;
+                throw closure_9;
               }
               break;
             }
             case 2:
             {
-              assert = closure_11;
-              c10 = 22;
+              assert = closure_12;
+              c11 = 22;
               const isValidResult4 = null != value && assert.isValid();
               if (!isValidResult4) {
-                c10 = 0;
+                c11 = 0;
                 gamesWithSupplementalData = assert;
                 assert.dispose();
                 throw assert;
@@ -226,15 +225,15 @@ let obj = function _openWaterwheelsGame() {
                 if (closure_1 != null) {
                   gamesWithSupplementalData = tmp111(value);
                 }
-                c12 = 31;
-                c13 = 1;
+                c13 = 31;
+                c14 = 1;
                 return { value: gamesWithSupplementalData, done: false };
               }
               break;
             }
             case 3:
             {
-              c10 = 1;
+              c11 = 1;
               gamesWithSupplementalData = assert;
               if (assert.isValid()) {
                 value = { outcome: "failed", reason: "other" };
@@ -244,10 +243,10 @@ let obj = function _openWaterwheelsGame() {
             case 4:
             {
               if (arg0 === 1) {
-                c13 = 3;
+                c14 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c10 = 4;
+                c11 = 4;
                 gamesWithSupplementalData = value;
                 let outcome2;
                 if (value != null) {
@@ -255,25 +254,25 @@ let obj = function _openWaterwheelsGame() {
                 }
                 const isValidResult5 = "failed" === outcome2 && assert.isValid();
                 if (isValidResult5) {
-                  gamesWithSupplementalData = closure_134_14;
-                  const intl = closure_134_0(closure_134_2[11]).intl;
-                  closure_134_14(intl.string(closure_134_0(closure_134_2[11]).t.F8FvUy));
+                  gamesWithSupplementalData = closure_135_14;
+                  const intl = closure_135_0(closure_135_2[11]).intl;
+                  closure_135_14(intl.string(closure_135_0(closure_135_2[11]).t.F8FvUy));
                 }
-                c10 = 7;
+                c11 = 7;
                 const isValidResult6 = null != value && assert.isValid();
                 if (isValidResult6) {
                   gamesWithSupplementalData = undefined;
                   if (closure_1 != null) {
                     gamesWithSupplementalData = tmp99(value);
                   }
-                  c12 = 9;
-                  c13 = 1;
+                  c13 = 9;
+                  c14 = 1;
                   return { value: gamesWithSupplementalData, done: false };
                 } else {
-                  c10 = 0;
+                  c11 = 0;
                   gamesWithSupplementalData = assert;
                   assert.dispose();
-                  c13 = 3;
+                  c14 = 3;
                   return { value, done: true };
                 }
               }
@@ -281,157 +280,157 @@ let obj = function _openWaterwheelsGame() {
             }
             case 5:
             {
-              closure_9 = closure_11;
-              c10 = 8;
+              closure_10 = closure_12;
+              c11 = 8;
               const isValidResult7 = null != value && assert.isValid();
               if (isValidResult7) {
                 gamesWithSupplementalData = undefined;
                 if (closure_1 != null) {
                   gamesWithSupplementalData = tmp77(value);
                 }
-                c12 = 11;
-                c13 = 1;
+                c13 = 11;
+                c14 = 1;
                 return { value: gamesWithSupplementalData, done: false };
               } else {
-                c10 = 0;
+                c11 = 0;
                 gamesWithSupplementalData = assert;
                 assert.dispose();
-                throw closure_9;
+                throw closure_10;
               }
               break;
             }
             case 6:
             {
-              c10 = 0;
+              c11 = 0;
               gamesWithSupplementalData = assert.dispose();
-              throw closure_11;
+              throw closure_12;
             }
             case 7:
             {
-              c10 = 0;
+              c11 = 0;
               gamesWithSupplementalData = assert.dispose();
-              throw closure_11;
+              throw closure_12;
             }
             case 8:
             {
-              c10 = 6;
+              c11 = 6;
               break;
             }
             case 9:
             {
               if (arg0 === 1) {
-                c13 = 3;
+                c14 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c10 = 0;
+                c11 = 0;
                 assert.dispose();
-                c13 = 3;
+                c14 = 3;
                 return { value, done: true };
               }
               break;
             }
             case 10:
             {
-              c10 = 5;
+              c11 = 5;
               break;
             }
             case 11:
             {
               if (arg0 === 1) {
-                c13 = 3;
+                c14 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c10 = 0;
+                c11 = 0;
                 assert.dispose();
-                c13 = 3;
+                c14 = 3;
                 return { value, done: true };
               }
               break;
             }
             case 12:
             {
-              game = closure_11;
-              c10 = 13;
+              closure_6 = closure_12;
+              c11 = 13;
               const isValidResult8 = null != value && assert.isValid();
               if (isValidResult8) {
                 gamesWithSupplementalData = undefined;
                 if (closure_1 != null) {
                   gamesWithSupplementalData = tmp55(value);
                 }
-                c12 = 18;
-                c13 = 1;
+                c13 = 18;
+                c14 = 1;
                 return { value: gamesWithSupplementalData, done: false };
               } else {
-                c10 = 0;
+                c11 = 0;
                 gamesWithSupplementalData = assert;
                 assert.dispose();
-                throw game;
+                throw closure_6;
               }
               break;
             }
             case 13:
             {
-              c10 = 0;
+              c11 = 0;
               gamesWithSupplementalData = assert.dispose();
-              throw closure_11;
+              throw closure_12;
             }
             case 14:
             {
-              c10 = 0;
+              c11 = 0;
               gamesWithSupplementalData = assert.dispose();
-              throw closure_11;
+              throw closure_12;
             }
             case 15:
             {
-              c10 = 11;
+              c11 = 11;
               break;
             }
             case 16:
             {
               if (arg0 === 1) {
-                c13 = 3;
+                c14 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c10 = 0;
+                c11 = 0;
                 assert.dispose();
-                c13 = 3;
+                c14 = 3;
                 return { value, done: true };
               }
               break;
             }
             case 17:
             {
-              c10 = 10;
+              c11 = 10;
               break;
             }
             case 18:
             {
               if (arg0 === 1) {
-                c13 = 3;
+                c14 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c10 = 0;
+                c11 = 0;
                 assert.dispose();
-                c13 = 3;
+                c14 = 3;
                 return { value, done: true };
               }
               break;
             }
             case 19:
             {
-              shouldOpenGameProfile = closure_11;
-              c10 = 18;
+              shouldOpenGameProfile = closure_12;
+              c11 = 18;
               const isValidResult9 = null != value && assert.isValid();
               if (isValidResult9) {
                 gamesWithSupplementalData = undefined;
                 if (closure_1 != null) {
                   gamesWithSupplementalData = tmp33(value);
                 }
-                c12 = 25;
-                c13 = 1;
+                c13 = 25;
+                c14 = 1;
                 return { value: gamesWithSupplementalData, done: false };
               } else {
-                c10 = 0;
+                c11 = 0;
                 gamesWithSupplementalData = assert;
                 assert.dispose();
                 throw shouldOpenGameProfile;
@@ -440,78 +439,78 @@ let obj = function _openWaterwheelsGame() {
             }
             case 20:
             {
-              c10 = 0;
+              c11 = 0;
               gamesWithSupplementalData = assert.dispose();
-              throw closure_11;
+              throw closure_12;
             }
             case 21:
             {
-              c10 = 0;
+              c11 = 0;
               gamesWithSupplementalData = assert.dispose();
-              throw closure_11;
+              throw closure_12;
             }
             case 22:
             {
-              c10 = 16;
+              c11 = 16;
               break;
             }
             case 23:
             {
               if (arg0 === 1) {
-                c13 = 3;
+                c14 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c10 = 0;
+                c11 = 0;
                 assert.dispose();
-                c13 = 3;
+                c14 = 3;
                 return { value, done: true };
               }
               break;
             }
             case 24:
             {
-              c10 = 15;
+              c11 = 15;
               break;
             }
             case 25:
             {
               if (arg0 === 1) {
-                c13 = 3;
+                c14 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c10 = 0;
+                c11 = 0;
                 assert.dispose();
-                c13 = 3;
+                c14 = 3;
                 return { value, done: true };
               }
               break;
             }
             case 26:
             {
-              c10 = 0;
+              c11 = 0;
               gamesWithSupplementalData = assert.dispose();
-              throw closure_11;
+              throw closure_12;
             }
             case 27:
             {
-              c10 = 0;
+              c11 = 0;
               gamesWithSupplementalData = assert.dispose();
-              throw closure_11;
+              throw closure_12;
             }
             case 28:
             {
-              c10 = 20;
+              c11 = 20;
               break;
             }
             case 29:
             {
               if (arg0 === 1) {
-                c13 = 3;
+                c14 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c10 = 0;
+                c11 = 0;
                 assert.dispose();
-                c13 = 3;
+                c14 = 3;
                 obj = { value, done: true };
                 return obj;
               }
@@ -519,140 +518,140 @@ let obj = function _openWaterwheelsGame() {
             }
             case 30:
             {
-              c10 = 19;
+              c11 = 19;
               break;
             }
             default:
             {
               if (arg0 === 1) {
-                c13 = 3;
+                c14 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c10 = 0;
+                c11 = 0;
                 gamesWithSupplementalData = assert;
                 assert.dispose();
-                c13 = 3;
+                c14 = 3;
                 return { value, done: true };
               }
               break;
             }
           }
-        } catch (tmp200) {
-          closure_11 = tmp200;
-          switch (c10) {
+        } catch (tmp201) {
+          closure_12 = tmp201;
+          switch (c11) {
             case 0:
             {
-              c13 = 3;
-              throw tmp201;
+              c14 = 3;
+              throw tmp202;
             }
             case 1:
             {
-              c12 = 1;
+              c13 = 1;
               break;
             }
             case 2:
             {
-              c12 = 2;
+              c13 = 2;
               break;
             }
             case 3:
             {
-              c12 = 3;
+              c13 = 3;
               break;
             }
             case 4:
             {
-              c12 = 5;
+              c13 = 5;
               break;
             }
             case 5:
             {
-              c12 = 6;
+              c13 = 6;
               break;
             }
             case 6:
             {
-              c12 = 7;
+              c13 = 7;
               break;
             }
             case 7:
             {
-              c12 = 8;
+              c13 = 8;
               break;
             }
             case 8:
             {
-              c12 = 10;
+              c13 = 10;
               break;
             }
             case 9:
             {
-              c12 = 12;
+              c13 = 12;
               break;
             }
             case 10:
             {
-              c12 = 13;
+              c13 = 13;
               break;
             }
             case 11:
             {
-              c12 = 14;
+              c13 = 14;
               break;
             }
             case 12:
             {
-              c12 = 15;
+              c13 = 15;
               break;
             }
             case 13:
             {
-              c12 = 17;
+              c13 = 17;
               break;
             }
             case 14:
             {
-              c12 = 19;
+              c13 = 19;
               break;
             }
             case 15:
             {
-              c12 = 20;
+              c13 = 20;
               break;
             }
             case 16:
             {
-              c12 = 21;
+              c13 = 21;
               break;
             }
             case 17:
             {
-              c12 = 22;
+              c13 = 22;
               break;
             }
             case 18:
             {
-              c12 = 24;
+              c13 = 24;
               break;
             }
             case 19:
             {
-              c12 = 26;
+              c13 = 26;
               break;
             }
             case 20:
             {
-              c12 = 27;
+              c13 = 27;
               break;
             }
             case 21:
             {
-              c12 = 28;
+              c13 = 28;
               break;
             }
             default:
             {
-              c12 = 30;
+              c13 = 30;
               break;
             }
           }
@@ -679,7 +678,7 @@ obj = function _requestNotifications() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -710,7 +709,7 @@ obj = function _requestNotifications() {
           return obj;
         }
         c0 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp9) {
         c0 = 3;
         throw tmp9;
@@ -752,7 +751,7 @@ obj = function _joinWaterwheelsGuild() {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             let c2;
@@ -794,7 +793,7 @@ obj = function _joinWaterwheelsGuild() {
                 return obj;
               }
               c0 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } catch (tmp10) {
               if (0 === c2) {
                 c0 = 3;
@@ -892,7 +891,7 @@ obj = function _joinWaterwheelsGuild() {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c11;
@@ -975,7 +974,7 @@ obj = function _joinWaterwheelsGuild() {
                     }
                   }
                   c14 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
                 break;
               }
@@ -1475,7 +1474,7 @@ obj = function _joinWaterwheelsGuild() {
                   return { value, done: true };
                 } else {
                   c14 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
                 break;
               }
@@ -1731,7 +1730,7 @@ obj = function _joinWaterwheelsGuild() {
                   return { value, done: true };
                 } else {
                   c14 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
                 break;
               }
@@ -1921,7 +1920,7 @@ obj = function _runGuarded() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -1961,7 +1960,7 @@ obj = function _runGuarded() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp13) {
         if (0 === c4) {
@@ -1991,12 +1990,12 @@ export function useWaterwheelsActions(callback) {
   set = new Set();
   const ref = useRef(set);
   const items = [callback];
-  return react.useCallback((type, arg1) => {
+  return react.useCallback((type, disposeResult) => {
     let _location;
     let closure_0 = type;
     type = type.type;
     if (WaterwheelsCardTypes.WaterwheelsActionType.JOIN_GUILD === type) {
-      return joinWaterwheelsGuild(ref.current, type.value.guild_id, arg1, closure_0);
+      return joinWaterwheelsGuild(ref.current, type.value.guild_id, disposeResult, closure_0);
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GUILD === type) {
       return runGuarded(() => {
         obj = callback(closure_2_2[10]);
@@ -2031,7 +2030,7 @@ export function useWaterwheelsActions(callback) {
         return intl.string(ref(closure_1_2[12])["4BoMhv"]);
       });
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GAME === type) {
-      return openWaterwheelsGame(type.value.game_id, arg1);
+      return openWaterwheelsGame(type.value.game_id, disposeResult);
     } else {
       return Promise.resolve(type);
     }

@@ -1,19 +1,19 @@
-// Module ID: 18400
-// Function ID: 18401
+// Module ID: 18950
+// Function ID: 18951
 // Name: ChannelScreenFrameContainer
-// Dependencies: [19, 17, 21, 5044, 575, 17736, 5608, 1655, 5001, 2]
+// Dependencies: [19, 17, 21, 5154, 575, 11723, 5663, 1657, 5111, 2]
 // Exports: ChannelScreenFrameTopBorder, default
 
-// Module 18400 (ChannelScreenFrameContainer)
+// Module 18950 (ChannelScreenFrameContainer)
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import DeviceUtils from "DeviceUtils" /* 5001 */;
-import useToken from "useToken" /* 5608 */;
-import useAppFrameDefault from "useAppFrame" /* 17736 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import DeviceUtils from "DeviceUtils" /* 5111 */;
+import useToken from "useToken" /* 5663 */;
+import useAppFrameDefault from "useAppFrame" /* 11723 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let _Math, _Math2, borderRadius, num, tmp3;
@@ -43,8 +43,8 @@ function FramedContainer(translateX) {
   let obj = useToken;
   const token = obj.useToken(tmp3(575).modules.mobile.CHANNEL_DRAWER_DIVIDER_WIDTH);
   const items = [closure_9, tmp5, translateX, ];
-  const useAnimatedStyle = _mod1655.useAnimatedStyle;
-  _mod1655;
+  const useAnimatedStyle = _mod1657.useAnimatedStyle;
+  _mod1657;
   items[3] = nativeDefault;
   let c0;
   let c1;
@@ -70,8 +70,8 @@ function FramedContainer(translateX) {
   ChannelScreenFrameContainerTsx1.__initData = tmp9;
   const animatedStyle = useAnimatedStyle(ChannelScreenFrameContainerTsx1);
   const items2 = [closure_10, translateX, , ];
-  const useAnimatedStyle2 = tmp6(1655).useAnimatedStyle;
-  _mod1655;
+  const useAnimatedStyle2 = tmp6(1657).useAnimatedStyle;
+  _mod1657;
   items2[2] = nativeDefault;
   items2[3] = token;
   c0 = undefined;
@@ -95,7 +95,7 @@ function FramedContainer(translateX) {
   ChannelScreenFrameContainerTsx2.__initData = tmp15;
   const animatedStyle2 = useAnimatedStyle2(ChannelScreenFrameContainerTsx2);
   const obj2 = { style: items4, children };
-  View = tmp3(1655).View;
+  View = tmp3(1657).View;
   const merged1 = Object.assign(merged);
   items4 = [StyleSheet.absoluteFill, , ];
   let clip;
@@ -111,7 +111,7 @@ function FramedContainer(translateX) {
   if (tmp5) {
     const obj3 = { pointerEvents: "none", style: items6 };
     items6 = [tmp2.border, animatedStyle2];
-    tmp22Result = tmp22(tmp3(1655).View, obj3);
+    tmp22Result = tmp22(tmp3(1657).View, obj3);
   }
   children1[1] = tmp22Result;
   return tmp20(tmp21, { children: children1 });

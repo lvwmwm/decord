@@ -1,16 +1,16 @@
-// Module ID: 10597
-// Function ID: 10598
+// Module ID: 10674
+// Function ID: 10675
 // Name: GuildIncidentsStore
-// Dependencies: [5661, 1232, 4915, 4976, 10598, 504, 572, 2]
+// Dependencies: [5570, 1232, 5025, 5086, 8432, 504, 572, 2]
 
-// Module 10597 (GuildIncidentsStore)
+// Module 10674 (GuildIncidentsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 10598 */;
-import ExperimentStore from "ExperimentStore" /* 5661 */;
+import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8432 */;
+import ExperimentStore from "ExperimentStore" /* 5570 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
 import size from "module_2" /* 2 */;
 
 let closure_6;
@@ -45,7 +45,7 @@ function updateGuildIncident(id) {
     let hasDetectedActivityResult = obj.hasDetectedActivity(incidentsData);
     const tmp6 = require;
     if (!hasDetectedActivityResult) {
-      const tmp6Result = tmp6(10598);
+      const tmp6Result = tmp6(8432);
       hasDetectedActivityResult = tmp6Result.isUnderLockdown(incidentsData);
     }
     if (hasDetectedActivityResult) {
@@ -108,7 +108,7 @@ let obj = {
       let hasDetectedActivityResult = obj.hasDetectedActivity(incidentsData);
       const tmp5 = require;
       if (!hasDetectedActivityResult) {
-        const tmp5Result = tmp5(10598);
+        const tmp5Result = tmp5(8432);
         hasDetectedActivityResult = tmp5Result.isUnderLockdown(incidentsData);
       }
       if (hasDetectedActivityResult) {
@@ -141,7 +141,7 @@ let obj = {
       let hasDetectedActivityResult = obj.hasDetectedActivity(incidentsData);
       const tmp5 = require;
       if (!hasDetectedActivityResult) {
-        const tmp5Result = tmp5(10598);
+        const tmp5Result = tmp5(8432);
         hasDetectedActivityResult = tmp5Result.isUnderLockdown(incidentsData);
       }
       if (hasDetectedActivityResult) {

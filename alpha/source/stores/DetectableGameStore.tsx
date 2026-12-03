@@ -1,9 +1,9 @@
-// Module ID: 2160
-// Function ID: 2161
+// Module ID: 2162
+// Function ID: 2163
 // Name: DetectableGameStore
-// Dependencies: [2144, 1071, 1365, 1088, 2161, 1380, 2163, 504, 11, 1256, 2119, 1257, 572, 2]
+// Dependencies: [2146, 1071, 1365, 1088, 2163, 1380, 2165, 504, 11, 1256, 2121, 1257, 572, 2]
 
-// Module 2160 (DetectableGameStore)
+// Module 2162 (DetectableGameStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -12,9 +12,9 @@ import DurationsDefault from "Durations" /* 1088 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import ApplicationConstants from "ApplicationConstants" /* 1365 */;
-import ApplicationRecord from "ApplicationRecord" /* 2144 */;
-import CachedEntriesMapDefault from "CachedEntriesMap" /* 2161 */;
-import GameDetectionTypes from "GameDetectionTypes" /* 2163 */;
+import ApplicationRecord from "ApplicationRecord" /* 2146 */;
+import CachedEntriesMapDefault from "CachedEntriesMap" /* 2163 */;
+import GameDetectionTypes from "GameDetectionTypes" /* 2165 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
@@ -165,11 +165,11 @@ class DetectableGameStore extends PersistedStore {
   }
   getState() {
     let obj3;
-    const f83779 = (source) => source.source;
+    const f85451 = (source) => source.source;
     const obj = PlatformUtils;
     if (obj.isDesktop()) {
-      obj3 = { detectableGamesEtag: etag, detectableGames: closure_7.values(), blocklistEtag: etag, blocklistExecutables, blocklistPatterns: closure_18.map(f83779) };
-      const obj2 = { detectableGamesEtag: etag, detectableGames: closure_7.values(), blocklistEtag: etag, blocklistExecutables, blocklistPatterns: closure_18.map(f83779) };
+      obj3 = { detectableGamesEtag: etag, detectableGames: closure_7.values(), blocklistEtag: etag, blocklistExecutables, blocklistPatterns: closure_18.map(f85451) };
+      const obj2 = { detectableGamesEtag: etag, detectableGames: closure_7.values(), blocklistEtag: etag, blocklistExecutables, blocklistPatterns: closure_18.map(f85451) };
     } else {
       obj3 = { detectableGamesEtag: "", detectableGames: [], blocklistEtag: "", blocklistExecutables: [], blocklistPatterns: [] };
     }

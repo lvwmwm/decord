@@ -1,16 +1,15 @@
-// Module ID: 17106
-// Function ID: 17107
+// Module ID: 17331
+// Function ID: 17332
 // Name: SelectWebBrowserSetting
-// Dependencies: [9556, 5755, 1112, 1091, 1380, 11972, 2]
+// Dependencies: [8379, 5890, 1112, 1091, 11619, 2]
 // Exports: useWebBrowserSettingOptions
 
-// Module 17106 (SelectWebBrowserSetting)
+// Module 17331 (SelectWebBrowserSetting)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import intl4 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import BrowserManager from "BrowserManager" /* 5755 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import intl3 from "intl" /* 1112 */;
+import BrowserManager from "BrowserManager" /* 5890 */;
+import SettingsConstants from "SettingsConstants" /* 8379 */;
+import SettingBuilders from "SettingBuilders" /* 11619 */;
 import size from "module_2" /* 2 */;
 
 function useWebBrowserSettingOptions() {
@@ -18,45 +17,24 @@ function useWebBrowserSettingOptions() {
   let intl2;
   const items = [];
   const obj = BrowserManager;
-  const browserManagerIsChromeInstalled = obj.useBrowserManagerIsChromeInstalled();
-  const obj2 = BrowserManager;
-  if (obj2.useBrowserManagerSupportsInAppBrowser()) {
+  if (obj.useBrowserManagerSupportsInAppBrowser()) {
     const push = items.push;
-    const obj3 = { label: intl.string(intl4.t.YayR6P), value: ConstantsIOS.WebBrowserType.IN_APP };
+    const obj2 = { label: intl.string(intl3.t.YayR6P), value: ConstantsIOS.WebBrowserType.IN_APP };
     intl = tmp(1112).intl;
-    push(obj3);
+    push(obj2);
   }
-  const tmpResult = PlatformUtils;
-  if (!tmpResult.isAndroid()) {
-    const push2 = items.push;
-    const obj4 = { label: intl2.string(intl4.t.kEfv89), value: ConstantsIOS.WebBrowserType.SAFARI };
-    intl2 = tmp(1112).intl;
-    push2(obj4);
-  }
-  if (browserManagerIsChromeInstalled) {
-    let stringResult;
-    const push3 = items.push;
-    const tmpResult2 = PlatformUtils;
-    const isAndroidResult = tmpResult2.isAndroid();
-    const intl3 = tmp(1112).intl;
-    const string = intl3.string;
-    const t = tmp(1112).t;
-    if (isAndroidResult) {
-      stringResult = string(t.kEfv89);
-    } else {
-      stringResult = string(t.FfjVVt);
-    }
-    const obj5 = { label: stringResult, value: ConstantsIOS.WebBrowserType.CHROME };
-    push3(obj5);
-  }
+  const push2 = items.push;
+  const obj3 = { label: intl2.string(intl3.t.kEfv89), value: ConstantsIOS.WebBrowserType.EXTERNAL };
+  intl2 = tmp(1112).intl;
+  push2(obj3);
   return items;
 }
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
 let obj = {
   hideTitle: true,
   useTitle() {
-    const intl = intl4.intl;
-    return intl.string(intl4.t["C+DkPu"]);
+    const intl = intl3.intl;
+    return intl.string(intl3.t["C+DkPu"]);
   },
   parent: MobileUserSettings.WEB_BROWSER,
   useValue: function useWebBrowserSettingValue() {

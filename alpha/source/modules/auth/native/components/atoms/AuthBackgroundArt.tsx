@@ -1,10 +1,10 @@
-// Module ID: 7041
-// Function ID: 7042
+// Module ID: 6597
+// Function ID: 6598
 // Name: AuthBackgroundArt
-// Dependencies: [19, 17, 21, 7042, 1655, 5254, 5257, 7043, 7046, 7047, 2]
+// Dependencies: [19, 17, 21, 6598, 1657, 5698, 6599, 6600, 6603, 6604, 2]
 
-// Module 7041 (AuthBackgroundArt)
-import timing_timing from "timing/timing" /* 5254 */;
+// Module 6597 (AuthBackgroundArt)
+import timing_timing from "timing/timing" /* 5698 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -17,7 +17,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp2;
-const timingPresets = tmp2(5257);
+const timingPresets = tmp2(6599);
 const StyleSheet = react_native.StyleSheet;
 let View = react_native.View;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
@@ -37,12 +37,12 @@ const memoResult = react.memo(function AuthBackgroundArt() {
   let tmp9;
   let tmpResult2;
   let tmp2 = dependencyMap;
-  const tmp3 = sharedValue(7042)();
+  const tmp3 = sharedValue(6598)();
   _require = tmp3;
   const tmp4 = _require;
   let num = 0;
-  const useSharedValue = require("module_1655").useSharedValue;
-  require("module_1655");
+  const useSharedValue = require("module_1657").useSharedValue;
+  require("module_1657");
   if ("square" === tmp3) {
     num = 1;
   }
@@ -61,7 +61,7 @@ const memoResult = react.memo(function AuthBackgroundArt() {
   const items1 = [closure_9, sharedValue];
   let c0;
   [tmp8, tmp9] = items1;
-  const tmp4Result = tmp4(1655);
+  const tmp4Result = tmp4(1657);
   class AuthBackgroundArtTsx1 {
     constructor() {
       const obj = { opacity: _undefined.get() };
@@ -74,14 +74,14 @@ const memoResult = react.memo(function AuthBackgroundArt() {
   AuthBackgroundArtTsx1.__initData = tmp8;
   let obj = { style: container.container, pointerEvents: "none", accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: items3 };
   const animatedStyle = tmp4Result.useAnimatedStyle(AuthBackgroundArtTsx1);
-  const obj2 = { backgroundImageSource: sharedValue(7046), backgroundImageCover: true };
-  const tmpResult = sharedValue(7043);
+  const obj2 = { backgroundImageSource: sharedValue(6603), backgroundImageCover: true };
+  const tmpResult = sharedValue(6600);
   items3 = [closure_6(tmpResult, obj2), ];
   const obj3 = { style: items4, children: closure_6(tmpResult2, obj4) };
   items4 = [StyleSheet.absoluteFill, animatedStyle];
-  View = tmp(1655).View;
-  obj4 = { backgroundImageSource: sharedValue(7047), backgroundImageCover: true };
-  tmpResult2 = sharedValue(7043);
+  View = tmp(1657).View;
+  obj4 = { backgroundImageSource: sharedValue(6604), backgroundImageCover: true };
+  tmpResult2 = sharedValue(6600);
   items3[1] = closure_6(View, obj3);
   return closure_7(View, obj);
 });

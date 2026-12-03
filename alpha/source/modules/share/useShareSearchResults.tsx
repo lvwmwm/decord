@@ -1,18 +1,18 @@
-// Module ID: 11535
-// Function ID: 11536
+// Module ID: 13600
+// Function ID: 13601
 // Name: useShareSearchResults
-// Dependencies: [32, 19, 5850, 502, 6986, 8962, 11536, 504, 11545, 10815, 8946, 2]
+// Dependencies: [32, 19, 5726, 502, 6075, 8932, 13601, 504, 13608, 10955, 8916, 2]
 // Exports: makeAutocompleterSearchParams, useShareSearchResults
 
-// Module 11535 (useShareSearchResults)
-import formatResultsDefault from "formatResults" /* 8946 */;
-import ShareConstants from "ShareConstants" /* 8962 */;
-import QuickSwitcherActionCreators from "QuickSwitcherActionCreators" /* 11536 */;
+// Module 13600 (useShareSearchResults)
+import formatResultsDefault from "formatResults" /* 8916 */;
+import ShareConstants from "ShareConstants" /* 8932 */;
+import QuickSwitcherActionCreators from "QuickSwitcherActionCreators" /* 13601 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import FrecencyStore from "FrecencyStore" /* 6986 */;
+import FrecencyStore from "FrecencyStore" /* 6075 */;
 import size from "module_2" /* 2 */;
 
 let results;

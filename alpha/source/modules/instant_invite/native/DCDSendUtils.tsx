@@ -1,12 +1,12 @@
-// Module ID: 8415
-// Function ID: 8416
+// Module ID: 5852
+// Function ID: 5853
 // Name: DCDSendUtils
-// Dependencies: [5, 17, 8416, 1380, 2]
+// Dependencies: [5, 17, 5853, 1380, 2]
 // Exports: canOpenUrlScheme, canSendMail, canSendSMS, sendMail, sendSMS
 
-// Module 8415 (DCDSendUtils)
+// Module 5852 (DCDSendUtils)
 import react_native from "react-native" /* 17 */;
-import react_nativeDefault from "react-native" /* 8416 */;
+import react_nativeDefault from "react-native" /* 5853 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let obj = function _sendSMS() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c6;
@@ -101,7 +101,7 @@ let obj = function _sendSMS() {
             c6 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp14) {
         if (0 === c6) {
@@ -129,7 +129,7 @@ obj = function _sendMail() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c7;
@@ -208,7 +208,7 @@ obj = function _sendMail() {
             c7 = 0;
           }
           c8 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         if (0 === c7) {

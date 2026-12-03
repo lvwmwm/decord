@@ -1,14 +1,14 @@
-// Module ID: 18467
-// Function ID: 18468
+// Module ID: 19017
+// Function ID: 19018
 // Name: conjureStandaloneScenes
-// Dependencies: [1071, 4900, 1098, 11464, 2]
+// Dependencies: [1071, 5010, 1098, 10607, 2]
 // Exports: projectOpener, pushServerProjectScreen, takeServerProjectEntryPoint
 
-// Module 18467 (conjureStandaloneScenes)
+// Module 19017 (conjureStandaloneScenes)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1098 */;
-import ChannelConstants from "ChannelConstants" /* 4900 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11464 */;
+import ChannelConstants from "ChannelConstants" /* 5010 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10607 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;

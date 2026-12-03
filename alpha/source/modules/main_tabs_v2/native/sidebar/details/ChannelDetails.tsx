@@ -1,22 +1,22 @@
-// Module ID: 18954
-// Function ID: 18955
+// Module ID: 19494
+// Function ID: 19495
 // Name: ChannelDetails
-// Dependencies: [19, 17, 13309, 4893, 9018, 11411, 21, 575, 5044, 504, 13255, 18955, 6380, 6381, 1502, 13415, 5274, 7310, 1630, 1380, 5001, 8251, 13326, 13295, 1655, 5254, 5257, 5645, 13335, 5229, 5304, 18956, 18966, 19083, 19085, 19086, 19087, 19088, 6078, 2]
+// Dependencies: [19, 17, 13057, 5003, 8996, 10456, 21, 575, 5154, 504, 13002, 19495, 7569, 7596, 1504, 13163, 5655, 7228, 1632, 1380, 5111, 9648, 13071, 13042, 1657, 5698, 6599, 5683, 13081, 5737, 6926, 19496, 19506, 19623, 19625, 19626, 19627, 19628, 5623, 2]
 
-// Module 18954 (ChannelDetails)
+// Module 19494 (ChannelDetails)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13295 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13326 */;
-import SearchActionCreatorsDefault from "SearchActionCreators" /* 13335 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13042 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13071 */;
+import SearchActionCreatorsDefault from "SearchActionCreators" /* 13081 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SearchQueryStore from "SearchQueryStore" /* 13309 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import ChannelDetailsStore from "ChannelDetailsStore" /* 9018 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 11411 */;
+import SearchQueryStore from "SearchQueryStore" /* 13057 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelDetailsStore from "ChannelDetailsStore" /* 8996 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10456 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let CHANNEL_DETAILS_TOP_MARGIN;
@@ -34,7 +34,7 @@ let obj5;
 let obj6;
 let tmp;
 let unpackModuleId;
-const DeviceUtils = tmp(5001);
+const DeviceUtils = tmp(5111);
 ({ View: closure_4, StyleSheet } = react_native);
 ({ deleteChannelDetailsSearchState: metroImportDefault, useChannelDetailsSearchActiveSource: metroImportAll, useIsChannelDetailsSearchActive: c9 } = ChannelDetailsStore);
 ({ SPRING_CHANNEL_HEADER: c10, CHANNEL_DETAILS_TOP_MARGIN } = ChannelDetailsConstants);

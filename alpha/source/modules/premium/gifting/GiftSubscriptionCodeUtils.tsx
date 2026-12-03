@@ -1,10 +1,10 @@
-// Module ID: 11943
-// Function ID: 11944
+// Module ID: 5924
+// Function ID: 5925
 // Name: GiftSubscriptionCodeUtils
 // Dependencies: [2]
-// Exports: isPendingGiftSubscriptionCode, needsGiftSubscriptionAgreement
+// Exports: getIsRecurringGiftForAnalytics, isPendingGiftSubscriptionCode, needsGiftSubscriptionAgreement
 
-// Module 11943 (GiftSubscriptionCodeUtils)
+// Module 5924 (GiftSubscriptionCodeUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/gifting/GiftSubscriptionCodeUtils.tsx");
@@ -14,4 +14,15 @@ export function isPendingGiftSubscriptionCode(giftCode) {
 }
 export function needsGiftSubscriptionAgreement(isSubscription) {
   return null != isSubscription && isSubscription.isSubscription && undefined === isSubscription.giftSubscriptionAgreement;
+}
+export function getIsRecurringGiftForAnalytics(giftCode) {
+  let isSubscription = giftCode.isSubscription;
+  if (isSubscription) {
+    let tmp3 = null;
+    if (undefined !== giftCode.giftSubscriptionAgreement) {
+      tmp3 = null != giftCode.giftSubscriptionAgreement;
+    }
+    isSubscription = tmp3;
+  }
+  return isSubscription;
 }

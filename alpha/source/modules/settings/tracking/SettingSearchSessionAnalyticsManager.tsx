@@ -1,9 +1,9 @@
-// Module ID: 7353
-// Function ID: 7354
+// Module ID: 7268
+// Function ID: 7269
 // Name: SettingSearchSessionAnalyticsManager
 // Dependencies: [1071, 1270, 1257, 2]
 
-// Module 7353 (SettingSearchSessionAnalyticsManager)
+// Module 7268 (SettingSearchSessionAnalyticsManager)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import v1 from "v1" /* 1270 */;

@@ -1,24 +1,24 @@
-// Module ID: 18505
-// Function ID: 18506
+// Module ID: 19051
+// Function ID: 19052
 // Name: ConjureAppIdentity
-// Dependencies: [32, 5, 19, 17, 21, 575, 5044, 8129, 8139, 18506, 1112, 4246, 1493, 18487, 9703, 11497, 9068, 16062, 6146, 18507, 5731, 6116, 7275, 6936, 5635, 7441, 2]
+// Dependencies: [32, 5, 19, 17, 21, 575, 5154, 6478, 6489, 19052, 1112, 4356, 1495, 19039, 10008, 10645, 9927, 16264, 6761, 19053, 5866, 5671, 6872, 5339, 5672, 7357, 2]
 // Exports: ConjureAppIdentitySection
 
-// Module 18505 (ConjureAppIdentity)
+// Module 19051 (ConjureAppIdentity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import Card_Card from "Card/Card" /* 6146 */;
-import ImagePickerDefault from "ImagePicker" /* 8139 */;
-import UploadIcon from "UploadIcon" /* 9703 */;
-import MagicWandIcon from "MagicWandIcon" /* 11497 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import ImagePickerDefault from "ImagePicker" /* 6489 */;
+import Card_Card from "Card/Card" /* 6761 */;
+import UploadIcon from "UploadIcon" /* 10008 */;
+import MagicWandIcon from "MagicWandIcon" /* 10645 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3, c4, importDefault;
@@ -72,7 +72,7 @@ let value = function _pickConjureAppIcon() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -204,7 +204,7 @@ class ConjureAppIconTile {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c2;
@@ -230,7 +230,7 @@ class ConjureAppIconTile {
           } else if (1 === c3) {
             c2 = 0;
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } else if (arg0 === 1) {
             c4 = 3;
             throw value;
@@ -251,7 +251,7 @@ class ConjureAppIconTile {
               }
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp18) {
           if (0 === c2) {
@@ -272,7 +272,7 @@ class ConjureAppIconTile {
         const obj = { label: intl.string(intl4.t["MsUY/S"]), IconComponent: UploadIcon.UploadIcon, action };
         intl = intl4.intl;
         const items = [obj, ];
-        const obj2 = { label: intl2.string(_modDef4246["oAG/BY"]), IconComponent: MagicWandIcon.MagicWandIcon, action: tmp };
+        const obj2 = { label: intl2.string(_modDef4356["oAG/BY"]), IconComponent: MagicWandIcon.MagicWandIcon, action: tmp };
         intl2 = intl4.intl;
         items[1] = obj2;
         tmp2 = items;
@@ -338,7 +338,7 @@ function IconTileCard(arg0) {
   t = tmp4(1112).t;
   if (null == iconURL) {
     const obj2 = { size: "md", color: nativeDefault.colors.ICON_MUTED };
-    const ImagePlusIcon = tmp4(18507).ImagePlusIcon;
+    const ImagePlusIcon = tmp4(19053).ImagePlusIcon;
     tmp3Result = tmp3(ImagePlusIcon, obj2);
   } else {
     const obj3 = { source: obj4, style: tmp.tileImage, resizeMode: "cover" };
@@ -398,27 +398,27 @@ export function ConjureAppIdentitySection(nameError) {
     }
   }, items);
   const obj = { spacing: nativeDefault.space.PX_8, children: items2 };
-  const Stack = nameError(6116).Stack;
+  const Stack = nameError(5671).Stack;
   const obj2 = { style: tmp.nameRow, children: items1 };
   items1 = [closure_7(ConjureAppIconTile, { iconURL, size: first1, disabled: flag, onChange: onIconChange, onError: tmp4 }), ];
   const obj3 = { style: tmp.nameField, onLayout: callback, children: closure_7(TextInput, obj4) };
-  obj4 = { label: intl.string(_modDef4246.GWBCF9), value: name, onChange: onNameChange, maxLength: nameError(6936).MAX_PROJECT_NAME_LENGTH, disabled: flag, errorMessage: nameError };
-  TextInput = nameError(7275).TextInput;
+  obj4 = { label: intl.string(_modDef4356.GWBCF9), value: name, onChange: onNameChange, maxLength: nameError(5339).MAX_PROJECT_NAME_LENGTH, disabled: flag, errorMessage: nameError };
+  TextInput = nameError(6872).TextInput;
   intl = nameError(1112).intl;
   items1[1] = closure_7(View, obj3);
   items2 = [closure_8(View, obj2), ];
   let tmp14Result = null;
   const tmp9 = closure_9;
   if (null != first) {
-    const obj5 = { accessibilityLiveRegion: "polite", children: closure_7(nameError(5635).Text, obj6) };
+    const obj5 = { accessibilityLiveRegion: "polite", children: closure_7(nameError(5672).Text, obj6) };
     obj6 = { variant: "body-xs/normal", color: "text-feedback-critical", children: first };
     tmp14Result = tmp14(tmp13, obj5);
   }
   const obj7 = { children: items3 };
   items2[1] = tmp14Result;
   items3 = [closure_8(Stack, obj), ];
-  const obj8 = { label: intl2.string(_modDef4246.ynaGa1), placeholder: intl3.string(_modDef4246["I+3UTL"]), value: description, onChange: onDescriptionChange, maxLength: nameError(6936).MAX_APP_DESCRIPTION_LENGTH, disabled: flag };
-  const TextArea = tmp10(7441).TextArea;
+  const obj8 = { label: intl2.string(_modDef4356.ynaGa1), placeholder: intl3.string(_modDef4356["I+3UTL"]), value: description, onChange: onDescriptionChange, maxLength: nameError(5339).MAX_APP_DESCRIPTION_LENGTH, disabled: flag };
+  const TextArea = tmp10(7357).TextArea;
   intl2 = tmp10(1112).intl;
   intl3 = tmp10(1112).intl;
   items3[1] = closure_7(TextArea, obj8);

@@ -1,9 +1,9 @@
-// Module ID: 4946
-// Function ID: 4947
+// Module ID: 5056
+// Function ID: 5057
 // Name: ChangelogConstants
 // Dependencies: [2]
 
-// Module 4946 (ChangelogConstants)
+// Module 5056 (ChangelogConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/changelog/ChangelogConstants.tsx");

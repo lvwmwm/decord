@@ -1,29 +1,29 @@
-// Module ID: 17758
-// Function ID: 17759
+// Module ID: 17980
+// Function ID: 17981
 // Name: MainChannels
-// Dependencies: [32, 19, 17, 17759, 1071, 17748, 21, 17761, 7055, 5044, 575, 17736, 5223, 1630, 17762, 17763, 17764, 17846, 5622, 18085, 1655, 17765, 17745, 17750, 17747, 18164, 5226, 12013, 2]
+// Dependencies: [32, 19, 17, 17981, 1071, 17970, 21, 17983, 6613, 5154, 575, 11723, 5333, 1632, 17984, 17985, 17986, 18068, 7563, 18636, 1657, 17987, 17967, 17972, 17969, 18714, 15679, 11658, 2]
 
-// Module 17758 (MainChannels)
+// Module 17980 (MainChannels)
 import nativeDefault from "native" /* 575 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 5226 */;
-import StartupProfiler from "StartupProfiler" /* 12013 */;
-import useAppFrameDefault from "useAppFrame" /* 17736 */;
-import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 17745 */;
-import getJankScreenName from "getJankScreenName" /* 17747 */;
-import JankScreenConstants from "JankScreenConstants" /* 17748 */;
-import JankSlidingSurfaceReporterDefault from "JankSlidingSurfaceReporter" /* 17750 */;
-import useGuildsRouteGuildId from "useGuildsRouteGuildId" /* 17761 */;
-import messages_MessagesDefault from "messages/Messages" /* 17764 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 17765 */;
-import RedesignChannelListDefault from "RedesignChannelList" /* 17846 */;
-import HomePanelContent from "HomePanelContent" /* 18085 */;
+import StartupProfiler from "StartupProfiler" /* 11658 */;
+import useAppFrameDefault from "useAppFrame" /* 11723 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15679 */;
+import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 17967 */;
+import getJankScreenName from "getJankScreenName" /* 17969 */;
+import JankScreenConstants from "JankScreenConstants" /* 17970 */;
+import JankSlidingSurfaceReporterDefault from "JankSlidingSurfaceReporter" /* 17972 */;
+import useGuildsRouteGuildId from "useGuildsRouteGuildId" /* 17983 */;
+import messages_MessagesDefault from "messages/Messages" /* 17986 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 17987 */;
+import RedesignChannelListDefault from "RedesignChannelList" /* 18068 */;
+import HomePanelContent from "HomePanelContent" /* 18636 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import HomeDrawerStore from "HomeDrawerStore" /* 17759 */;
+import HomeDrawerStore from "HomeDrawerStore" /* 17981 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const StartupProfilerDefault = StartupProfiler;
@@ -57,12 +57,12 @@ function LeftPanelContent(panelStyles) {
   const effect = react.useEffect(() => {
     ref.current = current;
   }, items);
-  let tmp12 = tmp(7055)(ref);
+  let tmp12 = tmp(6613)(ref);
   if (null != first && first !== React4) {
     tmp12 = first;
   }
-  isChatBesideChannelList = tmp(5223)().isChatBesideChannelList;
-  top = tmp(1630)().top;
+  isChatBesideChannelList = tmp(5333)().isChatBesideChannelList;
+  top = tmp(1632)().top;
   const items1 = [tmp3, top];
   const memo = obj2.useMemo(() => {
     const items = [closure_0.sideContainer, ];
@@ -75,9 +75,9 @@ function LeftPanelContent(panelStyles) {
     const items = [closure_0.side, isChatBesideChannelList && closure_0.sideTablet];
     return items;
   }, items2);
-  const sum = metroImportAll + tmp(17762)();
+  const sum = metroImportAll + tmp(17984)();
   let num = 0;
-  const NativeFreezeScreens = tmp4(17763).NativeFreezeScreens;
+  const NativeFreezeScreens = tmp4(17985).NativeFreezeScreens;
   if (null != first && first !== React4) {
     num = 1;
   }
@@ -99,7 +99,7 @@ function LeftPanelContent(panelStyles) {
   }
   items5[1] = { width: tmp23 };
   const obj5 = { style: items5, children: authStore2(LayerScope, { children: items6 }) };
-  LayerScope = tmp4(5622).LayerScope;
+  LayerScope = tmp4(7563).LayerScope;
   items6 = [unpackModuleId(HomePanelContent.HomePanelContent, {}), ];
   if (null == panelStyles) {
     const obj6 = { style: memo, pointerEvents: "box-none", nativeID: "messages-parent-view", children: tmp16Result };
@@ -107,7 +107,7 @@ function LeftPanelContent(panelStyles) {
   } else {
     const obj7 = { style: items7, pointerEvents: "box-none", nativeID: "messages-parent-view", children: tmp16Result };
     items7 = [memo, panelStyles];
-    tmp17Result2 = tmp17(tmp(1655).View, obj7);
+    tmp17Result2 = tmp17(tmp(1657).View, obj7);
   }
   items6[1] = tmp17Result2;
   return unpackModuleId(hasOwnProperty, obj5);
@@ -142,7 +142,7 @@ function LeftPanelHomeDrawerContainer() {
   }
   items = [tmp7, ];
   const obj5 = { gesture, children: unpackModuleId(LeftPanelContent, { panelStyles }) };
-  const NonCollapsableGestureDetector = tmp(18164).NonCollapsableGestureDetector;
+  const NonCollapsableGestureDetector = tmp(18714).NonCollapsableGestureDetector;
   items[1] = unpackModuleId(NonCollapsableGestureDetector, obj5);
   return tmp6(Provider, obj2);
 }

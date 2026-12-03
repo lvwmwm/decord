@@ -1,20 +1,20 @@
-// Module ID: 8823
-// Function ID: 8824
+// Module ID: 8568
+// Function ID: 8569
 // Name: transformMessageComponents
-// Dependencies: [109, 17, 6397, 8824, 8819, 1256, 2119, 6396, 1112, 8825, 8833, 8834, 8836, 8838, 8839, 6826, 8135, 8840, 8842, 1089, 8847, 6404, 1406, 6403, 8849, 8850, 1381, 1456, 1088, 7068, 6407, 6770, 6423, 8229, 6420, 2]
+// Dependencies: [109, 17, 6081, 8569, 8480, 1256, 2121, 6080, 1112, 8570, 8577, 8578, 8580, 8583, 8584, 5798, 6484, 8585, 8587, 1089, 8346, 5764, 1406, 6087, 8563, 8562, 1381, 1457, 1088, 6627, 6089, 6452, 6105, 8312, 6102, 2]
 // Exports: default, getUnfurledMediaItemType
 
-// Module 8823 (transformMessageComponents)
+// Module 8568 (transformMessageComponents)
 import react_native from "react-native" /* 17 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import URLUtilsDefault from "URLUtils" /* 1381 */;
-import CheckpointConstants from "CheckpointConstants" /* 6397 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6404 */;
-import InteractionComponentConstants from "InteractionComponentConstants" /* 8824 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8839 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8849 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5764 */;
+import CheckpointConstants from "CheckpointConstants" /* 6081 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8563 */;
+import InteractionComponentConstants from "InteractionComponentConstants" /* 8569 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8584 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import LRUCache from "LRUCache" /* 1456 */;
+import LRUCache from "LRUCache" /* 1457 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -23,10 +23,10 @@ let _require, importDefault;
 let tmp4;
 const intl7 = tmp4(1112);
 const FlagUtils = tmp4(1406);
-const MediaTypes = tmp4(6403);
-const AgeVerificationUtils = tmp4(6826);
-const ExplicitMediaUtils = tmp4(8838);
-const sanitizeMediaDimension = tmp4(8850);
+const AgeVerificationUtils = tmp4(5798);
+const MediaTypes = tmp4(6087);
+const sanitizeMediaDimension = tmp4(8562);
+const ExplicitMediaUtils = tmp4(8583);
 function transformToRowGeneratedComponent(message, accessory) {
   let colors;
   let contentType;
@@ -85,7 +85,7 @@ function transformToRowGeneratedComponent(message, accessory) {
   function expensive() {
     if (null != found1) {
       if (0 !== found1.length) {
-        const mapped = arr.map(f94535);
+        const mapped = arr.map(f95389);
         const intl = closure_0(message[8]).intl;
         const formatToPlainString = intl.formatToPlainString;
         const obj = { selections: mapped.join(",") };
@@ -148,7 +148,7 @@ function transformToRowGeneratedComponent(message, accessory) {
     const merged2 = Object.assign(accessory);
     tmpResult32 = tmp(tmp2[9]);
     _require = accessory;
-    const f94535 = (arg0) => found1.options[arg0].label;
+    const f95389 = (arg0) => found1.options[arg0].label;
     tmpResult33 = tmp(tmp2[7]);
     obj5 = { expensive, cheap: tmpResult35.getSelectPlaceholder(accessory) };
     getAccessibilityLabelOrCheapFallbackUnsafe2 = tmp(tmp2[20]).getAccessibilityLabelOrCheapFallbackUnsafe;
@@ -271,11 +271,11 @@ function transformToRowGeneratedComponent(message, accessory) {
                       if (height > 0) {
                         const obj = MediaFormatTesters;
                         if (obj.isImageContentType(contentType)) {
-                          VISUAL_PLACEHOLDER = tmp(8839).MediaGalleryItemType.IMAGE;
+                          VISUAL_PLACEHOLDER = tmp(8584).MediaGalleryItemType.IMAGE;
                         } else {
                           const tmpResult = MediaFormatTesters;
                           if (tmpResult.isVideoContentType(contentType)) {
-                            VISUAL_PLACEHOLDER = tmp(8839).MediaGalleryItemType.VIDEO;
+                            VISUAL_PLACEHOLDER = tmp(8584).MediaGalleryItemType.VIDEO;
                           }
                         }
                       }
@@ -378,8 +378,8 @@ function transformToRowGeneratedComponent(message, accessory) {
                 name = intl3.string(tmp(tmp2[8]).t.GnuJ5u);
               }
               num2 = accessory.size;
-              filesize = require("module_8135").filesize;
-              require("module_8135");
+              filesize = require("module_6484").filesize;
+              require("module_6484");
               if (num2 == null) {
                 num2 = 0;
               }
@@ -494,7 +494,7 @@ function transformToRowGeneratedComponent(message, accessory) {
     tmpResult54 = tmp(tmp2[9]);
     tmpResult55 = tmp(tmp2[12]);
     _require = accessory;
-    const f94536 = (label) => label.label;
+    const f95390 = (label) => label.label;
     tmpResult56 = tmp(tmp2[7]);
     obj24 = { expensive, cheap: tmpResult58.getSelectPlaceholder(accessory) };
     getAccessibilityLabelOrCheapFallbackUnsafe = tmp(tmp2[20]).getAccessibilityLabelOrCheapFallbackUnsafe;
@@ -520,11 +520,11 @@ function transformUnfurledMediaItem(media, shouldShowMedia) {
         if (height > 0) {
           const obj = MediaFormatTesters;
           if (obj.isImageContentType(contentType)) {
-            VISUAL_PLACEHOLDER = tmp(8839).MediaGalleryItemType.IMAGE;
+            VISUAL_PLACEHOLDER = tmp(8584).MediaGalleryItemType.IMAGE;
           } else {
             const tmpResult = MediaFormatTesters;
             if (tmpResult.isVideoContentType(contentType)) {
-              VISUAL_PLACEHOLDER = tmp(8839).MediaGalleryItemType.VIDEO;
+              VISUAL_PLACEHOLDER = tmp(8584).MediaGalleryItemType.VIDEO;
             }
           }
         }
@@ -546,7 +546,7 @@ function transformUnfurledMediaItem(media, shouldShowMedia) {
           if (num3 == null) {
             num3 = 0;
           }
-          size.proxyUrl = getImageSrc(proxyUrl, width2, num3, !shouldShowMedia.shouldAutoPlayGifs);
+          size.proxyUrl = getImageSrc(proxyUrl, width2, num3, !shouldShowMedia.shouldAutoPlayGifs, size.srcIsAnimated);
         }
         tmp4Result3 = sanitizeMediaDimension;
         tmp4Result4 = sanitizeMediaDimension;
@@ -569,7 +569,7 @@ export default function transformMessageComponents(message, arr) {
   let obj2;
   let obj3;
   const obj = { type: "textDisplayComponent", parserState: obj2.getInitialParserStateFromMessage(message.message, closure_7) };
-  obj2 = obj3(8819);
+  obj2 = obj3(8480);
   obj3 = { markdownConfigs: { textDisplayComponent: obj } };
   const merged = Object.assign(message);
   const mapped = arr.map((item) => transformToRowGeneratedComponent(obj3, item));

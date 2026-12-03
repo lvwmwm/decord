@@ -1,38 +1,38 @@
-// Module ID: 13821
-// Function ID: 13822
+// Module ID: 13577
+// Function ID: 13578
 // Name: ChannelNavbar
-// Dependencies: [19, 17, 5850, 4897, 4893, 4915, 6015, 4986, 1388, 1071, 4900, 4890, 21, 5044, 6823, 575, 504, 1112, 7097, 5660, 11365, 13822, 13823, 1187, 13824, 13825, 5731, 13826, 9586, 6153, 5635, 5100, 9524, 12548, 5076, 4877, 11077, 13827, 2]
+// Dependencies: [19, 17, 5726, 5007, 5003, 5025, 5537, 5096, 1388, 1071, 5010, 5000, 21, 5154, 5756, 575, 504, 1112, 6658, 5768, 10402, 13578, 13579, 1187, 13580, 13581, 5866, 13582, 10872, 6768, 5672, 5210, 8791, 12288, 5186, 4987, 11227, 13583, 2]
 // Exports: ChannelButtons, ChannelTitleWithoutRoute
 
-// Module 13821 (ChannelNavbar)
+// Module 13577 (ChannelNavbar)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
-import dismissible_content from "dismissible_content" /* 4877 */;
-import ChannelRecord from "ChannelRecord" /* 4897 */;
-import ChannelConstants from "ChannelConstants" /* 4900 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5076 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import useChannelName from "useChannelName" /* 5660 */;
-import Pressables from "Pressables" /* 6153 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7097 */;
-import isStreamingDefault from "isStreaming" /* 9524 */;
-import ActivityStatusDefault from "ActivityStatus" /* 11365 */;
+import dismissible_content from "dismissible_content" /* 4987 */;
+import ChannelRecord from "ChannelRecord" /* 5007 */;
+import ChannelConstants from "ChannelConstants" /* 5010 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5186 */;
+import UserUtilsDefault from "UserUtils" /* 5210 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import useChannelName from "useChannelName" /* 5768 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6658 */;
+import Pressables from "Pressables" /* 6768 */;
+import isStreamingDefault from "isStreaming" /* 8791 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10402 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PresenceStore from "PresenceStore" /* 6015 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PresenceStore from "PresenceStore" /* 5537 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
-import TextStyles from "TextStyles" /* 6823 */;
+import createStyles_mod from "createStyles" /* 5154 */;
+import TextStyles from "TextStyles" /* 5756 */;
 import size_mod from "module_2" /* 2 */;
 
 let onPress;

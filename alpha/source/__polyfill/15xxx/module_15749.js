@@ -1,11 +1,41 @@
 // Module ID: 15749
 // Function ID: 15750
-// Dependencies: [15747]
+// Dependencies: [15744, 15715]
 
 // Module 15749
-import _mod15747 from "module_15747" /* 15747 */;
+import _mod15715 from "module_15715" /* 15715 */;
 
-let closure_0 = _mod15747({}.toString);
-let closure_1 = _mod15747("".slice);
+const require = globalThis.__r;
+let _require, c1, dependencyMap;
 
-export default (arg0) => closure_1(closure_0(arg0), 8, -1);
+
+export default function(arr, arg1, arg2) {
+  let closure_0;
+  _require = arg2;
+  dependencyMap = null;
+  let closure_2 = null;
+  let regex = null;
+  try {
+    let tmp = arg1;
+    let self = this;
+    let self2 = this;
+    const tmp6 = new require("module_15744")(arg1, arg2);
+    let tmp7 = tmp6;
+    regex = tmp6;
+    const item = arr.forEach(function(item) {
+      if (regex.test(item)) {
+        const tmp = c1 && 1 !== closure_2.compare(item);
+        if (!tmp) {
+          c1 = item;
+          const self = this;
+          const self2 = this;
+          closure_2 = new _mod15715(c1, closure_0);
+          const tmp7 = new _mod15715(c1, closure_0);
+        }
+      }
+    });
+    return dependencyMap;
+  } catch (err) {
+    return null;
+  }
+};

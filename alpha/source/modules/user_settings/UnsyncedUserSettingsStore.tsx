@@ -28,13 +28,14 @@ const ListDensityMode = UserSettingsConstants.ListDensityMode;
 ({ DEFAULT_CHAT_SIDEBAR_WIDTH: metroImportDefault, CHANNEL_SIDEBAR_WIDTH } = Constants);
 const DEFAULT_MESSAGE_REQUEST_SIDEBAR_WIDTH = Constants.DEFAULT_MESSAGE_REQUEST_SIDEBAR_WIDTH;
 const ExpressionPickerWidths = ExpressionPickerConstants.ExpressionPickerWidths;
-const EmojiSortOrder = expression_picker_refresh_ExpressionPickerConstants.EmojiSortOrder;
+const ExpressionSortOrder = expression_picker_refresh_ExpressionPickerConstants.ExpressionSortOrder;
 let closure_12 = StageAudienceSidebarConstants.STAGE_AUDIENCE_SIDEBAR_DEFAULT_WIDTH;
 let obj = { DATA_SAVER: "data_saver", STANDARD: "standard", BEST: "best" };
 let closure_13 = (window.innerWidth - CHANNEL_SIDEBAR_WIDTH) / 2;
 const STANDARD = obj.STANDARD;
 let closure_15 = null;
 const authStore3 = {};
+let closure_17 = [];
 const DeviceSettingsStore = get_initializedDefault.DeviceSettingsStore;
 class UnsyncedUserSettingsStore extends DeviceSettingsStore {
   initialize(arg0) {
@@ -129,14 +130,24 @@ Object.defineProperty(prototype, "expressionPickerHeight", {
   },
   set: undefined
 });
+Object.defineProperty(prototype, "gifPickerCollapsedSections", {
+  get: function gifPickerCollapsedSections() {
+    let gifPickerCollapsedSections = closure_16.gifPickerCollapsedSections;
+    if (!Array.isArray(gifPickerCollapsedSections)) {
+      gifPickerCollapsedSections = closure_17;
+    }
+    return gifPickerCollapsedSections;
+  },
+  set: undefined
+});
 Object.defineProperty(prototype, "emojiPickerSortOrder", {
   get: function emojiPickerSortOrder() {
     let DEFAULT = closure_16.emojiPickerSortOrder;
     if (null == DEFAULT) {
-      DEFAULT = EmojiSortOrder.DEFAULT;
+      DEFAULT = ExpressionSortOrder.DEFAULT;
     } else {
       const _Object = Object;
-      const values = Object.values(EmojiSortOrder);
+      const values = Object.values(ExpressionSortOrder);
     }
     return DEFAULT;
   },

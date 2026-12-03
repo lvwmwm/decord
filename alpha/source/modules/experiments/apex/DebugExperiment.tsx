@@ -1,11 +1,11 @@
-// Module ID: 15190
-// Function ID: 15191
+// Module ID: 15351
+// Function ID: 15352
 // Name: DebugExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1453, 2]
 // Exports: useDebugExperiment
 
-// Module 15190 (DebugExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 15351 (DebugExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

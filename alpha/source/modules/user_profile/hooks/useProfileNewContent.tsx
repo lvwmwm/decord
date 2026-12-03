@@ -1,15 +1,15 @@
-// Module ID: 15035
-// Function ID: 15036
+// Module ID: 15609
+// Function ID: 15610
 // Name: useProfileNewContent
-// Dependencies: [11118, 1388, 6164, 15036, 15037, 504, 6309, 6308, 11117, 2]
+// Dependencies: [8684, 1388, 7750, 15610, 15611, 504, 7759, 7758, 8683, 2]
 // Exports: default
 
-// Module 15035 (useProfileNewContent)
-import ProfileReadStateUtils from "ProfileReadStateUtils" /* 6308 */;
-import ProfileReadStateSection from "ProfileReadStateSection" /* 6309 */;
-import WishlistStore from "WishlistStore" /* 11118 */;
+// Module 15609 (useProfileNewContent)
+import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7758 */;
+import ProfileReadStateSection from "ProfileReadStateSection" /* 7759 */;
+import WishlistStore from "WishlistStore" /* 8684 */;
 import UserStore from "UserStore" /* 1388 */;
-import UserProfileStore from "UserProfileStore" /* 6164 */;
+import UserProfileStore from "UserProfileStore" /* 7750 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -42,18 +42,18 @@ export default function useProfileNewContent(id) {
         id1 = currentUser.id;
       }
       if (id !== id1) {
-        const firstWishlistId = UserProfileStore.getFirstWishlistId(tmp8.id);
+        const firstWishlistId = UserProfileStore.getFirstWishlistId(tmp7.id);
         if (null == firstWishlistId) {
           return null;
         } else {
-          const wishlistSettings = obj.getWishlistSettings(tmp8.id, firstWishlistId);
-          profileReadStateSectionAckedAt = obj.getProfileReadStateSectionAckedAt(tmp8.id, ProfileReadStateSection.ProfileReadStateSection.WISHLIST);
-          let tmp7 = null;
-          const obj2 = ProfileReadStateUtils;
-          if (obj2.hasWishlistBeenUpdatedSinceAcked(wishlistSettings, profileReadStateSectionAckedAt)) {
-            tmp7 = firstWishlistId;
+          const wishlistSettings = obj2.getWishlistSettings(tmp7.id, firstWishlistId);
+          profileReadStateSectionAckedAt = obj2.getProfileReadStateSectionAckedAt(tmp7.id, ProfileReadStateSection.ProfileReadStateSection.WISHLIST);
+          let tmp6 = null;
+          const obj = ProfileReadStateUtils;
+          if (obj.hasWishlistBeenUpdatedSinceAcked(wishlistSettings, profileReadStateSectionAckedAt)) {
+            tmp6 = firstWishlistId;
           }
-          return tmp7;
+          return tmp6;
         }
       }
     }

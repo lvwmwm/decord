@@ -1,9 +1,9 @@
-// Module ID: 19821
-// Function ID: 19822
+// Module ID: 20368
+// Function ID: 20369
 // Name: defaultAvatar1
 // Dependencies: [2]
 
-// Module 19821 (defaultAvatar1)
+// Module 20368 (defaultAvatar1)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/avatar/images/defaultAvatar1.tsx");

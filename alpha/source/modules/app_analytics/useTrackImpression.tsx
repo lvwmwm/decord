@@ -1,19 +1,19 @@
-// Module ID: 6117
-// Function ID: 6118
+// Module ID: 5679
+// Function ID: 5680
 // Name: useTrackImpression
-// Dependencies: [19, 4893, 4947, 5077, 1258, 1265, 1257, 572, 6014, 1345, 6118, 5605, 2]
+// Dependencies: [19, 5003, 5057, 5187, 1258, 1265, 1257, 572, 5535, 1345, 5680, 5681, 2]
 // Exports: default
 
-// Module 6117 (useTrackImpression)
+// Module 5679 (useTrackImpression)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtils2 from "AnalyticsUtils" /* 1257 */;
 import _modDef1345 from "module_1345" /* 1345 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
-import uniqueIdDefault from "uniqueId" /* 6118 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
+import uniqueIdDefault from "uniqueId" /* 5680 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
 import ImpressionStore from "ImpressionStore" /* 1258 */;
 import AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
 import size from "module_2" /* 2 */;
@@ -25,15 +25,15 @@ let c9;
 let metroImportAll;
 let metroImportDefault;
 let unpackModuleId;
-function trackImpression(type, disableTrack, arg2) {
+function trackImpression(type, disableTrack, omitFromImpressionStack) {
   let name;
   let properties;
   let flag = disableTrack;
   if (disableTrack === undefined) {
     flag = false;
   }
-  let flag2 = arg2;
-  if (arg2 === undefined) {
+  let flag2 = omitFromImpressionStack;
+  if (omitFromImpressionStack === undefined) {
     flag2 = false;
   }
   ({ name, type, properties } = type);
@@ -95,63 +95,65 @@ export default function useTrackImpression(current) {
   }
   dependencyMap = arg2;
   react = undefined;
+  function cleanUpTrackedImpression() {
+    current = ref3.current;
+    const tmp = ref3;
+    if (current != null) {
+      current();
+    }
+    tmp.current = undefined;
+  }
+  function trackImpressionEffect() {
+    const tmp5 = _modDef1345(ref.current, current);
+    const tmp3 = ref;
+    const tmp6 = !tmp5;
+    if (tmp6) {
+      tmp3.current = current;
+    }
+    const tmp10 = !_modDef1345(ref2.current, closure_2);
+    const tmp7 = ref2;
+    const tmp8 = closure_2;
+    if (tmp10) {
+      tmp7.current = tmp8;
+    }
+    if (!tmp5) {
+      cleanUpTrackedImpression();
+      obj = { sequenceId: uniqueIdDefault("impression_") };
+      const merged = Object.assign(tmp4);
+      try {
+        trackImpression(obj, obj.disableTrack, obj.omitFromImpressionStack);
+        const tmp17 = obj;
+        if (!tmp17.omitFromImpressionStack) {
+          ref3.current = () => closure_2_8(obj);
+        }
+      } catch (tmp20) {
+        metroImportAll(obj);
+        throw tmp20;
+      }
+    }
+  }
   react = react.useRef(undefined);
   const ref2 = react.useRef(undefined);
-  const tmp = obj(5605)(() => {
+  const ref3 = react.useRef(undefined);
+  let tmp = obj(5681)(() => {
     if (obj.trackOnInitialLoad) {
-      let fn;
-      const tmp6 = _modDef1345(ref.current, current);
-      const tmp4 = ref;
-      const tmp7 = !tmp6;
-      if (tmp7) {
-        tmp4.current = current;
-      }
-      const tmp11 = !_modDef1345(ref2.current, closure_2);
-      const tmp8 = ref2;
-      const tmp9 = closure_2;
-      if (tmp11) {
-        tmp8.current = tmp9;
-      }
-      if (!tmp6) {
-        obj = { sequenceId: uniqueIdDefault("impression_") };
-        const merged = Object.assign(tmp5);
-        trackImpression(obj, tmp.disableTrack);
-        fn = () => {
-          if (null != obj) {
-            closure_2_8(tmp);
-          }
-        };
-      }
-      return fn;
+      trackImpressionEffect();
     }
   });
   const effect = react.useEffect(() => {
     if (!obj.trackOnInitialLoad) {
-      let fn;
-      const tmp6 = _modDef1345(ref.current, current);
-      const tmp4 = ref;
-      const tmp7 = !tmp6;
-      if (tmp7) {
-        tmp4.current = current;
-      }
-      const tmp11 = !_modDef1345(ref2.current, closure_2);
-      const tmp8 = ref2;
-      const tmp9 = closure_2;
-      if (tmp11) {
-        tmp8.current = tmp9;
-      }
-      if (!tmp6) {
-        obj = { sequenceId: tmp2(6118)("impression_") };
-        const merged = Object.assign(tmp5);
-        trackImpression(obj, tmp.disableTrack);
-        fn = () => {
-          if (null != obj) {
-            closure_2_8(tmp);
-          }
-        };
-      }
-      return fn;
+      trackImpressionEffect();
     }
   });
+  const effect1 = react.useEffect(() => () => {
+    current = ref.current;
+    const tmp = ref;
+    if (current != null) {
+      current();
+    }
+    tmp.current = undefined;
+    closure_1_3.current = undefined;
+    ref2.current = undefined;
+  }, []);
 };
 export { trackImpression };

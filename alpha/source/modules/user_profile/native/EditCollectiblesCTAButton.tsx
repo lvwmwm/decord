@@ -1,22 +1,22 @@
-// Module ID: 14465
-// Function ID: 14466
+// Module ID: 8614
+// Function ID: 8615
 // Name: EditCollectiblesCTAButton
-// Dependencies: [19, 5045, 1073, 1626, 21, 5044, 1630, 504, 14466, 1655, 5645, 2175, 6324, 11632, 1112, 5260, 14467, 11272, 6311, 5258, 5642, 2]
+// Dependencies: [19, 5155, 1073, 1628, 21, 5154, 1632, 504, 8615, 1657, 5683, 2177, 8256, 8616, 1112, 5583, 8617, 8618, 8243, 5581, 5686, 2]
 
-// Module 14465 (EditCollectiblesCTAButton)
+// Module 8614 (EditCollectiblesCTAButton)
 import Fragment from "Fragment" /* 21 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl4 from "intl" /* 1112 */;
-import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1626 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import HapticUtils from "HapticUtils" /* 5260 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 11272 */;
-import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 14467 */;
+import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1628 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2177 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import HapticUtils from "HapticUtils" /* 5583 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8243 */;
+import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 8617 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8618 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import createStyles from "createStyles" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let closure_5 = CollectiblesShopConstants.CollectiblesMobileShopScreen;

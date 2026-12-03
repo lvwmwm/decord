@@ -1,22 +1,22 @@
-// Module ID: 19856
-// Function ID: 19857
+// Module ID: 20403
+// Function ID: 20404
 // Name: NotificationReactivationActionSheet
-// Dependencies: [19, 17, 13391, 1071, 21, 5044, 575, 1257, 13392, 5258, 5272, 5731, 19857, 5635, 1112, 6864, 5642, 2]
+// Dependencies: [19, 17, 13138, 1071, 21, 5154, 575, 1257, 13139, 5581, 7555, 5866, 20404, 5672, 1112, 6000, 5686, 2]
 // Exports: default
 
-// Module 19856 (NotificationReactivationActionSheet)
+// Module 20403 (NotificationReactivationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13391 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13392 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19857 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13138 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13139 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20404 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -61,33 +61,33 @@ export default function NotificationReactivationActionSheet(location) {
   const callback1 = react.useCallback(() => {
     const SKIP_STEP = EventActionType.SKIP_STEP;
     const obj = AnalyticsUtilsDefault;
-    const obj2 = { action_type: SKIP_STEP, action_location: _location, permission_granted: "t" };
+    const obj2 = { action_type: SKIP_STEP, action_location: _location, permission_granted: "fileBytes" };
     obj.track(AnalyticEvents.NOTIFICATION_PERMISSION_PREPROMPT_ACKED, obj2);
     const obj3 = ActionSheetActionCreatorsDefault;
     obj3.hideActionSheet();
   }, items1);
   let obj = { children: closure_8(View, obj2) };
   obj2 = { style: tmp.container, children: items2 };
-  const BottomSheet = _location(5272).BottomSheet;
+  const BottomSheet = _location(7555).BottomSheet;
   let obj3 = { style: tmp.image, source: AssetRegistryDefault, resizeMode: "contain" };
   const tmp4 = FastImageDefault;
   items2 = [closure_7(tmp4, obj3), , , ];
   const obj4 = { style: tmp.title, variant: "heading-xl/semibold", accessibilityRole: "header", children: intl.string(_location(1112).t.a4bgO0) };
-  const Text = _location(5635).Text;
+  const Text = _location(5672).Text;
   intl = _location(1112).intl;
   items2[1] = closure_7(Text, obj4);
   const obj5 = { style: tmp.subtitle, variant: "body-sm/medium", color: "text-default", children: intl2.string(_location(1112).t["rW5gw/"]) };
-  const Text2 = _location(5635).Text;
+  const Text2 = _location(5672).Text;
   intl2 = _location(1112).intl;
   items2[2] = closure_7(Text2, obj5);
   const obj6 = { style: tmp.buttons, children: items3 };
-  const ButtonGroup = _location(6864).ButtonGroup;
+  const ButtonGroup = _location(6000).ButtonGroup;
   const obj7 = { text: intl3.string(_location(1112).t.a4bgO0), onPress: callback };
-  const Button = _location(5642).Button;
+  const Button = _location(5686).Button;
   intl3 = _location(1112).intl;
   items3 = [closure_7(Button, obj7), ];
   const obj8 = { text: intl4.string(_location(1112).t["/L3kom"]), onPress: callback1, variant: "secondary" };
-  const Button2 = _location(5642).Button;
+  const Button2 = _location(5686).Button;
   intl4 = _location(1112).intl;
   items3[1] = closure_7(Button2, obj8);
   items2[3] = closure_8(ButtonGroup, obj6);

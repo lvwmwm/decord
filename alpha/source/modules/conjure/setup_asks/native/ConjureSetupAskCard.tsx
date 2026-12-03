@@ -1,20 +1,20 @@
-// Module ID: 18729
-// Function ID: 18730
+// Module ID: 19266
+// Function ID: 19267
 // Name: ConjureSetupAskCard
-// Dependencies: [5, 19, 17, 5045, 21, 5044, 575, 18730, 504, 1655, 5645, 5646, 15465, 7323, 18525, 5635, 7526, 5642, 1112, 18731, 18526, 18534, 18527, 4246, 2]
+// Dependencies: [5, 19, 17, 5155, 21, 5154, 575, 19267, 504, 1657, 5683, 5689, 15226, 7241, 19069, 5672, 7585, 5686, 1112, 19268, 19070, 19078, 19071, 4356, 2]
 // Exports: default
 
-// Module 18729 (ConjureSetupAskCard)
+// Module 19266 (ConjureSetupAskCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import spring_spring from "spring/spring" /* 5645 */;
-import springPresets from "springPresets" /* 5646 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 18731 */;
+import spring_spring from "spring/spring" /* 5683 */;
+import springPresets from "springPresets" /* 5689 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19268 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -44,7 +44,7 @@ function InlineSettingsForm(projectId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -75,7 +75,7 @@ function InlineSettingsForm(projectId) {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp4) {
           c0 = 3;
           throw tmp4;
@@ -86,14 +86,14 @@ function InlineSettingsForm(projectId) {
   };
   ({ onSaved, onInputFocusChange } = projectId);
   obj = { projectId: projectId.projectId, scopeKeys: projectId.form.request.keys, notifyAgent: true, onSaved, isPreview: true, onInputFocusChange };
-  const tmp = obj(18527)(obj);
+  const tmp = obj(19071)(obj);
   _require = tmp;
   const obj2 = { children: items };
   items = [tmp.fields, ];
   let obj3 = {
     variant: "primary",
     size: "sm",
-    text: intl.string(obj(4246).A7dQd9),
+    text: intl.string(obj(4356).A7dQd9),
     loading: tmp.saving,
     disabled: !tmp.canSave,
     onPress: function handleSave() {

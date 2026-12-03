@@ -1,10 +1,10 @@
-// Module ID: 14620
-// Function ID: 14621
+// Module ID: 14754
+// Function ID: 14755
 // Name: createCompactNumberFormat
 // Dependencies: [2]
 // Exports: createCompactNumberFormat
 
-// Module 14620 (createCompactNumberFormat)
+// Module 14754 (createCompactNumberFormat)
 import size from "module_2" /* 2 */;
 
 let map1, set;
@@ -25,8 +25,8 @@ function toAsciiDigits(arg0, get) {
 }
 let result = size.fileFinishedImporting("../discord_common/js/packages/application-widget-renderer/src/createCompactNumberFormat.tsx");
 
-export function createCompactNumberFormat(stateFromStores) {
-  const numberFormat = new Intl.NumberFormat(stateFromStores, { useGrouping: false });
+export function createCompactNumberFormat(locale) {
+  const numberFormat = new Intl.NumberFormat(locale, { useGrouping: false });
   map = new Map();
   let num = 0;
   do {
@@ -36,7 +36,7 @@ export function createCompactNumberFormat(stateFromStores) {
     let result = set(formatResult, String(num));
     num = num + 1;
   } while (num <= 9);
-  const numberFormat1 = new Intl.NumberFormat(stateFromStores, { notation: "compact", compactDisplay: "short" });
+  const numberFormat1 = new Intl.NumberFormat(locale, { notation: "compact", compactDisplay: "short" });
   map1 = new Map();
   let obj = {
     format(scrollLength) {

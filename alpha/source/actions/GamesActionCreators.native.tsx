@@ -1,14 +1,14 @@
-// Module ID: 12300
-// Function ID: 12301
+// Module ID: 12000
+// Function ID: 12001
 // Name: GamesActionCreators
-// Dependencies: [5, 1071, 10193, 12301, 1091, 8403, 5723, 572, 1286, 12302, 12304, 10198, 2]
+// Dependencies: [5, 1071, 12001, 12002, 1091, 9262, 5858, 572, 1286, 12003, 12005, 12006, 2]
 
-// Module 12300 (GamesActionCreators)
+// Module 12000 (GamesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LinkingDefault from "Linking" /* 5723 */;
-import Constants2 from "Constants" /* 10193 */;
-import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12301 */;
-import fetchDetectableGamesDefault from "fetchDetectableGames" /* 12302 */;
+import LinkingDefault from "Linking" /* 5858 */;
+import Constants2 from "Constants" /* 12001 */;
+import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12002 */;
+import fetchDetectableGamesDefault from "fetchDetectableGames" /* 12003 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -59,7 +59,7 @@ let obj = function _joinViaDeeplink() {
         const secret = body.body.secret;
         if (null != join_url) {
           const obj3 = applicationId(c2[6]);
-          obj3.openURL(join_url, constants.SAFARI);
+          obj3.openURL(join_url, constants.EXTERNAL);
           const obj2 = { type: "ACTIVITY_JOIN", applicationId, parentApplicationId, secret, intent: constants2.PLAY, embedded: flag3 };
           flag3 = closure_1_0.embedded;
           const dispatch = applicationId(c2[7]).dispatch;
@@ -78,7 +78,7 @@ let obj = function _joinViaDeeplink() {
           const _HermesInternal = HermesInternal;
           const combined = "" + closure_1_4.replace(/\/+$/, "") + constants.GAME_INVITE_FRAGMENT + secret;
           const obj5 = applicationId(c2[6]);
-          obj5.openURL(combined, constants.SAFARI);
+          obj5.openURL(combined, constants.EXTERNAL);
           const obj6 = { type: "ACTIVITY_JOIN", applicationId, parentApplicationId, secret, intent: constants2.PLAY, embedded: flag };
           flag = closure_1_0.embedded;
           const dispatch2 = applicationId(c2[7]).dispatch;
@@ -182,7 +182,7 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -287,7 +287,7 @@ obj = {
   joinWithSecret(str, arg1) {
     const combined = "" + str.replace(/\/+$/, "") + hasOwnProperty.GAME_INVITE_FRAGMENT + arg1;
     obj = LinkingDefault;
-    obj.openURL(combined, metroRequire.SAFARI);
+    obj.openURL(combined, metroRequire.EXTERNAL);
   }
 };
 const result = size.fileFinishedImporting("actions/GamesActionCreators.native.tsx");

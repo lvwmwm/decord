@@ -1,11 +1,11 @@
-// Module ID: 7644
-// Function ID: 7645
+// Module ID: 7693
+// Function ID: 7694
 // Name: transformAvatarDecoration
-// Dependencies: [2106, 2]
+// Dependencies: [2108, 2]
 // Exports: default
 
-// Module 7644 (transformAvatarDecoration)
-import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2106 */;
+// Module 7693 (transformAvatarDecoration)
+import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2108 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/rpc/helpers/transformAvatarDecoration.tsx");

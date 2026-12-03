@@ -1,13 +1,13 @@
-// Module ID: 5254
-// Function ID: 5255
+// Module ID: 5698
+// Function ID: 5699
 // Name: timing/timing
-// Dependencies: [5255, 5256, 1655, 2]
+// Dependencies: [5684, 5685, 1657, 2]
 // Exports: withTiming
 
-// Module 5254 (timing/timing)
-import _mod1655 from "module_1655" /* 1655 */;
-import ReanimatedConstants from "ReanimatedConstants" /* 5255 */;
-import reanimated_AccessibilityPreferencesSharedValue from "reanimated/AccessibilityPreferencesSharedValue" /* 5256 */;
+// Module 5698 (timing/timing)
+import _mod1657 from "module_1657" /* 1657 */;
+import ReanimatedConstants from "ReanimatedConstants" /* 5684 */;
+import reanimated_AccessibilityPreferencesSharedValue from "reanimated/AccessibilityPreferencesSharedValue" /* 5685 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
@@ -19,24 +19,24 @@ const items = [{ code: "(function withTiming_timingTsx1(toValue,config,shouldAni
 const CONFIG_NEVER_ANIMATE_TIMING = ReanimatedConstants.CONFIG_NEVER_ANIMATE_TIMING;
 items[1] = reanimated_AccessibilityPreferencesSharedValue.accessibilityPreferencesSharedValue;
 items[2] = CONFIG_NEVER_ANIMATE_TIMING;
-items[3] = _mod1655.ReduceMotion;
-items[4] = _mod1655.withTiming;
+items[3] = _mod1657.ReduceMotion;
+items[4] = _mod1657.withTiming;
 let c0;
 let c1;
 let c2;
 let c3;
 [tmp2, tmp3, tmp4, tmp5, tmp6] = items;
-function withTiming(c9, timingSlow, arg2, BadgeUnlockAnimationTsx5) {
+function withTiming(c9, timingFast, arg2, BadgeUnlockAnimationTsx5) {
   let tmp3;
   let str = arg2;
   if (arg2 === undefined) {
     str = "respect-motion-settings";
   }
   if ("animate-always" === str) {
-    let tmp5 = timingSlow;
+    let tmp5 = timingFast;
     if ("animate-always" === str) {
-      let obj = timingSlow;
-      if (timingSlow == null) {
+      let obj = timingFast;
+      if (timingFast == null) {
         obj = {};
       }
       const obj2 = { reduceMotion: Never.Never };

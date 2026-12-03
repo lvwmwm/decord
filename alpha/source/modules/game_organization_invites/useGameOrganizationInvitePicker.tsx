@@ -1,54 +1,56 @@
-// Module ID: 12145
-// Function ID: 12146
+// Module ID: 11941
+// Function ID: 11942
 // Name: useGameOrganizationInvitePicker
-// Dependencies: [19, 1388, 504, 12102, 12146, 12135, 12147, 12150, 2]
+// Dependencies: [19, 1388, 504, 11896, 11942, 11931, 11943, 11946, 2]
 // Exports: default
 
-// Module 12145 (useGameOrganizationInvitePicker)
-import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 12135 */;
-import groupInvitableGameOrganizationsByApplicationDefault from "groupInvitableGameOrganizationsByApplication" /* 12146 */;
-import sendGameOrganizationInviteDefault from "sendGameOrganizationInvite" /* 12147 */;
-import showGameOrganizationInviteErrorToastDefault from "showGameOrganizationInviteErrorToast" /* 12150 */;
+// Module 11941 (useGameOrganizationInvitePicker)
+import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 11931 */;
+import groupInvitableGameOrganizationsByApplicationDefault from "groupInvitableGameOrganizationsByApplication" /* 11942 */;
+import sendGameOrganizationInviteDefault from "sendGameOrganizationInvite" /* 11943 */;
+import showGameOrganizationInviteErrorToastDefault from "showGameOrganizationInviteErrorToast" /* 11946 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 const getGameOrganizationInviteSendStateKeyDefault = getGameOrganizationInviteSendStateKey;
-let _require;
+let _require, importDefault;
 
 let result = size.fileFinishedImporting("modules/game_organization_invites/useGameOrganizationInvitePicker.tsx");
 
-export default function useGameOrganizationInvitePicker(arg0) {
+export default function useGameOrganizationInvitePicker(arg0, source) {
   let closure_0;
-  let data;
+  let stateFromStores;
   _require = arg0;
+  importDefault = source;
   let obj = require("get initialized");
   const items = [UserStore];
-  const stateFromStores = obj.useStateFromStores(items, () => UserStore.getUser(closure_0));
-  let tmp2 = stateFromStores(data[3])("game_organization_invite_picker");
-  data = tmp2.data;
+  stateFromStores = obj.useStateFromStores(items, () => UserStore.getUser(closure_0));
+  let tmp2 = require("useInvitableGameOrganizations")("game_organization_invite_picker");
+  const data = tmp2.data;
   const items1 = [data];
   const error = tmp2.error;
-  const items2 = [stateFromStores];
-  const memo = react.useMemo(() => {
+  const items2 = [stateFromStores, source];
+  const memo = data.useMemo(() => {
     let tmp2 = null;
     if (null != data) {
       tmp2 = groupInvitableGameOrganizationsByApplicationDefault(tmp);
     }
     return tmp2;
   }, items1);
-  const obj2 = {
+  let obj2 = {
     user: stateFromStores,
     groups: memo,
     error,
-    handleInvite: react.useCallback((organization) => {
+    handleInvite: data.useCallback((guildId) => {
       if (null != stateFromStores) {
         const obj = getGameOrganizationInviteSendStateKey;
-        const result = obj.toLinkedGameOrganization(organization);
+        const result = obj.toLinkedGameOrganization(guildId);
         const tmp7 = sendGameOrganizationInviteDefault;
+        const obj2 = { source, linkedGuildId: guildId.guildId };
         const tmp8 = getGameOrganizationInviteSendStateKeyDefault(result);
-        tmp7(tmp8, result, stateFromStores, showGameOrganizationInviteErrorToastDefault);
+        tmp7(tmp8, result, stateFromStores, showGameOrganizationInviteErrorToastDefault, obj2);
       }
     }, items2)
   };

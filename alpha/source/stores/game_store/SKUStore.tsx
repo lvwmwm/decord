@@ -1,21 +1,21 @@
-// Module ID: 6361
-// Function ID: 6362
+// Module ID: 6535
+// Function ID: 6536
 // Name: SKUStore
-// Dependencies: [2168, 2190, 504, 572, 2]
+// Dependencies: [2170, 2192, 504, 572, 2]
 
-// Module 6361 (SKUStore)
+// Module 6535 (SKUStore)
 import get_initializedAll from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SKURecord from "SKURecord" /* 2168 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
+import SKURecord from "SKURecord" /* 2170 */;
+import LocaleStore from "LocaleStore" /* 2192 */;
 import size from "module_2" /* 2 */;
 
 let locale;
 
-const f90158 = (item) => {
+const f91774 = (item) => {
   addSku(item);
 };
-const f90159 = (item) => {
+const f91775 = (item) => {
   addSku(item);
 };
 function addSku(sku) {
@@ -46,7 +46,7 @@ function addSku(sku) {
   }
   let result = map1.set(sku.id, fromServer);
   set.delete(sku.id);
-  set1.delete(sku.id);
+  set2.delete(sku.id);
   const bundled_sku_ids = sku.bundled_sku_ids;
   if (bundled_sku_ids != null) {
     const item = bundled_sku_ids.forEach((item) => {
@@ -71,11 +71,11 @@ function handleStoreListing(sku) {
   addSku(sku.sku);
   if (null != sku.child_skus) {
     const child_skus = sku.child_skus;
-    const item = child_skus.forEach(f90158);
+    const item = child_skus.forEach(f91774);
   }
   if (null != sku.alternative_skus) {
     const alternative_skus = sku.alternative_skus;
-    const item1 = alternative_skus.forEach(f90159);
+    const item1 = alternative_skus.forEach(f91775);
   }
 }
 function handleEntitlementsFetch(arg0) {
@@ -105,23 +105,28 @@ function handleUserSettingsStoreUpdate() {
     const self5 = this;
     const self6 = this;
     new Set();
-    const _Map2 = Map;
+    const _Set3 = Set;
     const self7 = this;
     const self8 = this;
-    new Map();
-    const _Map3 = Map;
+    new Set();
+    const _Map2 = Map;
     const self9 = this;
     const self10 = this;
     new Map();
-    const _Map4 = Map;
+    const _Map3 = Map;
     const self11 = this;
     const self12 = this;
+    new Map();
+    const _Map4 = Map;
+    const self13 = this;
+    const self14 = this;
     new Map();
   }
 }
 let map = new Map();
 let set = new Set();
 let set1 = new Set();
+let set2 = new Set();
 let map1 = new Map();
 let map2 = new Map();
 let map3 = new Map();
@@ -151,6 +156,9 @@ class SKUStore extends Store {
   isFetching(arg0) {
     return set.has(arg0);
   }
+  isFetchingGoogleSkuIds(skuId) {
+    return set1.has(skuId);
+  }
   getFetchingSkuIds() {
     const items = [...set.keys()];
     return items;
@@ -166,19 +174,28 @@ class SKUStore extends Store {
     }
   }
   didFetchingSkuFail(skuId) {
-    return set1.has(skuId);
+    return set2.has(skuId);
   }
 }
 const prototype = SKUStore.prototype;
 SKUStore.displayName = "SKUStore";
 const obj = {
   STORE_LISTINGS_FETCH_START: function handleStoreListingsFetchStart(skuId) {
-    set.add(skuId.skuId);
+    skuId = skuId.skuId;
+    const withGoogleSkuIds = skuId.withGoogleSkuIds;
+    set.add(skuId);
+    if (true === withGoogleSkuIds) {
+      set1.add(skuId);
+    }
   },
   STORE_LISTINGS_FETCH_FAIL: function handleStoreListingsFetchFail(skuId) {
     skuId = skuId.skuId;
+    const withGoogleSkuIds = skuId.withGoogleSkuIds;
     set.delete(skuId);
-    set1.add(skuId);
+    set2.add(skuId);
+    if (true === withGoogleSkuIds) {
+      set1.delete(skuId);
+    }
   },
   STORE_LISTINGS_FETCH_SUCCESS: function handleStoreListingsFetchSuccess(arg0) {
     const tmp = arg0.storeListings[Symbol.iterator]();
@@ -189,14 +206,18 @@ const obj = {
   },
   STORE_LISTING_FETCH_SUCCESS: function handleStoreListingFetchSuccess(storeListing) {
     storeListing = storeListing.storeListing;
+    const withGoogleSkuIds = storeListing.withGoogleSkuIds;
     addSku(storeListing.sku);
     if (null != storeListing.child_skus) {
       const child_skus = storeListing.child_skus;
-      const item = child_skus.forEach(f90158);
+      const item = child_skus.forEach(f91774);
     }
     if (null != storeListing.alternative_skus) {
       const alternative_skus = storeListing.alternative_skus;
-      const item1 = alternative_skus.forEach(f90159);
+      const item1 = alternative_skus.forEach(f91775);
+    }
+    if (true === withGoogleSkuIds) {
+      set1.delete(storeListing.sku.id);
     }
   },
   GIFT_CODE_RESOLVE_SUCCESS: function handleGiftCodeResolveSuccess(giftCode) {
@@ -216,7 +237,7 @@ const obj = {
   SKU_FETCH_FAIL: function handleSkuFetchFail(skuId) {
     skuId = skuId.skuId;
     set.delete(skuId);
-    set1.add(skuId);
+    set2.add(skuId);
   },
   SKUS_FETCH_SUCCESS: function handleSkusFetchSuccess(arg0) {
     let guildId;
@@ -241,6 +262,7 @@ const obj = {
     map = new Map();
     set = new Set();
     set1 = new Set();
+    set2 = new Set();
     map1 = new Map();
     map2 = new Map();
     map3 = new Map();

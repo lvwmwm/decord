@@ -1,16 +1,16 @@
-// Module ID: 18737
-// Function ID: 18738
+// Module ID: 19274
+// Function ID: 19275
 // Name: useConjurePatchNotesLink
-// Dependencies: [19, 6935, 7707, 1071, 11471, 504, 1098, 2]
+// Dependencies: [19, 5338, 7728, 1071, 10613, 504, 1098, 2]
 // Exports: conjurePatchNotesEditorProps, default, openConjureSentPatchNotes
 
-// Module 18737 (useConjurePatchNotesLink)
+// Module 19274 (useConjurePatchNotesLink)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1098 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 6935 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 11471 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5338 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 10613 */;
 import react from "react" /* 19 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7707 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7728 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

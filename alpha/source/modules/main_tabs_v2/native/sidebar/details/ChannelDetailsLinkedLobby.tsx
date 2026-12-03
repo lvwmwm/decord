@@ -1,18 +1,18 @@
-// Module ID: 19087
-// Function ID: 19088
+// Module ID: 19627
+// Function ID: 19628
 // Name: ChannelDetailsLinkedLobby
-// Dependencies: [19, 17, 1071, 21, 5044, 575, 7516, 5635, 1112, 2189, 2]
+// Dependencies: [19, 17, 1071, 21, 5154, 575, 7575, 5672, 1112, 2191, 2]
 // Exports: default
 
-// Module 19087 (ChannelDetailsLinkedLobby)
+// Module 19627 (ChannelDetailsLinkedLobby)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7516 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7575 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -50,7 +50,7 @@ export default function ChannelDetailsLinkedLobby(channel) {
     let formatResult;
     const obj = { style: items, children: items2 };
     items = [tmp.container, containerStyle];
-    const Text = tmp2(5635).Text;
+    const Text = tmp2(5672).Text;
     const tmp11 = hasOwnProperty;
     if (null != getOrFetchApplication) {
       const intl2 = tmp2(1112).intl;

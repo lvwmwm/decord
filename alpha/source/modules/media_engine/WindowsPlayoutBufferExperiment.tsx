@@ -1,11 +1,11 @@
-// Module ID: 15570
-// Function ID: 15571
+// Module ID: 15772
+// Function ID: 15773
 // Name: WindowsPlayoutBufferExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1453, 2]
 // Exports: getWindowsPlayoutBufferExperimentConfig
 
-// Module 15570 (WindowsPlayoutBufferExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 15772 (WindowsPlayoutBufferExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

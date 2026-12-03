@@ -1,17 +1,17 @@
-// Module ID: 9858
-// Function ID: 9859
+// Module ID: 13782
+// Function ID: 13783
 // Name: BadgeArtImage
-// Dependencies: [32, 5, 19, 17, 21, 5164, 1088, 5828, 7947, 5731, 2]
+// Dependencies: [32, 5, 19, 17, 21, 5274, 1088, 5370, 8005, 5866, 2]
 // Exports: default
 
-// Module 9858 (BadgeArtImage)
+// Module 13782 (BadgeArtImage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5164 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import TimeUtils from "TimeUtils" /* 5828 */;
-import inlineStyles from "inlineStyles" /* 7947 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5274 */;
+import TimeUtils from "TimeUtils" /* 5370 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import inlineStyles from "inlineStyles" /* 8005 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -38,7 +38,7 @@ let obj = function _timeOut() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -119,7 +119,7 @@ function SvgArt(url) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -193,7 +193,7 @@ function SvgArt(url) {
                   c2 = 0;
                 }
                 c4 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp18) {
               if (0 === c2) {
@@ -235,7 +235,7 @@ function SvgArt(url) {
       let tmp11 = url;
       let tmp12 = dependencyMap;
       size = { width, height };
-      tmp9 = jsx(url(7947).SvgAst, { ast: tmp2, override: size });
+      tmp9 = jsx(url(8005).SvgAst, { ast: tmp2, override: size });
     }
     fallback = tmp9;
   }

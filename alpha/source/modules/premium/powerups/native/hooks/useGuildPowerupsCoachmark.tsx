@@ -1,23 +1,23 @@
-// Module ID: 17907
-// Function ID: 17908
+// Module ID: 18129
+// Function ID: 18130
 // Name: useGuildPowerupsCoachmark
-// Dependencies: [19, 5045, 4915, 8299, 1071, 4890, 1082, 21, 5044, 575, 504, 5253, 10371, 13509, 13491, 17908, 13475, 13517, 1112, 2880, 13519, 17909, 13516, 8302, 17910, 17911, 17912, 13550, 17913, 9569, 2]
+// Dependencies: [19, 5155, 5025, 8419, 1071, 5000, 1082, 21, 5154, 575, 504, 5958, 8414, 13257, 13240, 18130, 13224, 13265, 1112, 2935, 13267, 18131, 13264, 8338, 18132, 18133, 18134, 13298, 18135, 11303, 2]
 // Exports: default
 
-// Module 17907 (useGuildPowerupsCoachmark)
+// Module 18129 (useGuildPowerupsCoachmark)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
-import useGetGuildPowerupBannerImage from "useGetGuildPowerupBannerImage" /* 13516 */;
-import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 13517 */;
-import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13519 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
+import useGetGuildPowerupBannerImage from "useGetGuildPowerupBannerImage" /* 13264 */;
+import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 13265 */;
+import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13267 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8299 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8419 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -29,8 +29,8 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp2;
-const _modDef17909 = tmp2(17909);
-const _modDef17910 = tmp2(17910);
+const _modDef18131 = tmp2(18131);
+const _modDef18132 = tmp2(18132);
 let react = react_mod;
 ({ GUILD_TAG_BADGE_PACKS_WAVE_ONE_SKU_ID_SET: metroRequire, GUILD_TAG_BADGE_PACKS_WAVE_TWO_SKU_ID_SET: metroImportDefault, GuildPowerupType: metroImportAll } = GuildPowerupsConstants);
 ({ AnalyticsPages: c9, AnalyticsSections: c10 } = Constants);
@@ -229,7 +229,7 @@ export default function useGuildPowerupsCoachmark(targetRef, arg1, type) {
                     const tmp = jsx;
                     const tmp4 = GuildPowerupsImageDefault;
                     if (powerups.length > 1) {
-                      str = _modDef17909;
+                      str = _modDef18131;
                     } else {
                       const obj = useGetGuildPowerupBannerImage;
                       str = obj.getGuildPowerupBannerImage(arr[0], stateFromStores1, true);
@@ -299,7 +299,7 @@ export default function useGuildPowerupsCoachmark(targetRef, arg1, type) {
                     const tmp = jsx;
                     const tmp5 = stateFromStores1;
                     if (guildPowerupBannerImage == null) {
-                      guildPowerupBannerImage = _modDef17910;
+                      guildPowerupBannerImage = _modDef18132;
                     }
                     const obj2 = { imageUrl: guildPowerupBannerImage, isAnimated: !tmp5, style: items };
                     items = [, ];

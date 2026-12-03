@@ -1,11 +1,11 @@
-// Module ID: 10392
-// Function ID: 10393
+// Module ID: 14182
+// Function ID: 14183
 // Name: UserSettingsVoiceConstants
-// Dependencies: [1071, 2189, 2]
+// Dependencies: [1071, 2191, 2]
 
-// Module 10392 (UserSettingsVoiceConstants)
+// Module 14182 (UserSettingsVoiceConstants)
 import Constants from "Constants" /* 1071 */;
-import HelpdeskUtils from "HelpdeskUtils" /* 2189 */;
+import HelpdeskUtils from "HelpdeskUtils" /* 2191 */;
 import size from "module_2" /* 2 */;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;

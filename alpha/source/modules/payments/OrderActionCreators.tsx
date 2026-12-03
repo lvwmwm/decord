@@ -1,19 +1,19 @@
-// Module ID: 7601
-// Function ID: 7602
-// Name: OrderActionCreators
-// Dependencies: [5, 7600, 1071, 3, 5795, 7602, 1112, 2452, 1286, 5809, 2]
+// Module ID: 5945
+// Function ID: 5946
+// Name: payments/OrderActionCreators
+// Dependencies: [5, 5941, 1071, 3, 5827, 5946, 1112, 2507, 1286, 5903, 2]
 // Exports: fetchOrderEntitlementsWithRetry, getOrder, signOrder
 
-// Module 7601 (OrderActionCreators)
+// Module 5945 (payments/OrderActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import _modDef2452 from "module_2452" /* 2452 */;
-import BillingError2 from "BillingError" /* 5795 */;
-import OrderConstants from "OrderConstants" /* 7600 */;
-import OrderSigningErrors from "OrderSigningErrors" /* 7602 */;
+import _modDef2507 from "module_2507" /* 2507 */;
+import BillingError2 from "BillingError" /* 5827 */;
+import OrderSigningErrors from "OrderSigningErrors" /* 5946 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
+import OrderConstants from "OrderConstants" /* 5941 */;
 import size from "module_2" /* 2 */;
 
 const BillingError_mod = BillingError2;
@@ -21,7 +21,6 @@ let c11, c12, c7, closure_10, closure_4, error;
 
 let SPENDING_LIMIT_REACHED;
 let SPENDING_LIMIT_WILL_EXCEED;
-const f91757 = (reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED;
 function isOrderShape(obj) {
   return null != obj && typeof obj === "object" && "id" in obj && "status" in obj;
 }
@@ -40,54 +39,8 @@ function getOrderSigningConstraintsError(status) {
             tmp = null;
             const tmp2 = null != body && typeof body === "object" && "id" in body && "status" in body;
             if (tmp2) {
-              const body2 = status.body;
               const self = this;
-              if (typeof OrderSigningFailedWithConstraintsError === "function") {
-                const unsatisfied_constraints = body2.unsatisfied_constraints;
-                let someResult;
-                if (unsatisfied_constraints != null) {
-                  someResult = unsatisfied_constraints.some(f91757);
-                }
-                let orderSigningError = null;
-                if (someResult) {
-                  obj = OrderSigningErrors;
-                  orderSigningError = obj.getOrderSigningError(body2);
-                }
-                let str2;
-                if (orderSigningError != null) {
-                  str2 = orderSigningError.message;
-                }
-                if (str2 == null) {
-                  str2 = "Order signing failed due to unsatisfied constraints";
-                }
-                let code;
-                if (orderSigningError != null) {
-                  code = orderSigningError.code;
-                }
-                if (code == null) {
-                  code = (function getConstraintErrorCode(body2) {
-                    let prop = body2.unsatisfied_constraints;
-                    if (prop == null) {
-                      prop = [];
-                    }
-                    for (const item10008 of prop) {
-                      let tmp2 = closure_1_7[item10008.reason_code];
-                      if (null != tmp2) {
-                        obj.return();
-                        return tmp2;
-                      }
-                    }
-                    return null;
-                  })(body2);
-                }
-                const self2 = this;
-                const self3 = this;
-                const tmp52 = new tmp5(str2, code, orderSigningError, tmp3, tmp5, str2, this, body2, code);
-                tmp52.order = body2;
-                tmp = tmp52;
-              } else {
-                throw new TypeError("Trying to call a non-function");
-              }
+              tmp = new OrderSigningFailedWithConstraintsError(status.body);
             }
           }
         }
@@ -115,7 +68,7 @@ let obj = function _signOrder() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -171,7 +124,7 @@ let obj = function _signOrder() {
             }
             c5 = 1;
             const HTTP = closure_131_0(closure_131_2[8]).HTTP;
-            const request = { url: closure_131_5.ORDER_SIGN(c0), body, context: tmp57, rejectWithError: true };
+            const request = { url: closure_131_6.ORDER_SIGN(c0), body, context: tmp57, rejectWithError: true };
             const post = HTTP.post;
             tmp57 = undefined;
             if (null != load_id) {
@@ -187,16 +140,16 @@ let obj = function _signOrder() {
           }
         } else if (2 === c6) {
           c5 = 0;
-          let closure_7 = closure_4;
+          closure_7 = closure_4;
           if (closure_7 instanceof closure_131_0(closure_131_2[8]).HTTPResponseError) {
             if (409 === closure_7.status) {
-              if (closure_131_11(closure_7.body)) {
+              if (closure_131_12(closure_7.body)) {
                 const self2 = this;
-                throw new closure_131_9(closure_7.body);
+                throw new closure_131_10(closure_7.body);
               }
             }
           }
-          const tmp28 = closure_131_12(closure_7);
+          const tmp28 = closure_131_13(closure_7);
           let closure_1 = tmp28;
           if (tmp28 == null) {
             closure_1 = closure_7;
@@ -215,7 +168,7 @@ let obj = function _signOrder() {
           c5 = 0;
           if (null == closure_5.body) {
             const self = this;
-            throw new closure_131_10();
+            throw new closure_131_11();
           } else {
             c7 = 3;
             obj = { value: closure_5.body, done: true };
@@ -251,7 +204,7 @@ obj = function _getOrder() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -279,7 +232,7 @@ obj = function _getOrder() {
             c4 = 0;
             error = closure_3;
             const obj6 = { error, orderId };
-            closure_130_6.error("failed to fetch order", obj6);
+            closure_130_7.error("failed to fetch order", obj6);
             const ClientBillingError = closure_130_0(closure_130_2[9]).ClientBillingError;
             const obj7 = { site: "order_fetch", extra: obj8 };
             obj8 = { orderId };
@@ -329,7 +282,7 @@ obj = function _fetchOrderEntitlements() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -407,7 +360,7 @@ obj = function _fetchOrderEntitlementsWithRetry() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c9;
@@ -426,7 +379,7 @@ obj = function _fetchOrderEntitlementsWithRetry() {
             return obj3;
           } else {
             let closure_8 = tmp;
-            let closure_7 = tmp4;
+            closure_7 = tmp4;
             value = undefined;
             _loop = undefined;
             c3 = undefined;
@@ -460,7 +413,7 @@ obj = function _fetchOrderEntitlementsWithRetry() {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -500,7 +453,7 @@ obj = function _fetchOrderEntitlementsWithRetry() {
                       } else {
                         c2 = 2;
                         c3 = 1;
-                        const obj6 = { value: closure_1_15(closure_0), done: false };
+                        const obj6 = { value: closure_1_16(closure_0), done: false };
                         return obj6;
                       }
                     } else if (c3 === 1) {
@@ -513,7 +466,7 @@ obj = function _fetchOrderEntitlementsWithRetry() {
                     } else {
                       length = value;
                       c3 = 3;
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     }
                   } catch (tmp13) {
                     c3 = 3;
@@ -521,8 +474,8 @@ obj = function _fetchOrderEntitlementsWithRetry() {
                   }
                 }
               };
-              let closure_2 = closure_136_17;
-              value = closure_136_17[Symbol.iterator]();
+              let closure_2 = closure_136_18;
+              value = closure_136_18[Symbol.iterator]();
               if (value !== undefined) {
                 c9 = 1;
                 c3 = tmp30;
@@ -631,56 +584,69 @@ obj = function _fetchOrderEntitlementsWithRetry() {
   return obj(...arguments);
 };
 const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;
+const ORDER_ERROR_CODE_CONSTRAINTS_NOT_SATISFIED = OrderConstants.ORDER_ERROR_CODE_CONSTRAINTS_NOT_SATISFIED;
 const Endpoints = Constants.Endpoints;
-let tmp2 = new LoggerDefault("OrderActionCreators");
-let closure_6 = tmp2;
+let tmp3 = new LoggerDefault("OrderActionCreators");
+let closure_7 = tmp3;
 obj = { [SPENDING_LIMIT_REACHED]: BillingError2.ErrorCodes.BILLING_SPENDING_LIMIT_REACHED, [SPENDING_LIMIT_WILL_EXCEED]: BillingError2.ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED };
 ({ SPENDING_LIMIT_REACHED, SPENDING_LIMIT_WILL_EXCEED } = ConstraintReasonCode);
 let BillingError = BillingError_mod;
 class OrderSigningFailedWithConstraintsError extends BillingError {
-  constructor(unsatisfied_constraints) {
-    unsatisfied_constraints = unsatisfied_constraints.unsatisfied_constraints;
-    let someResult;
-    if (unsatisfied_constraints != null) {
-      someResult = unsatisfied_constraints.some(f91757);
-    }
-    let orderSigningError = null;
-    if (someResult) {
-      let tmp3 = require;
-      let tmp4 = dependencyMap;
-      obj = OrderSigningErrors;
-      orderSigningError = obj.getOrderSigningError(unsatisfied_constraints);
-    }
-    let str;
-    if (orderSigningError != null) {
-      str = orderSigningError.message;
-    }
-    if (str == null) {
-      str = "Order signing failed due to unsatisfied constraints";
-    }
-    let code;
-    if (orderSigningError != null) {
-      code = orderSigningError.code;
-    }
-    if (code == null) {
-      code = (function getConstraintErrorCode(body2) {
-        let prop = body2.unsatisfied_constraints;
-        if (prop == null) {
-          prop = [];
+  constructor(body) {
+    function getConstraintErrorCode(unsatisfied_constraints) {
+      let prop = unsatisfied_constraints.unsatisfied_constraints;
+      if (prop == null) {
+        prop = [];
+      }
+      for (const item10008 of prop) {
+        let tmp2 = closure_1_8[item10008.reason_code];
+        if (null != tmp2) {
+          obj.return();
+          return tmp2;
         }
-        for (const item10008 of prop) {
-          let tmp2 = closure_1_7[item10008.reason_code];
-          if (null != tmp2) {
-            obj.return();
-            return tmp2;
+      }
+      return null;
+    }
+    let prop = body.unsatisfied_constraints;
+    if (prop == null) {
+      prop = [];
+    }
+    let some = prop.some;
+    let orderSigningError = null;
+    if (some((reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED)) {
+      let tmp2 = require;
+      let tmp3 = dependencyMap;
+      some = OrderSigningErrors;
+      orderSigningError = some.getOrderSigningError(body);
+    }
+    let message = body.error;
+    if (null != orderSigningError) {
+      let code;
+      if (null != orderSigningError.code) {
+        code = orderSigningError.code;
+      }
+      if (null != orderSigningError) {
+        some = { message: orderSigningError.message, code };
+        obj = some;
+      } else {
+        if (null != message) {
+          some = message.code;
+          let tmp4 = ORDER_ERROR_CODE_CONSTRAINTS_NOT_SATISFIED;
+          if (some === ORDER_ERROR_CODE_CONSTRAINTS_NOT_SATISFIED) {
+            some = { message, code };
+            message = message.message;
+            obj = some;
           }
         }
-        return null;
-      })(unsatisfied_constraints);
+        obj = { message: "Order signing failed due to unsatisfied constraints", code };
+      }
+      const self = this;
+      const self2 = this;
+      const code1 = new code(obj.message, obj.code, message, new.target, code, some, this);
+      code1.order = body;
+      return code1;
     }
-    const unsatisfied_constraints1 = new unsatisfied_constraints(str, code, unsatisfied_constraints);
-    unsatisfied_constraints1.order = unsatisfied_constraints;
-    return unsatisfied_constraints1;
+    code = getConstraintErrorCode(body);
   }
 }
 class OrderSigningOrderChangedError extends OrderSigningFailedWithConstraintsError {
@@ -695,9 +661,9 @@ class OrderSigningOrderChangedError extends OrderSigningFailedWithConstraintsErr
     const intl = intl2.intl;
     const string = intl.string;
     if (true === someResult) {
-      vfMgld = _modDef2452.vfMgld;
+      vfMgld = _modDef2507.vfMgld;
     } else {
-      vfMgld = _modDef2452["Wq++Jf"];
+      vfMgld = _modDef2507["Wq++Jf"];
     }
     tmp4.message = string(vfMgld);
     return tmp4;
@@ -718,7 +684,7 @@ class InvalidOrderResponseError extends Error {
     return tmp2;
   }
 }
-let closure_17 = [250, 500, 1000, 1500, 2500, 4250];
+let closure_18 = [250, 500, 1000, 1500, 2500, 4250];
 const result = size.fileFinishedImporting("modules/payments/OrderActionCreators.tsx");
 
 export { OrderSigningFailedWithConstraintsError };

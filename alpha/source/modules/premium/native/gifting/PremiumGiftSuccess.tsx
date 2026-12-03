@@ -1,27 +1,35 @@
-// Module ID: 11688
-// Function ID: 11689
+// Module ID: 13703
+// Function ID: 13704
 // Name: PremiumGiftSuccess
-// Dependencies: [19, 17, 9163, 4890, 21, 5044, 575, 1630, 11144, 38, 11689, 11163, 11151, 504, 4878, 4877, 11690, 11691, 11692, 2]
+// Dependencies: [19, 17, 9523, 5000, 21, 5154, 575, 1632, 10251, 38, 13704, 2177, 13706, 10279, 10268, 504, 4988, 4987, 13707, 13720, 13721, 13722, 2]
 // Exports: default
 
-// Module 11688 (PremiumGiftSuccess)
+// Module 13703 (PremiumGiftSuccess)
 import react_native from "react-native" /* 17 */;
+import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import dismissible_content from "dismissible_content" /* 4877 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 4878 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
+import dismissible_content from "dismissible_content" /* 4987 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 4988 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
 import react from "react" /* 19 */;
-import PromotionsStore from "PromotionsStore" /* 9163 */;
+import PromotionsStore from "PromotionsStore" /* 9523 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
-const require = globalThis.__r;
-let _require, giftPromotion, importDefault;
+let dependencyMap, giftPromotion, importDefault;
 
 let c9;
 let metroImportAll;
 let metroImportDefault;
+let tmp;
+const useShouldShowGiftingPromotionDecoDefault = tmp(10279);
+const useGiftingPromotionConfigDefault = tmp(13706);
+const GiftingPostPurchaseStepDefault = tmp(13707);
+const PremiumGiftPurchaseSuccessDefault = tmp(13720);
+const PremiumGiftDMPurchaseSuccessDefault = tmp(13721);
+const PremiumGiftingPromotionSuccessActionsDefault = tmp(13722);
 const View = react_native.View;
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
 ({ jsx: metroImportDefault, Fragment: metroImportAll, jsxs: c9 } = Fragment);
@@ -36,31 +44,64 @@ let closure_10 = createStyles.createStyles((arg0) => {
 let result = size.fileFinishedImporting("modules/premium/native/gifting/PremiumGiftSuccess.tsx");
 
 export default function PremiumGiftSuccess() {
-  let closure_1;
+  let closure_2;
   let giftCodeRecord;
-  let items2;
+  let items3;
+  let obj4;
+  let order;
+  let planInterval;
+  let prePurchaseGiftingBadgeProgress;
+  let premiumType;
   let recipientUser;
+  let recipientUserId;
   let reminderNotice;
   let selectedGiftingPromotionReward;
+  let someResult;
   let stateFromStores;
-  let tmp12;
-  let tmp12Result;
-  let tmp13;
   let tmp = importDefault;
-  const tmp3 = closure_10(require("useSafeAreaInsets")().bottom);
-  let obj = require("NativeGiftContext");
+  const tmp3 = closure_10(useSafeAreaInsetsDefault().bottom);
+  let obj = selectedGiftingPromotionReward(10251);
   const nativeGiftContext = obj.useNativeGiftContext();
   ({ recipientUser, giftCodeRecord, selectedGiftingPromotionReward } = nativeGiftContext);
-  require("module_38")(null != giftCodeRecord, "Gift code record cannot be null on success screen");
-  const tmp7 = require("useGiftingPromotionConfig")();
-  _require = tmp7;
-  const tmp8 = require("useShouldShowGiftingPromotionDeco")();
-  importDefault = tmp8;
-  let obj2 = require("useFetchCollectiblesCategoriesAndPurchases");
-  const getOrFetchPurchase = obj2.useGetOrFetchPurchase(selectedGiftingPromotionReward, false);
-  const items = [PromotionsStore];
-  const obj3 = require("get initialized");
-  stateFromStores = obj3.useStateFromStores(items, () => {
+  ({ order, recipientUserId, premiumType, planInterval, prePurchaseGiftingBadgeProgress } = nativeGiftContext);
+  _modDef38(null != giftCodeRecord, "Gift code record cannot be null on success screen");
+  let obj2 = stateFromStores;
+  let items = [selectedGiftingPromotionReward];
+  const memo = stateFromStores.useMemo(() => {
+    let items1;
+    if (null != selectedGiftingPromotionReward) {
+      const items = [tmp];
+      items1 = items;
+    } else {
+      items1 = [];
+    }
+    return items1;
+  }, items);
+  const obj3 = { location: "PremiumGiftSuccess", isDMGift: null != recipientUserId, planId: obj4.getPlanIdForPremiumType(premiumType, planInterval), selectedRewardSkuIds: memo, prePurchaseGiftingBadgeProgress, quantity: 1, hasOrbsReward: someResult };
+  const useGiftingPostPurchaseState = selectedGiftingPromotionReward(13704).useGiftingPostPurchaseState;
+  selectedGiftingPromotionReward(13704);
+  someResult = undefined;
+  obj4 = selectedGiftingPromotionReward(2177);
+  if (order != null) {
+    const billing_facet = order.billing_facet;
+    if (billing_facet != null) {
+      const invoice_preview = billing_facet.invoice_preview;
+      if (invoice_preview != null) {
+        const line_items = invoice_preview.line_items;
+        someResult = line_items.some((orbs_reward) => null != orbs_reward.orbs_reward && orbs_reward.orbs_reward > 0);
+      }
+    }
+  }
+  const giftingPostPurchaseState = useGiftingPostPurchaseState(obj3);
+  const tmp11 = useGiftingPromotionConfigDefault();
+  importDefault = tmp11;
+  const tmp12 = useShouldShowGiftingPromotionDecoDefault();
+  dependencyMap = tmp12;
+  const tmp4Result = selectedGiftingPromotionReward(10268);
+  const getOrFetchPurchase = tmp4Result.useGetOrFetchPurchase(selectedGiftingPromotionReward, false);
+  let items1 = [PromotionsStore];
+  const tmp4Result2 = selectedGiftingPromotionReward(504);
+  stateFromStores = tmp4Result2.useStateFromStores(items1, () => {
     giftPromotion = giftPromotion.getGiftPromotion();
     let id;
     if (giftPromotion != null) {
@@ -68,37 +109,44 @@ export default function PremiumGiftSuccess() {
     }
     return id;
   });
-  const items1 = [tmp8, tmp7, stateFromStores];
-  const effect = react.useEffect(() => {
-    const tmp = null != reminderNotice && null != reminderNotice.reminderNotice && closure_1 && null != stateFromStores;
+  const items2 = [tmp12, tmp11, stateFromStores];
+  const effect = obj2.useEffect(() => {
+    const tmp = null != reminderNotice && null != reminderNotice.reminderNotice && closure_2 && null != stateFromStores;
     if (tmp) {
       const obj2 = { dismissAction: ContentDismissActionType.INDIRECT_ACTION };
       const obj = DismissibleContentUtils;
       const result = obj.markSnowflakeBoundDismissibleContentAsDismissed(dismissible_content.DismissibleContent.GIFTING_PROMOTION_REMINDER, stateFromStores, obj2);
     }
-  }, items1);
-  if (null == recipientUser) {
-    const obj4 = { giftCodeRecord };
-    tmp13 = closure_7(tmp(tmp2[16]), obj4);
-    tmp12 = closure_7;
+  }, items2);
+  if (null != giftingPostPurchaseState) {
+    const obj5 = { state: giftingPostPurchaseState };
+    return closure_7(GiftingPostPurchaseStepDefault, obj5);
   } else {
-    tmp12 = closure_7;
-    tmp13 = closure_7(tmp(tmp2[17]), {});
+    let tmp17;
+    let tmp18;
+    let tmp18Result;
+    if (null == recipientUser) {
+      const obj6 = { giftCodeRecord };
+      tmp17 = closure_7(PremiumGiftPurchaseSuccessDefault, obj6);
+      tmp18 = closure_7;
+    } else {
+      tmp17 = closure_7(PremiumGiftDMPurchaseSuccessDefault, {});
+      tmp18 = closure_7;
+    }
+    if (null != getOrFetchPurchase) {
+      const obj7 = { purchase: getOrFetchPurchase };
+      tmp18Result = tmp18(PremiumGiftingPromotionSuccessActionsDefault, obj7);
+    } else if (null == recipientUser) {
+      const obj8 = { giftCodeRecord };
+      tmp18Result = tmp18(tmp4(13720).PremiumGiftSuccessActions, obj8);
+    } else {
+      tmp18Result = tmp18(tmp4(13721).PremiumGiftDMSuccessActions, {});
+    }
+    const obj10 = { style: tmp3.bodyContainer, children: tmp17 };
+    const obj9 = { children: items3 };
+    items3 = [tmp18(View, obj10), ];
+    const obj11 = { style: tmp3.actionContainer, children: tmp18Result };
+    items3[1] = tmp18(View, obj11);
+    return closure_9(closure_8, obj9);
   }
-  if (null != getOrFetchPurchase) {
-    const obj5 = { purchase: getOrFetchPurchase };
-    tmp12Result = tmp12(tmp(tmp2[18]), obj5);
-  } else if (null == recipientUser) {
-    const obj6 = { giftCodeRecord };
-    tmp12Result = tmp12(tmp4(tmp2[16]).PremiumGiftSuccessActions, obj6);
-  } else {
-    tmp12Result = tmp12(tmp4(tmp2[17]).PremiumGiftDMSuccessActions, {});
-  }
-  const obj7 = { children: items2 };
-  items2 = [, ];
-  const obj8 = { style: tmp3.bodyContainer, children: tmp13 };
-  items2[0] = tmp12(View, obj8);
-  const obj9 = { style: tmp3.actionContainer, children: tmp12Result };
-  items2[1] = tmp12(View, obj9);
-  return closure_9(closure_8, obj7);
 };

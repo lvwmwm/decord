@@ -1,9 +1,9 @@
-// Module ID: 6881
-// Function ID: 6882
+// Module ID: 6023
+// Function ID: 6024
 // Name: DismissibleQuestContentFlags
 // Dependencies: [2]
 
-// Module 6881 (DismissibleQuestContentFlags)
+// Module 6023 (DismissibleQuestContentFlags)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/DismissibleQuestContentFlags.tsx");

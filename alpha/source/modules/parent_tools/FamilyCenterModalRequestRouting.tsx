@@ -1,17 +1,17 @@
-// Module ID: 12599
-// Function ID: 12600
+// Module ID: 12331
+// Function ID: 12332
 // Name: FamilyCenterModalRequestRouting
-// Dependencies: [5, 8215, 8220, 8216, 2]
-// Exports: getRequestErrorTarget, resolveConnectionPrereqTarget
+// Dependencies: [5, 8240, 8303, 8241, 5825, 2]
+// Exports: resolveConnectionPrereqTarget
 
-// Module 12599 (FamilyCenterModalRequestRouting)
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8216 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8220 */;
+// Module 12331 (FamilyCenterModalRequestRouting)
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8241 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8303 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8215 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8240 */;
 import size from "module_2" /* 2 */;
 
-let c5, c6;
+let c7, c8, closure_6;
 
 function getConnectionPrereqTarget(teen_identity) {
   let obj3;
@@ -36,13 +36,26 @@ function getConnectionPrereqTarget(teen_identity) {
   }
   return tmp;
 }
+function getRequestErrorTarget(code) {
+  let obj3;
+  let obj4;
+  if (code.code === FAMILY_CENTER_INVALID_LINK_CODE_ERROR_CODE) {
+    obj = { section: frozen.INVALID_CODE };
+    const obj2 = { section: frozen.INVALID_CODE };
+  } else {
+    obj = { section: frozen.ERROR, params: obj4 };
+    obj4 = { failureCode: obj3.getFailureCodeForAPIError(code) };
+    obj3 = FamilyCenterUtils;
+  }
+  return obj;
+}
 let obj = function _resolveConnectionPrereqTarget() {
-  obj = _asyncToGenerator(async (arg0, value) => {
+  obj = _asyncToGenerator(async function(arg0, value) {
     let obj4;
     let closure_0 = arg0;
     let closure_1 = value;
-    if (c6 === 2) {
-      c6 = 3;
+    if (c8 === 2) {
+      c8 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp3 === 3) {
       if (arg0 === 1) {
@@ -51,56 +64,62 @@ let obj = function _resolveConnectionPrereqTarget() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
-      let c4;
+      let c5;
       try {
         let closure_2;
-        c6 = 2;
-        if (0 === c5) {
+        c8 = 2;
+        if (0 === c7) {
           if (arg0 === 1) {
-            c6 = 3;
+            c8 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c6 = 3;
+            c8 = 3;
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            let closure_3 = tmp;
-            c4 = 1;
+            let closure_4 = tmp;
+            let closure_3 = tmp4;
+            c5 = 1;
             closure_2 = getConnectionPrereqTarget;
-            c5 = 2;
-            c6 = 1;
+            c7 = 2;
+            c8 = 1;
             const obj5 = { value: obj4.getConnectionPrerequisites(closure_0, closure_1), done: false };
             obj4 = FamilyCenterActionCreatorsDefault;
             return obj5;
           }
-        } else if (1 === tmp4) {
-          c4 = 0;
-          c6 = 3;
-          const obj6 = { value: closure_131_6, done: true };
+        } else if (1 === c7) {
+          c5 = 0;
+          closure_0 = closure_6;
+          const self = this;
+          const self2 = this;
+          const aPIError = new closure_132_0(closure_132_2[4]).APIError(closure_0);
+          c8 = 3;
+          const obj6 = { value: closure_132_8(aPIError), done: true };
           return obj6;
         } else if (arg0 === 1) {
-          c6 = 3;
+          c8 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c4 = 0;
-          c6 = 3;
+          c5 = 0;
+          c8 = 3;
           const obj7 = { value, done: true };
           return obj7;
         } else {
-          c4 = 0;
-          c6 = 3;
+          c5 = 0;
+          c8 = 3;
           obj = { value: closure_2(value), done: true };
           return obj;
         }
-      } catch (tmp12) {
-        if (0 === c4) {
-          c6 = 3;
-          throw tmp12;
+      } catch (tmp21) {
+        closure_6 = tmp21;
+        if (0 === c5) {
+          c8 = 3;
+          throw tmp21;
         } else {
-          c5 = 1;
+          c7 = 1;
         }
       }
     }
@@ -115,19 +134,7 @@ const result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterModa
 
 export const FamilyCenterModalRequestSections = frozen;
 export { getConnectionPrereqTarget };
-export function getRequestErrorTarget(code) {
-  let obj3;
-  let obj4;
-  if (code.code === FAMILY_CENTER_INVALID_LINK_CODE_ERROR_CODE) {
-    obj = { section: frozen.INVALID_CODE };
-    const obj2 = { section: frozen.INVALID_CODE };
-  } else {
-    obj = { section: frozen.ERROR, params: obj4 };
-    obj4 = { failureCode: obj3.getFailureCodeForAPIError(code) };
-    obj3 = FamilyCenterUtils;
-  }
-  return obj;
-}
+export { getRequestErrorTarget };
 export function resolveConnectionPrereqTarget() {
   return obj(...arguments);
 }

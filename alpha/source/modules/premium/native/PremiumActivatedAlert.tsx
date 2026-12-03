@@ -1,24 +1,24 @@
-// Module ID: 9234
-// Function ID: 9235
+// Module ID: 10071
+// Function ID: 10072
 // Name: PremiumActivatedAlert
-// Dependencies: [19, 17, 1071, 21, 5044, 6869, 2175, 9235, 9236, 9237, 9238, 9239, 9148, 9149, 9240, 9241, 9242, 9243, 9244, 9245, 9246, 5051, 9247, 9248, 9249, 9250, 9251, 9252, 9253, 9254, 9255, 1112, 5253, 6119, 5731, 9256, 9257, 1187, 2]
+// Dependencies: [19, 17, 1071, 21, 5154, 6011, 2177, 10072, 10073, 10074, 10075, 10076, 10023, 10077, 10078, 10079, 10080, 10081, 10082, 8520, 10083, 5161, 10084, 10085, 10086, 10087, 10088, 10089, 10090, 10091, 10092, 1112, 5958, 5704, 5866, 10093, 10094, 1187, 2]
 // Exports: default
 
-// Module 9234 (PremiumActivatedAlert)
+// Module 10071 (PremiumActivatedAlert)
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1112 */;
-import PremiumUtils from "PremiumUtils" /* 2175 */;
-import shared from "shared" /* 5051 */;
-import useThemeDefault from "useTheme" /* 5253 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import AlertDefault from "Alert" /* 6119 */;
-import LegacyTokens from "LegacyTokens" /* 6869 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9256 */;
-import ShineAnimationDefault from "ShineAnimation" /* 9257 */;
+import PremiumUtils from "PremiumUtils" /* 2177 */;
+import shared from "shared" /* 5161 */;
+import AlertDefault from "Alert" /* 5704 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import useThemeDefault from "useTheme" /* 5958 */;
+import LegacyTokens from "LegacyTokens" /* 6011 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10093 */;
+import ShineAnimationDefault from "ShineAnimation" /* 10094 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -127,33 +127,33 @@ export default function PremiumActivatedAlert(subscription) {
   const obj7 = { style: tmp.header, children: items };
   const tmp4Result14 = FastImageDefault;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
-    tmp4Result15 = tmp4(9235);
+    tmp4Result15 = tmp4(10072);
   } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
-    tmp4Result15 = tmp4(9236);
+    tmp4Result15 = tmp4(10073);
   } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
-    tmp4Result15 = tmp4(9237);
+    tmp4Result15 = tmp4(10074);
   } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
-    tmp4Result15 = tmp4(9238);
+    tmp4Result15 = tmp4(10075);
   } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-    tmp4Result15 = tmp4(9239);
+    tmp4Result15 = tmp4(10076);
   }
   items = [, , , ];
   const obj8 = { source: tmp4Result15, style: tmp.headerBackground };
   items[0] = hasOwnProperty(tmp4Result14, obj8);
   const tmp4Result16 = FastImageDefault;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
-    tmp4Result17 = tmp4(9243);
+    tmp4Result17 = tmp4(10081);
   } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
-    tmp4Result17 = tmp4(9244);
+    tmp4Result17 = tmp4(10082);
   } else {
     if (PremiumUtils.Branding.BUNDLE !== premiumBranding) {
       if (PremiumUtils.Branding.TIER_2 !== premiumBranding) {
         if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-          tmp4Result17 = tmp4(9246);
+          tmp4Result17 = tmp4(10083);
         }
       }
     }
-    tmp4Result17 = tmp4(9245);
+    tmp4Result17 = tmp4(8520);
   }
   const obj9 = { source: tmp4Result17, style: tmp9.logo };
   items[1] = hasOwnProperty(tmp4Result16, obj9);
@@ -166,15 +166,15 @@ export default function PremiumActivatedAlert(subscription) {
   items[2] = tmp15Result;
   const tmp4Result19 = FastImageDefault;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
-    tmp4Result20 = tmp4(9148);
+    tmp4Result20 = tmp4(10023);
   } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
-    tmp4Result20 = tmp4(9149);
+    tmp4Result20 = tmp4(10077);
   } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
-    tmp4Result20 = tmp4(9240);
+    tmp4Result20 = tmp4(10078);
   } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
-    tmp4Result20 = tmp4(9241);
+    tmp4Result20 = tmp4(10079);
   } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-    tmp4Result20 = tmp4(9242);
+    tmp4Result20 = tmp4(10080);
   }
   const obj11 = { source: tmp4Result20, style: items1 };
   items1 = [tmp10.headerImage, tmp.headerImage];
@@ -186,40 +186,40 @@ export default function PremiumActivatedAlert(subscription) {
     let tmp4Result22;
     const tmp7Result = shared;
     if (tmp7Result.isThemeDark(tmp6)) {
-      tmp4Result22 = tmp4(9247);
+      tmp4Result22 = tmp4(10084);
     } else {
-      tmp4Result22 = tmp4(9248);
+      tmp4Result22 = tmp4(10085);
     }
     tmp4Result26 = tmp4Result22;
   } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
     let tmp4Result23;
     const tmp7Result5 = shared;
     if (tmp7Result5.isThemeDark(tmp6)) {
-      tmp4Result23 = tmp4(9249);
+      tmp4Result23 = tmp4(10086);
     } else {
-      tmp4Result23 = tmp4(9250);
+      tmp4Result23 = tmp4(10087);
     }
     tmp4Result26 = tmp4Result23;
   } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
     let tmp4Result24;
     const tmp7Result6 = shared;
     if (tmp7Result6.isThemeDark(tmp6)) {
-      tmp4Result24 = tmp4(9251);
+      tmp4Result24 = tmp4(10088);
     } else {
-      tmp4Result24 = tmp4(9252);
+      tmp4Result24 = tmp4(10089);
     }
     tmp4Result26 = tmp4Result24;
   } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
     let tmp4Result25;
     const tmp7Result7 = shared;
     if (tmp7Result7.isThemeDark(tmp6)) {
-      tmp4Result25 = tmp4(9253);
+      tmp4Result25 = tmp4(10090);
     } else {
-      tmp4Result25 = tmp4(9254);
+      tmp4Result25 = tmp4(10091);
     }
     tmp4Result26 = tmp4Result25;
   } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-    tmp4Result26 = tmp4(9255);
+    tmp4Result26 = tmp4(10092);
   }
   const items3 = [, ];
   const obj13 = { source: tmp4Result26, style: tmp11.animation };

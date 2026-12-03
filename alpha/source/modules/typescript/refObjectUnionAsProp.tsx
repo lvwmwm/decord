@@ -1,10 +1,10 @@
-// Module ID: 7431
-// Function ID: 7432
+// Module ID: 7347
+// Function ID: 7348
 // Name: refObjectUnionAsProp
 // Dependencies: [2]
 // Exports: default
 
-// Module 7431 (refObjectUnionAsProp)
+// Module 7347 (refObjectUnionAsProp)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/typescript/refObjectUnionAsProp.tsx");

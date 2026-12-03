@@ -1,14 +1,14 @@
-// Module ID: 13839
-// Function ID: 13840
+// Module ID: 14310
+// Function ID: 14311
 // Name: conjureRouteRewriter
-// Dependencies: [1071, 4900, 5095, 5082, 2]
+// Dependencies: [1071, 5010, 5205, 5192, 2]
 // Exports: default
 
-// Module 13839 (conjureRouteRewriter)
+// Module 14310 (conjureRouteRewriter)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 4900 */;
-import matchPathCompat from "matchPathCompat" /* 5082 */;
-import RouteUtils from "RouteUtils" /* 5095 */;
+import ChannelConstants from "ChannelConstants" /* 5010 */;
+import matchPathCompat from "matchPathCompat" /* 5192 */;
+import RouteUtils from "RouteUtils" /* 5205 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;

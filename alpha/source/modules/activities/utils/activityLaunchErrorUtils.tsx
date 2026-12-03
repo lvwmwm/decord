@@ -1,22 +1,22 @@
-// Module ID: 10003
-// Function ID: 10004
+// Module ID: 9807
+// Function ID: 9808
 // Name: activityLaunchErrorUtils
-// Dependencies: [5, 19, 10004, 5687, 1071, 21, 1112, 7685, 4869, 10005, 6400, 8829, 6840, 2189, 10006, 2]
+// Dependencies: [5, 19, 9808, 5355, 1071, 21, 1112, 7741, 4979, 9809, 6084, 8573, 5820, 2191, 9810, 2]
 // Exports: getActivityLaunchErrorInfo
 
-// Module 10003 (activityLaunchErrorUtils)
+// Module 9807 (activityLaunchErrorUtils)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl12 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import DeveloperActivityShelfStore2 from "DeveloperActivityShelfStore" /* 5687 */;
-import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6400 */;
-import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7685 */;
-import InteractionUtils from "InteractionUtils" /* 8829 */;
-import fetchDeveloperApplications from "fetchDeveloperApplications" /* 10005 */;
+import UserSettings from "UserSettings" /* 4979 */;
+import DeveloperActivityShelfStore2 from "DeveloperActivityShelfStore" /* 5355 */;
+import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6084 */;
+import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7741 */;
+import InteractionUtils from "InteractionUtils" /* 8573 */;
+import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9809 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import LocationMetadataStore from "LocationMetadataStore" /* 10004 */;
+import LocationMetadataStore from "LocationMetadataStore" /* 9808 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, fetchState;
@@ -43,7 +43,7 @@ let obj = function _getActivityLaunchErrorInfo() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

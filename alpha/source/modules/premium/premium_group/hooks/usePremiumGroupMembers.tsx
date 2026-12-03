@@ -1,13 +1,13 @@
-// Module ID: 13961
-// Function ID: 13962
+// Module ID: 13881
+// Function ID: 13882
 // Name: usePremiumGroupMembers
-// Dependencies: [19, 13958, 504, 572, 2]
+// Dependencies: [19, 13878, 504, 572, 2]
 // Exports: default
 
-// Module 13961 (usePremiumGroupMembers)
+// Module 13881 (usePremiumGroupMembers)
 import react from "react" /* 19 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PremiumGroupStore from "PremiumGroupStore" /* 13958 */;
+import PremiumGroupStore from "PremiumGroupStore" /* 13878 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

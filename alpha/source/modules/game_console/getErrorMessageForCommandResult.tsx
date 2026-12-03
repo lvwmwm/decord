@@ -1,12 +1,12 @@
-// Module ID: 19758
-// Function ID: 19759
-// Dependencies: [7768, 1112, 2189, 2]
+// Module ID: 20305
+// Function ID: 20306
+// Dependencies: [7835, 1112, 2191, 2]
 // Exports: default
 
-// Module 19758
+// Module 20305
 import intl14 from "intl" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
-import GameConsoleConstants from "GameConsoleConstants" /* 7768 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
+import GameConsoleConstants from "GameConsoleConstants" /* 7835 */;
 import size from "module_2" /* 2 */;
 
 const constants = GameConsoleConstants.GameConsoleCommandResultErrorCodes;

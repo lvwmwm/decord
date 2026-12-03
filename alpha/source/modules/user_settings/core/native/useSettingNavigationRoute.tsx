@@ -1,11 +1,11 @@
-// Module ID: 7351
-// Function ID: 7352
+// Module ID: 7266
+// Function ID: 7267
 // Name: useSettingNavigationRoute
-// Dependencies: [1503, 2]
+// Dependencies: [1505, 2]
 // Exports: useSettingNavigationRoute
 
-// Module 7351 (useSettingNavigationRoute)
-import Link from "Link" /* 1503 */;
+// Module 7266 (useSettingNavigationRoute)
+import Link from "Link" /* 1505 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/core/native/useSettingNavigationRoute.tsx");

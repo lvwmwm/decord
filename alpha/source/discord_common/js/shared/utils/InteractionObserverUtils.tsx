@@ -1,10 +1,10 @@
-// Module ID: 8362
-// Function ID: 8363
+// Module ID: 14999
+// Function ID: 15000
 // Name: InteractionObserverUtils
 // Dependencies: [2]
 // Exports: getIntersectionObserver, unwatch, watch
 
-// Module 8362 (InteractionObserverUtils)
+// Module 14999 (InteractionObserverUtils)
 import size from "module_2" /* 2 */;
 
 let set;

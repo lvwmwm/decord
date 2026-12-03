@@ -1,13 +1,13 @@
-// Module ID: 15509
-// Function ID: 15510
+// Module ID: 15712
+// Function ID: 15713
 // Name: supportsWindowsLoopbackCapture
-// Dependencies: [1380, 15510, 4855, 2]
+// Dependencies: [1380, 15713, 4965, 2]
 // Exports: default
 
-// Module 15509 (supportsWindowsLoopbackCapture)
+// Module 15712 (supportsWindowsLoopbackCapture)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import DiscordNativeDefault from "DiscordNative" /* 4855 */;
-import _modDef15510 from "module_15510" /* 15510 */;
+import DiscordNativeDefault from "DiscordNative" /* 4965 */;
+import _modDef15713 from "module_15713" /* 15713 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_engine/supportsWindowsLoopbackCapture.tsx");
@@ -16,8 +16,8 @@ export default function supportsWindowsLoopbackCapture() {
   const obj = PlatformUtils;
   let isWindowsResult = obj.isWindows();
   if (isWindowsResult) {
-    const satisfies = _modDef15510.satisfies;
-    _modDef15510;
+    const satisfies = _modDef15713.satisfies;
+    _modDef15713;
     const tmp5 = DiscordNativeDefault;
     let release;
     if (tmp5 != null) {

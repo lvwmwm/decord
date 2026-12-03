@@ -1,28 +1,28 @@
-// Module ID: 9231
-// Function ID: 9232
+// Module ID: 10264
+// Function ID: 10265
 // Name: GPlayManager
-// Dependencies: [109, 5, 19, 17, 9115, 9116, 502, 2180, 9105, 9155, 9106, 1071, 5761, 1390, 21, 3, 9114, 572, 9232, 1252, 9233, 2170, 9124, 4857, 5807, 1257, 6048, 1112, 9234, 2121, 6131, 9103, 2]
+// Dependencies: [109, 5, 19, 17, 10039, 5931, 502, 2182, 5948, 10005, 5949, 1071, 5896, 1390, 21, 3, 8507, 572, 10004, 1252, 10265, 2172, 5944, 4967, 5901, 1257, 5580, 1112, 10071, 2123, 5719, 10031, 2]
 
-// Module 9231 (GPlayManager)
+// Module 10264 (GPlayManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
-import PaymentConstants from "PaymentConstants" /* 5761 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5807 */;
-import premium_ProductIds from "premium/ProductIds" /* 9114 */;
-import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 9155 */;
-import GPlayActionCreators from "GPlayActionCreators" /* 9232 */;
+import PaymentConstants from "PaymentConstants" /* 5896 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5901 */;
+import ProductIds from "ProductIds" /* 8507 */;
+import GPlayActionCreators from "GPlayActionCreators" /* 10004 */;
+import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10005 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GiftPromotionStore from "GiftPromotionStore" /* 9115 */;
-import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 9116 */;
+import GiftPromotionStore from "GiftPromotionStore" /* 10039 */;
+import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 5931 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
-import IAPStore from "IAPStore" /* 9105 */;
-import Constants_mod from "Constants" /* 9106 */;
+import SubscriptionStore from "SubscriptionStore" /* 2182 */;
+import IAPStore from "IAPStore" /* 5948 */;
+import Constants_mod from "Constants" /* 5949 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -90,7 +90,7 @@ let obj = function _handlePurchaseUpdated() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -140,7 +140,7 @@ let obj = function _handlePurchaseUpdated() {
                 return { value, done: true };
               } else if (closure_131_11.isPurchasingProduct(purchase.productId)) {
                 c7 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               } else {
                 closure_1 = closure_131_12.getState().analyticsByProductId[purchase.productId];
                 giftOptionsForKey = closure_131_25[purchase.productId];
@@ -193,7 +193,7 @@ let obj = function _handlePurchaseUpdated() {
                   const obj50 = closure_131_1(closure_131_2[17]);
                   obj50.dispatch(obj17);
                   c7 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 } else {
                   c6 = 7;
                   c7 = 1;
@@ -498,7 +498,7 @@ obj = function _executePendingDowngrade() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -595,7 +595,7 @@ obj = function _executePendingDowngrade() {
           obj9.dispatch({ type: "GPLAY_UPDATE_IS_DOWNGRADING", isDowngrading: false });
         }
         c5 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp62) {
         closure_2 = tmp62;
         if (0 === c3) {
@@ -630,7 +630,7 @@ obj = function _fetchAndAlertActiveSubscription() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -699,7 +699,7 @@ obj = function _fetchAndAlertActiveSubscription() {
               obj.openLazy(obj2);
             });
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         }
       } catch (tmp21) {
@@ -789,7 +789,7 @@ let closure_26 = null;
 let closure_27 = null;
 let closure_28 = null;
 let closure_29 = null;
-const items = [premium_ProductIds.ProductIds.PREMIUM_TIER_2_MONTHLY];
+const items = [ProductIds.ProductIds.PREMIUM_TIER_2_MONTHLY];
 let obj2 = {
   giftInfoOptionsCache: obj,
   initialize() {

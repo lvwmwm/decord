@@ -1,10 +1,10 @@
-// Module ID: 5061
-// Function ID: 5062
+// Module ID: 5171
+// Function ID: 5172
 // Name: ThemeContext
 // Dependencies: [19, 1082, 21, 2]
 // Exports: UseThemeContext, createThemedContext, useThemeContext
 
-// Module 5061 (ThemeContext)
+// Module 5171 (ThemeContext)
 import Constants from "Constants" /* 1082 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

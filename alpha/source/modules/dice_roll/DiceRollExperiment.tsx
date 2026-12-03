@@ -1,10 +1,10 @@
-// Module ID: 10084
-// Function ID: 10085
+// Module ID: 13986
+// Function ID: 13987
 // Name: DiceRollExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1453, 2]
 
-// Module 10084 (DiceRollExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 13986 (DiceRollExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

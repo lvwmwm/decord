@@ -1,10 +1,10 @@
-// Module ID: 6947
-// Function ID: 6948
+// Module ID: 5345
+// Function ID: 5346
 // Name: MessageRequestStore
-// Dependencies: [4893, 1070, 2]
+// Dependencies: [5003, 1070, 2]
 
-// Module 6947 (MessageRequestStore)
-import ChannelStore from "ChannelStore" /* 4893 */;
+// Module 5345 (MessageRequestStore)
+import ChannelStore from "ChannelStore" /* 5003 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
 import size from "module_2" /* 2 */;
 

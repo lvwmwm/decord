@@ -1,11 +1,11 @@
-// Module ID: 18611
-// Function ID: 18612
+// Module ID: 19147
+// Function ID: 19148
 // Name: useConjureDebugAccess
-// Dependencies: [4869, 2]
+// Dependencies: [4979, 2]
 // Exports: canOpenConjureDebugPane, useConjureDebugPaneEnabled, useConjureTraceTabEnabled
 
-// Module 18611 (useConjureDebugAccess)
-import UserSettings from "UserSettings" /* 4869 */;
+// Module 19147 (useConjureDebugAccess)
+import UserSettings from "UserSettings" /* 4979 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/debug/useConjureDebugAccess.tsx");

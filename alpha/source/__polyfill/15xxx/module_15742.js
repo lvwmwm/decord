@@ -1,34 +1,106 @@
 // Module ID: 15742
 // Function ID: 15743
-// Dependencies: [15743, 15745, 15752, 15775, 15763, 15777, 15773, 15778]
+// Dependencies: [15715, 15719, 15714]
 
 // Module 15742
-import _mod15743 from "module_15743" /* 15743 */;
-import _mod15745 from "module_15745" /* 15745 */;
-import _mod15752 from "module_15752" /* 15752 */;
-import _mod15763 from "module_15763" /* 15763 */;
-import _mod15773 from "module_15773" /* 15773 */;
-import _mod15775 from "module_15775" /* 15775 */;
-import _mod15777 from "module_15777" /* 15777 */;
-import propertyIsEnumerable from "propertyIsEnumerable" /* 15778 */;
+import _mod15714 from "module_15714" /* 15714 */;
+import _mod15715 from "module_15715" /* 15715 */;
 
-if (!_mod15743) {
-  getOwnPropertyDescriptor = function getOwnPropertyDescriptor(arg0, arg1) {
-    const tmp3 = _mod15745(arg0);
-    const tmp4 = _mod15752(arg1);
-    if (!_mod15775) {
-      if (_mod15763(tmp3, tmp4)) {
-        const tmpResult = _mod15777;
-        const tmpResult2 = _mod15773;
-        return tmpResult(!tmpResult2(propertyIsEnumerable.f, tmp3, tmp4), tmp3[tmp4]);
-      }
+
+export default (num, arg1) => {
+  if (num instanceof _mod15715) {
+    return num;
+  } else {
+    let StringResult = num;
+    if (typeof num === "number") {
+      const _String = String;
+      StringResult = String(num);
+    }
+    if (typeof StringResult !== "string") {
+      return null;
     } else {
-      try {
-        return getOwnPropertyDescriptor(tmp3, tmp4);
-      } catch (err) {
+      let match3;
+      const tmp3 = arg1 || {};
+      if (tmp3.rtl) {
+        let obj;
+        const includePrerelease2 = tmp3.includePrerelease;
+        const safeRe2 = tmp(15719).safeRe;
+        const t2 = tmp(15719).t;
+        if (includePrerelease2) {
+          obj = safeRe2[t2.COERCERTLFULL];
+        } else {
+          obj = safeRe2[t2.COERCERTL];
+        }
+        let match1 = obj.exec(StringResult);
+        let tmp7 = null;
+        let tmp9 = null;
+        if (match1) {
+          while (true) {
+            let tmp11 = tmp7;
+            let tmp12 = tmp7 && match1.index + match1[0].length === tmp11.index + tmp11[0].length;
+            if (!tmp12) {
+              tmp11 = match1;
+            }
+            obj.lastIndex = match1.index + match1[1].length + match1[2].length;
+            let match2 = obj.exec(StringResult);
+            tmp9 = tmp11;
+            if (!match2) {
+              break;
+            } else {
+              match1 = match2;
+              tmp7 = tmp11;
+              if (!tmp7) {
+                continue;
+              } else {
+                match1 = match2;
+                tmp7 = tmp11;
+                tmp9 = tmp11;
+                if (tmp11.index + tmp11[0].length === StringResult.length) {
+                  break;
+                }
+              }
+              continue;
+            }
+          }
+        }
+        obj.lastIndex = -1;
+        match3 = tmp9;
+      } else {
+        let tmp4;
+        const match = StringResult.match;
+        const includePrerelease = tmp3.includePrerelease;
+        const safeRe = tmp(15719).safeRe;
+        const t = tmp(15719).t;
+        if (includePrerelease) {
+          tmp4 = safeRe[t.COERCEFULL];
+        } else {
+          tmp4 = safeRe[t.COERCE];
+        }
+        match3 = match(tmp4);
+      }
+      if (null === match3) {
+        return null;
+      } else {
+        let str2 = "";
+        if (tmp3.includePrerelease) {
+          str2 = "";
+          if (match3[5]) {
+            const _HermesInternal = HermesInternal;
+            str2 = "-" + match3[5];
+          }
+        }
+        let str4 = "";
+        if (tmp3.includePrerelease) {
+          str4 = "";
+          if (match3[6]) {
+            const _HermesInternal2 = HermesInternal;
+            str4 = "+" + match3[6];
+          }
+        }
+        const _HermesInternal3 = HermesInternal;
+        const tmp21 = _mod15714;
+        return tmp21("" + match3[2] + "." + match3[3] || "0" + "." + match3[4] || "0" + str2 + str4, tmp3);
       }
     }
-  };
-}
-
-export const f = getOwnPropertyDescriptor;
+  }
+};

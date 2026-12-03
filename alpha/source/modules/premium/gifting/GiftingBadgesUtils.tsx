@@ -1,22 +1,21 @@
-// Module ID: 11158
-// Function ID: 11159
+// Module ID: 10275
+// Function ID: 10276
 // Name: GiftingBadgesUtils
-// Dependencies: [19, 6384, 1388, 1112, 2944, 11159, 504, 5076, 4877, 6139, 6389, 2]
-// Exports: getGiftingBadgeAccessibilityLabel, getGiftingBadgeProgressPercent, getGiftingBadgeTierIconUrl, useGiftingBadgeCoachmarkVariant
+// Dependencies: [19, 8794, 1388, 1112, 2999, 504, 5186, 4987, 8678, 8799, 2]
+// Exports: getGiftingBadgeAccessibilityLabel, getGiftingBadgeProgressPercent, getGiftingBadgeTierIconUrl, useIsEligibleToShowGiftingBadgeCoachmark
 
-// Module 11158 (GiftingBadgesUtils)
+// Module 10275 (GiftingBadgesUtils)
 import intl2 from "intl" /* 1112 */;
-import _modDef2944 from "module_2944" /* 2944 */;
-import BadgeId from "BadgeId" /* 6139 */;
-import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 6384 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 6389 */;
+import _modDef2999 from "module_2999" /* 2999 */;
+import BadgeId from "BadgeId" /* 8678 */;
+import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8794 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8799 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
-const require = globalThis.__r;
 const BadgeDirectoryStore = BadgeDirectoryStore2;
-let _require, currentUser;
+let currentUser;
 
 let closure_5 = BadgeDirectoryStore2.getSingleRequirementThreshold;
 let result = size.fileFinishedImporting("modules/premium/gifting/GiftingBadgesUtils.tsx");
@@ -31,7 +30,7 @@ export function getGiftingBadgeAccessibilityLabel(name) {
     str = "";
   }
   const intl = intl2.intl;
-  return "" + str + ", " + intl.formatToPlainString(_modDef2944.qvx9E4, { count });
+  return "" + str + ", " + intl.formatToPlainString(_modDef2999.qvx9E4, { count });
 }
 export function getGiftingBadgeProgressPercent(badgeProgress, currentTier, nextTier) {
   let num3;
@@ -66,21 +65,20 @@ export function getGiftingBadgeTierIconUrl(nextTier) {
   }
   return prop;
 }
-export function useGiftingBadgeCoachmarkVariant(enabled) {
+export function useIsEligibleToShowGiftingBadgeCoachmark() {
   let badgeById;
-  let closure_0;
-  let str;
-  let flag = enabled.enabled;
-  const _location = enabled.location;
+  let obj = arg0;
+  if (arg0 === undefined) {
+    obj = {};
+  }
+  let flag = obj.enabled;
   if (flag === undefined) {
     flag = true;
   }
-  _require = undefined;
-  const GiftingBadgeCoachmarkAudienceExperiment = require("GiftingBadgeCoachmarkAudienceExperiment").GiftingBadgeCoachmarkAudienceExperiment;
-  enabled = GiftingBadgeCoachmarkAudienceExperiment.useConfig({ location: _location }).enabled;
-  let obj = require("get initialized");
+  let stateFromStores;
   const items = [UserStore];
-  const stateFromStores = obj.useStateFromStores(items, () => {
+  const obj2 = stateFromStores(504);
+  stateFromStores = obj2.useStateFromStores(items, () => {
     currentUser = currentUser.getCurrentUser();
     let flag;
     if (currentUser != null) {
@@ -91,54 +89,29 @@ export function useGiftingBadgeCoachmarkVariant(enabled) {
     }
     return flag;
   });
-  let obj2 = require("DismissibleContentUnsafeUtils");
-  const result = obj2.useIsDismissibleContentDismissed_UNSAFE(require("dismissible_content").DismissibleContent.NEW_GIFTING_BADGES_COACHMARK);
+  const obj3 = stateFromStores(5186);
+  const result = obj3.useIsDismissibleContentDismissed_UNSAFE(stateFromStores(4987).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK);
   const items1 = [BadgeDirectoryStore];
-  const obj3 = require("get initialized");
-  const stateFromStores1 = obj3.useStateFromStores(items1, () => badgeById.getBadgeById(closure_0(dependencyMap[9]).BadgeId.GIFTING));
-  _require = tmp5;
-  let closure_1 = tmp6;
-  const items2 = [tmp5, tmp6];
+  let tmp4 = !result;
+  const obj4 = stateFromStores(504);
+  const stateFromStores1 = obj4.useStateFromStores(items1, () => badgeById.getBadgeById(stateFromStores(dependencyMap[8]).BadgeId.GIFTING));
+  if (!result) {
+    tmp4 = flag;
+  }
+  if (tmp4) {
+    tmp4 = stateFromStores;
+  }
+  stateFromStores = tmp4;
+  const items2 = [tmp4];
   const effect = react.useEffect(() => {
-    const tmp = closure_1;
+    const tmp = stateFromStores;
     if (tmp) {
-      const obj2 = BadgeDirectoryActionCreators;
-      const badgeSummary = obj2.fetchBadgeSummary(BadgeId.BadgeId.GIFTING);
-    } else {
-      const tmp2 = closure_0;
-      if (tmp2) {
-        const obj = BadgeDirectoryActionCreators;
-        const badge = obj.fetchBadge(BadgeId.BadgeId.GIFTING);
-      }
+      const obj = BadgeDirectoryActionCreators;
+      const badge = obj.fetchBadge(BadgeId.BadgeId.GIFTING);
     }
   }, items2);
-  if (enabled) {
-    let tmp9 = null;
-    if (!result && flag) {
-      tmp9 = null;
-      if (null != stateFromStores1) {
-        tmp9 = null;
-        if (!stateFromStores1.hidden) {
-          if (stateFromStores) {
-            tmp9 = "noCount";
-          } else {
-            tmp9 = null;
-          }
-        }
-      }
-    }
-    str = tmp9;
-  } else {
-    str = null;
-    if (!result && flag) {
-      str = null;
-      if (stateFromStores) {
-        str = null;
-        if (null != stateFromStores1) {
-          str = "count";
-        }
-      }
-    }
+  if (tmp4) {
+    tmp4 = null != stateFromStores1;
   }
-  return str;
+  return tmp4;
 }

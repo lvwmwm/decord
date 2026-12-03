@@ -1,19 +1,19 @@
-// Module ID: 16458
-// Function ID: 16459
+// Module ID: 16681
+// Function ID: 16682
 // Name: ConnectedApplicationIdentity
-// Dependencies: [5, 32, 19, 17, 21, 5044, 16459, 1112, 1187, 5635, 10525, 6047, 16466, 6119, 1414, 5644, 14674, 7945, 8712, 6144, 6145, 7550, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5154, 16682, 1112, 1187, 5672, 11604, 5579, 16689, 5704, 1415, 5688, 14808, 8003, 9255, 6760, 6759, 7613, 2]
 // Exports: default
 
-// Module 16458 (ConnectedApplicationIdentity)
+// Module 16681 (ConnectedApplicationIdentity)
 import react_native from "react-native" /* 17 */;
 import intl6 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import Icon from "Icon" /* 5644 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
-import AlertDefault from "Alert" /* 6119 */;
-import InfoBoxDefault from "InfoBox" /* 10525 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import Icon from "Icon" /* 5688 */;
+import AlertDefault from "Alert" /* 5704 */;
+import InfoBoxDefault from "InfoBox" /* 11604 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -25,7 +25,7 @@ let closure_1, v3;
 let metroImportAll;
 let metroImportDefault;
 let tmp;
-const IconDefault = tmp(5644);
+const IconDefault = tmp(5688);
 let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 const View = react_native.View;
@@ -160,7 +160,7 @@ export default function ConnectedApplicationIdentity(identity) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -204,7 +204,7 @@ export default function ConnectedApplicationIdentity(identity) {
               c3 = 0;
             }
             v3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           if (0 === c3) {

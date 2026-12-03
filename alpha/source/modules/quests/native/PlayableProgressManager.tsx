@@ -1,14 +1,14 @@
-// Module ID: 20446
-// Function ID: 20447
+// Module ID: 20996
+// Function ID: 20997
 // Name: PlayableProgressManager
-// Dependencies: [5, 16690, 3, 7476, 16825, 6875, 5726, 16548, 572, 2]
+// Dependencies: [5, 16913, 3, 7522, 17050, 6017, 5861, 16771, 572, 2]
 
-// Module 20446 (PlayableProgressManager)
+// Module 20996 (PlayableProgressManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import PlayableStore from "PlayableStore" /* 16690 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import PlayableStore from "PlayableStore" /* 16913 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3, playingPlayableId;
@@ -35,7 +35,7 @@ class PlayableProgressManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;
@@ -82,7 +82,7 @@ class PlayableProgressManager extends AutomaticLifecycleManager {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp21) {
           closure_3 = tmp21;

@@ -1,15 +1,15 @@
-// Module ID: 15321
-// Function ID: 15322
+// Module ID: 15078
+// Function ID: 15079
 // Name: MobileNativeUpdateUtils
-// Dependencies: [5, 5760, 3, 1286, 5723, 1380, 1091, 2]
+// Dependencies: [5, 5895, 3, 1286, 5858, 1380, 1091, 2]
 // Exports: checkForNewerBuild, openBuildInstaller
 
-// Module 15321 (MobileNativeUpdateUtils)
+// Module 15078 (MobileNativeUpdateUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import Linking from "Linking" /* 5723 */;
-import MobileNativeUpdateConstants from "MobileNativeUpdateConstants" /* 5760 */;
+import Linking from "Linking" /* 5858 */;
+import MobileNativeUpdateConstants from "MobileNativeUpdateConstants" /* 5895 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let obj = function _checkForNewerBuild() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -121,7 +121,7 @@ function openBuildInstallerUrl(install) {
       obj = PlatformUtils;
       const tmp7 = require;
       if (obj.isIOS()) {
-        openURLExternally(uRL.toString(), tmp7(1091).WebBrowserType.SAFARI);
+        openURLExternally(uRL.toString(), tmp7(1091).WebBrowserType.EXTERNAL);
       } else {
         openURLExternally(uRL.toString());
       }

@@ -1,17 +1,17 @@
-// Module ID: 12572
-// Function ID: 12573
+// Module ID: 11947
+// Function ID: 11948
 // Name: Chat
-// Dependencies: [19, 5045, 21, 5044, 12573, 5304, 12579, 12580, 504, 12019, 2]
+// Dependencies: [19, 5155, 21, 5154, 11948, 6926, 11954, 11955, 504, 11328, 2]
 // Exports: default
 
-// Module 12572 (Chat)
+// Module 11947 (Chat)
 import get_initialized from "get initialized" /* 504 */;
-import ChatNativeComponentDefault from "ChatNativeComponent" /* 12019 */;
-import ChatListNativeComponentDefault from "ChatListNativeComponent" /* 12579 */;
+import ChatNativeComponentDefault from "ChatNativeComponent" /* 11328 */;
+import ChatListNativeComponentDefault from "ChatListNativeComponent" /* 11954 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -21,7 +21,7 @@ function DCDChatList() {
   let obj3;
   let tmp5;
   const tmp = closure_7();
-  const obj = navigationTTIContentPainted(12573);
+  const obj = navigationTTIContentPainted(11948);
   navigationTTIContentPainted = obj.useNavigationTTIContentPainted();
   const items = [navigationTTIContentPainted];
   const memo = react.useMemo(() => {
@@ -32,8 +32,8 @@ function DCDChatList() {
   }, []);
   const callback = react.useCallback((nativeEvent) => navigationTTIContentPainted(nativeEvent.nativeEvent), items);
   const obj2 = { gesture: memo, children: closure_5(tmp5, obj3) };
-  const GestureDetector = navigationTTIContentPainted(5304).GestureDetector;
-  obj3 = { style: tmp.chatList, floatingChatInputEnabled: true, onContentPaintStateChange: callback, children: closure_5(navigationTTIContentPainted(12580).TTIFirstContentfulPaint, { label: "chat_list_android" }) };
+  const GestureDetector = navigationTTIContentPainted(6926).GestureDetector;
+  obj3 = { style: tmp.chatList, floatingChatInputEnabled: true, onContentPaintStateChange: callback, children: closure_5(navigationTTIContentPainted(11955).TTIFirstContentfulPaint, { label: "chat_list_android" }) };
   tmp5 = ChatListNativeComponentDefault;
   return closure_5(GestureDetector, obj2);
 }

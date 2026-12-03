@@ -1,12 +1,12 @@
-// Module ID: 19521
-// Function ID: 19522
+// Module ID: 20065
+// Function ID: 20066
 // Name: calculateContentCenterOffset
-// Dependencies: [11795, 11546, 2]
+// Dependencies: [11431, 12798, 2]
 // Exports: default
 
-// Module 19521 (calculateContentCenterOffset)
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 11546 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11795 */;
+// Module 20065 (calculateContentCenterOffset)
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11431 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 12798 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;

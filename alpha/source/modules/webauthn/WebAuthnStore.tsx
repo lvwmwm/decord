@@ -1,12 +1,12 @@
-// Module ID: 16191
-// Function ID: 16192
+// Module ID: 16410
+// Function ID: 16411
 // Name: WebAuthnStore
-// Dependencies: [2119, 504, 572, 2]
+// Dependencies: [2121, 504, 572, 2]
 
-// Module 16191 (WebAuthnStore)
+// Module 16410 (WebAuthnStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Server from "Server" /* 2119 */;
+import Server from "Server" /* 2121 */;
 import size from "module_2" /* 2 */;
 
 let c2 = false;

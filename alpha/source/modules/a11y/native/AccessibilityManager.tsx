@@ -1,21 +1,21 @@
-// Module ID: 15845
-// Function ID: 15846
+// Module ID: 16047
+// Function ID: 16048
 // Name: AccessibilityManager
-// Dependencies: [5, 17, 5045, 1071, 1195, 15846, 572, 1257, 15849, 11796, 15847, 5104, 5051, 2]
+// Dependencies: [5, 17, 5155, 1071, 1195, 16048, 572, 1257, 16051, 11432, 16049, 5214, 5161, 2]
 
-// Module 15845 (AccessibilityManager)
+// Module 16047 (AccessibilityManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ThemeConstants from "ThemeConstants" /* 1195 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5104 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11796 */;
-import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 15846 */;
-import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 15847 */;
-import react_native from "react-native" /* 15849 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5214 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11432 */;
+import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 16048 */;
+import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 16049 */;
+import react_native from "react-native" /* 16051 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native2 from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, set;
@@ -71,7 +71,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -104,7 +104,7 @@ let obj = {
             closure_0 = value;
             const result = closure_129_0.updateScreenReaderEnabled(closure_0);
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp11) {
           c3 = 3;

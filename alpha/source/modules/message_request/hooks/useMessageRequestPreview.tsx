@@ -1,17 +1,17 @@
-// Module ID: 13598
-// Function ID: 13599
+// Module ID: 13346
+// Function ID: 13347
 // Name: useMessageRequestPreview
-// Dependencies: [5, 6392, 6933, 13599, 1071, 504, 12, 1286, 572, 2]
+// Dependencies: [5, 6076, 5347, 13347, 1071, 504, 12, 1286, 572, 2]
 // Exports: useMessageRequestPreview
 
-// Module 13598 (useMessageRequestPreview)
+// Module 13346 (useMessageRequestPreview)
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MessageStore from "MessageStore" /* 6392 */;
-import ReadStateStore from "ReadStateStore" /* 6933 */;
-import MessageRequestPreviewStore from "MessageRequestPreviewStore" /* 13599 */;
+import MessageStore from "MessageStore" /* 6076 */;
+import ReadStateStore from "ReadStateStore" /* 5347 */;
+import MessageRequestPreviewStore from "MessageRequestPreviewStore" /* 13347 */;
 import size from "module_2" /* 2 */;
 
 let c1, c10, c11, c4, closure_4;
@@ -31,7 +31,7 @@ let obj = function _loadMessageRequestData() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -75,7 +75,7 @@ let obj = function _loadMessageRequestData() {
         c3 = 0;
         c9 = null;
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp19) {
         closure_2 = tmp19;
         if (0 === c3) {
@@ -105,7 +105,7 @@ obj = function _loadMessageRequestDataHelper() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       while (true) {
@@ -209,7 +209,7 @@ obj = function _loadMessageRequestDataHelper() {
               continue;
             }
             c11 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         }
       }

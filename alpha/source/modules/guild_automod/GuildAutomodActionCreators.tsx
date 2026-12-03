@@ -1,21 +1,21 @@
-// Module ID: 12536
-// Function ID: 12537
+// Module ID: 12276
+// Function ID: 12277
 // Name: GuildAutomodActionCreators
-// Dependencies: [5, 4950, 4915, 4976, 1071, 12537, 1256, 11, 1286, 12530, 6014, 8243, 572, 2]
+// Dependencies: [5, 5060, 5025, 5086, 1071, 12277, 1256, 11, 1286, 12270, 5535, 8326, 572, 2]
 // Exports: clearMentionRaidDetected, createAutomodRule, deleteAutomodRule, executeAlertAction, fetchAutomodRules, removeMentionRaidRestrictionWithFeedback, updateAutomodRule, validateAutomodRule
 
-// Module 12536 (GuildAutomodActionCreators)
+// Module 12276 (GuildAutomodActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
-import AutomodFeedback from "AutomodFeedback" /* 8243 */;
-import DataUtils from "DataUtils" /* 12537 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
+import AutomodFeedback from "AutomodFeedback" /* 8326 */;
+import DataUtils from "DataUtils" /* 12277 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildRoleStore from "GuildRoleStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import GuildRoleStore from "GuildRoleStore" /* 5060 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -116,7 +116,7 @@ let obj = function _validateAutomodRule() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -260,7 +260,7 @@ obj = function _executeAlertAction() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -297,7 +297,7 @@ obj = function _executeAlertAction() {
           return obj;
         }
         c3 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp7) {
         c3 = 3;
         throw tmp7;

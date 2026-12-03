@@ -1,20 +1,20 @@
-// Module ID: 14742
-// Function ID: 14743
+// Module ID: 14881
+// Function ID: 14882
 // Name: OAuth2AuthorizeContent
-// Dependencies: [32, 19, 17, 21, 5044, 575, 1496, 1630, 7049, 8789, 2]
+// Dependencies: [32, 19, 17, 21, 5154, 575, 1498, 1632, 6606, 9327, 2]
 // Exports: default
 
-// Module 14742 (OAuth2AuthorizeContent)
+// Module 14881 (OAuth2AuthorizeContent)
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import KeyboardAwareViewDefault from "KeyboardAwareView" /* 7049 */;
-import ObscuredSurfaceDefault from "ObscuredSurface" /* 8789 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
+import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6606 */;
+import ObscuredSurfaceDefault from "ObscuredSurface" /* 9327 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

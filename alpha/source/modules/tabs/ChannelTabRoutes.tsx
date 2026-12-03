@@ -1,17 +1,17 @@
-// Module ID: 11538
-// Function ID: 11539
+// Module ID: 13603
+// Function ID: 13604
 // Name: ChannelTabRoutes
-// Dependencies: [1071, 4900, 5095, 5082, 1112, 4246, 1099, 2]
+// Dependencies: [1071, 5010, 5205, 5192, 1112, 4356, 1099, 2]
 // Exports: getChannelTabPageName, getFriendsTabLocation, getTabLocationForPath, isSameTabLocation
 
-// Module 11538 (ChannelTabRoutes)
+// Module 13603 (ChannelTabRoutes)
 import _mod1099 from "module_1099" /* 1099 */;
 import intl6 from "intl" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import matchPathCompat from "matchPathCompat" /* 5082 */;
-import RouteUtils from "RouteUtils" /* 5095 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import matchPathCompat from "matchPathCompat" /* 5192 */;
+import RouteUtils from "RouteUtils" /* 5205 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 4900 */;
+import ChannelConstants from "ChannelConstants" /* 5010 */;
 import size from "module_2" /* 2 */;
 
 let Routes;
@@ -58,7 +58,7 @@ function getRouteTabForLocation(location) {
     const tmp2 = require;
     if (null != obj.matchPath(pathname, obj6)) {
       const _HermesInternal = HermesInternal;
-      const obj7 = { kind: "route", routePath: "" + pathname + search + str, routeLabel: intl.string(_modDef4246.uk6jhJ) };
+      const obj7 = { kind: "route", routePath: "" + pathname + search + str, routeLabel: intl.string(_modDef4356.uk6jhJ) };
       intl = tmp2(1112).intl;
       tmp5 = obj7;
     }
@@ -132,12 +132,12 @@ export function getTabLocationForPath(path) {
     return null;
   }
 }
-export function isSameTabLocation(atResult, routeTabForLocation1) {
+export function isSameTabLocation(atResult, routeTabForLocation2) {
   let tmp;
   if ("route" === atResult.kind) {
-    tmp = "route" === routeTabForLocation1.kind && atResult.routePath === routeTabForLocation1.routePath;
+    tmp = "route" === routeTabForLocation2.kind && atResult.routePath === routeTabForLocation2.routePath;
   } else {
-    tmp = "channel" === routeTabForLocation1.kind && atResult.channelId === routeTabForLocation1.channelId;
+    tmp = "channel" === routeTabForLocation2.kind && atResult.channelId === routeTabForLocation2.channelId;
   }
   return tmp;
 }

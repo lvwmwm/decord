@@ -1,22 +1,22 @@
-// Module ID: 14448
-// Function ID: 14449
+// Module ID: 8531
+// Function ID: 8532
 // Name: GiftIntentEmbed
-// Dependencies: [12029, 1388, 1390, 5044, 575, 1112, 11321, 5100, 8822, 5733, 11310, 10826, 2]
+// Dependencies: [8532, 1388, 1390, 5154, 575, 1112, 8535, 5210, 8341, 5868, 8541, 8542, 2]
 // Exports: createGiftIntentEmbed
 
-// Module 14448 (GiftIntentEmbed)
+// Module 8531 (GiftIntentEmbed)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import AssetRegistryDefault from "AssetRegistry" /* 5733 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8822 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10826 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 11310 */;
-import PremiumGiftingUtils from "PremiumGiftingUtils" /* 11321 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 12029 */;
+import UserUtilsDefault from "UserUtils" /* 5210 */;
+import AssetRegistryDefault from "AssetRegistry" /* 5868 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8341 */;
+import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8535 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8541 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 8542 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8532 */;
 import UserStore from "UserStore" /* 1388 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const GiftIntentType = PremiumConstants.GiftIntentType;
@@ -77,7 +77,7 @@ export function createGiftIntentEmbed(message, theme) {
           combined1 = "" + currentUser.getAvatarURL(undefined, 40);
         }
         ({ headerText: obj4.headerText, subHeaderParts: obj4.subHeaderParts } = tmp);
-        const obj9 = { recipientAvatarUrl: combined, currentUserAvatarUrl: combined1, recipientName: name, headerText: null, subHeaderParts: null, recipientUserId, giftIntentType, headerTextColor: null, subHeaderTextColor: null, backgroundColor: null, borderColor: null, subHeaderIconUrl: obj5.getAssetUriForEmbed(AssetRegistryDefault), primaryCtaLabel: intl3.string(intl5.t.ilhtIa), primaryCtaIconUrl: obj6.getAssetUriForEmbed(AssetRegistryDefault3), secondaryCtaIconUrl: obj7.getAssetUriForEmbed(AssetRegistryDefault2), secondaryCtaAccessibilityLabel: intl4.string(intl5.t.I5gL2H) };
+        const obj9 = { recipientAvatarUrl: combined, currentUserAvatarUrl: combined1, recipientName: name, headerText: null, subHeaderParts: null, recipientUserId, giftIntentType, headerTextColor: null, subHeaderTextColor: null, backgroundColor: null, borderColor: null, subHeaderIconUrl: obj5.getAssetUriForEmbed(AssetRegistryDefault), primaryCtaLabel: intl3.string(intl5.t.ilhtIa), primaryCtaIconUrl: obj6.getAssetUriForEmbed(AssetRegistryDefault2), secondaryCtaIconUrl: obj7.getAssetUriForEmbed(AssetRegistryDefault3), secondaryCtaAccessibilityLabel: intl4.string(intl5.t.I5gL2H) };
         ({ headerTextColor: obj4.headerTextColor, subHeaderTextColor: obj4.subHeaderTextColor, backgroundColor: obj4.backgroundColor, borderColor: obj4.borderColor } = closure_6(theme));
         closure_6(theme);
         obj5 = renderer_EmbedUtils;

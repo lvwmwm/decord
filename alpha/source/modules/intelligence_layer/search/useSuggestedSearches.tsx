@@ -1,12 +1,12 @@
-// Module ID: 18972
-// Function ID: 18973
+// Module ID: 19512
+// Function ID: 19513
 // Name: search/useSuggestedSearches
-// Dependencies: [13296, 13297, 13341, 504, 2]
+// Dependencies: [13043, 13044, 13067, 504, 2]
 // Exports: useSuggestedSearches
 
-// Module 18972 (search/useSuggestedSearches)
-import SuggestedSearchStore2 from "SuggestedSearchStore" /* 13296 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 13297 */;
+// Module 19512 (search/useSuggestedSearches)
+import SuggestedSearchStore2 from "SuggestedSearchStore" /* 13043 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 13044 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -17,7 +17,7 @@ const EMPTY_SUGGESTED_SEARCHES = SuggestedSearchStore2.EMPTY_SUGGESTED_SEARCHES;
 let closure_4 = SmartSearchConstants.SUGGESTED_SEARCHES_WINDOW_SIZE;
 let result = size.fileFinishedImporting("modules/intelligence_layer/search/useSuggestedSearches.tsx");
 
-export function useSuggestedSearches(guildId, source) {
+export function useSuggestedSearches(guildId, windowSize) {
   let items;
   let items1;
   let items2;
@@ -25,10 +25,14 @@ export function useSuggestedSearches(guildId, source) {
   let tmpResult;
   let tmpResult2;
   _require = guildId;
+  windowSize = windowSize.windowSize;
+  const source = windowSize.source;
+  if (windowSize === undefined) {
+    windowSize = closure_4;
+  }
   let isNlpSearchEnabled;
   let tmp = _require;
-  let tmp2 = isNlpSearchEnabled;
-  source = source.source;
+  let tmp2 = windowSize;
   guildId = undefined;
   const useIsNlpSearchEnabled = require("SmartSearchExperiments").useIsNlpSearchEnabled;
   const tmp3 = require("SmartSearchExperiments");
@@ -42,7 +46,7 @@ export function useSuggestedSearches(guildId, source) {
         let nextSuggestions;
         const tmp2 = isNlpSearchEnabled;
         if (tmp2) {
-          nextSuggestions = SuggestedSearchStore.getNextSuggestions(tmp, closure_4);
+          nextSuggestions = SuggestedSearchStore.getNextSuggestions(tmp, windowSize);
         }
         return nextSuggestions;
       }
@@ -58,9 +62,9 @@ export function useSuggestedSearches(guildId, source) {
       return result;
     }, items3)
   };
-  items = [SuggestedSearchStore];
-  items1 = [guildId, isNlpSearchEnabled];
-  items2 = [SuggestedSearchStore];
+  items = [isNlpSearchEnabled];
+  items1 = [guildId, isNlpSearchEnabled, windowSize];
+  items2 = [isNlpSearchEnabled];
   items3 = [guildId, isNlpSearchEnabled];
   tmpResult = tmp(tmp2[3]);
   tmpResult2 = tmp(tmp2[3]);

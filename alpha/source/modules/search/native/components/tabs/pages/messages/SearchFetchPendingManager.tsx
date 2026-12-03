@@ -1,12 +1,12 @@
-// Module ID: 19054
-// Function ID: 19055
+// Module ID: 19594
+// Function ID: 19595
 // Name: SearchFetchPendingManager
-// Dependencies: [19, 13295, 5623, 2]
+// Dependencies: [19, 13042, 6622, 2]
 // Exports: useSearchFetchPendingManager
 
-// Module 19054 (SearchFetchPendingManager)
-import reactDefault from "react" /* 5623 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13295 */;
+// Module 19594 (SearchFetchPendingManager)
+import reactDefault from "react" /* 6622 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13042 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

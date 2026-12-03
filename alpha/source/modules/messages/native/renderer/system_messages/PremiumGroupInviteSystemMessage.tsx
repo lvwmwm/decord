@@ -1,21 +1,21 @@
-// Module ID: 14436
-// Function ID: 14437
+// Module ID: 8499
+// Function ID: 8500
 // Name: PremiumGroupInviteSystemMessage
-// Dependencies: [502, 4893, 5044, 575, 14437, 14381, 8822, 9639, 2]
+// Dependencies: [502, 5003, 5154, 575, 8500, 8369, 8341, 8504, 2]
 // Exports: createPremiumGroupInviteSystemMessage
 
-// Module 14436 (PremiumGroupInviteSystemMessage)
+// Module 8499 (PremiumGroupInviteSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9639 */;
-import createCommonMessageDefault from "createCommonMessage" /* 14381 */;
-import PremiumGroupInviteEmbed from "PremiumGroupInviteEmbed" /* 14437 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8369 */;
+import PremiumGroupInviteEmbed from "PremiumGroupInviteEmbed" /* 8500 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8504 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import createStyles from "createStyles" /* 5044 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
-const renderer_EmbedUtils = tmp3(8822);
+const renderer_EmbedUtils = tmp3(8341);
 let obj = { iconTintColor: nativeDefault.colors.ICON_STRONG, iconDividerColor: nativeDefault.colors.ICON_STRONG };
 let closure_5 = createStyles.createNativeStyleProperties(obj);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/PremiumGroupInviteSystemMessage.tsx");

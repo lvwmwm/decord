@@ -1,12 +1,12 @@
-// Module ID: 19648
-// Function ID: 19649
+// Module ID: 20194
+// Function ID: 20195
 // Name: trackZoomedInHttpRequest
-// Dependencies: [1071, 2124, 2]
+// Dependencies: [1071, 2126, 2]
 // Exports: default
 
-// Module 19648 (trackZoomedInHttpRequest)
+// Module 20194 (trackZoomedInHttpRequest)
 import Constants from "Constants" /* 1071 */;
-import ZoomedInTelemetryDefault from "ZoomedInTelemetry" /* 2124 */;
+import ZoomedInTelemetryDefault from "ZoomedInTelemetry" /* 2126 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

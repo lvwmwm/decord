@@ -1,9 +1,9 @@
-// Module ID: 8265
-// Function ID: 8266
+// Module ID: 9662
+// Function ID: 9663
 // Name: UserSettingsProto
-// Dependencies: [5, 1232, 502, 3, 4922, 4939, 12, 2]
+// Dependencies: [5, 1232, 502, 3, 5032, 5049, 12, 2]
 
-// Module 8265 (UserSettingsProto)
+// Module 9662 (UserSettingsProto)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
@@ -79,7 +79,7 @@ class UserSettingsProto {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         while (true) {

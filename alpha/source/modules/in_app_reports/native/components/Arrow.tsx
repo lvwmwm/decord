@@ -1,16 +1,16 @@
-// Module ID: 8203
-// Function ID: 8204
+// Module ID: 8227
+// Function ID: 8228
 // Name: Arrow
-// Dependencies: [19, 21, 5044, 575, 1187, 8204, 2]
+// Dependencies: [19, 21, 5154, 575, 1187, 8228, 2]
 // Exports: default
 
-// Module 8203 (Arrow)
+// Module 8227 (Arrow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8204 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8228 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

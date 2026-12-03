@@ -1,11 +1,11 @@
-// Module ID: 15572
-// Function ID: 15573
+// Module ID: 15774
+// Function ID: 15775
 // Name: NvencReconstructedFrameExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 // Exports: getNvencReconstructedFrameExperimentConfig
 
-// Module 15572 (NvencReconstructedFrameExperiment)
-import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1453 */;
+// Module 15774 (NvencReconstructedFrameExperiment)
+import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

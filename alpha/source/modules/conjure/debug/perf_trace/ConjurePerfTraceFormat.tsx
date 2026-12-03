@@ -1,12 +1,13 @@
-// Module ID: 18911
-// Function ID: 18912
+// Module ID: 19447
+// Function ID: 19448
 // Name: ConjurePerfTraceFormat
-// Dependencies: [32, 7718, 18912, 2]
-// Exports: formatDuration, formatSpanCount, formatTokens, perfCategoryTotal, perfModelSummary, perfNodeSections, perfNodeTimeLabel, perfSmallerLabel, perfTickLabel, perfTraceDuration, perfTraceSummary
+// Dependencies: [32, 19448, 7784, 19449, 2]
+// Exports: formatDuration, formatSpanCount, formatTokens, perfCategoryTotal, perfNodeSections, perfNodeTimeLabel, perfSmallerLabel, perfTickLabel, perfTraceDuration, perfTraceSummary
 
-// Module 18911 (ConjurePerfTraceFormat)
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7718 */;
-import ConjureTimeFormat from "ConjureTimeFormat" /* 18912 */;
+// Module 19447 (ConjurePerfTraceFormat)
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7784 */;
+import ConjurePerfTraceRounding from "ConjurePerfTraceRounding" /* 19448 */;
+import ConjureTimeFormat from "ConjureTimeFormat" /* 19449 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -14,12 +15,13 @@ let map, set;
 
 function formatPerfMs(start) {
   let combined;
-  const rounded = Math.round(start);
-  if (rounded < 1000) {
+  const obj = ConjurePerfTraceRounding;
+  const roundPerfMsResult = obj.roundPerfMs(start);
+  if (roundPerfMsResult < 1000) {
     const _HermesInternal2 = HermesInternal;
-    combined = "" + rounded + "ms";
+    combined = "" + roundPerfMsResult + "ms";
   } else {
-    const result = rounded / 1000;
+    const result = roundPerfMsResult / 1000;
     const _HermesInternal = HermesInternal;
     combined = "" + result.toFixed(1) + "s";
   }
@@ -33,12 +35,13 @@ function perfNodeDuration(node) {
   } else {
     totalMs = node.end - node.start;
   }
-  const rounded = Math.round(totalMs);
-  if (rounded < 1000) {
+  const obj = ConjurePerfTraceRounding;
+  const roundPerfMsResult = obj.roundPerfMs(totalMs);
+  if (roundPerfMsResult < 1000) {
     const _HermesInternal2 = HermesInternal;
-    combined = "" + rounded + "ms";
+    combined = "" + roundPerfMsResult + "ms";
   } else {
-    const result = rounded / 1000;
+    const result = roundPerfMsResult / 1000;
     const _HermesInternal = HermesInternal;
     combined = "" + result.toFixed(1) + "s";
   }
@@ -82,7 +85,6 @@ function formatUsd(toFixed) {
 let closure_5 = ["Arguments", "Result", "Usage", "Details"];
 let result = size.fileFinishedImporting("modules/conjure/debug/perf_trace/ConjurePerfTraceFormat.tsx");
 
-export const PERF_CATEGORY_LABELS = { op: "Operation", model: "Model", tool: "Tool", setup: "Setup", worktree: "Git worktree", sandbox: "Sandbox", build: "Build", platform: "Platform", other: "Other" };
 export const PERF_STATUS_LABELS = { running: "Running", ok: "Done", error: "Failed" };
 export function formatDuration(arg0) {
   let combined;
@@ -96,17 +98,17 @@ export function formatDuration(arg0) {
   }
   return combined;
 }
-export function formatTokens(arg0) {
-  if (arg0 < 1000) {
+export function formatTokens(reduced1) {
+  if (reduced1 < 1000) {
     const _String = String;
-    return String(arg0);
-  } else if (arg0 >= 1000000) {
-    const result = arg0 / 1000000;
+    return String(reduced1);
+  } else if (reduced1 >= 1000000) {
+    const result = reduced1 / 1000000;
     const _HermesInternal2 = HermesInternal;
     return "" + result.toFixed(1) + "M";
   } else {
     let toFixedResult;
-    const result1 = arg0 / 1000;
+    const result1 = reduced1 / 1000;
     if (result1 < 10) {
       toFixedResult = result1.toFixed(1);
     } else {
@@ -118,7 +120,7 @@ export function formatTokens(arg0) {
   }
 }
 export { formatPerfMs };
-export function formatSpanCount(dropped) {
+export function formatSpanCount(dropped, arg1) {
   let str = arg1;
   if (arg1 === undefined) {
     str = "span";
@@ -134,13 +136,14 @@ export function perfNodeTimeLabel(marker) {
   let combined1;
   if (marker.marker) {
     let combined;
-    const _Math2 = Math;
-    const rounded = Math.round(marker.start);
-    if (rounded < 1000) {
+    const start = marker.start;
+    const obj3 = ConjurePerfTraceRounding;
+    const roundPerfMsResult = obj3.roundPerfMs(start);
+    if (roundPerfMsResult < 1000) {
       const _HermesInternal4 = HermesInternal;
-      combined = "" + rounded + "ms";
+      combined = "" + roundPerfMsResult + "ms";
     } else {
-      const result = rounded / 1000;
+      const result = roundPerfMsResult / 1000;
       const _HermesInternal3 = HermesInternal;
       combined = "" + result.toFixed(1) + "s";
     }
@@ -153,13 +156,13 @@ export function perfNodeTimeLabel(marker) {
     } else {
       totalMs = marker.end - marker.start;
     }
-    const _Math = Math;
-    const rounded1 = Math.round(totalMs);
-    if (rounded1 < 1000) {
+    const obj = ConjurePerfTraceRounding;
+    const roundPerfMsResult1 = obj.roundPerfMs(totalMs);
+    if (roundPerfMsResult1 < 1000) {
       const _HermesInternal2 = HermesInternal;
-      combined1 = "" + rounded1 + "ms";
+      combined1 = "" + roundPerfMsResult1 + "ms";
     } else {
-      const result1 = rounded1 / 1000;
+      const result1 = roundPerfMsResult1 / 1000;
       const _HermesInternal = HermesInternal;
       combined1 = "" + result1.toFixed(1) + "s";
     }
@@ -174,17 +177,17 @@ export function perfSmallerLabel(row) {
   }
   return "" + count + " " + "smaller span" + str;
 }
-export function perfTickLabel(arg0) {
+export function perfTickLabel(totalMs) {
   let str = "0";
-  if (0 !== arg0) {
+  if (0 !== totalMs) {
     let combined;
-    const _Math = Math;
-    const rounded = Math.round(arg0);
-    if (rounded < 1000) {
+    const obj = ConjurePerfTraceRounding;
+    const roundPerfMsResult = obj.roundPerfMs(totalMs);
+    if (roundPerfMsResult < 1000) {
       const _HermesInternal2 = HermesInternal;
-      combined = "" + rounded + "ms";
+      combined = "" + roundPerfMsResult + "ms";
     } else {
-      const result = rounded / 1000;
+      const result = roundPerfMsResult / 1000;
       const _HermesInternal = HermesInternal;
       combined = "" + result.toFixed(1) + "s";
     }
@@ -285,10 +288,10 @@ export function perfNodeSections(node) {
   ];
   return items3;
 }
-export function perfCategoryTotal(stats, item) {
-  let closure_0 = item;
+export function perfCategoryTotal(stats, id) {
+  let closure_0 = id;
   const categories = stats.categories;
-  const found = categories.find((category) => category.category === item);
+  const found = categories.find((category) => category.category === closure_0);
   let num;
   if (found != null) {
     num = found.ms;
@@ -302,14 +305,14 @@ export function perfCategoryTotal(stats, item) {
     if (0 !== stats.busyMs) {
       let combined;
       const _Math = Math;
-      const _Math2 = Math;
       const rounded = Math.round(num / stats.busyMs * 100);
-      const rounded1 = Math.round(num);
-      if (rounded1 < 1000) {
+      const obj2 = ConjurePerfTraceRounding;
+      const roundPerfMsResult = obj2.roundPerfMs(num);
+      if (roundPerfMsResult < 1000) {
         const _HermesInternal2 = HermesInternal;
-        combined = "" + rounded1 + "ms";
+        combined = "" + roundPerfMsResult + "ms";
       } else {
-        const result = rounded1 / 1000;
+        const result = roundPerfMsResult / 1000;
         const _HermesInternal = HermesInternal;
         combined = "" + result.toFixed(1) + "s";
       }
@@ -319,121 +322,7 @@ export function perfCategoryTotal(stats, item) {
   }
   return combined1;
 }
-export function perfModelSummary(stats) {
-  const model = stats.model;
-  let joined = null;
-  if (0 !== model.calls) {
-    let StringResult;
-    let StringResult1;
-    let StringResult2;
-    let StringResult3;
-    const calls = model.calls;
-    let str = "s";
-    if (1 === calls) {
-      str = "";
-    }
-    const _HermesInternal = HermesInternal;
-    const items = ["" + calls + " " + "model call" + str, , , , , ];
-    const input = model.input;
-    if (input < 1000) {
-      const _String = String;
-      StringResult = String(input);
-    } else if (input >= 1000000) {
-      const result = input / 1000000;
-      const _HermesInternal3 = HermesInternal;
-      StringResult = "" + result.toFixed(1) + "M";
-    } else {
-      let toFixedResult;
-      const result1 = input / 1000;
-      if (result1 < 10) {
-        toFixedResult = result1.toFixed(1);
-      } else {
-        const _Math = Math;
-        toFixedResult = Math.round(result1);
-      }
-      const _HermesInternal2 = HermesInternal;
-      StringResult = "" + toFixedResult + "k";
-    }
-    const _HermesInternal4 = HermesInternal;
-    items[1] = "" + StringResult + " in";
-    const output = model.output;
-    if (output < 1000) {
-      const _String2 = String;
-      StringResult1 = String(output);
-    } else if (output >= 1000000) {
-      const result2 = output / 1000000;
-      const _HermesInternal6 = HermesInternal;
-      StringResult1 = "" + result2.toFixed(1) + "M";
-    } else {
-      let toFixedResult1;
-      const result3 = output / 1000;
-      if (result3 < 10) {
-        toFixedResult1 = result3.toFixed(1);
-      } else {
-        const _Math2 = Math;
-        toFixedResult1 = Math.round(result3);
-      }
-      const _HermesInternal5 = HermesInternal;
-      StringResult1 = "" + toFixedResult1 + "k";
-    }
-    const _HermesInternal7 = HermesInternal;
-    items[2] = "" + StringResult1 + " out";
-    const cacheRead = model.cacheRead;
-    if (cacheRead < 1000) {
-      const _String3 = String;
-      StringResult2 = String(cacheRead);
-    } else if (cacheRead >= 1000000) {
-      const result4 = cacheRead / 1000000;
-      const _HermesInternal9 = HermesInternal;
-      StringResult2 = "" + result4.toFixed(1) + "M";
-    } else {
-      let toFixedResult2;
-      const result5 = cacheRead / 1000;
-      if (result5 < 10) {
-        toFixedResult2 = result5.toFixed(1);
-      } else {
-        const _Math3 = Math;
-        toFixedResult2 = Math.round(result5);
-      }
-      const _HermesInternal8 = HermesInternal;
-      StringResult2 = "" + toFixedResult2 + "k";
-    }
-    const _HermesInternal10 = HermesInternal;
-    items[3] = "" + StringResult2 + " cache read";
-    const cacheWrite = model.cacheWrite;
-    if (cacheWrite < 1000) {
-      const _String4 = String;
-      StringResult3 = String(cacheWrite);
-    } else if (cacheWrite >= 1000000) {
-      const result6 = cacheWrite / 1000000;
-      const _HermesInternal12 = HermesInternal;
-      StringResult3 = "" + result6.toFixed(1) + "M";
-    } else {
-      let toFixedResult3;
-      const result7 = cacheWrite / 1000;
-      if (result7 < 10) {
-        toFixedResult3 = result7.toFixed(1);
-      } else {
-        const _Math4 = Math;
-        toFixedResult3 = Math.round(result7);
-      }
-      const _HermesInternal11 = HermesInternal;
-      StringResult3 = "" + toFixedResult3 + "k";
-    }
-    const _HermesInternal13 = HermesInternal;
-    items[4] = "" + StringResult3 + " cache write";
-    const costUsd = model.costUsd;
-    let num10 = 2;
-    const toFixed = costUsd.toFixed;
-    if (costUsd < 1) {
-      num10 = 3;
-    }
-    const _HermesInternal14 = HermesInternal;
-    items[5] = "$" + toFixed(num10);
-    joined = items.join(" \u00B7 ");
-  }
-  return joined;
-}
+export { formatUsd };
 export function perfTraceDuration(trace) {
   let str;
   const obj = ConjurePerfTraceLayout;

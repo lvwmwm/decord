@@ -1,11 +1,11 @@
-// Module ID: 6770
-// Function ID: 6771
+// Module ID: 6452
+// Function ID: 6453
 // Name: CheckpointExperiments
-// Dependencies: [1452, 2]
-// Exports: getIsCheckpointCardEnabled, getIsCheckpointEnabled, isCheckpointCharacterSaveEnabled, useCheckpointQAMode, useIsCheckpointCardEnabled, useIsCheckpointEnabled, useIsCheckpointIntroEnabled
+// Dependencies: [1453, 2]
+// Exports: getIsCheckpointCardEnabled, getIsCheckpointEnabled, isCheckpointImageSaveEnabled, useCheckpointQAMode, useIsCheckpointCardEnabled, useIsCheckpointEnabled, useIsCheckpointImageSaveEnabled, useIsCheckpointIntroEnabled
 
-// Module 6770 (CheckpointExperiments)
-import ApexExperiment_mod from "ApexExperiment" /* 1452 */;
+// Module 6452 (CheckpointExperiments)
+import ApexExperiment_mod from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let ApexExperiment = ApexExperiment_mod;
@@ -21,8 +21,8 @@ ApexExperiment = ApexExperiment_mod;
 const obj4 = { name: "2026-11-checkpoint-intro", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };
 let closure_3 = ApexExperiment.createApexExperiment(obj4);
 ApexExperiment = ApexExperiment_mod;
-const obj5 = { name: "2026-11-build-a-bear-images", kind: "user", defaultConfig: { canSaveCharacter: false }, variations: { 0: { canSaveCharacter: false }, 1: { canSaveCharacter: true } } };
-const config = ApexExperiment.createApexExperiment(obj5);
+const obj5 = { name: "2026-11-build-a-bear-images", kind: "user", defaultConfig: { canSaveImages: false }, variations: { 0: { canSaveImages: false }, 1: { canSaveImages: true } } };
+let closure_4 = ApexExperiment.createApexExperiment(obj5);
 const result = size.fileFinishedImporting("modules/checkpoint/CheckpointExperiments.tsx");
 
 export function useIsCheckpointEnabled(CheckpointProfileEntrypoint) {
@@ -49,12 +49,16 @@ export function useIsCheckpointIntroEnabled(location) {
   const obj = { location };
   return closure_3.useConfig(obj).enabled;
 }
-export function isCheckpointCharacterSaveEnabled(location) {
+export function useIsCheckpointImageSaveEnabled(location) {
   const obj = { location };
-  let canSaveCharacter = closure_1.getConfig(obj).enabled;
-  if (canSaveCharacter) {
+  return closure_4.useConfig(obj).canSaveImages;
+}
+export function isCheckpointImageSaveEnabled(location) {
+  const obj = { location };
+  let canSaveImages = closure_1.getConfig(obj).enabled;
+  if (canSaveImages) {
     const obj2 = { location };
-    canSaveCharacter = config.getConfig(obj2).canSaveCharacter;
+    canSaveImages = closure_4.getConfig(obj2).canSaveImages;
   }
-  return canSaveCharacter;
+  return canSaveImages;
 }

@@ -1,25 +1,25 @@
-// Module ID: 12554
-// Function ID: 12555
+// Module ID: 12294
+// Function ID: 12295
 // Name: AutomatedUnderageAppealActionSheet
-// Dependencies: [19, 17, 7913, 7887, 21, 5044, 575, 1112, 504, 1630, 12553, 7871, 6829, 5258, 5272, 5276, 5635, 6141, 6145, 5723, 5642, 12550, 2]
+// Dependencies: [19, 17, 7971, 7945, 21, 5154, 575, 1112, 504, 1632, 12293, 7939, 5808, 5581, 7555, 6898, 5672, 6850, 6759, 5858, 5686, 12290, 2]
 // Exports: default
 
-// Module 12554 (AutomatedUnderageAppealActionSheet)
+// Module 12294 (AutomatedUnderageAppealActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import TableRow2 from "TableRow" /* 6145 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6829 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7871 */;
-import SafetyHubActionCreators from "SafetyHubActionCreators" /* 12550 */;
-import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12553 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5808 */;
+import TableRow2 from "TableRow" /* 6759 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7939 */;
+import SafetyHubActionCreators from "SafetyHubActionCreators" /* 12290 */;
+import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12293 */;
 import react from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 7913 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7887 */;
+import SafetyHubStore from "SafetyHubStore" /* 7971 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7945 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -103,7 +103,7 @@ export default function AutomatedUnderageAppealActionSheet(onClose) {
   let obj2 = onClose(504);
   const items1 = [callback1];
   const stateFromStores1 = obj2.useStateFromStores(items1, () => callback1.getIsLoadingAgeVerification());
-  const bottom = classificationId(1630)().bottom;
+  const bottom = classificationId(1632)().bottom;
   const items2 = [onClose];
   const callback = stateFromStores.useCallback(() => {
     if (onClose != null) {
@@ -132,21 +132,21 @@ export default function AutomatedUnderageAppealActionSheet(onClose) {
     }
   }, items4);
   let obj3 = { scrollable: true, startHeight: sum1 + classificationId(575).space.PX_32, children: closure_8(BottomSheetScrollView, obj4) };
-  const BottomSheet = onClose(5272).BottomSheet;
+  const BottomSheet = onClose(7555).BottomSheet;
   const sum = 425 + bottom;
   sum1 = sum + classificationId(575).space.PX_16;
   obj4 = { style: tmp.container, children: closure_9(callback, obj5) };
   obj5 = { style: obj6, children: items6 };
   obj6 = { paddingBottom: bottom };
-  BottomSheetScrollView = onClose(5276).BottomSheetScrollView;
+  BottomSheetScrollView = onClose(6898).BottomSheetScrollView;
   const merged = Object.assign(tmp.content);
   const obj7 = { style: tmp.header, children: items5 };
   const obj8 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(onClose(1112).t["9SDLnj"]) };
-  const Text = onClose(5635).Text;
+  const Text = onClose(5672).Text;
   intl = onClose(1112).intl;
   items5 = [closure_8(Text, obj8), ];
   const obj9 = { variant: "heading-sm/medium", color: "text-default", children: intl2.string(onClose(1112).t["yvx//1"]) };
-  const Text2 = onClose(5635).Text;
+  const Text2 = onClose(5672).Text;
   intl2 = onClose(1112).intl;
   items5[1] = closure_8(Text2, obj9);
   items6 = [closure_9(callback, obj7), , , ];
@@ -166,11 +166,11 @@ export default function AutomatedUnderageAppealActionSheet(onClose) {
       return metroImportAll(TableRow, obj, index);
     })
   };
-  TableRowGroup = onClose(6141).TableRowGroup;
+  TableRowGroup = onClose(6850).TableRowGroup;
   items6[1] = closure_8(callback, obj10);
   const obj12 = { style: tmp.moreInfo, children: closure_8(TableRowGroup2, obj13) };
   obj13 = { title: intl3.string(onClose(1112).t.WPwp1b), hasIcons: false, children: closure_8(TableRow, obj14) };
-  TableRowGroup2 = onClose(6141).TableRowGroup;
+  TableRowGroup2 = onClose(6850).TableRowGroup;
   intl3 = onClose(1112).intl;
   obj14 = {
     label: intl4.string(onClose(1112).t.N9WJMM),
@@ -183,7 +183,7 @@ export default function AutomatedUnderageAppealActionSheet(onClose) {
     start: true,
     end: true
   };
-  TableRow = onClose(6145).TableRow;
+  TableRow = onClose(6759).TableRow;
   intl4 = onClose(1112).intl;
   intl5 = onClose(1112).intl;
   items6[2] = closure_8(callback, obj12);
@@ -197,11 +197,11 @@ export default function AutomatedUnderageAppealActionSheet(onClose) {
     disabled: stateFromStores1,
     text: intl6.string(onClose(1112).t["54b8V0"])
   };
-  const Button = onClose(5642).Button;
+  const Button = onClose(5686).Button;
   intl6 = onClose(1112).intl;
   items7 = [closure_8(Button, obj16), ];
   const obj17 = { variant: "heading-xs/medium", color: "text-subtle", style: tmp.learnMore, children: intl7.format(onClose(1112).t.ZbWsOF, obj18) };
-  const Text3 = onClose(5635).Text;
+  const Text3 = onClose(5672).Text;
   intl7 = onClose(1112).intl;
   obj18 = { learnMoreLink: constants.LEARN_MORE_UU_APPEAL_LINK };
   items7[1] = closure_8(Text3, obj17);

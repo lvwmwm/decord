@@ -1,20 +1,20 @@
-// Module ID: 17177
-// Function ID: 17178
+// Module ID: 17402
+// Function ID: 17403
 // Name: UploadIntlDataSetting
-// Dependencies: [5, 17, 1071, 21, 560, 1264, 1379, 1116, 1151, 1112, 1380, 1286, 5726, 5748, 11972, 12436, 16357, 2]
+// Dependencies: [5, 17, 1071, 21, 560, 1264, 1379, 1116, 1151, 1112, 1380, 1286, 5861, 5883, 11619, 12174, 16577, 2]
 
-// Module 17177 (UploadIntlDataSetting)
+// Module 17402 (UploadIntlDataSetting)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
 import AssetRegistry from "AssetRegistry" /* 1151 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import FileUpIcon from "FileUpIcon" /* 12436 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16357 */;
+import FileUpIcon from "FileUpIcon" /* 12174 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16577 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import module_560 from "module_560" /* 560 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import SettingBuilders from "SettingBuilders" /* 11619 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;
@@ -41,7 +41,7 @@ let obj = function _serializeIntlData() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let tmp32;
@@ -174,7 +174,7 @@ obj = function _handleUploadIntlDataSettingPress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -260,7 +260,7 @@ obj = function _handleUploadIntlDataSettingPress() {
           c3 = 0;
           onUploadIntlDataRequestFinish();
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp28) {
         url = tmp28;

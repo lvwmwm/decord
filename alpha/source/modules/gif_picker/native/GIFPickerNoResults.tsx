@@ -1,18 +1,18 @@
-// Module ID: 10821
-// Function ID: 10822
+// Module ID: 10962
+// Function ID: 10963
 // Name: GIFPickerNoResults
-// Dependencies: [19, 17, 1071, 21, 5044, 575, 10806, 9741, 1112, 9745, 5276, 1187, 2]
+// Dependencies: [19, 17, 1071, 21, 5154, 575, 10862, 10894, 1112, 10898, 6898, 1187, 2]
 
-// Module 10821 (GIFPickerNoResults)
+// Module 10962 (GIFPickerNoResults)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import SearchEmpty from "SearchEmpty" /* 9741 */;
-import useModalDismissGuardRefreshControl from "useModalDismissGuardRefreshControl" /* 9745 */;
-import useExpressionPickerInsetsDefault from "useExpressionPickerInsets" /* 10806 */;
+import useExpressionPickerInsetsDefault from "useExpressionPickerInsets" /* 10862 */;
+import SearchEmpty from "SearchEmpty" /* 10894 */;
+import useModalDismissGuardRefreshControl from "useModalDismissGuardRefreshControl" /* 10898 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -45,7 +45,7 @@ const memoResult = react.memo(function GIFPickerNoResults(inActionSheet) {
   const tmp4Result = useModalDismissGuardRefreshControl;
   const modalDismissGuardRefreshControl = tmp4Result.useModalDismissGuardRefreshControl();
   if (inActionSheet) {
-    let BottomSheetScrollView = tmp4(5276).BottomSheetScrollView;
+    let BottomSheetScrollView = tmp4(6898).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = ScrollView;
   }

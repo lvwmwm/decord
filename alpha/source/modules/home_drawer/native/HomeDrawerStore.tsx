@@ -1,14 +1,14 @@
-// Module ID: 17759
-// Function ID: 17760
+// Module ID: 17981
+// Function ID: 17982
 // Name: HomeDrawerStore
-// Dependencies: [1071, 1259, 1655, 5254, 17760, 4959, 2]
+// Dependencies: [1071, 1259, 1657, 5698, 17982, 5069, 2]
 // Exports: computeMaxX
 
-// Module 17759 (HomeDrawerStore)
+// Module 17981 (HomeDrawerStore)
 import Constants from "Constants" /* 1071 */;
-import _slicedToArray from "_slicedToArray" /* 4959 */;
-import timing_timing from "timing/timing" /* 5254 */;
-import HomeDrawerAnimations from "HomeDrawerAnimations" /* 17760 */;
+import _slicedToArray from "_slicedToArray" /* 5069 */;
+import timing_timing from "timing/timing" /* 5698 */;
+import HomeDrawerAnimations from "HomeDrawerAnimations" /* 17982 */;
 import module_1259 from "module_1259" /* 1259 */;
 import size from "module_2" /* 2 */;
 
@@ -54,7 +54,7 @@ const withEqualityFn = module_1259.createWithEqualityFn((arg0, arg1) => {
         set3(withTiming(num, HomeDrawerAnimations.HOME_DRAWER_SETTLE_TIMING, "animate-always"));
         set = snapX.set;
         const tmp9Result = timing_timing;
-        const result1 = set(tmp9Result.withTiming(0, tmp9(17760).HOME_DRAWER_SETTLE_TIMING, "animate-always"));
+        const result1 = set(tmp9Result.withTiming(0, tmp9(17982).HOME_DRAWER_SETTLE_TIMING, "animate-always"));
         const obj = { active: false };
         set2 = gestureState.set;
         const merged = Object.assign(gestureState.get());
@@ -69,11 +69,11 @@ const withEqualityFn = module_1259.createWithEqualityFn((arg0, arg1) => {
       closure_1().lastInteractionAt.current = Date.now();
     }
   };
-  obj2 = require("module_1655");
-  obj3 = require("module_1655");
-  obj4 = require("module_1655");
-  obj5 = require("module_1655");
-  obj6 = require("module_1655");
+  obj2 = require("module_1657");
+  obj3 = require("module_1657");
+  obj4 = require("module_1657");
+  obj5 = require("module_1657");
+  obj6 = require("module_1657");
   return obj;
 }, _slicedToArray.shallow);
 let result = size.fileFinishedImporting("modules/home_drawer/native/HomeDrawerStore.tsx");

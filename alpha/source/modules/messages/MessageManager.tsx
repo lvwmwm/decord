@@ -1,37 +1,37 @@
-// Module ID: 8967
-// Function ID: 8968
+// Module ID: 8938
+// Function ID: 8939
 // Name: MessageManager
-// Dependencies: [32, 6934, 5850, 4897, 6953, 4893, 4915, 6933, 4947, 5077, 1071, 4900, 1088, 3, 8968, 6783, 8998, 6785, 6984, 8246, 8999, 510, 5082, 1098, 6955, 6047, 1112, 572, 7476, 2]
+// Dependencies: [32, 5348, 5726, 5007, 8203, 5003, 5025, 5347, 5057, 5187, 1071, 5010, 1088, 3, 8939, 6464, 8969, 6466, 7884, 5971, 8970, 510, 5192, 1098, 8205, 5579, 1112, 572, 7522, 2]
 
-// Module 8967 (MessageManager)
+// Module 8938 (MessageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import router_utils from "router_utils" /* 1098 */;
 import intl3 from "intl" /* 1112 */;
-import ChannelRecord from "ChannelRecord" /* 4897 */;
-import ChannelConstants from "ChannelConstants" /* 4900 */;
-import matchPathCompat from "matchPathCompat" /* 5082 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6783 */;
-import flow_Client from "flow/Client" /* 6785 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 6955 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
-import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 8968 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 8998 */;
-import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 8999 */;
+import ChannelRecord from "ChannelRecord" /* 5007 */;
+import ChannelConstants from "ChannelConstants" /* 5010 */;
+import matchPathCompat from "matchPathCompat" /* 5192 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 5971 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6464 */;
+import flow_Client from "flow/Client" /* 6466 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8205 */;
+import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 8939 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 8969 */;
+import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 8970 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6934 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 6953 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import ReadStateStore from "ReadStateStore" /* 6933 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5348 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8203 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import ReadStateStore from "ReadStateStore" /* 5347 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 import size from "module_2" /* 2 */;
 
 let map, obj4;
@@ -109,7 +109,7 @@ function fetchMessages(arg0) {
             if (!GatewayConnectionStore.isConnected()) {
               flag = true;
             }
-            const hasUnreadResult = tmp11(6984)(channelId) && ReadStateStore.hasUnread(channelId);
+            const hasUnreadResult = tmp11(7884)(channelId) && ReadStateStore.hasUnread(channelId);
             if (hasUnreadResult) {
               flag = true;
             }

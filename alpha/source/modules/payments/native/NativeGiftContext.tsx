@@ -1,10 +1,10 @@
-// Module ID: 11144
-// Function ID: 11145
+// Module ID: 10251
+// Function ID: 10252
 // Name: NativeGiftContext
-// Dependencies: [5, 32, 19, 6384, 9163, 11145, 1388, 1071, 9106, 1390, 1082, 21, 3, 9123, 11146, 9124, 4857, 11147, 1112, 11148, 2175, 9114, 9154, 11149, 504, 11150, 6389, 6139, 6048, 1257, 6381, 11154, 572, 1380, 9230, 9233, 2]
+// Dependencies: [5, 32, 19, 8794, 9523, 10252, 1388, 1071, 5949, 1390, 1082, 21, 3, 5943, 10253, 5944, 4967, 10254, 1112, 10255, 2177, 8507, 10256, 10266, 504, 10267, 8799, 8678, 5580, 1257, 7596, 10271, 572, 1380, 10070, 10265, 2]
 // Exports: NativeGiftContextProvider
 
-// Module 11144 (NativeGiftContext)
+// Module 10251 (NativeGiftContext)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -12,23 +12,23 @@ import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import intl3 from "intl" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
-import Constants3 from "Constants" /* 9106 */;
-import ContextUtilsDefault from "ContextUtils" /* 9123 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 9230 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 11154 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5580 */;
+import ContextUtilsDefault from "ContextUtils" /* 5943 */;
+import Constants3 from "Constants" /* 5949 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10070 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10271 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6384 */;
-import PromotionsStore from "PromotionsStore" /* 9163 */;
-import GiftCodeRecord from "GiftCodeRecord" /* 11145 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8794 */;
+import PromotionsStore from "PromotionsStore" /* 9523 */;
+import GiftCodeRecord from "GiftCodeRecord" /* 10252 */;
 import UserStore from "UserStore" /* 1388 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 
-let c3, c7, closure_3, closure_5, constants;
+let c3, c7, closure_3, closure_5, constants, singleRequirementProgress;
 
 let closure_12;
 let closure_14;
@@ -87,6 +87,8 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
   let setSelectedGiftingPromotionReward;
   let first10;
   let closure_25;
+  let first11;
+  let closure_27;
   let orderContext;
   let setOrder;
   let planIdForPremiumType;
@@ -97,7 +99,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
   let createOrReuseGiftOrder;
   let stateFromStoresArray;
   let fetchClaimableGiftingPromotionRewardSkuIds;
-  let closure_36;
+  let closure_38;
   let stateFromStores;
   let memo1;
   let callback;
@@ -130,37 +132,40 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
   let tmp10 = basePurchaseAnalytics;
   let tmp11 = onClose;
   let obj2 = basePurchaseAnalytics(onClose[17]);
-  const tmp2Result11 = tmp2(obj.useState(obj2.useGiftStyles()[0]), 2);
-  first2 = tmp2Result11[0];
-  setGiftStyle = tmp2Result11[1];
+  const tmp2Result12 = tmp2(obj.useState(obj2.useGiftStyles()[0]), 2);
+  first2 = tmp2Result12[0];
+  setGiftStyle = tmp2Result12[1];
   const useState3 = obj.useState;
   let intl = basePurchaseAnalytics(onClose[18]).intl;
-  const tmp2Result12 = tmp2(useState3(intl.string(basePurchaseAnalytics(onClose[18]).t.ZkOo1U)), 2);
-  first3 = tmp2Result12[0];
-  setCustomGiftMessage = tmp2Result12[1];
-  const tmp2Result13 = tmp2(obj.useState(undefined), 2);
-  first4 = tmp2Result13[0];
-  constants = tmp2Result13[1];
+  const tmp2Result13 = tmp2(useState3(intl.string(basePurchaseAnalytics(onClose[18]).t.ZkOo1U)), 2);
+  first3 = tmp2Result13[0];
+  setCustomGiftMessage = tmp2Result13[1];
   const tmp2Result14 = tmp2(obj.useState(undefined), 2);
-  first5 = tmp2Result14[0];
-  setEmojiConfetti = tmp2Result14[1];
+  first4 = tmp2Result14[0];
+  constants = tmp2Result14[1];
   const tmp2Result15 = tmp2(obj.useState(undefined), 2);
-  first6 = tmp2Result15[0];
-  closure_17 = tmp2Result15[1];
-  const tmp2Result16 = tmp2(obj.useState(false), 2);
-  first7 = tmp2Result16[0];
-  closure_19 = tmp2Result16[1];
-  const tmp2Result17 = tmp2(obj.useState(null), 2);
-  first8 = tmp2Result17[0];
-  let tmp26 = tmp2Result17[1];
+  first5 = tmp2Result15[0];
+  setEmojiConfetti = tmp2Result15[1];
+  const tmp2Result16 = tmp2(obj.useState(undefined), 2);
+  first6 = tmp2Result16[0];
+  closure_17 = tmp2Result16[1];
+  const tmp2Result17 = tmp2(obj.useState(false), 2);
+  first7 = tmp2Result17[0];
+  closure_19 = tmp2Result17[1];
+  const tmp2Result18 = tmp2(obj.useState(null), 2);
+  first8 = tmp2Result18[0];
+  let tmp26 = tmp2Result18[1];
   closure_21 = tmp26;
-  const tmp2Result18 = tmp2(obj.useState(), 2);
-  first9 = tmp2Result18[0];
-  let tmp29 = tmp2Result18[1];
+  const tmp2Result19 = tmp2(obj.useState(), 2);
+  first9 = tmp2Result19[0];
+  let tmp29 = tmp2Result19[1];
   setSelectedGiftingPromotionReward = tmp29;
-  const tmp2Result19 = tmp2(obj.useState(null), 2);
-  first10 = tmp2Result19[0];
-  closure_25 = tmp2Result19[1];
+  const tmp2Result20 = tmp2(obj.useState(null), 2);
+  first10 = tmp2Result20[0];
+  closure_25 = tmp2Result20[1];
+  const tmp2Result21 = tmp2(obj.useState(false), 2);
+  first11 = tmp2Result21[0];
+  closure_27 = tmp2Result21[1];
   let obj3 = basePurchaseAnalytics(onClose[19]);
   orderContext = obj3.useOrderContext(initialOrder, "NativeGiftContext");
   setOrder = orderContext.setOrder;
@@ -168,9 +173,8 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
   planIdForPremiumType = obj4.getPlanIdForPremiumType(premiumType, first1);
   let obj5 = basePurchaseAnalytics(onClose[21]);
   productIdForGift = obj5.getProductIdForGift(planIdForPremiumType);
-  let tmp35 = first5[planIdForPremiumType];
-  if (null == tmp35) {
-    const tmp67 = globalThis;
+  let tmp37 = first5[planIdForPremiumType];
+  if (null == tmp37) {
     const _Error = Error;
     const _HermesInternal = HermesInternal;
     let str = "Invalid subscription plan for gift purchase: ";
@@ -179,7 +183,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
     let error = new Error("Invalid subscription plan for gift purchase: " + planIdForPremiumType);
     throw error;
   } else {
-    skuId = tmp35.skuId;
+    skuId = tmp37.skuId;
     const order2 = orderContext.order;
     payment_gateway = undefined;
     if (order2 != null) {
@@ -204,18 +208,18 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
     handlePremiumPurchase = tmp10Result.useHandlePremiumPurchase();
     const tmp10Result5 = tmp10(tmp11[23]);
     createOrReuseGiftOrder = tmp10Result5.useCreateOrReuseGiftOrder("NativeGiftContext");
-    let tmp40 = setPlanInterval;
+    let tmp42 = setPlanInterval;
     const items1 = [setPlanInterval];
     const tmp10Result6 = tmp10(tmp11[24]);
     stateFromStoresArray = tmp10Result6.useStateFromStoresArray(items1, () => setPlanInterval.getGiftPromotionRewardSkuIds());
     const tmp10Result7 = tmp10(tmp11[25]);
     fetchClaimableGiftingPromotionRewardSkuIds = tmp10Result7.useFetchClaimableGiftingPromotionRewardSkuIds();
-    let tmp42 = null != fetchClaimableGiftingPromotionRewardSkuIds;
-    if (tmp42) {
+    let tmp44 = null != fetchClaimableGiftingPromotionRewardSkuIds;
+    if (tmp44) {
       let num = 0;
-      tmp42 = fetchClaimableGiftingPromotionRewardSkuIds.length > 0;
+      tmp44 = fetchClaimableGiftingPromotionRewardSkuIds.length > 0;
     }
-    closure_36 = tmp42;
+    closure_38 = tmp44;
     const effect = obj.useEffect(() => {
       const obj = basePurchaseAnalytics(onClose[26]);
       const badge = obj.fetchBadge(basePurchaseAnalytics(onClose[27]).BadgeId.GIFTING);
@@ -287,9 +291,9 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
         closure_21(null);
       }
     }, items4);
-    const items5 = [first9, tmp42];
+    const items5 = [first9, tmp44];
     const effect2 = obj.useEffect(() => {
-      const tmp = closure_36;
+      const tmp = closure_38;
       if (tmp) {
         const currentUser = UserStore.getCurrentUser();
         let id;
@@ -307,23 +311,23 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
     let closure_10 = tmp5;
     setCustomGiftMessage = tmp9;
     let closure_12 = tmp26;
-    let obj6 = { orderId: "Array", planId: "formatToPlainString", planSelection: obj7, giftInfo: "nl-SX" };
+    let obj6 = { orderId: "Array", planId: "formatToPlainString", planSelection: obj7, giftInfo: "family_wwg" };
     obj7 = { premiumType, planInterval: first1 };
     constants = obj.useRef(obj6);
     let closure_14 = obj.useRef(false);
     setEmojiConfetti = obj.useRef(null);
     let num2 = 0;
-    const tmp2Result20 = tmp2(obj.useState(0), 2);
-    const tmp54 = tmp2Result20[1];
-    let closure_16 = tmp54;
-    const first11 = tmp2Result20[0];
-    const tmp56 = recipientUserId(tmp11[14])(tmp54);
-    const waitForPause = tmp56.waitForPause;
-    const flush = tmp56.flush;
-    const waitForSync = tmp56.waitForSync;
-    const resolveSyncs = tmp56.resolveSyncs;
-    const isAwaitingSync = tmp56.isAwaitingSync;
-    const items6 = [order, revision, planIdForPremiumType, memo, memo1, first7, premiumType, first1, tmp5, tmp9, setRevision, setOrder2, tmp26, first11, resolveSyncs, waitForPause, isAwaitingSync];
+    const tmp2Result22 = tmp2(obj.useState(0), 2);
+    let closure_16 = tmp56;
+    let tmp57 = recipientUserId;
+    const first12 = tmp2Result22[0];
+    const tmp58 = recipientUserId(tmp11[14])(tmp2Result22[1]);
+    const waitForPause = tmp58.waitForPause;
+    const flush = tmp58.flush;
+    const waitForSync = tmp58.waitForSync;
+    const resolveSyncs = tmp58.resolveSyncs;
+    const isAwaitingSync = tmp58.isAwaitingSync;
+    const items6 = [order, revision, planIdForPremiumType, memo, memo1, first7, premiumType, first1, tmp5, tmp9, setRevision, setOrder2, tmp26, first12, resolveSyncs, waitForPause, isAwaitingSync];
     const effect3 = obj.useEffect(() => {
       let closure_7;
       let id;
@@ -425,7 +429,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: null };
                       }
                     } else {
                       try {
@@ -489,7 +493,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                               if (ref.current.orderId !== closure_129_6) {
                                 needsPlanSync = 0;
                                 c5 = 3;
-                                return { value: "JSON", done: "JSON" };
+                                return { value: "JSON", done: null };
                               } else {
                                 expectedRevision = revision.revision;
                                 needsPlanSync(revision);
@@ -510,7 +514,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                                 if (ref.current.orderId !== closure_129_6) {
                                   needsPlanSync = 0;
                                   c5 = 3;
-                                  return { value: "JSON", done: "JSON" };
+                                  return { value: "JSON", done: null };
                                 }
                               }
                             } else if (arg0 === 1) {
@@ -524,14 +528,14 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                               expectedRevision = value;
                               if (ref.current.orderId !== closure_129_6) {
                                 c5 = 3;
-                                return { value: "JSON", done: "JSON" };
+                                return { value: "JSON", done: null };
                               } else {
                                 ref.current.giftInfo = current;
                                 tmp67(expectedRevision);
                               }
                             }
                             c5 = 3;
-                            return { value: "JSON", done: "JSON" };
+                            return { value: "JSON", done: null };
                           }
                           ref.current.planId = planId;
                           const obj15 = { premiumType, planInterval };
@@ -648,7 +652,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -667,14 +671,14 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                 const subscription = obj11.subscribe("GIFT_CODE_CREATE", error);
                 const obj12 = error(onClose[33]);
                 if (!obj12.isAndroid()) {
-                  if (null != closure_1_26.orderId) {
-                    if (closure_1_31 !== constants.APPLE_ADVANCED_COMMERCE) {
+                  if (null != closure_1_28.orderId) {
+                    if (closure_1_33 !== constants.APPLE_ADVANCED_COMMERCE) {
                       c4 = 1;
-                      const obj5 = { orderId: closure_1_26.orderId, skuId };
+                      const obj5 = { orderId: closure_1_28.orderId, skuId };
                       logger.info("Starting order signing with pre-created order", obj5);
                       c5 = 2;
                       c6 = 1;
-                      const obj6 = { value: obj7.markOrderAsSigningInProgress(closure_1_26.orderId), done: false };
+                      const obj6 = { value: obj7.markOrderAsSigningInProgress(closure_1_28.orderId), done: false };
                       obj7 = error(onClose[15]);
                       return obj6;
                     }
@@ -685,10 +689,10 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
               c4 = 0;
               error = closure_3;
               const obj8 = { tags: { source: "NativeGiftContext_handlePurchaseComplete_sign" }, extra: obj9 };
-              obj9 = { skuId, orderId: closure_1_26.orderId };
+              obj9 = { skuId, orderId: closure_1_28.orderId };
               const obj2 = error(onClose[16]);
               const result = obj2.captureBillingException(error, obj8);
-              const obj10 = { error, skuId, orderId: closure_1_26.orderId };
+              const obj10 = { error, skuId, orderId: closure_1_28.orderId };
               logger.error("Failed to sign order in purchase completion", obj10);
             } else if (arg0 === 1) {
               c6 = 3;
@@ -701,7 +705,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } catch (tmp28) {
             closure_3 = tmp28;
             if (0 === c4) {
@@ -742,7 +746,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -787,7 +791,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
               onClose = 0;
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp20) {
           if (0 === onClose) {
@@ -823,7 +827,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c5;
@@ -844,21 +848,19 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                 orderId = undefined;
                 let closure_2;
                 tmp = undefined;
-                const obj19 = nextTier;
-                if (null != nextTier.getNextTier(closure_0(onClose[27]).BadgeId.GIFTING)) {
-                  const singleRequirementProgress = obj19.getSingleRequirementProgress(closure_0(onClose[27]).BadgeId.GIFTING);
-                  let current;
-                  if (singleRequirementProgress != null) {
-                    current = singleRequirementProgress.current;
-                  }
-                  let c1 = current;
-                  if (current == null) {
-                    c1 = null;
-                  }
-                  closure_1_25(c1);
-                } else {
-                  closure_1_25(null);
+                const obj19 = singleRequirementProgress;
+                singleRequirementProgress = singleRequirementProgress.getSingleRequirementProgress(closure_0(onClose[27]).BadgeId.GIFTING);
+                let current;
+                const tmp102 = closure_1_25;
+                if (singleRequirementProgress != null) {
+                  current = singleRequirementProgress.current;
                 }
+                let c1 = current;
+                if (current == null) {
+                  c1 = null;
+                }
+                tmp102(c1);
+                closure_1_27(null != obj19.getNextTier(closure_0(onClose[27]).BadgeId.GIFTING));
                 closure_1_19(true);
                 c6 = 1;
                 c7 = 1;
@@ -901,7 +903,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                     const tmp27 = closure_1_19(false);
                   }
                   c7 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } else if (2 === tmp4) {
                 c5 = 0;
@@ -949,7 +951,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                         } else if (arg0 === 2) {
                           return { value, done: true };
                         } else {
-                          return { value: "JSON", done: "JSON" };
+                          return { value: "JSON", done: null };
                         }
                       } else {
                         try {
@@ -971,7 +973,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                                   if (null != orderId) {
                                     if (error.billingResult === tmp25.USER_CANCELED) {
                                       c4 = 1;
-                                      closure_1 = closure_1_27;
+                                      closure_1 = closure_1_29;
                                       c6 = 2;
                                       c7 = 1;
                                       const obj5 = { value: obj7.cancelOrderSigning(orderId), done: false };
@@ -982,7 +984,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                                 }
                               }
                               c7 = 3;
-                              return { value: "JSON", done: "JSON" };
+                              return { value: "JSON", done: null };
                             }
                           } else if (1 === c6) {
                             c4 = 0;
@@ -1004,7 +1006,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                             closure_1(value);
                             c4 = 0;
                           }
-                          closure_1_42(closure_131_3);
+                          closure_1_44(closure_131_3);
                         } catch (tmp35) {
                           closure_5 = tmp35;
                           if (0 === c4) {
@@ -1036,7 +1038,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                           return closure_1_2(...arguments);
                         },
                 onPurchaseError() {
-                          return closure_2_42(closure_1_3);
+                          return closure_2_44(closure_1_3);
                         },
                 onOrderRevertedToDraft,
                 onPurchaseIncomplete,
@@ -1047,7 +1049,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
               };
               closure_2 = setCurrentAnalyticsStep(function*() {
                 let c0;
-                yield closure_1_41(closure_2_3);
+                yield closure_1_43(closure_2_3);
                 return arg1;
               });
               const order = orderContext.order;
@@ -1064,11 +1066,11 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
               intl = closure_0(onClose[18]).intl;
               tmp57(obj16);
             }
-          } catch (tmp96) {
-            error = tmp96;
+          } catch (tmp94) {
+            error = tmp94;
             if (0 === c5) {
               c7 = 3;
-              throw tmp96;
+              throw tmp94;
             } else {
               c6 = 2;
             }
@@ -1083,10 +1085,11 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
     callback21 = useCallback2(function() {
       return closure_0(...arguments);
     }, items12);
-    const items13 = [orderContext, recipientUserId, stateFromStores, first2, premiumType, first1, productIdForGift, first3, first4, first5, first6, first7, first10, basePurchaseAnalytics, setCurrentAnalyticsStep, tmp5, tmp9, onClose, callback21, stateFromStoresArray, fetchClaimableGiftingPromotionRewardSkuIds, first9, tmp29];
+    const items13 = [orderContext, recipientUserId, stateFromStores, first2, premiumType, first1, productIdForGift, first3, first4, first5, first6, first7, first10, first11, basePurchaseAnalytics, setCurrentAnalyticsStep, tmp5, tmp9, onClose, callback21, stateFromStoresArray, fetchClaimableGiftingPromotionRewardSkuIds, first9, tmp29];
+    const tmp67 = first6;
     let obj8 = {
       value: obj.useMemo(() => {
-          const obj = { recipientUserId, recipientUser: stateFromStores, giftStyle: first2, premiumType, planInterval: first1, productId: productIdForGift, customGiftMessage: first3, soundEffect: first4, emojiConfetti: first5, giftCodeRecord: first6, isPurchasing: first7, prePurchaseGiftingBadgeProgress: first10, basePurchaseAnalytics, setCurrentAnalyticsStep, setPremiumType, setPlanInterval, setGiftStyle, setCustomGiftMessage, setSoundEffect, setEmojiConfetti, onClose, onPurchase: callback21, allRewards: stateFromStoresArray, claimableRewards: fetchClaimableGiftingPromotionRewardSkuIds, selectedGiftingPromotionReward: first9, setSelectedGiftingPromotionReward };
+          const obj = { recipientUserId, recipientUser: stateFromStores, giftStyle: first2, premiumType, planInterval: first1, productId: productIdForGift, customGiftMessage: first3, soundEffect: first4, emojiConfetti: first5, giftCodeRecord: first6, isPurchasing: first7, prePurchaseGiftingBadgeProgress: first10, canShowGiftingBadgePostPurchase: first11, basePurchaseAnalytics, setCurrentAnalyticsStep, setPremiumType, setPlanInterval, setGiftStyle, setCustomGiftMessage, setSoundEffect, setEmojiConfetti, onClose, onPurchase: callback21, allRewards: stateFromStoresArray, claimableRewards: fetchClaimableGiftingPromotionRewardSkuIds, selectedGiftingPromotionReward: first9, setSelectedGiftingPromotionReward };
           const merged = Object.assign(orderContext);
           return obj;
         }, items13),

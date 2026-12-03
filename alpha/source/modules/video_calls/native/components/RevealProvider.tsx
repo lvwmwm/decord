@@ -1,18 +1,18 @@
-// Module ID: 10018
-// Function ID: 10019
+// Module ID: 9822
+// Function ID: 9823
 // Name: RevealProvider
-// Dependencies: [19, 5259, 5853, 10010, 21, 504, 10012, 10019, 1380, 5253, 5051, 10020, 10022, 2]
+// Dependencies: [19, 5582, 5358, 9814, 21, 504, 9816, 9823, 1380, 5958, 5161, 9829, 9831, 2]
 // Exports: default
 
-// Module 10018 (RevealProvider)
-import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 10012 */;
-import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10019 */;
-import StatusBarDefault from "StatusBar" /* 10020 */;
-import HomeIndicatorDefault from "HomeIndicator" /* 10022 */;
+// Module 9822 (RevealProvider)
+import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 9816 */;
+import useIsActivityFocusedDefault from "useIsActivityFocused" /* 9823 */;
+import StatusBarDefault from "StatusBar" /* 9829 */;
+import HomeIndicatorDefault from "HomeIndicator" /* 9831 */;
 import react from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5259 */;
-import GameConsoleStore from "GameConsoleStore" /* 5853 */;
-import ChannelCallStore from "ChannelCallStore" /* 10010 */;
+import ActionSheetStore from "ActionSheetStore" /* 5582 */;
+import GameConsoleStore from "GameConsoleStore" /* 5358 */;
+import ChannelCallStore from "ChannelCallStore" /* 9814 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

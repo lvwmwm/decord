@@ -1,23 +1,23 @@
-// Module ID: 16412
-// Function ID: 16413
+// Module ID: 16635
+// Function ID: 16636
 // Name: FamilyCenterTopUsersBottomSheet
-// Dependencies: [19, 1388, 21, 5044, 8220, 6145, 5100, 1187, 7547, 5635, 1112, 2848, 6141, 2]
+// Dependencies: [19, 1388, 21, 5154, 8303, 6759, 5210, 1187, 7610, 5672, 1112, 2903, 6850, 2]
 // Exports: default
 
-// Module 16412 (FamilyCenterTopUsersBottomSheet)
+// Module 16635 (FamilyCenterTopUsersBottomSheet)
 import intl2 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
-import _modDef2848 from "module_2848" /* 2848 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import TableRowGroup2 from "TableRowGroup" /* 6141 */;
-import TableRow2 from "TableRow" /* 6145 */;
-import ActionSheet2 from "ActionSheet" /* 7547 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8220 */;
+import _modDef2903 from "module_2903" /* 2903 */;
+import UserUtilsDefault from "UserUtils" /* 5210 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import TableRow2 from "TableRow" /* 6759 */;
+import TableRowGroup2 from "TableRowGroup" /* 6850 */;
+import ActionSheet2 from "ActionSheet" /* 7610 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8303 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -36,7 +36,7 @@ function UserRow(userActivity) {
     const obj2 = { label: obj3.getName(user), subLabel: topUserOrGuildDescription, icon: React3(Avatar, obj4) };
     const TableRow = TableRow2.TableRow;
     obj3 = UserUtilsDefault;
-    obj4 = { size: native.AvatarSizes.SMALL, user, guildId: "t" };
+    obj4 = { size: native.AvatarSizes.SMALL, user, guildId: "fileBytes" };
     Avatar = native.Avatar;
     return React3(TableRow, obj2);
   }
@@ -52,7 +52,7 @@ export default function FamilyCenterTopUsersBottomSheet(topUserActivities) {
   let obj = { children: items };
   const tmp = closure_6();
   const ActionSheet = ActionSheet2.ActionSheet;
-  const obj2 = { variant: "body-md/semibold", style: tmp.header, children: intl.string(_modDef2848.BxbvS7) };
+  const obj2 = { variant: "body-md/semibold", style: tmp.header, children: intl.string(_modDef2903.BxbvS7) };
   const Text = Text_Text.Text;
   intl = intl2.intl;
   items = [React3(Text, obj2), ];

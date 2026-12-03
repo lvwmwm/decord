@@ -1,18 +1,18 @@
-// Module ID: 19503
-// Function ID: 19504
+// Module ID: 20047
+// Function ID: 20048
 // Name: useSpeakerTooltips
-// Dependencies: [32, 19, 19501, 11790, 4890, 21, 19504, 19469, 10272, 11791, 1655, 1708, 9562, 19485, 1112, 4877, 19506, 9569, 2]
+// Dependencies: [32, 19, 20045, 11426, 5000, 21, 20048, 20013, 11394, 11427, 1657, 1710, 9608, 20029, 1112, 4987, 20050, 11303, 2]
 // Exports: default
 
-// Module 19503 (useSpeakerTooltips)
+// Module 20047 (useSpeakerTooltips)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1112 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11790 */;
-import VoicePanelConsoleFacepile from "VoicePanelConsoleFacepile" /* 19506 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11426 */;
+import VoicePanelConsoleFacepile from "VoicePanelConsoleFacepile" /* 20050 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConsoleVoiceUpsellStore from "ConsoleVoiceUpsellStore" /* 19501 */;
+import ConsoleVoiceUpsellStore from "ConsoleVoiceUpsellStore" /* 20045 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,7 +21,7 @@ let _require, closure_6, importDefault;
 let hasOwnProperty;
 let metroRequire;
 let tmp;
-const dismissible_content = tmp(4877);
+const dismissible_content = tmp(4987);
 let _slicedToArray = _slicedToArray_mod;
 ({ setVoiceUpsellDismissed: hasOwnProperty, useConsoleVoiceUpsellStore: metroRequire } = ConsoleVoiceUpsellStore);
 const VoicePanelControlsModes = VoicePanelControlsConstants.VoicePanelControlsModes;
@@ -46,13 +46,13 @@ export default function useSpeakerTooltips(targetRef, arg1) {
   let tmp17;
   let tmp18;
   let voiceUpsellDismissed;
-  const f118611 = () => {
+  const f121054 = () => {
     const obj = memo2;
     if (memo2.visible) {
       obj.onDismiss();
     }
   };
-  const f118612 = () => {
+  const f121055 = () => {
     const tmp = closure_1;
     if (!tmp) {
       callback1();
@@ -83,9 +83,9 @@ export default function useSpeakerTooltips(targetRef, arg1) {
   useSpeakerTooltipsTsx1.__workletHash = 14111641987858;
   useSpeakerTooltipsTsx1.__initData = tmp13;
   const items2 = [closure_11, , , ];
-  const useAnimatedReaction = require("module_1655").useAnimatedReaction;
-  require("module_1655");
-  items2[1] = require("module_1708").scheduleOnRN;
+  const useAnimatedReaction = require("module_1657").useAnimatedReaction;
+  require("module_1657");
+  items2[1] = require("module_1710").scheduleOnRN;
   items2[2] = tmp11;
   items2[3] = memo1;
   let c0;
@@ -195,16 +195,16 @@ export default function useSpeakerTooltips(targetRef, arg1) {
     }
   }, items7);
   const items8 = [memo1];
-  const callback = obj2.useCallback(f118611, items8);
+  const callback = obj2.useCallback(f121054, items8);
   const items9 = [tmp, callback];
-  const effect1 = obj2.useEffect(f118612, items9);
+  const effect1 = obj2.useEffect(f121055, items9);
   const tmp6Result3 = require("useCoachmark");
   const coachmark = tmp6Result3.useCoachmark(targetRef, memo1);
   importDefault = tmp;
   const items10 = [memo2];
-  const callback1 = obj2.useCallback(f118611, items10);
+  const callback1 = obj2.useCallback(f121054, items10);
   const items11 = [tmp, callback1];
-  const effect2 = obj2.useEffect(f118612, items11);
+  const effect2 = obj2.useEffect(f121055, items11);
   const tmp6Result4 = require("useCoachmark");
   const coachmark1 = tmp6Result4.useCoachmark(targetRef, memo2);
 };

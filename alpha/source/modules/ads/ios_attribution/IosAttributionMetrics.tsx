@@ -1,14 +1,14 @@
-// Module ID: 9989
-// Function ID: 9990
+// Module ID: 9793
+// Function ID: 9794
 // Name: IosAttributionMetrics
-// Dependencies: [1071, 5812, 5817, 1257, 2]
+// Dependencies: [1071, 5906, 5911, 1257, 2]
 // Exports: trackIosAttributionClick, trackIosAttributionImpression
 
-// Module 9989 (IosAttributionMetrics)
+// Module 9793 (IosAttributionMetrics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5812 */;
-import MetricEvents from "MetricEvents" /* 5817 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5906 */;
+import MetricEvents from "MetricEvents" /* 5911 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

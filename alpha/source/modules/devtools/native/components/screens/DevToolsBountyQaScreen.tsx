@@ -1,21 +1,21 @@
-// Module ID: 17305
-// Function ID: 17306
+// Module ID: 17530
+// Function ID: 17531
 // Name: DevToolsBountyQaScreen
-// Dependencies: [5, 32, 19, 17, 8364, 21, 5044, 575, 5726, 1630, 504, 6875, 8365, 13842, 9896, 5635, 7252, 7254, 6141, 6145, 16710, 16708, 7291, 6879, 2]
+// Dependencies: [5, 32, 19, 17, 9624, 21, 5154, 575, 5861, 1632, 504, 6017, 9607, 14313, 9626, 5672, 6848, 6851, 6850, 6759, 16933, 16931, 6888, 6021, 2]
 // Exports: default
 
-// Module 17305 (DevToolsBountyQaScreen)
+// Module 17530 (DevToolsBountyQaScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
-import AdCreativeType from "AdCreativeType" /* 6879 */;
-import QuestActionCreators from "QuestActionCreators" /* 9896 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
+import AdCreativeType from "AdCreativeType" /* 6021 */;
+import QuestActionCreators from "QuestActionCreators" /* 9626 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 8364 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9624 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let c1, c3;
@@ -63,7 +63,7 @@ export default function DevToolsBountyQaScreen() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c2;
@@ -84,7 +84,7 @@ export default function DevToolsBountyQaScreen() {
                   closure_1_12("No dock bounty in memory. Pick a lookback window.", "bounty-qa-missing-id");
                   c2 = 0;
                   c3 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 } else {
                   c1 = 3;
                   c3 = 1;
@@ -132,7 +132,7 @@ export default function DevToolsBountyQaScreen() {
               c2 = 0;
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp26) {
           if (0 === c2) {

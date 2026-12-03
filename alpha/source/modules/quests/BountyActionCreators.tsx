@@ -1,28 +1,30 @@
-// Module ID: 13842
-// Function ID: 13843
+// Module ID: 14313
+// Function ID: 14314
 // Name: BountyActionCreators
-// Dependencies: [5, 8364, 5982, 8375, 8376, 6872, 1071, 1088, 3, 572, 6879, 9903, 8365, 5794, 6796, 8387, 1286, 6875, 9901, 9902, 8363, 2]
+// Dependencies: [5, 9624, 5501, 9625, 9590, 6014, 1071, 1088, 3, 572, 6021, 9738, 9607, 5826, 5980, 9633, 1286, 6017, 9736, 9737, 9635, 9732, 2]
 // Exports: claimBountyReward, dismissAdContent, fetchBountyPreview, fetchQuestBarCreativePreview, fetchQuestHomeBounties, resetCreativePreviewDeliveryState, resetPreviewDeliveryStateLookback, setBountyVideoProgress
 
-// Module 13842 (BountyActionCreators)
+// Module 14313 (BountyActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6796 */;
-import QuestConstants from "QuestConstants" /* 6872 */;
-import QuestDataUtils from "QuestDataUtils" /* 8363 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 8387 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 5980 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9633 */;
+import QuestDataUtils from "QuestDataUtils" /* 9635 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 8364 */;
-import NetworkStore from "NetworkStore" /* 5982 */;
-import BountyStore from "BountyStore" /* 8375 */;
-import QuestStore from "QuestStore" /* 8376 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9624 */;
+import NetworkStore from "NetworkStore" /* 5501 */;
+import BountyStore from "BountyStore" /* 9625 */;
+import QuestStore from "QuestStore" /* 9590 */;
+import QuestConstants from "QuestConstants" /* 6014 */;
 import size from "module_2" /* 2 */;
 
-let bounties, closure_6, creative, creative_type, error, fetchingAdToDeliverByPlacement, map, uuid2;
+let bounties, closure_3, closure_6, content_id, creative, creative_type, error, fetchingAdToDeliverByPlacement, map, uuid2;
 
+let c9;
+let metroImportAll;
 function fetchBountiesAndDispatch() {
   return obj(...arguments);
 }
@@ -43,7 +45,7 @@ let obj = function _fetchBountiesAndDispatch() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -120,7 +122,7 @@ let obj = function _fetchBountiesAndDispatch() {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp18) {
           bounties = tmp18;
@@ -150,7 +152,7 @@ obj = function _fetchQuestHomeBounties() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -200,7 +202,7 @@ obj = function _fetchQuestHomeBounties() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp8) {
         c1 = 3;
         throw tmp8;
@@ -224,7 +226,7 @@ obj = function _fetchBountyPreview() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -277,7 +279,7 @@ obj = function _fetchBountyPreview() {
           return obj;
         }
         c2 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp9) {
         c2 = 3;
         throw tmp9;
@@ -317,7 +319,7 @@ obj = function _fetchQuestBarCreativePreview() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -343,7 +345,7 @@ obj = function _fetchQuestBarCreativePreview() {
               creative_type = undefined;
               creative = undefined;
               const _Date4 = Date;
-              const sum = Date.now() + closure_2_10;
+              const sum = Date.now() + closure_2_11;
               c2 = sum;
               if (fetchingAdToDeliverByPlacement.isFetchingAdToDeliverByPlacement(placement)) {
                 const _Date2 = Date;
@@ -398,7 +400,7 @@ obj = function _fetchQuestBarCreativePreview() {
             error = closure_6;
             const obj6 = { error, adCreativeId, status };
             status = undefined;
-            const error2 = closure_133_11.error;
+            const error2 = closure_133_12.error;
             if (error != null) {
               status = error.status;
             }
@@ -447,7 +449,7 @@ obj = function _fetchQuestBarCreativePreview() {
             if (null == creative) {
               const obj9 = { adCreativeId, creativeType: creative_type };
               creative_type = undefined;
-              error = closure_133_11.error;
+              error = closure_133_12.error;
               if (creative_type != null) {
                 creative_type = creative_type.creative_type;
               }
@@ -537,7 +539,7 @@ obj = function _fetchQuestBarCreativePreview() {
           }
           if (placement === closure_133_0(closure_133_2[17]).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA) {
             const BountiesDesktopQuestBarExperiment = closure_133_0(closure_133_2[18]).BountiesDesktopQuestBarExperiment;
-            const obj16 = { location: closure_133_8.BOUNTY_PREVIEW_LINK };
+            const obj16 = { location: closure_133_9.BOUNTY_PREVIEW_LINK };
             if (!BountiesDesktopQuestBarExperiment.getConfig(obj16).enabled) {
               c9 = 3;
               return { value: null, done: true };
@@ -563,7 +565,7 @@ obj = function _fetchQuestBarCreativePreview() {
           const _HermesInternal = HermesInternal;
           c8 = 3;
           c9 = 1;
-          const obj18 = { url: "" + closure_133_9.QUESTS_CREATIVE_PREVIEW + "?" + uRLSearchParams.toString(), rejectWithError: false };
+          const obj18 = { url: "" + closure_133_10.QUESTS_CREATIVE_PREVIEW + "?" + uRLSearchParams.toString(), rejectWithError: false };
           const obj19 = { value: get(obj18), done: false };
           return obj19;
         } catch (tmp119) {
@@ -601,7 +603,7 @@ obj = function _claimBountyReward() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let adMetadataSealed;
@@ -662,7 +664,7 @@ obj = function _claimBountyReward() {
               const obj17 = closure_131_0(closure_131_2[20]);
               adTrafficMetadataSealed = obj17.getAdTrafficMetadataSealed(closure_1, undefined, bountyId);
               const HTTP = closure_131_0(closure_131_2[16]).HTTP;
-              const request = { url: closure_131_9.QUESTS_CREATIVES_CLAIM_REWARD(bountyId), body: obj10, rejectWithError: false };
+              const request = { url: closure_131_10.QUESTS_CREATIVES_CLAIM_REWARD(bountyId), body: obj10, rejectWithError: false };
               const post = HTTP.post;
               let tmp12 = null;
               if (null != adMetadataSealed) {
@@ -696,7 +698,7 @@ obj = function _claimBountyReward() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp40) {
           adMetadataSealed = tmp40;
           if (0 === c5) {
@@ -713,117 +715,161 @@ obj = function _claimBountyReward() {
 };
 obj = function _dismissAdContent() {
   let dismissingContent;
-  obj = _asyncToGenerator(async function(arg0, value) {
-    let obj6;
-    let tmp22;
-    let tmp38;
-    let tmp39;
-    let closure_0 = arg0;
-    let closure_1 = value;
-    if (c7 === 2) {
-      c7 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "JSON", done: "JSON" };
-      }
-    } else {
-      let c5;
-      try {
-        let adCreativeId;
-        let dispatch;
-        c7 = 2;
-        if (0 === c6) {
-          if (arg0 === 1) {
-            c7 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c7 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            let closure_3 = tmp;
-            adCreativeId = closure_0.adCreativeId;
-            const adCreativeType = closure_0.adCreativeType;
-            dispatch = require;
-            const obj15 = QuestDataUtils;
-            if (obj15.isDismissible(closure_1)) {
-              if (!dismissingContent.isDismissingContent(adCreativeId)) {
-                const obj4 = { type: "AD_CONTENT_DISMISS_BEGIN", adCreativeType, adCreativeId };
-                const obj5 = DispatcherDefault;
-                obj5.dispatch(obj4);
-                c5 = 1;
-                const dispatchResult1 = dispatch(dependencyMap[20]);
-                const adMetadataSealed = dispatchResult1.getAdMetadataSealed(tmp48, adCreativeId);
-                const dispatchResult2 = dispatch(dependencyMap[20]);
-                const adTrafficMetadataSealed = dispatchResult2.getAdTrafficMetadataSealed(tmp48, undefined, adCreativeId);
-                const dispatchResult3 = dispatch(dependencyMap[20]);
-                const questPlacementFromQuestContent = dispatchResult3.getQuestPlacementFromQuestContent(tmp48);
-                const HTTP = dispatch(dependencyMap[16]).HTTP;
-                dispatch = HTTP.post;
-                const request = { url: Endpoints.QUESTS_CREATIVES_DISMISS(adCreativeId), body: obj6, rejectWithError: false };
-                let tmp37 = null;
-                if (null != adMetadataSealed) {
-                  tmp37 = adMetadataSealed;
-                }
-                obj6 = { decision_metadata_sealed: tmp37, traffic_metadata_sealed: tmp38, placement: tmp39, ad_creative_type: adCreativeType };
-                tmp38 = null;
-                if (null != adTrafficMetadataSealed) {
-                  tmp38 = adTrafficMetadataSealed;
-                }
-                tmp39 = null;
-                if (null != questPlacementFromQuestContent) {
-                  tmp39 = questPlacementFromQuestContent;
-                }
-                dispatch = dispatch(request);
-                c6 = 2;
-                c7 = 1;
-                const obj7 = { value: dispatch, done: false };
-                return obj7;
-              }
-            }
-          }
-        } else if (1 === tmp4) {
-          c5 = 0;
-          closure_1 = closure_4;
-          dispatch = closure_131_1(closure_131_2[9]).dispatch;
-          const obj8 = { type: "AD_CONTENT_DISMISS_FAILURE", adCreativeId, error: tmp22 };
-          const self = this;
-          const self2 = this;
-          const tmp17 = closure_131_1(closure_131_2[9]);
-          tmp22 = new closure_131_1(closure_131_2[13])(closure_1);
-          dispatch(obj8);
-        } else if (arg0 === 1) {
-          c7 = 3;
+  obj = _asyncToGenerator(async (content_id, arg1) => {
+    let closure_1 = arg1;
+    let c6 = 0;
+    let c7 = 0;
+    let c5 = 0;
+    return (async function(arg0, value) {
+      let obj11;
+      let tmp50;
+      let tmp51;
+      if (c7 === 2) {
+        c7 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
-          c5 = 0;
-          c7 = 3;
-          const obj9 = { value, done: true };
-          return obj9;
+          return { value, done: true };
         } else {
-          const obj10 = { type: "AD_CONTENT_DISMISS_SUCCESS", adCreativeId };
-          obj = closure_131_1(closure_131_2[9]);
-          obj.dispatch(obj10);
-          c5 = 0;
+          return { value: "JSON", done: null };
         }
-        c7 = 3;
-        return { value: "JSON", done: "JSON" };
-      } catch (tmp40) {
-        closure_4 = tmp40;
-        if (0 === c5) {
+      } else {
+        try {
+          let obj10;
+          let c4;
+          let adCreativeId;
+          let adCreativeType;
+          c7 = 2;
+          if (0 === c6) {
+            if (arg0 === 1) {
+              c7 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c7 = 3;
+              return { value, done: true };
+            } else {
+              closure_3 = tmp;
+              content_id = closure_1;
+              obj10 = undefined;
+              c4 = undefined;
+              let obj6;
+              error = undefined;
+              adCreativeId = content_id.adCreativeId;
+              adCreativeType = content_id.adCreativeType;
+              const obj19 = QuestDataUtils;
+              if (obj19.isDismissible(closure_1)) {
+                if (!dismissingContent.isDismissingContent(adCreativeId)) {
+                  const obj4 = { type: "AD_CONTENT_DISMISS_BEGIN", adCreativeType, adCreativeId };
+                  const obj5 = DispatcherDefault;
+                  obj5.dispatch(obj4);
+                  c4 = false;
+                  c5 = 1;
+                  const obj7 = QuestDataUtils;
+                  const adMetadataSealed = obj7.getAdMetadataSealed(tmp83, adCreativeId);
+                  const obj8 = QuestDataUtils;
+                  const adTrafficMetadataSealed = obj8.getAdTrafficMetadataSealed(tmp83, undefined, adCreativeId);
+                  const obj9 = QuestDataUtils;
+                  const questPlacementFromQuestContent = obj9.getQuestPlacementFromQuestContent(tmp83);
+                  let tmp49 = null;
+                  if (null != adMetadataSealed) {
+                    tmp49 = adMetadataSealed;
+                  }
+                  obj6 = { decision_metadata_sealed: tmp49, traffic_metadata_sealed: tmp50, placement: tmp51, ad_creative_type: adCreativeType };
+                  tmp50 = null;
+                  if (null != adTrafficMetadataSealed) {
+                    tmp50 = adTrafficMetadataSealed;
+                  }
+                  tmp51 = null;
+                  if (null != questPlacementFromQuestContent) {
+                    tmp51 = questPlacementFromQuestContent;
+                  }
+                  obj10 = { decisionData: obj11, metadataSealed: null, trafficMetadataSealed: null };
+                  c5 = 2;
+                  const obj12 = QuestDataUtils;
+                  const adDecisionData = obj12.getAdDecisionData(adCreativeId, tmp83);
+                  obj11 = {};
+                  const merged = Object.assign(adDecisionData);
+                  dispatch = closure_2_8;
+                  if (adDecisionData !== closure_2_8) {
+                    obj10.metadataSealed = obj6.decision_metadata_sealed;
+                    obj10.trafficMetadataSealed = obj6.traffic_metadata_sealed;
+                  }
+                  c5 = 1;
+                  dispatch = closure_131_0(closure_131_2[16]).HTTP;
+                  const request = { url: closure_131_10.QUESTS_CREATIVES_DISMISS(adCreativeId), body: obj6, rejectWithError: false };
+                  const post = dispatch.post;
+                  c6 = 3;
+                  c7 = 1;
+                  const obj13 = { value: post(request), done: false };
+                  return obj13;
+                }
+              }
+            }
+          } else if (1 === c6) {
+            c5 = 0;
+            let closure_7 = closure_4;
+            const self = this;
+            const self2 = this;
+            error = new closure_131_1(closure_131_2[13])(closure_7);
+            const tmp25 = new closure_131_1(closure_131_2[13])(closure_7);
+            dispatch = closure_131_1(closure_131_2[9]).dispatch;
+            const obj14 = { type: "AD_CONTENT_DISMISS_FAILURE", adCreativeId, error };
+            closure_131_1(closure_131_2[9]);
+            dispatch(obj14);
+            const tmp33 = c4;
+            if (!tmp33) {
+              if (null != obj10) {
+                dispatch = closure_131_0;
+                const obj18 = closure_131_0(closure_131_2[21]);
+                obj18.createDismissContentFailureReporter(adCreativeId, adCreativeType, content_id, obj10)(error);
+                c5 = 0;
+              }
+            }
+          } else if (2 === c6) {
+            c5 = 1;
+          } else if (3 === c6) {
+            if (arg0 === 1) {
+              c7 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 0;
+              c7 = 3;
+              return { value, done: true };
+            } else {
+              c4 = true;
+              dispatch = closure_131_1(closure_131_2[9]);
+              const obj16 = { type: "AD_CONTENT_DISMISS_SUCCESS", adCreativeId };
+              dispatch.dispatch(obj16);
+              c5 = 0;
+            }
+          } else if (4 === c6) {
+            obj = { ad_content_id: adCreativeId, content_id };
+            closure_131_12.error("Failed to dismiss ad content", error, obj);
+            c5 = 0;
+          } else {
+            c5 = 0;
+          }
           c7 = 3;
-          throw tmp40;
-        } else {
-          c6 = 1;
+          return { value: "JSON", done: null };
+        } catch (tmp65) {
+          closure_4 = tmp65;
+          if (0 === c5) {
+            c7 = 3;
+            throw tmp65;
+          } else if (1 === c5) {
+            c6 = 1;
+          } else if (2 === c5) {
+            c6 = 2;
+          } else if (3 === c5) {
+            c6 = 4;
+          } else {
+            c6 = 5;
+          }
         }
       }
-    }
+    })();
   });
   return obj(...arguments);
 };
@@ -842,7 +888,7 @@ obj = function _resetCreativePreviewDeliveryState() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -882,7 +928,7 @@ obj = function _resetCreativePreviewDeliveryState() {
             obj = closure_131_1(closure_131_2[9]);
             obj.dispatch(obj7);
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp12) {
           c5 = 3;
@@ -908,7 +954,7 @@ obj = function _resetPreviewDeliveryStateLookback() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -940,7 +986,7 @@ obj = function _resetPreviewDeliveryStateLookback() {
             obj = closure_129_1(closure_129_2[9]);
             obj.dispatch({ type: "ADS_PREVIEW_DELIVERY_STATE_LOOKBACK_RESET" });
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp13) {
           c3 = 3;
@@ -951,11 +997,11 @@ obj = function _resetPreviewDeliveryStateLookback() {
   });
   return obj(...arguments);
 };
-const QuestsExperimentLocations = QuestConstants.QuestsExperimentLocations;
+({ EMPTY_AD_DECISION_DATA: metroImportAll, QuestsExperimentLocations: c9 } = QuestConstants);
 const Endpoints = Constants.Endpoints;
-let closure_10 = 15 * DurationsDefault.Millis.SECOND;
-const tmp2 = new LoggerDefault("BountyActionCreators");
-let closure_11 = tmp2;
+let closure_11 = 15 * DurationsDefault.Millis.SECOND;
+let tmp3 = new LoggerDefault("BountyActionCreators");
+let closure_12 = tmp3;
 let result = size.fileFinishedImporting("modules/quests/BountyActionCreators.tsx");
 
 export function fetchQuestHomeBounties() {

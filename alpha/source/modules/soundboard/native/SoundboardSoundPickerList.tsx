@@ -1,31 +1,31 @@
-// Module ID: 18250
-// Function ID: 18251
+// Module ID: 18800
+// Function ID: 18801
 // Name: SoundboardSoundPickerList
-// Dependencies: [19, 17, 1388, 18245, 21, 5044, 575, 7090, 1112, 9775, 504, 2175, 9653, 9729, 18251, 5650, 12, 7053, 1187, 18258, 10838, 5753, 8800, 9728, 7429, 5635, 2]
+// Dependencies: [19, 17, 1388, 18795, 21, 5154, 575, 6650, 1112, 10925, 504, 2177, 9958, 10883, 18801, 5693, 12, 6611, 1187, 18808, 10978, 5888, 9338, 10882, 7345, 5672, 2]
 
-// Module 18250 (SoundboardSoundPickerList)
+// Module 18800 (SoundboardSoundPickerList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import ClockIcon from "ClockIcon" /* 5753 */;
-import GuildIcon from "GuildIcon" /* 7053 */;
-import SoundboardTypes from "SoundboardTypes" /* 7090 */;
-import FastListDefault from "FastList" /* 7429 */;
-import TrophyIcon from "TrophyIcon" /* 8800 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 9653 */;
-import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 9728 */;
-import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 9729 */;
-import chunkDefault from "chunk" /* 9775 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10838 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18258 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2177 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import ClockIcon from "ClockIcon" /* 5888 */;
+import GuildIcon from "GuildIcon" /* 6611 */;
+import SoundboardTypes from "SoundboardTypes" /* 6650 */;
+import FastListDefault from "FastList" /* 7345 */;
+import TrophyIcon from "TrophyIcon" /* 9338 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 9958 */;
+import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 10882 */;
+import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 10883 */;
+import chunkDefault from "chunk" /* 10925 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10978 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18808 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
-import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18245 */;
+import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18795 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -52,12 +52,17 @@ function getSectionLabel(category) {
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.FREQUENTLY_USED === type) {
     const intl2 = tmp(1112).intl;
     return intl2.string(intl5.t["+cGVV6"]);
-  } else if (SoundboardTypes.SoundboardSoundGridSectionType.SEARCH === type) {
+  } else {
+    if (SoundboardTypes.SoundboardSoundGridSectionType.SEARCH !== type) {
+      if (SoundboardTypes.SoundboardSoundGridSectionType.NITRO_PREMIUM !== type) {
+        if (SoundboardTypes.SoundboardSoundGridSectionType.TOP_SOUNDS === type) {
+          const intl = tmp(1112).intl;
+          const obj = { guildName: category.category.categoryInfo.guild.name };
+          return intl.formatToPlainString(intl5.t.GXs41w, obj);
+        }
+      }
+    }
     return null;
-  } else if (SoundboardTypes.SoundboardSoundGridSectionType.TOP_SOUNDS === type) {
-    const intl = tmp(1112).intl;
-    const obj = { guildName: category.category.categoryInfo.guild.name };
-    return intl.formatToPlainString(intl5.t.GXs41w, obj);
   }
 }
 function SoundPickerButtonRow(section) {
@@ -81,7 +86,7 @@ function SoundPickerButtonRow(section) {
   } else {
     let result = !stateFromStores;
     if (result) {
-      const tmp2Result = section(9653);
+      const tmp2Result = section(9958);
       result = tmp2Result.isSoundboardSectionNitroLocked(channel.guild_id, section.category.categoryInfo);
     }
     c3 = result;
@@ -89,7 +94,7 @@ function SoundPickerButtonRow(section) {
     const obj2 = { style: tmp.row, children: items1 };
     const tmp6 = closure_8;
     if (result) {
-      result = closure_7(tmp2(9729).PremiumUpsellGradientBackground, {});
+      result = closure_7(tmp2(10883).PremiumUpsellGradientBackground, {});
     }
     items1 = [result, ];
     const arr3 = section.soundsByRow[row];
@@ -99,7 +104,7 @@ function SoundPickerButtonRow(section) {
         const sound = type.sound;
         const obj = { sound, channel, style: soundButtonNotFirst, isSectionLocked };
         soundButtonNotFirst = null;
-        const SoundButton = tmp(18251).SoundButton;
+        const SoundButton = tmp(18801).SoundButton;
         const tmp7 = metroImportDefault;
         if (index > 0) {
           soundButtonNotFirst = soundButtonNotFirst.soundButtonNotFirst;
@@ -195,7 +200,7 @@ const memoResult = react.memo(function SoundboardSoundPickerListComponent(channe
   }
   const listRef = channel.listRef;
   const currentUser = closure_10();
-  let obj = channel(5650);
+  let obj = channel(5693);
   const fontScale = obj.useFontScale();
   let tmp2 = calculateRowsPerSection(categories, closure_6);
   let tmp3 = getFastListSectionsFromCategories(categories, closure_6, fontScale);
@@ -340,9 +345,12 @@ const memoResult = react.memo(function SoundboardSoundPickerListComponent(channe
       } else {
         tmp8Result = null;
         if (SoundboardTypes.SoundboardSoundGridSectionType.SEARCH !== type) {
-          if (SoundboardTypes.SoundboardSoundGridSectionType.TOP_SOUNDS === type) {
-            const obj7 = { style: currentUser.sectionIcon };
-            tmp8Result = tmp8(TrophyIcon.TrophyIcon, obj7);
+          tmp8Result = null;
+          if (SoundboardTypes.SoundboardSoundGridSectionType.NITRO_PREMIUM !== type) {
+            if (SoundboardTypes.SoundboardSoundGridSectionType.TOP_SOUNDS === type) {
+              const obj7 = { style: currentUser.sectionIcon };
+              tmp8Result = tmp8(TrophyIcon.TrophyIcon, obj7);
+            }
           }
         }
       }

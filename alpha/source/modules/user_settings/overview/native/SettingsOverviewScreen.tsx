@@ -1,18 +1,18 @@
-// Module ID: 19275
-// Function ID: 19276
+// Module ID: 19814
+// Function ID: 19815
 // Name: SettingsOverviewScreen
-// Dependencies: [19, 2190, 9556, 21, 1112, 1256, 17117, 2175, 16357, 504, 14269, 11972, 16199, 2]
+// Dependencies: [19, 2192, 8379, 21, 1112, 1256, 17342, 2177, 16577, 504, 11619, 16418, 2]
 // Exports: default
 
-// Module 19275 (SettingsOverviewScreen)
+// Module 19814 (SettingsOverviewScreen)
 import Fragment from "Fragment" /* 21 */;
 import intl8 from "intl" /* 1112 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17117 */;
+import SettingsConstants from "SettingsConstants" /* 8379 */;
+import SettingBuilders from "SettingBuilders" /* 11619 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17342 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
+import LocaleStore from "LocaleStore" /* 2192 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
@@ -21,21 +21,16 @@ const result = size.fileFinishedImporting("modules/user_settings/overview/native
 
 export default function SettingsOverviewScreen() {
   let hasPremiumSubscriptionToDisplay;
-  let mapleSyrup3Enabled;
+  let locale;
   let staffOrDeveloperSettingPredicate;
   let obj = hasPremiumSubscriptionToDisplay(staffOrDeveloperSettingPredicate[7]);
   hasPremiumSubscriptionToDisplay = obj.useHasPremiumSubscriptionToDisplay();
   let obj2 = hasPremiumSubscriptionToDisplay(staffOrDeveloperSettingPredicate[8]);
   staffOrDeveloperSettingPredicate = obj2.useStaffOrDeveloperSettingPredicate();
   let obj3 = hasPremiumSubscriptionToDisplay(staffOrDeveloperSettingPredicate[9]);
-  let items = [mapleSyrup3Enabled];
-  const stateFromStores = obj3.useStateFromStores(items, () => mapleSyrup3Enabled.locale);
-  let obj4 = hasPremiumSubscriptionToDisplay(staffOrDeveloperSettingPredicate[10]);
-  const mapleSyrup1Enabled = obj4.useMapleSyrup1Enabled("SettingsOverviewScreen");
-  let obj5 = hasPremiumSubscriptionToDisplay(staffOrDeveloperSettingPredicate[10]);
-  mapleSyrup3Enabled = obj5.useMapleSyrup3Enabled("SettingsOverviewScreen");
-  let items1 = [hasPremiumSubscriptionToDisplay, staffOrDeveloperSettingPredicate, stateFromStores, mapleSyrup1Enabled, mapleSyrup3Enabled];
-  const node = mapleSyrup1Enabled.useMemo(() => {
+  let items = [LocaleStore];
+  let items1 = [hasPremiumSubscriptionToDisplay, staffOrDeveloperSettingPredicate, obj3.useStateFromStores(items, () => locale.locale)];
+  const node = react.useMemo(() => {
     let intl;
     let intl2;
     let intl3;
@@ -57,38 +52,17 @@ export default function SettingsOverviewScreen() {
     SettingBuilders;
     intl = intl8.intl;
     let PREMIUM = null;
-    const tmp4 = hasPremiumSubscriptionToDisplay;
-    const tmp5 = staffOrDeveloperSettingPredicate;
-    const tmp7 = mapleSyrup3Enabled;
+    const tmp4 = staffOrDeveloperSettingPredicate;
     if (!hasPremiumSubscriptionToDisplay) {
       PREMIUM = MobileUserSettings.PREMIUM;
     }
     items = [PREMIUM, , , , , , , , , ];
     ({ ACCOUNT: arr[1], CONTENT_AND_SOCIAL: arr[2], DATA_AND_PRIVACY: arr[3], SPONSORED_CONTENT_PREFERENCES: arr[4], FAMILY_CENTER: arr[5], DEVICES: arr[6], CONNECTIONS: arr[7], CLIPS: arr[8], SCAN_QR_CODE: arr[9] } = MobileUserSettings);
     const items1 = [obj, , , , , , , , , ];
-    const obj2 = { label: intl2.string(intl8.t["SuS+RB"]), settings: items2.filter(GlobalUtils.isNotNullish) };
+    const obj2 = { label: intl2.string(intl8.t["SuS+RB"]), settings: items2 };
     intl2 = tmp(1112).intl;
-    items2 = [, , , , , , , , ];
-    ({ COLLECTIBLES_SHOP: arr3[0], QUEST_HOME: arr3[1] } = MobileUserSettings);
-    let PREMIUM1 = null;
-    if (tmp4) {
-      PREMIUM1 = null;
-      if (!tmp7) {
-        PREMIUM1 = tmp10.PREMIUM;
-      }
-    }
-    items2[2] = PREMIUM1;
-    let prop = null;
-    if (!mapleSyrup1Enabled) {
-      prop = tmp10.PREMIUM_MANAGE_SUBSCRIPTIONS;
-    }
-    items2[3] = prop;
-    ({ PREMIUM_GUILD_BOOSTING: arr3[4], PREMIUM_GIFTING: arr3[5], GUILD_ROLE_SUBSCRIPTIONS: arr3[6], PREMIUM_RESTORE_SUBSCRIPTION: arr3[7] } = MobileUserSettings);
-    let prop1 = null;
-    if (mapleSyrup1Enabled) {
-      prop1 = tmp10.PREMIUM_MANAGE_SUBSCRIPTIONS;
-    }
-    items2[8] = prop1;
+    items2 = [, , , , , , ];
+    ({ COLLECTIBLES_SHOP: arr3[0], QUEST_HOME: arr3[1], PREMIUM_MANAGE_SUBSCRIPTIONS: arr3[2], PREMIUM_GUILD_BOOSTING: arr3[3], PREMIUM_GIFTING: arr3[4], GUILD_ROLE_SUBSCRIPTIONS: arr3[5], PREMIUM_RESTORE_SUBSCRIPTION: arr3[6] } = MobileUserSettings);
     items1[1] = obj2;
     const obj3 = { label: intl3.string(intl8.t.f2n1TP), settings: items3.filter(GlobalUtils.isNotNullish) };
     intl3 = tmp(1112).intl;
@@ -126,8 +100,9 @@ export default function SettingsOverviewScreen() {
     const items10 = [, , , ];
     ({ SHOW_DEV_WIDGET: arr11[0], BUILD_OVERRIDES: arr11[1], SHOW_DEV_TOOLS: arr11[2] } = MobileUserSettings);
     let DESIGN_SYSTEMS = null;
-    if (!tmp5) {
-      DESIGN_SYSTEMS = tmp10.DESIGN_SYSTEMS;
+    const tmp7 = MobileUserSettings;
+    if (!tmp4) {
+      DESIGN_SYSTEMS = tmp7.DESIGN_SYSTEMS;
     }
     const obj10 = { sections: items1 };
     items10[3] = DESIGN_SYSTEMS;
@@ -135,5 +110,5 @@ export default function SettingsOverviewScreen() {
     ({ label: "Staff Settings", settings: items10.filter(GlobalUtils.isNotNullish) });
     return createList(obj10);
   }, items1);
-  return jsx(hasPremiumSubscriptionToDisplay(staffOrDeveloperSettingPredicate[12]).SearchableSettingsList, { node });
+  return jsx(hasPremiumSubscriptionToDisplay(staffOrDeveloperSettingPredicate[11]).SearchableSettingsList, { node });
 };

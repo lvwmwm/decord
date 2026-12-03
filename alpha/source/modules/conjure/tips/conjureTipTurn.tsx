@@ -1,13 +1,21 @@
-// Module ID: 18689
-// Function ID: 18690
+// Module ID: 19230
+// Function ID: 19231
 // Name: conjureTipTurn
-// Dependencies: [7661, 2]
-// Exports: entryActivityAt, hasNoTurns, hasOpenAsk, hasRunningTurn, newestPublish, newestSettledTurn
+// Dependencies: [7711, 2]
+// Exports: countSettledTurns, entryActivityAt, hasOpenAsk, hasRunningTurn, newestSettledTurn
 
-// Module 18689 (conjureTipTurn)
-import conjureChatTurns from "conjureChatTurns" /* 7661 */;
+// Module 19230 (conjureTipTurn)
+import conjureChatTurns from "conjureChatTurns" /* 7711 */;
 import size from "module_2" /* 2 */;
 
+let set;
+
+function isTranscriptNote(kind) {
+  return "publish_notice" === kind.kind || "project_event" === kind.kind || "context_boundary" === kind.kind;
+}
+function endsOnAsk(proposal) {
+  return null != proposal.proposal || null != proposal.clarification || null != proposal.intake;
+}
 const result = size.fileFinishedImporting("modules/conjure/tips/conjureTipTurn.tsx");
 
 export function newestSettledTurn(arr) {
@@ -15,22 +23,25 @@ export function newestSettledTurn(arr) {
   if (0 <= diff) {
     while (true) {
       let tmp2 = arr[diff];
-      if ("publish_notice" !== tmp2.kind) {
-        if ("project_event" !== tmp2.kind) {
-          if ("context_boundary" !== tmp2.kind) {
-            if ("user" === tmp2.role) {
-              break;
-            } else {
-              let tmp4 = require;
-              let obj = conjureChatTurns;
-              if (obj.turnSettled(tmp2)) {
-                return tmp2;
-              } else {
-                let tmp4Result = tmp4(7661);
-                if (!tmp4Result.isStrandedSegment(arr, diff)) {
-                  return null;
-                }
-              }
+      let tmp3 = "publish_notice" === tmp2.kind;
+      if (!tmp3) {
+        tmp3 = "project_event" === tmp2.kind;
+      }
+      if (!tmp3) {
+        tmp3 = "context_boundary" === tmp2.kind;
+      }
+      if (!tmp3) {
+        if ("user" === tmp2.role) {
+          break;
+        } else {
+          let tmp5 = require;
+          let obj = conjureChatTurns;
+          if (obj.turnSettled(tmp2)) {
+            return tmp2;
+          } else {
+            let tmp5Result = tmp5(7711);
+            if (!tmp5Result.isStrandedSegment(arr, diff)) {
+              return null;
             }
           }
         }
@@ -41,6 +52,37 @@ export function newestSettledTurn(arr) {
   }
   return null;
 }
+export function countSettledTurns(arg0) {
+  set = new Set();
+  const set1 = new Set();
+  const iter = arg0[Symbol.iterator]();
+  const nextResult = iter.next();
+  while (iter !== undefined) {
+    let tmp2 = nextResult;
+    if ("assistant" === nextResult.role) {
+      if (!isTranscriptNote(tmp2)) {
+        if ("side_reply" !== tmp2.kind) {
+          let id = tmp2.turn_id;
+          if (id == null) {
+            id = tmp2.id;
+          }
+          let tmp6 = id;
+          if (endsOnAsk(tmp2)) {
+            let addResult = set1.add(tmp6);
+          } else {
+            let obj3 = conjureChatTurns;
+            if (obj3.turnSettled(tmp2)) {
+              let addResult1 = set.add(tmp6);
+            }
+          }
+        }
+      }
+    }
+    continue;
+  }
+  const items = [...set];
+  return items.filter((item) => !set1.has(item)).length;
+}
 export function hasRunningTurn(arr) {
   const obj = conjureChatTurns;
   const findOpenTurnResult = obj.findOpenTurn(arr);
@@ -50,31 +92,6 @@ export function hasRunningTurn(arr) {
     tmp4 = !tmpResult.isStrandedSegment(arr, arr.lastIndexOf(findOpenTurnResult));
   }
   return tmp4;
-}
-export function newestPublish(arr) {
-  let tmp2;
-  let diff = arr.length - 1;
-  if (0 <= diff) {
-    while (true) {
-      tmp2 = arr[diff];
-      if ("publish_notice" === tmp2.kind) {
-        let publishNotice = tmp2.publishNotice;
-        let commands_failed;
-        if (publishNotice != null) {
-          commands_failed = publishNotice.commands_failed;
-        }
-        if (true !== commands_failed) {
-          break;
-        }
-      }
-      diff = diff - 1;
-    }
-    return tmp2;
-  }
-  return null;
-}
-export function hasNoTurns(arr) {
-  return arr.every((kind) => "publish_notice" === kind.kind || "project_event" === kind.kind || "context_boundary" === kind.kind);
 }
 export function hasOpenAsk(newestSettledTurnResult) {
   let tmp = null != newestSettledTurnResult.awaitingUser || null != newestSettledTurnResult.secretRequest || null != newestSettledTurnResult.settingsRequest;

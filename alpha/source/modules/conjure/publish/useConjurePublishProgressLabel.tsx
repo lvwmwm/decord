@@ -1,20 +1,20 @@
-// Module ID: 11495
-// Function ID: 11496
+// Module ID: 10639
+// Function ID: 10640
 // Name: useConjurePublishProgressLabel
-// Dependencies: [32, 19, 7707, 4246, 504, 1112, 11496, 2]
+// Dependencies: [32, 19, 7728, 4356, 504, 1112, 10640, 2]
 // Exports: default
 
-// Module 11495 (useConjurePublishProgressLabel)
-import _modDef4246 from "module_4246" /* 4246 */;
+// Module 10639 (useConjurePublishProgressLabel)
+import _modDef4356 from "module_4356" /* 4356 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7707 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7728 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-let obj = { preparing: _modDef4246.GQeas1, approval: _modDef4246["TkHHD+"], approved_by_grant: _modDef4246["9+kNt8"], setup: _modDef4246["F+AxgM"], build: _modDef4246.oQeMIy, deploy: _modDef4246.LqZvZ2, discord: _modDef4246.LFcGAT, activating: _modDef4246.ff1Fq1 };
+let obj = { preparing: _modDef4356.GQeas1, approval: _modDef4356["TkHHD+"], approved_by_grant: _modDef4356["9+kNt8"], setup: _modDef4356["F+AxgM"], build: _modDef4356.oQeMIy, deploy: _modDef4356.LqZvZ2, discord: _modDef4356.LFcGAT, activating: _modDef4356.ff1Fq1 };
 const result = size.fileFinishedImporting("modules/conjure/publish/useConjurePublishProgressLabel.tsx");
 
 export default function useConjurePublishProgressLabel(arg0) {
@@ -50,9 +50,9 @@ export default function useConjurePublishProgressLabel(arg0) {
     const intl = tmp(1112).intl;
     const formatToPlainString = intl.formatToPlainString;
     const obj2 = { action: intl2.string(obj[stateFromStores.stage]), detail: tmpResult.formatElapsed(first - stateFromStores.stageStartedAt) };
-    const prop = stateFromStores(4246)["ndkR+x"];
+    const prop = stateFromStores(4356)["ndkR+x"];
     intl2 = tmp(1112).intl;
-    tmpResult = tmp(11496);
+    tmpResult = tmp(10640);
     formatToPlainStringResult = formatToPlainString(prop, obj2);
   }
   return formatToPlainStringResult;

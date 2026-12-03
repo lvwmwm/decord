@@ -1,13 +1,13 @@
-// Module ID: 5795
-// Function ID: 5796
+// Module ID: 5827
+// Function ID: 5828
 // Name: BillingError
-// Dependencies: [1286, 4865, 1112, 2]
+// Dependencies: [1286, 4975, 1112, 2]
 // Exports: parseV8BillingAddressSkemaErrorToBillingError
 
-// Module 5795 (BillingError)
+// Module 5827 (BillingError)
 import intl18 from "intl" /* 1112 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import V6OrEarlierAPIError from "errors/V6OrEarlierAPIError" /* 4865 */;
+import V6OrEarlierAPIError from "errors/V6OrEarlierAPIError" /* 4975 */;
 import size from "module_2" /* 2 */;
 
 let errors;
@@ -27,75 +27,80 @@ const items1 = [, , , , , , ];
 const set1 = new Set(items1);
 class BillingError extends V6OrEarlierAPIError {
   constructor(message, UNKNOWN) {
-    const tmp47 = new tmp(message, UNKNOWN, tmp6, tmp5, tmp4, tmp3, tmp2, new.target);
-    tmp47.paymentId = null;
-    if (tmp47.code === obj.BILLING_PURCHASE_BLOCKED_BY_RESTRICTION) {
+    const tmp48 = new tmp(message, UNKNOWN, tmp6, tmp5, tmp4, tmp3, tmp2, new.target, tmp);
+    tmp48.paymentId = null;
+    let tmp8;
+    if (message instanceof Error) {
+      tmp8 = message;
+    }
+    tmp48.cause = tmp8;
+    if (tmp48.code === obj.BILLING_PURCHASE_BLOCKED_BY_RESTRICTION) {
       const intl17 = intl18.intl;
-      tmp47.message = intl17.string(intl18.t.ngZimk);
-    } else if (tmp47.code === obj.NEGATIVE_INVOICE_AMOUNT) {
+      tmp48.message = intl17.string(intl18.t.ngZimk);
+    } else if (tmp48.code === obj.NEGATIVE_INVOICE_AMOUNT) {
       const intl16 = intl18.intl;
-      tmp47.message = intl16.string(intl18.t["+4Empk"]);
-    } else if (tmp47.code === obj.INVALID_PAYMENT_SOURCE) {
+      tmp48.message = intl16.string(intl18.t["+4Empk"]);
+    } else if (tmp48.code === obj.INVALID_PAYMENT_SOURCE) {
       const intl15 = intl18.intl;
-      tmp47.message = intl15.string(intl18.t.DtFqEI);
-    } else if (tmp47.code === obj.UNKNOWN_PAYMENT_SOURCE) {
+      tmp48.message = intl15.string(intl18.t.DtFqEI);
+    } else if (tmp48.code === obj.UNKNOWN_PAYMENT_SOURCE) {
       const intl14 = intl18.intl;
-      tmp47.message = intl14.string(intl18.t.yNYvK1);
-    } else if (tmp47.code === obj.SUBSCRIPTION_RENEWAL_IN_PROGRESS) {
+      tmp48.message = intl14.string(intl18.t.yNYvK1);
+    } else if (tmp48.code === obj.SUBSCRIPTION_RENEWAL_IN_PROGRESS) {
       const intl13 = intl18.intl;
-      tmp47.message = intl13.string(intl18.t["3jprCb"]);
-    } else if (tmp47.code === obj.BILLING_TRIAL_REDEMPTION_DISABLED) {
+      tmp48.message = intl13.string(intl18.t["3jprCb"]);
+    } else if (tmp48.code === obj.BILLING_TRIAL_REDEMPTION_DISABLED) {
       const intl12 = intl18.intl;
-      tmp47.message = intl12.string(intl18.t.MHlpoJ);
-    } else if (tmp47.code === obj.BILLING_BUNDLE_ALREADY_PURCHASED) {
+      tmp48.message = intl12.string(intl18.t.MHlpoJ);
+    } else if (tmp48.code === obj.BILLING_BUNDLE_ALREADY_PURCHASED) {
       const intl11 = intl18.intl;
-      tmp47.message = intl11.string(intl18.t.Hiwqua);
-    } else if (tmp47.code === obj.BILLING_BUNDLE_PARTIALLY_OWNED) {
+      tmp48.message = intl11.string(intl18.t.Hiwqua);
+    } else if (tmp48.code === obj.BILLING_BUNDLE_PARTIALLY_OWNED) {
       const intl10 = intl18.intl;
-      tmp47.message = intl10.string(intl18.t.c5zDr3);
-    } else if (tmp47.code === obj.BILLING_INSUFFICIENT_FUNDS) {
+      tmp48.message = intl10.string(intl18.t.c5zDr3);
+    } else if (tmp48.code === obj.BILLING_INSUFFICIENT_FUNDS) {
       const intl9 = intl18.intl;
-      tmp47.message = intl9.string(intl18.t.yX8s2v);
-    } else if (tmp47.code === obj.CARD_DECLINED) {
+      tmp48.message = intl9.string(intl18.t.yX8s2v);
+    } else if (tmp48.code === obj.CARD_DECLINED) {
       const intl8 = intl18.intl;
-      tmp47.message = intl8.string(intl18.t.p0UBvU);
-    } else if (tmp47.code === obj.BILLING_OUTDATED_REQUEST_PARAMETERS) {
+      tmp48.message = intl8.string(intl18.t.p0UBvU);
+    } else if (tmp48.code === obj.BILLING_OUTDATED_REQUEST_PARAMETERS) {
       const intl7 = intl18.intl;
-      tmp47.message = intl7.string(intl18.t.uhPY5p);
-    } else if (tmp47.code === obj.BILLING_CURRENCY_NOT_ALLOWED_FOR_COUNTRY) {
+      tmp48.message = intl7.string(intl18.t.uhPY5p);
+    } else if (tmp48.code === obj.BILLING_CURRENCY_NOT_ALLOWED_FOR_COUNTRY) {
       const intl6 = intl18.intl;
-      tmp47.message = intl6.string(intl18.t.ckFebQ);
-    } else if (tmp47.code === obj.ALREADY_PURCHASED) {
+      tmp48.message = intl6.string(intl18.t.ckFebQ);
+    } else if (tmp48.code === obj.ALREADY_PURCHASED) {
       const intl5 = intl18.intl;
-      tmp47.message = intl5.string(intl18.t["3RT0Iu"]);
-    } else if (tmp47.code === obj.BILLING_CLAIM_IN_GAME_BEFORE_REPURCHASE) {
+      tmp48.message = intl5.string(intl18.t["3RT0Iu"]);
+    } else if (tmp48.code === obj.BILLING_CLAIM_IN_GAME_BEFORE_REPURCHASE) {
       const intl4 = intl18.intl;
-      tmp47.message = intl4.string(intl18.t.Zr0Z4K);
-    } else if (429 === tmp47.status) {
+      tmp48.message = intl4.string(intl18.t.Zr0Z4K);
+    } else if (429 === tmp48.status) {
       const intl3 = intl18.intl;
-      tmp47.message = intl3.string(intl18.t.sUWxgR);
-    } else if (tmp47.code === obj.UNKNOWN) {
+      tmp48.message = intl3.string(intl18.t.sUWxgR);
+    } else if (tmp48.code === obj.UNKNOWN) {
       const intl2 = intl18.intl;
-      tmp47.message = intl2.string(intl18.t["5mlOCW"]);
+      tmp48.message = intl2.string(intl18.t["5mlOCW"]);
     } else {
-      const tmp9 = 400 === tmp47.status && null != tmp47.fields.captcha_key;
-      if (tmp9) {
+      const tmp10 = 400 === tmp48.status && null != tmp48.fields.captcha_key;
+      if (tmp10) {
         const intl = intl18.intl;
-        tmp47.message = intl.string(intl18.t["3s/vDN"]);
+        tmp48.message = intl.string(intl18.t["3s/vDN"]);
       }
     }
-    for (const key10225 in tmp47.fields) {
-      let tmp45 = closure_3[key10225];
-      let tmp49 = key10225;
-      if (!tmp45) {
-        tmp45 = closure_4[key10225];
+    for (const key10213 in tmp48.fields) {
+      let tmp46 = closure_3[key10213];
+      let tmp50 = key10213;
+      if (!tmp46) {
+        tmp46 = closure_4[key10213];
       }
-      if (null == tmp45) {
+      if (null == tmp46) {
         continue;
       } else {
-        let tmp46 = tmp47.fields[key10225];
-        delete tmp7.fields[tmp49];
-        tmp47.fields[tmp45] = tmp46;
+        let tmp47 = tmp48.fields[key10213];
+        delete tmp7.fields[tmp50];
+        tmp48.fields[tmp46] = tmp47;
         continue;
       }
       continue;
@@ -104,11 +109,11 @@ class BillingError extends V6OrEarlierAPIError {
     if (typeof message !== "string") {
       body = message.body;
     }
-    const tmp48 = null != body && "payment_id" in body && typeof body.payment_id === "string";
-    if (tmp48) {
-      tmp47.paymentId = body.payment_id;
+    const tmp49 = null != body && "payment_id" in body && typeof body.payment_id === "string";
+    if (tmp49) {
+      tmp48.paymentId = body.payment_id;
     }
-    return tmp47;
+    return tmp48;
   }
   _isInFieldSet(set) {
     const obj = set[Symbol.iterator]();

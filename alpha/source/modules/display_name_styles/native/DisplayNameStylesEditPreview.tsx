@@ -1,27 +1,27 @@
-// Module ID: 16627
-// Function ID: 16628
+// Module ID: 16850
+// Function ID: 16851
 // Name: DisplayNameStylesEditPreview
-// Dependencies: [19, 17, 5045, 6377, 21, 5044, 575, 6376, 2111, 504, 9503, 9485, 1112, 3304, 11953, 16626, 6945, 11954, 4866, 1187, 9512, 9810, 9811, 5635, 2]
+// Dependencies: [19, 17, 5155, 8602, 21, 5154, 575, 8608, 2113, 504, 8611, 8770, 1112, 3384, 10239, 16849, 9828, 8601, 4976, 1187, 8780, 10240, 10241, 5672, 2]
 // Exports: default
 
-// Module 16627 (DisplayNameStylesEditPreview)
+// Module 16850 (DisplayNameStylesEditPreview)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1187 */;
-import DateUtils from "DateUtils" /* 4866 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 6945 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 9503 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9512 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 9810 */;
-import types from "types" /* 9811 */;
-import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 11954 */;
+import DateUtils from "DateUtils" /* 4976 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 8601 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8611 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8780 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 9828 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10240 */;
+import types from "types" /* 10241 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8602 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let items;
@@ -88,10 +88,10 @@ function ChatPreview(chatMessage) {
   items2[1] = metroImportDefault(Text_Text.Text, obj9);
   items3 = [metroImportAll(View, obj7), ];
   const obj10 = { variant: "body-md/normal", color: "text-default", style: tmp.chatMessageText, children: chatMessage };
-  const Text = tmp2(5635).Text;
+  const Text = tmp2(5672).Text;
   if (chatMessage == null) {
     const intl = tmp2(1112).intl;
-    chatMessage = intl.string(tmp5(3304).h5Cuej);
+    chatMessage = intl.string(tmp5(3384).h5Cuej);
   }
   items3[1] = metroImportDefault(Text, obj10);
   items1[1] = metroImportAll(View, obj6);

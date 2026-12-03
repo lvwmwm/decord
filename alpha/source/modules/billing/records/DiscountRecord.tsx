@@ -1,9 +1,9 @@
-// Module ID: 9141
-// Function ID: 9142
+// Module ID: 5966
+// Function ID: 5967
 // Name: DiscountRecord
 // Dependencies: [1408, 1390, 2]
 
-// Module 9141 (DiscountRecord)
+// Module 5966 (DiscountRecord)
 import Record from "Record" /* 1408 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;

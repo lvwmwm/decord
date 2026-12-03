@@ -1,25 +1,25 @@
-// Module ID: 16172
-// Function ID: 16173
+// Module ID: 16338
+// Function ID: 16339
 // Name: TryItOutEditableTileBannerImageButton
-// Dependencies: [19, 17, 5045, 6377, 6164, 21, 1089, 575, 504, 4869, 6163, 16173, 16174, 1112, 16166, 5731, 1414, 2]
+// Dependencies: [19, 17, 5155, 8602, 7750, 21, 1089, 575, 504, 4979, 8696, 16339, 16340, 1112, 16335, 5866, 1415, 2]
 // Exports: default
 
-// Module 16172 (TryItOutEditableTileBannerImageButton)
+// Module 16338 (TryItOutEditableTileBannerImageButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import AvatarUtils from "AvatarUtils" /* 1414 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import useDisplayProfileDefault from "useDisplayProfile" /* 6163 */;
-import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16166 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16174 */;
+import AvatarUtils from "AvatarUtils" /* 1415 */;
+import UserSettings from "UserSettings" /* 4979 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import useDisplayProfileDefault from "useDisplayProfile" /* 8696 */;
+import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16335 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16340 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
-import UserProfileStore from "UserProfileStore" /* 6164 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8602 */;
+import UserProfileStore from "UserProfileStore" /* 7750 */;
 import ColorUtils from "utils/ColorUtils" /* 1089 */;
 import size from "module_2" /* 2 */;
 
@@ -57,7 +57,7 @@ function EditableTileBannerImageButtonBase(bannerChange) {
   if (primaryColor == null) {
     primaryColor = closure_9;
   }
-  const hex = tmp5(16173)(primaryColor).hex;
+  const hex = tmp5(16339)(primaryColor).hex;
   UserProfileEditableTileBaseDefault;
   const intl = tmp(1112).intl;
   const tmpResult = UserProfileEditingAccessibilityUtils;

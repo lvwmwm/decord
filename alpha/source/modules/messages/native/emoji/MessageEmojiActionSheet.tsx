@@ -1,16 +1,16 @@
-// Module ID: 9757
-// Function ID: 9758
+// Module ID: 10910
+// Function ID: 10911
 // Name: MessageEmojiActionSheet
-// Dependencies: [19, 17, 1071, 21, 5044, 1380, 1270, 5272, 1257, 9758, 9764, 9765, 2]
+// Dependencies: [19, 17, 1071, 21, 5154, 1380, 1270, 7555, 1257, 10911, 10918, 10919, 2]
 // Exports: default
 
-// Module 9757 (MessageEmojiActionSheet)
+// Module 10910 (MessageEmojiActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
@@ -46,7 +46,7 @@ function MessageCustomEmojiActionSheet(emojiNode) {
     const tmp2Result = require("v1");
     const v4Result = tmp2Result.v4();
     _require = v4Result;
-    const BottomSheet = tmp2(5272).BottomSheet;
+    const BottomSheet = tmp2(7555).BottomSheet;
     return <BottomSheet startExpanded onDismiss={function onDismiss() {
       const obj = AnalyticsUtilsDefault;
       const obj2 = { nonce };

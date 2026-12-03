@@ -1,12 +1,12 @@
-// Module ID: 7074
-// Function ID: 7075
+// Module ID: 6633
+// Function ID: 6634
 // Name: ApplicationCommandConstants
-// Dependencies: [1112, 2119, 2]
+// Dependencies: [1112, 2121, 2]
 // Exports: getValidationErrorText
 
-// Module 7074 (ApplicationCommandConstants)
+// Module 6633 (ApplicationCommandConstants)
 import intl10 from "intl" /* 1112 */;
-import Server from "Server" /* 2119 */;
+import Server from "Server" /* 2121 */;
 import size from "module_2" /* 2 */;
 
 const items = [{ name: "True", displayName: "True", value: "true" }, { name: "False", displayName: "False", value: "false" }];

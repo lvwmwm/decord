@@ -1,19 +1,19 @@
-// Module ID: 9004
-// Function ID: 9005
+// Module ID: 8975
+// Function ID: 8976
 // Name: SearchableDestinationListHeader
-// Dependencies: [19, 21, 5044, 575, 1630, 1503, 1380, 7199, 9005, 7192, 2]
+// Dependencies: [19, 21, 5154, 575, 1632, 1505, 1380, 6794, 8976, 6787, 2]
 // Exports: default
 
-// Module 9004 (SearchableDestinationListHeader)
+// Module 8975 (SearchableDestinationListHeader)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import Link from "Link" /* 1503 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import NavigatorHeader from "NavigatorHeader" /* 7192 */;
-import HeaderShared from "HeaderShared" /* 9005 */;
+import Link from "Link" /* 1505 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
+import NavigatorHeader from "NavigatorHeader" /* 6787 */;
+import HeaderShared from "HeaderShared" /* 8976 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -67,7 +67,7 @@ export default function SearchableDestinationListHeader(arg0) {
     headerStatusBarHeight
   };
   headerCloseButton = undefined;
-  const Header = tmp4(7199).Header;
+  const Header = tmp4(6794).Header;
   const tmp9 = jsx;
   if (null != onClose) {
     const tmp4Result = NavigatorHeader;

@@ -1,8 +1,8 @@
-// Module ID: 14991
-// Function ID: 14992
+// Module ID: 15562
+// Function ID: 15563
 // Dependencies: [2]
 
-// Module 14991
+// Module 15562
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GameDiversityTier10LargeBadge-3x.png.js");

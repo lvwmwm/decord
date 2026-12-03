@@ -1,23 +1,23 @@
-// Module ID: 17815
-// Function ID: 17816
+// Module ID: 18037
+// Function ID: 18038
 // Name: HappeningNowCardLiveStage
-// Dependencies: [19, 17, 16922, 1071, 21, 5044, 575, 1257, 12307, 2121, 17816, 17817, 17818, 16923, 7164, 1187, 17827, 5660, 1112, 6808, 2]
+// Dependencies: [19, 17, 17147, 1071, 21, 5154, 575, 1257, 12024, 2123, 18038, 18039, 18040, 17148, 6725, 1187, 18049, 5768, 1112, 5767, 2]
 
-// Module 17815 (HappeningNowCardLiveStage)
+// Module 18037 (HappeningNowCardLiveStage)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl13 from "intl" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import useChannelNameDefault from "useChannelName" /* 5660 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
-import HappeningNowCard from "HappeningNowCard" /* 16923 */;
-import useLiveStageData from "useLiveStageData" /* 17816 */;
+import asyncRequire from "asyncRequire" /* 2123 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5767 */;
+import useChannelNameDefault from "useChannelName" /* 5768 */;
+import HappeningNowCard from "HappeningNowCard" /* 17148 */;
+import useLiveStageData from "useLiveStageData" /* 18038 */;
 import react from "react" /* 19 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 16922 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17147 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let HAPPENING_NOW_CONTENT_HEIGHT;
@@ -250,7 +250,7 @@ const memoResult = react.memo(function HappeningNowCardLiveStage(arg0) {
     const obj = AnalyticsUtilsDefault;
     const obj2 = { order: index, guild_id, type: hasOwnProperty.GUILD_LIVE_STAGE_CARD, destination_channel_id: channel_id };
     obj.track(AnalyticEvents.ACTIVITY_CARD_CLICKED, obj2);
-    const promise = asyncRequire(12307, dependencyMap.paths);
+    const promise = asyncRequire(12024, dependencyMap.paths);
     promise.then((result) => {
       result.default(channel_id, true);
     });

@@ -1,24 +1,24 @@
-// Module ID: 17164
-// Function ID: 17165
+// Module ID: 17389
+// Function ID: 17390
 // Name: AppIconRows
-// Dependencies: [32, 19, 17, 1388, 21, 5044, 5070, 6141, 1112, 17165, 13909, 504, 2110, 5072, 17166, 2]
+// Dependencies: [32, 19, 17, 1388, 21, 5154, 5180, 6850, 1112, 17390, 13822, 504, 2112, 5182, 17391, 2]
 // Exports: default
 
-// Module 17164 (AppIconRows)
+// Module 17389 (AppIconRows)
 import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1112 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
-import AppIconTypes from "AppIconTypes" /* 5070 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5072 */;
-import AppIconUtils from "AppIconUtils" /* 13909 */;
-import AppIconRowDefault from "AppIconRow" /* 17165 */;
-import HexagonCampaignAppIconSectionDefault from "HexagonCampaignAppIconSection" /* 17166 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2112 */;
+import AppIconTypes from "AppIconTypes" /* 5180 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5182 */;
+import AppIconUtils from "AppIconUtils" /* 13822 */;
+import AppIconRowDefault from "AppIconRow" /* 17390 */;
+import HexagonCampaignAppIconSectionDefault from "HexagonCampaignAppIconSection" /* 17391 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const react = react2;
@@ -65,7 +65,7 @@ function BackwardsCompatibleAppIconRows(arg0) {
         })
     };
     onLongPress(react.useState(false), 2);
-    TableRowGroup = merged(6141).TableRowGroup;
+    TableRowGroup = merged(6850).TableRowGroup;
     intl = merged(1112).intl;
     return closure_8(View, obj);
   }

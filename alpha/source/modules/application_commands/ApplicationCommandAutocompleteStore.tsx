@@ -1,15 +1,15 @@
-// Module ID: 8183
-// Function ID: 8184
+// Module ID: 8201
+// Function ID: 8202
 // Name: ApplicationCommandAutocompleteStore
-// Dependencies: [8184, 1071, 1380, 2119, 6014, 504, 572, 2]
+// Dependencies: [8202, 1071, 1380, 2121, 5535, 504, 572, 2]
 
-// Module 8183 (ApplicationCommandAutocompleteStore)
+// Module 8201 (ApplicationCommandAutocompleteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import Server from "Server" /* 2119 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8184 */;
+import Server from "Server" /* 2121 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8202 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 

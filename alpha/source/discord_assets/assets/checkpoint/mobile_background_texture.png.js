@@ -1,8 +1,8 @@
-// Module ID: 12636
-// Function ID: 12637
+// Module ID: 12369
+// Function ID: 12370
 // Dependencies: [2]
 
-// Module 12636
+// Module 12369
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/mobile_background_texture.png.js");

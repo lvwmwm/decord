@@ -1,9 +1,9 @@
-// Module ID: 9309
-// Function ID: 9310
+// Module ID: 10099
+// Function ID: 10100
 // Name: APBRequestOperations
 // Dependencies: [2]
 
-// Module 9309 (APBRequestOperations)
+// Module 10099 (APBRequestOperations)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/APBRequestOperations.tsx");

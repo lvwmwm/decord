@@ -1,27 +1,27 @@
-// Module ID: 19893
-// Function ID: 19894
+// Module ID: 20441
+// Function ID: 20442
 // Name: BlockedUserInGdmActionSheet
-// Dependencies: [19, 17, 4893, 1388, 15234, 1071, 21, 5044, 575, 5635, 6808, 1112, 504, 1256, 1187, 12418, 9617, 7526, 5748, 1257, 7547, 5731, 11840, 6141, 6145, 5642, 5258, 19894, 7848, 2]
+// Dependencies: [19, 17, 5003, 1388, 15395, 1071, 21, 5154, 575, 5672, 5767, 1112, 504, 1256, 1187, 12156, 9914, 7585, 5883, 1257, 7610, 5866, 11484, 6850, 6759, 5686, 5581, 20442, 7917, 2]
 // Exports: default
 
-// Module 19893 (BlockedUserInGdmActionSheet)
+// Module 20441 (BlockedUserInGdmActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import TableRow2 from "TableRow" /* 6145 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
-import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 19894 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5767 */;
+import TableRow2 from "TableRow" /* 6759 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7917 */;
+import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 20442 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 import UserStore from "UserStore" /* 1388 */;
-import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 15234 */;
+import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 15395 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -146,12 +146,12 @@ function UserCalloutAvatars(userIds) {
       const Avatar = tmp(1187).Avatar;
       tmp8 = closure_10(Avatar, obj3);
     } else {
-      tmp8 = closure_10(tmp(12418).UserIcon, {});
+      tmp8 = closure_10(tmp(12156).UserIcon, {});
     }
     tmp5 = tmp8;
   } else {
     const obj4 = { users: found, size: userIds(1187).AvatarSizes.REFRESH_MEDIUM_32 };
-    const FacepileGroupDMAvatar = tmp(9617).FacepileGroupDMAvatar;
+    const FacepileGroupDMAvatar = tmp(9914).FacepileGroupDMAvatar;
     tmp5 = closure_10(FacepileGroupDMAvatar, obj4);
   }
   return tmp5;

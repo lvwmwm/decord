@@ -1,12 +1,12 @@
-// Module ID: 9311
-// Function ID: 9312
+// Module ID: 10101
+// Function ID: 10102
 // Name: acomRetry
-// Dependencies: [5, 502, 9307, 559, 1480, 4888, 2]
+// Dependencies: [5, 502, 10097, 559, 1481, 4998, 2]
 // Exports: retryACOMRequest
 
-// Module 9311 (acomRetry)
+// Module 10101 (acomRetry)
 import BackoffDefault from "Backoff" /* 559 */;
-import ErrorUtilsAll from "ErrorUtils" /* 9307 */;
+import ErrorUtilsAll from "ErrorUtils" /* 10097 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -56,7 +56,7 @@ let obj = function _retryACOMRequest() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;

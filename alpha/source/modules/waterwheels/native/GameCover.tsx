@@ -1,20 +1,20 @@
-// Module ID: 18044
-// Function ID: 18045
+// Module ID: 18289
+// Function ID: 18290
 // Name: GameCover
-// Dependencies: [32, 19, 17, 18045, 21, 575, 5636, 5044, 18046, 5731, 18047, 18048, 2]
+// Dependencies: [32, 19, 17, 18270, 21, 575, 5673, 5154, 18290, 5866, 18291, 18292, 2]
 // Exports: GameCoverFromURLs, default
 
-// Module 18044 (GameCover)
+// Module 18289 (GameCover)
 import nativeDefault from "native" /* 575 */;
-import TextVariants from "TextVariants" /* 5636 */;
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18045 */;
-import useCoverColor from "useCoverColor" /* 18046 */;
-import InterestPickerPerformance from "InterestPickerPerformance" /* 18048 */;
+import TextVariants from "TextVariants" /* 5673 */;
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18270 */;
+import useCoverColor from "useCoverColor" /* 18290 */;
+import InterestPickerPerformance from "InterestPickerPerformance" /* 18292 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let closure_7;
@@ -97,7 +97,7 @@ function NoCover(arg0) {
       }
     }
   }, items);
-  const tmp13 = tmp4(18046)(gameId, iconURL1);
+  const tmp13 = tmp4(18290)(gameId, iconURL1);
   const tmp15 = closure_12(width, minResult, Math.max(width / aspectRatio - width, c10), tmp13);
   const items1 = [tmp6.fallback, , ];
   let titleOnly = tmp18;
@@ -116,12 +116,12 @@ function NoCover(arg0) {
   if (tmp20) {
     const obj3 = { accessible: false, source: obj4, style: tmp6.texture, blurRadius: 32, resizeMode: "cover", fadeDuration: 0 };
     obj4 = { uri: iconURL };
-    tmp20 = metroImportAll(tmp4(5731), obj3);
+    tmp20 = metroImportAll(tmp4(5866), obj3);
   }
   items2 = [tmp20, , , ];
   let tmp22 = tmp14;
   if (tmp22) {
-    const obj5 = { style: items3, children: metroImportAll(tmp4(5731), obj6) };
+    const obj5 = { style: items3, children: metroImportAll(tmp4(5866), obj6) };
     items3 = [tmp6.art, tmp15.art];
     obj6 = {
       source: obj7,
@@ -152,7 +152,7 @@ function NoCover(arg0) {
     };
     items4 = [tmp6.icon, tmp15.icon];
     obj9 = { uri: iconURL };
-    tmp11 = metroImportAll(tmp4(5731), obj8);
+    tmp11 = metroImportAll(tmp4(5866), obj8);
   }
   items2[2] = tmp11;
   let tmp26Result = !compact;
@@ -170,7 +170,7 @@ function NoCover(arg0) {
     const _Math3 = Math;
     obj11 = { name, width: Math.max(0, width - tmp4(575).space.PX_16), maxLines: num3 };
     num3 = undefined;
-    tmp4Result = tmp4(18047);
+    tmp4Result = tmp4(18291);
     if (!compact && tmp11) {
       num3 = 2;
     }

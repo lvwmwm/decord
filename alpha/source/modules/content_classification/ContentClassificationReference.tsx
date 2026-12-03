@@ -1,11 +1,11 @@
-// Module ID: 5672
-// Function ID: 5673
+// Module ID: 9827
+// Function ID: 9828
 // Name: ContentClassificationReference
-// Dependencies: [5673, 2]
+// Dependencies: [6740, 2]
 // Exports: isAgeRestrictedClassificationReference
 
-// Module 5672 (ContentClassificationReference)
-import utils from "utils" /* 5673 */;
+// Module 9827 (ContentClassificationReference)
+import utils from "utils" /* 6740 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/content_classification/ContentClassificationReference.tsx");

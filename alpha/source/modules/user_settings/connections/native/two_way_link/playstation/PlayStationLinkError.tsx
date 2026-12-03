@@ -1,16 +1,16 @@
-// Module ID: 7794
-// Function ID: 7795
+// Module ID: 7861
+// Function ID: 7862
 // Name: PlayStationLinkError
-// Dependencies: [19, 7786, 1071, 21, 1502, 7780, 1112, 7781, 2]
+// Dependencies: [19, 7853, 1071, 21, 1504, 7847, 1112, 7848, 2]
 // Exports: PlayStationLinkError
 
-// Module 7794 (PlayStationLinkError)
+// Module 7861 (PlayStationLinkError)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
-import useNavigation from "useNavigation" /* 1502 */;
-import react2 from "react" /* 7780 */;
-import PlayStationLinkConstants from "PlayStationLinkConstants" /* 7786 */;
+import useNavigation from "useNavigation" /* 1504 */;
+import react2 from "react" /* 7847 */;
+import PlayStationLinkConstants from "PlayStationLinkConstants" /* 7853 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -37,7 +37,7 @@ export function PlayStationLinkError(arg0) {
     const intl = tmp(1112).intl;
     stringResult = intl.string(tmp(1112).t.qE9nqE);
   }
-  const TwoWayLinkError = tmp(7781).TwoWayLinkError;
+  const TwoWayLinkError = tmp(7848).TwoWayLinkError;
   const intl3 = tmp(1112).intl;
   return <TwoWayLinkError title={intl3.string(intl4.t.eY3qHd)} body={stringResult} onClose={onClose} onRetry={connectRetry} />;
 }

@@ -1,14 +1,14 @@
-// Module ID: 18896
-// Function ID: 18897
+// Module ID: 10608
+// Function ID: 10609
 // Name: useConjureAppSlotsLeft
-// Dependencies: [19, 6935, 7668, 504, 2]
+// Dependencies: [19, 5338, 7718, 504, 2]
 // Exports: default
 
-// Module 18896 (useConjureAppSlotsLeft)
+// Module 10608 (useConjureAppSlotsLeft)
 import get_initialized from "get initialized" /* 504 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7668 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7718 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
 import size from "module_2" /* 2 */;
 
 let maxProjects;

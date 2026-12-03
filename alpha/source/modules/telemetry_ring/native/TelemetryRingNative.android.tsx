@@ -1,10 +1,10 @@
-// Module ID: 2128
-// Function ID: 2129
+// Module ID: 2130
+// Function ID: 2131
 // Name: TelemetryRingNative
-// Dependencies: [2129, 2]
+// Dependencies: [2131, 2]
 
-// Module 2128 (TelemetryRingNative)
-import react_nativeDefault from "react-native" /* 2129 */;
+// Module 2130 (TelemetryRingNative)
+import react_nativeDefault from "react-native" /* 2131 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

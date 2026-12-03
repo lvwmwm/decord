@@ -1,22 +1,22 @@
-// Module ID: 17483
-// Function ID: 17484
+// Module ID: 17707
+// Function ID: 17708
 // Name: UserSettingsDesignSystemAnimatedAsset
-// Dependencies: [32, 19, 17, 21, 17484, 575, 5044, 5635, 5058, 6116, 5642, 6141, 6145, 5258, 17485, 2121, 7550, 1360, 17486, 17487, 7252, 7254, 2]
+// Dependencies: [32, 19, 17, 21, 17708, 575, 5154, 5672, 5168, 5671, 5686, 6850, 6759, 5581, 17709, 2123, 7613, 1360, 17710, 17711, 6848, 6851, 2]
 // Exports: default
 
-// Module 17483 (UserSettingsDesignSystemAnimatedAsset)
+// Module 17707 (UserSettingsDesignSystemAnimatedAsset)
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import TableRadioGroup2 from "TableRadioGroup" /* 7252 */;
-import TableRadioRow from "TableRadioRow" /* 7254 */;
-import valuesAll from "values" /* 17484 */;
+import asyncRequire from "asyncRequire" /* 2123 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import TableRadioGroup2 from "TableRadioGroup" /* 6848 */;
+import TableRadioRow from "TableRadioRow" /* 6851 */;
+import valuesAll from "values" /* 17708 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import PlatformUtils from "utils/PlatformUtils" /* 1360 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -272,7 +272,7 @@ function AnimationPlayground(arg0) {
           closure_1_0(arg0);
         }
       };
-      const tmp2 = asyncRequire(17485, dependencyMap.paths);
+      const tmp2 = asyncRequire(17709, dependencyMap.paths);
       openLazy(tmp2, UserSettingsDesignSystemAnimatedAssetPicker, obj);
     }
   };
@@ -345,9 +345,9 @@ let c10 = "Asset default";
 const UserSettingsDesignSystemAnimatedAssetPicker = "UserSettingsDesignSystemAnimatedAssetPicker";
 let closure_12 = { "100%": "100%", "75%": "75%", "50%": "50%" };
 let closure_13 = { "Fill the width": {}, "Width 50%": { width: "50%" }, "Width 200": { width: 200 }, "Height 120": { height: 120 }, "300 \u00d7 300": { width: 300, height: 300 }, "340 \u00d7 120": { width: 340, height: 120 } };
-let closure_14 = { "Asset's own": "color", "1/1": -22198164591761140000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, "16/9": 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000192894200178636, "4/3": 0.00000000000000000000000000000000000000000000000000000000000004133487280263098, "9/16": 16093846170754830000000000000000000000000000000000000000000000000000000000000000000000000 };
+let closure_14 = { "Asset's own": "color", "1/1": "<string:1107986954>", "16/9": "4/3", "4/3": -884932606, "9/16": 1895825923 };
 let items = ["Asset default", "center", "top", "bottom", "left", "right", "top-left", "top-right", "bottom-left", "bottom-right"];
-let obj = { "Asset default": "color", Transparent: false, "Opaque #5865f2": false, "Translucent #5865f280": false, "Translucent red #ff000080": false, "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW };
+let obj = { "Asset default": "color", Transparent: "#5865f2", "Opaque #5865f2": "_meta", "Translucent #5865f280": "PX_160", "Translucent red #ff000080": "stickerImage", "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW };
 let createStyles = createStyles_mod;
 let obj2 = { container: obj3, stage: obj4, greyStage: obj5, measure: { alignItems: "flex-start" }, boxEdge: rect };
 obj3 = { padding: nativeDefault.space.PX_16 };

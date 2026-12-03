@@ -1,11 +1,11 @@
-// Module ID: 11968
-// Function ID: 11969
+// Module ID: 11615
+// Function ID: 11616
 // Name: LaunchPadConstants
-// Dependencies: [17, 1380, 5001, 2]
+// Dependencies: [17, 1380, 5111, 2]
 
-// Module 11968 (LaunchPadConstants)
+// Module 11615 (LaunchPadConstants)
 import react_native from "react-native" /* 17 */;
-import DeviceUtils from "DeviceUtils" /* 5001 */;
+import DeviceUtils from "DeviceUtils" /* 5111 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size_mod from "module_2" /* 2 */;
 

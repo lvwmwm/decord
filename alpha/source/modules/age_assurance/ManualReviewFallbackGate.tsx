@@ -1,13 +1,13 @@
-// Module ID: 7911
-// Function ID: 7912
+// Module ID: 7969
+// Function ID: 7970
 // Name: ManualReviewFallbackGate
-// Dependencies: [5, 7912, 7886, 7918, 572, 7919, 2]
+// Dependencies: [5, 7970, 7944, 7976, 572, 7977, 2]
 // Exports: shouldShowManualReviewFallback
 
-// Module 7911 (ManualReviewFallbackGate)
-import SafetyHubUtils from "SafetyHubUtils" /* 7886 */;
-import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 7912 */;
-import AgeVerificationMethodsV2 from "AgeVerificationMethodsV2" /* 7918 */;
+// Module 7969 (ManualReviewFallbackGate)
+import SafetyHubUtils from "SafetyHubUtils" /* 7944 */;
+import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 7970 */;
+import AgeVerificationMethodsV2 from "AgeVerificationMethodsV2" /* 7976 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -35,7 +35,7 @@ export function shouldShowManualReviewFallback(AUTOMATED_UNDERAGE_APPEALS) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c2;

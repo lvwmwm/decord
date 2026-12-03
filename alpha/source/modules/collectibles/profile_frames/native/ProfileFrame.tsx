@@ -1,20 +1,20 @@
-// Module ID: 9506
-// Function ID: 9507
+// Module ID: 8740
+// Function ID: 8741
 // Name: ProfileFrame
-// Dependencies: [19, 17, 9493, 9507, 21, 1655, 5044, 9508, 5731, 5254, 9505, 9510, 2]
+// Dependencies: [19, 17, 8741, 8750, 21, 1657, 5154, 8751, 5866, 5698, 8739, 8753, 2]
 // Exports: default
 
-// Module 9506 (ProfileFrame)
+// Module 8740 (ProfileFrame)
 import Fragment from "Fragment" /* 21 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5254 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import FramePreviewOverrideStore from "FramePreviewOverrideStore" /* 9493 */;
-import FramePreviewOverrideFrameDefault from "FramePreviewOverrideFrame" /* 9510 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import timing_timing from "timing/timing" /* 5698 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import FramePreviewOverrideStore from "FramePreviewOverrideStore" /* 8741 */;
+import FramePreviewOverrideFrameDefault from "FramePreviewOverrideFrame" /* 8753 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ProfileFrameConstants from "ProfileFrameConstants" /* 9507 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import ProfileFrameConstants from "ProfileFrameConstants" /* 8750 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let set;
@@ -142,7 +142,7 @@ function LiveProfileFrame(frame) {
   c9 = undefined;
   c10 = undefined;
   const tmp = c10();
-  let obj = frame(9508);
+  let obj = frame(8751);
   const settled = obj.usePreloadLayerImages({ frame, containerWidth, profileThemeType, filterLayer }).settled;
   const items = [frame.layers, frameOrder, profileThemeType, filterLayer];
   const memo = profileThemeType.useMemo(() => {
@@ -157,9 +157,9 @@ function LiveProfileFrame(frame) {
     });
   }, items);
   let num = 0;
-  const useSharedValue = frame(1655).useSharedValue;
+  const useSharedValue = frame(1657).useSharedValue;
   const obj2 = profileThemeType;
-  const tmp3 = frame(1655);
+  const tmp3 = frame(1657);
   if (settled) {
     num = 1;
   }
@@ -177,12 +177,12 @@ function LiveProfileFrame(frame) {
   if (0 !== memo.length) {
     if (0 !== containerWidth) {
       if (settled) {
-        ({ overflowTop: c8, overflowBottom: c9, overflowHorizontal: c10 } = containerWidth(9505)(frame, containerWidth));
+        ({ overflowTop: c8, overflowBottom: c9, overflowHorizontal: c10 } = containerWidth(8739)(frame, containerWidth));
         const items2 = [tmp.container, ];
         const obj4 = { opacity: sharedValue };
         items2[1] = obj4;
-        containerWidth(9505)(frame, containerWidth);
-        const View = containerWidth(1655).View;
+        containerWidth(8739)(frame, containerWidth);
+        const View = containerWidth(1657).View;
         return <View style={items2}>{memo.map((layer) => <ProfileFrameLayer key={arg0.id} skuId={frame.skuId} layer={arg0} overflowTop={c8} overflowBottom={c9} overflowHorizontal={c10} containerWidth={containerWidth} containerHeight={dependencyMap} />)}</View>;
       }
     }
@@ -193,8 +193,8 @@ function LiveProfileFrame(frame) {
 let closure_5 = FramePreviewOverrideStore.useFramePreviewOverrideStore;
 ({ PROFILE_FRAME_RESPONSIVE_RAIL_MIN_ASPECT_RATIO: metroRequire, PROFILE_FRAME_Z_INDEX: metroImportDefault } = ProfileFrameConstants);
 let jsx = Fragment.jsx;
-let source = { duration: 150, easing: Easing.in(_mod1655.Easing.ease) };
-Easing = _mod1655.Easing;
+let source = { duration: 150, easing: Easing.in(_mod1657.Easing.ease) };
+Easing = _mod1657.Easing;
 let createStyles = createStyles_mod;
 let obj2 = { container: obj3, layer: obj4 };
 obj3 = { pointerEvents: "none" };

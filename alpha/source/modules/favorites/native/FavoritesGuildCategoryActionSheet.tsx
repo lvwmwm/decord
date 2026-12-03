@@ -1,15 +1,15 @@
-// Module ID: 17853
-// Function ID: 17854
+// Module ID: 18075
+// Function ID: 18076
 // Name: FavoritesGuildCategoryActionSheet
-// Dependencies: [19, 4896, 21, 5660, 11529, 4869, 7547, 7508, 7549, 9632, 1112, 10456, 17854, 11083, 7539, 5725, 504, 2]
+// Dependencies: [19, 5006, 21, 5768, 13594, 4979, 7610, 7554, 7612, 9937, 1112, 10521, 18076, 11231, 7602, 5860, 504, 2]
 // Exports: default
 
-// Module 17853 (FavoritesGuildCategoryActionSheet)
-import ToastUtils from "ToastUtils" /* 5725 */;
-import ClipboardUtils from "ClipboardUtils" /* 7539 */;
-import openFavoritesGuildCategorySettingsModalDefault from "openFavoritesGuildCategorySettingsModal" /* 17854 */;
+// Module 18075 (FavoritesGuildCategoryActionSheet)
+import ToastUtils from "ToastUtils" /* 5860 */;
+import ClipboardUtils from "ClipboardUtils" /* 7602 */;
+import openFavoritesGuildCategorySettingsModalDefault from "openFavoritesGuildCategorySettingsModal" /* 18076 */;
 import react from "react" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 4896 */;
+import FavoriteStore from "FavoriteStore" /* 5006 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -36,18 +36,18 @@ function FavoritesGuildCategoryActionSheetConnected(category) {
   let obj9;
   category = category.category;
   const onClose = category.onClose;
-  const tmp2 = onClose(5660)(category, true);
-  const tmp3 = onClose(11529)(category);
+  const tmp2 = onClose(5768)(category, true);
+  const tmp3 = onClose(13594)(category);
   dependencyMap = tmp3;
-  const DeveloperMode = category(4869).DeveloperMode;
+  const DeveloperMode = category(4979).DeveloperMode;
   const setting = DeveloperMode.useSetting();
-  let obj = { header: closure_5(category(7508).BottomSheetTitleHeader, { title: tmp2 }), children: items };
-  const ActionSheet = category(7547).ActionSheet;
+  let obj = { header: closure_5(category(7554).BottomSheetTitleHeader, { title: tmp2 }), children: items };
+  const ActionSheet = category(7610).ActionSheet;
   let tmp7Result = null;
   const tmp6 = closure_6;
   if (null != tmp3) {
     let obj2 = { hasIcons: true, children: closure_5(ActionSheetRow, obj3) };
-    const Group = tmp4(7549).ActionSheetRow.Group;
+    const Group = tmp4(7612).ActionSheetRow.Group;
     obj3 = {
       label: tmp3.label,
       icon: closure_5(Icon, obj4),
@@ -56,14 +56,14 @@ function FavoritesGuildCategoryActionSheetConnected(category) {
           onClose();
         }
     };
-    ActionSheetRow = tmp4(7549).ActionSheetRow;
-    obj4 = { IconComponent: category(9632).PlusLargeIcon };
-    Icon = tmp4(7549).ActionSheetRow.Icon;
+    ActionSheetRow = tmp4(7612).ActionSheetRow;
+    obj4 = { IconComponent: category(9937).PlusLargeIcon };
+    Icon = tmp4(7612).ActionSheetRow.Icon;
     tmp7Result = tmp7(Group, obj2);
   }
   items = [tmp7Result, , ];
   const obj5 = { hasIcons: true, children: closure_5(ActionSheetRow2, obj6) };
-  const Group2 = tmp4(7549).ActionSheetRow.Group;
+  const Group2 = tmp4(7612).ActionSheetRow.Group;
   obj6 = {
     label: intl.string(category(1112).t.zdPFs9),
     icon: closure_5(Icon2, obj7),
@@ -72,15 +72,15 @@ function FavoritesGuildCategoryActionSheetConnected(category) {
       onClose();
     }
   };
-  ActionSheetRow2 = tmp4(7549).ActionSheetRow;
+  ActionSheetRow2 = tmp4(7612).ActionSheetRow;
   intl = tmp4(1112).intl;
-  obj7 = { IconComponent: category(10456).SettingsIcon };
-  Icon2 = tmp4(7549).ActionSheetRow.Icon;
+  obj7 = { IconComponent: category(10521).SettingsIcon };
+  Icon2 = tmp4(7612).ActionSheetRow.Icon;
   items[1] = closure_5(Group2, obj5);
   let tmp7Result2 = null;
   if (setting) {
     const obj8 = { hasIcons: true, children: closure_5(ActionSheetRow3, obj9) };
-    const Group3 = tmp4(7549).ActionSheetRow.Group;
+    const Group3 = tmp4(7612).ActionSheetRow.Group;
     obj9 = {
       label: intl2.string(category(1112).t["2visC6"]),
       icon: closure_5(Icon3, obj10),
@@ -92,10 +92,10 @@ function FavoritesGuildCategoryActionSheetConnected(category) {
           onClose();
         }
     };
-    ActionSheetRow3 = tmp4(7549).ActionSheetRow;
+    ActionSheetRow3 = tmp4(7612).ActionSheetRow;
     intl2 = tmp4(1112).intl;
-    obj10 = { IconComponent: category(11083).IdIcon };
-    Icon3 = tmp4(7549).ActionSheetRow.Icon;
+    obj10 = { IconComponent: category(11231).IdIcon };
+    Icon3 = tmp4(7612).ActionSheetRow.Icon;
     tmp7Result2 = tmp7(Group3, obj8);
   }
   items[2] = tmp7Result2;

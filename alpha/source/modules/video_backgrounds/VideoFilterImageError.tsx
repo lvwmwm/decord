@@ -1,9 +1,9 @@
-// Module ID: 6011
-// Function ID: 6012
+// Module ID: 5532
+// Function ID: 5533
 // Name: VideoFilterImageError
 // Dependencies: [1286, 1112, 2]
 
-// Module 6011 (VideoFilterImageError)
+// Module 5532 (VideoFilterImageError)
 import intl3 from "intl" /* 1112 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import size from "module_2" /* 2 */;

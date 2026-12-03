@@ -1,16 +1,16 @@
-// Module ID: 17974
-// Function ID: 17975
+// Module ID: 18196
+// Function ID: 18197
 // Name: ChannelItemEmbeddedActivities
-// Dependencies: [19, 17, 21, 5044, 575, 7520, 5635, 2]
+// Dependencies: [19, 17, 21, 5154, 575, 7579, 5672, 2]
 // Exports: default
 
-// Module 17974 (ChannelItemEmbeddedActivities)
+// Module 18196 (ChannelItemEmbeddedActivities)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GameIcon from "GameIcon" /* 7520 */;
+import GameIcon from "GameIcon" /* 7579 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 const GameIconDefault = GameIcon;
@@ -62,7 +62,7 @@ export default function ChannelItemEmbeddedActivities(muted) {
     const tmp17 = importDefault;
     if (2 === embeddedApps.length) {
       const obj = { game: application2, size };
-      tmp16Result = tmp16(tmp17(7520), obj);
+      tmp16Result = tmp16(tmp17(7579), obj);
     } else {
       const obj5 = { style: items1, children: React3(Text, obj7) };
       items1 = [tmp3.overflowContainer, ];
@@ -70,7 +70,7 @@ export default function ChannelItemEmbeddedActivities(muted) {
       items1[1] = obj6;
       const _HermesInternal = HermesInternal;
       obj7 = { style: tmp3.overflow, variant: "body-xs/semibold", children: "+" + diff };
-      Text = tmp11(5635).Text;
+      Text = tmp11(5672).Text;
       tmp16Result = tmp16(tmp15, obj5);
     }
     items[1] = tmp16Result;

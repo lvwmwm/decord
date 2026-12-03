@@ -1,14 +1,14 @@
-// Module ID: 14486
-// Function ID: 14487
+// Module ID: 14612
+// Function ID: 14613
 // Name: formatSharedClientThemeData
-// Dependencies: [17, 9639, 1112, 3112, 2]
+// Dependencies: [17, 8504, 1112, 3192, 2]
 // Exports: formatSharedClientThemeData
 
-// Module 14486 (formatSharedClientThemeData)
+// Module 14612 (formatSharedClientThemeData)
 import react_native from "react-native" /* 17 */;
 import intl4 from "intl" /* 1112 */;
-import _modDef3112 from "module_3112" /* 3112 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9639 */;
+import _modDef3192 from "module_3192" /* 3192 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8504 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;
@@ -21,7 +21,7 @@ export function formatSharedClientThemeData(message, ensureAvatarSourceResult, n
   let str2;
   const sharedClientTheme = message.sharedClientTheme;
   if (undefined !== sharedClientTheme) {
-    const obj = { colors: null, gradientAngle: null, createdBy: nick, createdByAvatarUrl: str2, nitroWheelIconUrl: Image.resolveAssetSource(AssetRegistryDefault).uri, previewLabel: intl.string(intl4.t.SKNnqq), previewHeading: intl2.string(_modDef3112.yl1iMm), createdByLabel: "" + intl3.format(_modDef3112.fQPSEf, { username: "__USERNAME__" }) };
+    const obj = { colors: null, gradientAngle: null, createdBy: nick, createdByAvatarUrl: str2, nitroWheelIconUrl: Image.resolveAssetSource(AssetRegistryDefault).uri, previewLabel: intl.string(intl4.t.SKNnqq), previewHeading: intl2.string(_modDef3192.yl1iMm), createdByLabel: "" + intl3.format(_modDef3192.fQPSEf, { username: "__USERNAME__" }) };
     ({ colors: obj.colors, gradient_angle: obj.gradientAngle } = sharedClientTheme);
     str2 = "";
     if (undefined !== ensureAvatarSourceResult.uri) {

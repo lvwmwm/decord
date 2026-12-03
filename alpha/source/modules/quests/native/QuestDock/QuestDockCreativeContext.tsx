@@ -1,12 +1,12 @@
-// Module ID: 16729
-// Function ID: 16730
+// Module ID: 16952
+// Function ID: 16953
 // Name: QuestDockCreativeContext
-// Dependencies: [19, 21, 6879, 2]
+// Dependencies: [19, 21, 6021, 2]
 // Exports: QuestDockBountyProvider, QuestDockPlayableProvider, QuestDockQuestProvider, useBountyCreative, usePlayableCreative, useQuestCreative, useQuestDockBounty, useQuestDockCreative, useQuestDockPlayable, useQuestDockQuest
 
-// Module 16729 (QuestDockCreativeContext)
+// Module 16952 (QuestDockCreativeContext)
 import Fragment from "Fragment" /* 21 */;
-import AdCreativeType from "AdCreativeType" /* 6879 */;
+import AdCreativeType from "AdCreativeType" /* 6021 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

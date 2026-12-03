@@ -1,15 +1,15 @@
-// Module ID: 7571
-// Function ID: 7572
+// Module ID: 7632
+// Function ID: 7633
 // Name: AgeRestrictedContentSettingsUtils
-// Dependencies: [1388, 4869, 6826, 7572, 5706, 6831, 2]
+// Dependencies: [1388, 4979, 5798, 7633, 5811, 5810, 2]
 // Exports: getViewNsfwCommandsOrDefault, getViewNsfwGuildsOrDefault, resolveNsfwTogglesWithDefaults, useViewNsfwCommandsOrDefault, useViewNsfwGuildsOrDefault
 
-// Module 7571 (AgeRestrictedContentSettingsUtils)
-import UserSettings from "UserSettings" /* 4869 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5706 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6826 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 6831 */;
-import useNSFWAllowed from "useNSFWAllowed" /* 7572 */;
+// Module 7632 (AgeRestrictedContentSettingsUtils)
+import UserSettings from "UserSettings" /* 4979 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5798 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 5810 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5811 */;
+import useNSFWAllowed from "useNSFWAllowed" /* 7633 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 

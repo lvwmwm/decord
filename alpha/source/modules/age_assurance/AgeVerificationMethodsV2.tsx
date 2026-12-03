@@ -1,10 +1,10 @@
-// Module ID: 7918
-// Function ID: 7919
+// Module ID: 7976
+// Function ID: 7977
 // Name: AgeVerificationMethodsV2
 // Dependencies: [5, 502, 1071, 1286, 2]
 // Exports: fetchAgeVerificationMethodsV2, fetchAgeVerificationMethodsV2SuspendedUser
 
-// Module 7918 (AgeVerificationMethodsV2)
+// Module 7976 (AgeVerificationMethodsV2)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

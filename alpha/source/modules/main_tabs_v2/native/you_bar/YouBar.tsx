@@ -1,34 +1,34 @@
-// Module ID: 18165
-// Function ID: 18166
+// Module ID: 18715
+// Function ID: 18716
 // Name: YouBar
-// Dependencies: [5, 19, 17, 5068, 5077, 1388, 16698, 1071, 4890, 21, 5044, 575, 16689, 12971, 11814, 11822, 11994, 16697, 16702, 1655, 5645, 8922, 8927, 14272, 18166, 16226, 504, 11385, 18175, 5221, 5260, 1256, 12, 18176, 2121, 5220, 12157, 8602, 4877, 1112, 8110, 11817, 5304, 1708, 1187, 18190, 18191, 18192, 18197, 18199, 18201, 13417, 5105, 18202, 18203, 2]
+// Dependencies: [5, 19, 17, 5178, 5187, 1388, 16921, 1071, 5000, 21, 5154, 575, 16912, 12711, 11451, 11460, 11642, 16920, 16925, 1657, 5683, 8884, 8889, 9616, 18716, 16445, 504, 10426, 18725, 5331, 5583, 1256, 12, 18726, 2123, 5330, 11965, 8899, 4987, 1112, 8168, 11454, 6926, 1710, 1187, 18740, 18741, 18742, 18747, 18749, 18751, 13165, 5215, 18752, 18753, 2]
 
-// Module 18165 (YouBar)
+// Module 18715 (YouBar)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import dismissible_content from "dismissible_content" /* 4877 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
-import native from "native" /* 5105 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
-import HapticUtils from "HapticUtils" /* 5260 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
-import openUserSettings from "openUserSettings" /* 8110 */;
-import transitionToGuild from "transitionToGuild" /* 8602 */;
-import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12157 */;
-import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18202 */;
-import ConnectionBannerDefault from "ConnectionBanner" /* 18203 */;
+import dismissible_content from "dismissible_content" /* 4987 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
+import native from "native" /* 5215 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5330 */;
+import HapticUtils from "HapticUtils" /* 5583 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6926 */;
+import openUserSettings from "openUserSettings" /* 8168 */;
+import transitionToGuild from "transitionToGuild" /* 8899 */;
+import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 11965 */;
+import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18752 */;
+import ConnectionBannerDefault from "ConnectionBanner" /* 18753 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5068 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5178 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
 import UserStore from "UserStore" /* 1388 */;
-import YouBarConstants from "YouBarConstants" /* 16698 */;
+import YouBarConstants from "YouBarConstants" /* 16921 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -50,7 +50,7 @@ let rect;
 let rect1;
 let tmp;
 let unpackModuleId;
-const _mod1708 = tmp(1708);
+const _mod1710 = tmp(1710);
 ({ View: hasOwnProperty, Pressable: metroRequire } = react_native);
 ({ YOU_BAR_HEIGHT: c10, YOU_BAR_PADDING: unpackModuleId, YOU_BAR_SPRING_CONFIG: closure_12, YOU_BAR_AVATAR_LARGE_SIZE: map1, YOU_BAR_AVATAR_SIZE: closure_14, YOU_BAR_BUTTON_HIT_SLOP: closure_15 } = YouBarConstants);
 const ME = Constants.ME;
@@ -278,7 +278,7 @@ let closure_26 = react.memo(function YouBar() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -314,7 +314,7 @@ let closure_26 = react.memo(function YouBar() {
           const result1 = tmp.showYouAccountActionSheet();
           const result2 = closure_129_2.set(false);
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp9) {
         c3 = 3;
@@ -334,7 +334,7 @@ let closure_26 = react.memo(function YouBar() {
     const coerceGuildsRouteResult = obj.coerceGuildsRoute(getNavigatorCurrentRouteDefault());
     if (null != coerceGuildsRouteResult) {
       const tmpResult = HapticUtils;
-      const result = tmpResult.triggerHapticFeedback(tmp(5260).HapticFeedbackTypes.SOFT);
+      const result = tmpResult.triggerHapticFeedback(tmp(5583).HapticFeedbackTypes.SOFT);
       const params = coerceGuildsRouteResult.params;
       let guildId;
       if (params != null) {
@@ -437,7 +437,7 @@ let closure_26 = react.memo(function YouBar() {
     const items4 = [closure_25, , ];
     const onEnd = onBeginResult.onTouchesMove(YouBarTsx3).onEnd;
     onBeginResult.onTouchesMove(YouBarTsx3);
-    items4[1] = _mod1708.scheduleOnRN;
+    items4[1] = _mod1710.scheduleOnRN;
     items4[2] = callback3;
     c0 = undefined;
     c1 = undefined;

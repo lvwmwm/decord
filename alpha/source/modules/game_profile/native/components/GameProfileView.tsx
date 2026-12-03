@@ -1,21 +1,21 @@
-// Module ID: 8791
-// Function ID: 8792
+// Module ID: 9329
+// Function ID: 9330
 // Name: GameProfileView
-// Dependencies: [19, 17, 8792, 21, 5044, 575, 6380, 6381, 8793, 8794, 8803, 14176, 14177, 14191, 14194, 14198, 14201, 14227, 14230, 14233, 14253, 14254, 2]
+// Dependencies: [19, 17, 9330, 21, 5154, 575, 7569, 7596, 9331, 9332, 9340, 9347, 9348, 9362, 9397, 9403, 9407, 9421, 9475, 9478, 9500, 9506, 2]
 // Exports: default
 
-// Module 8791 (GameProfileView)
+// Module 9329 (GameProfileView)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 6380 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
-import GameProfileConstants from "GameProfileConstants" /* 8792 */;
-import useGameProfileInvite from "useGameProfileInvite" /* 8793 */;
-import GameProfileHeaderDefault from "GameProfileHeader" /* 8794 */;
-import GameProfileMediaDefault from "GameProfileMedia" /* 8803 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7569 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
+import GameProfileConstants from "GameProfileConstants" /* 9330 */;
+import useGameProfileInvite from "useGameProfileInvite" /* 9331 */;
+import GameProfileHeaderDefault from "GameProfileHeader" /* 9332 */;
+import GameProfileMediaDefault from "GameProfileMedia" /* 9340 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
@@ -26,17 +26,17 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const GameProfileStoreLinksDefault = tmp2(14176);
-const GameProfileReviewsDefault = tmp2(14177);
-const GameProfileSummaryDefault = tmp2(14191);
-const GameProfileLinkAccountDefault = tmp2(14194);
-const GameProfileCommunityDefault = tmp2(14198);
-const GameProfileAnnouncementsDefault = tmp2(14201);
-const GameProfileShopCarouselDefault = tmp2(14227);
-const GameProfileSimilarGamesDefault = tmp2(14230);
-const GameProfileDetailsDefault = tmp2(14233);
-const GameProfileGameClaimCtaDefault = tmp2(14253);
-const GameProfileReportButtonDefault = tmp2(14254);
+const GameProfileStoreLinksDefault = tmp2(9347);
+const GameProfileReviewsDefault = tmp2(9348);
+const GameProfileSummaryDefault = tmp2(9362);
+const GameProfileLinkAccountDefault = tmp2(9397);
+const GameProfileCommunityDefault = tmp2(9403);
+const GameProfileAnnouncementsDefault = tmp2(9407);
+const GameProfileShopCarouselDefault = tmp2(9421);
+const GameProfileSimilarGamesDefault = tmp2(9475);
+const GameProfileDetailsDefault = tmp2(9478);
+const GameProfileGameClaimCtaDefault = tmp2(9500);
+const GameProfileReportButtonDefault = tmp2(9506);
 const View = react_native.View;
 const MOBILE_GAME_PROFILE_MAX_WIDTH = GameProfileConstants.MOBILE_GAME_PROFILE_MAX_WIDTH;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
@@ -52,6 +52,8 @@ let result = size.fileFinishedImporting("modules/game_profile/native/components/
 export default function GameProfileView(arg0) {
   let closeModal;
   let game;
+  let hideClaim;
+  let hideLinks;
   let invite;
   let items1;
   let items2;
@@ -67,7 +69,7 @@ export default function GameProfileView(arg0) {
   let viewId;
   let websiteButtons;
   ({ game, viewId, source, trackAction, closeModal, scrollY, websiteButtons, onStoreLinksMeasured } = arg0);
-  ({ invite, onGuildInviteResolved, onHeaderHeightMeasured } = arg0);
+  ({ hideClaim, hideLinks, invite, onGuildInviteResolved, onHeaderHeightMeasured } = arg0);
   let tmp = closure_7();
   let closure_1 = react.useRef(null);
   let closure_2 = react.useRef(null);
@@ -123,9 +125,9 @@ export default function GameProfileView(arg0) {
   items2[7] = hasOwnProperty(GameProfileShopCarouselDefault, { game, closeModal, trackAction });
   const obj8 = { gameId: game.id, trackAction };
   items2[8] = hasOwnProperty(GameProfileSimilarGamesDefault, obj8);
-  items2[9] = hasOwnProperty(GameProfileDetailsDefault, { game, viewId, source, trackAction });
+  items2[9] = hasOwnProperty(GameProfileDetailsDefault, { game, viewId, source, trackAction, hideLinks });
   const obj9 = { style: tmp.buttonsContainer, children: items3 };
-  items3 = [hasOwnProperty(GameProfileGameClaimCtaDefault, { game, trackAction }), ];
+  items3 = [hasOwnProperty(GameProfileGameClaimCtaDefault, { game, trackAction, hideClaim }), ];
   const obj10 = { applicationId: game.id, trackAction };
   items3[1] = hasOwnProperty(GameProfileReportButtonDefault, obj10);
   items2[10] = metroRequire(View, obj9);

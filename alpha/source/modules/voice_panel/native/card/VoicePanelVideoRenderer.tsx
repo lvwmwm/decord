@@ -1,22 +1,22 @@
-// Module ID: 19516
-// Function ID: 19517
+// Module ID: 20060
+// Function ID: 20061
 // Name: VoicePanelVideoRenderer
-// Dependencies: [32, 19, 17, 11792, 11790, 19410, 11793, 21, 1655, 10153, 5044, 11791, 5645, 9797, 1708, 5260, 5304, 5969, 11801, 10148, 10146, 19474, 11796, 19407, 5953, 5608, 575, 5254, 10150, 2]
+// Dependencies: [32, 19, 17, 11428, 11426, 19959, 11429, 21, 1657, 14011, 5154, 11427, 5683, 9843, 1710, 5583, 6926, 5488, 11438, 14006, 14004, 20018, 11432, 19956, 5472, 5663, 575, 5698, 14008, 2]
 
-// Module 19516 (VoicePanelVideoRenderer)
+// Module 20060 (VoicePanelVideoRenderer)
 import react_native from "react-native" /* 17 */;
-import DCDVideoRendererDefault from "DCDVideoRenderer" /* 10153 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11790 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11793 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11796 */;
-import VideoActionCreators from "VideoActionCreators" /* 19407 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 19410 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11426 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11429 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11432 */;
+import DCDVideoRendererDefault from "DCDVideoRenderer" /* 14011 */;
+import VideoActionCreators from "VideoActionCreators" /* 19956 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 19959 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11792 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11428 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1655 from "module_1655" /* 1655 */;
-import createStyles from "createStyles" /* 5044 */;
+import module_1657 from "module_1657" /* 1657 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, diff2, diff3, failResult, set, set2, set2Result, set3, set3Result, timestamp, value1;
@@ -35,7 +35,7 @@ const VoicePanelControlsModes = VoicePanelControlsConstants.VoicePanelControlsMo
 const VoicePanelPIPModes = VoicePanelPIPConstants.VoicePanelPIPModes;
 let SCALE_PHYSICS = MorphablePanelConstants.SCALE_PHYSICS;
 ({ jsx: unpackModuleId, jsxs: closure_12 } = Fragment);
-const DCDVideoRenderer = module_1655.createAnimatedComponent(DCDVideoRendererDefault);
+const DCDVideoRenderer = module_1657.createAnimatedComponent(DCDVideoRendererDefault);
 let items = [{ code: "(function getScaleChangeWithOverscroll_VoicePanelVideoRendererTsx1(currentScale,scaleChange,fitScale){let[MIN_OVERSCROLL,OVERSCOLL_INTENSITY_FACTOR]=this.__closure;if(currentScale>=fitScale){return scaleChange;}const underScale=1-currentScale;const factor=Math.max(MIN_OVERSCROLL,1-underScale*underScale*OVERSCOLL_INTENSITY_FACTOR);return 1+(scaleChange-1)*factor;})" }, 0.1, 5];
 let c1;
 [tmp4, tmp5, tmp6] = items;

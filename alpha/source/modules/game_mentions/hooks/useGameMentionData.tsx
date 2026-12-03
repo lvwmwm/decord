@@ -1,14 +1,14 @@
-// Module ID: 7174
-// Function ID: 7175
+// Module ID: 6735
+// Function ID: 6736
 // Name: useGameMentionData
-// Dependencies: [2142, 7175, 1388, 7177, 504, 558, 2]
+// Dependencies: [2144, 6736, 1388, 6739, 504, 558, 2]
 // Exports: getGameMentionData, useGameMentionData
 
-// Module 7174 (useGameMentionData)
+// Module 6735 (useGameMentionData)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
-import useGameProfileObscured from "useGameProfileObscured" /* 7177 */;
-import GameStore from "GameStore" /* 2142 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 7175 */;
+import useGameProfileObscured from "useGameProfileObscured" /* 6739 */;
+import GameStore from "GameStore" /* 2144 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6736 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 

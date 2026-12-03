@@ -1,12 +1,12 @@
-// Module ID: 17314
-// Function ID: 17315
+// Module ID: 17539
+// Function ID: 17540
 // Name: MfaScreenUtils
-// Dependencies: [5044, 5598, 575, 2]
+// Dependencies: [5154, 6845, 575, 2]
 
-// Module 17314 (MfaScreenUtils)
+// Module 17539 (MfaScreenUtils)
 import nativeDefault from "native" /* 575 */;
-import NavigatorConstants from "NavigatorConstants" /* 5598 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import NavigatorConstants from "NavigatorConstants" /* 6845 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let createStyles;

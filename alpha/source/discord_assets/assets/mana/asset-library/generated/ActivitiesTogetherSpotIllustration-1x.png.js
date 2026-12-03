@@ -1,8 +1,8 @@
-// Module ID: 17797
-// Function ID: 17798
+// Module ID: 18019
+// Function ID: 18020
 // Dependencies: [2]
 
-// Module 17797
+// Module 18019
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ActivitiesTogetherSpotIllustration-1x.png.js");

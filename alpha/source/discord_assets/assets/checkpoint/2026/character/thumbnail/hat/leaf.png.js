@@ -1,8 +1,8 @@
-// Module ID: 6696
-// Function ID: 6697
+// Module ID: 6378
+// Function ID: 6379
 // Dependencies: [2]
 
-// Module 6696
+// Module 6378
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/hat/leaf.png.js");

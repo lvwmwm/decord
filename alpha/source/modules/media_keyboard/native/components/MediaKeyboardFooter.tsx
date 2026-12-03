@@ -1,20 +1,20 @@
-// Module ID: 11109
-// Function ID: 11110
+// Module ID: 11257
+// Function ID: 11258
 // Name: MediaKeyboardFooter
-// Dependencies: [19, 17, 21, 5044, 575, 11098, 5635, 1112, 5642, 5731, 11110, 2]
+// Dependencies: [19, 17, 21, 5154, 575, 11246, 5672, 1112, 5686, 5866, 11258, 2]
 
-// Module 11109 (MediaKeyboardFooter)
+// Module 11257 (MediaKeyboardFooter)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import DeviceMediaDefault from "DeviceMedia" /* 11098 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11110 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import components_Button_Button from "components/Button/Button" /* 5686 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import DeviceMediaDefault from "DeviceMedia" /* 11246 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11258 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let c3;

@@ -1,12 +1,12 @@
-// Module ID: 17359
-// Function ID: 17360
+// Module ID: 17584
+// Function ID: 17585
 // Name: useCampaignDismissibleContent
-// Dependencies: [32, 5, 19, 1232, 1388, 4884, 4874, 5703, 504, 9213, 2]
+// Dependencies: [32, 5, 19, 1232, 1388, 4994, 4984, 10589, 504, 9573, 2]
 // Exports: default
 
-// Module 17359 (useCampaignDismissibleContent)
-import DismissibleContentTypes from "DismissibleContentTypes" /* 4884 */;
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9213 */;
+// Module 17584 (useCampaignDismissibleContent)
+import DismissibleContentTypes from "DismissibleContentTypes" /* 4994 */;
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9573 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -31,7 +31,7 @@ let obj = function _resetCampaignDismissibleContent() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -78,7 +78,7 @@ let obj = function _resetCampaignDismissibleContent() {
           obj = closure_129_0(closure_129_1[7]);
           const result = obj.overrideDCFLastDCDismissed(null);
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp17) {
         c3 = 3;
@@ -115,7 +115,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c9;
@@ -159,7 +159,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -174,7 +174,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
                         return obj3;
                       } else if (c0 !== ref.current) {
                         c1 = 3;
-                        const obj4 = { value: { v: "isArray" }, done: true };
+                        const obj4 = { value: { v: "raw" }, done: true };
                         return obj4;
                       } else if (closure_1_5.some((content) => content.content === closure_0)) {
                         c2 = 1;
@@ -191,7 +191,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
                       return obj;
                     }
                     c1 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   } catch (tmp5) {
                     c1 = 3;
                     throw tmp5;
@@ -329,7 +329,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
             closure_136_2(false);
           }
           c12 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp75) {
           closure_10 = tmp75;
           if (0 === c9) {
@@ -375,7 +375,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
       if (obj.isSnowflakeBoundDismissibleContent(content)) {
         const obj2 = { content, label: tmp, status: campaignPromotionDismissalStatus(tmp2, tmp7) };
         tmp7 = undefined;
-        campaignPromotionDismissalStatus = tmp3(9213).campaignPromotionDismissalStatus;
+        campaignPromotionDismissalStatus = tmp3(9573).campaignPromotionDismissalStatus;
         CampaignDevToolsUtils;
         if (closure_1 != null) {
           tmp7 = closure_1.recurringDismissibleContentStates[content];

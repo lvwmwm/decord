@@ -1,18 +1,18 @@
-// Module ID: 8722
-// Function ID: 8723
+// Module ID: 9268
+// Function ID: 9269
 // Name: GameActivityIcon
-// Dependencies: [19, 17, 21, 5044, 575, 5105, 8059, 5051, 5731, 1414, 2]
+// Dependencies: [19, 17, 21, 5154, 575, 5215, 8117, 5161, 5866, 1415, 2]
 
-// Module 8722 (GameActivityIcon)
+// Module 9268 (GameActivityIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AvatarUtils from "AvatarUtils" /* 1414 */;
-import shared from "shared" /* 5051 */;
-import native from "native" /* 5105 */;
-import FastImageDefault from "FastImage" /* 5731 */;
+import AvatarUtils from "AvatarUtils" /* 1415 */;
+import shared from "shared" /* 5161 */;
+import native from "native" /* 5215 */;
+import FastImageDefault from "FastImage" /* 5866 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -51,7 +51,7 @@ const memoResult = react.memo(function GameActivityIcon(style) {
     } else {
       const obj2 = { size: "custom", style: items1, color: isThemeDarkResult ? colors.WHITE : colors.BLACK };
       items1 = [tmp.icon, size1];
-      const UnknownGameIcon = tmp2(8059).UnknownGameIcon;
+      const UnknownGameIcon = tmp2(8117).UnknownGameIcon;
       const tmp2Result = shared;
       isThemeDarkResult = tmp2Result.isThemeDark(theme);
       colors = nativeDefault.colors;

@@ -1,13 +1,13 @@
-// Module ID: 13876
-// Function ID: 13877
+// Module ID: 14554
+// Function ID: 14555
 // Name: useFriendsSinceDate
-// Dependencies: [2190, 4986, 1071, 563, 6371, 2]
+// Dependencies: [2192, 5096, 1071, 563, 7593, 2]
 // Exports: useFriendsSinceDate
 
-// Module 13876 (useFriendsSinceDate)
+// Module 14554 (useFriendsSinceDate)
 import Constants from "Constants" /* 1071 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import LocaleStore from "LocaleStore" /* 2192 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

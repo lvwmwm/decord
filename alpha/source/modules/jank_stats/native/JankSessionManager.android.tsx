@@ -1,18 +1,18 @@
-// Module ID: 19786
-// Function ID: 19787
+// Module ID: 20333
+// Function ID: 20334
 // Name: JankSessionManager
-// Dependencies: [6795, 1071, 3, 7476, 17751, 1355, 17745, 19787, 17752, 19788, 8251, 2]
+// Dependencies: [5979, 1071, 3, 7522, 17973, 1355, 17967, 20334, 17974, 20335, 9648, 2]
 
-// Module 19786 (JankSessionManager)
+// Module 20333 (JankSessionManager)
 import LoggerDefault from "Logger" /* 3 */;
 import clientLaunchId from "clientLaunchId" /* 1355 */;
-import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 17745 */;
-import react_nativeDefault from "react-native" /* 17751 */;
-import JankNavigationReporterDefault from "JankNavigationReporter" /* 19787 */;
-import attachJankPanelReportersDefault from "attachJankPanelReporters" /* 19788 */;
-import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6795 */;
+import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 17967 */;
+import react_nativeDefault from "react-native" /* 17973 */;
+import JankNavigationReporterDefault from "JankNavigationReporter" /* 20334 */;
+import attachJankPanelReportersDefault from "attachJankPanelReporters" /* 20335 */;
+import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 5979 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 import size from "module_2" /* 2 */;
 
 let screens;
@@ -20,7 +20,7 @@ let screens;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const getJankSurfaceName = tmp(17752);
+const getJankSurfaceName = tmp(17974);
 ({ AnalyticEvents: closure_4, AppStates: hasOwnProperty } = Constants);
 let closure_6 = new LoggerDefault("JankSessionManager");
 const tmp3 = new LoggerDefault("JankSessionManager");
@@ -66,7 +66,7 @@ class JankSessionManager extends AutomaticLifecycleManager {
     let logger;
     const self = this;
     if (!this._isDelivering) {
-      let obj = self(17751);
+      let obj = self(17973);
       tmp._isDelivering = true;
       const pendingReports = obj.getPendingReports();
       const nextPromise = pendingReports.then((arr) => {

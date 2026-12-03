@@ -1,14 +1,14 @@
-// Module ID: 14542
-// Function ID: 14543
+// Module ID: 14668
+// Function ID: 14669
 // Name: InviteEmbedTextUtils
-// Dependencies: [1388, 1071, 1112, 3400, 6808, 2]
+// Dependencies: [1388, 1071, 1112, 3480, 5767, 2]
 // Exports: getDeadGameInviteText, getHeaderText, getPartyText, getRequestToStreamFormattedText, getRequestToStreamText, getRequestToStreamTextParts
 
-// Module 14542 (InviteEmbedTextUtils)
+// Module 14668 (InviteEmbedTextUtils)
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1112 */;
-import _modDef3400 from "module_3400" /* 3400 */;
-import NicknameUtils from "NicknameUtils" /* 6808 */;
+import _modDef3480 from "module_3480" /* 3480 */;
+import NicknameUtils from "NicknameUtils" /* 5767 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
@@ -79,7 +79,7 @@ export function getHeaderText(name, arg1, arg2) {
     return stringResult;
   } else if (ActivityActionTypes.STREAM_REQUEST === arg1) {
     const intl2 = intl6.intl;
-    return intl2.string(_modDef3400.DKHhec);
+    return intl2.string(_modDef3480.DKHhec);
   } else {
     const JOIN_REQUEST = tmp.JOIN_REQUEST;
     const intl = intl6.intl;
@@ -91,12 +91,12 @@ export function getRequestToStreamText(author, guild_id, id) {
   let stringResult;
   if (author.author.id === id) {
     const intl2 = intl6.intl;
-    stringResult = intl2.string(_modDef3400["8B3U5O"]);
+    stringResult = intl2.string(_modDef3480["8B3U5O"]);
   } else {
     const intl = intl6.intl;
     const formatToPlainString = intl.formatToPlainString;
     const obj = { username: obj2.getName(guild_id.guild_id, guild_id.id, author.author) };
-    const prop = _modDef3400["d/qbC0"];
+    const prop = _modDef3480["d/qbC0"];
     obj2 = NicknameUtils;
     stringResult = formatToPlainString(prop, obj);
   }
@@ -107,12 +107,12 @@ export function getRequestToStreamFormattedText(author, guild_id, arg2) {
   let stringResult;
   if (author.author.id === arg2) {
     const intl2 = intl6.intl;
-    stringResult = intl2.string(_modDef3400["8B3U5O"]);
+    stringResult = intl2.string(_modDef3480["8B3U5O"]);
   } else {
     const intl = intl6.intl;
     const format = intl.format;
     const obj = { username: obj2.getName(guild_id.guild_id, guild_id.id, author.author) };
-    const prop = _modDef3400["d/qbC0"];
+    const prop = _modDef3480["d/qbC0"];
     obj2 = NicknameUtils;
     stringResult = format(prop, obj);
   }
@@ -123,12 +123,12 @@ export function getRequestToStreamTextParts(author, guild_id, id) {
   let stringResult;
   if (author.author.id === id) {
     const intl2 = intl6.intl;
-    stringResult = intl2.string(_modDef3400["8B3U5O"]);
+    stringResult = intl2.string(_modDef3480["8B3U5O"]);
   } else {
     const intl = intl6.intl;
     const formatToParts = intl.formatToParts;
     const obj = { username: obj2.getName(guild_id.guild_id, guild_id.id, author.author) };
-    const prop = _modDef3400["d/qbC0"];
+    const prop = _modDef3480["d/qbC0"];
     obj2 = NicknameUtils;
     stringResult = formatToParts(prop, obj);
   }
@@ -149,12 +149,12 @@ export function getDeadGameInviteText(activity, name_override, guild_id, id3, ar
           let stringResult;
           if (activity.author.id === id3) {
             const intl2 = intl6.intl;
-            stringResult = intl2.string(_modDef3400["8B3U5O"]);
+            stringResult = intl2.string(_modDef3480["8B3U5O"]);
           } else {
             const intl = intl6.intl;
             const formatToPlainString = intl.formatToPlainString;
             const obj = { username: obj2.getName(guild_id.guild_id, guild_id.id, activity.author) };
-            const prop = _modDef3400["d/qbC0"];
+            const prop = _modDef3480["d/qbC0"];
             obj2 = NicknameUtils;
             stringResult = formatToPlainString(prop, obj);
           }

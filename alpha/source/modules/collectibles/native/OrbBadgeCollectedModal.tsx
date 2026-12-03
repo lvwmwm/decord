@@ -1,20 +1,20 @@
-// Module ID: 11629
-// Function ID: 11630
+// Module ID: 14582
+// Function ID: 14583
 // Name: OrbBadgeCollectedModal
-// Dependencies: [19, 17, 5045, 21, 5044, 575, 7192, 6131, 11258, 9444, 504, 5731, 9276, 8881, 9277, 7481, 11236, 5635, 1112, 5642, 9435, 11247, 7356, 2]
+// Dependencies: [19, 17, 5155, 21, 5154, 575, 6787, 5719, 9443, 10219, 504, 5866, 14329, 8841, 14330, 7527, 9428, 5672, 1112, 5686, 8609, 9439, 7271, 2]
 // Exports: default
 
-// Module 11629 (OrbBadgeCollectedModal)
+// Module 14582 (OrbBadgeCollectedModal)
 import nativeDefault from "native" /* 575 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
-import NavigatorHeader from "NavigatorHeader" /* 7192 */;
-import BalanceWidgetPill from "BalanceWidgetPill" /* 9444 */;
-import _mod11258 from "module_11258" /* 11258 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
+import NavigatorHeader from "NavigatorHeader" /* 6787 */;
+import _mod9443 from "module_9443" /* 9443 */;
+import BalanceWidgetPill from "BalanceWidgetPill" /* 10219 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -62,15 +62,15 @@ function OrbBadgeCollectedRootScreen(modalKey) {
   }, items2);
   if (stateFromStores) {
     const obj3 = { source: obj4, style: tmp.background };
-    obj4 = { uri: onPressViewBadge(9276) };
-    const tmp15 = onPressViewBadge(5731);
+    obj4 = { uri: onPressViewBadge(14329) };
+    const tmp15 = onPressViewBadge(5866);
     tmp9Result = tmp9(tmp15, obj3);
     tmp12 = onPressViewBadge;
     tmp13 = tmp9;
   } else {
-    const obj5 = { source: obj6, poster: onPressViewBadge(9276), style: tmp.background, resizeMode: "contain", muted: true, pauseWhileAppInactive: true, paused: false };
-    obj6 = { uri: onPressViewBadge(9277) };
-    const VideoComponent = tmp2(8881).VideoComponent;
+    const obj5 = { source: obj6, poster: onPressViewBadge(14329), style: tmp.background, resizeMode: "contain", muted: true, pauseWhileAppInactive: true, paused: false };
+    obj6 = { uri: onPressViewBadge(14330) };
+    const VideoComponent = tmp2(8841).VideoComponent;
     tmp9Result = tmp9(VideoComponent, obj5);
     tmp12 = onPressViewBadge;
     tmp13 = tmp9;
@@ -78,29 +78,29 @@ function OrbBadgeCollectedRootScreen(modalKey) {
   items3 = [tmp9Result, ];
   const rect = { style: tmp.main, top: true, bottom: true, left: true, right: true, children: closure_7(closure_4, obj7) };
   obj7 = { style: tmp.body, children: items4 };
-  const SafeAreaPaddingView = tmp2(7481).SafeAreaPaddingView;
+  const SafeAreaPaddingView = tmp2(7527).SafeAreaPaddingView;
   const obj8 = { source: obj9, style: tmp.orbBadge };
-  obj9 = { uri: tmp12(11236) };
-  const tmp12Result = tmp12(5731);
+  obj9 = { uri: tmp12(9428) };
+  const tmp12Result = tmp12(5866);
   items4 = [tmp13(tmp12Result, obj8), ];
   const obj10 = { style: tmp.bottomContainer, children: items6 };
   const obj11 = { style: tmp.textContainer, children: items5 };
   const obj12 = { variant: "heading-xl/semibold", color: "text-overlay-light", style: tmp.text, children: intl.string(modalKey(1112).t.Bal8Cv) };
-  const Text = tmp2(5635).Text;
+  const Text = tmp2(5672).Text;
   intl = tmp2(1112).intl;
   items5 = [tmp13(Text, obj12), ];
   const obj13 = { variant: "body-sm/medium", color: "text-overlay-light", style: tmp.text, children: intl2.string(modalKey(1112).t.B25MUf) };
-  const Text2 = tmp2(5635).Text;
+  const Text2 = tmp2(5672).Text;
   intl2 = tmp2(1112).intl;
   items5[1] = tmp13(Text2, obj13);
   items6 = [closure_7(closure_4, obj11), ];
   const obj14 = { style: tmp.buttonsContainer, children: items7 };
   const obj15 = { onPress: callback, variant: "primary", size: "lg", text: intl3.string(modalKey(1112).t.uYLGci) };
-  const Button = tmp2(5642).Button;
+  const Button = tmp2(5686).Button;
   intl3 = tmp2(1112).intl;
   items7 = [tmp13(Button, obj15), ];
   const obj16 = { onPress: callback1, variant: "secondary", size: "lg", text: intl4.string(modalKey(1112).t["6gF4aS"]) };
-  const Button2 = tmp2(5642).Button;
+  const Button2 = tmp2(5686).Button;
   intl4 = tmp2(1112).intl;
   items7[1] = tmp13(Button2, obj16);
   items6[1] = closure_7(closure_4, obj14);
@@ -154,7 +154,7 @@ export default function OrbBadgeCollectedModal(arg0) {
       }), { tintColor: "white" });
     },
     headerRight() {
-      const obj = _mod11258;
+      const obj = _mod9443;
       const obj2 = { initialRenderedBalance: orbBalancePriorToPurchase, balance: obj.useFetchVirtualCurrencyBalance().balance };
       return metroRequire(BalanceWidgetPill.BalanceWidgetPill, obj2);
     },

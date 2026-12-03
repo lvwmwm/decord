@@ -1,22 +1,22 @@
-// Module ID: 10201
-// Function ID: 10202
+// Module ID: 14052
+// Function ID: 14053
 // Name: handlePressJoinActivity
-// Dependencies: [5, 2144, 4893, 4915, 4976, 1388, 5692, 4892, 10196, 10128, 6047, 1112, 6972, 6834, 10039, 10198, 2]
+// Dependencies: [5, 2146, 5003, 5025, 5086, 1388, 5360, 5002, 14049, 13988, 5579, 1112, 7570, 5814, 9850, 12006, 2]
 // Exports: maybeJoinEmbeddedActivity
 
-// Module 10201 (handlePressJoinActivity)
+// Module 14052 (handlePressJoinActivity)
 import intl11 from "intl" /* 1112 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
-import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 10128 */;
-import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 10196 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
+import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 13988 */;
+import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14049 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationRecord from "ApplicationRecord" /* 2144 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import ApplicationRecord from "ApplicationRecord" /* 2146 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
 import UserStore from "UserStore" /* 1388 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
+import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
 import size from "module_2" /* 2 */;
 
 let application, currentUser;
@@ -182,7 +182,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -211,7 +211,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
                 return obj;
               }
               c0 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } catch (tmp12) {
               c0 = 3;
               throw tmp12;

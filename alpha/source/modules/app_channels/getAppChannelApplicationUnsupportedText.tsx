@@ -1,12 +1,12 @@
-// Module ID: 8541
-// Function ID: 8542
+// Module ID: 9105
+// Function ID: 9106
 // Name: getAppChannelApplicationUnsupportedText
-// Dependencies: [8542, 1112, 2]
+// Dependencies: [9106, 1112, 2]
 // Exports: default
 
-// Module 8541 (getAppChannelApplicationUnsupportedText)
+// Module 9105 (getAppChannelApplicationUnsupportedText)
 import intl4 from "intl" /* 1112 */;
-import GuildEmbeddedApplicationUnsupportedReason from "GuildEmbeddedApplicationUnsupportedReason" /* 8542 */;
+import GuildEmbeddedApplicationUnsupportedReason from "GuildEmbeddedApplicationUnsupportedReason" /* 9106 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_channels/getAppChannelApplicationUnsupportedText.tsx");

@@ -1,16 +1,16 @@
-// Module ID: 19780
-// Function ID: 19781
+// Module ID: 20327
+// Function ID: 20328
 // Name: IOSUserIdentifiersManager
-// Dependencies: [5, 17, 1388, 1071, 7476, 1380, 19781, 1286, 1243, 1257, 2]
+// Dependencies: [5, 17, 1388, 1071, 7522, 1380, 20328, 1286, 1243, 1257, 2]
 
-// Module 19780 (IOSUserIdentifiersManager)
+// Module 20327 (IOSUserIdentifiersManager)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1388 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 import size from "module_2" /* 2 */;
 
 let _self, c1, c4;
@@ -45,7 +45,7 @@ class IOSUserIdentifiersManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -89,7 +89,7 @@ class IOSUserIdentifiersManager extends AutomaticLifecycleManager {
             return obj;
           }
           _self = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp8) {
           _self = 3;
           throw tmp8;

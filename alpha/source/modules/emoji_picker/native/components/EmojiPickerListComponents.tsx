@@ -1,20 +1,20 @@
-// Module ID: 9731
-// Function ID: 9732
+// Module ID: 10885
+// Function ID: 10886
 // Name: EmojiPickerListComponents
-// Dependencies: [19, 17, 9541, 21, 5044, 575, 1187, 9732, 5635, 1112, 9729, 2]
+// Dependencies: [19, 17, 10868, 21, 5154, 575, 1187, 8598, 5672, 1112, 10883, 2]
 
-// Module 9731 (EmojiPickerListComponents)
+// Module 10885 (EmojiPickerListComponents)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 9729 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9732 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8598 */;
+import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 10883 */;
 import react from "react" /* 19 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 9541 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 10868 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let LABEL_BOTTOM_PADDING;

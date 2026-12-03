@@ -1,19 +1,20 @@
-// Module ID: 19915
-// Function ID: 19916
+// Module ID: 20463
+// Function ID: 20464
 // Name: DeprecatedModalManager
-// Dependencies: [8576, 10431, 19916, 4887, 1071, 5221, 5220, 6132, 19831, 19917, 19925, 7476, 19926, 20345, 20347, 2]
+// Dependencies: [9139, 10500, 20464, 4997, 1071, 5331, 5330, 5720, 20378, 20465, 20466, 20474, 7522, 20475, 20896, 20898, 2]
 
-// Module 19915 (DeprecatedModalManager)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5220 */;
-import RootNavigationRef from "RootNavigationRef" /* 5221 */;
-import getDeprecatedModalDataDefault from "getDeprecatedModalData" /* 6132 */;
-import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 19831 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 8576 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10431 */;
-import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 19916 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 4887 */;
+// Module 20463 (DeprecatedModalManager)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5330 */;
+import RootNavigationRef from "RootNavigationRef" /* 5331 */;
+import getDeprecatedModalDataDefault from "getDeprecatedModalData" /* 5720 */;
+import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 20378 */;
+import constants from "constants" /* 20465 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9139 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10500 */;
+import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20464 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 4997 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -76,11 +77,11 @@ let closure_14 = {
   center: true,
   isOpen(arg0, arg1) {
     let action = arg1;
-    const tmp2 = isFullScreenVerificationModalRequiredDefault;
+    const tmp3 = isFullScreenVerificationModalRequiredDefault;
     if (arg1 == null) {
       action = UserRequiredActionStore.getAction();
     }
-    return tmp2(action, "modal-manager-verification");
+    return tmp3(action, constants.LEGACY_REQUIRED_ACTIONS_LOCATION_NATIVE);
   },
   getComponent() {
     return require("VerificationModal").default;

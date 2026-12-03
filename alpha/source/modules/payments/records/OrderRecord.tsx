@@ -1,20 +1,26 @@
-// Module ID: 9120
-// Function ID: 9121
+// Module ID: 5935
+// Function ID: 5936
 // Name: OrderRecord
-// Dependencies: [1408, 2183, 9121, 9122, 1082, 2]
+// Dependencies: [1408, 2185, 5936, 5940, 5941, 1082, 5942, 2]
 
-// Module 9120 (OrderRecord)
+// Module 5935 (OrderRecord)
 import Constants from "Constants" /* 1082 */;
-import InvoiceRecord from "InvoiceRecord" /* 2183 */;
+import InvoiceRecord from "InvoiceRecord" /* 2185 */;
+import OrderConstants from "OrderConstants" /* 5941 */;
+import OrderConstraintUtils from "OrderConstraintUtils" /* 5942 */;
 import Record from "Record" /* 1408 */;
-import CheckoutContextRecord from "CheckoutContextRecord" /* 9121 */;
-import SubscriptionFacetRecord from "SubscriptionFacetRecord" /* 9122 */;
+import CheckoutContextRecord from "CheckoutContextRecord" /* 5936 */;
+import SubscriptionFacetRecord from "SubscriptionFacetRecord" /* 5940 */;
 import size from "module_2" /* 2 */;
 
 let billing_facet;
 
 const BaseInvoiceRecord = InvoiceRecord.BaseInvoiceRecord;
+const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;
 const PaymentGateways = Constants.PaymentGateways;
+const items = [, ];
+({ PAYMENT_SOURCE_INVALID_BILLING_ADDRESS: arr[0], PAYMENT_SOURCE_REQUIRED: arr[1] } = ConstraintReasonCode);
+const set = new Set(items);
 class BillingFacetRecord extends Record {
   constructor(currency) {
     let paymentSourceId;
@@ -29,6 +35,11 @@ class BillingFacetRecord extends Record {
       currency = null;
     }
     tmp.currency = currency;
+    let pricingOption = currency.pricingOption;
+    if (pricingOption == null) {
+      pricingOption = null;
+    }
+    tmp.pricingOption = pricingOption;
     let invoicePreview = currency.invoicePreview;
     if (invoicePreview == null) {
       invoicePreview = null;
@@ -50,26 +61,34 @@ class BillingFacetRecord extends Record {
       if (currency == null) {
         currency = null;
       }
+      let pricing_option = billing_facet.pricing_option;
+      if (pricing_option == null) {
+        pricing_option = null;
+      }
       let invoiceFromOrder = BaseInvoiceRecord.createInvoiceFromOrder(billing_facet);
       const self = this;
       if (typeof BillingFacetRecord === "function") {
         const self2 = this;
         const self3 = this;
-        const tmp8 = new BillingFacetRecord(tmp, billing_facet, BillingFacetRecord, this, payment_gateway, payment_source_id, currency, invoiceFromOrder);
-        tmp8.paymentGateway = payment_gateway;
+        const tmp9 = new BillingFacetRecord(tmp, billing_facet, BillingFacetRecord, this, payment_gateway, payment_source_id, currency, pricing_option, invoiceFromOrder);
+        tmp9.paymentGateway = payment_gateway;
         if (payment_source_id == null) {
           payment_source_id = null;
         }
-        tmp8.paymentSourceId = payment_source_id;
+        tmp9.paymentSourceId = payment_source_id;
         if (currency == null) {
           currency = null;
         }
-        tmp8.currency = currency;
+        tmp9.currency = currency;
+        if (pricing_option == null) {
+          pricing_option = null;
+        }
+        tmp9.pricingOption = pricing_option;
         if (invoiceFromOrder == null) {
           invoiceFromOrder = null;
         }
-        tmp8.invoicePreview = invoiceFromOrder;
-        tmp2 = tmp8;
+        tmp9.invoicePreview = invoiceFromOrder;
+        tmp2 = tmp9;
       } else {
         throw new TypeError("Trying to call a non-function");
       }
@@ -185,12 +204,20 @@ class OrderRecord extends Record {
     }
     return google_offer_id;
   }
-  firstUnsatisfiedConstraintReasonCode() {
-    let reason_code = null;
-    if (this.unsatisfiedConstraints.length > 0) {
-      reason_code = this.unsatisfiedConstraints[0].reason_code;
+  getBlockingConstraintReasonCode() {
+    const obj = OrderConstraintUtils;
+    return obj.getBlockingConstraintReasonCode(this.status, this.unsatisfiedConstraints);
+  }
+  getMissingPreviewReasonCode() {
+    const unsatisfiedConstraints = this.unsatisfiedConstraints;
+    for (const item10007 of unsatisfiedConstraints) {
+      let reason_code = item10007.reason_code;
+      if (set.has(reason_code)) {
+        obj.return();
+        return reason_code;
+      }
     }
-    return reason_code;
+    return null;
   }
 }
 const prototype = OrderRecord.prototype;

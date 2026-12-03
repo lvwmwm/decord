@@ -1,10 +1,12 @@
-// Module ID: 13324
-// Function ID: 13325
+// Module ID: 13066
+// Function ID: 13067
 // Name: AbstractSearchSessionAnalyticsManager
-// Dependencies: [1270, 13302, 2]
+// Dependencies: [1270, 13050, 13049, 13067, 2]
 
-// Module 13324 (AbstractSearchSessionAnalyticsManager)
-import SearchUtils from "SearchUtils" /* 13302 */;
+// Module 13066 (AbstractSearchSessionAnalyticsManager)
+import isSupportedSearchContext from "isSupportedSearchContext" /* 13049 */;
+import SearchUtils from "SearchUtils" /* 13050 */;
+import SmartSearchExperiments from "SmartSearchExperiments" /* 13067 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -82,14 +84,30 @@ class AbstractSearchSessionAnalyticsManager {
     obj2 = v1;
     setSession(searchContext, obj);
   }
-  initialize(arg0) {
-    let obj2;
-    const items = [arg0, ...HermesBuiltin.copyRestArgs()];
+  initialize(guildId) {
+    let tmp2Result2;
+    const substr = [...arguments].slice();
+    const obj = isSupportedSearchContext;
+    let enabled = obj.isSupportedSearchContext(guildId);
+    if (enabled) {
+      const tmp2Result = SmartSearchExperiments;
+      enabled = tmp2Result.guildIsDiscoverable(guildId.guildId);
+    }
+    if (enabled) {
+      const NlpSearchGuildExperiment = tmp2(13067).NlpSearchGuildExperiment;
+      const obj2 = { guildId: guildId.guildId, location: "guild_search_opened" };
+      enabled = NlpSearchGuildExperiment.getConfig(obj2, { autoTrackExposure: false }).enabled;
+    }
+    if (enabled) {
+      const NlpSearchUserExperiment = tmp2(13067).NlpSearchUserExperiment;
+      const config = NlpSearchUserExperiment.getConfig({ location: "guild_search_opened" });
+    }
+    const items = [guildId, ...substr];
     this._initialize.apply(items);
     const setSession = this.setSession;
-    const obj = { sessionId: obj2.v4(), searchQueryId: null };
-    obj2 = v1;
-    setSession(arg0, obj);
+    const obj3 = { sessionId: tmp2Result2.v4(), searchQueryId: null };
+    tmp2Result2 = v1;
+    setSession(guildId, obj3);
   }
   terminate(searchContext) {
     this._terminate(searchContext);

@@ -1,12 +1,12 @@
-// Module ID: 6343
-// Function ID: 6344
+// Module ID: 8273
+// Function ID: 8274
 // Name: HeroBlockRecord
-// Dependencies: [5702, 6344, 6324, 2]
+// Dependencies: [8274, 8275, 8256, 2]
 
-// Module 6343 (HeroBlockRecord)
-import ShopBlockType from "ShopBlockType" /* 5702 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 6324 */;
-import ShopBlockRecordFactory from "ShopBlockRecordFactory" /* 6344 */;
+// Module 8273 (HeroBlockRecord)
+import CollectiblesUtils from "CollectiblesUtils" /* 8256 */;
+import ShopBlockType from "ShopBlockType" /* 8274 */;
+import ShopBlockRecordFactory from "ShopBlockRecordFactory" /* 8275 */;
 import size from "module_2" /* 2 */;
 
 class HeroBlockRecord {

@@ -1,22 +1,22 @@
-// Module ID: 19642
-// Function ID: 19643
+// Module ID: 20186
+// Function ID: 20187
 // Name: superagentPatch
-// Dependencies: [5, 5661, 1071, 1287, 19643, 1381, 1452, 572, 1286, 502, 1362, 2190, 1388, 1257, 1380, 19644, 1113, 19645, 19646, 7, 1243, 19649, 2121, 5810, 17307, 7854, 6994, 19660, 6820, 19661, 1480, 2]
+// Dependencies: [5, 5570, 1071, 1287, 20187, 1381, 1453, 572, 1286, 502, 1362, 2192, 1388, 1257, 1380, 20188, 1113, 20189, 20190, 20192, 7, 1243, 20195, 2123, 5904, 17532, 7923, 6543, 20206, 5736, 20207, 1481, 2]
 
-// Module 19642 (superagentPatch)
+// Module 20186 (superagentPatch)
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import RequestDefault from "Request" /* 1287 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7854 */;
-import IdGenerator from "IdGenerator" /* 19643 */;
-import getTimeZoneDefault from "getTimeZone" /* 19645 */;
-import trackHttpRequestDefault from "trackHttpRequest" /* 19646 */;
-import GuildLimitedAccessUtils from "GuildLimitedAccessUtils" /* 19660 */;
+import asyncRequire from "asyncRequire" /* 2123 */;
+import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7923 */;
+import IdGenerator from "IdGenerator" /* 20187 */;
+import getTimeZoneDefault from "getTimeZone" /* 20189 */;
+import trackHttpRequestDefault from "trackHttpRequest" /* 20192 */;
+import GuildLimitedAccessUtils from "GuildLimitedAccessUtils" /* 20206 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ExperimentStore from "ExperimentStore" /* 5661 */;
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+import ExperimentStore from "ExperimentStore" /* 5570 */;
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import HTTPUtils_mod from "HTTPUtils" /* 1286 */;
 import size from "module_2" /* 2 */;
@@ -116,8 +116,8 @@ let obj3 = {
       if (!tmp3) {
         const result = promise.set("Authorization", _default.getToken());
       }
-      const tmpResult2 = require("updateDynamicSuperProperties");
-      const result1 = tmpResult2.updateDynamicSuperProperties();
+      const tmpResult3 = require("updateDynamicSuperProperties");
+      const result1 = tmpResult3.updateDynamicSuperProperties();
       const superPropertiesBase64 = _default5.getSuperPropertiesBase64();
       if (null != superPropertiesBase64) {
         let str2 = "X-Super-Properties";
@@ -160,18 +160,24 @@ let obj3 = {
       if (tmp24) {
         const result9 = promise.set("X-Routing-Key", routingKeyHeaderValue);
       }
+      const tmpResult4 = require("TrafficContextHeader");
+      const trafficContextHeaderValue = tmpResult4.getTrafficContextHeaderValue();
+      const tmp27 = null != trafficContextHeaderValue && "" !== trafficContextHeaderValue;
+      if (tmp27) {
+        const result10 = promise.set(tmp(20190).TRAFFIC_CONTEXT_HEADER, trafficContextHeaderValue);
+      }
       if (_default2.isTracingRequests) {
         const currentUser = _default4.getCurrentUser();
-        let str14;
+        let str15;
         const generate = idGenerator.generate;
         if (currentUser != null) {
-          str14 = currentUser.id;
+          str15 = currentUser.id;
         }
-        if (str14 == null) {
-          str14 = "0";
+        if (str15 == null) {
+          str15 = "0";
         }
-        const generateResult = generate(str14);
-        const result10 = promise.set("x-client-trace-id", generateResult);
+        const generateResult = generate(str15);
+        const result11 = promise.set("x-client-trace-id", generateResult);
         try {
           const _URL = URL;
           const self = this;
@@ -185,8 +191,8 @@ let obj3 = {
       }
     }
     importAll = shouldTrackHttpRequest(promise.url);
-    let obj2 = LogAggregatorAll;
-    obj2.report("Network", "Sending " + promise.method + " to " + promise.url);
+    const obj3 = LogAggregatorAll;
+    obj3.report("Network", "Sending " + promise.method + " to " + promise.url);
     promise.on("response", (status) => {
       let method;
       let status1;
@@ -296,7 +302,7 @@ let obj3 = {
         captcha_key = body.captcha_key;
       }
       if (captcha_key) {
-        const items = [asyncRequire(19649, dependencyMap.paths), asyncRequire(5810, dependencyMap.paths)];
+        const items = [asyncRequire(20195, dependencyMap.paths), asyncRequire(5904, dependencyMap.paths)];
         const allResult = all(items);
         const nextPromise = allResult.then((result) => {
           const iter = result[Symbol.iterator]();
@@ -351,7 +357,7 @@ let obj3 = {
           mfa = body3.mfa;
         }
         if (mfa) {
-          const promise4 = asyncRequire(17307, dependencyMap.paths);
+          const promise4 = asyncRequire(17532, dependencyMap.paths);
           const nextPromise2 = promise4.then((openMFAModal) => {
             openMFAModal.openMFAModal(closure_0.body.mfa, closure_1, closure_2);
           });
@@ -369,7 +375,7 @@ let obj3 = {
       code1 = body4.code;
     }
     if (isLimitedAccessErrorCode(statusCode, code1)) {
-      const promise3 = asyncRequire(6994, dependencyMap.paths);
+      const promise3 = asyncRequire(6543, dependencyMap.paths);
       promise3.then((result) => {
         result.default();
       });
@@ -377,14 +383,14 @@ let obj3 = {
     } else {
       const body5 = statusCode.body;
       let code2;
-      const isLimitedAccessErrorCode2 = tmp7(19660).isLimitedAccessErrorCode;
+      const isLimitedAccessErrorCode2 = tmp7(20206).isLimitedAccessErrorCode;
       const statusCode2 = statusCode.statusCode;
       GuildLimitedAccessUtils;
       if (body5 != null) {
         code2 = body5.code;
       }
       if (isLimitedAccessErrorCode2(statusCode2, code2)) {
-        const promise2 = asyncRequire(6820, dependencyMap.paths);
+        const promise2 = asyncRequire(5736, dependencyMap.paths);
         promise2.then((result) => {
           const body = closure_0.body;
           let guild_id;
@@ -403,7 +409,7 @@ let obj3 = {
             code3 = body6.code;
           }
           if (code3 === AbortCodes.RESTRICTED_HOURS_ACTIVE) {
-            const promise = asyncRequire(19661, dependencyMap.paths);
+            const promise = asyncRequire(20207, dependencyMap.paths);
             promise.then((openRestrictedHoursModal) => {
               const result = openRestrictedHoursModal.openRestrictedHoursModal();
             });
@@ -445,7 +451,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -460,12 +466,12 @@ let _require = _asyncToGenerator(async (arg0, value) => {
           return obj3;
         } else {
           const _HermesInternal2 = HermesInternal;
-          const obj7 = tmp4(c3[19]);
+          const obj7 = tmp4(c3[20]);
           obj7.report("Network", "Request to " + closure_0 + " failed, will retry.");
-          const obj8 = tmp(c3[30]);
+          const obj8 = tmp(c3[31]);
           const tmp22 = tmp;
           if (!obj8.isOnline()) {
-            const tmp22Result = tmp22(c3[30]);
+            const tmp22Result = tmp22(c3[31]);
             c3 = 1;
             c4 = 1;
             const obj4 = { value: tmp22Result.awaitOnline(), done: false };
@@ -481,11 +487,11 @@ let _require = _asyncToGenerator(async (arg0, value) => {
         return obj5;
       } else {
         const _HermesInternal = HermesInternal;
-        const obj = tmp4(c3[19]);
+        const obj = tmp4(c3[20]);
         obj.report("Network", "Network detected online, retrying " + closure_0);
       }
       c4 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     } catch (tmp13) {
       c4 = 3;
       throw tmp13;

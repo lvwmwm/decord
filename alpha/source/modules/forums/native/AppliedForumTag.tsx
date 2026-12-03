@@ -1,21 +1,21 @@
-// Module ID: 11081
-// Function ID: 11082
+// Module ID: 11229
+// Function ID: 11230
 // Name: AppliedForumTag
-// Dependencies: [19, 17, 6884, 1391, 21, 5044, 575, 504, 11082, 1112, 7489, 1414, 5635, 2]
+// Dependencies: [19, 17, 6026, 1391, 21, 5154, 575, 504, 11230, 1112, 7535, 1415, 5672, 2]
 // Exports: AppliedForumTagPill
 
-// Module 11081 (AppliedForumTag)
+// Module 11229 (AppliedForumTag)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import EmojiConstants from "EmojiConstants" /* 1391 */;
-import EmojiDefault from "Emoji" /* 7489 */;
-import ForumTagContextMenuDefault from "ForumTagContextMenu" /* 11082 */;
+import EmojiDefault from "Emoji" /* 7535 */;
+import ForumTagContextMenuDefault from "ForumTagContextMenu" /* 11230 */;
 import react from "react" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6884 */;
+import EmojiStore from "EmojiStore" /* 6026 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -24,7 +24,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp5;
-const Text_Text = tmp5(5635);
+const Text_Text = tmp5(5672);
 class AppliedForumTag {
   constructor(hasUnreads) {
     let c2;
@@ -88,7 +88,7 @@ class AppliedForumTag {
           if (null != closure_5) {
             const obj6 = { id: null, animated: null, size: EMOJI_URL_BASE_SIZE };
             ({ id: obj5.id, animated: obj5.animated } = tmp14);
-            const tmp12Result = tmp12(1414);
+            const tmp12Result = tmp12(1415);
             emojiURL = tmp12Result.getEmojiURL(obj6);
           }
           if (str == null) {

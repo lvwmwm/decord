@@ -1,12 +1,12 @@
-// Module ID: 18818
-// Function ID: 18819
+// Module ID: 19355
+// Function ID: 19356
 // Name: useGuildEligibleForStageChannels
-// Dependencies: [4915, 1071, 504, 2]
+// Dependencies: [5025, 1071, 504, 2]
 // Exports: isGuildEligibleForStageChannels, useGuildEligibleForStageChannels
 
-// Module 18818 (useGuildEligibleForStageChannels)
+// Module 19355 (useGuildEligibleForStageChannels)
 import Constants from "Constants" /* 1071 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildStore from "GuildStore" /* 5025 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

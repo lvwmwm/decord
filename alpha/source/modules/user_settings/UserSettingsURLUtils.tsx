@@ -1,14 +1,14 @@
-// Module ID: 6882
-// Function ID: 6883
+// Module ID: 6024
+// Function ID: 6025
 // Name: UserSettingsURLUtils
-// Dependencies: [32, 1081, 1071, 6883, 1257, 5783, 2]
+// Dependencies: [32, 1081, 1071, 6025, 1257, 5789, 2]
 // Exports: parseSettingsUrl, settingsPathToRoute, trackParseSettingsUrl
 
-// Module 6882 (UserSettingsURLUtils)
+// Module 6024 (UserSettingsURLUtils)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import _mod5783 from "module_5783" /* 5783 */;
-import UserSettingsKeys from "UserSettingsKeys" /* 6883 */;
+import _mod5789 from "module_5789" /* 5789 */;
+import UserSettingsKeys from "UserSettingsKeys" /* 6025 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -116,8 +116,8 @@ export function parseSettingsUrl(arg0) {
     tmp8 = tmp9;
   }
   const obj2 = { target: tmp8, path: joined, params: parse(search) };
-  parse = tmp6(5783).parse;
-  _mod5783;
+  parse = tmp6(5789).parse;
+  _mod5789;
   if (search == null) {
     const _location = location;
     search = location.search;

@@ -1,15 +1,15 @@
-// Module ID: 13551
-// Function ID: 13552
+// Module ID: 13299
+// Function ID: 13300
 // Name: GuildPowerupsSectionHeader
-// Dependencies: [17, 21, 5044, 575, 5635, 2]
+// Dependencies: [17, 21, 5154, 575, 5672, 2]
 // Exports: default
 
-// Module 13551 (GuildPowerupsSectionHeader)
+// Module 13299 (GuildPowerupsSectionHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5635 */;
+import Text_Text from "Text/Text" /* 5672 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let c3;

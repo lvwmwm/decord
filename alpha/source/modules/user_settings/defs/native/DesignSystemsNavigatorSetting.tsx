@@ -1,12 +1,12 @@
-// Module ID: 17465
-// Function ID: 17466
+// Module ID: 17689
+// Function ID: 17690
 // Name: DesignSystemsNavigatorSetting
-// Dependencies: [9556, 1071, 11972, 17466, 2]
+// Dependencies: [8379, 1071, 11619, 17690, 2]
 
-// Module 17465 (DesignSystemsNavigatorSetting)
+// Module 17689 (DesignSystemsNavigatorSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import SettingsConstants from "SettingsConstants" /* 8379 */;
+import SettingBuilders from "SettingBuilders" /* 11619 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

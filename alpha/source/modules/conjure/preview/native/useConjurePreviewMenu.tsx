@@ -1,17 +1,17 @@
-// Module ID: 18614
-// Function ID: 18615
+// Module ID: 19150
+// Function ID: 19151
 // Name: useConjurePreviewMenu
-// Dependencies: [19, 7711, 14677, 18615, 5725, 504, 18591, 18616, 1112, 4246, 2]
+// Dependencies: [19, 7777, 14811, 19151, 5860, 504, 19127, 19152, 1112, 4356, 2]
 // Exports: default
 
-// Module 18614 (useConjurePreviewMenu)
+// Module 19150 (useConjurePreviewMenu)
 import intl2 from "intl" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import ToastUtils from "ToastUtils" /* 5725 */;
-import conjureExternalConnections from "conjureExternalConnections" /* 18591 */;
-import conjureProjectMenuItems from "conjureProjectMenuItems" /* 18616 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import ToastUtils from "ToastUtils" /* 5860 */;
+import conjureExternalConnections from "conjureExternalConnections" /* 19127 */;
+import conjureProjectMenuItems from "conjureProjectMenuItems" /* 19152 */;
 import react from "react" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7711 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7777 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/preview/native/useConjurePreviewMenu.tsx");
@@ -54,7 +54,7 @@ export default function useConjurePreviewMenu(projectId) {
           const presentError = ToastUtils.presentError;
           ToastUtils;
           const intl = intl2.intl;
-          presentError(intl.string(_modDef4246["jCQ/1B"]));
+          presentError(intl.string(_modDef4356["jCQ/1B"]));
         }
       }
     } else {

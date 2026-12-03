@@ -1,19 +1,19 @@
-// Module ID: 9873
-// Function ID: 9874
+// Module ID: 13783
+// Function ID: 13784
 // Name: useBadgeDirectoryBadgeIndicators
-// Dependencies: [19, 9874, 9872, 6389, 504, 2]
+// Dependencies: [19, 13761, 13762, 8799, 504, 2]
 // Exports: dismissBadgeDirectoryBadgeIndicator, isNewIndicatorBadgeId, useBadgeDirectoryBadgeIndicators, useDismissBadgeDirectoryBadgeIndicator
 
-// Module 9873 (useBadgeDirectoryBadgeIndicators)
-import BadgeUtils from "BadgeUtils" /* 9872 */;
+// Module 13783 (useBadgeDirectoryBadgeIndicators)
+import BadgeUtils from "BadgeUtils" /* 13762 */;
 import react from "react" /* 19 */;
-import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 9874 */;
+import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 13761 */;
 import size from "module_2" /* 2 */;
 
 let badge_id;
 
 let tmp;
-const BadgeDirectoryActionCreators = tmp(6389);
+const BadgeDirectoryActionCreators = tmp(8799);
 let result = size.fileFinishedImporting("modules/badges/useBadgeDirectoryBadgeIndicators.tsx");
 
 export const NEW_INDICATOR_BADGE_IDS = BadgeUtils.BETA_BADGE_IDS;
@@ -71,7 +71,7 @@ export function useDismissBadgeDirectoryBadgeIndicator(badgeId) {
       const BETA_BADGE_IDS = BadgeUtils.BETA_BADGE_IDS;
       const tmp3 = require;
       if (BETA_BADGE_IDS.has(badgeId)) {
-        const tmp3Result = tmp3(6389);
+        const tmp3Result = tmp3(8799);
         const result = tmp3Result.markBadgeDirectoryBadgeIndicatorSeen(tmp);
       }
     }

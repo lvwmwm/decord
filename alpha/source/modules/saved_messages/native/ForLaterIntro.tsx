@@ -1,22 +1,22 @@
-// Module ID: 11749
-// Function ID: 11750
+// Module ID: 11378
+// Function ID: 11379
 // Name: ForLaterIntro
-// Dependencies: [17, 5273, 21, 5044, 575, 11724, 11750, 11754, 5635, 1112, 5731, 11758, 11736, 5753, 7559, 2]
+// Dependencies: [17, 7556, 21, 5154, 575, 11353, 11379, 11383, 5672, 1112, 5866, 11387, 11365, 5888, 7621, 2]
 // Exports: default
 
-// Module 11749 (ForLaterIntro)
+// Module 11378 (ForLaterIntro)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1112 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 5273 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import ClockIcon from "ClockIcon" /* 5753 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 11724 */;
-import BookmarkIcon from "BookmarkIcon" /* 11736 */;
-import _modDef11758 from "module_11758" /* 11758 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import ClockIcon from "ClockIcon" /* 5888 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7556 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 11353 */;
+import BookmarkIcon from "BookmarkIcon" /* 11365 */;
+import _modDef11387 from "module_11387" /* 11387 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;
@@ -35,7 +35,7 @@ let obj9;
 let size;
 let size1;
 let tmp8;
-const ChevronSmallRightIcon2 = tmp8(7559);
+const ChevronSmallRightIcon2 = tmp8(7621);
 function IntroDemo(isReminder) {
   let intl;
   let intl2;
@@ -53,7 +53,7 @@ function IntroDemo(isReminder) {
   const obj = { style: tmp.demo, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: items2 };
   const obj2 = { style: tmp.messages, children: items };
   const obj3 = { source: obj4, style: tmp.avatar };
-  obj4 = { uri: _modDef11758 };
+  obj4 = { uri: _modDef11387 };
   const tmp2 = FastImageDefault;
   items = [hasOwnProperty(tmp2, obj3), ];
   const obj5 = { style: tmp.messageLines, children: items1 };
@@ -158,9 +158,9 @@ export default function ForLaterIntro(type) {
   const tmp = closure_7();
   const tmp4 = type === SavedMessagesTypes.SavedMessageSortTypes.REMINDER;
   if (tmp4) {
-    BookmarksSpotIllustration = tmp2(11750).ReminderWatchSpotIllustration;
+    BookmarksSpotIllustration = tmp2(11379).ReminderWatchSpotIllustration;
   } else {
-    BookmarksSpotIllustration = tmp2(11754).BookmarksSpotIllustration;
+    BookmarksSpotIllustration = tmp2(11383).BookmarksSpotIllustration;
   }
   const obj = { style: tmp.scrollView, contentContainerStyle: tmp.pageContainer, children: metroRequire(React3, obj2) };
   obj2 = { style: tmp.container, children: items };
@@ -169,13 +169,13 @@ export default function ForLaterIntro(type) {
   items[0] = hasOwnProperty(React3, obj3);
   const obj4 = { style: tmp.textContainer, children: items1 };
   const obj5 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp.text, children: string(tmp4 ? t["5Iw19e"] : t["93WOd1"]) };
-  const Heading = tmp2(5635).Heading;
+  const Heading = tmp2(5672).Heading;
   const intl = tmp2(1112).intl;
   string = intl.string;
   t = tmp2(1112).t;
   items1 = [hasOwnProperty(Heading, obj5), ];
   const obj6 = { variant: "body-sm/medium", color: "text-default", style: tmp.text, includeFontPadding: true, children: format(tmp9, obj7) };
-  const Text = tmp2(5635).Text;
+  const Text = tmp2(5672).Text;
   const intl2 = tmp2(1112).intl;
   format = intl2.format;
   const t2 = tmp2(1112).t;

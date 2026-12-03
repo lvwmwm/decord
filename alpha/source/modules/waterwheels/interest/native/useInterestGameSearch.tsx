@@ -1,18 +1,18 @@
-// Module ID: 18064
-// Function ID: 18065
+// Module ID: 18293
+// Function ID: 18294
 // Name: useInterestGameSearch
-// Dependencies: [5, 32, 19, 7175, 8957, 7176, 8956, 10873, 8955, 2]
+// Dependencies: [5, 32, 19, 6736, 8927, 6737, 8926, 9508, 8925, 2]
 // Exports: default
 
-// Module 18064 (useInterestGameSearch)
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 7176 */;
-import GameSearchSession from "GameSearchSession" /* 8956 */;
-import GameSearchFilterGroup from "GameSearchFilterGroup" /* 8957 */;
-import GameSearchSurfaces from "GameSearchSurfaces" /* 10873 */;
+// Module 18293 (useInterestGameSearch)
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6737 */;
+import GameSearchSession from "GameSearchSession" /* 8926 */;
+import GameSearchFilterGroup from "GameSearchFilterGroup" /* 8927 */;
+import GameSearchSurfaces from "GameSearchSurfaces" /* 9508 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 7175 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6736 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3, dependencyMap, results;
@@ -24,14 +24,16 @@ let result = size.fileFinishedImporting("modules/waterwheels/interest/native/use
 export default function useInterestGameSearch(name) {
   let closure_1;
   let error;
+  let first;
   let tmp4;
   let tmp5;
+  let tmp9;
   let obj = GameAutocompleteUtils;
   const result = obj.normalizeGameAutocompleteQuery(name);
   require = result;
   let obj2 = react;
-  const tmp2 = _slicedToArray;
-  const tmp3 = _slicedToArray(react.useState({ query: null, results: [], error: null }), 2);
+  const tmp2 = first;
+  const tmp3 = first(react.useState({ query: null, results: [], error: null }), 2);
   [tmp4, tmp5] = tmp3;
   dependencyMap = tmp5;
   const tmp6 = null == result && null != tmp4.query;
@@ -39,13 +41,19 @@ export default function useInterestGameSearch(name) {
     let obj3 = { query: null, results: [], error: null };
     tmp5(obj3);
   }
-  const first = tmp2(obj2.useState(() => {
+  [tmp9, _asyncToGenerator] = tmp2(obj2.useState(0), 2);
+  tmp2(obj2.useState(0), 2);
+  const callback = obj2.useCallback(() => {
+    dependencyMap({ query: null, results: [], error: null });
+    _asyncToGenerator(async (arg0) => arg0 + 1);
+  }, []);
+  first = tmp2(obj2.useState(() => {
     const gameSearchSession = new GameSearchSession.GameSearchSession(GameSearchSurfaces.GameSearchSurface.INTEREST_PICKER, DEFAULT);
     return gameSearchSession;
   }), 1)[0];
   const items = [first];
   const effect = obj2.useEffect(() => first.end, items);
-  const items1 = [result, first];
+  const items1 = [result, first, tmp9];
   const effect1 = obj2.useEffect(function() {
     let abortController;
     first.onQuery(abortController);
@@ -55,7 +63,7 @@ export default function useInterestGameSearch(name) {
       const self2 = this;
       abortController = new AbortController();
       const tmp4 = abortController;
-      let closure_0 = first(function*(arg0, value) {
+      let closure_0 = _asyncToGenerator(async (arg0, value) => {
         let obj4;
         if (c6 === 2) {
           c6 = 3;
@@ -67,7 +75,7 @@ export default function useInterestGameSearch(name) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c4;
@@ -97,7 +105,7 @@ export default function useInterestGameSearch(name) {
                 } else if (query.signal.aborted) {
                   c4 = 0;
                   c6 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 } else {
                   results = GameAutocompleteStore.getResults(query, DEFAULT);
                   query = results;
@@ -127,7 +135,7 @@ export default function useInterestGameSearch(name) {
               return obj;
             }
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } catch (tmp39) {
             closure_3 = tmp39;
             if (0 === c4) {
@@ -149,7 +157,7 @@ export default function useInterestGameSearch(name) {
       };
     }
   }, items1);
-  let obj4 = { results: null == result ? closure_6 : tmp4.results, isLoading: null != result && tmp4.query !== result, error, onSelect: first.select };
+  let obj4 = { results: null == result ? closure_6 : tmp4.results, isLoading: null != result && tmp4.query !== result, error, onSelect: first.select, retry: callback };
   error = null;
   if (tmp4.query === result) {
     error = tmp4.error;

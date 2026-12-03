@@ -1,22 +1,22 @@
-// Module ID: 17564
-// Function ID: 17565
+// Module ID: 17788
+// Function ID: 17789
 // Name: SettingsSecureFramesScreen
-// Dependencies: [19, 17, 1388, 1071, 21, 5044, 575, 504, 17565, 5100, 6135, 6380, 6134, 6145, 1187, 1112, 6157, 5608, 1502, 17563, 5635, 7483, 8682, 2]
+// Dependencies: [19, 17, 1388, 1071, 21, 5154, 575, 504, 17789, 5210, 7760, 7569, 5723, 6759, 1187, 1112, 6772, 5663, 1504, 17787, 5672, 7529, 9236, 2]
 // Exports: default
 
-// Module 17564 (SettingsSecureFramesScreen)
+// Module 17788 (SettingsSecureFramesScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
-import UserActionCreators from "UserActionCreators" /* 6135 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 8682 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5723 */;
+import UserActionCreators from "UserActionCreators" /* 7760 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9236 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

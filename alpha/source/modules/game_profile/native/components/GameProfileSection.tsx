@@ -1,19 +1,19 @@
-// Module ID: 14195
-// Function ID: 14196
+// Module ID: 9398
+// Function ID: 9399
 // Name: GameProfileSection
-// Dependencies: [19, 17, 21, 5044, 575, 14196, 5635, 5642, 1112, 7559, 2]
+// Dependencies: [19, 17, 21, 5154, 575, 9399, 5672, 5686, 1112, 7621, 2]
 // Exports: GameProfileSectionSkeleton, default
 
-// Module 14195 (GameProfileSection)
+// Module 9398 (GameProfileSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7559 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 14196 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7621 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9399 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const GameProfileSkeletonDefault = GameProfileSkeleton;
@@ -54,7 +54,7 @@ export default function GameProfileSection(onPressViewAll) {
   let tmp4Result = null != onPressViewAll;
   if (tmp4Result) {
     const obj3 = { text: intl.string(intl2.t.budhsM), variant: "tertiary", size: "sm", icon: React3(ChevronSmallRightIcon.ChevronSmallRightIcon, { size: "sm" }), iconPosition: "end", onPress: onPressViewAll };
-    const Button = tmp5(5642).Button;
+    const Button = tmp5(5686).Button;
     intl = tmp5(1112).intl;
     tmp4Result = tmp4(Button, obj3);
   }

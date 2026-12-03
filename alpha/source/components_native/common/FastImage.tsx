@@ -1,12 +1,12 @@
-// Module ID: 5731
-// Function ID: 5732
+// Module ID: 5866
+// Function ID: 5867
 // Name: FastImage
-// Dependencies: [19, 17, 21, 1380, 5732, 2]
+// Dependencies: [19, 17, 21, 1380, 5867, 2]
 
-// Module 5731 (FastImage)
+// Module 5866 (FastImage)
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import FastImageNativeComponentDefault from "FastImageNativeComponent" /* 5732 */;
+import FastImageNativeComponentDefault from "FastImageNativeComponent" /* 5867 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import size_mod from "module_2" /* 2 */;

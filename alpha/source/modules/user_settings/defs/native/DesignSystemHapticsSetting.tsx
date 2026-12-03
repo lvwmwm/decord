@@ -1,12 +1,12 @@
-// Module ID: 17480
-// Function ID: 17481
+// Module ID: 17704
+// Function ID: 17705
 // Name: DesignSystemHapticsSetting
-// Dependencies: [9556, 1071, 11972, 17481, 2]
+// Dependencies: [8379, 1071, 11619, 17705, 2]
 
-// Module 17480 (DesignSystemHapticsSetting)
+// Module 17704 (DesignSystemHapticsSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import SettingsConstants from "SettingsConstants" /* 8379 */;
+import SettingBuilders from "SettingBuilders" /* 11619 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

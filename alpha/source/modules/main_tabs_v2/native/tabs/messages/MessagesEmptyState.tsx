@@ -1,21 +1,21 @@
-// Module ID: 17795
-// Function ID: 17796
+// Module ID: 18017
+// Function ID: 18018
 // Name: MessagesEmptyState
-// Dependencies: [19, 17, 21, 5044, 1502, 6117, 1265, 10044, 16701, 17796, 5635, 1112, 5642, 2]
+// Dependencies: [19, 17, 21, 5154, 1504, 5679, 1265, 9855, 16924, 18018, 5672, 1112, 5686, 2]
 // Exports: default
 
-// Module 17795 (MessagesEmptyState)
+// Module 18017 (MessagesEmptyState)
 import intl4 from "intl" /* 1112 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import useNavigation from "useNavigation" /* 1502 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 6117 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 10044 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 16701 */;
-import ActivitiesTogetherSpotIllustration from "ActivitiesTogetherSpotIllustration" /* 17796 */;
+import useNavigation from "useNavigation" /* 1504 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5679 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 9855 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 16924 */;
+import ActivitiesTogetherSpotIllustration from "ActivitiesTogetherSpotIllustration" /* 18018 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -68,18 +68,18 @@ export default function MessagesEmptyState() {
   items2[0] = metroRequire(React3, obj8);
   const obj9 = { style: tmp.textWrapper, children: items3 };
   const obj10 = { color: "mobile-text-heading-primary", variant: "heading-sm/semibold", style: tmp.title, children: intl.string(intl4.t["8JZof8"]) };
-  const Heading = tmp2(5635).Heading;
+  const Heading = tmp2(5672).Heading;
   intl = tmp2(1112).intl;
   items3 = [metroRequire(Heading, obj10), ];
   const obj11 = { color: "text-default", variant: "body-md/medium", style: tmp.body, children: intl2.string(intl4.t["qm+H7x"]) };
-  const Text = tmp2(5635).Text;
+  const Text = tmp2(5672).Text;
   intl2 = tmp2(1112).intl;
   items3[1] = metroRequire(Text, obj11);
   items2[1] = metroImportDefault(React3, obj9);
   items4 = [metroImportDefault(React3, obj7), ];
   const obj12 = { style: tmp.buttonWrapper, children: metroRequire(Button, obj13) };
   obj13 = { text: intl3.string(intl4.t.zIJnA6), onPress: callback, size: "lg" };
-  Button = tmp2(5642).Button;
+  Button = tmp2(5686).Button;
   intl3 = tmp2(1112).intl;
   items4[1] = metroRequire(React3, obj12);
   return metroRequire(tmp12, obj5);

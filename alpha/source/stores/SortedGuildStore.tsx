@@ -1,23 +1,23 @@
-// Module ID: 6165
-// Function ID: 6166
+// Module ID: 6005
+// Function ID: 6006
 // Name: SortedGuildStore
-// Dependencies: [5078, 4977, 1232, 6166, 6167, 4956, 4915, 1070, 6168, 1388, 6170, 1345, 38, 1256, 2162, 2]
+// Dependencies: [5188, 5087, 1232, 6006, 6007, 5066, 5025, 1070, 6008, 1388, 6010, 1345, 38, 1256, 2164, 2]
 
-// Module 6165 (SortedGuildStore)
+// Module 6005 (SortedGuildStore)
 import _modDef38 from "module_38" /* 38 */;
 import _modDef1345 from "module_1345" /* 1345 */;
-import GuildsTree from "GuildsTree" /* 6170 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5078 */;
-import LurkingStore from "LurkingStore" /* 4977 */;
+import GuildsTree from "GuildsTree" /* 6010 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5188 */;
+import LurkingStore from "LurkingStore" /* 5087 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6166 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6167 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6006 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6007 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import GuildStore from "GuildStore" /* 5025 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
 import UserStore from "UserStore" /* 1388 */;
-import FunctionUtils_mod from "FunctionUtils" /* 2162 */;
+import FunctionUtils_mod from "FunctionUtils" /* 2164 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -244,7 +244,7 @@ function handleMoveById(targetId) {
       const tmp13 = require;
       if (combine) {
         let convertToFolderResult = node1;
-        if (node1.type !== tmp13(6170).GuildsNodeType.FOLDER) {
+        if (node1.type !== tmp13(6010).GuildsNodeType.FOLDER) {
           convertToFolderResult = guildsTree.convertToFolder(node1);
         }
         guildsTree.moveInto(node, convertToFolderResult, moveToBelow);
@@ -347,7 +347,7 @@ function handleGuildFolderDeleteLocal(targetId) {
   const element = guildsTree.getNode(targetId.targetId);
   let tmp = null != element;
   if (tmp) {
-    const tmp4 = element.type === element(6170).GuildsNodeType.FOLDER;
+    const tmp4 = element.type === element(6010).GuildsNodeType.FOLDER;
     const tmp2 = element;
     if (tmp4) {
       const children = element.children;

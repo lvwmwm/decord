@@ -1,14 +1,15 @@
-// Module ID: 5809
-// Function ID: 5810
+// Module ID: 5903
+// Function ID: 5904
 // Name: ClientBillingError
-// Dependencies: [32, 1082, 3, 5795, 4857, 1286, 1112, 2]
+// Dependencies: [32, 1082, 3, 5827, 4967, 1286, 5904, 1112, 2]
 
-// Module 5809 (ClientBillingError)
+// Module 5903 (ClientBillingError)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1082 */;
 import intl2 from "intl" /* 1112 */;
-import BillingUtils from "BillingUtils" /* 4857 */;
-import BillingErrorDefault from "BillingError" /* 5795 */;
+import BillingUtils from "BillingUtils" /* 4967 */;
+import BillingErrorDefault from "BillingError" /* 5827 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5904 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -342,61 +343,73 @@ class ClientBillingError extends Error {
       return "unknown" === shape ? "unknown" : undefined;
     }
   }
+  static isClosedCaptcha(error) {
+    let cause = error;
+    if (error instanceof BillingErrorDefault) {
+      cause = error.cause;
+    }
+    return cause instanceof SharedCaptchaUtils.CaptchaCancelError;
+  }
   getShouldReport() {
     const self = this;
     const classification = this.classification;
-    const shape = classification.shape;
-    if ("billing_error" === shape) {
-      const error2 = classification.error;
-      let tmp16 = error2.code !== BillingErrorDefault.ErrorCodes.INVALID_PAYMENT_SOURCE;
-      if (tmp16) {
-        const billingErrorFieldNames = ClientBillingError.getBillingErrorFieldNames(error2);
-        let someResult = billingErrorFieldNames.some((item) => !set.has(item));
-        if (!someResult) {
-          const obj3 = BillingUtils;
-          someResult = !obj3.isExpectedHttpClientError(error2);
-        }
-        tmp16 = someResult;
-      }
-      return tmp16;
-    } else if ("stripe_error" === shape) {
-      const error = classification.error;
-      const hasItem = set.has(error.type);
-      let tmp7 = !hasItem;
-      if (tmp7) {
-        let tmp8 = "invalid_request_error" !== error.type;
-        if (!tmp8) {
-          let tmp10 = null == error.code || !set2.has(error.code);
-          if (tmp10) {
-            let tmp12;
-            if ("setup_intent_unexpected_state" === error.code) {
-              if (null != error.setup_intent) {
-                tmp12 = "canceled" !== error.setup_intent.status;
-              }
-              tmp10 = tmp12;
-            }
-            if (null != error.code) {
-              tmp12 = !set1.has(error.code);
-            } else {
-              tmp12 = !self.isStripeWalletSelected();
-            }
-          }
-          tmp8 = tmp10;
-        }
-        tmp7 = tmp8;
-      }
-      return tmp7;
-    } else if ("http_error" === shape) {
-      const obj = BillingUtils;
-      return !obj.isExpectedHttpClientError(classification.error);
-    } else if ("stripe_wallet_exception" === shape) {
+    const obj = ClientBillingError;
+    if (ClientBillingError.isClosedCaptcha(classification.error)) {
       return false;
-    } else if ("error" === shape) {
-      return !re14.test(classification.error.message);
-    } else if ("gateway_sdk_error" === shape) {
-      return !set5.has(classification.error.code);
     } else {
-      return true;
+      const shape = classification.shape;
+      if ("billing_error" === shape) {
+        const error2 = classification.error;
+        let tmp16 = error2.code !== BillingErrorDefault.ErrorCodes.INVALID_PAYMENT_SOURCE;
+        if (tmp16) {
+          const billingErrorFieldNames = obj.getBillingErrorFieldNames(error2);
+          let someResult = billingErrorFieldNames.some((item) => !set.has(item));
+          if (!someResult) {
+            const obj4 = BillingUtils;
+            someResult = !obj4.isExpectedHttpClientError(error2);
+          }
+          tmp16 = someResult;
+        }
+        return tmp16;
+      } else if ("stripe_error" === shape) {
+        const error = classification.error;
+        const hasItem = set.has(error.type);
+        let tmp7 = !hasItem;
+        if (tmp7) {
+          let tmp8 = "invalid_request_error" !== error.type;
+          if (!tmp8) {
+            let tmp10 = null == error.code || !set2.has(error.code);
+            if (tmp10) {
+              let tmp12;
+              if ("setup_intent_unexpected_state" === error.code) {
+                if (null != error.setup_intent) {
+                  tmp12 = "canceled" !== error.setup_intent.status;
+                }
+                tmp10 = tmp12;
+              }
+              if (null != error.code) {
+                tmp12 = !set1.has(error.code);
+              } else {
+                tmp12 = !self.isStripeWalletSelected();
+              }
+            }
+            tmp8 = tmp10;
+          }
+          tmp7 = tmp8;
+        }
+        return tmp7;
+      } else if ("http_error" === shape) {
+        const obj2 = BillingUtils;
+        return !obj2.isExpectedHttpClientError(classification.error);
+      } else if ("stripe_wallet_exception" === shape) {
+        return false;
+      } else if ("error" === shape) {
+        return !re14.test(classification.error.message);
+      } else if ("gateway_sdk_error" === shape) {
+        return !set5.has(classification.error.code);
+      } else {
+        return true;
+      }
     }
   }
   isStripeWalletSelected() {
@@ -472,11 +485,11 @@ class ClientBillingError extends Error {
     let fromEntries6;
     let fromEntries7;
     let tmp3;
-    const f89096 = (item) => {
+    const f90950 = (item) => {
       let arr;
       let tmp;
       let tmp2;
-      const f89095 = (acc, item) => {
+      const f90949 = (acc, item) => {
         let tmp;
         [tmp, ] = item;
         return acc.replace(tmp, (str) => {
@@ -491,7 +504,7 @@ class ClientBillingError extends Error {
       };
       [tmp, arr] = item;
       if (typeof arr === "string") {
-        const items = [tmp, items2.reduce(f89095, arr)];
+        const items = [tmp, items2.reduce(f90949, arr)];
         tmp2 = items;
       } else {
         const _Array = Array;
@@ -500,7 +513,7 @@ class ClientBillingError extends Error {
           items1[1] = arr.map((item) => {
             let reduced = item;
             if (typeof item === "string") {
-              reduced = closure_1_16.reduce(f89095, item);
+              reduced = closure_1_16.reduce(f90949, item);
             }
             return reduced;
           });
@@ -515,7 +528,7 @@ class ClientBillingError extends Error {
     const classification = this.classification;
     const shape = classification.shape;
     if ("billing_error" === shape) {
-      const obj = { raw_error: fromEntries7(entries.map(f89096)) };
+      const obj = { raw_error: fromEntries7(entries.map(f90950)) };
       ({ code: obj14.code, status: obj14.status, message: obj14.message } = classification.error);
       const _Object14 = Object;
       const _Object15 = Object;
@@ -528,7 +541,7 @@ class ClientBillingError extends Error {
       ({ type: obj12.type, code: obj12.code, decline_code: obj12.decline_code, param: obj12.param, doc_url: obj12.doc_url, message: obj12.message } = classification.error);
       const _Object12 = Object;
       const _Object13 = Object;
-      const obj3 = { raw_error: fromEntries6(entries1.map(f89096)) };
+      const obj3 = { raw_error: fromEntries6(entries1.map(f90950)) };
       fromEntries6 = Object.fromEntries;
       entries1 = Object.entries(obj5);
       return obj3;
@@ -537,7 +550,7 @@ class ClientBillingError extends Error {
       ({ status: obj10.status, method: obj10.method, message: obj10.message } = classification.error);
       const _Object10 = Object;
       const _Object11 = Object;
-      const obj7 = { raw_error: fromEntries5(entries2.map(f89096)) };
+      const obj7 = { raw_error: fromEntries5(entries2.map(f90950)) };
       fromEntries5 = Object.fromEntries;
       entries2 = Object.entries(obj9);
       return obj7;
@@ -546,7 +559,7 @@ class ClientBillingError extends Error {
       ({ code: obj8.code, message: obj8.message } = classification.error);
       const _Object8 = Object;
       const _Object9 = Object;
-      const obj11 = { raw_error: fromEntries4(entries3.map(f89096)) };
+      const obj11 = { raw_error: fromEntries4(entries3.map(f90950)) };
       fromEntries4 = Object.fromEntries;
       entries3 = Object.entries(obj13);
       return obj11;
@@ -555,7 +568,7 @@ class ClientBillingError extends Error {
       ({ name: obj6.name, code: obj6.code, message: obj6.message } = classification.error);
       const _Object6 = Object;
       const _Object7 = Object;
-      const obj27 = { raw_error: fromEntries3(entries4.map(f89096)) };
+      const obj27 = { raw_error: fromEntries3(entries4.map(f90950)) };
       fromEntries3 = Object.fromEntries;
       entries4 = Object.entries(obj28);
       return obj27;
@@ -564,7 +577,7 @@ class ClientBillingError extends Error {
       ({ name: obj4.name, message: obj4.message } = classification.error);
       const _Object4 = Object;
       const _Object5 = Object;
-      const obj29 = { raw_error: fromEntries2(entries5.map(f89096)) };
+      const obj29 = { raw_error: fromEntries2(entries5.map(f90950)) };
       fromEntries2 = Object.fromEntries;
       entries5 = Object.entries(obj30);
       return obj29;
@@ -593,7 +606,7 @@ class ClientBillingError extends Error {
         const _Object2 = Object;
         const _Object3 = Object;
         const entries6 = Object.entries(obj31);
-        fromEntriesResult = fromEntries(entries6.map(f89096));
+        fromEntriesResult = fromEntries(entries6.map(f90950));
       } else {
         fromEntriesResult = {};
       }

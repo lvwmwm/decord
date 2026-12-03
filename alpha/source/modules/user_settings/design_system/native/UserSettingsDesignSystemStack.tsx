@@ -1,18 +1,18 @@
-// Module ID: 17460
-// Function ID: 17461
+// Module ID: 17684
+// Function ID: 17685
 // Name: UserSettingsDesignSystemStack
-// Dependencies: [19, 17, 21, 5044, 575, 6116, 6146, 5635, 2]
+// Dependencies: [19, 17, 21, 5154, 575, 5671, 6761, 5672, 2]
 // Exports: default
 
-// Module 17460 (UserSettingsDesignSystemStack)
+// Module 17684 (UserSettingsDesignSystemStack)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import Stack_Stack from "Stack/Stack" /* 6116 */;
-import Card_Card from "Card/Card" /* 6146 */;
+import Stack_Stack from "Stack/Stack" /* 5671 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import Card_Card from "Card/Card" /* 6761 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let c2;

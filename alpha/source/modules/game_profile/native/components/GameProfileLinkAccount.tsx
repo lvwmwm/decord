@@ -1,21 +1,21 @@
-// Module ID: 14194
-// Function ID: 14195
+// Module ID: 9397
+// Function ID: 9398
 // Name: GameProfileLinkAccount
-// Dependencies: [19, 17, 2166, 1388, 21, 5044, 575, 7310, 14195, 14196, 7513, 504, 8755, 1112, 5731, 1187, 5635, 5642, 11673, 2]
+// Dependencies: [19, 17, 2168, 1388, 21, 5154, 575, 7228, 9398, 9399, 7572, 504, 9300, 1112, 5866, 1187, 5672, 5686, 9401, 2]
 // Exports: default
 
-// Module 14194 (GameProfileLinkAccount)
+// Module 9397 (GameProfileLinkAccount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7310 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
-import GameProfileSection from "GameProfileSection" /* 14195 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 14196 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7228 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9300 */;
+import GameProfileSection from "GameProfileSection" /* 9398 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9399 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 const GameProfileSkeletonDefault = GameProfileSkeleton;
@@ -105,7 +105,7 @@ let closure_11 = react.memo(function GameProfileLinkAccountSkeleton() {
   let tmp5Result = !tmp4;
   if (tmp5Result) {
     const obj13 = { style: tmp.skeletonCardContentBodySecondary };
-    tmp5Result = tmp5(tmp2(14196), obj13);
+    tmp5Result = tmp5(tmp2(9399), obj13);
   }
   items4[2] = tmp5Result;
   const obj14 = { showViewAllSkeleton: false, skeletonTitleWidth: 90, children: metroImportDefault(View, obj) };

@@ -1,12 +1,12 @@
-// Module ID: 17432
-// Function ID: 17433
+// Module ID: 17656
+// Function ID: 17657
 // Name: DesignSystemsRowButtonSetting
-// Dependencies: [9556, 1071, 11972, 17433, 2]
+// Dependencies: [8379, 1071, 11619, 17657, 2]
 
-// Module 17432 (DesignSystemsRowButtonSetting)
+// Module 17656 (DesignSystemsRowButtonSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import SettingsConstants from "SettingsConstants" /* 8379 */;
+import SettingBuilders from "SettingBuilders" /* 11619 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

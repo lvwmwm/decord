@@ -1,25 +1,25 @@
-// Module ID: 14484
-// Function ID: 14485
+// Module ID: 14610
+// Function ID: 14611
 // Name: transformMessageAttachments
-// Dependencies: [8226, 1071, 1406, 14070, 6404, 8849, 6807, 1380, 8850, 1112, 12092, 8840, 8818, 8135, 8838, 2]
+// Dependencies: [8309, 1071, 1406, 11330, 5764, 8563, 5766, 1380, 8562, 1112, 11886, 8585, 8809, 6484, 8583, 2]
 // Exports: default
 
-// Module 14484 (transformMessageAttachments)
+// Module 14610 (transformMessageAttachments)
 import Constants from "Constants" /* 1071 */;
 import intl8 from "intl" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6404 */;
-import MediaFormatParamUtils from "MediaFormatParamUtils" /* 6807 */;
-import _modDef8135 from "module_8135" /* 8135 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8226 */;
-import getDisplayFilenameDefault from "getDisplayFilename" /* 8818 */;
-import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8838 */;
-import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8840 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8849 */;
-import sanitizeMediaDimension3 from "sanitizeMediaDimension" /* 8850 */;
-import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12092 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 14070 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5764 */;
+import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5766 */;
+import _modDef6484 from "module_6484" /* 6484 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8309 */;
+import sanitizeMediaDimension3 from "sanitizeMediaDimension" /* 8562 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8563 */;
+import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8583 */;
+import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8585 */;
+import getDisplayFilenameDefault from "getDisplayFilename" /* 8809 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11330 */;
+import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 11886 */;
 import size from "module_2" /* 2 */;
 
 const AttachmentType = RowGeneratorConstants.AttachmentType;
@@ -69,7 +69,7 @@ export default function transformMessageAttachments(arg0) {
     let stringResult1;
     let stringResult2;
     let tmp18;
-    let tmp36;
+    let tmp37;
     let uploaderId;
     let uploaderItemId;
     let url;
@@ -108,7 +108,7 @@ export default function transformMessageAttachments(arg0) {
       if (null != width) {
         if (null != height) {
           const obj7 = RowGeneratorUtilsDefault;
-          imageSrc = obj7.getImageSrc(proxy_url, width, height, !dependencyMap);
+          imageSrc = obj7.getImageSrc(proxy_url, width, height, !dependencyMap, hasFlagResult);
         }
         let str4 = "default";
         const tmpResult11 = PlatformUtils;
@@ -163,12 +163,12 @@ export default function transformMessageAttachments(arg0) {
         if (flags == null) {
           flags = 0;
         }
-        let tmp33;
+        let tmp34;
         if (hasFlag2(flags, tmp11.IS_CLIP)) {
           const obj6 = { attachmentTagText: intl.string(intl8.t.gESDiU), attachmentTagIconType: "clip", attachmentTagBackgroundColor: null, attachmentTagTextColor: null };
           intl = tmp(1112).intl;
           ({ clipTagBackgroundColor: obj9.attachmentTagBackgroundColor, clipTagTextColor: obj9.attachmentTagTextColor } = closure_9);
-          tmp33 = obj6;
+          tmp34 = obj6;
         }
         let localUri = imageSrc;
         if (null != size2) {
@@ -188,11 +188,11 @@ export default function transformMessageAttachments(arg0) {
           const tmpResult15 = PlaintextFilePreviewHelpers;
           result3 = tmpResult15.isPlaintextPreviewableFile(filename);
         }
-        const size1 = { url: localUri, isSuspiciousDownload: tmp36, textPreviewLabel: stringResult, textPreviewHint: stringResult1, videoUrl: tmp18, filename: getDisplayFilenameDefault(attachment), size: obj13.filesize(size), description, alt: str6.toUpperCase(), altTextHint: intl5.string(intl8.t.fSiQ3A), showDescription: AttachmentType, durationSecs: duration_secs, waveform, width: result1, height: result2, hint: stringResult2, role: string2Result, attachmentType: AUDIO, id, isAnimated: !MessageAttachmentFlags, uploaderId, uploaderItemId, backgroundColor, placeholder, placeholderVersion: placeholder_version, mediaViewerBufferForPlaybackMs: 1000, mediaViewerBufferForPlaybackAfterRebufferMs: 1000, mediaViewerMinBufferMs: 20000, mediaViewerMaxBufferMs: 20000, mediaViewerEnableDecoderFallback: false, mediaViewerEnableAsyncBufferQueueing: true, mediaViewerHttpEngine: str4, srcIsAnimated: hasFlagResult, inlinePlaybackDisabled: isWebPlayerVideoFileResult };
-        tmp36 = null != localUri;
-        if (tmp36) {
+        const size1 = { url: localUri, isSuspiciousDownload: tmp37, textPreviewLabel: stringResult, textPreviewHint: stringResult1, videoUrl: tmp18, filename: getDisplayFilenameDefault(attachment), size: obj13.filesize(size), description, alt: str6.toUpperCase(), altTextHint: intl5.string(intl8.t.fSiQ3A), showDescription: AttachmentType, durationSecs: duration_secs, waveform, width: result1, height: result2, hint: stringResult2, role: string2Result, attachmentType: AUDIO, id, isAnimated: !MessageAttachmentFlags, uploaderId, uploaderItemId, backgroundColor, placeholder, placeholderVersion: placeholder_version, mediaViewerBufferForPlaybackMs: 1000, mediaViewerBufferForPlaybackAfterRebufferMs: 1000, mediaViewerMinBufferMs: 20000, mediaViewerMaxBufferMs: 20000, mediaViewerEnableDecoderFallback: false, mediaViewerEnableAsyncBufferQueueing: true, mediaViewerHttpEngine: str4, srcIsAnimated: hasFlagResult, inlinePlaybackDisabled: isWebPlayerVideoFileResult };
+        tmp37 = null != localUri;
+        if (tmp37) {
           const tmpResult16 = SuspiciousDownloadUtils;
-          tmp36 = null != tmpResult16.isSuspiciousDownload(localUri);
+          tmp37 = null != tmpResult16.isSuspiciousDownload(localUri);
         }
         stringResult = undefined;
         if (result3) {
@@ -204,7 +204,7 @@ export default function transformMessageAttachments(arg0) {
           const intl3 = tmp(1112).intl;
           stringResult1 = intl3.string(tmp(1112).t["0PQYk3"]);
         }
-        obj13 = _modDef8135;
+        obj13 = _modDef6484;
         const intl4 = tmp(1112).intl;
         str6 = intl4.string(intl8.t.jCV1Tz);
         intl5 = tmp(1112).intl;
@@ -227,13 +227,13 @@ export default function transformMessageAttachments(arg0) {
           string2Result = string2(t2.fKyfca);
         }
         if (isImageFileResult) {
-          AUDIO = tmp43.IMAGE;
+          AUDIO = tmp44.IMAGE;
         } else if (isVideoFileResult) {
-          AUDIO = tmp43.VIDEO;
+          AUDIO = tmp44.VIDEO;
         } else if (isAudioFileResult) {
-          AUDIO = tmp43.AUDIO;
+          AUDIO = tmp44.AUDIO;
         } else {
-          AUDIO = result3 ? tmp43.PLAINTEXT : tmp43.OTHER;
+          AUDIO = result3 ? tmp44.PLAINTEXT : tmp44.OTHER;
         }
         uploaderId = undefined;
         if (size2 != null) {
@@ -246,7 +246,7 @@ export default function transformMessageAttachments(arg0) {
         const obj8 = { attachment, shouldObscureSpoiler, enabledContentHarmTypeFlags, shouldAgeVerify };
         const tmpResult17 = ExplicitMediaUtils;
         const merged = Object.assign(tmpResult17.getAttachmentObscurityProps(obj8));
-        const merged1 = Object.assign(tmp33);
+        const merged1 = Object.assign(tmp34);
         return size1;
       }
     }

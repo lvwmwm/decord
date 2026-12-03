@@ -1,19 +1,19 @@
-// Module ID: 19694
-// Function ID: 19695
+// Module ID: 20240
+// Function ID: 20241
 // Name: CallIdleManager
-// Dependencies: [4892, 4893, 5692, 5855, 19695, 8246, 1112, 6798, 7476, 4888, 2]
+// Dependencies: [5002, 5003, 5360, 5365, 20241, 5971, 1112, 5982, 7522, 4998, 2]
 
-// Module 19694 (CallIdleManager)
+// Module 20240 (CallIdleManager)
 import intl2 from "intl" /* 1112 */;
-import Timers from "Timers" /* 4888 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6798 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
-import CampInDmExperiment from "CampInDmExperiment" /* 19695 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import VoiceStateStore from "VoiceStateStore" /* 5692 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import Timers from "Timers" /* 4998 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 5971 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5982 */;
+import CampInDmExperiment from "CampInDmExperiment" /* 20241 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5365 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 import size from "module_2" /* 2 */;
 
 function disconnect() {

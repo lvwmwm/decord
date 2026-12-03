@@ -1,10 +1,10 @@
-// Module ID: 13624
-// Function ID: 13625
+// Module ID: 13373
+// Function ID: 13374
 // Name: MathUtils
 // Dependencies: [2]
 // Exports: roundIfClose
 
-// Module 13624 (MathUtils)
+// Module 13373 (MathUtils)
 import size from "module_2" /* 2 */;
 
 let tmp2;

@@ -1,19 +1,19 @@
-// Module ID: 15064
-// Function ID: 15065
+// Module ID: 15638
+// Function ID: 15639
 // Name: ProfileReadStateActionCreators
-// Dependencies: [5, 11118, 1388, 6164, 3, 15036, 6308, 1286, 15065, 6309, 572, 2]
+// Dependencies: [5, 8684, 1388, 7750, 3, 15610, 7758, 1286, 15639, 7759, 572, 2]
 // Exports: ackProfileWishlist
 
-// Module 15064 (ProfileReadStateActionCreators)
+// Module 15638 (ProfileReadStateActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import ProfileReadStateUtils from "ProfileReadStateUtils" /* 6308 */;
-import ProfileReadStateSection from "ProfileReadStateSection" /* 6309 */;
-import ProfileReadStateEndpoints2 from "ProfileReadStateEndpoints" /* 15065 */;
+import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7758 */;
+import ProfileReadStateSection from "ProfileReadStateSection" /* 7759 */;
+import ProfileReadStateEndpoints2 from "ProfileReadStateEndpoints" /* 15639 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import WishlistStore from "WishlistStore" /* 11118 */;
+import WishlistStore from "WishlistStore" /* 8684 */;
 import UserStore from "UserStore" /* 1388 */;
-import UserProfileStore from "UserProfileStore" /* 6164 */;
+import UserProfileStore from "UserProfileStore" /* 7750 */;
 import size from "module_2" /* 2 */;
 
 let ackedAt, c5, closure_3, closure_4, closure_5;
@@ -72,7 +72,7 @@ let obj = function _ackProfileWishlist() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -136,7 +136,7 @@ let obj = function _ackProfileWishlist() {
           closure_130_8.delete(combined);
         }
         c6 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp31) {
         closure_3 = tmp31;
         if (0 === c4) {
@@ -169,7 +169,7 @@ obj = function _sendWishlistAck() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -220,7 +220,7 @@ obj = function _sendWishlistAck() {
                 if (id !== closure_1) {
                   c6 = 0;
                   c8 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 } else {
                   const obj7 = { type: "PROFILE_READ_STATE_ACK", ownerId, ackedAt };
                   const dispatch = closure_132_1(closure_132_2[10]).dispatch;
@@ -248,7 +248,7 @@ obj = function _sendWishlistAck() {
               c6 = 0;
             }
             c8 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp16) {
           closure_5 = tmp16;

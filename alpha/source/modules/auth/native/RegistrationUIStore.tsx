@@ -1,10 +1,10 @@
-// Module ID: 17671
-// Function ID: 17672
+// Module ID: 17895
+// Function ID: 17896
 // Name: RegistrationUIStore
 // Dependencies: [560, 1264, 2]
 // Exports: clearRegistrationErrorMessage, doesRegistrationHaveIdentityType, resetRegistration, setRegistrationErrors, setSubmitting, updateRegistrationOptions
 
-// Module 17671 (RegistrationUIStore)
+// Module 17895 (RegistrationUIStore)
 import react_native from "react-native" /* 1264 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;

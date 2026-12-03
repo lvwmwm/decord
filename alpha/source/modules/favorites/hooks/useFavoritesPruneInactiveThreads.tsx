@@ -1,14 +1,15 @@
-// Module ID: 18077
-// Function ID: 18078
+// Module ID: 18628
+// Function ID: 18629
 // Name: useFavoritesPruneInactiveThreads
-// Dependencies: [5, 19, 5850, 4896, 504, 10743, 2]
+// Dependencies: [5, 19, 5726, 5057, 5006, 504, 10573, 2]
 // Exports: default
 
-// Module 18077 (useFavoritesPruneInactiveThreads)
+// Module 18628 (useFavoritesPruneInactiveThreads)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5850 */;
-import FavoriteStore from "FavoriteStore" /* 4896 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import FavoriteStore from "FavoriteStore" /* 5006 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1;
@@ -16,17 +17,20 @@ let c0, c1;
 const result = size.fileFinishedImporting("modules/favorites/hooks/useFavoritesPruneInactiveThreads.tsx");
 
 export default function useFavoritesPruneInactiveThreads() {
+  let channelId;
   let connected;
   let pruneInactiveThreads;
   let stateFromStores;
   let stateFromStores1;
-  let obj = stateFromStores(stateFromStores1[4]);
+  let obj = stateFromStores(stateFromStores1[5]);
   const items = [GatewayConnectionStore];
   stateFromStores = obj.useStateFromStores(items, () => connected.isConnected());
-  let obj2 = stateFromStores(stateFromStores1[4]);
+  let obj2 = stateFromStores(stateFromStores1[5]);
   const items1 = [FavoriteStore];
   stateFromStores1 = obj2.useStateFromStores(items1, () => pruneInactiveThreads.pruneInactiveThreads);
-  const items2 = [stateFromStores, stateFromStores1];
+  let obj3 = stateFromStores(stateFromStores1[5]);
+  const items2 = [SelectedChannelStore];
+  const items3 = [stateFromStores, stateFromStores1, obj3.useStateFromStores(items2, () => channelId.getChannelId())];
   const effect = react.useEffect(() => {
     function prune() {
       return obj(...arguments);
@@ -44,7 +48,7 @@ export default function useFavoritesPruneInactiveThreads() {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c2;
@@ -60,7 +64,7 @@ export default function useFavoritesPruneInactiveThreads() {
                 return obj4;
               } else {
                 c2 = 1;
-                const obj2 = c0(c1[5]);
+                const obj2 = c0(c1[6]);
                 c1 = 2;
                 c0 = 1;
                 const obj5 = { value: obj2.pruneInactiveFavoriteThreads(), done: false };
@@ -69,7 +73,7 @@ export default function useFavoritesPruneInactiveThreads() {
             } else if (1 === tmp3) {
               c2 = 0;
               c0 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } else if (arg0 === 1) {
               c0 = 3;
               throw value;
@@ -81,7 +85,7 @@ export default function useFavoritesPruneInactiveThreads() {
             } else {
               c2 = 0;
               c0 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp6) {
             if (0 === c2) {
@@ -99,5 +103,5 @@ export default function useFavoritesPruneInactiveThreads() {
     if (tmp) {
       const tmp2 = prune();
     }
-  }, items2);
+  }, items3);
 };

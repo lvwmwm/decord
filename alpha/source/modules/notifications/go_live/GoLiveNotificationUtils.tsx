@@ -1,14 +1,14 @@
-// Module ID: 17635
-// Function ID: 17636
+// Module ID: 17859
+// Function ID: 17860
 // Name: go_live/GoLiveNotificationUtils
-// Dependencies: [4989, 1071, 4869, 1257, 2]
+// Dependencies: [5099, 1071, 4979, 1257, 2]
 // Exports: onNotifyServerMembersOnGoLiveSettingsChanged
 
-// Module 17635 (go_live/GoLiveNotificationUtils)
+// Module 17859 (go_live/GoLiveNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import NotificationConstants from "NotificationConstants" /* 4989 */;
+import UserSettings from "UserSettings" /* 4979 */;
+import NotificationConstants from "NotificationConstants" /* 5099 */;
 import size from "module_2" /* 2 */;
 
 const constants = NotificationConstants.NotificationSettingsUpdateType;

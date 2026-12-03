@@ -1,15 +1,15 @@
-// Module ID: 9080
-// Function ID: 9081
+// Module ID: 8366
+// Function ID: 8367
 // Name: enhanced_role_colors/EnhancedRoleColorUtils
-// Dependencies: [32, 19, 17, 1192, 1082, 671, 1256, 7078, 2]
+// Dependencies: [32, 19, 17, 1192, 1082, 671, 1256, 6637, 2]
 // Exports: isNativeMessageEligibleForEnhancedRoleColors, processColorStringsArray, useIsRoleStyleAndRoleColorsEligibleForERC, useProcessColorStringsArray
 
-// Module 9080 (enhanced_role_colors/EnhancedRoleColorUtils)
+// Module 8366 (enhanced_role_colors/EnhancedRoleColorUtils)
 import react_native from "react-native" /* 17 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1082 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 7078 */;
+import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6637 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
@@ -123,9 +123,9 @@ export function useProcessColorStringsArray(colorStrings) {
     return items;
   }, items);
 }
-export function isNativeMessageEligibleForEnhancedRoleColors(guildId, id) {
+export function isNativeMessageEligibleForEnhancedRoleColors(guildId1, id) {
   const obj = useHasEnhancedRoleColors;
-  return obj.getHasEnhancedRoleColors(guildId, id);
+  return obj.getHasEnhancedRoleColors(guildId1, id);
 }
 export function useIsRoleStyleAndRoleColorsEligibleForERC(guildId, id, stateFromStores, processColorStringsArray) {
   const tmp = useHasEnhancedRoleColorsDefault(guildId, id) && "username" === stateFromStores && processColorStringsArray.length > 1;

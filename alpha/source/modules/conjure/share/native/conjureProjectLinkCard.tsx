@@ -1,39 +1,29 @@
-// Module ID: 12005
-// Function ID: 12006
+// Module ID: 11653
+// Function ID: 11654
 // Name: conjureProjectLinkCard
-// Dependencies: [109, 5045, 2166, 4893, 1388, 6935, 12004, 12006, 11465, 12007, 12010, 9080, 12011, 2]
+// Dependencies: [109, 2168, 5003, 1388, 5338, 11652, 9618, 6453, 11654, 2]
 // Exports: conjureProjectLinkCardKey
 
-// Module 12005 (conjureProjectLinkCard)
-import ConjureProjectStore2 from "ConjureProjectStore" /* 6935 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 9080 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12006 */;
-import conjureSharedProjectCoverTargetDefault from "conjureSharedProjectCoverTarget" /* 12007 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12010 */;
-import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 12011 */;
+// Module 11653 (conjureProjectLinkCard)
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5338 */;
+import useMessageAuthor from "useMessageAuthor" /* 6453 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9618 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11654 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 import UserStore from "UserStore" /* 1388 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12004 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11652 */;
 import size from "module_2" /* 2 */;
 
 const ConjureProjectStore = ConjureProjectStore2;
 
 function readConjureProjectLinkCard(applicationId, ticket, memo2) {
   let avatarURL;
-  let channelId;
-  let colorStrings;
   let conjureSharedProjectTypes;
-  let guildId;
-  let obj5;
+  let nick;
   let supported_surfaces;
   let ticketValid;
-  let tmp3Result2;
-  let tmp7;
-  let tmp9;
-  let type;
   const status = ConjureSharedProjectStore.getStatus(applicationId, ticket);
   if (null != status) {
     if ("loading" !== status.type) {
@@ -52,27 +42,13 @@ function readConjureProjectLinkCard(applicationId, ticket, memo2) {
               } else {
                 const owner_user_id = project.owner_user_id;
                 const user = UserStore.getUser(owner_user_id);
-                const obj3 = { type: "ready", application, ownerId: owner_user_id, creator: tmp9, creatorAvatarUrl: avatarURL, projectTypes: conjureSharedProjectTypes(supported_surfaces), canRemix: ticketValid, coverAction: type };
-                tmp9 = null;
+                const obj5 = ConjureMobileExperiment;
+                const result = obj5.isConjureMobileEnabled("ConjureProjectLinkCard");
+                const obj2 = { type: "ready", application, ownerId: owner_user_id, creatorName: nick, creatorAvatarUrl: avatarURL, projectTypes: conjureSharedProjectTypes(supported_surfaces), canRemix: ticketValid, canMakeYourOwn: result };
+                nick = null;
                 if (null != user) {
-                  ({ guildId, channelId } = memo2);
-                  const roleStyle = AccessibilityStore.roleStyle;
-                  const obj = useAuthorWithProcessedColor;
-                  const userAuthorWithProcessedColor = obj.getUserAuthorWithProcessedColor(user, ChannelStore.getChannel(channelId));
-                  const colorString = userAuthorWithProcessedColor.colorString;
-                  const obj4 = { name: userAuthorWithProcessedColor.nick, onClick: obj5 };
-                  obj5 = { action: "bindUserMenu", userId: user.id, linkColor: tmp7, roleColor: colorString, roleColors: colorStrings, shouldShowRoleDot: "dot" === roleStyle && null != colorString, messageChannelId: channelId, fontId: tmp3Result2.getDisplayNameFontIdForMobileUser(user, guildId) };
-                  tmp7 = null;
-                  if ("username" === roleStyle) {
-                    tmp7 = colorString;
-                  }
-                  colorStrings = null;
-                  const tmp3Result = enhanced_role_colors_EnhancedRoleColorUtils;
-                  if (tmp3Result.isNativeMessageEligibleForEnhancedRoleColors(guildId, user.id)) {
-                    colorStrings = userAuthorWithProcessedColor.colorStrings;
-                  }
-                  tmp9 = obj4;
-                  tmp3Result2 = createDisplayNameStylesMobile;
+                  const tmp13Result = useMessageAuthor;
+                  nick = tmp13Result.getUserAuthor(user, ChannelStore.getChannel(memo2.channelId)).nick;
                 }
                 avatarURL = undefined;
                 if (user != null) {
@@ -84,24 +60,11 @@ function readConjureProjectLinkCard(applicationId, ticket, memo2) {
                 supported_surfaces = project.supported_surfaces;
                 conjureSharedProjectTypes = conjureSharedProjectSurfaces.conjureSharedProjectTypes;
                 conjureSharedProjectSurfaces;
-                const tmp11 = require;
                 if (supported_surfaces == null) {
                   supported_surfaces = [];
                 }
-                ticketValid = status.ticketValid || canRemixProject(project);
-                if (ticketValid) {
-                  const tmp11Result = tmp11(11465);
-                  ticketValid = tmp11Result.isConjureMobileEnabled("ConjureProjectLinkCard");
-                }
-                const tmp16 = conjureSharedProjectCoverTargetDefault(applicationId, project, memo2);
-                type = undefined;
-                if (tmp16 != null) {
-                  type = tmp16.type;
-                }
-                if (type == null) {
-                  type = null;
-                }
-                return obj3;
+                ticketValid = (status.ticketValid || canRemixProject(project)) && result;
+                return obj2;
               }
             }
           }
@@ -112,9 +75,9 @@ function readConjureProjectLinkCard(applicationId, ticket, memo2) {
   }
   return null;
 }
-let closure_3 = ["application"];
+let closure_2 = ["application"];
 const canRemixProject = ConjureProjectStore2.canRemixProject;
-const result = size.fileFinishedImporting("modules/conjure/share/native/conjureProjectLinkCard.tsx");
+let result = size.fileFinishedImporting("modules/conjure/share/native/conjureProjectLinkCard.tsx");
 
 export { readConjureProjectLinkCard };
 export function conjureProjectLinkCardKey(applicationId, ticket, memo2) {
@@ -132,7 +95,7 @@ export function conjureProjectLinkCardKey(applicationId, ticket, memo2) {
         const _JSON = JSON;
         const obj = { application: items };
         ({ name, description, icon, coverImage } = tmp.application);
-        const merged = Object.assign(_objectWithoutProperties(tmp, closure_3));
+        const merged = Object.assign(_objectWithoutProperties(tmp, closure_2));
         items = [name, description, icon, coverImage];
         return stringify(obj);
       }

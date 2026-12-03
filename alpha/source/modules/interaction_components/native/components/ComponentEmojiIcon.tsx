@@ -1,15 +1,15 @@
-// Module ID: 12413
-// Function ID: 12414
+// Module ID: 12151
+// Function ID: 12152
 // Name: ComponentEmojiIcon
-// Dependencies: [19, 21, 5044, 575, 7489, 2]
+// Dependencies: [19, 21, 5154, 575, 7535, 2]
 // Exports: default
 
-// Module 12413 (ComponentEmojiIcon)
+// Module 12151 (ComponentEmojiIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import EmojiDefault from "Emoji" /* 7489 */;
+import EmojiDefault from "Emoji" /* 7535 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

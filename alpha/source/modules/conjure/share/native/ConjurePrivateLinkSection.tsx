@@ -1,27 +1,27 @@
-// Module ID: 18581
-// Function ID: 18582
+// Module ID: 13645
+// Function ID: 13646
 // Name: ConjurePrivateLinkSection
-// Dependencies: [5, 32, 19, 17, 21, 5044, 575, 18582, 18583, 18584, 7668, 5726, 1112, 4246, 14085, 5258, 18585, 2121, 6049, 6053, 7539, 5725, 8692, 6141, 6145, 6156, 5753, 18586, 5740, 12880, 5635, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5154, 575, 13646, 13647, 13648, 7718, 5861, 1112, 4356, 13649, 5581, 13651, 2123, 5594, 5598, 7602, 5860, 8901, 6850, 6759, 6771, 5888, 13652, 5875, 12616, 5672, 2]
 // Exports: default
 
-// Module 18581 (ConjurePrivateLinkSection)
+// Module 13645 (ConjurePrivateLinkSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import ToastUtils from "ToastUtils" /* 5725 */;
-import useAlertStore from "useAlertStore" /* 6049 */;
-import AlertModal2 from "AlertModal" /* 6053 */;
-import ClipboardUtils from "ClipboardUtils" /* 7539 */;
-import showShareActionSheet from "showShareActionSheet" /* 8692 */;
-import conjureShareLinkMaxAges from "conjureShareLinkMaxAges" /* 18582 */;
+import asyncRequire from "asyncRequire" /* 2123 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import useAlertStore from "useAlertStore" /* 5594 */;
+import AlertModal2 from "AlertModal" /* 5598 */;
+import ToastUtils from "ToastUtils" /* 5860 */;
+import ClipboardUtils from "ClipboardUtils" /* 7602 */;
+import showShareActionSheet from "showShareActionSheet" /* 8901 */;
+import conjureShareLinkMaxAges from "conjureShareLinkMaxAges" /* 13646 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, dependencyMap;
@@ -89,7 +89,7 @@ export default function ConjurePrivateLinkSection(project) {
   let tmp2 = project;
   const tmp3 = dependencyMap;
   const tmp = closure_10();
-  [value, dependencyMap] = react.useState(project(18582).CONJURE_SHARE_LINK_DEFAULT_MAX_AGE);
+  [value, dependencyMap] = react.useState(project(13646).CONJURE_SHARE_LINK_DEFAULT_MAX_AGE);
   [first1, _slicedToArray] = react.useState(null);
   let tmp8 = _slicedToArray(react.useState(false), 2);
   [tmp9, c5] = tmp8;
@@ -111,7 +111,7 @@ export default function ConjurePrivateLinkSection(project) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c2;
@@ -155,7 +155,7 @@ export default function ConjurePrivateLinkSection(project) {
           }
           closure_129_5(false);
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp28) {
         if (0 === c2) {
@@ -184,7 +184,7 @@ export default function ConjurePrivateLinkSection(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c2;
@@ -234,7 +234,7 @@ export default function ConjurePrivateLinkSection(project) {
           }
           closure_128_5(false);
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp24) {
         if (0 === c2) {
@@ -254,7 +254,7 @@ export default function ConjurePrivateLinkSection(project) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     ActionSheetActionCreatorsDefault;
     let obj = {
-      title: intl.string(_modDef4246.eMlOXz),
+      title: intl.string(_modDef4356.eMlOXz),
       options: prop.map((value) => {
         let obj2;
         const obj = { value, label: obj2.conjureShareLinkMaxAgeLabel(value) };
@@ -266,7 +266,7 @@ export default function ConjurePrivateLinkSection(project) {
         return closure_1_2(arg0);
       }
     };
-    const tmp2 = asyncRequire(18585, dependencyMap.paths);
+    const tmp2 = asyncRequire(13651, dependencyMap.paths);
     intl = intl9.intl;
     prop = conjureShareLinkMaxAges.CONJURE_SHARE_LINK_MAX_AGES;
     openLazy(tmp2, "ConjurePrivateLinkMaxAge", obj, "stack");
@@ -280,13 +280,13 @@ export default function ConjurePrivateLinkSection(project) {
     let items;
     let obj2;
     const openAlert = useAlertStore.openAlert;
-    const obj = { title: intl.string(_modDef4246.LQawVH), content: intl2.string(_modDef4246.xBBqXx), actions: React4(metroImportAll, obj2) };
+    const obj = { title: intl.string(_modDef4356.LQawVH), content: intl2.string(_modDef4356.xBBqXx), actions: React4(metroImportAll, obj2) };
     useAlertStore;
     const AlertModal = AlertModal2.AlertModal;
     intl = intl9.intl;
     intl2 = intl9.intl;
     obj2 = { children: items };
-    const obj3 = { variant: "destructive", text: intl3.string(_modDef4246.oq0hBy), onPress: callback1 };
+    const obj3 = { variant: "destructive", text: intl3.string(_modDef4356.oq0hBy), onPress: callback1 };
     const AlertActionButton = AlertModal2.AlertActionButton;
     intl3 = intl9.intl;
     items = [metroImportDefault(AlertActionButton, obj3), ];
@@ -312,38 +312,38 @@ export default function ConjurePrivateLinkSection(project) {
       obj.showShareActionSheet(obj2, "ConjurePrivateLinkSection");
     }
   }, items5);
-  let obj = { title: intl.string(value(4246)["/lZVfj"]), description: intl2.string(value(4246).wp7r6t), hasIcons: true, children: items6 };
-  const TableRowGroup = project(6141).TableRowGroup;
+  let obj = { title: intl.string(value(4356)["/lZVfj"]), description: intl2.string(value(4356).wp7r6t), hasIcons: true, children: items6 };
+  const TableRowGroup = project(6850).TableRowGroup;
   intl = project(1112).intl;
   intl2 = project(1112).intl;
-  let obj2 = { icon: callback1(TableRowIcon, obj3), label: intl3.string(value(4246).eMlOXz), trailing: callback1(TrailingText, obj4), arrow: true, disabled: tmp9 || flag, onPress: callback2 };
-  const TableRow = project(6145).TableRow;
-  obj3 = { IconComponent: project(5753).ClockIcon };
-  TableRowIcon = project(6156).TableRowIcon;
+  let obj2 = { icon: callback1(TableRowIcon, obj3), label: intl3.string(value(4356).eMlOXz), trailing: callback1(TrailingText, obj4), arrow: true, disabled: tmp9 || flag, onPress: callback2 };
+  const TableRow = project(6759).TableRow;
+  obj3 = { IconComponent: project(5888).ClockIcon };
+  TableRowIcon = project(6771).TableRowIcon;
   intl3 = project(1112).intl;
   obj4 = { text: obj5.conjureShareLinkMaxAgeLabel(value) };
-  TrailingText = project(6145).TableRow.TrailingText;
-  obj5 = project(18582);
+  TrailingText = project(6759).TableRow.TrailingText;
+  obj5 = project(13646);
   items6 = [tmp21(TableRow, obj2), , , ];
-  let obj6 = { icon: tmp21(TableRowIcon2, obj7), label: intl4.string(tmp20(4246).wELODD), disabled: tmp9 || flag, onPress: callback };
-  const TableRow2 = tmp2(6145).TableRow;
-  obj7 = { IconComponent: tmp2(18586).LinkPlusIcon };
-  TableRowIcon2 = tmp2(6156).TableRowIcon;
+  let obj6 = { icon: tmp21(TableRowIcon2, obj7), label: intl4.string(tmp20(4356).wELODD), disabled: tmp9 || flag, onPress: callback };
+  const TableRow2 = tmp2(6759).TableRow;
+  obj7 = { IconComponent: tmp2(13652).LinkPlusIcon };
+  TableRowIcon2 = tmp2(6771).TableRowIcon;
   intl4 = tmp2(1112).intl;
   items6[1] = callback1(TableRow2, obj6);
   let tmp18Result = null;
   if (null != first1) {
     const obj8 = { children: items7 };
     const obj9 = { icon: callback1(TableRowIcon3, obj10), label: intl5.string(tmp2(1112).t.WqhZss), subLabel: first1, subLabelLineClamp: 1, onPress: callback4 };
-    const TableRow3 = tmp2(6145).TableRow;
-    obj10 = { IconComponent: tmp2(5740).LinkIcon };
-    TableRowIcon3 = tmp2(6156).TableRowIcon;
+    const TableRow3 = tmp2(6759).TableRow;
+    obj10 = { IconComponent: tmp2(5875).LinkIcon };
+    TableRowIcon3 = tmp2(6771).TableRowIcon;
     intl5 = tmp2(1112).intl;
     items7 = [tmp21(TableRow3, obj9), ];
     const obj11 = { icon: callback1(TableRowIcon4, obj12), label: intl6.string(tmp2(1112).t.RDE0Sc), onPress: callback5 };
-    const TableRow4 = tmp2(6145).TableRow;
-    obj12 = { IconComponent: tmp2(12880).ShareIcon };
-    TableRowIcon4 = tmp2(6156).TableRowIcon;
+    const TableRow4 = tmp2(6759).TableRow;
+    obj12 = { IconComponent: tmp2(12616).ShareIcon };
+    TableRowIcon4 = tmp2(6771).TableRowIcon;
     intl6 = tmp2(1112).intl;
     items7[1] = callback1(TableRow4, obj11);
     tmp18Result = tmp18(closure_8, obj8);
@@ -351,10 +351,10 @@ export default function ConjurePrivateLinkSection(project) {
   items6[2] = tmp18Result;
   let tmp21Result = null;
   if (isOwner) {
-    const obj13 = { icon: callback1(TableRowIcon5, obj14), variant: "danger", label: intl7.string(value(4246).oq0hBy), disabled: tmp9, onPress: callback3 };
-    const TableRow5 = tmp2(6145).TableRow;
-    obj14 = { IconComponent: tmp2(14085).RefreshIcon, variant: "danger" };
-    TableRowIcon5 = tmp2(6156).TableRowIcon;
+    const obj13 = { icon: callback1(TableRowIcon5, obj14), variant: "danger", label: intl7.string(value(4356).oq0hBy), disabled: tmp9, onPress: callback3 };
+    const TableRow5 = tmp2(6759).TableRow;
+    obj14 = { IconComponent: tmp2(13649).RefreshIcon, variant: "danger" };
+    TableRowIcon5 = tmp2(6771).TableRowIcon;
     intl7 = tmp2(1112).intl;
     tmp21Result = tmp21(TableRow5, obj13);
   }
@@ -363,8 +363,8 @@ export default function ConjurePrivateLinkSection(project) {
   let tmp21Result2 = null;
   if (first2) {
     const obj15 = { style: tmp.failed, children: callback1(Text, obj16) };
-    obj16 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl8.string(value(4246).KIrnzC) };
-    Text = tmp2(5635).Text;
+    obj16 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl8.string(value(4356).KIrnzC) };
+    Text = tmp2(5672).Text;
     intl8 = tmp2(1112).intl;
     tmp21Result2 = tmp21(tmp19, obj15);
   }

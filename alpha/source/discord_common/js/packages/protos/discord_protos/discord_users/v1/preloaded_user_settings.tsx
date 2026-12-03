@@ -185,7 +185,7 @@ const T52 = function T() {
   return items;
 };
 const T53 = function T() {
-  return closure_1_65;
+  return require("wrappers").BoolValue;
 };
 const T54 = function T() {
   const items = ["discord_protos.discord_users.v1.ForLaterTab", obj25, "FOR_LATER_TAB_"];
@@ -2172,7 +2172,7 @@ class VoiceAndVideoSettings$Type extends MessageType13 {
     return tmp2;
   }
   create(partialSettings) {
-    const obj = { videoBackgroundFilterDesktop: { oneofKind: "isArray" } };
+    const obj = { videoBackgroundFilterDesktop: { oneofKind: "raw" } };
     const _Object = Object;
     const obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, obj2);
@@ -7243,12 +7243,19 @@ let tmp49 = new "binaryReadMap12"("discord_protos.discord_users.v1.SpendingLimit
 const MessageType43 = _mod1197.MessageType;
 class SafetySettings$Type extends MessageType43 {
   constructor() {
-    let items = [, , ];
+    let items = [, , , ];
     const obj = { no: 1, name: "safety_settings_preset", kind: "enum", T: T52 };
     items[0] = obj;
     items[1] = { no: 2, name: "ignore_profile_speedbump_disabled", kind: "scalar", T: 8 };
-    items[2] = { no: 3, name: "spending_limit_settings", kind: "message", T: T53 };
-    const tmp2 = new tmp("discord_protos.discord_users.v1.SafetySettings", items, new.target);
+    const obj2 = { no: 3, name: "spending_limit_settings", kind: "message", T };
+    class T {
+      constructor() {
+        return closure_1_65;
+      }
+    }
+    items[2] = obj2;
+    items[3] = { no: 4, name: "subscription_purchases_allowed", kind: "message", T: T53 };
+    const tmp2 = new tmp("discord_protos.discord_users.v1.SafetySettings", items, T);
     return tmp2;
   }
   create(partialSettings) {
@@ -7281,6 +7288,9 @@ class SafetySettings$Type extends MessageType43 {
           obj.ignoreProfileSpeedbumpDisabled = pos.bool();
         } else if (3 === tmp5) {
           obj.spendingLimitSettings = closure_65.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.spendingLimitSettings);
+        } else if (4 === tmp5) {
+          let BoolValue = wrappers.BoolValue;
+          obj.subscriptionPurchasesAllowed = BoolValue.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.subscriptionPurchasesAllowed);
         } else {
           let onRead = readUnknownField.readUnknownField;
           if ("throw" === onRead) {
@@ -7324,6 +7334,14 @@ class SafetySettings$Type extends MessageType43 {
       const internalBinaryWriteResult = internalBinaryWrite(spendingLimitSettings, tagResult2.fork(), writeUnknownFields);
       const joined = internalBinaryWriteResult.join();
     }
+    if (safetySettingsPreset.subscriptionPurchasesAllowed) {
+      const BoolValue = wrappers.BoolValue;
+      internalBinaryWrite2 = BoolValue.internalBinaryWrite;
+      const subscriptionPurchasesAllowed = safetySettingsPreset.subscriptionPurchasesAllowed;
+      const tagResult3 = tag.tag(4, _mod1197.WireType.LengthDelimited);
+      const internalBinaryWrite2Result = internalBinaryWrite2(subscriptionPurchasesAllowed, tagResult3.fork(), writeUnknownFields);
+      const joined1 = internalBinaryWrite2Result.join();
+    }
     let onWrite = writeUnknownFields.writeUnknownFields;
     if (false !== onWrite) {
       if (1 == onWrite) {
@@ -7336,11 +7354,19 @@ class SafetySettings$Type extends MessageType43 {
   }
 }
 const prototype43 = SafetySettings$Type.prototype;
-const items36 = [, , ];
+const items36 = [, , , ];
 const obj51 = { no: 1, name: "safety_settings_preset", kind: "enum", T: T52 };
 items36[0] = obj51;
 items36[1] = { no: 2, name: "ignore_profile_speedbump_disabled", kind: "scalar", T: 8 };
-items36[2] = { no: 3, name: "spending_limit_settings", kind: "message", T: T53 };
+items36[2] = {
+  no: 3,
+  name: "spending_limit_settings",
+  kind: "message",
+  T() {
+    return closure_1_65;
+  }
+};
+items36[3] = { no: 4, name: "subscription_purchases_allowed", kind: "message", T: T53 };
 const tmp50 = new "binaryReadMap12"("discord_protos.discord_users.v1.SafetySettings", items36, tmp6, tmp5, "create", tmp4, "internalBinaryRead", "internalBinaryWrite", "binaryReadMap1", undefined, tmp, require, dependencyMap, InboxTab);
 let internalBinaryWrite5 = tmp50;
 const MessageType44 = _mod1197.MessageType;

@@ -1,19 +1,20 @@
-// Module ID: 19397
-// Function ID: 19398
+// Module ID: 19947
+// Function ID: 19948
 // Name: getFrameIFrameQueryParams
-// Dependencies: [10204, 19398, 19399, 19400, 2]
+// Dependencies: [7739, 14055, 19948, 19949, 19944, 2]
 // Exports: default, useFrameIFrameQueryParams
 
-// Module 19397 (getFrameIFrameQueryParams)
-import DiscordEnvironment from "DiscordEnvironment" /* 10204 */;
-import getFrameLaunchContextQueryParamsDefault from "getFrameLaunchContextQueryParams" /* 19398 */;
-import getFrameSurfaceQueryParamsDefault from "getFrameSurfaceQueryParams" /* 19399 */;
-import react from "react" /* 19400 */;
+// Module 19947 (getFrameIFrameQueryParams)
+import DiscordEnvironment from "DiscordEnvironment" /* 14055 */;
+import react from "react" /* 19944 */;
+import getFrameLaunchContextQueryParamsDefault from "getFrameLaunchContextQueryParams" /* 19948 */;
+import getFrameSurfaceQueryParamsDefault from "getFrameSurfaceQueryParams" /* 19949 */;
+import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7739 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/getFrameIFrameQueryParams.tsx");
 
-export default function getFrameIFrameQueryParams(data, platform) {
+export default function getFrameIFrameQueryParams(data, platform, arg2, discord_trace_grant) {
   let discordEnvQueryParams = arg2;
   if (arg2 === undefined) {
     const obj = DiscordEnvironment;
@@ -23,22 +24,33 @@ export default function getFrameIFrameQueryParams(data, platform) {
   const merged = Object.assign(getFrameLaunchContextQueryParamsDefault(data.data));
   const merged1 = Object.assign(discordEnvQueryParams);
   const merged2 = Object.assign(getFrameSurfaceQueryParamsDefault(data.surface));
+  if (null != discord_trace_grant) {
+    obj2.discord_trace_grant = discord_trace_grant;
+  }
   return obj2;
 };
 export function useFrameIFrameQueryParams(data, platform) {
+  let grant;
   let obj = react;
   const items = [data.data.url];
-  let memoOne = obj.useMemoOne(() => {
+  const memoOne = obj.useMemoOne(() => {
     const obj = DiscordEnvironment;
     return obj.getDiscordEnvQueryParams();
   }, items);
+  const items1 = [data.data.proxyTicket];
+  const obj2 = react;
+  const memoOne1 = obj2.useMemoOne(() => grant.getGrant(), items1);
+  let discordEnvQueryParams = memoOne;
   if (memoOne === undefined) {
     const tmpResult = DiscordEnvironment;
-    memoOne = tmpResult.getDiscordEnvQueryParams();
+    discordEnvQueryParams = tmpResult.getDiscordEnvQueryParams();
   }
-  const obj2 = { instance_id: "example-cl-instance", platform, discord_proxy_ticket: data.data.proxyTicket };
+  const obj3 = { instance_id: "example-cl-instance", platform, discord_proxy_ticket: data.data.proxyTicket };
   const merged = Object.assign(getFrameLaunchContextQueryParamsDefault(data.data));
-  const merged1 = Object.assign(memoOne);
+  const merged1 = Object.assign(discordEnvQueryParams);
   const merged2 = Object.assign(getFrameSurfaceQueryParamsDefault(data.surface));
-  return obj2;
+  if (null != memoOne1) {
+    obj3.discord_trace_grant = memoOne1;
+  }
+  return obj3;
 }

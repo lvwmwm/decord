@@ -1,21 +1,21 @@
-// Module ID: 7765
-// Function ID: 7766
+// Module ID: 7832
+// Function ID: 7833
 // Name: TwoWayLinkPreConnect
-// Dependencies: [32, 5, 19, 17, 1071, 21, 3, 5044, 7533, 7766, 7761, 5723, 1380, 6371, 38, 5606, 572, 5731, 5635, 1112, 7481, 5642, 2]
+// Dependencies: [32, 5, 19, 17, 1071, 21, 3, 5154, 7592, 7833, 7828, 5858, 1380, 7593, 38, 5682, 572, 5866, 5672, 1112, 7527, 5686, 2]
 // Exports: TwoWayLinkPreConnect
 
-// Module 7765 (TwoWayLinkPreConnect)
+// Module 7832 (TwoWayLinkPreConnect)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7533 */;
-import TwoWayLinkType from "TwoWayLinkType" /* 7766 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7592 */;
+import TwoWayLinkType from "TwoWayLinkType" /* 7833 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let _undefined, c5, callbackState;
@@ -107,7 +107,7 @@ export function TwoWayLinkPreConnect(platformType) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -142,7 +142,7 @@ export function TwoWayLinkPreConnect(platformType) {
             return obj6;
           } else {
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else if (arg0 === 1) {
           c5 = 3;
@@ -162,7 +162,7 @@ export function TwoWayLinkPreConnect(platformType) {
             obj = platformType(onNext[12]);
             const tmp10 = platformType;
             if (obj.isAndroid()) {
-              IN_APP = tmp14.CHROME;
+              IN_APP = tmp14.EXTERNAL;
             } else {
               IN_APP = tmp14.IN_APP;
             }
@@ -174,7 +174,7 @@ export function TwoWayLinkPreConnect(platformType) {
             closure_129_5.current = state;
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp40) {
         onNext = tmp40;

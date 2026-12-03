@@ -1,32 +1,32 @@
-// Module ID: 19692
-// Function ID: 19693
+// Module ID: 20238
+// Function ID: 20239
 // Name: background_sync/BackgroundSync
-// Dependencies: [32, 5, 4897, 4893, 6933, 2120, 8255, 1071, 6928, 6884, 4915, 3, 1088, 510, 10780, 1380, 572, 1243, 1257, 4922, 1286, 4923, 11, 12, 8318, 8321, 8319, 17212, 8253, 1256, 8263, 2]
+// Dependencies: [32, 5, 5007, 5003, 5347, 2122, 9652, 1071, 6067, 6026, 5025, 3, 1088, 510, 10826, 1380, 572, 1243, 1257, 5032, 1286, 5033, 11, 12, 9705, 9708, 9706, 17437, 9650, 1256, 9660, 2]
 // Exports: backgroundSync
 
-// Module 19692 (background_sync/BackgroundSync)
+// Module 20238 (background_sync/BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import Storage4 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 4922 */;
-import modules_Messages from "modules/Messages" /* 8253 */;
-import GuildVersionsDefault from "GuildVersions" /* 8318 */;
-import KvCacheVersionDefault from "KvCacheVersion" /* 8319 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 8321 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5032 */;
+import modules_Messages from "modules/Messages" /* 9650 */;
+import GuildVersionsDefault from "GuildVersions" /* 9705 */;
+import KvCacheVersionDefault from "KvCacheVersion" /* 9706 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 9708 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelRecord from "ChannelRecord" /* 4897 */;
+import ChannelRecord from "ChannelRecord" /* 5007 */;
 import "ChannelStore";
-import ReadStateStore from "ReadStateStore" /* 6933 */;
-import AppStateStore from "AppStateStore" /* 2120 */;
-import FileSystemStore from "FileSystemStore" /* 8255 */;
+import ReadStateStore from "ReadStateStore" /* 5347 */;
+import AppStateStore from "AppStateStore" /* 2122 */;
+import FileSystemStore from "FileSystemStore" /* 9652 */;
 import Constants from "Constants" /* 1071 */;
-import StickersStore from "StickersStore" /* 6928 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import EmojiStore from "EmojiStore" /* 6884 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import StickersStore from "StickersStore" /* 6067 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import EmojiStore from "EmojiStore" /* 6026 */;
+import GuildStore from "GuildStore" /* 5025 */;
 import size from "module_2" /* 2 */;
 
 let c1, c11, c12, c21, c22, closure_13, config, readStatesByChannel;
@@ -224,7 +224,7 @@ obj = function _backgroundSyncPrivateChannels() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -329,7 +329,7 @@ obj = function _backgroundSyncPrivateChannels() {
           closure_1.time_save_private_channel_messages = Date.now() - closure_2;
         }
         c6 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp44) {
         c6 = 3;
         throw tmp44;
@@ -357,7 +357,7 @@ obj = function _backgroundSyncGuildData() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -558,7 +558,7 @@ obj = function _backgroundSyncGuildData() {
             closure_0.time_save_guild_data = Date.now() - closure_1;
           }
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp39) {
         c6 = 3;
@@ -589,7 +589,7 @@ obj = function _backgroundSyncGuildChannels() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       while (true) {
@@ -888,7 +888,7 @@ obj = function _backgroundSyncGuildChannels() {
           }
         }
         c22 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     }
   });
@@ -914,7 +914,7 @@ obj = function _processChannelChanges() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       while (true) {
@@ -977,7 +977,7 @@ obj = function _processChannelChanges() {
               }
             }
             c12 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let closure_5;

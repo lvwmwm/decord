@@ -1,11 +1,11 @@
-// Module ID: 11465
-// Function ID: 11466
+// Module ID: 9618
+// Function ID: 9619
 // Name: ConjureMobileExperiment
-// Dependencies: [1452, 504, 2]
+// Dependencies: [1453, 504, 2]
 // Exports: isConjureMobileEnabled, useIsConjureMobileEnabled
 
-// Module 11465 (ConjureMobileExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 9618 (ConjureMobileExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

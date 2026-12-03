@@ -1,21 +1,21 @@
-// Module ID: 14618
-// Function ID: 14619
+// Module ID: 14752
+// Function ID: 14753
 // Name: UserProfileApplicationWidgetTopHeroLayout
-// Dependencies: [32, 19, 17, 7558, 21, 5044, 575, 14619, 9488, 14662, 14663, 14666, 2]
+// Dependencies: [32, 19, 17, 7620, 21, 5154, 575, 14753, 8773, 14796, 14797, 14800, 2]
 // Exports: default
 
-// Module 14618 (UserProfileApplicationWidgetTopHeroLayout)
+// Module 14752 (UserProfileApplicationWidgetTopHeroLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Constants from "Constants" /* 7558 */;
-import UserProfileSharedStyles from "UserProfileSharedStyles" /* 9488 */;
-import _mod14619 from "module_14619" /* 14619 */;
-import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 14662 */;
-import UserProfileApplicationWidgetHeroImageDefault from "UserProfileApplicationWidgetHeroImage" /* 14666 */;
+import Constants from "Constants" /* 7620 */;
+import UserProfileSharedStyles from "UserProfileSharedStyles" /* 8773 */;
+import _mod14753 from "module_14753" /* 14753 */;
+import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 14796 */;
+import UserProfileApplicationWidgetHeroImageDefault from "UserProfileApplicationWidgetHeroImage" /* 14800 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -27,7 +27,7 @@ const View = react_native.View;
 const CARD_PADDING = Constants.CARD_PADDING;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { root: { position: "relative" }, contentRow: obj2, heroText: obj3, heroImageColumn: { flex: 1, alignItems: "flex-end" }, heroImageSkeleton: size, heroImagePositioner: { position: "absolute", left: "50%", right: -CARD_PADDING, top: -CARD_PADDING, bottom: 0, overflow: "hidden" } };
+let obj = { root: { position: "relative" }, contentRow: obj2, compactContentRow: { minHeight: 108 }, heroText: obj3, heroImageColumn: { flex: 1, alignItems: "flex-end" }, heroImageSkeleton: size, heroImagePositioner: { position: "absolute", left: "50%", right: -CARD_PADDING, top: -CARD_PADDING, bottom: 0, overflow: "hidden" }, compactHeroImageSkeleton: { marginBottom: 0 }, compactHeroImagePositioner: { bottom: -CARD_PADDING } };
 obj2 = { flexDirection: "row", gap: nativeDefault.space.PX_12, minHeight: 140 };
 createStyles = createStyles.createStyles;
 obj3 = { flex: 1, minWidth: 120, gap: nativeDefault.space.PX_4, justifyContent: "center" };
@@ -39,8 +39,8 @@ const result = size.fileFinishedImporting("modules/application_widget/native/Use
 export default function UserProfileApplicationWidgetTopHeroLayout(header) {
   let c0;
   let c1;
+  let compact;
   let items1;
-  let items2;
   let items3;
   let items4;
   let numberFormat;
@@ -49,10 +49,17 @@ export default function UserProfileApplicationWidgetTopHeroLayout(header) {
   let tmp3;
   let tmp5;
   let topConfig;
-  ({ topConfig, resolveFieldValue, numberFormat } = header);
+  ({ topConfig, resolveFieldValue, numberFormat, compact } = header);
+  header = header.header;
+  if (compact === undefined) {
+    compact = false;
+  }
+  let flag = header.disableInteraction;
+  if (flag === undefined) {
+    flag = false;
+  }
   c0 = undefined;
   c1 = undefined;
-  header = header.header;
   const tmp = closure_8();
   [tmp3, c0] = _slicedToArray(react.useState(), 2);
   const tmp2 = _slicedToArray(react.useState(), 2);
@@ -67,43 +74,60 @@ export default function UserProfileApplicationWidgetTopHeroLayout(header) {
   if (tmp19Result3) {
     tmp19Result3 = null != tmp5;
   }
-  const obj = _mod14619;
+  const obj = _mod14753;
   const textComponentValues = obj.resolveTextComponentValues(topConfig.components.title, resolveFieldValue, numberFormat, true);
-  const obj2 = _mod14619;
+  const obj2 = _mod14753;
   const textComponentValues1 = obj2.resolveTextComponentValues(topConfig.components.subtitle_1, resolveFieldValue, numberFormat);
-  const obj3 = _mod14619;
+  const obj3 = _mod14753;
   const textComponentValues2 = obj3.resolveTextComponentValues(topConfig.components.subtitle_2, resolveFieldValue, numberFormat);
   const hero_image = topConfig.components.hero_image;
   let image;
-  const obj4 = _mod14619;
+  const obj4 = _mod14753;
   const textComponentValues3 = obj4.resolveTextComponentValues(topConfig.components.subtitle_3, resolveFieldValue, numberFormat);
   if (hero_image != null) {
     image = hero_image.fields.image;
   }
-  const items = [_mod14619.ResolvedValueType.MEDIA];
+  const items = [_mod14753.ResolvedValueType.MEDIA];
   const fieldValue = resolveFieldValue(image, items);
   const obj5 = { style: tmp.root, children: items1 };
   items1 = [header, , ];
-  const obj6 = { style: tmp.contentRow, children: items3 };
-  const obj7 = { style: tmp.heroText, children: items2 };
+  const items2 = [tmp.contentRow, ];
+  let compactContentRow = compact;
   const tmp8Result = UserProfileSharedStyles;
   const userProfileCardRadius = tmp8Result.useUserProfileCardRadius();
-  items2 = [metroRequire(UserProfileApplicationWidgetFieldUtils.FieldText, { field: textComponentValues, variant: "body-lg/medium", color: "text-default" }), metroRequire(UserProfileApplicationWidgetFieldUtils.FieldText, { field: textComponentValues1, variant: "body-sm/normal", color: "text-muted" }), metroRequire(UserProfileApplicationWidgetFieldUtils.FieldText, { field: textComponentValues2, variant: "body-sm/normal", color: "text-muted" }), metroRequire(UserProfileApplicationWidgetFieldUtils.FieldText, { field: textComponentValues3, variant: "body-sm/normal", color: "text-muted" })];
-  items3 = [metroImportDefault(View, obj7), ];
+  if (compact) {
+    compactContentRow = tmp.compactContentRow;
+  }
+  const obj6 = { style: items2, children: items4 };
+  items2[1] = compactContentRow;
+  const obj7 = { style: tmp.heroText, children: items3 };
+  items3 = [metroRequire(UserProfileApplicationWidgetFieldUtils.FieldText, { field: textComponentValues, variant: "body-lg/medium", color: "text-default", disableInteraction: flag }), metroRequire(UserProfileApplicationWidgetFieldUtils.FieldText, { field: textComponentValues1, variant: "body-sm/normal", color: "text-muted", disableInteraction: flag }), metroRequire(UserProfileApplicationWidgetFieldUtils.FieldText, { field: textComponentValues2, variant: "body-sm/normal", color: "text-muted", disableInteraction: flag }), metroRequire(UserProfileApplicationWidgetFieldUtils.FieldText, { field: textComponentValues3, variant: "body-sm/normal", color: "text-muted", disableInteraction: flag })];
+  items4 = [metroImportDefault(View, obj7), ];
   const obj8 = { style: tmp.heroImageColumn, children: tmp19Result };
   tmp19Result = null == fieldValue || !tmp19Result3;
   if (tmp19Result) {
-    const obj9 = { style: tmp.heroImageSkeleton };
-    tmp19Result = tmp19(tmp8(14663).ImageSkeleton, obj9);
+    const items5 = [tmp.heroImageSkeleton, ];
+    let compactHeroImageSkeleton = compact;
+    const ImageSkeleton = tmp8(14797).ImageSkeleton;
+    if (compact) {
+      compactHeroImageSkeleton = tmp.compactHeroImageSkeleton;
+    }
+    const obj9 = { style: items5 };
+    items5[1] = compactHeroImageSkeleton;
+    tmp19Result = tmp19(ImageSkeleton, obj9);
   }
-  items3[1] = metroRequire(View, obj8);
+  items4[1] = metroRequire(View, obj8);
   items1[1] = metroImportDefault(View, obj6);
   let tmp19Result4 = null != fieldValue;
   if (tmp19Result4) {
-    const obj10 = { style: items4, pointerEvents: "none", onLayout: callback, children: tmp19Result3 };
-    items4 = [tmp.heroImagePositioner, ];
+    const items6 = [tmp.heroImagePositioner, , ];
+    if (compact) {
+      compact = tmp.compactHeroImagePositioner;
+    }
+    const obj10 = { style: items6, pointerEvents: "none", onLayout: callback, children: tmp19Result3 };
+    items6[1] = compact;
     const obj11 = { borderTopRightRadius: userProfileCardRadius };
-    items4[1] = obj11;
+    items6[2] = obj11;
     if (tmp19Result3) {
       size = { media: fieldValue.media, width: tmp3, height: tmp5 };
       tmp19Result3 = tmp19(UserProfileApplicationWidgetHeroImageDefault, size);

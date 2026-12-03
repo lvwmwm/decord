@@ -1,11 +1,11 @@
-// Module ID: 4996
-// Function ID: 4997
+// Module ID: 5106
+// Function ID: 5107
 // Name: DefaultEmojisExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1453, 2]
 // Exports: useDefaultEmojisEnabled
 
-// Module 4996 (DefaultEmojisExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 5106 (DefaultEmojisExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-09-default-emojis", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

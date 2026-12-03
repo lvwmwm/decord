@@ -1,15 +1,15 @@
-// Module ID: 8318
-// Function ID: 8319
+// Module ID: 9705
+// Function ID: 9706
 // Name: GuildVersions
-// Dependencies: [32, 5, 4915, 3, 4922, 1256, 2]
+// Dependencies: [32, 5, 5025, 3, 5032, 1256, 2]
 
-// Module 8318 (GuildVersions)
+// Module 9705 (GuildVersions)
 import LoggerDefault from "Logger" /* 3 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 4922 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5032 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildStore from "GuildStore" /* 5025 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3;
@@ -78,7 +78,7 @@ class GuildVersions {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;

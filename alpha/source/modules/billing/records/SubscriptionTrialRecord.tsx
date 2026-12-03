@@ -1,9 +1,9 @@
-// Module ID: 9145
-// Function ID: 9146
+// Module ID: 5970
+// Function ID: 5971
 // Name: SubscriptionTrialRecord
 // Dependencies: [1408, 2]
 
-// Module 9145 (SubscriptionTrialRecord)
+// Module 5970 (SubscriptionTrialRecord)
 import Record from "Record" /* 1408 */;
 import size from "module_2" /* 2 */;
 

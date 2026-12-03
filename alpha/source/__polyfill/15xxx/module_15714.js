@@ -1,74 +1,30 @@
 // Module ID: 15714
 // Function ID: 15715
-// Dependencies: [15715, 15716, 1159, 15717, 15718]
-// Exports: getCalendarPreferenceDataForRegion, getHourCyclesPreferenceDataForLocaleOrRegion, getTimeZonePreferenceForRegion, getWeekDataForRegion
+// Dependencies: [15715]
 
 // Module 15714
-import _mod1159 from "module_1159" /* 1159 */;
-import calendars2 from "calendars" /* 15715 */;
-import hourCycles from "hourCycles" /* 15716 */;
-import timezones from "timezones" /* 15717 */;
-import weekData2 from "weekData" /* 15718 */;
+import _mod15715 from "module_15715" /* 15715 */;
 
 
-export function getCalendarPreferenceDataForRegion(region) {
-  let str = null;
-  if (region) {
-    str = region.toUpperCase();
+export default function(arg0, arg1) {
+  let flag = arg2;
+  if (arg2 === undefined) {
+    flag = false;
   }
-  const calendars = calendars2.calendars;
-  if (!str) {
-    str = "";
-  }
-  const arr = calendars[str] || calendars2.calendars["001"];
-  return arr.map((item) => {
-    let str = "gregory";
-    if ("gregorian" !== item) {
-      let str2 = "islamicc";
-      if ("islamic-civil" !== item) {
-        str2 = item;
-      }
-      str = str2;
-    }
-    return str;
-  });
-}
-export function getHourCyclesPreferenceDataForLocaleOrRegion(locale, region) {
-  const formatted = locale.toLowerCase();
-  let str = "";
-  if (region) {
-    str = region.toUpperCase();
-  }
-  let v001 = hourCycles.hourCycles[formatted] || tmp2(15716).hourCycles[str];
-  if (!v001) {
-    const concat = "".concat;
-    v001 = tmp2(15716).hourCycles["".concat("", formatted, "-001")];
-  }
-  if (!v001) {
-    v001 = tmp2(15716).hourCycles["001"];
-  }
-  const tmp2Result = _mod1159;
-  return tmp2Result.__spreadArray([], v001, true);
-}
-export function getTimeZonePreferenceForRegion(region) {
-  const formatted = region.toLowerCase();
-  const items = [];
-  if (timezones.timezones[formatted]) {
-    const tmp2Result = _mod1159;
-    return tmp2Result.__spreadArray(items, timezones.timezones[formatted], true);
+  if (arg0 instanceof _mod15715) {
+    return arg0;
   } else {
-    return items;
+    try {
+      const self = this;
+      const self2 = this;
+      const tmp5 = new _mod15715(arg0, arg1);
+      return tmp5;
+    } catch (tmp7) {
+      if (flag) {
+        throw tmp7;
+      } else {
+        return null;
+      }
+    }
   }
-}
-export function getWeekDataForRegion(region) {
-  let str = "";
-  if (region) {
-    str = region.toUpperCase();
-  }
-  const weekData = weekData2.weekData;
-  if (!str) {
-    str = "001";
-  }
-  const tmp3 = weekData[str] || weekData2.weekData["001"];
-  return tmp3;
-}
+};

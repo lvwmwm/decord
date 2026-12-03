@@ -1,31 +1,31 @@
-// Module ID: 10738
-// Function ID: 10739
+// Module ID: 10807
+// Function ID: 10808
 // Name: useNativeForumPostHandlers
-// Dependencies: [19, 5259, 4893, 4986, 1388, 8120, 10739, 1071, 1111, 5626, 38, 5660, 7097, 1381, 8930, 8998, 8805, 1380, 5260, 5261, 8117, 6127, 5229, 10740, 9093, 9090, 2]
+// Dependencies: [19, 5582, 5003, 5096, 1388, 8178, 10808, 1071, 1111, 8351, 38, 5768, 6658, 1381, 8969, 1494, 8802, 1380, 5583, 5584, 8175, 5712, 5737, 10809, 11285, 11284, 2]
 // Exports: default
 
-// Module 10738 (useNativeForumPostHandlers)
+// Module 10807 (useNativeForumPostHandlers)
 import _modDef38 from "module_38" /* 38 */;
 import ThreadConstants from "ThreadConstants" /* 1111 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import ChatInputUtils from "ChatInputUtils" /* 5229 */;
-import HapticUtils from "HapticUtils" /* 5260 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5261 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 5626 */;
-import useChannelName from "useChannelName" /* 5660 */;
-import transitionToChannel from "transitionToChannel" /* 6127 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7097 */;
-import Tracking from "Tracking" /* 8117 */;
-import openMediaModal from "openMediaModal" /* 8805 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 9090 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 9093 */;
+import HapticUtils from "HapticUtils" /* 5583 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5584 */;
+import transitionToChannel from "transitionToChannel" /* 5712 */;
+import ChatInputUtils from "ChatInputUtils" /* 5737 */;
+import useChannelName from "useChannelName" /* 5768 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6658 */;
+import Tracking from "Tracking" /* 8175 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8351 */;
+import openMediaModal from "openMediaModal" /* 8802 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11284 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11285 */;
 import react from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5259 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import ActionSheetStore from "ActionSheetStore" /* 5582 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8120 */;
-import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 10739 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8178 */;
+import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 10808 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -36,7 +36,7 @@ let closure_14;
 let map1;
 let tmp2;
 let unpackModuleId;
-const showLongPressForumPostActionSheetDefault = tmp2(10740);
+const showLongPressForumPostActionSheetDefault = tmp2(10809);
 ({ AnalyticsObjectTypes: unpackModuleId, AnalyticsPages: closure_12, AnalyticsSections: map1, EMPTY_STRING_SNOWFLAKE_ID: closure_14 } = Constants);
 let closure_15 = ThreadConstants.OpenThreadAnalyticsLocations;
 let size = size_mod;
@@ -48,7 +48,7 @@ export default function useNativeForumPostHandlers(threadId) {
   if (NORMAL === undefined) {
     let tmp = threadId;
     let tmp2 = dependencyMap;
-    NORMAL = threadId(5626).ReactionTypes.NORMAL;
+    NORMAL = threadId(8351).ReactionTypes.NORMAL;
   }
   const items = [threadId];
   const items1 = [threadId];
@@ -65,83 +65,42 @@ export default function useNativeForumPostHandlers(threadId) {
     _modDef38(null != channel, "[Forum Post Handlers] Thread cannot be null.");
     let obj = useChannelName;
     const channelName = obj.computeChannelName(channel, UserStore, RelationshipStore, false);
-    const obj2 = utils_ChannelUtils;
+    let obj2 = utils_ChannelUtils;
     const channelIcon = obj2.getChannelIcon(channel);
     const mapped = mediaItems.map((src) => {
-      let str1;
-      let tmp17;
-      let tmp18;
+      let tmp11;
+      let tmp12;
       src = src.src;
-      const srcIsAnimated = src.srcIsAnimated;
       const obj = NORMAL(closure_2_3[13]);
-      const str = obj.toURLSafe(src);
-      let tmp = null != str;
-      if (srcIsAnimated) {
-        if (tmp) {
-          const str6 = str.pathname;
-          const formatted = str6.toLowerCase();
-          let endsWithResult = formatted.endsWith(".webp");
-          if (!endsWithResult) {
-            const str8 = str.pathname;
-            const formatted1 = str8.toLowerCase();
-            endsWithResult = formatted1.endsWith(".avif");
-          }
-          tmp = endsWithResult;
+      const toURLSafeResult = obj.toURLSafe(src);
+      let animatedMediaUrl = src;
+      if (null != toURLSafeResult) {
+        const obj2 = callback1(closure_2_3[14]);
+        let srcIsAnimated = obj2.isAttachmentPathUrl(toURLSafeResult);
+        const tmp4 = callback1;
+        if (!srcIsAnimated) {
+          const tmp4Result = tmp4(closure_2_3[14]);
+          srcIsAnimated = tmp4Result.isExternalProxiedAttachmentUrl(toURLSafeResult);
         }
-        if (tmp) {
-          let isAttachmentPathUrlResult = src.type === threadId(closure_2_3[14]).ForumPostMediaTypes.ATTACHMENT;
-          const tmp6 = threadId;
-          if (isAttachmentPathUrlResult) {
-            const obj5 = callback1(closure_2_3[15]);
-            isAttachmentPathUrlResult = obj5.isAttachmentPathUrl(str);
-          }
-          if (!isAttachmentPathUrlResult) {
-            let result = src.type === tmp6(closure_2_3[14]).ForumPostMediaTypes.EMBED;
-            if (result) {
-              const obj6 = callback1(closure_2_3[15]);
-              result = obj6.isExternalProxiedAttachmentUrl(str);
-            }
-            isAttachmentPathUrlResult = result;
-          }
-          tmp = isAttachmentPathUrlResult;
+        const pathname = toURLSafeResult.pathname;
+        const getAnimatedMediaUrl = threadId(closure_2_3[15]).getAnimatedMediaUrl;
+        const tmp6 = threadId(closure_2_3[15]);
+        if (srcIsAnimated) {
+          srcIsAnimated = src.srcIsAnimated;
         }
-        str1 = src;
-        if (tmp) {
-          const searchParams2 = str.searchParams;
-          const result1 = searchParams2.set("animated", "true");
-          const str12 = str.pathname;
-          const formatted2 = str12.toLowerCase();
-          if (formatted2.endsWith(".avif")) {
-            const searchParams3 = str.searchParams;
-            const result2 = searchParams3.set("format", "webp");
-          }
-          str1 = str.toString();
-        }
-      } else {
-        let endsWithResult1 = tmp;
-        if (endsWithResult1) {
-          const str2 = str.pathname;
-          const formatted3 = str2.toLowerCase();
-          endsWithResult1 = formatted3.endsWith(".avif");
-        }
-        str1 = src;
-        if (endsWithResult1) {
-          const searchParams = str.searchParams;
-          const result3 = searchParams.set("format", "webp");
-          str1 = str.toString();
-        }
+        animatedMediaUrl = getAnimatedMediaUrl(src, pathname, srcIsAnimated, true);
       }
-      size = { uri: str1, sourceURI: str1, guildId: channel.guild_id, messageId: tmp18, channelId: tmp17.id, mediaIndex: null, width: null, height: null, accessoryType: null, attachmentId: null };
-      tmp18 = closure_1_0;
-      tmp17 = channel;
+      size = { uri: animatedMediaUrl, sourceURI: animatedMediaUrl, guildId: channel.guild_id, messageId: tmp12, channelId: tmp11.id, mediaIndex: null, width: null, height: null, accessoryType: null, attachmentId: null };
+      tmp12 = closure_1_0;
+      tmp11 = channel;
       if (closure_1_0 == null) {
-        tmp18 = closure_2_14;
+        tmp12 = closure_2_14;
       }
-      ({ mediaIndex: obj8.mediaIndex, width: obj8.width, height: obj8.height, type: obj8.accessoryType, attachmentId: obj8.attachmentId } = src);
+      ({ mediaIndex: obj4.mediaIndex, width: obj4.width, height: obj4.height, type: obj4.accessoryType, attachmentId: obj4.attachmentId } = src);
       return size;
     });
-    const obj3 = openMediaModal;
     const obj4 = { initialIndex, initialSources: mapped, channelId: channel.id, contextName: channelName, contextIcon: channelIcon, originViewOrOriginLayout: containerRef.current };
+    const obj3 = openMediaModal;
     obj3.openMediaModal(obj4);
   }, items);
   const callback1 = react.useCallback(() => {

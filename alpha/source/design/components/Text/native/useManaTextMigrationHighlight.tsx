@@ -1,16 +1,16 @@
-// Module ID: 5637
-// Function ID: 5638
+// Module ID: 5674
+// Function ID: 5675
 // Name: useManaTextMigrationHighlight
-// Dependencies: [17, 5638, 1192, 5044, 575, 504, 5051, 2]
+// Dependencies: [17, 5675, 1192, 5154, 575, 504, 5161, 2]
 // Exports: useManaTextMigrationHighlight, withManaTextMigrationHighlight
 
-// Module 5637 (useManaTextMigrationHighlight)
+// Module 5674 (useManaTextMigrationHighlight)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import DevSettingsStore from "DevSettingsStore" /* 5638 */;
+import DevSettingsStore from "DevSettingsStore" /* 5675 */;
 import ThemeStore from "ThemeStore" /* 1192 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,15 +1,15 @@
-// Module ID: 12328
-// Function ID: 12329
+// Module ID: 12067
+// Function ID: 12068
 // Name: BundleUpdater
-// Dependencies: [5, 17, 1071, 3, 1380, 81, 2121, 5837, 1257, 5812, 2]
+// Dependencies: [5, 17, 1071, 3, 1380, 81, 2123, 5923, 1257, 5906, 2]
 
-// Module 12328 (BundleUpdater)
+// Module 12067 (BundleUpdater)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5812 */;
-import merged5 from "merged5" /* 5837 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5906 */;
+import merged5 from "merged5" /* 5923 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
@@ -68,7 +68,7 @@ class BundleUpdater {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -123,7 +123,7 @@ class BundleUpdater {
             });
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp15) {
           c3 = 3;
           throw tmp15;

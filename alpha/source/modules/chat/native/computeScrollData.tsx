@@ -1,14 +1,14 @@
-// Module ID: 12024
-// Function ID: 12025
+// Module ID: 11326
+// Function ID: 11327
 // Name: computeScrollData
-// Dependencies: [5045, 8226, 12018, 6785, 2]
+// Dependencies: [5155, 8309, 11327, 6466, 2]
 // Exports: default, findMessageRowIndex
 
-// Module 12024 (computeScrollData)
-import flow_Client from "flow/Client" /* 6785 */;
-import NativeChatUtils from "NativeChatUtils" /* 12018 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8226 */;
+// Module 11326 (computeScrollData)
+import flow_Client from "flow/Client" /* 6466 */;
+import NativeChatUtils from "NativeChatUtils" /* 11327 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8309 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -36,7 +36,7 @@ export default function computeScrollData(shouldInitialScroll) {
         tmp3 = findIndexResult;
       }
       if (null != tmp3) {
-        const obj2 = { type: NativeChatUtils.ChatScrollType.SCROLL, index: tmp3, animate: animated, highlight: false, position: tmp16(12018).ChatScrollPosition.TOP };
+        const obj2 = { type: NativeChatUtils.ChatScrollType.SCROLL, index: tmp3, animate: animated, highlight: false, position: tmp16(11327).ChatScrollPosition.TOP };
         tmp16 = require;
         if (animated) {
           animated = !AccessibilityStore.useReducedMotion;
@@ -59,7 +59,7 @@ export default function computeScrollData(shouldInitialScroll) {
       const obj = { type: NativeChatUtils.ChatScrollType.SCROLL, index: scrollToRowIndexOverride, animate: !AccessibilityStore.useReducedMotion && jumpType !== flow_Client.JumpType.INSTANT, highlight: scrollToMessageId === jumpTargetId, position: scrollPosition };
       !AccessibilityStore.useReducedMotion && jumpType !== flow_Client.JumpType.INSTANT;
       if (scrollPosition == null) {
-        scrollPosition = tmp7(12018).ChatScrollPosition.TOP;
+        scrollPosition = tmp7(11327).ChatScrollPosition.TOP;
       }
       tmp4 = obj;
     }

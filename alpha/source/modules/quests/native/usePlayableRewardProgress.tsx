@@ -1,13 +1,13 @@
-// Module ID: 19455
-// Function ID: 19456
+// Module ID: 19822
+// Function ID: 19823
 // Name: usePlayableRewardProgress
-// Dependencies: [32, 19, 16690, 504, 2]
+// Dependencies: [32, 19, 16913, 504, 2]
 // Exports: default
 
-// Module 19455 (usePlayableRewardProgress)
+// Module 19822 (usePlayableRewardProgress)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import PlayableStore from "PlayableStore" /* 16690 */;
+import PlayableStore from "PlayableStore" /* 16913 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -17,11 +17,10 @@ let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 const result = size.fileFinishedImporting("modules/quests/native/usePlayableRewardProgress.tsx");
 
-export default function usePlayableRewardProgress(playingPlayableId) {
+export default function usePlayableRewardProgress(playingPlayableId, arg1) {
   let closure_2;
   let closure_3;
   let isClaimed;
-  let rewardRemainingMs;
   let timer;
   _require = playingPlayableId;
   let obj = require("get initialized");
@@ -71,11 +70,11 @@ export default function usePlayableRewardProgress(playingPlayableId) {
   }, items2);
   let num = 0;
   if (!isClaimed) {
-    let num2 = obj2.getRewardRemainingMs(playingPlayableId);
-    if (num2 == null) {
-      num2 = 0;
+    let rewardRemainingMs = obj2.getRewardRemainingMs(playingPlayableId);
+    if (rewardRemainingMs == null) {
+      rewardRemainingMs = 1000 * arg1;
     }
-    num = num2;
+    num = rewardRemainingMs;
   }
   return { remainingSeconds: num / 1000, isClaimed };
 };

@@ -1,21 +1,21 @@
-// Module ID: 14843
-// Function ID: 14844
+// Module ID: 14985
+// Function ID: 14986
 // Name: collectCallFeedback
-// Dependencies: [6008, 4893, 2133, 5852, 4947, 1388, 5864, 6014, 6012, 6013, 572, 2]
+// Dependencies: [5529, 5003, 2135, 5364, 5057, 1388, 5382, 5535, 5533, 5534, 572, 2]
 // Exports: default
 
-// Module 14843 (collectCallFeedback)
+// Module 14985 (collectCallFeedback)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 6012 */;
-import VideoBackgroundUtils from "VideoBackgroundUtils" /* 6013 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
-import VideoBackgroundStore from "VideoBackgroundStore" /* 6008 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 5533 */;
+import VideoBackgroundUtils from "VideoBackgroundUtils" /* 5534 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
+import VideoBackgroundStore from "VideoBackgroundStore" /* 5529 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import MediaEngineStore from "MediaEngineStore" /* 2135 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
 import UserStore from "UserStore" /* 1388 */;
-import AudioRouteStore from "AudioRouteStore" /* 5864 */;
+import AudioRouteStore from "AudioRouteStore" /* 5382 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_calls/collectCallFeedback.tsx");

@@ -1,14 +1,14 @@
-// Module ID: 11734
-// Function ID: 11735
+// Module ID: 11363
+// Function ID: 11364
 // Name: SavedMessageHelpers
-// Dependencies: [5, 11728, 1071, 11735, 11731, 6047, 1112, 11723, 11724, 5726, 5753, 11736, 5053, 2]
+// Dependencies: [5, 11357, 1071, 11364, 11360, 5579, 1112, 11352, 11353, 5861, 5888, 11365, 5163, 1380, 2]
 // Exports: addOrUpdateSavedMessage, removeSavedMessage
 
-// Module 11734 (SavedMessageHelpers)
+// Module 11363 (SavedMessageHelpers)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11728 */;
-import SavedMessagesConstants from "SavedMessagesConstants" /* 11735 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11357 */;
+import SavedMessagesConstants from "SavedMessagesConstants" /* 11364 */;
 import size from "module_2" /* 2 */;
 
 let text;
@@ -33,7 +33,7 @@ let obj = function _addOrUpdateSavedMessage() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -180,7 +180,7 @@ let obj = function _addOrUpdateSavedMessage() {
               }
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp43) {
           c4 = 3;
@@ -206,10 +206,10 @@ obj = function _removeSavedMessage() {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
+        const obj3 = { value, done: true };
+        return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -223,8 +223,8 @@ obj = function _removeSavedMessage() {
             throw value;
           } else if (arg0 === 2) {
             c4 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
+            const obj4 = { value, done: true };
+            return obj4;
           } else {
             let closure_1 = tmp;
             c0 = undefined;
@@ -242,13 +242,13 @@ obj = function _removeSavedMessage() {
             throw value;
           } else if (arg0 === 2) {
             c4 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
+            const obj7 = { value, done: true };
+            return obj7;
           } else {
-            const obj4 = closure_130_0(closure_130_2[4]);
+            const obj5 = closure_130_0(closure_130_2[4]);
             text = 2;
             c4 = 1;
-            const obj7 = {
+            const obj8 = {
               value: deleteSavedMessageResult.catch((error) => {
                         let message;
                         const open = closure_1_1(closure_1_2[9]).open;
@@ -268,16 +268,16 @@ obj = function _removeSavedMessage() {
                       }),
               done: false
             };
-            deleteSavedMessageResult = obj4.deleteSavedMessage(closure_2);
-            return obj7;
+            deleteSavedMessageResult = obj5.deleteSavedMessage(closure_2);
+            return obj8;
           }
         } else if (arg0 === 1) {
           c4 = 3;
           throw value;
         } else if (arg0 === 2) {
           c4 = 3;
-          const obj8 = { value, done: true };
-          return obj8;
+          const obj9 = { value, done: true };
+          return obj9;
         } else {
           if (null != value) {
             if (null == closure_2.dueAt) {
@@ -291,29 +291,36 @@ obj = function _removeSavedMessage() {
               const tmp19 = c0;
               if (tmp19) {
                 if (null == closure_2.dueAt) {
-                  const tmp27 = c1;
-                  if (!tmp27) {
+                  const tmp29 = c1;
+                  if (!tmp29) {
                     ClockIcon = closure_130_0(closure_130_2[11]).BookmarkIcon;
                   }
-                  const obj9 = { text, icon: ClockIcon };
-                  obj = closure_130_1(closure_130_2[9]);
-                  const openResult = obj.open("SAVED_MESSAGE_REMOVE_SUCCESS", obj9);
+                  const obj10 = { text, icon: ClockIcon };
+                  const obj2 = closure_130_1(closure_130_2[9]);
+                  const openResult = obj2.open("SAVED_MESSAGE_REMOVE_SUCCESS", obj10);
                 }
                 ClockIcon = closure_130_0(closure_130_2[10]).ClockIcon;
               } else {
                 const AccessibilityAnnouncer = closure_130_0(closure_130_2[12]).AccessibilityAnnouncer;
-                AccessibilityAnnouncer.announce(text, "polite");
+                const announce = AccessibilityAnnouncer.announce;
+                let str = "polite";
+                obj = closure_130_0(closure_130_2[13]);
+                const tmp23 = text;
+                if (obj.isAndroid()) {
+                  str = "assertive";
+                }
+                announce(tmp23, str);
               }
             }
             const intl2 = closure_130_0(closure_130_2[6]).intl;
             stringResult = intl2.string(closure_130_0(closure_130_2[6]).t.D0tS02);
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
-      } catch (tmp49) {
+      } catch (tmp51) {
         c4 = 3;
-        throw tmp49;
+        throw tmp51;
       }
     }
   });

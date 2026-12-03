@@ -1,26 +1,26 @@
-// Module ID: 13042
-// Function ID: 13043
+// Module ID: 12785
+// Function ID: 12786
 // Name: ApplicationDirectoryActionCreators
-// Dependencies: [5, 5638, 2190, 1362, 6973, 13043, 13044, 13039, 13045, 13046, 1071, 572, 559, 1286, 13040, 1380, 13047, 13048, 13049, 2]
+// Dependencies: [5, 5675, 2192, 1362, 7571, 12786, 12787, 12782, 12788, 12789, 1071, 572, 559, 1286, 12783, 1380, 12790, 12791, 12792, 2]
 // Exports: fetchCollections, fetchIntegrationApplicationIdsForMyGuilds, getApplication, getCategories, getEmbedApplication, getSimilarApplications, search
 
-// Module 13042 (ApplicationDirectoryActionCreators)
+// Module 12785 (ApplicationDirectoryActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import ApplicationDirectoryApplicationsStore2 from "ApplicationDirectoryApplicationsStore" /* 6973 */;
-import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 13039 */;
-import ApplicationDirectoryCollectionsStore2 from "ApplicationDirectoryCollectionsStore" /* 13044 */;
-import ApplicationDirectorySimilarApplicationsStore2 from "ApplicationDirectorySimilarApplicationsStore" /* 13045 */;
-import MyGuildApplicationsStore2 from "MyGuildApplicationsStore" /* 13046 */;
-import ApplicationCollectionSurface from "ApplicationCollectionSurface" /* 13048 */;
-import ApplicationCollectionActiveState from "ApplicationCollectionActiveState" /* 13049 */;
+import ApplicationDirectoryApplicationsStore2 from "ApplicationDirectoryApplicationsStore" /* 7571 */;
+import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 12782 */;
+import ApplicationDirectoryCollectionsStore2 from "ApplicationDirectoryCollectionsStore" /* 12787 */;
+import ApplicationDirectorySimilarApplicationsStore2 from "ApplicationDirectorySimilarApplicationsStore" /* 12788 */;
+import MyGuildApplicationsStore2 from "MyGuildApplicationsStore" /* 12789 */;
+import ApplicationCollectionSurface from "ApplicationCollectionSurface" /* 12791 */;
+import ApplicationCollectionActiveState from "ApplicationCollectionActiveState" /* 12792 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DevSettingsStore from "DevSettingsStore" /* 5638 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
+import DevSettingsStore from "DevSettingsStore" /* 5675 */;
+import LocaleStore from "LocaleStore" /* 2192 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1362 */;
-import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 13043 */;
+import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 12786 */;
 import size from "module_2" /* 2 */;
 
 const MyGuildApplicationsStore = MyGuildApplicationsStore2;
@@ -42,7 +42,7 @@ let obj = function _getEmbedApplication() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -129,7 +129,7 @@ let obj = function _getEmbedApplication() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp21) {
           closure_4 = tmp21;
           if (0 === c5) {
@@ -236,7 +236,7 @@ obj = function _getCategories() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -280,7 +280,7 @@ obj = function _getCategories() {
           obj.dispatch(obj8);
         }
         c3 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp17) {
         c3 = 3;
         throw tmp17;
@@ -576,7 +576,7 @@ obj = function _fetchIntegrationApplicationIdsForMyGuilds() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -654,7 +654,7 @@ obj = function _fetchIntegrationApplicationIdsForMyGuilds() {
           c3 = 0;
         }
         c5 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp32) {
         if (0 === c3) {
           c5 = 3;

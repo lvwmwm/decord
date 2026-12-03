@@ -1,9 +1,9 @@
-// Module ID: 4871
-// Function ID: 4872
+// Module ID: 4981
+// Function ID: 4982
 // Name: DMSafetyConstants
 // Dependencies: [1196, 2]
 
-// Module 4871 (DMSafetyConstants)
+// Module 4981 (DMSafetyConstants)
 import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
 import size from "module_2" /* 2 */;
 

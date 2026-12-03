@@ -1,10 +1,10 @@
-// Module ID: 18048
-// Function ID: 18049
+// Module ID: 18292
+// Function ID: 18293
 // Name: InterestPickerPerformance
 // Dependencies: [2]
 // Exports: recordLoadedCover, wasCoverPreviouslyLoaded
 
-// Module 18048 (InterestPickerPerformance)
+// Module 18292 (InterestPickerPerformance)
 import size from "module_2" /* 2 */;
 
 const set = new Set();
@@ -100,12 +100,12 @@ class InterestPickerPerformance {
       self.checkReady();
     }
   }
-  setGames(mapped, first1) {
+  setGames(mapped, sum1) {
     const self = this;
     const finished = this.finished || null != self.firstViewport;
     if (!finished) {
       self.games = mapped;
-      self.bottomInset = first1;
+      self.bottomInset = sum1;
       self.checkReady();
     }
   }

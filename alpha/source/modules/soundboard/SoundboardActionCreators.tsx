@@ -1,18 +1,18 @@
-// Module ID: 10408
-// Function ID: 10409
+// Module ID: 11599
+// Function ID: 11600
 // Name: SoundboardActionCreators
-// Dependencies: [5, 6924, 6926, 1071, 1081, 1286, 7090, 572, 6366, 5794, 10409, 1257, 4874, 12, 6047, 1112, 8936, 2]
+// Dependencies: [5, 5363, 6648, 1071, 1081, 1286, 6650, 572, 8297, 5826, 11600, 1257, 4984, 12, 5579, 1112, 8898, 2]
 // Exports: addFavoriteSound, deleteSound, fetchSoundGuildData, maybeFetchSoundboardSounds, playSoundLocally, removeFavoriteSound, reportSoundFinishedPlaying, reportSoundStartedPlaying, stopSoundLocally, updateSound, updateUserSoundboardVolume, uploadSound
 
-// Module 10408 (SoundboardActionCreators)
+// Module 11599 (SoundboardActionCreators)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl3 from "intl" /* 1112 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4874 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6047 */;
-import SoundboardConstants from "SoundboardConstants" /* 6926 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4984 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
+import SoundboardConstants from "SoundboardConstants" /* 6648 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SoundboardStore from "SoundboardStore" /* 6924 */;
+import SoundboardStore from "SoundboardStore" /* 5363 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import size from "module_2" /* 2 */;
@@ -24,7 +24,7 @@ let c9;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f97875 = (arg0) => {
+const f102226 = (arg0) => {
   closure_0 = arg0;
   function onSoundboardActionCompleted() {
     const item = closure_0.forEach((item) => {
@@ -48,15 +48,16 @@ let obj = function _fetchDefaultSoundsFromApi2() {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
+        const obj3 = { value, done: true };
+        return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
+      let premiumSounds;
       try {
-        let closure_1;
+        let body;
         let soundboardSounds;
         c5 = 2;
         if (0 === c4) {
@@ -65,11 +66,13 @@ let obj = function _fetchDefaultSoundsFromApi2() {
             throw value;
           } else if (arg0 === 2) {
             c5 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
+            const obj4 = { value, done: true };
+            return obj4;
           } else {
-            closure_1 = tmp;
+            let closure_0 = tmp4;
+            body = undefined;
             soundboardSounds = undefined;
+            premiumSounds = undefined;
             c3 = 1;
             const HTTP = require("HTTPUtils").HTTP;
             const obj5 = { url: constants.SOUNDBOARD_SOUNDS_CATALOG, rejectWithError: obj9.rejectWithMigratedError() };
@@ -77,48 +80,54 @@ let obj = function _fetchDefaultSoundsFromApi2() {
             obj9 = require("HTTPUtils");
             c4 = 2;
             c5 = 1;
-            const obj6 = { value: get(obj5), done: false };
-            return obj6;
+            const obj7 = { value: get(obj5), done: false };
+            return obj7;
           }
         } else {
           if (1 === c4) {
             c3 = 0;
-            closure_1 = closure_2;
-            const obj4 = closure_129_1(closure_129_2[7]);
-            obj4.dispatch({ type: "SOUNDBOARD_FETCH_DEFAULT_SOUNDS_FAILURE" });
+            let closure_3 = premiumSounds;
+            const obj2 = closure_129_1(closure_129_2[7]);
+            obj2.dispatch({ type: "SOUNDBOARD_FETCH_DEFAULT_SOUNDS_FAILURE" });
             const captureOrIgnoreApiError = closure_129_0(closure_129_2[8]).captureOrIgnoreApiError;
             const self = this;
             const self2 = this;
-            const tmp20 = closure_129_0(closure_129_2[8]);
-            const tmp24 = new closure_129_1(closure_129_2[9])(closure_1);
-            const result = captureOrIgnoreApiError(tmp24);
+            const tmp14 = closure_129_0(closure_129_2[8]);
+            const tmp18 = new closure_129_1(closure_129_2[9])(closure_3);
+            const result = captureOrIgnoreApiError(tmp18);
           } else if (arg0 === 1) {
             c5 = 3;
             throw value;
           } else if (arg0 === 2) {
             c3 = 0;
             c5 = 3;
-            const obj7 = { value, done: true };
-            return obj7;
+            obj = { value, done: true };
+            return obj;
           } else {
-            const default_sounds = value.body.default_sounds;
+            body = value.body;
+            const default_sounds = body.default_sounds;
             soundboardSounds = default_sounds.map((item) => {
-              obj = soundboardSounds(closure_1_2[6]);
+              obj = closure_1_0(premiumSounds[6]);
               return obj.soundboardSoundFromAPI(item, closure_1_5);
             });
-            obj = closure_129_1(closure_129_2[7]);
-            const obj8 = { type: "SOUNDBOARD_FETCH_DEFAULT_SOUNDS_SUCCESS", soundboardSounds };
-            obj.dispatch(obj8);
+            const premium_sounds = body.premium_sounds;
+            premiumSounds = premium_sounds.map((item) => {
+              obj = closure_1_0(premiumSounds[6]);
+              return obj.soundboardSoundFromAPI(item, closure_1_5);
+            });
+            const obj8 = { type: "SOUNDBOARD_FETCH_DEFAULT_SOUNDS_SUCCESS", soundboardSounds, premiumSounds };
+            const obj6 = closure_129_1(closure_129_2[7]);
+            obj6.dispatch(obj8);
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
-      } catch (tmp27) {
-        closure_2 = tmp27;
+      } catch (tmp21) {
+        premiumSounds = tmp21;
         if (0 === c3) {
           c5 = 3;
-          throw tmp27;
+          throw tmp21;
         } else {
           c4 = 1;
         }
@@ -137,7 +146,7 @@ function _maybeFetchDefaultSounds() {
     let closure_0 = ["SOUNDBOARD_FETCH_DEFAULT_SOUNDS_SUCCESS", "SOUNDBOARD_FETCH_DEFAULT_SOUNDS_FAILURE"];
     const self = this;
     const self2 = this;
-    const promise = new Promise(f97875);
+    const promise = new Promise(f102226);
     _fetchDefaultSoundsFromApi();
     return promise;
   } else {
@@ -153,7 +162,7 @@ function _maybeFetchGuildSoundboardSounds() {
     _require = ["SOUNDBOARD_SOUNDS_RECEIVED"];
     const self = this;
     const self2 = this;
-    const promise = new Promise(f97875);
+    const promise = new Promise(f102226);
     const obj2 = DispatcherDefault;
     obj2.dispatch({ type: "GUILD_SOUNDBOARD_FETCH" });
     const obj4 = { type: "REQUEST_SOUNDBOARD_SOUNDS", guildIds: guildIdsToFetchSoundsFor };
@@ -223,7 +232,7 @@ obj = function _uploadSound() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -317,7 +326,7 @@ obj = function _updateSound() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -402,7 +411,7 @@ obj = function _deleteSound() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -434,7 +443,7 @@ obj = function _deleteSound() {
           return obj;
         } else {
           c2 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp4) {
         c2 = 3;
@@ -459,7 +468,7 @@ obj = function _fetchSoundGuildData() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -556,7 +565,7 @@ export function addFavoriteSound(soundId) {
     obj = _modDef12;
     if (obj.size(soundIds.soundIds) >= metroImportAll) {
       const obj2 = { title: intl.string(intl3.t["+XYXtZ"]), body: intl2.formatToPlainString(intl3.t.JaIyFi, obj3) };
-      const show = tmp(6047).show;
+      const show = tmp(5579).show;
       AlertActionCreatorsDefault;
       intl = intl3.intl;
       intl2 = intl3.intl;

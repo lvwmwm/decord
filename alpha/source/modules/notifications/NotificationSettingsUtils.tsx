@@ -1,15 +1,15 @@
-// Module ID: 15861
-// Function ID: 15862
+// Module ID: 16063
+// Function ID: 16064
 // Name: notifications/NotificationSettingsUtils
-// Dependencies: [32, 19, 15857, 15862, 15171, 504, 1452, 2]
+// Dependencies: [32, 19, 16059, 16064, 15331, 504, 1453, 2]
 // Exports: getAssignedNotifSettingsAndMappings, useIsDeclarativeSettingsUIAvailable, useNotifCategoryVisibility, useNotifSettingVisibility
 
-// Module 15861 (notifications/NotificationSettingsUtils)
-import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 15171 */;
-import NotificationSettingsExperiments from "NotificationSettingsExperiments" /* 15862 */;
+// Module 16063 (notifications/NotificationSettingsUtils)
+import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 15331 */;
+import NotificationSettingsExperiments from "NotificationSettingsExperiments" /* 16064 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import NotificationSettingsConstants from "NotificationSettingsConstants" /* 15857 */;
+import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16059 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

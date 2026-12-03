@@ -1,9 +1,9 @@
-// Module ID: 4879
-// Function ID: 4880
+// Module ID: 4989
+// Function ID: 4990
 // Name: DCFEventStore
 // Dependencies: [504, 572, 2]
 
-// Module 4879 (DCFEventStore)
+// Module 4989 (DCFEventStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

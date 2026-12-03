@@ -1,13 +1,13 @@
-// Module ID: 10221
-// Function ID: 10222
+// Module ID: 14072
+// Function ID: 14073
 // Name: setupEmbeddedAppBotScope
-// Dependencies: [4956, 7649, 5782, 6992, 2]
+// Dependencies: [5066, 7698, 5788, 6541, 2]
 // Exports: default
 
-// Module 10221 (setupEmbeddedAppBotScope)
-import OAuth2Scopes from "OAuth2Scopes" /* 5782 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
-import GuildMemberStore_mod from "GuildMemberStore" /* 4956 */;
+// Module 14072 (setupEmbeddedAppBotScope)
+import OAuth2Scopes from "OAuth2Scopes" /* 5788 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6541 */;
+import GuildMemberStore_mod from "GuildMemberStore" /* 5066 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

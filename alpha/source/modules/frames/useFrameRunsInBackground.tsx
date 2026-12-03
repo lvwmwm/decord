@@ -1,13 +1,13 @@
-// Module ID: 11559
-// Function ID: 11560
+// Module ID: 13619
+// Function ID: 13620
 // Name: useFrameRunsInBackground
-// Dependencies: [1194, 6937, 504, 7691, 2]
+// Dependencies: [1194, 5349, 504, 7747, 2]
 // Exports: default
 
-// Module 11559 (useFrameRunsInBackground)
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7691 */;
+// Module 13619 (useFrameRunsInBackground)
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7747 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
-import FramesStore from "FramesStore" /* 6937 */;
+import FramesStore from "FramesStore" /* 5349 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

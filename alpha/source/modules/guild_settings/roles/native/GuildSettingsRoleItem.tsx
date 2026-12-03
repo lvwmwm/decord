@@ -1,17 +1,17 @@
-// Module ID: 20127
-// Function ID: 20128
+// Module ID: 20678
+// Function ID: 20679
 // Name: GuildSettingsRoleItem
-// Dependencies: [5, 19, 17, 1071, 21, 5044, 575, 5635, 7078, 7537, 6048, 1112, 12064, 6992, 6119, 7945, 5751, 7555, 7553, 5599, 1256, 1089, 8558, 6145, 7156, 1187, 9723, 7162, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5154, 575, 5672, 6637, 7600, 5580, 1112, 11704, 6541, 5704, 8003, 5886, 7618, 7616, 5699, 1256, 1089, 9122, 6759, 6717, 1187, 10877, 6723, 2]
 
-// Module 20127 (GuildSettingsRoleItem)
+// Module 20678 (GuildSettingsRoleItem)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5635 */;
+import Text_Text from "Text/Text" /* 5672 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -167,7 +167,7 @@ const memoResult = react.memo(function GuildSettingsRoleItem(guildId) {
                         const obj4 = { value, done: true };
                         return obj4;
                       } else {
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: null };
                       }
                     } else {
                       try {
@@ -201,7 +201,7 @@ const memoResult = react.memo(function GuildSettingsRoleItem(guildId) {
                         const obj2 = require("GuildActionCreators");
                         obj2.deleteRole(guildId, tmp.id);
                         c2 = 3;
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: null };
                       } catch (tmp15) {
                         c2 = 3;
                         throw tmp15;

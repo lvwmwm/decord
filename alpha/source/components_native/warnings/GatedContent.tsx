@@ -1,15 +1,15 @@
-// Module ID: 11788
-// Function ID: 11789
+// Module ID: 11424
+// Function ID: 11425
 // Name: GatedContent
-// Dependencies: [19, 21, 5044, 575, 6829, 5642, 6116, 5635, 6864, 2]
+// Dependencies: [19, 21, 5154, 575, 5808, 5686, 5671, 5672, 6000, 2]
 // Exports: default
 
-// Module 11788 (GatedContent)
+// Module 11424 (GatedContent)
 import nativeDefault from "native" /* 575 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6829 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5808 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -95,3 +95,4 @@ export default function GatedContent(onAgree) {
   }
   items6 = [tmp5, tmp10];
 };
+export const BUTTON_GROUP_MAX_WIDTH = 400;

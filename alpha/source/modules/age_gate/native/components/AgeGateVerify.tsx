@@ -1,67 +1,103 @@
-// Module ID: 19675
-// Function ID: 19676
+// Module ID: 20221
+// Function ID: 20222
 // Name: AgeGateVerify
-// Dependencies: [19, 17, 21, 5044, 575, 6834, 7481, 5635, 5642, 7871, 6829, 2]
+// Dependencies: [19, 21, 5154, 575, 11424, 5814, 5686, 7939, 5808, 7527, 5672, 6000, 2]
 // Exports: default
 
-// Module 19675 (AgeGateVerify)
-import react_native from "react-native" /* 17 */;
+// Module 20221 (AgeGateVerify)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6829 */;
-import AgeGateUtils from "AgeGateUtils" /* 6834 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7481 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7871 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5808 */;
+import AgeGateUtils from "AgeGateUtils" /* 5814 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7939 */;
+import GatedContent from "GatedContent" /* 11424 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
+let c3;
 let closure_4;
-let hasOwnProperty;
 let obj2;
-let tmp2;
-const components_Button_Button = tmp2(5642);
-const View = react_native.View;
-({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
-let obj = { container: obj2, header: { textAlign: "center" }, body: { textAlign: "center" }, buttonWrapper: { width: "100%" } };
+let obj3;
+({ jsx: c3, jsxs: closure_4 } = Fragment);
+let createStyles = createStyles_mod;
+let obj = { container: obj2, header: { textAlign: "center" }, body: { textAlign: "center" }, buttonWrapper: obj3 };
 obj2 = { padding: nativeDefault.space.PX_16, flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_16 };
-let closure_6 = createStyles.createStyles(obj);
+createStyles = createStyles.createStyles;
+obj3 = { width: "100%", maxWidth: GatedContent.BUTTON_GROUP_MAX_WIDTH };
+let closure_5 = createStyles(obj);
 let result = size.fileFinishedImporting("modules/age_gate/native/components/AgeGateVerify.tsx");
 
-export default function AgeGateVerify(source) {
+export default function AgeGateVerify(onBack) {
   let items;
-  let obj6;
+  let items2;
   let verifyAgreementButtonText;
+  let verifyDisagreementButtonText;
+  let verifyEmphasiseDisagree;
   let verifyGateDescription;
   let verifyTitle;
-  source = source.source;
-  const tmp = closure_6();
+  onBack = onBack.onBack;
+  const source = onBack.source;
+  const tmp = closure_5();
   let obj = AgeGateUtils;
   const ageGateVerifyContent = obj.useAgeGateVerifyContent(source);
-  ({ verifyAgreementButtonText, verifyGateDescription, verifyTitle } = ageGateVerifyContent);
-  let obj2 = { top: true, style: tmp.container, children: items };
-  const SafeAreaPaddingView = common_SafeAreaView.SafeAreaPaddingView;
-  items = [, , ];
-  const obj3 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: verifyTitle };
-  items[0] = React3(Text_Text.Heading, obj3);
-  const obj4 = { style: tmp.body, variant: "body-md/medium", color: "interactive-text-default", children: verifyGateDescription };
-  items[1] = React3(Text_Text.Text, obj4);
-  let tmp6Result = null != verifyAgreementButtonText;
-  const tmp5 = hasOwnProperty;
-  if (tmp6Result) {
-    const obj5 = { style: tmp.buttonWrapper, children: React3(components_Button_Button.Button, obj6) };
-    obj6 = {
+  ({ verifyAgreementButtonText, verifyDisagreementButtonText, verifyEmphasiseDisagree } = ageGateVerifyContent);
+  let tmp6Result = null;
+  ({ verifyGateDescription, verifyTitle } = ageGateVerifyContent);
+  if (null != verifyAgreementButtonText) {
+    let str = "primary";
+    const Button = tmp2(5686).Button;
+    const tmp6 = _false;
+    if (true === verifyEmphasiseDisagree) {
+      str = "secondary";
+    }
+    let obj2 = {
+      variant: str,
       text: verifyAgreementButtonText,
       onPress: function handleConfirm() {
           const obj = AgeVerificationActionCreatorsDefault;
           const obj2 = { entryPoint: AgeVerificationAnalyticsUtils.AgeVerificationModalEntryPoint.NSFW_AGE_GATE };
           const result = obj.showAgeVerificationGetStartedModal(obj2);
-        },
-      grow: true
+        }
     };
-    tmp6Result = tmp6(View, obj5);
+    tmp6Result = tmp6(Button, obj2, "agree");
   }
-  items[2] = tmp6Result;
-  return tmp5(SafeAreaPaddingView, obj2);
+  let tmp8Result = null;
+  if (null != verifyDisagreementButtonText) {
+    tmp8Result = null;
+    if (null != onBack) {
+      let str3 = "secondary";
+      const Button2 = tmp2(5686).Button;
+      const tmp8 = _false;
+      if (true === verifyEmphasiseDisagree) {
+        str3 = "primary";
+      }
+      const obj3 = { variant: str3, text: verifyDisagreementButtonText, onPress: onBack };
+      tmp8Result = tmp8(Button2, obj3, "disagree");
+    }
+  }
+  const obj4 = { top: true, style: tmp.container, children: items };
+  const SafeAreaPaddingView = tmp2(7527).SafeAreaPaddingView;
+  items = [, , ];
+  const obj5 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: verifyTitle };
+  items[0] = _false(Text_Text.Heading, obj5);
+  const obj6 = { style: tmp.body, variant: "body-md/medium", color: "interactive-text-default", children: verifyGateDescription };
+  items[1] = _false(Text_Text.Text, obj6);
+  let tmp10Result = null != tmp6Result || null != tmp8Result;
+  const tmp10 = _false;
+  const tmp9 = React3;
+  if (tmp10Result) {
+    const obj7 = { style: tmp.buttonWrapper, children: items2 };
+    const ButtonGroup = tmp2(6000).ButtonGroup;
+    if (true === verifyEmphasiseDisagree) {
+      const items1 = [tmp8Result, tmp6Result];
+      items2 = items1;
+    } else {
+      items2 = [tmp6Result, tmp8Result];
+    }
+    tmp10Result = tmp10(ButtonGroup, obj7);
+  }
+  items[2] = tmp10Result;
+  return tmp9(SafeAreaPaddingView, obj4);
 };

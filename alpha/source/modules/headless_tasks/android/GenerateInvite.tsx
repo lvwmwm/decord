@@ -1,11 +1,11 @@
-// Module ID: 20498
-// Function ID: 20499
+// Module ID: 21048
+// Function ID: 21049
 // Name: GenerateInvite
-// Dependencies: [17, 20490, 7820, 10441, 2]
+// Dependencies: [17, 21040, 7888, 10498, 2]
 
-// Module 20498 (GenerateInvite)
+// Module 21048 (GenerateInvite)
 import react_native from "react-native" /* 17 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7820 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7888 */;
 import size from "module_2" /* 2 */;
 
 let RNCClipboard;

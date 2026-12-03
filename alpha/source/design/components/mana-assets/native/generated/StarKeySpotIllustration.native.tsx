@@ -1,26 +1,26 @@
-// Module ID: 20254
-// Function ID: 20255
+// Module ID: 20805
+// Function ID: 20806
 // Name: StarKeySpotIllustration
-// Dependencies: [19, 21, 20255, 20256, 20257, 7262, 5731, 2]
+// Dependencies: [19, 21, 20806, 20807, 20808, 6859, 5866, 2]
 // Exports: StarKeySpotIllustration
 
-// Module 20254 (StarKeySpotIllustration)
+// Module 20805 (StarKeySpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7262 */;
-import _modDef20255 from "module_20255" /* 20255 */;
-import _modDef20256 from "module_20256" /* 20256 */;
-import _modDef20257 from "module_20257" /* 20257 */;
+import react_native from "react-native" /* 6859 */;
+import _modDef20806 from "module_20806" /* 20806 */;
+import _modDef20807 from "module_20807" /* 20807 */;
+import _modDef20808 from "module_20808" /* 20808 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20255 };
+let obj2 = { uri: _modDef20806 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20256 };
+let obj3 = { uri: _modDef20807 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20257 };
-({ uri: _modDef20257 });
+obj[3] = { uri: _modDef20808 };
+({ uri: _modDef20808 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/StarKeySpotIllustration.native.tsx");
 

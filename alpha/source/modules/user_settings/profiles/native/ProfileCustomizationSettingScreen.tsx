@@ -1,42 +1,56 @@
-// Module ID: 16082
-// Function ID: 16083
+// Module ID: 16348
+// Function ID: 16349
 // Name: ProfileCustomizationSettingScreen
-// Dependencies: [109, 19, 17, 9438, 6377, 14573, 1081, 1071, 21, 5044, 575, 1112, 16083, 16182, 16063, 14997, 5608, 5105, 8488, 16065, 7351, 8618, 16066, 16071, 504, 16074, 6014, 9440, 16075, 10591, 16079, 13620, 13623, 2]
+// Dependencies: [109, 19, 17, 10216, 8602, 14699, 1081, 1071, 8677, 21, 5154, 575, 1112, 16349, 16401, 16265, 15568, 5663, 5215, 8765, 16269, 7266, 9173, 16270, 16275, 504, 16278, 5535, 10218, 16279, 14298, 16283, 13369, 13372, 2]
 
-// Module 16082 (ProfileCustomizationSettingScreen)
+// Module 16348 (ProfileCustomizationSettingScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl2 from "intl" /* 1112 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 9440 */;
-import UserSettingsEditUserProfileDefault from "UserSettingsEditUserProfile" /* 16083 */;
-import UserSettingsEditGuildProfileDefault from "UserSettingsEditGuildProfile" /* 16182 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5535 */;
+import Constants2 from "Constants" /* 8677 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10218 */;
+import UserSettingsEditUserProfileDefault from "UserSettingsEditUserProfile" /* 16349 */;
+import UserSettingsEditGuildProfileDefault from "UserSettingsEditGuildProfile" /* 16401 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 9438 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
-import WidgetStore from "WidgetStore" /* 14573 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10216 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8602 */;
+import WidgetStore from "WidgetStore" /* 14699 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let closure_12;
-let closure_14;
 let closure_15;
 let closure_16;
+let closure_17;
 let map1;
 let obj2;
+function getReturnSection() {
+  const state = ProfileCustomizationNavigationStore.getState();
+  let WIDGETS;
+  if (state.subsection === ProfileCustomizationSubsection.USER_PROFILE) {
+    if (tmp2 === UserProfileSections.WIDGETS) {
+      if (WidgetStore.hasUnsavedChanges()) {
+        WIDGETS = tmp4.WIDGETS;
+      }
+    }
+  }
+  return WIDGETS;
+}
 let closure_3 = ["handleSubmit"];
 let closure_4 = ["guild", "handleSubmit"];
 const View = react_native.View;
 const ProfileCustomizationSubsection = UserSettingsConstants.ProfileCustomizationSubsection;
 ({ AnalyticEvents: closure_12, AnalyticsSections: map1 } = Constants);
-({ jsx: closure_14, Fragment: closure_15, jsxs: closure_16 } = Fragment);
+const UserProfileSections = Constants2.UserProfileSections;
+({ jsx: closure_15, Fragment: closure_16, jsxs: closure_17 } = Fragment);
 let obj = { container: { height: "100%" }, controls: { paddingTop: 4 }, page: { flex: 1 }, profileSelector: obj2 };
 obj2 = { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
-let closure_17 = createStyles.createStyles(obj);
+let closure_18 = createStyles.createStyles(obj);
 let obj3 = {
   renderLabel() {
     const intl = intl2.intl;
@@ -47,7 +61,7 @@ let obj3 = {
     let autoFocusElement;
     let initialTab;
     ({ autoFocusElement, initialTab } = arg0);
-    return gesture(UserSettingsEditUserProfileDefault, { autoFocusElement, initialTab });
+    return closure_15(UserSettingsEditUserProfileDefault, { autoFocusElement, initialTab });
   },
   subSection: ProfileCustomizationSubsection.USER_PROFILE
 };
@@ -60,7 +74,7 @@ let items = [
     },
     id: "edit-user-profiles-guilds",
     renderPage() {
-      return gesture(UserSettingsEditGuildProfileDefault, {});
+      return closure_15(UserSettingsEditGuildProfileDefault, {});
     },
     subSection: ProfileCustomizationSubsection.GUILD
   }
@@ -91,24 +105,24 @@ const memoResult = react.memo(function ProfileCustomizationSettingScreen() {
   let tmpResult3;
   const tmp = handleSubmit;
   let tmp2 = handleSubmit2;
-  handleSubmit(handleSubmit2[14])();
-  const tmp4 = closure_17();
-  let obj = field(handleSubmit2[15]);
+  handleSubmit(handleSubmit2[15])();
+  const tmp4 = closure_18();
+  let obj = field(handleSubmit2[16]);
   const isMobileWidgetEditingEnabled = obj.useIsMobileWidgetEditingEnabled("ProfileCustomizationSettingScreen");
-  let obj2 = field(handleSubmit2[16]);
-  const token = obj2.useToken(handleSubmit(handleSubmit2[10]).colors.MOBILE_ACTIONSHEET_BACKGROUND);
-  const obj3 = field(handleSubmit2[17]);
+  let obj2 = field(handleSubmit2[17]);
+  const token = obj2.useToken(handleSubmit(handleSubmit2[11]).colors.MOBILE_ACTIONSHEET_BACKGROUND);
+  const obj3 = field(handleSubmit2[18]);
   const theme = obj3.useThemeContext().theme;
-  const tmp8 = handleSubmit(handleSubmit2[18])();
+  const tmp8 = handleSubmit(handleSubmit2[19])();
   const width = tmp8.width;
   let num = 0;
   ({ ref, onLayout } = tmp8);
   if (undefined !== width) {
     num = width;
   }
-  ({ hasSwitchedProfile, hasGuilds, handleSelectMainProfile, handleSelectGuild } = tmp(tmp2[19])());
-  tmp(tmp2[19])();
-  const tmp5Result = field(tmp2[20]);
+  ({ hasSwitchedProfile, hasGuilds, handleSelectMainProfile, handleSelectGuild } = tmp(tmp2[20])());
+  tmp(tmp2[20])();
+  const tmp5Result = field(tmp2[21]);
   const settingNavigationRoute = tmp5Result.useSettingNavigationRoute();
   const params = settingNavigationRoute.params;
   let autoFocusElement;
@@ -145,21 +159,21 @@ const memoResult = react.memo(function ProfileCustomizationSettingScreen() {
     }
   };
   num2 = 0;
-  const useSegmentedControlState = field(tmp2[21]).useSegmentedControlState;
-  field(tmp2[21]);
+  const useSegmentedControlState = field(tmp2[22]).useSegmentedControlState;
+  field(tmp2[22]);
   const tmp16 = ProfileCustomizationSubsection;
   if (field === ProfileCustomizationSubsection.GUILD) {
     num2 = 1;
   }
   const segmentedControlState = useSegmentedControlState(obj4);
-  const tmp18 = tmp(tmp2[22])();
+  const tmp18 = tmp(tmp2[23])();
   handleSubmit = tmp18.handleSubmit;
   const tmp19 = _objectWithoutProperties(tmp18, guardUnsavedChanges);
-  const tmp20 = tmp(tmp2[23])();
+  const tmp20 = tmp(tmp2[24])();
   ({ guild, handleSubmit: handleSubmit2 } = tmp20);
   items = [UserProfileSettingsStore, WidgetStore];
   const tmp21 = _objectWithoutProperties(tmp20, id);
-  const tmp5Result4 = field(tmp2[24]);
+  const tmp5Result4 = field(tmp2[25]);
   const stateFromStoresObject = tmp5Result4.useStateFromStoresObject(items, () => {
     let hasUnsavedChangesResult = WidgetStore.hasUnsavedChanges();
     let showNoticeResult = hasUnsavedChangesResult;
@@ -189,8 +203,8 @@ const memoResult = react.memo(function ProfileCustomizationSettingScreen() {
     }
     return tmp2;
   }, items1);
-  const obj5 = { location: "ProfileCustomizationSettingScreen", hasUnsavedChanges, isSubmitting, shouldBlockExit: tmp19.isWaitingForHexagonCampaignEnrollment, onSave: callback };
-  const tmp24 = tmp(tmp2[25])(obj5);
+  const obj5 = { hasUnsavedChanges, isSubmitting, shouldBlockExit: tmp19.isWaitingForHexagonCampaignEnrollment, getReturnSection, onSave: callback };
+  const tmp24 = tmp(tmp2[26])(obj5);
   guardUnsavedChanges = tmp24.guardUnsavedChanges;
   const items2 = [field];
   const saveAndClose = tmp24.saveAndClose;
@@ -214,24 +228,24 @@ const memoResult = react.memo(function ProfileCustomizationSettingScreen() {
   }, items3);
   const obj6 = { onSave: saveAndClose, saveButtonDisabled: tmp29, isSubmitting, showTitleAndBackButton: isMobileWidgetEditingEnabled, backgroundColor: token };
   tmp29 = !hasUnsavedChanges;
-  const tmpResult = tmp(tmp2[28]);
+  const tmpResult = tmp(tmp2[29]);
   if (hasUnsavedChanges) {
     tmp29 = hasInvalidWidgetChanges;
   }
   tmpResult(obj6);
   let tmp33Result = null;
   if (hasGuilds) {
-    const obj8 = { theme, children: closure_14(DisableCustomTheme, obj10) };
-    const ThemeContextProvider = tmp5(tmp2[17]).ThemeContextProvider;
-    const obj9 = { style: tmp4.profileSelector, children: closure_14(tmpResult3, obj11) };
-    DisableCustomTheme = tmp5(tmp2[29]).DisableCustomTheme;
+    const obj8 = { theme, children: closure_15(DisableCustomTheme, obj10) };
+    const ThemeContextProvider = tmp5(tmp2[18]).ThemeContextProvider;
+    const obj9 = { style: tmp4.profileSelector, children: closure_15(tmpResult3, obj11) };
+    DisableCustomTheme = tmp5(tmp2[30]).DisableCustomTheme;
     let tmp36 = null;
     const tmp34 = View;
-    tmpResult3 = tmp(tmp2[30]);
+    tmpResult3 = tmp(tmp2[31]);
     if (field === GUILD) {
       tmp36 = guild;
     }
-    obj10 = { children: closure_14(tmp34, obj9) };
+    obj10 = { children: closure_15(tmp34, obj9) };
     obj11 = { guild: tmp36, onBeforeOpen: guardUnsavedChanges, onSelectMainProfile: handleSelectMainProfile, onSelectGuild: handleSelectGuild };
     tmp33Result = tmp33(ThemeContextProvider, obj8);
   }
@@ -242,11 +256,11 @@ const memoResult = react.memo(function ProfileCustomizationSettingScreen() {
     obj13.style = tmp4.page;
     if (field === GUILD) {
       const obj14 = { header: tmp33Result, showGuildSelector: false };
-      tmp37Result = tmp37(tmp(tmp2[13]), obj14);
+      tmp37Result = tmp37(tmp(tmp2[14]), obj14);
     } else {
       const obj15 = { header: tmp33Result, autoFocusElement: tmp43, initialTab: tmp44 };
       tmp43 = undefined;
-      const tmpResult4 = tmp(tmp2[12]);
+      const tmpResult4 = tmp(tmp2[13]);
       if (!hasSwitchedProfile) {
         tmp43 = autoFocusElement;
       }
@@ -262,13 +276,13 @@ const memoResult = react.memo(function ProfileCustomizationSettingScreen() {
     const obj16 = { children: items4 };
     obj13.style = tmp4.controls;
     const obj17 = { state: segmentedControlState };
-    obj13.children = closure_14(field(tmp2[31]).Tabs, obj17);
-    items4 = [closure_14(View, obj13), ];
+    obj13.children = closure_15(field(tmp2[32]).Tabs, obj17);
+    items4 = [closure_15(View, obj13), ];
     const obj18 = { state: segmentedControlState };
-    items4[1] = closure_14(field(tmp2[32]).SegmentedControlPages, obj18);
-    tmp37Result2 = closure_16(closure_15, obj16);
+    items4[1] = closure_15(field(tmp2[33]).SegmentedControlPages, obj18);
+    tmp37Result2 = closure_17(closure_16, obj16);
   }
-  return closure_14(View, obj12);
+  return closure_15(View, obj12);
 });
 const result = size.fileFinishedImporting("modules/user_settings/profiles/native/ProfileCustomizationSettingScreen.tsx");
 

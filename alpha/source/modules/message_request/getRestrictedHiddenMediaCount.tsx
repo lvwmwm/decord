@@ -1,15 +1,15 @@
-// Module ID: 19268
-// Function ID: 19269
+// Module ID: 19807
+// Function ID: 19808
 // Name: getRestrictedHiddenMediaCount
-// Dependencies: [14377, 6780, 2]
+// Dependencies: [8359, 6462, 2]
 // Exports: default
 
-// Module 19268 (getRestrictedHiddenMediaCount)
-import formatMessageForwards from "formatMessageForwards" /* 14377 */;
+// Module 19807 (getRestrictedHiddenMediaCount)
+import formatMessageForwards from "formatMessageForwards" /* 8359 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const StickersUtils = tmp(6780);
+const StickersUtils = tmp(6462);
 let result = size.fileFinishedImporting("modules/message_request/getRestrictedHiddenMediaCount.tsx");
 
 export default function getRestrictedHiddenMediaCount(message) {

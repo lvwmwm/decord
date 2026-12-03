@@ -1,19 +1,19 @@
-// Module ID: 17682
-// Function ID: 17683
+// Module ID: 17904
+// Function ID: 17905
 // Name: useIdentityRegistrationStep
-// Dependencies: [5, 32, 19, 17671, 17672, 1071, 1502, 17668, 1112, 17683, 5810, 7313, 17680, 1091, 17670, 1503, 7328, 7322, 7818, 2]
+// Dependencies: [5, 32, 19, 17895, 17896, 1071, 1504, 17892, 1112, 17905, 5904, 7231, 17902, 1091, 17894, 1505, 7246, 7240, 7886, 2]
 // Exports: useIdentityRegistrationStep
 
-// Module 17682 (useIdentityRegistrationStep)
+// Module 17904 (useIdentityRegistrationStep)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7328 */;
-import ValidationUtilsDefault from "ValidationUtils" /* 7818 */;
+import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7246 */;
+import ValidationUtilsDefault from "ValidationUtils" /* 7886 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 17671 */;
-import RegistrationConstants from "RegistrationConstants" /* 17672 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 17895 */;
+import RegistrationConstants from "RegistrationConstants" /* 17896 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -83,7 +83,7 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -119,7 +119,7 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
             found = closure_5;
             if (closure_5 instanceof sourceState(navigation[10]).CaptchaCancelError) {
               c7 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } else {
               let obj3 = sourceState(navigation[11]);
               tmp = obj3.getAuthenticationErrorsFromAPIError(closure_5);
@@ -194,7 +194,7 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
             obj13 = { phone };
             push(VERIFY_PHONE, obj12);
             c7 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp51) {
           closure_4 = tmp51;

@@ -1,12 +1,12 @@
-// Module ID: 19782
-// Function ID: 19783
+// Module ID: 20329
+// Function ID: 20330
 // Name: InstantInviteManager
-// Dependencies: [7476, 5726, 1112, 2]
+// Dependencies: [7522, 5861, 1112, 2]
 
-// Module 19782 (InstantInviteManager)
+// Module 20329 (InstantInviteManager)
 import intl2 from "intl" /* 1112 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5726 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 import size from "module_2" /* 2 */;
 
 class InstantInviteManager extends AutomaticLifecycleManager {

@@ -1,9 +1,9 @@
-// Module ID: 10162
-// Function ID: 10163
+// Module ID: 14019
+// Function ID: 14020
 // Name: VoiceChannelEffectsConstants
 // Dependencies: [2]
 
-// Module 10162 (VoiceChannelEffectsConstants)
+// Module 14019 (VoiceChannelEffectsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_channel_effects/VoiceChannelEffectsConstants.tsx");

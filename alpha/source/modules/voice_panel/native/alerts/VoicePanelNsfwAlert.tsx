@@ -1,14 +1,14 @@
-// Module ID: 19596
-// Function ID: 19597
+// Module ID: 20140
+// Function ID: 20141
 // Name: VoicePanelNsfwAlert
-// Dependencies: [19, 4911, 4915, 21, 6053, 6053, 1112, 6992, 2]
+// Dependencies: [19, 5021, 5025, 21, 5598, 5598, 1112, 6541, 2]
 // Exports: default
 
-// Module 19596 (VoicePanelNsfwAlert)
-import GuildRecord from "GuildRecord" /* 4911 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6992 */;
+// Module 20140 (VoicePanelNsfwAlert)
+import GuildRecord from "GuildRecord" /* 5021 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6541 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
+import GuildStore from "GuildStore" /* 5025 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -31,10 +31,10 @@ export default function VoicePanelNsfwAlert(guildId) {
   let stringResult;
   guildId = guildId.guildId;
   const onConnect = guildId.onConnect;
-  let obj = guildId(6053);
+  let obj = guildId(5598);
   dependencyMap = obj.useDismissModalCallback();
   const tmp3 = isGuildNSFW(GuildStore.getGuild(guildId));
-  const AlertModal = guildId(6053).AlertModal;
+  const AlertModal = guildId(5598).AlertModal;
   const intl = guildId(1112).intl;
   const string = intl.string;
   const t = guildId(1112).t;
@@ -53,7 +53,7 @@ export default function VoicePanelNsfwAlert(guildId) {
     string2Result = string2(t2.E4Cd5I);
   }
   obj3 = { children: items };
-  AlertActions = tmp(6053).AlertActions;
+  AlertActions = tmp(5598).AlertActions;
   const obj4 = {
     variant: "primary",
     onPress: function handleAgree() {
@@ -64,7 +64,7 @@ export default function VoicePanelNsfwAlert(guildId) {
     },
     text: intl3.string(guildId(1112).t.wVq7uo)
   };
-  const AlertActionButton = tmp(6053).AlertActionButton;
+  const AlertActionButton = tmp(5598).AlertActionButton;
   intl3 = tmp(1112).intl;
   items = [closure_5(AlertActionButton, obj4, "confirm"), ];
   const obj5 = {
@@ -76,7 +76,7 @@ export default function VoicePanelNsfwAlert(guildId) {
     },
     text: intl4.string(guildId(1112).t["/g10LC"])
   };
-  const AlertActionButton2 = tmp(6053).AlertActionButton;
+  const AlertActionButton2 = tmp(5598).AlertActionButton;
   intl4 = tmp(1112).intl;
   items[1] = closure_5(AlertActionButton2, obj5, "add-profile-picture");
   return closure_5(AlertModal, obj2);

@@ -1,12 +1,12 @@
-// Module ID: 17461
-// Function ID: 17462
+// Module ID: 17685
+// Function ID: 17686
 // Name: DesignSystemBackdropSetting
-// Dependencies: [9556, 1071, 11972, 17462, 2]
+// Dependencies: [8379, 1071, 11619, 17686, 2]
 
-// Module 17461 (DesignSystemBackdropSetting)
+// Module 17685 (DesignSystemBackdropSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 9556 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import SettingsConstants from "SettingsConstants" /* 8379 */;
+import SettingBuilders from "SettingBuilders" /* 11619 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

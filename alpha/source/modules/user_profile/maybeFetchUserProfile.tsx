@@ -1,18 +1,18 @@
-// Module ID: 6310
-// Function ID: 6311
+// Module ID: 8693
+// Function ID: 8694
 // Name: maybeFetchUserProfile
-// Dependencies: [4893, 4956, 6164, 6311, 6370, 6371, 6135, 6374, 2]
+// Dependencies: [5003, 5066, 7750, 8243, 8589, 7593, 7760, 8694, 5274, 2]
 // Exports: default
 
-// Module 6310 (maybeFetchUserProfile)
-import UserActionCreators from "UserActionCreators" /* 6135 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6311 */;
-import useAvatarColor from "useAvatarColor" /* 6370 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 6371 */;
-import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 6374 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import UserProfileStore from "UserProfileStore" /* 6164 */;
+// Module 8693 (maybeFetchUserProfile)
+import ConnectionsUtils from "ConnectionsUtils" /* 7593 */;
+import UserActionCreators from "UserActionCreators" /* 7760 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8243 */;
+import useAvatarColor from "useAvatarColor" /* 8589 */;
+import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 8694 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import UserProfileStore from "UserProfileStore" /* 7750 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/user_profile/maybeFetchUserProfile.tsx");
@@ -49,8 +49,8 @@ export default function maybeFetchUserProfile(id, guildIconURL) {
   } else {
     let profileEffect;
     let profileFrame;
-    const userProfile = obj8.getUserProfile(id);
-    const guildMemberProfile = obj8.getGuildMemberProfile(id, guildId);
+    const userProfile = obj9.getUserProfile(id);
+    const guildMemberProfile = obj9.getGuildMemberProfile(id, guildId);
     let tmp7 = userProfile;
     if (null != guildId) {
       tmp7 = guildMemberProfile;
@@ -86,8 +86,8 @@ export default function maybeFetchUserProfile(id, guildIconURL) {
         }
       }
     }
-    const mutualGuilds = obj8.getMutualGuilds(id);
-    const mutualFriends = obj8.getMutualFriends(id);
+    const mutualGuilds = obj9.getMutualGuilds(id);
+    const mutualFriends = obj9.getMutualFriends(id);
     const tmp17 = null == guildId ? null == userProfile : null == guildMemberProfile;
     let tmp18 = !tmp17;
     if (tmp18) {
@@ -153,9 +153,12 @@ export default function maybeFetchUserProfile(id, guildIconURL) {
     const obj7 = UserActionCreators;
     const profile = obj7.fetchProfile(id, obj5, preloadUserBannerImageDefault);
     let resolved = profile;
+    const tmp42 = require;
     if (tmp18) {
       resolved = profile;
       if (!flag3) {
+        const tmp42Result = tmp42(5274);
+        tmp42Result.ignoreErrors(profile);
         resolved = Promise.resolve();
       }
     }

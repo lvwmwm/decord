@@ -1,14 +1,14 @@
-// Module ID: 13341
-// Function ID: 13342
+// Module ID: 13067
+// Function ID: 13068
 // Name: SmartSearchExperiments
-// Dependencies: [4915, 1071, 1452, 9039, 504, 2]
-// Exports: isNlpSearchEnabled, useIsNlpSearchEnabled
+// Dependencies: [5025, 1071, 1453, 11718, 504, 2]
+// Exports: guildIsDiscoverable, isNlpSearchEnabled, useIsNlpSearchEnabled
 
-// Module 13341 (SmartSearchExperiments)
+// Module 13067 (SmartSearchExperiments)
 import Constants from "Constants" /* 1071 */;
-import ConversationExperiments from "ConversationExperiments" /* 9039 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import ApexExperiment_mod from "ApexExperiment" /* 1452 */;
+import ConversationExperiments from "ConversationExperiments" /* 11718 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import ApexExperiment_mod from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,6 +25,22 @@ const result = size.fileFinishedImporting("modules/intelligence_layer/search/Sma
 
 export const NlpSearchUserExperiment = apexExperiment;
 export const NlpSearchGuildExperiment = apexExperiment1;
+export function guildIsDiscoverable(guildId) {
+  let obj = arg1;
+  if (arg1 === undefined) {
+    obj = GuildStore;
+  }
+  const guild = obj.getGuild(guildId);
+  let flag;
+  if (guild != null) {
+    const features = guild.features;
+    flag = features.has(GuildFeatures.DISCOVERABLE);
+  }
+  if (flag == null) {
+    flag = false;
+  }
+  return flag;
+}
 export function isNlpSearchEnabled(guildId, suggested_searches) {
   const guild = GuildStore.getGuild(guildId);
   let flag;
@@ -41,10 +57,10 @@ export function isNlpSearchEnabled(guildId, suggested_searches) {
       return true;
     } else {
       const obj2 = { location: suggested_searches };
-      let enabled = apexExperiment.getConfig(obj2).enabled;
+      let enabled = apexExperiment.getConfig(obj2, { autoTrackExposure: false }).enabled;
       const obj3 = { guildId, location: suggested_searches };
       if (enabled) {
-        enabled = apexExperiment1.getConfig(obj3).enabled;
+        enabled = apexExperiment1.getConfig(obj3, { autoTrackExposure: false }).enabled;
       }
       return enabled;
     }
@@ -54,29 +70,32 @@ export function isNlpSearchEnabled(guildId, suggested_searches) {
 }
 export function useIsNlpSearchEnabled(guildId, fetch_answer) {
   _require = guildId;
+  let obj = require("get initialized");
   const items = [GuildStore];
   const items1 = [guildId];
-  const obj = require("get initialized");
   let stateFromStores = obj.useStateFromStores(items, () => {
     let tmp2 = null != guildId;
     if (tmp2) {
-      const guild = GuildStore.getGuild(tmp);
-      let flag;
-      if (guild != null) {
-        const features = guild.features;
-        flag = features.has(GuildFeatures.DISCOVERABLE);
+      const obj = GuildStore;
+      if (GuildStore !== undefined) {
+        const guild = obj.getGuild(tmp);
+        let flag;
+        if (guild != null) {
+          const features = guild.features;
+          flag = features.has(GuildFeatures.DISCOVERABLE);
+        }
+        if (flag == null) {
+          flag = false;
+        }
+        tmp2 = flag;
       }
-      if (flag == null) {
-        flag = false;
-      }
-      tmp2 = flag;
     }
     return tmp2;
   }, items1);
   const obj2 = require("ConversationExperiments");
   let isConversationDebugUXEnabled = obj2.useIsConversationDebugUXEnabled(guildId, fetch_answer);
   const obj3 = { location: fetch_answer };
-  let enabled = apexExperiment.useConfig(obj3).enabled;
+  let enabled = apexExperiment.useConfig(obj3, { autoTrackExposure: false }).enabled;
   let str = guildId;
   const useConfig = apexExperiment1.useConfig;
   if (guildId == null) {
@@ -86,7 +105,7 @@ export function useIsNlpSearchEnabled(guildId, fetch_answer) {
   if (stateFromStores) {
     if (!isConversationDebugUXEnabled) {
       if (enabled) {
-        enabled = useConfig(obj4).enabled;
+        enabled = useConfig(obj4, { autoTrackExposure: false }).enabled;
       }
       isConversationDebugUXEnabled = enabled;
     }

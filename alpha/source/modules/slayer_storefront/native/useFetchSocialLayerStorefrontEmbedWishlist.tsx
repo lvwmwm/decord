@@ -1,16 +1,16 @@
-// Module ID: 12002
-// Function ID: 12003
+// Module ID: 11650
+// Function ID: 11651
 // Name: useFetchSocialLayerStorefrontEmbedWishlist
-// Dependencies: [19, 6164, 11118, 502, 1388, 504, 6310, 11125, 11124, 2]
+// Dependencies: [19, 7750, 8684, 502, 1388, 504, 8693, 8691, 8690, 2]
 // Exports: useFetchSocialLayerStorefrontEmbedWishlist
 
-// Module 12002 (useFetchSocialLayerStorefrontEmbedWishlist)
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6310 */;
-import WishlistFetchSource from "WishlistFetchSource" /* 11124 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 11125 */;
+// Module 11650 (useFetchSocialLayerStorefrontEmbedWishlist)
+import WishlistFetchSource from "WishlistFetchSource" /* 8690 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8691 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8693 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 6164 */;
-import WishlistStore from "WishlistStore" /* 11118 */;
+import UserProfileStore from "UserProfileStore" /* 7750 */;
+import WishlistStore from "WishlistStore" /* 8684 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "defineProperty", wishlist: "nl-SX", updatedAt: "nl", storedUpdatedAt: false, fetching: null, error: null };
+let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "default", wishlist: "family_wwg", updatedAt: "family_wwgb", storedUpdatedAt: "family_wwbb", fetching: false, error: null };
 const result = size.fileFinishedImporting("modules/slayer_storefront/native/useFetchSocialLayerStorefrontEmbedWishlist.tsx");
 
 export function useFetchSocialLayerStorefrontEmbedWishlist(arg0) {

@@ -1,11 +1,11 @@
-// Module ID: 9436
-// Function ID: 9437
+// Module ID: 8610
+// Function ID: 8611
 // Name: useShouldConvertBioEmoji
-// Dependencies: [4869, 2]
+// Dependencies: [4979, 2]
 // Exports: default, getShouldConvertBioEmoji
 
-// Module 9436 (useShouldConvertBioEmoji)
-import UserSettings from "UserSettings" /* 4869 */;
+// Module 8610 (useShouldConvertBioEmoji)
+import UserSettings from "UserSettings" /* 4979 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/hooks/useShouldConvertBioEmoji.tsx");

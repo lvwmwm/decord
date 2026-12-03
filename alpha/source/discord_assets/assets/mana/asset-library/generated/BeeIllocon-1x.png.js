@@ -1,8 +1,8 @@
-// Module ID: 18784
-// Function ID: 18785
+// Module ID: 19321
+// Function ID: 19322
 // Dependencies: [2]
 
-// Module 18784
+// Module 19321
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BeeIllocon-1x.png.js");

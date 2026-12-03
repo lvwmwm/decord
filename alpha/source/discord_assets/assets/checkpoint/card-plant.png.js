@@ -1,8 +1,8 @@
-// Module ID: 6410
-// Function ID: 6411
+// Module ID: 6092
+// Function ID: 6093
 // Dependencies: [2]
 
-// Module 6410
+// Module 6092
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/card-plant.png.js");

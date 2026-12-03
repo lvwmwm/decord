@@ -1,25 +1,25 @@
-// Module ID: 16124
-// Function ID: 16125
+// Module ID: 16384
+// Function ID: 16385
 // Name: EditProfileFrameActionSheet
-// Dependencies: [32, 19, 17, 6330, 6319, 1071, 21, 5044, 575, 6163, 8725, 6380, 6381, 1257, 11956, 9432, 5272, 7508, 1112, 14465, 11151, 504, 16125, 14472, 6376, 6310, 16126, 14478, 14479, 14466, 11289, 5599, 2]
+// Dependencies: [32, 19, 17, 8260, 8251, 1071, 21, 5154, 575, 8696, 8612, 7569, 7596, 1257, 8606, 8613, 7555, 7554, 1112, 8614, 10268, 504, 16385, 14598, 8608, 8693, 16386, 14604, 14605, 8615, 10238, 5699, 2]
 // Exports: default
 
-// Module 16124 (EditProfileFrameActionSheet)
+// Module 16384 (EditProfileFrameActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6310 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 6319 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
-import useShopProductItems from "useShopProductItems" /* 9432 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 11956 */;
-import EditProfileFrameSection from "EditProfileFrameSection" /* 16126 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 8251 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8606 */;
+import useShopProductItems from "useShopProductItems" /* 8613 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8693 */;
+import EditProfileFrameSection from "EditProfileFrameSection" /* 16386 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6330 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8260 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -135,7 +135,7 @@ function ProfileFrameSectionPreview(arg0) {
   let purchase;
   ({ previewSkuId, user, guildId } = arg0);
   const tmp = closure_12();
-  const tmp2 = purchase(14466)(previewSkuId);
+  const tmp2 = purchase(8615)(previewSkuId);
   const product = tmp2.product;
   let c0 = product;
   purchase = tmp2.purchase;
@@ -159,10 +159,10 @@ function ProfileFrameSectionPreview(arg0) {
     }
     return tmp3;
   }, items);
-  items1 = [closure_9(purchase(11289), { user, guildId, profileFrame: memo, maxWidth: 280 }), ];
+  items1 = [closure_9(purchase(10238), { user, guildId, profileFrame: memo, maxWidth: 280 }), ];
   const obj2 = { style: tmp.previewGradient, start: { x: 0, y: 0.6 }, end: { x: 0, y: 1 }, colors: items2 };
   items2 = [, ];
-  const tmp4 = purchase(5599);
+  const tmp4 = purchase(5699);
   items2[0] = "" + tmp.previewGradient.color + "00";
   items2[1] = tmp.previewGradient.color;
   items1[1] = closure_9(tmp4, obj2);

@@ -1,14 +1,14 @@
-// Module ID: 18942
-// Function ID: 18943
+// Module ID: 19482
+// Function ID: 19483
 // Name: useFrameLifecycle
-// Dependencies: [32, 5, 19, 6938, 9998, 18943, 18944, 6972, 2152, 5685, 2]
+// Dependencies: [32, 5, 19, 5350, 9802, 19483, 19484, 7570, 2154, 5353, 2]
 // Exports: default
 
-// Module 18942 (useFrameLifecycle)
+// Module 19482 (useFrameLifecycle)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import FramesConstants from "FramesConstants" /* 6938 */;
+import FramesConstants from "FramesConstants" /* 5350 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -108,7 +108,7 @@ export default function useFrameLifecycle(applicationId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c2;
@@ -148,7 +148,7 @@ export default function useFrameLifecycle(applicationId) {
                 c2 = 0;
               }
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp12) {
             if (0 === c2) {

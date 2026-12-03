@@ -1,11 +1,12 @@
-// Module ID: 7684
-// Function ID: 7685
+// Module ID: 7737
+// Function ID: 7738
 // Name: EmbeddedAppCSPActionCreators
-// Dependencies: [5, 1286, 572, 1243, 2]
+// Dependencies: [5, 1286, 7738, 572, 1243, 2]
 // Exports: fetchEmbeddedAppCSP, isEmbeddedAppCSPReadInFlight
 
-// Module 7684 (EmbeddedAppCSPActionCreators)
+// Module 7737 (EmbeddedAppCSPActionCreators)
 import HTTPUtils from "HTTPUtils" /* 1286 */;
+import withTraceGrant from "withTraceGrant" /* 7738 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -20,6 +21,7 @@ let obj = function _readPolicy() {
     let c6 = 0;
     let c4 = 0;
     return (async (arg0, value) => {
+      let obj9;
       if (c6 === 2) {
         c6 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -29,7 +31,7 @@ let obj = function _readPolicy() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -49,9 +51,10 @@ let obj = function _readPolicy() {
               c4 = 2;
               const HTTP = HTTPUtils.HTTP;
               const get = HTTP.get;
+              const obj5 = { url: obj9.withTraceGrant(getEmbeddedAppCSPURL(routerOrigin)), rejectWithError: true };
               c5 = 3;
               c6 = 1;
-              const obj5 = { url: getEmbeddedAppCSPURL(routerOrigin), rejectWithError: true };
+              obj9 = withTraceGrant;
               const obj6 = { value: get(obj5), done: false };
               return obj6;
             }
@@ -62,7 +65,7 @@ let obj = function _readPolicy() {
           } else if (2 === c5) {
             c4 = 1;
             closure_2 = closure_3;
-            const obj4 = closure_130_1(closure_130_2[3]);
+            const obj4 = closure_130_1(closure_130_2[4]);
             obj4.captureException(closure_2);
             throw closure_2;
           } else if (arg0 === 1) {
@@ -76,19 +79,19 @@ let obj = function _readPolicy() {
           } else {
             body = value.body;
             const obj8 = { type: "EMBEDDED_APP_CSP_FETCH_SUCCESS", routerOrigin, policy: body };
-            obj = closure_130_1(closure_130_2[2]);
+            obj = closure_130_1(closure_130_2[3]);
             obj.dispatch(obj8);
             c4 = 0;
             closure_130_4.delete(routerOrigin);
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
-        } catch (tmp42) {
-          closure_3 = tmp42;
+        } catch (tmp38) {
+          closure_3 = tmp38;
           if (0 === c4) {
             c6 = 3;
-            throw tmp42;
-          } else if (1 === tmp44) {
+            throw tmp38;
+          } else if (1 === tmp40) {
             c5 = 1;
           } else {
             c5 = 2;

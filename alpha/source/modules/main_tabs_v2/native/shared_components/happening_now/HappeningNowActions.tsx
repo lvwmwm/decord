@@ -1,32 +1,32 @@
-// Module ID: 17835
-// Function ID: 17836
+// Module ID: 18057
+// Function ID: 18058
 // Name: HappeningNowActions
-// Dependencies: [19, 17, 4974, 4915, 4947, 16922, 1071, 21, 5044, 575, 1257, 8531, 17836, 1112, 8575, 17837, 10430, 17838, 13264, 13820, 16923, 5731, 5635, 2]
+// Dependencies: [19, 17, 5084, 5025, 5057, 17147, 1071, 21, 5154, 575, 1257, 9095, 18058, 1112, 9138, 18059, 10499, 18060, 13011, 13576, 17148, 5866, 5672, 2]
 // Exports: HappeningNowCardCreateChannel, HappeningNowCardCustomizeGuild, HappeningNowCardInvite, HappeningNowStudentHubAddServer
 
-// Module 17835 (HappeningNowActions)
+// Module 18057 (HappeningNowActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 8531 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8575 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
-import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13264 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13820 */;
-import HappeningNowCardDefault from "HappeningNowCard" /* 16923 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 17836 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 17837 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 17838 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9095 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9138 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10499 */;
+import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13011 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13576 */;
+import HappeningNowCardDefault from "HappeningNowCard" /* 17148 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18058 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 18059 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 18060 */;
 import react from "react" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 4974 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 16922 */;
+import GuildChannelStore from "GuildChannelStore" /* 5084 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17147 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let HAPPENING_NOW_CARD_HEIGHT;

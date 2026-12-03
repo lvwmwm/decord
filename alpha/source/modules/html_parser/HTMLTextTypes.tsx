@@ -1,9 +1,9 @@
-// Module ID: 9982
-// Function ID: 9983
+// Module ID: 9395
+// Function ID: 9396
 // Name: HTMLTextTypes
 // Dependencies: [2]
 
-// Module 9982 (HTMLTextTypes)
+// Module 9395 (HTMLTextTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/html_parser/HTMLTextTypes.tsx");

@@ -1,14 +1,14 @@
-// Module ID: 17894
-// Function ID: 17895
+// Module ID: 18116
+// Function ID: 18117
 // Name: FolderPlusIcon
-// Dependencies: [19, 21, 575, 5730, 17426, 2]
+// Dependencies: [19, 21, 575, 5865, 17650, 2]
 // Exports: FolderPlusIcon
 
-// Module 17894 (FolderPlusIcon)
+// Module 18116 (FolderPlusIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 17426 */;
+import BaseIconImage2 from "BaseIconImage" /* 5865 */;
+import AssetRegistry from "AssetRegistry" /* 17650 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

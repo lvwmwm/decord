@@ -1,21 +1,21 @@
-// Module ID: 19942
-// Function ID: 19943
+// Module ID: 20491
+// Function ID: 20492
 // Name: AssetChooser
-// Dependencies: [5, 19, 17, 1071, 21, 5044, 575, 5105, 8138, 6153, 1112, 5731, 19943, 19944, 1187, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5154, 575, 5215, 6487, 6768, 1112, 5866, 20492, 20495, 1187, 2]
 
-// Module 19942 (AssetChooser)
+// Module 20491 (AssetChooser)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import native from "native" /* 5105 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import Pressables from "Pressables" /* 6153 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19944 */;
+import native from "native" /* 5215 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import Pressables from "Pressables" /* 6768 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20495 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, c3;
@@ -59,7 +59,7 @@ class AssetChooser extends PureComponent {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -110,7 +110,7 @@ class AssetChooser extends PureComponent {
               }
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp15) {
           c3 = 3;
@@ -147,46 +147,47 @@ class AssetChooser extends PureComponent {
     let intl2;
     let items;
     let obj2;
-    let obj5;
-    let obj7;
-    let tmp9Result2;
+    let obj6;
+    let obj8;
+    let tmp13;
+    let tmp5Result;
     const tmp = closure_10(this.context);
     const disabled = this.props.disabled;
     const source = this.getSource();
     const obj = { accessibilityRole: "button", accessibilityLabel: intl.string(intl3.t["MsUY/S"]), style: tmp.assetWrapper, onPress: this.handleChooseAsset, disabled, children: metroImportAll(React3, obj2) };
     const PressableOpacity = Pressables.PressableOpacity;
     intl = intl3.intl;
-    let tmp9Result = source;
     obj2 = { style: tmp.asset, children: items };
-    const tmp10 = FastImageDefault;
     const tmp4 = React4;
-    if (null == source) {
-      tmp9Result = tmp9(19943);
-    }
-    items = [, ];
-    const obj3 = { source: tmp9Result, style: tmp.assetImage };
-    items[0] = metroImportDefault(tmp10, obj3);
-    let tmp5Result = null;
-    if (!disabled) {
-      const obj4 = { style: tmp.uploadIconWrapper, children: metroImportDefault(tmp9Result2, obj5) };
-      obj5 = { style: tmp.uploadIcon, source: AssetRegistryDefault };
-      tmp9Result2 = FastImageDefault;
-      tmp5Result = tmp5(tmp8, obj4);
-    }
-    items[1] = tmp5Result;
-    const children = [metroImportDefault(PressableOpacity, obj), ];
-    let tmp5Result2 = null;
     if (null != source) {
-      tmp5Result2 = null;
+      const obj3 = { source, style: tmp.assetImage };
+      tmp5Result = tmp5(FastImageDefault, obj3);
+    } else {
+      const obj4 = { style: tmp.assetImage };
+      tmp5Result = tmp5(tmp6(20492).AssetChooserGradientImage, obj4);
+    }
+    items = [tmp5Result, ];
+    let tmp5Result3 = null;
+    if (!disabled) {
+      const obj5 = { style: tmp.uploadIconWrapper, children: metroImportDefault(tmp13, obj6) };
+      obj6 = { style: tmp.uploadIcon, source: AssetRegistryDefault };
+      tmp13 = FastImageDefault;
+      tmp5Result3 = tmp5(tmp8, obj5);
+    }
+    items[1] = tmp5Result3;
+    const children = [metroImportDefault(PressableOpacity, obj), ];
+    let tmp5Result4 = null;
+    if (null != source) {
+      tmp5Result4 = null;
       if (!disabled) {
-        const obj6 = { accessibilityRole: "button", onPress: this.handleRemoveAsset, children: metroImportDefault(LegacyText, obj7) };
-        obj7 = { style: tmp.remove, children: intl2.string(intl3.t.N86XcP) };
+        const obj7 = { accessibilityRole: "button", onPress: this.handleRemoveAsset, children: metroImportDefault(LegacyText, obj8) };
+        obj8 = { style: tmp.remove, children: intl2.string(intl3.t.N86XcP) };
         LegacyText = tmp6(1187).LegacyText;
         intl2 = tmp6(1112).intl;
-        tmp5Result2 = tmp5(hasOwnProperty, obj6);
+        tmp5Result4 = tmp5(hasOwnProperty, obj7);
       }
     }
-    children[1] = tmp5Result2;
+    children[1] = tmp5Result4;
     return metroImportAll(tmp4, { children });
   }
 }

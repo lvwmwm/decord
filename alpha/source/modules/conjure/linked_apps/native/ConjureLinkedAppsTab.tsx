@@ -1,16 +1,16 @@
-// Module ID: 18559
-// Function ID: 18560
+// Module ID: 19104
+// Function ID: 19105
 // Name: ConjureLinkedAppsTab
-// Dependencies: [19, 6935, 21, 6145, 5258, 18560, 6053, 1112, 4246, 6116, 575, 5635, 18561, 18562, 6141, 2]
+// Dependencies: [19, 5338, 21, 6759, 5581, 19105, 5598, 1112, 4356, 5671, 575, 5672, 19106, 19107, 6850, 2]
 // Exports: default
 
-// Module 18559 (ConjureLinkedAppsTab)
+// Module 19104 (ConjureLinkedAppsTab)
 import intl4 from "intl" /* 1112 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5258 */;
-import AlertModal from "AlertModal" /* 6053 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
-import ConjureLinkedAppBuildSheetDefault from "ConjureLinkedAppBuildSheet" /* 18560 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5581 */;
+import AlertModal from "AlertModal" /* 5598 */;
+import ConjureLinkedAppBuildSheetDefault from "ConjureLinkedAppBuildSheet" /* 19105 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -104,13 +104,13 @@ export default function ConjureLinkedAppsTab(linkedApps) {
   const saved = linkedApps.saved;
   let obj = { spacing: onOpenSettings(575).space.PX_24, children: items1 };
   const tmp4 = onOpenSettings;
-  let Stack = linkedApps(6116).Stack;
+  let Stack = linkedApps(5671).Stack;
   let tmpResult = null;
   if (callers.length > 0) {
     let obj2 = { spacing: tmp4(575).space.PX_16, children: items };
-    const Stack2 = tmp2(6116).Stack;
-    let obj3 = { variant: "body-xs/semibold", color: "text-muted", accessibilityRole: "header", children: intl.formatToPlainString(tmp4(4246).uLPdNT, obj4) };
-    const Text = tmp2(5635).Text;
+    const Stack2 = tmp2(5671).Stack;
+    let obj3 = { variant: "body-xs/semibold", color: "text-muted", accessibilityRole: "header", children: intl.formatToPlainString(tmp4(4356).uLPdNT, obj4) };
+    const Text = tmp2(5672).Text;
     intl = tmp2(1112).intl;
     obj4 = { name: linkedApps.name };
     items = [
@@ -179,9 +179,9 @@ export default function ConjureLinkedAppsTab(linkedApps) {
               const showConfirmModal = tmp.showConfirmModal;
               const obj = {
                 key: "ConjureRemoveLinkedApp-" + project_id,
-                title: intl.formatToPlainString(_modDef4246.zSfIvv, obj2),
-                content: intl2.formatToPlainString(_modDef4246["7TX+mR"], obj3),
-                confirmText: intl3.string(_modDef4246.vDZEGQ),
+                title: intl.formatToPlainString(_modDef4356.zSfIvv, obj2),
+                content: intl2.formatToPlainString(_modDef4356["7TX+mR"], obj3),
+                confirmText: intl3.string(_modDef4356.vDZEGQ),
                 variant: "destructive",
                 onConfirm() {
                   return closure_2_5(closure_0);
@@ -218,10 +218,10 @@ export default function ConjureLinkedAppsTab(linkedApps) {
   let tmpResult2 = null;
   if (targets.length > 0) {
     let obj5 = { spacing: tmp4(575).space.PX_16, children: items2 };
-    const Stack3 = tmp2(6116).Stack;
+    const Stack3 = tmp2(5671).Stack;
     let tmp8 = c4;
-    let obj6 = { variant: "body-xs/semibold", color: "text-muted", accessibilityRole: "header", children: intl2.formatToPlainString(tmp4(4246).L3Bf1s, obj7) };
-    const Text2 = tmp2(5635).Text;
+    let obj6 = { variant: "body-xs/semibold", color: "text-muted", accessibilityRole: "header", children: intl2.formatToPlainString(tmp4(4356).L3Bf1s, obj7) };
+    const Text2 = tmp2(5672).Text;
     intl2 = tmp2(1112).intl;
     obj7 = { name: linkedApps.name };
     items2 = [
@@ -292,7 +292,7 @@ export default function ConjureLinkedAppsTab(linkedApps) {
   if (failed) {
     let tmp10 = c4;
     let str = "text-muted";
-    const Text3 = tmp2(5635).Text;
+    const Text3 = tmp2(5672).Text;
     if (failed) {
       str = "text-feedback-critical";
     }
@@ -307,7 +307,7 @@ export default function ConjureLinkedAppsTab(linkedApps) {
     }
     let intl3 = tmp2(1112).intl;
     string = intl3.string;
-    tmp4Result = tmp4(4246);
+    tmp4Result = tmp4(4356);
     tmp10Result = tmp10(Text3, obj8);
   } else {
     tmp10Result = null;

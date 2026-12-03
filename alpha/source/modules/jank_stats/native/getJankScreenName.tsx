@@ -1,13 +1,13 @@
-// Module ID: 17747
-// Function ID: 17748
+// Module ID: 17969
+// Function ID: 17970
 // Name: getJankScreenName
-// Dependencies: [17748, 5221, 17749, 2]
+// Dependencies: [17970, 5331, 17971, 2]
 // Exports: default, getBaseScreenName, getChatPanelScreenName, getComponentDisplayName, getPanelListScreenName, getWideViewScreenName, isModalScreenName
 
-// Module 17747 (getJankScreenName)
-import RootNavigationRef from "RootNavigationRef" /* 5221 */;
-import getScreenAnalyticsName from "getScreenAnalyticsName" /* 17749 */;
-import JankScreenConstants from "JankScreenConstants" /* 17748 */;
+// Module 17969 (getJankScreenName)
+import RootNavigationRef from "RootNavigationRef" /* 5331 */;
+import getScreenAnalyticsName from "getScreenAnalyticsName" /* 17971 */;
+import JankScreenConstants from "JankScreenConstants" /* 17970 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -15,7 +15,7 @@ let c3;
 let closure_4;
 let hasOwnProperty;
 let metroRequire;
-const f113386 = (name) => name.name === tabs;
+const f115398 = (name) => name.name === tabs;
 function resolveScreenName(items) {
   const params = tmp.params;
   if (items[items.length - 1].name === channel) {
@@ -181,7 +181,7 @@ export default function getJankScreenName() {
               let tmp14 = tmp11;
               if (name === channel) {
                 let routes1 = tmp9.routes;
-                let found = routes1.find(f113386);
+                let found = routes1.find(f115398);
                 if (found == null) {
                   found = tmp11;
                 }
@@ -240,7 +240,7 @@ export default function getJankScreenName() {
         }
         ({ focused, rendered } = obj5);
         if (0 === focused.length) {
-          let obj9 = { screen: metroRequire, expectedScreenIds: "", focusedRoute: "t", chatScreens: "(function VideoQuestModalContentCompletedTsx1(){let[withDelay,ANIMATION_DELAY,withSpring,isComponentMounted,ANIMATED_CONTENT_SPRING_CONFIG,interpolate,ANIMATED_CONTENT_OFFSET_Y]=this.__closure;return{opacity:withDelay(ANIMATION_DELAY,withSpring(isComponentMounted.get(),ANIMATED_CONTENT_SPRING_CONFIG)),transform:[{translateY:withDelay(ANIMATION_DELAY,withSpring(interpolate(isComponentMounted.get(),[0,1],[ANIMATED_CONTENT_OFFSET_Y,0]),ANIMATED_CONTENT_SPRING_CONFIG))}]};})" };
+          let obj9 = { screen: metroRequire, expectedScreenIds: "", focusedRoute: "t", chatScreens: 21 };
           obj10 = obj9;
         } else {
           obj10 = { screen: resolveScreenName(focused), expectedScreenIds: mapped1.join(","), focusedRoute: focused[focused.length - 1], chatScreens: tmp17 };
@@ -327,7 +327,7 @@ export function getPanelListScreenName() {
         let tmp6 = tmp3;
         if (name === channel) {
           let routes1 = rootState.routes;
-          let found = routes1.find(f113386);
+          let found = routes1.find(f115398);
           if (found == null) {
             found = tmp3;
           }

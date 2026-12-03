@@ -1,15 +1,15 @@
-// Module ID: 14707
-// Function ID: 14708
+// Module ID: 14841
+// Function ID: 14842
 // Name: LurkerActionCreators
-// Dependencies: [5, 5852, 4977, 1071, 572, 1286, 1256, 2]
+// Dependencies: [5, 5364, 5087, 1071, 572, 1286, 1256, 2]
 // Exports: stopLurking
 
-// Module 14707 (LurkerActionCreators)
+// Module 14841 (LurkerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
-import LurkingStore from "LurkingStore" /* 4977 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
+import LurkingStore from "LurkingStore" /* 5087 */;
 import size from "module_2" /* 2 */;
 
 let c0, c2, c3, closure_3, closure_4, length, lurkingSource, map;
@@ -31,7 +31,7 @@ let obj = function _stopLurkingAll() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -80,7 +80,7 @@ let obj = function _stopLurkingAll() {
                                   } else if (arg0 === 2) {
                                     return { value, done: true };
                                   } else {
-                                    return { value: "JSON", done: "JSON" };
+                                    return { value: "JSON", done: null };
                                   }
                                 } else {
                                   try {
@@ -127,7 +127,7 @@ let obj = function _stopLurkingAll() {
                                         c5 = 0;
                                       }
                                       c7 = 3;
-                                      return { value: "JSON", done: "JSON" };
+                                      return { value: "JSON", done: null };
                                     }
                                   } catch (tmp18) {
                                     closure_4 = tmp18;
@@ -159,7 +159,7 @@ let obj = function _stopLurkingAll() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp10) {
         c1 = 3;
         throw tmp10;

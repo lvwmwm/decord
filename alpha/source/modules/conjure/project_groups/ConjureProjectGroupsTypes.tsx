@@ -1,9 +1,9 @@
-// Module ID: 14301
-// Function ID: 14302
+// Module ID: 14358
+// Function ID: 14359
 // Name: ConjureProjectGroupsTypes
 // Dependencies: [2]
 
-// Module 14301 (ConjureProjectGroupsTypes)
+// Module 14358 (ConjureProjectGroupsTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/project_groups/ConjureProjectGroupsTypes.tsx");

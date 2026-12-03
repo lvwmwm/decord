@@ -1,13 +1,13 @@
-// Module ID: 15966
-// Function ID: 15967
+// Module ID: 16169
+// Function ID: 16170
 // Name: voiceSettings
-// Dependencies: [5798, 1071, 5782, 10222, 2]
+// Dependencies: [5830, 1071, 5788, 14073, 2]
 
-// Module 15966 (voiceSettings)
+// Module 16169 (voiceSettings)
 import Constants from "Constants" /* 1071 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5782 */;
-import Constants2 from "Constants" /* 5798 */;
-import NativeRPCHelpers from "NativeRPCHelpers" /* 10222 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5788 */;
+import Constants2 from "Constants" /* 5830 */;
+import NativeRPCHelpers from "NativeRPCHelpers" /* 14073 */;
 import size from "module_2" /* 2 */;
 
 let obj3;

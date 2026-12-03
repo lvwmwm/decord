@@ -1,9 +1,9 @@
-// Module ID: 9082
-// Function ID: 9083
+// Module ID: 9917
+// Function ID: 9918
 // Name: AutoModerationSystemMessageViewNativeComponent
 // Dependencies: [65, 2]
 
-// Module 9082 (AutoModerationSystemMessageViewNativeComponent)
+// Module 9917 (AutoModerationSystemMessageViewNativeComponent)
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 

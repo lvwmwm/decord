@@ -1,23 +1,23 @@
-// Module ID: 10134
-// Function ID: 10135
+// Module ID: 13992
+// Function ID: 13993
 // Name: ScreenshareTile
-// Dependencies: [19, 17, 1071, 21, 5044, 575, 10135, 5304, 1187, 5731, 10136, 5635, 1112, 2]
+// Dependencies: [19, 17, 1071, 21, 5154, 575, 13993, 6926, 1187, 5866, 13994, 5672, 1112, 2]
 // Exports: default
 
-// Module 10134 (ScreenshareTile)
+// Module 13992 (ScreenshareTile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5304 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import useParticipantTileTapGestureDefault from "useParticipantTileTapGesture" /* 10135 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10136 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6926 */;
+import useParticipantTileTapGestureDefault from "useParticipantTileTapGesture" /* 13993 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13994 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

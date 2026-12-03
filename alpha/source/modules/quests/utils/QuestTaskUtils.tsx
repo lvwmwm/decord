@@ -1,21 +1,21 @@
-// Module ID: 8391
-// Function ID: 8392
+// Module ID: 9638
+// Function ID: 9639
 // Name: QuestTaskUtils
-// Dependencies: [8376, 6880, 12, 1088, 8363, 1256, 2]
-// Exports: formatWatchTaskRemainingTime, formatWatchTaskTime, getActivityApplicationId, getAllApplicationIds, getConsoleApplicationId, getDefaultInGameTask, getDefaultWatchVideoTask, getDesktopApplicationIds, getInGameApplicationId, getPlayActivityApplicationId, getQuestTaskDetails, getQuestTaskTypes, getRemainingTaskTime, getStreamingApplicationId, getThirdPartyTaskDetails, getWatchVideoTaskDetailsFromProgress, hasAchievementActivityTask, hasAchievementInGameTask, hasActivityTasks, hasPlayActivityTask, hasPlayOnDesktopTask, hasSomeFirstPartyTasks, hasStandaloneGameplayTasks, hasStreamOnDesktopTask, isConsoleQuest, isDesktopOnlyPlayQuest, isInGameQuest, isVideoQuestForMobilePlatformOnly, parseMinutesAndSecondsFromSeconds, shouldUsePlayOnDesktopTask
+// Dependencies: [9590, 6022, 12, 1088, 9635, 1256, 2]
+// Exports: formatWatchTaskRemainingTime, formatWatchTaskTime, getActivityApplicationId, getAllApplicationIds, getConsoleApplicationId, getDefaultInGameTask, getDefaultWatchVideoTask, getDesktopApplicationIds, getInGameApplicationId, getPlayActivityApplicationId, getQuestTaskDetails, getQuestTaskTypes, getRemainingTaskTime, getStreamingApplicationId, getThirdPartyTaskDetails, getWatchVideoTaskDetailsFromProgress, hasAchievementActivityTask, hasAchievementInGameTask, hasAchievementInPlatformTask, hasActivityTasks, hasPlayActivityTask, hasPlayOnDesktopTask, hasSomeFirstPartyTasks, hasStandaloneGameplayTasks, hasStreamOnDesktopTask, isConsoleQuest, isDesktopOnlyPlayQuest, isInGameQuest, isVideoQuestForMobilePlatformOnly, parseMinutesAndSecondsFromSeconds, shouldUsePlayOnDesktopTask
 
-// Module 8391 (QuestTaskUtils)
+// Module 9638 (QuestTaskUtils)
 import _mod12 from "module_12" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
-import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6880 */;
-import QuestDataUtils from "QuestDataUtils" /* 8363 */;
-import QuestStore from "QuestStore" /* 8376 */;
+import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6022 */;
+import QuestDataUtils from "QuestDataUtils" /* 9635 */;
+import QuestStore from "QuestStore" /* 9590 */;
 import size from "module_2" /* 2 */;
 
 let set;
 
-const f93713 = (arg0) => {
+const f98149 = (arg0) => {
   closure_0 = arg0;
   return closure_0.some((item) => null != config.config.taskConfigV2.tasks[item]);
 };
@@ -305,13 +305,13 @@ function formatWatchTaskTimeFromSeconds(arg0, arg1) {
   return "" + padStartResult1 + ":" + StringResult3.padStart(2, "0");
 }
 let items = [FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_XBOX, FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_PLAYSTATION];
-const hasSomeConsoleTasks = f93713;
+const hasSomeConsoleTasks = f98149;
 const items1 = [FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.WATCH_VIDEO];
-const fn2 = f93713;
+const fn2 = f98149;
 const items2 = [FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.WATCH_VIDEO_ON_MOBILE];
-const fn3 = f93713;
+const fn3 = f98149;
 const items3 = [FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.WATCH_VIDEO, FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.WATCH_VIDEO_ON_MOBILE];
-const fn4 = f93713;
+const fn4 = f98149;
 const items4 = [FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_DESKTOP, FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP, FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_PLAYSTATION, FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_XBOX, FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_GAME];
 const items5 = [FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_ACTIVITY, FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ACTIVITY];
 let result = size.fileFinishedImporting("modules/quests/utils/QuestTaskUtils.tsx");
@@ -383,6 +383,9 @@ export function hasAchievementActivityTask(quest) {
 export function hasAchievementInGameTask(quest) {
   return null != quest.config.taskConfigV2.tasks[FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_GAME];
 }
+export function hasAchievementInPlatformTask(arg0) {
+  return null != arg0.config.taskConfigV2.tasks[FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_PLATFORM];
+}
 export function hasPlayActivityTask(quest) {
   return null != quest.config.taskConfigV2.tasks[FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ACTIVITY];
 }
@@ -392,7 +395,7 @@ export function shouldUsePlayOnDesktopTask(quest) {
 }
 export function hasSomeFirstPartyTasks(arg0) {
   let closure_0 = arg0;
-  return f93713;
+  return f98149;
 }
 export function isInGameQuest(quest) {
   let closure_0 = quest;
@@ -403,8 +406,8 @@ export { hasSomeConsoleTasks };
 export const hasWatchVideoOnDesktopTasks = fn2;
 export const hasWatchVideoOnMobileTasks = fn3;
 export const hasWatchVideoTasks = fn4;
-export const hasStandaloneGameplayTasks = f93713;
-export const hasActivityTasks = f93713;
+export const hasStandaloneGameplayTasks = f98149;
+export const hasActivityTasks = f98149;
 export function isVideoQuestForMobilePlatformOnly(id) {
   if (typeof fn3 === "function") {
     let closure_0 = id;
@@ -467,7 +470,7 @@ export function getDefaultWatchVideoTask(config) {
   return tmp3;
 }
 export function getQuestTaskDetails(value, DESKTOP) {
-  let tmp13Result;
+  let tmp12Result;
   let type;
   function _getLatestTaskDetails(arg0) {
     let includeTaskTypes;
@@ -582,89 +585,93 @@ export function getQuestTaskDetails(value, DESKTOP) {
     }
     return _getTaskDetailsForType({ quest, includeTaskTypes });
   }
-  let closure_0 = value;
-  const arr = Array.from(FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypesSets.IN_GAME);
-  if (arr.some((item) => null != config.config.taskConfigV2.tasks[item])) {
-    let obj = { progressSeconds: 0, targetSeconds: 1, targetMinutes: 1, percentComplete: 0, taskType: tmp(6880).FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP };
-    tmp13Result = obj;
-  } else if (typeof fn === "function") {
-    closure_0 = value;
-    const tmp4 = closure_133_0;
-    if (closure_133_0.some((item) => null != config.config.taskConfigV2.tasks[item])) {
-      let tmp20 = DESKTOP;
-      const obj2 = { quest: value, includeTaskTypes: tmp20 };
-      if (DESKTOP == null) {
-        const tmp23 = isQuestProgressingOnConsole(value);
-        const FirstPartyQuestTaskTypesSets = tmp(6880).FirstPartyQuestTaskTypesSets;
-        tmp20 = tmp23 ? FirstPartyQuestTaskTypesSets.CONSOLE : FirstPartyQuestTaskTypesSets.ALL;
-      }
-      tmp13Result = _getLatestTaskDetails(obj2);
-    } else {
-      let tmp5 = fn4;
-      if (typeof fn4 === "function") {
-        closure_0 = value;
-        let tmp6 = closure_136_0;
-        if (closure_136_0.some((item) => null != config.config.taskConfigV2.tasks[item])) {
-          let tmp17;
-          let obj3 = { quest: value, taskType: type };
-          const config = value.config;
-          let tmp13 = _getTaskDetailsForType;
-          let tmp14 = config.taskConfigV2.tasks[tmp(undefined, 6880).FirstPartyQuestTaskTypes.WATCH_VIDEO];
-          const tmp15 = config.taskConfigV2.tasks[FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.WATCH_VIDEO_ON_MOBILE];
-          if (null == tmp14) {
-            let tmp18 = tmp15;
-            if (tmp15 == null) {
-              tmp18 = tmp14;
-            }
-            if (tmp18 == null) {
-              tmp18 = null;
-            }
-            tmp17 = tmp18;
-          } else {
-            tmp17 = tmp15;
-          }
-          type = undefined;
-          if (tmp17 != null) {
-            type = tmp17.type;
-          }
-          tmp13Result = tmp13(obj3);
-        } else {
-          let tmp7 = null;
-          const tmp8 = null != value && null != value.config.taskConfigV2.tasks[FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_DESKTOP];
-          if (tmp8) {
-            let tmp12 = _getTaskDetailsForType;
-            let num3 = 0;
-            const obj4 = { quest: value, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_DESKTOP };
-            tmp13Result = _getTaskDetailsForType(obj4);
-          } else if (null != value.config.taskConfigV2.tasks[FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ACTIVITY]) {
-            let tmp11 = _getTaskDetailsForType;
-            let num2 = 0;
-            const obj5 = { quest: value, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ACTIVITY };
-            tmp13Result = _getTaskDetailsForType(obj5);
-          } else {
-            let tmp9 = _getTaskDetailsForType;
-            let num = 0;
-            const obj6 = { quest: value, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP };
-            tmp13Result = _getTaskDetailsForType(obj6);
-          }
+  if (null != value.config.taskConfigV2.tasks[FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_PLATFORM]) {
+    const obj2 = { quest: value, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_PLATFORM };
+    tmp12Result = _getTaskDetailsForType(obj2);
+  } else {
+    let closure_0 = value;
+    const _Array = Array;
+    const arr = Array.from(FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypesSets.IN_GAME);
+    if (arr.some((item) => null != config.config.taskConfigV2.tasks[item])) {
+      let obj3 = { progressSeconds: 0, targetSeconds: 1, targetMinutes: 1, percentComplete: 0, taskType: tmp(6022).FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP };
+      tmp12Result = obj3;
+    } else if (typeof fn === "function") {
+      closure_0 = value;
+      const tmp4 = closure_133_0;
+      if (closure_133_0.some((item) => null != config.config.taskConfigV2.tasks[item])) {
+        let tmp18 = DESKTOP;
+        const obj4 = { quest: value, includeTaskTypes: tmp18 };
+        if (DESKTOP == null) {
+          const tmp20 = isQuestProgressingOnConsole(value);
+          const FirstPartyQuestTaskTypesSets = tmp(6022).FirstPartyQuestTaskTypesSets;
+          tmp18 = tmp20 ? FirstPartyQuestTaskTypesSets.CONSOLE : FirstPartyQuestTaskTypesSets.ALL;
         }
+        tmp12Result = _getLatestTaskDetails(obj4);
       } else {
-        throw new TypeError("Trying to call a non-function");
+        let tmp5 = fn4;
+        if (typeof fn4 === "function") {
+          closure_0 = value;
+          let tmp6 = closure_136_0;
+          if (closure_136_0.some((item) => null != config.config.taskConfigV2.tasks[item])) {
+            let tmp15;
+            const config = value.config;
+            let tmp12 = _getTaskDetailsForType;
+            const obj5 = { quest: value, taskType: type };
+            let tmp13 = config.taskConfigV2.tasks[tmp(undefined, 6022).FirstPartyQuestTaskTypes.WATCH_VIDEO];
+            let tmp14 = config.taskConfigV2.tasks[tmp(undefined, 6022).FirstPartyQuestTaskTypes.WATCH_VIDEO_ON_MOBILE];
+            if (null == tmp13) {
+              let tmp16 = tmp14;
+              if (tmp14 == null) {
+                tmp16 = tmp13;
+              }
+              if (tmp16 == null) {
+                tmp16 = null;
+              }
+              tmp15 = tmp16;
+            } else {
+              tmp15 = tmp14;
+            }
+            type = undefined;
+            if (tmp15 != null) {
+              type = tmp15.type;
+            }
+            tmp12Result = tmp12(obj5);
+          } else {
+            let tmp7 = null != value && null != value.config.taskConfigV2.tasks[tmp(undefined, 6022).FirstPartyQuestTaskTypes.PLAY_ON_DESKTOP];
+            if (tmp7) {
+              let tmp11 = _getTaskDetailsForType;
+              let num3 = 0;
+              const obj6 = { quest: value, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_DESKTOP };
+              tmp12Result = _getTaskDetailsForType(obj6);
+            } else if (null != value.config.taskConfigV2.tasks[FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ACTIVITY]) {
+              let tmp10 = _getTaskDetailsForType;
+              let num2 = 0;
+              const obj7 = { quest: value, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ACTIVITY };
+              tmp12Result = _getTaskDetailsForType(obj7);
+            } else {
+              let obj = { quest: value, taskType: tmp(6022).FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP };
+              let num = 0;
+              tmp12Result = _getTaskDetailsForType(obj);
+            }
+          }
+        } else {
+          throw new TypeError("Trying to call a non-function");
+        }
       }
+    } else {
+      throw new TypeError("Trying to call a non-function");
     }
-  } else {
-    throw new TypeError("Trying to call a non-function");
   }
-  if (null != tmp13Result) {
-    return tmp13Result;
+  if (null != tmp12Result) {
+    return tmp12Result;
   } else {
-    const obj7 = { quest: value };
-    let tmp25 = _getTaskDetailsForType(obj7);
-    if (null == tmp25) {
-      tmp25 = { progressSeconds: 0, targetSeconds: 1, targetMinutes: 1, percentComplete: 0, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP };
-      const obj8 = { progressSeconds: 0, targetSeconds: 1, targetMinutes: 1, percentComplete: 0, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP };
+    const obj8 = { quest: value };
+    let tmp23 = _getTaskDetailsForType(obj8);
+    if (null == tmp23) {
+      tmp23 = { progressSeconds: 0, targetSeconds: 1, targetMinutes: 1, percentComplete: 0, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP };
+      const obj9 = { progressSeconds: 0, targetSeconds: 1, targetMinutes: 1, percentComplete: 0, taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP };
     }
-    return tmp25;
+    return tmp23;
   }
 }
 export function getDefaultInGameTask(config) {

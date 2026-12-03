@@ -1,26 +1,26 @@
-// Module ID: 9628
-// Function ID: 9629
+// Module ID: 9933
+// Function ID: 9934
 // Name: ScheduleMessageSpotIllustration
-// Dependencies: [19, 21, 9629, 9630, 9631, 7262, 5731, 2]
+// Dependencies: [19, 21, 9934, 9935, 9936, 6859, 5866, 2]
 // Exports: ScheduleMessageSpotIllustration
 
-// Module 9628 (ScheduleMessageSpotIllustration)
+// Module 9933 (ScheduleMessageSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7262 */;
-import _modDef9629 from "module_9629" /* 9629 */;
-import _modDef9630 from "module_9630" /* 9630 */;
-import _modDef9631 from "module_9631" /* 9631 */;
+import react_native from "react-native" /* 6859 */;
+import _modDef9934 from "module_9934" /* 9934 */;
+import _modDef9935 from "module_9935" /* 9935 */;
+import _modDef9936 from "module_9936" /* 9936 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef9629 };
+let obj2 = { uri: _modDef9934 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef9630 };
+let obj3 = { uri: _modDef9935 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef9631 };
-({ uri: _modDef9631 });
+obj[3] = { uri: _modDef9936 };
+({ uri: _modDef9936 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ScheduleMessageSpotIllustration.native.tsx");
 

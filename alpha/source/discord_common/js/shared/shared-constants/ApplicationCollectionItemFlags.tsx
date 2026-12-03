@@ -1,9 +1,9 @@
-// Module ID: 13094
-// Function ID: 13095
+// Module ID: 12839
+// Function ID: 12840
 // Name: ApplicationCollectionItemFlags
 // Dependencies: [2]
 
-// Module 13094 (ApplicationCollectionItemFlags)
+// Module 12839 (ApplicationCollectionItemFlags)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationCollectionItemFlags.tsx");

@@ -1,29 +1,29 @@
-// Module ID: 14952
-// Function ID: 14953
+// Module ID: 15525
+// Function ID: 15526
 // Name: UserProfileVoiceSettings
-// Dependencies: [19, 17, 6924, 6814, 2133, 4976, 5852, 1071, 1082, 5856, 21, 5044, 6382, 504, 6804, 8709, 10536, 5869, 10393, 5997, 10399, 6141, 14953, 1112, 6005, 14954, 14956, 7557, 8659, 10506, 14957, 13524, 1257, 14959, 10641, 7279, 5635, 13626, 14325, 8089, 5258, 8686, 8682, 2]
+// Dependencies: [19, 17, 5363, 5732, 2135, 5086, 5364, 1071, 1082, 5366, 21, 5154, 8792, 504, 5761, 9254, 14246, 5387, 14183, 5516, 14189, 6850, 15225, 1112, 5526, 15526, 15528, 7619, 9213, 12387, 15529, 13272, 1257, 15531, 10713, 6876, 5672, 13378, 14383, 8147, 5581, 9240, 9236, 2]
 // Exports: default
 
-// Module 14952 (UserProfileVoiceSettings)
+// Module 15525 (UserProfileVoiceSettings)
 import react_native from "react-native" /* 17 */;
 import Constants2 from "Constants" /* 1082 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5258 */;
-import Constants3 from "Constants" /* 5856 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5997 */;
-import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 6005 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 8686 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13626 */;
-import completeStreamVolumeMovedTutorialDefault from "completeStreamVolumeMovedTutorial" /* 14956 */;
+import Constants3 from "Constants" /* 5366 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5516 */;
+import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5526 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9240 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13378 */;
+import completeStreamVolumeMovedTutorialDefault from "completeStreamVolumeMovedTutorial" /* 15528 */;
 import react from "react" /* 19 */;
-import SoundboardStore from "SoundboardStore" /* 6924 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6814 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
+import SoundboardStore from "SoundboardStore" /* 5363 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5732 */;
+import MediaEngineStore from "MediaEngineStore" /* 2135 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -337,7 +337,7 @@ function CurrentUserVoiceSettings(channel) {
   channel = channel.channel;
   ({ user, style } = channel);
   let tmp = closure_15();
-  let obj = channel(6382);
+  let obj = channel(8792);
   const trackUserProfileAction = obj.useUserProfileAnalyticsContext().trackUserProfileAction;
   const items = [MediaEngineStore];
   const obj2 = channel(504);
@@ -359,10 +359,10 @@ function CurrentUserVoiceSettings(channel) {
       let stringResult;
       const obj4 = { style: items2, title: intl.string(channel(1112).t.NiTd0e), titleStyle: tmp.cardTitle, children: closure_13(UserProfileCardRows, obj6) };
       items2 = [tmp.card, style];
-      const tmp6Result = tmp6(7557);
+      const tmp6Result = tmp6(7619);
       intl = tmp2(1112).intl;
-      UserProfileCardRows = tmp2(7557).UserProfileCardRows;
-      const UserProfileFormRow = tmp2(7557).UserProfileFormRow;
+      UserProfileCardRows = tmp2(7619).UserProfileCardRows;
+      const UserProfileFormRow = tmp2(7619).UserProfileFormRow;
       const intl2 = tmp2(1112).intl;
       const string = intl2.string;
       const t = tmp2(1112).t;
@@ -381,9 +381,9 @@ function CurrentUserVoiceSettings(channel) {
             }
       };
       if (stateFromStores) {
-        MicrophoneIcon = tmp2(8659).MicrophoneSlashIcon;
+        MicrophoneIcon = tmp2(9213).MicrophoneSlashIcon;
       } else {
-        MicrophoneIcon = tmp2(10506).MicrophoneIcon;
+        MicrophoneIcon = tmp2(12387).MicrophoneIcon;
       }
       obj6 = { children: closure_13(UserProfileFormRow, obj5, "mute") };
       tmp9Result = tmp9(tmp6Result, obj4);

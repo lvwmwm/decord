@@ -1,21 +1,21 @@
-// Module ID: 19602
-// Function ID: 19603
+// Module ID: 20146
+// Function ID: 20147
 // Name: VoicePanelSoundboardButton
-// Dependencies: [19, 21, 5044, 575, 11791, 19589, 18241, 19590, 1112, 7056, 13524, 2]
+// Dependencies: [19, 21, 5154, 575, 11427, 20133, 18791, 20134, 1112, 6614, 13272, 2]
 // Exports: default
 
-// Module 19602 (VoicePanelSoundboardButton)
+// Module 20146 (VoicePanelSoundboardButton)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import NativeViewDefault from "NativeView" /* 7056 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11791 */;
-import SoundboardIcon from "SoundboardIcon" /* 13524 */;
-import useSoundboardConfig from "useSoundboardConfig" /* 18241 */;
-import VoicePanelStyles from "VoicePanelStyles" /* 19589 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 19590 */;
+import NativeViewDefault from "NativeView" /* 6614 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11427 */;
+import SoundboardIcon from "SoundboardIcon" /* 13272 */;
+import useSoundboardConfig from "useSoundboardConfig" /* 18791 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 20133 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20134 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 const useSoundboardConfigDefault = useSoundboardConfig;

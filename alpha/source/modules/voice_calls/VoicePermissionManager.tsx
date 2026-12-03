@@ -1,21 +1,21 @@
-// Module ID: 19688
-// Function ID: 19689
+// Module ID: 20234
+// Function ID: 20235
 // Name: VoicePermissionManager
-// Dependencies: [6854, 5693, 502, 4893, 2133, 5852, 1071, 7873, 7874, 19689, 6804, 7476, 2]
+// Dependencies: [5990, 5361, 502, 5003, 2135, 5364, 1071, 6488, 6495, 20235, 5761, 7522, 2]
 // Exports: shouldImmediatelyRequestVoicePermissions
 
-// Module 19688 (VoicePermissionManager)
+// Module 20234 (VoicePermissionManager)
 import Constants from "Constants" /* 1071 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6804 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
-import NativePermissionUtilsDefault from "NativePermissionUtils" /* 7874 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6854 */;
-import VoiceStateRecord from "VoiceStateRecord" /* 5693 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5761 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6488 */;
+import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6495 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 5990 */;
+import VoiceStateRecord from "VoiceStateRecord" /* 5361 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5852 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import MediaEngineStore from "MediaEngineStore" /* 2135 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 import size from "module_2" /* 2 */;
 
 const InputModes = Constants.InputModes;
@@ -41,7 +41,7 @@ class VoicePermissionManager extends AutomaticLifecycleManager {
     voiceStates = voiceStates.voiceStates;
     const item = voiceStates.forEach(function(item) {
       let userId;
-      const f119114 = (result) => {
+      const f121558 = (result) => {
         const tmp = result;
         if (tmp) {
           closure_1_1(closure_1_2[9])(true);
@@ -64,7 +64,7 @@ class VoicePermissionManager extends AutomaticLifecycleManager {
               if (isSpeakerResult) {
                 const obj4 = NativePermissionUtilsDefault;
                 const permission = obj4.requestPermission(constants2.AUDIO);
-                permission.then(f119114);
+                permission.then(f121558);
                 const tmp17 = importDefault;
                 const tmp18 = dependencyMap;
                 const tmp19 = constants2;
@@ -81,7 +81,7 @@ class VoicePermissionManager extends AutomaticLifecycleManager {
                 if (audienceRequestToSpeakState === useAudienceRequestToSpeakState.RequestToSpeakStates.REQUESTED_TO_SPEAK_AND_AWAITING_USER_ACK) {
                   const obj2 = NativePermissionUtilsDefault;
                   const permission2 = obj2.requestPermission(constants2.AUDIO);
-                  permission2.then(f119114);
+                  permission2.then(f121558);
                   const tmp11 = importDefault;
                   const tmp12 = constants2;
                   if (MediaEngineStore.getMode() === constants.PUSH_TO_TALK) {

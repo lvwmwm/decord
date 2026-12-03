@@ -1,12 +1,12 @@
-// Module ID: 14680
-// Function ID: 14681
+// Module ID: 14814
+// Function ID: 14815
 // Name: applicationWidgetRefreshOutcome
-// Dependencies: [1112, 3660, 2]
+// Dependencies: [1112, 3740, 2]
 // Exports: default
 
-// Module 14680 (applicationWidgetRefreshOutcome)
+// Module 14814 (applicationWidgetRefreshOutcome)
 import intl7 from "intl" /* 1112 */;
-import _modDef3660 from "module_3660" /* 3660 */;
+import _modDef3740 from "module_3740" /* 3740 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_widget/applicationWidgetRefreshOutcome.tsx");
@@ -19,27 +19,27 @@ export default function applicationWidgetRefreshOutcome(arg0) {
   let intl5;
   let intl6;
   if ("dispatched" === arg0) {
-    const obj2 = { text: intl6.string(_modDef3660["um/5Kc"]), ok: true };
+    const obj2 = { text: intl6.string(_modDef3740["um/5Kc"]), ok: true };
     intl6 = intl7.intl;
     return obj2;
   } else if ("rate_limited" === arg0) {
-    const obj3 = { text: intl5.string(_modDef3660.T1n7hc), ok: false };
+    const obj3 = { text: intl5.string(_modDef3740.T1n7hc), ok: false };
     intl5 = intl7.intl;
     return obj3;
   } else if ("unauthorized" === arg0) {
-    const obj4 = { text: intl4.string(_modDef3660["30UxZU"]), ok: false };
+    const obj4 = { text: intl4.string(_modDef3740["30UxZU"]), ok: false };
     intl4 = intl7.intl;
     return obj4;
   } else if ("no_widget_config" === arg0) {
-    const obj5 = { text: intl3.string(_modDef3660["1UFWet"]), ok: false };
+    const obj5 = { text: intl3.string(_modDef3740["1UFWet"]), ok: false };
     intl3 = intl7.intl;
     return obj5;
   } else if ("undeliverable" === arg0) {
-    const obj6 = { text: intl2.string(_modDef3660.ypKX9A), ok: false };
+    const obj6 = { text: intl2.string(_modDef3740.ypKX9A), ok: false };
     intl2 = intl7.intl;
     return obj6;
   } else {
-    const obj = { text: intl.string(_modDef3660.BLKD4B), ok: false };
+    const obj = { text: intl.string(_modDef3740.BLKD4B), ok: false };
     intl = intl7.intl;
     return obj;
   }

@@ -1,16 +1,16 @@
-// Module ID: 7946
-// Function ID: 7947
+// Module ID: 8004
+// Function ID: 8005
 // Name: MethodPathIcon
-// Dependencies: [19, 17, 21, 5044, 575, 5608, 7947, 2]
+// Dependencies: [19, 17, 21, 5154, 575, 5663, 8005, 2]
 // Exports: default
 
-// Module 7946 (MethodPathIcon)
+// Module 8004 (MethodPathIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import inlineStyles from "inlineStyles" /* 7947 */;
+import inlineStyles from "inlineStyles" /* 8005 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

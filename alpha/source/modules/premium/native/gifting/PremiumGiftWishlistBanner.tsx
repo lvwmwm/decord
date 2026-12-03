@@ -1,24 +1,24 @@
-// Module ID: 11212
-// Function ID: 11213
+// Module ID: 10319
+// Function ID: 10320
 // Name: PremiumGiftWishlistBanner
-// Dependencies: [5, 19, 17, 7590, 1390, 1071, 1073, 6138, 21, 575, 5044, 11213, 11117, 11650, 11654, 6380, 6381, 1257, 6134, 11155, 11655, 5221, 5726, 1112, 6311, 11311, 5100, 5635, 11675, 11680, 2]
+// Dependencies: [5, 19, 17, 7655, 1390, 1071, 1073, 8677, 21, 575, 5154, 9422, 8683, 10320, 10324, 7569, 7596, 1257, 5723, 10272, 10325, 5331, 5861, 1112, 8243, 13664, 5210, 5672, 13690, 13695, 2]
 // Exports: PremiumGiftWishlistBanner
 
-// Module 11212 (PremiumGiftWishlistBanner)
+// Module 10319 (PremiumGiftWishlistBanner)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
-import Constants2 from "Constants" /* 6138 */;
-import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7590 */;
-import WishlistBannerUtils from "WishlistBannerUtils" /* 11654 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5723 */;
+import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7655 */;
+import Constants2 from "Constants" /* 8677 */;
+import WishlistBannerUtils from "WishlistBannerUtils" /* 10324 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let set, sku;
@@ -155,7 +155,7 @@ export function PremiumGiftWishlistBanner(giftRecipient) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -230,7 +230,7 @@ export function PremiumGiftWishlistBanner(giftRecipient) {
             return { value, done: true };
           }
           c2 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp23) {
           c2 = 3;
           throw tmp23;

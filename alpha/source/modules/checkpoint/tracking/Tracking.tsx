@@ -1,14 +1,14 @@
-// Module ID: 12627
-// Function ID: 12628
+// Module ID: 12360
+// Function ID: 12361
 // Name: Tracking
-// Dependencies: [1071, 1257, 6014, 12628, 2]
-// Exports: trackCheckpoint2026CardClicked, trackCheckpoint2026CardSaveClicked, trackCheckpoint2026CardShareClicked, trackCheckpoint2026CardShared, trackCheckpoint2026CharacterChoiceSelected, trackCheckpoint2026CharacterSaveClicked, trackCheckpoint2026CharacterShareClicked, trackCheckpoint2026Closed, trackCheckpoint2026Completed, trackCheckpoint2026GiftCTAClicked, trackCheckpoint2026MuteToggled, trackCheckpoint2026SidekickMessageSent, trackCheckpoint2026Started, trackCheckpoint2026StepViewed
+// Dependencies: [1071, 1257, 5535, 12361, 2]
+// Exports: trackCheckpoint2026CardClicked, trackCheckpoint2026CardSaveClicked, trackCheckpoint2026CardShareClicked, trackCheckpoint2026CardShared, trackCheckpoint2026CharacterChoiceSelected, trackCheckpoint2026CharacterSaveClicked, trackCheckpoint2026CharacterShareClicked, trackCheckpoint2026Closed, trackCheckpoint2026Completed, trackCheckpoint2026GiftCTAClicked, trackCheckpoint2026MuteToggled, trackCheckpoint2026ScreenshotTaken, trackCheckpoint2026SidekickMessageSent, trackCheckpoint2026Started, trackCheckpoint2026StepViewed
 
-// Module 12627 (Tracking)
+// Module 12360 (Tracking)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6014 */;
-import CheckpointSessionAnalyticsManagerDefault from "CheckpointSessionAnalyticsManager" /* 12628 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
+import CheckpointSessionAnalyticsManagerDefault from "CheckpointSessionAnalyticsManager" /* 12361 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -120,6 +120,17 @@ export function trackCheckpoint2026MuteToggled(isMuted) {
   const obj3 = CheckpointSessionAnalyticsManagerDefault;
   const merged = Object.assign(obj3.getAnalyticsProperties());
   track(CHECKPOINT_2026_MUTE_TOGGLED, obj);
+}
+export function trackCheckpoint2026ScreenshotTaken() {
+  let obj2;
+  const obj = { step_name: obj2.getStepName() };
+  const track = AnalyticsUtilsDefault.track;
+  const CHECKPOINT_2026_SCREENSHOT_TAKEN = AnalyticEvents.CHECKPOINT_2026_SCREENSHOT_TAKEN;
+  AnalyticsUtilsDefault;
+  obj2 = CheckpointSessionAnalyticsManagerDefault;
+  const obj3 = CheckpointSessionAnalyticsManagerDefault;
+  const merged = Object.assign(obj3.getAnalyticsProperties());
+  track(CHECKPOINT_2026_SCREENSHOT_TAKEN, obj);
 }
 export function trackCheckpoint2026CharacterSaveClicked() {
   const obj = AnalyticsUtilsDefault;

@@ -1,13 +1,13 @@
-// Module ID: 11562
-// Function ID: 11563
+// Module ID: 13623
+// Function ID: 13624
 // Name: useConjureAppProject
-// Dependencies: [19, 6935, 6970, 7668, 504, 2]
+// Dependencies: [19, 5338, 7639, 7718, 504, 2]
 // Exports: default
 
-// Module 11562 (useConjureAppProject)
-import ConjureActionCreators from "ConjureActionCreators" /* 7668 */;
+// Module 13623 (useConjureAppProject)
+import ConjureActionCreators from "ConjureActionCreators" /* 7718 */;
 import react_mod from "react" /* 19 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 6935 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5338 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

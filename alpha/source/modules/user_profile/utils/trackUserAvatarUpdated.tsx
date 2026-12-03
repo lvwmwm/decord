@@ -1,14 +1,14 @@
-// Module ID: 7346
-// Function ID: 7347
+// Module ID: 7261
+// Function ID: 7262
 // Name: trackUserAvatarUpdated
-// Dependencies: [1071, 7347, 1257, 1414, 2]
+// Dependencies: [1071, 7262, 1257, 1415, 2]
 // Exports: trackUserAvatarUpdated
 
-// Module 7346 (trackUserAvatarUpdated)
+// Module 7261 (trackUserAvatarUpdated)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import AvatarUtils from "AvatarUtils" /* 1414 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7347 */;
+import AvatarUtils from "AvatarUtils" /* 1415 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7262 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

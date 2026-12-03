@@ -1,9 +1,9 @@
-// Module ID: 6387
-// Function ID: 6388
+// Module ID: 8797
+// Function ID: 8798
 // Name: LegacyBadgeIdMap
 // Dependencies: [2]
 
-// Module 6387 (LegacyBadgeIdMap)
+// Module 8797 (LegacyBadgeIdMap)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/LegacyBadgeIdMap.tsx");

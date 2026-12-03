@@ -1,38 +1,38 @@
-// Module ID: 12943
-// Function ID: 12944
+// Module ID: 12683
+// Function ID: 12684
 // Name: createAppMessageEmbed
-// Dependencies: [32, 1388, 7653, 2166, 1501, 12944, 6972, 12945, 12394, 1112, 12946, 10089, 7652, 10088, 12947, 12948, 1414, 1381, 8356, 12300, 6381, 5696, 5229, 1628, 10113, 7539, 5725, 1256, 2]
+// Dependencies: [32, 1388, 7703, 2168, 1503, 12684, 7570, 12685, 8339, 1112, 12686, 11991, 7702, 11990, 12687, 12689, 1415, 1381, 12690, 12000, 7596, 8210, 5737, 1630, 12134, 7602, 5860, 1256, 2]
 // Exports: createAppMessageEmbed, getAppLinkGateResult, handleTapAppMessageEmbed
 
-// Module 12943 (createAppMessageEmbed)
+// Module 12683 (createAppMessageEmbed)
 import intl7 from "intl" /* 1112 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import URLUtilsDefault from "URLUtils" /* 1381 */;
-import AvatarUtils from "AvatarUtils" /* 1414 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;
-import KeyboardTypes from "KeyboardTypes" /* 1628 */;
-import ChatInputUtils from "ChatInputUtils" /* 5229 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5696 */;
-import ToastUtils from "ToastUtils" /* 5725 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 6972 */;
-import ClipboardUtils from "ClipboardUtils" /* 7539 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7652 */;
-import ApplicationAssetsStore2 from "ApplicationAssetsStore" /* 7653 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 8356 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 10088 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 10089 */;
-import ApplicationUtils from "ApplicationUtils" /* 10113 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 12300 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12394 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12944 */;
-import ContentClassificationVisibility from "ContentClassificationVisibility" /* 12945 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 12946 */;
-import getPlayInContext from "getPlayInContext" /* 12947 */;
-import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 12948 */;
+import AvatarUtils from "AvatarUtils" /* 1415 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1503 */;
+import KeyboardTypes from "KeyboardTypes" /* 1630 */;
+import ChatInputUtils from "ChatInputUtils" /* 5737 */;
+import ToastUtils from "ToastUtils" /* 5860 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7570 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
+import ClipboardUtils from "ClipboardUtils" /* 7602 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7702 */;
+import ApplicationAssetsStore2 from "ApplicationAssetsStore" /* 7703 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8210 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8339 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 11990 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 11991 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 12000 */;
+import ApplicationUtils from "ApplicationUtils" /* 12134 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12684 */;
+import ContentClassificationVisibility from "ContentClassificationVisibility" /* 12685 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 12686 */;
+import getPlayInContext from "getPlayInContext" /* 12687 */;
+import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 12689 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 12690 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserStore from "UserStore" /* 1388 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
 import size from "module_2" /* 2 */;
 
 const ApplicationAssetsStore = ApplicationAssetsStore2;

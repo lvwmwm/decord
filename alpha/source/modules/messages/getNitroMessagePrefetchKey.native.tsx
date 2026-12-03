@@ -1,15 +1,15 @@
-// Module ID: 8968
-// Function ID: 8969
+// Module ID: 8939
+// Function ID: 8940
 // Name: getNitroMessagePrefetchKey
-// Dependencies: [1380, 8969, 2]
+// Dependencies: [1380, 8940, 2]
 // Exports: getNitroMessagePrefetchKey
 
-// Module 8968 (getNitroMessagePrefetchKey)
+// Module 8939 (getNitroMessagePrefetchKey)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const NitroFetchExperiment = tmp(8969);
+const NitroFetchExperiment = tmp(8940);
 const result = size.fileFinishedImporting("modules/messages/getNitroMessagePrefetchKey.native.tsx");
 
 export function getNitroMessagePrefetchKey(channelId) {

@@ -1,17 +1,88 @@
 // Module ID: 15741
 // Function ID: 15742
-// Dependencies: [15740]
+// Dependencies: [15737, 15738, 15735, 15739, 15736, 15740]
 
 // Module 15741
+import _mod15735 from "module_15735" /* 15735 */;
+import _mod15736 from "module_15736" /* 15736 */;
+import _mod15737 from "module_15737" /* 15737 */;
+import _mod15738 from "module_15738" /* 15738 */;
+import _mod15739 from "module_15739" /* 15739 */;
 import _mod15740 from "module_15740" /* 15740 */;
 
 
-export default (arg0, value) => {
-  try {
-    const obj = { value, configurable: true, writable: true };
-    defineProperty(_mod15740, arg0, obj);
-  } catch (err) {
-    _mod15740[arg0] = value;
+export default function(version, arg1, version2, arg3) {
+  let tmp13;
+  let tmp13Result;
+  switch (arg1) {
+    case "===":
+    {
+      let version3 = version;
+      if (typeof version === "object") {
+        version3 = version.version;
+      }
+      let version4 = version2;
+      if (typeof version2 === "object") {
+        version4 = version2.version;
+      }
+      return version3 === version4;
+    }
+    case "!==":
+    {
+      if (typeof version === "object") {
+        const versionValue = version.version;
+      }
+      if (typeof version2 === "object") {
+        version2 = version2.version;
+      }
+      return version !== version2;
+    }
+    case "":
+    {
+      tmp13 = _mod15737;
+      tmp13Result = tmp13(version, version2, arg3);
+      return tmp13Result;
+    }
+    case "=":
+    {
+      tmp13 = _mod15737;
+      tmp13Result = tmp13(version, version2, arg3);
+      return tmp13Result;
+    }
+    case "==":
+    {
+      tmp13 = _mod15737;
+      tmp13Result = tmp13(version, version2, arg3);
+      return tmp13Result;
+    }
+    case "!=":
+    {
+      return _mod15738(version, version2, arg3);
+    }
+    case ">":
+    {
+      return _mod15735(version, version2, arg3);
+    }
+    case ">=":
+    {
+      return _mod15739(version, version2, arg3);
+    }
+    case "<":
+    {
+      return _mod15736(version, version2, arg3);
+    }
+    case "<=":
+    {
+      return _mod15740(version, version2, arg3);
+    }
+    default:
+    {
+      const _TypeError = TypeError;
+      const _HermesInternal = HermesInternal;
+      const self = this;
+      const self2 = this;
+      const typeError = new TypeError("Invalid operator: " + arg1);
+      throw typeError;
+    }
   }
-  return value;
 };

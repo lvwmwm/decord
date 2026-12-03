@@ -1,10 +1,10 @@
-// Module ID: 20420
-// Function ID: 20421
+// Module ID: 20970
+// Function ID: 20971
 // Name: SafetyFlowsModal
-// Dependencies: [32, 19, 21, 7356, 20417, 20421, 20425, 7192, 20427, 20429, 20430, 20431, 20432, 20440, 20441, 20423, 20422, 12374, 2]
+// Dependencies: [32, 19, 21, 7271, 20968, 20971, 20975, 6787, 20977, 20979, 20980, 20981, 20982, 20990, 20991, 20973, 20972, 12115, 2]
 // Exports: default
 
-// Module 20420 (SafetyFlowsModal)
+// Module 20970 (SafetyFlowsModal)
 import Fragment from "Fragment" /* 21 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -20,7 +20,7 @@ export default function SafetyFlowsModal(initialScreen) {
   setTask = undefined;
   initialScreen = initialScreen.initialScreen;
   [task, setTask] = react.useState(initialScreen.task);
-  let obj = task(7356);
+  let obj = task(7271);
   const items = [task];
   const navigatorScreens = obj.useNavigatorScreens(() => {
     let obj2;
@@ -135,6 +135,6 @@ export default function SafetyFlowsModal(initialScreen) {
     }
   }, items);
   const memo1 = react.useMemo(() => ({ task, setTask }), items1);
-  const Provider = task(20422).SafetyFlowTaskContext.Provider;
+  const Provider = task(20972).SafetyFlowTaskContext.Provider;
   return <Provider value={memo1}>{null}</Provider>;
 };

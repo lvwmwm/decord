@@ -1,17 +1,17 @@
-// Module ID: 11679
-// Function ID: 11680
+// Module ID: 13694
+// Function ID: 13695
 // Name: SocialLayerStorefrontWishlistItemCard
-// Dependencies: [19, 2166, 11677, 21, 5044, 575, 504, 11174, 5731, 11168, 2]
+// Dependencies: [19, 2168, 13692, 21, 5154, 575, 504, 8756, 5866, 8680, 2]
 // Exports: default
 
-// Module 11679 (SocialLayerStorefrontWishlistItemCard)
+// Module 13694 (SocialLayerStorefrontWishlistItemCard)
 import nativeDefault from "native" /* 575 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 11174 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 8756 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
-import SentGiftsStore from "SentGiftsStore" /* 11677 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
+import SentGiftsStore from "SentGiftsStore" /* 13692 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -20,7 +20,7 @@ let metroRequire;
 let obj2;
 let size;
 let tmp4;
-const FastImageDefault = tmp4(5731);
+const FastImageDefault = tmp4(5866);
 ({ jsx: metroRequire, Fragment: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let createStyles = createStyles_mod;
 let obj = { applicationIcon: size, nestedCard: obj2 };

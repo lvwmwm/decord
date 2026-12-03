@@ -1,15 +1,15 @@
-// Module ID: 7279
-// Function ID: 7280
+// Module ID: 6876
+// Function ID: 6877
 // Name: CircleErrorIcon
-// Dependencies: [19, 17, 21, 575, 5730, 7280, 7281, 2]
+// Dependencies: [19, 17, 21, 575, 5865, 6877, 6878, 2]
 // Exports: CircleErrorIcon
 
-// Module 7279 (CircleErrorIcon)
+// Module 6876 (CircleErrorIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage3 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 7280 */;
-import AssetRegistry2 from "AssetRegistry" /* 7281 */;
+import BaseIconImage3 from "BaseIconImage" /* 5865 */;
+import AssetRegistry from "AssetRegistry" /* 6877 */;
+import AssetRegistry2 from "AssetRegistry" /* 6878 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

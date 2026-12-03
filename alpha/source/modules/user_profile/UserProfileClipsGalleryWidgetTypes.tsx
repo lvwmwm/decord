@@ -1,11 +1,11 @@
-// Module ID: 6176
-// Function ID: 6177
+// Module ID: 7755
+// Function ID: 7756
 // Name: UserProfileClipsGalleryWidgetTypes
-// Dependencies: [6171, 1345, 2]
+// Dependencies: [7751, 1345, 2]
 
-// Module 6176 (UserProfileClipsGalleryWidgetTypes)
+// Module 7755 (UserProfileClipsGalleryWidgetTypes)
 import _modDef1345 from "module_1345" /* 1345 */;
-import WidgetType from "WidgetType" /* 6171 */;
+import WidgetType from "WidgetType" /* 7751 */;
 import size from "module_2" /* 2 */;
 
 function isUploadedWidgetClip(status) {

@@ -1,13 +1,11 @@
 // Module ID: 8058
 // Function ID: 8059
-// Dependencies: [26, 65]
+// Dependencies: [65]
 
 // Module 8058
-import _mod26 from "module_26" /* 26 */;
 import module_65 from "module_65" /* 65 */;
 
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSVGSvgView", validAttributes: { bbWidth: true, bbHeight: true, minX: true, minY: true, vbWidth: true, vbHeight: true, align: true, meetOrSlice: true, color: _mod26.colorAttribute, pointerEvents: true, hitSlop: true } };
-({ bbWidth: true, bbHeight: true, minX: true, minY: true, vbWidth: true, vbHeight: true, align: true, meetOrSlice: true, color: _mod26.colorAttribute, pointerEvents: true, hitSlop: true });
+const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSVGFeOffset", validAttributes: { x: true, y: true, width: true, height: true, result: true, in1: true, dx: true, dy: true } };
 
-export default module_65.get("RNSVGSvgView", () => obj);
+export default module_65.get("RNSVGFeOffset", () => obj);
 export { __INTERNAL_VIEW_CONFIG };

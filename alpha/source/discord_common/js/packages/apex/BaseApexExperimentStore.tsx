@@ -428,8 +428,8 @@ class BaseApexExperimentStore extends PersistedStore {
     }
     return evaluationId;
   }
-  getEvaluationAndAssignmentInner(user, LOGGED_OUT_USER_ID_SENTINEL, arg2) {
-    const override = this.getOverride(arg2);
+  getEvaluationAndAssignmentInner(user, LOGGED_OUT_USER_ID_SENTINEL, name) {
+    const override = this.getOverride(name);
     if (null != override) {
       items = [undefined, override];
       return items;
@@ -440,12 +440,12 @@ class BaseApexExperimentStore extends PersistedStore {
         items2 = items1;
       } else {
         items2 = [obj[user][LOGGED_OUT_USER_ID_SENTINEL].evaluationId, ];
-        let tmp3 = closure_20[arg2];
+        let tmp3 = closure_20[name];
         const assignments = tmp10.assignments;
         if (null == tmp3) {
           obj = _modDef1252;
-          const v3Result = obj.v3(arg2);
-          tmp2[arg2] = v3Result;
+          const v3Result = obj.v3(name);
+          tmp2[name] = v3Result;
           tmp3 = v3Result;
         }
         items2[1] = assignments[tmp3];
@@ -453,13 +453,13 @@ class BaseApexExperimentStore extends PersistedStore {
       return items2;
     }
   }
-  getEvaluationAndAssignment(user, id, arg2, tmpResult) {
+  getEvaluationAndAssignment(user, id, name, tmpResult) {
     let tmp3;
     let tmp4;
     let tmp8;
     const self = this;
-    [tmp3, tmp4] = this.getEvaluationAndAssignmentInner(user, id, arg2);
-    _slicedToArray(this.getEvaluationAndAssignmentInner(user, id, arg2), 2);
+    [tmp3, tmp4] = this.getEvaluationAndAssignmentInner(user, id, name);
+    _slicedToArray(this.getEvaluationAndAssignmentInner(user, id, name), 2);
     if ("guild" !== user) {
       items = [tmp3, tmp4];
       return items;
@@ -470,8 +470,8 @@ class BaseApexExperimentStore extends PersistedStore {
       if (tmpResult == null) {
         LOGGED_OUT_USER_ID_SENTINEL = ApexTypes.LOGGED_OUT_USER_ID_SENTINEL;
       }
-      [r10021, tmp8] = _slicedToArray(getEvaluationAndAssignmentInner("user", LOGGED_OUT_USER_ID_SENTINEL, arg2), 2);
-      _slicedToArray(getEvaluationAndAssignmentInner("user", LOGGED_OUT_USER_ID_SENTINEL, arg2), 2);
+      [r10021, tmp8] = _slicedToArray(getEvaluationAndAssignmentInner("user", LOGGED_OUT_USER_ID_SENTINEL, name), 2);
+      _slicedToArray(getEvaluationAndAssignmentInner("user", LOGGED_OUT_USER_ID_SENTINEL, name), 2);
       if (null == tmp8) {
         const items1 = [undefined, undefined];
         items6 = items1;
@@ -496,16 +496,16 @@ class BaseApexExperimentStore extends PersistedStore {
       return items6;
     }
   }
-  getConfigEvaluationAndAssignment(user, id, arg2, tmpResult) {
+  getConfigEvaluationAndAssignment(user, id, name, tmpResult) {
     let evaluationAndAssignment;
     const self = this;
-    const configAssignment = this.resolveConfigAssignment(user, id, arg2);
+    const configAssignment = this.resolveConfigAssignment(user, id, name);
     if (null != configAssignment) {
       items = [, ];
       ({ evaluationId: arr[0], assignment: arr[1] } = configAssignment);
       evaluationAndAssignment = items;
     } else {
-      evaluationAndAssignment = self.getEvaluationAndAssignment(user, id, arg2, tmpResult);
+      evaluationAndAssignment = self.getEvaluationAndAssignment(user, id, name, tmpResult);
     }
     return evaluationAndAssignment;
   }

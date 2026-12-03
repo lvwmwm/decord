@@ -1,15 +1,15 @@
-// Module ID: 16975
-// Function ID: 16976
+// Module ID: 17200
+// Function ID: 17201
 // Name: GummyStripesFromHue
-// Dependencies: [32, 19, 21, 5044, 1396, 1655, 16049, 2]
+// Dependencies: [32, 19, 21, 5154, 1396, 1657, 16251, 2]
 // Exports: default
 
-// Module 16975 (GummyStripesFromHue)
-import _modDef1655 from "module_1655" /* 1655 */;
+// Module 17200 (GummyStripesFromHue)
+import _modDef1657 from "module_1657" /* 1657 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -35,8 +35,8 @@ function AnimatedStripe(overlap) {
   ({ hue, shift, saturation, lightness } = overlap);
   let tmp = closure_6();
   const items = [closure_7, hue, shift, , , ];
-  const useAnimatedStyle = require("module_1655").useAnimatedStyle;
-  require("module_1655");
+  const useAnimatedStyle = require("module_1657").useAnimatedStyle;
+  require("module_1657");
   items[3] = require("ColorPickerUtils").hslToRgbWorklet;
   items[4] = saturation;
   items[5] = lightness;
@@ -60,7 +60,7 @@ function AnimatedStripe(overlap) {
   GummyStripesFromHueTsx1.__initData = tmp4;
   const animatedStyle = useAnimatedStyle(GummyStripesFromHueTsx1);
   const style = [tmp.stripe, , ];
-  const View = _modDef1655.View;
+  const View = _modDef1657.View;
   const tmp11 = c4;
   if (stripeOverlap) {
     stripeOverlap = tmp.stripeOverlap;

@@ -1,15 +1,15 @@
-// Module ID: 14936
-// Function ID: 14937
+// Module ID: 15513
+// Function ID: 15514
 // Name: usePersonalizedVoiceChannelUsers
-// Dependencies: [8324, 6842, 1388, 5855, 1071, 504, 2]
+// Dependencies: [8524, 5822, 1388, 5365, 1071, 504, 2]
 // Exports: default
 
-// Module 14936 (usePersonalizedVoiceChannelUsers)
+// Module 15513 (usePersonalizedVoiceChannelUsers)
 import Constants from "Constants" /* 1071 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8324 */;
-import ConsentStore from "ConsentStore" /* 6842 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8524 */;
+import ConsentStore from "ConsentStore" /* 5822 */;
 import UserStore from "UserStore" /* 1388 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5855 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5365 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

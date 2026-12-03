@@ -1,15 +1,15 @@
-// Module ID: 13537
-// Function ID: 13538
+// Module ID: 13285
+// Function ID: 13286
 // Name: GuildBoostPurchasingUtils
-// Dependencies: [5, 2180, 1071, 1390, 6048, 1112, 1257, 5807, 9363, 9152, 9114, 9353, 2175, 2]
+// Dependencies: [5, 2182, 1071, 1390, 5580, 1112, 1257, 5901, 10160, 10016, 8507, 10149, 2177, 2]
 // Exports: launchGuildBoostFlowOrAlert
 
-// Module 13537 (GuildBoostPurchasingUtils)
+// Module 13285 (GuildBoostPurchasingUtils)
 import intl3 from "intl" /* 1112 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5580 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
+import SubscriptionStore from "SubscriptionStore" /* 2182 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
@@ -57,7 +57,7 @@ let obj = function _launchGuildBoostFlowOrAlert() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -143,7 +143,7 @@ let obj = function _launchGuildBoostFlowOrAlert() {
                   closure_131_11(intl.string(closure_131_0(closure_131_2[5]).t.npfhh0), analyticsLocation);
                 }
                 c6 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               } else {
                 let obj2 = closure_131_0(closure_131_2[7]);
                 onPaymentDismiss = 2;

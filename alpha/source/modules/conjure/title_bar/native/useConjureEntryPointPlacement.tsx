@@ -1,12 +1,12 @@
-// Module ID: 14272
-// Function ID: 14273
+// Module ID: 9616
+// Function ID: 9617
 // Name: useConjureEntryPointPlacement
-// Dependencies: [14273, 6970, 504, 1452, 11465, 2]
+// Dependencies: [9617, 7639, 504, 1453, 9618, 2]
 // Exports: default
 
-// Module 14272 (useConjureEntryPointPlacement)
-import ConjureMobileExperimentDefault from "ConjureMobileExperiment" /* 11465 */;
-import ConjureYouBarPinStore from "ConjureYouBarPinStore" /* 14273 */;
+// Module 9616 (useConjureEntryPointPlacement)
+import ConjureMobileExperimentDefault from "ConjureMobileExperiment" /* 9618 */;
+import ConjureYouBarPinStore from "ConjureYouBarPinStore" /* 9617 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -14,16 +14,16 @@ let _require;
 
 const result = size.fileFinishedImporting("modules/conjure/title_bar/native/useConjureEntryPointPlacement.tsx");
 
-export default function useConjureEntryPointPlacement(DMAppChannel) {
+export default function useConjureEntryPointPlacement(ConjureAppProfileActions_str) {
   let _location;
   let pinned;
-  _require = DMAppChannel;
+  _require = ConjureAppProfileActions_str;
   let obj = require("ConjureGuildExperiment");
-  const hasConjureGuild = obj.useHasConjureGuild(DMAppChannel);
+  const hasConjureGuild = obj.useHasConjureGuild(ConjureAppProfileActions_str);
   const useStateFromStores = require("get initialized").useStateFromStores;
   const tmp2 = require("get initialized");
   const items = [require("ApexExperiment").ApexExperimentStore];
-  const items1 = [hasConjureGuild, DMAppChannel];
+  const items1 = [hasConjureGuild, ConjureAppProfileActions_str];
   const stateFromStores = useStateFromStores(items, () => {
     const tmp = hasConjureGuild;
     if (tmp) {

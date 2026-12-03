@@ -1,27 +1,27 @@
-// Module ID: 16741
-// Function ID: 16742
+// Module ID: 16964
+// Function ID: 16965
 // Name: useVideoQuestPlayerAnalytics
-// Dependencies: [5, 19, 17, 5982, 1071, 9930, 8395, 8394, 6877, 16551, 8384, 8250, 1380, 8363, 8383, 9991, 16742, 16541, 8379, 6875, 16552, 5812, 5817, 6879, 2]
+// Dependencies: [5, 19, 17, 5501, 1071, 9765, 9642, 9641, 6019, 16774, 9630, 9647, 1380, 9635, 9598, 9795, 16965, 16764, 9593, 6017, 16775, 5906, 5911, 6021, 2]
 // Exports: default
 
-// Module 16741 (useVideoQuestPlayerAnalytics)
+// Module 16964 (useVideoQuestPlayerAnalytics)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5812 */;
-import MetricEvents from "MetricEvents" /* 5817 */;
-import QuestTypes from "QuestTypes" /* 6875 */;
-import QuestContent from "QuestContent" /* 6877 */;
-import AdCreativeType from "AdCreativeType" /* 6879 */;
-import DiscordVideoPlayerTypes from "DiscordVideoPlayerTypes" /* 8379 */;
-import AnalyticsActions from "AnalyticsActions" /* 8384 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8394 */;
-import AdDataUtils from "AdDataUtils" /* 8395 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9991 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 16541 */;
-import AdsVideoUtils from "AdsVideoUtils" /* 16552 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5906 */;
+import MetricEvents from "MetricEvents" /* 5911 */;
+import QuestTypes from "QuestTypes" /* 6017 */;
+import QuestContent from "QuestContent" /* 6019 */;
+import AdCreativeType from "AdCreativeType" /* 6021 */;
+import DiscordVideoPlayerTypes from "DiscordVideoPlayerTypes" /* 9593 */;
+import AnalyticsActions from "AnalyticsActions" /* 9630 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9641 */;
+import AdDataUtils from "AdDataUtils" /* 9642 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9795 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 16764 */;
+import AdsVideoUtils from "AdsVideoUtils" /* 16775 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import NetworkStore from "NetworkStore" /* 5982 */;
+import NetworkStore from "NetworkStore" /* 5501 */;
 import size from "module_2" /* 2 */;
 
 let c7, c8, closure_5;
@@ -84,7 +84,7 @@ export default function useVideoQuestPlayerAnalytics(duration) {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c6;
@@ -174,7 +174,7 @@ export default function useVideoQuestPlayerAnalytics(duration) {
             trackQuestEvent(obj11);
             c6 = 0;
             c8 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp49) {
           closure_5 = tmp49;

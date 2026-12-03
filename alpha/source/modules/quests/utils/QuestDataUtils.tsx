@@ -1,20 +1,21 @@
-// Module ID: 8363
-// Function ID: 8364
+// Module ID: 9635
+// Function ID: 9636
 // Name: QuestDataUtils
-// Dependencies: [8364, 2190, 8375, 8376, 6872, 6875, 1406, 8382, 8365, 1243, 2]
+// Dependencies: [9624, 2192, 9625, 9590, 6014, 6017, 1406, 9597, 6021, 9607, 1243, 2]
 // Exports: captureQuestsException, earnedDecisionIsValid, findQuestOrReplacement, getAdContext, getAdDecisionData, getAdMetadataSealed, getAdProvenanceMetadataSealed, getAdTrafficMetadataSealed, getBountyByPlacementAndId, getIsQuestExpiredButWithinThirtyDayLookback, getQuestFormattedDate, getQuestPlacementFromQuestContent, hasUnclaimedReward, isBillableQuestContent, isBountyQuestHomePlacement, isDismissed, isDismissible
 
-// Module 8363 (QuestDataUtils)
+// Module 9635 (QuestDataUtils)
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
-import QuestTypes from "QuestTypes" /* 6875 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 8365 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 8382 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 8364 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
-import BountyStore from "BountyStore" /* 8375 */;
-import QuestStore from "QuestStore" /* 8376 */;
-import QuestConstants from "QuestConstants" /* 6872 */;
+import QuestTypes from "QuestTypes" /* 6017 */;
+import AdCreativeType from "AdCreativeType" /* 6021 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 9597 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9607 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9624 */;
+import LocaleStore from "LocaleStore" /* 2192 */;
+import BountyStore from "BountyStore" /* 9625 */;
+import QuestStore from "QuestStore" /* 9590 */;
+import QuestConstants from "QuestConstants" /* 6014 */;
 import size from "module_2" /* 2 */;
 
 let map, map1;
@@ -23,16 +24,16 @@ let c10;
 let c9;
 let metroImportAll;
 let metroImportDefault;
-function getQuestDeliveryDataForPlacement(questPlacementFromQuestContent, item) {
+function getQuestDeliveryDataForPlacement(QUEST_HOME_BANNER_DESKTOP, item) {
   let obj2;
   let obj3;
   let obj5;
   let obj6;
   let tmp = null;
-  if (set.has(questPlacementFromQuestContent)) {
+  if (set1.has(QUEST_HOME_BANNER_DESKTOP)) {
     tmp = null;
     if (null != item) {
-      const adDecisionByPlacementAndAdCreativeId = BountyStore.getAdDecisionByPlacementAndAdCreativeId(questPlacementFromQuestContent, item);
+      const adDecisionByPlacementAndAdCreativeId = BountyStore.getAdDecisionByPlacementAndAdCreativeId(QUEST_HOME_BANNER_DESKTOP, item);
       let tmp5 = null;
       if (null != adDecisionByPlacementAndAdCreativeId) {
         obj = { questId: obj2.getDeliveredQuestId(adDecisionByPlacementAndAdCreativeId.creative), adCreativeId: obj3.getDeliveredAdCreativeId(adDecisionByPlacementAndAdCreativeId.creative), adDecisionData: null, adContext: null, metadataSealed: null, trafficMetadataSealed: null, provenanceMetadataSealed: null };
@@ -47,7 +48,7 @@ function getQuestDeliveryDataForPlacement(questPlacementFromQuestContent, item) 
   if (null != tmp) {
     return tmp;
   } else {
-    let first = AdDeliveryStore.getAdDecisionsForPlacement(questPlacementFromQuestContent)[0];
+    let first = AdDeliveryStore.getAdDecisionsForPlacement(QUEST_HOME_BANNER_DESKTOP)[0];
     if (first == null) {
       first = null;
     }
@@ -72,8 +73,10 @@ obj[QuestTypes.QuestContent.QUEST_HOME_HERO] = QuestTypes.AdPlacement.QUEST_HOME
 obj[QuestTypes.QuestContent.QUEST_HOME_HERO_SHELF] = QuestTypes.AdPlacement.QUEST_HOME_BANNER_DESKTOP;
 obj[QuestTypes.QuestContent.QUEST_HOME_HERO_BANNER] = QuestTypes.AdPlacement.QUEST_HOME_BANNER_DESKTOP;
 obj[QuestTypes.QuestContent.VIDEO_MODAL_MOBILE] = QuestTypes.AdPlacement.VIDEO_MODAL_MOBILE;
-let items = [QuestTypes.AdPlacement.VIDEO_MODAL_MOBILE];
-const set = new Set(items);
+let items = [QuestTypes.QuestContent.QUEST_HOME_HERO_SHELF];
+new Set(items);
+const items1 = [QuestTypes.AdPlacement.VIDEO_MODAL_MOBILE];
+const set1 = new Set(items1);
 const result = size.fileFinishedImporting("modules/quests/utils/QuestDataUtils.tsx");
 
 export const THIRTY_DAYS_MS = 2592000000;
@@ -180,14 +183,19 @@ export function isBillableQuestContent(questContent, adCreativeType) {
       return false;
     }
   }
-  const hasItem = null != tmp2 && metroImportAll.has(tmp2);
+  if (adCreativeType === AdCreativeType.AdCreativeType.QUEST) {
+    if (metroImportAll.has(questContent)) {
+      return false;
+    }
+  }
+  const hasItem = null != tmp3 && metroImportAll.has(tmp3);
   return hasItem;
 }
 export function isBountyQuestHomePlacement(arg0) {
-  return set.has(arg0);
+  return set1.has(arg0);
 }
 export function getBountyByPlacementAndId(questPlacementFromQuestContent, bountyId) {
-  if (set.has(questPlacementFromQuestContent)) {
+  if (set1.has(questPlacementFromQuestContent)) {
     const adDecisionByPlacementAndAdCreativeId = BountyStore.getAdDecisionByPlacementAndAdCreativeId(questPlacementFromQuestContent, bountyId);
     let creative;
     const getDeliveredBounty = AdDecisionUtils.getDeliveredBounty;
@@ -223,12 +231,12 @@ export function getBountyByPlacementAndId(questPlacementFromQuestContent, bounty
   }
   return tmp13;
 }
-export function getAdDecisionData(adContentId, questContent) {
+export function getAdDecisionData(adCreativeId, questContent) {
   if (null == obj[questContent]) {
     return authStore;
   } else {
     let tmp6;
-    obj = getQuestDeliveryDataForPlacement(tmp, adContentId);
+    obj = getQuestDeliveryDataForPlacement(tmp, adCreativeId);
     if (obj == null) {
       obj = {};
     }
@@ -237,9 +245,9 @@ export function getAdDecisionData(adContentId, questContent) {
       tmp6 = authStore;
     } else {
       tmp6 = adDecisionData;
-      if (tmp4 !== adContentId) {
+      if (tmp4 !== adCreativeId) {
         tmp6 = adDecisionData;
-        if (tmp5 !== adContentId) {
+        if (tmp5 !== adCreativeId) {
           tmp6 = adDecisionData;
         }
       }

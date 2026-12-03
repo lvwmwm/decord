@@ -1,10 +1,10 @@
-// Module ID: 5161
-// Function ID: 5162
+// Module ID: 5271
+// Function ID: 5272
 // Name: ManaContext
 // Dependencies: [19, 21, 2]
 // Exports: ManaContextProvider, useManaContext
 
-// Module 5161 (ManaContext)
+// Module 5271 (ManaContext)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

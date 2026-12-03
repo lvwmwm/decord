@@ -1,12 +1,12 @@
-// Module ID: 8402
-// Function ID: 8403
+// Module ID: 9261
+// Function ID: 9262
 // Name: isEmbeddedActivity
-// Dependencies: [1071, 8403, 2]
+// Dependencies: [1071, 9262, 2]
 // Exports: default
 
-// Module 8402 (isEmbeddedActivity)
+// Module 9261 (isEmbeddedActivity)
 import Constants from "Constants" /* 1071 */;
-import hasFlagDefault from "hasFlag" /* 8403 */;
+import hasFlagDefault from "hasFlag" /* 9262 */;
 import size from "module_2" /* 2 */;
 
 const ActivityFlags = Constants.ActivityFlags;

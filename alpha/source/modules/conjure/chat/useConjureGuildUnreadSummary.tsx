@@ -1,15 +1,15 @@
-// Module ID: 17954
-// Function ID: 17955
+// Module ID: 18176
+// Function ID: 18177
 // Name: useConjureGuildUnreadSummary
-// Dependencies: [19, 6933, 6935, 6169, 504, 7670, 7668, 2]
+// Dependencies: [19, 5347, 5338, 6009, 504, 7720, 7718, 2]
 // Exports: default
 
-// Module 17954 (useConjureGuildUnreadSummary)
-import ReadStateConstants from "ReadStateConstants" /* 6169 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7668 */;
+// Module 18176 (useConjureGuildUnreadSummary)
+import ReadStateConstants from "ReadStateConstants" /* 6009 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7718 */;
 import react from "react" /* 19 */;
-import ReadStateStore from "ReadStateStore" /* 6933 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6935 */;
+import ReadStateStore from "ReadStateStore" /* 5347 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
 import size from "module_2" /* 2 */;
 
 let resourceIds;
@@ -41,6 +41,6 @@ export default function useConjureGuildUnreadSummary(arg0) {
       const missingConjureProjects = obj.loadMissingConjureProjects(tmp);
     }
   }, items1);
-  const obj2 = stateFromStoresArray(7670);
+  const obj2 = stateFromStoresArray(7720);
   return obj2.useConjureUnreadSummary(arg0);
 };

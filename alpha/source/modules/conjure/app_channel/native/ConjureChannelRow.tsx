@@ -1,22 +1,22 @@
-// Module ID: 17953
-// Function ID: 17954
+// Module ID: 18175
+// Function ID: 18176
 // Name: ConjureChannelRow
-// Dependencies: [19, 17, 1071, 4900, 6124, 21, 5044, 575, 1098, 17954, 13352, 1112, 4246, 11497, 17955, 2]
+// Dependencies: [19, 17, 1071, 5010, 5709, 21, 5154, 575, 1098, 18176, 13097, 1112, 4356, 10645, 18177, 2]
 // Exports: default
 
-// Module 17953 (ConjureChannelRow)
+// Module 18175 (ConjureChannelRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1098 */;
-import _modDef4246 from "module_4246" /* 4246 */;
-import ChannelConstants from "ChannelConstants" /* 4900 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6124 */;
-import BaseChannelItemDefault from "BaseChannelItem" /* 13352 */;
-import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 17954 */;
+import _modDef4356 from "module_4356" /* 4356 */;
+import ChannelConstants from "ChannelConstants" /* 5010 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5709 */;
+import BaseChannelItemDefault from "BaseChannelItem" /* 13097 */;
+import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 18176 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -52,10 +52,10 @@ export default function ConjureChannelRow(selected) {
   ({ hasUnread, badgeCount } = useConjureGuildUnreadSummaryDefault(id));
   useConjureGuildUnreadSummaryDefault(id);
   if (true === selected) {
-    DEFAULT = id(13352).ChannelModes.SELECTED;
+    DEFAULT = id(13097).ChannelModes.SELECTED;
     tmp7 = id;
   } else {
-    const ChannelModes = id(13352).ChannelModes;
+    const ChannelModes = id(13097).ChannelModes;
     if (hasUnread) {
       DEFAULT = ChannelModes.UNREAD_IMPORTANT;
       tmp7 = tmp6;
@@ -66,15 +66,15 @@ export default function ConjureChannelRow(selected) {
   }
   BaseChannelItemDefault;
   const intl = tmp7(1112).intl;
-  ({ name: intl2.string(_modDef4246.uk6jhJ), mode: DEFAULT });
-  const BaseChannelName = tmp7(13352).BaseChannelName;
+  ({ name: intl2.string(_modDef4356.uk6jhJ), mode: DEFAULT });
+  const BaseChannelName = tmp7(13097).BaseChannelName;
   intl2 = tmp7(1112).intl;
-  ({ mode: DEFAULT, IconComponent: tmp7(11497).MagicWandIcon });
-  const BaseChannelIcon = tmp7(13352).BaseChannelIcon;
+  ({ mode: DEFAULT, IconComponent: tmp7(10645).MagicWandIcon });
+  const BaseChannelIcon = tmp7(13097).BaseChannelIcon;
   let tmp9Result = null;
   if (badgeCount > 0) {
     const obj4 = { style: tmp.badge, children: null };
     tmp9Result = tmp9(View, obj4);
   }
-  return <tmp3Result onPress={callback} style={tmp.container} accessible accessibilityLabel={intl.string(_modDef4246.uk6jhJ)} accessibilityState={{ selected }} mode={DEFAULT} unread={hasUnread} name={null} icon={null} channelInfo={tmp9Result} />;
+  return <tmp3Result onPress={callback} style={tmp.container} accessible accessibilityLabel={intl.string(_modDef4356.uk6jhJ)} accessibilityState={{ selected }} mode={DEFAULT} unread={hasUnread} name={null} icon={null} channelInfo={tmp9Result} />;
 };

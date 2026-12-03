@@ -1,17 +1,17 @@
-// Module ID: 9143
-// Function ID: 9144
+// Module ID: 5968
+// Function ID: 5969
 // Name: ReferralTrialActionCreators
-// Dependencies: [5, 9144, 1407, 4947, 1071, 1286, 559, 1088, 572, 1243, 8246, 2]
+// Dependencies: [5, 5969, 1407, 5057, 1071, 1286, 559, 1088, 572, 1243, 5971, 2]
 // Exports: createReferralTrial, createReferralTrials, fetchReferralEligibleUsers, fetchReferralsRemaining, maybeFetchRecipientEligibility, resolveReferralTrialOffer
 
-// Module 9143 (ReferralTrialActionCreators)
+// Module 5968 (ReferralTrialActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 9144 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 5969 */;
 import UserRecord from "UserRecord" /* 1407 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
 import Constants from "Constants" /* 1071 */;
 import Backoff from "Backoff" /* 559 */;
 import size from "module_2" /* 2 */;
@@ -69,6 +69,7 @@ obj = function _maybeFetchRecipientEligibility() {
     let c3 = 0;
     return (async (arg0, value) => {
       let obj6;
+      let tmp;
       let users;
       if (c5 === 2) {
         c5 = 3;
@@ -79,7 +80,7 @@ obj = function _maybeFetchRecipientEligibility() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -136,7 +137,7 @@ obj = function _maybeFetchRecipientEligibility() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp23) {
           if (0 === c3) {
             c5 = 3;
@@ -166,7 +167,7 @@ obj = function _createReferralTrials() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         while (true) {

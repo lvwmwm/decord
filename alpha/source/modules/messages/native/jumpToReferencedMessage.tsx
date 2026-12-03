@@ -1,11 +1,11 @@
-// Module ID: 12617
-// Function ID: 12618
+// Module ID: 12350
+// Function ID: 12351
 // Name: jumpToReferencedMessage
-// Dependencies: [8246, 2]
+// Dependencies: [5971, 2]
 // Exports: default
 
-// Module 12617 (jumpToReferencedMessage)
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
+// Module 12350 (jumpToReferencedMessage)
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 5971 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/jumpToReferencedMessage.tsx");

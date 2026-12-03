@@ -1,19 +1,19 @@
-// Module ID: 18699
-// Function ID: 18700
+// Module ID: 19238
+// Function ID: 19239
 // Name: ConjureShimmer
-// Dependencies: [32, 19, 17, 5045, 21, 5044, 504, 1655, 5254, 671, 7232, 5599, 2]
+// Dependencies: [32, 19, 17, 5155, 21, 5154, 504, 1657, 5698, 671, 6827, 5699, 2]
 // Exports: default
 
-// Module 18699 (ConjureShimmer)
+// Module 19238 (ConjureShimmer)
 import _modDef671 from "module_671" /* 671 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5254 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import timing_timing from "timing/timing" /* 5698 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -83,9 +83,9 @@ export default function ConjureShimmer(epoch) {
     if (tmp) {
       const result = sharedValue.set(0);
       set = sharedValue.set;
-      const withRepeat = _mod1655.withRepeat;
-      _mod1655;
-      const obj2 = { duration: 2000, easing: _mod1655.Easing.linear };
+      const withRepeat = _mod1657.withRepeat;
+      _mod1657;
+      const obj2 = { duration: 2000, easing: _mod1657.Easing.linear };
       const withTiming = timing_timing.withTiming;
       timing_timing;
       const result1 = set(withRepeat(withTiming(1, obj2), -1, false));
@@ -94,7 +94,7 @@ export default function ConjureShimmer(epoch) {
         return obj.cancelAnimation(closure_1_2);
       };
     } else {
-      let obj = _mod1655;
+      let obj = _mod1657;
       obj.cancelAnimation(sharedValue);
       const result2 = sharedValue.set(0);
     }
@@ -154,13 +154,13 @@ export default function ConjureShimmer(epoch) {
     const obj5 = { style: closure_5.absoluteFill, pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_8(tmp22, obj6) };
     obj6 = { style: closure_5.absoluteFill, androidRenderingMode: "software", maskElement: closure_8(closure_6, obj7), children: closure_8(View, obj8) };
     obj7 = { children: renderFace() };
-    tmp22 = require("module_7232");
+    tmp22 = require("module_6827");
     obj8 = { style: items6, children: closure_8(require("LinearGradient"), obj10) };
     items6 = [tmp.band, , ];
     const obj9 = { width: result };
     items6[1] = obj9;
     items6[2] = animatedStyle;
-    View = require("module_1655").View;
+    View = require("module_1657").View;
     obj10 = { style: tmp.fill, start, end, colors: memo, locations };
     tmp18 = closure_8(tmp17, obj5);
   }

@@ -1,15 +1,11 @@
 // Module ID: 7219
 // Function ID: 7220
-// Dependencies: []
-// Exports: getDefaultSidebarWidth
+// Dependencies: [6926]
 
 // Module 7219
+import LegacyBaseButton from "LegacyBaseButton" /* 6926 */;
 
-export const getDefaultSidebarWidth = (width) => {
-  width = width.width;
-  let num = 360;
-  if (width - 56 <= 360) {
-    num = width - 56;
-  }
-  return num;
-};
+
+export const TouchableOpacity = LegacyBaseButton.TouchableOpacity;
+export const TouchableHighlight = LegacyBaseButton.TouchableHighlight;
+export const TouchableWithoutFeedback = LegacyBaseButton.TouchableWithoutFeedback;

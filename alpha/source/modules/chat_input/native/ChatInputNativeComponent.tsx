@@ -1,21 +1,22 @@
-// Module ID: 13215
-// Function ID: 13216
+// Module ID: 12961
+// Function ID: 12962
 // Name: chat_input/ChatInputNativeComponent
-// Dependencies: [19, 5068, 21, 5044, 575, 1112, 5253, 5051, 5041, 1380, 13003, 13216, 12997, 2]
+// Dependencies: [19, 5178, 21, 5154, 575, 1112, 5958, 5161, 5151, 1380, 12743, 12962, 12963, 12737, 2]
 
-// Module 13215 (chat_input/ChatInputNativeComponent)
+// Module 12961 (chat_input/ChatInputNativeComponent)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import ColorUtils from "ColorUtils" /* 5041 */;
-import shared from "shared" /* 5051 */;
-import useTheme from "useTheme" /* 5253 */;
-import ChatInputNativeComponent2 from "ChatInputNativeComponent" /* 12997 */;
-import MobileMarkdownFormatMenuExperiment from "MobileMarkdownFormatMenuExperiment" /* 13216 */;
+import ColorUtils from "ColorUtils" /* 5151 */;
+import shared from "shared" /* 5161 */;
+import useTheme from "useTheme" /* 5958 */;
+import ChatInputNativeComponent2 from "ChatInputNativeComponent" /* 12737 */;
+import MobileMarkdownFormatMenuExperiment from "MobileMarkdownFormatMenuExperiment" /* 12962 */;
+import MobileMarkdownPreviewExperiment from "MobileMarkdownPreviewExperiment" /* 12963 */;
 import react from "react" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5068 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5178 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -80,8 +81,8 @@ class ChatInputNativeComponent {
       tmp12 = accessibilityLabel;
     }
     let tmp13;
-    const tmp4Result4 = PlatformUtils;
-    if (!tmp4Result4.isAndroid()) {
+    const tmp4Result5 = PlatformUtils;
+    if (!tmp4Result5.isAndroid()) {
       tmp13 = customKeyboard;
     }
     PlatformUtils;
@@ -89,16 +90,18 @@ class ChatInputNativeComponent {
     if (isThemeDarkResult) {
       num2 = 1;
     }
-    const tmp14 = tmp10(13003)(onMaxHeightChanged);
-    const tmp4Result6 = MobileMarkdownFormatMenuExperiment;
-    const isMobileMarkdownFormatMenuEnabled = tmp4Result6.useIsMobileMarkdownFormatMenuEnabled("ChatInputNativeComponent");
-    const obj3 = { accessible, accessibilityLabel: tmp12, children: tmp13, editable, showFormatMenu: isMobileMarkdownFormatMenuEnabled, keyboardAppearance: num2, keyboardType: "default", markAsSpoilerTitle, maxHeight, onBeginFocus, onEndBlur, onChangeContentSize, onSelectionOrTextChange, onTextFlushed, onPasteImage, onPasteCommand, onTapAction, onRequestSend, placeholder, placeholderColor: color2, ref, selectionColor: hexWithOpacityResult, setNoExtractUI, shouldShowCursor, style, textColor: color, verticalInset };
+    const tmp14 = tmp10(12743)(onMaxHeightChanged);
+    const tmp4Result7 = MobileMarkdownFormatMenuExperiment;
+    const isMobileMarkdownFormatMenuEnabled = tmp4Result7.useIsMobileMarkdownFormatMenuEnabled("ChatInputNativeComponent");
+    const tmp4Result8 = MobileMarkdownPreviewExperiment;
+    const isMobileMarkdownPreviewEnabled = tmp4Result8.useIsMobileMarkdownPreviewEnabled("ChatInputNativeComponent");
+    const obj3 = { accessible, accessibilityLabel: tmp12, children: tmp13, editable, showFormatMenu: isMobileMarkdownFormatMenuEnabled, markdownPreviewEnabled: isMobileMarkdownPreviewEnabled, keyboardAppearance: num2, keyboardType: "default", markAsSpoilerTitle, maxHeight, onBeginFocus, onEndBlur, onChangeContentSize, onSelectionOrTextChange, onTextFlushed, onPasteImage, onPasteCommand, onTapAction, onRequestSend, placeholder, placeholderColor: color2, ref, selectionColor: hexWithOpacityResult, setNoExtractUI, shouldShowCursor, style, textColor: color, verticalInset };
     const _default = ChatInputNativeComponent2.default;
-    const tmp16 = jsx;
+    const tmp17 = jsx;
     if (maxHeight == null) {
       maxHeight = tmp14;
     }
-    return tmp16(_default, obj3);
+    return tmp17(_default, obj3);
   }
 }
 const jsx = Fragment.jsx;

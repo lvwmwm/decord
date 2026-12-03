@@ -1,30 +1,14 @@
 // Module ID: 15732
 // Function ID: 15733
-// Dependencies: [15643, 15733]
-// Exports: getSupportedUnits
+// Dependencies: [15715]
 
 // Module 15732
-const require = globalThis.__r;
-let _require;
+import _mod15715 from "module_15715" /* 15715 */;
 
 
-export function getSupportedUnits(locale) {
-  _require = locale;
-  const units = require("module_15733").units;
-  return units.filter((item) => {
-    function isSupported(unit, arg1) {
-      let str = arg1;
-      if (undefined === arg1) {
-        str = "en";
-      }
-      try {
-        const obj = { style: "unit", unit };
-        const memoizedNumberFormat = locale(closure_1_1[0]).createMemoizedNumberFormat(str, obj);
-        return memoizedNumberFormat.resolvedOptions().unit === unit;
-      } catch (err) {
-        return false;
-      }
-    }
-    return isSupported(item, locale);
-  });
-}
+export default (arg0, arg1, arg2) => {
+  const obj = new _mod15715(arg0, arg2);
+  const tmp = new _mod15715(arg1, arg2);
+  const tmp2 = obj.compare(tmp) || obj.compareBuild(tmp);
+  return tmp2;
+};

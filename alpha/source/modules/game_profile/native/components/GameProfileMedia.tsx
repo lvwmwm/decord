@@ -1,23 +1,23 @@
-// Module ID: 8803
-// Function ID: 8804
+// Module ID: 9340
+// Function ID: 9341
 // Name: GameProfileMedia
-// Dependencies: [32, 19, 17, 5045, 1082, 21, 575, 8804, 5044, 8755, 8805, 5731, 8881, 1112, 9948, 8790, 504, 8488, 14174, 8806, 7483, 14175, 2]
+// Dependencies: [32, 19, 17, 5155, 1082, 21, 575, 9341, 5154, 9300, 8802, 5866, 8841, 1112, 9342, 9328, 504, 8765, 9345, 8803, 7529, 9346, 2]
 // Exports: default
 
-// Module 8803 (GameProfileMedia)
+// Module 9340 (GameProfileMedia)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl2 from "intl" /* 1112 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8755 */;
-import GameProfileMediaSources from "GameProfileMediaSources" /* 8804 */;
-import openMediaModal from "openMediaModal" /* 8805 */;
-import useMediaViewerSources from "useMediaViewerSources" /* 8806 */;
+import openMediaModal from "openMediaModal" /* 8802 */;
+import useMediaViewerSources from "useMediaViewerSources" /* 8803 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9300 */;
+import GameProfileMediaSources from "GameProfileMediaSources" /* 9341 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let nativeEvent;
@@ -36,11 +36,11 @@ let obj6;
 let size;
 let unpackModuleId;
 function Separator() {
-  const obj = { style: closure_15().separator };
+  const obj = { style: closure_16().separator };
   return React4(hasOwnProperty, obj);
 }
 function ListPadding() {
-  const obj = { style: closure_15().listPadding };
+  const obj = { style: closure_16().listPadding };
   return React4(hasOwnProperty, obj);
 }
 function keyExtractor(originalUrl, arg1) {
@@ -62,6 +62,7 @@ const NOOP = Constants.NOOP;
 const PX_12 = nativeDefault.space.PX_12;
 const PX_16 = nativeDefault.space.PX_16;
 let closure_14 = 2 * (GameProfileMediaSources.MEDIA_ITEM_MAX_WIDTH + PX_12);
+let closure_15 = { disabled: true };
 let createStyles = createStyles_mod;
 let obj = { container: obj2, list: { overflow: "visible" }, separator: { width: PX_12 }, listPadding: { width: PX_16 }, mediaItem: obj3, mediaImage: { width: "100%", height: "100%", resizeMode: "cover" }, portraitImage: { resizeMode: "contain" }, imageBackdrop: obj4, mediaVideo: size, reducedMotionPoster: obj5, playIconWrapper: obj6 };
 obj2 = { gap: nativeDefault.space.PX_12, marginHorizontal: -nativeDefault.space.PX_16 };
@@ -76,8 +77,8 @@ obj5 = { resizeMode: "cover" };
 const merged2 = Object.assign(StyleSheet.absoluteFillObject);
 obj6 = { alignItems: "center", justifyContent: "center" };
 const merged3 = Object.assign(StyleSheet.absoluteFillObject);
-let closure_15 = createStyles(obj);
-let closure_20 = react.memo(function ImageItem(index) {
+let closure_16 = createStyles(obj);
+let closure_21 = react.memo(function ImageItem(index) {
   let accessibilityLabel;
   let height;
   let items2;
@@ -94,7 +95,7 @@ let closure_20 = react.memo(function ImageItem(index) {
   const onScrollToIndex = index.onScrollToIndex;
   const setMediaModalOpen = index.setMediaModalOpen;
   ({ accessibilityLabel, width, height } = index);
-  const tmp = closure_15();
+  const tmp = closure_16();
   const ref = onScrollToIndex.useRef(null);
   size = sources[index];
   let portraitImage = size.height > size.width;
@@ -158,7 +159,7 @@ let closure_20 = react.memo(function ImageItem(index) {
   items3[1] = tmp10(tmp11, obj4);
   return tmp4(tmp5, obj);
 });
-let closure_21 = react.memo(function TrailerItem(sources) {
+let closure_22 = react.memo(function TrailerItem(sources) {
   let active;
   let height;
   let index;
@@ -178,7 +179,7 @@ let closure_21 = react.memo(function TrailerItem(sources) {
   const onScrollToIndex = sources.onScrollToIndex;
   const setMediaModalOpen = sources.setMediaModalOpen;
   ({ url, active, reducedMotion, width, height } = sources);
-  const tmp = closure_15();
+  const tmp = closure_16();
   setMediaModalOpen.useRef(null);
   const ref = setMediaModalOpen.useRef(0);
   const callback = setMediaModalOpen.useCallback((current) => {
@@ -245,7 +246,7 @@ export default function GameProfileMedia(game) {
   let obj5;
   let onLayout;
   let ref;
-  let tmp32Result;
+  let tmp33Result;
   game = game.game;
   const trackAction = game.trackAction;
   let stateFromStores;
@@ -263,7 +264,7 @@ export default function GameProfileMedia(game) {
   let memo5;
   let callback1;
   let num2;
-  let tmp = memo5();
+  let tmp = callback1();
   let tmp2 = game;
   let tmp3 = stateFromStores;
   let obj = game(stateFromStores[15]);
@@ -391,7 +392,7 @@ export default function GameProfileMedia(game) {
     if ("trailer" === item.type) {
       size = { url: null, posterUrl: null, active: index === num2, reducedMotion: stateFromStores, index, sources: memo4, trackAction, width: memo2, height: memo3, onScrollToIndex: callback1, setMediaModalOpen };
       ({ originalUrl: obj2.url, previewUrl: obj2.posterUrl } = item);
-      tmp20Result = React4(closure_21, size);
+      tmp20Result = React4(closure_22, size);
     } else {
       const size1 = { url: item.previewUrl, accessibilityLabel: formatToPlainString(COYYrn, obj), recordDimensions, index, sources: memo4, trackAction, width: memo2, height: memo3, onScrollToIndex: callback1, setMediaModalOpen };
       const intl = intl2.intl;
@@ -399,7 +400,7 @@ export default function GameProfileMedia(game) {
       let name;
       COYYrn = intl2.t.COYYrn;
       const tmp20 = React4;
-      const tmp21 = closure_20;
+      const tmp21 = closure_21;
       if (game != null) {
         name = game.name;
       }
@@ -408,18 +409,18 @@ export default function GameProfileMedia(game) {
     }
     return tmp20Result;
   }, items9);
-  let tmp32Result2 = null;
+  let tmp33Result2 = null;
   if (0 !== memo1.length) {
-    const obj3 = { style: tmp.container, ref, onLayout, children: tmp32Result };
-    tmp32Result = memo2 > 0;
-    const tmp33 = first1;
-    if (tmp32Result) {
-      const obj4 = { ref: ref1, horizontal: true, renderScrollComponent: tmp5(tmp3[21]), style: tmp.list, overrideProps: obj5, data: memo1, extraData: tmp24, renderItem: callback2, keyExtractor, getItemType, drawDistance: memo4, showsHorizontalScrollIndicator: false, ItemSeparatorComponent: callback1, ListHeaderComponent: num2, ListFooterComponent: num2, decelerationRate: "fast", snapToOffsets: memo5, snapToStart: false, snapToEnd: false, onMomentumScrollEnd: callback };
+    const obj3 = { style: tmp.container, ref, onLayout, children: tmp33Result };
+    tmp33Result = memo2 > 0;
+    const tmp34 = first1;
+    if (tmp33Result) {
+      const obj4 = { ref: ref1, horizontal: true, renderScrollComponent: tmp5(tmp3[21]), style: tmp.list, overrideProps: obj5, data: memo1, extraData: tmp24, renderItem: callback2, keyExtractor, getItemType, drawDistance: memo4, showsHorizontalScrollIndicator: false, ItemSeparatorComponent: num2, ListHeaderComponent: ListPadding, ListFooterComponent: ListPadding, decelerationRate: "fast", snapToOffsets: memo5, snapToStart: false, snapToEnd: false, onMomentumScrollEnd: callback, maintainVisibleContentPosition: memo5 };
       const FlashList = tmp2(tmp3[20]).FlashList;
       obj5 = { style: tmp.list };
-      tmp32Result = tmp32(FlashList, obj4);
+      tmp33Result = tmp33(FlashList, obj4);
     }
-    tmp32Result2 = tmp32(tmp33, obj3);
+    tmp33Result2 = tmp33(tmp34, obj3);
   }
-  return tmp32Result2;
+  return tmp33Result2;
 };

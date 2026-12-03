@@ -1,19 +1,19 @@
-// Module ID: 6034
-// Function ID: 6035
+// Module ID: 5556
+// Function ID: 5557
 // Name: SpatialAudioSessionStats
-// Dependencies: [32, 5, 1247, 502, 2133, 5998, 5999, 5856, 6035, 6000, 5828, 2]
+// Dependencies: [32, 5, 1247, 502, 2135, 5517, 5518, 5366, 5557, 5519, 5370, 2]
 
-// Module 6034 (SpatialAudioSessionStats)
-import SpatialAudioConstants from "SpatialAudioConstants" /* 5999 */;
-import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 6000 */;
-import classifyOutputDevice from "classifyOutputDevice" /* 6035 */;
+// Module 5556 (SpatialAudioSessionStats)
+import SpatialAudioConstants from "SpatialAudioConstants" /* 5518 */;
+import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5519 */;
+import classifyOutputDevice from "classifyOutputDevice" /* 5557 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import SpatialAudioStore from "SpatialAudioStore" /* 5998 */;
-import Constants from "Constants" /* 5856 */;
+import MediaEngineStore from "MediaEngineStore" /* 2135 */;
+import SpatialAudioStore from "SpatialAudioStore" /* 5517 */;
+import Constants from "Constants" /* 5366 */;
 import size from "module_2" /* 2 */;
 
 const classifyOutputDeviceDefault = classifyOutputDevice;
@@ -47,7 +47,7 @@ obj = function _readNativeStats() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -160,6 +160,8 @@ function takeSnapshot(isSpatial, arg1) {
       OFF_UNSUPPORTED = obj.FAILED_INIT;
     } else if (constants3.HRTF_FAILED === status) {
       OFF_UNSUPPORTED = obj.FAILED_HRTF;
+    } else if (constants3.MIX_TIMEOUT === status) {
+      OFF_UNSUPPORTED = obj.FAILED_MIX_TIMEOUT;
     } else {
       OFF_UNSUPPORTED = obj.IDLE;
     }
@@ -169,8 +171,8 @@ function takeSnapshot(isSpatial, arg1) {
 }
 const React4 = SpatialAudioConstants.SpatialAudioOverrideSource;
 ({ DEFAULT_DEVICE_ID: c10, Features: unpackModuleId, SpatialAudioStatus: closure_12 } = Constants);
-obj = { OFF_UNSUPPORTED: "off_unsupported", OFF_EXPERIMENT: "off_experiment", OFF_USER: "off_user", OFF_OVERRIDE: "off_override", IDLE: "idle", ACTIVE: "active", ACTIVE_MONO: "active_mono", FAILED_INIT: "failed_init", FAILED_HRTF: "failed_hrtf" };
-const gesture = { [obj.OFF_UNSUPPORTED]: "duration_off_unsupported_ms", [obj.OFF_EXPERIMENT]: "duration_off_experiment_ms", [obj.OFF_USER]: "duration_off_user_ms", [obj.OFF_OVERRIDE]: "duration_off_override_ms", [obj.IDLE]: "duration_idle_ms", [obj.ACTIVE]: "duration_active_ms", [obj.ACTIVE_MONO]: "duration_active_mono_ms", [obj.FAILED_INIT]: "duration_failed_init_ms", [obj.FAILED_HRTF]: "duration_failed_hrtf_ms" };
+obj = { OFF_UNSUPPORTED: "off_unsupported", OFF_EXPERIMENT: "off_experiment", OFF_USER: "off_user", OFF_OVERRIDE: "off_override", IDLE: "idle", ACTIVE: "active", ACTIVE_MONO: "active_mono", FAILED_INIT: "failed_init", FAILED_HRTF: "failed_hrtf", FAILED_MIX_TIMEOUT: "failed_mix_timeout" };
+const gesture = { [obj.OFF_UNSUPPORTED]: "duration_off_unsupported_ms", [obj.OFF_EXPERIMENT]: "duration_off_experiment_ms", [obj.OFF_USER]: "duration_off_user_ms", [obj.OFF_OVERRIDE]: "duration_off_override_ms", [obj.IDLE]: "duration_idle_ms", [obj.ACTIVE]: "duration_active_ms", [obj.ACTIVE_MONO]: "duration_active_mono_ms", [obj.FAILED_INIT]: "duration_failed_init_ms", [obj.FAILED_HRTF]: "duration_failed_hrtf_ms", [obj.FAILED_MIX_TIMEOUT]: "duration_failed_mix_timeout_ms" };
 let closure_15 = Object.values(classifyOutputDevice.OutputDeviceClass);
 let closure_16 = { mixUs: "mix_us", positioningUs: "positioning_us", renderUs: "render_us", reflectionsSimUs: "reflections_sim_us" };
 let closure_17 = ["mean", "p75", "p95", "p99", "max"];
@@ -181,7 +183,7 @@ class SpatialAudioSessionStats {
     let TimeStampProducer = arg0;
     if (arg0 === undefined) {
       let tmp = obj;
-      TimeStampProducer = obj(5828).TimeStampProducer;
+      TimeStampProducer = obj(5370).TimeStampProducer;
     }
     obj = Object.create(new.target.prototype);
     let obj2 = SpatialAudioForVoiceExperimentDefault;
@@ -207,7 +209,7 @@ class SpatialAudioSessionStats {
     obj.lastOverrideSource = constants.NONE;
     obj.anyOverride = false;
     new Map();
-    obj.outputClassAtStart = obj(6035).OutputDeviceClass.UNKNOWN;
+    obj.outputClassAtStart = obj(5557).OutputDeviceClass.UNKNOWN;
     obj.numOutputClassChanges = 0;
     obj.numStatusChanges = 0;
     obj.numMonoTransitions = 0;
@@ -492,7 +494,7 @@ class SpatialAudioSessionStats {
     self.firstFailureStatus = state;
   }
   isFailure(state) {
-    return state === obj.FAILED_INIT || state === obj.FAILED_HRTF;
+    return state === obj.FAILED_INIT || state === obj.FAILED_HRTF || state === obj.FAILED_MIX_TIMEOUT;
   }
   add(arg0, arg1) {
     let durations;

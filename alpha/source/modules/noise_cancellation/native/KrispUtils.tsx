@@ -1,11 +1,11 @@
-// Module ID: 5973
-// Function ID: 5974
+// Module ID: 5492
+// Function ID: 5493
 // Name: noise_cancellation/KrispUtils
-// Dependencies: [2135, 2]
+// Dependencies: [2137, 2]
 // Exports: getKrispModel, setKrispModelOverride, setKrispSuppressionLevel
 
-// Module 5973 (noise_cancellation/KrispUtils)
-import inject from "inject" /* 2135 */;
+// Module 5492 (noise_cancellation/KrispUtils)
+import inject from "inject" /* 2137 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/noise_cancellation/native/KrispUtils.tsx");

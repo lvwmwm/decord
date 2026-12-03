@@ -1,9 +1,9 @@
-// Module ID: 11490
-// Function ID: 11491
+// Module ID: 10632
+// Function ID: 10633
 // Name: ConjurePublishEvalCooldownStore
 // Dependencies: [504, 572, 2]
 
-// Module 11490 (ConjurePublishEvalCooldownStore)
+// Module 10632 (ConjurePublishEvalCooldownStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -49,6 +49,18 @@ obj = {
       flag = true;
     }
     return flag;
+  },
+  CONJURE_PUBLISH_EVAL_DISMISSED: function handleDismissed(arg0) {
+    let obj2;
+    let projectId;
+    let userId;
+    obj = { submittedAt: obj2 };
+    obj2 = {};
+    ({ userId, projectId } = arg0);
+    const merged = Object.assign(obj.submittedAt);
+    const combined = "" + userId + ":" + projectId;
+    obj2[combined] = Date.now();
+    return true;
   }
 };
 const conjurePublishEvalCooldownStore = new ConjurePublishEvalCooldownStore(DispatcherDefault, obj);

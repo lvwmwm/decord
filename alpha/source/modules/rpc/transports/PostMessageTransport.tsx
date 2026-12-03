@@ -1,20 +1,20 @@
-// Module ID: 10216
-// Function ID: 10217
+// Module ID: 14067
+// Function ID: 14068
 // Name: PostMessageTransport
-// Dependencies: [5, 32, 4892, 6937, 5798, 1071, 6938, 1088, 10217, 568, 1107, 1257, 4965, 7645, 7688, 7686, 6939, 10218, 7689, 6940, 7641, 2121, 10220, 10221, 2]
+// Dependencies: [5, 32, 5002, 5349, 5830, 1071, 5350, 1088, 14068, 568, 1107, 1257, 5075, 7694, 7744, 7742, 5356, 14069, 7745, 5357, 7690, 2123, 14071, 14072, 2]
 
-// Module 10216 (PostMessageTransport)
+// Module 14067 (PostMessageTransport)
 import _mod568 from "module_568" /* 568 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import FramesConstants from "FramesConstants" /* 6938 */;
-import RPCErrorDefault from "RPCError" /* 7645 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7688 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 10217 */;
+import FramesConstants from "FramesConstants" /* 5350 */;
+import RPCErrorDefault from "RPCError" /* 7694 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7744 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14068 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
-import FramesStore from "FramesStore" /* 6937 */;
-import Constants_mod from "Constants" /* 5798 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
+import FramesStore from "FramesStore" /* 5349 */;
+import Constants_mod from "Constants" /* 5830 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -193,7 +193,7 @@ class PostMessageTransport extends EventEmitter {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c7;
@@ -262,9 +262,9 @@ class PostMessageTransport extends EventEmitter {
                       const self5 = this;
                       const self6 = this;
                       const obj9 = { closeCode: closure_1_11.CLOSE_UNSUPPORTED };
-                      const tmp112 = closure_1(postMessageToRPCClient[13]);
-                      const tmp1122 = new tmp112(obj9, "Failed to build embedded context for iframe ID " + frame_id);
-                      throw tmp1122;
+                      const tmp114 = closure_1(postMessageToRPCClient[13]);
+                      const tmp1142 = new tmp114(obj9, "Failed to build embedded context for iframe ID " + frame_id);
+                      throw tmp1142;
                     } else {
                       if (null != closure_4.sdk_version) {
                         const obj10 = { application_id: closure_4.client_id, sdk_version: closure_4.sdk_version };
@@ -299,9 +299,9 @@ class PostMessageTransport extends EventEmitter {
                 const self7 = this;
                 const self8 = this;
                 const obj13 = { closeCode: closure_1_11.CLOSE_UNSUPPORTED };
-                const tmp126 = closure_1(postMessageToRPCClient[13]);
-                const tmp1262 = new tmp126(obj13, "Unrecognized iframe ID " + frame_id);
-                throw tmp1262;
+                const tmp128 = closure_1(postMessageToRPCClient[13]);
+                const tmp1282 = new tmp128(obj13, "Unrecognized iframe ID " + frame_id);
+                throw tmp1282;
               }
             } else if (2 === c8) {
               c7 = 0;
@@ -309,8 +309,8 @@ class PostMessageTransport extends EventEmitter {
               const self3 = this;
               const self4 = this;
               const obj14 = { closeCode: closure_1_11.CLOSE_UNSUPPORTED };
-              const tmp72 = new closure_1(postMessageToRPCClient[13])(obj14, closure_9.message);
-              throw tmp72;
+              const tmp74 = new closure_1(postMessageToRPCClient[13])(obj14, closure_9.message);
+              throw tmp74;
             } else if (3 === c8) {
               c7 = 0;
               let closure_10 = contextSource;
@@ -343,7 +343,7 @@ class PostMessageTransport extends EventEmitter {
               const frameLaunchTimingForIframe = obj2.getFrameLaunchTimingForIframe(source.iframeId);
               if (frameLaunchTimingForIframe != null) {
                 const event = frameLaunchTimingForIframe.event;
-                const obj17 = { step: source(postMessageToRPCClient[15]).LaunchStep.READY };
+                const obj17 = { step: source(postMessageToRPCClient[15]).LaunchStep.READY, iframeId: source.iframeId };
                 event(obj17);
               }
               const logger2 = closure_133_1.logger;
@@ -351,7 +351,7 @@ class PostMessageTransport extends EventEmitter {
               logger2.info("Socket Validated: " + user.id);
               c7 = 0;
               c9 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } else {
               const logger = closure_133_1.logger;
               const _HermesInternal = HermesInternal;
@@ -361,14 +361,14 @@ class PostMessageTransport extends EventEmitter {
               const self2 = this;
               const obj = { closeCode: closure_1_11.CLOSE_UNSUPPORTED };
               const tmp10 = closure_1(postMessageToRPCClient[13]);
-              const tmp109 = new tmp10(obj, "Unrecognized iframe ID " + source.iframeId);
-              throw tmp109;
+              const tmp1011 = new tmp10(obj, "Unrecognized iframe ID " + source.iframeId);
+              throw tmp1011;
             }
-          } catch (tmp138) {
-            contextSource = tmp138;
+          } catch (tmp140) {
+            contextSource = tmp140;
             if (0 === c7) {
               c9 = 3;
-              throw tmp138;
+              throw tmp140;
             } else if (1 === c7) {
               c8 = 2;
             } else if (2 === c7) {
@@ -399,7 +399,7 @@ class PostMessageTransport extends EventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c5;
@@ -446,7 +446,7 @@ class PostMessageTransport extends EventEmitter {
               c5 = 0;
               closure_131_1.disconnectSocket(closure_0, closure_1);
               c7 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             c5 = 0;
@@ -506,7 +506,7 @@ class PostMessageTransport extends EventEmitter {
         const tmp31 = require;
         if (frameLaunchTimingForIframe != null) {
           const event = frameLaunchTimingForIframe.event;
-          const obj2 = { step: tmp31(7686).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
+          const obj2 = { step: tmp31(7742).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
           event(obj2);
         }
         if (null != value) {
@@ -631,7 +631,7 @@ class PostMessageTransport extends EventEmitter {
                                     const obj2 = { value, done: true };
                                     return obj2;
                                   } else {
-                                    return { value: "JSON", done: "JSON" };
+                                    return { value: "JSON", done: null };
                                   }
                                 } else {
                                   let c3;
@@ -697,7 +697,7 @@ class PostMessageTransport extends EventEmitter {
                                           const pendingTicketRefreshes2 = tmp56.pendingTicketRefreshes;
                                           pendingTicketRefreshes2.delete(ticket.iframeId);
                                           c5 = 3;
-                                          return { value: "JSON", done: "JSON" };
+                                          return { value: "JSON", done: null };
                                         }
                                       } else if (arg0 === 1) {
                                         c5 = 3;
@@ -724,7 +724,7 @@ class PostMessageTransport extends EventEmitter {
                                       const pendingTicketRefreshes4 = tmp56.pendingTicketRefreshes;
                                       pendingTicketRefreshes4.delete(ticket.iframeId);
                                       c5 = 3;
-                                      return { value: "JSON", done: "JSON" };
+                                      return { value: "JSON", done: null };
                                     }
                                   } catch (tmp56) {
                                     if (0 === c3) {

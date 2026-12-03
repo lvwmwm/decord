@@ -1,20 +1,20 @@
-// Module ID: 18453
-// Function ID: 18454
+// Module ID: 19003
+// Function ID: 19004
 // Name: JoinRequestActionSheet
-// Dependencies: [19, 17, 5045, 1407, 1388, 1071, 21, 5044, 504, 6163, 8725, 1655, 9486, 5253, 7535, 5608, 575, 1089, 9415, 7008, 4945, 6310, 5272, 1187, 11606, 1112, 5105, 5276, 18454, 5607, 2]
+// Dependencies: [19, 17, 5155, 1407, 1388, 1071, 21, 5154, 504, 8696, 8612, 1657, 8771, 5958, 7598, 5663, 575, 1089, 8682, 6562, 5055, 8693, 7555, 1187, 11313, 1112, 5215, 6898, 19004, 7560, 2]
 
-// Module 18453 (JoinRequestActionSheet)
+// Module 19003 (JoinRequestActionSheet)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import isChangelogUserDefault from "isChangelogUser" /* 4945 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6310 */;
-import GuildJoinRequestAnalyticUtils from "GuildJoinRequestAnalyticUtils" /* 7008 */;
+import isChangelogUserDefault from "isChangelogUser" /* 5055 */;
+import GuildJoinRequestAnalyticUtils from "GuildJoinRequestAnalyticUtils" /* 6562 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8693 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 import UserRecord from "UserRecord" /* 1407 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let c10;

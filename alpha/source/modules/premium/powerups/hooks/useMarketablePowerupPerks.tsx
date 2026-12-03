@@ -1,14 +1,14 @@
-// Module ID: 14786
-// Function ID: 14787
+// Module ID: 14928
+// Function ID: 14929
 // Name: useMarketablePowerupPerks
-// Dependencies: [19, 8298, 8299, 8302, 504, 13575, 13493, 2]
+// Dependencies: [19, 8418, 8419, 8338, 504, 13323, 13242, 2]
 // Exports: default
 
-// Module 14786 (useMarketablePowerupPerks)
-import Powerups from "Powerups" /* 8302 */;
+// Module 14928 (useMarketablePowerupPerks)
+import Powerups from "Powerups" /* 8338 */;
 import react from "react" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8298 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8299 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8418 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8419 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,7 +37,7 @@ export default function useMarketablePowerupPerks(guildId) {
     }
     return tmp2;
   });
-  let tmp2 = stateFromStores(13575)(guildId);
+  let tmp2 = stateFromStores(13323)(guildId);
   dependencyMap = tmp2;
   const obj2 = require("ServerThemeExperiment");
   const serverThemeRollbackEnabled = obj2.useServerThemeRollbackEnabled(guildId, "useMarketablePowerupPerks");

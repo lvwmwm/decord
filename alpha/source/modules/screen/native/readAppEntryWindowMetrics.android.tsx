@@ -1,10 +1,10 @@
-// Module ID: 2022
-// Function ID: 2023
+// Module ID: 2024
+// Function ID: 2025
 // Name: react-native
 // Dependencies: [1352, 2]
 // Exports: readScreenSizeForAppEntry, readWindowSizeForAppEntry
 
-// Module 2022 (react-native)
+// Module 2024 (react-native)
 import react_nativeDefault from "react-native" /* 1352 */;
 import size from "module_2" /* 2 */;
 

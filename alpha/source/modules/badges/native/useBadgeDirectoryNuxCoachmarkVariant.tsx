@@ -1,17 +1,17 @@
-// Module ID: 14976
-// Function ID: 14977
+// Module ID: 15547
+// Function ID: 15548
 // Name: useBadgeDirectoryNuxCoachmarkVariant
-// Dependencies: [32, 19, 9865, 14977, 2]
+// Dependencies: [32, 19, 14547, 15548, 2]
 // Exports: useBadgeDirectoryNuxCoachmarkVariant
 
-// Module 14976 (useBadgeDirectoryNuxCoachmarkVariant)
-import useCanOpenBadgeDirectoryFromProfile from "useCanOpenBadgeDirectoryFromProfile" /* 9865 */;
+// Module 15547 (useBadgeDirectoryNuxCoachmarkVariant)
+import useCanOpenBadgeDirectoryFromProfile from "useCanOpenBadgeDirectoryFromProfile" /* 14547 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const useBadgeDirectoryNuxPopoverVariant = tmp(14977);
+const useBadgeDirectoryNuxPopoverVariant = tmp(15548);
 let closure_4 = { variantProps: null, isPending: false };
 let closure_5 = { variantProps: null, isPending: true };
 const result = size.fileFinishedImporting("modules/badges/native/useBadgeDirectoryNuxCoachmarkVariant.tsx");

@@ -1,13 +1,13 @@
-// Module ID: 20106
-// Function ID: 20107
+// Module ID: 20657
+// Function ID: 20658
 // Name: GuildSettingsModalLobbiesLinked
-// Dependencies: [19, 4986, 1388, 1071, 21, 1502, 7516, 6141, 6145, 5660, 7097, 5608, 575, 19934, 12, 8089, 6116, 5618, 2]
+// Dependencies: [19, 5096, 1388, 1071, 21, 1504, 7575, 6850, 6759, 5768, 6658, 5663, 575, 20483, 12, 8147, 5671, 7312, 2]
 // Exports: default
 
-// Module 20106 (GuildSettingsModalLobbiesLinked)
+// Module 20657 (GuildSettingsModalLobbiesLinked)
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -23,15 +23,15 @@ function SyncingToGamesItem(channels) {
   channels = channels.channels;
   const isOnlySection = channels.isOnlySection;
   const applicationId = channels.applicationId;
-  let obj = channels(1502);
+  let obj = channels(1504);
   dependencyMap = obj.useNavigation();
-  let obj2 = channels(7516);
+  let obj2 = channels(7575);
   const getOrFetchApplication = obj2.useGetOrFetchApplication(applicationId);
   let tmp5Result = null;
   const tmp = channels;
   if (0 !== channels.length) {
     let name;
-    const TableRowGroup = tmp(6141).TableRowGroup;
+    const TableRowGroup = tmp(6850).TableRowGroup;
     const tmp5 = closure_6;
     if (getOrFetchApplication != null) {
       name = getOrFetchApplication.name;
@@ -109,7 +109,7 @@ export default function GuildSettingsModalLobbiesLinked(arg0) {
   const obj4 = { children: items1 };
   const obj5 = { contentContainerStyle: items, children: closure_6(Stack, obj7) };
   const obj6 = { paddingTop: keys(575).space.PX_16 };
-  const Form = require("module_8089").Form;
+  const Form = require("module_8147").Form;
   items = [obj6, contentContainerStyle];
   obj7 = {
     style: { paddingHorizontal: token },

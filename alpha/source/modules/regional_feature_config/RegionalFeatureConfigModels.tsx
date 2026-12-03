@@ -1,10 +1,10 @@
-// Module ID: 5712
-// Function ID: 5713
+// Module ID: 5804
+// Function ID: 5805
 // Name: RegionalFeatureConfigModels
-// Dependencies: [5713, 2]
+// Dependencies: [5805, 2]
 
-// Module 5712 (RegionalFeatureConfigModels)
-import MediaTakedownRegulation from "MediaTakedownRegulation" /* 5713 */;
+// Module 5804 (RegionalFeatureConfigModels)
+import MediaTakedownRegulation from "MediaTakedownRegulation" /* 5805 */;
 import size from "module_2" /* 2 */;
 
 class SettingsConfig {

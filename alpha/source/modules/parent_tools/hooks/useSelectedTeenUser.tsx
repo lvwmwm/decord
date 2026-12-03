@@ -1,14 +1,14 @@
-// Module ID: 16408
-// Function ID: 16409
+// Module ID: 16631
+// Function ID: 16632
 // Name: useSelectedTeenUser
-// Dependencies: [1388, 8217, 8214, 8218, 563, 2]
+// Dependencies: [1388, 8242, 8239, 12336, 563, 2]
 // Exports: useHasLoadedSettingsForTeen, useSelectedTeenUser, useShouldLoadSettingsForSelectedTeenUser, useTeenUserForId
 
-// Module 16408 (useSelectedTeenUser)
-import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8218 */;
+// Module 16631 (useSelectedTeenUser)
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12336 */;
 import UserStore from "UserStore" /* 1388 */;
-import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8217 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8214 */;
+import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8242 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8239 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,19 +18,20 @@ const result = size.fileFinishedImporting("modules/parent_tools/hooks/useSelecte
 
 export function useSelectedTeenUser() {
   let closure_0;
-  _require = useIsInAdultAgeGroupDefault();
+  _require = useIsParentExperienceDefault();
   const items = [FamilyCenterStore, UserStore];
   const obj = require("useStateFromStores");
   return obj.useStateFromStores(items, () => {
-    if (true !== closure_0) {
-      return UserStore.getCurrentUser();
-    } else {
+    const tmp = closure_0;
+    if (tmp) {
       const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
       let user;
       if (null !== selectedTeenId) {
         user = UserStore.getUser(selectedTeenId);
       }
       return user;
+    } else {
+      return UserStore.getCurrentUser();
     }
   });
 }

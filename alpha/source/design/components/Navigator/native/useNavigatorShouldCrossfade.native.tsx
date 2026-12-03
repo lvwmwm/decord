@@ -1,12 +1,12 @@
-// Module ID: 7357
-// Function ID: 7358
+// Module ID: 7272
+// Function ID: 7273
 // Name: useNavigatorShouldCrossfade
-// Dependencies: [19, 1380, 5058, 2]
+// Dependencies: [19, 1380, 5168, 2]
 // Exports: useNavigatorShouldCrossfade
 
-// Module 7357 (useNavigatorShouldCrossfade)
+// Module 7272 (useNavigatorShouldCrossfade)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import react2 from "react" /* 5058 */;
+import react2 from "react" /* 5168 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// Module ID: 19533
-// Function ID: 19534
+// Module ID: 20077
+// Function ID: 20078
 // Name: ActivityItemMissingCard
-// Dependencies: [5, 19, 17, 21, 5044, 575, 11791, 6380, 10201, 10253, 6153, 19534, 19535, 7056, 2]
+// Dependencies: [5, 19, 17, 21, 5154, 575, 11427, 7569, 14052, 12770, 6768, 20078, 20079, 6614, 2]
 
-// Module 19533 (ActivityItemMissingCard)
+// Module 20077 (ActivityItemMissingCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import NativeViewDefault from "NativeView" /* 7056 */;
+import NativeViewDefault from "NativeView" /* 6614 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let c1;
@@ -46,7 +46,7 @@ function ActivityItemEmptyCard(activity) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -76,7 +76,7 @@ function ActivityItemEmptyCard(activity) {
           return obj;
         } else {
           activity = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp4) {
         activity = 3;

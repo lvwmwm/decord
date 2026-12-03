@@ -1,14 +1,14 @@
-// Module ID: 14203
-// Function ID: 14204
+// Module ID: 9409
+// Function ID: 9410
 // Name: AnnouncementMessageUtils
-// Dependencies: [4987, 2119, 6403, 6404, 1089, 12206, 6394, 12244, 1112, 1449, 1381, 2]
+// Dependencies: [5097, 2121, 6087, 5764, 1089, 9410, 6078, 9411, 1112, 1450, 1381, 2]
 // Exports: getAnnouncementMediaURL, getPollExpiryLabel, getPosterUrl, toAnnouncementMessages
 
-// Module 14203 (AnnouncementMessageUtils)
+// Module 9409 (AnnouncementMessageUtils)
 import URLUtilsDefault from "URLUtils" /* 1381 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
-import MessageRecord from "MessageRecord" /* 4987 */;
-import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 12244 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
+import MessageRecord from "MessageRecord" /* 5097 */;
+import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9411 */;
 import size from "module_2" /* 2 */;
 
 let reactions;

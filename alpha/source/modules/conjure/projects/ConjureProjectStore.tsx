@@ -1,13 +1,13 @@
-// Module ID: 6935
-// Function ID: 6936
+// Module ID: 5338
+// Function ID: 5339
 // Name: ConjureProjectStore
-// Dependencies: [32, 1388, 6936, 504, 572, 2]
+// Dependencies: [32, 1388, 5339, 504, 572, 2]
 // Exports: canPublishProject, canRemixProject
 
-// Module 6935 (ConjureProjectStore)
+// Module 5338 (ConjureProjectStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6936 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5339 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
@@ -20,6 +20,11 @@ function isProjectOwner(project) {
     id = currentUser.id;
   }
   return owner_user_id === id;
+}
+function hasCollaboratorProjectAccess(guild_id) {
+  obj = ConjureProjectTypes;
+  const result = obj.isProjectGuildCollaborationEnabled(guild_id) && null != guild_id.guild_id && null != guild_id.guild_ids;
+  return result;
 }
 function isRailProject(owner_user_id) {
   owner_user_id = owner_user_id.owner_user_id;
@@ -34,24 +39,24 @@ function isRailProject(owner_user_id) {
 const map = new Map();
 const map1 = new Map();
 const map2 = new Map();
-let c8 = null;
+let c9 = null;
 const map3 = new Map();
 let set = new Set();
 const set1 = new Set();
 const set2 = new Set();
 const set3 = new Set();
-let c14 = false;
+let c15 = false;
 let userId = null;
-let closure_16 = 0;
-let c17 = false;
+let closure_17 = 0;
+let c18 = false;
 let maxProjects = null;
-let c19 = false;
+let c20 = false;
 let failureCode = null;
 let obj = null;
 const set4 = new Set();
 const map4 = new Map();
-let success = "unattempted";
 let unattempted = "unattempted";
+unattempted = "unattempted";
 const Store = get_initializedDefault.Store;
 class ConjureProjectStore extends Store {
   initialize() {
@@ -83,13 +88,13 @@ class ConjureProjectStore extends Store {
     return set3.has(id);
   }
   hasFetchedOwnedProjects() {
-    return c17;
+    return c18;
   }
   isReconnectListPending() {
-    return c14;
+    return c15;
   }
   getSessionGeneration() {
-    return closure_16;
+    return closure_17;
   }
   getMissingProjectsCheckedUserId() {
     return userId;
@@ -98,7 +103,7 @@ class ConjureProjectStore extends Store {
     return maxProjects;
   }
   hasFetchedProjectLimit() {
-    return c19;
+    return c20;
   }
   getProjectLimitFailureCode() {
     return failureCode;
@@ -121,14 +126,20 @@ class ConjureProjectStore extends Store {
   getSharedProjects(id) {
     const items = [];
     const values = map.values();
-    for (const item10010 of values) {
-      let tmp2 = item10010;
-      let tmp4 = isProjectOwner(item10010);
-      if (!tmp4) {
-        tmp4 = tmp2.guild_id !== id;
+    const iter = values[Symbol.iterator]();
+    const nextResult = iter.next();
+    while (iter !== undefined) {
+      let tmp3 = nextResult;
+      let tmp5 = isProjectOwner(nextResult);
+      let tmp6 = !tmp5;
+      if (tmp6) {
+        tmp6 = tmp3.guild_id === id;
       }
-      if (!tmp4) {
-        let arr = items.push(tmp2);
+      if (tmp6) {
+        tmp6 = hasCollaboratorProjectAccess(tmp3);
+      }
+      if (tmp6) {
+        let arr = items.push(tmp3);
       }
       continue;
     }
@@ -146,8 +157,8 @@ class ConjureProjectStore extends Store {
       let tmp4 = owner_user_id !== id;
       if (tmp4) {
         obj = ConjureProjectTypes;
-        tmp4 = obj.isProjectGuildCollaborationEnabled(owner_user_id) && null != owner_user_id.guild_id;
-        obj.isProjectGuildCollaborationEnabled(owner_user_id) && null != owner_user_id.guild_id;
+        tmp4 = obj.isProjectGuildCollaborationEnabled(owner_user_id) && null != owner_user_id.guild_id && null != owner_user_id.guild_ids;
+        obj.isProjectGuildCollaborationEnabled(owner_user_id) && null != owner_user_id.guild_id && null != owner_user_id.guild_ids;
       }
       return tmp4;
     });
@@ -170,7 +181,7 @@ class ConjureProjectStore extends Store {
     return value;
   }
   getGlobalSelectedProjectId() {
-    return c8;
+    return c9;
   }
   getProjectLoadStatus(projectId) {
     let value = map3.get(projectId);
@@ -193,7 +204,7 @@ class ConjureProjectStore extends Store {
     return str;
   }
   getOwnedProjectsFetchState() {
-    return success;
+    return unattempted;
   }
   getSharedWithMeProjectsFetchState() {
     return unattempted;
@@ -210,23 +221,23 @@ class ConjureProjectStore extends Store {
 const prototype = ConjureProjectStore.prototype;
 obj = {
   LOGOUT: function handleLogout() {
-    closure_16 = closure_16 + 1;
+    closure_17 = closure_17 + 1;
     obj = map;
     if (0 === map.size) {
       if (0 === map1.size) {
         if (0 === map2.size) {
-          if (null == c8) {
+          if (null == c9) {
             if (0 === map3.size) {
               if (0 === set.size) {
                 if (0 === set2.size) {
                   if (0 === set3.size) {
-                    const tmp7 = c14;
+                    const tmp7 = c15;
                     if (!tmp7) {
                       if (null == userId) {
                         if (0 === set4.size) {
                           if (null == obj) {
                             if (null == maxProjects) {
-                              const tmp12 = c19;
+                              const tmp12 = c20;
                               if (!tmp12) {
                                 return false;
                               }
@@ -246,32 +257,32 @@ obj = {
     obj.clear();
     map1.clear();
     map2.clear();
-    c8 = null;
+    c9 = null;
     map3.clear();
     set.clear();
     set1.clear();
     set2.clear();
     set3.clear();
-    c14 = false;
+    c15 = false;
     userId = null;
     set4.clear();
     map4.clear();
     obj = null;
-    c17 = false;
-    success = "unattempted";
+    c18 = false;
+    unattempted = "unattempted";
     unattempted = "unattempted";
     maxProjects = null;
-    c19 = false;
+    c20 = false;
     failureCode = null;
   },
   CONJURE_PROJECTS_FETCH_START: function handleProjectsFetchStart(guildId) {
     guildId = guildId.guildId;
-    if (null != guildId) {
-      const result = map4.set(guildId, "loading");
-    } else {
-      success = "loading";
+    if (null == guildId) {
       unattempted = "loading";
-      c14 = false;
+      unattempted = "loading";
+      c15 = false;
+    } else {
+      const result = map4.set(guildId, "loading");
     }
   },
   CONJURE_PROJECTS_FETCH_SUCCESS: function handleProjectsFetchSuccess(arg0) {
@@ -349,26 +360,28 @@ obj = {
       continue;
     }
     syncRunning(found);
+    pruneProjectScopedState();
     if (null != guildId) {
       let addResult = set4.add(guildId);
       const result1 = map4.set(guildId, "success");
     } else {
       unattempted = "success";
+      c18 = true;
+      unattempted = "success";
+      ({ type: "success", fetchedAt: Date.now() });
+      const _Date = Date;
     }
-    pruneProjectScopedState();
-    c17 = true;
-    success = "success";
-    ({ type: "success", fetchedAt: Date.now() });
   },
   CONJURE_PROJECTS_FETCH_FAIL: function handleProjectsFetchFail(guildId) {
     guildId = guildId.guildId;
-    if (null != guildId) {
-      const result = map4.set(guildId, "error");
-    } else {
-      success = "error";
+    if (null == guildId) {
       unattempted = "error";
+      unattempted = "error";
+      ({ type: "error", fetchedAt: Date.now() });
+      const _Date = Date;
+    } else {
+      const result = map4.set(guildId, "error");
     }
-    ({ type: "error", fetchedAt: Date.now() });
   },
   CONJURE_PARTICIPATING_PROJECTS_MARK: function handleParticipatingProjectsMark(arg0) {
     let flag = false;
@@ -398,21 +411,27 @@ obj = {
       return false;
     }
   },
-  CONJURE_PROJECT_RUNNING_UPDATE: function handleProjectRunningUpdate(arg0) {
+  CONJURE_PROJECT_UPDATE: function handleProjectUpdate(removed) {
+    let project;
     let projectId;
     let running;
-    ({ projectId, running } = arg0);
-    obj = set2;
-    if (set2.has(projectId)) {
-      if (set3.has(projectId) === running) {
-        return false;
-      }
-    }
-    obj.add(projectId);
-    if (running) {
-      set3.add(projectId);
+    ({ projectId, running, project } = removed);
+    if (removed.removed) {
+      return false;
     } else {
-      set3.delete(projectId);
+      if (null != project) {
+        const result = map.set(project.id, project);
+      } else if (set2.has(projectId)) {
+        if (set3.has(projectId) === running) {
+          return false;
+        }
+      }
+      set2.add(projectId);
+      if (running) {
+        set3.add(projectId);
+      } else {
+        set3.delete(projectId);
+      }
     }
   },
   CONJURE_TURN_SETTLED: function handleTurnSettled(projectId) {
@@ -430,15 +449,15 @@ obj = {
       return false;
     } else {
       obj.clear();
-      const tmp2 = c17;
+      const tmp2 = c18;
       if (tmp2) {
-        c14 = true;
+        c15 = true;
       }
     }
   },
   CONJURE_PROJECT_LIMIT_FETCH_SETTLE: function handleProjectLimitFetchSettle(maxProjects) {
     maxProjects = maxProjects.maxProjects;
-    c19 = true;
+    c20 = true;
     failureCode = maxProjects.failureCode;
   },
   CONJURE_PROJECT_CREATE_SUCCESS: function handleProjectCreateSuccess(project) {
@@ -471,8 +490,8 @@ obj = {
       }
       continue;
     }
-    if (c8 === projectId) {
-      c8 = null;
+    if (c9 === projectId) {
+      c9 = null;
     }
     map3.delete(projectId);
     set2.delete(projectId);
@@ -480,6 +499,25 @@ obj = {
   },
   CONJURE_PROJECT_DELETE_FAIL: function handleProjectDeleteFail(projectId) {
     return set.delete(projectId.projectId);
+  },
+  CONJURE_PROJECT_ACCESS_REFUSED: function handleProjectAccessRefused(projectId) {
+    projectId = projectId.projectId;
+    const value = map.get(projectId);
+    obj = map;
+    if (null != value) {
+      const owner_user_id = value.owner_user_id;
+      const currentUser = UserStore.getCurrentUser();
+      let id;
+      if (currentUser != null) {
+        id = currentUser.id;
+      }
+      if (owner_user_id !== id) {
+        obj.delete(projectId);
+        set3.delete(projectId);
+        map1.delete(projectId);
+      }
+    }
+    return false;
   },
   CONJURE_PROJECT_SELECT: function handleProjectSelect(arg0) {
     let guildId;
@@ -499,17 +537,17 @@ obj = {
   },
   CONJURE_PROJECT_GLOBAL_SELECT: function handleProjectGlobalSelect(projectId) {
     projectId = projectId.projectId;
-    if (c8 === projectId) {
+    if (c9 === projectId) {
       return false;
     } else {
-      c8 = projectId;
+      c9 = projectId;
     }
   },
   CONJURE_PROJECT_GLOBAL_CLEAR: function handleProjectGlobalClear(projectId) {
-    if (c8 !== projectId.projectId) {
+    if (c9 !== projectId.projectId) {
       return false;
     } else {
-      c8 = null;
+      c9 = null;
     }
   },
   CONJURE_PROJECT_LOAD_STATUS: function handleProjectLoadStatus(arg0) {
@@ -544,8 +582,8 @@ export function canPublishProject(project) {
   let tmp3 = owner_user_id === id;
   if (!tmp3) {
     obj = ConjureProjectTypes;
-    tmp3 = obj.isProjectGuildCollaborationEnabled(project) && null != project.guild_id;
-    obj.isProjectGuildCollaborationEnabled(project) && null != project.guild_id;
+    tmp3 = obj.isProjectGuildCollaborationEnabled(project) && null != project.guild_id && null != project.guild_ids;
+    obj.isProjectGuildCollaborationEnabled(project) && null != project.guild_id && null != project.guild_ids;
   }
   return tmp3;
 }
@@ -559,8 +597,8 @@ export function canRemixProject(project) {
   let isProjectPublicResult = owner_user_id === id;
   if (!isProjectPublicResult) {
     obj = ConjureProjectTypes;
-    isProjectPublicResult = obj.isProjectGuildCollaborationEnabled(project) && null != project.guild_id;
-    obj.isProjectGuildCollaborationEnabled(project) && null != project.guild_id;
+    isProjectPublicResult = obj.isProjectGuildCollaborationEnabled(project) && null != project.guild_id && null != project.guild_ids;
+    obj.isProjectGuildCollaborationEnabled(project) && null != project.guild_id && null != project.guild_ids;
   }
   if (!isProjectPublicResult) {
     const obj2 = ConjureProjectTypes;

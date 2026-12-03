@@ -1,13 +1,13 @@
-// Module ID: 11300
-// Function ID: 11301
+// Module ID: 9461
+// Function ID: 9462
 // Name: useProductDisableState
-// Dependencies: [2180, 504, 1074, 1112, 2]
+// Dependencies: [2182, 504, 1074, 1112, 2]
 // Exports: useProductDisableState
 
-// Module 11300 (useProductDisableState)
+// Module 9461 (useProductDisableState)
 import get_initialized from "get initialized" /* 504 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
+import SubscriptionStore from "SubscriptionStore" /* 2182 */;
 import size from "module_2" /* 2 */;
 
 let premiumSubscription;

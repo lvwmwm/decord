@@ -1,12 +1,12 @@
-// Module ID: 9172
-// Function ID: 9173
+// Module ID: 9532
+// Function ID: 9533
 // Name: cta_button
-// Dependencies: [32, 1197, 9170, 1227, 2]
+// Dependencies: [32, 1197, 9530, 1227, 2]
 
-// Module 9172 (cta_button)
+// Module 9532 (cta_button)
 import _mod1197 from "module_1197" /* 1197 */;
 import wrappers from "wrappers" /* 1227 */;
-import localized_string from "localized_string" /* 9170 */;
+import localized_string from "localized_string" /* 9530 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

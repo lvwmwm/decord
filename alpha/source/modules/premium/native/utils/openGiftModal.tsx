@@ -1,12 +1,12 @@
-// Module ID: 11115
-// Function ID: 11116
+// Module ID: 10248
+// Function ID: 10249
 // Name: utils/openGiftModal
-// Dependencies: [6131, 11116, 2121, 2]
+// Dependencies: [5719, 10249, 2123, 2]
 // Exports: openGiftModal
 
-// Module 11115 (utils/openGiftModal)
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
+// Module 10248 (utils/openGiftModal)
+import asyncRequire from "asyncRequire" /* 2123 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/native/utils/openGiftModal.tsx");
@@ -15,5 +15,5 @@ export function openGiftModal(navigationParams) {
   navigationParams = navigationParams.navigationParams;
   const merged = Object.assign(navigationParams, Object.assign({ navigationParams: 0 }));
   const obj = ModalActionCreatorsDefault;
-  obj.pushLazy(asyncRequire(11116, dependencyMap.paths), merged, "gift_modal_key", navigationParams);
+  obj.pushLazy(asyncRequire(10249, dependencyMap.paths), merged, "gift_modal_key", navigationParams);
 }

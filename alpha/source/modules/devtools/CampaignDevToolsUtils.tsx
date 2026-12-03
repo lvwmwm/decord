@@ -1,24 +1,24 @@
-// Module ID: 9213
-// Function ID: 9214
+// Module ID: 9573
+// Function ID: 9574
 // Name: CampaignDevToolsUtils
-// Dependencies: [9165, 1390, 9214, 9217, 1235, 9168, 9218, 9219, 9220, 2110, 1112, 9167, 9221, 4877, 9222, 11, 9223, 9212, 2]
+// Dependencies: [9525, 1390, 9574, 9577, 1235, 9528, 9578, 9579, 9580, 2112, 1112, 9527, 9581, 4987, 9582, 11, 9583, 9572, 2]
 // Exports: campaignDetails, campaignDismissibleContents, campaignPreviewActions, campaignPromotionDismissalStatus, filterCampaigns, groupCampaignPreviewActions, groupCampaigns, resolveCampaignComponents, resolveCampaignPreviewComponents, serverCampaigns
 
-// Module 9213 (CampaignDevToolsUtils)
+// Module 9573 (CampaignDevToolsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl from "intl" /* 1112 */;
 import ProtoUtils from "ProtoUtils" /* 1235 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
-import dismissible_content from "dismissible_content" /* 4877 */;
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9167 */;
-import premium_marketing_component_properties from "premium_marketing_component_properties" /* 9168 */;
-import promotions_constants from "promotions/constants" /* 9212 */;
-import _extends from "_extends" /* 9214 */;
-import MarketingComponentPlatform from "MarketingComponentPlatform" /* 9217 */;
-import resolveLocalizedProperties2 from "resolveLocalizedProperties" /* 9218 */;
-import MarketingStringFormat from "MarketingStringFormat" /* 9221 */;
-import MobileBottomSheetDismissibleContent from "MobileBottomSheetDismissibleContent" /* 9222 */;
-import MarketingComponentRecord from "MarketingComponentRecord" /* 9165 */;
+import dismissible_content from "dismissible_content" /* 4987 */;
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9527 */;
+import premium_marketing_component_properties from "premium_marketing_component_properties" /* 9528 */;
+import promotions_constants from "promotions/constants" /* 9572 */;
+import _extends from "_extends" /* 9574 */;
+import MarketingComponentPlatform from "MarketingComponentPlatform" /* 9577 */;
+import resolveLocalizedProperties2 from "resolveLocalizedProperties" /* 9578 */;
+import MarketingStringFormat from "MarketingStringFormat" /* 9581 */;
+import MobileBottomSheetDismissibleContent from "MobileBottomSheetDismissibleContent" /* 9582 */;
+import MarketingComponentRecord from "MarketingComponentRecord" /* 9525 */;
 import size from "module_2" /* 2 */;
 
 let _require, dependencyMap, map1, premium_type, set, set2;
@@ -544,10 +544,12 @@ export function campaignDetails(found, stateFromStoresArray) {
     }
     continue;
   }
-  obj = { label: "Starts", value: campaignLocalDate(found.start_date) };
-  const items = [obj, { label: "Ends", value: campaignLocalDate(found.end_date) }, ];
+  obj = { label: "Campaign ID", value: found.id };
+  const items = [obj, { label: "Starts", value: campaignLocalDate(found.start_date) }, , ];
+  ({ label: "Starts", value: campaignLocalDate(found.start_date) });
+  items[2] = { label: "Ends", value: campaignLocalDate(found.end_date) };
   ({ label: "Ends", value: campaignLocalDate(found.end_date) });
-  items[2] = { label: "State", value: campaignStateLabel(found, timestamp) };
+  items[3] = { label: "State", value: campaignStateLabel(found, timestamp) };
   ({ label: "State", value: campaignStateLabel(found, timestamp) });
   if (null != found.localization_status) {
     let str = { 0: "Draft", 1: "Out for localization", 2: "Localized" }[found.localization_status];
@@ -555,8 +557,8 @@ export function campaignDetails(found, stateFromStoresArray) {
     if (str == null) {
       str = "Unknown";
     }
-    const obj4 = { label: "Localization", value: str };
-    push(obj4);
+    const obj5 = { label: "Localization", value: str };
+    push(obj5);
   }
   const push2 = items.push;
   let str2 = "Unavailable";

@@ -1,15 +1,15 @@
-// Module ID: 15157
-// Function ID: 15158
+// Module ID: 15317
+// Function ID: 15318
 // Name: NotifSettingsProtoStore
-// Dependencies: [1232, 502, 15158, 15160, 1234, 504, 572, 2]
+// Dependencies: [1232, 502, 15318, 15320, 1234, 504, 572, 2]
 // Exports: createPendingEdit
 
-// Module 15157 (NotifSettingsProtoStore)
+// Module 15317 (NotifSettingsProtoStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1234 */;
-import notification_settings from "notification_settings" /* 15158 */;
-import EffectiveNotifSettings from "EffectiveNotifSettings" /* 15160 */;
+import notification_settings from "notification_settings" /* 15318 */;
+import EffectiveNotifSettings from "EffectiveNotifSettings" /* 15320 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -134,7 +134,7 @@ class NotifSettingsProtoStore extends PersistedStore {
       const b64ToProto = user_settings_UserSettingsUtils.b64ToProto;
       let proto = effectiveSettings.proto;
       user_settings_UserSettingsUtils;
-      const DeclarativeSettings = tmp9(15158).DeclarativeSettings;
+      const DeclarativeSettings = tmp9(15318).DeclarativeSettings;
       if (proto == null) {
         proto = null;
       }
@@ -145,7 +145,7 @@ class NotifSettingsProtoStore extends PersistedStore {
       const b64ToProto2 = user_settings_UserSettingsUtils.b64ToProto;
       let protoToSave = effectiveSettings.protoToSave;
       user_settings_UserSettingsUtils;
-      const DeclarativeSettings2 = tmp9(15158).DeclarativeSettings;
+      const DeclarativeSettings2 = tmp9(15318).DeclarativeSettings;
       if (protoToSave == null) {
         protoToSave = null;
       }
@@ -181,9 +181,9 @@ class NotifSettingsProtoStore extends PersistedStore {
       if (null != _undefined) {
         let partialSettings;
         if (null != _undefined2) {
-          const DeclarativeSettings = tmp(15158).DeclarativeSettings;
+          const DeclarativeSettings = tmp(15318).DeclarativeSettings;
           const cloneResult = DeclarativeSettings.clone(_undefined.partialSettings);
-          const DeclarativeSettings2 = tmp(15158).DeclarativeSettings;
+          const DeclarativeSettings2 = tmp(15318).DeclarativeSettings;
           DeclarativeSettings2.mergePartial(cloneResult, _undefined2.partialSettings);
           partialSettings = cloneResult;
         }

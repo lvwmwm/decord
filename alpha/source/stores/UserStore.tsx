@@ -1,7 +1,7 @@
 // Module ID: 1388
 // Function ID: 1389
 // Name: UserStore
-// Dependencies: [1389, 1407, 502, 1070, 1071, 1390, 1409, 1404, 2106, 2107, 1396, 1410, 1411, 1412, 1406, 12, 2118, 2119, 1256, 2]
+// Dependencies: [1389, 1407, 502, 1070, 1071, 1390, 1409, 1404, 2108, 2109, 1396, 1410, 1412, 1413, 1406, 12, 2120, 2121, 1256, 2]
 
 // Module 1388 (UserStore)
 import _mod12 from "module_12" /* 12 */;
@@ -12,11 +12,11 @@ import UserStoreUtils from "UserStoreUtils" /* 1404 */;
 import FlagUtilsAll from "FlagUtils" /* 1406 */;
 import PrimaryGuildUtils from "PrimaryGuildUtils" /* 1409 */;
 import CustomTypingIndicatorTypes from "CustomTypingIndicatorTypes" /* 1410 */;
-import PremiumStateUtils from "PremiumStateUtils" /* 1411 */;
-import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2106 */;
-import mappers from "mappers" /* 2107 */;
-import isActivityParticipantValidGuildMemberDefault from "isActivityParticipantValidGuildMember" /* 2118 */;
-import Server from "Server" /* 2119 */;
+import PremiumStateUtils from "PremiumStateUtils" /* 1412 */;
+import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2108 */;
+import mappers from "mappers" /* 2109 */;
+import isActivityParticipantValidGuildMemberDefault from "isActivityParticipantValidGuildMember" /* 2120 */;
+import Server from "Server" /* 2121 */;
 import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1389 */;
 import UserRecord from "UserRecord" /* 1407 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -150,7 +150,7 @@ function transformUser(mfa_enabled) {
   }
   const restricted_schedule = mfa_enabled.restricted_schedule;
   if (undefined !== restricted_schedule) {
-    const RestrictedScheduleRecord = tmp2(1412).RestrictedScheduleRecord;
+    const RestrictedScheduleRecord = tmp2(1413).RestrictedScheduleRecord;
     let fromServerResult = RestrictedScheduleRecord.fromServer(restricted_schedule);
     if (fromServerResult == null) {
       fromServerResult = null;

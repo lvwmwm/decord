@@ -1,18 +1,18 @@
-// Module ID: 18635
-// Function ID: 18636
+// Module ID: 19172
+// Function ID: 19173
 // Name: useInlineFrameOAuthNavigation
-// Dependencies: [5, 19, 6937, 6938, 1071, 10114, 6131, 7731, 2121, 1107, 2]
+// Dependencies: [5, 19, 5349, 5350, 1071, 12135, 5719, 7798, 2123, 1107, 2]
 // Exports: default
 
-// Module 18635 (useInlineFrameOAuthNavigation)
+// Module 19172 (useInlineFrameOAuthNavigation)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
-import FramesConstants from "FramesConstants" /* 6938 */;
-import Constants2 from "Constants" /* 10114 */;
+import FramesConstants from "FramesConstants" /* 5350 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
+import Constants2 from "Constants" /* 12135 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 6937 */;
+import FramesStore from "FramesStore" /* 5349 */;
 import size from "module_2" /* 2 */;
 
 let c0, closure_1;
@@ -54,7 +54,7 @@ export default function useInlineFrameOAuthNavigation(arg0) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -98,7 +98,7 @@ export default function useInlineFrameOAuthNavigation(arg0) {
                 }
               }
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } catch (tmp20) {
               c3 = 3;
               throw tmp20;

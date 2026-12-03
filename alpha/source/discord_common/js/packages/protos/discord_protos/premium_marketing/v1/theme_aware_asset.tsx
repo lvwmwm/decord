@@ -1,9 +1,9 @@
-// Module ID: 9174
-// Function ID: 9175
+// Module ID: 9534
+// Function ID: 9535
 // Name: theme_aware_asset
 // Dependencies: [32, 1197, 2]
 
-// Module 9174 (theme_aware_asset)
+// Module 9534 (theme_aware_asset)
 import _mod1197 from "module_1197" /* 1197 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;

@@ -1,16 +1,16 @@
-// Module ID: 11951
-// Function ID: 11952
+// Module ID: 11602
+// Function ID: 11603
 // Name: GiftModalEmojis
-// Dependencies: [32, 19, 17, 21, 5044, 4994, 7489, 2]
+// Dependencies: [32, 19, 17, 21, 5154, 5104, 7535, 2]
 // Exports: default
 
-// Module 11951 (GiftModalEmojis)
+// Module 11602 (GiftModalEmojis)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import EmojiDefault from "Emoji" /* 7489 */;
+import EmojiDefault from "Emoji" /* 7535 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

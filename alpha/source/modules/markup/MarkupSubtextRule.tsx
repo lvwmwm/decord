@@ -1,18 +1,18 @@
-// Module ID: 7095
-// Function ID: 7096
+// Module ID: 6656
+// Function ID: 6657
 // Name: MarkupSubtextRule
-// Dependencies: [2070, 2]
+// Dependencies: [2072, 2]
 
-// Module 7095 (MarkupSubtextRule)
-import _mod2070 from "module_2070" /* 2070 */;
+// Module 6656 (MarkupSubtextRule)
+import _mod2072 from "module_2072" /* 2072 */;
 import size from "module_2" /* 2 */;
 
-const _modDef2070 = _mod2070;
+const _modDef2072 = _mod2072;
 
 const re2 = /\n$/;
 const re3 = /^ *-# +((?!-#)[^\n]+)(?:\n|$)/;
 let obj = {
-  order: _modDef2070.defaultRules.heading.order,
+  order: _modDef2072.defaultRules.heading.order,
   requiredFirstCharacters: ["-"],
   match(arg0, allowSubtext, str) {
     let tmp = null;
@@ -24,7 +24,7 @@ let obj = {
         }
         tmp = tmp4;
       }
-      const obj = _mod2070;
+      const obj = _mod2072;
       tmp4 = obj.anyScopeRegex(re3)(arg0, allowSubtext, str);
     }
     return tmp;
@@ -34,10 +34,10 @@ let obj = {
     let parseInline;
     let trimmed;
     const obj = { content: parseInline(arg1, trimmed, obj2) };
-    parseInline = _mod2070.parseInline;
+    parseInline = _mod2072.parseInline;
     obj2 = { allowSubtext: false };
     const str = arg0[1];
-    _mod2070;
+    _mod2072;
     trimmed = str.trim();
     const merged = Object.assign(arg2);
     return obj;

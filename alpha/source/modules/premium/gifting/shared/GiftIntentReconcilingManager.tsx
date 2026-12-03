@@ -1,20 +1,20 @@
-// Module ID: 19872
-// Function ID: 19873
+// Module ID: 20419
+// Function ID: 20420
 // Name: GiftIntentReconcilingManager
-// Dependencies: [6393, 1232, 4893, 12029, 1071, 1088, 7476, 559, 11154, 572, 8246, 2]
+// Dependencies: [6077, 1232, 5003, 8532, 1071, 1088, 7522, 559, 10271, 572, 5971, 2]
 
-// Module 19872 (GiftIntentReconcilingManager)
+// Module 20419 (GiftIntentReconcilingManager)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8246 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 11154 */;
-import EphemeralMessageStore from "EphemeralMessageStore" /* 6393 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 5971 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10271 */;
+import EphemeralMessageStore from "EphemeralMessageStore" /* 6077 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 12029 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8532 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 import size from "module_2" /* 2 */;
 
 let set;

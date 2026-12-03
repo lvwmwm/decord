@@ -1,33 +1,33 @@
-// Module ID: 19386
-// Function ID: 19387
+// Module ID: 19935
+// Function ID: 19936
 // Name: LaunchPadSearchResultUser
-// Dependencies: [19, 5045, 2190, 4893, 6015, 11541, 6168, 1071, 6169, 21, 5044, 575, 19000, 7848, 5650, 504, 11, 6951, 19375, 6153, 19001, 19376, 1187, 9524, 19003, 5100, 10640, 5705, 19377, 18143, 16944, 2]
+// Dependencies: [19, 5155, 2192, 5003, 5537, 12204, 6008, 1071, 6009, 21, 5154, 575, 19540, 7917, 5693, 504, 11, 8984, 19924, 6768, 19541, 19925, 1187, 8791, 19543, 5210, 10712, 8999, 19926, 18693, 17169, 2]
 
-// Module 19386 (LaunchPadSearchResultUser)
+// Module 19935 (LaunchPadSearchResultUser)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import ReadStateConstants from "ReadStateConstants" /* 6169 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7848 */;
-import isStreamingDefault from "isStreaming" /* 9524 */;
-import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18143 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19000 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19001 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19003 */;
-import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 19375 */;
-import UnreadBadgeDefault from "UnreadBadge" /* 19376 */;
-import renderChannelBadgeDefault from "renderChannelBadge" /* 19377 */;
+import UserUtilsDefault from "UserUtils" /* 5210 */;
+import ReadStateConstants from "ReadStateConstants" /* 6009 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7917 */;
+import isStreamingDefault from "isStreaming" /* 8791 */;
+import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18693 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19540 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19541 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19543 */;
+import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 19924 */;
+import UnreadBadgeDefault from "UnreadBadge" /* 19925 */;
+import renderChannelBadgeDefault from "renderChannelBadge" /* 19926 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import PresenceStore from "PresenceStore" /* 6015 */;
-import TypingStore from "TypingStore" /* 11541 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import LocaleStore from "LocaleStore" /* 2192 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import PresenceStore from "PresenceStore" /* 5537 */;
+import TypingStore from "TypingStore" /* 12204 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let closure_12;
@@ -79,7 +79,7 @@ function UserResult(user) {
     const obj = ChannelActionCreatorsDefault;
     obj.openPrivateChannel(obj2);
   }, items);
-  let obj = user(5650);
+  let obj = user(5693);
   const fontScale = obj.useFontScale();
   let obj2 = user(504);
   const items1 = [LocaleStore];
@@ -102,7 +102,7 @@ function UserResult(user) {
   }
   let relativeTimestamp = null;
   if (null != extractTimestampResult) {
-    const tmp6Result = user(6951);
+    const tmp6Result = user(8984);
     relativeTimestamp = tmp6Result.getRelativeTimestamp(extractTimestampResult);
   }
   let str = "text-muted";
@@ -115,7 +115,7 @@ function UserResult(user) {
   const obj5 = { onPress: callback, underlayColor: tmp.pressableUnderlayColor.backgroundColor, style: items4, children: tmp2Result6(tmp16(tmp17, obj10), { fontScale }) };
   items4 = [tmp.pressable, { borderRadius: tmp4.container.borderRadius }];
   const tmp2Result5 = renderChannelPressableWrapperDefault;
-  const PressableHighlight = tmp6(6153).PressableHighlight;
+  const PressableHighlight = tmp6(6768).PressableHighlight;
   const items5 = [, , ];
   const obj6 = { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES };
   tmp2Result6 = renderChannelWrapperDefault;
@@ -146,8 +146,8 @@ function UserResult(user) {
   tmp14Result = undefined;
   if (null != lastMessage) {
     if (null != channel) {
-      const obj9 = { channel, message: lastMessage, color: str, muted: flag, layout: user(5705).ChannelListLayoutTypes.COMPACT };
-      const ChannelRowPreview = tmp6(10640).ChannelRowPreview;
+      const obj9 = { channel, message: lastMessage, color: str, muted: flag, layout: user(8999).ChannelListLayoutTypes.COMPACT };
+      const ChannelRowPreview = tmp6(10712).ChannelRowPreview;
       tmp14Result = tmp14(ChannelRowPreview, obj9);
     }
   }
@@ -172,7 +172,7 @@ function UserResultWithChannel(arg0) {
   const obj3 = get_initialized;
   const stateFromStores1 = obj3.useStateFromStores(items1, () => TypingStore.isTyping(channel.id, require.id));
   const obj4 = { channel, lastMessage: tmp4, unread, mentionCount, muted: stateFromStores, isTyping: stateFromStores1 };
-  tmp4 = channel(16944)(channel, { unread });
+  tmp4 = channel(17169)(channel, { unread });
   const merged = Object.assign(arg0);
   return closure_12(UserResult, obj4);
 }

@@ -1,33 +1,33 @@
-// Module ID: 19835
-// Function ID: 19836
+// Module ID: 20382
+// Function ID: 20383
 // Name: NewUserUtils
-// Dependencies: [5, 17684, 7463, 1388, 5849, 13708, 13391, 1071, 13680, 7873, 17732, 13682, 1380, 7880, 17733, 13392, 1243, 18056, 10430, 572, 1503, 8922, 13685, 6131, 19834, 18050, 1098, 13793, 2]
+// Dependencies: [5, 17906, 7378, 1388, 5725, 13462, 13138, 1071, 13434, 6488, 17954, 13436, 1380, 6502, 17955, 13139, 1243, 18281, 10499, 572, 1505, 8884, 13439, 5719, 20381, 18276, 1098, 13549, 2]
 // Exports: continueToNextStep, getKeyForOnboardingStep
 
-// Module 19835 (NewUserUtils)
+// Module 20382 (NewUserUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1098 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import Link from "Link" /* 1503 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 7873 */;
-import react_nativeDefault from "react-native" /* 7880 */;
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8922 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13680 */;
-import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13685 */;
-import NUFConstants from "NUFConstants" /* 13708 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13793 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 17732 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18050 */;
-import InterestPickerExperiment from "InterestPickerExperiment" /* 18056 */;
-import NewUserModalTypes from "NewUserModalTypes" /* 19834 */;
+import Link from "Link" /* 1505 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6488 */;
+import react_nativeDefault from "react-native" /* 6502 */;
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8884 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10499 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13434 */;
+import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13439 */;
+import NUFConstants from "NUFConstants" /* 13462 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13549 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 17954 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18276 */;
+import InterestPickerExperiment from "InterestPickerExperiment" /* 18281 */;
+import NewUserModalTypes from "NewUserModalTypes" /* 20381 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 17684 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7463 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 17906 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7378 */;
 import UserStore from "UserStore" /* 1388 */;
-import NewUserStore from "NewUserStore" /* 5849 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13391 */;
+import NewUserStore from "NewUserStore" /* 5725 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13138 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -55,7 +55,7 @@ let obj = function _shouldSkipContactSyncStep() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -155,7 +155,7 @@ obj = function _getNextOnboardingStep() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -322,7 +322,7 @@ let closure_18 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     let c3;
@@ -411,7 +411,7 @@ let closure_18 = _asyncToGenerator(async (arg0, value) => {
               } else {
                 c3 = 0;
                 c5 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             }
           }
@@ -459,7 +459,7 @@ let closure_19 = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

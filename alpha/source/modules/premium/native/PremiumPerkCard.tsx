@@ -1,42 +1,42 @@
-// Module ID: 9376
-// Function ID: 9377
+// Module ID: 10168
+// Function ID: 10169
 // Name: PremiumPerkCard
-// Dependencies: [19, 17, 1390, 1071, 21, 5650, 9377, 2175, 9378, 9379, 8110, 6381, 1112, 9381, 9382, 9383, 9384, 9385, 9386, 9387, 9388, 9389, 9390, 9391, 9392, 9393, 9394, 9395, 9396, 9397, 5635, 2189, 5044, 575, 5731, 9398, 5642, 2]
+// Dependencies: [19, 17, 1390, 1071, 21, 5693, 10169, 2177, 10170, 10171, 8168, 7596, 1112, 10173, 10174, 10175, 10176, 10177, 10178, 10179, 10180, 10181, 10182, 10183, 10184, 10185, 10186, 10187, 10188, 10189, 5672, 2191, 5154, 575, 5866, 10190, 5686, 2]
 // Exports: default, usePerkCardHeight, usePremiumPerkCard
 
-// Module 9376 (PremiumPerkCard)
+// Module 10168 (PremiumPerkCard)
 import nativeDefault from "native" /* 575 */;
 import intl38 from "intl" /* 1112 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import useFontScale from "useFontScale" /* 5650 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6381 */;
-import openUserSettings from "openUserSettings" /* 8110 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9381 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9382 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 9383 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 9384 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 9385 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 9386 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 9387 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 9388 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 9389 */;
-import AssetRegistryDefault10 from "AssetRegistry" /* 9390 */;
-import AssetRegistryDefault11 from "AssetRegistry" /* 9391 */;
-import AssetRegistryDefault12 from "AssetRegistry" /* 9392 */;
-import AssetRegistryDefault13 from "AssetRegistry" /* 9393 */;
-import AssetRegistryDefault14 from "AssetRegistry" /* 9394 */;
-import AssetRegistryDefault15 from "AssetRegistry" /* 9395 */;
-import AssetRegistryDefault16 from "AssetRegistry" /* 9396 */;
-import _modDef9397 from "module_9397" /* 9397 */;
-import PillTextDefault from "PillText" /* 9398 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import components_Button_Button from "components/Button/Button" /* 5686 */;
+import useFontScale from "useFontScale" /* 5693 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
+import openUserSettings from "openUserSettings" /* 8168 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10173 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10174 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10175 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10176 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 10177 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 10178 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 10179 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 10180 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 10181 */;
+import AssetRegistryDefault10 from "AssetRegistry" /* 10182 */;
+import AssetRegistryDefault11 from "AssetRegistry" /* 10183 */;
+import AssetRegistryDefault12 from "AssetRegistry" /* 10184 */;
+import AssetRegistryDefault13 from "AssetRegistry" /* 10185 */;
+import AssetRegistryDefault14 from "AssetRegistry" /* 10186 */;
+import AssetRegistryDefault15 from "AssetRegistry" /* 10187 */;
+import AssetRegistryDefault16 from "AssetRegistry" /* 10188 */;
+import _modDef10189 from "module_10189" /* 10189 */;
+import PillTextDefault from "PillText" /* 10190 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -46,7 +46,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let tmp12;
-const HelpdeskUtilsDefault = tmp12(2189);
+const HelpdeskUtilsDefault = tmp12(2191);
 ({ View: closure_4, ScrollView: hasOwnProperty } = react_native);
 const PremiumTypes = PremiumConstants.PremiumTypes;
 ({ HelpdeskArticles: metroImportDefault, UserSettingsSections: metroImportAll } = Constants);
@@ -124,7 +124,7 @@ export default function PremiumPerkCard(variant) {
       items1 = [React4(FastImageDefault, obj3), ];
       const obj4 = { style: tmp4.imageOverlayTextContainer, children: React4(Text, obj5) };
       obj5 = { style: tmp4.imageOverlayText, variant: "body-md/semibold", children: imageOverlayText.toUpperCase() };
-      Text = tmp6(5635).Text;
+      Text = tmp6(5672).Text;
       items1[1] = React4(React3, obj4);
       tmp15 = authStore(React3, obj2);
     } else {
@@ -142,7 +142,7 @@ export default function PremiumPerkCard(variant) {
   }
   if (null != description) {
     const obj8 = { variant: "body-sm/normal", children: description };
-    tmp20 = React4(tmp6(5635).Text, obj8);
+    tmp20 = React4(tmp6(5672).Text, obj8);
   } else {
     tmp20 = null;
     if (null != bodyComponent) {
@@ -248,17 +248,17 @@ export function usePremiumPerkCard() {
   let subscriptionPlansLoaded;
   let tmp12Result;
   const tmp = subscriptionPlansLoaded;
-  let obj = subscriptionPlansLoaded(9377);
+  let obj = subscriptionPlansLoaded(10169);
   subscriptionPlansLoaded = obj.useSubscriptionPlansLoaded();
-  let obj2 = subscriptionPlansLoaded(2175);
+  let obj2 = subscriptionPlansLoaded(2177);
   const maxFileSizeForPremiumType = obj2.getMaxFileSizeForPremiumType(PremiumTypes.TIER_2);
-  let obj3 = subscriptionPlansLoaded(9378);
+  let obj3 = subscriptionPlansLoaded(10170);
   const isUserEligibleForThirdPartyPerks = obj3.useIsUserEligibleForThirdPartyPerks();
   let state;
   if (isUserEligibleForThirdPartyPerks != null) {
     state = isUserEligibleForThirdPartyPerks.state;
   }
-  const UPSELL = tmp(9379).ThirdPartyPerkClaimState.UPSELL;
+  const UPSELL = tmp(10171).ThirdPartyPerkClaimState.UPSELL;
   const callback = react.useCallback(() => {
     const obj2 = { screen: constants.COLLECTIBLES_SHOP, params: { analyticsSource: AnalyticsLocationDefault.PREMIUM_MARKETING_PERK_CARD } };
     const obj = subscriptionPlansLoaded(dependencyMap[10]);
@@ -339,16 +339,16 @@ export function usePremiumPerkCard() {
   intl32 = tmp(1112).intl;
   intl33 = tmp(1112).intl;
   intl34 = tmp(1112).intl;
-  obj21 = { title: intl35.string(tmp(1112).t.aJE9i1), imageSrc: { uri: _modDef9397 }, imageStyle: { aspectRatio: 1.9789473684210526 }, imageOverlayText: stringResult, bodyComponent: closure_9(Text, obj23) };
+  obj21 = { title: intl35.string(tmp(1112).t.aJE9i1), imageSrc: { uri: _modDef10189 }, imageStyle: { aspectRatio: 1.9789473684210526 }, imageOverlayText: stringResult, bodyComponent: closure_9(Text, obj23) };
   intl35 = tmp(1112).intl;
   stringResult = null;
-  ({ uri: _modDef9397 });
+  ({ uri: _modDef10189 });
   if (state === UPSELL) {
     const intl36 = tmp(1112).intl;
     stringResult = intl36.string(tmp(1112).t["/VzCKE"]);
   }
   obj23 = { variant: "body-sm/normal", children: format(prop, obj24) };
-  Text = tmp(5635).Text;
+  Text = tmp(5672).Text;
   const intl37 = tmp(1112).intl;
   format = intl37.format;
   obj24 = { termsLink: tmp12Result.getArticleURL(NITRO_2_POINT_0.NITRO_2_POINT_0) };

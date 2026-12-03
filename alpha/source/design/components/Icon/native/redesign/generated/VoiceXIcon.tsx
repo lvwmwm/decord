@@ -1,14 +1,14 @@
-// Module ID: 10403
-// Function ID: 10404
+// Module ID: 12660
+// Function ID: 12661
 // Name: VoiceXIcon
-// Dependencies: [19, 21, 575, 5730, 10404, 2]
+// Dependencies: [19, 21, 575, 5865, 12661, 2]
 // Exports: VoiceXIcon
 
-// Module 10403 (VoiceXIcon)
+// Module 12660 (VoiceXIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 10404 */;
+import BaseIconImage2 from "BaseIconImage" /* 5865 */;
+import AssetRegistry from "AssetRegistry" /* 12661 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

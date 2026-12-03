@@ -1,14 +1,14 @@
-// Module ID: 14502
-// Function ID: 14503
+// Module ID: 14629
+// Function ID: 14630
 // Name: CustomActivityLinkUtils
-// Dependencies: [5, 14503, 1071, 14505, 1286, 572, 2]
+// Dependencies: [5, 14630, 1071, 14632, 1286, 572, 2]
 // Exports: getCustomActivityLinkParams, getOrFetchCustomActivityLink
 
-// Module 14502 (CustomActivityLinkUtils)
+// Module 14629 (CustomActivityLinkUtils)
 import Constants from "Constants" /* 1071 */;
-import utils_CustomActivityLinkUtils from "utils/CustomActivityLinkUtils" /* 14505 */;
+import utils_CustomActivityLinkUtils from "utils/CustomActivityLinkUtils" /* 14632 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CustomActivityLinksStore from "CustomActivityLinksStore" /* 14503 */;
+import CustomActivityLinksStore from "CustomActivityLinksStore" /* 14630 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, closure_4, customId;
@@ -30,7 +30,7 @@ let obj = function _fetchCustomActivityLink() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -132,7 +132,7 @@ obj = function _getCustomActivityLinkParams() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -169,7 +169,7 @@ obj = function _getCustomActivityLinkParams() {
           } else if (1 === tmp3) {
             c6 = 0;
             c7 = 3;
-            return { value: { customId: "isArray" }, done: true };
+            return { value: { customId: "raw" }, done: true };
           } else if (arg0 === 1) {
             c7 = 3;
             throw value;
@@ -180,7 +180,7 @@ obj = function _getCustomActivityLinkParams() {
           } else {
             custom_id = value;
             if (null == custom_id) {
-              obj = { customId: "isArray" };
+              obj = { customId: "raw" };
             } else {
               obj = { customId: custom_id.custom_id };
             }

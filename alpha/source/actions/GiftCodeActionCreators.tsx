@@ -1,20 +1,20 @@
-// Module ID: 11938
-// Function ID: 11939
+// Module ID: 11586
+// Function ID: 11587
 // Name: GiftCodeActionCreators
-// Dependencies: [5, 2166, 6312, 6320, 1071, 1390, 572, 5791, 6972, 6311, 5793, 4865, 1243, 1286, 11939, 11940, 2]
+// Dependencies: [5, 2168, 8244, 8252, 1071, 1390, 572, 5898, 7570, 8243, 5825, 4975, 1243, 1286, 11587, 11588, 2]
 // Exports: deliverGiftCodes, reportUnexpectedGiftCodeError, resolveGiftCode
 
-// Module 11938 (GiftCodeActionCreators)
+// Module 11586 (GiftCodeActionCreators)
 import SentryUtilsDefault from "SentryUtils" /* 1243 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
-import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 4865 */;
-import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 6320 */;
-import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11939 */;
-import actions_GiftCodeActionCreators from "actions/GiftCodeActionCreators" /* 11940 */;
+import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 4975 */;
+import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 8252 */;
+import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11587 */;
+import actions_GiftCodeActionCreators from "actions/GiftCodeActionCreators" /* 11588 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6312 */;
+import ApplicationStore from "ApplicationStore" /* 2168 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8244 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -46,7 +46,7 @@ let obj = function _resolveGiftCode() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -256,7 +256,7 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -307,7 +307,7 @@ obj = {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp20) {
           closure_2 = tmp20;
@@ -372,7 +372,7 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -421,7 +421,7 @@ obj = {
               c3 = 0;
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp16) {
           closure_2 = tmp16;

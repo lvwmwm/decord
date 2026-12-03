@@ -1,16 +1,16 @@
-// Module ID: 8113
-// Function ID: 8114
+// Module ID: 8171
+// Function ID: 8172
 // Name: ChannelSettingsActionCreators
-// Dependencies: [5, 8114, 4893, 1071, 572, 5221, 8115, 1286, 7865, 2]
+// Dependencies: [5, 8172, 5003, 1071, 572, 5331, 8173, 1286, 7935, 2]
 // Exports: deleteChannel, init, open, removeLinkedLobby, saveChannel, selectPermissionOverwrite, setSection, updateChannel, updateVoiceChannelStatus
 
-// Module 8113 (ChannelSettingsActionCreators)
+// Module 8171 (ChannelSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1286 */;
-import RootNavigationRef from "RootNavigationRef" /* 5221 */;
+import RootNavigationRef from "RootNavigationRef" /* 5331 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8114 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8172 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -138,7 +138,7 @@ let obj = function _saveChannel() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -317,7 +317,7 @@ obj = function _deleteChannel() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -374,7 +374,7 @@ obj = function _deleteChannel() {
           }
           closure_130_8();
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp21) {
         c4 = 3;

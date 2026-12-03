@@ -1,18 +1,18 @@
-// Module ID: 17697
-// Function ID: 17698
+// Module ID: 17919
+// Function ID: 17920
 // Name: useUsernameRegistrationStep
-// Dependencies: [32, 19, 16219, 17671, 17672, 17668, 1502, 7322, 16217, 16216, 17670, 1503, 1112, 2]
+// Dependencies: [32, 19, 16438, 17895, 17896, 17892, 1504, 7240, 16436, 16435, 17894, 1505, 1112, 2]
 // Exports: useUsernameRegistrationStep
 
-// Module 17697 (useUsernameRegistrationStep)
+// Module 17919 (useUsernameRegistrationStep)
 import intl2 from "intl" /* 1112 */;
-import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 16216 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 17670 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 17671 */;
+import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 16435 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 17894 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 17895 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16219 */;
-import RegistrationConstants from "RegistrationConstants" /* 17672 */;
+import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16438 */;
+import RegistrationConstants from "RegistrationConstants" /* 17896 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -81,7 +81,7 @@ export function useUsernameRegistrationStep(REGISTER_ACCOUNT_INFORMATION) {
       const tmp3Result4 = RegistrationStepsUtils;
       const nextAuthState = tmp3Result4.getNextAuthState(REGISTER_ACCOUNT_INFORMATION);
       const dispatch = navigation.dispatch;
-      const StackActions = tmp3(1503).StackActions;
+      const StackActions = tmp3(1505).StackActions;
       dispatch(StackActions.push(nextAuthState));
     }
   }, items);

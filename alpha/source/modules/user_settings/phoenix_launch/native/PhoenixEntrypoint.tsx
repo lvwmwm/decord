@@ -1,14 +1,13 @@
-// Module ID: 17394
-// Function ID: 17395
+// Module ID: 17619
+// Function ID: 17620
 // Name: PhoenixEntrypoint
-// Dependencies: [16357, 17395, 17398, 17393, 2]
+// Dependencies: [16577, 17620, 17618, 2]
 // Exports: useIsPhoenixEntrypointVisible
 
-// Module 17394 (PhoenixEntrypoint)
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16357 */;
-import PhoenixSwitchEntrypointExperimentDefault from "PhoenixSwitchEntrypointExperiment" /* 17393 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 17395 */;
-import PhoenixRolloutExperimentDefault from "PhoenixRolloutExperiment" /* 17398 */;
+// Module 17619 (PhoenixEntrypoint)
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16577 */;
+import PhoenixSwitchEntrypointExperimentDefault from "PhoenixSwitchEntrypointExperiment" /* 17618 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 17620 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/phoenix_launch/native/PhoenixEntrypoint.tsx");
@@ -22,11 +21,10 @@ export function useIsPhoenixEntrypointVisible(PhoenixSetting, arg1) {
   let staffOrDeveloperSettingPredicate = obj.useStaffOrDeveloperSettingPredicate();
   const obj2 = PhoenixLaunchState;
   const isPhoenixInstalled = obj2.useIsPhoenixInstalled();
-  const obj3 = PhoenixRolloutExperimentDefault;
-  const obj4 = { location: PhoenixSetting };
-  const tmp3 = null != obj3.useConfig(obj4, { autoTrackExposure: false }).forcedClient;
+  const obj3 = PhoenixLaunchState;
+  const isPhoenixRolloutForced = obj3.useIsPhoenixRolloutForced();
   const useConfig = PhoenixSwitchEntrypointExperimentDefault.useConfig;
-  const obj5 = { location: PhoenixSetting };
+  const obj4 = { location: PhoenixSetting };
   PhoenixSwitchEntrypointExperimentDefault;
   if (flag) {
     flag = !staffOrDeveloperSettingPredicate;
@@ -35,11 +33,11 @@ export function useIsPhoenixEntrypointVisible(PhoenixSetting, arg1) {
     flag = isPhoenixInstalled;
   }
   if (flag) {
-    flag = !tmp3;
+    flag = !isPhoenixRolloutForced;
   }
-  let tmp5 = !tmp3;
-  const enabled = useConfig(obj5, { autoTrackExposure: flag }).enabled;
-  if (!tmp3) {
+  let tmp5 = !isPhoenixRolloutForced;
+  const enabled = useConfig(obj4, { autoTrackExposure: flag }).enabled;
+  if (!isPhoenixRolloutForced) {
     tmp5 = isPhoenixInstalled;
   }
   if (tmp5) {

@@ -1,13 +1,13 @@
-// Module ID: 15195
-// Function ID: 15196
+// Module ID: 15356
+// Function ID: 15357
 // Name: ExplicitMediaSearchStore
-// Dependencies: [6394, 6788, 504, 572, 2]
+// Dependencies: [6078, 6469, 504, 572, 2]
 
-// Module 15195 (ExplicitMediaSearchStore)
+// Module 15356 (ExplicitMediaSearchStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6394 */;
-import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6788 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6078 */;
+import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6469 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, messages;

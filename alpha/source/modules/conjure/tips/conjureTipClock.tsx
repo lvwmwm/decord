@@ -1,10 +1,10 @@
-// Module ID: 18690
-// Function ID: 18691
+// Module ID: 10635
+// Function ID: 10636
 // Name: conjureTipClock
 // Dependencies: [32, 19, 2]
 // Exports: nextConjureTipClockDelay, useConjureTipClock
 
-// Module 18690 (conjureTipClock)
+// Module 10635 (conjureTipClock)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -33,13 +33,13 @@ export function nextConjureTipClockDelay(arg0, arr, arg2, arg3) {
     return diff;
   }
 }
-export function useConjureTipClock(entryActivityAtResult, arg1) {
+export function useConjureTipClock(createdAt, memo) {
   let closure_3;
   let first;
-  _slicedToArray = entryActivityAtResult;
-  react = arg1;
+  _slicedToArray = createdAt;
+  react = memo;
   [first, closure_3] = react.useState(() => Date.now());
-  let items = [entryActivityAtResult, arg1, first];
+  let items = [createdAt, memo, first];
   const effect = react.useEffect(() => {
     let closure_0;
     let timeout;
@@ -47,8 +47,8 @@ export function useConjureTipClock(entryActivityAtResult, arg1) {
       const _Date = Date;
       const timestamp = Date.now();
       timeout = tmp2;
-      closure_1 = first;
-      const mapped = closure_1.map((item) => closure_0 + item);
+      memo = first;
+      const mapped = memo.map((item) => closure_0 + item);
       let num2 = 0;
       if (!mapped.some((item) => item > closure_1 && item <= timestamp)) {
         const found = mapped.filter((item) => item > timestamp);

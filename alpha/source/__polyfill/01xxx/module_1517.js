@@ -1,22 +1,21 @@
 // Module ID: 1517
 // Function ID: 1518
-// Dependencies: [1511, 1515]
-// Exports: createRouteFromAction
+// Dependencies: []
+// Exports: createParamsFromAction
 
 // Module 1517
-import nanoid from "nanoid" /* 1511 */;
-import _mod1515 from "module_1515" /* 1515 */;
 
-
-export function createRouteFromAction(action) {
-  let obj2;
-  let obj3;
-  let routeParamList;
-  action = action.action;
-  const name = action.payload.name;
-  const obj = { key: "" + name + "-" + obj2.nanoid(), name, params: obj3.createParamsFromAction({ action, routeParamList }) };
-  routeParamList = action.routeParamList;
-  obj2 = nanoid;
-  obj3 = _mod1515;
-  return obj;
+export function createParamsFromAction(routeParamList) {
+  let name;
+  let params;
+  routeParamList = routeParamList.routeParamList;
+  ({ name, params } = routeParamList.action.payload);
+  let tmp = params;
+  if (undefined !== routeParamList[name]) {
+    const obj = {};
+    const merged = Object.assign(routeParamList[name]);
+    const merged1 = Object.assign(params);
+    tmp = obj;
+  }
+  return tmp;
 }

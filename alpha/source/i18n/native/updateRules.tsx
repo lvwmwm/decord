@@ -1,15 +1,15 @@
-// Module ID: 19641
-// Function ID: 19642
+// Module ID: 20185
+// Function ID: 20186
 // Name: updateRules
-// Dependencies: [19, 1071, 21, 5058, 5608, 575, 5723, 2070, 1187, 2]
+// Dependencies: [19, 1071, 21, 5168, 5663, 575, 5858, 2072, 1187, 2]
 // Exports: default
 
-// Module 19641 (updateRules)
+// Module 20185 (updateRules)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1187 */;
-import _modDef2070 from "module_2070" /* 2070 */;
-import LinkingDefault from "Linking" /* 5723 */;
+import _modDef2072 from "module_2072" /* 2072 */;
+import LinkingDefault from "Linking" /* 5858 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -48,7 +48,7 @@ class I18nLink {
       obj.onClick = () => {
         const openURL = LinkingDefault.openURL;
         LinkingDefault;
-        const obj = _modDef2070;
+        const obj = _modDef2072;
         return openURL(obj.sanitizeUrl(node.target));
       };
     }

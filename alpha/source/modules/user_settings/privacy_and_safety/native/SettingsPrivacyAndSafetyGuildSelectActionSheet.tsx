@@ -1,18 +1,18 @@
-// Module ID: 17587
-// Function ID: 17588
+// Module ID: 17811
+// Function ID: 17812
 // Name: SettingsPrivacyAndSafetyGuildSelectActionSheet
-// Dependencies: [32, 19, 4915, 6165, 17586, 21, 5044, 575, 6406, 4907, 1112, 504, 5258, 12412, 16201, 7053, 6870, 2]
+// Dependencies: [32, 19, 5025, 6005, 17810, 21, 5154, 575, 6088, 5017, 1112, 504, 5581, 12150, 16420, 6611, 6012, 2]
 // Exports: default
 
-// Module 17587 (SettingsPrivacyAndSafetyGuildSelectActionSheet)
+// Module 17811 (SettingsPrivacyAndSafetyGuildSelectActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import SortedGuildStore from "SortedGuildStore" /* 6165 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17586 */;
-import createStyles from "createStyles" /* 5044 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import SortedGuildStore from "SortedGuildStore" /* 6005 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17810 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let flattenedGuildIds, record;

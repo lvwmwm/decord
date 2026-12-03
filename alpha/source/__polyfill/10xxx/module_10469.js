@@ -1,629 +1,563 @@
 // Module ID: 10469
 // Function ID: 10470
-// Dependencies: [10470, 10472, 10474, 10475, 10476]
+// Dependencies: [32, 109, 17, 21, 6803, 1505, 10470, 6794, 5600]
+// Exports: useHeaderConfigProps
 
 // Module 10469
-import QR8bitByte from "QR8bitByte" /* 10470 */;
-import QRRSBlock from "QRRSBlock" /* 10472 */;
-import QRBitBuffer from "QRBitBuffer" /* 10474 */;
-import _mod10475 from "module_10475" /* 10475 */;
-import QRPolynomial from "QRPolynomial" /* 10476 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
+import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
+import react_native from "react-native" /* 17 */;
+import Fragment from "Fragment" /* 21 */;
 
-class QRCode {
-  constructor(arg0, arg1) {
+let Platform;
+let c10;
+let c9;
+let closure_12;
+let metroImportAll;
+let unpackModuleId;
+let closure_3 = ["badge", "label", "labelStyle", "icon"];
+let closure_4 = ["label", "icon", "inline", "layout", "items", "multiselectable"];
+let closure_5 = ["label", "icon", "description"];
+({ Platform, StyleSheet: metroImportAll, View: c9 } = react_native);
+({ jsx: c10, Fragment: unpackModuleId, jsxs: closure_12 } = Fragment);
+function processBarButtonItems(arg0, arg1, arg2) {
 
-  }
-  static createData(arg0, arg1, arg2) {
-    let length;
-    let length2;
-    let result1;
-    const obj = QRRSBlock;
-    const rSBlocks = obj.getRSBlocks(arg0, arg1);
-    const obj2 = new QRBitBuffer();
-    let num = 0;
-    if (0 < arg2.length) {
-      do {
-        let obj3 = arg2[num];
-        let putResult = obj2.put(obj3.mode, 4);
-        let put = obj2.put;
-        let length1 = obj3.getLength();
-        let obj4 = _mod10475;
-        let putResult1 = put(length1, obj4.getLengthInBits(obj3.mode, arg0));
-        let writeResult = obj3.write(obj2);
-        num = num + 1;
-        length = arg2.length;
-      } while (num < length);
-    }
-    let num2 = 0;
-    let num3 = 0;
-    let num4 = 0;
-    if (0 < rSBlocks.length) {
-      do {
-        num2 = num2 + rSBlocks[num3].dataCount;
-        num3 = num3 + 1;
-        num4 = num2;
-        length2 = rSBlocks.length;
-      } while (num3 < length2);
-    }
-    const result = 8 * num4;
-    if (obj2.getLengthInBits() > result) {
-      const _Error = Error;
-      const self = this;
-      const self2 = this;
-      const error = new Error("code length overflow. (" + obj2.getLengthInBits() + ">" + result + ")");
-      throw error;
+}
+function transformIcon(arg0) {
+
+}
+function getMenuItem(type) {
+  let description;
+  let icon;
+  let inline;
+  let items;
+  let label;
+  let label2;
+  let layout;
+  let multiselectable;
+  if ("submenu" === type.type) {
+    ({ icon, items, multiselectable } = type);
+    const obj2 = {};
+    ({ label, inline, layout } = type);
+    const merged = Object.assign(_objectWithoutProperties(type, closure_4));
+    if (typeof transformIcon === "function") {
+      type = undefined;
+      if (icon != null) {
+        type = icon.type;
+      }
+      let tmp11 = icon;
+      if ("image" === type) {
+        let obj4;
+        if (false === icon.tinted) {
+          obj4 = { type: "imageSource", imageSource: icon.source };
+          const obj3 = { type: "imageSource", imageSource: icon.source };
+        } else {
+          obj4 = { type: "templateSource", templateSource: icon.source };
+        }
+        tmp11 = obj4;
+      }
+      obj2.icon = tmp11;
+      obj2.title = label;
+      obj2.displayAsPalette = "palette" === layout;
+      obj2.displayInline = inline;
+      let tmp12;
+      if (typeof multiselectable === "boolean") {
+        tmp12 = !multiselectable;
+      }
+      obj2.singleSelection = tmp12;
+      obj2.items = items.map(getMenuItem);
+      return obj2;
     } else {
-      if (obj2.getLengthInBits() + 4 <= result) {
-        obj2.put(0, 4);
+      throw new TypeError("Trying to call a non-function");
+    }
+  } else {
+    const icon2 = type.icon;
+    const obj5 = {};
+    ({ label: label2, description } = type);
+    const merged1 = Object.assign(_objectWithoutProperties(type, closure_5));
+    if (typeof transformIcon === "function") {
+      let type1;
+      if (icon2 != null) {
+        type1 = icon2.type;
       }
-      if (obj2.getLengthInBits() % 8 !== 0) {
-        do {
-          let putBitResult = obj2.putBit(false);
-          result1 = obj2.getLengthInBits() % 8;
-        } while (result1 !== 0);
+      let tmp3 = icon2;
+      if ("image" === type1) {
+        let obj;
+        if (false === icon2.tinted) {
+          obj = { type: "imageSource", imageSource: icon2.source };
+          const obj6 = { type: "imageSource", imageSource: icon2.source };
+        } else {
+          obj = { type: "templateSource", templateSource: icon2.source };
+        }
+        tmp3 = obj;
       }
-      if (obj2.getLengthInBits() < result) {
-        obj2.put(QRCode.PAD0, 8);
-        if (obj2.getLengthInBits() < result) {
-          obj2.put(QRCode.PAD1, 8);
-          const tmp13 = QRCode;
-          while (obj2.getLengthInBits() < result) {
-            let putResult5 = obj2.put(tmp13.PAD0, 8);
-            if (obj2.getLengthInBits() >= result) {
-              break;
-            }
-          }
-        }
-      }
-      return QRCode.createBytes(obj2, rSBlocks);
+      obj5.icon = tmp3;
+      obj5.title = label2;
+      obj5.subtitle = description;
+      return obj5;
+    } else {
+      throw new TypeError("Trying to call a non-function");
     }
-  }
-  static createBytes(arg0, arg1) {
-    let length;
-    let length2;
-    const array = new Array(arg1.length);
-    const array5 = new Array(arg1.length);
-    let num = 0;
-    let num2 = 0;
-    let num3 = 0;
-    let num4 = 0;
-    let num5 = 0;
-    let num6 = 0;
-    if (0 < arg1.length) {
-      do {
-        let num8;
-        let dataCount = arg1[num].dataCount;
-        let diff = arg1[num].totalCount - dataCount;
-        let _Math = Math;
-        let bound = Math.max(num3, dataCount);
-        let _Math2 = Math;
-        let bound1 = Math.max(num2, diff);
-        let _Array = Array;
-        let self = this;
-        let self2 = this;
-        let array6 = new Array(dataCount);
-        array[num] = array6;
-        let num7 = 0;
-        if (0 < array[num].length) {
-          do {
-            array[num][num7] = 255 & arg0.buffer[num7 + num4];
-            num7 = num7 + 1;
-            length = array[num].length;
-          } while (num7 < length);
-        }
-        let sum = num4 + dataCount;
-        let obj = _mod10475;
-        let errorCorrectPolynomial = obj.getErrorCorrectPolynomial(diff);
-        let tmp14 = QRPolynomial;
-        let self3 = this;
-        let self4 = this;
-        let tmp142 = new tmp14(array[num], errorCorrectPolynomial.getLength() - 1);
-        let modResult = tmp142.mod(errorCorrectPolynomial);
-        let _Array2 = Array;
-        let self5 = this;
-        let self6 = this;
-        let array7 = new Array(errorCorrectPolynomial.getLength() - 1);
-        array5[num] = array7;
-        for (let num8 = 0; num8 < array5[num].length; num8 = num8 + 1) {
-          let diff1 = num8 + modResult.getLength() - array5[num].length;
-          let num9 = 0;
-          let tmp19 = array5[num];
-          if (0 <= diff1) {
-            num9 = modResult.get(diff1);
-          }
-          tmp19[num8] = num9;
-        }
-        num = num + 1;
-        num2 = bound1;
-        num3 = bound;
-        num4 = sum;
-        num5 = bound1;
-        num6 = bound;
-      } while (num < arg1.length);
-    }
-    let num10 = 0;
-    let num11 = 0;
-    let num12 = 0;
-    if (0 < arg1.length) {
-      do {
-        num10 = num10 + arg1[num11].totalCount;
-        num11 = num11 + 1;
-        num12 = num10;
-        length2 = arg1.length;
-      } while (num11 < length2);
-    }
-    const array8 = new Array(num12);
-    let num13 = 0;
-    let num14 = 0;
-    let num15 = 0;
-    if (0 < num6) {
-      do {
-        let tmp22 = num13;
-        let num16 = 0;
-        let tmp24 = num13;
-        if (0 < arg1.length) {
-          do {
-            let sum1 = tmp22;
-            if (num14 < array[num16].length) {
-              sum1 = tmp22 + 1;
-              array8[tmp22] = array[num16][num14];
-            }
-            num16 = num16 + 1;
-            tmp22 = sum1;
-            tmp24 = sum1;
-          } while (num16 < arg1.length);
-        }
-        num14 = num14 + 1;
-        num13 = tmp24;
-        num15 = tmp24;
-      } while (num14 < num6);
-    }
-    let num17 = 0;
-    if (0 < num5) {
-      do {
-        let tmp28 = num15;
-        let num18 = 0;
-        let tmp30 = num15;
-        if (0 < arg1.length) {
-          do {
-            let sum2 = tmp28;
-            if (num17 < array5[num18].length) {
-              sum2 = tmp28 + 1;
-              array8[tmp28] = array5[num18][num17];
-            }
-            num18 = num18 + 1;
-            tmp28 = sum2;
-            tmp30 = sum2;
-          } while (num18 < arg1.length);
-        }
-        num17 = num17 + 1;
-        num15 = tmp30;
-      } while (num17 < num5);
-    }
-    return array8;
   }
 }
-const prototype = QRCode.prototype;
-prototype.addData = function(arg0) {
-  const dataList = this.dataList;
-  const tmp = new QR8bitByte(arg0);
-  dataList.push(tmp);
-  this.dataCache = null;
-};
-prototype.isDark = function(arg0, arg1) {
-  if (arg0 >= 0) {
-    const self = this;
-    if (this.moduleCount > arg0) {
-      if (arg1 >= 0) {
-        if (self.moduleCount > arg1) {
-          return self.modules[arg0][arg1];
-        }
-      }
-    }
-  }
-  const error = new Error(arg0 + "," + arg1);
-  throw error;
-};
-prototype.getModuleCount = function() {
-  return this.moduleCount;
-};
-prototype.make = function() {
-  let length;
-  let length2;
-  let tmp11;
-  const self = this;
-  let num = 1;
-  if (this.typeNumber < 1) {
-    while (true) {
-      let obj = QRRSBlock;
-      let rSBlocks = obj.getRSBlocks(num, self.errorCorrectLevel);
-      let self2 = this;
-      let self3 = this;
-      let obj2 = new QRBitBuffer();
-      let num2 = 0;
-      let num3 = 0;
-      let num4 = 0;
-      if (0 < rSBlocks.length) {
-        do {
-          num3 = num3 + rSBlocks[num2].dataCount;
-          num2 = num2 + 1;
-          num4 = num3;
-          length = rSBlocks.length;
-        } while (num2 < length);
-      }
-      let num5 = 0;
-      if (0 < self.dataList.length) {
-        do {
-          let obj3 = self.dataList[num5];
-          let putResult = obj2.put(obj3.mode, 4);
-          let put = obj2.put;
-          let length1 = obj3.getLength();
-          let obj4 = _mod10475;
-          let putResult1 = put(length1, obj4.getLengthInBits(obj3.mode, num));
-          let writeResult = obj3.write(obj2);
-          num5 = num5 + 1;
-          length2 = self.dataList.length;
-        } while (num5 < length2);
-      }
-      tmp11 = num;
-      if (obj2.getLengthInBits() <= 8 * num4) {
-        break;
-      } else {
-        num = num + 1;
-        tmp11 = num;
-        if (num >= 40) {
-          break;
-        }
-      }
-    }
-    self.typeNumber = tmp11;
-  }
-  const impl = self.makeImpl(false, self.getBestMaskPattern());
-};
-prototype.makeImpl = function(arg0, arg1) {
-  let moduleCount;
-  const self = this;
-  this.moduleCount = 4 * this.typeNumber + 17;
-  const array = new Array(this.moduleCount);
-  this.modules = array;
-  let num = 0;
-  if (0 < this.moduleCount) {
-    do {
-      let _Array = Array;
-      let self2 = this;
-      let self3 = this;
-      let modules = self.modules;
-      let array2 = new Array(self.moduleCount);
-      modules[num] = array2;
-      let num2 = 0;
-      if (0 < self.moduleCount) {
-        do {
-          self.modules[num][num2] = null;
-          num2 = num2 + 1;
-          moduleCount = self.moduleCount;
-        } while (num2 < moduleCount);
-      }
-      num = num + 1;
-    } while (num < self.moduleCount);
-  }
-  const result = self.setupPositionProbePattern(0, 0);
-  const result1 = self.setupPositionProbePattern(self.moduleCount - 7, 0);
-  const result2 = self.setupPositionProbePattern(0, self.moduleCount - 7);
-  const result3 = self.setupPositionAdjustPattern();
-  self.setupTimingPattern();
-  self.setupTypeInfo(arg0, arg1);
-  if (self.typeNumber >= 7) {
-    self.setupTypeNumber(arg0);
-  }
-  if (null == self.dataCache) {
-    self.dataCache = QRCode.createData(self.typeNumber, self.errorCorrectLevel, self.dataList);
-  }
-  self.mapData(self.dataCache, arg1);
-};
-prototype.setupPositionProbePattern = function(arg0, arg1) {
-  const self = this;
-  let num = -1;
-  do {
-    if (arg0 + num > -1) {
-      let num2 = -1;
-      if (self.moduleCount > arg0 + num) {
-        do {
-          let tmp2 = arg1 + num2 <= -1;
-          if (!tmp2) {
-            tmp2 = self.moduleCount <= arg1 + num2;
-          }
-          if (!tmp2) {
-            let tmp6 = tmp16;
-            let tmp4 = self.modules[arg0 + num];
-            let sum = arg1 + num2;
-            if (0 <= num) {
-              tmp6 = tmp15;
-            }
-            if (tmp6) {
-              let tmp7 = 0 === num2 || 6 === num2;
-              tmp6 = tmp7;
-            }
-            if (!tmp6) {
-              let tmp8 = 0 <= num2;
-              if (0 <= num2) {
-                tmp8 = num2 <= 6;
-              }
-              if (tmp8) {
-                let tmp9 = tmp14;
-                if (0 !== num) {
-                  tmp9 = tmp13;
-                }
-                tmp8 = tmp9;
-              }
-              tmp6 = tmp8;
-            }
-            if (!tmp6) {
-              let tmp10 = tmp12;
-              if (2 <= num) {
-                tmp10 = tmp11;
-              }
-              if (tmp10) {
-                tmp10 = 2 <= num2;
-              }
-              if (tmp10) {
-                tmp10 = num2 <= 4;
-              }
-              tmp6 = tmp10;
-            }
-            tmp4[sum] = tmp6;
-          }
-          num2 = num2 + 1;
-        } while (num2 <= 7);
-      }
-    }
-    num = num + 1;
-  } while (num <= 7);
-};
-prototype.getBestMaskPattern = function() {
-  let tmp7;
-  const self = this;
-  let num = 0;
-  let num2 = 0;
-  let num3 = 0;
-  do {
-    let impl = self.makeImpl(true, num);
-    let obj = _mod10475;
-    let lostPoint = obj.getLostPoint(self);
-    let tmp5 = 0 === num;
-    tmp7 = num2;
-    let tmp8 = num3;
-    if (0 !== num) {
-      tmp5 = tmp8 > lostPoint;
-    }
-    if (tmp5) {
-      tmp7 = num;
-      tmp8 = lostPoint;
-    }
-    num = num + 1;
-    num3 = tmp8;
-    num2 = tmp7;
-  } while (num < 8);
-  return tmp7;
-};
-prototype.createMovieClip = function(createEmptyMovieClip, arg1, arg2) {
-  const self = this;
-  const emptyMovieClip = createEmptyMovieClip.createEmptyMovieClip(arg1, arg2);
-  this.make();
-  let num = 0;
-  if (0 < this.modules.length) {
-    do {
-      let num2;
-      let tmp2 = num;
-      let sum = tmp2 + 1;
-      for (let num2 = 0; num2 < self.modules[num].length; num2 = num2 + 1) {
-        if (self.modules[num][num2]) {
-          let tmp6 = num2;
-          let beginFillResult = emptyMovieClip.beginFill(0, 100);
-          let moveToResult = emptyMovieClip.moveTo(tmp6, tmp2);
-          let sum1 = tmp6 + 1;
-          let lineToResult = emptyMovieClip.lineTo(sum1, tmp2);
-          let lineToResult1 = emptyMovieClip.lineTo(sum1, sum);
-          let lineToResult2 = emptyMovieClip.lineTo(tmp6, sum);
-          let endFillResult = emptyMovieClip.endFill();
-        }
-      }
-      num = num + 1;
-    } while (num < self.modules.length);
-  }
-  return emptyMovieClip;
-};
-prototype.setupTimingPattern = function() {
-  const self = this;
-  let num = 8;
-  if (8 < this.moduleCount - 8) {
-    do {
-      if (null == self.modules[num][6]) {
-        self.modules[num][6] = num % 2 === 0;
-      }
-      num = num + 1;
-    } while (num < self.moduleCount - 8);
-  }
-  let num2 = 8;
-  if (8 < self.moduleCount - 8) {
-    do {
-      if (null == self.modules[6][num2]) {
-        self.modules[6][num2] = num2 % 2 === 0;
-      }
-      num2 = num2 + 1;
-    } while (num2 < self.moduleCount - 8);
-  }
-};
-prototype.setupPositionAdjustPattern = function() {
-  let num;
-  const self = this;
-  const obj = _mod10475;
-  const patternPosition = obj.getPatternPosition(this.typeNumber);
-  for (let num = 0; num < patternPosition.length; num = num + 1) {
-    let num2;
-    for (let num2 = 0; num2 < patternPosition.length; num2 = num2 + 1) {
-      let tmp2 = patternPosition[num];
-      let tmp3 = patternPosition[num2];
-      let num3 = -2;
-      if (null == self.modules[tmp2][tmp3]) {
-        let num4 = -2;
-        do {
-          do {
-            let tmp12 = tmp7;
-            let tmp9 = self.modules[tmp2 + num3];
-            let sum = tmp3 + num4;
-            if (-2 !== num3) {
-              tmp12 = tmp6;
-            }
-            if (!tmp12) {
-              tmp12 = -2 === num4;
-            }
-            if (!tmp12) {
-              tmp12 = 2 === num4;
-            }
-            if (!tmp12) {
-              let tmp13 = tmp5;
-              if (0 === num3) {
-                tmp13 = 0 === num4;
-              }
-              tmp12 = tmp13;
-            }
-            tmp9[sum] = tmp12;
-            num4 = num4 + 1;
-          } while (num4 <= 2);
-          num3 = num3 + 1;
-        } while (num3 <= 2);
-      }
-    }
-  }
-};
-prototype.setupTypeNumber = function(arg0) {
-  let num2;
-  const self = this;
-  const obj = _mod10475;
-  const bCHTypeNumber = obj.getBCHTypeNumber(this.typeNumber);
-  let num = 0;
-  do {
-    let tmp2 = !arg0;
-    if (!arg0) {
-      tmp2 = 1 === (bCHTypeNumber >> num & 1);
-    }
-    let _Math = Math;
-    self.modules[Math.floor(Math, num / 3)][num % 3 + self.moduleCount - 8 - 3] = tmp2;
-    num = num + 1;
-    num2 = 0;
-  } while (num < 18);
-  do {
-    let tmp4 = !arg0;
-    if (!arg0) {
-      tmp4 = 1 === (bCHTypeNumber >> num2 & 1);
-    }
-    let _Math2 = Math;
-    self.modules[num2 % 3 + self.moduleCount - 8 - 3][Math.floor(num2 / 3)] = tmp4;
-    num2 = num2 + 1;
-  } while (num2 < 18);
-};
-prototype.setupTypeInfo = function(arg0, arg1) {
-  let num2;
-  const self = this;
-  const tmp = this.errorCorrectLevel << 3 | arg1;
-  const obj = _mod10475;
-  const bCHTypeInfo = obj.getBCHTypeInfo(tmp);
-  let num = 0;
-  do {
-    let tmp3 = !arg0;
-    if (!arg0) {
-      tmp3 = 1 === (bCHTypeInfo >> num & 1);
-    }
-    if (num < 6) {
-      self.modules[num][8] = tmp3;
-    } else if (num < 8) {
-      self.modules[num + 1][8] = tmp3;
-    } else {
-      self.modules[self.moduleCount - 15 + num][8] = tmp3;
-    }
-    num = num + 1;
-    num2 = 0;
-  } while (num < 15);
-  do {
-    let tmp5 = !arg0;
-    if (!arg0) {
-      tmp5 = 1 === (bCHTypeInfo >> num2 & 1);
-    }
-    if (num2 < 8) {
-      self.modules[8][self.moduleCount - num2 - 1] = tmp5;
-    } else if (num2 < 9) {
-      self.modules[8][15 - num2 - 1 + 1] = tmp5;
-    } else {
-      self.modules[8][15 - num2 - 1] = tmp5;
-    }
-    num2 = num2 + 1;
-  } while (num2 < 15);
-  self.modules[self.moduleCount - 8][8] = !arg0;
-};
-prototype.mapData = function(arg0, arg1) {
-  const self = this;
-  const diff = this.moduleCount - 1;
-  const diff1 = this.moduleCount - 1;
-  if (0 < diff1) {
-    while (true) {
-      let tmp8 = num;
-      let tmp9 = num2;
-      let tmp10 = diff;
-      let diff2 = diff1;
-      if (6 === diff1) {
-        diff2 = diff1 - 1;
-        tmp8 = num;
-        tmp9 = num2;
-        tmp10 = diff;
-      }
-      let tmp13 = tmp8;
-      let tmp14 = tmp9;
-      let num4 = 0;
-      while (true) {
-        let sum;
-        let num5;
-        do {
-          let diff3 = diff2 - num4;
-          sum = tmp13;
-          num5 = tmp14;
-          if (null == self.modules[tmp10][diff3]) {
-            let flag = false;
-            if (tmp13 < arg0.length) {
-              flag = 1 === (arg0[tmp13] >>> tmp14 & 1);
-            }
-            let obj = _mod10475;
-            let tmp23 = flag;
-            if (obj.getMask(arg1, tmp10, diff3)) {
-              tmp23 = !flag;
-            }
-            self.modules[tmp10][diff3] = tmp23;
-            num5 = tmp14 - 1;
-            sum = tmp13;
-            if (-1 === num5) {
-              sum = tmp13 + 1;
-              num5 = 7;
-            }
-          }
-          num4 = num4 + 1;
-          tmp13 = sum;
-          tmp14 = num5;
-        } while (num4 < 2);
-        let sum1 = tmp10 + num3;
-        if (sum1 < 0) {
-          break;
-        } else {
-          tmp8 = sum;
-          tmp9 = num5;
-          tmp10 = sum1;
-          if (self.moduleCount <= sum1) {
-            break;
-          }
-        }
-      }
-    }
-  }
-};
-QRCode.PAD0 = 236;
-QRCode.PAD1 = 17;
 
-export default QRCode;
+export function useHeaderConfigProps(headerLargeTitle) {
+  let SearchBar;
+  let colors;
+  let fonts;
+  let headerBack;
+  let headerBackButtonDisplayMode;
+  let headerBackButtonMenuEnabled;
+  let headerBackIcon;
+  let headerBackImageSource;
+  let headerBackTitle;
+  let headerBackTitleStyle;
+  let headerBackVisible;
+  let headerBackground;
+  let headerBlurEffect;
+  let headerLargeStyle;
+  let headerLargeTitleEnabled;
+  let headerLargeTitleShadowVisible;
+  let headerLargeTitleStyle;
+  let headerLeft;
+  let headerRight;
+  let headerSearchBarOptions;
+  let headerShadowVisible;
+  let headerShown;
+  let headerStyle;
+  let headerTintColor;
+  let headerTitle;
+  let headerTitleAlign;
+  let headerTitleStyle;
+  let headerTopInsetEnabled;
+  let headerTransparent;
+  let items5;
+  let obj14;
+  let obj20;
+  let result;
+  let route;
+  let title;
+  let tmp11;
+  let tmp12;
+  let tmp13;
+  let tmp21;
+  let tmp34Result;
+  let tmp34Result2;
+  let tmp41Result;
+  let tmp51;
+  let tmp53;
+  let tmp55;
+  let tmp57;
+  let tmp59;
+  let unstable_headerInsets;
+  let unstable_headerLeftItems;
+  let unstable_headerRightItems;
+  const f99598 = function(type, index) {
+    let badge;
+    let icon;
+    let items;
+    let label;
+    let labelStyle;
+    let obj10;
+    let obj2;
+    let obj6;
+    let obj9;
+    let tmp29;
+    if ("custom" === type.type) {
+      return null;
+    } else if ("spacing" === type.type) {
+      if (null == type.spacing) {
+        const _Error4 = Error;
+        const _JSON4 = JSON;
+        const _HermesInternal4 = HermesInternal;
+        const self7 = this;
+        const self8 = this;
+        const error = new Error("Spacing item must have a 'spacing' property defined: " + JSON.stringify(type));
+        throw error;
+      } else {
+        return type;
+      }
+    } else {
+      if ("button" !== type.type) {
+        if ("menu" !== type.type) {
+          const _Error = Error;
+          const _JSON = JSON;
+          const _HermesInternal = HermesInternal;
+          const self = this;
+          const self2 = this;
+          const error1 = new Error("Invalid item type: " + JSON.stringify(type) + ". Valid types are 'button', 'menu', 'custom' and 'spacing'.");
+          throw error1;
+        }
+      }
+      if ("menu" === type.type) {
+        if (null == type.menu) {
+          const _Error3 = Error;
+          const _JSON3 = JSON;
+          const _HermesInternal3 = HermesInternal;
+          const self5 = this;
+          const self6 = this;
+          const error2 = new Error("Menu item must have a 'menu' property defined: " + JSON.stringify(type));
+          throw error2;
+        }
+      }
+      ({ badge, labelStyle, icon } = type);
+      const obj = { index, title: label, titleStyle: obj2 };
+      label = type.label;
+      const merged = Object.assign(_objectWithoutProperties(type, closure_2_3));
+      obj2 = {};
+      const merged1 = Object.assign(fonts.regular);
+      const merged2 = Object.assign(labelStyle);
+      const tmp10 = fonts;
+      if (typeof transformIcon === "function") {
+        let tmp20;
+        type = undefined;
+        if (icon != null) {
+          type = icon.type;
+        }
+        let tmp19 = icon;
+        if ("image" === type) {
+          let obj4;
+          if (false === icon.tinted) {
+            obj4 = { type: "imageSource", imageSource: icon.source };
+            const obj3 = { type: "imageSource", imageSource: icon.source };
+          } else {
+            obj4 = { type: "templateSource", templateSource: icon.source };
+          }
+          tmp19 = obj4;
+        }
+        obj.icon = tmp19;
+        if ("menu" === obj.type) {
+          if ("menu" === type.type) {
+            const menu = type.menu;
+            const multiselectable = menu.multiselectable;
+            const layout = menu.layout;
+            const obj5 = { menu: obj6 };
+            const merged3 = Object.assign(obj);
+            obj6 = { singleSelection: tmp29, displayAsPalette: "palette" === layout, items: items.map(getMenuItem) };
+            const merged4 = Object.assign(obj.menu);
+            tmp29 = undefined;
+            if (typeof multiselectable === "boolean") {
+              tmp29 = !multiselectable;
+            }
+            items = type.menu.items;
+            tmp20 = obj5;
+          }
+          let tmp31 = tmp20;
+          if (badge) {
+            const style = badge.style;
+            let backgroundColor;
+            if (style != null) {
+              backgroundColor = style.backgroundColor;
+            }
+            if (backgroundColor == null) {
+              backgroundColor = colors.notification;
+            }
+            let str9 = "white";
+            const obj7 = fonts(dependencyMap[4])(backgroundColor);
+            if (obj7.isLight()) {
+              str9 = "black";
+            }
+            const obj8 = { badge: obj9 };
+            const merged5 = Object.assign(tmp20);
+            obj9 = { value: String(badge.value), style: obj10 };
+            const merged6 = Object.assign(badge);
+            const _String = String;
+            obj10 = { backgroundColor, color: str9 };
+            const merged7 = Object.assign(tmp10.regular);
+            const merged8 = Object.assign(badge.style);
+            tmp31 = obj8;
+          }
+          return tmp31;
+        }
+        if ("button" === obj.type) {
+          tmp20 = obj;
+        }
+        const _Error2 = Error;
+        const _JSON2 = JSON;
+        const _HermesInternal2 = HermesInternal;
+        const self3 = this;
+        const self4 = this;
+        const error3 = new Error("Invalid item type: " + JSON.stringify(type) + ". Valid types are 'button' and 'menu'.");
+        throw error3;
+      } else {
+        throw new TypeError("Trying to call a non-function");
+      }
+    }
+  };
+  const f99599 = (item) => null != item;
+  ({ headerBackIcon, headerBackImageSource, headerBackTitle, headerBackVisible, headerShadowVisible, headerLargeTitleEnabled } = headerLargeTitle);
+  ({ headerBackButtonDisplayMode, headerBackButtonMenuEnabled, headerBackTitleStyle, headerLargeStyle } = headerLargeTitle);
+  if (headerLargeTitleEnabled === undefined) {
+    headerLargeTitleEnabled = headerLargeTitle.headerLargeTitle;
+  }
+  ({ headerBackground, headerLeft, headerRight, headerTintColor, headerTitle, headerTitleAlign, headerTransparent, headerSearchBarOptions, headerTopInsetEnabled, headerBack, unstable_headerInsets, unstable_headerLeftItems, unstable_headerRightItems } = headerLargeTitle);
+  ({ headerLargeTitleShadowVisible, headerLargeTitleStyle, headerShown, headerStyle, headerBlurEffect, headerTitleStyle, route, title } = headerLargeTitle);
+  let obj = colors(1505);
+  const direction = obj.useLocale().direction;
+  let obj2 = colors(1505);
+  const theme = obj2.useTheme();
+  ({ colors, fonts } = theme);
+  let text = headerTintColor;
+  const dark = theme.dark;
+  if (headerTintColor == null) {
+    text = colors.text;
+  }
+  let obj3 = closure_8;
+  let items = [fonts.regular, headerBackTitleStyle];
+  const tmp5 = closure_8.flatten(items) || {};
+  const items1 = [fonts.medium, headerLargeTitleStyle];
+  const tmp6 = obj3.flatten(items1) || {};
+  const items2 = [fonts.medium, headerTitleStyle];
+  const tmp7 = obj3.flatten(items2) || {};
+  let backgroundColor = (obj3.flatten(headerStyle) || {}).backgroundColor;
+  const tmp8 = obj3.flatten(headerStyle) || {};
+  const tmp9 = obj3.flatten(headerLargeStyle) || {};
+  if (backgroundColor == null) {
+    let str2 = "transparent";
+    if (null == headerBackground) {
+      str2 = "transparent";
+      if (!headerTransparent) {
+        str2 = colors.card;
+      }
+    }
+    backgroundColor = str2;
+  }
+  const items3 = [tmp5.fontFamily, tmp6.fontFamily, tmp7.fontFamily];
+  const tmp2Result = colors(10470);
+  let tmp10 = _slicedToArray(tmp2Result.processFonts(items3), 3);
+  let fontSize;
+  [tmp11, tmp12, tmp13] = tmp10;
+  if ("fontSize" in tmp5) {
+    fontSize = tmp5.fontSize;
+  }
+  const tmp2Result2 = colors(6794);
+  const headerTitle1 = tmp2Result2.getHeaderTitle({ title, headerTitle }, route.name);
+  if ("color" in tmp7) {
+    headerTintColor = tmp7.color;
+  } else if (headerTintColor == null) {
+    headerTintColor = colors.text;
+  }
+  let fontSize1;
+  if ("fontSize" in tmp7) {
+    fontSize1 = tmp7.fontSize;
+  }
+  const fontWeight = tmp7.fontWeight;
+  let color;
+  const backgroundColor2 = tmp9.backgroundColor;
+  if ("color" in tmp6) {
+    color = tmp6.color;
+  }
+  let fontSize2;
+  if ("fontSize" in tmp6) {
+    fontSize2 = tmp6.fontSize;
+  }
+  let obj4 = { color: headerTintColor };
+  const fontWeight2 = tmp6.fontWeight;
+  if (null != tmp7.fontFamily) {
+    obj4.fontFamily = tmp7.fontFamily;
+  }
+  if (null != fontSize1) {
+    obj4.fontSize = fontSize1;
+  }
+  if (null != fontWeight) {
+    obj4.fontWeight = fontWeight;
+  }
+  let tmp19 = null != headerBack;
+  let headerLeftResult;
+  if (headerLeft != null) {
+    let obj5 = { tintColor: text, canGoBack: tmp19, label: tmp21, href: "t" };
+    tmp21 = headerBackTitle;
+    if (headerBackTitle == null) {
+      let title1;
+      if (headerBack != null) {
+        title1 = headerBack.title;
+      }
+      tmp21 = title1;
+    }
+    headerLeftResult = headerLeft(obj5);
+  }
+  let headerRightResult;
+  if (headerRight != null) {
+    let obj6 = { tintColor: text, canGoBack: tmp19 };
+    headerRightResult = headerRight(obj6);
+  }
+  let headerTitleResult = null;
+  if (typeof headerTitle === "function") {
+    let obj7 = { tintColor: text, children: headerTitle1 };
+    headerTitleResult = headerTitle(obj7);
+  }
+  const isSearchBarAvailableForCurrentPlatform = tmp2(5600).isSearchBarAvailableForCurrentPlatform;
+  let isSearchBarAvailableForCurrentPlatform2 = typeof isSearchBarAvailableForCurrentPlatform === "boolean";
+  if (typeof isSearchBarAvailableForCurrentPlatform === "boolean") {
+    isSearchBarAvailableForCurrentPlatform2 = tmp2(5600).isSearchBarAvailableForCurrentPlatform;
+  }
+  if (isSearchBarAvailableForCurrentPlatform2) {
+    isSearchBarAvailableForCurrentPlatform2 = null != headerSearchBarOptions;
+  }
+  let tmp25 = headerBackVisible;
+  if (!tmp25) {
+    tmp25 = null != headerTitleResult && null == headerLeftResult;
+  }
+  let tmp27 = null != headerBackground || headerTransparent;
+  if (!tmp27) {
+    tmp27 = (isSearchBarAvailableForCurrentPlatform2 || headerLargeTitleEnabled) && false;
+  }
+  if (unstable_headerLeftItems != null) {
+    let obj8 = { tintColor: text, canGoBack: tmp19 };
+    result = unstable_headerLeftItems(obj8);
+  }
+  let result1;
+  if (unstable_headerRightItems != null) {
+    let obj9 = { tintColor: text, canGoBack: tmp19 };
+    result1 = unstable_headerRightItems(obj9);
+  }
+  let reversed = result1;
+  if (reversed) {
+    const items4 = [];
+    let tmp31 = result1;
+    HermesBuiltin.arraySpread(items4, result1, 0);
+    reversed = items4.reverse();
+  }
+  if (null != headerLeftResult) {
+    let obj10 = null;
+    const ScreenStackHeaderLeftView = tmp2(5600).ScreenStackHeaderLeftView;
+    if ("center" !== headerTitleAlign) {
+      obj10 = { flex: 1 };
+    }
+    const obj11 = { style: obj10, children: items5 };
+    items5 = [headerLeftResult, ];
+    let tmp63Result = null;
+    if ("center" !== headerTitleAlign) {
+      let obj13;
+      const tmp64 = closure_9;
+      if (typeof headerTitle === "function") {
+        obj13 = { style: { flex: 1 }, children: headerTitleResult };
+        const obj12 = { style: { flex: 1 }, children: headerTitleResult };
+      } else {
+        obj13 = { style: { flex: 1 }, children: closure_10(colors(6794).HeaderTitle, obj14) };
+        obj14 = { tintColor: text, style: obj4, children: headerTitle1 };
+      }
+      tmp63Result = tmp63(tmp64, obj13);
+    }
+    items5[1] = tmp63Result;
+    tmp34Result = tmp34(ScreenStackHeaderLeftView, obj11);
+  } else {
+    tmp34Result = null;
+  }
+  const items6 = [tmp34Result, ];
+  let tmp39Result = null;
+  if ("center" === headerTitleAlign) {
+    const ScreenStackHeaderCenterView = tmp2(5600).ScreenStackHeaderCenterView;
+    if (typeof headerTitle !== "function") {
+      const obj15 = { tintColor: text, style: obj4, children: headerTitle1 };
+      headerTitleResult = tmp39(tmp2(6794).HeaderTitle, obj15);
+    }
+    const obj16 = { children: headerTitleResult };
+    tmp39Result = tmp39(ScreenStackHeaderCenterView, obj16);
+  }
+  items6[1] = tmp39Result;
+  const items7 = [tmp34(tmp35, { children: items6 }), , , ];
+  if (undefined !== headerBackIcon) {
+    let source;
+    const ScreenStackHeaderBackButtonImage = tmp2(5600).ScreenStackHeaderBackButtonImage;
+    const tmp41 = closure_10;
+    if (headerBackIcon != null) {
+      source = headerBackIcon.source;
+    }
+    if (source == null) {
+      source = headerBackImageSource;
+    }
+    const obj17 = { source };
+    tmp41Result = tmp41(ScreenStackHeaderBackButtonImage, obj17);
+  } else {
+    tmp41Result = null;
+  }
+  items7[1] = tmp41Result;
+  let tmp43 = null;
+  if (null != headerRightResult) {
+    const obj18 = { hidesSharedBackground: true, children: headerRightResult };
+    tmp43 = closure_10(tmp2(5600).ScreenStackHeaderRightView, obj18);
+  }
+  items7[2] = tmp43;
+  let tmp45 = null;
+  if (isSearchBarAvailableForCurrentPlatform2) {
+    const obj19 = { children: closure_10(SearchBar, obj20) };
+    const ScreenStackHeaderSearchBarView = tmp2(5600).ScreenStackHeaderSearchBarView;
+    obj20 = {};
+    SearchBar = tmp2(5600).SearchBar;
+    let merged = Object.assign(headerSearchBarOptions);
+    tmp45 = closure_10(ScreenStackHeaderSearchBarView, obj19);
+  }
+  items7[3] = tmp45;
+  const obj21 = { backButtonInCustomView: tmp25, backgroundColor, backTitle: headerBackTitle, backTitleVisible: "minimal" !== headerBackButtonDisplayMode, backButtonDisplayMode: "getCurrentUser", backTitleFontFamily: tmp11, backTitleFontSize: fontSize, blurEffect: headerBlurEffect, color: text, direction, disableBackButtonMenu: false === headerBackButtonMenuEnabled, hidden: false === headerShown, hideBackButton: false === headerBackVisible, hideShadow: tmp51, largeTitle: headerLargeTitleEnabled, largeTitleBackgroundColor: backgroundColor2, largeTitleColor: color, largeTitleFontFamily: tmp12, largeTitleFontSize: fontSize2, largeTitleFontWeight: fontWeight2, largeTitleHideShadow: false === headerLargeTitleShadowVisible, title: headerTitle1, titleColor: headerTintColor, titleFontFamily: tmp13, titleFontSize: fontSize1, titleFontWeight: String(fontWeight), topInsetEnabled: headerTopInsetEnabled, disableTopInsetApplication: tmp53, disableLeftInsetApplication: tmp55, disableRightInsetApplication: tmp57, disableBottomInsetApplication: tmp59, translucent: true === tmp27, children: tmp34Result2, headerLeftBarButtonItems: "HR", headerRightBarButtonItems: "HU", experimental_userInterfaceStyle: "IE" };
+  tmp51 = false === headerShadowVisible;
+  tmp34Result2 = closure_12(closure_11, { children: items7 });
+  if (!tmp51) {
+    tmp51 = null != headerBackground;
+  }
+  if (!tmp51) {
+    if (headerTransparent) {
+      headerTransparent = true !== headerShadowVisible;
+    }
+    tmp51 = headerTransparent;
+  }
+  let top;
+  if (unstable_headerInsets != null) {
+    top = unstable_headerInsets.top;
+  }
+  if (undefined !== top) {
+    tmp53 = !unstable_headerInsets.top;
+  } else {
+    tmp53 = !headerTopInsetEnabled;
+  }
+  let left;
+  if (unstable_headerInsets != null) {
+    left = unstable_headerInsets.left;
+  }
+  tmp55 = undefined;
+  if (undefined !== left) {
+    tmp55 = !unstable_headerInsets.left;
+  }
+  let right;
+  if (unstable_headerInsets != null) {
+    right = unstable_headerInsets.right;
+  }
+  tmp57 = undefined;
+  if (undefined !== right) {
+    tmp57 = !unstable_headerInsets.right;
+  }
+  let bottom;
+  if (unstable_headerInsets != null) {
+    bottom = unstable_headerInsets.bottom;
+  }
+  tmp59 = undefined;
+  if (undefined !== bottom) {
+    tmp59 = !unstable_headerInsets.bottom;
+  }
+  if (typeof processBarButtonItems === "function") {
+    let found;
+    if (result != null) {
+      const mapped = result.map(f99598);
+      found = mapped.filter(f99599);
+    }
+    obj21.headerLeftBarButtonItems = found;
+    if (typeof tmp60 === "function") {
+      let found1;
+      if (reversed != null) {
+        const mapped1 = reversed.map(f99598);
+        found1 = mapped1.filter(f99599);
+      }
+      obj21.headerRightBarButtonItems = found1;
+      let str3 = "light";
+      if (dark) {
+        str3 = "dark";
+      }
+      obj21.experimental_userInterfaceStyle = str3;
+      return obj21;
+    } else {
+      throw new TypeError("Trying to call a non-function");
+    }
+  } else {
+    throw new TypeError("Trying to call a non-function");
+  }
+}

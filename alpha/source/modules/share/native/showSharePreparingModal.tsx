@@ -1,13 +1,13 @@
-// Module ID: 8697
-// Function ID: 8698
+// Module ID: 8906
+// Function ID: 8907
 // Name: showSharePreparingModal
-// Dependencies: [8695, 6131, 8698, 2121, 2]
+// Dependencies: [8904, 5719, 8907, 2123, 2]
 // Exports: showSharePreparingModal
 
-// Module 8697 (showSharePreparingModal)
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6131 */;
-import SharePreparingModalConstants from "SharePreparingModalConstants" /* 8695 */;
+// Module 8906 (showSharePreparingModal)
+import asyncRequire from "asyncRequire" /* 2123 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
+import SharePreparingModalConstants from "SharePreparingModalConstants" /* 8904 */;
 import size from "module_2" /* 2 */;
 
 let _true;
@@ -34,7 +34,7 @@ export function showSharePreparingModal(onCancel) {
         }
       }
     };
-    const pushLazyResult = obj.pushLazy(asyncRequire(8698, dependencyMap.paths), obj2, SHARE_PREPARING_MODAL_KEY, { animation: "fade", presentation: "transparentModal" });
+    const pushLazyResult = obj.pushLazy(asyncRequire(8907, dependencyMap.paths), obj2, SHARE_PREPARING_MODAL_KEY, { animation: "fade", presentation: "transparentModal" });
     pushLazyResult.then(() => {
       const tmp = _true;
       if (tmp) {

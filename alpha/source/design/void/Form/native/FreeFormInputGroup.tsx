@@ -1,19 +1,19 @@
-// Module ID: 7274
-// Function ID: 7275
+// Module ID: 6871
+// Function ID: 6872
 // Name: FreeFormInputGroup
-// Dependencies: [19, 17, 21, 5044, 1380, 7253, 7275, 1187, 7302, 7303, 7305, 5635, 2]
+// Dependencies: [19, 17, 21, 5154, 1380, 6849, 6872, 1187, 7221, 7222, 7224, 5672, 2]
 // Exports: default
 
-// Module 7274 (FreeFormInputGroup)
+// Module 6871 (FreeFormInputGroup)
 import react_native from "react-native" /* 17 */;
 import native from "native" /* 1187 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import RedesignCompat from "RedesignCompat" /* 7253 */;
-import FreeFormLabelDefault from "FreeFormLabel" /* 7302 */;
-import FreeFormTextInputDefault from "FreeFormTextInput" /* 7303 */;
+import RedesignCompat from "RedesignCompat" /* 6849 */;
+import FreeFormLabelDefault from "FreeFormLabel" /* 7221 */;
+import FreeFormTextInputDefault from "FreeFormTextInput" /* 7222 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -67,7 +67,7 @@ export default (textStyle) => {
   if (context) {
     ({ placeholder, onChangeText, clearButtonVisibility } = merged);
     const obj3 = { containerStyle: style, value, label, errorMessage: error, description: hint, placeholder, onChange: onChangeText, clearable: clearButtonVisibility !== native.ClearButtonVisibility.WITH_CONTENT, keyboardType: str, secureTextEntry: isAndroidResult, autoCapitalize: merged.autoCapitalize };
-    const TextInput = tmp8(7275).TextInput;
+    const TextInput = tmp8(6872).TextInput;
     return hasOwnProperty(TextInput, obj3);
   } else {
     let tmp14 = null;
@@ -97,13 +97,13 @@ export default (textStyle) => {
     let tmp17Result = null;
     if (null != error) {
       const obj7 = { style: tmp2.error, children: error };
-      tmp17Result = tmp17(tmp18(7305), obj7);
+      tmp17Result = tmp17(tmp18(7224), obj7);
     }
     items[2] = tmp17Result;
     let tmp17Result2 = null;
     if (null != hint) {
       const obj8 = { style: tmp2.hint, variant: "body-xs/medium", color: "text-muted", children: hint };
-      tmp17Result2 = tmp17(tmp8(5635).Text, obj8);
+      tmp17Result2 = tmp17(tmp8(5672).Text, obj8);
     }
     items[3] = tmp17Result2;
     return tmp12(tmp13, obj4);

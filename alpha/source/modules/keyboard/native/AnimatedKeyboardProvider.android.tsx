@@ -1,11 +1,11 @@
-// Module ID: 16026
-// Function ID: 16027
+// Module ID: 16228
+// Function ID: 16229
 // Name: AnimatedKeyboardProvider
-// Dependencies: [1642, 2, 16027]
+// Dependencies: [1644, 2, 16229]
 
-// Module 16026 (AnimatedKeyboardProvider)
-import AnimatedKeyboardProviderControllerDefault from "AnimatedKeyboardProviderController" /* 16027 */;
-import react_native from "react-native" /* 1642 */;
+// Module 16228 (AnimatedKeyboardProvider)
+import AnimatedKeyboardProviderControllerDefault from "AnimatedKeyboardProviderController" /* 16229 */;
+import react_native from "react-native" /* 1644 */;
 import size from "module_2" /* 2 */;
 
 const result = react_native.setNavigationBarContrastEnforced(false);

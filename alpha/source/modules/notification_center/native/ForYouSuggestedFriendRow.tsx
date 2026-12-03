@@ -1,24 +1,24 @@
-// Module ID: 18301
-// Function ID: 18302
+// Module ID: 18851
+// Function ID: 18852
 // Name: ForYouSuggestedFriendRow
-// Dependencies: [19, 17, 5045, 4986, 1071, 21, 5044, 10645, 575, 1380, 6380, 5650, 563, 6134, 2121, 5100, 17785, 1112, 1655, 18302, 6153, 18303, 1187, 5635, 18304, 18305, 1257, 2]
+// Dependencies: [19, 17, 5155, 5096, 1071, 21, 5154, 10717, 575, 1380, 7569, 5693, 563, 5723, 2123, 5210, 18007, 1112, 1657, 18852, 6768, 18853, 1187, 5672, 18854, 18855, 1257, 2]
 // Exports: default
 
-// Module 18301 (ForYouSuggestedFriendRow)
+// Module 18851 (ForYouSuggestedFriendRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6380 */;
-import ChannelListLayout from "ChannelListLayout" /* 10645 */;
+import asyncRequire from "asyncRequire" /* 2123 */;
+import UserUtilsDefault from "UserUtils" /* 5210 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7569 */;
+import ChannelListLayout from "ChannelListLayout" /* 10717 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -72,13 +72,13 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
   let sharedValue;
   let stateFromStores;
   let tmp = suggestedFriend;
-  let obj = suggestedFriend(10645);
+  let obj = suggestedFriend(10717);
   const messagesTabLayout = obj.useMessagesTabLayout(panelVariant);
   const tmp4 = closure_12(messagesTabLayout);
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
-  let obj2 = suggestedFriend(10645);
+  let obj2 = suggestedFriend(10717);
   const layoutStyles = obj2.getLayoutStyles(messagesTabLayout);
-  const obj3 = suggestedFriend(5650);
+  const obj3 = suggestedFriend(5693);
   const fontScale = obj3.useFontScale();
   const items = [stateFromStores];
   const obj4 = suggestedFriend(563);
@@ -90,7 +90,7 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
     if (suggestedFriend.friendSuggestionName.length > 0) {
       friendSuggestionName = suggestedFriend.friendSuggestionName;
     }
-    const tmpResult = tmp(17785);
+    const tmpResult = tmp(18007);
     const suggestedContactNameForSuggestion = tmpResult.getSuggestedContactNameForSuggestion(friendSuggestionName, suggestedFriend);
     let str2 = "";
     if (null != suggestedContactNameForSuggestion) {
@@ -104,7 +104,7 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
         const obj6 = { count: suggestedFriend.mutualFriendsCount };
         formatToPlainStringResult = intl.formatToPlainString(tmp(1112).t.z7y34b, obj6);
       }
-      const tmpResult8 = tmp(1655);
+      const tmpResult8 = tmp(1657);
       sharedValue = tmpResult8.useSharedValue(false);
       const items2 = [RelationshipStore];
       const tmpResult9 = tmp(563);
@@ -120,15 +120,15 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
       items4 = [tmp4.pressable, ];
       const obj8 = { borderRadius: layoutStyles.container.borderRadius };
       items4[1] = obj8;
-      const renderChannelPressableWrapper = tmp(18302).renderChannelPressableWrapper;
-      const PressableHighlight = tmp(6153).PressableHighlight;
+      const renderChannelPressableWrapper = tmp(18852).renderChannelPressableWrapper;
+      const PressableHighlight = tmp(6768).PressableHighlight;
       const obj9 = { style: tmp4.avatar, children: closure_9(tmp(1187).Avatar, obj10) };
       obj10 = { user: suggestedFriend.user, guildId: "isArray", size: layoutStyles.icon.avatarSize, animate: !stateFromStoresObject };
-      renderChannelWrapper = tmp(18303).renderChannelWrapper;
+      renderChannelWrapper = tmp(18853).renderChannelWrapper;
       const items5 = [closure_9(sharedValue, obj9), , ];
       const obj11 = { style: tmp4.textContainer, children: items6 };
       const obj12 = { lineClamp: 1, variant: layoutStyles.channelName.text.variant, color: "text-default", style: tmp4.nameText, children: friendSuggestionName };
-      items6 = [closure_9(tmp(5635).Text, obj12), ];
+      items6 = [closure_9(tmp(5672).Text, obj12), ];
       let num3 = 0;
       tmp22 = closure_11;
       const tmpResult12 = tmp(1380);
@@ -137,7 +137,7 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
       }
       const obj13 = { style: obj14, children: closure_9(ActionStatusSubLabel, obj15) };
       obj14 = { marginTop: num3 };
-      ActionStatusSubLabel = tmp(18304).ActionStatusSubLabel;
+      ActionStatusSubLabel = tmp(18854).ActionStatusSubLabel;
       const height = layoutStyles.messagePreview.height;
       let num4 = 0;
       const tmpResult13 = tmp(1380);
@@ -164,9 +164,9 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
             },
         animate: !stateFromStoresObject
       };
-      const ContactSuggestionActions = tmp(18305).ContactSuggestionActions;
+      const ContactSuggestionActions = tmp(18855).ContactSuggestionActions;
       str4 = "sm";
-      const tmpResult14 = tmp(10645);
+      const tmpResult14 = tmp(10717);
       if (tmpResult14.isLayoutCozy(messagesTabLayout)) {
         str4 = "md";
       }

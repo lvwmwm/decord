@@ -1,10 +1,10 @@
-// Module ID: 19663
-// Function ID: 19664
+// Module ID: 20209
+// Function ID: 20210
 // Name: useFormattedEndTime
 // Dependencies: [1388, 1112, 504, 2]
 // Exports: default
 
-// Module 19663 (useFormattedEndTime)
+// Module 20209 (useFormattedEndTime)
 import get_initialized from "get initialized" /* 504 */;
 import intl from "intl" /* 1112 */;
 import UserStore from "UserStore" /* 1388 */;

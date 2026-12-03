@@ -1,16 +1,16 @@
-// Module ID: 11716
-// Function ID: 11717
+// Module ID: 11347
+// Function ID: 11348
 // Name: useReactionPermissions
-// Dependencies: [32, 4977, 4956, 6800, 4976, 1071, 504, 4982, 8828, 7629, 11717, 2]
+// Dependencies: [32, 5087, 5066, 5984, 5086, 1071, 504, 5092, 8381, 7678, 11348, 2]
 // Exports: default
 
-// Module 11716 (useReactionPermissions)
+// Module 11347 (useReactionPermissions)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import LurkingStore from "LurkingStore" /* 4977 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6800 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import LurkingStore from "LurkingStore" /* 5087 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 5984 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

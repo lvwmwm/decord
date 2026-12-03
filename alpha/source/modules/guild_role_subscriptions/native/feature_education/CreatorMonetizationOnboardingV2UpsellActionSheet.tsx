@@ -1,23 +1,23 @@
-// Module ID: 17990
-// Function ID: 17991
+// Module ID: 18212
+// Function ID: 18213
 // Name: CreatorMonetizationOnboardingV2UpsellActionSheet
-// Dependencies: [19, 17, 1071, 4890, 21, 5044, 5272, 5635, 1112, 5731, 17991, 5642, 8575, 2]
+// Dependencies: [19, 17, 1071, 5000, 21, 5154, 7555, 5672, 1112, 5866, 18213, 5686, 9138, 2]
 // Exports: default
 
-// Module 17990 (CreatorMonetizationOnboardingV2UpsellActionSheet)
+// Module 18212 (CreatorMonetizationOnboardingV2UpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1112 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5272 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import components_Button_Button from "components/Button/Button" /* 5642 */;
-import FastImageDefault from "FastImage" /* 5731 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8575 */;
-import AssetRegistryDefault from "AssetRegistry" /* 17991 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import components_Button_Button from "components/Button/Button" /* 5686 */;
+import FastImageDefault from "FastImage" /* 5866 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7555 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9138 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18213 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

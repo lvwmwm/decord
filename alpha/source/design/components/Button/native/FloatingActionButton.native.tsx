@@ -1,24 +1,24 @@
-// Module ID: 8498
-// Function ID: 8499
+// Module ID: 9062
+// Function ID: 9063
 // Name: FloatingActionButton
-// Dependencies: [19, 21, 5044, 575, 5648, 1655, 5645, 6149, 2]
+// Dependencies: [19, 21, 5154, 575, 5691, 1657, 5683, 6764, 2]
 // Exports: FloatingActionButton
 
-// Module 8498 (FloatingActionButton)
+// Module 9062 (FloatingActionButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import spring_spring from "spring/spring" /* 5645 */;
-import ButtonConstants from "ButtonConstants" /* 5648 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import spring_spring from "spring/spring" /* 5683 */;
+import ButtonConstants from "ButtonConstants" /* 5691 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1655 = _mod1655;
+const _modDef1657 = _mod1657;
 let rect, tmp;
 
 let tmp3;
-const BaseIconButton2 = tmp3(6149);
+const BaseIconButton2 = tmp3(6764);
 const jsx = Fragment.jsx;
 const styles = createStyles.createStyles(() => {
   let obj2;
@@ -51,8 +51,8 @@ export function FloatingActionButton(icon) {
   let tmp4 = dependencyMap;
   let tmp3 = require;
   const items = [closure_7, , , , , ];
-  const useAnimatedStyle = _mod1655.useAnimatedStyle;
-  _mod1655;
+  const useAnimatedStyle = _mod1657.useAnimatedStyle;
+  _mod1657;
   items[1] = spring_spring.withSpring;
   items[2] = positionBottom;
   items[3] = 16;
@@ -86,7 +86,7 @@ export function FloatingActionButton(icon) {
   FloatingActionButtonNativeTsx1.__workletHash = 14949608342118;
   FloatingActionButtonNativeTsx1.__initData = tmp6;
   const animatedStyle = useAnimatedStyle(FloatingActionButtonNativeTsx1);
-  const View = _modDef1655.View;
+  const View = _modDef1657.View;
   const BaseIconButton = BaseIconButton2.BaseIconButton;
   const merged1 = Object.assign(merged);
   let cloneElementResult = icon;

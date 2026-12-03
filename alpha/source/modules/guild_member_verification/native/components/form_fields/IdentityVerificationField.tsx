@@ -1,19 +1,19 @@
-// Module ID: 7186
-// Function ID: 7187
+// Module ID: 6781
+// Function ID: 6782
 // Name: IdentityVerificationField
-// Dependencies: [19, 17, 21, 5044, 575, 5635, 1112, 7187, 5642, 5080, 7189, 6131, 7399, 2121, 7402, 7437, 7325, 2]
+// Dependencies: [19, 17, 21, 5154, 575, 5672, 1112, 6782, 5686, 5190, 6784, 5719, 7315, 2123, 7318, 7353, 7243, 2]
 // Exports: default
 
-// Module 7186 (IdentityVerificationField)
+// Module 6781 (IdentityVerificationField)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5080 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 7187 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5190 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6782 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -22,8 +22,8 @@ let closure_4;
 let hasOwnProperty;
 let obj2;
 let tmp;
-const MobilePhoneIcon = tmp(7325);
-const EnvelopeIcon = tmp(7437);
+const MobilePhoneIcon = tmp(7243);
+const EnvelopeIcon = tmp(7353);
 function BaseIdentityVerificationField(icon) {
   let Button;
   let intl;
@@ -54,7 +54,7 @@ function BaseIdentityVerificationField(icon) {
   } else {
     obj5 = { style: tmp.ctaButton, children: React3(Button, obj6) };
     obj6 = { variant: "primary", size: "sm", grow: true, text: intl.string(intl4.t["13ofGu"]), onPress };
-    Button = tmp7(5642).Button;
+    Button = tmp7(5686).Button;
     intl = tmp7(1112).intl;
   }
   items[2] = React3(View, obj5);

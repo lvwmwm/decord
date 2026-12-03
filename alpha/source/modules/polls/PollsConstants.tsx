@@ -1,9 +1,9 @@
-// Module ID: 12242
-// Function ID: 12243
+// Module ID: 8352
+// Function ID: 8353
 // Name: PollsConstants
 // Dependencies: [1228, 2]
 
-// Module 12242 (PollsConstants)
+// Module 8352 (PollsConstants)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1228 */;
 import size from "module_2" /* 2 */;
 

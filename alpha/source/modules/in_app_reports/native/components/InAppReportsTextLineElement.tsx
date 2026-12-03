@@ -1,19 +1,19 @@
-// Module ID: 8222
-// Function ID: 8223
+// Module ID: 8305
+// Function ID: 8306
 // Name: InAppReportsTextLineElement
-// Dependencies: [5, 32, 19, 17, 21, 5044, 575, 5623, 6120, 1380, 5001, 5723, 5635, 5642, 1112, 7539, 5725, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5154, 575, 6622, 5705, 1380, 5111, 5858, 5672, 5686, 1112, 7602, 5860, 2]
 // Exports: default
 
-// Module 8222 (InAppReportsTextLineElement)
+// Module 8305 (InAppReportsTextLineElement)
 import nativeDefault from "native" /* 575 */;
-import ToastUtils from "ToastUtils" /* 5725 */;
-import ClipboardUtils from "ClipboardUtils" /* 7539 */;
+import ToastUtils from "ToastUtils" /* 5860 */;
+import ClipboardUtils from "ClipboardUtils" /* 7602 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -91,7 +91,7 @@ export default function TextLineElement(element) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -126,7 +126,7 @@ export default function TextLineElement(element) {
               obj.openURL(closure_0);
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp16) {
           c3 = 3;

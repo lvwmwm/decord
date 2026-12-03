@@ -1,12 +1,12 @@
-// Module ID: 7180
-// Function ID: 7181
+// Module ID: 6754
+// Function ID: 6755
 // Name: markup/MarkupParser
-// Dependencies: [7070, 2, 7071, 7181]
+// Dependencies: [6629, 2, 6630, 6755]
 
-// Module 7180 (markup/MarkupParser)
-import MarkupParser from "MarkupParser" /* 7070 */;
-import MarkupASTUtils from "MarkupASTUtils" /* 7071 */;
-import MarkupParserTypes from "MarkupParserTypes" /* 7181 */;
+// Module 6754 (markup/MarkupParser)
+import MarkupParser from "MarkupParser" /* 6629 */;
+import MarkupASTUtils from "MarkupASTUtils" /* 6630 */;
+import MarkupParserTypes from "MarkupParserTypes" /* 6755 */;
 import size from "module_2" /* 2 */;
 
 const reactParserFor = MarkupParser.default.reactParserFor;

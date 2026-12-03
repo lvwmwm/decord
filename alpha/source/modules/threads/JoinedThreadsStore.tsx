@@ -1,14 +1,14 @@
-// Module ID: 4978
-// Function ID: 4979
+// Module ID: 5088
+// Function ID: 5089
 // Name: JoinedThreadsStore
-// Dependencies: [4897, 502, 4979, 12, 504, 572, 2]
+// Dependencies: [5007, 502, 5089, 12, 504, 572, 2]
 
-// Module 4978 (JoinedThreadsStore)
+// Module 5088 (JoinedThreadsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRecord from "ChannelRecord" /* 4897 */;
-import MuteTimersDefault from "MuteTimers" /* 4979 */;
+import ChannelRecord from "ChannelRecord" /* 5007 */;
+import MuteTimersDefault from "MuteTimers" /* 5089 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -161,9 +161,9 @@ class JoinedThreadsStoreClass extends Store {
   hasJoined(id) {
     return id in obj;
   }
-  joinTimestamp(id2) {
+  joinTimestamp(id) {
     let joinTimestamp;
-    if (obj[id2] != null) {
+    if (obj[id] != null) {
       joinTimestamp = tmp.joinTimestamp;
     }
     return joinTimestamp;
@@ -312,7 +312,7 @@ obj = {
     if (tmp) {
       if (null !== guildId) {
         if (isJoining) {
-          obj = { threadId: id, guildId, flags: 0, muted: true, muteConfig: { end_time: "isArray" }, joinTimestamp: date };
+          obj = { threadId: id, guildId, flags: 0, muted: true, muteConfig: { end_time: "raw" }, joinTimestamp: date };
           const _Date = Date;
           const self = this;
           const self2 = this;

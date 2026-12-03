@@ -1,9 +1,9 @@
-// Module ID: 15183
-// Function ID: 15184
+// Module ID: 15343
+// Function ID: 15344
 // Name: ConjureServerProjectActivityStore
 // Dependencies: [504, 572, 2]
 
-// Module 15183 (ConjureServerProjectActivityStore)
+// Module 15343 (ConjureServerProjectActivityStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -43,7 +43,7 @@ const obj = {
     }
     return flag;
   },
-  CONJURE_PROJECT_RUNNING_UPDATE: function handleRunningUpdate(projectId) {
+  CONJURE_PROJECT_UPDATE: function handleRunningUpdate(projectId) {
     let flag;
     projectId = projectId.projectId;
     if (projectId.running) {

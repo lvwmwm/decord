@@ -1,50 +1,63 @@
-// Module ID: 11565
-// Function ID: 11566
+// Module ID: 13629
+// Function ID: 13630
 // Name: ConjureAppChannelSheetHeader
-// Dependencies: [19, 21, 5044, 6116, 575, 11566, 5635, 11572, 2]
+// Dependencies: [19, 5338, 21, 504, 11654, 13630, 13635, 13654, 2]
 // Exports: default
 
-// Module 11565 (ConjureAppChannelSheetHeader)
-import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import Stack_Stack from "Stack/Stack" /* 6116 */;
-import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 11566 */;
-import react from "react" /* 19 */;
+// Module 13629 (ConjureAppChannelSheetHeader)
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11654 */;
+import react from "react" /* 19 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
 import size from "module_2" /* 2 */;
 
-let c3;
-let closure_4;
-let tmp4;
-const ConjureCreatorBylineDefault = tmp4(11572);
-({ jsx: c3, jsxs: closure_4 } = Fragment);
-let closure_5 = createStyles.createStyles({ details: { flex: 1 } });
+const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/native/ConjureAppChannelSheetHeader.tsx");
 
-export default function ConjureAppChannelSheetHeader(guildId) {
+export default function ConjureAppChannelSheetHeader(arg0) {
   let application;
+  let coverURL;
   let creator;
-  let items;
-  let items1;
-  ({ application, creator } = guildId);
-  guildId = guildId.guildId;
-  const obj = { direction: "horizontal", spacing: nativeDefault.space.PX_12, align: "center", children: items };
-  const tmp = closure_5();
-  const Stack = Stack_Stack.Stack;
-  items = [_false(ConjureAppSheetIconDefault, { application }), ];
-  const obj2 = { spacing: nativeDefault.space.PX_4, style: tmp.details, children: items1 };
-  const Stack2 = Stack_Stack.Stack;
-  items1 = [, ];
-  const obj3 = { variant: "heading-md/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", lineClamp: 2, children: application.name };
-  items1[0] = _false(Text_Text.Text, obj3);
-  let tmp5Result = null;
-  const tmp5 = _false;
+  let editProject;
+  let guildId;
+  let onClose;
+  let onCoverError;
+  let remixProject;
+  ({ application, creator, guildId, onClose } = arg0);
+  const conjureProjectId = application.conjureProjectId;
+  ({ coverURL, onCoverError, remixProject, editProject } = arg0);
+  const tmp = dependencyMap;
+  let items = [ConjureProjectStore];
+  const items1 = [conjureProjectId];
+  const obj = conjureProjectId(504);
+  const stateFromStores = obj.useStateFromStores(items, () => {
+    let tmp2;
+    if (null != conjureProjectId) {
+      const project = ConjureProjectStore.getProject(tmp);
+      let supported_surfaces;
+      if (project != null) {
+        supported_surfaces = project.supported_surfaces;
+      }
+      tmp2 = supported_surfaces;
+    }
+    return tmp2;
+  }, items1);
+  const items2 = [stateFromStores];
+  const memo = react.useMemo(() => {
+    let items = stateFromStores;
+    const conjureSharedProjectTypes = conjureSharedProjectSurfaces.conjureSharedProjectTypes;
+    conjureSharedProjectSurfaces;
+    if (stateFromStores == null) {
+      items = [];
+    }
+    return conjureSharedProjectTypes(items);
+  }, items2);
+  stateFromStores(13630);
+  let tmp4Result = null;
+  const tmp5 = stateFromStores;
   if (null != creator) {
-    const obj4 = { creator, guildId };
-    tmp5Result = tmp5(ConjureCreatorBylineDefault, obj4);
+    const obj3 = { creator, guildId, onClose };
+    tmp4Result = tmp4(tmp5(13654), obj3);
   }
-  items1[1] = tmp5Result;
-  items[1] = React3(Stack2, obj2);
-  return React3(Stack, obj);
+  return <tmp6 application={application} coverURL={coverURL} onCoverError={onCoverError} onClose={onClose} types={memo} actions={null} footer={tmp4Result} />;
 };

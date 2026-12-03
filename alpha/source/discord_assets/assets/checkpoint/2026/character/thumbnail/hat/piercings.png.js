@@ -1,8 +1,8 @@
-// Module ID: 6688
-// Function ID: 6689
+// Module ID: 6370
+// Function ID: 6371
 // Dependencies: [2]
 
-// Module 6688
+// Module 6370
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/hat/piercings.png.js");

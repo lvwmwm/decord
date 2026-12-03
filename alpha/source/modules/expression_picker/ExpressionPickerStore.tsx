@@ -1,14 +1,14 @@
-// Module ID: 18244
-// Function ID: 18245
+// Module ID: 18794
+// Function ID: 18795
 // Name: ExpressionPickerStore
-// Dependencies: [1228, 6118, 1259, 5234, 1264, 2]
+// Dependencies: [1228, 5680, 1259, 5742, 1264, 2]
 // Exports: closeExpressionPicker, openExpressionPicker, setExpressionPickerView, setSearchQuery, setShowEmojiPacks, toggleExpressionPicker, toggleMultiExpressionPicker
 
-// Module 18244 (ExpressionPickerStore)
+// Module 18794 (ExpressionPickerStore)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1228 */;
-import uniqueIdDefault from "uniqueId" /* 6118 */;
+import uniqueIdDefault from "uniqueId" /* 5680 */;
 import module_1259_mod from "module_1259" /* 1259 */;
-import combine from "combine" /* 5234 */;
+import combine from "combine" /* 5742 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

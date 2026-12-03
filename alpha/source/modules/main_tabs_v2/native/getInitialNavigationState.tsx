@@ -1,27 +1,30 @@
-// Module ID: 5222
-// Function ID: 5223
+// Module ID: 5332
+// Function ID: 5333
 // Name: getInitialNavigationState
-// Dependencies: [32, 502, 5081, 4947, 1071, 3, 5223, 1098, 5082, 5095, 5226, 2]
-// Exports: computeInitialNavigationState, default, getInitialAuthState, wrapRouteForRootNavigator
+// Dependencies: [32, 502, 5191, 5057, 1071, 3, 5333, 5336, 5982, 1098, 5192, 5205, 15679, 2]
+// Exports: computeInitialNavigationState, default, getInitialAuthState, selectInitialPrivateChannel, wrapRouteForRootNavigator
 
-// Module 5222 (getInitialNavigationState)
+// Module 5332 (getInitialNavigationState)
 import LoggerDefault from "Logger" /* 3 */;
 import router_utils from "router_utils" /* 1098 */;
-import matchPathCompat from "matchPathCompat" /* 5082 */;
-import RouteUtils from "RouteUtils" /* 5095 */;
-import useChatLayout from "useChatLayout" /* 5223 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 5226 */;
+import matchPathCompat from "matchPathCompat" /* 5192 */;
+import RouteUtils from "RouteUtils" /* 5205 */;
+import useChatLayout from "useChatLayout" /* 5333 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5982 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15679 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5081 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5191 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 let routes;
 
+let metroImportAll;
 let metroImportDefault;
-let metroRequire;
+let tmp2;
+const getGuildTransitionRoute = tmp2(5336);
 function getInitialGuildState(guildId, channelId, flag, flag2) {
   let items1;
   let items3;
@@ -37,12 +40,26 @@ function getInitialGuildState(guildId, channelId, flag, flag2) {
   if (flag2 === undefined) {
     flag = false;
   }
+  const obj = useChatLayout;
+  const chatLayout = obj.getChatLayout();
+  const isChatLockedOpen = chatLayout.isChatLockedOpen;
+  const isChatBesideChannelList = chatLayout.isChatBesideChannelList;
   if (channelId == null) {
     channelId = SelectedChannelStore.getChannelId(guildId);
   }
-  const obj = useChatLayout;
-  const isChatLockedOpen = obj.getChatLayout().isChatLockedOpen;
-  if (flag) {
+  if (channelId == null) {
+    let tmp7;
+    if (guildId === metroImportDefault) {
+      if (isChatBesideChannelList) {
+        const tmp2Result = getGuildTransitionRoute;
+        const first = _slicedToArray(tmp2Result.getGuildTransitionRoute(tmp6), 1)[0];
+        tmp7 = first;
+      }
+    }
+    channelId = tmp7;
+  }
+  const tmp10 = flag;
+  if (tmp10) {
     if (null != channelId) {
       if (!isChatLockedOpen) {
         let items;
@@ -68,8 +85,8 @@ function getInitialGuildState(guildId, channelId, flag, flag2) {
     }
   }
   const items4 = [, ];
-  const tmp3 = isChatLockedOpen && null != channelId;
-  items4[0] = tmp3;
+  const tmp11 = isChatLockedOpen && null != channelId;
+  items4[0] = tmp11;
   const obj12 = { name: "tabs", state: obj13 };
   obj13 = { routes: items5, index: 0 };
   items5 = [];
@@ -101,7 +118,7 @@ function computeInitialNavigationStateWithoutLogging() {
     const obj3 = { path: CHANNEL(guildIdResult, RouteParam2.channelId({ optional: true }), ":messageId?") };
     const matchPath = matchPathCompat.matchPath;
     const pathname = _location.pathname;
-    CHANNEL = metroImportDefault.CHANNEL;
+    CHANNEL = metroImportAll.CHANNEL;
     matchPathCompat;
     const RouteParam = RouteUtils.RouteParam;
     guildIdResult = RouteParam.guildId();
@@ -109,16 +126,16 @@ function computeInitialNavigationStateWithoutLogging() {
     const matchPathResult = matchPath(pathname, obj3);
     const MobileHomeDrawerExperiment = HomeDrawerExperiment.MobileHomeDrawerExperiment;
     const tmp7 = MobileHomeDrawerExperiment.getConfig({ location: "app-start" }).landOnHome && null == matchPathResult;
-    const tmp4 = metroImportDefault;
+    const tmp4 = metroImportAll;
     if (null == matchPathResult) {
       const obj4 = { path: CHANNEL2(guildIdResult1, RouteParam4.channelId({ optional: true }), ":messageId?") };
       const matchPath2 = matchPathCompat.matchPath;
       const lastNonVoiceRoute = DefaultRouteStore.lastNonVoiceRoute;
       CHANNEL2 = tmp4.CHANNEL;
       matchPathCompat;
-      const RouteParam3 = tmp(5095).RouteParam;
+      const RouteParam3 = tmp(5205).RouteParam;
       guildIdResult1 = RouteParam3.guildId();
-      RouteParam4 = tmp(5095).RouteParam;
+      RouteParam4 = tmp(5205).RouteParam;
       matchPath2Result = matchPath2(lastNonVoiceRoute, obj4);
       flag = false;
     } else {
@@ -142,18 +159,18 @@ function computeInitialNavigationStateWithoutLogging() {
       if (tmp7 === undefined) {
         flag2 = false;
       }
-      items[1] = getInitialGuildState(metroRequire, undefined, false, flag2)[1];
+      items[1] = getInitialGuildState(metroImportDefault, undefined, false, flag2)[1];
       return items;
     } else {
       let items2;
       if (!flag) {
-        flag = guildId !== metroRequire;
+        flag = guildId !== metroImportDefault;
       }
       const tmp19 = _slicedToArray(getInitialGuildState(guildId, channelId, flag, tmp7), 2);
       let str2 = "other";
       if (!tmp19[0]) {
         let str3 = "guild-channels";
-        if (guildId === metroRequire) {
+        if (guildId === metroImportDefault) {
           str3 = "private-channels";
         }
         str2 = str3;
@@ -176,8 +193,8 @@ function computeInitialNavigationStateWithoutLogging() {
     return items3;
   }
 }
-({ ME: metroRequire, Routes: metroImportDefault } = Constants);
-let tmp3 = new LoggerDefault("getInitialNavigationState");
+({ ME: metroImportDefault, Routes: metroImportAll } = Constants);
+const tmp3 = new LoggerDefault("getInitialNavigationState");
 const logger = tmp3;
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/getInitialNavigationState.tsx");
 
@@ -204,6 +221,21 @@ export function getInitialAuthState() {
   return obj;
 }
 export { getInitialGuildState };
+export function selectInitialPrivateChannel(arg0, channelId) {
+  let isChatBesideChannelList = arg0 === metroImportDefault && null != channelId;
+  if (isChatBesideChannelList) {
+    const obj = useChatLayout;
+    isChatBesideChannelList = obj.getChatLayout().isChatBesideChannelList;
+  }
+  if (isChatBesideChannelList) {
+    isChatBesideChannelList = SelectedChannelStore.getChannelId(tmp) !== channelId;
+  }
+  if (isChatBesideChannelList) {
+    const obj3 = { guildId: metroImportDefault, channelId, opensChannel: false };
+    const obj2 = SelectedChannelActionCreatorsDefault;
+    const channel = obj2.selectChannel(obj3);
+  }
+}
 export function computeInitialNavigationState() {
   const tmp = computeInitialNavigationStateWithoutLogging();
   logger.log("Initial State:", tmp);

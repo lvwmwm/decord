@@ -1,20 +1,20 @@
-// Module ID: 7477
-// Function ID: 7478
+// Module ID: 7523
+// Function ID: 7524
 // Name: NotificationSettingsModalActionCreators
-// Dependencies: [5, 6168, 1071, 4989, 1081, 572, 7472, 7474, 11, 5051, 1112, 1406, 1286, 2]
+// Dependencies: [5, 6008, 1071, 5099, 1081, 572, 7518, 7520, 11, 5161, 1112, 1406, 1286, 2]
 
-// Module 7477 (NotificationSettingsModalActionCreators)
+// Module 7523 (NotificationSettingsModalActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl2 from "intl" /* 1112 */;
-import NotificationConstants from "NotificationConstants" /* 4989 */;
-import shared from "shared" /* 5051 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7472 */;
-import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7474 */;
+import NotificationConstants from "NotificationConstants" /* 5099 */;
+import shared from "shared" /* 5161 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7518 */;
+import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7520 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6168 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -184,7 +184,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -239,7 +239,7 @@ let obj = {
             return obj;
           } else {
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp10) {
           c3 = 3;

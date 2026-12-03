@@ -1,94 +1,91 @@
 // Module ID: 1708
 // Function ID: 1709
-// Dependencies: [1709, 1713, 1751, 1752, 1753, 1754, 1722, 1719, 1720, 1755, 1756, 1710, 1727, 1711, 1721, 1712]
+// Dependencies: [281, 1709]
+// Exports: getShadowNodeWrapperFromRef
 
 // Module 1708
-import RuntimeKind from "RuntimeKind" /* 1710 */;
-import threadsNative from "threadsNative" /* 1711 */;
-import WorkletsModule from "WorkletsModule" /* 1712 */;
-import bundleModeNative from "bundleModeNative" /* 1713 */;
-import registerCustomSerializable from "registerCustomSerializable" /* 1719 */;
-import serializableMappingFlag from "serializableMappingFlag" /* 1720 */;
-import _mod1721 from "module_1721" /* 1721 */;
-import _mod1722 from "module_1722" /* 1722 */;
-import runtimesNative from "runtimesNative" /* 1727 */;
-import toggleSlowAnimationsOnUIRuntime from "toggleSlowAnimationsOnUIRuntime" /* 1751 */;
-import _mod1752 from "module_1752" /* 1752 */;
-import DynamicFlags from "DynamicFlags" /* 1753 */;
-import _mod1754 from "module_1754" /* 1754 */;
-import _mod1755 from "module_1755" /* 1755 */;
-import _mod1756 from "module_1756" /* 1756 */;
-import initializersNative_mod from "module_1709" /* 1709 */;
+import _mod281 from "module_281" /* 281 */;
+import findHostInstance from "findHostInstance" /* 1709 */;
 
-globalThis._WORKLETS_BUNDLE_MODE_ENABLED = false;
-let initializersNative = initializersNative_mod;
-initializersNative = initializersNative.init();
-const toggleSlowAnimationsOnUIRuntime_export = toggleSlowAnimationsOnUIRuntime.toggleSlowAnimationsOnUIRuntime;
-const registerCustomSerializable_export = registerCustomSerializable.registerCustomSerializable;
-const RuntimeKind_export = RuntimeKind.RuntimeKind;
-const WorkletsModule_export = WorkletsModule.WorkletsModule;
+function resolveGetNodeFromPublicInstance() {
+  try {
+    const tmp3 = _mod281;
+    let prop;
+    if (tmp3 != null) {
+      prop = tmp3.getNodeFromPublicInstance;
+    }
+    if (prop == null) {
+      let prop1;
+      if (tmp3 != null) {
+        if (tmp3.default != null) {
+          prop1 = _default.getNodeFromPublicInstance;
+        }
+      }
+      prop = prop1;
+    }
+    if (prop == null) {
+      prop = getNodeFromPublicInstanceFallback;
+    }
+    return prop;
+  } catch (err) {
+    return getNodeFromPublicInstanceFallback;
+  }
+}
+function getNodeFromPublicInstanceFallback(__internalInstanceHandle) {
+  let node;
+  if (__internalInstanceHandle != null) {
+    __internalInstanceHandle = __internalInstanceHandle.__internalInstanceHandle;
+    if (__internalInstanceHandle != null) {
+      const stateNode = __internalInstanceHandle.stateNode;
+      if (stateNode != null) {
+        node = stateNode.node;
+      }
+    }
+  }
+  return node;
+}
+let closure_3 = resolveGetNodeFromPublicInstance();
 
-export const isBundleModeEnabled = bundleModeNative.isBundleModeEnabled;
-export { toggleSlowAnimationsOnUIRuntime_export as toggleSlowAnimationsOnUIRuntime };
-export const callMicrotasks = _mod1752.callMicrotasks;
-export const isShareableRef = _mod1752.isShareableRef;
-export const makeShareable = _mod1752.makeShareable;
-export const makeShareableCloneOnUIRecursive = _mod1752.makeShareableCloneOnUIRecursive;
-export const makeShareableCloneRecursive = _mod1752.makeShareableCloneRecursive;
-export const shareableMappingCache = _mod1752.shareableMappingCache;
-export const getDynamicFeatureFlag = DynamicFlags.getDynamicFeatureFlag;
-export const getStaticFeatureFlag = DynamicFlags.getStaticFeatureFlag;
-export const setDynamicFeatureFlag = DynamicFlags.setDynamicFeatureFlag;
-export const isShareable = _mod1754.isShareable;
-export const isSynchronizable = _mod1722.isSynchronizable;
-export const createSerializable = registerCustomSerializable.createSerializable;
-export const createSerializableArray = registerCustomSerializable.createSerializableArray;
-export const createSerializableArrayBuffer = registerCustomSerializable.createSerializableArrayBuffer;
-export const createSerializableArrayBufferView = registerCustomSerializable.createSerializableArrayBufferView;
-export const createSerializableBigInt = registerCustomSerializable.createSerializableBigInt;
-export const createSerializableBoolean = registerCustomSerializable.createSerializableBoolean;
-export const createSerializableError = registerCustomSerializable.createSerializableError;
-export const createSerializableHostObject = registerCustomSerializable.createSerializableHostObject;
-export const createSerializableMap = registerCustomSerializable.createSerializableMap;
-export const createSerializableNull = registerCustomSerializable.createSerializableNull;
-export const createSerializableNumber = registerCustomSerializable.createSerializableNumber;
-export const createSerializableObject = registerCustomSerializable.createSerializableObject;
-export const createSerializableRegExp = registerCustomSerializable.createSerializableRegExp;
-export const createSerializableRemoteFunction = registerCustomSerializable.createSerializableRemoteFunction;
-export const createSerializableSet = registerCustomSerializable.createSerializableSet;
-export const createSerializableString = registerCustomSerializable.createSerializableString;
-export const createSerializableUndefined = registerCustomSerializable.createSerializableUndefined;
-export const createSerializableWorklet = registerCustomSerializable.createSerializableWorklet;
-export const isSerializableRef = registerCustomSerializable.isSerializableRef;
-export { registerCustomSerializable_export as registerCustomSerializable };
-export const serializableMappingCache = serializableMappingFlag.serializableMappingCache;
-export const createShareable = _mod1755.createShareable;
-export const createSynchronizable = _mod1756.createSynchronizable;
-export const getRuntimeKind = RuntimeKind.getRuntimeKind;
-export const isRNRuntime = RuntimeKind.isRNRuntime;
-export const isUIRuntime = RuntimeKind.isUIRuntime;
-export const isWorkerRuntime = RuntimeKind.isWorkerRuntime;
-export const isWorkletRuntime = RuntimeKind.isWorkletRuntime;
-export { RuntimeKind_export as RuntimeKind };
-export const createWorkletRuntime = runtimesNative.createWorkletRuntime;
-export const getUIRuntimeHolder = runtimesNative.getUIRuntimeHolder;
-export const getUISchedulerHolder = runtimesNative.getUISchedulerHolder;
-export const runOnRuntime = runtimesNative.runOnRuntime;
-export const runOnRuntimeAsync = runtimesNative.runOnRuntimeAsync;
-export const runOnRuntimeAsyncWithId = runtimesNative.runOnRuntimeAsyncWithId;
-export const runOnRuntimeSync = runtimesNative.runOnRuntimeSync;
-export const runOnRuntimeSyncWithId = runtimesNative.runOnRuntimeSyncWithId;
-export const scheduleOnRuntime = runtimesNative.scheduleOnRuntime;
-export const scheduleOnRuntimeWithId = runtimesNative.scheduleOnRuntimeWithId;
-export const UIRuntimeId = runtimesNative.UIRuntimeId;
-export const executeOnUIRuntimeSync = threadsNative.executeOnUIRuntimeSync;
-export const getCurrentThreadId = threadsNative.getCurrentThreadId;
-export const runOnJS = threadsNative.runOnJS;
-export const runOnRNSync = threadsNative.runOnRNSync;
-export const runOnUI = threadsNative.runOnUI;
-export const runOnUIAsync = threadsNative.runOnUIAsync;
-export const runOnUISync = threadsNative.runOnUISync;
-export const scheduleOnRN = threadsNative.scheduleOnRN;
-export const scheduleOnUI = threadsNative.scheduleOnUI;
-export const isWorkletFunction = _mod1721.isWorkletFunction;
-export { WorkletsModule_export as WorkletsModule };
+export function getShadowNodeWrapperFromRef(__internalInstanceHandle, findHostInstanceResult) {
+  let prop;
+  if (findHostInstanceResult != null) {
+    prop = findHostInstanceResult.__internalInstanceHandle;
+  }
+  if (!prop) {
+    let prop1;
+    if (__internalInstanceHandle != null) {
+      prop1 = __internalInstanceHandle.__internalInstanceHandle;
+    }
+    findHostInstanceResult = __internalInstanceHandle;
+    if (!prop1) {
+      const getNativeScrollRef = __internalInstanceHandle.getNativeScrollRef;
+      let nativeScrollRef;
+      if (getNativeScrollRef != null) {
+        nativeScrollRef = getNativeScrollRef();
+      }
+      findHostInstanceResult = nativeScrollRef;
+      if (!findHostInstanceResult) {
+        if (__internalInstanceHandle._reactInternals) {
+          const obj = findHostInstance;
+          findHostInstanceResult = obj.findHostInstance(__internalInstanceHandle);
+        } else {
+          const _Error = Error;
+          const self = this;
+          const self2 = this;
+          const error = new Error("[Reanimated] Failed to find host instance for a ref.");
+          throw error;
+        }
+      }
+    }
+  }
+  const tmp11 = closure_3(findHostInstanceResult);
+  if (tmp11) {
+    return tmp11;
+  } else {
+    const _Error2 = Error;
+    const self3 = this;
+    const self4 = this;
+    const error1 = new Error("[Reanimated] Failed to find shadow node for a ref.");
+    throw error1;
+  }
+}

@@ -1,16 +1,16 @@
-// Module ID: 20307
-// Function ID: 20308
+// Module ID: 20858
+// Function ID: 20859
 // Name: GuildRoleSubscriptionBenefitEditorModalStateStore
-// Dependencies: [1259, 1264, 4959, 2]
+// Dependencies: [1259, 1264, 5069, 2]
 // Exports: initializeImperatively, resetImperatively, useDescriptionState, useEmojiIdState, useEmojiNameState, useNameState, useRefIdState
 
-// Module 20307 (GuildRoleSubscriptionBenefitEditorModalStateStore)
+// Module 20858 (GuildRoleSubscriptionBenefitEditorModalStateStore)
 import react_native from "react-native" /* 1264 */;
-import _slicedToArray from "_slicedToArray" /* 4959 */;
+import _slicedToArray from "_slicedToArray" /* 5069 */;
 import module_1259 from "module_1259" /* 1259 */;
 import size from "module_2" /* 2 */;
 
-let closure_2 = Object.freeze({ name: "", emojiId: "backgroundColor", emojiName: "accessibilityLabel", description: "diversity", refId: "t" });
+let closure_2 = Object.freeze({ name: "", emojiId: "round", emojiName: "intl", description: "displayName", refId: "t" });
 let closure_3 = module_1259.createWithEqualityFn((arg0) => {
   let closure_0 = arg0;
   let obj = {

@@ -1,10 +1,10 @@
-// Module ID: 11264
-// Function ID: 11265
+// Module ID: 9453
+// Function ID: 9454
 // Name: StripeNextAction
-// Dependencies: [5, 11263, 5809, 2]
+// Dependencies: [5, 9452, 5903, 2]
 // Exports: reopenStripeNextAction
 
-// Module 11264 (StripeNextAction)
+// Module 9453 (StripeNextAction)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -108,7 +108,7 @@ obj = function _reopenStripeNextAction() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -153,7 +153,7 @@ obj = function _reopenStripeNextAction() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp25) {
         closure_4 = tmp25;

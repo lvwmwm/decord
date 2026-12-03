@@ -1,9 +1,9 @@
-// Module ID: 5946
-// Function ID: 5947
+// Module ID: 5463
+// Function ID: 5464
 // Name: SystemAnalyticsStoreTypes
 // Dependencies: [2]
 
-// Module 5946 (SystemAnalyticsStoreTypes)
+// Module 5463 (SystemAnalyticsStoreTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/system_analytics/SystemAnalyticsStoreTypes.tsx");

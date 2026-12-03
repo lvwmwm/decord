@@ -1,13 +1,13 @@
-// Module ID: 16061
-// Function ID: 16062
+// Module ID: 16263
+// Function ID: 16264
 // Name: SpinAnimation
-// Dependencies: [19, 21, 1655, 5254, 2]
+// Dependencies: [19, 21, 1657, 5698, 2]
 // Exports: default
 
-// Module 16061 (SpinAnimation)
+// Module 16263 (SpinAnimation)
 import Fragment from "Fragment" /* 21 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5254 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import timing_timing from "timing/timing" /* 5698 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -23,9 +23,9 @@ export default function SpinAnimation(shouldAnimate) {
   shouldAnimate = shouldAnimate.shouldAnimate;
   const children = shouldAnimate.children;
   let tmp = dependencyMap;
-  let obj = shouldAnimate(1655);
+  let obj = shouldAnimate(1657);
   const sharedValue = obj.useSharedValue(0);
-  let obj2 = shouldAnimate(1655);
+  let obj2 = shouldAnimate(1657);
   let items = [closure_5, sharedValue];
   let c0;
   [tmp3, tmp4] = items;
@@ -50,23 +50,23 @@ export default function SpinAnimation(shouldAnimate) {
     const tmp = shouldAnimate;
     if (tmp) {
       set = sharedValue.set;
-      const withRepeat = _mod1655.withRepeat;
-      _mod1655;
+      const withRepeat = _mod1657.withRepeat;
+      _mod1657;
       const obj2 = { duration: 3000, easing: Easing.bezier(0.25, 0.1, 0.25, 1) };
       const withTiming = timing_timing.withTiming;
       timing_timing;
-      Easing = _mod1655.Easing;
+      Easing = _mod1657.Easing;
       const result = set(withRepeat(withTiming(360, obj2), -1));
       fn = () => {
         const obj = shouldAnimate(dependencyMap[2]);
         return obj.cancelAnimation(sharedValue);
       };
     } else {
-      let obj = _mod1655;
+      let obj = _mod1657;
       obj.cancelAnimation(sharedValue);
       const result1 = sharedValue.set(0);
     }
     return fn;
   }, items2);
-  return jsx(sharedValue(1655).View, { style, children });
+  return jsx(sharedValue(1657).View, { style, children });
 };

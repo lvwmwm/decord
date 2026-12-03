@@ -1,18 +1,18 @@
-// Module ID: 13756
-// Function ID: 13757
+// Module ID: 13510
+// Function ID: 13511
 // Name: JoinServer
-// Dependencies: [32, 19, 7336, 21, 5044, 5598, 1502, 7192, 13685, 7481, 7335, 1112, 7820, 2]
+// Dependencies: [32, 19, 7254, 21, 5154, 6845, 1504, 6787, 13439, 7527, 7253, 1112, 7888, 2]
 // Exports: default
 
-// Module 13756 (JoinServer)
+// Module 13510 (JoinServer)
 import Fragment from "Fragment" /* 21 */;
-import NavigatorConstants from "NavigatorConstants" /* 5598 */;
-import NavigatorHeader from "NavigatorHeader" /* 7192 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7820 */;
+import NavigatorHeader from "NavigatorHeader" /* 6787 */;
+import NavigatorConstants from "NavigatorConstants" /* 6845 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7888 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import CreateGuildConstants from "CreateGuildConstants" /* 7336 */;
-import createStyles from "createStyles" /* 5044 */;
+import CreateGuildConstants from "CreateGuildConstants" /* 7254 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

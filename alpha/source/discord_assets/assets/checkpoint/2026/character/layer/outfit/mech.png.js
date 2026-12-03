@@ -1,8 +1,8 @@
-// Module ID: 6529
-// Function ID: 6530
+// Module ID: 6211
+// Function ID: 6212
 // Dependencies: [2]
 
-// Module 6529
+// Module 6211
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/mech.png.js");

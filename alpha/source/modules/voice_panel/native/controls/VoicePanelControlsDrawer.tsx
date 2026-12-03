@@ -1,21 +1,21 @@
-// Module ID: 19615
-// Function ID: 19616
+// Module ID: 20159
+// Function ID: 20160
 // Name: VoicePanelControlsDrawer
-// Dependencies: [32, 19, 17, 11792, 21, 5044, 575, 7055, 6078, 13235, 11791, 1655, 13236, 5645, 9797, 1708, 19616, 19628, 17745, 19612, 2]
+// Dependencies: [32, 19, 17, 11428, 21, 5154, 575, 6613, 5623, 12982, 11427, 1657, 12983, 5683, 9843, 1710, 20160, 20172, 17967, 20156, 2]
 
-// Module 19615 (VoicePanelControlsDrawer)
+// Module 20159 (VoicePanelControlsDrawer)
 import nativeDefault from "native" /* 575 */;
-import react2 from "react" /* 6078 */;
-import useRefValueDefault from "useRefValue" /* 7055 */;
-import VoicePanelChatViewDefault from "VoicePanelChatView" /* 13235 */;
-import VoicePanelVoiceControlsDefault from "VoicePanelVoiceControls" /* 19616 */;
-import VoicePanelControlsAppLauncherDefault from "VoicePanelControlsAppLauncher" /* 19628 */;
+import react2 from "react" /* 5623 */;
+import useRefValueDefault from "useRefValue" /* 6613 */;
+import VoicePanelChatViewDefault from "VoicePanelChatView" /* 12982 */;
+import VoicePanelVoiceControlsDefault from "VoicePanelVoiceControls" /* 20160 */;
+import VoicePanelControlsAppLauncherDefault from "VoicePanelControlsAppLauncher" /* 20172 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11792 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11428 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -113,7 +113,7 @@ const memoResult1 = react.memo(function VoicePanelControlsDrawer(openTab) {
   let obj = react;
   let tmp = openTab;
   let tmp2 = dependencyMap;
-  const context = react.useContext(openTab(11791));
+  const context = react.useContext(openTab(11427));
   const mode = context.mode;
   ({ channelId, windowDimensions, safeArea } = context);
   const tmp4 = closure_11();
@@ -124,12 +124,12 @@ const memoResult1 = react.memo(function VoicePanelControlsDrawer(openTab) {
     tmp7(false);
   }
   let items = [closure_14, , , , , , , ];
-  const useAnimatedStyle = gestureSpecs(1655).useAnimatedStyle;
-  const tmp11 = gestureSpecs(1655);
-  items[1] = gestureSpecs(13236).getControlsDrawerOpenWidth;
+  const useAnimatedStyle = gestureSpecs(1657).useAnimatedStyle;
+  const tmp11 = gestureSpecs(1657);
+  items[1] = gestureSpecs(12983).getControlsDrawerOpenWidth;
   items[2] = windowDimensions;
   items[3] = safeArea;
-  items[4] = gestureSpecs(5645).withSpring;
+  items[4] = gestureSpecs(5683).withSpring;
   items[5] = wrapperSpecs;
   items[6] = 200;
   items[7] = closure_7;
@@ -165,7 +165,7 @@ const memoResult1 = react.memo(function VoicePanelControlsDrawer(openTab) {
   c0 = undefined;
   c1 = undefined;
   [tmp22, tmp23, tmp24] = items2;
-  const tmp10Result = gestureSpecs(1655);
+  const tmp10Result = gestureSpecs(1657);
   class VoicePanelControlsDrawerTsx2 {
     constructor() {
       const items = [_undefined.get().drawerMode, _undefined2.get()];
@@ -178,9 +178,9 @@ const memoResult1 = react.memo(function VoicePanelControlsDrawer(openTab) {
   VoicePanelControlsDrawerTsx2.__initData = tmp22;
   const items4 = [closure_16, , , , ];
   const useAnimatedReaction = tmp10Result.useAnimatedReaction;
-  items4[1] = gestureSpecs(9797).cheapWorkletArrayShallowEqual;
+  items4[1] = gestureSpecs(9843).cheapWorkletArrayShallowEqual;
   items4[2] = closure_8;
-  items4[3] = gestureSpecs(1708).scheduleOnRN;
+  items4[3] = gestureSpecs(1710).scheduleOnRN;
   items4[4] = tmp7;
   c0 = undefined;
   c1 = undefined;
@@ -225,13 +225,13 @@ const memoResult1 = react.memo(function VoicePanelControlsDrawer(openTab) {
   }, items7);
   const obj2 = { style: items8, children: items9 };
   items8 = [tmp4.drawer, animatedStyle];
-  const View = tmp(1655).View;
+  const View = tmp(1657).View;
   let tmp34 = null;
-  const tmp10Result2 = gestureSpecs(17745);
+  const tmp10Result2 = gestureSpecs(17967);
   const tmp33 = closure_10;
   if (tmp10Result2.isJankScreenReportingEnabled()) {
     const obj3 = { channelId, tab, wrapperSpecs, mode };
-    tmp34 = closure_9(tmp(19612), obj3);
+    tmp34 = closure_9(tmp(20156), obj3);
   }
   items9 = [tmp34, , , ];
   const obj4 = { shown: !tmp6 && "chat" === tab, renderContent: renderChat };

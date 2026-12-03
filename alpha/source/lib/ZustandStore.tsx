@@ -1,10 +1,10 @@
-// Module ID: 5233
-// Function ID: 5234
+// Module ID: 5741
+// Function ID: 5742
 // Name: ZustandStore
-// Dependencies: [1259, 5234, 1264, 2]
+// Dependencies: [1259, 5742, 1264, 2]
 // Exports: createZustandStore
 
-// Module 5233 (ZustandStore)
+// Module 5741 (ZustandStore)
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -50,8 +50,8 @@ export function createZustandStore(arg0) {
       }
       return tmp2;
     },
-    useField(blocklist) {
-      closure_0 = blocklist;
+    useField(subsection) {
+      closure_0 = subsection;
       let tmp = arg1;
       if (arg1 === undefined) {
         tmp = defaultStatesAreEqual;

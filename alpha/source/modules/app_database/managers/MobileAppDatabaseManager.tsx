@@ -1,10 +1,10 @@
-// Module ID: 8309
-// Function ID: 8310
+// Module ID: 9696
+// Function ID: 9697
 // Name: MobileAppDatabaseManager
-// Dependencies: [8310, 8312, 8313, 6888, 8315, 8316, 8317, 6931, 8318, 8319, 8253, 8320, 8321, 8266, 8265, 8267, 8322, 2]
+// Dependencies: [9697, 9699, 9700, 6030, 9702, 9703, 9704, 6071, 9705, 9706, 9650, 9707, 9708, 9663, 9662, 9664, 9709, 2]
 
-// Module 8309 (MobileAppDatabaseManager)
-import AppDatabaseManager from "AppDatabaseManager" /* 8310 */;
+// Module 9696 (MobileAppDatabaseManager)
+import AppDatabaseManager from "AppDatabaseManager" /* 9697 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,12 +1,12 @@
-// Module ID: 10761
-// Function ID: 10762
+// Module ID: 10660
+// Function ID: 10661
 // Name: markChannelUnread
-// Dependencies: [6933, 10762, 504, 2]
+// Dependencies: [5347, 10661, 504, 2]
 // Exports: default, useCanMarkChannelUnread
 
-// Module 10761 (markChannelUnread)
-import ReadStateStore2 from "ReadStateStore" /* 6933 */;
-import markUnreadDefault from "markUnread" /* 10762 */;
+// Module 10660 (markChannelUnread)
+import ReadStateStore2 from "ReadStateStore" /* 5347 */;
+import markUnreadDefault from "markUnread" /* 10661 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

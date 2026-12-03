@@ -1,22 +1,22 @@
-// Module ID: 10432
-// Function ID: 10433
+// Module ID: 10501
+// Function ID: 10502
 // Name: InstantInviteUtils
-// Dependencies: [4892, 4893, 4956, 6933, 4986, 1388, 7579, 1071, 6870, 5778, 10433, 1112, 2]
+// Dependencies: [5002, 5003, 5066, 5347, 5096, 1388, 5344, 1071, 6012, 5784, 10502, 1112, 2]
 // Exports: generateRowsForQuery, getMostRecentDMedUser, getUsersAlreadyJoined, groupInviteSuggestions, maxAgeString, urgentShareMessageString
 
-// Module 10432 (InstantInviteUtils)
+// Module 10501 (InstantInviteUtils)
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1112 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5778 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6870 */;
-import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10433 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4892 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import ReadStateStore from "ReadStateStore" /* 6933 */;
-import RelationshipStore from "RelationshipStore" /* 4986 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5784 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6012 */;
+import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10502 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import ReadStateStore from "ReadStateStore" /* 5347 */;
+import RelationshipStore from "RelationshipStore" /* 5096 */;
 import UserStore from "UserStore" /* 1388 */;
-import PrivateChannelSortStore from "PrivateChannelSortStore" /* 7579 */;
+import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5344 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -370,7 +370,7 @@ export function generateRowsForQuery(arg0) {
       _require = undefined;
       importDefault = undefined;
       ({ rows: c0, counts: c1, query: query5, inviteTargetType: inviteTargetType2 } = obj10);
-      if (inviteTargetType2 === tmp39(5778).InviteTargetTypes.EMBEDDED_APPLICATION) {
+      if (inviteTargetType2 === tmp39(5784).InviteTargetTypes.EMBEDDED_APPLICATION) {
         let obj2 = AutocompleteUtilsDefault;
         const obj12 = { query: query5, limit: 3, guildId: "assign" };
         const queryChannelsResult = obj2.queryChannels(obj12);

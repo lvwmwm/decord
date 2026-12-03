@@ -1,10 +1,10 @@
-// Module ID: 2163
-// Function ID: 2164
+// Module ID: 2165
+// Function ID: 2166
 // Name: GameDetectionTypes
-// Dependencies: [1408, 2144, 2]
+// Dependencies: [1408, 2146, 2]
 
-// Module 2163 (GameDetectionTypes)
-import ApplicationRecord from "ApplicationRecord" /* 2144 */;
+// Module 2165 (GameDetectionTypes)
+import ApplicationRecord from "ApplicationRecord" /* 2146 */;
 import Record from "Record" /* 1408 */;
 import size from "module_2" /* 2 */;
 

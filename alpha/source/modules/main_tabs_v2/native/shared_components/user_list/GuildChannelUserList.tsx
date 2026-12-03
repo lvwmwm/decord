@@ -1,22 +1,22 @@
-// Module ID: 12094
-// Function ID: 12095
+// Module ID: 11889
+// Function ID: 11890
 // Name: GuildChannelUserList
-// Dependencies: [32, 19, 17, 7654, 4893, 4956, 4915, 4947, 1388, 1071, 21, 8948, 504, 11073, 6991, 550, 12095, 6380, 7406, 4981, 12097, 8528, 6808, 5100, 1112, 6134, 575, 7407, 11356, 2]
+// Dependencies: [32, 19, 17, 7704, 5003, 5066, 5025, 5057, 1388, 1071, 21, 8918, 504, 11223, 6540, 550, 11890, 7569, 7322, 5091, 11892, 9092, 5767, 5210, 1112, 5723, 575, 7323, 10389, 2]
 
-// Module 12094 (GuildChannelUserList)
+// Module 11889 (GuildChannelUserList)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1112 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4981 */;
-import UserUtilsDefault from "UserUtils" /* 5100 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6134 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6808 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
+import UserUtilsDefault from "UserUtils" /* 5210 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5723 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5767 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelMemberStore_mod from "ChannelMemberStore" /* 7654 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import GuildMemberStore from "GuildMemberStore" /* 4956 */;
-import GuildStore from "GuildStore" /* 4915 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4947 */;
+import ChannelMemberStore_mod from "ChannelMemberStore" /* 7704 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import GuildStore from "GuildStore" /* 5025 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;

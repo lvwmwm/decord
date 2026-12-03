@@ -1,12 +1,12 @@
-// Module ID: 12246
-// Function ID: 12247
+// Module ID: 11845
+// Function ID: 11846
 // Name: PollStyles
-// Dependencies: [5837, 12247, 12248, 2]
+// Dependencies: [5923, 11846, 11847, 2]
 
-// Module 12246 (PollStyles)
-import merged5 from "merged5" /* 5837 */;
-import PollLayoutTypes from "PollLayoutTypes" /* 12247 */;
-import PollMessageChatDataTypes from "PollMessageChatDataTypes" /* 12248 */;
+// Module 11845 (PollStyles)
+import merged5 from "merged5" /* 5923 */;
+import PollLayoutTypes from "PollLayoutTypes" /* 11846 */;
+import PollMessageChatDataTypes from "PollMessageChatDataTypes" /* 11847 */;
 import size from "module_2" /* 2 */;
 
 function normal(border, arg1) {
@@ -57,9 +57,9 @@ let obj = {
   },
   normal,
   notVoted,
-  selected(hint, arg1) {
-    const obj = { border: hint.colors.BACKGROUND_BRAND, borderWidth: 1, radioStyle: PollMessageChatDataTypes.PollRadioStyle.FILLED, radioBackground: hint.colors.REDESIGN_INPUT_CONTROL_SELECTED, radioForeground: hint.colors.STATUS_POSITIVE_TEXT };
-    const merged = Object.assign(normalVote(hint, arg1));
+  selected(unavailable, arg1) {
+    const obj = { border: unavailable.colors.BACKGROUND_BRAND, borderWidth: 1, radioStyle: PollMessageChatDataTypes.PollRadioStyle.FILLED, radioBackground: unavailable.colors.REDESIGN_INPUT_CONTROL_SELECTED, radioForeground: unavailable.colors.STATUS_POSITIVE_TEXT };
+    const merged = Object.assign(normalVote(unavailable, arg1));
     return obj;
   },
   victorNotSelected,

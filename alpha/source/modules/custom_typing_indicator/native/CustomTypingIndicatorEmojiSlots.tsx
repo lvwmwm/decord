@@ -1,48 +1,48 @@
-// Module ID: 16990
-// Function ID: 16991
+// Module ID: 17215
+// Function ID: 17216
 // Name: CustomTypingIndicatorEmojiSlots
-// Dependencies: [32, 19, 1391, 21, 16991, 16993, 16995, 16997, 16999, 17001, 17003, 17005, 17007, 17009, 17011, 17013, 17015, 17017, 17019, 17021, 17023, 17025, 17027, 17029, 17031, 17033, 5044, 12989, 7489, 1414, 1655, 5645, 5646, 575, 9538, 1112, 4248, 1410, 6146, 12, 6116, 2]
+// Dependencies: [32, 19, 1391, 21, 17216, 17218, 17220, 17222, 17224, 17226, 17228, 17230, 17232, 17234, 17236, 17238, 17240, 17242, 17244, 17246, 17248, 17250, 17252, 17254, 17256, 17258, 5154, 12729, 7535, 1415, 1657, 5683, 5689, 575, 11297, 1410, 1112, 4358, 6761, 12, 5671, 2]
 // Exports: default
 
-// Module 16990 (CustomTypingIndicatorEmojiSlots)
+// Module 17215 (CustomTypingIndicatorEmojiSlots)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import EmojiConstants from "EmojiConstants" /* 1391 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import spring_spring from "spring/spring" /* 5645 */;
-import springPresets from "springPresets" /* 5646 */;
-import EmojiDefault from "Emoji" /* 7489 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 9538 */;
-import useCanPlayAnimatedEmojiDefault from "useCanPlayAnimatedEmoji" /* 12989 */;
-import EmojiAngryFaceWithHornsIcon from "EmojiAngryFaceWithHornsIcon" /* 16991 */;
-import EmojiColdFaceIcon from "EmojiColdFaceIcon" /* 16993 */;
-import EmojiCowboyHatFaceIcon from "EmojiCowboyHatFaceIcon" /* 16995 */;
-import EmojiCryingFaceIcon from "EmojiCryingFaceIcon" /* 16997 */;
-import EmojiDisguisedFaceIcon from "EmojiDisguisedFaceIcon" /* 16999 */;
-import EmojiFaceVomitingIcon from "EmojiFaceVomitingIcon" /* 17001 */;
-import EmojiFaceWithMonocleIcon from "EmojiFaceWithMonocleIcon" /* 17003 */;
-import EmojiFaceWithSpiralEyesIcon from "EmojiFaceWithSpiralEyesIcon" /* 17005 */;
-import EmojiMeltingFaceIcon from "EmojiMeltingFaceIcon" /* 17007 */;
-import EmojiMoneyMouthFaceIcon from "EmojiMoneyMouthFaceIcon" /* 17009 */;
-import EmojiNerdFaceIcon from "EmojiNerdFaceIcon" /* 17011 */;
-import EmojiPartyingFaceIcon from "EmojiPartyingFaceIcon" /* 17013 */;
-import EmojiSalutingFaceIcon from "EmojiSalutingFaceIcon" /* 17015 */;
-import EmojiSkullIcon from "EmojiSkullIcon" /* 17017 */;
-import EmojiSmilingFaceWithHornsIcon from "EmojiSmilingFaceWithHornsIcon" /* 17019 */;
-import EmojiSmilingFaceWithSunglassesIcon from "EmojiSmilingFaceWithSunglassesIcon" /* 17021 */;
-import EmojiSquintingFaceWithTongueIcon from "EmojiSquintingFaceWithTongueIcon" /* 17023 */;
-import EmojiUpsideDownFaceIcon from "EmojiUpsideDownFaceIcon" /* 17025 */;
-import EmojiWoozyFaceIcon from "EmojiWoozyFaceIcon" /* 17027 */;
-import EmojiZanyFaceIcon from "EmojiZanyFaceIcon" /* 17029 */;
-import EmojiRollingOnTheFloorLaughingIcon from "EmojiRollingOnTheFloorLaughingIcon" /* 17031 */;
-import EmojiSmilingFaceWithHeartsIcon from "EmojiSmilingFaceWithHeartsIcon" /* 17033 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import spring_spring from "spring/spring" /* 5683 */;
+import springPresets from "springPresets" /* 5689 */;
+import EmojiDefault from "Emoji" /* 7535 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11297 */;
+import useCanPlayAnimatedEmojiDefault from "useCanPlayAnimatedEmoji" /* 12729 */;
+import EmojiAngryFaceWithHornsIcon from "EmojiAngryFaceWithHornsIcon" /* 17216 */;
+import EmojiColdFaceIcon from "EmojiColdFaceIcon" /* 17218 */;
+import EmojiCowboyHatFaceIcon from "EmojiCowboyHatFaceIcon" /* 17220 */;
+import EmojiCryingFaceIcon from "EmojiCryingFaceIcon" /* 17222 */;
+import EmojiDisguisedFaceIcon from "EmojiDisguisedFaceIcon" /* 17224 */;
+import EmojiFaceVomitingIcon from "EmojiFaceVomitingIcon" /* 17226 */;
+import EmojiFaceWithMonocleIcon from "EmojiFaceWithMonocleIcon" /* 17228 */;
+import EmojiFaceWithSpiralEyesIcon from "EmojiFaceWithSpiralEyesIcon" /* 17230 */;
+import EmojiMeltingFaceIcon from "EmojiMeltingFaceIcon" /* 17232 */;
+import EmojiMoneyMouthFaceIcon from "EmojiMoneyMouthFaceIcon" /* 17234 */;
+import EmojiNerdFaceIcon from "EmojiNerdFaceIcon" /* 17236 */;
+import EmojiPartyingFaceIcon from "EmojiPartyingFaceIcon" /* 17238 */;
+import EmojiSalutingFaceIcon from "EmojiSalutingFaceIcon" /* 17240 */;
+import EmojiSkullIcon from "EmojiSkullIcon" /* 17242 */;
+import EmojiSmilingFaceWithHornsIcon from "EmojiSmilingFaceWithHornsIcon" /* 17244 */;
+import EmojiSmilingFaceWithSunglassesIcon from "EmojiSmilingFaceWithSunglassesIcon" /* 17246 */;
+import EmojiSquintingFaceWithTongueIcon from "EmojiSquintingFaceWithTongueIcon" /* 17248 */;
+import EmojiUpsideDownFaceIcon from "EmojiUpsideDownFaceIcon" /* 17250 */;
+import EmojiWoozyFaceIcon from "EmojiWoozyFaceIcon" /* 17252 */;
+import EmojiZanyFaceIcon from "EmojiZanyFaceIcon" /* 17254 */;
+import EmojiRollingOnTheFloorLaughingIcon from "EmojiRollingOnTheFloorLaughingIcon" /* 17256 */;
+import EmojiSmilingFaceWithHeartsIcon from "EmojiSmilingFaceWithHeartsIcon" /* 17258 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1655 = _mod1655;
+const _modDef1657 = _mod1657;
 let dependencyMap, obj1;
 
 function EmojiGlyph(emoji) {
@@ -57,7 +57,7 @@ function EmojiGlyph(emoji) {
   if (null != emoji.id) {
     const obj3 = { id: null, animated, size: v28 };
     ({ id: obj2.id, animated } = emoji);
-    const getEmojiURL = tmp(1414).getEmojiURL;
+    const getEmojiURL = tmp(1415).getEmojiURL;
     AvatarUtilsDefault;
     if (animated == null) {
       animated = false;
@@ -81,10 +81,10 @@ function PlaceholderEmojiGlyph(arg0) {
   let tmp8;
   ({ Icon, pressed } = arg0);
   items = [closure_11, , , , , ];
-  const useAnimatedStyle = _mod1655.useAnimatedStyle;
-  _mod1655;
+  const useAnimatedStyle = _mod1657.useAnimatedStyle;
+  _mod1657;
   items[1] = spring_spring.withSpring;
-  items[2] = _mod1655.interpolate;
+  items[2] = _mod1657.interpolate;
   items[3] = pressed;
   items[4] = 1.14;
   items[5] = springPresets.ON_PRESS_SPRING;
@@ -113,7 +113,7 @@ function PlaceholderEmojiGlyph(arg0) {
   CustomTypingIndicatorEmojiSlotsTsx1.__initData = tmp3;
   const animatedStyle = useAnimatedStyle(CustomTypingIndicatorEmojiSlotsTsx1);
   let obj2 = { size: "custom", color: nativeDefault.colors.ICON_MUTED, style: size };
-  const View = _modDef1655.View;
+  const View = _modDef1657.View;
   size = { width: v28, height: v28 };
   return <View style={animatedStyle}>{null}</View>;
 }
@@ -128,8 +128,7 @@ function CustomTypingIndicatorEmojiSlot(index) {
   ({ emoji, onChange } = index);
   let sharedValue;
   ({ emojisKey, placeholderIcon } = index);
-  let tmp2 = index;
-  let tmp = closure_9();
+  const tmp = closure_9();
   let obj = index(sharedValue[30]);
   sharedValue = obj.useSharedValue(0);
   items = [index, onChange];
@@ -138,25 +137,8 @@ function CustomTypingIndicatorEmojiSlot(index) {
     let obj = openEmojiPickerActionSheet;
     const obj2 = {
       onPressEmoji(id) {
-        let str2;
-        id = id.id;
-        const obj = { id, name: null, animated: null };
-        const tmp = onChange;
-        const tmp2 = index;
-        if (null == id.id) {
-          if (null != id.optionallyDiverseSequence) {
-            if ("" !== id.optionallyDiverseSequence) {
-              str2 = id.optionallyDiverseSequence;
-            }
-            obj.name = str2;
-            obj.animated = id.animated;
-            return tmp(tmp2, obj);
-          }
-        }
-        str2 = id.name;
-        if (str2 == null) {
-          str2 = "";
-        }
+        const obj = index(sharedValue[35]);
+        return onChange(closure_1_0, obj.toCustomTypingIndicatorEmoji(id));
       },
       pickerIntention: EmojiIntention.TYPING_INDICATOR,
       bypassPremiumEmojiEntitlement: true
@@ -167,16 +149,16 @@ function CustomTypingIndicatorEmojiSlot(index) {
   const callback1 = react.useCallback(() => sharedValue.set(1), items1);
   const callback2 = react.useCallback(() => sharedValue.set(0), items2);
   if (null != emoji) {
-    const intl2 = tmp2(tmp3[35]).intl;
+    const intl2 = tmp2(tmp3[36]).intl;
     const formatToPlainString2 = intl2.formatToPlainString;
-    let obj2 = { slot: index + 1, total: tmp2(sharedValue[37]).CUSTOM_TYPING_INDICATOR_EMOJI_COUNT, emojiName: emoji.name };
-    const prop = onChange(tmp3[36])["lEsZ+N"];
+    let obj2 = { slot: index + 1, total: index(sharedValue[35]).CUSTOM_TYPING_INDICATOR_EMOJI_COUNT, emojiName: emoji.name };
+    const prop = onChange(tmp3[37])["lEsZ+N"];
     formatToPlainString2Result = formatToPlainString2(prop, obj2);
   } else {
-    const intl = tmp2(tmp3[35]).intl;
+    const intl = tmp2(tmp3[36]).intl;
     const formatToPlainString = intl.formatToPlainString;
-    const obj3 = { slot: index + 1, total: tmp2(sharedValue[37]).CUSTOM_TYPING_INDICATOR_EMOJI_COUNT };
-    const O0Pe85 = onChange(tmp3[36]).O0Pe85;
+    const obj3 = { slot: index + 1, total: index(sharedValue[35]).CUSTOM_TYPING_INDICATOR_EMOJI_COUNT };
+    const O0Pe85 = onChange(tmp3[37]).O0Pe85;
     formatToPlainString2Result = formatToPlainString(O0Pe85, obj3);
   }
   const Card = tmp2(tmp3[38]).Card;
@@ -207,12 +189,12 @@ export default function CustomTypingIndicatorEmojiSlots(emojis) {
   _slicedToArray = undefined;
   dependencyMap = _slicedToArray(react.useState(() => {
     const obj = emojis(closure_2[39]);
-    return obj.sampleSize(items, emojis(closure_2[37]).CUSTOM_TYPING_INDICATOR_EMOJI_COUNT);
+    return obj.sampleSize(items, emojis(closure_2[35]).CUSTOM_TYPING_INDICATOR_EMOJI_COUNT);
   }), 1)[0];
   let obj = emojis(1410);
   _slicedToArray = obj.getCustomTypingIndicatorEmojisKey(emojis);
   const obj3 = { length: emojis(1410).CUSTOM_TYPING_INDICATOR_EMOJI_COUNT };
-  const Stack = emojis(6116).Stack;
+  const Stack = emojis(5671).Stack;
   return <Stack direction="horizontal" spacing={8}>{from(obj3, (arg0, index) => {
     let tmp3;
     const obj = { index, emoji: tmp3, emojisKey, placeholderIcon: closure_2[index], onChange };

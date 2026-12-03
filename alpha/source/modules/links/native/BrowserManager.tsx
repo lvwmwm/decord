@@ -1,15 +1,15 @@
-// Module ID: 5755
-// Function ID: 5756
+// Module ID: 5890
+// Function ID: 5891
 // Name: BrowserManager
-// Dependencies: [5, 17, 1380, 5756, 5757, 560, 1091, 5723, 1256, 2]
-// Exports: browserManagerClearWebsiteData, browserManagerCloseBrowser, browserManagerOpenUrl, browserManagerSelectBrowser, getBrowserManagerIsChromeInstalled, getBrowserManagerSelectedBrowser, getIsInAppBrowserOpen, openPlayStoreInlineInstall, subscribeToIsInAppBrowserOpen, useBrowserManagerIsChromeInstalled, useBrowserManagerSelectedBrowser, useBrowserManagerSupportsInAppBrowser, useIsInAppBrowserOpen
+// Dependencies: [5, 17, 1380, 5891, 5892, 560, 1091, 5858, 1256, 2]
+// Exports: browserManagerClearWebsiteData, browserManagerCloseBrowser, browserManagerOpenUrl, browserManagerSelectBrowser, getBrowserManagerSelectedBrowser, getIsInAppBrowserOpen, openPlayStoreInlineInstall, subscribeToIsInAppBrowserOpen, useBrowserManagerSelectedBrowser, useBrowserManagerSupportsInAppBrowser, useIsInAppBrowserOpen
 
-// Module 5755 (BrowserManager)
+// Module 5890 (BrowserManager)
 import react_native from "react-native" /* 17 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import LinkingDefault from "Linking" /* 5723 */;
-import react_native2 from "react-native" /* 5756 */;
-import react_nativeDefault2 from "react-native" /* 5757 */;
+import LinkingDefault from "Linking" /* 5858 */;
+import react_native2 from "react-native" /* 5891 */;
+import react_nativeDefault2 from "react-native" /* 5892 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import module_560 from "module_560" /* 560 */;
@@ -35,7 +35,7 @@ let obj = function _browserManagerClearWebsiteData() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -68,7 +68,7 @@ let obj = function _browserManagerClearWebsiteData() {
           return obj;
         }
         c0 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp7) {
         c0 = 3;
         throw tmp7;
@@ -84,9 +84,6 @@ if (PlatformUtils.isAndroid()) {
   importDefaultResult = react_nativeDefault2;
 }
 const hasOwnProperty = importDefaultResult;
-function getBrowserManagerIsChromeInstalled() {
-  return closure_6.getState().isChromeInstalled;
-}
 function getBrowserManagerSelectedBrowser() {
   return closure_6.getState().selectedBrowser;
 }
@@ -98,10 +95,6 @@ let closure_6 = module_560.create(() => {
 let c7 = null;
 let result = size.fileFinishedImporting("modules/links/native/BrowserManager.tsx");
 
-export function useBrowserManagerIsChromeInstalled() {
-  return closure_6((isChromeInstalled) => isChromeInstalled.isChromeInstalled);
-}
-export { getBrowserManagerIsChromeInstalled };
 export function useBrowserManagerSupportsInAppBrowser() {
   return closure_6((supportsInAppBrowser) => supportsInAppBrowser.supportsInAppBrowser);
 }
@@ -123,85 +116,83 @@ export function subscribeToIsInAppBrowserOpen(arg0) {
     }
   });
 }
-export function browserManagerOpenUrl(tryHandleUniversalLink, CHROME) {
-  let selectedBrowser = CHROME;
-  if (CHROME === undefined) {
+export function browserManagerOpenUrl(tryHandleUniversalLink, EXTERNAL) {
+  let nextPromise;
+  let selectedBrowser = EXTERNAL;
+  if (EXTERNAL === undefined) {
     selectedBrowser = state.getState().selectedBrowser;
   }
   let tmp2 = require;
-  if (selectedBrowser !== ConstantsIOS.WebBrowserType.SAFARI) {
-    if (selectedBrowser !== ConstantsIOS.WebBrowserType.CHROME) {
-      if (selectedBrowser === ConstantsIOS.WebBrowserType.IN_APP) {
-        let tmp2Result = PlatformUtils;
-      }
-      if (ConstantsIOS.WebBrowserType.IN_APP === selectedBrowser) {
-        const openInAppURLResult = hasOwnProperty.openInAppURL(tryHandleUniversalLink);
-        return openInAppURLResult.then((result) => {
-          if (false !== result) {
-            state.setState({ isInAppBrowserOpen: true });
-            const obj4 = closure_7;
-            if (closure_7 != null) {
-              obj4.remove();
-            }
-            closure_7 = null;
-            obj = PlatformUtils;
-            const tmp2 = require;
-            if (obj.isIOS()) {
-              const obj3 = react_nativeDefault2;
-              closure_7 = obj3.onSafariViewControllerDidFinish(() => {
-                state.setState({ isInAppBrowserOpen: false });
-                obj = c7;
-                if (c7 != null) {
-                  obj.remove();
-                }
-                c7 = null;
-              });
-            } else {
-              const tmp2Result = tmp2(dependencyMap[2]);
-              if (tmp2Result.isAndroid()) {
-                closure_7 = AppState.addEventListener("change", (event) => {
-                  const isInAppBrowserOpen = "active" === event && state.getState().isInAppBrowserOpen;
-                  if (isInAppBrowserOpen) {
-                    state.setState({ isInAppBrowserOpen: false });
-                    obj = c7;
-                    if (c7 != null) {
-                      obj.remove();
-                    }
-                    c7 = null;
-                  }
-                });
+  if (selectedBrowser !== ConstantsIOS.WebBrowserType.EXTERNAL) {
+    let tmp2Result = PlatformUtils;
+    if (tmp2Result.isAndroid()) {
+      return nextPromise;
+    }
+    if (selectedBrowser === ConstantsIOS.WebBrowserType.IN_APP) {
+      const openInAppURLResult = hasOwnProperty.openInAppURL(tryHandleUniversalLink);
+      nextPromise = openInAppURLResult.then((result) => {
+        if (false !== result) {
+          state.setState({ isInAppBrowserOpen: true });
+          const obj4 = closure_7;
+          if (closure_7 != null) {
+            obj4.remove();
+          }
+          closure_7 = null;
+          obj = PlatformUtils;
+          const tmp2 = require;
+          if (obj.isIOS()) {
+            const obj3 = react_nativeDefault2;
+            closure_7 = obj3.onSafariViewControllerDidFinish(() => {
+              state.setState({ isInAppBrowserOpen: false });
+              obj = c7;
+              if (c7 != null) {
+                obj.remove();
               }
+              c7 = null;
+            });
+          } else {
+            const tmp2Result = tmp2(dependencyMap[2]);
+            if (tmp2Result.isAndroid()) {
+              closure_7 = AppState.addEventListener("change", (event) => {
+                const isInAppBrowserOpen = "active" === event && state.getState().isInAppBrowserOpen;
+                if (isInAppBrowserOpen) {
+                  state.setState({ isInAppBrowserOpen: false });
+                  obj = c7;
+                  if (c7 != null) {
+                    obj.remove();
+                  }
+                  c7 = null;
+                }
+              });
             }
           }
-        });
-      } else if (ConstantsIOS.WebBrowserType.CHROME === selectedBrowser) {
-        let openInChromeURLResult;
-        const tmp2Result3 = PlatformUtils;
-        if (tmp2Result3.isAndroid()) {
-          const tmp6Result = react_nativeDefault;
-          openInChromeURLResult = tmp6Result.openInChromeURL(tryHandleUniversalLink);
-        } else {
-          const tmp6Result2 = react_nativeDefault2;
-          openInChromeURLResult = tmp6Result2.openInChromeURL(tryHandleUniversalLink, true);
         }
-        return openInChromeURLResult;
-      } else {
-        const tmp2Result4 = GlobalUtils;
-        return tmp2Result4.assertNever(selectedBrowser);
-      }
+      });
+    } else {
+      const tmp2Result3 = GlobalUtils;
+      nextPromise = tmp2Result3.assertNever(selectedBrowser);
     }
   }
-  const obj6 = LinkingDefault;
-  obj6.performURLNavigation(tryHandleUniversalLink);
-  return Promise.resolve();
+  const tmp2Result4 = PlatformUtils;
+  if (tmp2Result4.isAndroid()) {
+    let openExternalURLResult;
+    let obj3 = /^https?:/i;
+    if (obj3.test(tryHandleUniversalLink)) {
+      const obj5 = react_nativeDefault;
+      openExternalURLResult = obj5.openExternalURL(tryHandleUniversalLink);
+    }
+    nextPromise = openExternalURLResult;
+  }
+  let obj4 = LinkingDefault;
+  obj4.performURLNavigation(tryHandleUniversalLink);
+  openExternalURLResult = Promise.resolve();
 }
 export function browserManagerSelectBrowser(selectedBrowser) {
   obj = PlatformUtils;
   if (obj.isAndroid()) {
     const obj3 = {};
-    obj3[ConstantsIOS.WebBrowserType.SAFARI] = react_native2.BrowserType.SAFARI;
+    obj3[ConstantsIOS.WebBrowserType.EXTERNAL] = react_native2.BrowserType.EXTERNAL;
     obj3[ConstantsIOS.WebBrowserType.IN_APP] = react_native2.BrowserType.IN_APP;
-    obj3[ConstantsIOS.WebBrowserType.CHROME] = react_native2.BrowserType.CHROME;
     if (null != obj3[selectedBrowser]) {
       const obj4 = react_nativeDefault;
       const browser = obj4.selectBrowser(tmp5);

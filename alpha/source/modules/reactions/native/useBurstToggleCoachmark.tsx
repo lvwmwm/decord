@@ -1,21 +1,21 @@
-// Module ID: 9559
-// Function ID: 9560
+// Module ID: 11302
+// Function ID: 11303
 // Name: useBurstToggleCoachmark
-// Dependencies: [32, 19, 17, 1388, 4890, 21, 4877, 5044, 575, 9560, 504, 2175, 9562, 1112, 9569, 2]
+// Dependencies: [32, 19, 17, 1388, 5000, 21, 4987, 5154, 575, 10010, 504, 2177, 9608, 1112, 11303, 2]
 // Exports: default
 
-// Module 9559 (useBurstToggleCoachmark)
+// Module 11302 (useBurstToggleCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import dismissible_content from "dismissible_content" /* 4877 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
-import SuperReactionIcon2 from "SuperReactionIcon" /* 9560 */;
+import dismissible_content from "dismissible_content" /* 4987 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
+import SuperReactionIcon2 from "SuperReactionIcon" /* 10010 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1388 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;
@@ -41,14 +41,14 @@ export default function useBurstToggleCoachmark(targetRef) {
   let obj = first(504);
   const items = [UserStore];
   const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
-  const obj2 = first(2175);
+  const obj2 = first(2177);
   if (obj2.isPremium(stateFromStores)) {
     const items1 = [closure_9];
     items2 = items1;
   } else {
     items2 = [];
   }
-  const tmpResult = first(9562);
+  const tmpResult = first(9608);
   const tmp5 = _slicedToArray(tmpResult.useSelectedDismissibleContent(items2), 2);
   first = tmp5[0];
   let closure_1 = tmp7;
@@ -72,7 +72,7 @@ export default function useBurstToggleCoachmark(targetRef) {
     intl2 = intl3.intl;
     return obj;
   }, items3);
-  const tmpResult2 = first(9569);
+  const tmpResult2 = first(11303);
   const coachmark = tmpResult2.useCoachmark(targetRef, memo);
   return tmp5[1];
 };

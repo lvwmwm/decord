@@ -1,10 +1,10 @@
-// Module ID: 9610
-// Function ID: 9611
+// Module ID: 9907
+// Function ID: 9908
 // Name: ScheduledMessageUtils
-// Dependencies: [32, 4976, 1388, 1071, 1390, 9597, 3, 8348, 1406, 1257, 504, 2170, 1112, 11, 2110, 6394, 9611, 1256, 2]
+// Dependencies: [32, 5086, 1388, 1071, 1390, 9894, 3, 8538, 1406, 1257, 504, 2172, 1112, 11, 2112, 6078, 9908, 1256, 2]
 // Exports: canSendScheduledMessagesInChannel, convertServerScheduledMessageCreateArgs, convertServerScheduledMessageSend, getDefaultScheduledTime, getEarliestScheduledTime, getLatestScheduledTime, getMessageForState, getPresetScheduledTimes, getScheduledMessagesLimit, getScheduledTimeError, parseContentAndFlagsForSilentMessage, trackScheduledMessageTimePickerOpened, unparseContentAndFlagsForSilentMessage, useCanSendScheduledMessagesInChannel, useScheduledMessagesLimit
 
-// Module 9610 (ScheduledMessageUtils)
+// Module 9907 (ScheduledMessageUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initialized from "get initialized" /* 504 */;
@@ -13,16 +13,16 @@ import GlobalUtils from "GlobalUtils" /* 1256 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
-import _modDef2170 from "module_2170" /* 2170 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6394 */;
-import parseContentForSuppressNotificationsDefault from "parseContentForSuppressNotifications" /* 8348 */;
-import ScheduledMessageTypes from "ScheduledMessageTypes" /* 9611 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2112 */;
+import _modDef2172 from "module_2172" /* 2172 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6078 */;
+import parseContentForSuppressNotificationsDefault from "parseContentForSuppressNotifications" /* 8538 */;
+import ScheduledMessageTypes from "ScheduledMessageTypes" /* 9908 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import PermissionStore from "PermissionStore" /* 4976 */;
+import PermissionStore from "PermissionStore" /* 5086 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
-import ScheduledMessagesConstants from "ScheduledMessagesConstants" /* 9597 */;
+import ScheduledMessagesConstants from "ScheduledMessagesConstants" /* 9894 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,7 +37,7 @@ let metroImportDefault;
 let metroRequire;
 let tmp;
 let unpackModuleId;
-const parseContentForSuppressNotifications = tmp(8348);
+const parseContentForSuppressNotifications = tmp(8538);
 ({ AnalyticEvents: metroRequire, MessageFlags: metroImportDefault, Permissions: metroImportAll } = Constants);
 const PremiumTypes = PremiumConstants.PremiumTypes;
 ({ MAX_SCHEDULE_TIME_AFTER_CREATION_SECONDS: c10, MAX_SCHEDULE_TIME_INTO_FUTURE_SECONDS: unpackModuleId, MAX_SCHEDULED_MESSAGES_PER_USER: closure_12, MAX_SCHEDULED_MESSAGES_PER_USER_WITHOUT_NITRO: map1, MIN_SCHEDULE_TIME_INTO_FUTURE_SECONDS: closure_14 } = ScheduledMessagesConstants);
@@ -119,12 +119,12 @@ export function getPresetScheduledTimes() {
   let tmp6;
   let tmp7;
   let tmp9;
-  const obj = _modDef2170();
+  const obj = _modDef2172();
   const addResult = obj.add(gesture, "seconds");
-  const obj2 = _modDef2170();
+  const obj2 = _modDef2172();
   const startOfResult = obj2.startOf("day");
   const result = startOfResult.set("hours", 9);
-  const obj5 = _modDef2170();
+  const obj5 = _modDef2172();
   const startOfResult1 = obj5.startOf("day");
   const result1 = startOfResult1.set("hours", 13);
   const obj3 = { label: null, value: null };
@@ -161,19 +161,19 @@ export function getPresetScheduledTimes() {
   items[1] = tmp9;
   const obj6 = { label: intl3.string(tmp6(1112).t["+P5MmK"]), value: addResult1.set("hours", 9) };
   intl3 = tmp6(1112).intl;
-  const obj11 = _modDef2170();
+  const obj11 = _modDef2172();
   const startOfResult2 = obj11.startOf("isoWeek");
   items[2] = obj6;
   addResult1 = startOfResult2.add(1, "week");
   return items;
 }
 export function getDefaultScheduledTime() {
-  const obj = _modDef2170();
+  const obj = _modDef2172();
   const startOfResult = obj.startOf("hour");
   const addResult = startOfResult.add(1, "hour");
   const isBefore = addResult.isBefore;
   let addResult1 = addResult;
-  const obj4 = _modDef2170();
+  const obj4 = _modDef2172();
   if (isBefore(obj4.add(gesture, "seconds"))) {
     addResult1 = addResult.add(1, "hour");
   }
@@ -182,20 +182,20 @@ export function getDefaultScheduledTime() {
 export function getScheduledTimeError(isBefore, arg1) {
   let stringResult;
   isBefore = isBefore.isBefore;
-  const obj = _modDef2170();
+  const obj = _modDef2172();
   if (isBefore(obj.add(gesture, "seconds"))) {
     const intl2 = intl7.intl;
     stringResult = intl2.string(intl7.t["w/fgvh"]);
   } else {
     const isAfter = isBefore.isAfter;
-    const obj2 = _modDef2170();
+    const obj2 = _modDef2172();
     const addResult = obj2.add(unpackModuleId, "seconds");
     let minResult = addResult;
     if (null != arg1) {
-      const tmpResult = _modDef2170;
+      const tmpResult = _modDef2172;
       const tmpResult3 = SnowflakeUtilsDefault;
       const tmpResultResult = tmpResult(tmpResult3.extractTimestamp(arg1));
-      const tmpResult4 = _modDef2170;
+      const tmpResult4 = _modDef2172;
       minResult = tmpResult4.min(addResult, tmpResultResult.add(authStore, "seconds"));
     }
     stringResult = null;
@@ -207,19 +207,19 @@ export function getScheduledTimeError(isBefore, arg1) {
   return stringResult;
 }
 export function getEarliestScheduledTime() {
-  const obj = _modDef2170();
+  const obj = _modDef2172();
   return obj.add(gesture, "seconds");
 }
 export function getLatestScheduledTime(arg0) {
-  const obj = _modDef2170();
+  const obj = _modDef2172();
   const addResult = obj.add(unpackModuleId, "seconds");
   if (null == arg0) {
     return addResult;
   } else {
-    const tmpResult = _modDef2170;
+    const tmpResult = _modDef2172;
     const tmpResult3 = SnowflakeUtilsDefault;
     const tmpResultResult = tmpResult(tmpResult3.extractTimestamp(arg0));
-    const tmpResult4 = _modDef2170;
+    const tmpResult4 = _modDef2172;
     return tmpResult4.min(addResult, tmpResultResult.add(authStore, "seconds"));
   }
 }

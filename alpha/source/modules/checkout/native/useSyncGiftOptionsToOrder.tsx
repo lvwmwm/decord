@@ -1,14 +1,14 @@
-// Module ID: 11586
-// Function ID: 11587
+// Module ID: 13662
+// Function ID: 13663
 // Name: useSyncGiftOptionsToOrder
-// Dependencies: [32, 19, 9119, 3, 11146, 9124, 4857, 2]
+// Dependencies: [32, 19, 5934, 3, 10253, 5944, 4967, 2]
 // Exports: default
 
-// Module 11586 (useSyncGiftOptionsToOrder)
+// Module 13662 (useSyncGiftOptionsToOrder)
 import LoggerDefault from "Logger" /* 3 */;
-import BillingUtils from "BillingUtils" /* 4857 */;
-import NativeCheckoutStore from "NativeCheckoutStore" /* 9119 */;
-import useGiftOptionsSyncDebounceDefault from "useGiftOptionsSyncDebounce" /* 11146 */;
+import BillingUtils from "BillingUtils" /* 4967 */;
+import NativeCheckoutStore from "NativeCheckoutStore" /* 5934 */;
+import useGiftOptionsSyncDebounceDefault from "useGiftOptionsSyncDebounce" /* 10253 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,26 +1,26 @@
-// Module ID: 13783
-// Function ID: 13784
+// Module ID: 13539
+// Function ID: 13540
 // Name: HubEmailConnectionSubmitSchool
-// Dependencies: [5, 32, 19, 17, 13762, 1071, 21, 5044, 575, 1502, 5619, 13776, 5793, 13770, 1187, 1112, 5635, 7274, 5642, 2]
+// Dependencies: [5, 32, 19, 17, 13516, 1071, 21, 5154, 575, 1504, 7255, 13532, 5825, 13526, 1187, 1112, 5672, 6871, 5686, 2]
 // Exports: default
 
-// Module 13783 (HubEmailConnectionSubmitSchool)
+// Module 13539 (HubEmailConnectionSubmitSchool)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1112 */;
 import native from "native" /* 1187 */;
-import useNavigation from "useNavigation" /* 1502 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5619 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import FreeFormInputGroupDefault from "FreeFormInputGroup" /* 7274 */;
-import HubConstants from "HubConstants" /* 13762 */;
-import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13770 */;
+import useNavigation from "useNavigation" /* 1504 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import FreeFormInputGroupDefault from "FreeFormInputGroup" /* 6871 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7255 */;
+import HubConstants from "HubConstants" /* 13516 */;
+import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13526 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let c5, closure_2, dependencyMap;
@@ -87,7 +87,7 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -142,7 +142,7 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
             c3 = 0;
             closure_129_3(false);
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp41) {
           closure_2 = tmp41;
@@ -233,7 +233,7 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
       return obj(...arguments);
     }
   };
-  Button = tmp2(5642).Button;
+  Button = tmp2(5686).Button;
   intl5 = tmp2(1112).intl;
   items2[2] = closure_9(first1, obj12);
   return closure_9(HubEmailConnectionScreen, obj10);

@@ -1,9 +1,9 @@
-// Module ID: 8335
-// Function ID: 8336
+// Module ID: 9720
+// Function ID: 9721
 // Name: AcceptInviteConstants
 // Dependencies: [2]
 
-// Module 8335 (AcceptInviteConstants)
+// Module 9720 (AcceptInviteConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/accept_invite/native/AcceptInviteConstants.tsx");

@@ -1,11 +1,11 @@
-// Module ID: 5271
-// Function ID: 5272
+// Module ID: 15682
+// Function ID: 15683
 // Name: getDeviceSpecificString
-// Dependencies: [1112, 1627, 2]
+// Dependencies: [1112, 1629, 2]
 // Exports: getDeviceSpecificString
 
-// Module 5271 (getDeviceSpecificString)
-import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+// Module 15682 (getDeviceSpecificString)
+import MetaQuestUtils from "MetaQuestUtils" /* 1629 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

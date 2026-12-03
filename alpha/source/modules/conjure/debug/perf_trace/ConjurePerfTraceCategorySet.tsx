@@ -1,0 +1,43 @@
+// Module ID: 7785
+// Function ID: 7786
+// Name: ConjurePerfTraceCategorySet
+// Dependencies: [2]
+// Exports: perfCategoryColorSlot, perfCategoryColorSlotById
+
+// Module 7785 (ConjurePerfTraceCategorySet)
+import size from "module_2" /* 2 */;
+
+const result = size.fileFinishedImporting("modules/conjure/debug/perf_trace/ConjurePerfTraceCategorySet.tsx");
+
+export const PERF_CATEGORY_SLOT_COUNT = 9;
+export const PERF_NEUTRAL_COLOR_SLOT = 9;
+export function perfCategoryColorSlot(categorySet, index) {
+  let num2;
+  if (null != categorySet.colorSlots) {
+    num2 = categorySet.colorSlots[index];
+  } else {
+    num2 = 8;
+    if (index !== categorySet.categories.length - 1) {
+      num2 = index;
+    }
+  }
+  return num2;
+}
+export function perfCategoryColorSlotById(categories, categorizeResult) {
+  let num3;
+  let closure_0 = categorizeResult;
+  categories = categories.categories;
+  let findIndexResult = categories.findIndex((id) => id.id === closure_0);
+  if (-1 === findIndexResult) {
+    findIndexResult = categories.categories.length - 1;
+  }
+  if (null != categories.colorSlots) {
+    num3 = categories.colorSlots[findIndexResult];
+  } else {
+    num3 = 8;
+    if (findIndexResult !== categories.categories.length - 1) {
+      num3 = findIndexResult;
+    }
+  }
+  return num3;
+}

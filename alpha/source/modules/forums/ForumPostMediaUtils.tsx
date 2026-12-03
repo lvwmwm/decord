@@ -1,22 +1,22 @@
-// Module ID: 8930
-// Function ID: 8931
+// Module ID: 8892
+// Function ID: 8893
 // Name: ForumPostMediaUtils
-// Dependencies: [19, 8124, 4893, 6392, 1388, 1071, 1089, 6404, 4869, 1406, 1381, 1256, 6396, 2119, 6403, 11, 2]
+// Dependencies: [19, 8182, 5003, 6076, 1388, 1071, 1089, 5764, 4979, 1406, 1381, 1256, 6080, 2121, 6087, 11, 1494, 2]
 // Exports: getEmbedColor, isValidImageAttachment, isValidVideoAttachment, messageContainsGifOrVideo, shouldShowAddMediaToOriginalPostModal, useFindFirstMediaProperties, useFirstMediaIsEmbed, useForumPostComponentsMedia, useForumPostMediaThumbnail
 
-// Module 8930 (ForumPostMediaUtils)
+// Module 8892 (ForumPostMediaUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import GlobalUtils from "GlobalUtils" /* 1256 */;
 import URLUtilsDefault from "URLUtils" /* 1381 */;
 import FlagUtils from "FlagUtils" /* 1406 */;
-import UserSettings from "UserSettings" /* 4869 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6396 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6404 */;
+import UserSettings from "UserSettings" /* 4979 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5764 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6080 */;
 import react from "react" /* 19 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8124 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import MessageStore from "MessageStore" /* 6392 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8182 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import MessageStore from "MessageStore" /* 6076 */;
 import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
@@ -794,8 +794,8 @@ export function messageContainsGifOrVideo(media) {
     const obj = { containsVideo: containsVideo.containsVideo || isVideo.isVideo, containsGif };
     containsGif = containsVideo.containsGif;
     if (!containsGif) {
-      const obj2 = require("MediaFormatTesters");
-      containsGif = obj2.isAnimatedImageUrl(isVideo.src);
+      const obj2 = require("MediaAnimationUtils");
+      containsGif = obj2.isMediaAnimated(isVideo.src, isVideo.srcIsAnimated);
     }
     return obj;
   }, { containsVideo: false, containsGif: false });

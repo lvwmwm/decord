@@ -1,14 +1,14 @@
-// Module ID: 19715
-// Function ID: 19716
+// Module ID: 20262
+// Function ID: 20263
 // Name: DeviceSilentModeManager
-// Dependencies: [6937, 6938, 572, 19716, 7476, 2]
+// Dependencies: [5349, 5350, 572, 20263, 7522, 2]
 
-// Module 19715 (DeviceSilentModeManager)
+// Module 20262 (DeviceSilentModeManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FramesConstants from "FramesConstants" /* 6938 */;
-import react_nativeDefault from "react-native" /* 19716 */;
-import FramesStore from "FramesStore" /* 6937 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7476 */;
+import FramesConstants from "FramesConstants" /* 5350 */;
+import react_nativeDefault from "react-native" /* 20263 */;
+import FramesStore from "FramesStore" /* 5349 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
 import size from "module_2" /* 2 */;
 
 let _null, map;

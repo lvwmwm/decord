@@ -1,12 +1,12 @@
-// Module ID: 5617
-// Function ID: 5618
+// Module ID: 5664
+// Function ID: 5665
 // Name: VisualEffectViewAndroid
-// Dependencies: [5001, 5615, 5616, 2]
+// Dependencies: [5111, 5661, 5662, 2]
 
-// Module 5617 (VisualEffectViewAndroid)
-import VisualEffectViewNativeComponentDefault from "VisualEffectViewNativeComponent" /* 5616 */;
-import DeviceUtils from "DeviceUtils" /* 5001 */;
-import requireNativeComponentOrDefault from "requireNativeComponentOrDefault" /* 5615 */;
+// Module 5664 (VisualEffectViewAndroid)
+import VisualEffectViewNativeComponentDefault from "VisualEffectViewNativeComponent" /* 5662 */;
+import DeviceUtils from "DeviceUtils" /* 5111 */;
+import requireNativeComponentOrDefault from "requireNativeComponentOrDefault" /* 5661 */;
 import size from "module_2" /* 2 */;
 
 const obj = { componentName: "DCDVisualEffectView", componentFoundInstance: VisualEffectViewNativeComponentDefault };

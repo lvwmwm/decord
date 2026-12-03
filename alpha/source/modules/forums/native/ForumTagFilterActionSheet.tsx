@@ -1,20 +1,20 @@
-// Module ID: 13812
-// Function ID: 13813
+// Module ID: 13568
+// Function ID: 13569
 // Name: ForumTagFilterActionSheet
-// Dependencies: [32, 19, 6884, 12448, 1071, 21, 5044, 8117, 5605, 7547, 7508, 1112, 8509, 5276, 6141, 7182, 504, 7489, 1414, 2]
+// Dependencies: [32, 19, 6026, 12186, 1071, 21, 5154, 8175, 5681, 7610, 7554, 1112, 9073, 6898, 6850, 6758, 504, 7535, 1415, 2]
 // Exports: default
 
-// Module 13812 (ForumTagFilterActionSheet)
+// Module 13568 (ForumTagFilterActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import EmojiDefault from "Emoji" /* 7489 */;
-import Tracking from "Tracking" /* 8117 */;
+import EmojiDefault from "Emoji" /* 7535 */;
+import Tracking from "Tracking" /* 8175 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6884 */;
-import ForumChannelStore from "ForumChannelStore" /* 12448 */;
+import EmojiStore from "EmojiStore" /* 6026 */;
+import ForumChannelStore from "ForumChannelStore" /* 12186 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -25,7 +25,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp5;
-const AvatarUtilsDefault = tmp5(1414);
+const AvatarUtilsDefault = tmp5(1415);
 function EmojiIcon(arg0) {
   let emojiName;
   let emojiURL;

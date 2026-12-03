@@ -1,35 +1,35 @@
-// Module ID: 13751
-// Function ID: 13752
+// Module ID: 13505
+// Function ID: 13506
 // Name: GuildInvite
-// Dependencies: [32, 19, 17, 10498, 4893, 10431, 4974, 10445, 7336, 1071, 21, 5044, 5598, 575, 1257, 6145, 7156, 1112, 7483, 10497, 1502, 5274, 504, 6110, 5605, 10447, 7192, 5051, 10441, 13711, 10430, 6014, 7481, 5635, 13752, 6153, 1187, 10463, 10495, 5642, 2]
+// Dependencies: [32, 19, 17, 10562, 5003, 10500, 5084, 10512, 7254, 1071, 21, 5154, 6845, 575, 1257, 6759, 6717, 1112, 7529, 10561, 1504, 5655, 504, 5665, 5681, 10514, 6787, 5161, 10498, 13465, 10499, 5535, 7527, 5672, 13506, 6768, 1187, 10491, 10559, 5686, 2]
 // Exports: default
 
-// Module 13751 (GuildInvite)
+// Module 13505 (GuildInvite)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import NavigatorConstants from "NavigatorConstants" /* 5598 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6014 */;
-import react_native from "react-native" /* 6110 */;
-import TableRow2 from "TableRow" /* 6145 */;
-import GroupIcon from "GroupIcon" /* 7156 */;
-import NavigatorHeader from "NavigatorHeader" /* 7192 */;
-import CreateGuildConstants from "CreateGuildConstants" /* 7336 */;
-import defaultMVCPConfig from "defaultMVCPConfig" /* 7483 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10430 */;
-import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10447 */;
-import InstantInviteRowDefault from "InstantInviteRow" /* 10497 */;
-import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10498 */;
-import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13711 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5535 */;
+import react_native from "react-native" /* 5665 */;
+import GroupIcon from "GroupIcon" /* 6717 */;
+import TableRow2 from "TableRow" /* 6759 */;
+import NavigatorHeader from "NavigatorHeader" /* 6787 */;
+import NavigatorConstants from "NavigatorConstants" /* 6845 */;
+import CreateGuildConstants from "CreateGuildConstants" /* 7254 */;
+import defaultMVCPConfig from "defaultMVCPConfig" /* 7529 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10499 */;
+import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10514 */;
+import InstantInviteRowDefault from "InstantInviteRow" /* 10561 */;
+import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10562 */;
+import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13465 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10431 */;
-import GuildChannelStore from "GuildChannelStore" /* 4974 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10445 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10500 */;
+import GuildChannelStore from "GuildChannelStore" /* 5084 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10512 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, navigation;
@@ -272,7 +272,7 @@ export default function GuildInvite(closeOnEditInviteLink) {
       if (stateFromStores != null) {
         code = stateFromStores.code;
       }
-      const tmp2Result = tmp2(10430);
+      const tmp2Result = tmp2(10499);
       handleOpenShareSheet(code, tmp, tmp2Result.getShareMessage(inviteSuggestionRows));
       closure_6(true);
     }

@@ -1,13 +1,13 @@
-// Module ID: 17903
-// Function ID: 17904
+// Module ID: 18125
+// Function ID: 18126
 // Name: useGuildThemeNuxTrigger
-// Dependencies: [32, 19, 4890, 5247, 9562, 4877, 2]
+// Dependencies: [32, 19, 5000, 15085, 9608, 4987, 2]
 // Exports: default
 
-// Module 17903 (useGuildThemeNuxTrigger)
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4890 */;
-import GuildThemeResolver from "GuildThemeResolver" /* 5247 */;
-import useSelectedDismissibleContent2 from "useSelectedDismissibleContent" /* 9562 */;
+// Module 18125 (useGuildThemeNuxTrigger)
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5000 */;
+import useSelectedDismissibleContent2 from "useSelectedDismissibleContent" /* 9608 */;
+import GuildThemeResolver from "GuildThemeResolver" /* 15085 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -15,13 +15,13 @@ import size from "module_2" /* 2 */;
 let c0;
 
 let tmp;
-const dismissible_content = tmp(4877);
+const dismissible_content = tmp(4987);
 let constants = DismissibleContentConstants.DismissibleContentGroupName;
 const result = size.fileFinishedImporting("modules/guild_themes/useGuildThemeNuxTrigger.tsx");
 
-export default function useGuildThemeNuxTrigger(guildId, isNuxOpen) {
+export default function useGuildThemeNuxTrigger(arg0, isNuxOpen) {
   let items1;
-  let closure_0 = guildId;
+  let closure_0 = arg0;
   isNuxOpen = isNuxOpen.isNuxOpen;
   const openNux = isNuxOpen.openNux;
   let closure_3;
@@ -30,7 +30,7 @@ export default function useGuildThemeNuxTrigger(guildId, isNuxOpen) {
   let tmp = require;
   let tmp2 = dependencyMap;
   let obj = GuildThemeResolver;
-  const enabledGuildThemeForGuildId = obj.useEnabledGuildThemeForGuildId(guildId, "GuildThemeNuxTrigger");
+  const enabledGuildThemeForGuildId = obj.useEnabledGuildThemeForGuildId(arg0, "GuildThemeNuxTrigger");
   const tmp4 = useSelectedDismissibleContent2;
   const useSelectedDismissibleContent = tmp4.useSelectedDismissibleContent;
   if (null != enabledGuildThemeForGuildId) {
@@ -45,11 +45,11 @@ export default function useGuildThemeNuxTrigger(guildId, isNuxOpen) {
   const tmp7 = tmp5[0] === dismissible_content.DismissibleContent.GUILD_THEME_NUX;
   constants = tmp7;
   closure_5 = react.useRef(false);
-  const items2 = [guildId];
+  const items2 = [arg0];
   const effect = react.useEffect(() => {
     ref.current = false;
   }, items2);
-  const items3 = [tmp7, isNuxOpen, guildId, tmp5[1], openNux];
+  const items3 = [tmp7, isNuxOpen, arg0, tmp5[1], openNux];
   const effect1 = react.useEffect(() => {
     let tmp = closure_4;
     if (tmp) {

@@ -1,22 +1,22 @@
-// Module ID: 18154
-// Function ID: 18155
+// Module ID: 18704
+// Function ID: 18705
 // Name: GuildsBarCreateJoinButton
-// Dependencies: [5, 19, 17, 5077, 1071, 1390, 21, 5044, 10288, 2121, 13711, 7562, 9587, 6381, 18098, 504, 18051, 1112, 18155, 13104, 575, 2]
+// Dependencies: [5, 19, 17, 5187, 1071, 1390, 21, 5154, 10957, 2123, 13465, 7624, 9884, 7596, 18648, 504, 18277, 1112, 18705, 12849, 575, 2]
 
-// Module 18154 (GuildsBarCreateJoinButton)
+// Module 18704 (GuildsBarCreateJoinButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
 import PremiumConstants from "PremiumConstants" /* 1390 */;
-import CirclePlusIcon2 from "CirclePlusIcon" /* 13104 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18098 */;
+import CirclePlusIcon2 from "CirclePlusIcon" /* 12849 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18648 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5077 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5044 */;
+import createStyles from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -44,7 +44,7 @@ let obj = function _handleCreateJoinGuildPress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -106,7 +106,7 @@ let obj = function _handleCreateJoinGuildPress() {
             closure_1.openCreateGuildModal();
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp27) {
         c3 = 3;

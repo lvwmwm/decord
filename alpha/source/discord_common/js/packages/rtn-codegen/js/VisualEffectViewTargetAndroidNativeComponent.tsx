@@ -1,9 +1,9 @@
-// Module ID: 19148
-// Function ID: 19149
+// Module ID: 19687
+// Function ID: 19688
 // Name: VisualEffectViewTargetAndroidNativeComponent
 // Dependencies: [65, 2]
 
-// Module 19148 (VisualEffectViewTargetAndroidNativeComponent)
+// Module 19687 (VisualEffectViewTargetAndroidNativeComponent)
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 

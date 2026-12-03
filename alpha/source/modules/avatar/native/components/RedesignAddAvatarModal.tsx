@@ -1,20 +1,20 @@
-// Module ID: 19839
-// Function ID: 19840
+// Module ID: 20386
+// Function ID: 20387
 // Name: RedesignAddAvatarModal
-// Dependencies: [5, 32, 19, 17, 6377, 1071, 21, 5044, 575, 1630, 504, 16042, 19820, 9503, 9513, 8138, 11956, 6376, 5635, 1112, 19829, 5642, 19817, 2]
+// Dependencies: [5, 32, 19, 17, 8602, 1071, 21, 5154, 575, 1632, 504, 16244, 20367, 8611, 8781, 6487, 8606, 8608, 5672, 1112, 20376, 5686, 20364, 2]
 // Exports: default
 
-// Module 19839 (RedesignAddAvatarModal)
+// Module 20386 (RedesignAddAvatarModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 19817 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20364 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6377 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8602 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -75,7 +75,7 @@ export default function RedesignAddAvatarModal(route) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -115,7 +115,7 @@ export default function RedesignAddAvatarModal(route) {
                 closure_129_1(true);
               }
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
             pendingImage = undefined;
             if (null != base64) {

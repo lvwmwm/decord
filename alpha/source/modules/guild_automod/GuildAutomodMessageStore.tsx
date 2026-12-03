@@ -1,18 +1,18 @@
-// Module ID: 8231
-// Function ID: 8232
+// Module ID: 8314
+// Function ID: 8315
 // Name: GuildAutomodMessageStore
-// Dependencies: [4893, 6392, 1071, 6791, 8232, 6394, 8233, 11, 504, 572, 2]
+// Dependencies: [5003, 6076, 1071, 6472, 8315, 6078, 8316, 11, 504, 572, 2]
 
-// Module 8231 (GuildAutomodMessageStore)
+// Module 8314 (GuildAutomodMessageStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6394 */;
-import MessageQueue from "MessageQueue" /* 6791 */;
-import AutomodErrorUtils from "AutomodErrorUtils" /* 8232 */;
-import AutomodMessageUtils from "AutomodMessageUtils" /* 8233 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
-import MessageStore from "MessageStore" /* 6392 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6078 */;
+import MessageQueue from "MessageQueue" /* 6472 */;
+import AutomodErrorUtils from "AutomodErrorUtils" /* 8315 */;
+import AutomodMessageUtils from "AutomodMessageUtils" /* 8316 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
+import MessageStore from "MessageStore" /* 6076 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -50,17 +50,16 @@ function handleLoadMessages(messages) {
         if (embeds != null) {
           someResult = embeds.some((type) => type.type === constants.AUTO_MODERATION_NOTIFICATION);
         }
-        let tmp3 = acc;
+        let id = acc;
         if (someResult) {
-          let id;
           if (null == acc) {
             id = type.id;
           } else {
+            id = acc;
             SnowflakeUtilsDefault;
           }
-          tmp3 = id;
         }
-        return tmp3;
+        return id;
       } else {
         return acc;
       }
@@ -150,7 +149,7 @@ let obj = {
       let result = obj2.isAutomodMessageRecord(messageRecord);
       const tmp = require;
       if (result) {
-        const tmpResult = tmp(8233);
+        const tmpResult = tmp(8316);
         let flag = tmpResult.isAutomodNotification(messageRecord);
         if (flag) {
           lastIncidentAlertMessage[guildId] = messageRecord.id;

@@ -1,9 +1,9 @@
-// Module ID: 15957
-// Function ID: 15958
+// Module ID: 16160
+// Function ID: 16161
 // Name: VoiceChannelAppStore
 // Dependencies: [504, 572, 2]
 
-// Module 15957 (VoiceChannelAppStore)
+// Module 16160 (VoiceChannelAppStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

@@ -1,14 +1,14 @@
-// Module ID: 7170
-// Function ID: 7171
+// Module ID: 6731
+// Function ID: 6732
 // Name: AppsWarningIcon
-// Dependencies: [19, 21, 575, 5730, 7124, 2]
+// Dependencies: [19, 21, 575, 5865, 6685, 2]
 // Exports: AppsWarningIcon
 
-// Module 7170 (AppsWarningIcon)
+// Module 6731 (AppsWarningIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5730 */;
-import AssetRegistry from "AssetRegistry" /* 7124 */;
+import BaseIconImage2 from "BaseIconImage" /* 5865 */;
+import AssetRegistry from "AssetRegistry" /* 6685 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

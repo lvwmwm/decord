@@ -1,25 +1,25 @@
-// Module ID: 19662
-// Function ID: 19663
+// Module ID: 20208
+// Function ID: 20209
 // Name: RestrictedHoursModal
-// Dependencies: [32, 19, 17, 1388, 21, 5044, 575, 7048, 1630, 19663, 504, 1655, 5254, 1112, 2848, 7889, 5731, 19664, 5203, 5635, 7356, 19665, 6840, 19661, 6111, 11628, 2]
+// Dependencies: [32, 19, 17, 1388, 21, 5154, 575, 6605, 1632, 20209, 504, 1657, 5698, 1112, 2903, 7947, 5866, 20210, 5313, 5672, 7271, 20211, 5820, 20207, 5666, 11887, 2]
 // Exports: default
 
-// Module 19662 (RestrictedHoursModal)
+// Module 20208 (RestrictedHoursModal)
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5254 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import useBackPressHandlerDefault from "useBackPressHandler" /* 6111 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6840 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 7048 */;
-import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 19661 */;
-import useIsInRestrictedHoursDefault from "useIsInRestrictedHours" /* 19665 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import useBackPressHandlerDefault from "useBackPressHandler" /* 5666 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import timing_timing from "timing/timing" /* 5698 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5820 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6605 */;
+import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20207 */;
+import useIsInRestrictedHoursDefault from "useIsInRestrictedHours" /* 20211 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -108,31 +108,31 @@ function RestrictedHoursScreen(onLogin) {
     const obj = { duration: 3000, easing: Easing.bezier(0.24, 0.27, 0.58, 1) };
     const withTiming = timing_timing.withTiming;
     timing_timing;
-    Easing = _mod1655.Easing;
+    Easing = _mod1657.Easing;
     const result = set(withTiming(1, obj));
     set2 = sharedValue1.set;
-    const withDelay = _mod1655.withDelay;
-    _mod1655;
+    const withDelay = _mod1657.withDelay;
+    _mod1657;
     const obj2 = { duration: 1500, easing: Easing2.bezier(0, 0, 1, 1) };
     const withTiming2 = timing_timing.withTiming;
     timing_timing;
-    Easing2 = _mod1655.Easing;
+    Easing2 = _mod1657.Easing;
     set2(withDelay(1500, withTiming2(1, obj2)));
     set3 = sharedValue2.set;
-    const withDelay2 = _mod1655.withDelay;
-    _mod1655;
+    const withDelay2 = _mod1657.withDelay;
+    _mod1657;
     const obj3 = { duration: 1000, easing: Easing3.bezier(0.1, 0.24, 0.32, 1) };
     const withTiming3 = timing_timing.withTiming;
     timing_timing;
-    Easing3 = _mod1655.Easing;
+    Easing3 = _mod1657.Easing;
     set3(withDelay2(2000, withTiming3(1, obj3)));
     set4 = sharedValue3.set;
-    const withDelay3 = _mod1655.withDelay;
-    _mod1655;
+    const withDelay3 = _mod1657.withDelay;
+    _mod1657;
     const obj4 = { duration: 1000, easing: Easing4.bezier(0.1, 0.24, 0.32, 1) };
     const withTiming4 = timing_timing.withTiming;
     timing_timing;
-    Easing4 = _mod1655.Easing;
+    Easing4 = _mod1657.Easing;
     set4(withDelay3(2000, withTiming4(1, obj4)));
   }, items1);
   const items2 = [closure_13, sharedValue];

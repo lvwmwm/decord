@@ -1,13 +1,13 @@
-// Module ID: 14135
-// Function ID: 14136
+// Module ID: 14487
+// Function ID: 14488
 // Name: useOverlayLayoutDriver
-// Dependencies: [19, 1655, 8875, 5254, 1187, 2]
+// Dependencies: [19, 1657, 8835, 5698, 1187, 2]
 // Exports: useFooterLayoutAnimation, useHeaderLayoutAnimation, useOverlayLayoutDriver
 
-// Module 14135 (useOverlayLayoutDriver)
+// Module 14487 (useOverlayLayoutDriver)
 import native from "native" /* 1187 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5254 */;
+import _mod1657 from "module_1657" /* 1657 */;
+import timing_timing from "timing/timing" /* 5698 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -19,9 +19,9 @@ let result = size.fileFinishedImporting("modules/media_viewer/native/useOverlayL
 
 export function useOverlayLayoutDriver() {
   let sharedValue;
-  let obj = sharedValue(1655);
+  let obj = sharedValue(1657);
   sharedValue = obj.useSharedValue(0);
-  let obj2 = sharedValue(8875);
+  let obj2 = sharedValue(8835);
   const mediaViewerDimensions = obj2.useMediaViewerDimensions();
   const items = [sharedValue, , ];
   ({ height: arr[1], width: arr[2] } = mediaViewerDimensions);
@@ -38,9 +38,9 @@ export function useHeaderLayoutAnimation(animationDriver) {
   let tmp3;
   let tmp4;
   let items = [closure_3, , ];
-  const useAnimatedStyle = _mod1655.useAnimatedStyle;
-  _mod1655;
-  items[1] = _mod1655.interpolate;
+  const useAnimatedStyle = _mod1657.useAnimatedStyle;
+  _mod1657;
+  items[1] = _mod1657.interpolate;
   items[2] = animationDriver;
   let c0;
   let c1;
@@ -63,9 +63,9 @@ export function useFooterLayoutAnimation(overlayLayoutDriver) {
   let tmp3;
   let tmp4;
   let items = [closure_4, , ];
-  const useAnimatedStyle = _mod1655.useAnimatedStyle;
-  _mod1655;
-  items[1] = _mod1655.interpolate;
+  const useAnimatedStyle = _mod1657.useAnimatedStyle;
+  _mod1657;
+  items[1] = _mod1657.interpolate;
   items[2] = overlayLayoutDriver;
   let c0;
   let c1;

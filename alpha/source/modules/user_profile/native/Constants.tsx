@@ -1,11 +1,11 @@
-// Module ID: 7558
-// Function ID: 7559
+// Module ID: 7620
+// Function ID: 7621
 // Name: Constants
-// Dependencies: [1187, 7294, 2]
+// Dependencies: [1187, 6891, 2]
 
-// Module 7558 (Constants)
+// Module 7620 (Constants)
 import native from "native" /* 1187 */;
-import IconSize from "IconSize" /* 7294 */;
+import IconSize from "IconSize" /* 6891 */;
 import size from "module_2" /* 2 */;
 
 const XXLARGE = native.AvatarSizes.XXLARGE;

@@ -1,27 +1,27 @@
-// Module ID: 13760
-// Function ID: 13761
+// Module ID: 13514
+// Function ID: 13515
 // Name: useEaseInEaseOutLayoutAnimations
-// Dependencies: [32, 19, 5045, 1655, 504, 1380, 2]
+// Dependencies: [32, 19, 5155, 1657, 504, 1380, 2]
 // Exports: default, useTriggeredLayoutTransition
 
-// Module 13760 (useEaseInEaseOutLayoutAnimations)
+// Module 13514 (useEaseInEaseOutLayoutAnimations)
 import PlatformUtils from "PlatformUtils" /* 1380 */;
-import _mod1655 from "module_1655" /* 1655 */;
+import _mod1657 from "module_1657" /* 1657 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
 import size from "module_2" /* 2 */;
 
-const f105301 = () => useReducedMotion.useReducedMotion;
-const Easing = _mod1655.Easing;
-let closure_5 = Easing.inOut(_mod1655.Easing.ease);
+const f106218 = () => useReducedMotion.useReducedMotion;
+const Easing = _mod1657.Easing;
+let closure_5 = Easing.inOut(_mod1657.Easing.ease);
 const result = size.fileFinishedImporting("modules/animations/native/useEaseInEaseOutLayoutAnimations.tsx");
 
 export default function useEaseInEaseOutLayoutAnimations() {
   let stateFromStores;
   const items = [AccessibilityStore];
   const obj = stateFromStores(504);
-  stateFromStores = obj.useStateFromStores(items, f105301);
+  stateFromStores = obj.useStateFromStores(items, f106218);
   const items1 = [stateFromStores];
   return react.useMemo(() => {
     let easingResult;
@@ -29,18 +29,18 @@ export default function useEaseInEaseOutLayoutAnimations() {
     let easingResult2;
     const obj = PlatformUtils;
     if (obj.isAndroid()) {
-      return { entering: "height", exiting: "code", layout: "done" };
+      return { entering: "t", exiting: "code", layout: "skuId" };
     } else {
-      const ReduceMotion = tmp(1655).ReduceMotion;
+      const ReduceMotion = tmp(1657).ReduceMotion;
       const tmp4 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;
       const obj2 = { entering: easingResult.reduceMotion(tmp4), exiting: easingResult1.reduceMotion(tmp4), layout: easingResult2.reduceMotion(tmp4) };
-      const FadeIn = tmp(1655).FadeIn;
+      const FadeIn = tmp(1657).FadeIn;
       const durationResult = FadeIn.duration(300);
       easingResult = durationResult.easing(closure_5);
-      const FadeOut = tmp(1655).FadeOut;
+      const FadeOut = tmp(1657).FadeOut;
       const durationResult1 = FadeOut.duration(300);
       easingResult1 = durationResult1.easing(closure_5);
-      const LinearTransition = tmp(1655).LinearTransition;
+      const LinearTransition = tmp(1657).LinearTransition;
       const durationResult2 = LinearTransition.duration(300);
       easingResult2 = durationResult2.easing(closure_5);
       return obj2;
@@ -54,7 +54,7 @@ export function useTriggeredLayoutTransition() {
   let useReducedMotion;
   let obj = stateFromStores(504);
   const items = [AccessibilityStore];
-  stateFromStores = obj.useStateFromStores(items, f105301);
+  stateFromStores = obj.useStateFromStores(items, f106218);
   let obj2 = react;
   const items1 = [stateFromStores];
   const layout = react.useMemo(() => {
@@ -63,18 +63,18 @@ export function useTriggeredLayoutTransition() {
     let easingResult2;
     const obj = PlatformUtils;
     if (obj.isAndroid()) {
-      return { entering: "height", exiting: "code", layout: "done" };
+      return { entering: "t", exiting: "code", layout: "skuId" };
     } else {
-      const ReduceMotion = tmp(1655).ReduceMotion;
+      const ReduceMotion = tmp(1657).ReduceMotion;
       const tmp4 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;
       const obj2 = { entering: easingResult.reduceMotion(tmp4), exiting: easingResult1.reduceMotion(tmp4), layout: easingResult2.reduceMotion(tmp4) };
-      const FadeIn = tmp(1655).FadeIn;
+      const FadeIn = tmp(1657).FadeIn;
       const durationResult = FadeIn.duration(300);
       easingResult = durationResult.easing(closure_5);
-      const FadeOut = tmp(1655).FadeOut;
+      const FadeOut = tmp(1657).FadeOut;
       const durationResult1 = FadeOut.duration(300);
       easingResult1 = durationResult1.easing(closure_5);
-      const LinearTransition = tmp(1655).LinearTransition;
+      const LinearTransition = tmp(1657).LinearTransition;
       const durationResult2 = LinearTransition.duration(300);
       easingResult2 = durationResult2.easing(closure_5);
       return obj2;

@@ -1,9 +1,9 @@
-// Module ID: 6950
-// Function ID: 6951
+// Module ID: 8983
+// Function ID: 8984
 // Name: NotificationCenterItemsTypes
 // Dependencies: [2]
 
-// Module 6950 (NotificationCenterItemsTypes)
+// Module 8983 (NotificationCenterItemsTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/notification_center/NotificationCenterItemsTypes.tsx");

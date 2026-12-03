@@ -1,22 +1,22 @@
-// Module ID: 8587
-// Function ID: 8588
+// Module ID: 9147
+// Function ID: 9148
 // Name: EditGuildEventPreview
-// Dependencies: [19, 17, 4893, 1071, 21, 5044, 575, 1380, 504, 5660, 8482, 8588, 5635, 1112, 8589, 1187, 8593, 8481, 7481, 8594, 5642, 8468, 6048, 8612, 2121, 2]
+// Dependencies: [19, 17, 5003, 1071, 21, 5154, 575, 1380, 504, 5768, 9047, 9148, 5672, 1112, 9149, 1187, 9150, 9046, 7527, 9151, 5686, 9033, 5580, 9167, 2123, 2]
 // Exports: default
 
-// Module 8587 (EditGuildEventPreview)
+// Module 9147 (EditGuildEventPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5635 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6048 */;
-import ScheduleUtils from "ScheduleUtils" /* 8468 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 8481 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5580 */;
+import Text_Text from "Text/Text" /* 5672 */;
+import ScheduleUtils from "ScheduleUtils" /* 9033 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9046 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4893 */;
+import ChannelStore from "ChannelStore" /* 5003 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5044 */;
+import createStyles_mod from "createStyles" /* 5154 */;
 import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ let obj3;
 let obj4;
 let obj5;
 let tmp9;
-const guildEventDetailsParser = tmp9(8593);
+const guildEventDetailsParser = tmp9(9150);
 function PreviewBody(event) {
   let channelContainer;
   let closure_2;
@@ -54,7 +54,7 @@ function PreviewBody(event) {
   const items1 = [channel_id];
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channel_id), items1);
   const tmp5 = channel_id;
-  const tmp6 = channel_id(5660)(stateFromStores);
+  const tmp6 = channel_id(5768)(stateFromStores);
   dependencyMap = tmp6;
   let obj2 = require("EntityUtils");
   let locationFromEvent = obj2.getLocationFromEvent(event);
@@ -63,23 +63,23 @@ function PreviewBody(event) {
     tmp8 = locationFromEvent;
   }
   locationFromEvent = tmp8;
-  let tmp2Result = tmp2(8588);
+  let tmp2Result = tmp2(9148);
   eventLocationIconSource = tmp2Result.getEventLocationIconSource(event, stateFromStores, true);
   let obj3 = { style: tmp.header, children: items2 };
   let tmp9 = closure_7;
   let tmp11 = closure_6;
   const obj4 = { style: tmp.headerTitle, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(tmp2(1112).t.yBsFE3) };
-  let Text = tmp2(5635).Text;
+  let Text = tmp2(5672).Text;
   intl = tmp2(1112).intl;
   items2 = [closure_6(Text, obj4), ];
   const obj5 = { style: tmp.headerSubtitle, accessibilityLabel: formatToPlainStringResult, variant: "body-sm/medium", color: "text-default", children: formatResult };
   formatToPlainStringResult = undefined;
-  const Text2 = tmp2(5635).Text;
+  const Text2 = tmp2(5672).Text;
   const tmp10 = locationFromEvent;
   if (null != stateFromStores) {
     const intl2 = tmp2(1112).intl;
     const formatToPlainString = intl2.formatToPlainString;
-    const obj6 = { channelName: tmp5(8589)(obj7) };
+    const obj6 = { channelName: tmp5(9149)(obj7) };
     const sxcQPE = tmp2(1112).t.sxcQPE;
     obj7 = { channel: stateFromStores };
     formatToPlainStringResult = formatToPlainString(sxcQPE, obj6);

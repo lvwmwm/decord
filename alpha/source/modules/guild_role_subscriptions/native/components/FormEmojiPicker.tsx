@@ -1,13 +1,13 @@
-// Module ID: 20312
-// Function ID: 20313
+// Module ID: 20863
+// Function ID: 20864
 // Name: FormEmojiPicker
-// Dependencies: [19, 1391, 21, 4990, 16866, 4994, 1112, 16865, 6145, 9705, 5635, 9538, 2]
+// Dependencies: [19, 1391, 21, 5100, 17091, 5104, 1112, 17090, 6759, 9415, 5672, 11297, 2]
 // Exports: default
 
-// Module 20312 (FormEmojiPicker)
+// Module 20863 (FormEmojiPicker)
 import Fragment from "Fragment" /* 21 */;
 import EmojiConstants from "EmojiConstants" /* 1391 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 9538 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11297 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -25,29 +25,29 @@ export default function FormEmojiPicker(emoji) {
   const onChange = emoji.onChange;
   if (emojiId == null) {
     const tmp = onChange;
-    const tmp3 = onChange(4990);
+    const tmp3 = onChange(5100);
     const convertSurrogateToName = tmp3.convertSurrogateToName;
     if (emojiName == null) {
       emojiName = "";
     }
     emojiId = convertSurrogateToName(emojiName, false);
   }
-  let obj = guildId(16866);
+  let obj = guildId(17091);
   const emojiByIdOrName = obj.useEmojiByIdOrName(guildId, emojiId);
   let allEmojiNamesString = null;
   if (null != emojiByIdOrName) {
-    const tmp4Result = guildId(4994);
+    const tmp4Result = guildId(5104);
     allEmojiNamesString = tmp4Result.getAllEmojiNamesString(emojiByIdOrName);
   }
   const intl = tmp4(1112).intl;
   const stringResult = intl.string(guildId(1112).t.gXAN3P);
   if (null != emojiId) {
-    tmp10 = jsx(onChange(16865), { guildId, id: emojiId });
+    tmp10 = jsx(onChange(17090), { guildId, id: emojiId });
     tmp9 = jsx;
   } else {
     tmp9 = jsx;
-    const Icon = tmp4(6145).TableRow.Icon;
-    tmp10 = <Icon IconComponent={guildId(9705).ReactionIcon} />;
+    const Icon = tmp4(6759).TableRow.Icon;
+    tmp10 = <Icon IconComponent={guildId(9415).ReactionIcon} />;
   }
   const obj4 = {
     icon: tmp10,
@@ -75,10 +75,10 @@ export default function FormEmojiPicker(emoji) {
       const result = obj.openEmojiPickerActionSheet(obj2);
     }
   };
-  const TableRow = tmp4(6145).TableRow;
+  const TableRow = tmp4(6759).TableRow;
   if (allEmojiNamesString == null) {
     const obj5 = { variant: "body-md/medium", color: "text-muted", children: stringResult };
-    allEmojiNamesString = tmp9(tmp4(5635).Text, obj5);
+    allEmojiNamesString = tmp9(tmp4(5672).Text, obj5);
   }
   return tmp9(TableRow, obj4);
 };

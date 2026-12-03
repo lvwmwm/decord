@@ -1,12 +1,12 @@
-// Module ID: 9114
-// Function ID: 9115
-// Name: premium/ProductIds
-// Dependencies: [1390, 1627, 2]
+// Module ID: 8507
+// Function ID: 8508
+// Name: ProductIds
+// Dependencies: [1390, 1629, 2]
 // Exports: getPlanIdForGift, getProductIdForGift
 
-// Module 9114 (premium/ProductIds)
+// Module 8507 (ProductIds)
 import PremiumConstants from "PremiumConstants" /* 1390 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1629 */;
 import size from "module_2" /* 2 */;
 
 let PREMIUM_TIER_0_LIKELIHOOD_TRIAL_ID;

@@ -1,17 +1,17 @@
-// Module ID: 15582
-// Function ID: 15583
+// Module ID: 15784
+// Function ID: 15785
 // Name: ShinyButton
-// Dependencies: [32, 19, 17, 5045, 21, 5044, 504, 1655, 5254, 1190, 2]
+// Dependencies: [32, 19, 17, 5155, 21, 5154, 504, 1657, 5698, 1190, 2]
 // Exports: default
 
-// Module 15582 (ShinyButton)
+// Module 15784 (ShinyButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _modDef1655 from "module_1655" /* 1655 */;
+import _modDef1657 from "module_1657" /* 1657 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5045 */;
-import createStyles from "createStyles" /* 5044 */;
+import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import createStyles from "createStyles" /* 5154 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -139,9 +139,9 @@ export default function ShinyButton(disabled) {
               tmp = null;
               if (c8) {
                 const items = [closure_5.shineContainer, closure_10];
-                const View = _modDef1655.View;
+                const View = _modDef1657.View;
                 const items1 = [closure_5.shine, _slicedToArray];
-                const View2 = _modDef1655.View;
+                const View2 = _modDef1657.View;
                 const items2 = [closure_5.shineInner, react];
                 tmp = <View onLayout={handleLayout} style={items}>{null}</View>;
               }
