@@ -342,13 +342,6 @@
         "width": 200.5,
         "height": 114
     },
-    "AssistIcon": {
-        "file": "app/design/components/Icon/native/redesign/generated/images/AssistIcon.png",
-        "hash": "f71e161000675e706a1a245daf98a67b",
-        "scales": [],
-        "width": 24,
-        "height": 24
-    },
     "AtIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/AtIcon.png",
         "hash": "3cca2566d6ada925d540d64d7940bca5",
@@ -1748,6 +1741,13 @@
         "scales": [],
         "width": 24,
         "height": 24
+    },
+    "discover-steam-badge": {
+        "file": "app/modules/waterwheels/discover/native/assets/discover-steam-badge.png",
+        "hash": "c621a199c95499adcb1829de46370771",
+        "scales": [],
+        "width": 62,
+        "height": 62
     },
     "discoverability-header": {
         "file": "app/modules/nuf/native/images/discoverability-header.png",
